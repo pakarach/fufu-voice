@@ -1,7 +1,7 @@
 """Generate Fufu Kindy voice lines with Fish Audio. Runs in GitHub Actions.
 Reads jobs/<project>.txt (per-character script), writes audio/out/<project>/ (mp3 per line + index.csv).
 Lines are cached by hash of (voice id, model, tagged text, post settings): unchanged lines cost nothing."""
-import csv, hashlib, json, subprocess, sys, tempfile, traceback
+import csv, hashlib, json, sys, traceback
 from pathlib import Path
 import soundfile as sf
 import engine as E
@@ -11,9 +11,7 @@ AUDIO = ROOT / "audio"
 CACHE = AUDIO / "cache"
 
 def to_mp3(wav, sr, dst):
-    with tempfile.NamedTemporaryFile(suffix=".wav") as f:
-        sf.write(f.name, wav, sr)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f.name, "-ac", "1", "-ar", "44100", "-b:a", "96k", str(dst)], check=True)
+    sf.write(str(dst), wav, sr, format="MP3")
 
 def run(job):
     eng = E.Engine()
