@@ -1,0 +1,11 @@
+{
+  "_help": "แก้คำที่ TTS อ่านผิด: ซ้าย = คำในบท, ขวา = สะกดแบบที่อยากให้ออกเสียง (ไม่สนตัวพิมพ์เล็ก/ใหญ่, เทียบทั้งคำ)",
+  "replace": {
+    "Fufu": "Foo-foo",
+    "Kiki": "Kee-kee",
+    "Mr. Geo": "Mister Jee-oh",
+    "Mr Geo": "Mister Jee-oh",
+    "Bao Bao": "Bao-bao",
+    "Fufu Kindy": "Foo-foo Kin-dee"
+  }
+}

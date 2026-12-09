@@ -1,0 +1,204 @@
+{
+  "_help": "แต่ละอารมณ์ใน <...> แมปเป็นค่าของ Chatterbox. exaggeration = ความโอเวอร์ (0.25-1.5), cfg = ความเร็ว/การกำกับ (ต่ำ = ช้าลง มีจังหวะ), temperature = ความหลากหลาย. turbo_tag = แท็กที่ใส่หน้าบรรทัดเมื่อใช้โมเดล Turbo. เพิ่มคำพ้องได้ใน aliases fish_tag = คำกำกับอารมณ์ที่ใส่หน้าบรรทัดเมื่อใช้ Fish Audio",
+  "default": {
+    "exaggeration": 0.5,
+    "cfg": 0.5,
+    "temperature": 0.8
+  },
+  "emotions": {
+    "neutral": {
+      "aliases": [
+        "normal",
+        "calm",
+        "ปกติ",
+        "เรียบๆ",
+        "สงบ"
+      ],
+      "exaggeration": 0.45,
+      "cfg": 0.5,
+      "temperature": 0.75,
+      "fish_tag": ""
+    },
+    "happy": {
+      "aliases": [
+        "glad",
+        "smile",
+        "ดีใจ",
+        "ยิ้ม",
+        "มีความสุข"
+      ],
+      "exaggeration": 0.65,
+      "cfg": 0.45,
+      "temperature": 0.8,
+      "fish_tag": "[happy]"
+    },
+    "excited": {
+      "aliases": [
+        "yay",
+        "hype",
+        "ตื่นเต้น",
+        "ร่าเริง",
+        "สนุก"
+      ],
+      "exaggeration": 0.85,
+      "cfg": 0.3,
+      "temperature": 0.85,
+      "fish_tag": "[excited]"
+    },
+    "surprised": {
+      "aliases": [
+        "shock",
+        "shocked",
+        "wow",
+        "ตกใจ",
+        "ประหลาดใจ",
+        "ว้าว"
+      ],
+      "exaggeration": 0.8,
+      "cfg": 0.35,
+      "temperature": 0.85,
+      "fish_tag": "[surprised]"
+    },
+    "sad": {
+      "aliases": [
+        "upset",
+        "cry",
+        "เศร้า",
+        "เสียใจ",
+        "ร้องไห้"
+      ],
+      "exaggeration": 0.5,
+      "cfg": 0.6,
+      "temperature": 0.7,
+      "fish_tag": "[sad]"
+    },
+    "scared": {
+      "aliases": [
+        "afraid",
+        "fear",
+        "nervous",
+        "กลัว",
+        "ประหม่า"
+      ],
+      "exaggeration": 0.65,
+      "cfg": 0.4,
+      "temperature": 0.8,
+      "fish_tag": "[scared]"
+    },
+    "angry": {
+      "aliases": [
+        "mad",
+        "grumpy",
+        "โกรธ",
+        "หงุดหงิด"
+      ],
+      "exaggeration": 0.85,
+      "cfg": 0.3,
+      "temperature": 0.8,
+      "fish_tag": "[angry]"
+    },
+    "curious": {
+      "aliases": [
+        "wonder",
+        "question",
+        "สงสัย",
+        "อยากรู้"
+      ],
+      "exaggeration": 0.55,
+      "cfg": 0.45,
+      "temperature": 0.8,
+      "fish_tag": "[curious]"
+    },
+    "proud": {
+      "aliases": [
+        "ภูมิใจ"
+      ],
+      "exaggeration": 0.7,
+      "cfg": 0.45,
+      "temperature": 0.8,
+      "fish_tag": "[proud]"
+    },
+    "shy": {
+      "aliases": [
+        "embarrassed",
+        "เขิน",
+        "อาย"
+      ],
+      "exaggeration": 0.4,
+      "cfg": 0.55,
+      "temperature": 0.75,
+      "fish_tag": "[embarrassed]"
+    },
+    "sleepy": {
+      "aliases": [
+        "tired",
+        "yawn",
+        "ง่วง",
+        "เหนื่อย"
+      ],
+      "exaggeration": 0.35,
+      "cfg": 0.65,
+      "temperature": 0.7,
+      "fish_tag": "[sleepy][soft tone]"
+    },
+    "sorry": {
+      "aliases": [
+        "apologetic",
+        "ขอโทษ",
+        "รู้สึกผิด"
+      ],
+      "exaggeration": 0.45,
+      "cfg": 0.6,
+      "temperature": 0.7,
+      "fish_tag": "[regretful]"
+    },
+    "laugh": {
+      "aliases": [
+        "giggle",
+        "funny",
+        "หัวเราะ",
+        "ขำ"
+      ],
+      "exaggeration": 0.9,
+      "cfg": 0.3,
+      "temperature": 0.9,
+      "turbo_tag": "[laugh]",
+      "fish_tag": "[laughing] Ha ha!"
+    },
+    "whisper": {
+      "aliases": [
+        "quiet",
+        "softly",
+        "กระซิบ",
+        "เบาๆ"
+      ],
+      "exaggeration": 0.3,
+      "cfg": 0.6,
+      "temperature": 0.7,
+      "fish_tag": "[whispering]"
+    },
+    "kind": {
+      "aliases": [
+        "warm",
+        "gentle",
+        "อ่อนโยน",
+        "ใจดี"
+      ],
+      "exaggeration": 0.5,
+      "cfg": 0.5,
+      "temperature": 0.75,
+      "fish_tag": "[warm and gentle]"
+    },
+    "cheer": {
+      "aliases": [
+        "cheering",
+        "เชียร์",
+        "ให้กำลังใจ"
+      ],
+      "exaggeration": 0.9,
+      "cfg": 0.3,
+      "temperature": 0.85,
+      "fish_tag": "[excited][cheerful]"
+    }
+  }
+}

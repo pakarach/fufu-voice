@@ -1,0 +1,257 @@
+{
+  "_help": "ref = ไฟล์เสียงต้นแบบ (สร้างได้ในแท็บ 'ตั้งเสียงตัวละคร'). ถ้าไม่มีไฟล์ จะใช้เสียง built-in ของ Chatterbox. make_ref = ค่าแปลงเสียงต้นแบบ (pitch_hz = ระดับเสียงเป้าหมาย, formant = ขนาดช่องเสียง; >1 = ตัวเล็ก/เด็ก). post = ปรับหลังสร้างเสียง (pitch_semitones, formant, speed). exaggeration_bias = บวกเพิ่มความโอเวอร์ของอารมณ์ fish_id = Voice ID จาก fish.audio (ตัวเลขท้าย URL หรือ modelId=...)",
+  "characters": [
+    {
+      "id": "fufu",
+      "name": "Fufu",
+      "aliases": [
+        "fufu",
+        "ฟูฟู"
+      ],
+      "note": "Red panda, lead. Bright, curious, clear speech (Bing-like).",
+      "ref": "voices/fufu.wav",
+      "make_ref": {
+        "pitch_hz": 295,
+        "formant": 1.25,
+        "pitch_range": 1.2
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "f71a7a350ec945a0888cc54f44a23830"
+    },
+    {
+      "id": "baobao",
+      "name": "Bao Bao",
+      "aliases": [
+        "bao bao",
+        "baobao",
+        "bao",
+        "เปาเปา"
+      ],
+      "note": "Panda boy. Chill, kind, foodie. Slower, warmer.",
+      "ref": "voices/baobao.wav",
+      "make_ref": {
+        "pitch_hz": 250,
+        "formant": 1.18,
+        "pitch_range": 0.9
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.05,
+      "fish_id": "32f5f7b797364dbd8ffcb0b048b584a7"
+    },
+    {
+      "id": "ollie",
+      "name": "Ollie",
+      "aliases": [
+        "ollie",
+        "ออลลี่"
+      ],
+      "note": "Elephant, bigger than the others, kind big brother. Lowest kid voice.",
+      "ref": "voices/ollie.wav",
+      "make_ref": {
+        "pitch_hz": 220,
+        "formant": 1.12,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "cde8192699474b86847bcfd5914df301"
+    },
+    {
+      "id": "mimi",
+      "name": "Mimi",
+      "aliases": [
+        "mimi",
+        "มีมี่"
+      ],
+      "note": "Cat girl. Dancer, neat, loves singing. Sweet and tidy.",
+      "ref": "voices/mimi.wav",
+      "make_ref": {
+        "pitch_hz": 320,
+        "formant": 1.28,
+        "pitch_range": 1.3
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.05,
+      "fish_id": "fd6912612c0c4096809ef017563ecaf6"
+    },
+    {
+      "id": "toby",
+      "name": "Toby",
+      "aliases": [
+        "toby",
+        "โทบี้"
+      ],
+      "note": "Dog boy. Boundless energy, naive and goofy. Fast, bouncy.",
+      "ref": "voices/toby.wav",
+      "make_ref": {
+        "pitch_hz": 285,
+        "formant": 1.22,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
+    },
+    {
+      "id": "kiki",
+      "name": "Kiki",
+      "aliases": [
+        "kiki",
+        "กิกิ"
+      ],
+      "note": "Monkey girl, class troublemaker. Highest, playful.",
+      "ref": "voices/kiki.wav",
+      "make_ref": {
+        "pitch_hz": 335,
+        "formant": 1.3,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.03
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff40ef32d1634b32bd73db8791a12b2a"
+    },
+    {
+      "id": "mrgeo",
+      "name": "Mr. Geo",
+      "aliases": [
+        "mr. geo",
+        "mr geo",
+        "geo",
+        "teacher",
+        "ครูจีโอ้",
+        "ครูจีโอ"
+      ],
+      "note": "Giraffe teacher. Kind adult man, leads songs, teaches simply.",
+      "ref": "voices/mrgeo.wav",
+      "make_ref": {
+        "pitch_hz": 125,
+        "formant": 1.0,
+        "pitch_range": 1.1
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.05,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "mommytoby",
+      "name": "Mommy Toby",
+      "aliases": [
+        "mommy toby",
+        "toby mom",
+        "toby's mom",
+        "คุณแม่โทบี้",
+        "แม่โทบี้"
+      ],
+      "note": "Toby's mom (dog). Warm, gentle adult woman, coach-like energy but soft with Toby.",
+      "ref": "voices/mommytoby.wav",
+      "make_ref": {
+        "pitch_hz": 210,
+        "formant": 1.05,
+        "pitch_range": 1.1
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "933563129e564b19a115bedd57b7406a"
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "aliases": [
+        "chef",
+        "เชฟ"
+      ],
+      "note": "Elderly, dignified resident chef.",
+      "ref": "voices/chef.wav",
+      "make_ref": {
+        "pitch_hz": 105,
+        "formant": 0.95,
+        "pitch_range": 0.9
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.92
+      },
+      "exaggeration_bias": -0.1,
+      "fish_id": ""
+    },
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "aliases": [
+        "narrator",
+        "ผู้บรรยาย",
+        "บรรยาย"
+      ],
+      "note": "Storyteller.",
+      "ref": "voices/narrator.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.1,
+      "fish_id": ""
+    },
+    {
+      "id": "mommybaobao",
+      "name": "Mommy Bao Bao",
+      "aliases": [
+        "mommy bao bao",
+        "คุณแม่เปาเปา"
+      ],
+      "note": "",
+      "ref": "voices/mommybaobao.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    }
+  ]
+}

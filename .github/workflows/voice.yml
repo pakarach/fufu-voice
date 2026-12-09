@@ -1,0 +1,36 @@
+name: voice
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voice
+jobs:
+  gen:
+    if: github.actor == github.repository_owner || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: audio branch
+        run: |
+          git fetch origin audio:audio 2>/dev/null && git worktree add audio audio || (git worktree add --detach audio && cd audio && git checkout --orphan audio && git rm -rfq . )
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q numpy soundfile requests librosa praat-parselmouth
+      - name: generate
+        env:
+          FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
+        run: |
+          mkdir -p audio/out
+          python gen.py > audio/out/_last_run.log 2>&1 || echo "FAILED" >> audio/out/_last_run.log
+          tail -20 audio/out/_last_run.log
+      - name: push audio
+        if: always()
+        run: |
+          cd audio
+          git config user.name "fufu-voice-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -qm "voice ${{ github.sha }}" || echo nothing
+          git push origin HEAD:audio
