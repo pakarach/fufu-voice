@@ -1,13 +1,9 @@
 {
  "project": "test",
  "lines": 3,
- "generated": 0,
+ "generated": 3,
  "cached": 0,
- "errors": [
-  "#1 Fufu: [Errno 2] No such file or directory: 'ffmpeg'",
-  "#2 Mr. Geo: [Errno 2] No such file or directory: 'ffmpeg'",
-  "#3 Kiki: [Errno 2] No such file or directory: 'ffmpeg'"
- ],
+ "errors": [],
  "warnings": [],
  "model": "s3-pro"
 }
