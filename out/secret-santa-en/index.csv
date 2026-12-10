@@ -1,0 +1,122 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,kind,Today I have a special game for you,001_MrGeo_kind.mp3,2.19,5b3aa9eb5c3d07a0ce88
+2,Mr. Geo,happy,It's called… Secret Santa,002_MrGeo_happy.mp3,2.42,6f6598f9ac14d4de3e35
+3,Mr. Geo,kind,"Everyone picks a friend's name, then secretly gets a present for that friend",003_MrGeo_kind.mp3,4.3,14e732275b7c2a92162c
+4,Mr. Geo,whisper,But it's a secret. Don't tell anyone whose Santa you are,004_MrGeo_whisper.mp3,3.89,349168564a495d75bec7
+5,Mr. Geo,kind,Then let's pick names. One at a time,005_MrGeo_kind.mp3,2.57,2bba8aa7a53131f56e06
+6,Mr. Geo,kind,"Kiki, you're last",006_MrGeo_kind.mp3,1.66,f237f70c7845876faf66
+7,Mr. Geo,happy,Everyone has a name. Let's get the presents ready,007_MrGeo_happy.mp3,2.81,49dbeb7c67f7cd34c9bf
+8,Mr. Geo,kind,All wrapped? Put them under the Christmas tree,008_MrGeo_kind.mp3,2.59,0738a303d25bd8059df6
+9,Mr. Geo,kind,"So pretty! While we wait, I'll go get Christmas cookies",009_MrGeo_kind.mp3,4.14,9a6ceabb4aa13b87a763
+10,Mr. Geo,curious,What happened?,010_MrGeo_curious.mp3,0.83,45ad42722ec71b341c81
+11,Mr. Geo,kind,Kiki told the truth and said sorry. Well done,011_MrGeo_kind.mp3,3.34,6c62bc2381393f032922
+12,Mr. Geo,kind,"Next time, we wait and open them together",012_MrGeo_kind.mp3,2.86,5fe548f73d91f024260b
+13,Mr. Geo,happy,It's okay. Let's turn this into a new game,013_MrGeo_happy.mp3,2.81,a63441dae41819f7d36e
+14,Mr. Geo,excited,The Secret Santa guessing game!,014_MrGeo_excited.mp3,2.37,5a6df269aa712799e2b6
+15,Mr. Geo,kind,"Open a box, then guess who it's for, and who gave it",015_MrGeo_kind.mp3,3.39,a37d727795e283cdea44
+16,Mr. Geo,kind,Let's start with Mimi's box,016_MrGeo_kind.mp3,1.8,162ba30571b56e224ee3
+17,Mr. Geo,curious,That's right! And who was the Secret Santa? Look at the box color,017_MrGeo_curious.mp3,4.08,dc048662783caf7da734
+18,Mr. Geo,happy,"Well done, you noticed the color",018_MrGeo_happy.mp3,2.26,4fe7bd976caa958d0c15
+19,Mr. Geo,curious,And who gave this green box?,019_MrGeo_curious.mp3,1.8,0324762e15dd61e08f90
+20,Mr. Geo,curious,And who gave it?,020_MrGeo_curious.mp3,0.93,80bd0451bc7a9198c8c1
+21,Mr. Geo,curious,Who was the Santa?,021_MrGeo_curious.mp3,1.19,34cf35245c526a7daa41
+22,Mr. Geo,curious,And the giver?,022_MrGeo_curious.mp3,0.78,2e3d2b227e0752dead79
+23,Mr. Geo,curious,And who is Ollie's Santa?,023_MrGeo_curious.mp3,1.79,e435531e837efdca4435
+24,Mr. Geo,kind,Today we learned three things,024_MrGeo_kind.mp3,1.94,ecb694f57cabed5bdf49
+25,Mr. Geo,kind,One: a good present comes from noticing what your friend likes,025_MrGeo_kind.mp3,4.0,dd5b12c5df31e309652f
+26,Mr. Geo,kind,Two: wait patiently. Don't peek early,026_MrGeo_kind.mp3,3.48,47c687b51f3bc119fb1f
+27,Mr. Geo,kind,"Three: made a mistake? Say sorry, then fix it together",027_MrGeo_kind.mp3,4.6,700cca319e6e65c64944
+28,Fufu,curious,What game is it?,028_Fufu_curious.mp3,0.91,b2b403d4b576060d12db
+29,Fufu,excited,"Wow, that sounds fun",029_Fufu_excited.mp3,1.76,38669ab1e4c89fb89b0b
+30,Fufu,whisper,Got it! Shh… a secret,030_Fufu_whisper.mp3,2.44,104d671aec0442cba598
+31,Fufu,happy,Yay!,031_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+32,Fufu,excited,A present!,032_Fufu_excited.mp3,1.03,f343f335a1482b0cc4ec
+33,Fufu,happy,Let me wrap this present so pretty,033_Fufu_happy.mp3,2.29,e6494af8bb51968cb935
+34,Fufu,whisper,"Hee-hee, Kiki isn't sneaky at all",034_Fufu_whisper.mp3,3.14,e72e15fd863d20bc8a45
+35,Fufu,happy,Let's play with blocks,035_Fufu_happy.mp3,1.43,ab6244d96ccf107bc5d0
+36,Fufu,happy,Yay! Let's play,036_Fufu_happy.mp3,1.66,b49aa8334318153c3431
+37,Fufu,happy,Yes! It was Fufu,037_Fufu_happy.mp3,1.91,8922beb7f577e9bf0e24
+38,Fufu,happy,"Thank you, Toby! Fufu will look at everything",038_Fufu_happy.mp3,3.06,01cb17744b256ef6edc6
+39,Fufu,excited,Lots of crayons… for Kiki. Kiki loves drawing,039_Fufu_excited.mp3,4.14,1545fca7d933492e2b31
+40,Fufu,laugh,The fountain doll! That's Ollie's,040_Fufu_laugh.mp3,2.91,109b27a1ce93a219191d
+41,Fufu,laugh,A yellow box… and she asked about the fountain doll. It's Kiki!,041_Fufu_laugh.mp3,5.1,b0b110bf40c83d80d98c
+42,Fufu,excited,Secret Santa is the most fun,042_Fufu_excited.mp3,2.4,a790be7c487531ae8a89
+43,Fufu,cheer,Merry Christmas!,043_Fufu_cheer.mp3,1.42,96ce0ac8f9c7f5d50215
+44,Fufu,excited,"Today Fufu learned about Secret Santa, and about waiting too!",044_Fufu_excited.mp3,3.96,0f0644665c02253f8289
+45,Fufu,happy,Let's open Fufu's sticker book,045_Fufu_happy.mp3,1.98,51625af991bfb4326b2c
+46,Fufu,happy,A secret!,046_Fufu_happy.mp3,1.05,2a4fcb630d6b82b849ad
+47,Fufu,happy,A present!,047_Fufu_happy.mp3,1.05,362fa40cdd83003b9e9f
+48,Fufu,happy,Sorry!,048_Fufu_happy.mp3,0.78,4d128030b9637a7ab1cd
+49,Kiki,surprised,A secret…,049_Kiki_surprised.mp3,1.16,c87960c3a3095a2c5006
+50,Kiki,excited,Kiki loves secrets the most,050_Kiki_excited.mp3,2.34,b4d4ce479770df1c5f9b
+51,Kiki,proud,Of course! Super good,051_Kiki_proud.mp3,2.01,39e6e850bb848e6c5c3b
+52,Kiki,surprised,Kiki got Oll… oops!,052_Kiki_surprised.mp3,2.01,6d35a86ba629f92b6af4
+53,Kiki,laugh,Not telling. It's a secret!,053_Kiki_laugh.mp3,2.93,7b528fe4867cd1680751
+54,Kiki,happy,Yay!,054_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+55,Kiki,curious,What does Ollie like…,055_Kiki_curious.mp3,1.61,7a4385ddcd9ef57f3292
+56,Kiki,whisper,I'll ask… very sneakily,056_Kiki_whisper.mp3,2.35,240623074b16fbe760cc
+57,Kiki,happy,"Hey, Ollie…",057_Kiki_happy.mp3,1.0,c82beb5e1f28c0d8660e
+58,Kiki,curious,"Just pretend… if a Secret Santa gave you a fountain doll, would you like it?",058_Kiki_curious.mp3,4.64,4f19c45e96561d05068d
+59,Kiki,surprised,N-nothing! Just pretending,059_Kiki_surprised.mp3,2.0,8f73f40a1e386ea24375
+60,Kiki,laugh,Keeping secrets… is so hard,060_Kiki_laugh.mp3,3.24,1c8812b91f61b29b2689
+61,Kiki,curious,Who is Kiki's Secret Santa…,061_Kiki_curious.mp3,2.26,b11fda13ec383c8ee896
+62,Kiki,whisper,Just a tiny peek…,062_Kiki_whisper.mp3,1.61,5cc697e9811b5d302711
+63,Kiki,whisper,Which one is for Kiki?,063_Kiki_whisper.mp3,1.75,63cab59dbdb3601c2ed4
+64,Kiki,excited,"Shake, shake… it rattles",064_Kiki_excited.mp3,2.36,4c19942dd7ea7459de5d
+65,Kiki,sorry,"I'm sorry, everyone. I was too curious and shook the boxes",065_Kiki_sorry.mp3,4.28,8b26807c3aa9d3302ee5
+66,Kiki,sorry,Okay. Kiki will wait,066_Kiki_sorry.mp3,2.17,1d9acbc0dbd4b75c9076
+67,Kiki,happy,Yay! Let's play,067_Kiki_happy.mp3,1.76,d4da9a70bd43eba1faaf
+68,Kiki,excited,An orange box… like Fufu's clothes. It's Fufu!,068_Kiki_excited.mp3,4.51,7d30d29c4483d35265eb
+69,Kiki,excited,A pink ribbon! That's for Mimi for sure,069_Kiki_excited.mp3,3.22,4341b723fdc58cccf509
+70,Kiki,excited,A blue box… like Ollie's cap!,070_Kiki_excited.mp3,2.77,c03580dadd0d6d058f66
+71,Kiki,happy,"Thank you, Ollie! Kiki loves it",071_Kiki_happy.mp3,2.47,3c45b00ea47dd2c20929
+72,Kiki,shy,"Yes, it was Kiki. Kiki isn't good at secrets",072_Kiki_shy.mp3,3.97,3a389a4668ceffb82d1f
+73,Kiki,happy,Kiki got a present too. Yay,073_Kiki_happy.mp3,2.57,9b0a63b7b7c56e6970a0
+74,Kiki,cheer,Merry Christmas!,074_Kiki_cheer.mp3,1.69,a5e862afedbd017133fc
+75,Mimi,curious,"But are you good at keeping secrets, Kiki?",075_Mimi_curious.mp3,2.34,714a8753d77a55c1b18f
+76,Mimi,happy,Mimi will wrap it so pretty,076_Mimi_happy.mp3,2.02,608457e22c164db18784
+77,Mimi,happy,Yay!,077_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+78,Mimi,happy,Mimi is adding a bow,078_Mimi_happy.mp3,1.63,84e3a0805ee8a4e04ef2
+79,Mimi,whisper,Shh… let's wrap quietly,079_Mimi_whisper.mp3,2.38,8e68cf2bb7e0a2c586de
+80,Mimi,sad,All the name tags fell off,080_Mimi_sad.mp3,1.97,48818b69021d6abb0469
+81,Mimi,sad,How will we know which box is whose?,081_Mimi_sad.mp3,2.27,e1331712399273ba6ca9
+82,Mimi,sad,The name tags all got mixed up,082_Mimi_sad.mp3,2.2,b50d847c6564f04c47db
+83,Mimi,happy,Yay! Let's play,083_Mimi_happy.mp3,1.65,c88563031de683929e63
+84,Mimi,happy,"Thank you, Bao Bao. It's so pretty",084_Mimi_happy.mp3,2.56,5f591f8d3520d4022444
+85,Mimi,happy,"Yes, it was Mimi",085_Mimi_happy.mp3,1.64,c0d3eca60c2fb3703c6c
+86,Mimi,excited,"A purple box, like Toby's shirt",086_Mimi_excited.mp3,2.45,5d2a48810a07e8dab64e
+87,Mimi,laugh,The fountain doll! That's Ollie's,087_Mimi_laugh.mp3,3.08,3b7058080657e0b590f8
+88,Mimi,cheer,Merry Christmas!,088_Mimi_cheer.mp3,1.37,274dc3c47aef3960dc48
+89,Bao Bao,happy,"Hee-hee, Bao Bao got one",089_BaoBao_happy.mp3,2.08,ad663440147de2b7a65e
+90,Bao Bao,happy,Yay!,090_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+91,Bao Bao,laugh,Everyone can tell who Kiki got,091_BaoBao_laugh.mp3,3.29,7bd596fec12d7b35a7b8
+92,Bao Bao,happy,Yay! Let's play,092_BaoBao_happy.mp3,2.08,44eedef379e262f1bb46
+93,Bao Bao,happy,"Thank you, Fufu! I can wear it to make soup",093_BaoBao_happy.mp3,3.25,c0591f62033fcb35bde9
+94,Bao Bao,happy,"Yes, it was Bao Bao, hee-hee",094_BaoBao_happy.mp3,2.72,096c737ff6e2bc8789a3
+95,Bao Bao,excited,A pink box. It must be Mimi!,095_BaoBao_excited.mp3,3.05,9bd971a01947635ab4e4
+96,Bao Bao,excited,A magnifying glass! Fufu is always curious. It's for Fufu,096_BaoBao_excited.mp3,5.5,c08500161c247ffbf60f
+97,Bao Bao,laugh,The fountain doll! That's Ollie's,097_BaoBao_laugh.mp3,3.58,f780450e10b850562345
+98,Bao Bao,cheer,Merry Christmas!,098_BaoBao_cheer.mp3,1.63,50ebb1b247b1bf9ef402
+99,Ollie,shy,Ollie… got one,099_Ollie_shy.mp3,2.0,0797e364c3d200ae2e61
+100,Ollie,curious,Huh? Ollie?,100_Ollie_curious.mp3,1.33,19fd35bee82efa6520e8
+101,Ollie,happy,Yay!,101_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+102,Ollie,curious,Hm?,102_Ollie_curious.mp3,0.49,24e253b6c2c2f07cf8b3
+103,Ollie,happy,A fountain doll? Yes! Ollie loves water the most,103_Ollie_happy.mp3,4.43,30ce0089fd7c2bfed09b
+104,Ollie,curious,But… why are you asking?,104_Ollie_curious.mp3,1.91,b3d734947f18d5c0626b
+105,Ollie,sad,Will the presents go to the wrong friends?,105_Ollie_sad.mp3,2.52,f6d8d5c3fa35ef661e9d
+106,Ollie,happy,Yay! Let's play,106_Ollie_happy.mp3,1.7,fd1de54f462cca919073
+107,Ollie,excited,A bouncy ball… that's Toby's,107_Ollie_excited.mp3,2.58,3b4b264fbcae3485d2a7
+108,Ollie,shy,Yes… it was Ollie,108_Ollie_shy.mp3,2.16,243b7a7cc3594ddd1942
+109,Ollie,happy,"Thank you, Kiki. Ollie loves it the most",109_Ollie_happy.mp3,3.05,295581440c0ad80a96de
+110,Ollie,cheer,Merry Christmas!,110_Ollie_cheer.mp3,1.59,af53862423458e279286
+111,Toby,excited,Toby got one! Woof,111_Toby_excited.mp3,1.43,090b576a6f38721016de
+112,Toby,happy,Yay!,112_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+113,Toby,excited,Toby's present is all wrapped!,113_Toby_excited.mp3,1.79,077bcd1fbd3fe039feef
+114,Toby,surprised,Whoa! What was that?,114_Toby_surprised.mp3,1.52,20559570f8224040c2cb
+115,Toby,happy,Yay! Let's play,115_Toby_happy.mp3,1.33,3cc8550a4d44c491792b
+116,Toby,excited,A tiny apron! That must be for Bao Bao. Bao Bao loves cooking,116_Toby_excited.mp3,4.04,af4ecd714db69ac853f6
+117,Toby,excited,Green like Bao Bao's hoodie! Bao Bao gave it,117_Toby_excited.mp3,2.5,3e2d8d94a050c1a1f0a0
+118,Toby,happy,"Thank you, Mimi! Woof",118_Toby_happy.mp3,1.29,b1e5123f671145c7f79b
+119,Toby,happy,Right! It was Toby,119_Toby_happy.mp3,1.43,93e7849d01e8bd776b71
+120,Toby,laugh,The fountain doll! That's Ollie's,120_Toby_laugh.mp3,2.29,ae1c12d45850d0e90762
+121,Toby,cheer,Merry Christmas!,121_Toby_cheer.mp3,1.32,f4fee66c8b019b0c309b
