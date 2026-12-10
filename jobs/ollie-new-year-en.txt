@@ -1,0 +1,230 @@
+Fufu
+<excited> Tonight is New Year's Eve! Let's stay up and count down together!
+<happy> Yay!
+<excited> Clock!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Great job, Ollie! Make a big toot at midnight!
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<sad> Ollie didn't get to toot...
+<whisper> Mr. Geo, I have an idea...
+<happy> Come on, Ollie!
+<excited> A New Year countdown can happen any time, as long as we're together!
+<happy> Friends at home, count with us!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Happy New Year, everyone!
+<happy> Clock!
+<happy> Sleepy!
+<happy> Together!
+
+Bao Bao
+<happy> Yay!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<whisper> Shh... Ollie fell asleep.
+<whisper> Sweet dreams, Ollie.
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<excited> Surprise!
+<kind> Here's your hat, Ollie!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> And a good sleep makes us strong!
+<happy> Happy New Year, everyone!
+
+Ollie
+<happy> Yay!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<excited> And then I will toot my trunk for the new year, as loud as I can!
+<happy> Toot!
+<sleepy> Yaaawn... I'm not sleepy at all...
+<sleepy> I bounced... but I'm still sleepy...
+<sleepy> Spin... spin... I'm so dizzy...
+<surprised> Whoa! You scared me!
+<kind> That's okay, Kiki.
+<sleepy> I... can... wait...
+<curious> Hmm... is it morning?
+<surprised> Confetti...? Did the New Year already come?
+<sad> I fell asleep first... I didn't count down. I didn't toot.
+<sad> Okay...
+<surprised> Wow! Everyone... what is all this?
+<happy> Thank you, Bao Bao!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<cheer> Toot-toooot!
+<excited> Yay! I got to toot for the New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Toot!
+<happy> Thank you, everyone! Celebrating together is the best.
+<happy> Happy New Year, everyone!
+<happy> Toot!
+
+Mimi
+<happy> Yay!
+<curious> Shall we practise counting down first?
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Then spin like me! Spin, spin!
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<excited> Surprise!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Happy New Year, everyone!
+
+Toby
+<happy> Yay!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<excited> We will stay up all night!
+<excited> Ollie! Let's bounce! Bouncing wakes you up!
+<whisper> Shh... what is Kiki doing?
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<whisper> They're coming!
+<excited> Surprise!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<excited> Again! Again!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Happy New Year, everyone!
+
+Kiki
+<happy> Yay!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<laugh> Ollie, your eyes are getting droopy!
+<whisper> Peek...
+<laugh> A-boo!
+<sorry> Sorry, Ollie. I won't scare you again.
+<kind> Then I'll fan you. A cool breeze will wake you up!
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<excited> Surprise!
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<happy> Happy New Year, everyone!
+
+Mr. Geo
+<kind> Look at the clock on the wall.
+<kind> When both hands point to twelve, it is midnight. The new year is here!
+<kind> Kiki, scaring a friend isn't kind. Friends can get frightened.
+<kind> Look at the clock. It's almost midnight.
+<whisper> Almost... let's count very softly.
+<whisper> Five...
+<whisper> Four...
+<whisper> Three...
+<whisper> Two...
+<whisper> One...
+<whisper> Happy New Year...
+<whisper> What a lovely idea!
+<whisper> Everyone... go and get ready!
+<kind> Ollie, don't be sad. Come outside with me and Fufu.
+<excited> Ready, everyone? Let's count down together.
+<excited> Five!
+<excited> Four!
+<excited> Three!
+<excited> Two!
+<excited> One!
+<cheer> Happy New Year!
+<happy> Five!
+<happy> Four!
+<happy> Three!
+<happy> Two!
+<happy> One!
+<kind> Going to bed early is a very good thing.
+<kind> Even if you fall asleep before midnight, that is okay. You can wake up bright and celebrate in the morning!
+<happy> Happy New Year, everyone!
