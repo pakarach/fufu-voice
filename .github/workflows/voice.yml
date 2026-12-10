@@ -2,7 +2,7 @@ name: voice
 on:
   push:
     branches: [main]
-    paths: ["jobs/**", "gen.py"]
+    paths: ["jobs/**", "gen.py", "engine.py", "config/**"]
   workflow_dispatch:
 permissions:
   contents: write
