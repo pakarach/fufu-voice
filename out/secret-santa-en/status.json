@@ -1,8 +1,8 @@
 {
  "project": "secret-santa-en",
  "lines": 121,
- "generated": 121,
- "cached": 0,
+ "generated": 0,
+ "cached": 121,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

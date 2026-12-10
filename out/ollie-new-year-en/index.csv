@@ -1,0 +1,218 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Tonight is New Year's Eve! Let's stay up and count down together!,001_Fufu_excited.mp3,3.78,56dc39f496924a08a524
+2,Fufu,happy,Yay!,002_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+3,Fufu,excited,Clock!,003_Fufu_excited.mp3,0.75,00bb40ddd35ee721e13d
+4,Fufu,happy,Five!,004_Fufu_happy.mp3,0.67,2db3b12fb12f5d5fb3e2
+5,Fufu,happy,Four!,005_Fufu_happy.mp3,0.71,8c2910f94a0889d7ddc3
+6,Fufu,happy,Three!,006_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+7,Fufu,happy,Two!,007_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+8,Fufu,happy,One!,008_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+9,Fufu,happy,"Great job, Ollie! Make a big toot at midnight!",009_Fufu_happy.mp3,3.22,bff166d4b175fa2cfb29
+10,Fufu,whisper,Five...,010_Fufu_whisper.mp3,0.8,77b3c6aa611ba7eb3a9c
+11,Fufu,whisper,Four...,011_Fufu_whisper.mp3,0.8,9fb087f8c65d4f7b3837
+12,Fufu,whisper,Three...,012_Fufu_whisper.mp3,0.68,a6194cca9d51290606dd
+13,Fufu,whisper,Two...,013_Fufu_whisper.mp3,0.68,ec5449fa9ec7d351ab4b
+14,Fufu,whisper,One...,014_Fufu_whisper.mp3,0.6,f457fce23a3ee4c41c8d
+15,Fufu,whisper,Happy New Year...,015_Fufu_whisper.mp3,1.33,23da9bf460720cc316d0
+16,Fufu,sad,Ollie didn't get to toot...,016_Fufu_sad.mp3,1.73,3825b023fc61f793b504
+17,Fufu,whisper,"Mr. Geo, I have an idea...",017_Fufu_whisper.mp3,2.65,4df73a3b4c45a3d91b54
+18,Fufu,happy,"Come on, Ollie!",018_Fufu_happy.mp3,1.03,8553b5448b82f6931c25
+19,Fufu,excited,"A New Year countdown can happen any time, as long as we're together!",019_Fufu_excited.mp3,3.89,4c6c7fd923517f0e65eb
+20,Fufu,happy,"Friends at home, count with us!",020_Fufu_happy.mp3,1.93,477c04bfabdd05f96f2c
+21,Fufu,excited,Five!,021_Fufu_excited.mp3,0.67,f0f5d0ce06ae661d4792
+22,Fufu,excited,Four!,022_Fufu_excited.mp3,0.8,b82b71aa979282ba4f76
+23,Fufu,excited,Three!,023_Fufu_excited.mp3,0.68,c971812c7a307169e3e6
+24,Fufu,excited,Two!,024_Fufu_excited.mp3,0.67,92f65f6bb8d99194c6b9
+25,Fufu,excited,One!,025_Fufu_excited.mp3,0.75,f45035e2c2ed23a866d8
+26,Fufu,cheer,Happy New Year!,026_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+27,Fufu,happy,Five!,027_Fufu_happy.mp3,0.67,2db3b12fb12f5d5fb3e2
+28,Fufu,happy,Four!,028_Fufu_happy.mp3,0.71,8c2910f94a0889d7ddc3
+29,Fufu,happy,Three!,029_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+30,Fufu,happy,Two!,030_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+31,Fufu,happy,One!,031_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+32,Fufu,happy,"Happy New Year, everyone!",032_Fufu_happy.mp3,1.59,8dc3b017cec0a8f85334
+33,Fufu,happy,Clock!,033_Fufu_happy.mp3,0.71,39656ac84dae14d0cf9f
+34,Fufu,happy,Sleepy!,034_Fufu_happy.mp3,1.12,687580cb3b51e01db0be
+35,Fufu,happy,Together!,035_Fufu_happy.mp3,0.9,5d18c268e6d4a1180c86
+36,Bao Bao,happy,Yay!,036_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+37,Bao Bao,happy,Five!,037_BaoBao_happy.mp3,0.71,12ef374b9e2fd8abeaa6
+38,Bao Bao,happy,Four!,038_BaoBao_happy.mp3,0.78,b4726963238d127379ee
+39,Bao Bao,happy,Three!,039_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+40,Bao Bao,happy,Two!,040_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+41,Bao Bao,happy,One!,041_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+42,Bao Bao,whisper,Shh... Ollie fell asleep.,042_BaoBao_whisper.mp3,2.44,8b1adc0112fecb902553
+43,Bao Bao,whisper,"Sweet dreams, Ollie.",043_BaoBao_whisper.mp3,1.72,8e2346aeb150d57684ca
+44,Bao Bao,whisper,Five...,044_BaoBao_whisper.mp3,1.07,31538083ff8b8ab179aa
+45,Bao Bao,whisper,Four...,045_BaoBao_whisper.mp3,0.97,a66bdd805f8b3676b419
+46,Bao Bao,whisper,Three...,046_BaoBao_whisper.mp3,0.86,41df16db9082224c3789
+47,Bao Bao,whisper,Two...,047_BaoBao_whisper.mp3,0.83,0ba6fc76243675ea329d
+48,Bao Bao,whisper,One...,048_BaoBao_whisper.mp3,0.84,5928ba6eaa3817ca0dca
+49,Bao Bao,whisper,Happy New Year...,049_BaoBao_whisper.mp3,1.52,5b926dfce1bb1697ef98
+50,Bao Bao,excited,Surprise!,050_BaoBao_excited.mp3,1.16,853792983fa6e853fbeb
+51,Bao Bao,kind,"Here's your hat, Ollie!",051_BaoBao_kind.mp3,1.39,e2956bc3497c0019ff99
+52,Bao Bao,excited,Five!,052_BaoBao_excited.mp3,0.89,dec224f3ef4e517210ac
+53,Bao Bao,excited,Four!,053_BaoBao_excited.mp3,0.78,63ff20c54ee569c96b42
+54,Bao Bao,excited,Three!,054_BaoBao_excited.mp3,0.77,513b6835113796da8ccc
+55,Bao Bao,excited,Two!,055_BaoBao_excited.mp3,0.77,6679e9fe8bda54ca956c
+56,Bao Bao,excited,One!,056_BaoBao_excited.mp3,0.84,9bde8d330549f484957d
+57,Bao Bao,cheer,Happy New Year!,057_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
+58,Bao Bao,happy,Five!,058_BaoBao_happy.mp3,0.71,12ef374b9e2fd8abeaa6
+59,Bao Bao,happy,Four!,059_BaoBao_happy.mp3,0.78,b4726963238d127379ee
+60,Bao Bao,happy,Three!,060_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+61,Bao Bao,happy,Two!,061_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+62,Bao Bao,happy,One!,062_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+63,Bao Bao,happy,And a good sleep makes us strong!,063_BaoBao_happy.mp3,2.52,25b5ef7a44af6b7537a1
+64,Bao Bao,happy,"Happy New Year, everyone!",064_BaoBao_happy.mp3,1.78,c68ca50849fd133f65b0
+65,Ollie,happy,Yay!,065_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+66,Ollie,happy,Five!,066_Ollie_happy.mp3,0.85,6814b31575bf0c229d09
+67,Ollie,happy,Four!,067_Ollie_happy.mp3,0.84,1be39cca65401fc8368f
+68,Ollie,happy,Three!,068_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+69,Ollie,happy,Two!,069_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+70,Ollie,happy,One!,070_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+71,Ollie,excited,"And then I will toot my trunk for the new year, as loud as I can!",071_Ollie_excited.mp3,4.62,2607deabd33e79f8badf
+72,Ollie,happy,Toot!,072_Ollie_happy.mp3,0.62,b5ec88c294b34ac20626
+73,Ollie,sleepy,Yaaawn... I'm not sleepy at all...,073_Ollie_sleepy.mp3,3.01,60e0b3de39a492d80a3b
+74,Ollie,sleepy,I bounced... but I'm still sleepy...,074_Ollie_sleepy.mp3,3.28,e3d1cd64f14ff9043af8
+75,Ollie,sleepy,Spin... spin... I'm so dizzy...,075_Ollie_sleepy.mp3,4.79,12216412ab02a37b4589
+76,Ollie,surprised,Whoa! You scared me!,076_Ollie_surprised.mp3,1.86,73c80d552f8c386ff64b
+77,Ollie,kind,"That's okay, Kiki.",077_Ollie_kind.mp3,1.41,c5ebc718f973c27218ad
+78,Ollie,sleepy,I... can... wait...,078_Ollie_sleepy.mp3,2.64,07d7cab40ffe40ad6612
+79,Ollie,curious,Hmm... is it morning?,079_Ollie_curious.mp3,1.72,d7a6b6b64e67cd4dc0c1
+80,Ollie,surprised,Confetti...? Did the New Year already come?,080_Ollie_surprised.mp3,3.01,3e3e2dd72d250365693a
+81,Ollie,sad,I fell asleep first... I didn't count down. I didn't toot.,081_Ollie_sad.mp3,4.78,006b5d4c4ef09387f8e2
+82,Ollie,sad,Okay...,082_Ollie_sad.mp3,0.99,a56a3efaadb9e248d003
+83,Ollie,surprised,Wow! Everyone... what is all this?,083_Ollie_surprised.mp3,3.6,9dbf75802b9f55344bb6
+84,Ollie,happy,"Thank you, Bao Bao!",084_Ollie_happy.mp3,1.28,5a5d18451bd48978de8a
+85,Ollie,excited,Five!,085_Ollie_excited.mp3,0.8,5d10dd839ad14d30f046
+86,Ollie,excited,Four!,086_Ollie_excited.mp3,0.83,ac24a27d123180979d46
+87,Ollie,excited,Three!,087_Ollie_excited.mp3,0.76,f39635d65762900c950e
+88,Ollie,excited,Two!,088_Ollie_excited.mp3,0.71,aa4c637677c98cf30e79
+89,Ollie,excited,One!,089_Ollie_excited.mp3,0.74,3eb96bd1131ce7ed38dd
+90,Ollie,cheer,Happy New Year!,090_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+91,Ollie,cheer,Toot-toooot!,091_Ollie_cheer.mp3,1.05,49cb504115a082d8dd1e
+92,Ollie,excited,Yay! I got to toot for the New Year!,092_Ollie_excited.mp3,2.8,3e12497e4dfba6f87d05
+93,Ollie,happy,Five!,093_Ollie_happy.mp3,0.85,6814b31575bf0c229d09
+94,Ollie,happy,Four!,094_Ollie_happy.mp3,0.84,1be39cca65401fc8368f
+95,Ollie,happy,Three!,095_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+96,Ollie,happy,Two!,096_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+97,Ollie,happy,One!,097_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+98,Ollie,happy,Toot!,098_Ollie_happy.mp3,0.62,b5ec88c294b34ac20626
+99,Ollie,happy,"Thank you, everyone! Celebrating together is the best.",099_Ollie_happy.mp3,3.71,fe32e928da55e55af86e
+100,Ollie,happy,"Happy New Year, everyone!",100_Ollie_happy.mp3,1.62,c77639d4c39c63a0f169
+101,Ollie,happy,Toot!,101_Ollie_happy.mp3,0.62,b5ec88c294b34ac20626
+102,Mimi,happy,Yay!,102_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+103,Mimi,curious,Shall we practise counting down first?,103_Mimi_curious.mp3,2.11,637c1445a5f3ea5d23a8
+104,Mimi,happy,Five!,104_Mimi_happy.mp3,0.71,57178fa65a3a84aecbc5
+105,Mimi,happy,Four!,105_Mimi_happy.mp3,0.68,ed5962a065d8445481cc
+106,Mimi,happy,Three!,106_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+107,Mimi,happy,Two!,107_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+108,Mimi,happy,One!,108_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+109,Mimi,happy,"Then spin like me! Spin, spin!",109_Mimi_happy.mp3,2.78,7c242524cc7e1ffd0726
+110,Mimi,whisper,Five...,110_Mimi_whisper.mp3,0.72,ce07bd538a0cebdaac5b
+111,Mimi,whisper,Four...,111_Mimi_whisper.mp3,0.75,2be02cfed00c9fed1260
+112,Mimi,whisper,Three...,112_Mimi_whisper.mp3,0.68,d5a350b4f32e25c3ffad
+113,Mimi,whisper,Two...,113_Mimi_whisper.mp3,0.68,a9be31c31d22d3f4596b
+114,Mimi,whisper,One...,114_Mimi_whisper.mp3,0.67,b6e872b40b7a34f80d6c
+115,Mimi,whisper,Happy New Year...,115_Mimi_whisper.mp3,1.23,ea6c7a46eca173dfd70c
+116,Mimi,excited,Surprise!,116_Mimi_excited.mp3,1.0,7f313bd2886c1e2a3580
+117,Mimi,excited,Five!,117_Mimi_excited.mp3,0.72,e033e3ac841dbb759258
+118,Mimi,excited,Four!,118_Mimi_excited.mp3,0.74,2f9d25fc79dd513f7833
+119,Mimi,excited,Three!,119_Mimi_excited.mp3,0.68,e3b96750d914e3f1e3f6
+120,Mimi,excited,Two!,120_Mimi_excited.mp3,0.67,6ec1722293e0b3bd7829
+121,Mimi,excited,One!,121_Mimi_excited.mp3,0.72,43202af7e6288e24ef7c
+122,Mimi,cheer,Happy New Year!,122_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+123,Mimi,happy,Five!,123_Mimi_happy.mp3,0.71,57178fa65a3a84aecbc5
+124,Mimi,happy,Four!,124_Mimi_happy.mp3,0.68,ed5962a065d8445481cc
+125,Mimi,happy,Three!,125_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+126,Mimi,happy,Two!,126_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+127,Mimi,happy,One!,127_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+128,Mimi,happy,"Happy New Year, everyone!",128_Mimi_happy.mp3,1.62,6c317fd10849bce60222
+129,Toby,happy,Yay!,129_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+130,Toby,happy,Five!,130_Toby_happy.mp3,0.58,54f20813fa5f9d3b1306
+131,Toby,happy,Four!,131_Toby_happy.mp3,0.6,c114a96e61efe4ff2eeb
+132,Toby,happy,Three!,132_Toby_happy.mp3,0.68,af5b3cef4c2273460d2b
+133,Toby,happy,Two!,133_Toby_happy.mp3,0.68,e0d8ec177ea179dd5702
+134,Toby,happy,One!,134_Toby_happy.mp3,0.68,552567bd2ad6eaae5e6c
+135,Toby,excited,We will stay up all night!,135_Toby_excited.mp3,1.58,f747345b9b9f811b0f8b
+136,Toby,excited,Ollie! Let's bounce! Bouncing wakes you up!,136_Toby_excited.mp3,2.52,188e95565e0a60e3be76
+137,Toby,whisper,Shh... what is Kiki doing?,137_Toby_whisper.mp3,2.16,e20de7a979ed4928add2
+138,Toby,whisper,Five...,138_Toby_whisper.mp3,0.7,9c2817c7c9d71a0defcb
+139,Toby,whisper,Four...,139_Toby_whisper.mp3,0.7,9ff723e91d2fe4885e05
+140,Toby,whisper,Three...,140_Toby_whisper.mp3,0.68,eae0e19a419de1593990
+141,Toby,whisper,Two...,141_Toby_whisper.mp3,0.67,5a3f53c2e77f5fa2ca24
+142,Toby,whisper,One...,142_Toby_whisper.mp3,0.58,72d409eccdfd4d574470
+143,Toby,whisper,Happy New Year...,143_Toby_whisper.mp3,1.13,8e35bc52e394c5d922ed
+144,Toby,whisper,They're coming!,144_Toby_whisper.mp3,1.0,cfe86559ec9a981b1cde
+145,Toby,excited,Surprise!,145_Toby_excited.mp3,0.91,c2fb499308d42035ed31
+146,Toby,excited,Five!,146_Toby_excited.mp3,0.61,1a64ab8cedc83570ad15
+147,Toby,excited,Four!,147_Toby_excited.mp3,0.62,1e876d1169f430358405
+148,Toby,excited,Three!,148_Toby_excited.mp3,0.68,3b493bf3945302cfd611
+149,Toby,excited,Two!,149_Toby_excited.mp3,0.71,38adb3d4fc8a11c09cc9
+150,Toby,excited,One!,150_Toby_excited.mp3,0.67,e58544c61077f13d046b
+151,Toby,cheer,Happy New Year!,151_Toby_cheer.mp3,1.2,3e27cdd13738f84c2a73
+152,Toby,excited,Again! Again!,152_Toby_excited.mp3,1.14,8cb6a763cb55d654eb35
+153,Toby,happy,Five!,153_Toby_happy.mp3,0.58,54f20813fa5f9d3b1306
+154,Toby,happy,Four!,154_Toby_happy.mp3,0.6,c114a96e61efe4ff2eeb
+155,Toby,happy,Three!,155_Toby_happy.mp3,0.68,af5b3cef4c2273460d2b
+156,Toby,happy,Two!,156_Toby_happy.mp3,0.68,e0d8ec177ea179dd5702
+157,Toby,happy,One!,157_Toby_happy.mp3,0.68,552567bd2ad6eaae5e6c
+158,Toby,happy,"Happy New Year, everyone!",158_Toby_happy.mp3,1.48,5750703379f10d0275b6
+159,Kiki,happy,Yay!,159_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+160,Kiki,happy,Five!,160_Kiki_happy.mp3,0.69,ac658acb8e9bfbd5fe9a
+161,Kiki,happy,Four!,161_Kiki_happy.mp3,0.76,5736c498df255ec29462
+162,Kiki,happy,Three!,162_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+163,Kiki,happy,Two!,163_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+164,Kiki,happy,One!,164_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+165,Kiki,laugh,"Ollie, your eyes are getting droopy!",165_Kiki_laugh.mp3,3.1,74a84ffbec10f63f27ca
+166,Kiki,whisper,Peek...,166_Kiki_whisper.mp3,0.54,6a59529f607096fd831b
+167,Kiki,laugh,A-boo!,167_Kiki_laugh.mp3,1.54,3b3b552ddd188915e38f
+168,Kiki,sorry,"Sorry, Ollie. I won't scare you again.",168_Kiki_sorry.mp3,2.84,83a48fb426b75b92e27b
+169,Kiki,kind,Then I'll fan you. A cool breeze will wake you up!,169_Kiki_kind.mp3,3.24,a048bb07fe7741a6c9f2
+170,Kiki,whisper,Five...,170_Kiki_whisper.mp3,0.74,a2b3525c33ea8adfd8da
+171,Kiki,whisper,Four...,171_Kiki_whisper.mp3,0.75,65a5b0c1c8c2c2184aa0
+172,Kiki,whisper,Three...,172_Kiki_whisper.mp3,0.65,cf5185dbdceb9e4659c4
+173,Kiki,whisper,Two...,173_Kiki_whisper.mp3,0.63,90f5d922b733a16096dc
+174,Kiki,whisper,One...,174_Kiki_whisper.mp3,0.68,bbf43d6b2c46dd697a08
+175,Kiki,whisper,Happy New Year...,175_Kiki_whisper.mp3,1.37,34e5cc0eeb5027e3ac46
+176,Kiki,excited,Surprise!,176_Kiki_excited.mp3,1.19,ea72f7827cfcb3c7ca99
+177,Kiki,excited,Five!,177_Kiki_excited.mp3,0.75,271d688f4f223ff2d0d7
+178,Kiki,excited,Four!,178_Kiki_excited.mp3,0.76,62bc74969073d6b794c0
+179,Kiki,excited,Three!,179_Kiki_excited.mp3,0.75,b739588b08acbc914e6b
+180,Kiki,excited,Two!,180_Kiki_excited.mp3,0.77,5baf473971e93657b779
+181,Kiki,excited,One!,181_Kiki_excited.mp3,0.8,d0a3d17fc3d2981014fa
+182,Kiki,cheer,Happy New Year!,182_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+183,Kiki,happy,Five!,183_Kiki_happy.mp3,0.69,ac658acb8e9bfbd5fe9a
+184,Kiki,happy,Four!,184_Kiki_happy.mp3,0.76,5736c498df255ec29462
+185,Kiki,happy,Three!,185_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+186,Kiki,happy,Two!,186_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+187,Kiki,happy,One!,187_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+188,Kiki,happy,"Happy New Year, everyone!",188_Kiki_happy.mp3,1.78,40a7472c4160a51395c2
+189,Mr. Geo,kind,Look at the clock on the wall.,189_MrGeo_kind.mp3,1.51,7d381d48bd6c8537c7fa
+190,Mr. Geo,kind,"When both hands point to twelve, it is midnight. The new year is here!",190_MrGeo_kind.mp3,4.98,10f62965372223236eea
+191,Mr. Geo,kind,"Kiki, scaring a friend isn't kind. Friends can get frightened.",191_MrGeo_kind.mp3,4.4,21bc0459d8a63679630d
+192,Mr. Geo,kind,Look at the clock. It's almost midnight.,192_MrGeo_kind.mp3,2.29,339bb9a062a4532c7819
+193,Mr. Geo,whisper,Almost... let's count very softly.,193_MrGeo_whisper.mp3,3.1,19e0f5028454c62ed82d
+194,Mr. Geo,whisper,Five...,194_MrGeo_whisper.mp3,0.89,cb3d8e3b14e6479057e2
+195,Mr. Geo,whisper,Four...,195_MrGeo_whisper.mp3,0.9,550767289700817d1c7d
+196,Mr. Geo,whisper,Three...,196_MrGeo_whisper.mp3,0.79,7698382fed78307f89e3
+197,Mr. Geo,whisper,Two...,197_MrGeo_whisper.mp3,0.69,2bb6771123f420db68d5
+198,Mr. Geo,whisper,One...,198_MrGeo_whisper.mp3,0.7,6f48b1478f542d7cb2ee
+199,Mr. Geo,whisper,Happy New Year...,199_MrGeo_whisper.mp3,1.29,523782e1a61b16430429
+200,Mr. Geo,whisper,What a lovely idea!,200_MrGeo_whisper.mp3,1.77,1f48bd6a5a7f5b5f0a69
+201,Mr. Geo,whisper,Everyone... go and get ready!,201_MrGeo_whisper.mp3,2.35,36244164169626d535bc
+202,Mr. Geo,kind,"Ollie, don't be sad. Come outside with me and Fufu.",202_MrGeo_kind.mp3,3.74,a10e5fcc2f595b067505
+203,Mr. Geo,excited,"Ready, everyone? Let's count down together.",203_MrGeo_excited.mp3,2.78,4da2d1de8f5c2d6265ab
+204,Mr. Geo,excited,Five!,204_MrGeo_excited.mp3,0.77,27589e60313e871ff3c0
+205,Mr. Geo,excited,Four!,205_MrGeo_excited.mp3,0.83,6198b52d7f034271b383
+206,Mr. Geo,excited,Three!,206_MrGeo_excited.mp3,0.7,67df09aeda6c773bb8b8
+207,Mr. Geo,excited,Two!,207_MrGeo_excited.mp3,0.69,829606e8ff1cceead75f
+208,Mr. Geo,excited,One!,208_MrGeo_excited.mp3,0.72,1ca73a50a66b1af03e51
+209,Mr. Geo,cheer,Happy New Year!,209_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
+210,Mr. Geo,happy,Five!,210_MrGeo_happy.mp3,0.75,cf8b0e75b5a4133a4de7
+211,Mr. Geo,happy,Four!,211_MrGeo_happy.mp3,0.8,c71b4d390c98b522c682
+212,Mr. Geo,happy,Three!,212_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+213,Mr. Geo,happy,Two!,213_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+214,Mr. Geo,happy,One!,214_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+215,Mr. Geo,kind,Going to bed early is a very good thing.,215_MrGeo_kind.mp3,2.45,8035ace9c91cc8bf8cd7
+216,Mr. Geo,kind,"Even if you fall asleep before midnight, that is okay. You can wake up bright and celebrate in the morning!",216_MrGeo_kind.mp3,6.45,1b25e614b8601e1af171
+217,Mr. Geo,happy,"Happy New Year, everyone!",217_MrGeo_happy.mp3,1.46,d20a354545e7aa66a95b
