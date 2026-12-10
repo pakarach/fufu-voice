@@ -138,7 +138,9 @@ class Engine:
     def reload(self):
         self.char_cfg = json.loads((CONFIG / "characters.json").read_text(encoding="utf-8"))
         self.emo_cfg = json.loads((CONFIG / "emotions.json").read_text(encoding="utf-8"))
-        self.pron = json.loads((CONFIG / "pronounce.json").read_text(encoding="utf-8")).get("replace", {})
+        _p = json.loads((CONFIG / "pronounce.json").read_text(encoding="utf-8"))
+        self.pron = _p.get("replace", {})
+        self.pron_rx = [(re.compile(a), b) for a, b in _p.get("regex", [])]   # Thai has no word gaps: regex rules
         self.chars = {c["id"]: c for c in self.char_cfg["characters"]}
         self.parser = ScriptParser(self.char_cfg["characters"], self.emo_cfg["emotions"])
 
@@ -164,6 +166,8 @@ class Engine:
     def apply_pronounce(self, text):
         for k, v in sorted(self.pron.items(), key=lambda kv: -len(kv[0])):
             text = re.sub(rf"(?<![\w-]){re.escape(k)}(?![\w-])", v, text, flags=re.IGNORECASE)
+        for rx, v in getattr(self, "pron_rx", []):
+            text = rx.sub(v, text)
         return text
 
     # ---------- models
