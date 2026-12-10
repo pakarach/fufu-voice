@@ -1,17 +1,4 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,สงสัย,แล้วใครให้น้า,001_MrGeo_curious.mp3,1.26,7f6d4ad5516f63e80339
-2,Mr. Geo,สงสัย,แล้วใครให้น๊า,002_MrGeo_curious.mp3,1.47,a3de039c207e7c34a569
-3,Mr. Geo,สงสัย,แล้วใครให้น้าา,003_MrGeo_curious.mp3,1.4,06821e2a44995f265823
-4,Mr. Geo,สงสัย,แล้วใครให้นะ,004_MrGeo_curious.mp3,1.21,dbcf6d8db24c8ac3eec5
-5,Kiki,สงสัย,ออลลี่ชอบอะไรน้า,005_Kiki_curious.mp3,1.51,381e1bbc8a89d4bad03e
-6,Kiki,สงสัย,ออลลี่ชอบอะไรน๊า,006_Kiki_curious.mp3,1.43,2811dd000fedd6051639
-7,Kiki,สงสัย,ออลลี่ชอบอะไรน้าา,007_Kiki_curious.mp3,1.52,f773a88d31daa07646b0
-8,Kiki,สงสัย,ออลลี่ชอบอะไรนะ,008_Kiki_curious.mp3,1.29,2c6c9d802544f5a94928
-9,Bao Bao,ดีใจ,ขอบคุณนะฟูฟู,009_BaoBao_happy.mp3,1.65,9d18ca0a465326217c50
-10,Bao Bao,ดีใจ,ขอบคุณนะฟู ฟู,010_BaoBao_happy.mp3,1.98,b33a2a703af1a944c374
-11,Bao Bao,ดีใจ,ขอบคุณนะฟูฟูู,011_BaoBao_happy.mp3,1.68,462d8a7e079b473ed25c
-12,Bao Bao,ดีใจ,ขอบคุณนะฟู-ฟู,012_BaoBao_happy.mp3,1.69,1953cd6745bf7f08ba7b
-13,Fufu,ดีใจ,ถูกแล้วครับ ฟูฟูเอง,013_Fufu_happy.mp3,1.8,0db3a625b0a22a73b728
-14,Fufu,ดีใจ,ถูกแล้วครับ ฟู ฟูเอง,014_Fufu_happy.mp3,2.11,069cdab919436f0e2e21
-15,Fufu,ดีใจ,ถูกแล้วครับ ฟูฟููเอง,015_Fufu_happy.mp3,1.9,2f3840cd788b8df444f0
-16,Fufu,ดีใจ,ถูกแล้วครับ ฟู-ฟูเอง,016_Fufu_happy.mp3,1.84,f0b29054c048b5ff8625
+1,Kiki,ตื่นเต้น,กล่องสีส้ม… เหมือนชุดฟูฟูเลย ต้องเป็นฟูฟููนะ,001_Kiki_excited.mp3,4.1,ab8c0fd693c82acc0b32
+2,Kiki,ตื่นเต้น,กล่องสีส้ม… เหมือนชุดฟูฟูเลย ต้องเป็นฟูฟููู!,002_Kiki_excited.mp3,4.17,ffb4d0be472c64371cd7
+3,Kiki,ดีใจ,กล่องสีส้ม… เหมือนชุดฟูฟูเลย ต้องเป็นฟูฟูู!,003_Kiki_happy.mp3,4.18,4896eafdb7b5a7078913
