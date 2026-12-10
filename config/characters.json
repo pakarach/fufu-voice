@@ -252,6 +252,38 @@
       },
       "exaggeration_bias": 0.0,
       "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "auntiebear",
+      "name": "Auntie Bear",
+      "aliases": [
+        "auntie bear",
+        "ป้าหมี"
+      ],
+      "note": "Fruit vendor (bit part, new-year-market). Mommy Bao Bao voice, shifted.",
+      "post": {
+        "pitch_semitones": -1.5,
+        "formant": 1.0,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "unclemonkey",
+      "name": "Uncle Monkey",
+      "aliases": [
+        "uncle monkey",
+        "ลุงลิง"
+      ],
+      "note": "Balloon vendor (bit part, new-year-market). Mr. Geo voice, shifted up.",
+      "post": {
+        "pitch_semitones": 2.5,
+        "formant": 0.95,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
     }
   ]
 }

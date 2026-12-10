@@ -1,0 +1,127 @@
+Mr. Geo
+<happy> Happy New Year, kids! Today we are going to the market.
+<kind> We will buy things for our New Year party.
+<kind> Before we go in, here is an important rule.
+<kind> Stay together. Never run off on your own.
+<kind> If you get separated, wait right there. I will come to you.
+<happy> Thank you, Ollie. Let us go!
+<happy> The balloon cart is over there. Let us go!
+<kind> Do not worry. Stay with me, and let us look together.
+<kind> Let us go together. Nobody runs ahead.
+<kind> I am so glad you are safe, Toby.
+<proud> And you did great. You remembered to stand still.
+<kind> Excuse me, one star balloon for Toby, please.
+<kind> Kids, remember two rules when you go to the market with Mom and Dad.
+<kind> One. Stay close to a grown-up. Never run off alone.
+<kind> Two. If you are lost, stand still and wait for a grown-up.
+<cheer> Happy New Year!
+
+Fufu
+<happy> Yay!
+<excited> I will hold the list!
+<happy> We need three things. Fruit, snacks, and balloons!
+<happy> Okay!
+<excited> Wow, look! The stall is full of them!
+<excited> Orange!
+<excited> Five oranges, please! Let us count together.
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<happy> Five!
+<proud> Exactly five! Fruit is done!
+<happy> Snacks, done! Only balloons left!
+<happy> Before we pick balloons, I will count my friends.
+<curious> One, two, three, four, five...
+<surprised> Huh? Where is Toby?
+<happy> Toby!
+<happy> Ollie, you are the best!
+<happy> No running off!
+<happy> Stand still!
+<excited> We got everything! Fruit, snacks, and a balloon!
+<cheer> Happy New Year!
+<happy> Orange!
+<happy> Lost!
+<happy> Stand still!
+
+Mimi
+<happy> Yay!
+<happy> Okay!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<happy> Five!
+<kind> I will get it, and I will pack it neatly.
+<happy> All neat!
+<sad> Toby was walking behind us a minute ago.
+<happy> No running off!
+<happy> Stand still!
+<cheer> Happy New Year!
+
+Kiki
+<happy> Yay!
+<happy> Okay!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<happy> Five!
+<excited> Look at the cute pink snack box!
+<sad> I am looking up high. I cannot see him.
+<happy> No running off!
+<happy> Stand still!
+<cheer> Happy New Year!
+
+Toby
+<happy> Yay!
+<happy> Okay!
+<excited> Wow! The market is so colorful!
+<excited> Wow! A star balloon!
+<happy> So pretty!
+<surprised> Huh? Where did everyone go?
+<sad> Oh no. Toby is lost.
+<curious> Wait. Mr. Geo said...
+<proud> If you are lost, stand still!
+<neutral> I will wait right here. I will not walk away.
+<excited> That is Ollie!
+<cheer> I am here! By the star balloons!
+<happy> Everyone!
+<sorry> I am sorry. I got so excited that I ran off alone.
+<happy> Next time I will stay with the group.
+<happy> A star balloon! Thank you!
+<happy> No running off!
+<happy> Stand still!
+<cheer> Happy New Year!
+
+Bao Bao
+<happy> Yay!
+<happy> Okay!
+<happy> These oranges look yummy! Let us get oranges.
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<happy> Five!
+<sad> Toby! Where are you?
+<excited> I hear Toby! Over there!
+<happy> No running off!
+<happy> Stand still!
+<cheer> Happy New Year!
+
+Ollie
+<happy> Yay!
+<happy> Okay!
+<shy> I can carry the big basket.
+<excited> I have an idea! My trumpet is the loudest!
+<cheer> Toot!
+<proud> My toot helped too!
+<happy> No running off!
+<happy> Stand still!
+<cheer> Happy New Year!
+
+Auntie Bear
+<happy> Sweet oranges! Pick any you like.
+
+Uncle Monkey
+<happy> Sure! This one is the prettiest.
