@@ -66,7 +66,7 @@ no,character,emotion,text,file,seconds,hash
 65,Kiki,ขอโทษ,ขอโทษนะทุกคน กิกิอยากรู้มากไป เลยแอบไปเขย่ากล่อง,065_Kiki_sorry.mp3,4.97,085aabfa34d0e929cd13
 66,Kiki,ขอโทษ,ค่ะ กิกิจะรอค่ะ,066_Kiki_sorry.mp3,1.84,cf1e084667c367818916
 67,Kiki,ดีใจ,เย้! เล่นเลย,067_Kiki_happy.mp3,1.54,e6e01e94f12255ec68ca
-68,Kiki,ตื่นเต้น,กล่องสีส้ม… เหมือนชุดฟูฟูเลย ต้องเป็นฟูฟู!,068_Kiki_excited.mp3,3.99,bf524553b0e9ced5b86c
+68,Kiki,ตื่นเต้น,กล่องสีส้ม… เหมือนชุดฟูฟูเลย ต้องเป็นฟูฟู!,068_Kiki_excited.mp3,3.94,fcd2d4ee282b229132a9
 69,Kiki,ตื่นเต้น,ริบบิ้นสีชมพู! ของมีมี่แน่นอน,069_Kiki_excited.mp3,3.06,51abbc5d15e8a9c274ba
 70,Kiki,ตื่นเต้น,กล่องสีฟ้า… เหมือนหมวกออลลี่!,070_Kiki_excited.mp3,2.56,b1a1847fb288b082c190
 71,Kiki,ดีใจ,ขอบคุณนะออลลี่ กิกิชอบมากเลย,071_Kiki_happy.mp3,2.78,0c11f4055b3da25d370a
@@ -91,10 +91,10 @@ no,character,emotion,text,file,seconds,hash
 90,Bao Bao,ดีใจ,เย้!,090_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
 91,Bao Bao,หัวเราะ,ใครๆ ก็รู้เลยว่ากิกิได้ใคร,091_BaoBao_laugh.mp3,3.72,f2891144671b80e5bdf6
 92,Bao Bao,ดีใจ,เย้! เล่นเลย,092_BaoBao_happy.mp3,1.75,fe4e7bb142f72bfaf8c1
-93,Bao Bao,ดีใจ,ขอบคุณนะฟูฟู ใส่ทำซุปได้เลย,093_BaoBao_happy.mp3,2.87,f635be27bae82e02ed71
+93,Bao Bao,ดีใจ,ขอบคุณนะฟูฟู ใส่ทำซุปได้เลย,093_BaoBao_happy.mp3,2.92,5baaccbdeffeb3cb49c3
 94,Bao Bao,ดีใจ,ใช่แล้ว เปาเปาเอง ฮิฮิ,094_BaoBao_happy.mp3,2.41,1281f36a16322e794bd8
 95,Bao Bao,ตื่นเต้น,กล่องสีชมพู ต้องเป็นมีมี่!,095_BaoBao_excited.mp3,2.47,de49120ce1c5c3565c16
-96,Bao Bao,ตื่นเต้น,แว่นขยาย! ฟูฟูชอบสงสัยนั่นนี่ ต้องเป็นของฟูฟู,096_BaoBao_excited.mp3,4.86,f96a8e760e33182c3e38
+96,Bao Bao,ตื่นเต้น,แว่นขยาย! ฟูฟูชอบสงสัยนั่นนี่ ต้องเป็นของฟูฟู,096_BaoBao_excited.mp3,4.73,6762b97994cf62e493a8
 97,Bao Bao,หัวเราะ,ตุ๊กตาน้ำพุ! ของออลลี่แน่นอน,097_BaoBao_laugh.mp3,4.09,b8c6bd96c8f30313664d
 98,Bao Bao,เชียร์,เมอร์รี่คริสต์มาส!,098_BaoBao_cheer.mp3,1.68,dd54b723dc56eef07e04
 99,Ollie,เขิน,ออลลี่… ได้แล้ว,099_Ollie_shy.mp3,2.45,097c3bc5184a75c2805f

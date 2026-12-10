@@ -1,5 +1,5 @@
 no,character,emotion,text,file,seconds,hash
-1,Kiki,happy,เร็วเข้า ฟูฟู,001_Kiki_happy.mp3,1.54,507fb28180613b0d8a1b
+1,Kiki,happy,เร็วเข้า ฟูฟู,001_Kiki_happy.mp3,1.55,a7ebfed5a888f7160b14
 2,Kiki,happy,เร็วเข้า ฟู-ฟู,002_Kiki_happy.mp3,1.49,dc76d5bedc7d551229c2
 3,Kiki,happy,เร็วเข้า ฟู ฟู,003_Kiki_happy.mp3,1.64,6b0b26fe3b990e55becc
 4,Kiki,happy,เร็วเข้า ฟูฟูู,004_Kiki_happy.mp3,1.64,292d993725e8b7561a5a
@@ -7,7 +7,7 @@ no,character,emotion,text,file,seconds,hash
 6,Kiki,happy,เร็วเข้า ฟูฟูอ,006_Kiki_happy.mp3,1.44,5313de4f2a4c8b4b3e3c
 7,Kiki,happy,เร็วเข้า ฟูฟูนะ,007_Kiki_happy.mp3,1.7,f08d5b8dca0f5c5545a1
 8,Kiki,happy,เร็วเข้า ฟูๆ,008_Kiki_happy.mp3,1.55,a7ebfed5a888f7160b14
-9,Kiki,excited,เร็วเข้า ฟูฟู!,009_Kiki_excited.mp3,1.4,56753cb2ad69545c1222
+9,Kiki,excited,เร็วเข้า ฟูฟู!,009_Kiki_excited.mp3,1.54,98a288f099b7cb410cbf
 10,Kiki,excited,เร็วเข้า ฟู-ฟู!,010_Kiki_excited.mp3,1.43,2793760f0e9a5e424a8b
 11,Kiki,excited,เร็วเข้า ฟู ฟู!,011_Kiki_excited.mp3,1.51,53d53891656087aaa841
 12,Kiki,excited,เร็วเข้า ฟูฟูู!,012_Kiki_excited.mp3,1.46,4689f34e68eec8221282
@@ -15,8 +15,8 @@ no,character,emotion,text,file,seconds,hash
 14,Kiki,excited,เร็วเข้า ฟูฟูอ!,014_Kiki_excited.mp3,1.39,8cdc99aee8b5edce3e85
 15,Kiki,excited,เร็วเข้า ฟูฟูนะ!,015_Kiki_excited.mp3,1.62,744eee978c8af7bd87b6
 16,Kiki,excited,เร็วเข้า ฟูๆ!,016_Kiki_excited.mp3,1.54,98a288f099b7cb410cbf
-17,Kiki,happy,ฟูฟู เร็วเข้า,017_Kiki_happy.mp3,1.51,d0eec65462e09646f5e8
-18,Ollie,happy,เก่งมาก ฟูฟู,018_Ollie_happy.mp3,1.49,477fdb6e347b810811d4
+17,Kiki,happy,ฟูฟู เร็วเข้า,017_Kiki_happy.mp3,1.65,c05df493655c044220f0
+18,Ollie,happy,เก่งมาก ฟูฟู,018_Ollie_happy.mp3,1.65,e21a6b500bb9e86b2773
 19,Ollie,happy,เก่งมาก ฟู-ฟู,019_Ollie_happy.mp3,1.62,9c14576968e26331b10d
 20,Ollie,happy,เก่งมาก ฟู ฟู,020_Ollie_happy.mp3,1.76,e7e509b9b4c9030686c2
 21,Ollie,happy,เก่งมาก ฟูฟูู,021_Ollie_happy.mp3,1.62,701950cb31b94ef200c2
@@ -24,7 +24,7 @@ no,character,emotion,text,file,seconds,hash
 23,Ollie,happy,เก่งมาก ฟูฟูอ,023_Ollie_happy.mp3,1.62,474257811658a6316f09
 24,Ollie,happy,เก่งมาก ฟูฟูนะ,024_Ollie_happy.mp3,1.72,1975e8d504e688a5d39c
 25,Ollie,happy,เก่งมาก ฟูๆ,025_Ollie_happy.mp3,1.65,e21a6b500bb9e86b2773
-26,Ollie,excited,เก่งมาก ฟูฟู!,026_Ollie_excited.mp3,1.46,756a2f5d62ae6347d6d4
+26,Ollie,excited,เก่งมาก ฟูฟู!,026_Ollie_excited.mp3,1.54,fca3a33d214c8547bbbd
 27,Ollie,excited,เก่งมาก ฟู-ฟู!,027_Ollie_excited.mp3,1.46,9040a484241c4695f074
 28,Ollie,excited,เก่งมาก ฟู ฟู!,028_Ollie_excited.mp3,1.76,697612f3517a763835eb
 29,Ollie,excited,เก่งมาก ฟูฟูู!,029_Ollie_excited.mp3,1.52,b8f0c29d9b75aaab8799
@@ -32,4 +32,4 @@ no,character,emotion,text,file,seconds,hash
 31,Ollie,excited,เก่งมาก ฟูฟูอ!,031_Ollie_excited.mp3,1.48,d8317f77f512d73dccc7
 32,Ollie,excited,เก่งมาก ฟูฟูนะ!,032_Ollie_excited.mp3,1.68,ee13f7316f29848e3a6c
 33,Ollie,excited,เก่งมาก ฟูๆ!,033_Ollie_excited.mp3,1.54,fca3a33d214c8547bbbd
-34,Ollie,happy,ฟูฟู เก่งมาก,034_Ollie_happy.mp3,1.52,2814811bd0e42d24a953
+34,Ollie,happy,ฟูฟู เก่งมาก,034_Ollie_happy.mp3,1.63,a8b69d4025c0f0de9a94
