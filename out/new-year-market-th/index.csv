@@ -1,0 +1,111 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,สวัสดีปีใหม่จ้ะเด็ก ๆ วันนี้พวกเรามาจ่ายตลาดกัน,001_MrGeo_happy.mp3,3.52,453fd94fb4b90225557c
+2,Mr. Geo,ใจดี,พวกเราจะซื้อของไปจัดปาร์ตี้ปีใหม่กันนะ,002_MrGeo_kind.mp3,2.52,9505a4bfbdc3d59ea3eb
+3,Mr. Geo,ใจดี,ก่อนเข้าตลาด ครูมีกติกาสำคัญจ้ะ,003_MrGeo_kind.mp3,2.72,23311104e81fb2712adf
+4,Mr. Geo,ใจดี,เดินเกาะกลุ่มกันไว้ ห้ามวิ่งแยกไปคนเดียวนะจ๊ะ,004_MrGeo_kind.mp3,3.25,fbc33e5b54f27ae83758
+5,Mr. Geo,ใจดี,ถ้าเผลอแยกจากเพื่อน ให้ยืนรอตรงนั้นเลย ครูจะไปหาเอง,005_MrGeo_kind.mp3,4.37,229fc60e6b596e002924
+6,Mr. Geo,ดีใจ,ขอบใจจ้ะ ออลลี่ ไปกันเลย,006_MrGeo_happy.mp3,2.13,d9bc2e3a7248f4ffff31
+7,Mr. Geo,ดีใจ,ร้านลูกโป่งอยู่ทางโน้น ไปกันเลยจ้ะ,007_MrGeo_happy.mp3,2.15,48c1558caea9b493270f
+8,Mr. Geo,ใจดี,ไม่ต้องกลัวนะ ทุกคนอยู่กับครู แล้วช่วยกันมองหานะจ๊ะ,008_MrGeo_kind.mp3,3.99,fb294d6d4453786e7e6c
+9,Mr. Geo,ใจดี,เดินไปพร้อมกันนะ ไม่แยกกันจ้ะ,009_MrGeo_kind.mp3,2.34,d2699c7c0090fafc4984
+10,Mr. Geo,ใจดี,ครูดีใจที่โทบี้ปลอดภัยนะจ๊ะ,010_MrGeo_kind.mp3,2.27,ca5886d847cee57593e0
+11,Mr. Geo,ภูมิใจ,และเก่งมากที่จำได้ว่าต้องหยุดอยู่กับที่,011_MrGeo_proud.mp3,2.88,c80c04715035f1bf5328
+12,Mr. Geo,ใจดี,ลุงขา ขอลูกโป่งดาวให้โทบี้หนึ่งลูกจ้ะ,012_MrGeo_kind.mp3,3.3,77e1f0a191fc62b4dfbf
+13,Mr. Geo,ใจดี,เด็ก ๆ จำกฎสองข้อ เวลาไปตลาดกับคุณพ่อคุณแม่นะ,013_MrGeo_kind.mp3,3.72,26b2353a84cf206af870
+14,Mr. Geo,ใจดี,ข้อหนึ่ง เดินอยู่ใกล้ผู้ใหญ่ ห้ามวิ่งแยกไปคนเดียว,014_MrGeo_kind.mp3,3.96,f83b3f7b0f0ac723239a
+15,Mr. Geo,ใจดี,ข้อสอง ถ้าหลง ให้หยุดอยู่กับที่ รอผู้ใหญ่มาหา,015_MrGeo_kind.mp3,4.6,1332591742badeeb1919
+16,Mr. Geo,เชียร์,สวัสดีปีใหม่!,016_MrGeo_cheer.mp3,1.48,6085e6518948a040c512
+17,Fufu,ดีใจ,เย้!,017_Fufu_happy.mp3,0.92,8bcd1404a519c32a6859
+18,Fufu,ตื่นเต้น,ฟูฟูถือลิสต์เองครับ!,018_Fufu_excited.mp3,1.48,68dad8baec44901f2fbf
+19,Fufu,ดีใจ,ต้องซื้อสามอย่าง ผลไม้ ขนม แล้วก็ลูกโป่ง,019_Fufu_happy.mp3,3.58,3ed51fe3960495b76c4e
+20,Fufu,ดีใจ,ได้เลย!,020_Fufu_happy.mp3,0.9,660a778f04b9f2716f52
+21,Fufu,ตื่นเต้น,ว้าว ดูสิ เต็มแผงเลย!,021_Fufu_excited.mp3,2.38,a2bae09d29c177c22862
+22,Fufu,ตื่นเต้น,ส้ม!,022_Fufu_excited.mp3,0.68,9a7b552c4847791f8183
+23,Fufu,ตื่นเต้น,เอาห้าลูกครับ มานับด้วยกันนะ,023_Fufu_excited.mp3,2.06,591c8b9e6ef8a9ddc25b
+24,Fufu,ดีใจ,หนึ่ง!,024_Fufu_happy.mp3,0.67,5b7ad111da73b6f6e338
+25,Fufu,ดีใจ,สอง!,025_Fufu_happy.mp3,0.71,f2c046822a1906bae5e2
+26,Fufu,ดีใจ,สาม!,026_Fufu_happy.mp3,0.75,36703593d1cf84a81279
+27,Fufu,ดีใจ,สี่!,027_Fufu_happy.mp3,0.72,c7f5afeb8ebedd1c53c5
+28,Fufu,ดีใจ,ห้า!,028_Fufu_happy.mp3,0.6,ea80d8698faa101678e7
+29,Fufu,ภูมิใจ,ห้าลูกพอดี ผลไม้เรียบร้อย!,029_Fufu_proud.mp3,2.16,9e717ee8df0ea42ee3d4
+30,Fufu,ดีใจ,ขนม เรียบร้อย! เหลือลูกโป่งอย่างเดียว,030_Fufu_happy.mp3,2.84,0d028e5299e06f3a1c12
+31,Fufu,ดีใจ,ก่อนเลือกลูกโป่ง ฟูฟูขอนับเพื่อนก่อนนะครับ,031_Fufu_happy.mp3,2.86,90845f8e53dc52de2e8e
+32,Fufu,สงสัย,หนึ่ง สอง สาม สี่ ห้า...,032_Fufu_curious.mp3,3.24,754f49d8b2ca39899f94
+33,Fufu,ตกใจ,เอ๊ะ โทบี้หายไปไหน!,033_Fufu_surprised.mp3,1.59,6441521662e1d8b85f68
+34,Fufu,ดีใจ,โทบี้!,034_Fufu_happy.mp3,0.97,2f54209073c63f8b22b8
+35,Fufu,ดีใจ,ออลลี่เก่งที่สุด!,035_Fufu_happy.mp3,1.29,150431e0f8cb15baf3cb
+36,Fufu,ดีใจ,ห้ามวิ่งแยก!,036_Fufu_happy.mp3,1.05,ef4dce0db2d9b2918c05
+37,Fufu,ดีใจ,หยุดอยู่กับที่!,037_Fufu_happy.mp3,1.14,f79a6e7cf8db38f7ce84
+38,Fufu,ตื่นเต้น,ของครบตามลิสต์แล้ว ผลไม้ ขนม ลูกโป่ง!,038_Fufu_excited.mp3,3.58,0328ce45334085cf479a
+39,Fufu,เชียร์,สวัสดีปีใหม่!,039_Fufu_cheer.mp3,1.37,f8a159e7b452f35af3ac
+40,Fufu,ดีใจ,ส้ม!,040_Fufu_happy.mp3,0.75,f836478784f738382f98
+41,Fufu,ดีใจ,หลง!,041_Fufu_happy.mp3,0.79,0b9e7867d050b3e8c676
+42,Fufu,ดีใจ,หยุดอยู่กับที่!,042_Fufu_happy.mp3,1.14,f79a6e7cf8db38f7ce84
+43,Mimi,ดีใจ,เย้!,043_Mimi_happy.mp3,0.97,b866d68ca659f52353ef
+44,Mimi,ดีใจ,ได้เลย!,044_Mimi_happy.mp3,0.86,a1da4d7995247384a1a4
+45,Mimi,ดีใจ,หนึ่ง!,045_Mimi_happy.mp3,0.69,b8ee4a9b1d5aa72e1521
+46,Mimi,ดีใจ,สอง!,046_Mimi_happy.mp3,0.76,edffe95ea1be2f8774c8
+47,Mimi,ดีใจ,สาม!,047_Mimi_happy.mp3,0.76,9f67dbe2a4c041bdbdb4
+48,Mimi,ดีใจ,สี่!,048_Mimi_happy.mp3,0.7,6f225715409985b800ad
+49,Mimi,ดีใจ,ห้า!,049_Mimi_happy.mp3,0.54,e0f56a498c6f9ef66fb0
+50,Mimi,ใจดี,มีมี่หยิบเองนะ จะจัดให้เรียบร้อยเลย,050_Mimi_kind.mp3,2.74,71693072e092d0b0ad00
+51,Mimi,ดีใจ,เรียบร้อย!,051_Mimi_happy.mp3,0.8,218694874f0bffdc1e41
+52,Mimi,เศร้า,เมื่อกี้โทบี้ยังเดินอยู่ข้างหลังเลย,052_Mimi_sad.mp3,2.42,9b91b5ac59d552fde87f
+53,Mimi,ดีใจ,ห้ามวิ่งแยก!,053_Mimi_happy.mp3,1.01,32153dbbcc3eb6faddc5
+54,Mimi,ดีใจ,หยุดอยู่กับที่!,054_Mimi_happy.mp3,1.14,dad0fdd2251c8ceffcee
+55,Mimi,เชียร์,สวัสดีปีใหม่!,055_Mimi_cheer.mp3,1.37,ee7add7ed813d758a808
+56,Kiki,ดีใจ,เย้!,056_Kiki_happy.mp3,0.93,11a41691c711bca34eeb
+57,Kiki,ดีใจ,ได้เลย!,057_Kiki_happy.mp3,0.91,b61b3aa082546e55734d
+58,Kiki,ดีใจ,หนึ่ง!,058_Kiki_happy.mp3,0.7,371056715f094f915ecc
+59,Kiki,ดีใจ,สอง!,059_Kiki_happy.mp3,0.72,743e9b5a1c7786d6115e
+60,Kiki,ดีใจ,สาม!,060_Kiki_happy.mp3,0.8,b8426b7c6c25a025e705
+61,Kiki,ดีใจ,สี่!,061_Kiki_happy.mp3,0.79,9c7a1ebcc984dfe51bcc
+62,Kiki,ดีใจ,ห้า!,062_Kiki_happy.mp3,0.57,661835816ece85441919
+63,Kiki,ตื่นเต้น,กล่องขนมสีชมพูน่ารักจัง!,063_Kiki_excited.mp3,2.38,eaf5bfaf64c09a04a88b
+64,Kiki,เศร้า,กิกิชะเง้อดูแล้ว ยังไม่เห็นเลย,064_Kiki_sad.mp3,3.01,5838d9074774439020c3
+65,Kiki,ดีใจ,ห้ามวิ่งแยก!,065_Kiki_happy.mp3,1.03,65986dbfcbb8dcea40e6
+66,Kiki,ดีใจ,หยุดอยู่กับที่!,066_Kiki_happy.mp3,1.26,395c8207c9bda25f1720
+67,Kiki,เชียร์,สวัสดีปีใหม่!,067_Kiki_cheer.mp3,1.52,7be5199c06ab23a490bf
+68,Toby,ดีใจ,เย้!,068_Toby_happy.mp3,0.83,463bffc9b651db495a88
+69,Toby,ดีใจ,ได้เลย!,069_Toby_happy.mp3,0.75,de8ebad51c230ab56456
+70,Toby,ตื่นเต้น,ว้าว ตลาดมีของสีสวยเต็มไปหมดเลย!,070_Toby_excited.mp3,2.86,f7ea1156b3fe68e45163
+71,Toby,ตื่นเต้น,ว้าว ลูกโป่งรูปดาว!,071_Toby_excited.mp3,1.72,9522d16ff7d77640a797
+72,Toby,ดีใจ,สวยจังเลย!,072_Toby_happy.mp3,1.19,654d12d669f05801d0ce
+73,Toby,ตกใจ,เอ๊ะ ทุกคนไปไหนแล้ว?,073_Toby_surprised.mp3,1.32,cd73586feddcb761a87e
+74,Toby,เศร้า,ฮือ โทบี้หลงแล้ว,074_Toby_sad.mp3,2.07,7eca105fb3381695f013
+75,Toby,สงสัย,เดี๋ยวนะ ครูจีโอ้บอกไว้ว่า...,075_Toby_curious.mp3,1.95,cf3156edf82473cb9384
+76,Toby,ภูมิใจ,ถ้าหลง ต้องหยุดอยู่กับที่!,076_Toby_proud.mp3,1.72,a2fdeedcb6cde52b1ccd
+77,Toby,ปกติ,โทบี้จะยืนรอตรงนี้ ไม่เดินไปไหน,077_Toby_neutral.mp3,2.08,fd338dad39593d2def5a
+78,Toby,ตื่นเต้น,เสียงออลลี่!,078_Toby_excited.mp3,1.08,23069c5e2f91881887fa
+79,Toby,เชียร์,โทบี้อยู่ตรงนี้ครับ ร้านลูกโป่งดาว!,079_Toby_cheer.mp3,2.27,eff69513bd476f3e5d26
+80,Toby,ดีใจ,ทุกคน!,080_Toby_happy.mp3,0.75,973e6a0faad320dfba69
+81,Toby,ขอโทษ,ขอโทษครับ โทบี้ตื่นเต้นจนวิ่งแยกออกมาคนเดียว,081_Toby_sorry.mp3,3.1,783526ac42de2bbada19
+82,Toby,ดีใจ,ครั้งหน้าโทบี้จะเดินอยู่กับกลุ่มครับ,082_Toby_happy.mp3,1.9,619e5639bf7dcd0a268b
+83,Toby,ดีใจ,ลูกโป่งดาว ขอบคุณครับ!,083_Toby_happy.mp3,1.55,226cdb1d14f36972c548
+84,Toby,ดีใจ,ห้ามวิ่งแยก!,084_Toby_happy.mp3,0.86,475d6d007318828862de
+85,Toby,ดีใจ,หยุดอยู่กับที่!,085_Toby_happy.mp3,1.03,12839c5ca8c26d170e79
+86,Toby,เชียร์,สวัสดีปีใหม่!,086_Toby_cheer.mp3,1.21,6311bea1a2c29d5960ea
+87,Bao Bao,ดีใจ,เย้!,087_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
+88,Bao Bao,ดีใจ,ได้เลย!,088_BaoBao_happy.mp3,1.03,57e12a21d98ca43459a4
+89,Bao Bao,ดีใจ,ส้มลูกโต ๆ น่ากินจัง เอาส้มนะ,089_BaoBao_happy.mp3,3.01,e07943c2bbcef368aaa8
+90,Bao Bao,ดีใจ,หนึ่ง!,090_BaoBao_happy.mp3,0.76,490692ea108adbc10ecd
+91,Bao Bao,ดีใจ,สอง!,091_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+92,Bao Bao,ดีใจ,สาม!,092_BaoBao_happy.mp3,0.76,bc86aa1cedf79a8f4cae
+93,Bao Bao,ดีใจ,สี่!,093_BaoBao_happy.mp3,0.84,5e8ed02dfc2813f49e47
+94,Bao Bao,ดีใจ,ห้า!,094_BaoBao_happy.mp3,0.67,ac9c65c39ff9c305c35b
+95,Bao Bao,เศร้า,โทบี้ อยู่ไหน?,095_BaoBao_sad.mp3,2.08,ec6e51350363cd7b1188
+96,Bao Bao,ตื่นเต้น,ได้ยินเสียงโทบี้ อยู่ทางโน้น!,096_BaoBao_excited.mp3,2.19,6dea19bc5229e3f03110
+97,Bao Bao,ดีใจ,ห้ามวิ่งแยก!,097_BaoBao_happy.mp3,1.14,ccd86d81479d04e43c44
+98,Bao Bao,ดีใจ,หยุดอยู่กับที่!,098_BaoBao_happy.mp3,1.2,dc84b512e6d09d13894a
+99,Bao Bao,เชียร์,สวัสดีปีใหม่!,099_BaoBao_cheer.mp3,1.64,6a164234c2e08b52c74e
+100,Ollie,ดีใจ,เย้!,100_Ollie_happy.mp3,0.97,604f5b170575617859d8
+101,Ollie,ดีใจ,ได้เลย!,101_Ollie_happy.mp3,0.85,bcbf24ac8a422475babb
+102,Ollie,เขิน,ตะกร้าใบใหญ่ ให้ออลลี่ถือเองครับ,102_Ollie_shy.mp3,2.57,4aa6b6dc3fb15518250a
+103,Ollie,ตื่นเต้น,ออลลี่มีไอเดีย เสียงของออลลี่ดังที่สุดเลย,103_Ollie_excited.mp3,3.56,2ac16de16946b38aae72
+104,Ollie,เชียร์,ปู๊น!,104_Ollie_cheer.mp3,0.97,74d5b3ead0c0e6609073
+105,Ollie,ภูมิใจ,เสียงปู๊นของออลลี่ช่วยได้ด้วย,105_Ollie_proud.mp3,2.2,2a93f281d3a260c1a581
+106,Ollie,ดีใจ,ห้ามวิ่งแยก!,106_Ollie_happy.mp3,1.1,09c1b08878e7f9722a9e
+107,Ollie,ดีใจ,หยุดอยู่กับที่!,107_Ollie_happy.mp3,1.14,d13139ddc5ed2fe06ec0
+108,Ollie,เชียร์,สวัสดีปีใหม่!,108_Ollie_cheer.mp3,1.54,18a3a1d4f8288d8e1db4
+109,Auntie Bear,ดีใจ,ส้มหวาน ๆ จ้า เลือกได้เลยจ้ะ,109_AuntieBear_happy.mp3,2.55,348294fd2bfd77830f62
+110,Uncle Monkey,ดีใจ,ได้เลยจ้ะ ลูกนี้สวยที่สุดเลย,110_UncleMonkey_happy.mp3,2.38,f19872b6dc2eb916ed47
