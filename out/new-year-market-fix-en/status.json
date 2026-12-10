@@ -1,8 +1,8 @@
 {
  "project": "new-year-market-fix-en",
  "lines": 5,
- "generated": 4,
- "cached": 1,
+ "generated": 0,
+ "cached": 5,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
