@@ -216,7 +216,7 @@
         "ผู้บรรยาย",
         "บรรยาย"
       ],
-      "note": "Storyteller.",
+      "note": "Storyteller. Mommy Toby voice, a little slower (picked by Claude 11 Dec 2026).",
       "ref": "voices/narrator.wav",
       "make_ref": {
         "pitch_hz": 0,
@@ -229,7 +229,7 @@
         "speed": 0.95
       },
       "exaggeration_bias": -0.1,
-      "fish_id": ""
+      "fish_id": "933563129e564b19a115bedd57b7406a"
     },
     {
       "id": "mommybaobao",
@@ -281,6 +281,74 @@
         "pitch_semitones": 2.5,
         "formant": 0.95,
         "speed": 1.05
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "daddyfufu",
+      "name": "Daddy Fufu",
+      "aliases": [
+        "daddy fufu",
+        "คุณพ่อฟูฟู",
+        "พ่อฟูฟู"
+      ],
+      "note": "Fufu's dad (big-boom). Mr. Geo voice, shifted down.",
+      "post": {
+        "pitch_semitones": -2.0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "mommyfufu",
+      "name": "Mommy Fufu",
+      "aliases": [
+        "mommy fufu",
+        "คุณแม่ฟูฟู",
+        "แม่ฟูฟู"
+      ],
+      "note": "Fufu's mom (big-boom). Mommy Bao Bao voice, shifted up.",
+      "post": {
+        "pitch_semitones": 1.5,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "mommykiki",
+      "name": "Mommy Kiki",
+      "aliases": [
+        "mommy kiki",
+        "คุณแม่กิกิ",
+        "แม่กิกิ"
+      ],
+      "note": "Kiki's mom (kiki-santa). Mommy Toby voice, shifted up.",
+      "post": {
+        "pitch_semitones": 1.5,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "933563129e564b19a115bedd57b7406a"
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "aliases": [
+        "santa",
+        "ซานต้า",
+        "ซานตา"
+      ],
+      "note": "Santa (kiki-santa). Mr. Geo voice, deeper and slower.",
+      "post": {
+        "pitch_semitones": -3.5,
+        "formant": 0.95,
+        "speed": 0.93
       },
       "exaggeration_bias": 0.0,
       "fish_id": "536d3a5e000945adb7038665781a4aca"
