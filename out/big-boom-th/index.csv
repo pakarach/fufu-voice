@@ -1,0 +1,99 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,วันนี้วันเกาะขนฟู!,001_Fufu_excited.mp3,1.79,921ac735658b58332b43
+2,Fufu,happy,คืนนี้จะมีพลุด้วยครับ!,002_Fufu_happy.mp3,1.51,1d50c1c3719b8bc75cd2
+3,Fufu,proud,ดูสิ! ฟูฟูทำป้ายมาด้วย!,003_Fufu_proud.mp3,2.28,95af6165736e515c5116
+4,Fufu,proud,พอพลุเริ่ม ฟูฟูจะชูป้ายสูง ๆ เลยครับ!,004_Fufu_proud.mp3,2.98,2d0f0e868d2cf6618aba
+5,Fufu,shy,ฟูฟูก็ไม่กลัว! ...มั้งครับ,005_Fufu_shy.mp3,2.24,d9970d935ebb86268af4
+6,Fufu,curious,เสียงอะไรน่ะ?,006_Fufu_curious.mp3,0.9,e0e59923a411e3cf7bad
+7,Fufu,scared,พ่อครับ... เสียงดังขึ้นแล้ว,007_Fufu_scared.mp3,2.23,11cd88eb0ab5ec0e413f
+8,Fufu,sad,ดังมากเลย หูฟูฟูเจ็บไปหมด,008_Fufu_sad.mp3,3.13,b6c99ee1c2a41fdfd46f
+9,Fufu,sad,โทบี้ไม่กลัวเลย ฟูฟูเป็นเด็กขี้กลัว,009_Fufu_sad.mp3,3.45,b616ffc298ca2e709d18
+10,Fufu,curious,พ่อก็กลัวเหรอครับ?,010_Fufu_curious.mp3,1.13,5947c9756aa4fd868795
+11,Fufu,surprised,จริงเหรอ? โทบี้ก็กลัว?,011_Fufu_surprised.mp3,1.98,a4c1db03344b5f23ffb0
+12,Fufu,happy,ขอบคุณครับ เปาเปา,012_Fufu_happy.mp3,1.51,f1ce95cd3fea6d08c1e4
+13,Fufu,excited,อยาก!,013_Fufu_excited.mp3,0.75,f3f8d9473a4fceaf4fbe
+14,Fufu,surprised,โอ้! ไม่ดังเท่าไหร่แล้ว!,014_Fufu_surprised.mp3,1.64,da1ade42f4a1558c9291
+15,Fufu,proud,ฟูฟูทำได้ก่อนใครเลย!,015_Fufu_proud.mp3,1.82,4e7ba375156b34c2ab87
+16,Fufu,excited,ที่ปิดหู!,016_Fufu_excited.mp3,1.03,289c97d6f6fc192ed049
+17,Fufu,happy,ว้าว! นุ่มจัง... แล้วก็เงียบจัง!,017_Fufu_happy.mp3,3.0,1dcd3d84cb6df7fe4299
+18,Fufu,surprised,แย่แล้ว! ป้ายของฟูๆ! ยังอยู่ข้างนอก!,018_Fufu_surprised.mp3,2.96,94b38b03348c77e2667d
+19,Fufu,proud,ฟูฟูจะไปเอาเอง ฟูฟูกล้าหาญได้!,019_Fufu_proud.mp3,2.88,22b0a513a695a5430239
+20,Fufu,happy,ป้ายของฟูๆ!,020_Fufu_happy.mp3,1.37,ce22603669f0602ee071
+21,Fufu,excited,ห้า!,021_Fufu_excited.mp3,0.58,6bdd2724788c76d35791
+22,Fufu,excited,สี่!,022_Fufu_excited.mp3,0.69,ce70cd5cb64ba6cd3851
+23,Fufu,excited,สาม!,023_Fufu_excited.mp3,0.7,af4f834f516a4bb050d1
+24,Fufu,excited,สอง!,024_Fufu_excited.mp3,0.69,5b7c87f603a8b94a30fc
+25,Fufu,excited,หนึ่ง!,025_Fufu_excited.mp3,0.64,873322ef30e41a739a1f
+26,Fufu,cheer,สุขสันต์วันเกาะขนฟู!,026_Fufu_cheer.mp3,1.92,d7076fd85f9901098d23
+27,Fufu,proud,ฟูฟูทำได้! ฟูฟูกล้าหาญแล้ว!,027_Fufu_proud.mp3,2.7,8fd569ac7ed9653be359
+28,Fufu,happy,แวบก่อน... แล้วค่อยตูม!,028_Fufu_happy.mp3,1.98,87b59a8f66e289bc5e8d
+29,Fufu,happy,สุขสันต์วันเกาะขนฟูนะเพื่อน ๆ!,029_Fufu_happy.mp3,2.34,bd3146094676a9504fe1
+30,Fufu,happy,เสียงดัง!,030_Fufu_happy.mp3,1.0,816650910ae19735c31e
+31,Fufu,happy,กล้าหาญ!,031_Fufu_happy.mp3,0.97,dfacd6b99b4d88081307
+32,Fufu,happy,ที่ปิดหู!,032_Fufu_happy.mp3,1.0,ad3d10b20a0b9c9abdfc
+33,Fufu,excited,เย้! วันนี้ฟูฟูได้เรียนรู้คำว่า เสียงดัง กล้าหาญ แล้วก็ที่ปิดหู!,033_Fufu_excited.mp3,5.48,e07ec759ab350f883965
+34,Bao Bao,happy,หวัดดีครับ! เปาเปาเอาข้าวเกรียบมา!,034_BaoBao_happy.mp3,2.86,92a78ec7bbf72e71bb73
+35,Bao Bao,happy,พระจันทร์เหมือนข้าวเกรียบเลยครับ,035_BaoBao_happy.mp3,1.79,e75fc24ebc2d5afb61ee
+36,Bao Bao,kind,เอานี่ ฟูๆ ข้าวเกรียบช่วยให้เปาเปากล้าหาญ,036_BaoBao_kind.mp3,4.51,34077ba0da18be843466
+37,Bao Bao,excited,อยาก!,037_BaoBao_excited.mp3,0.86,8678352c75a879c02b54
+38,Bao Bao,excited,ห้า!,038_BaoBao_excited.mp3,0.64,9f0964957d1e0b8d25e1
+39,Bao Bao,excited,สี่!,039_BaoBao_excited.mp3,0.84,f6ec64357e332ff94546
+40,Bao Bao,excited,สาม!,040_BaoBao_excited.mp3,0.72,db9506c24dc25201724e
+41,Bao Bao,excited,สอง!,041_BaoBao_excited.mp3,0.75,a559fd8fd7d21424e385
+42,Bao Bao,excited,หนึ่ง!,042_BaoBao_excited.mp3,0.63,6c250c94e88b7dffc734
+43,Bao Bao,cheer,สุขสันต์วันเกาะขนฟู!,043_BaoBao_cheer.mp3,2.27,2bd4043c8d2bd2c26812
+44,Bao Bao,excited,ทีนี้... กินข้าวเกรียบ!,044_BaoBao_excited.mp3,1.93,a26d878c558bfcef5c34
+45,Toby,excited,ฟูๆ! มาแล้วครับ!,045_Toby_excited.mp3,1.32,eb5c2e070266ba73b8b2
+46,Toby,excited,โทบี้ชอบพลุที่สุด! โทบี้ไม่กลัวอะไรเลย!,046_Toby_excited.mp3,2.86,aa3a5f2f63cad275cf8a
+47,Toby,excited,เย้! อีก อีก!,047_Toby_excited.mp3,1.22,2a309c3d8bb2968d4724
+48,Toby,excited,ว้าววว!,048_Toby_excited.mp3,0.8,f0d17c3add63715f0ded
+49,Toby,sad,ฟูฟูเป็นอะไรไหมครับ?,049_Toby_sad.mp3,1.3,375845425dfa15cca0b4
+50,Toby,kind,ฟูๆ? เป็นอะไรไหมครับ?,050_Toby_kind.mp3,1.56,869e28af730eb0f46af7
+51,Toby,shy,รู้ไหม? เสียงตูมใหญ่ทำโทบี้ตกใจเหมือนกัน,051_Toby_shy.mp3,3.0,7a50f3d54603f15c51c8
+52,Toby,laugh,หูโทบี้พับลงเลย!,052_Toby_laugh.mp3,2.06,152c17e8d981391516a4
+53,Toby,excited,อยาก!,053_Toby_excited.mp3,0.69,ce874140b14be0a0139e
+54,Toby,laugh,ฮ่า! โทบี้เร็วกว่าเสียงตูมอีก!,054_Toby_laugh.mp3,2.45,19a84ec3bea3f8ab2408
+55,Toby,laugh,ฟูฟูเหมือนกระต่ายขนฟูเลย!,055_Toby_laugh.mp3,2.34,fe1694c197cb2a894559
+56,Toby,excited,ห้า!,056_Toby_excited.mp3,0.46,9dd5e94f270e16f405ed
+57,Toby,excited,สี่!,057_Toby_excited.mp3,0.65,51cb34992bb1b71c2d36
+58,Toby,excited,สาม!,058_Toby_excited.mp3,0.6,86bb3e2cbc294d620d04
+59,Toby,excited,สอง!,059_Toby_excited.mp3,0.65,b198d47344e0844a4519
+60,Toby,excited,หนึ่ง!,060_Toby_excited.mp3,0.58,afe9dac88b9916d40a7f
+61,Toby,cheer,สุขสันต์วันเกาะขนฟู!,061_Toby_cheer.mp3,1.82,c6cf462101dfa11acb2f
+62,Toby,happy,ทำได้ด้วยกันทุกคนเลย!,062_Toby_happy.mp3,1.44,876df3ccd665beb3d0d6
+63,Daddy Fufu,happy,พลุลูกโต สว่างสวย พอมืดก็มาเลยครับ,063_DaddyFufu_happy.mp3,3.37,f924a765a87d0ce60637
+64,Daddy Fufu,happy,ฟ้าเริ่มมืดแล้ว มาดูท้องฟ้ากันครับ!,064_DaddyFufu_happy.mp3,2.44,eb9be633958621e766ee
+65,Daddy Fufu,happy,พลุเริ่มแล้วครับ! ไกลโน่นเลย,065_DaddyFufu_happy.mp3,2.55,aebd424072107e6f6dcc
+66,Daddy Fufu,kind,ไม่เป็นไรครับ พ่อไปหาฟูฟูเอง,066_DaddyFufu_kind.mp3,2.49,403f3e71218611b129e7
+67,Daddy Fufu,kind,ฟูๆ? ตกใจเสียงตูมใหญ่เหรอครับ?,067_DaddyFufu_kind.mp3,2.74,39ded1eff699b9fd82b6
+68,Daddy Fufu,kind,ใคร ๆ ก็กลัวได้ครับ ผู้ใหญ่ก็กลัว,068_DaddyFufu_kind.mp3,2.96,cf44b09e5fe003c621e1
+69,Daddy Fufu,happy,พ่อก็กลัว! ฟ้าร้องทีไร พ่อสะดุ้งทุกที!,069_DaddyFufu_happy.mp3,3.79,4927142d3d323642b115
+70,Daddy Fufu,curious,อยากรู้ความลับของพลุไหมครับ?,070_DaddyFufu_curious.mp3,1.75,5455dd51711ac1bbd2a7
+71,Daddy Fufu,curious,อย่างแรก จะเห็นแสงแวบก่อน...,071_DaddyFufu_curious.mp3,2.33,6466ca6dee656a3568fa
+72,Daddy Fufu,excited,...แล้วค่อยได้ยินเสียงตูม!,072_DaddyFufu_excited.mp3,1.79,fe97cba5931e18d0a3f8
+73,Daddy Fufu,happy,แสงไปเร็วมาก เสียงไปช้ากว่า,073_DaddyFufu_happy.mp3,2.87,f57f9a3853d76d797b7f
+74,Daddy Fufu,excited,พอเห็นแสงแวบ... รีบปิดหูเลยครับ!,074_DaddyFufu_excited.mp3,2.29,59c893e2b9efc57aee24
+75,Daddy Fufu,excited,แวบ!,075_DaddyFufu_excited.mp3,0.67,fb36c2a99548ae459d82
+76,Daddy Fufu,proud,เก่งมากครับ ฟูๆ!,076_DaddyFufu_proud.mp3,1.79,4838fbdf3bec5af7d90b
+77,Daddy Fufu,kind,พ่อไปด้วยครับ,077_DaddyFufu_kind.mp3,0.97,04dff8a64ca0a25a60e8
+78,Daddy Fufu,excited,ห้า!,078_DaddyFufu_excited.mp3,0.6,dbf8e8dc65d5fee47535
+79,Daddy Fufu,excited,สี่!,079_DaddyFufu_excited.mp3,0.72,42301da563199f6eb8f7
+80,Daddy Fufu,excited,สาม!,080_DaddyFufu_excited.mp3,0.71,7479f340be943ccc7aa4
+81,Daddy Fufu,excited,สอง!,081_DaddyFufu_excited.mp3,0.69,5309fe8682a38063f81a
+82,Daddy Fufu,excited,หนึ่ง!,082_DaddyFufu_excited.mp3,0.6,20014ebe445a27171a18
+83,Daddy Fufu,cheer,สุขสันต์วันเกาะขนฟู!,083_DaddyFufu_cheer.mp3,2.13,f9eab054a0936a9e3f09
+84,Daddy Fufu,kind,ถ้ากลัวเมื่อไหร่ บอกคนที่รักนะครับ,084_DaddyFufu_kind.mp3,2.43,e47f5423c9ce83a03150
+85,Mommy Fufu,kind,สุขสันต์วันเกาะขนฟู! สวยมากเลยค่ะ ฟูๆ,085_MommyFufu_kind.mp3,4.36,552ca20f2587ab753b47
+86,Mommy Fufu,kind,ขอบใจค่ะ เปาเปา น่าอร่อยจัง!,086_MommyFufu_kind.mp3,3.06,de79403a0578bc539756
+87,Mommy Fufu,surprised,ฟูๆ!,087_MommyFufu_surprised.mp3,0.89,c671bcf5b3187c73b3a9
+88,Mommy Fufu,kind,รอตรงนี้แป๊บนึงนะคะ,088_MommyFufu_kind.mp3,1.46,fbfeaecb6ac82892da68
+89,Mommy Fufu,happy,ดูสิ แม่เจออะไร! ที่ปิดหูขนฟู!,089_MommyFufu_happy.mp3,3.74,02ba3426c63dbcacc0af
+90,Mommy Fufu,excited,พลุชุดใหญ่ก็ใกล้เริ่มแล้วด้วยค่ะ!,090_MommyFufu_excited.mp3,2.35,7504c9859f3875e56974
+91,Mommy Fufu,excited,พลุชุดใหญ่เริ่มแล้ว! มานับกันค่ะ!,091_MommyFufu_excited.mp3,2.88,629e42c5534c33255fef
+92,Mommy Fufu,excited,ห้า!,092_MommyFufu_excited.mp3,0.63,4d7ebaf7e716cb9f1d49
+93,Mommy Fufu,excited,สี่!,093_MommyFufu_excited.mp3,0.71,93a108d86bff838204eb
+94,Mommy Fufu,excited,สาม!,094_MommyFufu_excited.mp3,0.72,fe33fa9ef7e2280ca561
+95,Mommy Fufu,excited,สอง!,095_MommyFufu_excited.mp3,0.82,faaec042db31f7c1f28e
+96,Mommy Fufu,excited,หนึ่ง!,096_MommyFufu_excited.mp3,0.7,23196ea4146453abd799
+97,Mommy Fufu,cheer,สุขสันต์วันเกาะขนฟู!,097_MommyFufu_cheer.mp3,2.21,bd1c39e4ff7e2ef0bb6c
+98,Mommy Fufu,kind,พลุเป็นของผู้ใหญ่นะคะ เด็ก ๆ ดูอยู่ไกล ๆ ค่ะ,098_MommyFufu_kind.mp3,3.48,aa435983630e7aa17af7

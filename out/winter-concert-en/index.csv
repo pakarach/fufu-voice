@@ -1,0 +1,89 @@
+no,character,emotion,text,file,seconds,hash
+1,Narrator,happy,"Today at Fufu Kindy, there's a winter concert!",001_Narrator_happy.mp3,3.39,1a17517d186c578e3715
+2,Narrator,happy,All the mommies and daddies are here to watch.,002_Narrator_happy.mp3,2.43,f9b53479d250874204aa
+3,Fufu,excited,Wow! Such a big audience!,003_Fufu_excited.mp3,2.3,b8c88f4804c9132ba4f4
+4,Fufu,excited,Audience!,004_Fufu_excited.mp3,0.92,3ef081a33e6dac52bfcc
+5,Fufu,excited,Everyone! Mommies and daddies are all here!,005_Fufu_excited.mp3,2.89,6102e164698266da637a
+6,Fufu,surprised,Oh!,006_Fufu_surprised.mp3,0.55,4c0ef6336e81f9cd6745
+7,Fufu,happy,Let's lift the sign together!,007_Fufu_happy.mp3,1.78,b92f02e46cda9b7050fa
+8,Fufu,sad,So heavy! We can't lift it.,008_Fufu_sad.mp3,2.94,afafa7038b85b748586f
+9,Fufu,excited,Wow! Ollie lifted that heavy sign!,009_Fufu_excited.mp3,2.87,642e6619cf5861db9586
+10,Fufu,happy,"You can do it, Ollie!",010_Fufu_happy.mp3,1.39,1be935d5f30f218bccee
+11,Fufu,excited,We're ready!,011_Fufu_excited.mp3,0.92,9da95acf91b90dd3d72d
+12,Fufu,happy,"Hello, mommies and daddies!",012_Fufu_happy.mp3,1.7,f1524aaf47a655282d89
+13,Fufu,excited,Welcome to the Fufu Gang's Winter Concert!,013_Fufu_excited.mp3,2.81,176b5982a4cb4b308de8
+14,Fufu,happy,"Thank you, thank you!",014_Fufu_happy.mp3,1.49,3ab15ee0b1aaa8708f3d
+15,Fufu,cheer,Yay!,015_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+16,Fufu,happy,Audience!,016_Fufu_happy.mp3,0.94,52d0946c7abb79147bfa
+17,Fufu,happy,Help each other!,017_Fufu_happy.mp3,1.04,ff3e0fc53ecb4f3ffaba
+18,Fufu,happy,Heavy!,018_Fufu_happy.mp3,0.79,e68f3180540165db5ce8
+19,Fufu,excited,"Yay! Today Fufu learned audience, help each other and heavy!",019_Fufu_excited.mp3,4.15,4e429f7471873887ad33
+20,Bao Bao,surprised,Oh!,020_BaoBao_surprised.mp3,0.58,9451ee0133ef3e9884c6
+21,Bao Bao,kind,Bao Bao will hold the end.,021_BaoBao_kind.mp3,1.72,b4ca08da1d81275fea7a
+22,Bao Bao,kind,"Spin back slowly, Kiki.",022_BaoBao_kind.mp3,2.21,dbcc303767e9f4530760
+23,Bao Bao,happy,Let's box it up together.,023_BaoBao_happy.mp3,1.83,732a4242a80309d8c93e
+24,Bao Bao,kind,"Ollie, take deep breaths with Bao Bao.",024_BaoBao_kind.mp3,3.05,b9cb1582bb0bc4fccbcc
+25,Bao Bao,kind,Breathe in... slowly.,025_BaoBao_kind.mp3,2.57,3a94db63c5e96b213954
+26,Bao Bao,kind,Breathe out...,026_BaoBao_kind.mp3,1.3,d87cc27ed6aa95d404f6
+27,Bao Bao,kind,"On stage, you don't have to look at everyone.",027_BaoBao_kind.mp3,3.15,04ab70bdca721562a05e
+28,Bao Bao,kind,Just look at your friends and Mommy and Daddy.,028_BaoBao_kind.mp3,2.99,068e584d70e3ee7d9a39
+29,Bao Bao,excited,We're ready!,029_BaoBao_excited.mp3,1.05,aaad77c5c6e2ebb9ec24
+30,Bao Bao,happy,"Thank you, thank you!",030_BaoBao_happy.mp3,1.73,4f5a4ccdd5a95b06e577
+31,Bao Bao,cheer,Yay!,031_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+32,Ollie,shy,Ollie... Ollie can't do it.,032_Ollie_shy.mp3,2.47,556cae138411e64693d0
+33,Ollie,scared,The audience is so big. Ollie is scared.,033_Ollie_scared.mp3,3.57,6aea547c018a01e9a278
+34,Ollie,shy,Okay...,034_Ollie_shy.mp3,0.99,9d2d5f473a899139ccca
+35,Ollie,surprised,Oh!,035_Ollie_surprised.mp3,0.49,6398aeff06543002cb26
+36,Ollie,shy,Can Ollie... help?,036_Ollie_shy.mp3,1.82,4508a63cd595bc7f8b75
+37,Ollie,proud,Hup...!,037_Ollie_proud.mp3,0.62,5d99c5d330c68655d4e7
+38,Ollie,shy,You're welcome.,038_Ollie_shy.mp3,1.12,07d09776722b543d9ff3
+39,Ollie,shy,But... Ollie is still scared of the audience.,039_Ollie_shy.mp3,3.35,22efff166b42ccf7401f
+40,Ollie,curious,Just my friends... and Mommy and Daddy.,040_Ollie_curious.mp3,2.63,09568853bb2344765782
+41,Ollie,proud,Ollie will try!,041_Ollie_proud.mp3,1.22,b08423690253a7dc9639
+42,Ollie,excited,We're ready!,042_Ollie_excited.mp3,0.89,781fbefaaf6ab44ac1bb
+43,Ollie,happy,"Thank you, thank you!",043_Ollie_happy.mp3,1.59,d1fb877e6e382478681e
+44,Ollie,proud,Ollie did it!,044_Ollie_proud.mp3,1.25,ab503f7987ef4737ed94
+45,Ollie,cheer,Yay!,045_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
+46,Mimi,happy,"One, two, three... spin!",046_Mimi_happy.mp3,2.78,d3f7d652f211e2ae60b3
+47,Mimi,surprised,Oh!,047_Mimi_surprised.mp3,0.45,c7a8d1ad1b779342c21c
+48,Mimi,surprised,The sign fell down!,048_Mimi_surprised.mp3,1.47,51b92c641a168da2238a
+49,Mimi,happy,"Thank you, Ollie!",049_Mimi_happy.mp3,1.06,8c6e48e8b8cd37cf383a
+50,Mimi,excited,We're ready!,050_Mimi_excited.mp3,0.84,5f444e4c9374d4df8904
+51,Mimi,happy,"One, two, three, four!",051_Mimi_happy.mp3,2.38,acb1d06067a448d6b86e
+52,Mimi,happy,"Thank you, thank you!",052_Mimi_happy.mp3,1.51,8bb1b95cbb8923e2752f
+53,Mimi,cheer,Yay!,053_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+54,Toby,excited,"Boing, boing! Toby is warming up!",054_Toby_excited.mp3,2.16,3eebd64182b4ad25ff45
+55,Toby,surprised,Oh!,055_Toby_surprised.mp3,0.51,4a3f59347b654980ab53
+56,Toby,surprised,And it's almost show time!,056_Toby_surprised.mp3,1.42,5471a8473f3fa484991e
+57,Toby,happy,"Toby is right by you, Ollie!",057_Toby_happy.mp3,1.68,3773c45aa2549dbfff7f
+58,Toby,excited,We're ready!,058_Toby_excited.mp3,0.82,66a9d6e4e539d4d144b8
+59,Toby,happy,"Thank you, thank you!",059_Toby_happy.mp3,1.36,77dac57037913ce264bc
+60,Toby,cheer,Yay!,060_Toby_cheer.mp3,0.89,acd9d90f143ca9a2d1d1
+61,Kiki,excited,Wow! Twinkly lights!,061_Kiki_excited.mp3,2.22,93e434dd9cf22bbe9d16
+62,Kiki,happy,"If Kiki wraps them on, Kiki will sparkle like snow!",062_Kiki_happy.mp3,3.99,295e2419945c58ec6a52
+63,Kiki,happy,"Spin, spin, spin~",063_Kiki_happy.mp3,1.72,c3c1e3ee96e4e8a3b6c0
+64,Kiki,happy,Peek... a-boo!,064_Kiki_happy.mp3,1.36,3571be9e000647c35484
+65,Kiki,surprised,Oh!,065_Kiki_surprised.mp3,0.55,0eef9a4f6593d2ec906d
+66,Kiki,sorry,Kiki is sorry...,066_Kiki_sorry.mp3,1.57,139cd6d046bc7221d4de
+67,Kiki,sorry,Kiki just wanted a sparkly stage.,067_Kiki_sorry.mp3,2.66,eaa7b4e763c83721a2c2
+68,Kiki,sorry,"Yes, Mr. Geo.",068_Kiki_sorry.mp3,1.63,f645087da6b9334e0b3a
+69,Kiki,happy,Yay! Kiki's free!,069_Kiki_happy.mp3,2.02,a09099cc1a01afbf55f0
+70,Kiki,kind,"Thank you, Ollie. Kiki will be more careful.",070_Kiki_kind.mp3,2.99,3571ed8bc598c33ac4c9
+71,Kiki,kind,Kiki will put the box away.,071_Kiki_kind.mp3,1.83,64e6cb2aef6957c750cb
+72,Kiki,excited,We're ready!,072_Kiki_excited.mp3,1.04,2216f7e78e03bd42ac5d
+73,Kiki,happy,"Thank you, thank you!",073_Kiki_happy.mp3,1.62,bf0ad731b8dea890f5af
+74,Kiki,happy,Okay!,074_Kiki_happy.mp3,0.77,4e8b8bbe6a29d0e54813
+75,Kiki,cheer,Yay!,075_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+76,Mr. Geo,kind,"Our show starts very soon, everyone.",076_MrGeo_kind.mp3,2.23,9743a9ca0dabc389e27e
+77,Mr. Geo,happy,Ollie has a big job. A trunk toot to start the show!,077_MrGeo_happy.mp3,3.84,481bda5431977b7e2175
+78,Mr. Geo,kind,"It's okay, Ollie. Feeling nervous is okay. I'm right here.",078_MrGeo_kind.mp3,4.3,a47e733364d4f764ce82
+79,Mr. Geo,kind,"It's okay, Kiki. Thank you for telling the truth.",079_MrGeo_kind.mp3,3.2,d12b1d93418e05f8d032
+80,Mr. Geo,kind,But light wires and stage things are not toys.,080_MrGeo_kind.mp3,3.28,12711315f91a9c199283
+81,Mr. Geo,kind,"If we pull them, things can fall on friends, or someone can trip.",081_MrGeo_kind.mp3,4.06,ebd7f04ed86b8d37a588
+82,Mr. Geo,happy,Let's help each other fix it.,082_MrGeo_happy.mp3,1.47,5298b4c76d98c316bfc1
+83,Mr. Geo,excited,"It's time! Everyone, take your places.",083_MrGeo_excited.mp3,2.64,6a8e05dcb63f7f613cc6
+84,Mr. Geo,whisper,Are you ready?,084_MrGeo_whisper.mp3,0.89,2d3c7cb9ca4d8108d7cb
+85,Mr. Geo,proud,Ollie was so brave today!,085_MrGeo_proud.mp3,2.09,237f3ec8caf65772615a
+86,Mr. Geo,kind,"When you feel nervous, breathe deep and look for someone you trust.",086_MrGeo_kind.mp3,4.29,0d5d5cdd71bfd04b6fb4
+87,Mr. Geo,happy,Everyone had a big job. We helped each other and did it!,087_MrGeo_happy.mp3,3.64,d2ed247653da7783cff8
+88,Mr. Geo,kind,"And remember, wires are not toys!",088_MrGeo_kind.mp3,3.13,718caf60137f8693b4bd

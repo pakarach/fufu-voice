@@ -1,0 +1,127 @@
+no,character,emotion,text,file,seconds,hash
+1,Narrator,happy,Today is the last day of the year.,001_Narrator_happy.mp3,2.47,2a64eec8a567c9b72e5a
+2,Narrator,curious,"At Fufu Kindy, what is Mr. Geo doing?",002_Narrator_curious.mp3,3.23,11416b2229d044daf806
+3,Fufu,excited,Calendar!,003_Fufu_excited.mp3,0.99,d51a1f76a0ea93e3c329
+4,Fufu,sad,"Mr. Geo… when the old year is over,",004_Fufu_sad.mp3,3.22,4e25ed952d0ae1fce326
+5,Fufu,sad,will all the fun we had this year go away too?,005_Fufu_sad.mp3,3.0,8bedc6bbd9d29b2b0137
+6,Fufu,excited,Wow!,006_Fufu_excited.mp3,0.97,ba7099508b6cdb9d28ec
+7,Fufu,happy,Yes!,007_Fufu_happy.mp3,0.77,f061e9ee73c209e58574
+8,Fufu,happy,"Thank you, Bao Bao!",008_Fufu_happy.mp3,1.16,90946515d6e4d1f4f0ed
+9,Fufu,happy,Yes! That bun was so yummy!,009_Fufu_happy.mp3,2.7,e14e604e5d7179afe700
+10,Fufu,happy,Fufu puts in the tiny ball.,010_Fufu_happy.mp3,1.84,d619dc09f8dbb4db5c7f
+11,Fufu,happy,The ball we play with every day!,011_Fufu_happy.mp3,2.14,756580f04ae10b722611
+12,Fufu,happy,Yay!,012_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+13,Fufu,curious,This one looks like Kiki… Huh? Where's Kiki?,013_Fufu_curious.mp3,3.29,3fc0153e2c63c66d198e
+14,Fufu,surprised,The box moved!,014_Fufu_surprised.mp3,1.25,ab289410ae168db09cda
+15,Fufu,surprised,Whoa!,015_Fufu_surprised.mp3,0.89,0e54a39dbaf9de7a223f
+16,Fufu,sad,The Memory Box…,016_Fufu_sad.mp3,1.44,f85e1a5e4d2c97004e08
+17,Fufu,sad,The leaf and the drawing are all crumpled.,017_Fufu_sad.mp3,2.55,5b026223b64ea38d0086
+18,Fufu,sad,Our old-year memories are ruined.,018_Fufu_sad.mp3,2.29,a6cc34eb391e8556180a
+19,Fufu,curious,In our hearts…?,019_Fufu_curious.mp3,1.12,185049e650b106d52eae
+20,Fufu,happy,That's right! Fufu still remembers it all!,020_Fufu_happy.mp3,2.86,1cae5a233b7edd9d267f
+21,Fufu,excited,Wait!,021_Fufu_excited.mp3,0.67,727dc5f8109d7371cc1b
+22,Fufu,happy,"Kiki, let's put this sticker on together!",022_Fufu_happy.mp3,2.57,8388e4536c212868a698
+23,Fufu,happy,Yes! Right on the front!,023_Fufu_happy.mp3,1.78,c99f5ac8ff038aee159c
+24,Fufu,happy,The old year didn't go away.,024_Fufu_happy.mp3,1.84,bbfa2de8888387715ca0
+25,Fufu,happy,It's in our hearts forever!,025_Fufu_happy.mp3,1.72,167a05a3fe5e300bf723
+26,Fufu,happy,Yay!,026_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+27,Fufu,happy,"Thank you, Bao Bao, for sharing your snack!",027_Fufu_happy.mp3,2.23,c1b06fac510a695ec9d2
+28,Fufu,cheer,Happy New Year!,028_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+29,Fufu,happy,Calendar!,029_Fufu_happy.mp3,1.0,25070a4289cd96e59498
+30,Fufu,happy,Thank you!,030_Fufu_happy.mp3,0.85,6f33e80549ac75d18145
+31,Fufu,happy,Crumpled!,031_Fufu_happy.mp3,0.94,fa00dd12f25ab8146dbe
+32,Fufu,excited,"Yay! Today Fufu learned calendar, thank you and crumpled!",032_Fufu_excited.mp3,4.23,525af41173aec9ff1c0e
+33,Mr. Geo,kind,"Yes! The year is ending, so I'm putting it away.",033_MrGeo_kind.mp3,3.3,db1953e55327b07af0a2
+34,Mr. Geo,kind,"It won't go away, Fufu.",034_MrGeo_kind.mp3,1.76,22bfabf91e25427db230
+35,Mr. Geo,happy,I brought a pretty box. Let's make a memory box!,035_MrGeo_happy.mp3,3.13,7b3b118f13e8b8d7830c
+36,Mr. Geo,happy,This box is called the Memory Box.,036_MrGeo_happy.mp3,2.3,02a9bf48a46f31bd37c6
+37,Mr. Geo,kind,"In here, we keep things that remind us of happy times this year.",037_MrGeo_kind.mp3,3.87,4e25abeab637abe52e0c
+38,Mr. Geo,happy,Let's start with this old calendar.,038_MrGeo_happy.mp3,1.77,4e9d794202e79e7e533c
+39,Mr. Geo,curious,"This morning, everyone put something in the basket, right?",039_MrGeo_curious.mp3,2.7,281e509f9440810081c6
+40,Mr. Geo,proud,Our box is full of happy memories!,040_MrGeo_proud.mp3,2.55,e2139d6e7237b0051af0
+41,Mr. Geo,happy,"Now, let's pick stickers for the front of the box!",041_MrGeo_happy.mp3,2.87,eb4f7b9884e6fc4d3f41
+42,Mr. Geo,kind,"One sticker each, okay?",042_MrGeo_kind.mp3,1.47,6cae0acbe58648cb48b8
+43,Mr. Geo,kind,"It's okay, Kiki. Thank you for telling us how you feel.",043_MrGeo_kind.mp3,3.53,025d5f50dc1de21c5495
+44,Mr. Geo,kind,"Fufu, listen to me.",044_MrGeo_kind.mp3,1.71,7069f8d8842a769f8a77
+45,Mr. Geo,kind,"Boxes can bump, and leaves can crumple,",045_MrGeo_kind.mp3,2.78,470dccc9f95df2274e3e
+46,Mr. Geo,kind,but real memories aren't kept in a box.,046_MrGeo_kind.mp3,2.42,9f0ad4cc9a20e8fa965e
+47,Mr. Geo,kind,They live in our hearts.,047_MrGeo_kind.mp3,1.4,c9cdf8f900fd78fbfd0a
+48,Mr. Geo,happy,Then let's tidy up together!,048_MrGeo_happy.mp3,1.57,1aebc3ef8fbd321091a8
+49,Mr. Geo,happy,Here's the new calendar!,049_MrGeo_happy.mp3,1.33,4e7f0658bb19c7659a28
+50,Mr. Geo,kind,"Today, we all remembered the happy times of this year.",050_MrGeo_kind.mp3,3.31,fadacdb6c9b130d8ebee
+51,Mr. Geo,kind,"Things can get old or crumpled, but happy memories stay in our hearts.",051_MrGeo_kind.mp3,4.36,ffb3851a4dc617a92540
+52,Mr. Geo,kind,"If you break a friend's things, say sorry and help fix them.",052_MrGeo_kind.mp3,3.86,d98581fec276ec2458be
+53,Mr. Geo,happy,"Before the year ends, let's thank our friends!",053_MrGeo_happy.mp3,2.92,d16f8016357b9d1f1e04
+54,Mr. Geo,happy,"In the new year, let's fill our hearts with lots more fun!",054_MrGeo_happy.mp3,3.65,15667b6e13ec282d2e12
+55,Mimi,curious,Oh… will it really go away?,055_Mimi_curious.mp3,2.29,f7ec57665e9000f3c801
+56,Mimi,excited,Wow!,056_Mimi_excited.mp3,0.9,160c6b7af27205a3f321
+57,Mimi,happy,Yes!,057_Mimi_happy.mp3,0.75,dcfffbc5b1219d677037
+58,Mimi,happy,Mimi puts in a pink seashell.,058_Mimi_happy.mp3,1.95,6915da4d008492dad58a
+59,Mimi,happy,From our day at the beach!,059_Mimi_happy.mp3,1.48,11e855745ec11b74595f
+60,Mimi,happy,"Spin, spin~",060_Mimi_happy.mp3,1.4,7e1cf2c8df28d5236f1f
+61,Mimi,happy,That was the most fun day!,061_Mimi_happy.mp3,1.99,05d19b59d0f668f81972
+62,Mimi,happy,Yay!,062_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+63,Mimi,happy,Mimi wants the heart!,063_Mimi_happy.mp3,1.5,bab0ab7ef725ee90bd2e
+64,Mimi,surprised,Whoa!,064_Mimi_surprised.mp3,0.85,a81f45e0ad7a018b7fef
+65,Mimi,happy,Mimi too!,065_Mimi_happy.mp3,1.1,01e3fcf03c453c4cd315
+66,Mimi,kind,Mimi will smooth out the crumpled drawing.,066_Mimi_kind.mp3,2.49,2a49c035f8102d9125d1
+67,Mimi,happy,All smooth!,067_Mimi_happy.mp3,1.03,d73004b7100ee589c5d2
+68,Mimi,happy,Yay!,068_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+69,Mimi,happy,"Thank you, Toby and Ollie, for playing together!",069_Mimi_happy.mp3,2.49,8aa7101550f3b2bd9f18
+70,Mimi,cheer,Happy New Year!,070_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+71,Bao Bao,excited,Wow!,071_BaoBao_excited.mp3,1.06,7fd76d54db27f48a22ca
+72,Bao Bao,happy,Yes!,072_BaoBao_happy.mp3,0.86,c007d76abe6f606b7c2e
+73,Bao Bao,happy,Bao Bao puts in a bamboo leaf.,073_BaoBao_happy.mp3,2.26,196314b21e2d1fffbde7
+74,Bao Bao,happy,Remember our picnic in the bamboo forest?,074_BaoBao_happy.mp3,2.69,219bb9927f017223ee15
+75,Bao Bao,kind,"Let's share, Fufu.",075_BaoBao_kind.mp3,1.65,c2fab73a72b6e1e9de97
+76,Bao Bao,happy,Yay!,076_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+77,Bao Bao,happy,So pretty!,077_BaoBao_happy.mp3,1.54,e9909d5c7c7dee6ecb66
+78,Bao Bao,surprised,Whoa!,078_BaoBao_surprised.mp3,0.97,ba146ac96165d22d7571
+79,Bao Bao,happy,Bao Bao remembers too!,079_BaoBao_happy.mp3,1.76,3fd9b293918ebeab7f44
+80,Bao Bao,kind,Bao Bao will pick up the shell.,080_BaoBao_kind.mp3,1.82,0e9008c534316829d721
+81,Bao Bao,happy,Yay!,081_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+82,Bao Bao,happy,"Thank you, Mimi, for your pretty dance!",082_BaoBao_happy.mp3,2.59,713e46c47ec65a5ed4b5
+83,Bao Bao,cheer,Happy New Year!,083_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
+84,Ollie,excited,Wow!,084_Ollie_excited.mp3,1.06,49c69e7e2ef83d60a74f
+85,Ollie,happy,Yes!,085_Ollie_happy.mp3,0.83,1f865d6f0a168c57e935
+86,Ollie,shy,When we played at the playground!,086_Ollie_shy.mp3,1.93,296b9f3dcc0ff626e7ce
+87,Ollie,happy,This is so much fun!,087_Ollie_happy.mp3,1.79,69a679835d226cfde6c8
+88,Ollie,happy,Yay!,088_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+89,Ollie,surprised,Whoa!,089_Ollie_surprised.mp3,0.83,52c1bb240b39723c53e2
+90,Ollie,happy,The ball bounced all the way over here!,090_Ollie_happy.mp3,2.53,481ed62c99aa2440b707
+91,Ollie,happy,Yay!,091_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+92,Ollie,happy,"Thank you, Kiki, for making us all laugh!",092_Ollie_happy.mp3,2.86,40faf3d0c04a86654cc3
+93,Ollie,cheer,Happy New Year!,093_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+94,Toby,excited,Wow!,094_Toby_excited.mp3,0.83,03ac4f76a246b615002d
+95,Toby,happy,Yes!,095_Toby_happy.mp3,0.69,50c360c3c28c650bfe26
+96,Toby,excited,"Toby dances too! Boing, boing!",096_Toby_excited.mp3,2.3,5f63f5473c92c6bad5d2
+97,Toby,happy,A picture Toby and Ollie drew!,097_Toby_happy.mp3,1.91,be888ab6d41effcb6e97
+98,Toby,excited,"Boing, boing, boing!",098_Toby_excited.mp3,1.34,850f289dd4bf0663da57
+99,Toby,happy,Toby wants to play again!,099_Toby_happy.mp3,1.44,d61ca667032f3dccd3d6
+100,Toby,happy,Yay!,100_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+101,Toby,excited,Toby wants the star!,101_Toby_excited.mp3,1.46,0f7782e36211f083cad6
+102,Toby,surprised,Whoa!,102_Toby_surprised.mp3,0.84,b8cb7877e4260be5c325
+103,Toby,happy,Toby will get the bamboo leaf!,103_Toby_happy.mp3,1.49,b72c37524899a3a4aff1
+104,Toby,happy,Yay!,104_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+105,Toby,happy,"Thank you, Mr. Geo!",105_Toby_happy.mp3,1.22,64715e8ca8aafe77e111
+106,Toby,cheer,Happy New Year!,106_Toby_cheer.mp3,1.2,3e27cdd13738f84c2a73
+107,Kiki,excited,Wow!,107_Kiki_excited.mp3,1.04,feb46c057419b792a775
+108,Kiki,happy,Yes!,108_Kiki_happy.mp3,0.82,746d8543208749d88a89
+109,Kiki,excited,"Mimi, you're so good!",109_Kiki_excited.mp3,2.15,a9a3d8abc92d2bb7a908
+110,Kiki,happy,Yay!,110_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+111,Kiki,curious,The box only has our friends' things…,111_Kiki_curious.mp3,2.29,a8898b18df2f8c56b52f
+112,Kiki,sad,There's no Kiki in there at all.,112_Kiki_sad.mp3,2.34,425e1adc72ea747eb87c
+113,Kiki,sad,Soon everyone will forget Kiki…,113_Kiki_sad.mp3,2.51,285882533be1e9274cd9
+114,Kiki,excited,Oh! Kiki will hide inside the box!,114_Kiki_excited.mp3,2.67,bcd73fe5108c50d23be0
+115,Kiki,whisper,And pop out to surprise everyone!,115_Kiki_whisper.mp3,2.43,3b845b50e9f34c9c27c0
+116,Kiki,happy,Peek-a…,116_Kiki_happy.mp3,0.65,d1b212888761073371f5
+117,Kiki,excited,Boo!,117_Kiki_excited.mp3,0.72,dc3dc6a37b0d10b72ead
+118,Kiki,surprised,Whoa!,118_Kiki_surprised.mp3,1.07,20ce70fc78e8406f63fc
+119,Kiki,sorry,"Fufu, Kiki is sorry.",119_Kiki_sorry.mp3,2.45,33e82df99cc4a8443eb2
+120,Kiki,sorry,Kiki just wanted to be in the box with everyone.,120_Kiki_sorry.mp3,2.86,f94f323414823fb441dd
+121,Kiki,sad,Scared everyone would forget Kiki.,121_Kiki_sad.mp3,2.69,af44d1743242f29d45a6
+122,Kiki,surprised,It's Kiki popping out of the box!,122_Kiki_surprised.mp3,2.41,6bd00d4a85db153ac2b5
+123,Kiki,laugh,The funniest memory of the year!,123_Kiki_laugh.mp3,2.93,b07578b7ca5834279771
+124,Kiki,happy,Yay!,124_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+125,Kiki,kind,Thank you all for not forgetting Kiki!,125_Kiki_kind.mp3,2.42,ad2fdee643dacc92c511
+126,Kiki,cheer,Happy New Year!,126_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8

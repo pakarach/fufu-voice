@@ -1,8 +1,8 @@
 {
  "project": "title-en",
  "lines": 10,
- "generated": 10,
- "cached": 0,
+ "generated": 0,
+ "cached": 10,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
