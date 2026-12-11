@@ -1,8 +1,8 @@
 {
  "project": "kiki-santa-en",
  "lines": 99,
- "generated": 93,
- "cached": 6,
+ "generated": 0,
+ "cached": 99,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -1,8 +1,8 @@
 {
  "project": "tidy-up-en",
  "lines": 106,
- "generated": 82,
- "cached": 24,
+ "generated": 0,
+ "cached": 106,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
