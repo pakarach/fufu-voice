@@ -1,0 +1,98 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,It's Fluffy Land Day!,001_Fufu_excited.mp3,1.65,c330dca172e53863662b
+2,Fufu,happy,Tonight there will be fireworks!,002_Fufu_happy.mp3,2.01,6e279c962b161914bdf6
+3,Fufu,proud,Look! I made a sign!,003_Fufu_proud.mp3,1.72,4acf0872dba872695182
+4,Fufu,proud,I'll hold it up high when the fireworks start!,004_Fufu_proud.mp3,2.37,ca21ef9acc13f8414ee8
+5,Fufu,shy,Me too! ...I think.,005_Fufu_shy.mp3,2.06,61f53d874cb1700e9bae
+6,Fufu,curious,What was that?,006_Fufu_curious.mp3,0.87,e31b33915b480ea1cd38
+7,Fufu,scared,Daddy... it's getting loud.,007_Fufu_scared.mp3,2.09,9e65a0413155577e2fa9
+8,Fufu,sad,It was so loud. It hurt my ears.,008_Fufu_sad.mp3,3.01,a3e3290e0409a63ef8fb
+9,Fufu,sad,Toby isn't scared. I'm just a baby.,009_Fufu_sad.mp3,3.1,2a828e6e00d92679a5e5
+10,Fufu,curious,"Even you, Daddy?",010_Fufu_curious.mp3,1.22,e648a72c5f778f196cd1
+11,Fufu,surprised,Really? You too?,011_Fufu_surprised.mp3,1.51,2a60345007996b239921
+12,Fufu,happy,"Thank you, Bao Bao.",012_Fufu_happy.mp3,1.18,bb1947cec18f82b96fbc
+13,Fufu,excited,Yes!,013_Fufu_excited.mp3,0.77,d2c533da021fbf0368ef
+14,Fufu,surprised,Oh! It's not so loud!,014_Fufu_surprised.mp3,1.82,2a5550b8cbe4f33b0059
+15,Fufu,proud,I did it first!,015_Fufu_proud.mp3,1.19,ab4d1bda0556a62418c4
+16,Fufu,excited,Earmuffs!,016_Fufu_excited.mp3,0.89,7bea18e58e2f40f48660
+17,Fufu,happy,Wow! So soft... and so quiet!,017_Fufu_happy.mp3,3.52,930dc18acee4ebc434a0
+18,Fufu,surprised,Oh no! My sign! It's still outside!,018_Fufu_surprised.mp3,3.07,10f1b561268fe693d445
+19,Fufu,proud,I'll go get it. I can be brave!,019_Fufu_proud.mp3,1.92,735c3cf6a9ff8635605b
+20,Fufu,happy,My sign!,020_Fufu_happy.mp3,1.07,c83a11c6364916d6be60
+21,Fufu,excited,Five!,021_Fufu_excited.mp3,0.67,f0f5d0ce06ae661d4792
+22,Fufu,excited,Four!,022_Fufu_excited.mp3,0.8,b82b71aa979282ba4f76
+23,Fufu,excited,Three!,023_Fufu_excited.mp3,0.68,c971812c7a307169e3e6
+24,Fufu,excited,Two!,024_Fufu_excited.mp3,0.67,92f65f6bb8d99194c6b9
+25,Fufu,excited,One!,025_Fufu_excited.mp3,0.75,f45035e2c2ed23a866d8
+26,Fufu,cheer,Happy Fluffy Land Day!,026_Fufu_cheer.mp3,1.75,f9ddaeed549a5bc1cedf
+27,Fufu,proud,I did it! I was brave!,027_Fufu_proud.mp3,2.2,d69e66327e6c2dd1083c
+28,Fufu,happy,Flash first... then boom!,028_Fufu_happy.mp3,2.23,420d92a6ebb13340ea5f
+29,Fufu,happy,"Happy Fluffy Land Day, friends!",029_Fufu_happy.mp3,2.06,6f3061c1b8738b76ad10
+30,Fufu,happy,Loud!,030_Fufu_happy.mp3,0.84,4e6498905ba5c13de107
+31,Fufu,happy,Brave!,031_Fufu_happy.mp3,0.77,69b5210071416da0587d
+32,Fufu,happy,Earmuffs!,032_Fufu_happy.mp3,0.91,776316aa04352d1fdd39
+33,Bao Bao,happy,Hi! I brought rice crackers!,033_BaoBao_happy.mp3,2.44,792b7e7c67f213b169e7
+34,Bao Bao,happy,The moon looks like a rice cracker.,034_BaoBao_happy.mp3,2.29,cc449c501c2354b85762
+35,Bao Bao,kind,"Here, Fufu. A crunchy cracker makes me brave.",035_BaoBao_kind.mp3,3.92,d15804df726391666c81
+36,Bao Bao,excited,Yes!,036_BaoBao_excited.mp3,0.9,0e9f1eacf2ae64d67af5
+37,Bao Bao,excited,Five!,037_BaoBao_excited.mp3,0.89,dec224f3ef4e517210ac
+38,Bao Bao,excited,Four!,038_BaoBao_excited.mp3,0.78,63ff20c54ee569c96b42
+39,Bao Bao,excited,Three!,039_BaoBao_excited.mp3,0.77,513b6835113796da8ccc
+40,Bao Bao,excited,Two!,040_BaoBao_excited.mp3,0.77,6679e9fe8bda54ca956c
+41,Bao Bao,excited,One!,041_BaoBao_excited.mp3,0.84,9bde8d330549f484957d
+42,Bao Bao,cheer,Happy Fluffy Land Day!,042_BaoBao_cheer.mp3,2.04,93312754249452181280
+43,Bao Bao,excited,Now... crackers!,043_BaoBao_excited.mp3,2.04,b3bb0df9c023f526be7e
+44,Toby,excited,Fufu! We're here!,044_Toby_excited.mp3,1.4,f9dc28df047196ce0568
+45,Toby,excited,I love fireworks! I'm not scared of anything!,045_Toby_excited.mp3,2.7,309db8ca2bfc41df0019
+46,Toby,excited,"Yay! More, more!",046_Toby_excited.mp3,1.55,7e8b03d1baf2a2980f6c
+47,Toby,excited,Wooow!,047_Toby_excited.mp3,1.12,badcc8d2aed6557a5cd6
+48,Toby,sad,Is Fufu okay?,048_Toby_sad.mp3,1.36,47c711ac69bed92bb7a6
+49,Toby,kind,Fufu? Are you okay?,049_Toby_kind.mp3,1.48,4b4a071d31ca63e7ce85
+50,Toby,shy,You know what? The big boom scared me too.,050_Toby_shy.mp3,2.84,1743ac2669ecf17be97c
+51,Toby,laugh,My ears went flop!,051_Toby_laugh.mp3,1.84,41c93492b4452653d1b5
+52,Toby,excited,Yes!,052_Toby_excited.mp3,0.69,c42c351de1dc175924d9
+53,Toby,laugh,Ha! I'm faster than the boom!,053_Toby_laugh.mp3,2.55,38cae655862248c014cf
+54,Toby,laugh,You look like a fluffy bunny!,054_Toby_laugh.mp3,2.14,b6a03a33b83f8abe6d37
+55,Toby,excited,Five!,055_Toby_excited.mp3,0.61,1a64ab8cedc83570ad15
+56,Toby,excited,Four!,056_Toby_excited.mp3,0.62,1e876d1169f430358405
+57,Toby,excited,Three!,057_Toby_excited.mp3,0.68,3b493bf3945302cfd611
+58,Toby,excited,Two!,058_Toby_excited.mp3,0.71,38adb3d4fc8a11c09cc9
+59,Toby,excited,One!,059_Toby_excited.mp3,0.67,e58544c61077f13d046b
+60,Toby,cheer,Happy Fluffy Land Day!,060_Toby_cheer.mp3,1.64,aa70125d7e5cd04cafe8
+61,Toby,happy,We did it together!,061_Toby_happy.mp3,1.23,e6e6eec8b4f64987d957
+62,Daddy Fufu,happy,"Big, bright fireworks. Right after dark.",062_DaddyFufu_happy.mp3,2.98,01bc72d6cade1aecd292
+63,Daddy Fufu,happy,It's getting dark. Let's watch the sky!,063_DaddyFufu_happy.mp3,2.6,4ccce556569b7bf052bb
+64,Daddy Fufu,happy,"The fireworks are starting! Far, far away.",064_DaddyFufu_happy.mp3,3.42,3d7d9c6311771b7234b7
+65,Daddy Fufu,kind,It's okay. I'll go to him.,065_DaddyFufu_kind.mp3,1.86,015ada561f6d2bfb0b6b
+66,Daddy Fufu,kind,Fufu? Was it the big boom?,066_DaddyFufu_kind.mp3,2.37,419c66a05bf92c943d73
+67,Daddy Fufu,kind,Everybody feels scared sometimes. Even grown-ups.,067_DaddyFufu_kind.mp3,3.29,56a72afe622545d9197f
+68,Daddy Fufu,happy,Even me! Thunder makes me jump!,068_DaddyFufu_happy.mp3,2.53,5e8987d3e397c6f481c9
+69,Daddy Fufu,curious,Want to know a secret about fireworks?,069_DaddyFufu_curious.mp3,2.04,ad690e63b08becc98ee2
+70,Daddy Fufu,curious,First comes the flash of light...,070_DaddyFufu_curious.mp3,2.01,564717862329804c6d61
+71,Daddy Fufu,excited,...then comes the BOOM!,071_DaddyFufu_excited.mp3,1.84,71aa03adc28abd2d1fde
+72,Daddy Fufu,happy,Light is super fast. Sound is slower.,072_DaddyFufu_happy.mp3,3.23,16347029d13f2ae1ac27
+73,Daddy Fufu,excited,So when you see the flash... cover your ears!,073_DaddyFufu_excited.mp3,2.78,9d794e1e4b3dd405610e
+74,Daddy Fufu,excited,Flash!,074_DaddyFufu_excited.mp3,0.86,bc17c3fef3d53bd57c9a
+75,Daddy Fufu,proud,"Great job, Fufu!",075_DaddyFufu_proud.mp3,1.49,6026f714fc876b4277b5
+76,Daddy Fufu,kind,I'll come with you.,076_DaddyFufu_kind.mp3,0.93,b7e711a8ff7cf2c311e5
+77,Daddy Fufu,excited,Five!,077_DaddyFufu_excited.mp3,0.83,887bd50e6efa39c417a7
+78,Daddy Fufu,excited,Four!,078_DaddyFufu_excited.mp3,0.77,e75f9d7ccff65a8dfb19
+79,Daddy Fufu,excited,Three!,079_DaddyFufu_excited.mp3,0.75,57d150079812c1ab2edf
+80,Daddy Fufu,excited,Two!,080_DaddyFufu_excited.mp3,0.72,033c0dfffdbe95be9fcf
+81,Daddy Fufu,excited,One!,081_DaddyFufu_excited.mp3,0.7,23593243a8e61c560aa6
+82,Daddy Fufu,cheer,Happy Fluffy Land Day!,082_DaddyFufu_cheer.mp3,1.84,d7692a82ea8e70bcc5b0
+83,Daddy Fufu,kind,"And if you feel scared, tell someone you love.",083_DaddyFufu_kind.mp3,2.91,0dfa9a8be3ab0b237ef5
+84,Mommy Fufu,kind,"Happy Fluffy Land Day! It's beautiful, Fufu.",084_MommyFufu_kind.mp3,3.52,e4b05a876fba492afcaa
+85,Mommy Fufu,kind,"Thank you, Bao Bao. Yummy!",085_MommyFufu_kind.mp3,2.08,96d5e3bd9d91dc0c2b4e
+86,Mommy Fufu,surprised,Fufu!,086_MommyFufu_surprised.mp3,1.0,9906dc9113ce2581d93e
+87,Mommy Fufu,kind,Let's wait here a moment.,087_MommyFufu_kind.mp3,1.42,afb4d2bd0afee30d0d75
+88,Mommy Fufu,happy,Look what I found! Fluffy earmuffs!,088_MommyFufu_happy.mp3,2.89,d5fd82b913850d108644
+89,Mommy Fufu,excited,And the big show starts soon!,089_MommyFufu_excited.mp3,2.26,fac95d3ba0c9c8d00fd5
+90,Mommy Fufu,excited,The big show is starting! Let's count!,090_MommyFufu_excited.mp3,2.73,c1c88311b0f40064ad82
+91,Mommy Fufu,excited,Five!,091_MommyFufu_excited.mp3,0.78,70b6aed01b1480f5d543
+92,Mommy Fufu,excited,Four!,092_MommyFufu_excited.mp3,0.79,c5a4f295826a636a8de6
+93,Mommy Fufu,excited,Three!,093_MommyFufu_excited.mp3,0.7,10466c9f48f24ec53cfc
+94,Mommy Fufu,excited,Two!,094_MommyFufu_excited.mp3,0.64,35a6517e2c2369c9e10b
+95,Mommy Fufu,excited,One!,095_MommyFufu_excited.mp3,0.74,1bebfaad0912c22ed582
+96,Mommy Fufu,cheer,Happy Fluffy Land Day!,096_MommyFufu_cheer.mp3,1.87,a088baba17d454104ee0
+97,Mommy Fufu,kind,Fireworks are for grown-ups. We watch from far away.,097_MommyFufu_kind.mp3,3.74,55d63180924c9fffa280

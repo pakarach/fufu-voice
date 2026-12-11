@@ -1,0 +1,100 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Yay! Tonight is Christmas Eve!,001_Fufu_excited.mp3,2.4,cc6144dd573872bbe3d4
+2,Fufu,curious,Where will everyone hang their stockings?,002_Fufu_curious.mp3,2.17,6d85426a900011ef8e82
+3,Fufu,excited,Cookies!,003_Fufu_excited.mp3,0.99,37f5b737ca21ddf0d334
+4,Fufu,excited,"Wow, they look yummy!",004_Fufu_excited.mp3,1.84,fb2a7c24e3bfbcc2a017
+5,Fufu,happy,Fufu got a present too. Yay!,005_Fufu_happy.mp3,2.49,c711c9f15a16667d1844
+6,Fufu,surprised,Wow!,006_Fufu_surprised.mp3,0.93,0148952f3010dc80c7ed
+7,Fufu,curious,Did Santa come to Kiki's house?,007_Fufu_curious.mp3,1.87,868f8b96cfda48302caf
+8,Fufu,cheer,Yay!,008_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+9,Fufu,cheer,Merry Christmas!,009_Fufu_cheer.mp3,1.42,96ce0ac8f9c7f5d50215
+10,Fufu,excited,Cookie!,010_Fufu_excited.mp3,0.84,f764f8fd1719b6244e11
+11,Fufu,excited,Sorry!,011_Fufu_excited.mp3,0.8,019b0f33170bd9032f35
+12,Fufu,excited,Sleepy!,012_Fufu_excited.mp3,1.11,15add68b9b67854ffea0
+13,Fufu,excited,"Yay! Today Fufu learned cookie, sorry and sleepy!",013_Fufu_excited.mp3,3.89,39184230dde8ff8f8a06
+14,Mimi,curious,"Will Santa bring presents, Mr. Geo?",014_Mimi_curious.mp3,2.27,4fc6d9624d3fe4e557e6
+15,Mimi,happy,Mimi will hang hers by the bed and twirl while she waits.,015_Mimi_happy.mp3,3.35,b26aa498082d8c7520d9
+16,Mimi,excited,"Wow, they look yummy!",016_Mimi_excited.mp3,1.9,8311f744060cc2bac8c9
+17,Mimi,surprised,He is real!,017_Mimi_surprised.mp3,1.26,4a7a734793cffd8d2fd7
+18,Mimi,happy,Mimi got a music box!,018_Mimi_happy.mp3,1.8,fd4ca51388656ef76b29
+19,Mimi,surprised,Wow!,019_Mimi_surprised.mp3,0.8,c4472647add212e85a61
+20,Mimi,cheer,Yay!,020_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+21,Mimi,cheer,Merry Christmas!,021_Mimi_cheer.mp3,1.37,274dc3c47aef3960dc48
+22,Mr. Geo,kind,Yes. Every good child can wait for him.,022_MrGeo_kind.mp3,3.01,bee5198f5273b86793bb
+23,Mr. Geo,kind,"Children, time to pack up and get ready to go home.",023_MrGeo_kind.mp3,3.03,80c4aa24d3a31e6b8b14
+24,Mr. Geo,kind,Kiki.,024_MrGeo_kind.mp3,0.79,85390cbbb84c4585621f
+25,Mr. Geo,kind,Look at Bao Bao's face. How does your friend feel?,025_MrGeo_kind.mp3,3.07,4cdc60773e3b4df2bcef
+26,Mr. Geo,proud,"Well done, Kiki. You said sorry and helped fix it, too.",026_MrGeo_proud.mp3,4.01,64c1ff6464e6418a73a2
+27,Mr. Geo,happy,"Time to go home. Happy Christmas Eve, children!",027_MrGeo_happy.mp3,3.07,d1a38f10a6c9d22e3b64
+28,Mr. Geo,kind,"Children, today we learned...",028_MrGeo_kind.mp3,1.98,61033186e0634439d14a
+29,Mr. Geo,kind,"to care about how our friends feel,",029_MrGeo_kind.mp3,2.01,b0541f29d482aca16d1e
+30,Mr. Geo,kind,"to say sorry when we do something wrong,",030_MrGeo_kind.mp3,2.29,42a253eb70501210527c
+31,Mr. Geo,proud,"and to always be kind, even when nobody is watching.",031_MrGeo_proud.mp3,3.6,281f3a2ed9ab2117706c
+32,Mr. Geo,cheer,Merry Christmas!,032_MrGeo_cheer.mp3,1.52,c7378c1eacf342269828
+33,Toby,excited,On my door! So Santa can see it easily.,033_Toby_excited.mp3,2.48,81269ef2b0f3da4e4a79
+34,Toby,excited,"Wow, they look yummy!",034_Toby_excited.mp3,1.64,436c2410c40d7be5a70b
+35,Toby,sad,Really... he's not real?,035_Toby_sad.mp3,2.0,eee6c9eaab32a5682b90
+36,Toby,excited,"Bao Bao, let's go look at the Christmas tree!",036_Toby_excited.mp3,2.21,7dd1c37ac45bef60cadf
+37,Toby,curious,Does Santa come down the chimney?,037_Toby_curious.mp3,1.48,1fdb5ad0a96782915fc5
+38,Toby,surprised,S... Santa!,038_Toby_surprised.mp3,1.23,0f86c13a5dd91c99a9f3
+39,Toby,surprised,Oh... it's just Kiki.,039_Toby_surprised.mp3,1.61,9ddd8ec008802a406a1a
+40,Toby,excited,Look! Toby got a ball from Santa!,040_Toby_excited.mp3,2.22,17867fa687e85818a4f8
+41,Toby,surprised,Wow!,041_Toby_surprised.mp3,0.76,e5636c00186f8341a9ae
+42,Toby,cheer,Yay!,042_Toby_cheer.mp3,0.89,acd9d90f143ca9a2d1d1
+43,Toby,cheer,Merry Christmas!,043_Toby_cheer.mp3,1.32,f4fee66c8b019b0c309b
+44,Ollie,shy,Ollie will hang his by the window... toot~,044_Ollie_shy.mp3,3.13,4e30b634f2448233a0d0
+45,Ollie,excited,"Wow, they look yummy!",045_Ollie_excited.mp3,1.87,804e02ad3a77b0fcae1c
+46,Ollie,shy,Ollie got a tiny elephant doll... toot!,046_Ollie_shy.mp3,3.3,c64787fa2fb8972499d3
+47,Ollie,surprised,Wow!,047_Ollie_surprised.mp3,0.98,ef872fd7b7f004e2cce7
+48,Ollie,cheer,Yay!,048_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
+49,Ollie,cheer,Merry Christmas!,049_Ollie_cheer.mp3,1.59,af53862423458e279286
+50,Bao Bao,proud,And Bao Bao... has something special!,050_BaoBao_proud.mp3,3.17,6a57cdab65686acfee34
+51,Bao Bao,proud,Wow... chocolate cookies!,051_BaoBao_proud.mp3,2.71,02f7b831f40983ec92eb
+52,Bao Bao,happy,Bao Bao will leave them out for Santa tonight.,052_BaoBao_happy.mp3,2.49,0ca03510e1b7445d3e39
+53,Bao Bao,kind,He is real. Bao Bao believes in him.,053_BaoBao_kind.mp3,3.48,bdc49ee6defb7ce7c20b
+54,Bao Bao,happy,Bao Bao will put the box down here.,054_BaoBao_happy.mp3,2.17,ea9d512c7bf24dedc7fc
+55,Bao Bao,happy,Yes! And he'll be so hungry.,055_BaoBao_happy.mp3,2.76,c1243bf2f6f46ca22320
+56,Bao Bao,excited,Santa really came!,056_BaoBao_excited.mp3,2.02,2392b51374d1adf189c7
+57,Bao Bao,sad,Bao Bao saved those for Santa...,057_BaoBao_sad.mp3,2.4,a82b74c2d4dcad37a482
+58,Bao Bao,sad,Mm-hm...,058_BaoBao_sad.mp3,1.1,0da291069e6db6e76ec6
+59,Bao Bao,kind,It's okay now. Bao Bao forgives you.,059_BaoBao_kind.mp3,3.05,73434378b5c4d7df6600
+60,Bao Bao,happy,"Thank you, Kiki.",060_BaoBao_happy.mp3,1.36,320ad1ddfb55947aee29
+61,Bao Bao,excited,And guess what... the cookies Bao Bao left out...,061_BaoBao_excited.mp3,3.58,cef52d7a76fe4aba07a7
+62,Bao Bao,excited,were all eaten up!,062_BaoBao_excited.mp3,1.69,575375216af3a6f22f0d
+63,Bao Bao,cheer,Yay!,063_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+64,Bao Bao,cheer,Merry Christmas!,064_BaoBao_cheer.mp3,1.63,50ebb1b247b1bf9ef402
+65,Kiki,neutral,No need for that.,065_Kiki_neutral.mp3,1.1,a97e9573fc0d9f809443
+66,Kiki,neutral,Santa isn't real. Nobody has ever seen him!,066_Kiki_neutral.mp3,3.6,6aa6db3ae19423eb95fe
+67,Kiki,whisper,Then... hee hee.,067_Kiki_whisper.mp3,1.14,fbd89e479f3848430726
+68,Kiki,whisper,Tiptoe... tiptoe...,068_Kiki_whisper.mp3,2.02,196871a0d3c5047fb593
+69,Kiki,proud,Ho ho ho! Here are Santa's cookies!,069_Kiki_proud.mp3,3.23,06de2e22b991e7673e08
+70,Kiki,laugh,"Ha ha, it's Kiki! Tricked you!",070_Kiki_laugh.mp3,3.36,02a600186f6f381eb03a
+71,Kiki,sorry,Bao Bao... are you sad?,071_Kiki_sorry.mp3,2.27,e29166a980825bc6fb80
+72,Kiki,sorry,Kiki will close the box nicely.,072_Kiki_sorry.mp3,2.33,4e7c738182e80680549f
+73,Kiki,sorry,"Sorry, Bao Bao. Kiki's joke went too far.",073_Kiki_sorry.mp3,3.28,56695d6afde96b031448
+74,Kiki,curious,But... is Santa really real?,074_Kiki_curious.mp3,2.43,ad81b714aec3eda4b118
+75,Kiki,excited,"Tonight, Kiki will watch for him!",075_Kiki_excited.mp3,2.44,36a04fec5ee29fb97bec
+76,Kiki,sleepy,"Good night, Mommy.",076_Kiki_sleepy.mp3,1.15,6d38fb0dd9fcbdc1e274
+77,Kiki,whisper,Shh... Mommy's gone.,077_Kiki_whisper.mp3,1.98,5e8ec207c380ecaab02c
+78,Kiki,whisper,Kiki won't sleep. Kiki will wait for Santa right here!,078_Kiki_whisper.mp3,4.16,a29764d850386fd28be2
+79,Kiki,curious,If he's real... Kiki will see him.,079_Kiki_curious.mp3,2.7,ff1dbc8f05679db17aef
+80,Kiki,sleepy,Yawn~,080_Kiki_sleepy.mp3,1.15,74c4ba206c2abbdc4cf5
+81,Kiki,sleepy,Not sleepy... not sleepy at all.,081_Kiki_sleepy.mp3,3.34,e4590d619c8eec67abef
+82,Kiki,surprised,Huh!,082_Kiki_surprised.mp3,0.39,84e71dbd0148a968bf4b
+83,Kiki,sleepy,Snore... zzz...,083_Kiki_sleepy.mp3,2.14,21d7cf0ab9e7cb8c7915
+84,Kiki,whisper,The... the real Santa!,084_Kiki_whisper.mp3,2.16,c40e6ae148b03fbbf179
+85,Kiki,happy,A golden bell... so pretty.,085_Kiki_happy.mp3,2.8,6beca2170442f1076c4d
+86,Kiki,shy,"Thank you, Santa!",086_Kiki_shy.mp3,1.35,29bc930780dcb6852e23
+87,Kiki,whisper,Santa really is real...,087_Kiki_whisper.mp3,2.14,0ee6c2bf36abb0fa0067
+88,Kiki,sleepy,Yawn... sleepy now.,088_Kiki_sleepy.mp3,2.43,b35501f597e46c888074
+89,Kiki,happy,"He did... Santa is really, really real!",089_Kiki_happy.mp3,3.57,e355dcfeda0971cec2c5
+90,Kiki,cheer,Yay!,090_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+91,Kiki,cheer,Merry Christmas!,091_Kiki_cheer.mp3,1.69,a5e862afedbd017133fc
+92,Mommy Kiki,kind,"Bedtime, Kiki.",092_MommyKiki_kind.mp3,1.18,3c26db1c0d51ab5423f7
+93,Mommy Kiki,kind,"Sweet dreams, my dear.",093_MommyKiki_kind.mp3,1.46,d924f51930d93b6a8074
+94,Santa,whisper,Shh...,094_Santa_whisper.mp3,0.78,d39178b7d746b82f239f
+95,Santa,whisper,This is Santa and Kiki's secret.,095_Santa_whisper.mp3,2.65,98a610b4583715fa7aab
+96,Santa,kind,"Santa has something for Kiki, too.",096_Santa_kind.mp3,2.21,6fd745f41c0b0256fb19
+97,Santa,kind,A good girl who said sorry to her friend today.,097_Santa_kind.mp3,2.92,60b4c2940e787f87a3ce
+98,Santa,kind,Santa saw it all.,098_Santa_kind.mp3,1.57,6cc30e055760112d9200
+99,Santa,happy,Merry Christmas.,099_Santa_happy.mp3,1.35,2e41010e16bf3fccad01

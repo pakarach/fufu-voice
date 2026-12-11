@@ -1,0 +1,107 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,surprised,Wow! Toys everywhere!,001_Fufu_surprised.mp3,2.24,c2a68b9db169dcf08994
+2,Fufu,happy,Yes!,002_Fufu_happy.mp3,0.77,f061e9ee73c209e58574
+3,Fufu,excited,Box!,003_Fufu_excited.mp3,0.78,184f84a0d844fc267b1a
+4,Fufu,happy,"Fufu will help sort. Blocks this way, dolls that way",004_Fufu_happy.mp3,3.71,8e4c8d3ec26617c20e99
+5,Fufu,happy,Yay!,005_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+6,Fufu,happy,Fufu plays with this block every day. Keep it,006_Fufu_happy.mp3,2.84,cc7a14f2e53f66da8000
+7,Fufu,curious,But you haven't played with it in ages. A wheel fell off,007_Fufu_curious.mp3,3.52,0d0edec21d5c5aa62c51
+8,Fufu,happy,Let's go!,008_Fufu_happy.mp3,0.99,5898853a8eba83dac182
+9,Fufu,happy,Together!,009_Fufu_happy.mp3,0.9,5d18c268e6d4a1180c86
+10,Fufu,cheer,Yay!,010_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+11,Fufu,excited,Our room is clean and ready for New Year!,011_Fufu_excited.mp3,2.48,8b392d8f7ca17fe4377d
+12,Fufu,cheer,Happy New Year!,012_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+13,Fufu,happy,Clean!,013_Fufu_happy.mp3,0.85,fb5f32957fd488f81b0c
+14,Fufu,happy,Box!,014_Fufu_happy.mp3,0.79,c847f8ba48df2a6c3477
+15,Fufu,happy,Share!,015_Fufu_happy.mp3,0.79,534c8e0fb5620edc2f51
+16,Fufu,happy,Bye-bye!,016_Fufu_happy.mp3,0.77,b8087fff2e0671fc4f2f
+17,Mimi,sad,There's no room for Mimi to dance,017_Mimi_sad.mp3,2.28,c99bd289793c0bf72c95
+18,Mimi,happy,Yes!,018_Mimi_happy.mp3,0.75,dcfffbc5b1219d677037
+19,Mimi,excited,Mimi will lead the tidy team!,019_Mimi_excited.mp3,1.95,93787fb7b50c714a2849
+20,Mimi,happy,Yay!,020_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+21,Mimi,sad,Then the room will never be tidy,021_Mimi_sad.mp3,2.08,e4e91a5eb5039b52fb49
+22,Mimi,happy,Let's go!,022_Mimi_happy.mp3,0.91,1d78d765386028db53f9
+23,Mimi,happy,"Cars go down here, blocks up there",023_Mimi_happy.mp3,2.6,e61a664e094419eaad00
+24,Mimi,surprised,Oh! Mimi's perfect corner…,024_Mimi_surprised.mp3,2.49,2211b739b540d05814bb
+25,Mimi,sad,It's okay… but now Mimi's corner needs fixing,025_Mimi_sad.mp3,3.72,b06fa815f02687efc09e
+26,Mimi,happy,Together!,026_Mimi_happy.mp3,0.84,6ee462c8b3ea43f924ea
+27,Mimi,happy,"Thanks, Kiki! Let's fix it together",027_Mimi_happy.mp3,2.45,1ed0938aefa75946c6b5
+28,Mimi,happy,"The room is big, clear and sparkly clean!",028_Mimi_happy.mp3,3.24,0517f5cced2510e55b69
+29,Mimi,excited,Now Mimi can dance!,029_Mimi_excited.mp3,1.72,1a0aa42afeca15dfe485
+30,Mimi,cheer,Yay!,030_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+31,Mimi,cheer,Happy New Year!,031_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+32,Mimi,happy,Bye-bye!,032_Mimi_happy.mp3,0.72,a67f0190158b047574be
+33,Ollie,shy,Ollie almost stepped on a toy car,033_Ollie_shy.mp3,2.5,d214a3d09e390798348d
+34,Ollie,happy,Yes!,034_Ollie_happy.mp3,0.83,1f865d6f0a168c57e935
+35,Ollie,happy,Ollie can carry the big box,035_Ollie_happy.mp3,2.07,576aada8629971138981
+36,Ollie,proud,Toot! All set,036_Ollie_proud.mp3,1.37,e32cd5d936348f94afac
+37,Ollie,happy,Yay!,037_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+38,Ollie,happy,Let's go!,038_Ollie_happy.mp3,0.93,7e2e60519bb1a0b263ac
+39,Ollie,happy,Together!,039_Ollie_happy.mp3,0.97,546ddd1def66596976b7
+40,Ollie,happy,Ollie will push the blue box by the shelf,040_Ollie_happy.mp3,2.53,95318e1878d2558f8698
+41,Ollie,cheer,Yay!,041_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
+42,Ollie,cheer,Happy New Year!,042_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+43,Ollie,happy,Bye-bye!,043_Ollie_happy.mp3,0.86,6b421cf13cf08f2799c1
+44,Mr. Geo,kind,"New Year is just a few days away, everyone",044_MrGeo_kind.mp3,2.64,1964944797b993dafd4b
+45,Mr. Geo,kind,Shall we welcome it with a nice clean room?,045_MrGeo_kind.mp3,2.45,4e2356689b7c1dfb19c0
+46,Mr. Geo,excited,Today's mission is… the New Year Tidy-Up!,046_MrGeo_excited.mp3,3.39,5a1f867944a14fef15a9
+47,Mr. Geo,kind,We'll sort the toys into two boxes,047_MrGeo_kind.mp3,2.22,70434830ce2cc61d8175
+48,Mr. Geo,kind,"The blue box is Keep & Play, for toys we still play with",048_MrGeo_kind.mp3,3.97,324bfa2f654e2644c61a
+49,Mr. Geo,kind,"The pink box is Share, for toys we don't play with, for the little ones",049_MrGeo_kind.mp3,4.72,9231193668f131aebff9
+50,Mr. Geo,happy,Great! Let's start the mission!,050_MrGeo_happy.mp3,1.88,b9281a155b70dca8afed
+51,Mr. Geo,kind,It's okay. Take your time,051_MrGeo_kind.mp3,1.87,da4a683002023880b523
+52,Mr. Geo,kind,Let's go and tidy the toy shelf first,052_MrGeo_kind.mp3,2.19,23f1f8bb316ac569475b
+53,Mr. Geo,kind,Nobody got hurt. That's good,053_MrGeo_kind.mp3,2.09,8754bb7041d2bba77577
+54,Mr. Geo,curious,"Kiki, Toby, why don't you want to share your old toys?",054_MrGeo_curious.mp3,3.51,814bcd51ea3a468b9dbc
+55,Mr. Geo,kind,Toys we don't play with get lonely when they're hidden away,055_MrGeo_kind.mp3,3.1,19529dbfe38224f316b1
+56,Mr. Geo,kind,"But if we share them, they get new friends to play with",056_MrGeo_kind.mp3,3.0,c1c0530906214a705f80
+57,Mr. Geo,kind,and they can be happy again,057_MrGeo_kind.mp3,1.63,18d67f4559c99fc9dccb
+58,Mr. Geo,happy,Well done! Now let's tidy up together,058_MrGeo_happy.mp3,2.8,0ea1b6b3698f8dae6483
+59,Mr. Geo,kind,Today we learned three things,059_MrGeo_kind.mp3,1.94,ecb694f57cabed5bdf49
+60,Mr. Geo,kind,"One: sort your toys. Keep what you play with, share what you don't",060_MrGeo_kind.mp3,4.79,2c8b6d124f6bac05f98d
+61,Mr. Geo,kind,Two: sharing passes happiness on to others,061_MrGeo_kind.mp3,3.37,1c438478547318006773
+62,Mr. Geo,kind,"Three: if you make a mistake, say sorry and help fix it",062_MrGeo_kind.mp3,4.11,8a85ed438ca144418fbe
+63,Bao Bao,happy,Yes!,063_BaoBao_happy.mp3,0.86,c007d76abe6f606b7c2e
+64,Bao Bao,happy,Yay!,064_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+65,Bao Bao,kind,Bao Bao hasn't played this xylophone in ages,065_BaoBao_kind.mp3,3.25,d77e21d86275d292f0e7
+66,Bao Bao,kind,Let the little ones play with it,066_BaoBao_kind.mp3,2.04,11a3960f31200fce3747
+67,Bao Bao,kind,"Kiki, you haven't played with that teddy in ages",067_BaoBao_kind.mp3,3.8,778574d81475604ef7d9
+68,Bao Bao,happy,Let's go!,068_BaoBao_happy.mp3,0.98,ff3e4f522932e6ab078a
+69,Bao Bao,happy,Together!,069_BaoBao_happy.mp3,1.0,622a0691b6addcaba5d6
+70,Bao Bao,happy,Bao Bao will make the shelf shine,070_BaoBao_happy.mp3,2.41,5d300ad571eebe3b2e47
+71,Bao Bao,cheer,Yay!,071_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+72,Bao Bao,cheer,Happy New Year!,072_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
+73,Bao Bao,happy,Bye-bye!,073_BaoBao_happy.mp3,0.79,a777fba7f4f7d8941bf1
+74,Toby,happy,Yes!,074_Toby_happy.mp3,0.69,50c360c3c28c650bfe26
+75,Toby,happy,Yay!,075_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+76,Toby,excited,Wow! This car! Toby forgot all about it,076_Toby_excited.mp3,3.12,9e3081929eb51cdb3e8d
+77,Toby,excited,"No, no! Toby's keeping everything",077_Toby_excited.mp3,2.21,a3a97cec4fdacdd42278
+78,Toby,happy,Let's go!,078_Toby_happy.mp3,0.8,88b9773b78aabcb646b6
+79,Toby,curious,What's Kiki doing over there?,079_Toby_curious.mp3,1.39,54dfb3912656178de031
+80,Toby,excited,Wow! A toy mountain!,080_Toby_excited.mp3,1.86,b1c8bc4d23c320dd260f
+81,Toby,sorry,"Nobody's hurt, but… it's messier than before",081_Toby_sorry.mp3,3.24,f8746447eee36f31b161
+82,Toby,sorry,Toby is sorry too. Toby jumped on it,082_Toby_sorry.mp3,2.88,4748332da5f99a8e9ddb
+83,Toby,shy,Toby might miss this car too,083_Toby_shy.mp3,1.86,0d183f9c847514eac304
+84,Toby,happy,Toby's car too. Be happy!,084_Toby_happy.mp3,1.95,512c89e9a8e0d738aa6e
+85,Toby,happy,Together!,085_Toby_happy.mp3,0.78,395e47d82ef26c718a48
+86,Toby,excited,"Swish, swish! Bye-bye, dust!",086_Toby_excited.mp3,1.91,f7c90aa108c325825581
+87,Toby,cheer,Yay!,087_Toby_cheer.mp3,0.89,acd9d90f143ca9a2d1d1
+88,Toby,cheer,Happy New Year!,088_Toby_cheer.mp3,1.2,3e27cdd13738f84c2a73
+89,Toby,happy,Bye-bye!,089_Toby_happy.mp3,0.65,de26fb9796e604d109b4
+90,Kiki,happy,Yes!,090_Kiki_happy.mp3,0.82,746d8543208749d88a89
+91,Kiki,happy,Yay!,091_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+92,Kiki,angry,"Kiki's! This is Kiki's, and that's Kiki's too!",092_Kiki_angry.mp3,3.81,4d3b940c831121bb9516
+93,Kiki,angry,No! Kiki will play with it… some day,093_Kiki_angry.mp3,3.07,47136becc8044e52d91c
+94,Kiki,whisper,Shh… nobody is looking,094_Kiki_whisper.mp3,2.41,cf7e89dc75c74fb17be7
+95,Kiki,happy,Kiki's secret toy mountain! Biggest in the world!,095_Kiki_happy.mp3,3.74,8306c2db9908ba0b5029
+96,Kiki,sorry,Oops…,096_Kiki_sorry.mp3,0.72,7074f711e4af0e1eff20
+97,Kiki,sorry,"Sorry, Mimi. Kiki hid the toys",097_Kiki_sorry.mp3,2.86,721d4dc0d7aa8af93cc8
+98,Kiki,shy,Well… they're Kiki's. Kiki might miss them,098_Kiki_shy.mp3,3.57,d5d982a12a671aed38bb
+99,Kiki,curious,Toys can get lonely?,099_Kiki_curious.mp3,1.61,5bacb380c31a2b88203b
+100,Kiki,happy,Then Kiki will choose!,100_Kiki_happy.mp3,1.78,0c18382942338029924c
+101,Kiki,kind,"Teddy and Duckie, go play with the little ones",101_Kiki_kind.mp3,2.73,fdb5a935727b907a1267
+102,Kiki,happy,Together!,102_Kiki_happy.mp3,0.99,28cc729469ebaa480c78
+103,Kiki,kind,"Mimi, here are the rainbow rings",103_Kiki_kind.mp3,2.29,22866ff90593ff72efb0
+104,Kiki,cheer,Yay!,104_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+105,Kiki,cheer,Happy New Year!,105_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+106,Kiki,happy,Bye-bye!,106_Kiki_happy.mp3,0.87,4f47ce46656e237d29f3

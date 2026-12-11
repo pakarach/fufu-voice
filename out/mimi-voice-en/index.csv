@@ -1,0 +1,98 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,La la la~,001_Mimi_happy.mp3,1.19,ffeafb3d2c77b3aeab41
+2,Mimi,excited,Thank you! Today it's Mimi's turn to tell the story!,002_Mimi_excited.mp3,3.28,a616f461241d6b94baff
+3,Mimi,happy,The Snow Princess! Mimi practiced all night!,003_Mimi_happy.mp3,3.51,f52a91873752029f99e4
+4,Mimi,surprised,Oh… I left it in the classroom,004_Mimi_surprised.mp3,2.31,3942b09beba119df7093
+5,Mimi,happy,It's okay! Just play a bit and you'll get warm,005_Mimi_happy.mp3,2.78,7c3d1b4c29ddc5aed018
+6,Mimi,cheer,Waaaaah!,006_Mimi_cheer.mp3,1.22,d58298675b0c02669067
+7,Mimi,proud,The cold wind can't beat Mimi!,007_Mimi_proud.mp3,2.24,0b19e2e4b125a1b8651c
+8,Mimi,cheer,Waaaaaaaaah!,008_Mimi_cheer.mp3,1.3,fae6215e93aef7491ac5
+9,Mimi,surprised,"Waaa… cough, cough",009_Mimi_surprised.mp3,2.24,15bfd94e31bd57fef48e
+10,Mimi,sad,I'm okay… cough,010_Mimi_sad.mp3,2.01,ccdfc8609f0c857a318b
+11,Mimi,whisper,My… story…,011_Mimi_whisper.mp3,1.33,ed508b0d53b52cd977df
+12,Mimi,whisper,Once… upon… a time…,012_Mimi_whisper.mp3,2.64,fdcc10709803e08f7cb0
+13,Mimi,sad,"Cough, cough",013_Mimi_sad.mp3,1.19,3ed65db1bd6fb86a3ebb
+14,Mimi,whisper,Mimi… can't talk…,014_Mimi_whisper.mp3,1.69,78bcf44f584871d34144
+15,Mimi,whisper,Will my voice… come back…,015_Mimi_whisper.mp3,2.14,dc350af91ee34301d440
+16,Mimi,sorry,I forgot my scarf… I'm sorry,016_Mimi_sorry.mp3,2.66,09aa01621f084af29c6e
+17,Mimi,whisper,"Thank you, Fufu and Bao Bao",017_Mimi_whisper.mp3,2.06,2a1d60518e4b3dc7c1ac
+18,Mimi,whisper,But… what about my story…,018_Mimi_whisper.mp3,2.04,6231124404a87cd8371c
+19,Mimi,whisper,Okay!,019_Mimi_whisper.mp3,0.68,134549bd396909582ad8
+20,Mimi,whisper,"Thank you, everyone. Best story ever",020_Mimi_whisper.mp3,3.08,cb1ec93ed25dd6417421
+21,Fufu,happy,Mimi's voice is clear as a bell!,021_Fufu_happy.mp3,2.19,548715e2ea64cb6624ab
+22,Fufu,curious,What story will you tell?,022_Fufu_curious.mp3,1.46,a4e2a99568f440e97b48
+23,Fufu,excited,Scarf!,023_Fufu_excited.mp3,0.76,2384bd40fd7471313965
+24,Fufu,curious,Everyone has a scarf on… but Mimi doesn't,024_Fufu_curious.mp3,2.91,a279eaf6485a5a951c59
+25,Fufu,happy,Mimi is the loudest of all!,025_Fufu_happy.mp3,2.09,3baaf129277f807705ab
+26,Fufu,happy,Let's go!,026_Fufu_happy.mp3,0.99,5898853a8eba83dac182
+27,Fufu,excited,Fufu will get your scarf!,027_Fufu_excited.mp3,1.55,6624e524d71ddf5a74b9
+28,Fufu,kind,Here is your scarf. It keeps your throat warm,028_Fufu_kind.mp3,2.56,5c6255b1740eb0bb801e
+29,Fufu,happy,Get well soon!,029_Fufu_happy.mp3,1.03,f2ac01bc06c88df29e0b
+30,Fufu,happy,"Once upon a time, a little cat princess lived in a snow castle",030_Fufu_happy.mp3,3.89,41c38dad2a5a2a6c4a75
+31,Fufu,happy,She met a snowman in a red hat,031_Fufu_happy.mp3,2.2,a1285c9f126db2939e15
+32,Fufu,cheer,"Yay, that was so fun!",032_Fufu_cheer.mp3,2.07,a11f49c19ec2a8003011
+33,Fufu,excited,Let's guess the words in Fufu's sticker book!,033_Fufu_excited.mp3,2.6,873a0fe8d84deb4b3c36
+34,Fufu,happy,Scarf,034_Fufu_happy.mp3,0.7,1f4842cb441ead38dc28
+35,Fufu,happy,Hoarse,035_Fufu_happy.mp3,0.76,5ac644cb0703bae20bb3
+36,Fufu,happy,Help each other,036_Fufu_happy.mp3,0.98,b0a766a720641bcb2cfa
+37,Fufu,excited,Come back tomorrow for Mimi's story in her clear voice!,037_Fufu_excited.mp3,3.2,b0422e481700d5a8f51e
+38,Fufu,cheer,"Yay, bye-bye!",038_Fufu_cheer.mp3,1.32,29c36d3ec4b704b77d94
+39,Kiki,excited,"Wow, Kiki can't wait to hear it!",039_Kiki_excited.mp3,2.6,48d604c0e21e1efa3171
+40,Kiki,excited,Let's have a shouting race with the wind! Whoever is louder than the wind wins!,040_Kiki_excited.mp3,5.07,fd21fc2f3baddc3d849d
+41,Kiki,happy,Woo-hoooo!,041_Kiki_happy.mp3,1.13,2c35b5c90a5e7c6b91d7
+42,Kiki,happy,Let's go!,042_Kiki_happy.mp3,1.01,860faeada91b1846d28f
+43,Kiki,surprised,Mimi's clear voice… where did it go?!,043_Kiki_surprised.mp3,2.83,99fe31a31d211a151f4d
+44,Kiki,excited,Found it!,044_Kiki_excited.mp3,0.7,2f057c44dae9f06b3091
+45,Kiki,laugh,"Oops, no… that's a maraca",045_Kiki_laugh.mp3,2.92,608e9dce5e7732e7b84d
+46,Kiki,surprised,Or maybe Mimi's voice blew away with the cold wind!,046_Kiki_surprised.mp3,3.28,32a2ded9634bbd75adc8
+47,Kiki,excited,"Then show us with actions, Mimi! Kiki will guess!",047_Kiki_excited.mp3,3.71,160a42bce591d592d540
+48,Kiki,happy,I know! Love everyone!,048_Kiki_happy.mp3,2.27,bdd8b4fe7870c31a51d7
+49,Kiki,proud,But she was not scared. Her magic scarf kept her warm,049_Kiki_proud.mp3,3.9,64e0cf035261c18149e1
+50,Kiki,cheer,"Yay, that was so fun!",050_Kiki_cheer.mp3,2.28,9094e732e8822129b4ed
+51,Kiki,laugh,Kiki knows! The voice is resting inside the warm scarf!,051_Kiki_laugh.mp3,4.51,7b5ff26d9f727a6ad38e
+52,Kiki,cheer,"Yay, bye-bye!",052_Kiki_cheer.mp3,1.46,5fd0a5e31d9bcd460be0
+53,Toby,surprised,Brrr… here comes the cold wind,053_Toby_surprised.mp3,2.27,a5f778caf5147a7cf443
+54,Toby,excited,Let's go! Woooof!,054_Toby_excited.mp3,1.34,2449f3cab76b11926172
+55,Toby,happy,Let's go!,055_Toby_happy.mp3,0.8,88b9773b78aabcb646b6
+56,Toby,curious,Huh? Toby can't hear anything,056_Toby_curious.mp3,1.83,2b221b12e03a29ea6e44
+57,Toby,excited,Don't worry! Detective Toby will sniff out the voice!,057_Toby_excited.mp3,2.83,5eb05cadc84cf3a8a315
+58,Toby,happy,Sniff… sniff…,058_Toby_happy.mp3,1.43,c2ef0a4630f9795a7132
+59,Toby,curious,It's not under the rug…,059_Toby_curious.mp3,1.26,c3119958b4089f35f276
+60,Toby,curious,A book… you want to tell your story!,060_Toby_curious.mp3,2.33,3ff9f4c93d3b172e66ea
+61,Toby,excited,"One day, a cold wind blew… whoooosh!",061_Toby_excited.mp3,2.92,98c3df52e1935f02f6d5
+62,Toby,cheer,"Yay, that was so fun!",062_Toby_cheer.mp3,1.69,91eb2db8f19b73f84ba1
+63,Toby,curious,But… we still haven't found Mimi's voice,063_Toby_curious.mp3,2.35,0c94c289755a4da28a96
+64,Toby,cheer,"Yay, bye-bye!",064_Toby_cheer.mp3,1.13,4cf661d18e71cbdbe176
+65,Bao Bao,kind,But the wind is strong…,065_BaoBao_kind.mp3,1.85,526b4574d0f9160bed96
+66,Bao Bao,happy,Let's go!,066_BaoBao_happy.mp3,0.98,ff3e4f522932e6ab078a
+67,Bao Bao,excited,Bao Bao will get you some warm water!,067_BaoBao_excited.mp3,2.26,1453d4b338b9897fdf6c
+68,Bao Bao,whisper,Slowly… don't spill…,068_BaoBao_whisper.mp3,2.42,5380a1dddeb6c644ba2b
+69,Bao Bao,kind,Here is warm water. Take small sips,069_BaoBao_kind.mp3,3.17,c9f6fcd827aef223d8ac
+70,Bao Bao,happy,Get well soon!,070_BaoBao_happy.mp3,1.12,26e1e8c121cda3ecdab6
+71,Bao Bao,happy,"Every day, the princess danced with the snowflakes",071_BaoBao_happy.mp3,3.49,2bc123a5d3a475c6bffb
+72,Bao Bao,happy,"The snowman was hungry, so she shared her snack. Yum yum",072_BaoBao_happy.mp3,4.93,f22a8679bd691c6965c7
+73,Bao Bao,cheer,"Yay, that was so fun!",073_BaoBao_cheer.mp3,2.55,4213d8d0ab1ab3ca6af2
+74,Bao Bao,cheer,"Yay, bye-bye!",074_BaoBao_cheer.mp3,1.61,cfae2d571e0e50a791e0
+75,Ollie,shy,Mimi… your voice sounds a bit croaky,075_Ollie_shy.mp3,3.35,74372497fb770613f534
+76,Ollie,happy,Let's go!,076_Ollie_happy.mp3,0.93,7e2e60519bb1a0b263ac
+77,Ollie,shy,Um… Ollie has an idea,077_Ollie_shy.mp3,2.21,5003de33a391c68caaf7
+78,Ollie,curious,Can we tell it together? One sentence each,078_Ollie_curious.mp3,2.84,a20506dfb3601806cd4d
+79,Ollie,excited,Then a little elephant blew his trumpet to call friends to dance! Toot!,079_Ollie_excited.mp3,5.08,af7fa5c7aa2bfeba1b21
+80,Ollie,cheer,"Yay, that was so fun!",080_Ollie_cheer.mp3,2.22,6c144e0eaede77f8c0f2
+81,Ollie,cheer,"Yay, bye-bye!",081_Ollie_cheer.mp3,1.57,a91e4f6525cdb45e2b1e
+82,Mr. Geo,kind,Playtime is over! Let's go inside. It's story time,082_MrGeo_kind.mp3,3.78,73f1f60dcc2bd4a4018f
+83,Mr. Geo,kind,It's time for today's story,083_MrGeo_kind.mp3,1.8,4121e7a213b26e3f4bf3
+84,Mr. Geo,happy,"Today, it's… Mimi's turn!",084_MrGeo_happy.mp3,2.21,d866ae56e7eec183c6a3
+85,Mr. Geo,kind,"Here you go, Miss Storyteller",085_MrGeo_kind.mp3,1.59,ed91245cfea7dc537eaa
+86,Mr. Geo,kind,"Mimi's voice didn't go anywhere, dear. It's just hoarse",086_MrGeo_kind.mp3,3.57,73bb7b3a9d95b91702f0
+87,Mr. Geo,kind,Her throat hurts because she went out in the cold wind without a scarf,087_MrGeo_kind.mp3,3.79,cdcd61fcda16cac96825
+88,Mr. Geo,kind,"And she shouted at the wind, so her throat needs a rest",088_MrGeo_kind.mp3,3.25,07a35ae67bb65b4b9bfc
+89,Mr. Geo,kind,That's okay. I'll hold your book for now,089_MrGeo_kind.mp3,2.33,08e9e895768ad4852278
+90,Mr. Geo,kind,A sore throat needs to stay warm. Drink warm water and rest your voice,090_MrGeo_kind.mp3,4.8,4fe73e877c30ec126184
+91,Mr. Geo,kind,"While your voice rests, Mimi, you can talk with your hands",091_MrGeo_kind.mp3,3.54,3b9561fa857b9b5afd7d
+92,Mr. Geo,happy,"What a great idea, Ollie!",092_MrGeo_happy.mp3,1.8,29b1af07ca35fdfce646
+93,Mr. Geo,kind,"Friends take turns, one sentence each. And Mimi…",093_MrGeo_kind.mp3,3.6,662d7a6d7c50793ff87e
+94,Mr. Geo,kind,"is the star. No talking, just dance the story. Okay?",094_MrGeo_kind.mp3,4.54,8e7eb235a580037adabb
+95,Mr. Geo,happy,"And everyone danced together, warm and happy… forever",095_MrGeo_happy.mp3,4.22,c6e90681b96e48de7b22
+96,Mr. Geo,kind,"That's right! Rest a little more, and tomorrow the hoarse voice will be gone, clear as before",096_MrGeo_kind.mp3,6.24,39dd8efaad33113bb914
+97,Mr. Geo,kind,"In cold weather, wear a scarf and drink warm water. And when a friend feels sick, we help each other",097_MrGeo_kind.mp3,6.54,46d9b5cef0cfdc815e68

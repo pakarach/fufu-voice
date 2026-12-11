@@ -1,0 +1,102 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Look! The pond turned to ice.,001_Fufu_excited.mp3,2.29,6f7170b66485c499ad6d
+2,Fufu,excited,Ice!,002_Fufu_excited.mp3,0.72,7fe50f817b8050f8be1d
+3,Fufu,surprised,Ooooh!,003_Fufu_surprised.mp3,1.08,afa1a52d65bf05ab1780
+4,Fufu,happy,"Waddle, waddle!",004_Fufu_happy.mp3,1.04,dc0b4d0fea64967da994
+5,Fufu,surprised,"Whoa, it is so slippery!",005_Fufu_surprised.mp3,2.11,60c730fd8a9cf0a94f4c
+6,Fufu,happy,Yeah!,006_Fufu_happy.mp3,0.78,149271e1dc6425f6c2aa
+7,Fufu,excited,Wheee!,007_Fufu_excited.mp3,1.01,a946c41048d0b2c4a91d
+8,Fufu,excited,Ollie is skating!,008_Fufu_excited.mp3,1.4,bf41c2e1469025d3b9b4
+9,Fufu,cheer,Hooray!,009_Fufu_cheer.mp3,1.05,0db3e86ec5fe3cb99823
+10,Fufu,excited,Let us all do penguin steps!,010_Fufu_excited.mp3,2.05,87fc6b8344acd2b3bd0e
+11,Fufu,happy,"Waddle, waddle, waddle!",011_Fufu_happy.mp3,1.36,34fce287e64418b33839
+12,Fufu,happy,Ice!,012_Fufu_happy.mp3,0.74,b0f141826eb79d1a96a5
+13,Fufu,happy,Slippery!,013_Fufu_happy.mp3,1.01,3084565eb2fdef4c473e
+14,Fufu,happy,Hold hands!,014_Fufu_happy.mp3,1.06,30133f2dc6c0b1c8b107
+15,Bao Bao,surprised,Ooooh!,015_BaoBao_surprised.mp3,1.1,ed0bd8806cd996c558fc
+16,Bao Bao,happy,"Waddle, waddle!",016_BaoBao_happy.mp3,1.13,84b7469e0216aad3fcc7
+17,Bao Bao,kind,"Ollie, do you want to skate with me?",017_BaoBao_kind.mp3,2.2,aebb4eeb6d5d8a198ece
+18,Bao Bao,happy,"Big or small, everyone falls. Look!",018_BaoBao_happy.mp3,3.21,02d08aa038fd3bc652d0
+19,Bao Bao,kind,See? Falling is okay. Getting up is the brave part.,019_BaoBao_kind.mp3,4.86,51515aeae7d5ddde77f6
+20,Bao Bao,happy,Come and skate when you are ready!,020_BaoBao_happy.mp3,1.76,b435f7b0ea7c4fb8a848
+21,Bao Bao,happy,Yeah!,021_BaoBao_happy.mp3,0.83,db84016f1319c6ab85b3
+22,Bao Bao,excited,Wheee!,022_BaoBao_excited.mp3,1.23,fe645183fc3e375d6d79
+23,Bao Bao,cheer,Hooray!,023_BaoBao_cheer.mp3,1.13,80f3acba50fb57bc0341
+24,Bao Bao,happy,"Waddle, waddle, waddle!",024_BaoBao_happy.mp3,1.56,ccf659b35deeee2e75c6
+25,Ollie,surprised,Ooooh!,025_Ollie_surprised.mp3,1.37,9a06e582d3586380224e
+26,Ollie,happy,"Waddle, waddle!",026_Ollie_happy.mp3,1.05,a544da28930bd88c83b2
+27,Ollie,shy,Waddle... waddle...,027_Ollie_shy.mp3,2.44,92b8a161e13ddb975f86
+28,Ollie,sad,Everyone is skating... but I am so big.,028_Ollie_sad.mp3,4.06,a7047fad10cb9dcde880
+29,Ollie,scared,What if the ice goes crack?,029_Ollie_scared.mp3,1.83,967e230e2d7dc3afbc8c
+30,Ollie,shy,Okay... I will try.,030_Ollie_shy.mp3,2.48,0a38295e2b882a2bb0ca
+31,Ollie,sad,I will just sit over there.,031_Ollie_sad.mp3,1.73,2f54bf922d4919769ea5
+32,Ollie,sad,I will just watch.,032_Ollie_sad.mp3,1.44,30c3cb99835ab635ad9f
+33,Ollie,sad,No... everyone will laugh at me.,033_Ollie_sad.mp3,2.89,91e05e0250d0ec0184c4
+34,Ollie,laugh,Hee hee.,034_Ollie_laugh.mp3,1.42,8827f54163ca2af1dfc2
+35,Ollie,curious,Getting up is the brave part...,035_Ollie_curious.mp3,1.9,d9a9f85caff42e961a6e
+36,Ollie,shy,"Penguin steps. Arms out, tiny steps...",036_Ollie_shy.mp3,4.52,27913554e9c4a87b8992
+37,Ollie,proud,I can do it.,037_Ollie_proud.mp3,1.16,3520719ad830f67c0ad2
+38,Ollie,kind,"Take my hand, Mimi.",038_Ollie_kind.mp3,1.44,8a5c88c6a4c2700fb5f3
+39,Ollie,proud,Getting up is the brave part!,039_Ollie_proud.mp3,1.93,dda7f88b0ba268240c52
+40,Ollie,kind,That is okay. Everyone slips sometimes.,040_Ollie_kind.mp3,3.02,cf7988ff4ef88dfd754d
+41,Ollie,happy,"Sure, and you can teach me to skate!",041_Ollie_happy.mp3,2.37,6f2cd8cd21493c875ad2
+42,Ollie,happy,Yeah!,042_Ollie_happy.mp3,0.78,038701963299e48df062
+43,Ollie,excited,Wheee!,043_Ollie_excited.mp3,1.3,073afb6de4d4127fcf34
+44,Ollie,happy,"Hold hands tight, everyone!",044_Ollie_happy.mp3,1.69,6efbfc5a9dfe6f495a21
+45,Ollie,happy,Slow and steady!,045_Ollie_happy.mp3,1.4,56ace6895e5eeb1ec3a9
+46,Ollie,excited,Penguin steps... then glide!,046_Ollie_excited.mp3,2.57,c24c4d49492e4ffc0e4f
+47,Ollie,cheer,I did it. I am skating!,047_Ollie_cheer.mp3,2.45,c82c5f887633af6388fa
+48,Ollie,cheer,Hooray!,048_Ollie_cheer.mp3,1.11,577eabd2736951371718
+49,Ollie,happy,"Waddle, waddle, waddle!",049_Ollie_happy.mp3,1.48,17d0b265598707685404
+50,Mimi,surprised,Ooooh!,050_Mimi_surprised.mp3,0.92,f30c130accde5dc52e57
+51,Mimi,proud,I do not need penguin steps. I can already skate!,051_Mimi_proud.mp3,3.58,4fb2824aaa17c8a1bc46
+52,Mimi,excited,Watch me. I am a skating star!,052_Mimi_excited.mp3,2.7,87014078ea7b114d99c3
+53,Mimi,laugh,"Hahaha, Ollie fell down. Plop!",053_Mimi_laugh.mp3,3.21,f06491eeee5ea4ecd7be
+54,Mimi,proud,"Okay, I am the fastest skater!",054_Mimi_proud.mp3,2.58,a3192929ac6dd5dfa023
+55,Mimi,proud,I won. I am the best!,055_Mimi_proud.mp3,2.36,8a867d5b21b089b07a8b
+56,Mimi,scared,Whoa... whoa!,056_Mimi_scared.mp3,1.43,e91f2e377ea6f5654e68
+57,Mimi,scared,"Oh no, I can not get up. Help!",057_Mimi_scared.mp3,3.02,e87a5dfc68fa2506608e
+58,Mimi,happy,"Thank you, Ollie.",058_Mimi_happy.mp3,1.04,85afaff971601abce143
+59,Mimi,sorry,I am sorry I laughed when you fell.,059_Mimi_sorry.mp3,2.17,dcba73a3b962888fd038
+60,Mimi,sorry,"It is okay, Kiki. I was showing off.",060_Mimi_sorry.mp3,2.7,7c7cece5a27da3bf37b1
+61,Mimi,shy,"Ollie, can you teach me penguin steps?",061_Mimi_shy.mp3,2.71,9c0d4c3f03300d6b6d86
+62,Mimi,happy,Yeah!,062_Mimi_happy.mp3,0.75,24d82a964d010b276ac9
+63,Mimi,excited,Wheee!,063_Mimi_excited.mp3,1.03,44ca1acfb4f6d2041fb6
+64,Mimi,happy,We are skating together!,064_Mimi_happy.mp3,1.61,c1a694c1eaa6265ff2e3
+65,Mimi,happy,"Ollie, now push and glide. Like this!",065_Mimi_happy.mp3,3.13,cc45fe9959b9c22a855c
+66,Mimi,cheer,Hooray!,066_Mimi_cheer.mp3,1.04,8e36442bec8a2b6e4405
+67,Mimi,happy,"Waddle, waddle, waddle!",067_Mimi_happy.mp3,1.52,50290106c71e12b7630c
+68,Mimi,happy,"Ollie, you are the best penguin!",068_Mimi_happy.mp3,2.49,b432981ad79687a0c797
+69,Toby,surprised,Ooooh!,069_Toby_surprised.mp3,0.9,b2be6d261e32a06635a9
+70,Toby,happy,"Waddle, waddle!",070_Toby_happy.mp3,0.91,99f5bdf88e880c8aced4
+71,Toby,happy,Yeah!,071_Toby_happy.mp3,0.67,f02fbc2d72d894916c7d
+72,Toby,excited,Wheee!,072_Toby_excited.mp3,0.96,e30fc3d87182705e3eef
+73,Toby,cheer,Hooray!,073_Toby_cheer.mp3,0.98,e7188a0d58563f098717
+74,Toby,happy,"Waddle, waddle, waddle!",074_Toby_happy.mp3,1.29,70bbd2bf9866cfe50260
+75,Kiki,surprised,Ooooh!,075_Kiki_surprised.mp3,1.06,5aad159650cd3d743c79
+76,Kiki,happy,"Waddle, waddle!",076_Kiki_happy.mp3,1.2,41710b6e1eec4c3a4669
+77,Kiki,laugh,I am a penguin! Hee hee.,077_Kiki_laugh.mp3,2.55,f6382f66092fe06912d5
+78,Kiki,excited,"Mimi, let us race to the reeds!",078_Kiki_excited.mp3,2.45,10cf861c7d5c1efb1637
+79,Kiki,excited,Ready... set... go!,079_Kiki_excited.mp3,2.28,9982fcad7498fbc8f64f
+80,Kiki,surprised,"Wow, Mimi, you are so fast!",080_Kiki_surprised.mp3,2.8,7ce9cba8a6ab3ce067f4
+81,Kiki,surprised,"Mimi, I am coming!",081_Kiki_surprised.mp3,1.69,d712d1d468fec39cb109
+82,Kiki,surprised,"Oops, it is too slippery!",082_Kiki_surprised.mp3,2.13,dbd0eeca739b2e5e9726
+83,Kiki,proud,Me too. I got up by myself!,083_Kiki_proud.mp3,2.62,e23038722b5eb6f86d45
+84,Kiki,sorry,"Sorry, Mimi. I made you race too fast.",084_Kiki_sorry.mp3,3.22,b7964fcc2f5d8b374662
+85,Kiki,happy,Yeah!,085_Kiki_happy.mp3,0.8,4567f08a8f733c6b02ea
+86,Kiki,excited,Wheee!,086_Kiki_excited.mp3,1.06,377dd84658a509ec565b
+87,Kiki,excited,"Faster, faster!",087_Kiki_excited.mp3,1.52,cb68e4446f8c2ebf3dec
+88,Kiki,cheer,Hooray!,088_Kiki_cheer.mp3,1.08,16de5c0699b6be2b88b8
+89,Kiki,happy,"Waddle, waddle, waddle!",089_Kiki_happy.mp3,1.61,c81412a8bb1037368581
+90,Mr. Geo,kind,Wait! Let me check the ice first.,090_MrGeo_kind.mp3,2.11,6e3c354f2da7ba74c29c
+91,Mr. Geo,kind,"Thick and strong! But first, let us learn penguin steps.",091_MrGeo_kind.mp3,4.66,8ca225323612596335e1
+92,Mr. Geo,happy,"Arms out, knees soft, tiny steps. Like a penguin!",092_MrGeo_happy.mp3,4.14,9f0d013ebc70978deef7
+93,Mr. Geo,happy,"Waddle, waddle!",093_MrGeo_happy.mp3,1.05,0e851d30fa4a44972fb1
+94,Mr. Geo,kind,"Good job, Ollie! Penguin steps keep you safe.",094_MrGeo_kind.mp3,3.3,16e0dcf7c9d136800a2d
+95,Mr. Geo,happy,"Okay, everyone. Let us skate!",095_MrGeo_happy.mp3,2.37,03b3a459923576b30394
+96,Mr. Geo,kind,"The ice is thick, Ollie. Remember your penguin steps.",096_MrGeo_kind.mp3,3.6,4e1105c4056e48e285f0
+97,Mr. Geo,kind,"Okay, Ollie. Rest a little.",097_MrGeo_kind.mp3,1.98,9f63fe5d37a9d8a7722e
+98,Mr. Geo,kind,"Ollie is big and steady. Let us all hold hands, with Ollie in the middle!",098_MrGeo_kind.mp3,5.09,9606bf841b38240b5761
+99,Mr. Geo,kind,"When a friend falls, we help them up. We do not laugh.",099_MrGeo_kind.mp3,3.8,b8fbd04c5005786b3bf5
+100,Mr. Geo,happy,And everyone is good at something different!,100_MrGeo_happy.mp3,2.37,e5bfaa308cdf23884dd5
+101,Mr. Geo,happy,"Waddle, waddle, waddle!",101_MrGeo_happy.mp3,1.4,fd4e27c36c8ccbffbec1
