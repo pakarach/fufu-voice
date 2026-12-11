@@ -1,8 +1,8 @@
 {
  "project": "closing-th",
  "lines": 5,
- "generated": 5,
- "cached": 0,
+ "generated": 0,
+ "cached": 5,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

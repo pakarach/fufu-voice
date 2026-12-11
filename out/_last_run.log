@@ -1,6 +1,6 @@
 big-boom-en lines 97 generated 0 errors 0
-closing-en lines 4 generated 4 errors 0
-closing-th lines 5 generated 5 errors 0
+closing-en lines 4 generated 0 errors 0
+closing-th lines 5 generated 0 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
@@ -23,4 +23,6 @@ secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
+title-en lines 10 generated 10 errors 0
+title-th lines 11 generated 11 errors 0
 winter-concert-th lines 87 generated 0 errors 0
