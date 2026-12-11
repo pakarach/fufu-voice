@@ -1,0 +1,117 @@
+Fufu
+<excited> Yay! Tonight is Christmas Eve!
+<curious> Where will everyone hang their stockings?
+<excited> Cookies!
+<excited> Wow, they look yummy!
+<happy> Fufu got a present too. Yay!
+<surprised> Wow!
+<curious> Did Santa come to Kiki's house?
+<cheer> Yay!
+<cheer> Merry Christmas!
+<excited> Cookie!
+<excited> Sorry!
+<excited> Sleepy!
+<excited> Yay! Today Fufu learned cookie, sorry and sleepy!
+
+Mimi
+<curious> Will Santa bring presents, Mr. Geo?
+<happy> Mimi will hang hers by the bed and twirl while she waits.
+<excited> Wow, they look yummy!
+<surprised> He is real!
+<happy> Mimi got a music box!
+<surprised> Wow!
+<cheer> Yay!
+<cheer> Merry Christmas!
+
+Mr. Geo
+<kind> Yes. Every good child can wait for him.
+<kind> Children, time to pack up and get ready to go home.
+<kind> Kiki.
+<kind> Look at Bao Bao's face. How does your friend feel?
+<proud> Well done, Kiki. You said sorry and helped fix it, too.
+<happy> Time to go home. Happy Christmas Eve, children!
+<kind> Children, today we learned...
+<kind> to care about how our friends feel,
+<kind> to say sorry when we do something wrong,
+<proud> and to always be kind, even when nobody is watching.
+<cheer> Merry Christmas!
+
+Toby
+<excited> On my door! So Santa can see it easily.
+<excited> Wow, they look yummy!
+<sad> Really... he's not real?
+<excited> Bao Bao, let's go look at the Christmas tree!
+<curious> Does Santa come down the chimney?
+<surprised> S... Santa!
+<surprised> Oh... it's just Kiki.
+<excited> Look! Toby got a ball from Santa!
+<surprised> Wow!
+<cheer> Yay!
+<cheer> Merry Christmas!
+
+Ollie
+<shy> Ollie will hang his by the window... toot~
+<excited> Wow, they look yummy!
+<shy> Ollie got a tiny elephant doll... toot!
+<surprised> Wow!
+<cheer> Yay!
+<cheer> Merry Christmas!
+
+Bao Bao
+<proud> And Bao Bao... has something special!
+<proud> Wow... chocolate cookies!
+<happy> Bao Bao will leave them out for Santa tonight.
+<kind> He is real. Bao Bao believes in him.
+<happy> Bao Bao will put the box down here.
+<happy> Yes! And he'll be so hungry.
+<excited> Santa really came!
+<sad> Bao Bao saved those for Santa...
+<sad> Mm-hm...
+<kind> It's okay now. Bao Bao forgives you.
+<happy> Thank you, Kiki.
+<excited> And guess what... the cookies Bao Bao left out...
+<excited> were all eaten up!
+<cheer> Yay!
+<cheer> Merry Christmas!
+
+Kiki
+<neutral> No need for that.
+<neutral> Santa isn't real. Nobody has ever seen him!
+<whisper> Then... hee hee.
+<whisper> Tiptoe... tiptoe...
+<proud> Ho ho ho! Here are Santa's cookies!
+<laugh> Ha ha, it's Kiki! Tricked you!
+<sorry> Bao Bao... are you sad?
+<sorry> Kiki will close the box nicely.
+<sorry> Sorry, Bao Bao. Kiki's joke went too far.
+<curious> But... is Santa really real?
+<excited> Tonight, Kiki will watch for him!
+<sleepy> Good night, Mommy.
+<whisper> Shh... Mommy's gone.
+<whisper> Kiki won't sleep. Kiki will wait for Santa right here!
+<curious> If he's real... Kiki will see him.
+<sleepy> Yawn~
+<sleepy> Not sleepy... not sleepy at all.
+<surprised> Huh!
+<sleepy> Snore... zzz...
+<whisper> The... the real Santa!
+<happy> A golden bell... so pretty.
+<shy> Thank you, Santa!
+<whisper> Santa really is real...
+<sleepy> Yawn... sleepy now.
+<happy> He did... Santa is really, really real!
+<cheer> Yay!
+<cheer> Merry Christmas!
+
+Mommy Kiki
+<kind> Bedtime, Kiki.
+<kind> Sweet dreams, my dear.
+
+Santa
+<whisper> Shh...
+<whisper> This is Santa and Kiki's secret.
+<kind> Santa has something for Kiki, too.
+<kind> A good girl who said sorry to her friend today.
+<kind> Santa saw it all.
+<happy> Merry Christmas.
+
