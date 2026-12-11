@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Narrator,ดีใจ,วันนี้ที่อนุบาลขนฟู มีคอนเสิร์ตฤดูหนาวด้วยล่ะ,001_Narrator_happy.mp3,3.49,2eeb926a451e2d2ad341
+2,Narrator,ดีใจ,คุณพ่อคุณแม่ทุกบ้าน มานั่งรอดูกันแล้ว,002_Narrator_happy.mp3,2.98,3af0744228cf90d6c744
+3,Fufu,ตื่นเต้น,ว้าว! คนดูเยอะจังเลย,003_Fufu_excited.mp3,2.14,459629ea60dda65e33a0
+4,Fufu,ตื่นเต้น,คนดู!,004_Fufu_excited.mp3,0.9,f2b2823516f1455fcb78
+5,Fufu,ตื่นเต้น,ทุกคน! คุณพ่อคุณแม่มากันครบแล้ว,005_Fufu_excited.mp3,2.58,e257f1715d4c28dea7ed
+6,Fufu,ตกใจ,อ๊ะ!,006_Fufu_surprised.mp3,0.39,9e4384f08936951e4da9
+7,Fufu,ดีใจ,มาช่วยกันยกป้ายเถอะ,007_Fufu_happy.mp3,1.39,469483dfef5de1b85d78
+8,Fufu,เศร้า,หนักจังเลย ยกไม่ไหว,008_Fufu_sad.mp3,2.4,f044315261383e0046e8
+9,Fufu,ตื่นเต้น,ว้าว! ป้ายหนักขนาดนั้น ออลลี่ยกได้,009_Fufu_excited.mp3,3.06,21568dc020cfced74d84
+10,Fufu,ดีใจ,สู้ ๆ นะออลลี่,010_Fufu_happy.mp3,1.27,649522c7ea6b98396d3d
+11,Fufu,ตื่นเต้น,พร้อมแล้ว!,011_Fufu_excited.mp3,0.87,f5e84154a2dd32d77922
+12,Fufu,ดีใจ,สวัสดีครับ คุณพ่อคุณแม่ทุกคน,012_Fufu_happy.mp3,2.16,177b54e083897bd77a90
+13,Fufu,ตื่นเต้น,ยินดีต้อนรับสู่คอนเสิร์ตฤดูหนาว ของแก๊งขนฟูครับ,013_Fufu_excited.mp3,3.49,f3938a873086906b9933
+14,Fufu,ดีใจ,ขอบคุณครับ,014_Fufu_happy.mp3,0.79,89c3c34db18bec89e362
+15,Fufu,เชียร์,เย้!,015_Fufu_cheer.mp3,0.97,e1f6034d9ac0c1c6be6c
+16,Fufu,ดีใจ,คนดู!,016_Fufu_happy.mp3,0.87,bacfc57983af296064b9
+17,Fufu,ดีใจ,ช่วยกัน!,017_Fufu_happy.mp3,0.91,34137da5f3a5f92f9611
+18,Fufu,ดีใจ,หนัก!,018_Fufu_happy.mp3,0.67,c1f38773d8dd65070431
+19,Mimi,ดีใจ,หนึ่ง สอง สาม... หมุน,019_Mimi_happy.mp3,2.49,f375f270871cf7171b6c
+20,Mimi,ตกใจ,อ๊ะ!,020_Mimi_surprised.mp3,0.46,c753579e82a1b76a6c0a
+21,Mimi,ตกใจ,ป้ายล้มแล้ว!,021_Mimi_surprised.mp3,1.05,117b9929a1e485a65673
+22,Mimi,ดีใจ,ขอบคุณนะออลลี่,022_Mimi_happy.mp3,1.28,e543a0d391e80c4e6e68
+23,Mimi,ตื่นเต้น,พร้อมแล้ว!,023_Mimi_excited.mp3,0.78,b89a3cc32165928e797a
+24,Mimi,ดีใจ,หนึ่ง สอง สาม สี่,024_Mimi_happy.mp3,2.71,e97ceb16aa7f4b46931b
+25,Mimi,ดีใจ,ขอบคุณค่ะ,025_Mimi_happy.mp3,0.89,b0d826a1c44dc9263bac
+26,Mimi,เชียร์,เย้!,026_Mimi_cheer.mp3,1.01,4d26efed2fbe03655fae
+27,Toby,ตื่นเต้น,ดึ๋ง ดึ๋ง! โทบี้วอร์มอัพก่อนนะ,027_Toby_excited.mp3,2.21,f61b99e9ccfac61ea5fb
+28,Toby,ตกใจ,อ๊ะ!,028_Toby_surprised.mp3,0.36,9bb60a620b2136100468
+29,Toby,ตกใจ,อีกนิดเดียวจะได้เวลาแสดงแล้วนะ,029_Toby_surprised.mp3,1.66,a231e4b9833c8142af5b
+30,Toby,ดีใจ,โทบี้อยู่ข้าง ๆ ออลลี่นะ,030_Toby_happy.mp3,1.47,b7b039ba12abae47acb7
+31,Toby,ตื่นเต้น,พร้อมแล้ว!,031_Toby_excited.mp3,0.7,d99697a7b01d6603db87
+32,Toby,ดีใจ,ขอบคุณครับ,032_Toby_happy.mp3,0.76,d6daba98b2273f4021ef
+33,Toby,เชียร์,เย้!,033_Toby_cheer.mp3,0.86,c1fe83261bf3800beb24
+34,Mr. Geo,ใจดี,อีกไม่นาน พวกเราจะเริ่มแสดงกันแล้วนะจ๊ะ,034_MrGeo_kind.mp3,2.66,068c1f61bb963e236a0b
+35,Mr. Geo,ดีใจ,ออลลี่มีหน้าที่สำคัญ เป่างวงเปิดคอนเสิร์ตจ้ะ,035_MrGeo_happy.mp3,3.42,e64ed06adc7d9de9a049
+36,Mr. Geo,ใจดี,ไม่เป็นไรนะออลลี่ ตื่นเต้นได้ ครูอยู่ตรงนี้จ้ะ,036_MrGeo_kind.mp3,3.77,4bee6b321683b1a0501a
+37,Mr. Geo,ใจดี,ไม่เป็นไรจ้ะกิกิ ขอบใจที่บอกความจริงนะ,037_MrGeo_kind.mp3,3.1,3315b7f282d4ca668eb8
+38,Mr. Geo,ใจดี,แต่สายไฟกับของบนเวที ไม่ใช่ของเล่นนะจ๊ะ,038_MrGeo_kind.mp3,3.15,4adb7eca55e650b5642e
+39,Mr. Geo,ใจดี,ถ้าดึงเล่น ของอาจล้มใส่เพื่อน หรือทำให้สะดุดล้มได้,039_MrGeo_kind.mp3,4.51,c26e21b7685ce3aa0bfc
+40,Mr. Geo,ดีใจ,มาช่วยกันแก้ไขดีกว่าจ้ะ,040_MrGeo_happy.mp3,1.55,79dc142f7f88cecf24cb
+41,Mr. Geo,ตื่นเต้น,ได้เวลาแล้วจ้ะ ทุกคนประจำที่,041_MrGeo_excited.mp3,2.26,d406de8dff320a87f53f
+42,Mr. Geo,กระซิบ,พร้อมไหมจ๊ะ,042_MrGeo_whisper.mp3,0.94,d5d7497cf5852bbf83d4
+43,Mr. Geo,ภูมิใจ,วันนี้ออลลี่กล้ามากเลยจ้ะ,043_MrGeo_proud.mp3,1.88,ea6c9e6daf541393c85c
+44,Mr. Geo,ใจดี,เวลาตื่นเต้น ให้หายใจลึก ๆ แล้วมองหาคนที่ไว้ใจนะ,044_MrGeo_kind.mp3,4.28,eb21fce36ba524d87e96
+45,Mr. Geo,ดีใจ,ทุกคนมีหน้าที่สำคัญ พอช่วยกัน งานก็สำเร็จจ้ะ,045_MrGeo_happy.mp3,3.79,e892ad0cee4cb9983e8f
+46,Mr. Geo,ใจดี,และจำไว้นะ สายไฟไม่ใช่ของเล่นจ้ะ,046_MrGeo_kind.mp3,3.02,004d5b8cf4413d5a6755
+47,Ollie,เขิน,ออลลี่... ออลลี่ไม่กล้าครับ,047_Ollie_shy.mp3,2.6,280fb34f311e7be69db3
+48,Ollie,กลัว,คนดูเยอะมากเลย ออลลี่กลัว,048_Ollie_scared.mp3,3.05,c68f56251136da411814
+49,Ollie,เขิน,ครับ...,049_Ollie_shy.mp3,0.77,9bd91e6e8400c7be9327
+50,Ollie,ตกใจ,อ๊ะ!,050_Ollie_surprised.mp3,0.5,3fd59df3d6e6c32a7c01
+51,Ollie,เขิน,ให้ออลลี่... ช่วยนะครับ,051_Ollie_shy.mp3,2.06,bba4898797a2e4172957
+52,Ollie,ภูมิใจ,ฮึบ...!,052_Ollie_proud.mp3,0.43,042f9c8db7cbf97b6975
+53,Ollie,เขิน,ยินดีครับ,053_Ollie_shy.mp3,1.07,1c8845bd76061103a2bd
+54,Ollie,เขิน,แต่... ออลลี่ยังกลัวคนดูอยู่เลย,054_Ollie_shy.mp3,2.69,12b9a5d7a1c358bf9183
+55,Ollie,สงสัย,มองแค่เพื่อน... กับคุณพ่อคุณแม่,055_Ollie_curious.mp3,2.73,d52c26f4fb7153708c20
+56,Ollie,ภูมิใจ,ออลลี่จะลองดูครับ,056_Ollie_proud.mp3,1.23,58e597bcc1c035300e3d
+57,Ollie,ตื่นเต้น,พร้อมแล้ว!,057_Ollie_excited.mp3,0.83,ef4bc0e3f234d19f2228
+58,Ollie,ดีใจ,ขอบคุณครับ,058_Ollie_happy.mp3,0.76,1b14aff63b34e0ad442d
+59,Ollie,ภูมิใจ,ออลลี่ทำได้แล้ว!,059_Ollie_proud.mp3,1.5,abe65fba5ed07acc5dc2
+60,Ollie,เชียร์,เย้!,060_Ollie_cheer.mp3,1.1,63a62d8d22c9434e27c6
+61,Kiki,ตื่นเต้น,ว้าว! ไฟวิบวับ,061_Kiki_excited.mp3,1.72,50cf9a09967da0d6a023
+62,Kiki,ดีใจ,ถ้าเอามาพันตัว กิกิต้องสวยเหมือนหิมะแน่เลย,062_Kiki_happy.mp3,3.59,4a7df00b5947967facee
+63,Kiki,ดีใจ,หมุน หมุน หมุน~,063_Kiki_happy.mp3,1.4,4afd08bd879c1f14eab6
+64,Kiki,ดีใจ,จ๊ะ... เอ๋!,064_Kiki_happy.mp3,1.11,241a1d94d7a9037b26a8
+65,Kiki,ตกใจ,อ๊ะ!,065_Kiki_surprised.mp3,0.4,7b6bc0e010ea15b75b3d
+66,Kiki,ขอโทษ,กิกิขอโทษค่ะ...,066_Kiki_sorry.mp3,1.58,a665381f5d1e8506cd17
+67,Kiki,ขอโทษ,กิกิแค่อยากให้เวทีสวยวิบวับ,067_Kiki_sorry.mp3,2.57,c28cd46238282a3bd6f5
+68,Kiki,ขอโทษ,ค่ะ คุณครู,068_Kiki_sorry.mp3,1.35,a637c66bc728e85b3009
+69,Kiki,ดีใจ,เย้! หลุดแล้ว,069_Kiki_happy.mp3,1.54,45843fe8d66b1583d2c6
+70,Kiki,ใจดี,ขอบคุณนะออลลี่ กิกิจะระวังกว่านี้ค่ะ,070_Kiki_kind.mp3,3.09,5e1265ff00bf0e7eddc2
+71,Kiki,ใจดี,กิกิเก็บกล่องให้นะคะ,071_Kiki_kind.mp3,1.73,6f1df022563c90f5cebd
+72,Kiki,ตื่นเต้น,พร้อมแล้ว!,072_Kiki_excited.mp3,0.93,2176c22d9722066422d3
+73,Kiki,ดีใจ,ขอบคุณค่ะ,073_Kiki_happy.mp3,0.91,fa3d3e8831a9c9da3f75
+74,Kiki,ดีใจ,ค่า!,074_Kiki_happy.mp3,0.63,c0f7598ef78e0091d758
+75,Kiki,เชียร์,เย้!,075_Kiki_cheer.mp3,1.01,8b614335f08a16a981a3
+76,Bao Bao,ตกใจ,อ๊ะ!,076_BaoBao_surprised.mp3,0.53,92fe1b7f7d7a172c80c8
+77,Bao Bao,ใจดี,เปาเปาจับปลายสายให้นะ,077_BaoBao_kind.mp3,1.9,d5b912007661c8c7bee9
+78,Bao Bao,ใจดี,ค่อย ๆ หมุนกลับนะกิกิ,078_BaoBao_kind.mp3,2.0,23470b631397807a3a9d
+79,Bao Bao,ดีใจ,เก็บเข้ากล่องด้วยกันนะ,079_BaoBao_happy.mp3,1.49,872934484baec966d8ac
+80,Bao Bao,ใจดี,ออลลี่ ลองหายใจลึก ๆ กับเปาเปานะ,080_BaoBao_kind.mp3,3.29,fb3ba5264ed3877946be
+81,Bao Bao,ใจดี,หายใจเข้า... ช้า ๆ,081_BaoBao_kind.mp3,2.72,42a5d0d6d5e361ede657
+82,Bao Bao,ใจดี,หายใจออก...,082_BaoBao_kind.mp3,1.33,74ca6da818218b343868
+83,Bao Bao,ใจดี,เวลาขึ้นเวที ไม่ต้องมองคนดูทุกคนก็ได้นะ,083_BaoBao_kind.mp3,3.79,118d1160486b9528bde9
+84,Bao Bao,ใจดี,มองแค่เพื่อน ๆ กับคุณพ่อคุณแม่ก็พอ,084_BaoBao_kind.mp3,2.95,2106afa9e710accfb849
+85,Bao Bao,ตื่นเต้น,พร้อมแล้ว!,085_BaoBao_excited.mp3,0.91,f172f7753b4fb57a2894
+86,Bao Bao,ดีใจ,ขอบคุณครับ,086_BaoBao_happy.mp3,0.87,1f97c7681b7a81d4742e
+87,Bao Bao,เชียร์,เย้!,087_BaoBao_cheer.mp3,1.18,a0231be17df7355d7d55

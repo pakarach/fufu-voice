@@ -1,0 +1,102 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,ดูสิ บ่อน้ำกลายเป็นน้ำแข็งแล้ว,001_Fufu_excited.mp3,2.45,33c4d42e97c97741902d
+2,Fufu,excited,น้ำแข็ง!,002_Fufu_excited.mp3,0.89,747b064a9c47adbd4767
+3,Fufu,surprised,ว้าววว!,003_Fufu_surprised.mp3,1.05,5d1f3f5bef699c7e6a59
+4,Fufu,happy,เตาะแตะ เตาะแตะ!,004_Fufu_happy.mp3,1.27,a4c0917110a2e85dae35
+5,Fufu,surprised,โอ๊ะ ลื่นจังเลย!,005_Fufu_surprised.mp3,1.47,8c2cc19f7166395c6976
+6,Fufu,happy,เย้!,006_Fufu_happy.mp3,0.92,8bcd1404a519c32a6859
+7,Fufu,excited,วี้ดดด!,007_Fufu_excited.mp3,1.0,b3d90b0b9cb3a9cc98f8
+8,Fufu,excited,ออลลี่ไถลได้แล้ว!,008_Fufu_excited.mp3,1.55,0873885216774db33072
+9,Fufu,cheer,ไชโย!,009_Fufu_cheer.mp3,1.16,64401745dc7508932722
+10,Fufu,excited,มาเดินท่าเพนกวินกันทุกคนเลย!,010_Fufu_excited.mp3,2.14,c69e3cf74c1969c89741
+11,Fufu,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,011_Fufu_happy.mp3,1.88,fe5a82544ead6866e683
+12,Fufu,happy,น้ำแข็ง!,012_Fufu_happy.mp3,0.89,2ab2d3b06833b410f541
+13,Fufu,happy,ลื่น!,013_Fufu_happy.mp3,0.82,fe7bcb24834dc1d9637b
+14,Fufu,happy,จับมือ!,014_Fufu_happy.mp3,0.87,3b025944e7c658184c69
+15,Bao Bao,surprised,ว้าววว!,015_BaoBao_surprised.mp3,1.19,da963f351eb17d2f0980
+16,Bao Bao,happy,เตาะแตะ เตาะแตะ!,016_BaoBao_happy.mp3,1.3,aff58b6081bd8d04772c
+17,Bao Bao,kind,ออลลี่ ไปไถลกับเปาเปาไหม?,017_BaoBao_kind.mp3,2.41,f48512fbb6e39e763017
+18,Bao Bao,happy,ตัวเล็กตัวใหญ่ ใคร ๆ ก็ล้มได้ ดูสิ!,018_BaoBao_happy.mp3,3.54,c7ef8c816bc5c2326cfb
+19,Bao Bao,kind,เห็นไหม? ล้มไม่เป็นไรหรอก ลุกขึ้นใหม่ต่างหากที่กล้าหาญ,019_BaoBao_kind.mp3,4.96,5c767132a9b206550c10
+20,Bao Bao,happy,พร้อมเมื่อไหร่ก็มาไถลด้วยกันนะ!,020_BaoBao_happy.mp3,2.01,2de29880dffc612bc316
+21,Bao Bao,happy,เย้!,021_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
+22,Bao Bao,excited,วี้ดดด!,022_BaoBao_excited.mp3,1.19,71ca507508b3e50573ca
+23,Bao Bao,cheer,ไชโย!,023_BaoBao_cheer.mp3,1.39,9ac34f40663112d0e70f
+24,Bao Bao,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,024_BaoBao_happy.mp3,2.02,07a6cbf65083b3c4ea73
+25,Ollie,surprised,ว้าววว!,025_Ollie_surprised.mp3,1.3,5d94e7352a39ed736db2
+26,Ollie,happy,เตาะแตะ เตาะแตะ!,026_Ollie_happy.mp3,1.32,ecf94b1c908f687d880e
+27,Ollie,shy,เตาะแตะ... เตาะแตะ...,027_Ollie_shy.mp3,2.13,0a3be2fc40cc4eed1794
+28,Ollie,sad,ทุกคนไถลกันหมดเลย... แต่ออลลี่ตัวใหญ่จัง,028_Ollie_sad.mp3,4.35,979cdcdb0594afdf4889
+29,Ollie,scared,ถ้าน้ำแข็งแตกเปรี๊ยะล่ะ?,029_Ollie_scared.mp3,1.65,9b40b4aa202f62a30613
+30,Ollie,shy,ครับ... ออลลี่จะลองดูครับ,030_Ollie_shy.mp3,2.42,ea776f548dbf5583848d
+31,Ollie,sad,ออลลี่ไปนั่งตรงโน้นดีกว่า,031_Ollie_sad.mp3,1.88,a224baa112dcfe111a87
+32,Ollie,sad,ออลลี่ขอนั่งดูเฉย ๆ ดีกว่า,032_Ollie_sad.mp3,2.44,1c95257cb5ab28a6858f
+33,Ollie,sad,ไม่ดีกว่า... เดี๋ยวทุกคนหัวเราะออลลี่,033_Ollie_sad.mp3,3.21,f6dab7dd74aa578d77aa
+34,Ollie,laugh,คิกคิก,034_Ollie_laugh.mp3,1.59,af9af230214850d98e7f
+35,Ollie,curious,ลุกขึ้นใหม่... ต่างหากที่กล้าหาญ...,035_Ollie_curious.mp3,2.8,687734e84da798f77cb8
+36,Ollie,shy,ท่าเพนกวิน กางแขน ก้าวสั้น ๆ...,036_Ollie_shy.mp3,2.99,0539c8dae97baaf787f4
+37,Ollie,proud,ออลลี่ทำได้,037_Ollie_proud.mp3,1.3,9d7a3ac0d2a47f89115e
+38,Ollie,kind,ยื่นมือมาสิ มีมี่,038_Ollie_kind.mp3,1.71,a78038bca1cb11ef6019
+39,Ollie,proud,ลุกขึ้นใหม่ต่างหากที่กล้าหาญ!,039_Ollie_proud.mp3,2.45,43e4869c60258350b496
+40,Ollie,kind,ไม่เป็นไรหรอก ใคร ๆ ก็ลื่นได้,040_Ollie_kind.mp3,2.37,39aebd3d8731b30b40b3
+41,Ollie,happy,ได้สิ แล้วมีมี่ก็สอนออลลี่ไถลนะ!,041_Ollie_happy.mp3,2.91,246f65de0ef2cd075c73
+42,Ollie,happy,เย้!,042_Ollie_happy.mp3,0.97,604f5b170575617859d8
+43,Ollie,excited,วี้ดดด!,043_Ollie_excited.mp3,1.01,a9fe43ef880196b5a998
+44,Ollie,happy,จับมือกันแน่น ๆ นะทุกคน!,044_Ollie_happy.mp3,1.83,f50f5a242614e0b3d07e
+45,Ollie,happy,ช้า ๆ แต่มั่นคงนะ!,045_Ollie_happy.mp3,1.76,765607f548a6e65ea7c0
+46,Ollie,excited,ท่าเพนกวิน... แล้วก็ไถล!,046_Ollie_excited.mp3,2.44,f999534cabea051d68f8
+47,Ollie,cheer,ออลลี่ทำได้ ออลลี่ไถลได้แล้ว!,047_Ollie_cheer.mp3,2.69,54c5dd848cc312c34a96
+48,Ollie,cheer,ไชโย!,048_Ollie_cheer.mp3,1.23,226e5ed68a97601b418e
+49,Ollie,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,049_Ollie_happy.mp3,1.83,9fa45c742330af4406ec
+50,Mimi,surprised,ว้าววว!,050_Mimi_surprised.mp3,0.97,2107206e730e7a3574d7
+51,Mimi,proud,มีมี่ไม่ต้องฝึกท่าเพนกวินหรอก มีมี่ไถลเป็นแล้ว!,051_Mimi_proud.mp3,3.6,829275a887c806ec6c1e
+52,Mimi,excited,ดูมีมี่นะ มีมี่เป็นดาวเด่นลานน้ำแข็ง!,052_Mimi_excited.mp3,3.16,32adac3d478f648689c2
+53,Mimi,laugh,ฮ่า ๆ ๆ ออลลี่ล้มตุ้บเลย!,053_Mimi_laugh.mp3,3.1,f312e2149d4298202f96
+54,Mimi,proud,ได้เลย มีมี่ไถลเร็วที่สุดแล้ว!,054_Mimi_proud.mp3,2.63,c6d3928954afc3756226
+55,Mimi,proud,มีมี่ชนะ มีมี่เก่งที่สุด!,055_Mimi_proud.mp3,2.33,fcd5e8202e632ee542b6
+56,Mimi,scared,อุ๊ย... อุ๊ย!,056_Mimi_scared.mp3,0.99,67bfbe24763a2e348667
+57,Mimi,scared,แย่แล้ว มีมี่ลุกไม่ขึ้น ช่วยด้วย!,057_Mimi_scared.mp3,2.86,af18e9b7374819771c67
+58,Mimi,happy,ขอบคุณนะ ออลลี่,058_Mimi_happy.mp3,1.29,ed8a1962289c9132644c
+59,Mimi,sorry,มีมี่ขอโทษนะ ที่หัวเราะตอนออลลี่ล้ม,059_Mimi_sorry.mp3,3.09,6de7dfaf06edfa228eaf
+60,Mimi,sorry,ไม่เป็นไรจ้ะกิกิ มีมี่อวดเกินไปเอง,060_Mimi_sorry.mp3,3.01,677aaae2d58234107b18
+61,Mimi,shy,ออลลี่ สอนท่าเพนกวินให้มีมี่หน่อยได้ไหม?,061_Mimi_shy.mp3,2.99,9800d1457fbb17445f39
+62,Mimi,happy,เย้!,062_Mimi_happy.mp3,0.97,b866d68ca659f52353ef
+63,Mimi,excited,วี้ดดด!,063_Mimi_excited.mp3,0.97,78351bcfb6f46b7f2139
+64,Mimi,happy,พวกเราไถลไปด้วยกันแล้ว!,064_Mimi_happy.mp3,1.75,43d73a75a213e7ff860c
+65,Mimi,happy,ออลลี่ ทีนี้ดันเท้าแล้วไถลไปเลย แบบนี้!,065_Mimi_happy.mp3,3.46,ff34652d9140d21df6a4
+66,Mimi,cheer,ไชโย!,066_Mimi_cheer.mp3,0.98,58fa6fe7f4bbc0c2cd8d
+67,Mimi,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,067_Mimi_happy.mp3,1.83,165a43f6d7441fd2488f
+68,Mimi,happy,ออลลี่ เป็นเพนกวินที่เก่งที่สุดเลย!,068_Mimi_happy.mp3,2.6,9c8fb15d175ba3f8dff6
+69,Toby,surprised,ว้าววว!,069_Toby_surprised.mp3,0.89,7b0a7d3084c71e61b0ad
+70,Toby,happy,เตาะแตะ เตาะแตะ!,070_Toby_happy.mp3,1.1,7f31bb8d78890e5a4144
+71,Toby,happy,เย้!,071_Toby_happy.mp3,0.83,463bffc9b651db495a88
+72,Toby,excited,วี้ดดด!,072_Toby_excited.mp3,1.04,f77250c14e898c15ef5a
+73,Toby,cheer,ไชโย!,073_Toby_cheer.mp3,1.14,ddbea4628cbfc527a1c3
+74,Toby,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,074_Toby_happy.mp3,1.55,56f76ae842e3e4a23eb3
+75,Kiki,surprised,ว้าววว!,075_Kiki_surprised.mp3,1.03,ab7db8c43c73a5a906c3
+76,Kiki,happy,เตาะแตะ เตาะแตะ!,076_Kiki_happy.mp3,1.26,ae85d8598028dbe6a058
+77,Kiki,laugh,กิกิเป็นเพนกวิน คิกคิก!,077_Kiki_laugh.mp3,2.63,d4f18dd476b2e7cbe44f
+78,Kiki,excited,มีมี่ มาแข่งไถลไปถึงต้นกกตรงโน้นกัน!,078_Kiki_excited.mp3,3.09,3cc32e312ad23a2796b1
+79,Kiki,excited,ระวัง... เตรียม... ไป!,079_Kiki_excited.mp3,2.17,fb0370541b0ab2455f8f
+80,Kiki,surprised,ว้าว มีมี่ เร็วมากเลย!,080_Kiki_surprised.mp3,2.48,1924a9bf18e82846340a
+81,Kiki,surprised,มีมี่ เดี๋ยวกิกิไปช่วยนะ!,081_Kiki_surprised.mp3,2.08,97fb653186fae3311b6b
+82,Kiki,surprised,อุ๊ย ลื่นเกินไปแล้ว!,082_Kiki_surprised.mp3,1.7,f39a582a972326f439ac
+83,Kiki,proud,กิกิด้วย กิกิลุกขึ้นเองได้แล้ว!,083_Kiki_proud.mp3,2.74,80a463c9013e07b3126d
+84,Kiki,sorry,กิกิขอโทษนะมีมี่ ที่ชวนแข่งเร็วเกินไป,084_Kiki_sorry.mp3,3.59,ddc3de2632f37bc67340
+85,Kiki,happy,เย้!,085_Kiki_happy.mp3,0.93,11a41691c711bca34eeb
+86,Kiki,excited,วี้ดดด!,086_Kiki_excited.mp3,1.04,5a83aec2bf94a020a5d5
+87,Kiki,excited,เร็วอีก เร็วอีก!,087_Kiki_excited.mp3,1.3,f92295b72edae413283a
+88,Kiki,cheer,ไชโย!,088_Kiki_cheer.mp3,1.2,a720fbeaf4630af7c663
+89,Kiki,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,089_Kiki_happy.mp3,1.87,d578abe5bb21c912072a
+90,Mr. Geo,kind,เดี๋ยวก่อนจ้ะ! ครูขอลองน้ำแข็งก่อนนะ,090_MrGeo_kind.mp3,2.49,3e2b3c39b21542fca485
+91,Mr. Geo,kind,หนาและแข็งแรงดี! แต่ก่อนอื่น มาฝึกเดินแบบเพนกวินกันก่อนจ้ะ,091_MrGeo_kind.mp3,4.88,bf4d577609a589c99e1c
+92,Mr. Geo,happy,กางแขน ย่อเข่านิดนึง ก้าวสั้น ๆ เหมือนเพนกวินเลย!,092_MrGeo_happy.mp3,4.0,ea36323fc2dce4dffa79
+93,Mr. Geo,happy,เตาะแตะ เตาะแตะ!,093_MrGeo_happy.mp3,1.21,2b272754c5836fec0d9b
+94,Mr. Geo,kind,เก่งมากจ้ะออลลี่! ท่าเพนกวินช่วยไม่ให้ล้มนะจ๊ะ,094_MrGeo_kind.mp3,3.5,e10a9921e53e2e5ffc43
+95,Mr. Geo,happy,เอาล่ะทุกคน ไปไถลกันเลย!,095_MrGeo_happy.mp3,2.28,a0a9acf657e0ff24cec0
+96,Mr. Geo,kind,น้ำแข็งหนามากจ้ะออลลี่ จำท่าเพนกวินไว้นะ,096_MrGeo_kind.mp3,3.58,32ee17f54e3535ae49fe
+97,Mr. Geo,kind,ได้จ้ะออลลี่ พักก่อนนะ,097_MrGeo_kind.mp3,2.0,d5274bf3cf87cc018eb7
+98,Mr. Geo,kind,ออลลี่ตัวใหญ่และมั่นคง มาจับมือกันทุกคน ให้ออลลี่อยู่ตรงกลางนะจ๊ะ!,098_MrGeo_kind.mp3,5.1,6c3ed875ab6f6c58e9f4
+99,Mr. Geo,kind,เวลาเพื่อนล้ม ต้องช่วยพยุงเพื่อนขึ้นมา ไม่หัวเราะเพื่อนนะจ๊ะ,099_MrGeo_kind.mp3,4.31,7fcd331990d4862d757e
+100,Mr. Geo,happy,แล้วทุกคนก็เก่งกันคนละอย่างนะจ๊ะ!,100_MrGeo_happy.mp3,2.08,f81e5272050b1417bc4e
+101,Mr. Geo,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,101_MrGeo_happy.mp3,1.84,75b76f772185699ec244
