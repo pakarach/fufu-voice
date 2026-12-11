@@ -1,0 +1,141 @@
+Narrator
+<happy> Today is the last day of the year.
+<curious> At Fufu Kindy, what is Mr. Geo doing?
+
+Fufu
+<excited> Calendar!
+<sad> Mr. Geo… when the old year is over,
+<sad> will all the fun we had this year go away too?
+<excited> Wow!
+<happy> Yes!
+<happy> Thank you, Bao Bao!
+<happy> Yes! That bun was so yummy!
+<happy> Fufu puts in the tiny ball.
+<happy> The ball we play with every day!
+<happy> Yay!
+<curious> This one looks like Kiki… Huh? Where's Kiki?
+<surprised> The box moved!
+<surprised> Whoa!
+<sad> The Memory Box…
+<sad> The leaf and the drawing are all crumpled.
+<sad> Our old-year memories are ruined.
+<curious> In our hearts…?
+<happy> That's right! Fufu still remembers it all!
+<excited> Wait!
+<happy> Kiki, let's put this sticker on together!
+<happy> Yes! Right on the front!
+<happy> The old year didn't go away.
+<happy> It's in our hearts forever!
+<happy> Yay!
+<happy> Thank you, Bao Bao, for sharing your snack!
+<cheer> Happy New Year!
+<happy> Calendar!
+<happy> Thank you!
+<happy> Crumpled!
+<excited> Yay! Today Fufu learned calendar, thank you and crumpled!
+
+Mr. Geo
+<kind> Yes! The year is ending, so I'm putting it away.
+<kind> It won't go away, Fufu.
+<happy> I brought a pretty box. Let's make a memory box!
+<happy> This box is called the Memory Box.
+<kind> In here, we keep things that remind us of happy times this year.
+<happy> Let's start with this old calendar.
+<curious> This morning, everyone put something in the basket, right?
+<proud> Our box is full of happy memories!
+<happy> Now, let's pick stickers for the front of the box!
+<kind> One sticker each, okay?
+<kind> It's okay, Kiki. Thank you for telling us how you feel.
+<kind> Fufu, listen to me.
+<kind> Boxes can bump, and leaves can crumple,
+<kind> but real memories aren't kept in a box.
+<kind> They live in our hearts.
+<happy> Then let's tidy up together!
+<happy> Here's the new calendar!
+<kind> Today, we all remembered the happy times of this year.
+<kind> Things can get old or crumpled, but happy memories stay in our hearts.
+<kind> If you break a friend's things, say sorry and help fix them.
+<happy> Before the year ends, let's thank our friends!
+<happy> In the new year, let's fill our hearts with lots more fun!
+
+Mimi
+<curious> Oh… will it really go away?
+<excited> Wow!
+<happy> Yes!
+<happy> Mimi puts in a pink seashell.
+<happy> From our day at the beach!
+<happy> Spin, spin~
+<happy> That was the most fun day!
+<happy> Yay!
+<happy> Mimi wants the heart!
+<surprised> Whoa!
+<happy> Mimi too!
+<kind> Mimi will smooth out the crumpled drawing.
+<happy> All smooth!
+<happy> Yay!
+<happy> Thank you, Toby and Ollie, for playing together!
+<cheer> Happy New Year!
+
+Bao Bao
+<excited> Wow!
+<happy> Yes!
+<happy> Bao Bao puts in a bamboo leaf.
+<happy> Remember our picnic in the bamboo forest?
+<kind> Let's share, Fufu.
+<happy> Yay!
+<happy> So pretty!
+<surprised> Whoa!
+<happy> Bao Bao remembers too!
+<kind> Bao Bao will pick up the shell.
+<happy> Yay!
+<happy> Thank you, Mimi, for your pretty dance!
+<cheer> Happy New Year!
+
+Ollie
+<excited> Wow!
+<happy> Yes!
+<shy> When we played at the playground!
+<happy> This is so much fun!
+<happy> Yay!
+<surprised> Whoa!
+<happy> The ball bounced all the way over here!
+<happy> Yay!
+<happy> Thank you, Kiki, for making us all laugh!
+<cheer> Happy New Year!
+
+Toby
+<excited> Wow!
+<happy> Yes!
+<excited> Toby dances too! Boing, boing!
+<happy> A picture Toby and Ollie drew!
+<excited> Boing, boing, boing!
+<happy> Toby wants to play again!
+<happy> Yay!
+<excited> Toby wants the star!
+<surprised> Whoa!
+<happy> Toby will get the bamboo leaf!
+<happy> Yay!
+<happy> Thank you, Mr. Geo!
+<cheer> Happy New Year!
+
+Kiki
+<excited> Wow!
+<happy> Yes!
+<excited> Mimi, you're so good!
+<happy> Yay!
+<curious> The box only has our friends' things…
+<sad> There's no Kiki in there at all.
+<sad> Soon everyone will forget Kiki…
+<excited> Oh! Kiki will hide inside the box!
+<whisper> And pop out to surprise everyone!
+<happy> Peek-a…
+<excited> Boo!
+<surprised> Whoa!
+<sorry> Fufu, Kiki is sorry.
+<sorry> Kiki just wanted to be in the box with everyone.
+<sad> Scared everyone would forget Kiki.
+<surprised> It's Kiki popping out of the box!
+<laugh> The funniest memory of the year!
+<happy> Yay!
+<kind> Thank you all for not forgetting Kiki!
+<cheer> Happy New Year!
