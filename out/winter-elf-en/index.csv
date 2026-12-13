@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,happy,"Good morning, Mr. Geo!",001_Fufu_happy.mp3,1.5,154433935b6c480c95fd
+2,Fufu,surprised,Huh? The shoes are lined up so neatly. I left mine all over the floor yesterday!,002_Fufu_surprised.mp3,4.93,23ac2e472064a4de7ab7
+3,Fufu,curious,I will use my explorer goggles to look for clues.,003_Fufu_curious.mp3,2.94,327e9b8a00167979dc35
+4,Fufu,excited,"Look, there are wet footprints here!",004_Fufu_excited.mp3,2.15,6eee7e961a568ff474c0
+5,Fufu,excited,Footprints!,005_Fufu_excited.mp3,0.98,12040d25dd14e4a60aff
+6,Fufu,happy,Great idea! I will leave my shoes right here.,006_Fufu_happy.mp3,2.95,b4092193d2e96e9676c5
+7,Fufu,whisper,Shh… everyone hide and stay very still.,007_Fufu_whisper.mp3,3.27,fb6c5c69f6ba1d9b86bd
+8,Fufu,whisper,The tiny elf really came!,008_Fufu_whisper.mp3,2.33,5c7241bf08a7927535a2
+9,Fufu,whisper,"On three, we all jump out. One… two… three!",009_Fufu_whisper.mp3,4.76,75c25288b0731f938f34
+10,Fufu,cheer,"Peek-a-boo, got you!",010_Fufu_cheer.mp3,1.46,6d33a14fb100376f1ee8
+11,Fufu,kind,Nobody would laugh. I am so happy you always help us.,011_Fufu_kind.mp3,3.84,8b86fd35d7812c2b311a
+12,Fufu,sorry,"I am sorry too, for making a mess so you had to clean up.",012_Fufu_sorry.mp3,3.43,c1c2c04ad66c89233df3
+13,Fufu,excited,"Mr. Geo, the tiny snow elf is Ollie! Ollie has been secretly tidying our room.",013_Fufu_excited.mp3,5.9,810187c4e87e8144dee7
+14,Fufu,excited,Then let us tidy the room together right now!,014_Fufu_excited.mp3,2.58,c83d4d5e1d0f65baa484
+15,Fufu,happy,Bye bye!,015_Fufu_happy.mp3,0.83,c6af812ca8c228d81db3
+16,Fufu,excited,"Today Fufu learned about the invisible winter elf, and about thanking people who help quietly!",016_Fufu_excited.mp3,5.57,a69a511da85afcbfb10c
+17,Fufu,happy,Let us open Fufu's sticker book!,017_Fufu_happy.mp3,2.16,887d6c8ee53d44a3415a
+18,Fufu,curious,"When you walk through snow and leave marks on the ground, they are called…",018_Fufu_curious.mp3,3.79,ff132faa87d773b298ca
+19,Fufu,happy,Footprints!,019_Fufu_happy.mp3,0.97,ab4101ef7dfbfc2c5995
+20,Fufu,curious,"When you feel too embarrassed to let anyone see, you are…",020_Fufu_curious.mp3,3.6,bae947aa32e569d317ea
+21,Fufu,happy,Shy!,021_Fufu_happy.mp3,0.79,c3a5ef96e99ec675455c
+22,Fufu,curious,"A good heart that wants to help others, even when nobody asks, is called…",022_Fufu_curious.mp3,4.21,a1c3242fca721716fd8c
+23,Fufu,happy,Kindness!,023_Fufu_happy.mp3,1.0,25a84ecac7b35886fb0c
+24,Mr. Geo,kind,"Good morning, children! Winter has really arrived today.",024_MrGeo_kind.mp3,3.72,5210ef7d7e07995f9150
+25,Mr. Geo,kind,"Whoever tidied the room, thank you so much! The classroom feels lovely.",025_MrGeo_kind.mp3,4.95,39c2d8965dd1f57a5d36
+26,Mr. Geo,kind,"I will be in the teachers' room, children. Do not wait too long, and do not forget to tidy up together.",026_MrGeo_kind.mp3,5.8,f24870fa72512e08c070
+27,Mr. Geo,curious,I heard a toot! What is going on?,027_MrGeo_curious.mp3,2.58,723fa9e3833c0d7e2225
+28,Mr. Geo,kind,"Helping your friends quietly, without anyone asking, that is called kindness, Ollie.",028_MrGeo_kind.mp3,5.4,18c72c2509ce57c8d489
+29,Mr. Geo,kind,"When you see someone helping quietly, remember to say thank you. And if you want to help, you do not need to be shy. Ask your friends to join you!",029_MrGeo_kind.mp3,9.08,e504c436ae29c5218d4c
+30,Mr. Geo,happy,Bye bye!,030_MrGeo_happy.mp3,0.78,0b956deb4b1ece691bc4
+31,Mimi,surprised,The blankets are folded too!,031_Mimi_surprised.mp3,1.86,8402f63d25e56ca81444
+32,Mimi,curious,But why doesn't the elf let anyone see it?,032_Mimi_curious.mp3,2.45,4c889acbe1219bc90b95
+33,Mimi,whisper,Shh… do you hear something?,033_Mimi_whisper.mp3,1.99,a96fe4f5bc1f8e13d1f7
+34,Mimi,cheer,"Peek-a-boo, got you!",034_Mimi_cheer.mp3,1.47,be6f91d018b4e47225da
+35,Mimi,surprised,The round footprints are Ollie's!,035_Mimi_surprised.mp3,2.13,30e260313296e6d937d7
+36,Mimi,kind,"Thank you for lining up my shoes, Ollie. This morning I found my dance shoes right away!",036_Mimi_kind.mp3,4.85,62363e191c83d9a1c263
+37,Mimi,happy,I will line up the shoes.,037_Mimi_happy.mp3,1.5,5b70d482908395ef98b9
+38,Mimi,happy,Bye bye!,038_Mimi_happy.mp3,0.76,d427c53d63d0e3f9036a
+39,Bao Bao,surprised,The table is spotless too. Who did it?,039_BaoBao_surprised.mp3,3.36,d621b93532d3dc94938a
+40,Bao Bao,kind,"If the elf is shy, I do not want to scare it.",040_BaoBao_kind.mp3,3.36,3bdad1612ac4b3147918
+41,Bao Bao,whisper,I am getting hungry… but I will be patient.,041_BaoBao_whisper.mp3,3.84,da25e4d7d50882aca2c0
+42,Bao Bao,cheer,"Peek-a-boo, got you!",042_BaoBao_cheer.mp3,1.72,a58523eee149c7a27468
+43,Bao Bao,happy,Thank you for wiping the table. Now I can eat my snacks happily.,043_BaoBao_happy.mp3,4.36,de3ef91d7a46606712db
+44,Bao Bao,happy,I will fold the blankets.,044_BaoBao_happy.mp3,1.51,abdf06746ebd123a0724
+45,Bao Bao,happy,Bye bye!,045_BaoBao_happy.mp3,0.85,821ca007fd67f761650f
+46,Toby,excited,Woof! It must be the tiny snow elf! The story says that in winter an elf sneaks in to tidy up.,046_Toby_excited.mp3,5.3,7996ad11378d7099cc09
+47,Toby,excited,Woof! Let us hide! I will hide behind the toy box.,047_Toby_excited.mp3,2.88,8fa8b1182dd329d07750
+48,Toby,cheer,"Peek-a-boo, got you!",048_Toby_cheer.mp3,1.25,3926e0c22784e65e84ab
+49,Toby,surprised,"Woof, the tiny snow elf is Ollie!",049_Toby_surprised.mp3,2.36,b171f1ab41c2635952f1
+50,Toby,happy,Thank you for folding the blankets. Naptime was soft and cozy! Woof!,050_Toby_happy.mp3,3.75,6b92c589c092dcca4f12
+51,Toby,excited,"Woof, let us go!",051_Toby_excited.mp3,1.55,c8b6ce939d24af53ae7c
+52,Toby,happy,Bye bye!,052_Toby_happy.mp3,0.67,59bc36d4f88a0f2cdcdb
+53,Ollie,shy,Um… it sure is cold in winter.,053_Ollie_shy.mp3,2.84,314a5d024ee142767c44
+54,Ollie,shy,Please excuse me for a moment.,054_Ollie_shy.mp3,1.83,a1d355aacf366ef62b9b
+55,Ollie,whisper,"Fufu's shoes… right here, nice and neat.",055_Ollie_whisper.mp3,3.99,c52b482ca4d074f7b532
+56,Ollie,whisper,Toby's blanket… folded soft and tidy.,056_Ollie_whisper.mp3,3.81,7c9e797bd4c78364469f
+57,Ollie,whisper,"If my friends saw me doing this, I would be so embarrassed. It is better to do it in secret.",057_Ollie_whisper.mp3,6.83,f06512f0084599edaf5e
+58,Ollie,surprised,Gasp! Everyone is here?,058_Ollie_surprised.mp3,1.78,0443419a7670118820b5
+59,Ollie,shy,"I wanted to help my friends, but I am shy. I was afraid you would laugh.",059_Ollie_shy.mp3,5.54,1fe20d8046bb9fab6f5d
+60,Ollie,happy,"It is okay, Kiki.",060_Ollie_happy.mp3,1.64,2526912de2d1b4cda547
+61,Ollie,shy,"Oh… when everyone says that, I get so shy.",061_Ollie_shy.mp3,3.35,08c4f693bfd6238e73a7
+62,Ollie,shy,Toot toot!,062_Ollie_shy.mp3,1.11,537e6545c0bcf2aa1a67
+63,Ollie,happy,Yes! Tomorrow I will ask everyone to help together.,063_Ollie_happy.mp3,3.82,75a1b9a88ed743cf926a
+64,Ollie,happy,Bye bye!,064_Ollie_happy.mp3,0.74,0d8d62b8fec25758adf3
+65,Kiki,excited,A tiny elf? I really want to meet it!,065_Kiki_excited.mp3,3.15,ad0eb9392da8d9c24a44
+66,Kiki,curious,The footprints are so round! Maybe the tiny elf wears snow boots.,066_Kiki_curious.mp3,4.72,47d88b34c6a0e43593bb
+67,Kiki,curious,Maybe the elf is shy!,067_Kiki_curious.mp3,1.71,301fcd899effb2181f94
+68,Kiki,excited,Then let us set a kind trap! We make the room messy and hide to see if the elf comes to tidy up.,068_Kiki_excited.mp3,6.44,35e0d6085d56d5578bb5
+69,Kiki,whisper,Peek-a-boo… I will only peek a little.,069_Kiki_whisper.mp3,2.87,13c1e25f6d60449e094b
+70,Kiki,cheer,"Peek-a-boo, got you!",070_Kiki_cheer.mp3,1.7,914f2c9d7d94a0b3cd43
+71,Kiki,sorry,"I am sorry, Ollie, for peeking. I was a little too curious.",071_Kiki_sorry.mp3,4.66,5c282d054fba2b6772e3
+72,Kiki,happy,Ollie is the kindest tiny elf in the whole world!,072_Kiki_happy.mp3,3.5,20402792b08979ffaf4d
+73,Kiki,happy,I will wipe the table!,073_Kiki_happy.mp3,1.44,eb4d936d2bd268c7f6fe
+74,Kiki,happy,Bye bye!,074_Kiki_happy.mp3,0.92,eaa0e590cadfa8c6403c
