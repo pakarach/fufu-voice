@@ -52,11 +52,11 @@ Bao Bao
 <happy> Bye bye!
 
 Toby
-<excited> Woof! It must be the tiny snow elf! The story says that in winter an elf sneaks in to tidy up.
-<excited> Woof! Let us hide! I will hide behind the toy box.
+<excited> Woof, it must be the tiny snow elf! The story says that in winter an elf sneaks in to tidy up.
+<excited> Woof, let us hide! I will hide behind the toy box.
 <cheer> Peek-a-boo, got you!
 <surprised> Woof, the tiny snow elf is Ollie!
-<happy> Thank you for folding the blankets. Naptime was soft and cozy! Woof!
+<happy> Thank you for folding the blankets. Naptime was soft and cozy, woof!
 <excited> Woof, let us go!
 <happy> Bye bye!
 
