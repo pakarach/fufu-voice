@@ -1,8 +1,8 @@
 {
  "project": "cozy-trade-up-th",
  "lines": 61,
- "generated": 60,
- "cached": 1,
+ "generated": 0,
+ "cached": 61,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
