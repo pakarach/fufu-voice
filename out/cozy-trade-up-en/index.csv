@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,kind,It snowed a lot today. Let's decorate the snowman in the playground. Bring anything you have to decorate it.,001_MrGeo_kind.mp3,6.47,3b68f4cc20cd5ce6faf6
+2,Mr. Geo,kind,How about we use everything you swapped to decorate the snowman together?,002_MrGeo_kind.mp3,3.75,5baa383fffefe60053d6
+3,Mr. Geo,kind,I'll put this hat on top.,003_MrGeo_kind.mp3,1.44,128306ab416119f3979f
+4,Mr. Geo,happy,"Great job, everyone. You decorated it together.",004_MrGeo_happy.mp3,3.29,354b6672df4f49610e74
+5,Bao Bao,happy,"Bao Bao wants the snowman to wear a green scarf, so it can be cozy.",005_BaoBao_happy.mp3,4.72,a98dc504277789781dcc
+6,Bao Bao,sad,But Bao Bao only has one orange.,006_BaoBao_sad.mp3,2.84,bf8794883563fba41024
+7,Bao Bao,happy,Let's try it.,007_BaoBao_happy.mp3,1.1,68c1488b2015cfa89a50
+8,Bao Bao,surprised,"Kiki, wait.",008_BaoBao_surprised.mp3,1.27,7921df1134fb902622f6
+9,Bao Bao,sad,But... Bao Bao wanted a scarf.,009_BaoBao_sad.mp3,3.15,f3a290a8c792e6b365fb
+10,Bao Bao,kind,That's okay. Kiki was trying to help.,010_BaoBao_kind.mp3,2.86,576a46d53aba4729dc46
+11,Bao Bao,surprised,Really? Thank you so much!,011_BaoBao_surprised.mp3,2.72,98f41674b8de07737d90
+12,Bao Bao,excited,Let's go!,012_BaoBao_excited.mp3,1.08,41940c8e5c132af0220c
+13,Bao Bao,excited,And now... the green scarf!,013_BaoBao_excited.mp3,2.63,27bcb91291e392f59a40
+14,Bao Bao,cheer,Yay! The snowman is cozy now!,014_BaoBao_cheer.mp3,3.19,87d4d1bf05abcd8912e9
+15,Bao Bao,happy,See you!,015_BaoBao_happy.mp3,0.82,85f178b318d692425102
+16,Kiki,excited,Kiki has an idea! Let's play a swap game. We swap one thing at a time until we get a scarf.,016_Kiki_excited.mp3,6.09,614dd2ec61bd2c06046c
+17,Kiki,happy,Give me the orange. Kiki will do the swapping.,017_Kiki_happy.mp3,2.85,43e6c8e7451b58da9ba8
+18,Kiki,curious,"Fufu, do you want an orange? Can we swap it for your two buttons?",018_Kiki_curious.mp3,3.95,ca2f452fb8b7c68c773b
+19,Kiki,happy,Thank you.,019_Kiki_happy.mp3,0.87,453cd45aa5c996d1433a
+20,Kiki,curious,"Mimi, can we swap these buttons for your ribbon?",020_Kiki_curious.mp3,2.7,2a2630d391fa24bf7e9f
+21,Kiki,excited,"Toby, how about this pink ribbon for your woolly hat?",021_Kiki_excited.mp3,3.41,b8347de17f8831fdc7b6
+22,Kiki,excited,Got the hat! Let's keep swapping!,022_Kiki_excited.mp3,2.3,52406e126c298f6916cc
+23,Kiki,happy,"Ollie, let's swap this hat for your carrot.",023_Kiki_happy.mp3,2.45,628029d3118d90ca98ae
+24,Kiki,proud,"Yay, a carrot! It can be the snowman's nose. Clever, right?",024_Kiki_proud.mp3,4.44,218713beabc646807ca9
+25,Kiki,surprised,Oh no! Kiki was having so much fun that she forgot.,025_Kiki_surprised.mp3,3.93,ba4b695558b9d780103f
+26,Kiki,sorry,"Sorry, Bao Bao. Kiki didn't listen to you.",026_Kiki_sorry.mp3,3.0,e366aea143870365ab19
+27,Kiki,excited,Let's go!,027_Kiki_excited.mp3,1.1,ff643d249a0902e7380d
+28,Kiki,happy,"Ollie, you're tall. Can you put on the carrot nose?",028_Kiki_happy.mp3,3.34,32fdb7cc83d139c8a86a
+29,Kiki,cheer,Yay! The snowman is cozy now!,029_Kiki_cheer.mp3,2.8,771fcf9829cfd444d249
+30,Kiki,happy,See you!,030_Kiki_happy.mp3,0.86,a80cd706d39179beb3f2
+31,Fufu,happy,Sure! Fufu loves oranges the most. Take the buttons.,031_Fufu_happy.mp3,3.77,f9e9e3f422a1c622ca3f
+32,Fufu,excited,Let's go!,032_Fufu_excited.mp3,1.03,da65bdc8de39b37a64ef
+33,Fufu,happy,"We all helped each other, so the snowman looks the best!",033_Fufu_happy.mp3,3.31,77630b83350607353d1c
+34,Fufu,cheer,Yay! The snowman is cozy now!,034_Fufu_cheer.mp3,2.55,f36c44b0d4fc27c384f6
+35,Fufu,happy,See you!,035_Fufu_happy.mp3,0.72,788c01b77cf2dccac365
+36,Fufu,excited,Today Fufu learned about swapping things and listening to friends!,036_Fufu_excited.mp3,3.74,5615767bd48415f97b88
+37,Fufu,happy,Let's open Fufu's sticker book!,037_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+38,Fufu,curious,"When it's cold and windy, what do we wrap around our neck to stay warm...?",038_Fufu_curious.mp3,4.03,8e10adacb9058aa6585c
+39,Fufu,happy,A scarf!,039_Fufu_happy.mp3,0.86,b70ad11cbb02dfab7e50
+40,Fufu,curious,"You give a friend an orange, your friend gives you buttons, and you both get something you like. That's called a...?",040_Fufu_curious.mp3,5.81,cdc5620f244377fde638
+41,Fufu,happy,Swap!,041_Fufu_happy.mp3,0.72,9f8653638e2e6169818a
+42,Fufu,curious,"The snowman is too big to decorate alone, so everyone has to...?",042_Fufu_curious.mp3,4.01,6f73c364079009eda1be
+43,Fufu,excited,Help each other!,043_Fufu_excited.mp3,1.08,787f74f3abd810dc023e
+44,Mimi,happy,Such pretty round buttons. Let's swap.,044_Mimi_happy.mp3,2.98,b2659a90b0b7b16649b4
+45,Mimi,excited,Let's go!,045_Mimi_excited.mp3,0.96,88d2f692fbb1f007b4df
+46,Mimi,happy,Mimi will put the buttons on the snowman's tummy.,046_Mimi_happy.mp3,2.67,ee17af084ede4acaae1a
+47,Mimi,cheer,Yay! The snowman is cozy now!,047_Mimi_cheer.mp3,2.67,e8a734db3c5883ecc283
+48,Mimi,happy,See you!,048_Mimi_happy.mp3,0.71,6139d23cadfbf711cf1c
+49,Toby,laugh,Okay! The pink ribbon is pretty.,049_Toby_laugh.mp3,2.59,c885a777d23359a5a898
+50,Toby,excited,Let's go!,050_Toby_excited.mp3,0.86,9291a77ef16bd91cb495
+51,Toby,excited,The snowman is so big!,051_Toby_excited.mp3,1.9,9bb4868e8d86f76b1681
+52,Toby,happy,Toby will put the ribbon bow right here.,052_Toby_happy.mp3,1.99,aaac2d0b076123990b90
+53,Toby,cheer,Yay! The snowman is cozy now!,053_Toby_cheer.mp3,2.44,cde59a5fb22f02051504
+54,Toby,happy,See you!,054_Toby_happy.mp3,0.61,b9a6fb87a96fb8c9b2fd
+55,Ollie,shy,Um... okay.,055_Ollie_shy.mp3,1.85,dacbe360872ca4e7436a
+56,Ollie,shy,A green scarf... Ollie has one. It's hanging over there.,056_Ollie_shy.mp3,4.87,601e7bf643efba56c4cd
+57,Ollie,kind,The snowman can wear it.,057_Ollie_kind.mp3,1.55,c9faeb8addac77c57371
+58,Ollie,excited,Let's go!,058_Ollie_excited.mp3,1.22,32d41f040244c6cb4132
+59,Ollie,happy,Toot! Sure!,059_Ollie_happy.mp3,1.27,72d55678900000975141
+60,Ollie,cheer,Yay! The snowman is cozy now!,060_Ollie_cheer.mp3,3.0,5b03e4d9a36deef63285
+61,Ollie,happy,See you!,061_Ollie_happy.mp3,0.7,8f4b2ec6a6e646a1e118
