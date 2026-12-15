@@ -1,42 +1,10 @@
-Mr. Geo
-<kind> It snowed a lot today. Let's decorate the snowman in the playground. Bring anything you have to decorate it.
-<kind> How about we use everything you swapped to decorate the snowman together?
-<kind> I'll put this hat on top.
-<happy> Great job, everyone. You decorated it together.
-
-Bao Bao
-<happy> Bao Bao wants the snowman to wear a green scarf, so it can be cozy.
-<sad> But Bao Bao only has one orange.
-<happy> Let's try it.
-<surprised> Kiki, wait.
-<sad> But... Bao Bao wanted a scarf.
-<kind> That's okay. Kiki was trying to help.
-<surprised> Really? Thank you so much!
-<excited> Let's go!
-<excited> And now... the green scarf!
-<cheer> Yay! The snowman is cozy now!
-<happy> See you!
-
-Kiki
-<excited> Kiki has an idea! Let's play a swap game. We swap one thing at a time until we get a scarf.
-<happy> Give me the orange. Kiki will do the swapping.
-<curious> Fufu, do you want an orange? Can we swap it for your two buttons?
-<happy> Thank you.
-<curious> Mimi, can we swap these buttons for your ribbon?
-<excited> Toby, how about this pink ribbon for your woolly hat?
-<excited> Got the hat! Let's keep swapping!
-<happy> Ollie, let's swap this hat for your carrot.
-<proud> Yay, a carrot! It can be the snowman's nose. Clever, right?
-<surprised> Oh no! Kiki was having so much fun that she forgot.
-<sorry> Sorry, Bao Bao. Kiki didn't listen to you.
-<excited> Let's go!
-<happy> Ollie, you're tall. Can you put on the carrot nose?
-<cheer> Yay! The snowman is cozy now!
-<happy> See you!
-
 Fufu
+<excited> The Cozy Trade-Up!
 <happy> Sure! Fufu loves oranges the most. Take the buttons.
 <excited> Let's go!
+<excited> Fufu and Mimi will roll the small snowball!
+<happy> The small one is done!
+<happy> We did it!
 <happy> We all helped each other, so the snowman looks the best!
 <cheer> Yay! The snowman is cozy now!
 <happy> See you!
@@ -49,16 +17,65 @@ Fufu
 <curious> The snowman is too big to decorate alone, so everyone has to...?
 <excited> Help each other!
 
+Mr. Geo
+<kind> It snowed a lot today. Let's decorate the snowman in the playground. Bring anything you have to decorate it.
+<kind> How about we use everything you swapped to decorate the snowman together?
+<kind> Here we are! But there's no snowman yet. Put your things on the bench, and let's build one.
+<kind> I'll help too. One, two, three!
+<kind> I'll put this hat on top.
+<happy> Great job, everyone. You decorated it together.
+
+Bao Bao
+<happy> Bao Bao wants the snowman to wear a green scarf, so it can be cozy.
+<sad> But Bao Bao only has one orange.
+<happy> Let's try it.
+<surprised> Kiki, wait.
+<sad> But... Bao Bao wanted a scarf.
+<kind> That's okay. Kiki was trying to help.
+<surprised> Really? Thank you so much!
+<excited> Let's go!
+<kind> That's okay. Let's help each other lift it.
+<happy> We did it!
+<excited> And now... the green scarf!
+<cheer> Yay! The snowman is cozy now!
+<happy> See you!
+
+Kiki
+<excited> Kiki has an idea! Let's play a swap game. We swap one thing at a time until we get a scarf.
+<happy> Give me the orange. Kiki will do the swapping.
+<curious> Fufu, do you want an orange? Can we swap it for your two buttons?
+<happy> Thank you.
+<curious> Mimi, can we swap these buttons for your ribbon?
+<excited> Toby, let's swap this pink ribbon for your woolly hat, and your toy car too!
+<shy> You're right. That's not a fair swap.
+<happy> Then just the woolly hat, one for one.
+<excited> Got the hat! Let's keep swapping!
+<happy> Ollie, let's swap this hat for your carrot.
+<proud> Yay, a carrot! It can be the snowman's nose. Clever, right?
+<surprised> Oh no! Kiki was having so much fun that she forgot.
+<sorry> Sorry, Bao Bao. Kiki didn't listen to you.
+<excited> Let's go!
+<laugh> Kiki and Bao Bao will pat the snow nice and firm!
+<surprised> Oh! The snowball rolled off!
+<happy> We did it!
+<happy> Ollie, you're tall. Can you put on the carrot nose?
+<cheer> Yay! The snowman is cozy now!
+<happy> See you!
+
 Mimi
 <happy> Such pretty round buttons. Let's swap.
 <excited> Let's go!
+<happy> We did it!
 <happy> Mimi will put the buttons on the snowman's tummy.
 <cheer> Yay! The snowman is cozy now!
 <happy> See you!
 
 Toby
+<sad> One ribbon for two things? Toby thinks that's not fair.
 <laugh> Okay! The pink ribbon is pretty.
 <excited> Let's go!
+<excited> The more we roll, the bigger it gets!
+<happy> We did it!
 <excited> The snowman is so big!
 <happy> Toby will put the ribbon bow right here.
 <cheer> Yay! The snowman is cozy now!
@@ -69,6 +86,10 @@ Ollie
 <shy> A green scarf... Ollie has one. It's hanging over there.
 <kind> The snowman can wear it.
 <excited> Let's go!
+<happy> Ollie and Toby will roll the big one!
+<proud> Ollie will lift the small one up by himself!
+<sad> Ollie can't lift it alone.
+<happy> We did it!
 <happy> Toot! Sure!
 <cheer> Yay! The snowman is cozy now!
 <happy> See you!
