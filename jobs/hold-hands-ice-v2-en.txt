@@ -16,7 +16,7 @@ Fufu
 <happy> Yay!
 <excited> Wheee!
 <happy> Waddle, waddle, waddle!
-<excited> Today Fufu learned about walking on ice and cheering on a friend!
+<excited> Today I learned about walking on ice and cheering on a friend!
 <happy> Let's open Fufu's sticker book!
 <curious> It's black and white. It has wings but can't fly. It waddles on the ice. It's a...?
 <happy> Penguin!
@@ -28,9 +28,9 @@ Fufu
 Bao Bao
 <surprised> Wow!
 <happy> Waddle, waddle!
-<happy> Wooden penguin, come along with Bao Bao.
+<happy> Wooden penguin, come along with me.
 <kind> Ollie, are you hurt?
-<happy> Big or small, everyone falls. Watch Bao Bao.
+<happy> Big or small, everyone falls. Watch me.
 <kind> See? Falling is okay. Getting up is the brave part.
 <happy> One... two... three...
 <cheer> You can do it, Ollie!
@@ -42,24 +42,24 @@ Bao Bao
 Ollie
 <surprised> Wow!
 <shy> Waddle... waddle...
-<sad> Everyone is out there playing. But Ollie is so big.
+<sad> Everyone is out there playing. But I'm so big.
 <scared> What if the ice cracks?
-<shy> Then... Ollie will try.
+<shy> Okay... I'll try.
 <surprised> Whoa... whoa!
-<sad> Ollie doesn't want to play anymore.
-<sad> Not hurt. But Ollie feels shy. What if everyone laughs again?
+<sad> I don't want to play anymore.
+<sad> I'm not hurt. I'm just embarrassed. What if everyone laughs again?
 <laugh> Hee hee. Bao Bao went plop too!
 <curious> Getting up... is the brave part.
 <curious> We have to go slowly, like a penguin.
-<shy> Mr. Geo, may Ollie try to help?
+<shy> Mr. Geo, may I try to help?
 <shy> Arms out, knees soft, keep your balance...
 <surprised> Whoa!
-<kind> Mimi, hold on to Ollie's hand.
+<kind> Mimi, hold my hand.
 <proud> Getting up is the brave part, Mimi.
 <kind> That's okay. Everyone slips sometimes.
-<happy> Sure! And Mimi can teach Ollie to glide.
+<happy> Sure! And you can teach me to glide.
 <excited> Waddle, waddle, and then... glide!
-<cheer> Ollie did it!
+<cheer> I did it!
 <happy> Yay!
 <excited> Wheee!
 <happy> Slow and steady, everyone.
@@ -68,17 +68,17 @@ Ollie
 
 Mimi
 <surprised> Wow!
-<proud> Mimi doesn't need to practice. Mimi already skates very well.
-<excited> Watch Mimi. Mimi is a star on the ice!
+<proud> I don't need to practice. I already skate really well.
+<excited> Watch me. I'm a star on the ice!
 <laugh> Ha ha ha! Ollie fell down, plop!
-<proud> Sure. Mimi is the fastest.
-<proud> Mimi wins! Mimi is the best!
-<scared> Eek! Mimi can't balance!
-<scared> Mimi can't get up. Please help!
-<surprised> Mimi is up!
+<proud> Sure. I'm the fastest.
+<proud> I win! I'm the best!
+<scared> Eek! I can't balance!
+<scared> I can't get up. Please help!
+<surprised> I'm up!
 <happy> Thank you, Ollie.
-<sorry> Mimi is sorry for laughing when Ollie fell.
-<shy> Ollie, can you teach Mimi to walk like a penguin?
+<sorry> I'm sorry I laughed when you fell.
+<shy> Ollie, can you teach me to walk like a penguin?
 <kind> Push softly, then let it glide. Like this.
 <happy> Yay!
 <excited> Wheee!
@@ -87,37 +87,37 @@ Mimi
 
 Toby
 <surprised> Wow!
-<excited> Toby wants to go first!
+<excited> I want to go first!
 <happy> Waddle, waddle!
-<laugh> Toby is a penguin now. Quack, quack!
+<laugh> I'm a penguin now. Quack, quack!
 <excited> Here comes Toby!
-<surprised> Uh-oh, Toby can't stop! How do you stop?
+<surprised> Uh-oh, I can't stop! How do you stop?
 <laugh> The snow is so soft!
-<excited> Mimi, Toby is coming to help!
-<surprised> Oh no, Toby went right past. Can't stop again!
+<excited> Mimi, I'm coming to help!
+<surprised> Oh no, I went right past! I can't stop again!
 <happy> One... two... three...
 <cheer> You can do it, Ollie!
 <excited> Four... five!
-<curious> But Toby still can't stop.
+<curious> But I still can't stop.
 <happy> Yay!
 <excited> Wheee!
-<happy> Toby can stop now, because friends are holding on.
+<happy> I can stop now, because my friends are holding on.
 <happy> Waddle, waddle, waddle!
 
 Kiki
 <surprised> Wow!
-<laugh> Kiki thought it was a real penguin!
+<laugh> I thought it was a real penguin!
 <happy> Waddle, waddle!
 <laugh> Toby, that's a duck!
 <surprised> Wow, Mimi is so good!
 <excited> Mimi, want to race to the reeds over there?
 <excited> One, two, go!
-<surprised> Kiki will go... Whoa, slippery!
-<proud> Kiki got up too!
+<surprised> I'll go... Whoa, slippery!
+<proud> I got up too!
 <happy> Yay!
 <excited> Wheee!
 <excited> Faster, faster!
-<laugh> Kiki told you, that's a duck!
+<laugh> I told you, that's a duck!
 <happy> Waddle, waddle, waddle!
 
 Mr. Geo
@@ -127,7 +127,7 @@ Mr. Geo
 <kind> Let's walk like a penguin. Arms out, knees soft, so we can balance.
 <happy> Tiny steps, nice and slow. Waddle, waddle.
 <kind> Very good, Ollie. Keep your balance, nice and slow.
-<kind> Your teacher is even taller than you, and the ice holds. See?
+<kind> I'm even taller than you, and the ice holds. See?
 <kind> Bao Bao, you really know how to cheer on a friend.
 <kind> Yes, you may. I'm right here, watching you.
 <kind> Ollie is big and steady. Let's all hold hands, with Ollie in the middle.
