@@ -1,0 +1,144 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ความลับของซุปผักอุ่นๆ,001_Fufu_excited.mp3,1.98,67ba648b09f711504e1c
+2,Fufu,หัวเราะ,ฮ่าๆๆ,002_Fufu_laugh.mp3,1.57,9f5ab21c5ed967740709
+3,Fufu,สงสัย,คุกกี้หรือเปล่าครับ,003_Fufu_curious.mp3,1.12,cbac035ee5da22e45d3c
+4,Fufu,ดีใจ,มือสะอาดแล้ว!,004_Fufu_happy.mp3,1.14,6d6030a5708a13462acd
+5,Fufu,สงสัย,เอ๊ะ ในตะกร้ามีต้นไม้จิ๋วด้วย,005_Fufu_curious.mp3,2.42,c3b5fe74c4243a998032
+6,Fufu,ตื่นเต้น,บรอกโคลี!,006_Fufu_excited.mp3,1.11,e3abae75b16e13284163
+7,Fufu,ตื่นเต้น,ออลลี่แข็งแรงที่สุดเลย,007_Fufu_excited.mp3,1.75,4156e94e64bea6d34b4b
+8,Fufu,ตื่นเต้น,ออลลี่ สู้ๆ!,008_Fufu_excited.mp3,1.33,1df6bc0cbbec41fcf3e0
+9,Fufu,ดีใจ,แครอทสีส้ม ใส่ลงไป!,009_Fufu_happy.mp3,2.05,52c097d45fe43179b062
+10,Fufu,ดีใจ,อยู่หลังเส้นสีแดง!,010_Fufu_happy.mp3,1.48,0b563552f4f77dc315dc
+11,Fufu,สงสัย,ปุด ปุด ปุด ซุปกำลังร้องเพลง,011_Fufu_curious.mp3,2.64,a29b0e8188dd15903959
+12,Fufu,ตกใจ,ว้าว ซุปสีรุ้ง!,012_Fufu_surprised.mp3,1.76,db6da0fd5c0491b9f232
+13,Fufu,ตกใจ,เอ๋ ใส่ตอนไหนเหรอครับ,013_Fufu_surprised.mp3,1.61,e683a63cbaf28f098cb8
+14,Fufu,ดีใจ,ใส่ใจลงไป!,014_Fufu_happy.mp3,1.21,e5a6b66d4900d79ba0ad
+15,Fufu,ใจดี,ยังไม่ต้องชิมก็ได้นะโทบี้,015_Fufu_kind.mp3,1.92,debd6ad0e2e0da8c0dbc
+16,Fufu,เชียร์,เย้!,016_Fufu_cheer.mp3,0.97,e1f6034d9ac0c1c6be6c
+17,Fufu,หัวเราะ,ฮ่าๆๆ,017_Fufu_laugh.mp3,1.57,9f5ab21c5ed967740709
+18,Fufu,ดีใจ,ปุด ปุด ปุด!,018_Fufu_happy.mp3,1.0,c426de8124f8dffd552f
+19,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องการทำซุปสีรุ้ง กับการถามก่อนทำด้วย!,019_Fufu_excited.mp3,4.49,1772a14c9ee69013656a
+20,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,020_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+21,Fufu,สงสัย,สีเขียว หน้าตาเหมือนต้นไม้จิ๋ว โทบี้ล้างจนสะอาดเอี่ยม นี่คือ...?,021_Fufu_curious.mp3,5.21,ac475731229d10c33bfe
+22,Fufu,ดีใจ,บรอกโคลี!,022_Fufu_happy.mp3,1.04,ebfd92b75557e2aae672
+23,Fufu,สงสัย,กินคำเล็กๆ ดูก่อนว่ารสชาติเป็นยังไง แบบนี้เรียกว่า...?,023_Fufu_curious.mp3,3.74,ca3aa00434f8b7b53281
+24,Fufu,ดีใจ,ชิม!,024_Fufu_happy.mp3,0.71,d2498d2a1153fd2439f2
+25,Fufu,สงสัย,ตั้งใจทำให้ดีที่สุด เพราะอยากให้ทุกคนมีความสุข แบบนี้คือความ...?,025_Fufu_curious.mp3,4.64,56b5d1d27ffcf267119d
+26,Fufu,ตื่นเต้น,ใส่ใจ!,026_Fufu_excited.mp3,1.0,52bdbe5567610afb6090
+27,Toby,เศร้า,บรื๋อ... หนาวจังเลย,027_Toby_sad.mp3,2.14,7332ff697ea7f0517214
+28,Toby,ตกใจ,โอ๊ย ออลลี่ ยิ่งกระพือ ลมยิ่งเย็น,028_Toby_surprised.mp3,2.85,9af5335cf8a6c56b5001
+29,Toby,ดีใจ,มือสะอาดแล้ว!,029_Toby_happy.mp3,0.97,a7baf790a10655341256
+30,Toby,เขิน,แต่มันสีเขียว โทบี้ไม่กินสีเขียว,030_Toby_shy.mp3,2.7,c378dc568c22c61f2dfb
+31,Toby,เขิน,โทบี้ยังไม่พร้อมชิมครับ,031_Toby_shy.mp3,1.64,608c76a81451a22c6345
+32,Toby,ตื่นเต้น,กัปตันโทบี้ พร้อมล้างผักครับ!,032_Toby_excited.mp3,1.83,a9bd9d0de85e67c74687
+33,Toby,ดีใจ,ถู ถู ถู ต้นไม้จิ๋วอาบน้ำ,033_Toby_happy.mp3,2.3,f21622584d7db71654ce
+34,Toby,ตื่นเต้น,ออลลี่ สู้ๆ!,034_Toby_excited.mp3,1.14,2bebaab49df189d7101c
+35,Toby,ภูมิใจ,สีเขียว! ต้นไม้จิ๋วของโทบี้,035_Toby_proud.mp3,2.37,98f9b3dfd7c743ac2c2a
+36,Toby,ดีใจ,อยู่หลังเส้นสีแดง!,036_Toby_happy.mp3,1.41,317a19cf028a8b6df0f3
+37,Toby,เศร้า,ต้นไม้จิ๋วของโทบี้...,037_Toby_sad.mp3,1.73,c998c0f8cb23cb696aa4
+38,Toby,ใจดี,ไม่เป็นไรนะ กัปตันกำลังหาผู้ช่วยอยู่พอดี,038_Toby_kind.mp3,2.65,766b4fc6179e6a8c22cf
+39,Toby,ดีใจ,ถู ถู ถู ต้นไม้จิ๋วอาบน้ำ,039_Toby_happy.mp3,2.3,f21622584d7db71654ce
+40,Toby,ภูมิใจ,สะอาดกว่าเดิมอีกครับ,040_Toby_proud.mp3,1.14,d3e27617801351a632a6
+41,Toby,ตื่นเต้น,บรอกโคลีสีเขียว ใส่ลงไป!,041_Toby_excited.mp3,1.91,616345e1bdaca290951d
+42,Toby,ตกใจ,ว้าว ซุปสีรุ้ง!,042_Toby_surprised.mp3,1.52,8b545d49e34601e393bd
+43,Toby,ดีใจ,ใส่ใจลงไป!,043_Toby_happy.mp3,1.13,1becbe0491377b6ab59b
+44,Toby,สงสัย,มีต้นไม้จิ๋วลอยอยู่ในถ้วยโทบี้ด้วย,044_Toby_curious.mp3,2.21,5feed007f8e1652c823f
+45,Toby,เขิน,กัปตันล้างเองกับมือ กัปตันจะลองชิมดู,045_Toby_shy.mp3,2.66,066b5d7e8e43b0d068b0
+46,Toby,ตกใจ,เอ๊ะ... นุ่ม แล้วก็หวานด้วย!,046_Toby_surprised.mp3,2.33,a1f2c9be221a63a86fdf
+47,Toby,ตื่นเต้น,ขอต้นไม้จิ๋วอีกครับ!,047_Toby_excited.mp3,1.2,794b044bcb87a6f2f4e9
+48,Toby,หัวเราะ,ฮ่าๆๆ,048_Toby_laugh.mp3,1.19,7ae0ea84dcfbf35a7333
+49,Toby,ดีใจ,ปุด ปุด ปุด!,049_Toby_happy.mp3,0.94,3bd04b97bddfa9744809
+50,Mimi,เศร้า,มือมีมี่เย็นเจี๊ยบเลย,050_Mimi_sad.mp3,2.04,a7afae95435c87612289
+51,Mimi,หัวเราะ,ฮ่าๆๆ,051_Mimi_laugh.mp3,1.33,ea65f5bae4b37227dae9
+52,Mimi,สงสัย,กลีบกุหลาบหรือเปล่าคะ,052_Mimi_curious.mp3,1.4,268d2108c93f99c06ffa
+53,Mimi,ดีใจ,มือสะอาดแล้ว!,053_Mimi_happy.mp3,1.19,21ea7d00550bf9c4c296
+54,Mimi,ตื่นเต้น,ออลลี่ สู้ๆ!,054_Mimi_excited.mp3,1.28,227390f2bcaa4bd80a5e
+55,Mimi,ดีใจ,มะเขือเทศสีแดง ใส่ลงไป!,055_Mimi_happy.mp3,2.28,c6d87c0a96df20d4e7d1
+56,Mimi,ดีใจ,อยู่หลังเส้นสีแดง!,056_Mimi_happy.mp3,1.58,57dd81cabd383772be03
+57,Mimi,ตกใจ,ว้าว ซุปสีรุ้ง!,057_Mimi_surprised.mp3,1.98,f1dbe0735276cce4fead
+58,Mimi,ดีใจ,ใส่ใจลงไป!,058_Mimi_happy.mp3,1.32,63cc136f0f07a79fb238
+59,Mimi,ดีใจ,มือมีมี่อุ่นแล้ว,059_Mimi_happy.mp3,1.37,6009afa889ae1f319643
+60,Mimi,เชียร์,เย้!,060_Mimi_cheer.mp3,1.01,4d26efed2fbe03655fae
+61,Mimi,หัวเราะ,ฮ่าๆๆ,061_Mimi_laugh.mp3,1.33,ea65f5bae4b37227dae9
+62,Mimi,ดีใจ,ข้างนอกหนาว แต่ข้างในอุ่นมากเลย,062_Mimi_happy.mp3,2.87,d577d11045cb3e90c341
+63,Mimi,ดีใจ,ปุด ปุด ปุด!,063_Mimi_happy.mp3,1.06,3f953220d62be1119b4c
+64,Ollie,เขิน,ออลลี่หนาวจนหูกระพือเลย,064_Ollie_shy.mp3,2.22,bf16e987415716ac5332
+65,Ollie,ดีใจ,มือสะอาดแล้ว!,065_Ollie_happy.mp3,1.27,a17d7434c9ef7d6a15bd
+66,Ollie,เขิน,แล้วถ้าออลลี่ทำหล่นล่ะ,066_Ollie_shy.mp3,1.62,021efd1cdf0fe7fa3b3b
+67,Ollie,ภูมิใจ,ปู๊นนน ออลลี่ยกได้แล้ว!,067_Ollie_proud.mp3,2.08,3413823cac8e90538f15
+68,Ollie,ดีใจ,ฟักทองสีเหลือง ใส่ลงไป!,068_Ollie_happy.mp3,2.41,f87d781bb9f6e09e6016
+69,Ollie,ดีใจ,อยู่หลังเส้นสีแดง!,069_Ollie_happy.mp3,1.52,58b4198215e60ee11b44
+70,Ollie,ตกใจ,ว้าว ซุปสีรุ้ง!,070_Ollie_surprised.mp3,2.05,4a3bb47063067bd31abd
+71,Ollie,ดีใจ,ใส่ใจลงไป!,071_Ollie_happy.mp3,1.42,32c4d8c22afb600ce966
+72,Ollie,ดีใจ,หูออลลี่ก็ไม่กระพือแล้ว,072_Ollie_happy.mp3,1.93,8e9e54c909d46c447b43
+73,Ollie,เชียร์,เย้!,073_Ollie_cheer.mp3,1.1,63a62d8d22c9434e27c6
+74,Ollie,หัวเราะ,ฮ่าๆๆ,074_Ollie_laugh.mp3,1.8,78bea8b56ea904ff8fd0
+75,Ollie,ดีใจ,ปุด ปุด ปุด!,075_Ollie_happy.mp3,1.08,b2c2a14e833060bcc63e
+76,Bao Bao,หัวเราะ,ฮ่าๆๆ,076_BaoBao_laugh.mp3,2.04,65dd030d77cfb3964c36
+77,Bao Bao,ตื่นเต้น,คุณแม่ของเปาเปามาแล้ว!,077_BaoBao_excited.mp3,2.11,5dfce41bc1543cf65791
+78,Bao Bao,ดีใจ,มือสะอาดแล้ว!,078_BaoBao_happy.mp3,1.2,ca786afa0032b3bdda37
+79,Bao Bao,ตื่นเต้น,ออลลี่ สู้ๆ!,079_BaoBao_excited.mp3,1.49,f042bc1e9f02c72bac61
+80,Bao Bao,ดีใจ,เห็ดสีขาว ใส่ลงไป,080_BaoBao_happy.mp3,2.23,8bcf1f208e2f67894a53
+81,Bao Bao,ดีใจ,อยู่หลังเส้นสีแดง!,081_BaoBao_happy.mp3,1.66,021381a77d399fd5e10a
+82,Bao Bao,ดีใจ,หอมจัง เปาเปาอยากชิมแล้ว,082_BaoBao_happy.mp3,2.8,184f65b831830a192aee
+83,Bao Bao,สงสัย,ทำไมมีดาวกับลูกสนด้วยล่ะ,083_BaoBao_curious.mp3,2.06,fdf4fa339969e54c6a47
+84,Bao Bao,ตกใจ,ว้าว ซุปสีรุ้ง!,084_BaoBao_surprised.mp3,2.29,efd1bd71d782439eeee7
+85,Bao Bao,ดีใจ,ใส่ใจลงไป!,085_BaoBao_happy.mp3,1.44,00bc556b5a1e9106f838
+86,Bao Bao,ดีใจ,อืม... ซุปคุณแม่อร่อยที่สุดเลย,086_BaoBao_happy.mp3,2.81,c5bb747a5e5c7f4959cb
+87,Bao Bao,เชียร์,เย้!,087_BaoBao_cheer.mp3,1.18,a0231be17df7355d7d55
+88,Bao Bao,หัวเราะ,ฮ่าๆๆ,088_BaoBao_laugh.mp3,2.04,65dd030d77cfb3964c36
+89,Bao Bao,ดีใจ,ปุด ปุด ปุด!,089_BaoBao_happy.mp3,1.15,089cba63afa42448c0a8
+90,Kiki,หัวเราะ,ฮ่าๆๆ,090_Kiki_laugh.mp3,1.61,4b5807dd34c61f25bb6f
+91,Kiki,ตื่นเต้น,ต้องเป็นของวิเศษแน่ๆ เลย,091_Kiki_excited.mp3,1.98,1eb1135402692903287b
+92,Kiki,ดีใจ,มือสะอาดแล้ว!,092_Kiki_happy.mp3,1.23,d31928a5e70de8838749
+93,Kiki,ตื่นเต้น,ออลลี่ สู้ๆ!,093_Kiki_excited.mp3,1.48,3c88f9ad210bbe5a20f5
+94,Kiki,ดีใจ,อยู่หลังเส้นสีแดง!,094_Kiki_happy.mp3,1.51,d0b67f4d3828cfc69d97
+95,Kiki,สงสัย,ผักครบแล้ว แต่ของวิเศษอยู่ไหนล่ะ,095_Kiki_curious.mp3,2.69,e076b9013fad86005a4e
+96,Kiki,กระซิบ,ดาวสีทองกับลูกสน ต้องเป็นของวิเศษแน่ๆ,096_Kiki_whisper.mp3,3.85,aa1f15e9a80d903c7bf9
+97,Kiki,กระซิบ,ดาวสีทอง ใส่ลงไป,097_Kiki_whisper.mp3,2.23,443ec1d3474c95e4eb11
+98,Kiki,กระซิบ,ลูกสน ใส่ลงไป,098_Kiki_whisper.mp3,2.06,cef83ef46886d25f063c
+99,Kiki,ตกใจ,อุ๊ย กระชอนเอียงแล้ว,099_Kiki_surprised.mp3,1.7,d23bf69ed48c88d165e8
+100,Kiki,เศร้า,กิกิอยากใส่ของวิเศษ ให้ซุปอร่อยขึ้นค่ะ,100_Kiki_sad.mp3,3.34,43a72947a83a0cd0ac3f
+101,Kiki,ขอโทษ,ค่ะ คราวหน้ากิกิจะถามก่อน,101_Kiki_sorry.mp3,2.62,a379c956c958c8d44347
+102,Kiki,ขอโทษ,ขอโทษนะโทบี้ กิกิทำต้นไม้จิ๋วหกหมดเลย,102_Kiki_sorry.mp3,4.13,58820570de72e5f5b177
+103,Kiki,ตื่นเต้น,ผู้ช่วยกิกิ พร้อมล้างผักค่ะ!,103_Kiki_excited.mp3,2.15,ca05801b9ebd34c253d5
+104,Kiki,ดีใจ,ถู ถู ถู ต้นไม้จิ๋วอาบน้ำ,104_Kiki_happy.mp3,2.93,26083ca25e3893229109
+105,Kiki,ตื่นเต้น,บรอกโคลีสีเขียว ใส่ลงไป!,105_Kiki_excited.mp3,2.52,9ab4b133dca42036d566
+106,Kiki,ตกใจ,ว้าว ซุปสีรุ้ง!,106_Kiki_surprised.mp3,1.92,7ca500bc79089990ec44
+107,Kiki,สงสัย,แล้ววัตถุดิบลับล่ะคะ ยังไม่ได้ใส่เลย,107_Kiki_curious.mp3,2.87,46d7e612853a97cce594
+108,Kiki,ตื่นเต้น,ใส่ผัก แล้วก็ใส่ใจ!,108_Kiki_excited.mp3,1.98,3d141abfecf9f6948bb6
+109,Kiki,ดีใจ,ใส่ใจลงไป!,109_Kiki_happy.mp3,1.39,561e43226578884795b6
+110,Kiki,เชียร์,เย้!,110_Kiki_cheer.mp3,1.01,8b614335f08a16a981a3
+111,Kiki,หัวเราะ,โทบี้จะกินหมดทั้งป่าเลยเหรอ,111_Kiki_laugh.mp3,2.93,ec04ed686da79fb18419
+112,Kiki,หัวเราะ,ฮ่าๆๆ,112_Kiki_laugh.mp3,1.61,4b5807dd34c61f25bb6f
+113,Kiki,ดีใจ,ปุด ปุด ปุด!,113_Kiki_happy.mp3,1.05,fb2e13b8c175ca554f9f
+114,Mr. Geo,ใจดี,วันนี้มีแขกพิเศษ จะมาช่วยให้ทุกคนหายหนาวจ้ะ,114_MrGeo_kind.mp3,3.21,7111fc258ece4d57c611
+115,Mr. Geo,ใจดี,ล้างมือให้สะอาดก่อน แล้วมาเจอกันที่โต๊ะนะจ๊ะ,115_MrGeo_kind.mp3,2.89,e74b4f8c422d18f76e92
+116,Mr. Geo,สงสัย,ระหว่างรอ ไปดูหิมะที่หน้าต่างกันไหม,116_MrGeo_curious.mp3,2.57,36842f567cd8e486d991
+117,Mr. Geo,ใจดี,กิกิจ๊ะ เล่าให้ครูฟังได้ไหม เกิดอะไรขึ้น,117_MrGeo_kind.mp3,3.57,f7264745601e960adcdd
+118,Mr. Geo,ใจดี,ครูรู้ว่ากิกิอยากช่วยนะ,118_MrGeo_kind.mp3,2.09,166977c0f627a29241b2
+119,Mr. Geo,ใจดี,แต่ของเล่นกับลูกสนไม่ใช่ของกิน ห้ามใส่ในอาหารนะจ๊ะ,119_MrGeo_kind.mp3,3.86,06e0e7cdefc7d382e753
+120,Mr. Geo,ใจดี,ทำอะไรด้วยความใส่ใจ คนรับก็อุ่นใจนะจ๊ะ,120_MrGeo_kind.mp3,3.57,4e4bea54194a22ddf825
+121,Mr. Geo,ดีใจ,ปุด ปุด ปุด!,121_MrGeo_happy.mp3,1.03,cf4be48d15f18e5abd90
+122,Mommy Bao Bao,ดีใจ,สวัสดีจ้ะเด็กๆ,122_MommyBaoBao_happy.mp3,1.51,3ca8a799f1437bad45e7
+123,Mommy Bao Bao,ดีใจ,วันนี้มาทำซุปผักสีรุ้งกันนะจ๊ะ,123_MommyBaoBao_happy.mp3,2.47,a856d129826c9d83ba60
+124,Mommy Bao Bao,กระซิบ,ซุปของแม่มีวัตถุดิบลับด้วยนะ ใส่แล้วอุ่นไปทั้งตัวเลย,124_MommyBaoBao_whisper.mp3,5.05,4fa33c608b46b8884329
+125,Mommy Bao Bao,หัวเราะ,ไม่ใช่จ้ะ,125_MommyBaoBao_laugh.mp3,1.84,c2bfe6ad29920f45e8d2
+126,Mommy Bao Bao,หัวเราะ,ไม่ใช่จ้ะ ทำเสร็จแล้วแม่จะเฉลยนะ,126_MommyBaoBao_laugh.mp3,3.79,93d3d8e48239f7429813
+127,Mommy Bao Bao,ดีใจ,ใช่แล้วจ้ะ บรอกโคลีหน้าตาเหมือนต้นไม้จิ๋วเลย,127_MommyBaoBao_happy.mp3,3.74,813ecd90e3bc010c9d5e
+128,Mommy Bao Bao,ใจดี,ไม่เป็นไรจ้ะโทบี้ พร้อมเมื่อไหร่ ค่อยชิมคำเล็กๆ ก็ได้,128_MommyBaoBao_kind.mp3,4.17,22f9514b58f334542486
+129,Mommy Bao Bao,ดีใจ,งั้นโทบี้มาเป็นกัปตันล้างผัก ดีไหมจ๊ะ,129_MommyBaoBao_happy.mp3,2.7,cc75fdb863167364d6fa
+130,Mommy Bao Bao,ใจดี,ฟักทองลูกนี้หนักมาก ใครช่วยยกขึ้นโต๊ะให้แม่ได้บ้างจ๊ะ,130_MommyBaoBao_kind.mp3,4.15,cb3169e2161b76d58152
+131,Mommy Bao Bao,ใจดี,เก่งมากจ้ะออลลี่ ส่วนมีด ให้แม่ใช้คนเดียวนะจ๊ะ,131_MommyBaoBao_kind.mp3,3.99,d919da56da57ec113bfb
+132,Mommy Bao Bao,ดีใจ,หม้อยังไม่ร้อน ใส่ผักลงไปได้เลยจ้ะ,132_MommyBaoBao_happy.mp3,2.74,369aba9cd17ed95a162f
+133,Mommy Bao Bao,สงสัย,สีรุ้งของพวกเรายังขาดสีอะไรเอ่ย,133_MommyBaoBao_curious.mp3,2.53,c38762f196b5bac3ba85
+134,Mommy Bao Bao,ใจดี,บรอกโคลีสุกเร็ว เดี๋ยวใส่หลังสุดเลยจ้ะ,134_MommyBaoBao_kind.mp3,2.84,11488177cae4c1b49b61
+135,Mommy Bao Bao,ใจดี,แม่จะเปิดเตาแล้วนะ หม้อร้อน ทุกคนอยู่หลังเส้นสีแดงจ้ะ,135_MommyBaoBao_kind.mp3,4.53,7a044e612e0f7f8a1837
+136,Mommy Bao Bao,ใจดี,รออีกนิดนะจ๊ะ ให้ผักนุ่มก่อน,136_MommyBaoBao_kind.mp3,2.55,9042fc141ae57f876259
+137,Mommy Bao Bao,ใจดี,ถ้าไม่แน่ใจ ถามผู้ใหญ่ก่อนได้เสมอจ้ะ,137_MommyBaoBao_kind.mp3,3.05,fa812e97c96ffca3b206
+138,Mommy Bao Bao,ใจดี,หม้อร้อน แม่ใส่ให้เองนะจ๊ะ,138_MommyBaoBao_kind.mp3,2.45,dc83ba986d126b8148dd
+139,Mommy Bao Bao,ใจดี,ใส่แล้วจ้ะ ทุกคนใส่มาตั้งแต่แรกเลย,139_MommyBaoBao_kind.mp3,2.99,4251e8c12ec054ef5b39
+140,Mommy Bao Bao,ใจดี,ตอนที่ออลลี่ช่วยยกฟักทอง,140_MommyBaoBao_kind.mp3,2.22,96a70e5049ce7fad7528
+141,Mommy Bao Bao,ใจดี,ตอนที่โทบี้กับกิกิช่วยกันล้างผัก,141_MommyBaoBao_kind.mp3,2.59,0de14ddb01b646278662
+142,Mommy Bao Bao,ดีใจ,วัตถุดิบลับก็คือ ความใส่ใจของทุกคนไงจ๊ะ,142_MommyBaoBao_happy.mp3,3.66,fece4f25f581df1ee865
+143,Mommy Bao Bao,ใจดี,ซุปร้อนนะจ๊ะ เป่าก่อน แล้วค่อยๆ ชิม,143_MommyBaoBao_kind.mp3,3.24,815f83f872eaa59e4110
