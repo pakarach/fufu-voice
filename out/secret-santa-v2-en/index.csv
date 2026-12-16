@@ -8,7 +8,7 @@ no,character,emotion,text,file,seconds,hash
 7,Fufu,happy,Yay!,007_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
 8,Fufu,curious,"We have to look closely, at the color and at what's inside.",008_Fufu_curious.mp3,3.43,9c42afb33b1ab9095359
 9,Fufu,excited,"In the green box, there is a pink bow!",009_Fufu_excited.mp3,2.62,f1a983b0c86e0fdad538
-10,Fufu,curious,Now look closely at the green box. Whose hoodie is green?,010_Fufu_curious.mp3,3.53,ca360843345ce3b4d62e
+10,Fufu,curious,Now look closely at the green box. Who is wearing green?,010_Fufu_curious.mp3,3.42,f17d00b9a68e252fdbd8
 11,Fufu,excited,"A magnifying glass! The box is purple, so it's from Toby.",011_Fufu_excited.mp3,3.93,598f83742f3222ccb057
 12,Fufu,laugh,Kiki!,012_Fufu_laugh.mp3,1.55,4dd4db69efaf671d2f11
 13,Fufu,happy,Ollie is the best at keeping secrets.,013_Fufu_happy.mp3,2.29,1fa6f0bc7954079dbc99
@@ -100,7 +100,7 @@ no,character,emotion,text,file,seconds,hash
 99,Ollie,shy,Yes. I had your name all along.,099_Ollie_shy.mp3,2.88,f1e5459b1c33a0c64dee
 100,Ollie,cheer,Merry Christmas!,100_Ollie_cheer.mp3,1.59,af53862423458e279286
 101,Bao Bao,curious,An omelet? Now I'm hungry.,101_BaoBao_curious.mp3,2.93,cabc80effedd2afe86dd
-102,Bao Bao,happy,"I picked green, like my hoodie.",102_BaoBao_happy.mp3,2.17,5e658b1e72ca5bcbba45
+102,Bao Bao,happy,"I picked green, like my apron.",102_BaoBao_happy.mp3,2.42,a4242eca37d1758ac03c
 103,Bao Bao,happy,Let's play with blocks. It will be time before we know it.,103_BaoBao_happy.mp3,3.79,d6e038f9ffd0db8f8605
 104,Bao Bao,happy,I remember the box I wrapped.,104_BaoBao_happy.mp3,2.06,4d14463aef920b5c1455
 105,Bao Bao,happy,Yay!,105_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2

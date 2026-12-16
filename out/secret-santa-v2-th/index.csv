@@ -8,7 +8,7 @@ no,character,emotion,text,file,seconds,hash
 7,Fufu,ดีใจ,เย้!,007_Fufu_happy.mp3,0.92,8bcd1404a519c32a6859
 8,Fufu,สงสัย,ต้องสังเกตดีๆ ทั้งสีกล่อง ทั้งของข้างใน,008_Fufu_curious.mp3,3.09,a583c99c352e3def9b9d
 9,Fufu,ตื่นเต้น,ในกล่องสีเขียว มีโบว์สีชมพู!,009_Fufu_excited.mp3,2.67,2fadcd8a97ec2d11335f
-10,Fufu,สงสัย,ทีนี้สังเกตกล่องสีเขียว เหมือนเสื้อของใครนะ,010_Fufu_curious.mp3,2.84,1d8d42e75aac860f6878
+10,Fufu,สงสัย,ทีนี้สังเกตกล่องสีเขียว เหมือนชุดของใครนะ,010_Fufu_curious.mp3,2.84,3bd223dc826db4d03063
 11,Fufu,ตื่นเต้น,แว่นขยาย! กล่องสีม่วง ต้องเป็นโทบี้แน่ๆ,011_Fufu_excited.mp3,3.46,2d6a96560a5ce57a1313
 12,Fufu,หัวเราะ,กิกิ!,012_Fufu_laugh.mp3,1.42,14dab88c49684a5ba1b1
 13,Fufu,ดีใจ,ออลลี่เก็บความลับเก่งที่สุดเลย,013_Fufu_happy.mp3,2.17,6977d7393cb197910b56
@@ -100,7 +100,7 @@ no,character,emotion,text,file,seconds,hash
 99,Ollie,เขิน,ใช่แล้ว ออลลี่ได้ชื่อกิกิตั้งแต่แรกเลย,099_Ollie_shy.mp3,3.51,c9e7bdb00b72fa41d868
 100,Ollie,เชียร์,เมอร์รี่คริสต์มาส!,100_Ollie_cheer.mp3,1.63,b7b55489b5df14f7f842
 101,Bao Bao,สงสัย,ออมเล็ตเหรอ เปาเปาหิวเลย,101_BaoBao_curious.mp3,2.79,8719c095bac6fc9f66ae
-102,Bao Bao,ดีใจ,เปาเปาใช้สีเขียว เหมือนเสื้อเปาเปา,102_BaoBao_happy.mp3,2.96,50c8d495275134b2f6bb
+102,Bao Bao,ดีใจ,เปาเปาใช้สีเขียว เหมือนชุดเปาเปา,102_BaoBao_happy.mp3,3.06,a1797febc3e4c7d27665
 103,Bao Bao,ดีใจ,มาต่อบล็อกกัน เดี๋ยวก็ถึงเวลาเอง,103_BaoBao_happy.mp3,2.57,a5b445f699d49ee5544e
 104,Bao Bao,ดีใจ,เปาเปาจำกล่องที่ห่อเองได้นะ,104_BaoBao_happy.mp3,2.28,122176a8a6454705fbca
 105,Bao Bao,ดีใจ,เย้!,105_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
