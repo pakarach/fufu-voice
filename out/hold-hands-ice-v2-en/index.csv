@@ -1,0 +1,123 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Hold Hands on the Ice!,001_Fufu_excited.mp3,1.58,3cfecc482748d4432f19
+2,Fufu,excited,Look! The whole pond turned to ice.,002_Fufu_excited.mp3,2.57,4d15d3d225f24b85aa2c
+3,Fufu,surprised,Wow!,003_Fufu_surprised.mp3,0.93,0148952f3010dc80c7ed
+4,Fufu,curious,Hm? Something is standing by that pile of snow.,004_Fufu_curious.mp3,2.89,a6e8b0a5b9be1ebd74eb
+5,Fufu,excited,A penguin!,005_Fufu_excited.mp3,1.1,88c922553f1dc5fb8e40
+6,Fufu,happy,"Waddle, waddle!",006_Fufu_happy.mp3,1.04,dc0b4d0fea64967da994
+7,Fufu,surprised,"Whoa, it's so slippery!",007_Fufu_surprised.mp3,1.84,1e8dad5a23fad1434bbe
+8,Fufu,surprised,"Wow, Mimi is so good!",008_Fufu_surprised.mp3,2.3,9fad1bf857b2ade5ed61
+9,Fufu,curious,"The faster we go, the more we slip. What can we do?",009_Fufu_curious.mp3,3.68,b56ca4d4f9476ed0a528
+10,Fufu,excited,"Let's cheer on Ollie! Friends, count his steps with us.",010_Fufu_excited.mp3,3.6,7acc42ff397a9a287360
+11,Fufu,happy,One... two... three...,011_Fufu_happy.mp3,2.38,9cb621e43b6a93c7eaa2
+12,Fufu,cheer,"You can do it, Ollie!",012_Fufu_cheer.mp3,1.44,c1b3e848ecea014c9357
+13,Fufu,excited,Four... five!,013_Fufu_excited.mp3,1.43,9051dfcd3487cf95ba83
+14,Fufu,excited,Ollie is gliding!,014_Fufu_excited.mp3,1.59,52d26bc5f51c71ca357d
+15,Fufu,happy,Yay!,015_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+16,Fufu,excited,Wheee!,016_Fufu_excited.mp3,1.01,a946c41048d0b2c4a91d
+17,Fufu,happy,"Waddle, waddle, waddle!",017_Fufu_happy.mp3,1.36,34fce287e64418b33839
+18,Fufu,excited,Today Fufu learned about walking on ice and cheering on a friend!,018_Fufu_excited.mp3,3.9,3ef5fe15a288268cfedf
+19,Fufu,happy,Let's open Fufu's sticker book!,019_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+20,Fufu,curious,It's black and white. It has wings but can't fly. It waddles on the ice. It's a...?,020_Fufu_curious.mp3,6.02,9769470df44ab70416f6
+21,Fufu,happy,Penguin!,021_Fufu_happy.mp3,0.97,6fe42d1842f0d3e754bc
+22,Fufu,curious,"Arms out, knees soft, so we don't fall over. That's how we...?",022_Fufu_curious.mp3,3.71,4171bffb4a3122bed6a5
+23,Fufu,happy,Balance!,023_Fufu_happy.mp3,0.91,142b02a2006c168f70fd
+24,Fufu,curious,"When a friend is scared, we say, you can do it! That's how we...?",024_Fufu_curious.mp3,4.02,743e6bb79e678ea275c4
+25,Fufu,excited,Cheer on a friend!,025_Fufu_excited.mp3,1.28,10e08e1fb76ba6eccfdd
+26,Bao Bao,surprised,Wow!,026_BaoBao_surprised.mp3,1.03,9730f1af7e9cd717ee44
+27,Bao Bao,happy,"Waddle, waddle!",027_BaoBao_happy.mp3,1.13,84b7469e0216aad3fcc7
+28,Bao Bao,happy,"Wooden penguin, come along with Bao Bao.",028_BaoBao_happy.mp3,2.88,380a5154fec01b677854
+29,Bao Bao,kind,"Ollie, are you hurt?",029_BaoBao_kind.mp3,1.78,3e8ff15053bc45a2cb00
+30,Bao Bao,happy,"Big or small, everyone falls. Watch Bao Bao.",030_BaoBao_happy.mp3,3.7,c77efacd8913882d5750
+31,Bao Bao,kind,See? Falling is okay. Getting up is the brave part.,031_BaoBao_kind.mp3,4.86,51515aeae7d5ddde77f6
+32,Bao Bao,happy,One... two... three...,032_BaoBao_happy.mp3,3.06,73a3c1d632a1bd8ca659
+33,Bao Bao,cheer,"You can do it, Ollie!",033_BaoBao_cheer.mp3,1.66,1cedefcc43a6fcef18e7
+34,Bao Bao,excited,Four... five!,034_BaoBao_excited.mp3,1.83,9659ab84fcb36c5451aa
+35,Bao Bao,happy,Yay!,035_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+36,Bao Bao,excited,Wheee!,036_BaoBao_excited.mp3,1.23,fe645183fc3e375d6d79
+37,Bao Bao,happy,"Waddle, waddle, waddle!",037_BaoBao_happy.mp3,1.56,ccf659b35deeee2e75c6
+38,Ollie,surprised,Wow!,038_Ollie_surprised.mp3,0.98,ef872fd7b7f004e2cce7
+39,Ollie,shy,Waddle... waddle...,039_Ollie_shy.mp3,2.44,92b8a161e13ddb975f86
+40,Ollie,sad,Everyone is out there playing. But Ollie is so big.,040_Ollie_sad.mp3,4.47,46f58596ea1c61385780
+41,Ollie,scared,What if the ice cracks?,041_Ollie_scared.mp3,1.61,3fd725801724f1ead676
+42,Ollie,shy,Then... Ollie will try.,042_Ollie_shy.mp3,2.09,c645518c1fed78d6458d
+43,Ollie,surprised,Whoa... whoa!,043_Ollie_surprised.mp3,1.83,f689324110a2dd4bb25a
+44,Ollie,sad,Ollie doesn't want to play anymore.,044_Ollie_sad.mp3,2.13,47f1766fca06bab02e0c
+45,Ollie,sad,Not hurt. But Ollie feels shy. What if everyone laughs again?,045_Ollie_sad.mp3,5.45,060fa46eeb51eec8ed94
+46,Ollie,laugh,Hee hee. Bao Bao went plop too!,046_Ollie_laugh.mp3,3.28,27da9b602162460b4b03
+47,Ollie,curious,Getting up... is the brave part.,047_Ollie_curious.mp3,2.59,233851b021a8cbedf02e
+48,Ollie,curious,"We have to go slowly, like a penguin.",048_Ollie_curious.mp3,2.62,fdf80e1ab0dd8d2f755f
+49,Ollie,shy,"Mr. Geo, may Ollie try to help?",049_Ollie_shy.mp3,3.17,6ae4e535e43b704c7841
+50,Ollie,shy,"Arms out, knees soft, keep your balance...",050_Ollie_shy.mp3,3.67,9377f8df77bd1aebd41f
+51,Ollie,surprised,Whoa!,051_Ollie_surprised.mp3,0.83,52c1bb240b39723c53e2
+52,Ollie,kind,"Mimi, hold on to Ollie's hand.",052_Ollie_kind.mp3,2.16,b7b113cb4e43d8d81870
+53,Ollie,proud,"Getting up is the brave part, Mimi.",053_Ollie_proud.mp3,2.27,ed2e7d34e24151b1b51a
+54,Ollie,kind,That's okay. Everyone slips sometimes.,054_Ollie_kind.mp3,2.81,a83c973d1123656e99da
+55,Ollie,happy,Sure! And Mimi can teach Ollie to glide.,055_Ollie_happy.mp3,2.89,dc5f84a72379a52d44dc
+56,Ollie,excited,"Waddle, waddle, and then... glide!",056_Ollie_excited.mp3,3.07,e1d2e42a1303f38bd752
+57,Ollie,cheer,Ollie did it!,057_Ollie_cheer.mp3,1.32,01b665d076337b03a825
+58,Ollie,happy,Yay!,058_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+59,Ollie,excited,Wheee!,059_Ollie_excited.mp3,1.3,073afb6de4d4127fcf34
+60,Ollie,happy,"Slow and steady, everyone.",060_Ollie_happy.mp3,1.85,f53a17af2e4b9567ee6a
+61,Ollie,laugh,"Quack, quack!",061_Ollie_laugh.mp3,2.01,6cecd8666e43ca34fee8
+62,Ollie,happy,"Waddle, waddle, waddle!",062_Ollie_happy.mp3,1.48,17d0b265598707685404
+63,Mimi,surprised,Wow!,063_Mimi_surprised.mp3,0.8,c4472647add212e85a61
+64,Mimi,proud,Mimi doesn't need to practice. Mimi already skates very well.,064_Mimi_proud.mp3,4.16,7b16b265b61209546275
+65,Mimi,excited,Watch Mimi. Mimi is a star on the ice!,065_Mimi_excited.mp3,3.28,90a9088a7efe6ee64c1d
+66,Mimi,laugh,"Ha ha ha! Ollie fell down, plop!",066_Mimi_laugh.mp3,3.23,f9b2f161881fa5aeb444
+67,Mimi,proud,Sure. Mimi is the fastest.,067_Mimi_proud.mp3,2.42,bf3d6d2405c948fbc7e3
+68,Mimi,proud,Mimi wins! Mimi is the best!,068_Mimi_proud.mp3,2.71,bfaa3e218d6d3606bf1e
+69,Mimi,scared,Eek! Mimi can't balance!,069_Mimi_scared.mp3,2.15,c700fd654887c94370e0
+70,Mimi,scared,Mimi can't get up. Please help!,070_Mimi_scared.mp3,2.42,67b020ee71a6a0d426c9
+71,Mimi,surprised,Mimi is up!,071_Mimi_surprised.mp3,1.03,13d27aeebfbde4c5a0cf
+72,Mimi,happy,"Thank you, Ollie.",072_Mimi_happy.mp3,1.04,85afaff971601abce143
+73,Mimi,sorry,Mimi is sorry for laughing when Ollie fell.,073_Mimi_sorry.mp3,2.69,2b8222d799f8ac09de6a
+74,Mimi,shy,"Ollie, can you teach Mimi to walk like a penguin?",074_Mimi_shy.mp3,3.14,5f52356ad3afc6cc75bb
+75,Mimi,kind,"Push softly, then let it glide. Like this.",075_Mimi_kind.mp3,3.23,4923ffcbcb082f76b3b4
+76,Mimi,happy,Yay!,076_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+77,Mimi,excited,Wheee!,077_Mimi_excited.mp3,1.03,44ca1acfb4f6d2041fb6
+78,Mimi,happy,Ollie is the best penguin of all.,078_Mimi_happy.mp3,2.24,c866e20438650e45a74e
+79,Mimi,happy,"Waddle, waddle, waddle!",079_Mimi_happy.mp3,1.52,50290106c71e12b7630c
+80,Toby,surprised,Wow!,080_Toby_surprised.mp3,0.76,e5636c00186f8341a9ae
+81,Toby,excited,Toby wants to go first!,081_Toby_excited.mp3,1.34,511e76df8fa1b8016f2a
+82,Toby,happy,"Waddle, waddle!",082_Toby_happy.mp3,0.91,99f5bdf88e880c8aced4
+83,Toby,laugh,"Toby is a penguin now. Quack, quack!",083_Toby_laugh.mp3,2.78,d1f67166600fe24f0d85
+84,Toby,excited,Here comes Toby!,084_Toby_excited.mp3,1.14,18c17374fa0990c05a89
+85,Toby,surprised,"Uh-oh, Toby can't stop! How do you stop?",085_Toby_surprised.mp3,2.59,74265cf1b1c9b5ff6d00
+86,Toby,laugh,The snow is so soft!,086_Toby_laugh.mp3,2.37,10d750ad593f8060ca34
+87,Toby,excited,"Mimi, Toby is coming to help!",087_Toby_excited.mp3,1.85,7cdbfab2bbfdd8269019
+88,Toby,surprised,"Oh no, Toby went right past. Can't stop again!",088_Toby_surprised.mp3,3.2,7bedf1e9ad72dfc37b20
+89,Toby,happy,One... two... three...,089_Toby_happy.mp3,2.43,fae4d9305871d07a6d37
+90,Toby,cheer,"You can do it, Ollie!",090_Toby_cheer.mp3,1.22,4882f924da85de940fb8
+91,Toby,excited,Four... five!,091_Toby_excited.mp3,1.28,6ae1fe0467baa742d353
+92,Toby,curious,But Toby still can't stop.,092_Toby_curious.mp3,1.64,931b2af028be28d8d5c9
+93,Toby,happy,Yay!,093_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+94,Toby,excited,Wheee!,094_Toby_excited.mp3,0.96,e30fc3d87182705e3eef
+95,Toby,happy,"Toby can stop now, because friends are holding on.",095_Toby_happy.mp3,2.58,d5b8f9b1775301794279
+96,Toby,happy,"Waddle, waddle, waddle!",096_Toby_happy.mp3,1.29,70bbd2bf9866cfe50260
+97,Kiki,surprised,Wow!,097_Kiki_surprised.mp3,0.99,61abb4005cea7022e86a
+98,Kiki,laugh,Kiki thought it was a real penguin!,098_Kiki_laugh.mp3,2.87,bdcbe061016aa24a0ee3
+99,Kiki,happy,"Waddle, waddle!",099_Kiki_happy.mp3,1.2,41710b6e1eec4c3a4669
+100,Kiki,laugh,"Toby, that's a duck!",100_Kiki_laugh.mp3,2.47,f1f392f54b20b90d9875
+101,Kiki,surprised,"Wow, Mimi is so good!",101_Kiki_surprised.mp3,2.44,21a72e1d37f994728f7c
+102,Kiki,excited,"Mimi, want to race to the reeds over there?",102_Kiki_excited.mp3,2.44,3f35a40400883049b41a
+103,Kiki,excited,"One, two, go!",103_Kiki_excited.mp3,1.95,dbe04358affebda83908
+104,Kiki,surprised,"Kiki will go... Whoa, slippery!",104_Kiki_surprised.mp3,2.66,84685eabc54e9421a2dc
+105,Kiki,proud,Kiki got up too!,105_Kiki_proud.mp3,1.51,33f3681b375386d1936c
+106,Kiki,happy,Yay!,106_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+107,Kiki,excited,Wheee!,107_Kiki_excited.mp3,1.06,377dd84658a509ec565b
+108,Kiki,excited,"Faster, faster!",108_Kiki_excited.mp3,1.52,cb68e4446f8c2ebf3dec
+109,Kiki,laugh,"Kiki told you, that's a duck!",109_Kiki_laugh.mp3,3.01,12ff78f0e390c4bdb5a7
+110,Kiki,happy,"Waddle, waddle, waddle!",110_Kiki_happy.mp3,1.61,c81412a8bb1037368581
+111,Mr. Geo,kind,"Wait, please. A grown-up always checks the ice first.",111_MrGeo_kind.mp3,3.68,a74c9edabc46412843a0
+112,Mr. Geo,happy,"It's thick and strong. But first, let's practice how to walk.",112_MrGeo_happy.mp3,4.49,f011021344e904b54277
+113,Mr. Geo,happy,This is a wooden penguin. You hold on to it when you learn to walk on the ice.,113_MrGeo_happy.mp3,4.3,43209d47378b2a4d31a6
+114,Mr. Geo,kind,"Let's walk like a penguin. Arms out, knees soft, so we can balance.",114_MrGeo_kind.mp3,4.98,9588645291b3ec115a50
+115,Mr. Geo,happy,"Tiny steps, nice and slow. Waddle, waddle.",115_MrGeo_happy.mp3,3.82,65160aabd176778a0531
+116,Mr. Geo,kind,"Very good, Ollie. Keep your balance, nice and slow.",116_MrGeo_kind.mp3,3.82,b6daa00e8779f61b5228
+117,Mr. Geo,kind,"Your teacher is even taller than you, and the ice holds. See?",117_MrGeo_kind.mp3,4.07,becd60f2861830106356
+118,Mr. Geo,kind,"Bao Bao, you really know how to cheer on a friend.",118_MrGeo_kind.mp3,3.08,8a66a2a8bd9020abe66d
+119,Mr. Geo,kind,"Yes, you may. I'm right here, watching you.",119_MrGeo_kind.mp3,3.45,c0734456765001cec4a2
+120,Mr. Geo,kind,"Ollie is big and steady. Let's all hold hands, with Ollie in the middle.",120_MrGeo_kind.mp3,4.73,bcb1e97bb09282413b07
+121,Mr. Geo,kind,"When a friend falls, help them up and cheer them on.",121_MrGeo_kind.mp3,3.44,db41d07c13a3813b1466
+122,Mr. Geo,happy,"Waddle, waddle, waddle!",122_MrGeo_happy.mp3,1.4,fd4e27c36c8ccbffbec1
