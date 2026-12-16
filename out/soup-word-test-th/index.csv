@@ -1,0 +1,13 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ปกติ,ชิม,001_Fufu_neutral.mp3,0.64,c1953b20cc440eacda04
+2,Fufu,ปกติ,ชิม.,002_Fufu_neutral.mp3,0.6,d33e719e3bc7ae03fbb9
+3,Fufu,ใจดี,ชิม,003_Fufu_kind.mp3,0.65,cda98413b9ad333a829a
+4,Fufu,ใจดี,ชิม.,004_Fufu_kind.mp3,0.65,03af3fde9e76eea86949
+5,Fufu,ดีใจ,ชิม,005_Fufu_happy.mp3,0.63,84711ae613bf0d6f9772
+6,Fufu,ดีใจ,ชิม.,006_Fufu_happy.mp3,0.57,e91f5684c25404845b5c
+7,Fufu,ปกติ,ใส่ใจ,007_Fufu_neutral.mp3,0.94,08218ed74f8c79ec4df3
+8,Fufu,ปกติ,ใส่ใจ.,008_Fufu_neutral.mp3,0.92,8e49b62ad1cf68c9848f
+9,Fufu,ใจดี,ใส่ใจ,009_Fufu_kind.mp3,1.0,3c848555427af88ad18f
+10,Fufu,ใจดี,ใส่ใจ.,010_Fufu_kind.mp3,0.97,2afd04820156e5b61a24
+11,Fufu,ดีใจ,ใส่ใจ,011_Fufu_happy.mp3,0.93,3d7bd3942d744ee1e9f9
+12,Fufu,ดีใจ,ใส่ใจ.,012_Fufu_happy.mp3,0.98,07adbfa2fcd56ff79044
