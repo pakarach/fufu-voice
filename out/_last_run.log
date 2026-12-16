@@ -12,8 +12,8 @@ fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 hold-hands-ice-en lines 101 generated 0 errors 0
 hold-hands-ice-th lines 101 generated 0 errors 0
-hold-hands-ice-v2-en lines 122 generated 88 errors 0
-hold-hands-ice-v2-th lines 122 generated 100 errors 0
+hold-hands-ice-v2-en lines 122 generated 32 errors 0
+hold-hands-ice-v2-th lines 122 generated 0 errors 0
 kiki-santa-en lines 99 generated 0 errors 0
 kiki-santa-th lines 99 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
