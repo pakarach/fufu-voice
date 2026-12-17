@@ -12,7 +12,7 @@ Fufu
 <curious> It's golden, and it goes jingle, jingle when you shake it. It's a...?
 <neutral> Bell
 <curious> The baby is sleeping, so we walk softly on our toes. We...?
-<neutral> Tiptoe
+<happy> Tiptoe
 <curious> Your friend says sorry, and you're not angry anymore. You...?
 <neutral> Forgive
 
@@ -115,4 +115,4 @@ Santa
 <kind> My favorite present of all is seeing friends be kind to each other.
 <happy> Of course! Good things are for sharing with everyone.
 <kind> And this is for you. A golden bell.
-<happy> Merry Christmas!
+<kind> Merry Christmas!
