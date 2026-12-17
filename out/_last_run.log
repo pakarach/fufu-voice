@@ -1,5 +1,3 @@
-/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
-  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
@@ -19,8 +17,8 @@ hold-hands-ice-v2-en lines 122 generated 0 errors 0
 hold-hands-ice-v2-th lines 122 generated 0 errors 0
 kiki-santa-en lines 99 generated 0 errors 0
 kiki-santa-th lines 99 generated 0 errors 0
-kiki-santa-v2-en lines 101 generated 85 errors 0
-kiki-santa-v2-th lines 101 generated 88 errors 0
+kiki-santa-v2-en lines 101 generated 0 errors 0
+kiki-santa-v2-th lines 101 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
@@ -39,6 +37,8 @@ secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
 secret-santa-v2-th lines 109 generated 0 errors 0
+snowball-chain-en lines 110 generated 109 errors 0
+snowball-chain-th lines 110 generated 103 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
 title-cozy-en lines 1 generated 0 errors 0

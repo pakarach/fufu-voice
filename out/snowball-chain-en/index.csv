@@ -1,0 +1,111 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Snowball Chain!,001_Fufu_excited.mp3,1.69,b24c8b4f9ce5d1903b24
+2,Fufu,excited,"Wow, there's snow everywhere! Let's go play!",002_Fufu_excited.mp3,3.38,dbf357883c277f7a2ea0
+3,Fufu,curious,"Hey, where did Kiki go?",003_Fufu_curious.mp3,1.71,b498682cc393f4f607f5
+4,Fufu,surprised,"Whoa, what was that sound?",004_Fufu_surprised.mp3,1.79,f87b757e7185f705221d
+5,Fufu,curious,Who did that? I don't see anybody.,005_Fufu_curious.mp3,2.05,f78d0a1dd2bd930a6c68
+6,Fufu,excited,"Toby, wait for us!",006_Fufu_excited.mp3,1.65,03f85841cefb1060c6e6
+7,Fufu,kind,"Wait, everybody. Take a deep breath in, and let it out.",007_Fufu_kind.mp3,3.92,b6fef5dc26865e0f3529
+8,Fufu,curious,Why did the oranges spill?,008_Fufu_curious.mp3,1.63,19cc726c64ae3f241ac2
+9,Fufu,curious,And why was Toby running?,009_Fufu_curious.mp3,1.63,ba48910fd89b32e1dd28
+10,Fufu,curious,And why did the carrot fall off?,010_Fufu_curious.mp3,1.9,47e3e5a2d09883e8ea02
+11,Fufu,excited,Then let's find out. Detective Fufu is ready!,011_Fufu_excited.mp3,3.25,990f3425e7cbe232d590
+12,Fufu,curious,And what's that long line in the snow?,012_Fufu_curious.mp3,2.14,8b905e5dc8f026056839
+13,Fufu,excited,A trail!,013_Fufu_excited.mp3,1.0,9875ba55b47c72a85ff8
+14,Fufu,excited,Let's follow the trail.,014_Fufu_excited.mp3,1.39,00d2f8606a3c6264ae7f
+15,Fufu,surprised,The flower is moving!,015_Fufu_surprised.mp3,1.65,a85c591936c50dc02f95
+16,Fufu,happy,He looks even better than before.,016_Fufu_happy.mp3,2.12,16941d5820881fad5637
+17,Fufu,excited,Being kind can make a chain too!,017_Fufu_excited.mp3,2.14,04ad780e76f9b849504e
+18,Fufu,cheer,Yay! The snowman is back!,018_Fufu_cheer.mp3,2.13,b0f97d22b14cfc7f4e52
+19,Fufu,happy,See you next time!,019_Fufu_happy.mp3,1.06,92ec521fdc7fab26ad65
+20,Fufu,excited,Today I learned about a snowball chain and being brave enough to be honest!,020_Fufu_excited.mp3,4.04,bd095a67fae6d642d40a
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,A long line in the snow shows that something went by. It's called a...?,022_Fufu_curious.mp3,4.21,a22e008a0c99313be672
+23,Fufu,neutral,Trail,023_Fufu_neutral.mp3,0.64,7d7eef9a5b64b250bce4
+24,Fufu,curious,"A round snowball slips on a hill and goes round and round, all the way down. What does it do...?",024_Fufu_curious.mp3,5.97,cb50d0a0e96b79cbe780
+25,Fufu,neutral,Roll,025_Fufu_neutral.mp3,0.65,c920fc2209660f64df2e
+26,Fufu,curious,"If you break a friend's toy by accident, you don't have to hide. You can...?",026_Fufu_curious.mp3,4.17,e9d3046affc065aefd77
+27,Fufu,neutral,Tell the truth,027_Fufu_neutral.mp3,0.78,cfd4993fb3f916ce8ecb
+28,Mimi,proud,"Look, my snowman is all done.",028_Mimi_proud.mp3,2.56,aba5669e04aed587d011
+29,Mimi,kind,"Sure, but be gentle, or it might fall off.",029_Mimi_kind.mp3,2.89,954649e6ea8af91c1e6b
+30,Mimi,sad,My snowman's nose is gone.,030_Mimi_sad.mp3,2.23,15d2777c44ce6ff0e82d
+31,Mimi,happy,That's the snowman's nose. Can I have it back?,031_Mimi_happy.mp3,2.99,7c4e5d0ac0719ba05437
+32,Mimi,angry,"Toby, I'm not playing. Give me the nose back.",032_Mimi_angry.mp3,3.2,3c04b3abb38eb3a95654
+33,Mimi,angry,"Toby, give me back my snowman's nose.",033_Mimi_angry.mp3,2.81,b18cb866847345321a57
+34,Mimi,sad,But my snowman's nose fell off.,034_Mimi_sad.mp3,2.42,859b2a8a0073b54f846b
+35,Mimi,curious,Hmm. I don't know.,035_Mimi_curious.mp3,1.47,953476faff4ba38e33fb
+36,Mimi,curious,This trail is so wide. It's not footprints.,036_Mimi_curious.mp3,3.57,d3de38b0a201bf908927
+37,Mimi,curious,"Kiki, why are you hiding?",037_Mimi_curious.mp3,1.87,eae42aa18f413283e9cb
+38,Mimi,kind,I'm not mad. Thank you for telling the truth.,038_Mimi_kind.mp3,2.83,cfb1acbd7b0a2ba44421
+39,Mimi,happy,"Thanks, Toby. Now he has his nose again.",039_Mimi_happy.mp3,2.81,f5672cd8564c70bf6d40
+40,Mimi,kind,"And this one's for you, Kiki.",040_Mimi_kind.mp3,1.73,51d828504ea884b773cc
+41,Mimi,cheer,Yay! The snowman is back!,041_Mimi_cheer.mp3,2.23,d22ac8bac170d93889ee
+42,Mimi,happy,See you next time!,042_Mimi_happy.mp3,1.06,a324008cd8debb197706
+43,Toby,happy,What a long carrot nose! Can I touch it?,043_Toby_happy.mp3,2.29,2a2ae3635463e91e3f62
+44,Toby,happy,Boop. It's on nice and tight.,044_Toby_happy.mp3,1.51,3aea3b949aa4cf47011f
+45,Toby,excited,Look at that cloud! It looks like a bone!,045_Toby_excited.mp3,2.31,552876f141b28fe68dc8
+46,Toby,surprised,"Hey, there's a carrot by my foot.",046_Toby_surprised.mp3,1.73,96d96b385fa57ed4d772
+47,Toby,excited,You want it? Then let's play tag!,047_Toby_excited.mp3,1.84,9d1b1407445b2b4eb6b0
+48,Toby,laugh,You can't catch me!,048_Toby_laugh.mp3,1.76,4dadcf9b35224ddd248b
+49,Toby,sad,I didn't mean to. I didn't see the basket.,049_Toby_sad.mp3,2.89,2cb7f7e0ccd350fce987
+50,Toby,sad,I thought you wanted to play.,050_Toby_sad.mp3,1.59,0edd72009157031913d6
+51,Toby,sad,But Mimi was chasing me.,051_Toby_sad.mp3,1.72,13695f729c0bda91f6b1
+52,Toby,neutral,"Because I had the carrot, and Mimi was chasing me.",052_Toby_neutral.mp3,2.45,5869b2c7b2aa2ca34817
+53,Toby,surprised,"Look, there's broken snow next to the snowman.",053_Toby_surprised.mp3,2.63,80ea5154b7e6ec803b1a
+54,Toby,curious,Huh? There's a yellow flower behind the snow pile.,054_Toby_curious.mp3,2.65,2309a4382063ecd7dbc4
+55,Toby,sorry,"I'm sorry too, Mimi. Next time, I'll listen first.",055_Toby_sorry.mp3,3.16,52cbdc7aa438ea8995a9
+56,Toby,happy,Here's the carrot nose. You can have it back.,056_Toby_happy.mp3,1.93,ae4631f94a107a2cec2c
+57,Toby,cheer,Yay! The snowman is back!,057_Toby_cheer.mp3,1.8,d6daadcb3baeb636d13f
+58,Toby,happy,See you next time!,058_Toby_happy.mp3,0.91,e491d7225b25a802e93c
+59,Kiki,whisper,"I'm up on the hill, making a surprise snowball for my friends.",059_Kiki_whisper.mp3,4.2,5f085086d2d8af9b91cb
+60,Kiki,happy,"Pat, pat, pat. Just a little rounder.",060_Kiki_happy.mp3,2.79,8f241ad9c4583e37b297
+61,Kiki,proud,All done. It's huge!,061_Kiki_proud.mp3,2.23,96a3047973498eeb0d60
+62,Kiki,surprised,Oops! It slipped out of my hands!,062_Kiki_surprised.mp3,2.24,0a06527de4c0fa09fce7
+63,Kiki,scared,Don't roll that way! There's a snowman down there!,063_Kiki_scared.mp3,3.02,0f06be8c716af5e187b6
+64,Kiki,scared,Oh no. My snowball hit Mimi's snowman.,064_Kiki_scared.mp3,3.48,37d0530c443c892d86ca
+65,Kiki,sad,"I want to go tell them, but what if they get mad?",065_Kiki_sad.mp3,3.3,517fd925a5225716961d
+66,Kiki,whisper,Maybe I'll just hide here for now.,066_Kiki_whisper.mp3,2.14,4478ffcc0cde274744bb
+67,Kiki,scared,They're coming this way. What do I do?,067_Kiki_scared.mp3,2.65,a806820268d224afc416
+68,Kiki,shy,It's me. I'm right here.,068_Kiki_shy.mp3,1.9,7de37169149b6a40bc29
+69,Kiki,sad,"Well, I...",069_Kiki_sad.mp3,1.36,bf2e98f5f7e58b2218d4
+70,Kiki,sorry,My snowball slipped. It rolled down and hit Mimi's snowman.,070_Kiki_sorry.mp3,4.42,92683a9367f1567fe4c2
+71,Kiki,sad,"I was scared you'd be mad, so I hid.",071_Kiki_sad.mp3,2.7,3b96868df600e10dd1f6
+72,Kiki,sorry,"I'm sorry, Mimi.",072_Kiki_sorry.mp3,1.43,02a3b15794d121360e88
+73,Kiki,happy,I feel so much better now that I told you.,073_Kiki_happy.mp3,2.65,7d35be3f04cfd1ae7b37
+74,Kiki,excited,I'll help fix the snowman!,074_Kiki_excited.mp3,1.8,cba80a723bffbdd90a58
+75,Kiki,happy,And I made little snowballs for his buttons.,075_Kiki_happy.mp3,2.59,f3e7afbd9290288780fd
+76,Kiki,proud,"I'm holding on tight, so they won't roll away this time.",076_Kiki_proud.mp3,3.39,34e8918cf3351995c349
+77,Kiki,shy,Thank you. That makes me so happy.,077_Kiki_shy.mp3,2.84,6964da0ed9e31cf04f8b
+78,Kiki,happy,"Tell the truth right away, and help fix it.",078_Kiki_happy.mp3,2.83,420a5e61ac4af8ec3c4e
+79,Kiki,cheer,Yay! The snowman is back!,079_Kiki_cheer.mp3,2.12,24b53d5ebc7ee4c2445a
+80,Kiki,happy,See you next time!,080_Kiki_happy.mp3,1.25,1c8bf5dd3a0d7ae12d61
+81,Bao Bao,happy,I brought sweet oranges to share with everyone.,081_BaoBao_happy.mp3,3.09,ede0b6c933b13dcaf122
+82,Bao Bao,proud,"One, two, three, four, five, six, seven. One for each of us.",082_BaoBao_proud.mp3,6.9,02873a615fc3c2a5ac40
+83,Bao Bao,surprised,My oranges!,083_BaoBao_surprised.mp3,1.4,328c4d38f300d700b132
+84,Bao Bao,angry,"Ollie, don't take my orange.",084_BaoBao_angry.mp3,2.4,680a480a5e06115a03b9
+85,Bao Bao,sad,"You ran into the basket, and my oranges spilled.",085_BaoBao_sad.mp3,3.94,89c664ffadbacde2eef3
+86,Bao Bao,neutral,Because Toby ran into the basket.,086_BaoBao_neutral.mp3,2.33,1931d890c4a35c54a9a3
+87,Bao Bao,excited,From way up on that hill!,087_BaoBao_excited.mp3,1.92,0a967a78a6dfca47dfcb
+88,Bao Bao,sorry,"And I'm sorry I yelled at you, Ollie.",088_BaoBao_sorry.mp3,2.36,c66904733032ce4b3bd2
+89,Bao Bao,happy,Let's have some oranges. Pass them down the line.,089_BaoBao_happy.mp3,2.96,0fdb54ce20e3f9a3a468
+90,Bao Bao,cheer,Yay! The snowman is back!,090_BaoBao_cheer.mp3,2.6,0e27f9246ecafc160864
+91,Bao Bao,happy,See you next time!,091_BaoBao_happy.mp3,1.19,ef5c9cc82d814f4211a5
+92,Ollie,happy,I put the blanket down.,092_Ollie_happy.mp3,1.42,3c7e81e8c73675bb86cf
+93,Ollie,scared,"Toby, watch out for the basket!",093_Ollie_scared.mp3,2.2,c1fe24613905f5a1b74f
+94,Ollie,surprised,The oranges are rolling everywhere.,094_Ollie_surprised.mp3,2.28,f09f1d77d6fd93c46fef
+95,Ollie,kind,This one rolled over to me. I'll pick it up.,095_Ollie_kind.mp3,2.73,6f85f8ca10b62890525d
+96,Ollie,sad,I'm not taking it. I was only helping.,096_Ollie_sad.mp3,3.25,dbd5e9931f2557aff6cf
+97,Ollie,proud,All seven are back. Let's go.,097_Ollie_proud.mp3,2.55,11865731e3bfe498e510
+98,Ollie,curious,I think something round rolled down here.,098_Ollie_curious.mp3,2.36,8882a6acc629ad9f9359
+99,Ollie,kind,"That's okay, Bao Bao.",099_Ollie_kind.mp3,1.43,ced9588c8996b2660336
+100,Ollie,kind,"This one's for you, Mimi.",100_Ollie_kind.mp3,1.49,16cf9dee0c1066fdb0af
+101,Ollie,cheer,Yay! The snowman is back!,101_Ollie_cheer.mp3,2.51,629176f085a7f1249461
+102,Ollie,happy,See you next time!,102_Ollie_happy.mp3,1.12,940e41aad42be1d1b6f6
+103,Mr. Geo,kind,How kind of you. Let's call your friends over.,103_MrGeo_kind.mp3,2.84,b7e84c32e17817e9d7f1
+104,Mr. Geo,kind,"Good idea, Fufu. Now that we're calm, let's think together.",104_MrGeo_kind.mp3,4.16,fa6fdf45fbf53877d64d
+105,Mr. Geo,kind,"One little thing led to another, just like a chain. Let's go back, one step at a time.",105_MrGeo_kind.mp3,5.76,af978e0ebd711a2a6348
+106,Mr. Geo,kind,Let's put the oranges back first. Then we'll go.,106_MrGeo_kind.mp3,2.83,5afb533ab44988c84e4a
+107,Mr. Geo,curious,So where does the trail come from?,107_MrGeo_curious.mp3,1.8,5d7ae90605cc783a4692
+108,Mr. Geo,kind,"Take your time, Kiki. We're all listening.",108_MrGeo_kind.mp3,2.64,a78604c7955057f6d5ce
+109,Mr. Geo,kind,"You were brave to tell the truth, Kiki.",109_MrGeo_kind.mp3,2.21,4f7b9e51a7ea46857742
+110,Mr. Geo,kind,"That's right. So if you bump into a friend's things by accident, what should you do?",110_MrGeo_kind.mp3,4.9,af313e1038fba0da2426
