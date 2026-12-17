@@ -12,7 +12,7 @@ no,character,emotion,text,file,seconds,hash
 11,Fufu,curious,"It's golden, and it goes jingle, jingle when you shake it. It's a...?",011_Fufu_curious.mp3,4.11,984acb4d116612ff129d
 12,Fufu,neutral,Bell,012_Fufu_neutral.mp3,0.65,1b7fd7090bd718de66a3
 13,Fufu,curious,"The baby is sleeping, so we walk softly on our toes. We...?",013_Fufu_curious.mp3,4.29,5f641d87ac4b33bb68fe
-14,Fufu,neutral,Tiptoe,014_Fufu_neutral.mp3,0.79,33a9d1385d2c3882de68
+14,Fufu,happy,Tiptoe,014_Fufu_happy.mp3,0.86,f268d57fbb7b5ad57d81
 15,Fufu,curious,"Your friend says sorry, and you're not angry anymore. You...?",015_Fufu_curious.mp3,3.73,d5e330debef0e6e92cf2
 16,Fufu,neutral,Forgive,016_Fufu_neutral.mp3,0.77,7df72bfebe5f33a16bd8
 17,Mimi,curious,"Will Santa come to see us, Mr. Geo?",017_Mimi_curious.mp3,2.22,946bf3ddf01ec6b2e842
@@ -99,4 +99,4 @@ no,character,emotion,text,file,seconds,hash
 98,Santa,kind,My favorite present of all is seeing friends be kind to each other.,098_Santa_kind.mp3,3.7,35f1e75ac5283e20b29f
 99,Santa,happy,Of course! Good things are for sharing with everyone.,099_Santa_happy.mp3,3.43,91695bb826fe85168cc0
 100,Santa,kind,And this is for you. A golden bell.,100_Santa_kind.mp3,3.27,5530973d523fdff8adb3
-101,Santa,happy,Merry Christmas!,101_Santa_happy.mp3,1.47,e144acb23c856c7a733b
+101,Santa,kind,Merry Christmas!,101_Santa_kind.mp3,1.29,18b252f35b745792111e

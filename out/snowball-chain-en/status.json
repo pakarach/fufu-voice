@@ -1,8 +1,8 @@
 {
  "project": "snowball-chain-en",
  "lines": 110,
- "generated": 109,
- "cached": 1,
+ "generated": 0,
+ "cached": 110,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
