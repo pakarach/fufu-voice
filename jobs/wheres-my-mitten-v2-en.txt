@@ -1,0 +1,121 @@
+Fufu
+<excited> Where's My Mitten?
+<happy> Yay, let's go!
+<excited> Toby, let's make snow angels!
+<laugh> Flap, flap, flap!
+<curious> It was right here a moment ago.
+<excited> Let's follow it!
+<excited> Clue number one!
+<excited> Clue number two!
+<curious> Tiny feet and a blue feather. Friends, who could it be?
+<excited> It's up in a nest!
+<excited> I have an idea. Let's make them a birdhouse!
+<happy> I am painting it yellow, like Kiki's flower.
+<happy> The mommy bird is moving her babies in.
+<cheer> Welcome to your new home!
+<happy> See you soon. Bye bye!
+<excited> Today I learned about a missing mitten, and asking a friend first!
+<happy> Let's open Fufu's sticker book!
+<curious> Tiny footprints and a blue feather. They help us find out what happened. Each one is a...?
+<neutral> Clue
+<curious> A little home up in a tree, where baby birds sleep. It is a...?
+<neutral> Nest
+<curious> Toby has mittens, but a friend is colder, so he lets them use one. That is called...?
+<neutral> Share
+
+Mommy Toby
+<kind> Here are your new mittens, Toby. Purple, just like your shirt.
+<happy> Toby, time to go home.
+<curious> Oh? Where is your other mitten?
+<kind> Not at all. I'm proud of you for telling me the truth.
+<happy> Thank you, Kiki. I can knit new mittens with this.
+
+Toby
+<excited> They have paw prints! Thank you, Mommy!
+<proud> Look, everyone! My new mittens.
+<happy> Yay, let's go!
+<excited> I want to catch a snowflake with my bare hand!
+<happy> Wait right here, mitten.
+<laugh> Flap, flap, flap!
+<surprised> Huh? My mitten is gone!
+<sad> Mommy just gave it to me this morning.
+<surprised> Look, there is a purple line in the snow.
+<angry> Kiki, did you take my mitten?
+<sorry> No, I didn't.
+<curious> Kiki's feet are much bigger than that.
+<sad> So it wasn't Kiki...
+<curious> Where? Where is it?
+<sorry> Kiki, I am sorry.
+<sorry> I blamed you, and I didn't even ask you nicely.
+<happy> I promise. Woof!
+<kind> No. I want to share it with the baby birds.
+<cheer> Welcome to your new home!
+<shy> Mommy... I shared it with the baby birds.
+<sad> Are you angry with me?
+<excited> Look! This time they have a string!
+<laugh> And the mommy bird can't take them. Woof!
+<happy> See you soon. Bye bye!
+
+Mimi
+<happy> They are so pretty.
+<happy> Yay, let's go!
+<laugh> You can't eat that, Bao Bao!
+<curious> What's a clue?
+<excited> It's a bird!
+<kind> They are so sweet.
+<scared> Oh, here comes the cold wind.
+<laugh> Bao Bao, there's a seed on your cheek!
+<cheer> Welcome to your new home!
+<laugh> You can't lose them now.
+<happy> See you soon. Bye bye!
+
+Bao Bao
+<happy> They look as soft as bread.
+<happy> Yay, let's go!
+<excited> I made a snow bun. Yum!
+<curious> But it is the same purple.
+<surprised> There is a blue feather here too.
+<sad> But the wind blows right into the nest.
+<happy> I have seeds for the birds to eat.
+<shy> And no, I didn't taste any.
+<cheer> Welcome to your new home!
+<happy> See you soon. Bye bye!
+
+Kiki
+<happy> I have something purple too. My ball of yarn!
+<happy> Yay, let's go!
+<happy> I am making a purple snowflake for my mommy.
+<surprised> What? No, I didn't!
+<sad> This is my yarn. It's not a mitten.
+<sad> Why didn't you just ask me nicely?
+<sad> Nobody believes me.
+<curious> Hm? Who's that?
+<surprised> That's Toby's mitten!
+<sad> Should I tell him? He was cross with me.
+<excited> Everyone, come quick! I found it!
+<kind> The nest is only twigs. The babies must be so cold.
+<kind> It's okay. Next time, ask me first.
+<happy> I am painting the roof purple.
+<cheer> Welcome to your new home!
+<happy> Toby, I'll share my yarn with you.
+<happy> See you soon. Bye bye!
+
+Mr. Geo
+<happy> Are you ready? Today we are going to the snowy forest.
+<kind> Toby, did you see Kiki take it?
+<kind> If we didn't see it, let's not blame a friend.
+<curious> Let's be detectives and look for a clue.
+<happy> A little thing that tells us what happened.
+<whisper> Shh... the mommy bird took it to keep her babies warm.
+<kind> You share with someone who is colder than you. That is very kind, Toby.
+<happy> I'll hang it up. A long neck is handy, isn't it?
+<kind> Ask first, and then find the answer together.
+
+Ollie
+<happy> Yay, let's go!
+<shy> I see footprints... teeny tiny ones.
+<surprised> There are baby birds in the nest. Two of them!
+<curious> Toby, do you want your mitten back?
+<proud> I'll carry it. I'm strong.
+<cheer> Welcome to your new home!
+<happy> See you soon. Bye bye!
