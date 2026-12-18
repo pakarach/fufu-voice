@@ -78,23 +78,23 @@ no,character,emotion,text,file,seconds,hash
 77,Mimi,excited,Wheee!,077_Mimi_excited.mp3,1.03,44ca1acfb4f6d2041fb6
 78,Mimi,happy,Ollie is the best penguin of all.,078_Mimi_happy.mp3,2.24,c866e20438650e45a74e
 79,Mimi,happy,"Waddle, waddle, waddle!",079_Mimi_happy.mp3,1.52,50290106c71e12b7630c
-80,Toby,surprised,Wow!,080_Toby_surprised.mp3,0.76,e5636c00186f8341a9ae
-81,Toby,excited,I want to go first!,081_Toby_excited.mp3,1.07,d00fbb9304ab06129b84
-82,Toby,happy,"Waddle, waddle!",082_Toby_happy.mp3,0.91,99f5bdf88e880c8aced4
-83,Toby,laugh,"I'm a penguin now. Quack, quack!",083_Toby_laugh.mp3,2.29,f61af11749e276ed8e4f
-84,Toby,excited,Here comes Toby!,084_Toby_excited.mp3,1.14,18c17374fa0990c05a89
-85,Toby,surprised,"Uh-oh, I can't stop! How do you stop?",085_Toby_surprised.mp3,2.45,7eb40ff6a00027ffa781
-86,Toby,laugh,The snow is so soft!,086_Toby_laugh.mp3,2.37,10d750ad593f8060ca34
-87,Toby,excited,"Mimi, I'm coming to help!",087_Toby_excited.mp3,1.29,ac29238b1d1b3d3a255d
-88,Toby,surprised,"Oh no, I went right past! I can't stop again!",088_Toby_surprised.mp3,2.92,74aea7c15d1b9a34c361
-89,Toby,happy,One... two... three...,089_Toby_happy.mp3,2.43,fae4d9305871d07a6d37
-90,Toby,cheer,"You can do it, Ollie!",090_Toby_cheer.mp3,1.22,4882f924da85de940fb8
-91,Toby,excited,Four... five!,091_Toby_excited.mp3,1.28,6ae1fe0467baa742d353
-92,Toby,curious,But I still can't stop.,092_Toby_curious.mp3,1.33,cb196184b7fcfd800745
-93,Toby,happy,Yay!,093_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
-94,Toby,excited,Wheee!,094_Toby_excited.mp3,0.96,e30fc3d87182705e3eef
-95,Toby,happy,"I can stop now, because my friends are holding on.",095_Toby_happy.mp3,2.48,7182c1c6486bb974b985
-96,Toby,happy,"Waddle, waddle, waddle!",096_Toby_happy.mp3,1.29,70bbd2bf9866cfe50260
+80,TobyTest,surprised,Wow!,080_TobyTest_surprised.mp3,0.9,f4c73a0aea42b9eaa2f4
+81,TobyTest,excited,I want to go first!,081_TobyTest_excited.mp3,1.12,5c4a62b6bec8f8478cae
+82,TobyTest,happy,"Waddle, waddle!",082_TobyTest_happy.mp3,0.93,f3f8253b7e9bab4cb8b5
+83,TobyTest,laugh,"I'm a penguin now. Quack, quack!",083_TobyTest_laugh.mp3,2.47,fac3e7cd601b29ce6f17
+84,TobyTest,excited,Here comes Toby!,084_TobyTest_excited.mp3,1.14,6de47f72ed1642cfbea1
+85,TobyTest,surprised,"Uh-oh, I can't stop! How do you stop?",085_TobyTest_surprised.mp3,2.66,a87c379c2c3c70501dae
+86,TobyTest,laugh,The snow is so soft!,086_TobyTest_laugh.mp3,2.37,7c8d5c1135bc5f567c26
+87,TobyTest,excited,"Mimi, I'm coming to help!",087_TobyTest_excited.mp3,1.46,d8cb99690c45955f1acf
+88,TobyTest,surprised,"Oh no, I went right past! I can't stop again!",088_TobyTest_surprised.mp3,3.32,7462ea5ec78fb36df087
+89,TobyTest,happy,One... two... three...,089_TobyTest_happy.mp3,2.5,3cd887c16afb24b578c6
+90,TobyTest,cheer,"You can do it, Ollie!",090_TobyTest_cheer.mp3,1.39,cd418d90428a0b6adc50
+91,TobyTest,excited,Four... five!,091_TobyTest_excited.mp3,1.46,b3fe617ef7d09aca7386
+92,TobyTest,curious,But I still can't stop.,092_TobyTest_curious.mp3,1.3,2282e04e49642dcdbdc6
+93,TobyTest,happy,Yay!,093_TobyTest_happy.mp3,0.82,67c057ae41362a148afc
+94,TobyTest,excited,Wheee!,094_TobyTest_excited.mp3,1.0,16ae4200994ebe1e9158
+95,TobyTest,happy,"I can stop now, because my friends are holding on.",095_TobyTest_happy.mp3,2.44,49024bf74317c697c365
+96,TobyTest,happy,"Waddle, waddle, waddle!",096_TobyTest_happy.mp3,1.34,b56684564e0371c7b34d
 97,Kiki,surprised,Wow!,097_Kiki_surprised.mp3,0.99,61abb4005cea7022e86a
 98,Kiki,laugh,I thought it was a real penguin!,098_Kiki_laugh.mp3,2.66,678cfea40d3442b32076
 99,Kiki,happy,"Waddle, waddle!",099_Kiki_happy.mp3,1.2,41710b6e1eec4c3a4669

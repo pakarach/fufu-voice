@@ -51,18 +51,18 @@ no,character,emotion,text,file,seconds,hash
 50,Kiki,เชียร์,เย้ สนุกจังเลย!,050_Kiki_cheer.mp3,1.93,1ffd52b6096434530dc2
 51,Kiki,หัวเราะ,กิกิรู้แล้ว เสียงแอบพักอยู่ในผ้าพันคออุ่นๆ ไง,051_Kiki_laugh.mp3,4.67,bf44409f39341a06beb2
 52,Kiki,เชียร์,เย้ บ๊ายบาย!,052_Kiki_cheer.mp3,1.54,2fe747ad3595ba5f009d
-53,Toby,ตกใจ,บรื๋อ… ลมหนาวมาแล้ว,053_Toby_surprised.mp3,1.93,5e85e0810c649cba9a65
-54,Toby,ตื่นเต้น,เอาเลย! โฮ่งงง,054_Toby_excited.mp3,1.35,4f892e20c95d34ca7838
-55,Toby,ดีใจ,ไปกันเลย!,055_Toby_happy.mp3,0.76,b4f9ee1c8ebaefb95791
-56,Toby,สงสัย,หือ? โทบี้ไม่ได้ยินเลย,056_Toby_curious.mp3,1.61,c324c0816d8719c470c8
-57,Toby,ตื่นเต้น,ไม่ต้องห่วง นักสืบโทบี้จะดมหาเสียงเอง,057_Toby_excited.mp3,2.69,bc6440925baaa18e315f
-58,Toby,ดีใจ,ฟุดฟิด… ฟุดฟิด…,058_Toby_happy.mp3,1.19,6565870c41147b602389
-59,Toby,สงสัย,ใต้พรมก็ไม่มี…,059_Toby_curious.mp3,1.14,acc384f52f12241acaff
-60,Toby,สงสัย,เปิดหนังสือ… อยากเล่านิทาน!,060_Toby_curious.mp3,2.15,dd70c0b065963ea8ec52
-61,Toby,ตื่นเต้น,วันหนึ่ง ลมหนาวพัดมา ฟิ้ววว,061_Toby_excited.mp3,2.67,7057911ddd8e5663799f
-62,Toby,เชียร์,เย้ สนุกจังเลย!,062_Toby_cheer.mp3,1.52,417a3d6aa0567df66a63
-63,Toby,สงสัย,ว่าแต่… เสียงของมีมี่ ยังหาไม่เจอเลยนะ,063_Toby_curious.mp3,2.74,2b6a5cb514b5b116edd0
-64,Toby,เชียร์,เย้ บ๊ายบาย!,064_Toby_cheer.mp3,1.11,109e264094cfba2aec03
+53,Toby,ตกใจ,บรื๋อ… ลมหนาวมาแล้ว,053_Toby_surprised.mp3,2.4,48de1eae316a376df654
+54,Toby,ตื่นเต้น,เอาเลย! โฮ่งงง,054_Toby_excited.mp3,1.29,70a72ea6cda4726a0a6f
+55,Toby,ดีใจ,ไปกันเลย!,055_Toby_happy.mp3,0.79,80fd25e4ed7e291d50dd
+56,Toby,สงสัย,หือ? โทบี้ไม่ได้ยินเลย,056_Toby_curious.mp3,1.7,ba51af6bec09f218901a
+57,Toby,ตื่นเต้น,ไม่ต้องห่วง นักสืบโทบี้จะดมหาเสียงเอง,057_Toby_excited.mp3,2.87,ed993851224b4fc6bdf7
+58,Toby,ดีใจ,ฟุดฟิด… ฟุดฟิด…,058_Toby_happy.mp3,1.21,5ed013ae899bd97c4924
+59,Toby,สงสัย,ใต้พรมก็ไม่มี…,059_Toby_curious.mp3,1.21,f4bd0595b329cb513305
+60,Toby,สงสัย,เปิดหนังสือ… อยากเล่านิทาน!,060_Toby_curious.mp3,2.21,50415bd85483b1c5245d
+61,Toby,ตื่นเต้น,วันหนึ่ง ลมหนาวพัดมา ฟิ้ววว,061_Toby_excited.mp3,2.65,a97548d6d5263bf8103d
+62,Toby,เชียร์,เย้ สนุกจังเลย!,062_Toby_cheer.mp3,1.57,919b8692e5f222cf1ac4
+63,Toby,สงสัย,ว่าแต่… เสียงของมีมี่ ยังหาไม่เจอเลยนะ,063_Toby_curious.mp3,2.86,993a94d2e6303cb65750
+64,Toby,เชียร์,เย้ บ๊ายบาย!,064_Toby_cheer.mp3,1.19,d66b13cdedd3679b33e6
 65,Bao Bao,ใจดี,แต่ลมแรงนะ…,065_BaoBao_kind.mp3,1.35,b0c14132cb9307ae4c42
 66,Bao Bao,ดีใจ,ไปกันเลย!,066_BaoBao_happy.mp3,1.01,411aed82e2bf2f588bcf
 67,Bao Bao,ตื่นเต้น,เปาเปาไปเอาน้ำอุ่นมาให้นะ,067_BaoBao_excited.mp3,1.91,9802ce2b5be8c40a27d9

@@ -78,23 +78,23 @@ no,character,emotion,text,file,seconds,hash
 77,Mimi,ตื่นเต้น,วู้ฮู้!,077_Mimi_excited.mp3,0.87,c5215ef178d41a8b4c69
 78,Mimi,ดีใจ,ออลลี่เป็นเพนกวินที่เก่งที่สุดเลย,078_Mimi_happy.mp3,2.33,2874b83a5ef57dab04e1
 79,Mimi,ดีใจ,เตาะแตะ เตาะแตะ เตาะแตะ,079_Mimi_happy.mp3,1.75,cd71d617f84c5fdbd842
-80,Toby,ตกใจ,ว้าว!,080_Toby_surprised.mp3,0.83,291e17a6d935907a784a
-81,Toby,ตื่นเต้น,โทบี้ขอลงไปก่อนนะ,081_Toby_excited.mp3,1.21,f6a65cd25081c1a7b46e
-82,Toby,ดีใจ,เตาะแตะ เตาะแตะ!,082_Toby_happy.mp3,1.1,7f31bb8d78890e5a4144
-83,Toby,หัวเราะ,โทบี้เป็นเพนกวินแล้ว ก๊าบ ก๊าบ!,083_Toby_laugh.mp3,2.59,2f187368b104e404c6fc
-84,Toby,ตื่นเต้น,โทบี้มาแล้ว!,084_Toby_excited.mp3,1.11,cb65d9750b46b757f87e
-85,Toby,ตกใจ,เอ๊ะ หยุดไม่ได้ หยุดยังไงเนี่ย,085_Toby_surprised.mp3,2.01,d47b856199b4239b5bb5
-86,Toby,หัวเราะ,หิมะนุ่มจังเลย,086_Toby_laugh.mp3,1.88,cf05a7d75a474d4f85c0
-87,Toby,ตื่นเต้น,มีมี่ โทบี้ไปช่วยเอง,087_Toby_excited.mp3,1.5,7493c058ab75b9fb0eb0
-88,Toby,ตกใจ,โอ๊ะ เลยไปแล้ว หยุดไม่ได้อีกแล้ว!,088_Toby_surprised.mp3,2.09,03ef509fbe219716413b
-89,Toby,ดีใจ,หนึ่ง... สอง... สาม...,089_Toby_happy.mp3,2.4,1dd28119d9907cc4427c
-90,Toby,เชียร์,ออลลี่ สู้ๆ!,090_Toby_cheer.mp3,1.2,2304371dc302a34679b2
-91,Toby,ตื่นเต้น,สี่... ห้า!,091_Toby_excited.mp3,1.28,be2d554824d800625e2e
-92,Toby,สงสัย,แต่โทบี้ยังหยุดไม่เป็นเลย,092_Toby_curious.mp3,1.58,486ac681bf824188d7d6
-93,Toby,ดีใจ,เย้!,093_Toby_happy.mp3,0.83,463bffc9b651db495a88
-94,Toby,ตื่นเต้น,วู้ฮู้!,094_Toby_excited.mp3,0.82,83a758864670efbec668
-95,Toby,ดีใจ,โทบี้หยุดได้แล้ว เพราะมีเพื่อนจับมือไว้,095_Toby_happy.mp3,2.38,d2f23928f9aff6305e6e
-96,Toby,ดีใจ,เตาะแตะ เตาะแตะ เตาะแตะ,096_Toby_happy.mp3,1.52,0627703bbc95eb6ba506
+80,Toby,ตกใจ,ว้าว!,080_Toby_surprised.mp3,0.8,60ec21bad04a08bbdad3
+81,Toby,ตื่นเต้น,โทบี้ขอลงไปก่อนนะ,081_Toby_excited.mp3,1.23,18f85f20477b470de4ee
+82,Toby,ดีใจ,เตาะแตะ เตาะแตะ!,082_Toby_happy.mp3,1.12,51c4bdf2f56a0ca0fc5a
+83,Toby,หัวเราะ,โทบี้เป็นเพนกวินแล้ว ก๊าบ ก๊าบ!,083_Toby_laugh.mp3,2.64,dd264f8ebc82d79e6c26
+84,Toby,ตื่นเต้น,โทบี้มาแล้ว!,084_Toby_excited.mp3,1.18,07481bf407fa987db882
+85,Toby,ตกใจ,เอ๊ะ หยุดไม่ได้ หยุดยังไงเนี่ย,085_Toby_surprised.mp3,2.16,38eb3cba399a9218353f
+86,Toby,หัวเราะ,หิมะนุ่มจังเลย,086_Toby_laugh.mp3,1.99,7bb37a89f5c4b9ddb6b8
+87,Toby,ตื่นเต้น,มีมี่ โทบี้ไปช่วยเอง,087_Toby_excited.mp3,1.52,0e7b2f2e3c64fdc1dc08
+88,Toby,ตกใจ,โอ๊ะ เลยไปแล้ว หยุดไม่ได้อีกแล้ว!,088_Toby_surprised.mp3,2.33,d8a69002d46dab8e279e
+89,Toby,ดีใจ,หนึ่ง... สอง... สาม...,089_Toby_happy.mp3,2.53,f8c0293cb199644137f5
+90,Toby,เชียร์,ออลลี่ สู้ๆ!,090_Toby_cheer.mp3,1.22,a39136d0938928d7872a
+91,Toby,ตื่นเต้น,สี่... ห้า!,091_Toby_excited.mp3,1.33,e349239d3e83d097ba51
+92,Toby,สงสัย,แต่โทบี้ยังหยุดไม่เป็นเลย,092_Toby_curious.mp3,1.65,4d7f62467009c35d2f4b
+93,Toby,ดีใจ,เย้!,093_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+94,Toby,ตื่นเต้น,วู้ฮู้!,094_Toby_excited.mp3,0.86,c06a4277a737b8aec8f8
+95,Toby,ดีใจ,โทบี้หยุดได้แล้ว เพราะมีเพื่อนจับมือไว้,095_Toby_happy.mp3,2.43,064a68ed47f7396c2eb4
+96,Toby,ดีใจ,เตาะแตะ เตาะแตะ เตาะแตะ,096_Toby_happy.mp3,1.64,faff8d3ae45b6d59bc73
 97,Kiki,ตกใจ,ว้าว!,097_Kiki_surprised.mp3,0.92,23f20732c273a6a1bbfa
 98,Kiki,หัวเราะ,กิกินึกว่าเพนกวินจริงๆ ซะอีก,098_Kiki_laugh.mp3,2.83,83ebbc043145ff56e038
 99,Kiki,ดีใจ,เตาะแตะ เตาะแตะ!,099_Kiki_happy.mp3,1.26,ae85d8598028dbe6a058

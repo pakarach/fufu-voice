@@ -27,14 +27,14 @@ no,character,emotion,text,file,seconds,hash
 26,Mr. Geo,kind,"To forgive means you're not angry anymore, and you are friends again.",026_MrGeo_kind.mp3,3.85,b33ca69e5bfe644376f0
 27,Mr. Geo,proud,"He sure did. You know how to say sorry, and how to forgive.",027_MrGeo_proud.mp3,4.2,6290ff5705ec8a932ed8
 28,Mr. Geo,cheer,Merry Christmas!,028_MrGeo_cheer.mp3,1.52,c7378c1eacf342269828
-29,Toby,curious,A jingle? What makes that sound?,029_Toby_curious.mp3,1.98,b6f7d12f1b05979985ab
-30,Toby,excited,"Wow, they smell so good!",030_Toby_excited.mp3,1.88,610c43f0201f27b0bb2b
-31,Toby,surprised,Santa is really here!,031_Toby_surprised.mp3,1.63,6ae7e6d3034a7d8d2ea6
-32,Toby,sad,Oh. You're not Santa?,032_Toby_sad.mp3,2.0,33bcbd2f57d8b1808aca
-33,Toby,happy,I think little Santa was kind of funny.,033_Toby_happy.mp3,1.82,8c5636ebdcbae7bf6492
-34,Toby,laugh,Ha ha ha!,034_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
-35,Toby,curious,What else did he say?,035_Toby_curious.mp3,0.91,75747d7820a3ede3bb52
-36,Toby,cheer,Merry Christmas!,036_Toby_cheer.mp3,1.32,f4fee66c8b019b0c309b
+29,TobyTest,curious,A jingle? What makes that sound?,029_TobyTest_curious.mp3,2.04,65b4c593c87176e9acdf
+30,TobyTest,excited,"Wow, they smell so good!",030_TobyTest_excited.mp3,2.04,36a09914978f0d0a1703
+31,TobyTest,surprised,Santa is really here!,031_TobyTest_surprised.mp3,1.62,e6f9d9f40decebdab9cb
+32,TobyTest,sad,Oh. You're not Santa?,032_TobyTest_sad.mp3,2.0,3755ecaab33d549558dc
+33,TobyTest,happy,I think little Santa was kind of funny.,033_TobyTest_happy.mp3,1.88,d8c3310f783cc63212ef
+34,TobyTest,laugh,Ha ha ha!,034_TobyTest_laugh.mp3,1.42,8f46c2844dbb2b32f375
+35,TobyTest,curious,What else did he say?,035_TobyTest_curious.mp3,1.04,932a1cb92e117c54ebf5
+36,TobyTest,cheer,Merry Christmas!,036_TobyTest_cheer.mp3,1.39,f902b3726b8c32714fdf
 37,Kiki,curious,But I've never seen Santa. Not even once.,037_Kiki_curious.mp3,3.16,f08de65c6bbfcc7dc2d2
 38,Kiki,curious,I really want to see him. What is he like?,038_Kiki_curious.mp3,2.92,cd3751b6be0f328a1c3a
 39,Kiki,whisper,Hee hee. I just thought of something fun.,039_Kiki_whisper.mp3,2.8,9b1b5abfa2577f654a97

@@ -35,25 +35,25 @@ no,character,emotion,text,file,seconds,hash
 34,Fufu,neutral,Melts,034_Fufu_neutral.mp3,0.76,0841fb0085294ba32b5a
 35,Fufu,curious,"When a friend has to go, we wave with love. We...?",035_Fufu_curious.mp3,3.38,055b1f72eaa0810efd15
 36,Fufu,neutral,Say goodbye,036_Fufu_neutral.mp3,0.97,6d30274efd828c91780e
-37,Toby,sad,Brrr... it's so cold.,037_Toby_sad.mp3,1.75,bf9640a5531b0b859daf
-38,Toby,laugh,Ha ha ha!,038_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
-39,Toby,sad,My ears are all cold.,039_Toby_sad.mp3,1.54,d2723b9a9481d41f7c4b
-40,Toby,happy,Yay!,040_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
-41,Toby,surprised,It's bigger than me now!,041_Toby_surprised.mp3,1.44,52873769008896459106
-42,Toby,excited,"Push, push, push!",042_Toby_excited.mp3,1.22,d1d9299937bec837a1b2
-43,Toby,happy,"Big, middle, small!",043_Toby_happy.mp3,1.59,ada2c3189b3f68813e51
-44,Toby,surprised,"Bao Bao, that's not a snack!",044_Toby_surprised.mp3,1.85,3031ecf4302c06192c4f
-45,Toby,happy,"Stick arms. One on the left, one on the right.",045_Toby_happy.mp3,2.47,54e672a7a41aabc8ff7d
-46,Toby,proud,And my hat.,046_Toby_proud.mp3,0.84,1aec6125e3dcb5cc928d
-47,Toby,happy,"Hello, Snowy!",047_Toby_happy.mp3,1.03,89284c5fc84ef963a63a
-48,Toby,laugh,Ha ha ha!,048_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
-49,Toby,sad,I don't want to go.,049_Toby_sad.mp3,1.2,546ed7c468b9135fc5ed
-50,Toby,kind,"Good night, Snowy.",050_Toby_kind.mp3,0.97,00be97e1d20d86a80e09
-51,Toby,scared,Where is he?,051_Toby_scared.mp3,0.8,07718bca7e5b4f4f45d6
-52,Toby,cheer,"Cold makes snow, warm makes water!",052_Toby_cheer.mp3,2.57,18c68d97e397c835e1cd
-53,Toby,happy,I'll keep the hat for next winter.,053_Toby_happy.mp3,1.46,89b505d229aa96d54cda
-54,Toby,laugh,Ha ha ha!,054_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
-55,Toby,cheer,"Bye-bye, Snowy!",055_Toby_cheer.mp3,1.08,ca1c1d469a3e59a3007b
+37,TobyTest,sad,Brrr... it's so cold.,037_TobyTest_sad.mp3,1.9,cfc5d80ef1bc9c7cfbfe
+38,TobyTest,laugh,Ha ha ha!,038_TobyTest_laugh.mp3,1.42,8f46c2844dbb2b32f375
+39,TobyTest,sad,My ears are all cold.,039_TobyTest_sad.mp3,1.76,098dd96d6ea69e9c0fd9
+40,TobyTest,happy,Yay!,040_TobyTest_happy.mp3,0.82,67c057ae41362a148afc
+41,TobyTest,surprised,It's bigger than me now!,041_TobyTest_surprised.mp3,1.55,50f7cb399ff0842503d3
+42,TobyTest,excited,"Push, push, push!",042_TobyTest_excited.mp3,1.34,1a96ee829f01c9c703eb
+43,TobyTest,happy,"Big, middle, small!",043_TobyTest_happy.mp3,1.71,f0c3cb491cc289ba407e
+44,TobyTest,surprised,"Bao Bao, that's not a snack!",044_TobyTest_surprised.mp3,1.75,8bf49b48b113d2f93995
+45,TobyTest,happy,"Stick arms. One on the left, one on the right.",045_TobyTest_happy.mp3,2.66,4c436a525a2124851639
+46,TobyTest,proud,And my hat.,046_TobyTest_proud.mp3,0.96,34f458f6df6bf9957624
+47,TobyTest,happy,"Hello, Snowy!",047_TobyTest_happy.mp3,1.08,e153777d78388b3e27e2
+48,TobyTest,laugh,Ha ha ha!,048_TobyTest_laugh.mp3,1.42,8f46c2844dbb2b32f375
+49,TobyTest,sad,I don't want to go.,049_TobyTest_sad.mp3,1.29,0ccc1deceb42bb14bc5c
+50,TobyTest,kind,"Good night, Snowy.",050_TobyTest_kind.mp3,1.01,fc5f3bd4795eab264124
+51,TobyTest,scared,Where is he?,051_TobyTest_scared.mp3,0.92,d5dee7d08ef51081b60a
+52,TobyTest,cheer,"Cold makes snow, warm makes water!",052_TobyTest_cheer.mp3,2.5,e3251c47b6ab2a666099
+53,TobyTest,happy,I'll keep the hat for next winter.,053_TobyTest_happy.mp3,1.56,26f520933da264540adc
+54,TobyTest,laugh,Ha ha ha!,054_TobyTest_laugh.mp3,1.42,8f46c2844dbb2b32f375
+55,TobyTest,cheer,"Bye-bye, Snowy!",055_TobyTest_cheer.mp3,1.11,f0f6ecc4230d34ef87e7
 56,Kiki,curious,What's falling from the sky?,056_Kiki_curious.mp3,1.71,14bfbfa67e8fb54a253a
 57,Kiki,laugh,Ha ha ha!,057_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
 58,Kiki,happy,My woolly hat has a pompom.,058_Kiki_happy.mp3,2.16,4f3c24bbbf57097a5ac1

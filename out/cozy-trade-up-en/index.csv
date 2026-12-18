@@ -61,15 +61,15 @@ no,character,emotion,text,file,seconds,hash
 60,Mimi,happy,Mimi will put the buttons on the snowman's tummy.,060_Mimi_happy.mp3,2.67,ee17af084ede4acaae1a
 61,Mimi,cheer,Yay! The snowman is cozy now!,061_Mimi_cheer.mp3,2.67,e8a734db3c5883ecc283
 62,Mimi,happy,See you!,062_Mimi_happy.mp3,0.71,6139d23cadfbf711cf1c
-63,Toby,sad,One ribbon for two things? Toby thinks that's not fair.,063_Toby_sad.mp3,4.0,057d5726508e232e36bd
-64,Toby,laugh,Okay! The pink ribbon is pretty.,064_Toby_laugh.mp3,2.59,c885a777d23359a5a898
-65,Toby,excited,Let's go!,065_Toby_excited.mp3,0.86,9291a77ef16bd91cb495
-66,Toby,excited,"The more we roll, the bigger it gets!",066_Toby_excited.mp3,2.05,49599580a1dedd0685bc
-67,Toby,happy,We did it!,067_Toby_happy.mp3,0.92,c780157aa12fa5846fa4
-68,Toby,excited,The snowman is so big!,068_Toby_excited.mp3,1.9,9bb4868e8d86f76b1681
-69,Toby,happy,Toby will put the ribbon bow right here.,069_Toby_happy.mp3,1.99,aaac2d0b076123990b90
-70,Toby,cheer,Yay! The snowman is cozy now!,070_Toby_cheer.mp3,2.44,cde59a5fb22f02051504
-71,Toby,happy,See you!,071_Toby_happy.mp3,0.61,b9a6fb87a96fb8c9b2fd
+63,TobyTest,sad,One ribbon for two things? Toby thinks that's not fair.,063_TobyTest_sad.mp3,4.09,8485d6d765d0b78209ab
+64,TobyTest,laugh,Okay! The pink ribbon is pretty.,064_TobyTest_laugh.mp3,2.89,b7460b773e261799871f
+65,TobyTest,excited,Let's go!,065_TobyTest_excited.mp3,0.82,191c9a5f1655210812ff
+66,TobyTest,excited,"The more we roll, the bigger it gets!",066_TobyTest_excited.mp3,2.43,ad00f315994190bf8baa
+67,TobyTest,happy,We did it!,067_TobyTest_happy.mp3,1.06,9e648d1f5d62a4caf6f1
+68,TobyTest,excited,The snowman is so big!,068_TobyTest_excited.mp3,1.83,a9cbfc14c6d9680dd1e3
+69,TobyTest,happy,Toby will put the ribbon bow right here.,069_TobyTest_happy.mp3,2.04,45a7d8d1587ee8f61e80
+70,TobyTest,cheer,Yay! The snowman is cozy now!,070_TobyTest_cheer.mp3,2.47,c24c6cc7d7be445c2531
+71,TobyTest,happy,See you!,071_TobyTest_happy.mp3,0.65,ada14532aea758455004
 72,Ollie,shy,Um... okay.,072_Ollie_shy.mp3,1.85,dacbe360872ca4e7436a
 73,Ollie,shy,A green scarf... Ollie has one. It's hanging over there.,073_Ollie_shy.mp3,4.87,601e7bf643efba56c4cd
 74,Ollie,kind,The snowman can wear it.,074_Ollie_kind.mp3,1.55,c9faeb8addac77c57371

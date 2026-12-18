@@ -66,25 +66,25 @@ no,character,emotion,text,file,seconds,hash
 65,Kiki,ดีใจ,ห้ามวิ่งแยก!,065_Kiki_happy.mp3,1.03,65986dbfcbb8dcea40e6
 66,Kiki,ดีใจ,หยุดอยู่กับที่!,066_Kiki_happy.mp3,1.26,395c8207c9bda25f1720
 67,Kiki,เชียร์,สวัสดีปีใหม่!,067_Kiki_cheer.mp3,1.52,7be5199c06ab23a490bf
-68,Toby,ดีใจ,เย้!,068_Toby_happy.mp3,0.83,463bffc9b651db495a88
-69,Toby,ดีใจ,ได้เลย!,069_Toby_happy.mp3,0.75,de8ebad51c230ab56456
-70,Toby,ตื่นเต้น,ว้าว ตลาดมีของสีสวยเต็มไปหมดเลย!,070_Toby_excited.mp3,2.86,f7ea1156b3fe68e45163
-71,Toby,ตื่นเต้น,ว้าว ลูกโป่งรูปดาว!,071_Toby_excited.mp3,1.72,9522d16ff7d77640a797
-72,Toby,ดีใจ,สวยจังเลย!,072_Toby_happy.mp3,1.19,654d12d669f05801d0ce
-73,Toby,ตกใจ,เอ๊ะ ทุกคนไปไหนแล้ว?,073_Toby_surprised.mp3,1.32,cd73586feddcb761a87e
-74,Toby,เศร้า,ฮือ โทบี้หลงแล้ว,074_Toby_sad.mp3,2.07,7eca105fb3381695f013
-75,Toby,สงสัย,เดี๋ยวนะ ครูจีโอ้บอกไว้ว่า...,075_Toby_curious.mp3,1.95,cf3156edf82473cb9384
-76,Toby,ภูมิใจ,ถ้าหลง ต้องหยุดอยู่กับที่!,076_Toby_proud.mp3,1.72,a2fdeedcb6cde52b1ccd
-77,Toby,ปกติ,โทบี้จะยืนรอตรงนี้ ไม่เดินไปไหน,077_Toby_neutral.mp3,2.08,fd338dad39593d2def5a
-78,Toby,ตื่นเต้น,เสียงออลลี่!,078_Toby_excited.mp3,1.08,23069c5e2f91881887fa
-79,Toby,เชียร์,โทบี้อยู่ตรงนี้ครับ ร้านลูกโป่งดาว!,079_Toby_cheer.mp3,2.27,eff69513bd476f3e5d26
-80,Toby,ดีใจ,ทุกคน!,080_Toby_happy.mp3,0.75,973e6a0faad320dfba69
-81,Toby,ขอโทษ,ขอโทษครับ โทบี้ตื่นเต้นจนวิ่งแยกออกมาคนเดียว,081_Toby_sorry.mp3,3.1,783526ac42de2bbada19
-82,Toby,ดีใจ,ครั้งหน้าโทบี้จะเดินอยู่กับกลุ่มครับ,082_Toby_happy.mp3,1.9,619e5639bf7dcd0a268b
-83,Toby,ดีใจ,ลูกโป่งดาว ขอบคุณครับ!,083_Toby_happy.mp3,1.55,226cdb1d14f36972c548
-84,Toby,ดีใจ,ห้ามวิ่งแยก!,084_Toby_happy.mp3,0.86,475d6d007318828862de
-85,Toby,ดีใจ,หยุดอยู่กับที่!,085_Toby_happy.mp3,1.03,12839c5ca8c26d170e79
-86,Toby,เชียร์,สวัสดีปีใหม่!,086_Toby_cheer.mp3,1.21,6311bea1a2c29d5960ea
+68,Toby,ดีใจ,เย้!,068_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+69,Toby,ดีใจ,ได้เลย!,069_Toby_happy.mp3,0.77,30b1d40d2555f7bfaa65
+70,Toby,ตื่นเต้น,ว้าว ตลาดมีของสีสวยเต็มไปหมดเลย!,070_Toby_excited.mp3,2.73,5879681c51e93b8400d3
+71,Toby,ตื่นเต้น,ว้าว ลูกโป่งรูปดาว!,071_Toby_excited.mp3,1.79,f123cb5e8b7b50900a60
+72,Toby,ดีใจ,สวยจังเลย!,072_Toby_happy.mp3,1.2,f4bf2a46d7d8f4d1e2a8
+73,Toby,ตกใจ,เอ๊ะ ทุกคนไปไหนแล้ว?,073_Toby_surprised.mp3,1.42,875d35a880981bcd5841
+74,Toby,เศร้า,ฮือ โทบี้หลงแล้ว,074_Toby_sad.mp3,2.23,a54d8d8ba4203f7ef46f
+75,Toby,สงสัย,เดี๋ยวนะ ครูจีโอ้บอกไว้ว่า...,075_Toby_curious.mp3,2.17,7c4ab12eb6b9376c276e
+76,Toby,ภูมิใจ,ถ้าหลง ต้องหยุดอยู่กับที่!,076_Toby_proud.mp3,1.84,63d4285bbfc3b49714cb
+77,Toby,ปกติ,โทบี้จะยืนรอตรงนี้ ไม่เดินไปไหน,077_Toby_neutral.mp3,2.01,5e35a419ae32edc393f5
+78,Toby,ตื่นเต้น,เสียงออลลี่!,078_Toby_excited.mp3,1.15,e23153a8ad4079d2a442
+79,Toby,เชียร์,โทบี้อยู่ตรงนี้ครับ ร้านลูกโป่งดาว!,079_Toby_cheer.mp3,2.35,925bf12058b73bca31e8
+80,Toby,ดีใจ,ทุกคน!,080_Toby_happy.mp3,0.78,1bf95dce99c0ca16f991
+81,Toby,ขอโทษ,ขอโทษครับ โทบี้ตื่นเต้นจนวิ่งแยกออกมาคนเดียว,081_Toby_sorry.mp3,3.43,0da0038da047c2e42493
+82,Toby,ดีใจ,ครั้งหน้าโทบี้จะเดินอยู่กับกลุ่มครับ,082_Toby_happy.mp3,1.97,e2db217eaac9c9f87f0e
+83,Toby,ดีใจ,ลูกโป่งดาว ขอบคุณครับ!,083_Toby_happy.mp3,1.55,8452d82dffdd4c811292
+84,Toby,ดีใจ,ห้ามวิ่งแยก!,084_Toby_happy.mp3,0.93,a17827da10e8c7f3bf49
+85,Toby,ดีใจ,หยุดอยู่กับที่!,085_Toby_happy.mp3,1.0,a650d2f1011d233d57fb
+86,Toby,เชียร์,สวัสดีปีใหม่!,086_Toby_cheer.mp3,1.3,607d3d8aa27e51690766
 87,Bao Bao,ดีใจ,เย้!,087_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
 88,Bao Bao,ดีใจ,ได้เลย!,088_BaoBao_happy.mp3,1.03,57e12a21d98ca43459a4
 89,Bao Bao,ดีใจ,ส้มลูกโต ๆ น่ากินจัง เอาส้มนะ,089_BaoBao_happy.mp3,3.01,e07943c2bbcef368aaa8

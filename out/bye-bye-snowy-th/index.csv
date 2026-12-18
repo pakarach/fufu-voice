@@ -35,25 +35,25 @@ no,character,emotion,text,file,seconds,hash
 34,Fufu,ปกติ,ละลาย,034_Fufu_neutral.mp3,0.8,17ea3bdffad60bd6e370
 35,Fufu,สงสัย,เวลาเพื่อนต้องจากไป ก็โบกมือด้วยความรัก แบบนี้เรียกว่า...?,035_Fufu_curious.mp3,4.14,c652e03d51dffa653408
 36,Fufu,ปกติ,บอกลา,036_Fufu_neutral.mp3,0.89,adb4b486af4a60cc9d92
-37,Toby,เศร้า,บรื๋อ... หนาวจังเลย,037_Toby_sad.mp3,2.14,7332ff697ea7f0517214
-38,Toby,หัวเราะ,ฮ่าๆๆ,038_Toby_laugh.mp3,1.19,7ae0ea84dcfbf35a7333
-39,Toby,เศร้า,หูโทบี้เย็นไปหมดแล้ว,039_Toby_sad.mp3,1.75,2f72dcf6dfb60485c718
-40,Toby,ดีใจ,เย้,040_Toby_happy.mp3,0.78,5f0b14d478beb67aa5ac
-41,Toby,ตกใจ,ก้อนใหญ่กว่าโทบี้แล้ว,041_Toby_surprised.mp3,1.35,c0374ea984b15a5535de
-42,Toby,ตื่นเต้น,ดัน ดัน ดัน,042_Toby_excited.mp3,1.36,7e44a0d56aeb2075f9c7
-43,Toby,ดีใจ,ใหญ่ กลาง เล็ก!,043_Toby_happy.mp3,1.28,fdd935a6b3d732f8c03b
-44,Toby,ตกใจ,เปาเปา ไม่ใช่ของกินนะ!,044_Toby_surprised.mp3,1.69,e29c87d6a30df684cc00
-45,Toby,ดีใจ,แขนกิ่งไม้ ซ้ายหนึ่ง ขวาหนึ่ง,045_Toby_happy.mp3,2.44,846e63114595d5216896
-46,Toby,ภูมิใจ,แล้วก็หมวกของโทบี้,046_Toby_proud.mp3,1.28,58d6fc5d03b3fd757d3f
-47,Toby,ดีใจ,สวัสดี สโนวี่,047_Toby_happy.mp3,1.42,8a0963ca729717fa4a16
-48,Toby,หัวเราะ,ฮ่าๆๆ,048_Toby_laugh.mp3,1.19,7ae0ea84dcfbf35a7333
-49,Toby,เศร้า,ไม่อยากกลับเลย,049_Toby_sad.mp3,1.35,3ccf0cbbbb3c6b33f456
-50,Toby,ใจดี,ฝันดีนะ สโนวี่,050_Toby_kind.mp3,1.32,c3a9bb0d79396a213487
-51,Toby,กลัว,เขาไปไหนแล้วล่ะ,051_Toby_scared.mp3,0.92,aefaf5de0533f73b70ab
-52,Toby,เชียร์,เย็นเป็นหิมะ อุ่นเป็นน้ำ!,052_Toby_cheer.mp3,1.85,fb60a61559267494b98c
-53,Toby,ดีใจ,โทบี้จะเก็บหมวกไว้ หน้าหนาวหน้าจะได้ใช้อีก,053_Toby_happy.mp3,2.57,61371dcf9a34817e2700
-54,Toby,หัวเราะ,ฮ่าๆๆ,054_Toby_laugh.mp3,1.19,7ae0ea84dcfbf35a7333
-55,Toby,เชียร์,บ๊ายบาย สโนวี่!,055_Toby_cheer.mp3,1.04,25fbab4244cd7c271db9
+37,Toby,เศร้า,บรื๋อ... หนาวจังเลย,037_Toby_sad.mp3,2.29,c90c77aa0cb798b64336
+38,Toby,หัวเราะ,ฮ่าๆๆ,038_Toby_laugh.mp3,1.5,85b7fc560a0049bb49b3
+39,Toby,เศร้า,หูโทบี้เย็นไปหมดแล้ว,039_Toby_sad.mp3,1.63,693da8004261319c61a2
+40,Toby,ดีใจ,เย้,040_Toby_happy.mp3,0.79,debbf017aa3d311da71d
+41,Toby,ตกใจ,ก้อนใหญ่กว่าโทบี้แล้ว,041_Toby_surprised.mp3,1.4,85614ccdad0b86c7f195
+42,Toby,ตื่นเต้น,ดัน ดัน ดัน,042_Toby_excited.mp3,1.25,790aea298bfc721479e9
+43,Toby,ดีใจ,ใหญ่ กลาง เล็ก!,043_Toby_happy.mp3,1.3,6610751b956bb68d9c93
+44,Toby,ตกใจ,เปาเปา ไม่ใช่ของกินนะ!,044_Toby_surprised.mp3,1.93,683c0381f68dbac5c6d8
+45,Toby,ดีใจ,แขนกิ่งไม้ ซ้ายหนึ่ง ขวาหนึ่ง,045_Toby_happy.mp3,2.4,95f0cc62e0ab974dc9eb
+46,Toby,ภูมิใจ,แล้วก็หมวกของโทบี้,046_Toby_proud.mp3,1.37,8a5707af0440e99c05c9
+47,Toby,ดีใจ,สวัสดี สโนวี่,047_Toby_happy.mp3,1.41,76b6f8026784527d2ead
+48,Toby,หัวเราะ,ฮ่าๆๆ,048_Toby_laugh.mp3,1.5,85b7fc560a0049bb49b3
+49,Toby,เศร้า,ไม่อยากกลับเลย,049_Toby_sad.mp3,1.47,bc654ef556a2f3df6730
+50,Toby,ใจดี,ฝันดีนะ สโนวี่,050_Toby_kind.mp3,1.46,58688bca4a53e407b523
+51,Toby,กลัว,เขาไปไหนแล้วล่ะ,051_Toby_scared.mp3,0.97,7fa88c2ba91022113547
+52,Toby,เชียร์,เย็นเป็นหิมะ อุ่นเป็นน้ำ!,052_Toby_cheer.mp3,1.97,25d7035be8a681b0a41a
+53,Toby,ดีใจ,โทบี้จะเก็บหมวกไว้ หน้าหนาวหน้าจะได้ใช้อีก,053_Toby_happy.mp3,2.63,83464aeafc3da4f1e9b9
+54,Toby,หัวเราะ,ฮ่าๆๆ,054_Toby_laugh.mp3,1.5,85b7fc560a0049bb49b3
+55,Toby,เชียร์,บ๊ายบาย สโนวี่!,055_Toby_cheer.mp3,1.13,6ea792b03d989da5fd1b
 56,Kiki,สงสัย,นั่นอะไรลอยลงมาจากฟ้าน่ะ,056_Kiki_curious.mp3,2.02,870fb7a9f49d46f69d3f
 57,Kiki,หัวเราะ,ฮ่าๆๆ,057_Kiki_laugh.mp3,1.61,4b5807dd34c61f25bb6f
 58,Kiki,ดีใจ,หมวกไหมพรมของกิกิ มีปุยด้วย,058_Kiki_happy.mp3,2.72,86b7387f38d8a57202fc

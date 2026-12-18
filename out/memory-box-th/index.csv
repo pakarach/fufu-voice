@@ -91,19 +91,19 @@ no,character,emotion,text,file,seconds,hash
 90,Ollie,ดีใจ,เย้!,090_Ollie_happy.mp3,0.97,604f5b170575617859d8
 91,Ollie,ดีใจ,ขอบคุณกิกิ ที่ทำให้ทุกคนหัวเราะครับ,091_Ollie_happy.mp3,2.45,a1ed05c948189417e3d4
 92,Ollie,เชียร์,สวัสดีปีใหม่!,092_Ollie_cheer.mp3,1.54,18a3a1d4f8288d8e1db4
-93,Toby,ตื่นเต้น,ว้าว!,093_Toby_excited.mp3,0.76,55612d442f82e8c80dc9
-94,Toby,ดีใจ,ใช่!,094_Toby_happy.mp3,0.61,3cb20dc49d8bff54d4af
-95,Toby,ตื่นเต้น,โทบี้เต้นด้วย ดึ๋ง ดึ๋ง,095_Toby_excited.mp3,1.88,efd4b6d1363d7ba181fd
-96,Toby,ดีใจ,รูปที่โทบี้กับออลลี่วาดด้วยกันครับ,096_Toby_happy.mp3,1.94,06d92ba9e00b9d962154
-97,Toby,ตื่นเต้น,ดึ๋ง ดึ๋ง ดึ๋ง,097_Toby_excited.mp3,1.29,8af719e6b80926d740c9
-98,Toby,ดีใจ,อยากเล่นอีกจัง,098_Toby_happy.mp3,1.14,991b2b712aee2a8a7717
-99,Toby,ดีใจ,เย้!,099_Toby_happy.mp3,0.83,463bffc9b651db495a88
-100,Toby,ตื่นเต้น,โทบี้เอาดาว,100_Toby_excited.mp3,1.19,e6ff3979dc565bc1913b
-101,Toby,ตกใจ,อ๊ะ!,101_Toby_surprised.mp3,0.36,9bb60a620b2136100468
-102,Toby,ดีใจ,โทบี้เก็บใบไผ่ให้ครับ,102_Toby_happy.mp3,1.34,6da796650ad7fbd33e2d
-103,Toby,ดีใจ,เย้!,103_Toby_happy.mp3,0.83,463bffc9b651db495a88
-104,Toby,ดีใจ,ขอบคุณคุณครูจีโอ้ครับ,104_Toby_happy.mp3,1.46,7f1c286b050b39b02255
-105,Toby,เชียร์,สวัสดีปีใหม่!,105_Toby_cheer.mp3,1.21,6311bea1a2c29d5960ea
+93,Toby,ตื่นเต้น,ว้าว!,093_Toby_excited.mp3,0.85,5cd0e753c941a41d2051
+94,Toby,ดีใจ,ใช่!,094_Toby_happy.mp3,0.62,75f7198323ac7c2005b9
+95,Toby,ตื่นเต้น,โทบี้เต้นด้วย ดึ๋ง ดึ๋ง,095_Toby_excited.mp3,1.97,eb59f30c3ea2000d0f21
+96,Toby,ดีใจ,รูปที่โทบี้กับออลลี่วาดด้วยกันครับ,096_Toby_happy.mp3,2.0,b15942e87251ae7e35ae
+97,Toby,ตื่นเต้น,ดึ๋ง ดึ๋ง ดึ๋ง,097_Toby_excited.mp3,1.41,d7882b760481513176b5
+98,Toby,ดีใจ,อยากเล่นอีกจัง,098_Toby_happy.mp3,1.23,3e8374993626fe523093
+99,Toby,ดีใจ,เย้!,099_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+100,Toby,ตื่นเต้น,โทบี้เอาดาว,100_Toby_excited.mp3,1.21,b2b85eb8f56200cc603e
+101,Toby,ตกใจ,อ๊ะ!,101_Toby_surprised.mp3,0.34,957bb5de120811714fd3
+102,Toby,ดีใจ,โทบี้เก็บใบไผ่ให้ครับ,102_Toby_happy.mp3,1.39,d22b4365eea8e3c38a0c
+103,Toby,ดีใจ,เย้!,103_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+104,Toby,ดีใจ,ขอบคุณคุณครูจีโอ้ครับ,104_Toby_happy.mp3,1.58,7289fb47df884f213c25
+105,Toby,เชียร์,สวัสดีปีใหม่!,105_Toby_cheer.mp3,1.3,607d3d8aa27e51690766
 106,Kiki,ตื่นเต้น,ว้าว!,106_Kiki_excited.mp3,0.93,b05040038664688001d2
 107,Kiki,ดีใจ,ใช่!,107_Kiki_happy.mp3,0.71,39b557a2329ede4c46ff
 108,Kiki,ตื่นเต้น,มีมี่เก่งจัง,108_Kiki_excited.mp3,1.41,8f013c8c31280f532d09

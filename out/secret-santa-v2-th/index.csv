@@ -73,19 +73,19 @@ no,character,emotion,text,file,seconds,hash
 72,Mimi,หัวเราะ,กิกิ!,072_Mimi_laugh.mp3,1.48,6be8f0041bf0a6f40306
 73,Mimi,ตื่นเต้น,ว้าว สวยกว่าเดิมอีก,073_Mimi_excited.mp3,1.83,549b33151f2aefacf395
 74,Mimi,เชียร์,เมอร์รี่คริสต์มาส!,074_Mimi_cheer.mp3,1.42,873fe1d730ae99b2d73b
-75,Toby,ตื่นเต้น,โทบี้ก็ได้แล้ว โฮ่ง!,075_Toby_excited.mp3,1.41,dd6b350591d37e9faf3b
-76,Toby,สงสัย,เอ๊ะ ป้ายชื่อของโทบี้ กลับหัวหรือเปล่า,076_Toby_curious.mp3,2.34,2a2a78d7bcffb9c2b701
-77,Toby,ตื่นเต้น,เปิดเลยได้ไหมครับ!,077_Toby_excited.mp3,0.89,c3c5f08d2c2eb5a2cce2
-78,Toby,ตื่นเต้น,โทบี้จะต่อให้สูงเท่าครูจีโอ้เลย,078_Toby_excited.mp3,2.15,c26d210c6918b1f3ccf3
-79,Toby,ตกใจ,เสียงอะไรน่ะ,079_Toby_surprised.mp3,0.82,8c394dfa8caa4ba17fcc
-80,Toby,สงสัย,ลมพัดหรือเปล่า,080_Toby_curious.mp3,1.05,28918b82c3054e5032ab
-81,Toby,ดีใจ,เย้!,081_Toby_happy.mp3,0.83,463bffc9b651db495a88
-82,Toby,ตื่นเต้น,มีมี่! ชุดมีมี่ก็สีชมพู,082_Toby_excited.mp3,2.05,2ada7c6c6126370a5aa8
-83,Toby,ตกใจ,ลูกบอลเด้งดึ๋ง กล่องสีชมพู... มีมี่ให้โทบี้ใช่ไหม,083_Toby_surprised.mp3,3.68,1d1cbde0181540f6b27b
-84,Toby,หัวเราะ,รู้ได้ไงเนี่ย โทบี้ยังไม่ได้บอกเลย,084_Toby_laugh.mp3,2.79,b969991291d75de1bfba
-85,Toby,หัวเราะ,กิกิ!,085_Toby_laugh.mp3,1.36,349d55c9809c715a33ae
-86,Toby,ตื่นเต้น,แล้วกินคุกกี้ได้หรือยังครับ,086_Toby_excited.mp3,1.41,fce8c7a22c4ebd639e20
-87,Toby,เชียร์,เมอร์รี่คริสต์มาส!,087_Toby_cheer.mp3,1.37,ad2a700b47ebd72f47bc
+75,Toby,ตื่นเต้น,โทบี้ก็ได้แล้ว โฮ่ง!,075_Toby_excited.mp3,1.63,dbb06fc7bbf60ad76ee8
+76,Toby,สงสัย,เอ๊ะ ป้ายชื่อของโทบี้ กลับหัวหรือเปล่า,076_Toby_curious.mp3,2.52,2a63b15834a14d43a003
+77,Toby,ตื่นเต้น,เปิดเลยได้ไหมครับ!,077_Toby_excited.mp3,0.9,35e9320a6b9af2ced901
+78,Toby,ตื่นเต้น,โทบี้จะต่อให้สูงเท่าครูจีโอ้เลย,078_Toby_excited.mp3,2.16,56be10ffe14d1ba4aef6
+79,Toby,ตกใจ,เสียงอะไรน่ะ,079_Toby_surprised.mp3,0.9,c86a741beb65841edb8b
+80,Toby,สงสัย,ลมพัดหรือเปล่า,080_Toby_curious.mp3,1.1,2804f1d112aa5df8467e
+81,Toby,ดีใจ,เย้!,081_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+82,Toby,ตื่นเต้น,มีมี่! ชุดมีมี่ก็สีชมพู,082_Toby_excited.mp3,2.3,8345921a2f5c4183b5d9
+83,Toby,ตกใจ,ลูกบอลเด้งดึ๋ง กล่องสีชมพู... มีมี่ให้โทบี้ใช่ไหม,083_Toby_surprised.mp3,3.52,8f514bd27c119c6cfc7f
+84,Toby,หัวเราะ,รู้ได้ไงเนี่ย โทบี้ยังไม่ได้บอกเลย,084_Toby_laugh.mp3,2.96,571d15bde6a5bab509e7
+85,Toby,หัวเราะ,กิกิ!,085_Toby_laugh.mp3,1.44,05d998fc5fb181468649
+86,Toby,ตื่นเต้น,แล้วกินคุกกี้ได้หรือยังครับ,086_Toby_excited.mp3,1.49,ce0e566963f2a8a7e32f
+87,Toby,เชียร์,เมอร์รี่คริสต์มาส!,087_Toby_cheer.mp3,1.39,4b5c465dd1ea28110c0b
 88,Ollie,เขิน,ออลลี่... ก็ได้แล้ว,088_Ollie_shy.mp3,2.5,012737f12bbc493c6b7a
 89,Ollie,สงสัย,หือ ออลลี่เหรอ,089_Ollie_curious.mp3,1.62,111f9a57ddd345e03664
 90,Ollie,ดีใจ,ชอบสิ ออลลี่ชอบน้ำที่สุดเลย,090_Ollie_happy.mp3,2.76,3be4f33c25494d0625cf
