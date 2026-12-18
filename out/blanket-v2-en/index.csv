@@ -28,19 +28,19 @@ no,character,emotion,text,file,seconds,hash
 27,Fufu,neutral,Shivering.,027_Fufu_neutral.mp3,0.83,0eab2acb7672cb0a012c
 28,Fufu,curious,"Before we think a friend did something wrong, we let them speak. We...?",028_Fufu_curious.mp3,4.21,ff3bba37208dd148430a
 29,Fufu,neutral,Listen first.,029_Fufu_neutral.mp3,1.05,863bbe013b056c85403a
-30,TobyTest,excited,Look! My breath turns into white puffs!,030_TobyTest_excited.mp3,2.51,d08983722237cbb507b6
-31,TobyTest,surprised,The blanket is missing? Who took it?,031_TobyTest_surprised.mp3,2.4,af3a8048becb54e64530
-32,TobyTest,surprised,"Kiki loves building secret forts, too. It must be Kiki!",032_TobyTest_surprised.mp3,3.41,afaad90a40325c8de772
-33,TobyTest,angry,Let us go and check Kiki's secret fort!,033_TobyTest_angry.mp3,2.36,6de3a9094154ad2dbbd5
-34,TobyTest,surprised,You are right. There is no blanket at all.,034_TobyTest_surprised.mp3,2.7,a1995c438a799a3046cc
-35,TobyTest,surprised,Huh? What? This is my own blanket.,035_TobyTest_surprised.mp3,2.53,d845813512d2f0b987df
-36,TobyTest,shy,I did not take that one.,036_TobyTest_shy.mp3,1.59,0907c2b709087013d5d6
-37,TobyTest,sorry,"I am sorry, too. I blamed you too fast.",037_TobyTest_sorry.mp3,2.8,52778e212d8f661a920e
-38,TobyTest,cheer,The spare blankets are here!,038_TobyTest_cheer.mp3,1.66,6ef2c47be3fec378eac1
-39,TobyTest,happy,"My blue one has paw prints, just like the kitten.",039_TobyTest_happy.mp3,2.63,3dfa3d48e066a0104fac
-40,TobyTest,cheer,Hooray!,040_TobyTest_cheer.mp3,0.97,40afd6806ea03f2e5f24
-41,TobyTest,happy,"I am not cold anymore. My heart feels warm, too.",041_TobyTest_happy.mp3,3.1,f81d6499711a05591a48
-42,TobyTest,happy,Bye bye!,042_TobyTest_happy.mp3,0.74,940802df1411aabb99ca
+30,Toby1x,excited,Look! My breath turns into white puffs!,030_Toby1x_excited.mp3,2.51,d08983722237cbb507b6
+31,Toby1x,surprised,The blanket is missing? Who took it?,031_Toby1x_surprised.mp3,2.4,af3a8048becb54e64530
+32,Toby1x,surprised,"Kiki loves building secret forts, too. It must be Kiki!",032_Toby1x_surprised.mp3,3.41,afaad90a40325c8de772
+33,Toby1x,angry,Let us go and check Kiki's secret fort!,033_Toby1x_angry.mp3,2.36,6de3a9094154ad2dbbd5
+34,Toby1x,surprised,You are right. There is no blanket at all.,034_Toby1x_surprised.mp3,2.7,a1995c438a799a3046cc
+35,Toby1x,surprised,Huh? What? This is my own blanket.,035_Toby1x_surprised.mp3,2.53,d845813512d2f0b987df
+36,Toby1x,shy,I did not take that one.,036_Toby1x_shy.mp3,1.59,0907c2b709087013d5d6
+37,Toby1x,sorry,"I am sorry, too. I blamed you too fast.",037_Toby1x_sorry.mp3,2.8,52778e212d8f661a920e
+38,Toby1x,cheer,The spare blankets are here!,038_Toby1x_cheer.mp3,1.66,6ef2c47be3fec378eac1
+39,Toby1x,happy,"My blue one has paw prints, just like the kitten.",039_Toby1x_happy.mp3,2.63,3dfa3d48e066a0104fac
+40,Toby1x,cheer,Hooray!,040_Toby1x_cheer.mp3,0.97,40afd6806ea03f2e5f24
+41,Toby1x,happy,"I am not cold anymore. My heart feels warm, too.",041_Toby1x_happy.mp3,3.1,f81d6499711a05591a48
+42,Toby1x,happy,Bye bye!,042_Toby1x_happy.mp3,0.74,940802df1411aabb99ca
 43,Kiki,curious,"I ate a banana, and it was ice cold.",043_Kiki_curious.mp3,2.99,65f20a81e7b02375ca77
 44,Kiki,surprised,Huh? It was not me!,044_Kiki_surprised.mp3,1.98,4268f15351b84cb0069f
 45,Kiki,sad,"I ate a banana this morning, but I did not take the blanket.",045_Kiki_sad.mp3,4.23,5cf192d3785f08daafc1

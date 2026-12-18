@@ -127,36 +127,36 @@ no,character,emotion,text,file,seconds,hash
 126,Mimi,happy,Two!,126_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
 127,Mimi,happy,One!,127_Mimi_happy.mp3,0.69,79247152322e53aed7f4
 128,Mimi,happy,"Happy New Year, everyone!",128_Mimi_happy.mp3,1.62,6c317fd10849bce60222
-129,TobyTest,happy,Yay!,129_TobyTest_happy.mp3,0.82,67c057ae41362a148afc
-130,TobyTest,happy,Five!,130_TobyTest_happy.mp3,0.65,3f92b1f31b6b6cd5ef7d
-131,TobyTest,happy,Four!,131_TobyTest_happy.mp3,0.63,61993e53723df17b680f
-132,TobyTest,happy,Three!,132_TobyTest_happy.mp3,0.71,37cce61a8ec7064280da
-133,TobyTest,happy,Two!,133_TobyTest_happy.mp3,0.67,963ab8e8220d3f323161
-134,TobyTest,happy,One!,134_TobyTest_happy.mp3,0.74,b6c1e7e21b77de5fbc79
-135,TobyTest,excited,We will stay up all night!,135_TobyTest_excited.mp3,1.65,31e1a10bdabd605dc00b
-136,TobyTest,excited,Ollie! Let's bounce! Bouncing wakes you up!,136_TobyTest_excited.mp3,2.55,9897d40aaffc96bea6ec
-137,TobyTest,whisper,Shh... what is Kiki doing?,137_TobyTest_whisper.mp3,2.28,3dd1d173ad5ee7ef7aaa
-138,TobyTest,whisper,Five...,138_TobyTest_whisper.mp3,0.7,4e4f06738693fa2092bd
-139,TobyTest,whisper,Four...,139_TobyTest_whisper.mp3,0.64,e4959dc88e465a5febec
-140,TobyTest,whisper,Three...,140_TobyTest_whisper.mp3,0.69,38ec745fd7756a14f667
-141,TobyTest,whisper,Two...,141_TobyTest_whisper.mp3,0.7,62ff8063752263b5d11f
-142,TobyTest,whisper,One...,142_TobyTest_whisper.mp3,0.53,67e89125bc0a3d08e32f
-143,TobyTest,whisper,Happy New Year...,143_TobyTest_whisper.mp3,1.18,02799de2a339396e672f
-144,TobyTest,whisper,They're coming!,144_TobyTest_whisper.mp3,0.86,ec2da974fd754f83b99b
-145,TobyTest,excited,Surprise!,145_TobyTest_excited.mp3,0.96,6c97bd4459760e2cf286
-146,TobyTest,excited,Five!,146_TobyTest_excited.mp3,0.6,f10454892a8302e89802
-147,TobyTest,excited,Four!,147_TobyTest_excited.mp3,0.67,a0882c9196d056309844
-148,TobyTest,excited,Three!,148_TobyTest_excited.mp3,0.68,0a39fce5eb1f99a2f861
-149,TobyTest,excited,Two!,149_TobyTest_excited.mp3,0.7,945cbea501d56cf63101
-150,TobyTest,excited,One!,150_TobyTest_excited.mp3,0.68,5b8945f34db0442cd7c6
-151,TobyTest,cheer,Happy New Year!,151_TobyTest_cheer.mp3,1.35,399c3ce2c06e48203545
-152,TobyTest,excited,Again! Again!,152_TobyTest_excited.mp3,1.18,df3dd290ca9916df2bed
-153,TobyTest,happy,Five!,153_TobyTest_happy.mp3,0.65,3f92b1f31b6b6cd5ef7d
-154,TobyTest,happy,Four!,154_TobyTest_happy.mp3,0.63,61993e53723df17b680f
-155,TobyTest,happy,Three!,155_TobyTest_happy.mp3,0.71,37cce61a8ec7064280da
-156,TobyTest,happy,Two!,156_TobyTest_happy.mp3,0.67,963ab8e8220d3f323161
-157,TobyTest,happy,One!,157_TobyTest_happy.mp3,0.74,b6c1e7e21b77de5fbc79
-158,TobyTest,happy,"Happy New Year, everyone!",158_TobyTest_happy.mp3,1.46,5167cff1e02b79bfe6e7
+129,Toby1x,happy,Yay!,129_Toby1x_happy.mp3,0.82,67c057ae41362a148afc
+130,Toby1x,happy,Five!,130_Toby1x_happy.mp3,0.65,3f92b1f31b6b6cd5ef7d
+131,Toby1x,happy,Four!,131_Toby1x_happy.mp3,0.63,61993e53723df17b680f
+132,Toby1x,happy,Three!,132_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+133,Toby1x,happy,Two!,133_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+134,Toby1x,happy,One!,134_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+135,Toby1x,excited,We will stay up all night!,135_Toby1x_excited.mp3,1.65,31e1a10bdabd605dc00b
+136,Toby1x,excited,Ollie! Let's bounce! Bouncing wakes you up!,136_Toby1x_excited.mp3,2.55,9897d40aaffc96bea6ec
+137,Toby1x,whisper,Shh... what is Kiki doing?,137_Toby1x_whisper.mp3,2.28,3dd1d173ad5ee7ef7aaa
+138,Toby1x,whisper,Five...,138_Toby1x_whisper.mp3,0.7,4e4f06738693fa2092bd
+139,Toby1x,whisper,Four...,139_Toby1x_whisper.mp3,0.64,e4959dc88e465a5febec
+140,Toby1x,whisper,Three...,140_Toby1x_whisper.mp3,0.69,38ec745fd7756a14f667
+141,Toby1x,whisper,Two...,141_Toby1x_whisper.mp3,0.7,62ff8063752263b5d11f
+142,Toby1x,whisper,One...,142_Toby1x_whisper.mp3,0.53,67e89125bc0a3d08e32f
+143,Toby1x,whisper,Happy New Year...,143_Toby1x_whisper.mp3,1.18,02799de2a339396e672f
+144,Toby1x,whisper,They're coming!,144_Toby1x_whisper.mp3,0.86,ec2da974fd754f83b99b
+145,Toby1x,excited,Surprise!,145_Toby1x_excited.mp3,0.96,6c97bd4459760e2cf286
+146,Toby1x,excited,Five!,146_Toby1x_excited.mp3,0.6,f10454892a8302e89802
+147,Toby1x,excited,Four!,147_Toby1x_excited.mp3,0.67,a0882c9196d056309844
+148,Toby1x,excited,Three!,148_Toby1x_excited.mp3,0.68,0a39fce5eb1f99a2f861
+149,Toby1x,excited,Two!,149_Toby1x_excited.mp3,0.7,945cbea501d56cf63101
+150,Toby1x,excited,One!,150_Toby1x_excited.mp3,0.68,5b8945f34db0442cd7c6
+151,Toby1x,cheer,Happy New Year!,151_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+152,Toby1x,excited,Again! Again!,152_Toby1x_excited.mp3,1.18,df3dd290ca9916df2bed
+153,Toby1x,happy,Five!,153_Toby1x_happy.mp3,0.65,3f92b1f31b6b6cd5ef7d
+154,Toby1x,happy,Four!,154_Toby1x_happy.mp3,0.63,61993e53723df17b680f
+155,Toby1x,happy,Three!,155_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+156,Toby1x,happy,Two!,156_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+157,Toby1x,happy,One!,157_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+158,Toby1x,happy,"Happy New Year, everyone!",158_Toby1x_happy.mp3,1.46,5167cff1e02b79bfe6e7
 159,Kiki,happy,Yay!,159_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
 160,Kiki,happy,Five!,160_Kiki_happy.mp3,0.69,ac658acb8e9bfbd5fe9a
 161,Kiki,happy,Four!,161_Kiki_happy.mp3,0.76,5736c498df255ec29462

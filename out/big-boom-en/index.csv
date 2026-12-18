@@ -42,24 +42,24 @@ no,character,emotion,text,file,seconds,hash
 41,Bao Bao,excited,One!,041_BaoBao_excited.mp3,0.84,9bde8d330549f484957d
 42,Bao Bao,cheer,Happy Fluffy Land Day!,042_BaoBao_cheer.mp3,2.04,93312754249452181280
 43,Bao Bao,excited,Now... crackers!,043_BaoBao_excited.mp3,2.04,b3bb0df9c023f526be7e
-44,TobyTest,excited,Fufu! We're here!,044_TobyTest_excited.mp3,1.49,0be9926dc78ab1a1f278
-45,TobyTest,excited,I love fireworks! I'm not scared of anything!,045_TobyTest_excited.mp3,2.85,c482f666e9c63445ab57
-46,TobyTest,excited,"Yay! More, more!",046_TobyTest_excited.mp3,1.48,c8397075a67e4be78c20
-47,TobyTest,excited,Wooow!,047_TobyTest_excited.mp3,1.11,b2861f7afc50ce28cec0
-48,TobyTest,sad,Is Fufu okay?,048_TobyTest_sad.mp3,1.36,83c8e116286a5d8f9410
-49,TobyTest,kind,Fufu? Are you okay?,049_TobyTest_kind.mp3,1.54,1a6f7c24cab70284862a
-50,TobyTest,shy,You know what? The big boom scared me too.,050_TobyTest_shy.mp3,3.1,b5ff8c576b3d9266327e
-51,TobyTest,laugh,My ears went flop!,051_TobyTest_laugh.mp3,1.75,4a7cdc5123661f8d90bc
-52,TobyTest,excited,Yes!,052_TobyTest_excited.mp3,0.74,96c646c821d21cb444f3
-53,TobyTest,laugh,Ha! I'm faster than the boom!,053_TobyTest_laugh.mp3,2.63,f7906d82f552c0b776f8
-54,TobyTest,laugh,You look like a fluffy bunny!,054_TobyTest_laugh.mp3,2.36,922fc91ecb72425c099c
-55,TobyTest,excited,Five!,055_TobyTest_excited.mp3,0.6,f10454892a8302e89802
-56,TobyTest,excited,Four!,056_TobyTest_excited.mp3,0.67,a0882c9196d056309844
-57,TobyTest,excited,Three!,057_TobyTest_excited.mp3,0.68,0a39fce5eb1f99a2f861
-58,TobyTest,excited,Two!,058_TobyTest_excited.mp3,0.7,945cbea501d56cf63101
-59,TobyTest,excited,One!,059_TobyTest_excited.mp3,0.68,5b8945f34db0442cd7c6
-60,TobyTest,cheer,Happy Fluffy Land Day!,060_TobyTest_cheer.mp3,1.75,067324c2d017f402c9bf
-61,TobyTest,happy,We did it together!,061_TobyTest_happy.mp3,1.3,9a35a60a6702f52d9f70
+44,Toby1x,excited,Fufu! We're here!,044_Toby1x_excited.mp3,1.49,0be9926dc78ab1a1f278
+45,Toby1x,excited,I love fireworks! I'm not scared of anything!,045_Toby1x_excited.mp3,2.85,c482f666e9c63445ab57
+46,Toby1x,excited,"Yay! More, more!",046_Toby1x_excited.mp3,1.48,c8397075a67e4be78c20
+47,Toby1x,excited,Wooow!,047_Toby1x_excited.mp3,1.11,b2861f7afc50ce28cec0
+48,Toby1x,sad,Is Fufu okay?,048_Toby1x_sad.mp3,1.36,83c8e116286a5d8f9410
+49,Toby1x,kind,Fufu? Are you okay?,049_Toby1x_kind.mp3,1.54,1a6f7c24cab70284862a
+50,Toby1x,shy,You know what? The big boom scared me too.,050_Toby1x_shy.mp3,3.1,b5ff8c576b3d9266327e
+51,Toby1x,laugh,My ears went flop!,051_Toby1x_laugh.mp3,1.75,4a7cdc5123661f8d90bc
+52,Toby1x,excited,Yes!,052_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
+53,Toby1x,laugh,Ha! I'm faster than the boom!,053_Toby1x_laugh.mp3,2.63,f7906d82f552c0b776f8
+54,Toby1x,laugh,You look like a fluffy bunny!,054_Toby1x_laugh.mp3,2.36,922fc91ecb72425c099c
+55,Toby1x,excited,Five!,055_Toby1x_excited.mp3,0.6,f10454892a8302e89802
+56,Toby1x,excited,Four!,056_Toby1x_excited.mp3,0.67,a0882c9196d056309844
+57,Toby1x,excited,Three!,057_Toby1x_excited.mp3,0.68,0a39fce5eb1f99a2f861
+58,Toby1x,excited,Two!,058_Toby1x_excited.mp3,0.7,945cbea501d56cf63101
+59,Toby1x,excited,One!,059_Toby1x_excited.mp3,0.68,5b8945f34db0442cd7c6
+60,Toby1x,cheer,Happy Fluffy Land Day!,060_Toby1x_cheer.mp3,1.75,067324c2d017f402c9bf
+61,Toby1x,happy,We did it together!,061_Toby1x_happy.mp3,1.3,9a35a60a6702f52d9f70
 62,Daddy Fufu,happy,"Big, bright fireworks. Right after dark.",062_DaddyFufu_happy.mp3,2.98,01bc72d6cade1aecd292
 63,Daddy Fufu,happy,It's getting dark. Let's watch the sky!,063_DaddyFufu_happy.mp3,2.6,4ccce556569b7bf052bb
 64,Daddy Fufu,happy,"The fireworks are starting! Far, far away.",064_DaddyFufu_happy.mp3,3.42,3d7d9c6311771b7234b7

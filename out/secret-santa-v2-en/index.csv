@@ -73,19 +73,19 @@ no,character,emotion,text,file,seconds,hash
 72,Mimi,laugh,Kiki!,072_Mimi_laugh.mp3,1.42,e9ed37f4a2b41a55f300
 73,Mimi,excited,"Wow, they look even better than before.",073_Mimi_excited.mp3,2.77,7f4faf7f8fd08e7b6613
 74,Mimi,cheer,Merry Christmas!,074_Mimi_cheer.mp3,1.37,274dc3c47aef3960dc48
-75,TobyTest,excited,I got one too. Woof!,075_TobyTest_excited.mp3,1.4,41e451c61963a03abe52
-76,TobyTest,curious,"Hm, is my name tag upside down?",076_TobyTest_curious.mp3,2.0,b34cd9f839a09715df2d
-77,TobyTest,excited,Can we open them now?,077_TobyTest_excited.mp3,1.2,f49eda7ac3d4caa1ad3f
-78,TobyTest,excited,I'll build one as tall as Mr. Geo!,078_TobyTest_excited.mp3,2.13,187f17ce5b8caf6e6f59
-79,TobyTest,surprised,What was that?,079_TobyTest_surprised.mp3,0.86,7a8900bbe76287948868
-80,TobyTest,curious,Was it the wind?,080_TobyTest_curious.mp3,0.94,49959e30d0878409741f
-81,TobyTest,happy,Yay!,081_TobyTest_happy.mp3,0.82,67c057ae41362a148afc
-82,TobyTest,excited,Mimi! Her dress is pink too.,082_TobyTest_excited.mp3,2.01,b66bb0b8c75d1b468ad6
-83,TobyTest,surprised,"A bouncy ball, in a pink box. Is it from you, Mimi?",083_TobyTest_surprised.mp3,3.45,9621a04aced6343382e0
-84,TobyTest,laugh,How did you know? I didn't say a thing!,084_TobyTest_laugh.mp3,2.87,214938d7cfb553bf5565
-85,TobyTest,laugh,Kiki!,085_TobyTest_laugh.mp3,1.37,2107df880deecedc7a96
-86,TobyTest,excited,Can we eat the cookies now?,086_TobyTest_excited.mp3,1.34,39830c846dfdaf2016ed
-87,TobyTest,cheer,Merry Christmas!,087_TobyTest_cheer.mp3,1.39,f902b3726b8c32714fdf
+75,Toby1x,excited,I got one too. Woof!,075_Toby1x_excited.mp3,1.4,41e451c61963a03abe52
+76,Toby1x,curious,"Hm, is my name tag upside down?",076_Toby1x_curious.mp3,2.0,b34cd9f839a09715df2d
+77,Toby1x,excited,Can we open them now?,077_Toby1x_excited.mp3,1.2,f49eda7ac3d4caa1ad3f
+78,Toby1x,excited,I'll build one as tall as Mr. Geo!,078_Toby1x_excited.mp3,2.13,187f17ce5b8caf6e6f59
+79,Toby1x,surprised,What was that?,079_Toby1x_surprised.mp3,0.86,7a8900bbe76287948868
+80,Toby1x,curious,Was it the wind?,080_Toby1x_curious.mp3,0.94,49959e30d0878409741f
+81,Toby1x,happy,Yay!,081_Toby1x_happy.mp3,0.82,67c057ae41362a148afc
+82,Toby1x,excited,Mimi! Her dress is pink too.,082_Toby1x_excited.mp3,2.01,b66bb0b8c75d1b468ad6
+83,Toby1x,surprised,"A bouncy ball, in a pink box. Is it from you, Mimi?",083_Toby1x_surprised.mp3,3.45,9621a04aced6343382e0
+84,Toby1x,laugh,How did you know? I didn't say a thing!,084_Toby1x_laugh.mp3,2.87,214938d7cfb553bf5565
+85,Toby1x,laugh,Kiki!,085_Toby1x_laugh.mp3,1.37,2107df880deecedc7a96
+86,Toby1x,excited,Can we eat the cookies now?,086_Toby1x_excited.mp3,1.34,39830c846dfdaf2016ed
+87,Toby1x,cheer,Merry Christmas!,087_Toby1x_cheer.mp3,1.39,f902b3726b8c32714fdf
 88,Ollie,shy,I... got one too.,088_Ollie_shy.mp3,1.86,d95c002bd711a33443ea
 89,Ollie,curious,Huh? Ollie?,089_Ollie_curious.mp3,1.33,19fd35bee82efa6520e8
 90,Ollie,happy,Yes! I love anything with water.,090_Ollie_happy.mp3,2.69,9c17f1acff6c588e3128

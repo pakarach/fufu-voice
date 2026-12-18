@@ -67,12 +67,12 @@ no,character,emotion,text,file,seconds,hash
 66,Mimi,cheer,ไชโย!,066_Mimi_cheer.mp3,0.98,58fa6fe7f4bbc0c2cd8d
 67,Mimi,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,067_Mimi_happy.mp3,1.83,165a43f6d7441fd2488f
 68,Mimi,happy,ออลลี่ เป็นเพนกวินที่เก่งที่สุดเลย!,068_Mimi_happy.mp3,2.6,9c8fb15d175ba3f8dff6
-69,TobyTest,surprised,ว้าววว!,069_TobyTest_surprised.mp3,0.93,c2182caf1d8009d09c47
-70,TobyTest,happy,เตาะแตะ เตาะแตะ!,070_TobyTest_happy.mp3,1.12,51c4bdf2f56a0ca0fc5a
-71,TobyTest,happy,เย้!,071_TobyTest_happy.mp3,0.92,ea2fb770c0cab6129db8
-72,TobyTest,excited,วี้ดดด!,072_TobyTest_excited.mp3,0.97,57166feb90c150e81077
-73,TobyTest,cheer,ไชโย!,073_TobyTest_cheer.mp3,1.11,2adc9eb8ede14c9e791c
-74,TobyTest,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,074_TobyTest_happy.mp3,1.65,f9391e9c5ad51c8e487e
+69,Toby1x,surprised,ว้าววว!,069_Toby1x_surprised.mp3,0.93,c2182caf1d8009d09c47
+70,Toby1x,happy,เตาะแตะ เตาะแตะ!,070_Toby1x_happy.mp3,1.12,51c4bdf2f56a0ca0fc5a
+71,Toby1x,happy,เย้!,071_Toby1x_happy.mp3,0.92,ea2fb770c0cab6129db8
+72,Toby1x,excited,วี้ดดด!,072_Toby1x_excited.mp3,0.97,57166feb90c150e81077
+73,Toby1x,cheer,ไชโย!,073_Toby1x_cheer.mp3,1.11,2adc9eb8ede14c9e791c
+74,Toby1x,happy,เตาะแตะ เตาะแตะ เตาะแตะ!,074_Toby1x_happy.mp3,1.65,f9391e9c5ad51c8e487e
 75,Kiki,surprised,ว้าววว!,075_Kiki_surprised.mp3,1.03,ab7db8c43c73a5a906c3
 76,Kiki,happy,เตาะแตะ เตาะแตะ!,076_Kiki_happy.mp3,1.26,ae85d8598028dbe6a058
 77,Kiki,laugh,กิกิเป็นเพนกวิน คิกคิก!,077_Kiki_laugh.mp3,2.63,d4f18dd476b2e7cbe44f

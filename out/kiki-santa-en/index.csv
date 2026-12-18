@@ -31,17 +31,17 @@ no,character,emotion,text,file,seconds,hash
 30,Mr. Geo,kind,"to say sorry when we do something wrong,",030_MrGeo_kind.mp3,2.29,42a253eb70501210527c
 31,Mr. Geo,proud,"and to always be kind, even when nobody is watching.",031_MrGeo_proud.mp3,3.6,281f3a2ed9ab2117706c
 32,Mr. Geo,cheer,Merry Christmas!,032_MrGeo_cheer.mp3,1.52,c7378c1eacf342269828
-33,TobyTest,excited,On my door! So Santa can see it easily.,033_TobyTest_excited.mp3,2.69,0d81d2b96725ee5501a9
-34,TobyTest,excited,"Wow, they look yummy!",034_TobyTest_excited.mp3,1.66,d1361147e45a8704a4da
-35,TobyTest,sad,Really... he's not real?,035_TobyTest_sad.mp3,2.17,cf58ff1d2673f1005132
-36,TobyTest,excited,"Bao Bao, let's go look at the Christmas tree!",036_TobyTest_excited.mp3,2.3,d523bfe08f98aa660d84
-37,TobyTest,curious,Does Santa come down the chimney?,037_TobyTest_curious.mp3,1.54,5b0bd8363be646dd4ac0
-38,TobyTest,surprised,S... Santa!,038_TobyTest_surprised.mp3,1.43,75a970f4e6ba35218037
-39,TobyTest,surprised,Oh... it's just Kiki.,039_TobyTest_surprised.mp3,1.7,bfe3e0ee7e2196b2c4ff
-40,TobyTest,excited,Look! Toby got a ball from Santa!,040_TobyTest_excited.mp3,2.44,924120b4fcab83d8a4d8
-41,TobyTest,surprised,Wow!,041_TobyTest_surprised.mp3,0.9,f4c73a0aea42b9eaa2f4
-42,TobyTest,cheer,Yay!,042_TobyTest_cheer.mp3,0.9,c85babd6323cbc74c1bf
-43,TobyTest,cheer,Merry Christmas!,043_TobyTest_cheer.mp3,1.39,f902b3726b8c32714fdf
+33,Toby1x,excited,On my door! So Santa can see it easily.,033_Toby1x_excited.mp3,2.69,0d81d2b96725ee5501a9
+34,Toby1x,excited,"Wow, they look yummy!",034_Toby1x_excited.mp3,1.66,d1361147e45a8704a4da
+35,Toby1x,sad,Really... he's not real?,035_Toby1x_sad.mp3,2.17,cf58ff1d2673f1005132
+36,Toby1x,excited,"Bao Bao, let's go look at the Christmas tree!",036_Toby1x_excited.mp3,2.3,d523bfe08f98aa660d84
+37,Toby1x,curious,Does Santa come down the chimney?,037_Toby1x_curious.mp3,1.54,5b0bd8363be646dd4ac0
+38,Toby1x,surprised,S... Santa!,038_Toby1x_surprised.mp3,1.43,75a970f4e6ba35218037
+39,Toby1x,surprised,Oh... it's just Kiki.,039_Toby1x_surprised.mp3,1.7,bfe3e0ee7e2196b2c4ff
+40,Toby1x,excited,Look! Toby got a ball from Santa!,040_Toby1x_excited.mp3,2.44,924120b4fcab83d8a4d8
+41,Toby1x,surprised,Wow!,041_Toby1x_surprised.mp3,0.9,f4c73a0aea42b9eaa2f4
+42,Toby1x,cheer,Yay!,042_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+43,Toby1x,cheer,Merry Christmas!,043_Toby1x_cheer.mp3,1.39,f902b3726b8c32714fdf
 44,Ollie,shy,Ollie will hang his by the window... toot~,044_Ollie_shy.mp3,3.13,4e30b634f2448233a0d0
 45,Ollie,excited,"Wow, they look yummy!",045_Ollie_excited.mp3,1.87,804e02ad3a77b0fcae1c
 46,Ollie,shy,Ollie got a tiny elephant doll... toot!,046_Ollie_shy.mp3,3.3,c64787fa2fb8972499d3

@@ -74,27 +74,27 @@ no,character,emotion,text,file,seconds,hash
 73,Bao Bao,curious,Wait. There are seven footprints.,073_BaoBao_curious.mp3,2.83,ec5fe100ebe783187f71
 74,Bao Bao,excited,"Three, two, one, go!",074_BaoBao_excited.mp3,2.88,43e3f38fc1698b20c2ca
 75,Bao Bao,cheer,Let's line up!,075_BaoBao_cheer.mp3,1.28,619f41066d3f3175e423
-76,TobyTest,excited,Me first! I'm the fastest!,076_TobyTest_excited.mp3,1.91,f323d830a92465da60b0
-77,TobyTest,angry,It's my turn!,077_TobyTest_angry.mp3,1.11,a30c57a88cd7b9b60d64
-78,TobyTest,surprised,Oops!,078_TobyTest_surprised.mp3,0.53,c740a42c07c3e09a9315
-79,TobyTest,sad,"We kept fighting over it, and nobody got to ride.",079_TobyTest_sad.mp3,2.91,2aad5dbefb3018d8bb14
-80,TobyTest,sorry,I'm sorry too. I was in too much of a hurry.,080_TobyTest_sorry.mp3,2.73,6b7e95eb61ec6c9c64b5
-81,TobyTest,happy,Number four!,081_TobyTest_happy.mp3,1.0,bed602585efed6efe09b
-82,TobyTest,excited,"Three, two, one, go!",082_TobyTest_excited.mp3,2.23,76e584b45f8c113a0624
-83,TobyTest,sad,When is it going to be my turn?,083_TobyTest_sad.mp3,1.79,af336aeb7987937b44da
-84,TobyTest,whisper,"If I sneak up just a little, nobody will see.",084_TobyTest_whisper.mp3,2.93,81212732fc0a6300559a
-85,TobyTest,shy,Heh heh. Waiting is so hard.,085_TobyTest_shy.mp3,2.27,3eb7f628b9c4bad5133c
-86,TobyTest,kind,Okay. I'm back in my spot.,086_TobyTest_kind.mp3,1.58,b331f08368247d0412f3
-87,TobyTest,happy,"Wiggle, wiggle, wiggle!",087_TobyTest_happy.mp3,1.26,9cac9252829b78c848c6
-88,TobyTest,whisper,Shh. I'm a snowman.,088_TobyTest_whisper.mp3,2.02,b6aa1b60bed01cb46abd
-89,TobyTest,excited,Really? I'm coming!,089_TobyTest_excited.mp3,1.48,76bb59d838b19fa8f6bd
-90,TobyTest,laugh,Whee!,090_TobyTest_laugh.mp3,1.59,1f98841cb847bf60c1b0
-91,TobyTest,happy,Riding together is way more fun than fighting.,091_TobyTest_happy.mp3,2.41,36bbf6ab21f4e3b3af9d
-92,TobyTest,excited,Kiki and I will help!,092_TobyTest_excited.mp3,1.11,7ebeeabe45e1dc55a549
-93,TobyTest,happy,"One, two, push!",093_TobyTest_happy.mp3,2.19,1b80808ff724ebc968fc
-94,TobyTest,excited,"Three, two, one, go!",094_TobyTest_excited.mp3,2.23,76e584b45f8c113a0624
-95,TobyTest,excited,"Let's go again! This time, I'll stand at the back.",095_TobyTest_excited.mp3,2.4,2b90b183eba8e1c02ea3
-96,TobyTest,cheer,Let's line up!,096_TobyTest_cheer.mp3,0.83,cb45f0aea699dcf77c8d
+76,Toby1x,excited,Me first! I'm the fastest!,076_Toby1x_excited.mp3,1.91,f323d830a92465da60b0
+77,Toby1x,angry,It's my turn!,077_Toby1x_angry.mp3,1.11,a30c57a88cd7b9b60d64
+78,Toby1x,surprised,Oops!,078_Toby1x_surprised.mp3,0.53,c740a42c07c3e09a9315
+79,Toby1x,sad,"We kept fighting over it, and nobody got to ride.",079_Toby1x_sad.mp3,2.91,2aad5dbefb3018d8bb14
+80,Toby1x,sorry,I'm sorry too. I was in too much of a hurry.,080_Toby1x_sorry.mp3,2.73,6b7e95eb61ec6c9c64b5
+81,Toby1x,happy,Number four!,081_Toby1x_happy.mp3,1.0,bed602585efed6efe09b
+82,Toby1x,excited,"Three, two, one, go!",082_Toby1x_excited.mp3,2.23,76e584b45f8c113a0624
+83,Toby1x,sad,When is it going to be my turn?,083_Toby1x_sad.mp3,1.79,af336aeb7987937b44da
+84,Toby1x,whisper,"If I sneak up just a little, nobody will see.",084_Toby1x_whisper.mp3,2.93,81212732fc0a6300559a
+85,Toby1x,shy,Heh heh. Waiting is so hard.,085_Toby1x_shy.mp3,2.27,3eb7f628b9c4bad5133c
+86,Toby1x,kind,Okay. I'm back in my spot.,086_Toby1x_kind.mp3,1.58,b331f08368247d0412f3
+87,Toby1x,happy,"Wiggle, wiggle, wiggle!",087_Toby1x_happy.mp3,1.26,9cac9252829b78c848c6
+88,Toby1x,whisper,Shh. I'm a snowman.,088_Toby1x_whisper.mp3,2.02,b6aa1b60bed01cb46abd
+89,Toby1x,excited,Really? I'm coming!,089_Toby1x_excited.mp3,1.48,76bb59d838b19fa8f6bd
+90,Toby1x,laugh,Whee!,090_Toby1x_laugh.mp3,1.59,1f98841cb847bf60c1b0
+91,Toby1x,happy,Riding together is way more fun than fighting.,091_Toby1x_happy.mp3,2.41,36bbf6ab21f4e3b3af9d
+92,Toby1x,excited,Kiki and I will help!,092_Toby1x_excited.mp3,1.11,7ebeeabe45e1dc55a549
+93,Toby1x,happy,"One, two, push!",093_Toby1x_happy.mp3,2.19,1b80808ff724ebc968fc
+94,Toby1x,excited,"Three, two, one, go!",094_Toby1x_excited.mp3,2.23,76e584b45f8c113a0624
+95,Toby1x,excited,"Let's go again! This time, I'll stand at the back.",095_Toby1x_excited.mp3,2.4,2b90b183eba8e1c02ea3
+96,Toby1x,cheer,Let's line up!,096_Toby1x_cheer.mp3,0.83,cb45f0aea699dcf77c8d
 97,Kiki,excited,No way! I saw it first.,097_Kiki_excited.mp3,2.3,175b21955096a69286ca
 98,Kiki,angry,"No, it's my turn!",098_Kiki_angry.mp3,1.75,d6865d0a5af33c05e154
 99,Kiki,surprised,Oops!,099_Kiki_surprised.mp3,0.58,4b25a3a9902964d98edb

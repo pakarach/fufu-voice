@@ -41,22 +41,22 @@ no,character,emotion,text,file,seconds,hash
 40,Mimi,kind,"And this one's for you, Kiki.",040_Mimi_kind.mp3,1.73,51d828504ea884b773cc
 41,Mimi,cheer,Yay! The snowman is back!,041_Mimi_cheer.mp3,2.23,d22ac8bac170d93889ee
 42,Mimi,happy,See you next time!,042_Mimi_happy.mp3,1.06,a324008cd8debb197706
-43,TobyTest,happy,What a long carrot nose! Can I touch it?,043_TobyTest_happy.mp3,2.44,3c838061c18b2a11754f
-44,TobyTest,happy,Boop. It's on nice and tight.,044_TobyTest_happy.mp3,1.75,9076bcf4f33f5fdc1cf8
-45,TobyTest,excited,Look at that cloud! It looks like a bone!,045_TobyTest_excited.mp3,2.5,3953b48c997c5c16d014
-46,TobyTest,surprised,"Hey, there's a carrot by my foot.",046_TobyTest_surprised.mp3,1.83,cce10b5592d9c43d29af
-47,TobyTest,excited,You want it? Then let's play tag!,047_TobyTest_excited.mp3,2.04,d94422c148186991061b
-48,TobyTest,laugh,You can't catch me!,048_TobyTest_laugh.mp3,1.97,03d7712d886fd8b7e191
-49,TobyTest,sad,I didn't mean to. I didn't see the basket.,049_TobyTest_sad.mp3,2.79,9fb6a8d89fde905b3898
-50,TobyTest,sad,I thought you wanted to play.,050_TobyTest_sad.mp3,1.59,01faf28a827c3e551850
-51,TobyTest,sad,But Mimi was chasing me.,051_TobyTest_sad.mp3,1.78,1e08ead6b1008fa25d60
-52,TobyTest,neutral,"Because I had the carrot, and Mimi was chasing me.",052_TobyTest_neutral.mp3,2.41,e60508d8bd061ac03ba3
-53,TobyTest,surprised,"Look, there's broken snow next to the snowman.",053_TobyTest_surprised.mp3,2.65,9fcf5d0399e45e1c1c95
-54,TobyTest,curious,Huh? There's a yellow flower behind the snow pile.,054_TobyTest_curious.mp3,2.72,bef15b91f92dc39dbede
-55,TobyTest,sorry,"I'm sorry too, Mimi. Next time, I'll listen first.",055_TobyTest_sorry.mp3,3.31,f2d75fe39fddb378d45c
-56,TobyTest,happy,Here's the carrot nose. You can have it back.,056_TobyTest_happy.mp3,2.08,292067bb0c09569cb5b6
-57,TobyTest,cheer,Yay! The snowman is back!,057_TobyTest_cheer.mp3,2.04,5668ad453fba099c936c
-58,TobyTest,happy,See you next time!,058_TobyTest_happy.mp3,0.97,fee45ded34a0a7eb2ace
+43,Toby1x,happy,What a long carrot nose! Can I touch it?,043_Toby1x_happy.mp3,2.44,3c838061c18b2a11754f
+44,Toby1x,happy,Boop. It's on nice and tight.,044_Toby1x_happy.mp3,1.75,9076bcf4f33f5fdc1cf8
+45,Toby1x,excited,Look at that cloud! It looks like a bone!,045_Toby1x_excited.mp3,2.5,3953b48c997c5c16d014
+46,Toby1x,surprised,"Hey, there's a carrot by my foot.",046_Toby1x_surprised.mp3,1.83,cce10b5592d9c43d29af
+47,Toby1x,excited,You want it? Then let's play tag!,047_Toby1x_excited.mp3,2.04,d94422c148186991061b
+48,Toby1x,laugh,You can't catch me!,048_Toby1x_laugh.mp3,1.97,03d7712d886fd8b7e191
+49,Toby1x,sad,I didn't mean to. I didn't see the basket.,049_Toby1x_sad.mp3,2.79,9fb6a8d89fde905b3898
+50,Toby1x,sad,I thought you wanted to play.,050_Toby1x_sad.mp3,1.59,01faf28a827c3e551850
+51,Toby1x,sad,But Mimi was chasing me.,051_Toby1x_sad.mp3,1.78,1e08ead6b1008fa25d60
+52,Toby1x,neutral,"Because I had the carrot, and Mimi was chasing me.",052_Toby1x_neutral.mp3,2.41,e60508d8bd061ac03ba3
+53,Toby1x,surprised,"Look, there's broken snow next to the snowman.",053_Toby1x_surprised.mp3,2.65,9fcf5d0399e45e1c1c95
+54,Toby1x,curious,Huh? There's a yellow flower behind the snow pile.,054_Toby1x_curious.mp3,2.72,bef15b91f92dc39dbede
+55,Toby1x,sorry,"I'm sorry too, Mimi. Next time, I'll listen first.",055_Toby1x_sorry.mp3,3.31,f2d75fe39fddb378d45c
+56,Toby1x,happy,Here's the carrot nose. You can have it back.,056_Toby1x_happy.mp3,2.08,292067bb0c09569cb5b6
+57,Toby1x,cheer,Yay! The snowman is back!,057_Toby1x_cheer.mp3,2.04,5668ad453fba099c936c
+58,Toby1x,happy,See you next time!,058_Toby1x_happy.mp3,0.97,fee45ded34a0a7eb2ace
 59,Kiki,whisper,"I'm up on the hill, making a surprise snowball for my friends.",059_Kiki_whisper.mp3,4.2,5f085086d2d8af9b91cb
 60,Kiki,happy,"Pat, pat, pat. Just a little rounder.",060_Kiki_happy.mp3,2.79,8f241ad9c4583e37b297
 61,Kiki,proud,All done. It's huge!,061_Kiki_proud.mp3,2.23,96a3047973498eeb0d60

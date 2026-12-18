@@ -72,22 +72,22 @@ no,character,emotion,text,file,seconds,hash
 71,Bao Bao,cheer,Yay!,071_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
 72,Bao Bao,cheer,Happy New Year!,072_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
 73,Bao Bao,happy,Bye-bye!,073_BaoBao_happy.mp3,0.79,a777fba7f4f7d8941bf1
-74,TobyTest,happy,Yes!,074_TobyTest_happy.mp3,0.63,c87e68b173a6d1efb9fc
-75,TobyTest,happy,Yay!,075_TobyTest_happy.mp3,0.82,67c057ae41362a148afc
-76,TobyTest,excited,Wow! This car! Toby forgot all about it,076_TobyTest_excited.mp3,3.07,5724135492f392df5177
-77,TobyTest,excited,"No, no! Toby's keeping everything",077_TobyTest_excited.mp3,2.35,c964756f879af0db20c6
-78,TobyTest,happy,Let's go!,078_TobyTest_happy.mp3,0.85,1f6887bbc387a9f3e6df
-79,TobyTest,curious,What's Kiki doing over there?,079_TobyTest_curious.mp3,1.55,8d8bf4bd5638ffa8dc63
-80,TobyTest,excited,Wow! A toy mountain!,080_TobyTest_excited.mp3,2.09,e53328f507beb7909562
-81,TobyTest,sorry,"Nobody's hurt, but… it's messier than before",081_TobyTest_sorry.mp3,3.43,4b8587877cfb13ee9e15
-82,TobyTest,sorry,Toby is sorry too. Toby jumped on it,082_TobyTest_sorry.mp3,2.93,e264378da4bd09292e8e
-83,TobyTest,shy,Toby might miss this car too,083_TobyTest_shy.mp3,1.82,0343b54fd2de649a8be7
-84,TobyTest,happy,Toby's car too. Be happy!,084_TobyTest_happy.mp3,2.16,899582e28694b2835e28
-85,TobyTest,happy,Together!,085_TobyTest_happy.mp3,0.85,6f570901be1fcccffe44
-86,TobyTest,excited,"Swish, swish! Bye-bye, dust!",086_TobyTest_excited.mp3,2.11,947a451f3ab352025271
-87,TobyTest,cheer,Yay!,087_TobyTest_cheer.mp3,0.9,c85babd6323cbc74c1bf
-88,TobyTest,cheer,Happy New Year!,088_TobyTest_cheer.mp3,1.35,399c3ce2c06e48203545
-89,TobyTest,happy,Bye-bye!,089_TobyTest_happy.mp3,0.69,587bb54b6f25a316b532
+74,Toby1x,happy,Yes!,074_Toby1x_happy.mp3,0.63,c87e68b173a6d1efb9fc
+75,Toby1x,happy,Yay!,075_Toby1x_happy.mp3,0.82,67c057ae41362a148afc
+76,Toby1x,excited,Wow! This car! Toby forgot all about it,076_Toby1x_excited.mp3,3.07,5724135492f392df5177
+77,Toby1x,excited,"No, no! Toby's keeping everything",077_Toby1x_excited.mp3,2.35,c964756f879af0db20c6
+78,Toby1x,happy,Let's go!,078_Toby1x_happy.mp3,0.85,1f6887bbc387a9f3e6df
+79,Toby1x,curious,What's Kiki doing over there?,079_Toby1x_curious.mp3,1.55,8d8bf4bd5638ffa8dc63
+80,Toby1x,excited,Wow! A toy mountain!,080_Toby1x_excited.mp3,2.09,e53328f507beb7909562
+81,Toby1x,sorry,"Nobody's hurt, but… it's messier than before",081_Toby1x_sorry.mp3,3.43,4b8587877cfb13ee9e15
+82,Toby1x,sorry,Toby is sorry too. Toby jumped on it,082_Toby1x_sorry.mp3,2.93,e264378da4bd09292e8e
+83,Toby1x,shy,Toby might miss this car too,083_Toby1x_shy.mp3,1.82,0343b54fd2de649a8be7
+84,Toby1x,happy,Toby's car too. Be happy!,084_Toby1x_happy.mp3,2.16,899582e28694b2835e28
+85,Toby1x,happy,Together!,085_Toby1x_happy.mp3,0.85,6f570901be1fcccffe44
+86,Toby1x,excited,"Swish, swish! Bye-bye, dust!",086_Toby1x_excited.mp3,2.11,947a451f3ab352025271
+87,Toby1x,cheer,Yay!,087_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+88,Toby1x,cheer,Happy New Year!,088_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+89,Toby1x,happy,Bye-bye!,089_Toby1x_happy.mp3,0.69,587bb54b6f25a316b532
 90,Kiki,happy,Yes!,090_Kiki_happy.mp3,0.82,746d8543208749d88a89
 91,Kiki,happy,Yay!,091_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
 92,Kiki,angry,"Kiki's! This is Kiki's, and that's Kiki's too!",092_Kiki_angry.mp3,3.81,4d3b940c831121bb9516
