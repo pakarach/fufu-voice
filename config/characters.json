@@ -352,6 +352,27 @@
       },
       "exaggeration_bias": 0.0,
       "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "toby",
+      "name": "TobyTest",
+      "aliases": [
+        "tobytest"
+      ],
+      "note": "speed 1.0 test (18 Dec 2026)",
+      "ref": "voices/toby.wav",
+      "make_ref": {
+        "pitch_hz": 285,
+        "formant": 1.22,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
     }
   ]
 }
