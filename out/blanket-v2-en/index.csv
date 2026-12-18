@@ -1,0 +1,101 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Who Took the Cozy Blanket?,001_Fufu_excited.mp3,1.87,8940753e5fa477833f7c
+2,Fufu,happy,"Brrr, it is so cold today.",002_Fufu_happy.mp3,2.44,853a35e415f2fb42e7ee
+3,Fufu,excited,Do not worry. I will help you find it!,003_Fufu_excited.mp3,2.36,31aaac0bcf74e11c949d
+4,Fufu,curious,I will use my explorer goggles to look at the floor.,004_Fufu_curious.mp3,2.77,a5d39726a0653a4181e3
+5,Fufu,excited,Look! Tiny footprints on the floor!,005_Fufu_excited.mp3,2.49,cf905626a33366a619ef
+6,Fufu,curious,Footprints!,006_Fufu_curious.mp3,0.96,51515437f16797734bd1
+7,Fufu,curious,"Let me count. One, two, three, four, five.",007_Fufu_curious.mp3,4.96,3a543eb080cffb1002f8
+8,Fufu,curious,Wait. We do not know for sure yet.,008_Fufu_curious.mp3,2.43,339b042993e1e4b18363
+9,Fufu,kind,"Let us listen first, and hear what Kiki says.",009_Fufu_kind.mp3,2.87,1261db31010fade38739
+10,Fufu,kind,"I believe you, Kiki. Let us keep looking together.",010_Fufu_kind.mp3,3.02,3f4812477ef5d1083b6e
+11,Fufu,curious,"Under the table, behind the bookshelf. There must be a clue somewhere.",011_Fufu_curious.mp3,4.32,d31f040dbef0ec120845
+12,Fufu,excited,There it is! The blanket is over there!,012_Fufu_excited.mp3,2.35,805abff5f0378c507c79
+13,Fufu,whisper,Shh. Listen.,013_Fufu_whisper.mp3,1.5,3b5a70378cbc8fb57f9e
+14,Fufu,curious,A soft sound is coming from outside.,014_Fufu_curious.mp3,2.33,4fdf67b7aefd500ababa
+15,Fufu,curious,"The tiny footprints go to the door, too. Let us follow them.",015_Fufu_curious.mp3,3.59,90176ad6578eae52ae17
+16,Fufu,surprised,Bao Bao! That is the blanket from the cozy corner!,016_Fufu_surprised.mp3,3.06,e896e3a2cbdfe3015b5f
+17,Fufu,excited,So the tiny footprints were the kitten's!,017_Fufu_excited.mp3,2.47,d20186fdbdef4d1773e7
+18,Fufu,proud,"Bao Bao, you are so kind.",018_Fufu_proud.mp3,2.21,4846e565b4a8af4aede8
+19,Fufu,happy,"Well done, Bao Bao.",019_Fufu_happy.mp3,1.56,e504c691b398c73eb83b
+20,Fufu,cheer,Hooray!,020_Fufu_cheer.mp3,1.05,0db3e86ec5fe3cb99823
+21,Fufu,happy,Bye bye!,021_Fufu_happy.mp3,0.83,c6af812ca8c228d81db3
+22,Fufu,excited,"Today I learned about the blanket mystery, and to listen first!",022_Fufu_excited.mp3,3.56,fd59b499f5a249ba95db
+23,Fufu,happy,Let's open Fufu's sticker book!,023_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+24,Fufu,curious,"When we walk, we leave little marks that show who passed by. They are...?",024_Fufu_curious.mp3,4.2,470e20f7191f021f7717
+25,Fufu,neutral,Footprints.,025_Fufu_neutral.mp3,0.85,b8cfb76762fbcf7f3b94
+26,Fufu,curious,"When we are so cold that our whole body shakes, we are...?",026_Fufu_curious.mp3,3.77,a727d1b6cea64f2b80cc
+27,Fufu,neutral,Shivering.,027_Fufu_neutral.mp3,0.83,0eab2acb7672cb0a012c
+28,Fufu,curious,"Before we think a friend did something wrong, we let them speak. We...?",028_Fufu_curious.mp3,4.21,ff3bba37208dd148430a
+29,Fufu,neutral,Listen first.,029_Fufu_neutral.mp3,1.05,863bbe013b056c85403a
+30,TobyTest,excited,Look! My breath turns into white puffs!,030_TobyTest_excited.mp3,2.51,d08983722237cbb507b6
+31,TobyTest,surprised,The blanket is missing? Who took it?,031_TobyTest_surprised.mp3,2.4,af3a8048becb54e64530
+32,TobyTest,surprised,"Kiki loves building secret forts, too. It must be Kiki!",032_TobyTest_surprised.mp3,3.41,afaad90a40325c8de772
+33,TobyTest,angry,Let us go and check Kiki's secret fort!,033_TobyTest_angry.mp3,2.36,6de3a9094154ad2dbbd5
+34,TobyTest,surprised,You are right. There is no blanket at all.,034_TobyTest_surprised.mp3,2.7,a1995c438a799a3046cc
+35,TobyTest,surprised,Huh? What? This is my own blanket.,035_TobyTest_surprised.mp3,2.53,d845813512d2f0b987df
+36,TobyTest,shy,I did not take that one.,036_TobyTest_shy.mp3,1.59,0907c2b709087013d5d6
+37,TobyTest,sorry,"I am sorry, too. I blamed you too fast.",037_TobyTest_sorry.mp3,2.8,52778e212d8f661a920e
+38,TobyTest,cheer,The spare blankets are here!,038_TobyTest_cheer.mp3,1.66,6ef2c47be3fec378eac1
+39,TobyTest,happy,"My blue one has paw prints, just like the kitten.",039_TobyTest_happy.mp3,2.63,3dfa3d48e066a0104fac
+40,TobyTest,cheer,Hooray!,040_TobyTest_cheer.mp3,0.97,40afd6806ea03f2e5f24
+41,TobyTest,happy,"I am not cold anymore. My heart feels warm, too.",041_TobyTest_happy.mp3,3.1,f81d6499711a05591a48
+42,TobyTest,happy,Bye bye!,042_TobyTest_happy.mp3,0.74,940802df1411aabb99ca
+43,Kiki,curious,"I ate a banana, and it was ice cold.",043_Kiki_curious.mp3,2.99,65f20a81e7b02375ca77
+44,Kiki,surprised,Huh? It was not me!,044_Kiki_surprised.mp3,1.98,4268f15351b84cb0069f
+45,Kiki,sad,"I ate a banana this morning, but I did not take the blanket.",045_Kiki_sad.mp3,4.23,5cf192d3785f08daafc1
+46,Kiki,sad,Look. My fort only has little pillows.,046_Kiki_sad.mp3,3.24,609f143e6213a2d020dd
+47,Kiki,sad,Everyone thought it was me. That makes me sad.,047_Kiki_sad.mp3,3.42,ec6fd0bf71cccb571a97
+48,Kiki,happy,"Thank you, Fufu!",048_Kiki_happy.mp3,1.28,2133137161b4e855db9a
+49,Kiki,curious,"Hey, Toby has been quiet for a long time. Where is Toby?",049_Kiki_curious.mp3,4.42,b6cf4763f173c0e12726
+50,Kiki,surprised,Toby!,050_Kiki_surprised.mp3,0.89,882ce25cfd33fd0d730a
+51,Kiki,laugh,I just forgot to throw it away. Hee hee!,051_Kiki_laugh.mp3,3.05,86981ce58e51798d1e7d
+52,Kiki,kind,The kitten is so small. Its fur is soft like a cloud.,052_Kiki_kind.mp3,4.37,565ec50048873ac82022
+53,Kiki,happy,That is okay. I forgive everyone.,053_Kiki_happy.mp3,2.71,744982b15647e502095e
+54,Kiki,happy,My orange one is so soft.,054_Kiki_happy.mp3,2.49,751c9e359064a9c56b59
+55,Kiki,cheer,Hooray!,055_Kiki_cheer.mp3,1.08,16de5c0699b6be2b88b8
+56,Kiki,happy,Bye bye!,056_Kiki_happy.mp3,0.92,eaa0e590cadfa8c6403c
+57,Mr. Geo,kind,"On a cold day like this, wear something warm, and let us play inside.",057_MrGeo_kind.mp3,4.6,7c3ff98afe5e7bbbdba4
+58,Mr. Geo,kind,"Before we decide about someone, we listen first.",058_MrGeo_kind.mp3,3.21,db4dad87407d5fad3fc5
+59,Mr. Geo,kind,"Helping little friends is good. Just tell your teacher and friends, too.",059_MrGeo_kind.mp3,4.22,a174a381917fa22e3ce2
+60,Mimi,sad,I want the soft yellow star blanket from the cozy corner.,060_Mimi_sad.mp3,3.82,e57916292707f08ab100
+61,Mimi,surprised,Oh no! The blanket is gone!,061_Mimi_surprised.mp3,2.24,fca91feec163bb71bd6f
+62,Mimi,curious,So whose tiny footprints are they?,062_Mimi_curious.mp3,2.06,0c71861c78d24ad533f6
+63,Mimi,angry,Kiki loves bananas!,063_Mimi_angry.mp3,1.83,ee499502dc9220b15c6d
+64,Mimi,angry,But the banana peel is right here.,064_Mimi_angry.mp3,2.19,2bcf5c971ae19b78f80b
+65,Mimi,shy,Then where did the blanket go?,065_Mimi_shy.mp3,1.82,e83c143e14291628d57e
+66,Mimi,curious,Not behind the bookshelf either.,066_Mimi_curious.mp3,1.83,4e9e45123ef0b8276b6c
+67,Mimi,surprised,A propeller is sticking out. That is...,067_Mimi_surprised.mp3,2.59,926d82d4fdeb343970b1
+68,Mimi,curious,This one is blue with paw prints.,068_Mimi_curious.mp3,2.07,cd20e2f9b9ab9689401a
+69,Mimi,sad,So it was not Toby either. Where is the blanket?,069_Mimi_sad.mp3,3.85,cf33f9d6558b9954da30
+70,Mimi,surprised,There is a kitten and a little chick inside!,070_Mimi_surprised.mp3,2.65,fa2ba772b57f494f82d6
+71,Mimi,sorry,"Kiki, I am sorry for the mix-up.",071_Mimi_sorry.mp3,2.66,c6fda398fbe2fc03e501
+72,Mimi,happy,Let us bring spare blankets for everyone!,072_Mimi_happy.mp3,2.57,678ace7b582466da7b25
+73,Mimi,happy,This pink one is mine. It will keep you warm.,073_Mimi_happy.mp3,2.73,92117368fed1dd7e8f05
+74,Mimi,cheer,Hooray!,074_Mimi_cheer.mp3,1.04,8e36442bec8a2b6e4405
+75,Mimi,happy,Bye bye!,075_Mimi_happy.mp3,0.76,d427c53d63d0e3f9036a
+76,Ollie,kind,Me too. Let us go and get it.,076_Ollie_kind.mp3,2.29,00a58f2318b29ffa515b
+77,Ollie,scared,Where did it go? It was folded right here yesterday.,077_Ollie_scared.mp3,3.22,c8cfae55255cbff270af
+78,Ollie,curious,They are so tiny. They are not ours.,078_Ollie_curious.mp3,3.06,a4b79d37056d1f5980fb
+79,Ollie,curious,And is that a banana peel?,079_Ollie_curious.mp3,1.68,75792ffa11306421a40a
+80,Ollie,sad,I looked under the table. Nothing there.,080_Ollie_sad.mp3,3.02,26469045602cd12b700d
+81,Ollie,scared,That soft lump over there is moving.,081_Ollie_scared.mp3,2.47,ec6a8c9fbb377422e3a1
+82,Ollie,curious,But the missing one is yellow with stars.,082_Ollie_curious.mp3,2.66,c48edc87232a3427c54c
+83,Ollie,curious,We have not seen Bao Bao either. Where is he?,083_Ollie_curious.mp3,2.93,eda1d433552f22fc47d4
+84,Ollie,curious,And the banana peel?,084_Ollie_curious.mp3,1.25,f128091d0fae61352eeb
+85,Ollie,happy,"The chick is peeping, too. Listen!",085_Ollie_happy.mp3,2.34,d8ade19e08c6b466e72e
+86,Ollie,shy,"I am sorry, too.",086_Ollie_shy.mp3,1.47,4c8a608d55a2b73ddca7
+87,Ollie,kind,The kitten and the chick can keep the yellow blanket.,087_Ollie_kind.mp3,2.87,864b4b94c44cf4bdfd05
+88,Ollie,kind,And here is my green one.,088_Ollie_kind.mp3,1.85,603b39cbc416fab74a2e
+89,Ollie,cheer,Hooray!,089_Ollie_cheer.mp3,1.11,577eabd2736951371718
+90,Ollie,happy,Bye bye!,090_Ollie_happy.mp3,0.74,0d8d62b8fec25758adf3
+91,Bao Bao,whisper,"Shh. Softly, everyone.",091_BaoBao_whisper.mp3,2.36,02b604a27070e6a86fb7
+92,Bao Bao,kind,This morning I found them shivering on the porch.,092_BaoBao_kind.mp3,3.22,cf2041a452bc769fa099
+93,Bao Bao,sad,"They were shaking from the cold. I was in such a hurry, I wrapped them up first.",093_BaoBao_sad.mp3,6.15,fe0091099cf892b24738
+94,Bao Bao,shy,The kitten followed me into the room and left prints on the floor.,094_BaoBao_shy.mp3,4.03,55d7c4130d2080dfadac
+95,Bao Bao,happy,Now the kitten and the chick are not shivering anymore.,095_BaoBao_happy.mp3,3.13,aef968c966e9eef52f24
+96,Bao Bao,shy,"I am sorry, everyone. Next time I will always tell you first.",096_BaoBao_shy.mp3,5.0,eee3c73bfc02812779d0
+97,Bao Bao,happy,"Thank you, everyone. It is so warm.",097_BaoBao_happy.mp3,3.16,405a6c4f4a4a0afb70aa
+98,Bao Bao,cheer,Hooray!,098_BaoBao_cheer.mp3,1.13,80f3acba50fb57bc0341
+99,Bao Bao,kind,I will take care of the kitten and the chick until the weather is warmer.,099_BaoBao_kind.mp3,4.0,9cdafe54d8ec669f145e
+100,Bao Bao,happy,Bye bye!,100_BaoBao_happy.mp3,0.85,821ca007fd67f761650f
