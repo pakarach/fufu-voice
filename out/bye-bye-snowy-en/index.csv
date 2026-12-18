@@ -1,0 +1,147 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,"Bye-Bye, Snowy",001_Fufu_excited.mp3,1.19,73215c33d4f46dfae6dc
+2,Fufu,excited,"Wow, it's snowing!",002_Fufu_excited.mp3,1.75,eb1b9b0227260357be80
+3,Fufu,curious,Something landed on my mitten. Time for my explorer goggles.,003_Fufu_curious.mp3,3.65,a39a4d15b98055247ab6
+4,Fufu,surprised,A snowflake!,004_Fufu_surprised.mp3,1.2,7d397655a25efdd531ad
+5,Fufu,laugh,Ha ha ha!,005_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
+6,Fufu,happy,My red scarf. Around and around.,006_Fufu_happy.mp3,2.66,cac3a62a898d87521534
+7,Fufu,happy,Yay!,007_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+8,Fufu,excited,Let's build a snowman!,008_Fufu_excited.mp3,1.57,aa50d6aeddb721a995ee
+9,Fufu,excited,"Push, push, push!",009_Fufu_excited.mp3,1.63,22dbf06a13a3f7494f26
+10,Fufu,happy,"Big, middle, small!",010_Fufu_happy.mp3,1.88,4aed95fb9a84c355e06f
+11,Fufu,surprised,"Bao Bao, that's not a snack!",011_Fufu_surprised.mp3,2.01,30f745da7bff6f6d05e1
+12,Fufu,kind,"He can have my red scarf, so he won't be cold.",012_Fufu_kind.mp3,2.62,ea22271a7c4233a19f6b
+13,Fufu,proud,His name is Snowy.,013_Fufu_proud.mp3,1.58,3456eecc5ff847908e7a
+14,Fufu,happy,"Hello, Snowy!",014_Fufu_happy.mp3,1.13,82dd42a2a506ca4a5ebf
+15,Fufu,laugh,Ha ha ha!,015_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
+16,Fufu,happy,Snowy and I are friends now.,016_Fufu_happy.mp3,1.84,c8da31c6308c64c059ae
+17,Fufu,kind,"Good night, Snowy. See you tomorrow.",017_Fufu_kind.mp3,2.08,c55715c0398e96f30c36
+18,Fufu,excited,"Good morning, Sno...",018_Fufu_excited.mp3,1.35,6cbc6fa0c813c2d1789f
+19,Fufu,surprised,Where did Snowy go?,019_Fufu_surprised.mp3,1.32,dc0b20d95a098d4a1545
+20,Fufu,sad,My scarf is all wet.,020_Fufu_sad.mp3,1.91,2e78acd5630bea11de03
+21,Fufu,surprised,"The snow is getting smaller, and it's dripping!",021_Fufu_surprised.mp3,2.92,a76ed81125570baa3795
+22,Fufu,cheer,"Cold makes snow, warm makes water!",022_Fufu_cheer.mp3,2.78,c819b3742e1671b49510
+23,Fufu,sad,But I didn't get to say goodbye to Snowy.,023_Fufu_sad.mp3,2.45,03d27be20280810ec213
+24,Fufu,laugh,Ha ha ha!,024_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
+25,Fufu,excited,Let's make a little Snowy in the shade!,025_Fufu_excited.mp3,2.2,9784ecf57472cd433cdd
+26,Fufu,happy,"Hello again, Snowy!",026_Fufu_happy.mp3,1.39,e394565b360d8496df89
+27,Fufu,kind,"Thank you for playing with us, Snowy.",027_Fufu_kind.mp3,1.76,8bd76fda9f941cfff8c2
+28,Fufu,cheer,"Bye-bye, Snowy!",028_Fufu_cheer.mp3,1.23,cfa3b2d7d6493b7e6b56
+29,Fufu,excited,Today I learned about melting snow and saying goodbye!,029_Fufu_excited.mp3,3.32,60abe66e930ab015dc18
+30,Fufu,happy,Let's open Fufu's sticker book!,030_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+31,Fufu,curious,"It falls from the sky when it's cold. It has six points, and no two are the same. It's a...?",031_Fufu_curious.mp3,5.83,df2f15ed1dd04cbd8575
+32,Fufu,neutral,Snowflake,032_Fufu_neutral.mp3,0.91,3762b19d56cfdeba7241
+33,Fufu,curious,"When snow gets warm in the sun and slowly turns into water, it...?",033_Fufu_curious.mp3,3.99,59ee9bcb331ae6c0a0c9
+34,Fufu,neutral,Melts,034_Fufu_neutral.mp3,0.76,0841fb0085294ba32b5a
+35,Fufu,curious,"When a friend has to go, we wave with love. We...?",035_Fufu_curious.mp3,3.38,055b1f72eaa0810efd15
+36,Fufu,neutral,Say goodbye,036_Fufu_neutral.mp3,0.97,6d30274efd828c91780e
+37,Toby,sad,Brrr... it's so cold.,037_Toby_sad.mp3,1.75,bf9640a5531b0b859daf
+38,Toby,laugh,Ha ha ha!,038_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
+39,Toby,sad,My ears are all cold.,039_Toby_sad.mp3,1.54,d2723b9a9481d41f7c4b
+40,Toby,happy,Yay!,040_Toby_happy.mp3,0.78,c7c2160b2a1e6c9c60da
+41,Toby,surprised,It's bigger than me now!,041_Toby_surprised.mp3,1.44,52873769008896459106
+42,Toby,excited,"Push, push, push!",042_Toby_excited.mp3,1.22,d1d9299937bec837a1b2
+43,Toby,happy,"Big, middle, small!",043_Toby_happy.mp3,1.59,ada2c3189b3f68813e51
+44,Toby,surprised,"Bao Bao, that's not a snack!",044_Toby_surprised.mp3,1.85,3031ecf4302c06192c4f
+45,Toby,happy,"Stick arms. One on the left, one on the right.",045_Toby_happy.mp3,2.47,54e672a7a41aabc8ff7d
+46,Toby,proud,And my hat.,046_Toby_proud.mp3,0.84,1aec6125e3dcb5cc928d
+47,Toby,happy,"Hello, Snowy!",047_Toby_happy.mp3,1.03,89284c5fc84ef963a63a
+48,Toby,laugh,Ha ha ha!,048_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
+49,Toby,sad,I don't want to go.,049_Toby_sad.mp3,1.2,546ed7c468b9135fc5ed
+50,Toby,kind,"Good night, Snowy.",050_Toby_kind.mp3,0.97,00be97e1d20d86a80e09
+51,Toby,scared,Where is he?,051_Toby_scared.mp3,0.8,07718bca7e5b4f4f45d6
+52,Toby,cheer,"Cold makes snow, warm makes water!",052_Toby_cheer.mp3,2.57,18c68d97e397c835e1cd
+53,Toby,happy,I'll keep the hat for next winter.,053_Toby_happy.mp3,1.46,89b505d229aa96d54cda
+54,Toby,laugh,Ha ha ha!,054_Toby_laugh.mp3,1.63,60aff8452c3a85f2cb9c
+55,Toby,cheer,"Bye-bye, Snowy!",055_Toby_cheer.mp3,1.08,ca1c1d469a3e59a3007b
+56,Kiki,curious,What's falling from the sky?,056_Kiki_curious.mp3,1.71,14bfbfa67e8fb54a253a
+57,Kiki,laugh,Ha ha ha!,057_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
+58,Kiki,happy,My woolly hat has a pompom.,058_Kiki_happy.mp3,2.16,4f3c24bbbf57097a5ac1
+59,Kiki,happy,Yay!,059_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+60,Kiki,proud,Bao Bao and I finished the middle ball.,060_Kiki_proud.mp3,2.38,05780840d48ce0f771b8
+61,Kiki,happy,"Big, middle, small!",061_Kiki_happy.mp3,2.05,06fa31b819e754e2d0b3
+62,Kiki,surprised,"Bao Bao, that's not a snack!",062_Kiki_surprised.mp3,2.12,a035e2662c111da352c9
+63,Kiki,happy,A big smile!,063_Kiki_happy.mp3,1.48,6cb15d00c19bff4d2a60
+64,Kiki,laugh,What a funny smile!,064_Kiki_laugh.mp3,2.44,1bf047455fbb72a61047
+65,Kiki,happy,"Hello, Snowy!",065_Kiki_happy.mp3,1.29,9e1c39570f14cc632ae7
+66,Kiki,excited,"Bao Bao, catch!",066_Kiki_excited.mp3,1.42,5521d339cbf776fcd9ba
+67,Kiki,sorry,"Oops! I'm sorry, Mr. Geo.",067_Kiki_sorry.mp3,2.4,ce72684b92f7dd8b4979
+68,Kiki,laugh,Ha ha ha!,068_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
+69,Kiki,kind,"Good night, Snowy.",069_Kiki_kind.mp3,1.2,9c47fe5377d2fc891664
+70,Kiki,curious,Is he hiding?,070_Kiki_curious.mp3,1.06,af37261ffc5bf285af19
+71,Kiki,surprised,It's melting!,071_Kiki_surprised.mp3,1.27,af90d9c1e9f1f2b13ee7
+72,Kiki,cheer,"Cold makes snow, warm makes water!",072_Kiki_cheer.mp3,3.1,9d9b191155c64f884128
+73,Kiki,laugh,Ha ha ha!,073_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
+74,Kiki,happy,He's so tiny and cute.,074_Kiki_happy.mp3,2.06,a0f29e432cc1d2e0c4bd
+75,Kiki,cheer,"Bye-bye, Snowy!",075_Kiki_cheer.mp3,1.32,7355db59fced6ad72cf0
+76,Mr. Geo,kind,"That's right. Every snowflake has six points, and no two are the same.",076_MrGeo_kind.mp3,5.25,9d5385babc3a6c3449a5
+77,Mr. Geo,kind,That's why we wear hats and scarves to play in the snow.,077_MrGeo_kind.mp3,3.02,1bc8fcf1cc3191145105
+78,Mr. Geo,happy,Everyone is warm now. Let's go play in the snow!,078_MrGeo_happy.mp3,3.15,3e5182bf68f5ef5fc527
+79,Mr. Geo,kind,"Start by rolling a big ball. The more you roll, the bigger it gets.",079_MrGeo_kind.mp3,4.74,76a1a8c292cebf154d0f
+80,Mr. Geo,happy,"I'll lift it. Middle ball, up you go.",080_MrGeo_happy.mp3,2.64,fce96c97dabf026c98bc
+81,Mr. Geo,happy,And the small ball goes on top.,081_MrGeo_happy.mp3,1.93,60c4875af7b23a3ff0d6
+82,Mr. Geo,curious,"Big at the bottom, middle in the middle, small on top. Say it with me.",082_MrGeo_curious.mp3,4.87,a770409c28d3f4b88dab
+83,Mr. Geo,happy,"Big, middle, small!",083_MrGeo_happy.mp3,1.94,9a7cded0e313c1896a56
+84,Mr. Geo,curious,This is his head. What does he need?,084_MrGeo_curious.mp3,2.38,279a39831545816bad20
+85,Mr. Geo,surprised,"Bao Bao, that's not a snack!",085_MrGeo_surprised.mp3,2.06,1e1d3692ffabeb17dfbd
+86,Mr. Geo,curious,What else?,086_MrGeo_curious.mp3,0.72,700856a28fc565f187e9
+87,Mr. Geo,curious,What is he still missing?,087_MrGeo_curious.mp3,1.47,a737355b7b7417f85edb
+88,Mr. Geo,surprised,Oh!,088_MrGeo_surprised.mp3,0.61,7411c41b0672b129ca45
+89,Mr. Geo,laugh,"That's okay, Kiki. Now I'm a snowman too!",089_MrGeo_laugh.mp3,4.21,ca9c551f1f13ca196c09
+90,Mr. Geo,kind,It's getting dark. Time to go home.,090_MrGeo_kind.mp3,2.31,0137a8e2ec0e3f5de935
+91,Mr. Geo,kind,"Good night, Snowy.",091_MrGeo_kind.mp3,1.06,81e7f37c728b7e4ee00c
+92,Mr. Geo,kind,"Everyone, look up. The sun came out.",092_MrGeo_kind.mp3,2.77,02d507c388ad91778e3a
+93,Mr. Geo,kind,"The sun makes it warm. When snow gets warm, it starts to melt and turns into water.",093_MrGeo_kind.mp3,5.72,245fd1c30c4a2d7d2dfe
+94,Mr. Geo,kind,"Let's see. Fufu, hold some snow in your warm paws for a while.",094_MrGeo_kind.mp3,4.76,a886b9d2a8343715289c
+95,Mr. Geo,happy,"Cold makes snow, warm makes water. Say it with me.",095_MrGeo_happy.mp3,4.02,83c0467fca07b986a8e4
+96,Mr. Geo,kind,"When we have to part, we say goodbye with love, and keep the happy memories.",096_MrGeo_kind.mp3,4.81,2ed79f1f4554befa4903
+97,Mr. Geo,kind,"It's shady under the tree. The sun can't reach it, so the snow stays cold.",097_MrGeo_kind.mp3,4.66,a3b72397d86fbce13d8b
+98,Mr. Geo,happy,"Snow can melt away, but the fun we had together stays in our hearts.",098_MrGeo_happy.mp3,4.6,a6699e98701a2b6739f1
+99,Mr. Geo,cheer,"Bye-bye, Snowy!",099_MrGeo_cheer.mp3,1.21,55e3f66eb64b87256ceb
+100,Mimi,happy,This one is mine. It looks like a tiny star.,100_Mimi_happy.mp3,3.1,98e9cbad5fad94ff3a7c
+101,Mimi,laugh,Ha ha ha!,101_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
+102,Mimi,happy,Yay!,102_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+103,Mimi,proud,I made the small ball. It's so round!,103_Mimi_proud.mp3,3.1,f35149cf6c1d1edca710
+104,Mimi,happy,"Big, middle, small!",104_Mimi_happy.mp3,1.94,6984d2db1eca6ce8c95c
+105,Mimi,happy,Eyes!,105_Mimi_happy.mp3,0.8,f2bed0dd81e08f0e885c
+106,Mimi,surprised,"Bao Bao, that's not a snack!",106_Mimi_surprised.mp3,2.11,2c325aa952ff179abba5
+107,Mimi,curious,What should we call him?,107_Mimi_curious.mp3,1.28,e7e41b4739cda1aa4103
+108,Mimi,happy,"Hello, Snowy!",108_Mimi_happy.mp3,1.1,8882afa527fab8f65479
+109,Mimi,laugh,Ha ha ha!,109_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
+110,Mimi,excited,"Let's make snow angels. Arms out, legs out.",110_Mimi_excited.mp3,3.51,c26c522c5f652fcd446c
+111,Mimi,kind,"Good night, Snowy.",111_Mimi_kind.mp3,1.08,763b03c576e7a38468e1
+112,Mimi,sad,"There's only water here, and the carrot.",112_Mimi_sad.mp3,2.86,2398f4044b7771663810
+113,Mimi,cheer,"Cold makes snow, warm makes water!",113_Mimi_cheer.mp3,2.93,7ef03a91659a515bf032
+114,Mimi,kind,"It's okay, Fufu. We can say goodbye now.",114_Mimi_kind.mp3,2.8,1eb748dbc6de04b8851e
+115,Mimi,laugh,Ha ha ha!,115_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
+116,Mimi,cheer,"Bye-bye, Snowy!",116_Mimi_cheer.mp3,1.16,618f3b90b90db8493faa
+117,Ollie,happy,A snowflake landed on my trunk.,117_Ollie_happy.mp3,2.22,709eb7bb3d740441e922
+118,Ollie,laugh,Ha ha ha!,118_Ollie_laugh.mp3,1.71,482c99d7a89aa099c82b
+119,Ollie,happy,Yay!,119_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+120,Ollie,excited,"Roll, roll, roll!",120_Ollie_excited.mp3,1.64,799795c967786e6314dd
+121,Ollie,happy,"Big, middle, small!",121_Ollie_happy.mp3,1.94,9d85cd87d08474629d56
+122,Ollie,surprised,"Bao Bao, that's not a snack!",122_Ollie_surprised.mp3,2.16,94b8833ebb798364b844
+123,Ollie,happy,"Buttons! Let's count. One, two, three.",123_Ollie_happy.mp3,4.42,57098a4fda31dc4ec7ab
+124,Ollie,happy,"Hello, Snowy!",124_Ollie_happy.mp3,1.25,4a1162ab8c69b9f3274c
+125,Ollie,laugh,Ha ha ha!,125_Ollie_laugh.mp3,1.71,482c99d7a89aa099c82b
+126,Ollie,happy,My snow angel has big ears.,126_Ollie_happy.mp3,2.45,263f9c5e51266f7c0e67
+127,Ollie,kind,"Good night, Snowy.",127_Ollie_kind.mp3,1.07,cfcde7074308b593aef3
+128,Ollie,curious,What does melt mean?,128_Ollie_curious.mp3,1.58,b950d809f2abe1684cdf
+129,Ollie,cheer,"Cold makes snow, warm makes water!",129_Ollie_cheer.mp3,3.08,820ef98e49f11a785d58
+130,Ollie,laugh,Ha ha ha!,130_Ollie_laugh.mp3,1.71,482c99d7a89aa099c82b
+131,Ollie,curious,"Look, there's still snow under the tree.",131_Ollie_curious.mp3,2.42,a73556e164ad1c36901b
+132,Ollie,cheer,"Bye-bye, Snowy!",132_Ollie_cheer.mp3,1.42,dcb2c44cb3b6998220ab
+133,Bao Bao,curious,"If I catch one on my tongue, will it be yummy?",133_BaoBao_curious.mp3,3.24,7f208b9cf1f60afee47a
+134,Bao Bao,surprised,"It tastes like nothing, but it's super cold!",134_BaoBao_surprised.mp3,3.66,06821a8b38688b2e2a09
+135,Bao Bao,happy,Yay!,135_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+136,Bao Bao,happy,"Big, middle, small!",136_BaoBao_happy.mp3,2.08,a99a64797094095f8599
+137,Bao Bao,happy,A carrot nose!,137_BaoBao_happy.mp3,1.66,096247f57d9f8792ece7
+138,Bao Bao,happy,Mmm... this carrot looks yummy.,138_BaoBao_happy.mp3,2.67,da9d0fc63754eda2beb2
+139,Bao Bao,shy,"Hee hee, I forgot.",139_BaoBao_shy.mp3,1.97,256a39db737beb814634
+140,Bao Bao,happy,"Hello, Snowy!",140_BaoBao_happy.mp3,1.42,e2e4ff29941f14460371
+141,Bao Bao,laugh,Ha ha ha!,141_BaoBao_laugh.mp3,1.62,3b426b77f5aa85134572
+142,Bao Bao,kind,"Good night, Snowy.",142_BaoBao_kind.mp3,1.22,18985742afeecdba32f8
+143,Bao Bao,curious,Maybe he went for a walk?,143_BaoBao_curious.mp3,1.71,42093a17f119a7047bac
+144,Bao Bao,cheer,"Cold makes snow, warm makes water!",144_BaoBao_cheer.mp3,3.16,bf9399b329dbcbfaa011
+145,Bao Bao,happy,"I'll keep the carrot. I won't eat it, promise.",145_BaoBao_happy.mp3,2.95,cbf0351eb2122d14bb10
+146,Bao Bao,cheer,"Bye-bye, Snowy!",146_BaoBao_cheer.mp3,1.41,bef85b82110812b328b1
