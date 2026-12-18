@@ -355,11 +355,11 @@
     },
     {
       "id": "toby",
-      "name": "TobyTest",
+      "name": "Toby1x",
       "aliases": [
-        "tobytest"
+        "toby1x"
       ],
-      "note": "speed 1.0 test (18 Dec 2026)",
+      "note": "Toby voice without the 1.05 speed-up (crackled at line ends). Use for new episodes from 18 Dec 2026; old jobs keep Toby so their cache stays.",
       "ref": "voices/toby.wav",
       "make_ref": {
         "pitch_hz": 285,
