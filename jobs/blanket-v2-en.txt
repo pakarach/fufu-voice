@@ -1,0 +1,113 @@
+Fufu
+<excited> Who Took the Cozy Blanket?
+<happy> Brrr, it is so cold today.
+<excited> Do not worry. I will help you find it!
+<curious> I will use my explorer goggles to look at the floor.
+<excited> Look! Tiny footprints on the floor!
+<curious> Footprints!
+<curious> Let me count. One, two, three, four, five.
+<curious> Wait. We do not know for sure yet.
+<kind> Let us listen first, and hear what Kiki says.
+<kind> I believe you, Kiki. Let us keep looking together.
+<curious> Under the table, behind the bookshelf. There must be a clue somewhere.
+<excited> There it is! The blanket is over there!
+<whisper> Shh. Listen.
+<curious> A soft sound is coming from outside.
+<curious> The tiny footprints go to the door, too. Let us follow them.
+<surprised> Bao Bao! That is the blanket from the cozy corner!
+<excited> So the tiny footprints were the kitten's!
+<proud> Bao Bao, you are so kind.
+<happy> Well done, Bao Bao.
+<cheer> Hooray!
+<happy> Bye bye!
+<excited> Today I learned about the blanket mystery, and to listen first!
+<happy> Let's open Fufu's sticker book!
+<curious> When we walk, we leave little marks that show who passed by. They are...?
+<neutral> Footprints.
+<curious> When we are so cold that our whole body shakes, we are...?
+<neutral> Shivering.
+<curious> Before we think a friend did something wrong, we let them speak. We...?
+<neutral> Listen first.
+
+Toby
+<excited> Look! My breath turns into white puffs!
+<surprised> The blanket is missing? Who took it?
+<surprised> Kiki loves building secret forts, too. It must be Kiki!
+<angry> Let us go and check Kiki's secret fort!
+<surprised> You are right. There is no blanket at all.
+<surprised> Huh? What? This is my own blanket.
+<shy> I did not take that one.
+<sorry> I am sorry, too. I blamed you too fast.
+<cheer> The spare blankets are here!
+<happy> My blue one has paw prints, just like the kitten.
+<cheer> Hooray!
+<happy> I am not cold anymore. My heart feels warm, too.
+<happy> Bye bye!
+
+Kiki
+<curious> I ate a banana, and it was ice cold.
+<surprised> Huh? It was not me!
+<sad> I ate a banana this morning, but I did not take the blanket.
+<sad> Look. My fort only has little pillows.
+<sad> Everyone thought it was me. That makes me sad.
+<happy> Thank you, Fufu!
+<curious> Hey, Toby has been quiet for a long time. Where is Toby?
+<surprised> Toby!
+<laugh> I just forgot to throw it away. Hee hee!
+<kind> The kitten is so small. Its fur is soft like a cloud.
+<happy> That is okay. I forgive everyone.
+<happy> My orange one is so soft.
+<cheer> Hooray!
+<happy> Bye bye!
+
+Mr. Geo
+<kind> On a cold day like this, wear something warm, and let us play inside.
+<kind> Before we decide about someone, we listen first.
+<kind> Helping little friends is good. Just tell your teacher and friends, too.
+
+Mimi
+<sad> I want the soft yellow star blanket from the cozy corner.
+<surprised> Oh no! The blanket is gone!
+<curious> So whose tiny footprints are they?
+<angry> Kiki loves bananas!
+<angry> But the banana peel is right here.
+<shy> Then where did the blanket go?
+<curious> Not behind the bookshelf either.
+<surprised> A propeller is sticking out. That is...
+<curious> This one is blue with paw prints.
+<sad> So it was not Toby either. Where is the blanket?
+<surprised> There is a kitten and a little chick inside!
+<sorry> Kiki, I am sorry for the mix-up.
+<happy> Let us bring spare blankets for everyone!
+<happy> This pink one is mine. It will keep you warm.
+<cheer> Hooray!
+<happy> Bye bye!
+
+Ollie
+<kind> Me too. Let us go and get it.
+<scared> Where did it go? It was folded right here yesterday.
+<curious> They are so tiny. They are not ours.
+<curious> And is that a banana peel?
+<sad> I looked under the table. Nothing there.
+<scared> That soft lump over there is moving.
+<curious> But the missing one is yellow with stars.
+<curious> We have not seen Bao Bao either. Where is he?
+<curious> And the banana peel?
+<happy> The chick is peeping, too. Listen!
+<shy> I am sorry, too.
+<kind> The kitten and the chick can keep the yellow blanket.
+<kind> And here is my green one.
+<cheer> Hooray!
+<happy> Bye bye!
+
+Bao Bao
+<whisper> Shh. Softly, everyone.
+<kind> This morning I found them shivering on the porch.
+<sad> They were shaking from the cold. I was in such a hurry, I wrapped them up first.
+<shy> The kitten followed me into the room and left prints on the floor.
+<happy> Now the kitten and the chick are not shivering anymore.
+<shy> I am sorry, everyone. Next time I will always tell you first.
+<happy> Thank you, everyone. It is so warm.
+<cheer> Hooray!
+<kind> I will take care of the kitten and the chick until the weather is warmer.
+<happy> Bye bye!
