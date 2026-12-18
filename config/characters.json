@@ -373,6 +373,22 @@
       },
       "exaggeration_bias": 0.1,
       "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
+    },
+    {
+      "id": "mommyollie",
+      "name": "Mommy Ollie",
+      "aliases": [
+        "mommy ollie",
+        "คุณแม่ออลลี่",
+        "แม่ออลลี่"
+      ],
+      "note": "Bit part (stage-play, Dec 2026): Ollie's mom, warm and soft. Uses the mommy bao bao voice, lower and slower.",
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de",
+      "post": {
+        "pitch_semitones": -1.0,
+        "formant": 0.95,
+        "speed": 0.97
+      }
     }
   ]
 }

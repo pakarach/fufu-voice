@@ -1,0 +1,130 @@
+Fufu
+<excited> Ollie's First Stage Play!
+<excited> Today our gang is putting on a stage play!
+<curious> What are you, Ollie?
+<curious> What's behind this big red cloth?
+<excited> Time for my explorer goggles!
+<excited> A curtain!
+<curious> Just one tiny peek.
+<surprised> Wow, there are so many people out there!
+<happy> All the moms and dads are here!
+<happy> Let's lift it together!
+<whisper> Ready.
+<happy> Hello, moms and dads!
+<excited> Our play, The Little Elephant Wakes the Sun, begins now!
+<curious> Who can wake up the sun?
+<happy> The little elephant!
+<whisper> Ollie, take a deep breath.
+<happy> The snowy forest is bright again. The end!
+<happy> Thank you for watching!
+<happy> You're the bravest little elephant, Ollie!
+<cheer> Hooray!
+<excited> Today I learned about stage plays and facing my fears!
+<happy> Let's open Fufu's sticker book!
+<curious> A big cloth in front of the stage. When it opens, the play begins. It's the...?
+<neutral> Curtain
+<curious> When you feel jittery, breathe in slowly, then blow it out. Take a...?
+<neutral> Deep breath
+<curious> You feel scared, but you try anyway. That means you're...?
+<neutral> Brave
+
+Mimi
+<happy> I'm a snowflake. I can twirl so prettily.
+<surprised> The sun fell over!
+<excited> Wow, Ollie, you lifted it all by yourself!
+<kind> If you still feel jittery, take another deep breath.
+<whisper> Ready.
+<happy> Down come the snowflakes, twirl, twirl.
+<happy> The little elephant!
+<excited> The sun is awake!
+<happy> Thank you for watching!
+<cheer> Hooray!
+
+Toby
+<excited> I'm the wind. Whoosh, whoosh!
+<curious> But what about the sun? It's so big.
+<sad> It's too heavy. I can't lift it.
+<excited> Ollie, you're the strongest!
+<happy> I'll stand right next to you.
+<whisper> Ready.
+<excited> Here comes the wind. Whoosh, whoosh!
+<happy> The little elephant!
+<happy> Thank you for watching!
+<cheer> Hooray!
+
+Bao Bao
+<happy> I'm a tree. I'm the best at standing still.
+<surprised> Kiki, look out!
+<kind> Stay still. I'll hold the end for you.
+<kind> Now turn back slowly, Kiki.
+<kind> Ollie, let's take a deep breath together.
+<kind> Breathe in... slowly.
+<kind> And breathe out...
+<kind> On stage, you don't have to look at everyone.
+<kind> Just look at your friends, and your mom and dad.
+<whisper> Ready.
+<sad> The tree is so cold. I miss the sun.
+<happy> The little elephant!
+<happy> The tree feels warm now. Thank you, little elephant.
+<happy> Thank you for watching!
+<cheer> Hooray!
+
+Kiki
+<happy> And I'm the moon.
+<excited> Ooh, twinkly lights!
+<happy> If I wrap them around me, I'll be the sparkliest moon ever.
+<happy> Spin, spin, spin!
+<surprised> Oh no, I'm stuck in the lights!
+<happy> I'm free! Thank you, Bao Bao.
+<sorry> No. I'm sorry.
+<sorry> I just wanted to be a sparkly moon.
+<sorry> Okay, Mr. Geo. I'll be careful.
+<kind> Thank you, Ollie. I'll put the lights back in the box.
+<excited> Yay! Now my moon sparkles too!
+<whisper> Ready.
+<kind> The moon is up. Good night, snowy forest.
+<happy> The little elephant!
+<happy> Thank you for watching!
+<excited> The curtain is closing!
+<cheer> Hooray!
+
+Ollie
+<shy> I'm... the little elephant.
+<shy> Wake up... the sun?
+<scared> That... many?
+<scared> I'm scared. What if my toot isn't loud enough?
+<shy> Can I... try?
+<proud> Hup!
+<sad> But... I'm still scared of all those people.
+<happy> I feel a little lighter.
+<proud> I'll give it a try.
+<whisper> Ready.
+<whisper> Breathe in... breathe out.
+<proud> Toot!
+<happy> Thank you for watching!
+<happy> I did it!
+<shy> I was still scared, but I tooted anyway.
+<happy> Thank you, everyone.
+<cheer> Hooray!
+
+Mr. Geo
+<kind> The little elephant has the most important part.
+<kind> At the very end, you toot your trunk nice and loud to wake up the sun.
+<happy> Yes. When I hear your toot, I'll pull the sun up.
+<kind> That's right, the stage curtain. When it opens, the play begins.
+<kind> It's okay, Ollie. It's okay to feel jittery. I'm right here.
+<happy> It's almost time. Let's get our props ready.
+<kind> Kiki, are you hurt?
+<kind> Thank you for telling the truth. But light cords are not toys.
+<kind> If we pull them, things can fall on a friend, or someone can trip.
+<happy> I'll hang the lights up high, so the whole stage twinkles.
+<excited> It's time! Everyone, to your places.
+<whisper> Ready?
+<proud> Well done, everyone! Let's take a bow.
+<kind> That's it. Being brave doesn't mean you're not scared.
+<kind> You feel scared, and you try anyway. That's what brave means.
+<cheer> Hooray!
+
+Mommy Ollie
+<whisper> You can do it, sweetie.
+<happy> Ollie, you were so brave!
