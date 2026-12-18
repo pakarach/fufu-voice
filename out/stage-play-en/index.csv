@@ -1,0 +1,116 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Ollie's First Stage Play!,001_Fufu_excited.mp3,1.77,0382799d8ac7320d9e67
+2,Fufu,excited,Today our gang is putting on a stage play!,002_Fufu_excited.mp3,2.66,5dc743e2fbd0d30c6907
+3,Fufu,curious,"What are you, Ollie?",003_Fufu_curious.mp3,1.13,9a077726178eaf826f9e
+4,Fufu,curious,What's behind this big red cloth?,004_Fufu_curious.mp3,2.0,bd0b48a35c6ff30ef5f7
+5,Fufu,excited,Time for my explorer goggles!,005_Fufu_excited.mp3,2.07,f469933fff70959327f7
+6,Fufu,excited,A curtain!,006_Fufu_excited.mp3,1.0,3f7b93486b8b62679c4e
+7,Fufu,curious,Just one tiny peek.,007_Fufu_curious.mp3,1.66,91eb10402b09465596b8
+8,Fufu,surprised,"Wow, there are so many people out there!",008_Fufu_surprised.mp3,2.6,221db340336f15a2e7b5
+9,Fufu,happy,All the moms and dads are here!,009_Fufu_happy.mp3,1.82,a5a40a0935602666d8bb
+10,Fufu,happy,Let's lift it together!,010_Fufu_happy.mp3,1.56,7aa666ccc240c5ca0f7e
+11,Fufu,whisper,Ready.,011_Fufu_whisper.mp3,0.6,4c55302b4279561c556f
+12,Fufu,happy,"Hello, moms and dads!",012_Fufu_happy.mp3,1.52,679ee57bedfe88caf052
+13,Fufu,excited,"Our play, The Little Elephant Wakes the Sun, begins now!",013_Fufu_excited.mp3,3.75,66c88873cb4ab266a05f
+14,Fufu,curious,Who can wake up the sun?,014_Fufu_curious.mp3,1.43,04377690a2a1ba5a54ee
+15,Fufu,happy,The little elephant!,015_Fufu_happy.mp3,1.36,e0ba7a69b528c19bc771
+16,Fufu,whisper,"Ollie, take a deep breath.",016_Fufu_whisper.mp3,2.06,7c2850ad774cc0d55c1e
+17,Fufu,happy,The snowy forest is bright again. The end!,017_Fufu_happy.mp3,3.29,5cc70983a7e666bb13d1
+18,Fufu,happy,Thank you for watching!,018_Fufu_happy.mp3,1.3,9348bb510e1870c871ce
+19,Fufu,happy,"You're the bravest little elephant, Ollie!",019_Fufu_happy.mp3,2.38,b12325f4f38f8f9d6832
+20,Fufu,cheer,Hooray!,020_Fufu_cheer.mp3,1.05,0db3e86ec5fe3cb99823
+21,Fufu,excited,Today I learned about stage plays and facing my fears!,021_Fufu_excited.mp3,3.44,89e8c524ae13362070dd
+22,Fufu,happy,Let's open Fufu's sticker book!,022_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+23,Fufu,curious,"A big cloth in front of the stage. When it opens, the play begins. It's the...?",023_Fufu_curious.mp3,5.0,5235a938c96913184f7b
+24,Fufu,neutral,Curtain,024_Fufu_neutral.mp3,0.62,948f96483c25572d424b
+25,Fufu,curious,"When you feel jittery, breathe in slowly, then blow it out. Take a...?",025_Fufu_curious.mp3,4.78,c84014b90ea4a1fbb935
+26,Fufu,neutral,Deep breath,026_Fufu_neutral.mp3,2.29,d4c1aea5a6954c35aa09
+27,Fufu,curious,"You feel scared, but you try anyway. That means you're...?",027_Fufu_curious.mp3,3.72,11a4c949a00934604c23
+28,Fufu,neutral,Brave,028_Fufu_neutral.mp3,0.79,b7a55e0aad55b2b27491
+29,Mimi,happy,I'm a snowflake. I can twirl so prettily.,029_Mimi_happy.mp3,3.27,aa14bbdb6b0a4ab271bb
+30,Mimi,surprised,The sun fell over!,030_Mimi_surprised.mp3,1.47,72f1f5d55fa087b12043
+31,Mimi,excited,"Wow, Ollie, you lifted it all by yourself!",031_Mimi_excited.mp3,3.09,4be69c22ef9b563d3538
+32,Mimi,kind,"If you still feel jittery, take another deep breath.",032_Mimi_kind.mp3,3.07,c9db790c5e7987f07d9b
+33,Mimi,whisper,Ready.,033_Mimi_whisper.mp3,0.58,d02a27fcdf04e553a587
+34,Mimi,happy,"Down come the snowflakes, twirl, twirl.",034_Mimi_happy.mp3,2.79,6ac95c2a501e82c0eb1e
+35,Mimi,happy,The little elephant!,035_Mimi_happy.mp3,1.34,957dc359a3d1f42f9c8a
+36,Mimi,excited,The sun is awake!,036_Mimi_excited.mp3,1.39,1027a74e01e80a85b30a
+37,Mimi,happy,Thank you for watching!,037_Mimi_happy.mp3,1.28,53ac33758e665a1df2e2
+38,Mimi,cheer,Hooray!,038_Mimi_cheer.mp3,1.04,8e36442bec8a2b6e4405
+39,Toby1x,excited,"I'm the wind. Whoosh, whoosh!",039_Toby1x_excited.mp3,2.24,7c1684b0191c8447d2e1
+40,Toby1x,curious,But what about the sun? It's so big.,040_Toby1x_curious.mp3,2.62,c40f00b29bd29672612f
+41,Toby1x,sad,It's too heavy. I can't lift it.,041_Toby1x_sad.mp3,2.22,094af0cd9a001dfa80d1
+42,Toby1x,excited,"Ollie, you're the strongest!",042_Toby1x_excited.mp3,1.77,0d5234cb8f0fce3b1558
+43,Toby1x,happy,I'll stand right next to you.,043_Toby1x_happy.mp3,1.51,5277582858b356910e1b
+44,Toby1x,whisper,Ready.,044_Toby1x_whisper.mp3,0.6,0e59903cccc855962fa3
+45,Toby1x,excited,"Here comes the wind. Whoosh, whoosh!",045_Toby1x_excited.mp3,2.45,b3ec02957f5414d7e697
+46,Toby1x,happy,The little elephant!,046_Toby1x_happy.mp3,1.29,a16792dbf4fe49426b74
+47,Toby1x,happy,Thank you for watching!,047_Toby1x_happy.mp3,1.15,0848b1cd9d64316224d3
+48,Toby1x,cheer,Hooray!,048_Toby1x_cheer.mp3,0.97,40afd6806ea03f2e5f24
+49,Bao Bao,happy,I'm a tree. I'm the best at standing still.,049_BaoBao_happy.mp3,3.52,e367c72cca060ee385ad
+50,Bao Bao,surprised,"Kiki, look out!",050_BaoBao_surprised.mp3,1.46,b4e8b510d66bfe114464
+51,Bao Bao,kind,Stay still. I'll hold the end for you.,051_BaoBao_kind.mp3,2.77,8cf388211bc0fa55edc5
+52,Bao Bao,kind,"Now turn back slowly, Kiki.",052_BaoBao_kind.mp3,2.48,231e3e37a5fc47af8761
+53,Bao Bao,kind,"Ollie, let's take a deep breath together.",053_BaoBao_kind.mp3,3.17,28a258c5e34044c0b769
+54,Bao Bao,kind,Breathe in... slowly.,054_BaoBao_kind.mp3,2.57,3a94db63c5e96b213954
+55,Bao Bao,kind,And breathe out...,055_BaoBao_kind.mp3,1.87,fb54bbea354f1ecdf863
+56,Bao Bao,kind,"On stage, you don't have to look at everyone.",056_BaoBao_kind.mp3,3.15,04ab70bdca721562a05e
+57,Bao Bao,kind,"Just look at your friends, and your mom and dad.",057_BaoBao_kind.mp3,3.07,b4a3cc294552a3020202
+58,Bao Bao,whisper,Ready.,058_BaoBao_whisper.mp3,0.67,2dbfc01d7086a0fbd8a4
+59,Bao Bao,sad,The tree is so cold. I miss the sun.,059_BaoBao_sad.mp3,4.08,0558e92ea8729941c577
+60,Bao Bao,happy,The little elephant!,060_BaoBao_happy.mp3,1.61,9b47f2880085d6926638
+61,Bao Bao,happy,"The tree feels warm now. Thank you, little elephant.",061_BaoBao_happy.mp3,3.87,71ed9f41e1708a702183
+62,Bao Bao,happy,Thank you for watching!,062_BaoBao_happy.mp3,1.42,134e0a3f725c3b2c698b
+63,Bao Bao,cheer,Hooray!,063_BaoBao_cheer.mp3,1.13,80f3acba50fb57bc0341
+64,Kiki,happy,And I'm the moon.,064_Kiki_happy.mp3,1.41,0b02a0dcd75693a808cc
+65,Kiki,excited,"Ooh, twinkly lights!",065_Kiki_excited.mp3,1.86,019e19599807e86f4b44
+66,Kiki,happy,"If I wrap them around me, I'll be the sparkliest moon ever.",066_Kiki_happy.mp3,4.22,583011cbba2d9aaf8189
+67,Kiki,happy,"Spin, spin, spin!",067_Kiki_happy.mp3,1.79,ce7b1c178904050d26e7
+68,Kiki,surprised,"Oh no, I'm stuck in the lights!",068_Kiki_surprised.mp3,2.35,a5145fe9103e5e1dbe0a
+69,Kiki,happy,"I'm free! Thank you, Bao Bao.",069_Kiki_happy.mp3,2.34,d60b3eb0cf83aac638f6
+70,Kiki,sorry,No. I'm sorry.,070_Kiki_sorry.mp3,1.84,8a6ebfd6300b00c36f0b
+71,Kiki,sorry,I just wanted to be a sparkly moon.,071_Kiki_sorry.mp3,2.5,d72895872911987818d4
+72,Kiki,sorry,"Okay, Mr. Geo. I'll be careful.",072_Kiki_sorry.mp3,2.81,c9a120d83889e971aaf1
+73,Kiki,kind,"Thank you, Ollie. I'll put the lights back in the box.",073_Kiki_kind.mp3,3.08,fee893f32c31a0962bea
+74,Kiki,excited,Yay! Now my moon sparkles too!,074_Kiki_excited.mp3,2.88,bea67c8bfabe9807c3f8
+75,Kiki,whisper,Ready.,075_Kiki_whisper.mp3,0.65,09282d9724ba8599a699
+76,Kiki,kind,"The moon is up. Good night, snowy forest.",076_Kiki_kind.mp3,3.13,a58cfcfa0606ebcbf68b
+77,Kiki,happy,The little elephant!,077_Kiki_happy.mp3,1.58,ee99c348c2d01aac746c
+78,Kiki,happy,Thank you for watching!,078_Kiki_happy.mp3,1.33,19544b1530643a70bdc1
+79,Kiki,excited,The curtain is closing!,079_Kiki_excited.mp3,1.69,ff4c1fc2312c38cfd5ee
+80,Kiki,cheer,Hooray!,080_Kiki_cheer.mp3,1.08,16de5c0699b6be2b88b8
+81,Ollie,shy,I'm... the little elephant.,081_Ollie_shy.mp3,2.2,0434ad9c2696e236a6ea
+82,Ollie,shy,Wake up... the sun?,082_Ollie_shy.mp3,2.52,e33fd5c1f36b4a65fd4b
+83,Ollie,scared,That... many?,083_Ollie_scared.mp3,1.5,9bb612f685816f385704
+84,Ollie,scared,I'm scared. What if my toot isn't loud enough?,084_Ollie_scared.mp3,3.5,c2926daaedf3d64a1e31
+85,Ollie,shy,Can I... try?,085_Ollie_shy.mp3,1.57,b9782f8c54532d8ba9c4
+86,Ollie,proud,Hup!,086_Ollie_proud.mp3,0.43,6dcd491a73f1846fbcd7
+87,Ollie,sad,But... I'm still scared of all those people.,087_Ollie_sad.mp3,3.21,6977606cec0b8672df8f
+88,Ollie,happy,I feel a little lighter.,088_Ollie_happy.mp3,1.41,97b2d3ef5e3b1d2bfc8e
+89,Ollie,proud,I'll give it a try.,089_Ollie_proud.mp3,1.06,c956fa79f5588fcba5ab
+90,Ollie,whisper,Ready.,090_Ollie_whisper.mp3,0.65,bf459ebeeb2e0006f45e
+91,Ollie,whisper,Breathe in... breathe out.,091_Ollie_whisper.mp3,2.79,534bf194eec63703ef64
+92,Ollie,proud,Toot!,092_Ollie_proud.mp3,0.62,5442ea28600f47e9bcc9
+93,Ollie,happy,Thank you for watching!,093_Ollie_happy.mp3,1.23,cd188283181c9688760d
+94,Ollie,happy,I did it!,094_Ollie_happy.mp3,1.04,19fc5b857c4756ef18ae
+95,Ollie,shy,"I was still scared, but I tooted anyway.",095_Ollie_shy.mp3,3.45,8fcd0b84fb1cf8589998
+96,Ollie,happy,"Thank you, everyone.",096_Ollie_happy.mp3,1.21,13088658ce2e2a122fb7
+97,Ollie,cheer,Hooray!,097_Ollie_cheer.mp3,1.11,577eabd2736951371718
+98,Mr. Geo,kind,The little elephant has the most important part.,098_MrGeo_kind.mp3,2.79,0fe0964264edb502769a
+99,Mr. Geo,kind,"At the very end, you toot your trunk nice and loud to wake up the sun.",099_MrGeo_kind.mp3,4.71,920bef2275757068e4fb
+100,Mr. Geo,happy,"Yes. When I hear your toot, I'll pull the sun up.",100_MrGeo_happy.mp3,3.35,9fbc1c33820e3f03c990
+101,Mr. Geo,kind,"That's right, the stage curtain. When it opens, the play begins.",101_MrGeo_kind.mp3,4.83,5beaa1c6de560a9d9b6b
+102,Mr. Geo,kind,"It's okay, Ollie. It's okay to feel jittery. I'm right here.",102_MrGeo_kind.mp3,4.26,a3d50cf95e07fb845267
+103,Mr. Geo,happy,It's almost time. Let's get our props ready.,103_MrGeo_happy.mp3,2.7,59aa2324a54cbdc90782
+104,Mr. Geo,kind,"Kiki, are you hurt?",104_MrGeo_kind.mp3,1.55,858c5aa554ef638598da
+105,Mr. Geo,kind,Thank you for telling the truth. But light cords are not toys.,105_MrGeo_kind.mp3,4.0,6d928ad7c322a1b18808
+106,Mr. Geo,kind,"If we pull them, things can fall on a friend, or someone can trip.",106_MrGeo_kind.mp3,4.28,34378d088ed588a7ae0d
+107,Mr. Geo,happy,"I'll hang the lights up high, so the whole stage twinkles.",107_MrGeo_happy.mp3,3.31,e51e2a015b39f7b1b101
+108,Mr. Geo,excited,"It's time! Everyone, to your places.",108_MrGeo_excited.mp3,2.65,5062807e7d13ec6e85d0
+109,Mr. Geo,whisper,Ready?,109_MrGeo_whisper.mp3,0.61,d4ca6b9fd1af813583b5
+110,Mr. Geo,proud,"Well done, everyone! Let's take a bow.",110_MrGeo_proud.mp3,2.77,817426b0b719e5dadd4f
+111,Mr. Geo,kind,That's it. Being brave doesn't mean you're not scared.,111_MrGeo_kind.mp3,3.42,e1340ae75c5a193ad818
+112,Mr. Geo,kind,"You feel scared, and you try anyway. That's what brave means.",112_MrGeo_kind.mp3,4.73,1c4776ff17da264cca84
+113,Mr. Geo,cheer,Hooray!,113_MrGeo_cheer.mp3,1.06,76a5fb127fb38d440053
+114,Mommy Ollie,whisper,"You can do it, sweetie.",114_MommyOllie_whisper.mp3,1.55,fb1bcb58c7292d3d7980
+115,Mommy Ollie,happy,"Ollie, you were so brave!",115_MommyOllie_happy.mp3,2.6,7f3b84a4da6405f9a97c
