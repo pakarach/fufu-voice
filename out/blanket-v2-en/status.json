@@ -1,8 +1,8 @@
 {
  "project": "blanket-v2-en",
  "lines": 100,
- "generated": 87,
- "cached": 13,
+ "generated": 0,
+ "cached": 100,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

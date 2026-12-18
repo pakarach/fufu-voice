@@ -1,8 +1,8 @@
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
-blanket-v2-en lines 100 generated 87 errors 0
-blanket-v2-th lines 100 generated 53 errors 0
+blanket-v2-en lines 100 generated 0 errors 0
+blanket-v2-th lines 100 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
@@ -43,6 +43,7 @@ secret-santa-v2-en lines 109 generated 0 errors 0
 secret-santa-v2-th lines 109 generated 0 errors 0
 snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
+test-snowy-th lines 15 generated 14 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
 title-cozy-en lines 1 generated 0 errors 0
