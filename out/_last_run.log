@@ -49,12 +49,11 @@ title-mitten-th lines 1 generated 0 errors 0
 title-th lines 12 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
-wheres-my-mitten-v2-en lines 106 generated 0 errors 104
-wheres-my-mitten-v2-th lines 106 generated 0 errors 105
+wheres-my-mitten-v2-en lines 106 generated 104 errors 0
+wheres-my-mitten-v2-th lines 106 generated 105 errors 0
 whose-turn-sled-en lines 115 generated 0 errors 0
 whose-turn-sled-th lines 115 generated 0 errors 0
 winter-concert-en lines 88 generated 0 errors 0
 winter-concert-th lines 87 generated 0 errors 0
 winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
-FAILED

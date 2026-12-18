@@ -1,107 +1,107 @@
 no,character,emotion,text,file,seconds,hash
 1,Fufu,excited,Where's My Mitten?,001_Fufu_excited.mp3,1.2,91403f69811388704890
-2,Fufu,happy,"Yay, let's go!",,0,9938c620076bcbca7cc5
-3,Fufu,excited,"Toby, let's make snow angels!",,0,b4f5d34a6c79bfa56e86
-4,Fufu,laugh,"Flap, flap, flap!",,0,ee8a437bad7df090a780
-5,Fufu,curious,It was right here a moment ago.,,0,d27aa22c8279ca8a06ea
-6,Fufu,excited,Let's follow it!,,0,6c80450a99214fbceb67
-7,Fufu,excited,Clue number one!,,0,3d6516e0f95fe483bf33
-8,Fufu,excited,Clue number two!,,0,f30840ac6add563f4220
-9,Fufu,curious,"Tiny feet and a blue feather. Friends, who could it be?",,0,9e916f3a0a7f252447c8
-10,Fufu,excited,It's up in a nest!,,0,4a7fcf2376c33f3291c5
-11,Fufu,excited,I have an idea. Let's make them a birdhouse!,,0,b08d0ccf21b622ff2618
-12,Fufu,happy,"I am painting it yellow, like Kiki's flower.",,0,c2641813add5db318e3b
-13,Fufu,happy,The mommy bird is moving her babies in.,,0,c627468bb64c6db6a61d
-14,Fufu,cheer,Welcome to your new home!,,0,640ce829d7ac1d2aa726
-15,Fufu,happy,See you soon. Bye bye!,,0,c55b7accb7563f52d2f0
-16,Fufu,excited,"Today I learned about a missing mitten, and asking a friend first!",,0,5b5184a8e04dfee08b4a
+2,Fufu,happy,"Yay, let's go!",002_Fufu_happy.mp3,1.43,9938c620076bcbca7cc5
+3,Fufu,excited,"Toby, let's make snow angels!",003_Fufu_excited.mp3,2.34,b4f5d34a6c79bfa56e86
+4,Fufu,laugh,"Flap, flap, flap!",004_Fufu_laugh.mp3,1.93,ee8a437bad7df090a780
+5,Fufu,curious,It was right here a moment ago.,005_Fufu_curious.mp3,1.87,d27aa22c8279ca8a06ea
+6,Fufu,excited,Let's follow it!,006_Fufu_excited.mp3,1.14,6c80450a99214fbceb67
+7,Fufu,excited,Clue number one!,007_Fufu_excited.mp3,1.27,3d6516e0f95fe483bf33
+8,Fufu,excited,Clue number two!,008_Fufu_excited.mp3,1.15,f30840ac6add563f4220
+9,Fufu,curious,"Tiny feet and a blue feather. Friends, who could it be?",009_Fufu_curious.mp3,3.85,9e916f3a0a7f252447c8
+10,Fufu,excited,It's up in a nest!,010_Fufu_excited.mp3,1.33,4a7fcf2376c33f3291c5
+11,Fufu,excited,I have an idea. Let's make them a birdhouse!,011_Fufu_excited.mp3,2.85,b08d0ccf21b622ff2618
+12,Fufu,happy,"I am painting it yellow, like Kiki's flower.",012_Fufu_happy.mp3,2.62,c2641813add5db318e3b
+13,Fufu,happy,The mommy bird is moving her babies in.,013_Fufu_happy.mp3,2.4,c627468bb64c6db6a61d
+14,Fufu,cheer,Welcome to your new home!,014_Fufu_cheer.mp3,1.72,640ce829d7ac1d2aa726
+15,Fufu,happy,See you soon. Bye bye!,015_Fufu_happy.mp3,1.63,c55b7accb7563f52d2f0
+16,Fufu,excited,"Today I learned about a missing mitten, and asking a friend first!",016_Fufu_excited.mp3,3.7,5b5184a8e04dfee08b4a
 17,Fufu,happy,Let's open Fufu's sticker book!,017_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-18,Fufu,curious,Tiny footprints and a blue feather. They help us find out what happened. Each one is a...?,,0,934400ec62bda0a8d39c
-19,Fufu,neutral,Clue,,0,d25a888289ca46dfca48
-20,Fufu,curious,"A little home up in a tree, where baby birds sleep. It is a...?",,0,509506b1fca737ba228b
-21,Fufu,neutral,Nest,,0,443ea27606eb6528e779
-22,Fufu,curious,"Toby has mittens, but a friend is colder, so he lets them use one. That is called...?",,0,6c741f45ed3d7f5faa25
-23,Fufu,neutral,Share,,0,60d5e88aaf9fe4a59293
-24,Mommy Toby,kind,"Here are your new mittens, Toby. Purple, just like your shirt.",,0,e916453eeedae92e2bfe
-25,Mommy Toby,happy,"Toby, time to go home.",,0,22cd9d687d0d2096451e
-26,Mommy Toby,curious,Oh? Where is your other mitten?,,0,c92baeecfbfdd2dee633
-27,Mommy Toby,kind,Not at all. I'm proud of you for telling me the truth.,,0,57dd83c879a8e81aa650
-28,Mommy Toby,happy,"Thank you, Kiki. I can knit new mittens with this.",,0,5c800979bce1e9cc568f
-29,Toby,excited,"They have paw prints! Thank you, Mommy!",,0,61369c4622e60eeb5cb7
-30,Toby,proud,"Look, everyone! My new mittens.",,0,0dbc943ded951c7f68b1
-31,Toby,happy,"Yay, let's go!",,0,a0bd056a671b035f21bf
-32,Toby,excited,I want to catch a snowflake with my bare hand!,,0,4d55d3e55dbaddf20634
-33,Toby,happy,"Wait right here, mitten.",,0,58d2cb68c19c2628a71c
-34,Toby,laugh,"Flap, flap, flap!",,0,ab9793361a631fe6fc91
-35,Toby,surprised,Huh? My mitten is gone!,,0,f52e5066b1388f7ee783
-36,Toby,sad,Mommy just gave it to me this morning.,,0,cf7ed393c5d8f886dd1f
-37,Toby,surprised,"Look, there is a purple line in the snow.",,0,f45332b6d4e4e1e75798
-38,Toby,angry,"Kiki, did you take my mitten?",,0,5d46f1f1860f49a63490
-39,Toby,sorry,"No, I didn't.",,0,4dadcec6223013289c8c
-40,Toby,curious,Kiki's feet are much bigger than that.,,0,fc7e5afb27471e737065
-41,Toby,sad,So it wasn't Kiki...,,0,3726eaa1e8b5a31b0a29
-42,Toby,curious,Where? Where is it?,,0,b8c67634d2ff5a394f3c
-43,Toby,sorry,"Kiki, I am sorry.",,0,dddca8f16b1140e60238
-44,Toby,sorry,"I blamed you, and I didn't even ask you nicely.",,0,8467e3ef46be48463524
-45,Toby,happy,I promise. Woof!,,0,b4ef7eeba98e924800cd
-46,Toby,kind,No. I want to share it with the baby birds.,,0,6362830f48baf139ea39
-47,Toby,cheer,Welcome to your new home!,,0,56178353aafa5ead0a29
-48,Toby,shy,Mommy... I shared it with the baby birds.,,0,3e8b80338f4969a9e0f1
-49,Toby,sad,Are you angry with me?,,0,6fc6e5446cb813c098a7
-50,Toby,excited,Look! This time they have a string!,,0,64c8e72b2021afa9c0d6
-51,Toby,laugh,And the mommy bird can't take them. Woof!,,0,c97947024c2425f46848
-52,Toby,happy,See you soon. Bye bye!,,0,f1cecc54f598f02f839e
-53,Mimi,happy,They are so pretty.,,0,f368150e5f58409b0bac
-54,Mimi,happy,"Yay, let's go!",,0,533f4237fcb9dea49259
-55,Mimi,laugh,"You can't eat that, Bao Bao!",,0,324816ec1d02e9468b55
-56,Mimi,curious,What's a clue?,,0,6c993f75db4f8cc5258a
-57,Mimi,excited,It's a bird!,,0,1a849601bea58c9804f4
-58,Mimi,kind,They are so sweet.,,0,f717d937d84fbd9cdf27
-59,Mimi,scared,"Oh, here comes the cold wind.",,0,423a74e39abb92e7b3f9
-60,Mimi,laugh,"Bao Bao, there's a seed on your cheek!",,0,fb2000c4ea4970577e58
-61,Mimi,cheer,Welcome to your new home!,,0,7c3db3182e74740c22da
-62,Mimi,laugh,You can't lose them now.,,0,74f938b4f6b710be05eb
-63,Mimi,happy,See you soon. Bye bye!,,0,25ecb3639d34038d3da8
-64,Bao Bao,happy,They look as soft as bread.,,0,ace3cef932056a0bbc01
-65,Bao Bao,happy,"Yay, let's go!",,0,fb7d21e3514838f912e6
-66,Bao Bao,excited,I made a snow bun. Yum!,,0,3c7a51fdae93416eba4e
-67,Bao Bao,curious,But it is the same purple.,,0,0cd9186cc97d2e20c81d
-68,Bao Bao,surprised,There is a blue feather here too.,,0,b9a2ecd82f25a6b47578
-69,Bao Bao,sad,But the wind blows right into the nest.,,0,9d699170c8e92e842a8e
-70,Bao Bao,happy,I have seeds for the birds to eat.,,0,365ce8312a3e0c77475d
-71,Bao Bao,shy,"And no, I didn't taste any.",,0,7f792bd453be9d89b417
-72,Bao Bao,cheer,Welcome to your new home!,,0,c6fd09c2feb016179192
-73,Bao Bao,happy,See you soon. Bye bye!,,0,b3f2dadcbcc146fe8d54
-74,Kiki,happy,I have something purple too. My ball of yarn!,,0,183cfc98b21210151d67
-75,Kiki,happy,"Yay, let's go!",,0,2c381d439fb0f63ab624
-76,Kiki,happy,I am making a purple snowflake for my mommy.,,0,3459c7a09f6fe2b58701
-77,Kiki,surprised,"What? No, I didn't!",,0,70b9d309bcf005f41e93
-78,Kiki,sad,This is my yarn. It's not a mitten.,,0,1bcb67340eda3f062a3d
-79,Kiki,sad,Why didn't you just ask me nicely?,,0,1c8a16612cbc9747b222
-80,Kiki,sad,Nobody believes me.,,0,3f5d27e46fd7b8df4c90
-81,Kiki,curious,Hm? Who's that?,,0,8593bbefa21e1950495d
-82,Kiki,surprised,That's Toby's mitten!,,0,935ebf2c1cebb79a61b4
-83,Kiki,sad,Should I tell him? He was cross with me.,,0,a5691a6f853b825dd743
-84,Kiki,excited,"Everyone, come quick! I found it!",,0,940f0f38c3eab5cc7b4f
-85,Kiki,kind,The nest is only twigs. The babies must be so cold.,,0,a7c78ab64329631fd496
-86,Kiki,kind,"It's okay. Next time, ask me first.",,0,43c0656a92ddbf25dc3e
-87,Kiki,happy,I am painting the roof purple.,,0,33f09aece2095575d5da
-88,Kiki,cheer,Welcome to your new home!,,0,6fafdc1724fca552ddc4
-89,Kiki,happy,"Toby, I'll share my yarn with you.",,0,d0c2889c95bb895f47b7
-90,Kiki,happy,See you soon. Bye bye!,,0,b42a897a7603870770b1
-91,Mr. Geo,happy,Are you ready? Today we are going to the snowy forest.,,0,171b8450a4282cdfa430
-92,Mr. Geo,kind,"Toby, did you see Kiki take it?",,0,0f198dc8baa242a141b5
-93,Mr. Geo,kind,"If we didn't see it, let's not blame a friend.",,0,4f3976e48ebac977ef98
-94,Mr. Geo,curious,Let's be detectives and look for a clue.,,0,76393259c03f94ae46fe
-95,Mr. Geo,happy,A little thing that tells us what happened.,,0,1d9582b3235923c0415b
-96,Mr. Geo,whisper,Shh... the mommy bird took it to keep her babies warm.,,0,85fae561d8117b0c8f15
-97,Mr. Geo,kind,"You share with someone who is colder than you. That is very kind, Toby.",,0,f807ddc360301d15f01c
-98,Mr. Geo,happy,"I'll hang it up. A long neck is handy, isn't it?",,0,c5cea9996f3ee44087df
-99,Mr. Geo,kind,"Ask first, and then find the answer together.",,0,ed9761e43f6797c5412a
-100,Ollie,happy,"Yay, let's go!",,0,9ad75766ec207633ccae
-101,Ollie,shy,I see footprints... teeny tiny ones.,,0,755a526f2b739d2bfa0c
-102,Ollie,surprised,There are baby birds in the nest. Two of them!,,0,031ba95a2b521beeaa30
-103,Ollie,curious,"Toby, do you want your mitten back?",,0,a6f615fcb19993354bb8
-104,Ollie,proud,I'll carry it. I'm strong.,,0,12de18ff00175ebcd6ad
-105,Ollie,cheer,Welcome to your new home!,,0,147410b20d0dd348f10e
-106,Ollie,happy,See you soon. Bye bye!,,0,59ff4a05ad9d074010b6
+18,Fufu,curious,Tiny footprints and a blue feather. They help us find out what happened. Each one is a...?,018_Fufu_curious.mp3,5.15,934400ec62bda0a8d39c
+19,Fufu,neutral,Clue,019_Fufu_neutral.mp3,0.63,d25a888289ca46dfca48
+20,Fufu,curious,"A little home up in a tree, where baby birds sleep. It is a...?",020_Fufu_curious.mp3,3.84,509506b1fca737ba228b
+21,Fufu,neutral,Nest,021_Fufu_neutral.mp3,0.69,443ea27606eb6528e779
+22,Fufu,curious,"Toby has mittens, but a friend is colder, so he lets them use one. That is called...?",022_Fufu_curious.mp3,5.12,6c741f45ed3d7f5faa25
+23,Fufu,neutral,Share,023_Fufu_neutral.mp3,0.67,60d5e88aaf9fe4a59293
+24,Mommy Toby,kind,"Here are your new mittens, Toby. Purple, just like your shirt.",024_MommyToby_kind.mp3,3.58,e916453eeedae92e2bfe
+25,Mommy Toby,happy,"Toby, time to go home.",025_MommyToby_happy.mp3,1.84,22cd9d687d0d2096451e
+26,Mommy Toby,curious,Oh? Where is your other mitten?,026_MommyToby_curious.mp3,2.05,c92baeecfbfdd2dee633
+27,Mommy Toby,kind,Not at all. I'm proud of you for telling me the truth.,027_MommyToby_kind.mp3,3.07,57dd83c879a8e81aa650
+28,Mommy Toby,happy,"Thank you, Kiki. I can knit new mittens with this.",028_MommyToby_happy.mp3,3.23,5c800979bce1e9cc568f
+29,Toby,excited,"They have paw prints! Thank you, Mommy!",029_Toby_excited.mp3,2.27,61369c4622e60eeb5cb7
+30,Toby,proud,"Look, everyone! My new mittens.",030_Toby_proud.mp3,1.9,0dbc943ded951c7f68b1
+31,Toby,happy,"Yay, let's go!",031_Toby_happy.mp3,1.28,a0bd056a671b035f21bf
+32,Toby,excited,I want to catch a snowflake with my bare hand!,032_Toby_excited.mp3,2.42,4d55d3e55dbaddf20634
+33,Toby,happy,"Wait right here, mitten.",033_Toby_happy.mp3,1.1,58d2cb68c19c2628a71c
+34,Toby,laugh,"Flap, flap, flap!",034_Toby_laugh.mp3,1.61,ab9793361a631fe6fc91
+35,Toby,surprised,Huh? My mitten is gone!,035_Toby_surprised.mp3,1.63,f52e5066b1388f7ee783
+36,Toby,sad,Mommy just gave it to me this morning.,036_Toby_sad.mp3,2.09,cf7ed393c5d8f886dd1f
+37,Toby,surprised,"Look, there is a purple line in the snow.",037_Toby_surprised.mp3,2.23,f45332b6d4e4e1e75798
+38,Toby,angry,"Kiki, did you take my mitten?",038_Toby_angry.mp3,1.71,5d46f1f1860f49a63490
+39,Toby,sorry,"No, I didn't.",039_Toby_sorry.mp3,1.5,4dadcec6223013289c8c
+40,Toby,curious,Kiki's feet are much bigger than that.,040_Toby_curious.mp3,1.93,fc7e5afb27471e737065
+41,Toby,sad,So it wasn't Kiki...,041_Toby_sad.mp3,1.58,3726eaa1e8b5a31b0a29
+42,Toby,curious,Where? Where is it?,042_Toby_curious.mp3,1.05,b8c67634d2ff5a394f3c
+43,Toby,sorry,"Kiki, I am sorry.",043_Toby_sorry.mp3,1.75,dddca8f16b1140e60238
+44,Toby,sorry,"I blamed you, and I didn't even ask you nicely.",044_Toby_sorry.mp3,2.78,8467e3ef46be48463524
+45,Toby,happy,I promise. Woof!,045_Toby_happy.mp3,1.33,b4ef7eeba98e924800cd
+46,Toby,kind,No. I want to share it with the baby birds.,046_Toby_kind.mp3,2.6,6362830f48baf139ea39
+47,Toby,cheer,Welcome to your new home!,047_Toby_cheer.mp3,1.54,56178353aafa5ead0a29
+48,Toby,shy,Mommy... I shared it with the baby birds.,048_Toby_shy.mp3,2.96,3e8b80338f4969a9e0f1
+49,Toby,sad,Are you angry with me?,049_Toby_sad.mp3,1.3,6fc6e5446cb813c098a7
+50,Toby,excited,Look! This time they have a string!,050_Toby_excited.mp3,2.04,64c8e72b2021afa9c0d6
+51,Toby,laugh,And the mommy bird can't take them. Woof!,051_Toby_laugh.mp3,2.57,c97947024c2425f46848
+52,Toby,happy,See you soon. Bye bye!,052_Toby_happy.mp3,1.34,f1cecc54f598f02f839e
+53,Mimi,happy,They are so pretty.,053_Mimi_happy.mp3,1.68,f368150e5f58409b0bac
+54,Mimi,happy,"Yay, let's go!",054_Mimi_happy.mp3,1.36,533f4237fcb9dea49259
+55,Mimi,laugh,"You can't eat that, Bao Bao!",055_Mimi_laugh.mp3,2.36,324816ec1d02e9468b55
+56,Mimi,curious,What's a clue?,056_Mimi_curious.mp3,0.99,6c993f75db4f8cc5258a
+57,Mimi,excited,It's a bird!,057_Mimi_excited.mp3,1.12,1a849601bea58c9804f4
+58,Mimi,kind,They are so sweet.,058_Mimi_kind.mp3,1.57,f717d937d84fbd9cdf27
+59,Mimi,scared,"Oh, here comes the cold wind.",059_Mimi_scared.mp3,2.07,423a74e39abb92e7b3f9
+60,Mimi,laugh,"Bao Bao, there's a seed on your cheek!",060_Mimi_laugh.mp3,3.02,fb2000c4ea4970577e58
+61,Mimi,cheer,Welcome to your new home!,061_Mimi_cheer.mp3,1.72,7c3db3182e74740c22da
+62,Mimi,laugh,You can't lose them now.,062_Mimi_laugh.mp3,2.14,74f938b4f6b710be05eb
+63,Mimi,happy,See you soon. Bye bye!,063_Mimi_happy.mp3,1.58,25ecb3639d34038d3da8
+64,Bao Bao,happy,They look as soft as bread.,064_BaoBao_happy.mp3,2.23,ace3cef932056a0bbc01
+65,Bao Bao,happy,"Yay, let's go!",065_BaoBao_happy.mp3,1.58,fb7d21e3514838f912e6
+66,Bao Bao,excited,I made a snow bun. Yum!,066_BaoBao_excited.mp3,2.53,3c7a51fdae93416eba4e
+67,Bao Bao,curious,But it is the same purple.,067_BaoBao_curious.mp3,1.98,0cd9186cc97d2e20c81d
+68,Bao Bao,surprised,There is a blue feather here too.,068_BaoBao_surprised.mp3,2.31,b9a2ecd82f25a6b47578
+69,Bao Bao,sad,But the wind blows right into the nest.,069_BaoBao_sad.mp3,2.91,9d699170c8e92e842a8e
+70,Bao Bao,happy,I have seeds for the birds to eat.,070_BaoBao_happy.mp3,2.27,365ce8312a3e0c77475d
+71,Bao Bao,shy,"And no, I didn't taste any.",071_BaoBao_shy.mp3,2.7,7f792bd453be9d89b417
+72,Bao Bao,cheer,Welcome to your new home!,072_BaoBao_cheer.mp3,1.88,c6fd09c2feb016179192
+73,Bao Bao,happy,See you soon. Bye bye!,073_BaoBao_happy.mp3,1.85,b3f2dadcbcc146fe8d54
+74,Kiki,happy,I have something purple too. My ball of yarn!,074_Kiki_happy.mp3,3.29,183cfc98b21210151d67
+75,Kiki,happy,"Yay, let's go!",075_Kiki_happy.mp3,1.59,2c381d439fb0f63ab624
+76,Kiki,happy,I am making a purple snowflake for my mommy.,076_Kiki_happy.mp3,2.88,3459c7a09f6fe2b58701
+77,Kiki,surprised,"What? No, I didn't!",077_Kiki_surprised.mp3,1.97,70b9d309bcf005f41e93
+78,Kiki,sad,This is my yarn. It's not a mitten.,078_Kiki_sad.mp3,2.81,1bcb67340eda3f062a3d
+79,Kiki,sad,Why didn't you just ask me nicely?,079_Kiki_sad.mp3,2.4,1c8a16612cbc9747b222
+80,Kiki,sad,Nobody believes me.,080_Kiki_sad.mp3,1.64,3f5d27e46fd7b8df4c90
+81,Kiki,curious,Hm? Who's that?,081_Kiki_curious.mp3,1.36,8593bbefa21e1950495d
+82,Kiki,surprised,That's Toby's mitten!,082_Kiki_surprised.mp3,1.59,935ebf2c1cebb79a61b4
+83,Kiki,sad,Should I tell him? He was cross with me.,083_Kiki_sad.mp3,3.16,a5691a6f853b825dd743
+84,Kiki,excited,"Everyone, come quick! I found it!",084_Kiki_excited.mp3,2.49,940f0f38c3eab5cc7b4f
+85,Kiki,kind,The nest is only twigs. The babies must be so cold.,085_Kiki_kind.mp3,4.2,a7c78ab64329631fd496
+86,Kiki,kind,"It's okay. Next time, ask me first.",086_Kiki_kind.mp3,2.95,43c0656a92ddbf25dc3e
+87,Kiki,happy,I am painting the roof purple.,087_Kiki_happy.mp3,2.08,33f09aece2095575d5da
+88,Kiki,cheer,Welcome to your new home!,088_Kiki_cheer.mp3,1.87,6fafdc1724fca552ddc4
+89,Kiki,happy,"Toby, I'll share my yarn with you.",089_Kiki_happy.mp3,2.37,d0c2889c95bb895f47b7
+90,Kiki,happy,See you soon. Bye bye!,090_Kiki_happy.mp3,1.76,b42a897a7603870770b1
+91,Mr. Geo,happy,Are you ready? Today we are going to the snowy forest.,091_MrGeo_happy.mp3,3.59,171b8450a4282cdfa430
+92,Mr. Geo,kind,"Toby, did you see Kiki take it?",092_MrGeo_kind.mp3,2.09,0f198dc8baa242a141b5
+93,Mr. Geo,kind,"If we didn't see it, let's not blame a friend.",093_MrGeo_kind.mp3,2.81,4f3976e48ebac977ef98
+94,Mr. Geo,curious,Let's be detectives and look for a clue.,094_MrGeo_curious.mp3,2.16,76393259c03f94ae46fe
+95,Mr. Geo,happy,A little thing that tells us what happened.,095_MrGeo_happy.mp3,2.04,1d9582b3235923c0415b
+96,Mr. Geo,whisper,Shh... the mommy bird took it to keep her babies warm.,096_MrGeo_whisper.mp3,3.96,85fae561d8117b0c8f15
+97,Mr. Geo,kind,"You share with someone who is colder than you. That is very kind, Toby.",097_MrGeo_kind.mp3,4.58,f807ddc360301d15f01c
+98,Mr. Geo,happy,"I'll hang it up. A long neck is handy, isn't it?",098_MrGeo_happy.mp3,2.73,c5cea9996f3ee44087df
+99,Mr. Geo,kind,"Ask first, and then find the answer together.",099_MrGeo_kind.mp3,3.02,ed9761e43f6797c5412a
+100,Ollie,happy,"Yay, let's go!",100_Ollie_happy.mp3,1.55,9ad75766ec207633ccae
+101,Ollie,shy,I see footprints... teeny tiny ones.,101_Ollie_shy.mp3,3.39,755a526f2b739d2bfa0c
+102,Ollie,surprised,There are baby birds in the nest. Two of them!,102_Ollie_surprised.mp3,3.09,031ba95a2b521beeaa30
+103,Ollie,curious,"Toby, do you want your mitten back?",103_Ollie_curious.mp3,2.08,a6f615fcb19993354bb8
+104,Ollie,proud,I'll carry it. I'm strong.,104_Ollie_proud.mp3,1.9,12de18ff00175ebcd6ad
+105,Ollie,cheer,Welcome to your new home!,105_Ollie_cheer.mp3,1.79,147410b20d0dd348f10e
+106,Ollie,happy,See you soon. Bye bye!,106_Ollie_happy.mp3,1.61,59ff4a05ad9d074010b6
