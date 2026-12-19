@@ -192,63 +192,62 @@ no,character,emotion,text,file,seconds,hash
 191,Kiki,ดีใจ,สวัสดีปีใหม่,191_Kiki_happy.mp3,1.48,63c78bafd9fb3bf7a1f1
 192,Kiki,หัวเราะ,ออลลี่ตาปรือแล้วนะ,192_Kiki_laugh.mp3,2.27,d80bb1e18af7a6b0b947
 193,Kiki,หัวเราะ,นับแกะยิ่งทำให้ง่วงนะ ครูจีโอ้,193_Kiki_laugh.mp3,3.64,ff61dd51db5695e69a5e
-194,Kiki,กระซิบ,จ๊ะ...,194_Kiki_whisper.mp3,0.51,845a84a000ee711116c1
-195,Kiki,หัวเราะ,เอ๋!,195_Kiki_laugh.mp3,1.51,46ceb775760a8c082310
-196,Kiki,ขอโทษ,ขอโทษนะออลลี่ กิกิจะไม่แกล้งแล้ว,196_Kiki_sorry.mp3,3.34,f5953a7c08dedaa14ddd
-197,Kiki,ใจดี,งั้นกิกิช่วยพัดให้นะ ลมเย็นๆ จะได้ตื่น,197_Kiki_kind.mp3,3.74,3c92fa637ed0e9d0e67b
-198,Kiki,กระซิบ,ห้า...,198_Kiki_whisper.mp3,0.68,7c85a265b746cd64fbc8
-199,Kiki,กระซิบ,สี่...,199_Kiki_whisper.mp3,0.71,65bf947762cddf00124b
-200,Kiki,กระซิบ,สาม...,200_Kiki_whisper.mp3,0.71,9ef75eca2c7130a6bf57
-201,Kiki,กระซิบ,สอง...,201_Kiki_whisper.mp3,0.75,8373b149a62d6bf9e7b4
-202,Kiki,กระซิบ,หนึ่ง...,202_Kiki_whisper.mp3,0.67,ebf3371cf84db03d31c0
-203,Kiki,กระซิบ,สวัสดีปีใหม่...,203_Kiki_whisper.mp3,1.49,eb8ee4c1d35860b84d14
-204,Kiki,ตื่นเต้น,เซอร์ไพรส์!,204_Kiki_excited.mp3,1.28,e8a9c3db031bc4ddb584
-205,Kiki,ดีใจ,กิกิเก็บกระดาษสีไว้ให้ออลลี่นะ,205_Kiki_happy.mp3,2.36,a1cdeb973c9016e37ffe
-206,Kiki,ตื่นเต้น,ห้า!,206_Kiki_excited.mp3,0.58,efdad174535f49050523
-207,Kiki,ตื่นเต้น,สี่!,207_Kiki_excited.mp3,0.71,0062882e7ac0c23387e7
-208,Kiki,ตื่นเต้น,สาม!,208_Kiki_excited.mp3,0.82,1bee93d14d6fe905c551
-209,Kiki,ตื่นเต้น,สอง!,209_Kiki_excited.mp3,0.76,7f5f49a2b196ca0b2a86
-210,Kiki,ตื่นเต้น,หนึ่ง!,210_Kiki_excited.mp3,0.74,4fbcb3d866c8bfc458a4
-211,Kiki,เชียร์,สวัสดีปีใหม่!,211_Kiki_cheer.mp3,1.52,7be5199c06ab23a490bf
-212,Kiki,ดีใจ,ห้า,212_Kiki_happy.mp3,0.56,923643a304bee1422d7e
-213,Kiki,ดีใจ,สี่,213_Kiki_happy.mp3,0.67,f16f3be7f50a4cc0ebf2
-214,Kiki,ดีใจ,สาม,214_Kiki_happy.mp3,0.75,317d42b7413b8411c696
-215,Kiki,ดีใจ,สอง,215_Kiki_happy.mp3,0.72,9bfd016c75c28910d3a9
-216,Kiki,ดีใจ,หนึ่ง,216_Kiki_happy.mp3,0.64,ebf1f5ee1f85bfc51202
-217,Kiki,ดีใจ,สวัสดีปีใหม่นะทุกคน!,217_Kiki_happy.mp3,1.93,843749ae29fec7e4f9d4
-218,Mr. Geo,สงสัย,ตอนเที่ยงคืน ใครจะทำอะไรกันบ้างจ๊ะ,218_MrGeo_curious.mp3,2.34,aebb8f689fb320d658b6
-219,Mr. Geo,ใจดี,ถ้าอย่างนั้น ลองดูบนผนังสิจ๊ะ,219_MrGeo_kind.mp3,2.35,34e0cb288cc6c8f541c4
-220,Mr. Geo,ใจดี,นาฬิกามีเข็มสั้นกับเข็มยาว พอทั้งสองเข็มชี้ที่เลขสิบสอง ก็เที่ยงคืนจ้ะ,220_MrGeo_kind.mp3,5.95,e88fa15df84ba3158822
-221,Mr. Geo,ใจดี,เลขแปดจ้ะ ต้องรออีกนานเลย,221_MrGeo_kind.mp3,2.55,05731210d548173bb8bc
-222,Mr. Geo,ดีใจ,ดีจ้ะ นับจากห้าลงไปหนึ่งนะ,222_MrGeo_happy.mp3,2.35,2a5c0c8c496ddcd520f3
-223,Mr. Geo,ใจดี,ได้จ้ะ กาลครั้งหนึ่ง มีลูกแกะน้อยกระโดดข้ามรั้ว,223_MrGeo_kind.mp3,4.28,4d834eeefcb764fd4833
-224,Mr. Geo,กระซิบ,ลูกแกะตัวที่หนึ่ง... ตัวที่สอง... ตัวที่สาม...,224_MrGeo_whisper.mp3,5.29,abbf505e2838c88a8135
-225,Mr. Geo,หัวเราะ,จริงด้วยจ้ะ ครูลืมไปเลย,225_MrGeo_laugh.mp3,2.95,8a981cef81c68a28bd4d
-226,Mr. Geo,ใจดี,กิกิจ๊ะ แกล้งให้เพื่อนตกใจไม่ดีนะ เพื่อนอาจจะกลัวได้จ้ะ,226_MrGeo_kind.mp3,4.87,d5a2a79ab1b48ecd3244
-227,Mr. Geo,ใจดี,ดูนาฬิกาสิจ๊ะ อีกนิดเดียวก็เที่ยงคืนแล้ว,227_MrGeo_kind.mp3,3.35,972c1884b99427d28be0
-228,Mr. Geo,กระซิบ,ให้ออลลี่นอนเถอะจ้ะ ร่างกายต้องการพักผ่อน,228_MrGeo_whisper.mp3,3.46,86c69d65842b421023b8
-229,Mr. Geo,กระซิบ,ใกล้แล้ว... นับเบาๆ นะจ๊ะ,229_MrGeo_whisper.mp3,2.74,bd4611593249437fc94f
-230,Mr. Geo,กระซิบ,ห้า...,230_MrGeo_whisper.mp3,0.62,52412cc128d7dd0d629c
-231,Mr. Geo,กระซิบ,สี่...,231_MrGeo_whisper.mp3,0.8,56e4fdc195904678074b
-232,Mr. Geo,กระซิบ,สาม...,232_MrGeo_whisper.mp3,0.86,2e7c03567a0b58a1099c
-233,Mr. Geo,กระซิบ,สอง...,233_MrGeo_whisper.mp3,0.84,a8e83c0beb8c1729dee5
-234,Mr. Geo,กระซิบ,หนึ่ง...,234_MrGeo_whisper.mp3,0.72,3586cbf00c325d50b337
-235,Mr. Geo,กระซิบ,สวัสดีปีใหม่...,235_MrGeo_whisper.mp3,1.46,3f814925fbaae3f9bc79
-236,Mr. Geo,กระซิบ,ไอเดียดีมากเลยจ้ะ,236_MrGeo_whisper.mp3,1.63,78c22221792880031fd3
-237,Mr. Geo,กระซิบ,ทุกคน... ไปเตรียมกันเลยจ้ะ,237_MrGeo_whisper.mp3,2.41,60df0ce2e4a443c18be8
-238,Mr. Geo,ใจดี,ออลลี่จ๊ะ ไม่ต้องเสียใจนะ ออกไปข้างนอกกับครูกับฟูๆ หน่อยสิจ๊ะ,238_MrGeo_kind.mp3,5.08,dcc952f6259658a63b15
-239,Mr. Geo,ตื่นเต้น,พร้อมไหมจ๊ะทุกคน มานับถอยหลังด้วยกันนะ,239_MrGeo_excited.mp3,2.6,015060cb7615deb0120e
-240,Mr. Geo,ตื่นเต้น,ห้า!,240_MrGeo_excited.mp3,0.6,2c48a5ae252c183e4ef6
-241,Mr. Geo,ตื่นเต้น,สี่!,241_MrGeo_excited.mp3,0.77,e22f986923d763128d3c
-242,Mr. Geo,ตื่นเต้น,สาม!,242_MrGeo_excited.mp3,0.75,71971abfc14b08f002c0
-243,Mr. Geo,ตื่นเต้น,สอง!,243_MrGeo_excited.mp3,0.7,90ce59f949b5d0c63d84
-244,Mr. Geo,ตื่นเต้น,หนึ่ง!,244_MrGeo_excited.mp3,0.65,8d3e1f9e8e70971eb86d
-245,Mr. Geo,เชียร์,สวัสดีปีใหม่!,245_MrGeo_cheer.mp3,1.48,6085e6518948a040c512
-246,Mr. Geo,ดีใจ,ห้า,246_MrGeo_happy.mp3,0.61,8731f79d671ad37338ce
-247,Mr. Geo,ดีใจ,สี่,247_MrGeo_happy.mp3,0.68,6d4d02fd7b4212ba1626
-248,Mr. Geo,ดีใจ,สาม,248_MrGeo_happy.mp3,0.77,499b9a03c0fb863d9f63
-249,Mr. Geo,ดีใจ,สอง,249_MrGeo_happy.mp3,0.72,5ea6c575a16406190960
-250,Mr. Geo,ดีใจ,หนึ่ง,250_MrGeo_happy.mp3,0.65,34191ed2580c730c5c8c
-251,Mr. Geo,ใจดี,การเข้านอนแต่หัวค่ำ เป็นเรื่องดีมากนะจ๊ะ,251_MrGeo_kind.mp3,3.05,07e95407dcc9f8329b3c
-252,Mr. Geo,ใจดี,ถึงจะหลับก่อนเที่ยงคืนก็ไม่เป็นไร ตื่นมาฉลองตอนเช้าแบบสดใสได้เหมือนกันจ้ะ,252_MrGeo_kind.mp3,5.38,9ccc97dd5a9f2c4fa772
-253,Mr. Geo,ดีใจ,สวัสดีปีใหม่นะทุกคน!,253_MrGeo_happy.mp3,1.71,b3af618b08c77b09ce51
+194,Kiki,ตื่นเต้น,จ๊ะเอ๋!,194_Kiki_excited.mp3,0.74,4cf0b22d9db05da05fa3
+195,Kiki,ขอโทษ,ขอโทษนะออลลี่ กิกิจะไม่แกล้งแล้ว,195_Kiki_sorry.mp3,3.34,f5953a7c08dedaa14ddd
+196,Kiki,ใจดี,งั้นกิกิช่วยพัดให้นะ ลมเย็นๆ จะได้ตื่น,196_Kiki_kind.mp3,3.74,3c92fa637ed0e9d0e67b
+197,Kiki,กระซิบ,ห้า...,197_Kiki_whisper.mp3,0.68,7c85a265b746cd64fbc8
+198,Kiki,กระซิบ,สี่...,198_Kiki_whisper.mp3,0.71,65bf947762cddf00124b
+199,Kiki,กระซิบ,สาม...,199_Kiki_whisper.mp3,0.71,9ef75eca2c7130a6bf57
+200,Kiki,กระซิบ,สอง...,200_Kiki_whisper.mp3,0.75,8373b149a62d6bf9e7b4
+201,Kiki,กระซิบ,หนึ่ง...,201_Kiki_whisper.mp3,0.67,ebf3371cf84db03d31c0
+202,Kiki,กระซิบ,สวัสดีปีใหม่...,202_Kiki_whisper.mp3,1.49,eb8ee4c1d35860b84d14
+203,Kiki,ตื่นเต้น,เซอร์ไพรส์!,203_Kiki_excited.mp3,1.28,e8a9c3db031bc4ddb584
+204,Kiki,ดีใจ,กิกิเก็บกระดาษสีไว้ให้ออลลี่นะ,204_Kiki_happy.mp3,2.36,a1cdeb973c9016e37ffe
+205,Kiki,ตื่นเต้น,ห้า!,205_Kiki_excited.mp3,0.58,efdad174535f49050523
+206,Kiki,ตื่นเต้น,สี่!,206_Kiki_excited.mp3,0.71,0062882e7ac0c23387e7
+207,Kiki,ตื่นเต้น,สาม!,207_Kiki_excited.mp3,0.82,1bee93d14d6fe905c551
+208,Kiki,ตื่นเต้น,สอง!,208_Kiki_excited.mp3,0.76,7f5f49a2b196ca0b2a86
+209,Kiki,ตื่นเต้น,หนึ่ง!,209_Kiki_excited.mp3,0.74,4fbcb3d866c8bfc458a4
+210,Kiki,เชียร์,สวัสดีปีใหม่!,210_Kiki_cheer.mp3,1.52,7be5199c06ab23a490bf
+211,Kiki,ดีใจ,ห้า,211_Kiki_happy.mp3,0.56,923643a304bee1422d7e
+212,Kiki,ดีใจ,สี่,212_Kiki_happy.mp3,0.67,f16f3be7f50a4cc0ebf2
+213,Kiki,ดีใจ,สาม,213_Kiki_happy.mp3,0.75,317d42b7413b8411c696
+214,Kiki,ดีใจ,สอง,214_Kiki_happy.mp3,0.72,9bfd016c75c28910d3a9
+215,Kiki,ดีใจ,หนึ่ง,215_Kiki_happy.mp3,0.64,ebf1f5ee1f85bfc51202
+216,Kiki,ดีใจ,สวัสดีปีใหม่นะทุกคน!,216_Kiki_happy.mp3,1.93,843749ae29fec7e4f9d4
+217,Mr. Geo,สงสัย,ตอนเที่ยงคืน ใครจะทำอะไรกันบ้างจ๊ะ,217_MrGeo_curious.mp3,2.34,aebb8f689fb320d658b6
+218,Mr. Geo,ใจดี,ถ้าอย่างนั้น ลองดูบนผนังสิจ๊ะ,218_MrGeo_kind.mp3,2.35,34e0cb288cc6c8f541c4
+219,Mr. Geo,ใจดี,นาฬิกามีเข็มสั้นกับเข็มยาว พอทั้งสองเข็มชี้ที่เลขสิบสอง ก็เที่ยงคืนจ้ะ,219_MrGeo_kind.mp3,5.95,e88fa15df84ba3158822
+220,Mr. Geo,ใจดี,เลขแปดจ้ะ ต้องรออีกนานเลย,220_MrGeo_kind.mp3,2.55,05731210d548173bb8bc
+221,Mr. Geo,ดีใจ,ดีจ้ะ นับจากห้าลงไปหนึ่งนะ,221_MrGeo_happy.mp3,2.35,2a5c0c8c496ddcd520f3
+222,Mr. Geo,ใจดี,ได้จ้ะ กาลครั้งหนึ่ง มีลูกแกะน้อยกระโดดข้ามรั้ว,222_MrGeo_kind.mp3,4.28,4d834eeefcb764fd4833
+223,Mr. Geo,กระซิบ,ลูกแกะตัวที่หนึ่ง... ตัวที่สอง... ตัวที่สาม...,223_MrGeo_whisper.mp3,5.29,abbf505e2838c88a8135
+224,Mr. Geo,หัวเราะ,จริงด้วยจ้ะ ครูลืมไปเลย,224_MrGeo_laugh.mp3,2.95,8a981cef81c68a28bd4d
+225,Mr. Geo,ใจดี,กิกิจ๊ะ แกล้งให้เพื่อนตกใจไม่ดีนะ เพื่อนอาจจะกลัวได้จ้ะ,225_MrGeo_kind.mp3,4.87,d5a2a79ab1b48ecd3244
+226,Mr. Geo,ใจดี,ดูนาฬิกาสิจ๊ะ อีกนิดเดียวก็เที่ยงคืนแล้ว,226_MrGeo_kind.mp3,3.35,972c1884b99427d28be0
+227,Mr. Geo,กระซิบ,ให้ออลลี่นอนเถอะจ้ะ ร่างกายต้องการพักผ่อน,227_MrGeo_whisper.mp3,3.46,86c69d65842b421023b8
+228,Mr. Geo,กระซิบ,ใกล้แล้ว... นับเบาๆ นะจ๊ะ,228_MrGeo_whisper.mp3,2.74,bd4611593249437fc94f
+229,Mr. Geo,กระซิบ,ห้า...,229_MrGeo_whisper.mp3,0.62,52412cc128d7dd0d629c
+230,Mr. Geo,กระซิบ,สี่...,230_MrGeo_whisper.mp3,0.8,56e4fdc195904678074b
+231,Mr. Geo,กระซิบ,สาม...,231_MrGeo_whisper.mp3,0.86,2e7c03567a0b58a1099c
+232,Mr. Geo,กระซิบ,สอง...,232_MrGeo_whisper.mp3,0.84,a8e83c0beb8c1729dee5
+233,Mr. Geo,กระซิบ,หนึ่ง...,233_MrGeo_whisper.mp3,0.72,3586cbf00c325d50b337
+234,Mr. Geo,กระซิบ,สวัสดีปีใหม่...,234_MrGeo_whisper.mp3,1.46,3f814925fbaae3f9bc79
+235,Mr. Geo,กระซิบ,ไอเดียดีมากเลยจ้ะ,235_MrGeo_whisper.mp3,1.63,78c22221792880031fd3
+236,Mr. Geo,กระซิบ,ทุกคน... ไปเตรียมกันเลยจ้ะ,236_MrGeo_whisper.mp3,2.41,60df0ce2e4a443c18be8
+237,Mr. Geo,ใจดี,ออลลี่จ๊ะ ไม่ต้องเสียใจนะ ออกไปข้างนอกกับครูกับฟูๆ หน่อยสิจ๊ะ,237_MrGeo_kind.mp3,5.08,dcc952f6259658a63b15
+238,Mr. Geo,ตื่นเต้น,พร้อมไหมจ๊ะทุกคน มานับถอยหลังด้วยกันนะ,238_MrGeo_excited.mp3,2.6,015060cb7615deb0120e
+239,Mr. Geo,ตื่นเต้น,ห้า!,239_MrGeo_excited.mp3,0.6,2c48a5ae252c183e4ef6
+240,Mr. Geo,ตื่นเต้น,สี่!,240_MrGeo_excited.mp3,0.77,e22f986923d763128d3c
+241,Mr. Geo,ตื่นเต้น,สาม!,241_MrGeo_excited.mp3,0.75,71971abfc14b08f002c0
+242,Mr. Geo,ตื่นเต้น,สอง!,242_MrGeo_excited.mp3,0.7,90ce59f949b5d0c63d84
+243,Mr. Geo,ตื่นเต้น,หนึ่ง!,243_MrGeo_excited.mp3,0.65,8d3e1f9e8e70971eb86d
+244,Mr. Geo,เชียร์,สวัสดีปีใหม่!,244_MrGeo_cheer.mp3,1.48,6085e6518948a040c512
+245,Mr. Geo,ดีใจ,ห้า,245_MrGeo_happy.mp3,0.61,8731f79d671ad37338ce
+246,Mr. Geo,ดีใจ,สี่,246_MrGeo_happy.mp3,0.68,6d4d02fd7b4212ba1626
+247,Mr. Geo,ดีใจ,สาม,247_MrGeo_happy.mp3,0.77,499b9a03c0fb863d9f63
+248,Mr. Geo,ดีใจ,สอง,248_MrGeo_happy.mp3,0.72,5ea6c575a16406190960
+249,Mr. Geo,ดีใจ,หนึ่ง,249_MrGeo_happy.mp3,0.65,34191ed2580c730c5c8c
+250,Mr. Geo,ใจดี,การเข้านอนแต่หัวค่ำ เป็นเรื่องดีมากนะจ๊ะ,250_MrGeo_kind.mp3,3.05,07e95407dcc9f8329b3c
+251,Mr. Geo,ใจดี,ถึงจะหลับก่อนเที่ยงคืนก็ไม่เป็นไร ตื่นมาฉลองตอนเช้าแบบสดใสได้เหมือนกันจ้ะ,251_MrGeo_kind.mp3,5.38,9ccc97dd5a9f2c4fa772
+252,Mr. Geo,ดีใจ,สวัสดีปีใหม่นะทุกคน!,252_MrGeo_happy.mp3,1.71,b3af618b08c77b09ce51

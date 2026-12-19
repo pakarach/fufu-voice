@@ -192,63 +192,62 @@ no,character,emotion,text,file,seconds,hash
 191,Kiki,happy,Happy New Year!,191_Kiki_happy.mp3,1.29,0cba79a16ea4c88f2dd3
 192,Kiki,laugh,"Ollie, your eyes are getting droopy!",192_Kiki_laugh.mp3,3.1,74a84ffbec10f63f27ca
 193,Kiki,laugh,"Counting sheep makes you sleepy, Mr. Geo!",193_Kiki_laugh.mp3,3.61,8e9e9de5579fd6d84496
-194,Kiki,whisper,Peek...,194_Kiki_whisper.mp3,0.54,6a59529f607096fd831b
-195,Kiki,laugh,A-boo!,195_Kiki_laugh.mp3,1.54,3b3b552ddd188915e38f
-196,Kiki,sorry,"Sorry, Ollie. I won't scare you again.",196_Kiki_sorry.mp3,2.84,83a48fb426b75b92e27b
-197,Kiki,kind,Then I'll fan you. A cool breeze will wake you up.,197_Kiki_kind.mp3,3.13,dd2da84754e94a9f0fa1
-198,Kiki,whisper,Five...,198_Kiki_whisper.mp3,0.74,a2b3525c33ea8adfd8da
-199,Kiki,whisper,Four...,199_Kiki_whisper.mp3,0.75,65a5b0c1c8c2c2184aa0
-200,Kiki,whisper,Three...,200_Kiki_whisper.mp3,0.65,cf5185dbdceb9e4659c4
-201,Kiki,whisper,Two...,201_Kiki_whisper.mp3,0.63,90f5d922b733a16096dc
-202,Kiki,whisper,One...,202_Kiki_whisper.mp3,0.68,bbf43d6b2c46dd697a08
-203,Kiki,whisper,Happy New Year...,203_Kiki_whisper.mp3,1.37,34e5cc0eeb5027e3ac46
-204,Kiki,excited,Surprise!,204_Kiki_excited.mp3,1.19,ea72f7827cfcb3c7ca99
-205,Kiki,happy,"I saved some confetti for you, Ollie.",205_Kiki_happy.mp3,2.06,137a07c6f68410688bbe
-206,Kiki,excited,Five!,206_Kiki_excited.mp3,0.75,271d688f4f223ff2d0d7
-207,Kiki,excited,Four!,207_Kiki_excited.mp3,0.76,62bc74969073d6b794c0
-208,Kiki,excited,Three!,208_Kiki_excited.mp3,0.75,b739588b08acbc914e6b
-209,Kiki,excited,Two!,209_Kiki_excited.mp3,0.77,5baf473971e93657b779
-210,Kiki,excited,One!,210_Kiki_excited.mp3,0.8,d0a3d17fc3d2981014fa
-211,Kiki,cheer,Happy New Year!,211_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
-212,Kiki,happy,Five!,212_Kiki_happy.mp3,0.69,ac658acb8e9bfbd5fe9a
-213,Kiki,happy,Four!,213_Kiki_happy.mp3,0.76,5736c498df255ec29462
-214,Kiki,happy,Three!,214_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
-215,Kiki,happy,Two!,215_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
-216,Kiki,happy,One!,216_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
-217,Kiki,happy,"Happy New Year, everyone!",217_Kiki_happy.mp3,1.78,40a7472c4160a51395c2
-218,Mr. Geo,curious,What will everyone do at midnight?,218_MrGeo_curious.mp3,1.68,7e5ae57d0da13967d0ed
-219,Mr. Geo,kind,Then look up on the wall.,219_MrGeo_kind.mp3,1.39,faa412bc830f28082c2a
-220,Mr. Geo,kind,"The clock has a short hand and a long hand. When both point to twelve, it's midnight.",220_MrGeo_kind.mp3,5.61,5a775d06da456f1d1d57
-221,Mr. Geo,kind,Eight. There is still a long wait.,221_MrGeo_kind.mp3,2.72,8ee8eea28284a80ed24b
-222,Mr. Geo,happy,Good idea. Count from five down to one.,222_MrGeo_happy.mp3,2.98,d85e0325872674192edb
-223,Mr. Geo,kind,"All right. Once upon a time, little sheep jumped over a fence.",223_MrGeo_kind.mp3,4.97,37eeb6fb1ffa2ee1c289
-224,Mr. Geo,whisper,One little sheep... two little sheep... three little sheep...,224_MrGeo_whisper.mp3,4.52,8d77f1e9fa39009a3f93
-225,Mr. Geo,laugh,"Oh, that's true. I forgot!",225_MrGeo_laugh.mp3,2.83,ec699bbef2fc67123279
-226,Mr. Geo,kind,"Kiki, scaring a friend isn't kind. Friends can get frightened.",226_MrGeo_kind.mp3,4.4,21bc0459d8a63679630d
-227,Mr. Geo,kind,Look at the clock. It's almost midnight.,227_MrGeo_kind.mp3,2.29,339bb9a062a4532c7819
-228,Mr. Geo,whisper,Let Ollie sleep. His body needs rest.,228_MrGeo_whisper.mp3,3.27,12239fe0836c5a40829c
-229,Mr. Geo,whisper,Almost... let's count very softly.,229_MrGeo_whisper.mp3,3.1,19e0f5028454c62ed82d
-230,Mr. Geo,whisper,Five...,230_MrGeo_whisper.mp3,0.89,cb3d8e3b14e6479057e2
-231,Mr. Geo,whisper,Four...,231_MrGeo_whisper.mp3,0.9,550767289700817d1c7d
-232,Mr. Geo,whisper,Three...,232_MrGeo_whisper.mp3,0.79,7698382fed78307f89e3
-233,Mr. Geo,whisper,Two...,233_MrGeo_whisper.mp3,0.69,2bb6771123f420db68d5
-234,Mr. Geo,whisper,One...,234_MrGeo_whisper.mp3,0.7,6f48b1478f542d7cb2ee
-235,Mr. Geo,whisper,Happy New Year...,235_MrGeo_whisper.mp3,1.29,523782e1a61b16430429
-236,Mr. Geo,whisper,What a lovely idea!,236_MrGeo_whisper.mp3,1.77,1f48bd6a5a7f5b5f0a69
-237,Mr. Geo,whisper,Everyone... go and get ready!,237_MrGeo_whisper.mp3,2.35,36244164169626d535bc
-238,Mr. Geo,kind,"Ollie, don't be sad. Come outside with me and Fufu.",238_MrGeo_kind.mp3,3.74,a10e5fcc2f595b067505
-239,Mr. Geo,excited,"Ready, everyone? Let's count down together.",239_MrGeo_excited.mp3,2.78,4da2d1de8f5c2d6265ab
-240,Mr. Geo,excited,Five!,240_MrGeo_excited.mp3,0.77,27589e60313e871ff3c0
-241,Mr. Geo,excited,Four!,241_MrGeo_excited.mp3,0.83,6198b52d7f034271b383
-242,Mr. Geo,excited,Three!,242_MrGeo_excited.mp3,0.7,67df09aeda6c773bb8b8
-243,Mr. Geo,excited,Two!,243_MrGeo_excited.mp3,0.69,829606e8ff1cceead75f
-244,Mr. Geo,excited,One!,244_MrGeo_excited.mp3,0.72,1ca73a50a66b1af03e51
-245,Mr. Geo,cheer,Happy New Year!,245_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
-246,Mr. Geo,happy,Five!,246_MrGeo_happy.mp3,0.75,cf8b0e75b5a4133a4de7
-247,Mr. Geo,happy,Four!,247_MrGeo_happy.mp3,0.8,c71b4d390c98b522c682
-248,Mr. Geo,happy,Three!,248_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
-249,Mr. Geo,happy,Two!,249_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
-250,Mr. Geo,happy,One!,250_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
-251,Mr. Geo,kind,Going to bed early is a very good thing.,251_MrGeo_kind.mp3,2.45,8035ace9c91cc8bf8cd7
-252,Mr. Geo,kind,"Even if you fall asleep before midnight, that is okay. You can wake up bright and celebrate in the morning.",252_MrGeo_kind.mp3,6.45,5c1ff2dbba51f9ed8cbf
-253,Mr. Geo,happy,"Happy New Year, everyone!",253_MrGeo_happy.mp3,1.46,d20a354545e7aa66a95b
+194,Kiki,excited,Peekaboo!,194_Kiki_excited.mp3,0.9,a5481298b4a7b35dd8aa
+195,Kiki,sorry,"Sorry, Ollie. I won't scare you again.",195_Kiki_sorry.mp3,2.84,83a48fb426b75b92e27b
+196,Kiki,kind,Then I'll fan you. A cool breeze will wake you up.,196_Kiki_kind.mp3,3.13,dd2da84754e94a9f0fa1
+197,Kiki,whisper,Five...,197_Kiki_whisper.mp3,0.74,a2b3525c33ea8adfd8da
+198,Kiki,whisper,Four...,198_Kiki_whisper.mp3,0.75,65a5b0c1c8c2c2184aa0
+199,Kiki,whisper,Three...,199_Kiki_whisper.mp3,0.65,cf5185dbdceb9e4659c4
+200,Kiki,whisper,Two...,200_Kiki_whisper.mp3,0.63,90f5d922b733a16096dc
+201,Kiki,whisper,One...,201_Kiki_whisper.mp3,0.68,bbf43d6b2c46dd697a08
+202,Kiki,whisper,Happy New Year...,202_Kiki_whisper.mp3,1.37,34e5cc0eeb5027e3ac46
+203,Kiki,excited,Surprise!,203_Kiki_excited.mp3,1.19,ea72f7827cfcb3c7ca99
+204,Kiki,happy,"I saved some confetti for you, Ollie.",204_Kiki_happy.mp3,2.06,137a07c6f68410688bbe
+205,Kiki,excited,Five!,205_Kiki_excited.mp3,0.75,271d688f4f223ff2d0d7
+206,Kiki,excited,Four!,206_Kiki_excited.mp3,0.76,62bc74969073d6b794c0
+207,Kiki,excited,Three!,207_Kiki_excited.mp3,0.75,b739588b08acbc914e6b
+208,Kiki,excited,Two!,208_Kiki_excited.mp3,0.77,5baf473971e93657b779
+209,Kiki,excited,One!,209_Kiki_excited.mp3,0.8,d0a3d17fc3d2981014fa
+210,Kiki,cheer,Happy New Year!,210_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+211,Kiki,happy,Five!,211_Kiki_happy.mp3,0.69,ac658acb8e9bfbd5fe9a
+212,Kiki,happy,Four!,212_Kiki_happy.mp3,0.76,5736c498df255ec29462
+213,Kiki,happy,Three!,213_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+214,Kiki,happy,Two!,214_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+215,Kiki,happy,One!,215_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+216,Kiki,happy,"Happy New Year, everyone!",216_Kiki_happy.mp3,1.78,40a7472c4160a51395c2
+217,Mr. Geo,curious,What will everyone do at midnight?,217_MrGeo_curious.mp3,1.68,7e5ae57d0da13967d0ed
+218,Mr. Geo,kind,Then look up on the wall.,218_MrGeo_kind.mp3,1.39,faa412bc830f28082c2a
+219,Mr. Geo,kind,"The clock has a short hand and a long hand. When both point to twelve, it's midnight.",219_MrGeo_kind.mp3,5.61,5a775d06da456f1d1d57
+220,Mr. Geo,kind,Eight. There is still a long wait.,220_MrGeo_kind.mp3,2.72,8ee8eea28284a80ed24b
+221,Mr. Geo,happy,Good idea. Count from five down to one.,221_MrGeo_happy.mp3,2.98,d85e0325872674192edb
+222,Mr. Geo,kind,"All right. Once upon a time, little sheep jumped over a fence.",222_MrGeo_kind.mp3,4.97,37eeb6fb1ffa2ee1c289
+223,Mr. Geo,whisper,One little sheep... two little sheep... three little sheep...,223_MrGeo_whisper.mp3,4.52,8d77f1e9fa39009a3f93
+224,Mr. Geo,laugh,"Oh, that's true. I forgot!",224_MrGeo_laugh.mp3,2.83,ec699bbef2fc67123279
+225,Mr. Geo,kind,"Kiki, scaring a friend isn't kind. Friends can get frightened.",225_MrGeo_kind.mp3,4.4,21bc0459d8a63679630d
+226,Mr. Geo,kind,Look at the clock. It's almost midnight.,226_MrGeo_kind.mp3,2.29,339bb9a062a4532c7819
+227,Mr. Geo,whisper,Let Ollie sleep. His body needs rest.,227_MrGeo_whisper.mp3,3.27,12239fe0836c5a40829c
+228,Mr. Geo,whisper,Almost... let's count very softly.,228_MrGeo_whisper.mp3,3.1,19e0f5028454c62ed82d
+229,Mr. Geo,whisper,Five...,229_MrGeo_whisper.mp3,0.89,cb3d8e3b14e6479057e2
+230,Mr. Geo,whisper,Four...,230_MrGeo_whisper.mp3,0.9,550767289700817d1c7d
+231,Mr. Geo,whisper,Three...,231_MrGeo_whisper.mp3,0.79,7698382fed78307f89e3
+232,Mr. Geo,whisper,Two...,232_MrGeo_whisper.mp3,0.69,2bb6771123f420db68d5
+233,Mr. Geo,whisper,One...,233_MrGeo_whisper.mp3,0.7,6f48b1478f542d7cb2ee
+234,Mr. Geo,whisper,Happy New Year...,234_MrGeo_whisper.mp3,1.29,523782e1a61b16430429
+235,Mr. Geo,whisper,What a lovely idea!,235_MrGeo_whisper.mp3,1.77,1f48bd6a5a7f5b5f0a69
+236,Mr. Geo,whisper,Everyone... go and get ready!,236_MrGeo_whisper.mp3,2.35,36244164169626d535bc
+237,Mr. Geo,kind,"Ollie, don't be sad. Come outside with me and Fufu.",237_MrGeo_kind.mp3,3.74,a10e5fcc2f595b067505
+238,Mr. Geo,excited,"Ready, everyone? Let's count down together.",238_MrGeo_excited.mp3,2.78,4da2d1de8f5c2d6265ab
+239,Mr. Geo,excited,Five!,239_MrGeo_excited.mp3,0.77,27589e60313e871ff3c0
+240,Mr. Geo,excited,Four!,240_MrGeo_excited.mp3,0.83,6198b52d7f034271b383
+241,Mr. Geo,excited,Three!,241_MrGeo_excited.mp3,0.7,67df09aeda6c773bb8b8
+242,Mr. Geo,excited,Two!,242_MrGeo_excited.mp3,0.69,829606e8ff1cceead75f
+243,Mr. Geo,excited,One!,243_MrGeo_excited.mp3,0.72,1ca73a50a66b1af03e51
+244,Mr. Geo,cheer,Happy New Year!,244_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
+245,Mr. Geo,happy,Five!,245_MrGeo_happy.mp3,0.75,cf8b0e75b5a4133a4de7
+246,Mr. Geo,happy,Four!,246_MrGeo_happy.mp3,0.8,c71b4d390c98b522c682
+247,Mr. Geo,happy,Three!,247_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+248,Mr. Geo,happy,Two!,248_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+249,Mr. Geo,happy,One!,249_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+250,Mr. Geo,kind,Going to bed early is a very good thing.,250_MrGeo_kind.mp3,2.45,8035ace9c91cc8bf8cd7
+251,Mr. Geo,kind,"Even if you fall asleep before midnight, that is okay. You can wake up bright and celebrate in the morning.",251_MrGeo_kind.mp3,6.45,5c1ff2dbba51f9ed8cbf
+252,Mr. Geo,happy,"Happy New Year, everyone!",252_MrGeo_happy.mp3,1.46,d20a354545e7aa66a95b
