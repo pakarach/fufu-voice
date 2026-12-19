@@ -1,0 +1,254 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,คืนนี้คืนสิ้นปีแล้ว พวกเรามารอนับถอยหลังกันนะ!,001_Fufu_excited.mp3,3.31,53bbcaacaa5108b196a3
+2,Fufu,ดีใจ,เย้!,002_Fufu_happy.mp3,0.92,8bcd1404a519c32a6859
+3,Fufu,ดีใจ,ดังมากเลย ออลลี่ ตอนเที่ยงคืนปู๊นดังๆ แบบนี้นะ,003_Fufu_happy.mp3,3.9,d0842a14fd03cbbf92b9
+4,Fufu,ตื่นเต้น,นาฬิกา!,004_Fufu_excited.mp3,1.01,075e755b088e76b5aca4
+5,Fufu,ดีใจ,ห้า,005_Fufu_happy.mp3,0.57,23066da34c4ea42a5522
+6,Fufu,ดีใจ,สี่,006_Fufu_happy.mp3,0.65,c792dba2cbee19247fdf
+7,Fufu,ดีใจ,สาม,007_Fufu_happy.mp3,0.71,255ec087ad40b72bc1e1
+8,Fufu,ดีใจ,สอง,008_Fufu_happy.mp3,0.69,afbef43180b523aa027e
+9,Fufu,ดีใจ,หนึ่ง,009_Fufu_happy.mp3,0.65,0f292d063b00a978ea7b
+10,Fufu,ดีใจ,สวัสดีปีใหม่,010_Fufu_happy.mp3,1.33,6848055e98d21cbcc490
+11,Fufu,สงสัย,ทำยังไงดี ออลลี่จะได้หายง่วง,011_Fufu_curious.mp3,2.41,73b458297fe0805ea078
+12,Fufu,ตื่นเต้น,เข็มยาวใกล้เลขสิบสองแล้ว!,012_Fufu_excited.mp3,1.92,d66243780594f278039f
+13,Fufu,กระซิบ,ห้า...,013_Fufu_whisper.mp3,0.62,2788c8462c611dcf71db
+14,Fufu,กระซิบ,สี่...,014_Fufu_whisper.mp3,0.63,3e009e942821cfd2ca3e
+15,Fufu,กระซิบ,สาม...,015_Fufu_whisper.mp3,0.76,e1c03838c534116bbb31
+16,Fufu,กระซิบ,สอง...,016_Fufu_whisper.mp3,0.82,1c66723af3cf2f6465ed
+17,Fufu,กระซิบ,หนึ่ง...,017_Fufu_whisper.mp3,0.67,c48cb218d1f0556af760
+18,Fufu,กระซิบ,สวัสดีปีใหม่...,018_Fufu_whisper.mp3,1.33,d098eb08acb39be85b47
+19,Fufu,เศร้า,ออลลี่ไม่ได้เป่างวงเลย...,019_Fufu_sad.mp3,2.07,a385eb00ee24b604395e
+20,Fufu,กระซิบ,ครูจีโอ้ครับ ฟูๆ มีไอเดีย...,020_Fufu_whisper.mp3,3.24,104b9770be3de10b931f
+21,Fufu,ดีใจ,ไปกันเถอะ ออลลี่!,021_Fufu_happy.mp3,1.14,889209da16822c62da49
+22,Fufu,ตื่นเต้น,เคาน์ดาวน์ปีใหม่จะมีตอนไหนก็ได้ ถ้าพวกเราอยู่ด้วยกัน!,022_Fufu_excited.mp3,3.36,88c83365f91b003f6d6c
+23,Fufu,ดีใจ,เพื่อนๆ ที่บ้าน นับด้วยกันนะ!,023_Fufu_happy.mp3,1.73,761c0b82006dea9f2561
+24,Fufu,ตื่นเต้น,ห้า!,024_Fufu_excited.mp3,0.58,6bdd2724788c76d35791
+25,Fufu,ตื่นเต้น,สี่!,025_Fufu_excited.mp3,0.69,ce70cd5cb64ba6cd3851
+26,Fufu,ตื่นเต้น,สาม!,026_Fufu_excited.mp3,0.7,af4f834f516a4bb050d1
+27,Fufu,ตื่นเต้น,สอง!,027_Fufu_excited.mp3,0.69,5b7c87f603a8b94a30fc
+28,Fufu,ตื่นเต้น,หนึ่ง!,028_Fufu_excited.mp3,0.64,873322ef30e41a739a1f
+29,Fufu,เชียร์,สวัสดีปีใหม่!,029_Fufu_cheer.mp3,1.37,f8a159e7b452f35af3ac
+30,Fufu,ดีใจ,ห้า,030_Fufu_happy.mp3,0.57,23066da34c4ea42a5522
+31,Fufu,ดีใจ,สี่,031_Fufu_happy.mp3,0.65,c792dba2cbee19247fdf
+32,Fufu,ดีใจ,สาม,032_Fufu_happy.mp3,0.71,255ec087ad40b72bc1e1
+33,Fufu,ดีใจ,สอง,033_Fufu_happy.mp3,0.69,afbef43180b523aa027e
+34,Fufu,ดีใจ,หนึ่ง,034_Fufu_happy.mp3,0.65,0f292d063b00a978ea7b
+35,Fufu,ดีใจ,สวัสดีปีใหม่นะทุกคน!,035_Fufu_happy.mp3,1.75,a180b96bb099a519f94d
+36,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องเคาน์ดาวน์ปีใหม่ กับการเข้านอนแต่หัวค่ำด้วย!,036_Fufu_excited.mp3,4.46,fd439ca7393322c7f97d
+37,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,037_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+38,Fufu,สงสัย,สิ่งที่แขวนอยู่บนผนัง มีเข็มสั้นกับเข็มยาวบอกเวลา ก็คือ…?,038_Fufu_curious.mp3,4.5,215b7d465e6666d3915a
+39,Fufu,ปกติ,นาฬิกา,039_Fufu_neutral.mp3,0.9,ffe93e134d24015ece5d
+40,Fufu,สงสัย,เวลาตาปรือ หาวบ่อยๆ อยากนอนมากๆ แปลว่ากำลัง…?,040_Fufu_curious.mp3,4.22,f11183f6e15098fd0b43
+41,Fufu,ปกติ,ง่วง,041_Fufu_neutral.mp3,0.69,a0ef1a058ed4d0cbdbc1
+42,Fufu,สงสัย,ฉลองปีใหม่จะสนุกที่สุด ตอนที่เพื่อนๆ อยู่…?,042_Fufu_curious.mp3,3.06,3a810d07b1bd635f7746
+43,Fufu,ปกติ,ด้วยกัน,043_Fufu_neutral.mp3,0.82,649dc27f2ed420759392
+44,Bao Bao,ดีใจ,เย้!,044_BaoBao_happy.mp3,1.1,0aae1dd957e0519c678c
+45,Bao Bao,ดีใจ,เปาเปาเตรียมหมวกปาร์ตี้ไว้ให้ทุกคนแล้วนะ,045_BaoBao_happy.mp3,2.62,52debe7bd3504b38b034
+46,Bao Bao,ดีใจ,ห้า,046_BaoBao_happy.mp3,0.58,244e2ce0f8948dfae199
+47,Bao Bao,ดีใจ,สี่,047_BaoBao_happy.mp3,0.71,2035b3cff42afe61d7b2
+48,Bao Bao,ดีใจ,สาม,048_BaoBao_happy.mp3,0.77,c5a4f49e71ebb77221d8
+49,Bao Bao,ดีใจ,สอง,049_BaoBao_happy.mp3,0.72,4db7b51aaa5c43d01f0d
+50,Bao Bao,ดีใจ,หนึ่ง,050_BaoBao_happy.mp3,0.68,db58da9d68fab357d408
+51,Bao Bao,ดีใจ,สวัสดีปีใหม่,051_BaoBao_happy.mp3,1.56,8ec7186bb75179cc3559
+52,Bao Bao,ใจดี,ค่อยๆ นั่งลงนะ ออลลี่,052_BaoBao_kind.mp3,1.94,854568ad739657c86605
+53,Bao Bao,สงสัย,งั้นมาฟังนิทานกันไหม จะได้ไม่เบื่อ,053_BaoBao_curious.mp3,2.65,8ffe3fbdea9cedaa99d7
+54,Bao Bao,กระซิบ,ชู่ว์... ออลลี่หลับไปแล้ว,054_BaoBao_whisper.mp3,2.76,826bc49824a64aa1e979
+55,Bao Bao,กระซิบ,ฝันดีนะ ออลลี่,055_BaoBao_whisper.mp3,2.04,ddd38d9b7e707ccc3a22
+56,Bao Bao,กระซิบ,ห้า...,056_BaoBao_whisper.mp3,0.82,2f31552b62bd17d0cfe8
+57,Bao Bao,กระซิบ,สี่...,057_BaoBao_whisper.mp3,0.82,322c2a8088041c963d75
+58,Bao Bao,กระซิบ,สาม...,058_BaoBao_whisper.mp3,0.89,5f6d486d3840da53366e
+59,Bao Bao,กระซิบ,สอง...,059_BaoBao_whisper.mp3,0.9,5b12625ed8f50ced0064
+60,Bao Bao,กระซิบ,หนึ่ง...,060_BaoBao_whisper.mp3,2.4,d7cc22bc5929956b306e
+61,Bao Bao,กระซิบ,สวัสดีปีใหม่...,061_BaoBao_whisper.mp3,1.55,65d3e53baad83a2647eb
+62,Bao Bao,ตื่นเต้น,เซอร์ไพรส์!,062_BaoBao_excited.mp3,1.26,332af32d5dc1447d69d2
+63,Bao Bao,ใจดี,นี่หมวกของออลลี่นะ,063_BaoBao_kind.mp3,1.66,8f6b0d56b4cfbc78b865
+64,Bao Bao,ตื่นเต้น,ห้า!,064_BaoBao_excited.mp3,0.64,9f0964957d1e0b8d25e1
+65,Bao Bao,ตื่นเต้น,สี่!,065_BaoBao_excited.mp3,0.84,f6ec64357e332ff94546
+66,Bao Bao,ตื่นเต้น,สาม!,066_BaoBao_excited.mp3,0.72,db9506c24dc25201724e
+67,Bao Bao,ตื่นเต้น,สอง!,067_BaoBao_excited.mp3,0.75,a559fd8fd7d21424e385
+68,Bao Bao,ตื่นเต้น,หนึ่ง!,068_BaoBao_excited.mp3,0.63,6c250c94e88b7dffc734
+69,Bao Bao,เชียร์,สวัสดีปีใหม่!,069_BaoBao_cheer.mp3,1.64,6a164234c2e08b52c74e
+70,Bao Bao,ดีใจ,ห้า,070_BaoBao_happy.mp3,0.58,244e2ce0f8948dfae199
+71,Bao Bao,ดีใจ,สี่,071_BaoBao_happy.mp3,0.71,2035b3cff42afe61d7b2
+72,Bao Bao,ดีใจ,สาม,072_BaoBao_happy.mp3,0.77,c5a4f49e71ebb77221d8
+73,Bao Bao,ดีใจ,สอง,073_BaoBao_happy.mp3,0.72,4db7b51aaa5c43d01f0d
+74,Bao Bao,ดีใจ,หนึ่ง,074_BaoBao_happy.mp3,0.68,db58da9d68fab357d408
+75,Bao Bao,ดีใจ,นอนหลับเต็มอิ่ม ร่างกายก็แข็งแรงด้วย,075_BaoBao_happy.mp3,3.45,b25a96bb85dca077c49a
+76,Bao Bao,ดีใจ,สวัสดีปีใหม่นะทุกคน!,076_BaoBao_happy.mp3,2.0,ffdad6590909a93dbf75
+77,Ollie,ดีใจ,เย้!,077_Ollie_happy.mp3,0.97,604f5b170575617859d8
+78,Ollie,ตื่นเต้น,แล้วออลลี่จะเป่างวงต้อนรับปีใหม่ ให้ดังที่สุดเลยครับ!,078_Ollie_excited.mp3,3.88,4ce1d0ae111da9fd7bb1
+79,Ollie,ดีใจ,ปู๊น!,079_Ollie_happy.mp3,0.76,c1ad1a10a177d3d4a3f7
+80,Ollie,ดีใจ,ห้า,080_Ollie_happy.mp3,0.61,1eee302bfa8f70680356
+81,Ollie,ดีใจ,สี่,081_Ollie_happy.mp3,0.65,7dabbdc70d679fd69c83
+82,Ollie,ดีใจ,สาม,082_Ollie_happy.mp3,0.79,cdf68469a01911933c90
+83,Ollie,ดีใจ,สอง,083_Ollie_happy.mp3,0.68,03cfda036c9920b84450
+84,Ollie,ดีใจ,หนึ่ง,084_Ollie_happy.mp3,0.63,0e90da3719a8019ca625
+85,Ollie,ดีใจ,สวัสดีปีใหม่,085_Ollie_happy.mp3,1.37,df5a521d9e890fa77b35
+86,Ollie,ง่วง,ฮ้าววว... ออลลี่ยังไม่ง่วงเลยครับ,086_Ollie_sleepy.mp3,2.7,cdd9453112df8d207a89
+87,Ollie,ง่วง,กระโดดแล้ว... ก็ยังง่วงอยู่ดีครับ,087_Ollie_sleepy.mp3,3.9,89c59480626d35ee1a30
+88,Ollie,ง่วง,หมุน... หมุน... เวียนหัวจังครับ,088_Ollie_sleepy.mp3,4.37,d61d93eb2a023c9d5256
+89,Ollie,ตกใจ,ว้าย! ตกใจหมดเลยครับ,089_Ollie_surprised.mp3,1.83,948a53b3c7fcaeba6fac
+90,Ollie,ใจดี,ไม่เป็นไรครับ กิกิ,090_Ollie_kind.mp3,1.54,6e6e187faecb435813e6
+91,Ollie,ดีใจ,เย็นสบายจังครับ,091_Ollie_happy.mp3,1.4,a16a015721a2346f1f80
+92,Ollie,ง่วง,ออลลี่... รอ... ได้... ครับ...,092_Ollie_sleepy.mp3,4.53,145f5be07d975a0386e0
+93,Ollie,สงสัย,หืม... เช้าแล้วเหรอครับ,093_Ollie_curious.mp3,1.78,168c92c67fab37fd452b
+94,Ollie,ตกใจ,เศษกระดาษสี... ปีใหม่ผ่านไปแล้วเหรอครับ,094_Ollie_surprised.mp3,3.35,41571f7edec98067b5fd
+95,Ollie,เศร้า,ออลลี่หลับก่อน... ไม่ได้นับถอยหลัง ไม่ได้เป่างวงเลย,095_Ollie_sad.mp3,5.07,eeeffc47cda2f9c7f2f9
+96,Ollie,เศร้า,ครับ...,096_Ollie_sad.mp3,0.76,5d6dcce8d4037c4b4fba
+97,Ollie,ตกใจ,ว้าว! ทุกคน... ทำอะไรกันครับเนี่ย,097_Ollie_surprised.mp3,2.84,32d3772a241fe9db5c58
+98,Ollie,ดีใจ,ขอบคุณครับ เปาเปา!,098_Ollie_happy.mp3,1.59,35524a9808245af60b02
+99,Ollie,ตื่นเต้น,ห้า!,099_Ollie_excited.mp3,0.55,3898d8dded16968f330d
+100,Ollie,ตื่นเต้น,สี่!,100_Ollie_excited.mp3,0.76,5023c44810b4f6d427a8
+101,Ollie,ตื่นเต้น,สาม!,101_Ollie_excited.mp3,0.72,8a9d1451719dff0c9b07
+102,Ollie,ตื่นเต้น,สอง!,102_Ollie_excited.mp3,0.72,e54ba8a5848e1e83598b
+103,Ollie,ตื่นเต้น,หนึ่ง!,103_Ollie_excited.mp3,0.57,0c8a9d8a95e9494ded6c
+104,Ollie,เชียร์,สวัสดีปีใหม่!,104_Ollie_cheer.mp3,1.54,18a3a1d4f8288d8e1db4
+105,Ollie,เชียร์,ปู๊นนนน!,105_Ollie_cheer.mp3,0.9,0dca6308ef354c3d9f96
+106,Ollie,ตื่นเต้น,เย้ ออลลี่ได้เป่างวงต้อนรับปีใหม่แล้ว!,106_Ollie_excited.mp3,3.49,b73c4b469ced893901d1
+107,Ollie,ดีใจ,ห้า,107_Ollie_happy.mp3,0.61,1eee302bfa8f70680356
+108,Ollie,ดีใจ,สี่,108_Ollie_happy.mp3,0.65,7dabbdc70d679fd69c83
+109,Ollie,ดีใจ,สาม,109_Ollie_happy.mp3,0.79,cdf68469a01911933c90
+110,Ollie,ดีใจ,สอง,110_Ollie_happy.mp3,0.68,03cfda036c9920b84450
+111,Ollie,ดีใจ,หนึ่ง,111_Ollie_happy.mp3,0.63,0e90da3719a8019ca625
+112,Ollie,ดีใจ,ปู๊น!,112_Ollie_happy.mp3,0.76,c1ad1a10a177d3d4a3f7
+113,Ollie,ดีใจ,ขอบคุณนะทุกคน ได้ฉลองด้วยกันสนุกที่สุดเลยครับ,113_Ollie_happy.mp3,3.32,374666130645258b9f67
+114,Ollie,ภูมิใจ,คืนนี้ออลลี่จะเข้านอนแต่หัวค่ำครับ,114_Ollie_proud.mp3,2.41,23666ddbbaa8f791a387
+115,Ollie,ดีใจ,สวัสดีปีใหม่นะทุกคน!,115_Ollie_happy.mp3,1.88,67f2ebc2df68f5b22bdd
+116,Ollie,ดีใจ,ปู๊น!,116_Ollie_happy.mp3,0.76,c1ad1a10a177d3d4a3f7
+117,Mimi,ดีใจ,เย้!,117_Mimi_happy.mp3,0.97,b866d68ca659f52353ef
+118,Mimi,ดีใจ,มีมี่จะเต้นหมุนตัวสวยๆ ต้อนรับปีใหม่ค่ะ,118_Mimi_happy.mp3,3.17,eabb6886389df162bb19
+119,Mimi,สงสัย,มาฝึกนับถอยหลังกันก่อนไหมคะ,119_Mimi_curious.mp3,1.83,37c363b476a387528280
+120,Mimi,ดีใจ,ห้า,120_Mimi_happy.mp3,0.53,c6ff5e83ec9d18fc70f4
+121,Mimi,ดีใจ,สี่,121_Mimi_happy.mp3,0.64,65c1ef6c7be50575d0f3
+122,Mimi,ดีใจ,สาม,122_Mimi_happy.mp3,0.7,7b0e05415cacd197865f
+123,Mimi,ดีใจ,สอง,123_Mimi_happy.mp3,0.7,c002862cec82d5d1bc44
+124,Mimi,ดีใจ,หนึ่ง,124_Mimi_happy.mp3,0.57,13f71fec28167ec1671d
+125,Mimi,ดีใจ,สวัสดีปีใหม่,125_Mimi_happy.mp3,1.3,add3e99df2fcbbd3758a
+126,Mimi,ดีใจ,งั้นมาหมุนตัวแบบมีมี่สิ หมุน หมุน,126_Mimi_happy.mp3,3.23,287e1fec5bb2a273e6b7
+127,Mimi,กระซิบ,จะปลุกออลลี่ไหมคะ,127_Mimi_whisper.mp3,1.41,8e60d6ca24944520f2be
+128,Mimi,กระซิบ,ห้า...,128_Mimi_whisper.mp3,0.58,bf70ba1157731cd066c0
+129,Mimi,กระซิบ,สี่...,129_Mimi_whisper.mp3,0.8,5cdbeef6a90317e4ca8a
+130,Mimi,กระซิบ,สาม...,130_Mimi_whisper.mp3,0.7,446d0430583eb78ed1dc
+131,Mimi,กระซิบ,สอง...,131_Mimi_whisper.mp3,0.74,d99b8b1fd98818b88015
+132,Mimi,กระซิบ,หนึ่ง...,132_Mimi_whisper.mp3,0.65,494a5a75190381d6b99c
+133,Mimi,กระซิบ,สวัสดีปีใหม่...,133_Mimi_whisper.mp3,1.47,4288fe45860fbd8ebf7f
+134,Mimi,ตื่นเต้น,เซอร์ไพรส์!,134_Mimi_excited.mp3,1.11,deb66276cd9363382ad4
+135,Mimi,ดีใจ,เพื่อนๆ อยู่ด้วยกันแบบนี้ สนุกกว่าอีกนะคะ,135_Mimi_happy.mp3,2.7,be04424539bd46fe7497
+136,Mimi,ตื่นเต้น,ห้า!,136_Mimi_excited.mp3,0.55,0c991f754e07953978dd
+137,Mimi,ตื่นเต้น,สี่!,137_Mimi_excited.mp3,0.7,71a98169350517520497
+138,Mimi,ตื่นเต้น,สาม!,138_Mimi_excited.mp3,0.68,a40034bdb7976239cc0c
+139,Mimi,ตื่นเต้น,สอง!,139_Mimi_excited.mp3,0.74,d0b3da2ac5191cee2c6f
+140,Mimi,ตื่นเต้น,หนึ่ง!,140_Mimi_excited.mp3,0.64,e7f4b8724172f653df6c
+141,Mimi,เชียร์,สวัสดีปีใหม่!,141_Mimi_cheer.mp3,1.37,ee7add7ed813d758a808
+142,Mimi,ดีใจ,ห้า,142_Mimi_happy.mp3,0.53,c6ff5e83ec9d18fc70f4
+143,Mimi,ดีใจ,สี่,143_Mimi_happy.mp3,0.64,65c1ef6c7be50575d0f3
+144,Mimi,ดีใจ,สาม,144_Mimi_happy.mp3,0.7,7b0e05415cacd197865f
+145,Mimi,ดีใจ,สอง,145_Mimi_happy.mp3,0.7,c002862cec82d5d1bc44
+146,Mimi,ดีใจ,หนึ่ง,146_Mimi_happy.mp3,0.57,13f71fec28167ec1671d
+147,Mimi,ดีใจ,สวัสดีปีใหม่นะทุกคน!,147_Mimi_happy.mp3,1.79,21b8cec19ee27ac37211
+148,Toby,ดีใจ,เย้!,148_Toby_happy.mp3,0.92,ea2fb770c0cab6129db8
+149,Toby,ตื่นเต้น,โทบี้จะดึงป็อปเปอร์ ดังป๊อกเลย!,149_Toby_excited.mp3,2.26,4a827f0372d88e134cac
+150,Toby,สงสัย,ตอนนี้เข็มสั้นชี้เลขอะไรครับ,150_Toby_curious.mp3,1.56,854cc6d5ebbb7549baf5
+151,Toby,ดีใจ,ห้า,151_Toby_happy.mp3,0.53,15f528b6c2f0e0df95d8
+152,Toby,ดีใจ,สี่,152_Toby_happy.mp3,0.6,c020d553fc7ec95229c8
+153,Toby,ดีใจ,สาม,153_Toby_happy.mp3,0.61,60c98f8eead46c572abb
+154,Toby,ดีใจ,สอง,154_Toby_happy.mp3,0.63,ab92ffe53702f9bbe03a
+155,Toby,ดีใจ,หนึ่ง,155_Toby_happy.mp3,0.6,f7fd005f31477f742f42
+156,Toby,ดีใจ,สวัสดีปีใหม่,156_Toby_happy.mp3,1.25,2b1669e6c26d7be1aa4c
+157,Toby,ตื่นเต้น,คืนนี้พวกเราจะไม่นอนเลย!,157_Toby_excited.mp3,1.7,9f1fa63c062b9e2f0f72
+158,Toby,ตื่นเต้น,ออลลี่ มากระโดดกัน กระโดดแล้วจะหายง่วง!,158_Toby_excited.mp3,2.52,aaf536175d153a6bca15
+159,Toby,ดีใจ,ดึ๋ง ดึ๋ง ดึ๋ง,159_Toby_happy.mp3,1.28,6c24c5ff12ee0ee4283c
+160,Toby,ง่วง,ฮ้าว... โทบี้ก็ง่วงไปด้วยเลย,160_Toby_sleepy.mp3,2.34,2d4d1c642e029888fc94
+161,Toby,กระซิบ,ชู่ว์... กิกิจะทำอะไรน่ะ,161_Toby_whisper.mp3,2.15,4900915d115284177b9d
+162,Toby,กระซิบ,ห้า...,162_Toby_whisper.mp3,0.65,6357b3a4392f66b40053
+163,Toby,กระซิบ,สี่...,163_Toby_whisper.mp3,0.72,4a8e1b82811a0bce8e89
+164,Toby,กระซิบ,สาม...,164_Toby_whisper.mp3,0.77,eb080d624ac831158856
+165,Toby,กระซิบ,สอง...,165_Toby_whisper.mp3,0.72,829b015a4f7b427a86ef
+166,Toby,กระซิบ,หนึ่ง...,166_Toby_whisper.mp3,0.63,4f53bc6a536b73190c02
+167,Toby,กระซิบ,สวัสดีปีใหม่...,167_Toby_whisper.mp3,1.34,5a3cada33c10c91fa81c
+168,Toby,กระซิบ,มาแล้ว มาแล้ว,168_Toby_whisper.mp3,1.49,a1f1120332832991d285
+169,Toby,ตื่นเต้น,เซอร์ไพรส์!,169_Toby_excited.mp3,1.0,9108d968162574cb17a2
+170,Toby,ตื่นเต้น,โทบี้เตรียมป็อปเปอร์มาด้วย!,170_Toby_excited.mp3,1.62,9ce0c4976ce96c17b464
+171,Toby,ตื่นเต้น,ห้า!,171_Toby_excited.mp3,0.5,dc6767694d9fff158a54
+172,Toby,ตื่นเต้น,สี่!,172_Toby_excited.mp3,0.72,03a1150e5bd252128e2e
+173,Toby,ตื่นเต้น,สาม!,173_Toby_excited.mp3,0.68,282fe843cd17f9e8fac9
+174,Toby,ตื่นเต้น,สอง!,174_Toby_excited.mp3,0.65,196766a73c8390756d50
+175,Toby,ตื่นเต้น,หนึ่ง!,175_Toby_excited.mp3,0.64,700784c4a99d40accb20
+176,Toby,เชียร์,สวัสดีปีใหม่!,176_Toby_cheer.mp3,1.3,607d3d8aa27e51690766
+177,Toby,ตื่นเต้น,อีกรอบ อีกรอบ!,177_Toby_excited.mp3,0.84,4ddd9dc6a282a3136e0f
+178,Toby,ดีใจ,ห้า,178_Toby_happy.mp3,0.53,15f528b6c2f0e0df95d8
+179,Toby,ดีใจ,สี่,179_Toby_happy.mp3,0.6,c020d553fc7ec95229c8
+180,Toby,ดีใจ,สาม,180_Toby_happy.mp3,0.61,60c98f8eead46c572abb
+181,Toby,ดีใจ,สอง,181_Toby_happy.mp3,0.63,ab92ffe53702f9bbe03a
+182,Toby,ดีใจ,หนึ่ง,182_Toby_happy.mp3,0.6,f7fd005f31477f742f42
+183,Toby,ดีใจ,สวัสดีปีใหม่นะทุกคน!,183_Toby_happy.mp3,1.65,3e4ca51a05cfc9601905
+184,Kiki,ดีใจ,เย้!,184_Kiki_happy.mp3,0.93,11a41691c711bca34eeb
+185,Kiki,หัวเราะ,กิกิจะโปรยกระดาษสีเต็มห้องเลย,185_Kiki_laugh.mp3,3.42,f5b3ea337646376f2f53
+186,Kiki,ดีใจ,ห้า,186_Kiki_happy.mp3,0.56,923643a304bee1422d7e
+187,Kiki,ดีใจ,สี่,187_Kiki_happy.mp3,0.67,f16f3be7f50a4cc0ebf2
+188,Kiki,ดีใจ,สาม,188_Kiki_happy.mp3,0.75,317d42b7413b8411c696
+189,Kiki,ดีใจ,สอง,189_Kiki_happy.mp3,0.72,9bfd016c75c28910d3a9
+190,Kiki,ดีใจ,หนึ่ง,190_Kiki_happy.mp3,0.64,ebf1f5ee1f85bfc51202
+191,Kiki,ดีใจ,สวัสดีปีใหม่,191_Kiki_happy.mp3,1.48,63c78bafd9fb3bf7a1f1
+192,Kiki,หัวเราะ,ออลลี่ตาปรือแล้วนะ,192_Kiki_laugh.mp3,2.27,d80bb1e18af7a6b0b947
+193,Kiki,หัวเราะ,นับแกะยิ่งทำให้ง่วงนะ ครูจีโอ้,193_Kiki_laugh.mp3,3.64,ff61dd51db5695e69a5e
+194,Kiki,กระซิบ,จ๊ะ...,194_Kiki_whisper.mp3,0.51,845a84a000ee711116c1
+195,Kiki,หัวเราะ,เอ๋!,195_Kiki_laugh.mp3,1.51,46ceb775760a8c082310
+196,Kiki,ขอโทษ,ขอโทษนะออลลี่ กิกิจะไม่แกล้งแล้ว,196_Kiki_sorry.mp3,3.34,f5953a7c08dedaa14ddd
+197,Kiki,ใจดี,งั้นกิกิช่วยพัดให้นะ ลมเย็นๆ จะได้ตื่น,197_Kiki_kind.mp3,3.74,3c92fa637ed0e9d0e67b
+198,Kiki,กระซิบ,ห้า...,198_Kiki_whisper.mp3,0.68,7c85a265b746cd64fbc8
+199,Kiki,กระซิบ,สี่...,199_Kiki_whisper.mp3,0.71,65bf947762cddf00124b
+200,Kiki,กระซิบ,สาม...,200_Kiki_whisper.mp3,0.71,9ef75eca2c7130a6bf57
+201,Kiki,กระซิบ,สอง...,201_Kiki_whisper.mp3,0.75,8373b149a62d6bf9e7b4
+202,Kiki,กระซิบ,หนึ่ง...,202_Kiki_whisper.mp3,0.67,ebf3371cf84db03d31c0
+203,Kiki,กระซิบ,สวัสดีปีใหม่...,203_Kiki_whisper.mp3,1.49,eb8ee4c1d35860b84d14
+204,Kiki,ตื่นเต้น,เซอร์ไพรส์!,204_Kiki_excited.mp3,1.28,e8a9c3db031bc4ddb584
+205,Kiki,ดีใจ,กิกิเก็บกระดาษสีไว้ให้ออลลี่นะ,205_Kiki_happy.mp3,2.36,a1cdeb973c9016e37ffe
+206,Kiki,ตื่นเต้น,ห้า!,206_Kiki_excited.mp3,0.58,efdad174535f49050523
+207,Kiki,ตื่นเต้น,สี่!,207_Kiki_excited.mp3,0.71,0062882e7ac0c23387e7
+208,Kiki,ตื่นเต้น,สาม!,208_Kiki_excited.mp3,0.82,1bee93d14d6fe905c551
+209,Kiki,ตื่นเต้น,สอง!,209_Kiki_excited.mp3,0.76,7f5f49a2b196ca0b2a86
+210,Kiki,ตื่นเต้น,หนึ่ง!,210_Kiki_excited.mp3,0.74,4fbcb3d866c8bfc458a4
+211,Kiki,เชียร์,สวัสดีปีใหม่!,211_Kiki_cheer.mp3,1.52,7be5199c06ab23a490bf
+212,Kiki,ดีใจ,ห้า,212_Kiki_happy.mp3,0.56,923643a304bee1422d7e
+213,Kiki,ดีใจ,สี่,213_Kiki_happy.mp3,0.67,f16f3be7f50a4cc0ebf2
+214,Kiki,ดีใจ,สาม,214_Kiki_happy.mp3,0.75,317d42b7413b8411c696
+215,Kiki,ดีใจ,สอง,215_Kiki_happy.mp3,0.72,9bfd016c75c28910d3a9
+216,Kiki,ดีใจ,หนึ่ง,216_Kiki_happy.mp3,0.64,ebf1f5ee1f85bfc51202
+217,Kiki,ดีใจ,สวัสดีปีใหม่นะทุกคน!,217_Kiki_happy.mp3,1.93,843749ae29fec7e4f9d4
+218,Mr. Geo,สงสัย,ตอนเที่ยงคืน ใครจะทำอะไรกันบ้างจ๊ะ,218_MrGeo_curious.mp3,2.34,aebb8f689fb320d658b6
+219,Mr. Geo,ใจดี,ถ้าอย่างนั้น ลองดูบนผนังสิจ๊ะ,219_MrGeo_kind.mp3,2.35,34e0cb288cc6c8f541c4
+220,Mr. Geo,ใจดี,นาฬิกามีเข็มสั้นกับเข็มยาว พอทั้งสองเข็มชี้ที่เลขสิบสอง ก็เที่ยงคืนจ้ะ,220_MrGeo_kind.mp3,5.95,e88fa15df84ba3158822
+221,Mr. Geo,ใจดี,เลขแปดจ้ะ ต้องรออีกนานเลย,221_MrGeo_kind.mp3,2.55,05731210d548173bb8bc
+222,Mr. Geo,ดีใจ,ดีจ้ะ นับจากห้าลงไปหนึ่งนะ,222_MrGeo_happy.mp3,2.35,2a5c0c8c496ddcd520f3
+223,Mr. Geo,ใจดี,ได้จ้ะ กาลครั้งหนึ่ง มีลูกแกะน้อยกระโดดข้ามรั้ว,223_MrGeo_kind.mp3,4.28,4d834eeefcb764fd4833
+224,Mr. Geo,กระซิบ,ลูกแกะตัวที่หนึ่ง... ตัวที่สอง... ตัวที่สาม...,224_MrGeo_whisper.mp3,5.29,abbf505e2838c88a8135
+225,Mr. Geo,หัวเราะ,จริงด้วยจ้ะ ครูลืมไปเลย,225_MrGeo_laugh.mp3,2.95,8a981cef81c68a28bd4d
+226,Mr. Geo,ใจดี,กิกิจ๊ะ แกล้งให้เพื่อนตกใจไม่ดีนะ เพื่อนอาจจะกลัวได้จ้ะ,226_MrGeo_kind.mp3,4.87,d5a2a79ab1b48ecd3244
+227,Mr. Geo,ใจดี,ดูนาฬิกาสิจ๊ะ อีกนิดเดียวก็เที่ยงคืนแล้ว,227_MrGeo_kind.mp3,3.35,972c1884b99427d28be0
+228,Mr. Geo,กระซิบ,ให้ออลลี่นอนเถอะจ้ะ ร่างกายต้องการพักผ่อน,228_MrGeo_whisper.mp3,3.46,86c69d65842b421023b8
+229,Mr. Geo,กระซิบ,ใกล้แล้ว... นับเบาๆ นะจ๊ะ,229_MrGeo_whisper.mp3,2.74,bd4611593249437fc94f
+230,Mr. Geo,กระซิบ,ห้า...,230_MrGeo_whisper.mp3,0.62,52412cc128d7dd0d629c
+231,Mr. Geo,กระซิบ,สี่...,231_MrGeo_whisper.mp3,0.8,56e4fdc195904678074b
+232,Mr. Geo,กระซิบ,สาม...,232_MrGeo_whisper.mp3,0.86,2e7c03567a0b58a1099c
+233,Mr. Geo,กระซิบ,สอง...,233_MrGeo_whisper.mp3,0.84,a8e83c0beb8c1729dee5
+234,Mr. Geo,กระซิบ,หนึ่ง...,234_MrGeo_whisper.mp3,0.72,3586cbf00c325d50b337
+235,Mr. Geo,กระซิบ,สวัสดีปีใหม่...,235_MrGeo_whisper.mp3,1.46,3f814925fbaae3f9bc79
+236,Mr. Geo,กระซิบ,ไอเดียดีมากเลยจ้ะ,236_MrGeo_whisper.mp3,1.63,78c22221792880031fd3
+237,Mr. Geo,กระซิบ,ทุกคน... ไปเตรียมกันเลยจ้ะ,237_MrGeo_whisper.mp3,2.41,60df0ce2e4a443c18be8
+238,Mr. Geo,ใจดี,ออลลี่จ๊ะ ไม่ต้องเสียใจนะ ออกไปข้างนอกกับครูกับฟูๆ หน่อยสิจ๊ะ,238_MrGeo_kind.mp3,5.08,dcc952f6259658a63b15
+239,Mr. Geo,ตื่นเต้น,พร้อมไหมจ๊ะทุกคน มานับถอยหลังด้วยกันนะ,239_MrGeo_excited.mp3,2.6,015060cb7615deb0120e
+240,Mr. Geo,ตื่นเต้น,ห้า!,240_MrGeo_excited.mp3,0.6,2c48a5ae252c183e4ef6
+241,Mr. Geo,ตื่นเต้น,สี่!,241_MrGeo_excited.mp3,0.77,e22f986923d763128d3c
+242,Mr. Geo,ตื่นเต้น,สาม!,242_MrGeo_excited.mp3,0.75,71971abfc14b08f002c0
+243,Mr. Geo,ตื่นเต้น,สอง!,243_MrGeo_excited.mp3,0.7,90ce59f949b5d0c63d84
+244,Mr. Geo,ตื่นเต้น,หนึ่ง!,244_MrGeo_excited.mp3,0.65,8d3e1f9e8e70971eb86d
+245,Mr. Geo,เชียร์,สวัสดีปีใหม่!,245_MrGeo_cheer.mp3,1.48,6085e6518948a040c512
+246,Mr. Geo,ดีใจ,ห้า,246_MrGeo_happy.mp3,0.61,8731f79d671ad37338ce
+247,Mr. Geo,ดีใจ,สี่,247_MrGeo_happy.mp3,0.68,6d4d02fd7b4212ba1626
+248,Mr. Geo,ดีใจ,สาม,248_MrGeo_happy.mp3,0.77,499b9a03c0fb863d9f63
+249,Mr. Geo,ดีใจ,สอง,249_MrGeo_happy.mp3,0.72,5ea6c575a16406190960
+250,Mr. Geo,ดีใจ,หนึ่ง,250_MrGeo_happy.mp3,0.65,34191ed2580c730c5c8c
+251,Mr. Geo,ใจดี,การเข้านอนแต่หัวค่ำ เป็นเรื่องดีมากนะจ๊ะ,251_MrGeo_kind.mp3,3.05,07e95407dcc9f8329b3c
+252,Mr. Geo,ใจดี,ถึงจะหลับก่อนเที่ยงคืนก็ไม่เป็นไร ตื่นมาฉลองตอนเช้าแบบสดใสได้เหมือนกันจ้ะ,252_MrGeo_kind.mp3,5.38,9ccc97dd5a9f2c4fa772
+253,Mr. Geo,ดีใจ,สวัสดีปีใหม่นะทุกคน!,253_MrGeo_happy.mp3,1.71,b3af618b08c77b09ce51
