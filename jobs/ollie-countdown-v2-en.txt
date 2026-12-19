@@ -202,8 +202,7 @@ Kiki
 <happy> Happy New Year!
 <laugh> Ollie, your eyes are getting droopy!
 <laugh> Counting sheep makes you sleepy, Mr. Geo!
-<whisper> Peek...
-<laugh> A-boo!
+<excited> Peekaboo!
 <sorry> Sorry, Ollie. I won't scare you again.
 <kind> Then I'll fan you. A cool breeze will wake you up.
 <whisper> Five...
