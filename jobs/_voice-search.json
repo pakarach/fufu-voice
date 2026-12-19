@@ -1,7 +1,0 @@
-{
- "_why": "Daddy Ollie voice, round 2: test the generic warm male candidates in both languages. 2026-12-19",
- "queries": [],
- "test_ids": ["8785f7f945354aed8760086cbce8f7f9", "b06a73a74fb8465d806a541ca3672a0a", "3c021408c799418ea3e3983da33ffa68", "bf322df2096a46f18c579d0baa36f41d"],
- "test_top": 0,
- "test_lines": {"th": "ใช่ครับ ชุดนี้ช่วยป้องกัน แต่เด็กๆ ไม่มีชุดแบบนี้ ถ้าเห็นไฟหรือควัน ห้ามเข้าไปใกล้เด็ดขาด", "en": "Yes. This suit protects me, but kids don't have suits like this. If you see fire or smoke, never go near it."}
-}

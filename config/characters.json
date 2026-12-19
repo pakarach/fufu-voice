@@ -404,6 +404,23 @@
         "formant": 1.05,
         "speed": 1.03
       }
+    },
+    {
+      "id": "daddyollie",
+      "name": "Daddy Ollie",
+      "aliases": [
+        "daddy ollie",
+        "คุณพ่อออลลี่",
+        "พ่อออลลี่"
+      ],
+      "note": "Ollie's dad (elephant, firefighter), recurring. Own Fish voice 'Adrian' (public, generic deep calm male, median F0 ~103 Hz vs Mr. Geo ~115-136). Picked by Claude 19 Dec 2026 (fire-truck); English-native voice, so check the Thai accent.",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "bf322df2096a46f18c579d0baa36f41d"
     }
   ]
 }
