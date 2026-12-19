@@ -1,0 +1,97 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Today we're visiting the fire station!,001_MrGeo_happy.mp3,2.22,5d1d27e7de4db75dd6ad
+2,Mr. Geo,kind,"Remember: if you see fire or smoke, stay away and find a grown-up.",002_MrGeo_kind.mp3,4.94,451e745605b5f1193236
+3,Mr. Geo,kind,Just a minute. Stay right here.,003_MrGeo_kind.mp3,1.97,1738055f1c77b5e59dbe
+4,Mr. Geo,kind,Let's watch from here. Far away is safe.,004_MrGeo_kind.mp3,3.0,31f5cf84a67afba83414
+5,Mr. Geo,proud,"Today, you were all great little firefighters.",005_MrGeo_proud.mp3,3.39,59b1c63134fec80d3805
+6,Mr. Geo,happy,Time to go! Let's say thank you to Daddy Ollie.,006_MrGeo_happy.mp3,3.01,fff27087d0e4ba5b4838
+7,Toby1x,excited,"Wow, what a big red truck!",007_Toby1x_excited.mp3,2.08,87f0d9ec964555a62367
+8,Toby1x,happy,"Hello, Daddy Ollie!",008_Toby1x_happy.mp3,1.29,c47594413236e0db0a5c
+9,Toby1x,excited,"Me, me! I want a turn.",009_Toby1x_excited.mp3,1.5,2ef79e6087d2910b0e16
+10,Toby1x,happy,Yay!,010_Toby1x_happy.mp3,0.82,67c057ae41362a148afc
+11,Toby1x,laugh,"Ha ha, Ollie's trunk is a hose!",011_Toby1x_laugh.mp3,2.76,558b23d994b3ce209f86
+12,Toby1x,excited,I'm going to take a closer look!,012_Toby1x_excited.mp3,1.5,334b3ca4a03677d03190
+13,Toby1x,sorry,"I'm sorry. At first, I wanted to run over and look.",013_Toby1x_sorry.mp3,2.8,720a0b59be421b919e4d
+14,Toby1x,happy,"Okay! Thanks, Fufu.",014_Toby1x_happy.mp3,1.49,1c69079aa90100554a80
+15,Toby1x,cheer,"Yay, me!",015_Toby1x_cheer.mp3,1.19,951555052acc04855467
+16,Toby1x,happy,"Thank you, Daddy Ollie!",016_Toby1x_happy.mp3,1.16,b18c026296502b2e5d70
+17,Toby1x,cheer,Tell a grown-up!,017_Toby1x_cheer.mp3,0.92,68ec3825c631c1f60815
+18,Kiki,curious,Whose truck is that?,018_Kiki_curious.mp3,1.21,a679ff46b407f4eeec58
+19,Kiki,happy,"Hello, Daddy Ollie!",019_Kiki_happy.mp3,1.52,c56aabaaa9e7eb622649
+20,Kiki,excited,Me too!,020_Kiki_excited.mp3,1.04,e308d9cf405ea64a14eb
+21,Kiki,happy,Yay!,021_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+22,Kiki,curious,Where?,022_Kiki_curious.mp3,0.72,24d2dffd152d2c6aba7a
+23,Kiki,shy,"Daddy Ollie, can I try on your helmet?",023_Kiki_shy.mp3,2.71,884737c9952bf57711d6
+24,Kiki,laugh,"Look, I'm a firefighter!",024_Kiki_laugh.mp3,2.6,440e5062ed8e3d715124
+25,Kiki,proud,"If I see a fire, I'll throw water on it myself!",025_Kiki_proud.mp3,3.24,c376353e2977a10c6c37
+26,Kiki,shy,Okay. I'll remember.,026_Kiki_shy.mp3,2.21,394482c564064d11aad6
+27,Kiki,excited,"Quick, let's tell Daddy Ollie and Mr. Geo!",027_Kiki_excited.mp3,3.07,9f2d1a2200d61cf60158
+28,Kiki,cheer,"Yay, me!",028_Kiki_cheer.mp3,1.26,cf57affc6a3314d24970
+29,Kiki,excited,Can I ring the bell?,029_Kiki_excited.mp3,1.16,5122ada29d4e8c8e5e0d
+30,Kiki,laugh,"Hee hee, it's loud!",030_Kiki_laugh.mp3,2.26,5e28feea31bbb6662063
+31,Kiki,happy,"Thank you, Daddy Ollie!",031_Kiki_happy.mp3,1.42,a7d1c80daa688caddd7b
+32,Kiki,cheer,Tell a grown-up!,032_Kiki_cheer.mp3,1.28,61866a90d2272a656010
+33,Ollie,shy,It's my daddy's.,033_Ollie_shy.mp3,1.36,2062c9385378984404fb
+34,Ollie,proud,My daddy is the best!,034_Ollie_proud.mp3,1.99,9cf67222c58fe23d905b
+35,Ollie,happy,Yay!,035_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+36,Ollie,shy,I have a hose too.,036_Ollie_shy.mp3,1.56,a8bda51c1904f7ba91c4
+37,Ollie,scared,"Daddy, there's smoke coming from the practice house!",037_Ollie_scared.mp3,2.87,fb50e74bf2f9393ac67c
+38,Ollie,cheer,"Yay, me!",038_Ollie_cheer.mp3,1.34,e0b7db41460e3747863f
+39,Ollie,proud,"When I grow up, I want to be a firefighter like my daddy.",039_Ollie_proud.mp3,3.71,e92b975e78db2f2d1daf
+40,Ollie,cheer,Tell a grown-up!,040_Ollie_cheer.mp3,1.29,a955b07716709ca7ab03
+41,Daddy Ollie,happy,"Hello, everyone! Welcome to the fire station.",041_DaddyOllie_happy.mp3,2.89,983b3a0693f6f6d4aba6
+42,Daddy Ollie,proud,"I'm a firefighter. When there's a fire, I drive this truck to help.",042_DaddyOllie_proud.mp3,4.81,20525e18c4f83fb70057
+43,Daddy Ollie,kind,That's a hose. It sprays water to put out fires.,043_DaddyOllie_kind.mp3,3.49,c16db3ff8ea790e6ae61
+44,Daddy Ollie,happy,Who wants to hold the hose?,044_DaddyOllie_happy.mp3,1.54,d6abc983eb33cffa89b1
+45,Daddy Ollie,laugh,Ha ha! Ollie sprays just like his daddy.,045_DaddyOllie_laugh.mp3,4.18,12133055a97f28191046
+46,Daddy Ollie,happy,Sure!,046_DaddyOllie_happy.mp3,0.62,83c2f1fae6949235f7fa
+47,Daddy Ollie,kind,"This helmet is big and heavy, because it keeps me safe from hot things.",047_DaddyOllie_kind.mp3,4.74,ca830a71b78b45d3f304
+48,Daddy Ollie,kind,"Because fire is very hot, and smoke makes it hard to breathe. Fire and smoke are dangerous.",048_DaddyOllie_kind.mp3,7.67,8e671bd69464a9e07797
+49,Daddy Ollie,kind,"Yes. This suit protects me, but kids don't have suits like this. If you see fire or smoke, never go near it.",049_DaddyOllie_kind.mp3,8.4,bdca57e3af187f696c1c
+50,Daddy Ollie,kind,"No, Kiki. That's too dangerous. Kids get out fast and go find a teacher, or Mommy or Daddy.",050_DaddyOllie_kind.mp3,6.76,0f54f0e2afc6c5633e0c
+51,Daddy Ollie,happy,Over there is the practice house. Firefighters practice there.,051_DaddyOllie_happy.mp3,3.71,e1b454443d34c50a0aa0
+52,Daddy Ollie,kind,"Mr. Geo, could you help me carry something? Kids, wait right here.",052_DaddyOllie_kind.mp3,4.6,07d3f3089d2eda96f54a
+53,Daddy Ollie,proud,Good job telling a grown-up right away. I'll take care of it.,053_DaddyOllie_proud.mp3,3.6,b729188c8e4bb99abd02
+54,Daddy Ollie,happy,All done! The smoke is gone. It was practice smoke. I set it up so you could practice.,054_DaddyOllie_happy.mp3,5.9,83ea5c95e019c847d6ee
+55,Daddy Ollie,proud,Yes! And you all did the right thing. You saw smoke and told a grown-up.,055_DaddyOllie_proud.mp3,5.87,a7b7571506df32aaf5bd
+56,Daddy Ollie,happy,"As a reward, who wants to climb up on the fire truck?",056_DaddyOllie_happy.mp3,3.48,0a16fb78f4b68f68ea3d
+57,Daddy Ollie,happy,"Sure! There's no fire today, so just one little ring.",057_DaddyOllie_happy.mp3,3.6,0158b94601bf4e76e9db
+58,Daddy Ollie,kind,"I'm so proud of you, Ollie.",058_DaddyOllie_kind.mp3,1.86,5465a568ec3de2b70fb2
+59,Daddy Ollie,happy,"Bye-bye! Remember, if you see fire or smoke...",059_DaddyOllie_happy.mp3,3.65,068a5786f5a370afa9b1
+60,Fufu,happy,"Hello, Daddy Ollie!",060_Fufu_happy.mp3,1.4,243f2cd7a2fbc6eb0cd4
+61,Fufu,curious,"And what's that long, rolled-up thing?",061_Fufu_curious.mp3,2.17,b700836d70001ba008f1
+62,Fufu,excited,A hose!,062_Fufu_excited.mp3,0.93,a5a89c4460effb3f0e48
+63,Fufu,happy,Yay!,063_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+64,Fufu,surprised,"Wait, Toby! Don't go near it.",064_Fufu_surprised.mp3,2.01,ca3d6a75d129361b6127
+65,Fufu,excited,"When we see smoke, we tell a grown-up!",065_Fufu_excited.mp3,2.3,3d4edee2e7011efa9431
+66,Fufu,kind,"That's okay, Toby. Next time, we'll tell a grown-up together.",066_Fufu_kind.mp3,3.65,3c9692910ac3f84acc17
+67,Fufu,cheer,"Yay, me!",067_Fufu_cheer.mp3,1.14,7ae3c9016cbb087dccc6
+68,Fufu,happy,"Thank you, Daddy Ollie!",068_Fufu_happy.mp3,1.29,05333fe1fc717d711ad8
+69,Fufu,cheer,Tell a grown-up!,069_Fufu_cheer.mp3,1.12,731a7d4927d6c3b01529
+70,Fufu,excited,"Today I learned about fire trucks, and telling a grown-up!",070_Fufu_excited.mp3,3.2,54c07c782f15b87e47d8
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,"It's long, it rolls up, and firefighters spray water with it. It's a...?",072_Fufu_curious.mp3,4.83,e26e634df28ebc727427
+73,Fufu,happy,Hose!,073_Fufu_happy.mp3,0.78,ce84e829990c94a7e6b0
+74,Fufu,curious,"We never go near fire or smoke, because it's...?",074_Fufu_curious.mp3,2.95,2a03a212e36d673a1bae
+75,Fufu,happy,Dangerous!,075_Fufu_happy.mp3,1.1,cb1135d0b13c786c5978
+76,Fufu,curious,"If we see fire or smoke, we hurry and...?",076_Fufu_curious.mp3,2.78,ae90d279773581439012
+77,Fufu,happy,Tell a grown-up!,077_Fufu_happy.mp3,0.98,1ef61224435970aa9156
+78,Bao Bao,happy,"Hello, Daddy Ollie!",078_BaoBao_happy.mp3,1.7,d815ff39bc0cf102a61e
+79,Bao Bao,happy,"If we all hold it, it's not so heavy.",079_BaoBao_happy.mp3,2.64,6e6700436a83e0efb1f2
+80,Bao Bao,happy,Yay!,080_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+81,Bao Bao,laugh,"Ha ha, that helmet is too big, Kiki!",081_BaoBao_laugh.mp3,4.03,70b1daeeb1f9dd2834b1
+82,Bao Bao,surprised,Dangerous?,082_BaoBao_surprised.mp3,1.01,461ee467d4e700b2b0e2
+83,Bao Bao,cheer,"Yay, me!",083_BaoBao_cheer.mp3,1.41,4b8b6d7afce7079edbfc
+84,Bao Bao,happy,"Ollie, your daddy is so nice.",084_BaoBao_happy.mp3,2.87,fc996a8080c577bf0592
+85,Bao Bao,happy,"Thank you, Daddy Ollie!",085_BaoBao_happy.mp3,1.54,8cc8f059e55a580a0e5c
+86,Bao Bao,cheer,Tell a grown-up!,086_BaoBao_cheer.mp3,1.35,acf7242d29a5062ba6cb
+87,Mimi,happy,"Hello, Daddy Ollie!",087_Mimi_happy.mp3,1.36,d1a69e137f6dbc0c1f82
+88,Mimi,curious,"What's your job, Daddy Ollie?",088_Mimi_curious.mp3,1.61,659e2d7ba2b55dbd699f
+89,Mimi,surprised,"Whoa, it's heavy!",089_Mimi_surprised.mp3,1.47,23f1c168a0066862870e
+90,Mimi,happy,Yay!,090_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+91,Mimi,curious,Why do you wear such a thick suit?,091_Mimi_curious.mp3,2.07,ff04d2f507c2b960de67
+92,Mimi,surprised,"Look, smoke is coming out of that house!",092_Mimi_surprised.mp3,2.44,0bbf933edb9e2450de13
+93,Mimi,surprised,Practice smoke?,093_Mimi_surprised.mp3,1.14,c04aa36f64c32a07c4da
+94,Mimi,cheer,"Yay, me!",094_Mimi_cheer.mp3,1.12,602f59a2fb75c63e656e
+95,Mimi,happy,"Thank you, Daddy Ollie!",095_Mimi_happy.mp3,1.35,9de5e70d8b9e077599aa
+96,Mimi,cheer,Tell a grown-up!,096_Mimi_cheer.mp3,1.16,af0e1434f7237d3ab1bc
