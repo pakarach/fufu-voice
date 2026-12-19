@@ -13,7 +13,7 @@ Fufu
 <sad> Toby isn't scared. I'm just a scaredy kid.
 <curious> Even you, Daddy?
 <laugh> Daddy, you're so funny.
-<curious> Telling someone I'm scared is brave?
+<curious> If I share my feelings, you can help?
 <surprised> Really? You too?
 <laugh> I wanted to look cool too.
 <happy> Thank you, Bao Bao.
@@ -41,8 +41,8 @@ Fufu
 <happy> Bye-bye!
 <excited> Today I learned about fireworks, and telling Mommy and Daddy when I'm scared!
 <happy> Let's open Fufu's sticker book!
-<curious> I was scared, but I told Daddy and got my sign. That's being…?
-<neutral> brave
+<curious> When I was scared, I told Daddy, so he could help. That's called…?
+<neutral> share your feelings
 <curious> First we see the light, then the boom comes. What comes first is the…?
 <neutral> flash
 <curious> Something soft on my ears that makes loud sounds quiet. It's…?
@@ -58,7 +58,7 @@ Daddy Fufu
 <kind> Fufu? Did the big boom scare you?
 <kind> Everybody feels scared sometimes. Even grown-ups.
 <laugh> Even me. Every time it thunders, I jump!
-<proud> You know what? You were very brave to tell me you were scared.
+<proud> You know what? You did great to share your feelings with me.
 <kind> Yes. When you tell me, I can help.
 <curious> Want to know a secret about fireworks?
 <curious> First, you see the flash...
@@ -78,7 +78,7 @@ Daddy Fufu
 <excited> Two!
 <excited> One!
 <cheer> Happy Fluffy Land Day!
-<kind> And if you ever feel scared, tell someone you love.
+<kind> And if you ever feel scared, share your feelings with someone you love.
 <happy> Bye-bye!
 
 Mommy Fufu
