@@ -1,0 +1,15 @@
+{
+ "_why": "Daddy Ollie (firefighter, Ollie's dad, recurring) needs his own adult male voice: warm, deep, calm. 2026-12-19",
+ "page_size": 20,
+ "queries": [
+  {"language": "th", "tag": "male"},
+  {"language": "th", "title": "ผู้ชาย"},
+  {"language": "th", "title": "พ่อ"},
+  {"language": "en", "tag": "male", "title": "warm"},
+  {"language": "en", "title": "dad"},
+  {"language": "en", "tag": "deep"}
+ ],
+ "test_ids": ["536d3a5e000945adb7038665781a4aca"],
+ "test_top": 10,
+ "test_lines": {"th": "สวัสดีครับเด็กๆ ยินดีต้อนรับสู่สถานีดับเพลิง", "en": "Hello, everyone! Welcome to the fire station."}
+}

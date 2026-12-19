@@ -51,6 +51,12 @@ def run(job):
 
 if __name__ == "__main__":
     ok = True
+    sj = ROOT / "jobs" / "_voice-search.json"
+    if sj.exists():
+        try:
+            import search; search.run(sj, AUDIO / "out" / "_search")
+        except Exception:
+            traceback.print_exc()
     for job in sorted((ROOT / "jobs").glob("*.txt")):
         try:
             ok = run(job) and ok
