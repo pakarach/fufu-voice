@@ -23,8 +23,8 @@ hold-hands-ice-en lines 101 generated 0 errors 0
 hold-hands-ice-th lines 101 generated 0 errors 0
 hold-hands-ice-v2-en lines 122 generated 0 errors 0
 hold-hands-ice-v2-th lines 122 generated 0 errors 0
-igloo-en lines 80 generated 73 errors 0
-igloo-th lines 81 generated 71 errors 0
+igloo-en lines 80 generated 0 errors 0
+igloo-th lines 80 generated 16 errors 0
 kiki-sandcastle-en lines 110 generated 0 errors 0
 kiki-sandcastle-th lines 110 generated 0 errors 0
 kiki-santa-en lines 99 generated 0 errors 0
