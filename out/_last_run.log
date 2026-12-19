@@ -1,7 +1,7 @@
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
-big-boom-v2-en lines 145 generated 5 errors 0
-big-boom-v2-th lines 145 generated 5 errors 0
+big-boom-v2-en lines 145 generated 0 errors 0
+big-boom-v2-th lines 145 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
@@ -27,6 +27,8 @@ kiki-santa-v2-en lines 101 generated 0 errors 0
 kiki-santa-v2-th lines 101 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
+market-trip-v2-en lines 138 generated 116 errors 0
+market-trip-v2-th lines 138 generated 116 errors 0
 memory-box-en lines 126 generated 0 errors 0
 memory-box-th lines 125 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0

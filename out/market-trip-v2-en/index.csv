@@ -1,0 +1,139 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,New Year Market Trip!,001_Fufu_excited.mp3,1.49,ea19ae139666e9319d8d
+2,Fufu,happy,Yay!,002_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+3,Fufu,excited,Can I write the shopping list?,003_Fufu_excited.mp3,1.47,421699fe638b9d325424
+4,Fufu,proud,"Fruit, snacks, balloons. That's all three.",004_Fufu_proud.mp3,3.2,2be1a3785d344af57bcc
+5,Fufu,excited,Let's go to the market!,005_Fufu_excited.mp3,1.37,7bd4f67d848053f45151
+6,Fufu,happy,Stay with the group.,006_Fufu_happy.mp3,0.96,59ad1279fccb684f1163
+7,Fufu,happy,"Let me count my friends first. One, two, three, four, five. All five are here.",007_Fufu_happy.mp3,6.6,9ec1cdcf9218ec034b5b
+8,Fufu,surprised,"Wow, look! The stall is full of round orange fruit.",008_Fufu_surprised.mp3,3.65,eaa8a30ef870d48d3b40
+9,Fufu,excited,Orange!,009_Fufu_excited.mp3,0.9,d9f30d0bc6673dc14929
+10,Fufu,curious,"How many should we buy, Mr. Geo?",010_Fufu_curious.mp3,1.83,6bb412cb87d6e6635629
+11,Fufu,happy,"One, two, three, four, five.",011_Fufu_happy.mp3,3.13,a638b99f158793d5ed49
+12,Fufu,proud,Exactly five oranges. Fruit is done.,012_Fufu_proud.mp3,3.08,0b7320319fb7c1517bc9
+13,Fufu,happy,"Thank you, Auntie Bear.",013_Fufu_happy.mp3,1.25,c22ac969215ab3b51255
+14,Fufu,happy,Snacks are done. Only balloons left.,014_Fufu_happy.mp3,2.45,d21a423e6f1b8fe92235
+15,Fufu,happy,"Before we go on, let me count my friends again.",015_Fufu_happy.mp3,2.59,70abee276da6c4d582f7
+16,Fufu,curious,"One, two, three, four... Huh? Someone's missing.",016_Fufu_curious.mp3,4.33,b55856f86852acb32ed1
+17,Fufu,happy,Toby!,017_Fufu_happy.mp3,0.94,fea58ccfc422edfca554
+18,Fufu,happy,"Ollie, you're the best!",018_Fufu_happy.mp3,1.77,4dcd8d8eb8a0437ccb3d
+19,Fufu,proud,"Fruit, snacks, balloon. We got everything on the list.",019_Fufu_proud.mp3,3.58,379831fa8a2ea0056b70
+20,Fufu,cheer,Happy New Year!,020_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+21,Fufu,excited,Today I learned about going to the market and staying with the group!,021_Fufu_excited.mp3,3.13,b5a3c8f7592ddf518d59
+22,Fufu,happy,Let's open Fufu's sticker book!,022_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+23,Fufu,curious,"If you get separated from your friends, don't walk around. You...?",023_Fufu_curious.mp3,3.73,6e0fca6b8b73e320e500
+24,Fufu,neutral,Stand still,024_Fufu_neutral.mp3,1.03,99e2f42ce9554ac235ba
+25,Fufu,curious,"It's round, and when you peel it, it's sweet and juicy. It's an...?",025_Fufu_curious.mp3,4.33,450548e6b51704ecece5
+26,Fufu,neutral,Orange,026_Fufu_neutral.mp3,0.74,6fab6eb17e13e998ed94
+27,Fufu,curious,You look around and can't find anyone you know. You are...?,027_Fufu_curious.mp3,3.71,e7aa05c098f915072e54
+28,Fufu,neutral,Lost,028_Fufu_neutral.mp3,0.76,9bc1f3084051d324a6b7
+29,Mr. Geo,kind,"New Year is just two days away, kids.",029_MrGeo_kind.mp3,2.5,5dbc2e45cbdd1b1d60c0
+30,Mr. Geo,happy,Yes! Tomorrow we'll go to the market and buy things for our party.,030_MrGeo_happy.mp3,3.99,a141b772704d74013311
+31,Mr. Geo,kind,Of course. Write everything down.,031_MrGeo_kind.mp3,2.43,797c1fa7238afed4f8b3
+32,Mr. Geo,kind,"Thank you, Ollie. But before we go, I have one important rule.",032_MrGeo_kind.mp3,4.5,0343bfe245f600882676
+33,Mr. Geo,kind,The market is very busy. Always stay with the group.,033_MrGeo_kind.mp3,3.66,d8be4a41e964a79ef9f1
+34,Mr. Geo,kind,"Good question. Stand still. Don't walk anywhere, and wait for me to find you.",034_MrGeo_kind.mp3,5.17,865a1fc64fb17d893185
+35,Mr. Geo,kind,"If everyone walks around looking, we keep missing each other.",035_MrGeo_kind.mp3,3.48,664e70df1ccd87634d54
+36,Mr. Geo,happy,"Let's practice. When I clap, everyone stands still like a statue.",036_MrGeo_happy.mp3,4.44,18e13d1939760c3a9206
+37,Mr. Geo,kind,That's okay. Let's try again.,037_MrGeo_kind.mp3,1.98,d13f3839dba97da6b8e3
+38,Mr. Geo,proud,"Well done, Toby. You stood still!",038_MrGeo_proud.mp3,2.73,737c1ea7639772c14501
+39,Mr. Geo,kind,Do you remember our rule?,039_MrGeo_kind.mp3,1.41,f82e586940a1bd97e5ae
+40,Mr. Geo,proud,"Great job. You can be our friend counter, Fufu.",040_MrGeo_proud.mp3,3.1,a115a4e282e12121390f
+41,Mr. Geo,kind,Five is enough. Let's count together.,041_MrGeo_kind.mp3,2.31,4c5111443f9d71290d37
+42,Mr. Geo,kind,"Toby, stay with the group. Snacks first.",042_MrGeo_kind.mp3,2.73,01989d8ab35994380f72
+43,Mr. Geo,kind,The balloon cart is at the end of the market. Let's walk together.,043_MrGeo_kind.mp3,3.5,90629dc92dae6360a90e
+44,Mr. Geo,kind,Don't be scared. Stay with me. Toby will remember our rule.,044_MrGeo_kind.mp3,4.25,43db9b5d7fc4edd4828a
+45,Mr. Geo,kind,We'll look for him together. Nobody goes off alone.,045_MrGeo_kind.mp3,3.27,6671665d58a4ab5fa0c3
+46,Mr. Geo,kind,"Hold hands, and let's walk together. Nobody runs ahead.",046_MrGeo_kind.mp3,3.85,b044f928c6eea6bd53ed
+47,Mr. Geo,kind,"I'm so glad you're safe, Toby.",047_MrGeo_kind.mp3,1.98,fd51fd7790b654c25050
+48,Mr. Geo,proud,And well done for remembering to stand still.,048_MrGeo_proud.mp3,2.89,36ec93238c83b1593ff5
+49,Mr. Geo,kind,"Excuse me, Uncle Monkey. One star balloon, please.",049_MrGeo_kind.mp3,3.36,c5e7185deefb8ccb5e3f
+50,Mr. Geo,happy,It's time for our New Year party.,050_MrGeo_happy.mp3,2.06,92ac3d0eec2c3f6dbe7c
+51,Mr. Geo,kind,"Before we eat, let's remember our rules for the market with Mom and Dad.",051_MrGeo_kind.mp3,4.08,9e7fcbcf85623481a456
+52,Mr. Geo,kind,One. Stay close to a grown-up. Never run off alone.,052_MrGeo_kind.mp3,4.18,5db665334a9299ec91b5
+53,Mr. Geo,kind,"Two. If you're lost, stand still and wait for a grown-up to find you.",053_MrGeo_kind.mp3,4.9,b0b17a03eb5c620a4d86
+54,Mr. Geo,cheer,Happy New Year!,054_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
+55,Toby1x,excited,New Year! Will we have a party?,055_Toby1x_excited.mp3,1.86,a5b707f765afee0db614
+56,Toby1x,happy,Yay!,056_Toby1x_happy.mp3,0.82,67c057ae41362a148afc
+57,Toby1x,excited,I want balloons. Big ones!,057_Toby1x_excited.mp3,2.09,d80298d08a5801f2e040
+58,Toby1x,shy,Oops. Standing still is so hard.,058_Toby1x_shy.mp3,2.57,8cd5bf95bb7612ecee2a
+59,Toby1x,proud,I did it!,059_Toby1x_proud.mp3,0.91,d5246c4604a403b995d0
+60,Toby1x,excited,Wow! The market is full of colors!,060_Toby1x_excited.mp3,2.65,77f8e55cff180ab0dd70
+61,Toby1x,happy,Stay with the group.,061_Toby1x_happy.mp3,1.08,3aaa12e836d5cfaf56ee
+62,Toby1x,happy,"One, two, three, four, five.",062_Toby1x_happy.mp3,3.09,9a15558424903226e016
+63,Toby1x,happy,"Thank you, Auntie Bear.",063_Toby1x_happy.mp3,1.16,3b9674e10fc1078ea7c5
+64,Toby1x,excited,"Do you hear that? A squeaky balloon sound, over there!",064_Toby1x_excited.mp3,2.94,7ce7fae6a1fae1786835
+65,Toby1x,happy,Okay.,065_Toby1x_happy.mp3,0.57,48560a781b4eafb75b95
+66,Toby1x,curious,"Look, something is twinkling over there.",066_Toby1x_curious.mp3,2.04,381c19d20df9ce5878fb
+67,Toby1x,surprised,Wow! A star balloon!,067_Toby1x_surprised.mp3,1.76,1e9c0f1b7636fda538a2
+68,Toby1x,happy,So pretty. It's shiny gold.,068_Toby1x_happy.mp3,2.71,30c0597b610e2271e555
+69,Toby1x,surprised,Huh? Where did everyone go?,069_Toby1x_surprised.mp3,1.82,5b4da0fee2d2e1e73986
+70,Toby1x,sad,I'm lost.,070_Toby1x_sad.mp3,1.15,531f169f645c2d0b84f8
+71,Toby1x,scared,What do I do? I have to run and find everyone.,071_Toby1x_scared.mp3,2.67,f32ef62c2e06ceb35dd3
+72,Toby1x,curious,Wait. Mr. Geo said...,072_Toby1x_curious.mp3,1.87,a572fbd54ca5affa5f5b
+73,Toby1x,proud,"If you're lost, stand still.",073_Toby1x_proud.mp3,1.83,d3e947aea1708ef6e955
+74,Toby1x,kind,Okay. I'll wait right here. I won't walk away.,074_Toby1x_kind.mp3,2.78,2551cb35d79c4bfe0a28
+75,Toby1x,surprised,That's Ollie!,075_Toby1x_surprised.mp3,0.96,1f4b26f408ceb6a53e41
+76,Toby1x,excited,I'm here! By the star balloons!,076_Toby1x_excited.mp3,2.04,e47b959526995c5e8fb4
+77,Toby1x,happy,Everyone!,077_Toby1x_happy.mp3,0.92,5e80838afeae3c749f33
+78,Toby1x,sorry,I'm sorry. I got so excited that I ran off alone.,078_Toby1x_sorry.mp3,3.2,7fb1c7913554f7acdbb7
+79,Toby1x,kind,"Next time, I'll stay with the group.",079_Toby1x_kind.mp3,1.76,9232070e3fe349fa0170
+80,Toby1x,happy,"A star balloon! Thank you, Uncle Monkey.",080_Toby1x_happy.mp3,2.48,8ce160016d1ea6ce0a2c
+81,Toby1x,cheer,Happy New Year!,081_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+82,Bao Bao,happy,Yay!,082_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+83,Bao Bao,happy,"I want fruit. Sweet, juicy fruit.",083_BaoBao_happy.mp3,3.49,49fd5638bf6de440d05c
+84,Bao Bao,happy,Stay with the group.,084_BaoBao_happy.mp3,1.34,02f67e65c4dee21045dd
+85,Bao Bao,excited,Fruit! Let's go to that stall.,085_BaoBao_excited.mp3,2.35,48d8b264e1a62a34069e
+86,Bao Bao,happy,These oranges look yummy. Let's get oranges for the party.,086_BaoBao_happy.mp3,3.97,2f1bc462edad37fef4c7
+87,Bao Bao,happy,"It really is sweet. Here, Ollie, have some too.",087_BaoBao_happy.mp3,4.02,ac5d14687f3e20fd5d88
+88,Bao Bao,happy,"One, two, three, four, five.",088_BaoBao_happy.mp3,3.89,4395c5b36da5a298ccb5
+89,Bao Bao,happy,"Thank you, Auntie Bear.",089_BaoBao_happy.mp3,1.48,ce1308283bb7149c3156
+90,Bao Bao,excited,"Toby, where are you?",090_BaoBao_excited.mp3,1.78,99e3f528e65c53aad1e7
+91,Bao Bao,happy,I can hear Toby. He's over there.,091_BaoBao_happy.mp3,2.38,3d519c38d16111403797
+92,Bao Bao,happy,Sweet oranges! Let's share them.,092_BaoBao_happy.mp3,2.96,e87364a89d3b61ecbf6f
+93,Bao Bao,cheer,Happy New Year!,093_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
+94,Ollie,happy,Yay!,094_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+95,Ollie,shy,I can carry the big basket.,095_Ollie_shy.mp3,1.84,cf4fd9ded918fc4fcb35
+96,Ollie,happy,Stay with the group.,096_Ollie_happy.mp3,1.16,88b72aeacaf8a4a7cb01
+97,Ollie,happy,"Thank you, Bao Bao. It's yummy.",097_Ollie_happy.mp3,2.44,bccb773ae0864a95b8cc
+98,Ollie,happy,"One, two, three, four, five.",098_Ollie_happy.mp3,4.15,2bcd3860c65aa48affef
+99,Ollie,happy,"Thank you, Auntie Bear.",099_Ollie_happy.mp3,1.32,c042a23cb33bec54d3a0
+100,Ollie,scared,"Is Toby lost, Mr. Geo?",100_Ollie_scared.mp3,2.09,e73899ca66537285f0be
+101,Ollie,excited,I have an idea. My trumpet is the loudest!,101_Ollie_excited.mp3,3.45,d83c27cce7637188db5b
+102,Ollie,excited,Toot!,102_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+103,Ollie,shy,Thank you.,103_Ollie_shy.mp3,1.27,da6732ed74b93dade93b
+104,Ollie,cheer,Happy New Year!,104_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+105,Mimi,happy,Yay!,105_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+106,Mimi,happy,I want a pretty box of snacks.,106_Mimi_happy.mp3,2.13,5a82532058a3da176579
+107,Mimi,curious,"But what if we get separated, Mr. Geo?",107_Mimi_curious.mp3,2.56,3664d4a2ed486dff5570
+108,Mimi,happy,Stay with the group.,108_Mimi_happy.mp3,1.15,ca1d068aafdfc696eb31
+109,Mimi,happy,"One, two, three, four, five.",109_Mimi_happy.mp3,3.59,f8de3a7d9b9020b5b545
+110,Mimi,happy,"Thank you, Auntie Bear.",110_Mimi_happy.mp3,1.28,357c6061fc421f7f9900
+111,Mimi,kind,"Kiki, the list says one box of snacks.",111_Mimi_kind.mp3,3.08,38d06d313ba517656f59
+112,Mimi,happy,"I'll carry it, and put it in the basket neatly.",112_Mimi_happy.mp3,2.49,cd5c1edce909d1ade864
+113,Mimi,proud,All neat.,113_Mimi_proud.mp3,0.86,2b23fdcc8c05392ffc50
+114,Mimi,sad,Toby was walking right behind us a minute ago.,114_Mimi_sad.mp3,2.95,1be85544b9c63ad65f29
+115,Mimi,happy,Ollie's toot helped too.,115_Mimi_happy.mp3,1.58,fa19ab5006eecf69ea5e
+116,Mimi,cheer,Happy New Year!,116_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+117,Kiki,happy,Yay!,117_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+118,Kiki,happy,"I'll draw pictures on the list, so it's easy to read.",118_Kiki_happy.mp3,3.1,b6eeb7764cb11ec430c0
+119,Kiki,curious,Why do we have to stop?,119_Kiki_curious.mp3,1.5,d794168fe9c4d7d21732
+120,Kiki,laugh,"Toby, your propeller is still spinning!",120_Kiki_laugh.mp3,3.49,a4b932d7be41201b64db
+121,Kiki,surprised,There are so many people.,121_Kiki_surprised.mp3,1.79,eec9f45a5fd569be3dcb
+122,Kiki,happy,Stay with the group.,122_Kiki_happy.mp3,1.28,7788c66d412da8de3049
+123,Kiki,happy,"One, two, three, four, five.",123_Kiki_happy.mp3,3.44,adad443c2f23bc0539f8
+124,Kiki,happy,"Thank you, Auntie Bear.",124_Kiki_happy.mp3,1.41,83f0890dee8401533d68
+125,Kiki,excited,Wow! I want everything!,125_Kiki_excited.mp3,2.4,62f0720abab66f92b780
+126,Kiki,shy,"Oh, right. Then let's pick just the prettiest box.",126_Kiki_shy.mp3,3.7,d67eafda7aed9164e542
+127,Kiki,happy,This pink box is so cute.,127_Kiki_happy.mp3,2.36,aaf8b2a8e2ac748b7470
+128,Kiki,surprised,Where's Toby?,128_Kiki_surprised.mp3,1.11,72ce98b4cd5172ed280f
+129,Kiki,happy,I'll stand on tiptoe and look up high.,129_Kiki_happy.mp3,2.65,f5dddcedc524724c6b19
+130,Kiki,sad,I still can't see him. There are too many people.,130_Kiki_sad.mp3,3.48,97dd926dcfe4893434ba
+131,Kiki,cheer,Happy New Year!,131_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+132,Auntie Bear,happy,Fresh fruit! Come and pick some.,132_AuntieBear_happy.mp3,2.24,e6416e22a0328fdae917
+133,Auntie Bear,kind,Want a taste first? They're very sweet.,133_AuntieBear_kind.mp3,2.6,39ded0cbdd27da76a510
+134,Auntie Bear,happy,"Thank you! Happy New Year, kids.",134_AuntieBear_happy.mp3,2.45,a69733f3810320f25756
+135,Auntie Dog,happy,New Year snacks! Cookies and candies.,135_AuntieDog_happy.mp3,2.74,8093ae9558858f5115f4
+136,Uncle Monkey,kind,"Did you lose your friends? Wait right here, by my cart.",136_UncleMonkey_kind.mp3,3.07,858534c5993c91c4f6b1
+137,Uncle Monkey,kind,This little one waited so still.,137_UncleMonkey_kind.mp3,2.06,eecab31ba66a8bbef389
+138,Uncle Monkey,happy,"Sure! Hold the string tight, so it won't float away.",138_UncleMonkey_happy.mp3,2.79,22bc3a89c08ac3f85333
