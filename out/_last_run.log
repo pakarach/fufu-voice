@@ -1,8 +1,7 @@
-search: voices 0 tested 12
-big-boom-en lines 97 generated 0 errors 0
-big-boom-th lines 98 generated 0 errors 0
-big-boom-v2-en lines 145 generated 0 errors 0
-big-boom-v2-th lines 145 generated 0 errors 0
+big-boom-en lines 97 generated 22 errors 0
+big-boom-th lines 98 generated 22 errors 0
+big-boom-v2-en lines 145 generated 19 errors 0
+big-boom-v2-th lines 145 generated 22 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0

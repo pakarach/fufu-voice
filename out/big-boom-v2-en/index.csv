@@ -47,37 +47,37 @@ no,character,emotion,text,file,seconds,hash
 46,Fufu,neutral,flash,046_Fufu_neutral.mp3,0.74,2555c9e6f69e65d65e6e
 47,Fufu,curious,Something soft on my ears that makes loud sounds quiet. It's…?,047_Fufu_curious.mp3,4.36,00597cd514bcb456d5a5
 48,Fufu,neutral,earmuffs,048_Fufu_neutral.mp3,0.84,d747b686e74781585224
-49,Daddy Fufu,happy,"That's right. When it gets dark, they go up from the hill, far, far away.",049_DaddyFufu_happy.mp3,5.01,2e8100dcd4de88e34430
-50,Daddy Fufu,kind,Grown-ups light the fireworks. We watch from right here.,050_DaddyFufu_kind.mp3,3.48,02c42ae14b1344a183a9
-51,Daddy Fufu,happy,It's getting dark. Come and watch the sky right here.,051_DaddyFufu_happy.mp3,2.94,b354ced0af708e70834c
-52,Daddy Fufu,happy,"The fireworks are starting. Far, far away.",052_DaddyFufu_happy.mp3,3.36,cdef0c87c5447f82dc9c
-53,Daddy Fufu,kind,It's okay. I'm right here.,053_DaddyFufu_kind.mp3,1.9,4456719e8b22c7420cdd
-54,Daddy Fufu,kind,It's okay. I'll go to him.,054_DaddyFufu_kind.mp3,1.86,015ada561f6d2bfb0b6b
-55,Daddy Fufu,kind,Fufu? Did the big boom scare you?,055_DaddyFufu_kind.mp3,2.71,9f71c2b8b0a61b14548f
-56,Daddy Fufu,kind,Everybody feels scared sometimes. Even grown-ups.,056_DaddyFufu_kind.mp3,3.29,56a72afe622545d9197f
-57,Daddy Fufu,laugh,"Even me. Every time it thunders, I jump!",057_DaddyFufu_laugh.mp3,3.95,a8d774bb8e7c486c593d
-58,Daddy Fufu,proud,You know what? You did great to share your feelings with me.,058_DaddyFufu_proud.mp3,3.23,f6136c9bc1655cebc953
-59,Daddy Fufu,kind,"Yes. When you tell me, I can help.",059_DaddyFufu_kind.mp3,2.76,139c39476982449cbfb0
-60,Daddy Fufu,curious,Want to know a secret about fireworks?,060_DaddyFufu_curious.mp3,2.04,ad690e63b08becc98ee2
-61,Daddy Fufu,curious,"First, you see the flash...",061_DaddyFufu_curious.mp3,1.88,be3aa12e347da464ba07
-62,Daddy Fufu,excited,...and then comes the boom!,062_DaddyFufu_excited.mp3,2.11,e28160dedd2e0bc98400
-63,Daddy Fufu,happy,Light is super fast. Sound is slower.,063_DaddyFufu_happy.mp3,3.23,16347029d13f2ae1ac27
-64,Daddy Fufu,laugh,Exactly like that.,064_DaddyFufu_laugh.mp3,2.22,4a295e9eff3f31696865
-65,Daddy Fufu,excited,"Let's count. When you see the flash, count one, two, three.",065_DaddyFufu_excited.mp3,4.79,81e3f27f39c1492e2029
-66,Daddy Fufu,excited,"Yes! So when you see the flash, cover your ears.",066_DaddyFufu_excited.mp3,3.22,0ed8acc0803cd258556a
-67,Daddy Fufu,happy,"Let's play a game. Cover your ears before the boom, and you win!",067_DaddyFufu_happy.mp3,4.15,6eca7a2082e7bd7aa774
-68,Daddy Fufu,excited,Flash!,068_DaddyFufu_excited.mp3,0.86,bc17c3fef3d53bd57c9a
-69,Daddy Fufu,curious,Last round. Eyes on the sky.,069_DaddyFufu_curious.mp3,2.12,88280914c2c9c1cb076e
-70,Daddy Fufu,proud,"Great job, Fufu.",070_DaddyFufu_proud.mp3,1.52,87c0315d07682524fd80
-71,Daddy Fufu,kind,I'll come with you.,071_DaddyFufu_kind.mp3,0.93,b7e711a8ff7cf2c311e5
-72,Daddy Fufu,excited,Five!,072_DaddyFufu_excited.mp3,0.83,887bd50e6efa39c417a7
-73,Daddy Fufu,excited,Four!,073_DaddyFufu_excited.mp3,0.77,e75f9d7ccff65a8dfb19
-74,Daddy Fufu,excited,Three!,074_DaddyFufu_excited.mp3,0.75,57d150079812c1ab2edf
-75,Daddy Fufu,excited,Two!,075_DaddyFufu_excited.mp3,0.72,033c0dfffdbe95be9fcf
-76,Daddy Fufu,excited,One!,076_DaddyFufu_excited.mp3,0.7,23593243a8e61c560aa6
-77,Daddy Fufu,cheer,Happy Fluffy Land Day!,077_DaddyFufu_cheer.mp3,1.84,d7692a82ea8e70bcc5b0
-78,Daddy Fufu,kind,"And if you ever feel scared, share your feelings with someone you love.",078_DaddyFufu_kind.mp3,3.99,0660eb4fd19b711a99ff
-79,Daddy Fufu,happy,Bye-bye!,079_DaddyFufu_happy.mp3,0.74,0429b72d5510e29573ab
+49,Daddy Fufu,happy,"That's right. When it gets dark, they go up from the hill, far, far away.",049_DaddyFufu_happy.mp3,6.26,dceb6430832846fe30d9
+50,Daddy Fufu,kind,Grown-ups light the fireworks. We watch from right here.,050_DaddyFufu_kind.mp3,3.92,8e5eae1ab9a17f5d9ff5
+51,Daddy Fufu,happy,It's getting dark. Come and watch the sky right here.,051_DaddyFufu_happy.mp3,3.53,e5399be605a06894e538
+52,Daddy Fufu,happy,"The fireworks are starting. Far, far away.",052_DaddyFufu_happy.mp3,4.14,f078a812691acb992d35
+53,Daddy Fufu,kind,It's okay. I'm right here.,053_DaddyFufu_kind.mp3,2.2,3b345d4c775ab2fd83fb
+54,Daddy Fufu,kind,It's okay. I'll go to him.,054_DaddyFufu_kind.mp3,2.11,90cf69e5ff6c1238c6b5
+55,Daddy Fufu,kind,Fufu? Did the big boom scare you?,055_DaddyFufu_kind.mp3,3.1,c7ea9c3c94e3ab59d02e
+56,Daddy Fufu,kind,Everybody feels scared sometimes. Even grown-ups.,056_DaddyFufu_kind.mp3,4.09,133162db5e0e5fabbfb2
+57,Daddy Fufu,laugh,"Even me. Every time it thunders, I jump!",057_DaddyFufu_laugh.mp3,4.49,12b1b8678dcd37c31ea8
+58,Daddy Fufu,proud,You know what? You did great to share your feelings with me.,058_DaddyFufu_proud.mp3,4.01,9dd126e7d30d16105279
+59,Daddy Fufu,kind,"Yes. When you tell me, I can help.",059_DaddyFufu_kind.mp3,3.19,26139a8a63dcea193555
+60,Daddy Fufu,curious,Want to know a secret about fireworks?,060_DaddyFufu_curious.mp3,2.52,6f798ae7b4b9ffde80cf
+61,Daddy Fufu,curious,"First, you see the flash...",061_DaddyFufu_curious.mp3,2.43,6878582bfb13c4b9a772
+62,Daddy Fufu,excited,...and then comes the boom!,062_DaddyFufu_excited.mp3,2.23,f8d377e1b8fbc681d516
+63,Daddy Fufu,happy,Light is super fast. Sound is slower.,063_DaddyFufu_happy.mp3,3.75,435547789f7ba12e739e
+64,Daddy Fufu,laugh,Exactly like that.,064_DaddyFufu_laugh.mp3,2.38,8ea14f062b38fe8f9154
+65,Daddy Fufu,excited,"Let's count. When you see the flash, count one, two, three.",065_DaddyFufu_excited.mp3,5.62,7810a4af1137891b61f8
+66,Daddy Fufu,excited,"Yes! So when you see the flash, cover your ears.",066_DaddyFufu_excited.mp3,3.63,16af2cc04b715d681aeb
+67,Daddy Fufu,happy,"Let's play a game. Cover your ears before the boom, and you win!",067_DaddyFufu_happy.mp3,4.85,6f270a725cb8f74e5b9b
+68,Daddy Fufu,excited,Flash!,068_DaddyFufu_excited.mp3,0.82,0d316901943becc991c1
+69,Daddy Fufu,curious,Last round. Eyes on the sky.,069_DaddyFufu_curious.mp3,2.59,daf9332242dc6392349c
+70,Daddy Fufu,proud,"Great job, Fufu.",070_DaddyFufu_proud.mp3,1.56,125702f26306209e2a77
+71,Daddy Fufu,kind,I'll come with you.,071_DaddyFufu_kind.mp3,1.04,09a64918e9c4ed116fd4
+72,Daddy Fufu,excited,Five!,072_DaddyFufu_excited.mp3,0.77,0fdf0845b610bfbc60ff
+73,Daddy Fufu,excited,Four!,073_DaddyFufu_excited.mp3,0.79,f3728531f72c32e46e95
+74,Daddy Fufu,excited,Three!,074_DaddyFufu_excited.mp3,0.76,640a0e1897ca4ccc1ea1
+75,Daddy Fufu,excited,Two!,075_DaddyFufu_excited.mp3,0.62,631f569f9dd8d2187920
+76,Daddy Fufu,excited,One!,076_DaddyFufu_excited.mp3,0.68,50e91c5f6ae94e8cc26b
+77,Daddy Fufu,cheer,Happy Fluffy Land Day!,077_DaddyFufu_cheer.mp3,2.07,05cf4ad78c98de5f31ee
+78,Daddy Fufu,kind,"And if you ever feel scared, share your feelings with someone you love.",078_DaddyFufu_kind.mp3,4.85,e69d056c770a994e3798
+79,Daddy Fufu,happy,Bye-bye!,079_DaddyFufu_happy.mp3,0.89,56a5d56bc30756083135
 80,Mommy Fufu,kind,"Happy Fluffy Land Day. It's beautiful, sweetie.",080_MommyFufu_kind.mp3,3.39,63d4f7e7377c557fae78
 81,Mommy Fufu,kind,"Thank you, Bao Bao. They look yummy.",081_MommyFufu_kind.mp3,2.51,21e2eba9217c68ca008b
 82,Mommy Fufu,curious,Let's guess. What color will the first firework be?,082_MommyFufu_curious.mp3,3.39,abc951394a76af45d614

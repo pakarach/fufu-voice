@@ -1,8 +1,8 @@
 {
  "project": "big-boom-v2-en",
  "lines": 145,
- "generated": 0,
- "cached": 145,
+ "generated": 19,
+ "cached": 126,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -61,28 +61,28 @@ no,character,emotion,text,file,seconds,hash
 60,Toby,excited,หนึ่ง!,060_Toby_excited.mp3,0.64,700784c4a99d40accb20
 61,Toby,cheer,สุขสันต์วันเกาะขนฟู!,061_Toby_cheer.mp3,1.86,87358e1d554b97610cbf
 62,Toby,happy,ทำได้ด้วยกันทุกคนเลย!,062_Toby_happy.mp3,1.46,cec9cb294058d85d158e
-63,Daddy Fufu,happy,พลุลูกโต สว่างสวย พอมืดก็มาเลยครับ,063_DaddyFufu_happy.mp3,3.37,f924a765a87d0ce60637
-64,Daddy Fufu,happy,ฟ้าเริ่มมืดแล้ว มาดูท้องฟ้ากันครับ!,064_DaddyFufu_happy.mp3,2.44,eb9be633958621e766ee
-65,Daddy Fufu,happy,พลุเริ่มแล้วครับ! ไกลโน่นเลย,065_DaddyFufu_happy.mp3,2.55,aebd424072107e6f6dcc
-66,Daddy Fufu,kind,ไม่เป็นไรครับ พ่อไปหาฟูฟูเอง,066_DaddyFufu_kind.mp3,2.49,403f3e71218611b129e7
-67,Daddy Fufu,kind,ฟูๆ? ตกใจเสียงตูมใหญ่เหรอครับ?,067_DaddyFufu_kind.mp3,2.74,39ded1eff699b9fd82b6
-68,Daddy Fufu,kind,ใคร ๆ ก็กลัวได้ครับ ผู้ใหญ่ก็กลัว,068_DaddyFufu_kind.mp3,2.96,cf44b09e5fe003c621e1
-69,Daddy Fufu,happy,พ่อก็กลัว! ฟ้าร้องทีไร พ่อสะดุ้งทุกที!,069_DaddyFufu_happy.mp3,3.79,4927142d3d323642b115
-70,Daddy Fufu,curious,อยากรู้ความลับของพลุไหมครับ?,070_DaddyFufu_curious.mp3,1.75,5455dd51711ac1bbd2a7
-71,Daddy Fufu,curious,อย่างแรก จะเห็นแสงแวบก่อน...,071_DaddyFufu_curious.mp3,2.33,6466ca6dee656a3568fa
-72,Daddy Fufu,excited,...แล้วค่อยได้ยินเสียงตูม!,072_DaddyFufu_excited.mp3,1.79,fe97cba5931e18d0a3f8
-73,Daddy Fufu,happy,แสงไปเร็วมาก เสียงไปช้ากว่า,073_DaddyFufu_happy.mp3,2.87,f57f9a3853d76d797b7f
-74,Daddy Fufu,excited,พอเห็นแสงแวบ... รีบปิดหูเลยครับ!,074_DaddyFufu_excited.mp3,2.29,59c893e2b9efc57aee24
-75,Daddy Fufu,excited,แวบ!,075_DaddyFufu_excited.mp3,0.67,fb36c2a99548ae459d82
-76,Daddy Fufu,proud,เก่งมากครับ ฟูๆ!,076_DaddyFufu_proud.mp3,1.79,4838fbdf3bec5af7d90b
-77,Daddy Fufu,kind,พ่อไปด้วยครับ,077_DaddyFufu_kind.mp3,0.97,04dff8a64ca0a25a60e8
-78,Daddy Fufu,excited,ห้า!,078_DaddyFufu_excited.mp3,0.6,dbf8e8dc65d5fee47535
-79,Daddy Fufu,excited,สี่!,079_DaddyFufu_excited.mp3,0.72,42301da563199f6eb8f7
-80,Daddy Fufu,excited,สาม!,080_DaddyFufu_excited.mp3,0.71,7479f340be943ccc7aa4
-81,Daddy Fufu,excited,สอง!,081_DaddyFufu_excited.mp3,0.69,5309fe8682a38063f81a
-82,Daddy Fufu,excited,หนึ่ง!,082_DaddyFufu_excited.mp3,0.6,20014ebe445a27171a18
-83,Daddy Fufu,cheer,สุขสันต์วันเกาะขนฟู!,083_DaddyFufu_cheer.mp3,2.13,f9eab054a0936a9e3f09
-84,Daddy Fufu,kind,ถ้ากลัวเมื่อไหร่ บอกคนที่รักนะครับ,084_DaddyFufu_kind.mp3,2.43,e47f5423c9ce83a03150
+63,Daddy Fufu,happy,พลุลูกโต สว่างสวย พอมืดก็มาเลยครับ,063_DaddyFufu_happy.mp3,4.08,2fe9234ddce76b20abdd
+64,Daddy Fufu,happy,ฟ้าเริ่มมืดแล้ว มาดูท้องฟ้ากันครับ!,064_DaddyFufu_happy.mp3,3.05,9ea80723280ecd577c70
+65,Daddy Fufu,happy,พลุเริ่มแล้วครับ! ไกลโน่นเลย,065_DaddyFufu_happy.mp3,2.73,38072a1790a70f5862ac
+66,Daddy Fufu,kind,ไม่เป็นไรครับ พ่อไปหาฟูฟูเอง,066_DaddyFufu_kind.mp3,2.96,1508d37b211aa1236180
+67,Daddy Fufu,kind,ฟูๆ? ตกใจเสียงตูมใหญ่เหรอครับ?,067_DaddyFufu_kind.mp3,3.24,e5d6ac33dbbc94e6f012
+68,Daddy Fufu,kind,ใคร ๆ ก็กลัวได้ครับ ผู้ใหญ่ก็กลัว,068_DaddyFufu_kind.mp3,3.48,35ecef9d5ef542049f68
+69,Daddy Fufu,happy,พ่อก็กลัว! ฟ้าร้องทีไร พ่อสะดุ้งทุกที!,069_DaddyFufu_happy.mp3,4.09,23a09a33408fdcf7ca22
+70,Daddy Fufu,curious,อยากรู้ความลับของพลุไหมครับ?,070_DaddyFufu_curious.mp3,2.16,30b05c2c22b704dde3a6
+71,Daddy Fufu,curious,อย่างแรก จะเห็นแสงแวบก่อน...,071_DaddyFufu_curious.mp3,2.91,9bc98b6cdde8b844b9c9
+72,Daddy Fufu,excited,...แล้วค่อยได้ยินเสียงตูม!,072_DaddyFufu_excited.mp3,1.82,0325f317556f117a14b3
+73,Daddy Fufu,happy,แสงไปเร็วมาก เสียงไปช้ากว่า,073_DaddyFufu_happy.mp3,3.15,35319eda27c19ab71430
+74,Daddy Fufu,excited,พอเห็นแสงแวบ... รีบปิดหูเลยครับ!,074_DaddyFufu_excited.mp3,2.79,b2eda913cadeafc72144
+75,Daddy Fufu,excited,แวบ!,075_DaddyFufu_excited.mp3,0.5,9be7cfca9cc7633f1754
+76,Daddy Fufu,proud,เก่งมากครับ ฟูๆ!,076_DaddyFufu_proud.mp3,2.02,53ef79092cedd0f5bddf
+77,Daddy Fufu,kind,พ่อไปด้วยครับ,077_DaddyFufu_kind.mp3,1.1,394ae14860b38fc4a944
+78,Daddy Fufu,excited,ห้า!,078_DaddyFufu_excited.mp3,0.7,5af29637efe44fc2d549
+79,Daddy Fufu,excited,สี่!,079_DaddyFufu_excited.mp3,0.79,55a1d900875e0f08e26a
+80,Daddy Fufu,excited,สาม!,080_DaddyFufu_excited.mp3,0.79,80c0f3169d42a804c5fb
+81,Daddy Fufu,excited,สอง!,081_DaddyFufu_excited.mp3,0.71,1c92250d01104fd5f444
+82,Daddy Fufu,excited,หนึ่ง!,082_DaddyFufu_excited.mp3,0.68,c5497d9b80921622d13b
+83,Daddy Fufu,cheer,สุขสันต์วันเกาะขนฟู!,083_DaddyFufu_cheer.mp3,2.21,7afe4cf4886fb19eb29e
+84,Daddy Fufu,kind,ถ้ากลัวเมื่อไหร่ บอกคนที่รักนะครับ,084_DaddyFufu_kind.mp3,3.05,5ec098e6cfd7c172757f
 85,Mommy Fufu,kind,สุขสันต์วันเกาะขนฟู! สวยมากเลยค่ะ ฟูๆ,085_MommyFufu_kind.mp3,4.36,552ca20f2587ab753b47
 86,Mommy Fufu,kind,ขอบใจค่ะ เปาเปา น่าอร่อยจัง!,086_MommyFufu_kind.mp3,3.06,de79403a0578bc539756
 87,Mommy Fufu,surprised,ฟูๆ!,087_MommyFufu_surprised.mp3,0.89,c671bcf5b3187c73b3a9
