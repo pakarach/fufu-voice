@@ -13,7 +13,7 @@ no,character,emotion,text,file,seconds,hash
 12,Fufu,เศร้า,โทบี้ไม่กลัวเลย ฟูๆ เป็นเด็กขี้กลัว,012_Fufu_sad.mp3,3.67,5be6cf92383f27edebbe
 13,Fufu,สงสัย,พ่อก็กลัวเหรอครับ?,013_Fufu_curious.mp3,1.13,5947c9756aa4fd868795
 14,Fufu,หัวเราะ,พ่อตลกจัง,014_Fufu_laugh.mp3,1.84,92bb3729f2fce193280c
-15,Fufu,สงสัย,บอกว่ากลัว ก็กล้าหาญเหรอครับ?,015_Fufu_curious.mp3,2.09,e9620770ae7638deea7f
+15,Fufu,สงสัย,ถ้าบอกความรู้สึก พ่อจะช่วยได้เหรอครับ?,015_Fufu_curious.mp3,2.36,0d513265df0082ac0ea1
 16,Fufu,ตกใจ,จริงเหรอ? โทบี้ก็กลัวเหรอ?,016_Fufu_surprised.mp3,2.17,9df9fede810777ad9f1d
 17,Fufu,หัวเราะ,ฟูๆ ก็อยากเท่เหมือนกัน,017_Fufu_laugh.mp3,2.63,0c6d7a517af8411103ef
 18,Fufu,ดีใจ,ขอบคุณครับ เปาเปา,018_Fufu_happy.mp3,1.51,f1ce95cd3fea6d08c1e4
@@ -41,8 +41,8 @@ no,character,emotion,text,file,seconds,hash
 40,Fufu,ดีใจ,บ๊ายบาย!,040_Fufu_happy.mp3,0.78,8f88f6189a493869902e
 41,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องพลุ กับการบอกพ่อแม่เวลากลัวด้วย!,041_Fufu_excited.mp3,4.1,cc917965248292cf4f27
 42,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,042_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
-43,Fufu,สงสัย,ถึงจะกลัว แต่ก็บอกพ่อ แล้วออกไปเอาป้ายเอง แบบนี้เรียกว่า…?,043_Fufu_curious.mp3,4.43,4102926ae8d4201b89f9
-44,Fufu,ปกติ,กล้าหาญ,044_Fufu_neutral.mp3,0.87,80e99fb3e2419004c889
+43,Fufu,สงสัย,ตอนกลัว ฟูๆ บอกพ่อว่ากลัว พ่อเลยช่วยได้ แบบนี้เรียกว่า…?,043_Fufu_curious.mp3,4.74,aa23c89034def710ae13
+44,Fufu,ปกติ,บอกความรู้สึก,044_Fufu_neutral.mp3,0.98,916839e42d69cefc3024
 45,Fufu,สงสัย,พลุสว่างให้เห็นก่อน แล้วเสียงตูมค่อยตามมา ที่เห็นก่อนคือ…?,045_Fufu_curious.mp3,4.33,045f44ec363ad4086799
 46,Fufu,ปกติ,แสงวาบ,046_Fufu_neutral.mp3,0.82,a15ee3f4604143f75ff3
 47,Fufu,สงสัย,ของนุ่มๆ ใส่บนหู ช่วยให้เสียงดังเบาลง คือ…?,047_Fufu_curious.mp3,3.66,096e3d281dcbce8b6c6b
@@ -56,7 +56,7 @@ no,character,emotion,text,file,seconds,hash
 55,Daddy Fufu,ใจดี,ฟูฟู? ตกใจเสียงตูมใหญ่เหรอครับ?,055_DaddyFufu_kind.mp3,2.74,39ded1eff699b9fd82b6
 56,Daddy Fufu,ใจดี,ใครๆ ก็กลัวได้ครับ ผู้ใหญ่ก็กลัว,056_DaddyFufu_kind.mp3,3.02,945b79156e50f447344e
 57,Daddy Fufu,หัวเราะ,พ่อก็กลัว ฟ้าร้องทีไร พ่อสะดุ้งทุกที,057_DaddyFufu_laugh.mp3,4.4,c8c8687098b5cbc5b934
-58,Daddy Fufu,ภูมิใจ,รู้ไหม ฟูๆ กล้าหาญมากนะครับ ที่บอกพ่อว่ากลัว,058_DaddyFufu_proud.mp3,4.13,c3f9c8a04ee5a0ee3353
+58,Daddy Fufu,ภูมิใจ,รู้ไหม ฟูๆ เก่งมากนะครับ ที่บอกความรู้สึกกับพ่อ,058_DaddyFufu_proud.mp3,3.79,ae969bd87615081c6d97
 59,Daddy Fufu,ใจดี,ใช่ครับ เพราะพอบอกแล้ว พ่อจะได้ช่วยไงครับ,059_DaddyFufu_kind.mp3,3.2,57b1d02c7ddc61424105
 60,Daddy Fufu,สงสัย,อยากรู้ความลับของพลุไหมครับ?,060_DaddyFufu_curious.mp3,1.75,5455dd51711ac1bbd2a7
 61,Daddy Fufu,สงสัย,อย่างแรก จะเห็นแสงวาบก่อน...,061_DaddyFufu_curious.mp3,2.34,828cdadd225f4712cc88
@@ -76,7 +76,7 @@ no,character,emotion,text,file,seconds,hash
 75,Daddy Fufu,ตื่นเต้น,สอง!,075_DaddyFufu_excited.mp3,0.69,5309fe8682a38063f81a
 76,Daddy Fufu,ตื่นเต้น,หนึ่ง!,076_DaddyFufu_excited.mp3,0.6,20014ebe445a27171a18
 77,Daddy Fufu,เชียร์,สุขสันต์วันเกาะขนฟู!,077_DaddyFufu_cheer.mp3,2.13,f9eab054a0936a9e3f09
-78,Daddy Fufu,ใจดี,ถ้ากลัวเมื่อไหร่ บอกคนที่รักได้เสมอนะครับ,078_DaddyFufu_kind.mp3,2.93,9c3fcbbb1c4f4d2213be
+78,Daddy Fufu,ใจดี,ถ้ากลัวเมื่อไหร่ บอกความรู้สึกกับคนที่รักได้เสมอนะครับ,078_DaddyFufu_kind.mp3,3.59,a09ecce5f8a562b3eb0c
 79,Daddy Fufu,ดีใจ,บ๊ายบาย!,079_DaddyFufu_happy.mp3,0.77,0925cc7ccaa9741738b7
 80,Mommy Fufu,ใจดี,สุขสันต์วันเกาะขนฟู สวยมากเลยจ้ะลูก,080_MommyFufu_kind.mp3,3.68,ecceab4c16b361e69e59
 81,Mommy Fufu,ใจดี,ขอบใจจ้ะ เปาเปา น่าอร่อยจัง,081_MommyFufu_kind.mp3,3.07,d2a25d55ae6b974e29db
