@@ -1,0 +1,157 @@
+Fufu
+<excited> New Year Market Trip!
+<happy> Yay!
+<excited> Can I write the shopping list?
+<proud> Fruit, snacks, balloons. That's all three.
+<excited> Let's go to the market!
+<happy> Stay with the group.
+<happy> Let me count my friends first. One, two, three, four, five. All five are here.
+<surprised> Wow, look! The stall is full of round orange fruit.
+<excited> Orange!
+<curious> How many should we buy, Mr. Geo?
+<happy> One, two, three, four, five.
+<proud> Exactly five oranges. Fruit is done.
+<happy> Thank you, Auntie Bear.
+<happy> Snacks are done. Only balloons left.
+<happy> Before we go on, let me count my friends again.
+<curious> One, two, three, four... Huh? Someone's missing.
+<happy> Toby!
+<happy> Ollie, you're the best!
+<proud> Fruit, snacks, balloon. We got everything on the list.
+<cheer> Happy New Year!
+<excited> Today I learned about going to the market and staying with the group!
+<happy> Let's open Fufu's sticker book!
+<curious> If you get separated from your friends, don't walk around. You...?
+<neutral> Stand still
+<curious> It's round, and when you peel it, it's sweet and juicy. It's an...?
+<neutral> Orange
+<curious> You look around and can't find anyone you know. You are...?
+<neutral> Lost
+
+Mr. Geo
+<kind> New Year is just two days away, kids.
+<happy> Yes! Tomorrow we'll go to the market and buy things for our party.
+<kind> Of course. Write everything down.
+<kind> Thank you, Ollie. But before we go, I have one important rule.
+<kind> The market is very busy. Always stay with the group.
+<kind> Good question. Stand still. Don't walk anywhere, and wait for me to find you.
+<kind> If everyone walks around looking, we keep missing each other.
+<happy> Let's practice. When I clap, everyone stands still like a statue.
+<kind> That's okay. Let's try again.
+<proud> Well done, Toby. You stood still!
+<kind> Do you remember our rule?
+<proud> Great job. You can be our friend counter, Fufu.
+<kind> Five is enough. Let's count together.
+<kind> Toby, stay with the group. Snacks first.
+<kind> The balloon cart is at the end of the market. Let's walk together.
+<kind> Don't be scared. Stay with me. Toby will remember our rule.
+<kind> We'll look for him together. Nobody goes off alone.
+<kind> Hold hands, and let's walk together. Nobody runs ahead.
+<kind> I'm so glad you're safe, Toby.
+<proud> And well done for remembering to stand still.
+<kind> Excuse me, Uncle Monkey. One star balloon, please.
+<happy> It's time for our New Year party.
+<kind> Before we eat, let's remember our rules for the market with Mom and Dad.
+<kind> One. Stay close to a grown-up. Never run off alone.
+<kind> Two. If you're lost, stand still and wait for a grown-up to find you.
+<cheer> Happy New Year!
+
+Toby1x
+<excited> New Year! Will we have a party?
+<happy> Yay!
+<excited> I want balloons. Big ones!
+<shy> Oops. Standing still is so hard.
+<proud> I did it!
+<excited> Wow! The market is full of colors!
+<happy> Stay with the group.
+<happy> One, two, three, four, five.
+<happy> Thank you, Auntie Bear.
+<excited> Do you hear that? A squeaky balloon sound, over there!
+<happy> Okay.
+<curious> Look, something is twinkling over there.
+<surprised> Wow! A star balloon!
+<happy> So pretty. It's shiny gold.
+<surprised> Huh? Where did everyone go?
+<sad> I'm lost.
+<scared> What do I do? I have to run and find everyone.
+<curious> Wait. Mr. Geo said...
+<proud> If you're lost, stand still.
+<kind> Okay. I'll wait right here. I won't walk away.
+<surprised> That's Ollie!
+<excited> I'm here! By the star balloons!
+<happy> Everyone!
+<sorry> I'm sorry. I got so excited that I ran off alone.
+<kind> Next time, I'll stay with the group.
+<happy> A star balloon! Thank you, Uncle Monkey.
+<cheer> Happy New Year!
+
+Bao Bao
+<happy> Yay!
+<happy> I want fruit. Sweet, juicy fruit.
+<happy> Stay with the group.
+<excited> Fruit! Let's go to that stall.
+<happy> These oranges look yummy. Let's get oranges for the party.
+<happy> It really is sweet. Here, Ollie, have some too.
+<happy> One, two, three, four, five.
+<happy> Thank you, Auntie Bear.
+<excited> Toby, where are you?
+<happy> I can hear Toby. He's over there.
+<happy> Sweet oranges! Let's share them.
+<cheer> Happy New Year!
+
+Ollie
+<happy> Yay!
+<shy> I can carry the big basket.
+<happy> Stay with the group.
+<happy> Thank you, Bao Bao. It's yummy.
+<happy> One, two, three, four, five.
+<happy> Thank you, Auntie Bear.
+<scared> Is Toby lost, Mr. Geo?
+<excited> I have an idea. My trumpet is the loudest!
+<excited> Toot!
+<shy> Thank you.
+<cheer> Happy New Year!
+
+Mimi
+<happy> Yay!
+<happy> I want a pretty box of snacks.
+<curious> But what if we get separated, Mr. Geo?
+<happy> Stay with the group.
+<happy> One, two, three, four, five.
+<happy> Thank you, Auntie Bear.
+<kind> Kiki, the list says one box of snacks.
+<happy> I'll carry it, and put it in the basket neatly.
+<proud> All neat.
+<sad> Toby was walking right behind us a minute ago.
+<happy> Ollie's toot helped too.
+<cheer> Happy New Year!
+
+Kiki
+<happy> Yay!
+<happy> I'll draw pictures on the list, so it's easy to read.
+<curious> Why do we have to stop?
+<laugh> Toby, your propeller is still spinning!
+<surprised> There are so many people.
+<happy> Stay with the group.
+<happy> One, two, three, four, five.
+<happy> Thank you, Auntie Bear.
+<excited> Wow! I want everything!
+<shy> Oh, right. Then let's pick just the prettiest box.
+<happy> This pink box is so cute.
+<surprised> Where's Toby?
+<happy> I'll stand on tiptoe and look up high.
+<sad> I still can't see him. There are too many people.
+<cheer> Happy New Year!
+
+Auntie Bear
+<happy> Fresh fruit! Come and pick some.
+<kind> Want a taste first? They're very sweet.
+<happy> Thank you! Happy New Year, kids.
+
+Auntie Dog
+<happy> New Year snacks! Cookies and candies.
+
+Uncle Monkey
+<kind> Did you lose your friends? Wait right here, by my cart.
+<kind> This little one waited so still.
+<happy> Sure! Hold the string tight, so it won't float away.

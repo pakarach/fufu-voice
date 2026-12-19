@@ -389,6 +389,21 @@
         "formant": 0.95,
         "speed": 0.97
       }
+    },
+    {
+      "id": "auntiedog",
+      "name": "Auntie Dog",
+      "aliases": [
+        "auntie dog",
+        "ป้าหมา"
+      ],
+      "note": "Snack vendor (bit part, market-trip-v2, 19 Dec 2026). Mommy Toby voice, shifted up and a bit faster so it is not Toby's mom.",
+      "fish_id": "933563129e564b19a115bedd57b7406a",
+      "post": {
+        "pitch_semitones": 2.0,
+        "formant": 1.05,
+        "speed": 1.03
+      }
     }
   ]
 }
