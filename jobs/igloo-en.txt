@@ -9,6 +9,7 @@ Toby1x
 <happy> Let's try again!
 <whisper> That was close…
 <cheer> It's finished!
+<excited> I've got a little flag to put by the door!
 <laugh> Mr. Geo, only your head fits!
 <happy> Bye-bye, igloo!
 
@@ -20,6 +21,8 @@ Mimi
 <happy> Stack them like this, like building with bricks.
 <happy> Let's try again!
 <cheer> It's finished!
+<happy> It still looks a bit plain. Let's decorate it!
+<happy> I'll make a window out of clear ice.
 <surprised> There's no wind in here at all. It really is warmer!
 <happy> Bye-bye, igloo!
 
@@ -31,6 +34,7 @@ Bao Bao
 <happy> Let's try again!
 <happy> I'll stack this one. Gently… there!
 <cheer> It's finished!
+<happy> I made a tiny snowman to guard the door.
 <happy> So cozy, just like being under a blanket.
 <happy> Bye-bye, igloo!
 
@@ -44,6 +48,7 @@ Fufu
 <happy> Let's try again!
 <curious> But the very top is too high. We can't reach it.
 <cheer> It's finished!
+<excited> Our igloo is the prettiest ever!
 <happy> Kiki, you were amazing!
 <happy> Bye-bye, igloo!
 <excited> Today I learned about snow houses, and never giving up!
@@ -63,6 +68,7 @@ Mr. Geo
 <kind> Big blocks at the bottom, small ones on top, and stack them gently, one at a time.
 <happy> That's right, Kiki. Well done.
 <happy> I'll do the last block. My neck is just long enough!
+<proud> It is beautiful. Everyone added something special.
 <laugh> This igloo is for the kids. A warm head is enough for me!
 <kind> Time to go back to class. We can play in the igloo again tomorrow.
 <happy> Bye-bye, igloo!
@@ -78,6 +84,7 @@ Kiki
 <curious> Small ones go on top, right, Mr. Geo?
 <proud> It stayed up! I did it!
 <cheer> It's finished!
+<laugh> The tiny snowman looks just like you, Bao Bao!
 <happy> I'm glad I tried again. Otherwise we wouldn't be this cozy.
 <happy> Bye-bye, igloo!
 
@@ -89,5 +96,6 @@ Ollie
 <happy> Let's try again!
 <happy> I'll lift the big blocks. I'm strong!
 <cheer> It's finished!
+<happy> I'll puff sparkly snow all around!
 <happy> I fit inside too! This igloo is just the right size.
 <happy> Bye-bye, igloo!
