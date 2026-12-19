@@ -16,8 +16,8 @@ cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 fire-truck-en lines 96 generated 0 errors 0
 fire-truck-th lines 96 generated 0 errors 0
-fire-truck-title-en lines 1 generated 1 errors 0
-fire-truck-title-th lines 1 generated 1 errors 0
+fire-truck-title-en lines 1 generated 0 errors 0
+fire-truck-title-th lines 1 generated 0 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
@@ -25,8 +25,8 @@ hold-hands-ice-en lines 101 generated 0 errors 0
 hold-hands-ice-th lines 101 generated 0 errors 0
 hold-hands-ice-v2-en lines 122 generated 0 errors 0
 hold-hands-ice-v2-th lines 122 generated 0 errors 0
-igloo-en lines 80 generated 0 errors 0
-igloo-th lines 80 generated 0 errors 0
+igloo-en lines 88 generated 8 errors 0
+igloo-th lines 88 generated 8 errors 0
 kiki-sandcastle-en lines 110 generated 0 errors 0
 kiki-sandcastle-th lines 110 generated 0 errors 0
 kiki-santa-en lines 99 generated 0 errors 0

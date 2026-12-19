@@ -9,73 +9,81 @@ no,character,emotion,text,file,seconds,hash
 8,Toby1x,happy,Let's try again!,008_Toby1x_happy.mp3,1.05,5623eeea8d9f7b188465
 9,Toby1x,whisper,That was close…,009_Toby1x_whisper.mp3,1.19,037e1eb2c525a77c6313
 10,Toby1x,cheer,It's finished!,010_Toby1x_cheer.mp3,1.14,e70baf366634c6158c09
-11,Toby1x,laugh,"Mr. Geo, only your head fits!",011_Toby1x_laugh.mp3,2.89,4d8275408735f60f646e
-12,Toby1x,happy,"Bye-bye, igloo!",012_Toby1x_happy.mp3,1.08,78771e8b7946d9dad3c2
-13,Mimi,surprised,"The wind is so strong, I have to hold on to my crown!",013_Mimi_surprised.mp3,3.59,15578c491e58d443139c
-14,Mimi,happy,Yay!,014_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
-15,Mimi,happy,I'll put the blocks in a neat circle.,015_Mimi_happy.mp3,2.05,8f57901ff58d7d813c1a
-16,Mimi,surprised,Careful! It's leaning!,016_Mimi_surprised.mp3,1.76,9c1720558e81aebd68df
-17,Mimi,happy,"Stack them like this, like building with bricks.",017_Mimi_happy.mp3,2.89,36dab6ff56eb5ab3183e
-18,Mimi,happy,Let's try again!,018_Mimi_happy.mp3,1.12,9cb7c79c6d487ccaa302
-19,Mimi,cheer,It's finished!,019_Mimi_cheer.mp3,1.12,563497082a188d750025
-20,Mimi,surprised,There's no wind in here at all. It really is warmer!,020_Mimi_surprised.mp3,3.72,d99255b70048587ccf41
-21,Mimi,happy,"Bye-bye, igloo!",021_Mimi_happy.mp3,1.2,1fef116c0b8061f7a355
-22,Bao Bao,kind,"If only there was somewhere out of the wind, nice and warm.",022_BaoBao_kind.mp3,4.44,387e982d786ede7ff1e3
-23,Bao Bao,happy,Yay!,023_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
-24,Bao Bao,happy,I'll scoop the snow into the box.,024_BaoBao_happy.mp3,2.07,920aacd82ffcc60414b4
-25,Bao Bao,kind,"It's okay, Ollie. There's still lots more snow.",025_BaoBao_kind.mp3,3.56,db43edd49ebddeaf21f4
-26,Bao Bao,happy,Let's try again!,026_BaoBao_happy.mp3,1.26,c773056fafb44cb9c95e
-27,Bao Bao,happy,I'll stack this one. Gently… there!,027_BaoBao_happy.mp3,3.85,d1859f349cbdd931d023
-28,Bao Bao,cheer,It's finished!,028_BaoBao_cheer.mp3,1.28,88ee3698e4b39cad0449
-29,Bao Bao,happy,"So cozy, just like being under a blanket.",029_BaoBao_happy.mp3,3.59,f90a18ef31740b8586e2
-30,Bao Bao,happy,"Bye-bye, igloo!",030_BaoBao_happy.mp3,1.5,e092f1f9d79a2e56cc31
-31,Fufu,curious,Huh? What's that round white thing on the hill?,031_Fufu_curious.mp3,2.69,595314c648e43212398a
-32,Fufu,excited,An igloo!,032_Fufu_excited.mp3,1.25,4c74659b2edd1130946e
-33,Fufu,excited,Then let's build a big igloo that fits everyone!,033_Fufu_excited.mp3,3.15,5c6f86dc2e1cc583d1b1
-34,Fufu,happy,Yay!,034_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
-35,Fufu,curious,But how do we stop it falling again?,035_Fufu_curious.mp3,1.97,d10de1603212d256c22b
-36,Fufu,kind,"Of course, Kiki! Let's do it together.",036_Fufu_kind.mp3,2.62,6aa09e573db31aeff20b
-37,Fufu,happy,Let's try again!,037_Fufu_happy.mp3,1.2,0f5e3155d3b89c865bbc
-38,Fufu,curious,But the very top is too high. We can't reach it.,038_Fufu_curious.mp3,3.06,0ed68f822dd028ad3025
-39,Fufu,cheer,It's finished!,039_Fufu_cheer.mp3,1.11,3ad9cc9e9b75df9a4802
-40,Fufu,happy,"Kiki, you were amazing!",040_Fufu_happy.mp3,2.13,1d9a85ba58e020c145d5
-41,Fufu,happy,"Bye-bye, igloo!",041_Fufu_happy.mp3,1.26,4ba243d4945ca6efb102
-42,Fufu,excited,"Today I learned about snow houses, and never giving up!",042_Fufu_excited.mp3,3.32,9de7403547c9b5dc04e2
-43,Fufu,happy,Let's open my sticker book!,043_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
-44,Fufu,curious,"A house made of snow blocks, warm inside. It is called an…?",044_Fufu_curious.mp3,4.03,a846e510bda3e191bef6
-45,Fufu,excited,Igloo!,045_Fufu_excited.mp3,0.9,69f723a5622e1b7c653c
-46,Fufu,curious,"Big blocks at the bottom, small ones on top, one on another. We…?",046_Fufu_curious.mp3,4.82,390a8f45a60d85255481
-47,Fufu,happy,Stack!,047_Fufu_happy.mp3,0.78,5a848e735ea69942777d
-48,Fufu,curious,"If it falls down, don't be sad. Just…?",048_Fufu_curious.mp3,2.74,17ad113547703b0397d3
-49,Fufu,excited,Try again!,049_Fufu_excited.mp3,1.0,d40ea11a4e0bb3a93a27
-50,Mr. Geo,kind,"An igloo is a house made of snow blocks. The snow keeps the wind out, so inside is warmer than outside.",050_MrGeo_kind.mp3,6.76,40632f5791f1b20f18e2
-51,Mr. Geo,happy,"I have a wooden box for making snow blocks. Pack the snow in tight, then flip it and tap it out.",051_MrGeo_happy.mp3,5.9,0774ebede388ff6f8ef6
-52,Mr. Geo,kind,Igloos can fall down. Nobody gets it right the first time.,052_MrGeo_kind.mp3,3.82,32de12fe83954d116d67
-53,Mr. Geo,kind,"If it falls down, we can try again.",053_MrGeo_kind.mp3,2.41,c3cbd0ce731696e9734a
-54,Mr. Geo,kind,"Big blocks at the bottom, small ones on top, and stack them gently, one at a time.",054_MrGeo_kind.mp3,5.83,36ec34806a0408401423
-55,Mr. Geo,happy,"That's right, Kiki. Well done.",055_MrGeo_happy.mp3,2.36,6b2394804375530afe8e
-56,Mr. Geo,happy,I'll do the last block. My neck is just long enough!,056_MrGeo_happy.mp3,3.37,ce7cfeddf2f6f732bd17
-57,Mr. Geo,laugh,This igloo is for the kids. A warm head is enough for me!,057_MrGeo_laugh.mp3,4.89,739c3dd7ac72a2a0f230
-58,Mr. Geo,kind,Time to go back to class. We can play in the igloo again tomorrow.,058_MrGeo_kind.mp3,3.66,910d2bc7033b2bf54534
-59,Mr. Geo,happy,"Bye-bye, igloo!",059_MrGeo_happy.mp3,1.14,6fe7c5098090fbbb74c1
-60,Kiki,surprised,"A house made of snow, but warm inside?",060_Kiki_surprised.mp3,3.23,4c746349d1ebd39cdd84
-61,Kiki,happy,Yay!,061_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
-62,Kiki,excited,"Too slow! I'll make it tall, super fast!",062_Kiki_excited.mp3,3.36,9ea1f853a9ec59cee3f6
-63,Kiki,sad,The igloo fell down…,063_Kiki_sad.mp3,1.8,05e995cf45118a926b2b
-64,Kiki,angry,I don't want to anymore! It's too hard. I quit!,064_Kiki_angry.mp3,4.01,6a0b142585edcdfce990
-65,Kiki,shy,If we try again… can I help too?,065_Kiki_shy.mp3,2.8,bdd0520354832dbd9dd5
-66,Kiki,happy,Let's try again!,066_Kiki_happy.mp3,1.3,56a2413d1428c08f346d
-67,Kiki,curious,"Small ones go on top, right, Mr. Geo?",067_Kiki_curious.mp3,2.66,258e449600350f28824f
-68,Kiki,proud,It stayed up! I did it!,068_Kiki_proud.mp3,2.17,64ecaa30e9ad46f20b76
-69,Kiki,cheer,It's finished!,069_Kiki_cheer.mp3,1.21,b47cccd424d65179a9ee
-70,Kiki,happy,I'm glad I tried again. Otherwise we wouldn't be this cozy.,070_Kiki_happy.mp3,3.88,18d5719bbf6386e154d9
-71,Kiki,happy,"Bye-bye, igloo!",071_Kiki_happy.mp3,1.3,25f155a95ba037eb96df
-72,Ollie,shy,That igloo is so small. I couldn't fit inside.,072_Ollie_shy.mp3,3.68,59f4dee4b13907fc80b6
-73,Ollie,happy,Yay!,073_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
-74,Ollie,happy,"And I'll press it down tight. Pat, pat!",074_Ollie_happy.mp3,2.86,8b4043d5f4b46f8365a3
-75,Ollie,sad,And the blocks I pressed are all broken.,075_Ollie_sad.mp3,2.72,e5df0442eaf3c147dbf2
-76,Ollie,happy,Let's try again!,076_Ollie_happy.mp3,1.15,13fdfcd6d3fca66c4fd5
-77,Ollie,happy,I'll lift the big blocks. I'm strong!,077_Ollie_happy.mp3,2.7,1b3bd6824351b39287de
-78,Ollie,cheer,It's finished!,078_Ollie_cheer.mp3,1.21,8e6b814c21eabde96aeb
-79,Ollie,happy,I fit inside too! This igloo is just the right size.,079_Ollie_happy.mp3,4.15,c34c7693234b23afe8a1
-80,Ollie,happy,"Bye-bye, igloo!",080_Ollie_happy.mp3,1.29,05ddba54bc6b18a841fc
+11,Toby1x,excited,I've got a little flag to put by the door!,011_Toby1x_excited.mp3,2.05,bc8a239f90be0025fdfe
+12,Toby1x,laugh,"Mr. Geo, only your head fits!",012_Toby1x_laugh.mp3,2.89,4d8275408735f60f646e
+13,Toby1x,happy,"Bye-bye, igloo!",013_Toby1x_happy.mp3,1.08,78771e8b7946d9dad3c2
+14,Mimi,surprised,"The wind is so strong, I have to hold on to my crown!",014_Mimi_surprised.mp3,3.59,15578c491e58d443139c
+15,Mimi,happy,Yay!,015_Mimi_happy.mp3,0.78,507dc3bb861053343fc1
+16,Mimi,happy,I'll put the blocks in a neat circle.,016_Mimi_happy.mp3,2.05,8f57901ff58d7d813c1a
+17,Mimi,surprised,Careful! It's leaning!,017_Mimi_surprised.mp3,1.76,9c1720558e81aebd68df
+18,Mimi,happy,"Stack them like this, like building with bricks.",018_Mimi_happy.mp3,2.89,36dab6ff56eb5ab3183e
+19,Mimi,happy,Let's try again!,019_Mimi_happy.mp3,1.12,9cb7c79c6d487ccaa302
+20,Mimi,cheer,It's finished!,020_Mimi_cheer.mp3,1.12,563497082a188d750025
+21,Mimi,happy,It still looks a bit plain. Let's decorate it!,021_Mimi_happy.mp3,3.07,ae8727464dddd4cda8f0
+22,Mimi,happy,I'll make a window out of clear ice.,022_Mimi_happy.mp3,2.12,1b81436eab6c04a496e2
+23,Mimi,surprised,There's no wind in here at all. It really is warmer!,023_Mimi_surprised.mp3,3.72,d99255b70048587ccf41
+24,Mimi,happy,"Bye-bye, igloo!",024_Mimi_happy.mp3,1.2,1fef116c0b8061f7a355
+25,Bao Bao,kind,"If only there was somewhere out of the wind, nice and warm.",025_BaoBao_kind.mp3,4.44,387e982d786ede7ff1e3
+26,Bao Bao,happy,Yay!,026_BaoBao_happy.mp3,0.94,019e55f77f2edaa149a2
+27,Bao Bao,happy,I'll scoop the snow into the box.,027_BaoBao_happy.mp3,2.07,920aacd82ffcc60414b4
+28,Bao Bao,kind,"It's okay, Ollie. There's still lots more snow.",028_BaoBao_kind.mp3,3.56,db43edd49ebddeaf21f4
+29,Bao Bao,happy,Let's try again!,029_BaoBao_happy.mp3,1.26,c773056fafb44cb9c95e
+30,Bao Bao,happy,I'll stack this one. Gently… there!,030_BaoBao_happy.mp3,3.85,d1859f349cbdd931d023
+31,Bao Bao,cheer,It's finished!,031_BaoBao_cheer.mp3,1.28,88ee3698e4b39cad0449
+32,Bao Bao,happy,I made a tiny snowman to guard the door.,032_BaoBao_happy.mp3,2.81,ec8a362db52932b6c582
+33,Bao Bao,happy,"So cozy, just like being under a blanket.",033_BaoBao_happy.mp3,3.59,f90a18ef31740b8586e2
+34,Bao Bao,happy,"Bye-bye, igloo!",034_BaoBao_happy.mp3,1.5,e092f1f9d79a2e56cc31
+35,Fufu,curious,Huh? What's that round white thing on the hill?,035_Fufu_curious.mp3,2.69,595314c648e43212398a
+36,Fufu,excited,An igloo!,036_Fufu_excited.mp3,1.25,4c74659b2edd1130946e
+37,Fufu,excited,Then let's build a big igloo that fits everyone!,037_Fufu_excited.mp3,3.15,5c6f86dc2e1cc583d1b1
+38,Fufu,happy,Yay!,038_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+39,Fufu,curious,But how do we stop it falling again?,039_Fufu_curious.mp3,1.97,d10de1603212d256c22b
+40,Fufu,kind,"Of course, Kiki! Let's do it together.",040_Fufu_kind.mp3,2.62,6aa09e573db31aeff20b
+41,Fufu,happy,Let's try again!,041_Fufu_happy.mp3,1.2,0f5e3155d3b89c865bbc
+42,Fufu,curious,But the very top is too high. We can't reach it.,042_Fufu_curious.mp3,3.06,0ed68f822dd028ad3025
+43,Fufu,cheer,It's finished!,043_Fufu_cheer.mp3,1.11,3ad9cc9e9b75df9a4802
+44,Fufu,excited,Our igloo is the prettiest ever!,044_Fufu_excited.mp3,2.27,05a88f841b5f510f9325
+45,Fufu,happy,"Kiki, you were amazing!",045_Fufu_happy.mp3,2.13,1d9a85ba58e020c145d5
+46,Fufu,happy,"Bye-bye, igloo!",046_Fufu_happy.mp3,1.26,4ba243d4945ca6efb102
+47,Fufu,excited,"Today I learned about snow houses, and never giving up!",047_Fufu_excited.mp3,3.32,9de7403547c9b5dc04e2
+48,Fufu,happy,Let's open my sticker book!,048_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+49,Fufu,curious,"A house made of snow blocks, warm inside. It is called an…?",049_Fufu_curious.mp3,4.03,a846e510bda3e191bef6
+50,Fufu,excited,Igloo!,050_Fufu_excited.mp3,0.9,69f723a5622e1b7c653c
+51,Fufu,curious,"Big blocks at the bottom, small ones on top, one on another. We…?",051_Fufu_curious.mp3,4.82,390a8f45a60d85255481
+52,Fufu,happy,Stack!,052_Fufu_happy.mp3,0.78,5a848e735ea69942777d
+53,Fufu,curious,"If it falls down, don't be sad. Just…?",053_Fufu_curious.mp3,2.74,17ad113547703b0397d3
+54,Fufu,excited,Try again!,054_Fufu_excited.mp3,1.0,d40ea11a4e0bb3a93a27
+55,Mr. Geo,kind,"An igloo is a house made of snow blocks. The snow keeps the wind out, so inside is warmer than outside.",055_MrGeo_kind.mp3,6.76,40632f5791f1b20f18e2
+56,Mr. Geo,happy,"I have a wooden box for making snow blocks. Pack the snow in tight, then flip it and tap it out.",056_MrGeo_happy.mp3,5.9,0774ebede388ff6f8ef6
+57,Mr. Geo,kind,Igloos can fall down. Nobody gets it right the first time.,057_MrGeo_kind.mp3,3.82,32de12fe83954d116d67
+58,Mr. Geo,kind,"If it falls down, we can try again.",058_MrGeo_kind.mp3,2.41,c3cbd0ce731696e9734a
+59,Mr. Geo,kind,"Big blocks at the bottom, small ones on top, and stack them gently, one at a time.",059_MrGeo_kind.mp3,5.83,36ec34806a0408401423
+60,Mr. Geo,happy,"That's right, Kiki. Well done.",060_MrGeo_happy.mp3,2.36,6b2394804375530afe8e
+61,Mr. Geo,happy,I'll do the last block. My neck is just long enough!,061_MrGeo_happy.mp3,3.37,ce7cfeddf2f6f732bd17
+62,Mr. Geo,proud,It is beautiful. Everyone added something special.,062_MrGeo_proud.mp3,3.95,968a2b542fbdf627559e
+63,Mr. Geo,laugh,This igloo is for the kids. A warm head is enough for me!,063_MrGeo_laugh.mp3,4.89,739c3dd7ac72a2a0f230
+64,Mr. Geo,kind,Time to go back to class. We can play in the igloo again tomorrow.,064_MrGeo_kind.mp3,3.66,910d2bc7033b2bf54534
+65,Mr. Geo,happy,"Bye-bye, igloo!",065_MrGeo_happy.mp3,1.14,6fe7c5098090fbbb74c1
+66,Kiki,surprised,"A house made of snow, but warm inside?",066_Kiki_surprised.mp3,3.23,4c746349d1ebd39cdd84
+67,Kiki,happy,Yay!,067_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+68,Kiki,excited,"Too slow! I'll make it tall, super fast!",068_Kiki_excited.mp3,3.36,9ea1f853a9ec59cee3f6
+69,Kiki,sad,The igloo fell down…,069_Kiki_sad.mp3,1.8,05e995cf45118a926b2b
+70,Kiki,angry,I don't want to anymore! It's too hard. I quit!,070_Kiki_angry.mp3,4.01,6a0b142585edcdfce990
+71,Kiki,shy,If we try again… can I help too?,071_Kiki_shy.mp3,2.8,bdd0520354832dbd9dd5
+72,Kiki,happy,Let's try again!,072_Kiki_happy.mp3,1.3,56a2413d1428c08f346d
+73,Kiki,curious,"Small ones go on top, right, Mr. Geo?",073_Kiki_curious.mp3,2.66,258e449600350f28824f
+74,Kiki,proud,It stayed up! I did it!,074_Kiki_proud.mp3,2.17,64ecaa30e9ad46f20b76
+75,Kiki,cheer,It's finished!,075_Kiki_cheer.mp3,1.21,b47cccd424d65179a9ee
+76,Kiki,laugh,"The tiny snowman looks just like you, Bao Bao!",076_Kiki_laugh.mp3,3.77,84d312ad7717040094ca
+77,Kiki,happy,I'm glad I tried again. Otherwise we wouldn't be this cozy.,077_Kiki_happy.mp3,3.88,18d5719bbf6386e154d9
+78,Kiki,happy,"Bye-bye, igloo!",078_Kiki_happy.mp3,1.3,25f155a95ba037eb96df
+79,Ollie,shy,That igloo is so small. I couldn't fit inside.,079_Ollie_shy.mp3,3.68,59f4dee4b13907fc80b6
+80,Ollie,happy,Yay!,080_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+81,Ollie,happy,"And I'll press it down tight. Pat, pat!",081_Ollie_happy.mp3,2.86,8b4043d5f4b46f8365a3
+82,Ollie,sad,And the blocks I pressed are all broken.,082_Ollie_sad.mp3,2.72,e5df0442eaf3c147dbf2
+83,Ollie,happy,Let's try again!,083_Ollie_happy.mp3,1.15,13fdfcd6d3fca66c4fd5
+84,Ollie,happy,I'll lift the big blocks. I'm strong!,084_Ollie_happy.mp3,2.7,1b3bd6824351b39287de
+85,Ollie,cheer,It's finished!,085_Ollie_cheer.mp3,1.21,8e6b814c21eabde96aeb
+86,Ollie,happy,I'll puff sparkly snow all around!,086_Ollie_happy.mp3,2.77,ca3dfe6efddaf76e3953
+87,Ollie,happy,I fit inside too! This igloo is just the right size.,087_Ollie_happy.mp3,4.15,c34c7693234b23afe8a1
+88,Ollie,happy,"Bye-bye, igloo!",088_Ollie_happy.mp3,1.29,05ddba54bc6b18a841fc
