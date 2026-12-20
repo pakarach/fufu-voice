@@ -1,0 +1,126 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Cozy Trade-Up,001_Fufu_excited.mp3,1.59,99223a4c97ce8b6398d8
+2,Fufu,cheer,Yay!,002_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+3,Fufu,curious,"Bao Bao, what will you bring for the snowman?",003_Fufu_curious.mp3,2.42,9057792d3310e916eb0b
+4,Fufu,sad,Oh no.,004_Fufu_sad.mp3,1.19,f7c5af13aed45d33c0e8
+5,Fufu,proud,I have two big buttons.,005_Fufu_proud.mp3,1.95,2f838ddd943d1cba4a36
+6,Fufu,curious,But what should I swap them for?,006_Fufu_curious.mp3,1.78,f53fd49e5041e5c3f044
+7,Fufu,happy,I love oranges. Let's swap!,007_Fufu_happy.mp3,2.21,a99dd2b8fd9f82768ad9
+8,Fufu,curious,"Kiki, what about the scarf?",008_Fufu_curious.mp3,1.82,cf21b620fb2a9470b628
+9,Fufu,kind,"It's okay, Bao Bao. I'm right here.",009_Fufu_kind.mp3,2.35,551209187bf59883364e
+10,Fufu,happy,Sure!,010_Fufu_happy.mp3,0.67,ff461e024cf19ce83c2b
+11,Fufu,curious,Does anyone have a green scarf?,011_Fufu_curious.mp3,1.8,572a8d535e33bb349a30
+12,Fufu,kind,"Bao Bao, let's swap back. Here's your orange.",012_Fufu_kind.mp3,2.89,9ae58c9fc53cb25eee97
+13,Fufu,laugh,My buttons became the snowman's eyes!,013_Fufu_laugh.mp3,3.1,89af7ef530fa499312ec
+14,Fufu,cheer,Yay!,014_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+15,Fufu,excited,"Today I learned how to swap so everyone smiles, and how to keep a promise to a friend!",015_Fufu_excited.mp3,5.08,0f8f523a747f4e511b73
+16,Fufu,happy,Let's open Fufu's sticker book!,016_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+17,Fufu,curious,"It's long and soft, and we wrap it around our neck to keep warm. The snowman wears one too. It's a...?",017_Fufu_curious.mp3,6.44,95bed9baa7414a774ee5
+18,Fufu,neutral,Scarf.,018_Fufu_neutral.mp3,0.62,cbbc924eed3f5afd52fb
+19,Fufu,curious,"Kiki gave an orange, Fufu gave buttons, and both got what they wanted. That's called...?",019_Fufu_curious.mp3,5.39,183d372b3ede9f47fa89
+20,Fufu,neutral,Swap.,020_Fufu_neutral.mp3,0.62,a6b2b6c726e61ea01b05
+21,Fufu,curious,"We tell a friend we'll help, we don't forget, and we really do it. That's keeping a...?",021_Fufu_curious.mp3,5.01,09c400a38ce241668c49
+22,Fufu,neutral,Promise.,022_Fufu_neutral.mp3,0.78,0574c82c59ca8a664b65
+23,Toby1x,excited,Look! It's snowing outside!,023_Toby1x_excited.mp3,2.13,14bfded53f8ea0e996bf
+24,Toby1x,cheer,Yay!,024_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+25,Toby1x,curious,What's that shiny thing over there?,025_Toby1x_curious.mp3,1.58,1a70f5dcbaeaefe2f27d
+26,Toby1x,excited,Yes! I'll put it on my propeller.,026_Toby1x_excited.mp3,1.92,a4a185e001992908f93f
+27,Toby1x,proud,I have a woolly hat with a pompom. Let's swap.,027_Toby1x_proud.mp3,2.47,d85e74f216aee87169ba
+28,Toby1x,happy,Now my propeller sparkles.,028_Toby1x_happy.mp3,1.78,33d9583d9cbfbbf451ee
+29,Toby1x,excited,He's even bigger than me!,029_Toby1x_excited.mp3,1.71,e9f4b6bf0a7380d65457
+30,Toby1x,happy,Sure!,030_Toby1x_happy.mp3,0.62,bf8c723c2dac43819092
+31,Toby1x,proud,And I'll give him my sparkly star.,031_Toby1x_proud.mp3,1.97,deb59ef489e0eaae0a58
+32,Toby1x,laugh,Everything we swapped ended up on the snowman.,032_Toby1x_laugh.mp3,2.94,820e369f121f154b829d
+33,Toby1x,cheer,Yay!,033_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+34,Toby1x,excited,Hot cocoa is my favorite!,034_Toby1x_excited.mp3,1.83,ae5b6f39fb975b57db2c
+35,Mimi,surprised,The whole playground is white.,035_Mimi_surprised.mp3,2.09,b4dee30eff538fe248b7
+36,Mimi,cheer,Yay!,036_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+37,Mimi,curious,Where is that scarf now?,037_Mimi_curious.mp3,1.49,8465e6b9b51e6644c4f7
+38,Mimi,curious,"Kiki, what are the buttons for?",038_Mimi_curious.mp3,2.04,657a23afe32d67d95e92
+39,Mimi,excited,I need buttons for my rag doll's eyes!,039_Mimi_excited.mp3,2.51,7dc316b3b9f48e4bb928
+40,Mimi,kind,You can have my star hair clip.,040_Mimi_kind.mp3,1.78,27e83c8d6b7357d93629
+41,Mimi,happy,"It looks so pretty, Toby.",041_Mimi_happy.mp3,1.99,19c153a7e04bbe375259
+42,Mimi,happy,"Great job, Kiki.",042_Mimi_happy.mp3,1.41,b6647d2ffac635a54da1
+43,Mimi,happy,Sure!,043_Mimi_happy.mp3,0.65,4ccf08ec3135f1c464d6
+44,Mimi,excited,The scarf is fluttering in the wind!,044_Mimi_excited.mp3,2.33,f9b453245be9d5828c13
+45,Mimi,kind,I'll give my buttons to the snowman for eyes.,045_Mimi_kind.mp3,2.55,13226bdc12da48af008b
+46,Mimi,cheer,Yay!,046_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+47,Mimi,curious,"Bao Bao, what will you do with your orange?",047_Mimi_curious.mp3,2.49,f57489c25b884fa0e739
+48,Ollie,happy,I want to go out and play in the snow.,048_Ollie_happy.mp3,2.15,99de0fb67c9e989a0d6b
+49,Ollie,cheer,Yay!,049_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
+50,Ollie,sad,"My ears are so cold, they're turning pink.",050_Ollie_sad.mp3,3.21,66573a8775c9760cb75c
+51,Ollie,surprised,Will it cover my ears?,051_Ollie_surprised.mp3,1.55,61b7eea27c15f9a3f580
+52,Ollie,happy,So warm. You can have this carrot.,052_Ollie_happy.mp3,3.0,c957e993f1ac4c5eb115
+53,Ollie,sad,"Without a scarf, the snowman must be cold.",053_Ollie_sad.mp3,3.36,281f16a9486745147182
+54,Ollie,happy,Sure!,054_Ollie_happy.mp3,0.7,bdc44b3c19f5c0cfa103
+55,Ollie,surprised,Oh! I do.,055_Ollie_surprised.mp3,1.37,7d1d878a28970b84fe07
+56,Ollie,happy,There's a long green scarf in my bag.,056_Ollie_happy.mp3,2.41,456b2bdc5e8da0492fb3
+57,Ollie,kind,The snowman can borrow it. No swap needed.,057_Ollie_kind.mp3,3.0,d5fd36b0b216fe764811
+58,Ollie,kind,"Here you go, Kiki.",058_Ollie_kind.mp3,1.37,6724d492fbc68467d788
+59,Ollie,proud,I'll use my trunk to help wrap it.,059_Ollie_proud.mp3,2.11,e0f00d955d85c28a76f5
+60,Ollie,happy,My ears are warm now. The snowman can wear this hat.,060_Ollie_happy.mp3,3.54,257301c185dc4f67f6ee
+61,Ollie,cheer,Yay!,061_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
+62,Ollie,laugh,"Look, even the snowman is smiling.",062_Ollie_laugh.mp3,3.36,21faea4fbb718602c2b9
+63,Mr. Geo,kind,"This afternoon, a big snowman is waiting for us in the playground.",063_MrGeo_kind.mp3,4.11,1341249e53c7254280df
+64,Mr. Geo,happy,Let's all find something to dress him up.,064_MrGeo_happy.mp3,1.92,b79f3fd1bb624ac081a0
+65,Mr. Geo,happy,Time to dress up the snowman!,065_MrGeo_happy.mp3,1.87,a4a69d9002125e66c59e
+66,Mr. Geo,kind,"Kiki, think back. Why did you start swapping?",066_MrGeo_kind.mp3,3.5,abf8fa39a3df9741b3fe
+67,Mr. Geo,kind,"When we make a promise to a friend, we keep their goal in our heart.",067_MrGeo_kind.mp3,4.1,6e986f8a8c46002f2672
+68,Mr. Geo,kind,And a good swap is one where everyone smiles.,068_MrGeo_kind.mp3,3.01,4f331c6f030baa171687
+69,Mr. Geo,happy,"Well done, everyone. I brought hot cocoa and cookies.",069_MrGeo_happy.mp3,3.46,20bf51f87c28bf34c226
+70,Mr. Geo,kind,Blow on it first. It's still hot.,070_MrGeo_kind.mp3,2.06,9af4dea4fc110ec14527
+71,Mr. Geo,kind,"Swap so everyone smiles, and keep your promises. That's how winter feels warm.",071_MrGeo_kind.mp3,5.74,6be066ff890a4de4787b
+72,Kiki,cheer,Yay!,072_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+73,Kiki,excited,Don't worry. I have a plan!,073_Kiki_excited.mp3,2.08,fe72ec6c49a0965c6ceb
+74,Kiki,proud,We can swap the orange with a friend.,074_Kiki_proud.mp3,2.22,04fb38962f47863a624b
+75,Kiki,excited,We keep swapping until we get a green scarf.,075_Kiki_excited.mp3,2.92,e6ab224affcb4af3788a
+76,Kiki,proud,Sure. One swap at a time.,076_Kiki_proud.mp3,2.21,43d93717fc6809227696
+77,Kiki,kind,I promise I'll find you a green scarf.,077_Kiki_kind.mp3,2.6,c8b39bd7b2ba6c55a691
+78,Kiki,happy,The trade-up mission begins!,078_Kiki_happy.mp3,2.2,31f4244957d1b96acbf0
+79,Kiki,curious,"Fufu, do you have anything to swap?",079_Kiki_curious.mp3,2.31,5b204af37979c0455672
+80,Kiki,excited,A big orange that smells so sweet!,080_Kiki_excited.mp3,3.05,13524115f758c8685e73
+81,Kiki,happy,"First swap, done!",081_Kiki_happy.mp3,1.58,4d7be7762a9090affd5a
+82,Kiki,whisper,Just wait and see. A few more swaps.,082_Kiki_whisper.mp3,3.35,7968e94b79ae6f6d9e23
+83,Kiki,proud,"Want to swap, Mimi?",083_Kiki_proud.mp3,1.33,cdc3e15db0e947ba1af6
+84,Kiki,happy,It's so sparkly. Thank you.,084_Kiki_happy.mp3,2.59,75b5c1c8dee526a4ac9b
+85,Kiki,curious,"Toby, do you want a sparkly star?",085_Kiki_curious.mp3,2.42,e2cc4786a078a2c95978
+86,Kiki,excited,Now I have a hat! I'm the best swapper ever.,086_Kiki_excited.mp3,3.59,dcddf0c18e9f6a609497
+87,Kiki,happy,Just one more. I'll be right back.,087_Kiki_happy.mp3,2.33,c0eb8a2e8df34b14ef07
+88,Kiki,excited,Here comes a warm woolly hat!,088_Kiki_excited.mp3,2.17,57a1e7949105e1275fa1
+89,Kiki,laugh,Try it on!,089_Kiki_laugh.mp3,1.75,17221d2732d9d0cef3f5
+90,Kiki,proud,"An orange carrot, perfect for the snowman's nose.",090_Kiki_proud.mp3,3.65,f10c9e0541470bf8fcb6
+91,Kiki,excited,"More swaps, more swaps! I could swap all day.",091_Kiki_excited.mp3,3.87,0ed77c673785a7fb65be
+92,Kiki,happy,"Wait, there's so much more to swap.",092_Kiki_happy.mp3,2.42,7fe38d6cc97fdc744c59
+93,Kiki,proud,"Look, I got a carrot for his nose.",093_Kiki_proud.mp3,2.51,dc18565fadff729696de
+94,Kiki,surprised,Oh! The scarf!,094_Kiki_surprised.mp3,1.35,1f6e81890b19f5f24e70
+95,Kiki,sad,"I was having so much fun swapping, I forgot all about it.",095_Kiki_sad.mp3,4.21,9275b3ce2551124f6dd8
+96,Kiki,sorry,To find a scarf for Bao Bao... I promised.,096_Kiki_sorry.mp3,3.37,78ffd416e37095214775
+97,Kiki,sorry,"I'm sorry, Bao Bao. I didn't mean to forget.",097_Kiki_sorry.mp3,3.24,76943123d2b38ddbae4c
+98,Kiki,proud,I'll make it right. Can everyone help me?,098_Kiki_proud.mp3,2.47,ec34c394eaf8df08f635
+99,Kiki,kind,"Bao Bao, here's your green scarf.",099_Kiki_kind.mp3,2.09,5cf866edc6ceeda4917a
+100,Kiki,happy,And I'll give him the carrot for a nose.,100_Kiki_happy.mp3,2.31,8e1d02b308829d0fbd89
+101,Kiki,cheer,Yay!,101_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+102,Kiki,shy,"Sorry again, and thank you for forgiving me.",102_Kiki_shy.mp3,2.92,a5fe3dece804d94e583b
+103,Kiki,proud,Next time I'll remember my friend's goal. I promise.,103_Kiki_proud.mp3,3.73,3d791d90c9156a366363
+104,Bao Bao,sad,I only have one orange in my lunchbox.,104_BaoBao_sad.mp3,3.17,aa79bcf85177066e2cc8
+105,Bao Bao,shy,But I want the snowman to have a green scarf.,105_BaoBao_shy.mp3,3.43,bcf7b7869383d6576a61
+106,Bao Bao,kind,"Green, like the scarf Grandma knitted for me.",106_BaoBao_kind.mp3,3.16,f1257d0fb19282f845ba
+107,Bao Bao,sad,I left it at home.,107_BaoBao_sad.mp3,1.64,83203f09b57721f753ab
+108,Bao Bao,surprised,One orange can turn into a scarf?,108_BaoBao_surprised.mp3,2.86,0eea30d8017f156a354d
+109,Bao Bao,happy,"Thank you, Kiki.",109_BaoBao_happy.mp3,1.36,320ad1ddfb55947aee29
+110,Bao Bao,kind,Here's my orange. I'm counting on you.,110_BaoBao_kind.mp3,2.66,48e82bc05b278d7edc94
+111,Bao Bao,curious,But how do buttons turn into a scarf?,111_BaoBao_curious.mp3,2.74,4608c0fea83b30f25ad5
+112,Bao Bao,surprised,"Toby's here, just in time.",112_BaoBao_surprised.mp3,2.21,f49045a2818b350a7bd5
+113,Bao Bao,kind,"Kiki, don't forget the green scarf.",113_BaoBao_kind.mp3,2.78,570dc3e0b39cdb2b55da
+114,Bao Bao,sad,Did Kiki forget?,114_BaoBao_sad.mp3,1.72,8d52b8cc571cda9f0749
+115,Bao Bao,curious,Kiki... what about the green scarf?,115_BaoBao_curious.mp3,2.94,1f9866db47286de84054
+116,Bao Bao,sad,And my orange is gone too.,116_BaoBao_sad.mp3,2.35,70565c70961f25b8ea96
+117,Bao Bao,kind,I'm not mad. Just a little sad.,117_BaoBao_kind.mp3,2.83,46a2cd5fb20bfbb7b64e
+118,Bao Bao,excited,"Really? You're so kind, Ollie!",118_BaoBao_excited.mp3,2.85,8f5c209c5d3e6e3a7a47
+119,Bao Bao,happy,"Thank you, Kiki. Thank you, Ollie.",119_BaoBao_happy.mp3,2.73,4f322bf83f68d6622098
+120,Bao Bao,curious,But the snowman is so tall. I can't reach.,120_BaoBao_curious.mp3,3.67,a045a001a95a3b6c249b
+121,Bao Bao,surprised,But what about your buttons?,121_BaoBao_surprised.mp3,1.69,dc3467d0c95e78d3b496
+122,Bao Bao,cheer,Yay!,122_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+123,Bao Bao,happy,It's warm all the way to my tummy.,123_BaoBao_happy.mp3,2.65,6452cd6bcd828376068c
+124,Bao Bao,kind,I'll share it with everyone.,124_BaoBao_kind.mp3,1.94,9bd0ae1b7148fa3c6840
+125,Bao Bao,happy,"Next time, let's go swapping together, Kiki.",125_BaoBao_happy.mp3,3.12,5e9355f90f28f29c5b80

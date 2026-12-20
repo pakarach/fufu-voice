@@ -1,7 +1,7 @@
-big-boom-en lines 97 generated 22 errors 0
-big-boom-th lines 98 generated 22 errors 0
-big-boom-v2-en lines 145 generated 19 errors 0
-big-boom-v2-th lines 145 generated 22 errors 0
+big-boom-en lines 97 generated 0 errors 0
+big-boom-th lines 98 generated 0 errors 0
+big-boom-v2-en lines 145 generated 0 errors 0
+big-boom-v2-th lines 145 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
@@ -14,6 +14,8 @@ closing-mitten-th lines 1 generated 0 errors 0
 closing-th lines 5 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
+cozy-trade-up-v2-en lines 125 generated 112 errors 0
+cozy-trade-up-v2-th lines 125 generated 112 errors 0
 fire-truck-en lines 96 generated 0 errors 0
 fire-truck-th lines 96 generated 0 errors 0
 fire-truck-title-en lines 1 generated 0 errors 0
