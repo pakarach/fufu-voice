@@ -23,7 +23,7 @@ Fufu
 <neutral> Promise.
 
 Toby
-<excited> Look! It's snowing outside!
+<excited> Look! It snowed all night!
 <cheer> Yay!
 <curious> What's that shiny thing over there?
 <excited> Yes! I'll put it on my propeller.
@@ -52,7 +52,7 @@ Mimi
 <curious> Bao Bao, what will you do with your orange?
 
 Ollie
-<happy> I want to go out and play in the snow.
+<happy> I want to play in the snow all day.
 <cheer> Yay!
 <sad> My ears are so cold, they're turning pink.
 <surprised> Will it cover my ears?
@@ -69,8 +69,8 @@ Ollie
 <laugh> Look, even the snowman is smiling.
 
 Mr. Geo
-<kind> This afternoon, a big snowman is waiting for us in the playground.
-<happy> Let's all find something to dress him up.
+<kind> I built a big snowman for all of you.
+<happy> This afternoon, let's all find something to dress him up.
 <happy> Time to dress up the snowman!
 <kind> Kiki, think back. Why did you start swapping?
 <kind> When we make a promise to a friend, we keep their goal in our heart.
