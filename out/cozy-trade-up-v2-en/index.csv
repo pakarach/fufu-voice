@@ -21,7 +21,7 @@ no,character,emotion,text,file,seconds,hash
 20,Fufu,neutral,Swap.,020_Fufu_neutral.mp3,0.62,a6b2b6c726e61ea01b05
 21,Fufu,curious,"We tell a friend we'll help, we don't forget, and we really do it. That's keeping a...?",021_Fufu_curious.mp3,5.01,09c400a38ce241668c49
 22,Fufu,neutral,Promise.,022_Fufu_neutral.mp3,0.78,0574c82c59ca8a664b65
-23,Toby1x,excited,Look! It's snowing outside!,023_Toby1x_excited.mp3,2.13,14bfded53f8ea0e996bf
+23,Toby1x,excited,Look! It snowed all night!,023_Toby1x_excited.mp3,2.13,650f4cb7ed7014b6e468
 24,Toby1x,cheer,Yay!,024_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
 25,Toby1x,curious,What's that shiny thing over there?,025_Toby1x_curious.mp3,1.58,1a70f5dcbaeaefe2f27d
 26,Toby1x,excited,Yes! I'll put it on my propeller.,026_Toby1x_excited.mp3,1.92,a4a185e001992908f93f
@@ -46,7 +46,7 @@ no,character,emotion,text,file,seconds,hash
 45,Mimi,kind,I'll give my buttons to the snowman for eyes.,045_Mimi_kind.mp3,2.55,13226bdc12da48af008b
 46,Mimi,cheer,Yay!,046_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
 47,Mimi,curious,"Bao Bao, what will you do with your orange?",047_Mimi_curious.mp3,2.49,f57489c25b884fa0e739
-48,Ollie,happy,I want to go out and play in the snow.,048_Ollie_happy.mp3,2.15,99de0fb67c9e989a0d6b
+48,Ollie,happy,I want to play in the snow all day.,048_Ollie_happy.mp3,2.52,96d7b1a5771e812fe02c
 49,Ollie,cheer,Yay!,049_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
 50,Ollie,sad,"My ears are so cold, they're turning pink.",050_Ollie_sad.mp3,3.21,66573a8775c9760cb75c
 51,Ollie,surprised,Will it cover my ears?,051_Ollie_surprised.mp3,1.55,61b7eea27c15f9a3f580
@@ -61,8 +61,8 @@ no,character,emotion,text,file,seconds,hash
 60,Ollie,happy,My ears are warm now. The snowman can wear this hat.,060_Ollie_happy.mp3,3.54,257301c185dc4f67f6ee
 61,Ollie,cheer,Yay!,061_Ollie_cheer.mp3,1.0,c72ad3bae18755f41bb0
 62,Ollie,laugh,"Look, even the snowman is smiling.",062_Ollie_laugh.mp3,3.36,21faea4fbb718602c2b9
-63,Mr. Geo,kind,"This afternoon, a big snowman is waiting for us in the playground.",063_MrGeo_kind.mp3,4.11,1341249e53c7254280df
-64,Mr. Geo,happy,Let's all find something to dress him up.,064_MrGeo_happy.mp3,1.92,b79f3fd1bb624ac081a0
+63,Mr. Geo,kind,I built a big snowman for all of you.,063_MrGeo_kind.mp3,2.49,b616c17f188f18119491
+64,Mr. Geo,happy,"This afternoon, let's all find something to dress him up.",064_MrGeo_happy.mp3,2.99,15aeb11aa20735e23853
 65,Mr. Geo,happy,Time to dress up the snowman!,065_MrGeo_happy.mp3,1.87,a4a69d9002125e66c59e
 66,Mr. Geo,kind,"Kiki, think back. Why did you start swapping?",066_MrGeo_kind.mp3,3.5,abf8fa39a3df9741b3fe
 67,Mr. Geo,kind,"When we make a promise to a friend, we keep their goal in our heart.",067_MrGeo_kind.mp3,4.1,6e986f8a8c46002f2672
