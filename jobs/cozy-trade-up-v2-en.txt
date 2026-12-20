@@ -6,8 +6,6 @@ Fufu
 <proud> I have two big buttons.
 <curious> But what should I swap them for?
 <happy> I love oranges. Let's swap!
-<curious> Kiki, what about the scarf?
-<kind> It's okay, Bao Bao. I'm right here.
 <happy> Sure!
 <curious> Does anyone have a green scarf?
 <kind> Bao Bao, let's swap back. Here's your orange.
@@ -26,13 +24,13 @@ Toby1x
 <excited> Look! It snowed all night!
 <cheer> Yay!
 <curious> What's that shiny thing over there?
-<excited> Yes! I'll put it on my propeller.
+<excited> Yes! I love shiny things.
 <proud> I have a woolly hat with a pompom. Let's swap.
-<happy> Now my propeller sparkles.
+<happy> My star is so sparkly.
 <excited> He's even bigger than me!
 <happy> Sure!
 <proud> And I'll give him my sparkly star.
-<laugh> Everything we swapped ended up on the snowman.
+<laugh> The snowman got something from everyone!
 <cheer> Yay!
 <excited> Hot cocoa is my favorite!
 
@@ -54,17 +52,18 @@ Mimi
 Ollie
 <happy> I want to play in the snow all day.
 <cheer> Yay!
-<sad> My ears are so cold, they're turning pink.
-<surprised> Will it cover my ears?
-<happy> So warm. You can have this carrot.
+<curious> The snowman has no hat yet. I wish I had one.
+<surprised> For me?
+<happy> Great! You can have this carrot.
+<kind> It's okay, Bao Bao. I'm right here.
 <sad> Without a scarf, the snowman must be cold.
 <happy> Sure!
 <surprised> Oh! I do.
 <happy> There's a long green scarf in my bag.
 <kind> The snowman can borrow it. No swap needed.
 <kind> Here you go, Kiki.
-<proud> I'll use my trunk to help wrap it.
-<happy> My ears are warm now. The snowman can wear this hat.
+<proud> I'll show you. Wrap it gently around his neck.
+<happy> And this hat is for the snowman to wear.
 <cheer> Yay!
 <laugh> Look, even the snowman is smiling.
 
@@ -97,7 +96,7 @@ Kiki
 <excited> Now I have a hat! I'm the best swapper ever.
 <happy> Just one more. I'll be right back.
 <excited> Here comes a warm woolly hat!
-<laugh> Try it on!
+<laugh> Let's swap!
 <proud> An orange carrot, perfect for the snowman's nose.
 <excited> More swaps, more swaps! I could swap all day.
 <happy> Wait, there's so much more to swap.
@@ -124,13 +123,14 @@ Bao Bao
 <curious> But how do buttons turn into a scarf?
 <surprised> Toby's here, just in time.
 <kind> Kiki, don't forget the green scarf.
+<curious> Kiki, what about the scarf?
 <sad> Did Kiki forget?
 <curious> Kiki... what about the green scarf?
 <sad> And my orange is gone too.
 <kind> I'm not mad. Just a little sad.
 <excited> Really? You're so kind, Ollie!
 <happy> Thank you, Kiki. Thank you, Ollie.
-<curious> But the snowman is so tall. I can't reach.
+<curious> But I don't know how to wrap it.
 <surprised> But what about your buttons?
 <cheer> Yay!
 <happy> It's warm all the way to my tummy.
