@@ -62,7 +62,7 @@ Ollie
 <happy> There's a long green scarf in my bag.
 <kind> The snowman can borrow it. No swap needed.
 <kind> Here you go, Kiki.
-<proud> I'll show you. Wrap it gently around his neck.
+<kind> Let's ask our teacher to help, Bao Bao.
 <happy> And this hat is for the snowman to wear.
 <cheer> Yay!
 <laugh> Look, even the snowman is smiling.
