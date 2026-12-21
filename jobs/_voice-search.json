@@ -1,0 +1,17 @@
+{
+ "queries": [
+  {"title": "ลุง"},
+  {"title": "คุณตา"},
+  {"title": "old man", "language": "th"},
+  {"title": "grandpa"},
+  {"title": "old man"},
+  {"title": "elderly"}
+ ],
+ "page_size": 15,
+ "test_top": 8,
+ "skip_ids": ["536d3a5e000945adb7038665781a4aca", "c825e431016e48cb9bdf86519ecb8d6b", "bf322df2096a46f18c579d0baa36f41d"],
+ "test_lines": {
+  "th": "ได้เลยจ้ะ ถือเชือกไว้แน่นๆ นะ จะได้ไม่ลอยหาย",
+  "en": "Sure! Hold the string tight, so it won't float away."
+ }
+}
