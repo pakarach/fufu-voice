@@ -2,1074 +2,132 @@
  "log": [
   {
    "q": {
+    "language": "th",
+    "tag": "old"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "tag": "male",
     "title": "ลุง"
    },
    "status": 200
   },
   {
    "q": {
-    "title": "คุณตา"
-   },
-   "status": 200
-  },
-  {
-   "q": {
-    "title": "old man",
-    "language": "th"
-   },
-   "status": 200
-  },
-  {
-   "q": {
-    "title": "grandpa"
-   },
-   "status": 200
-  },
-  {
-   "q": {
-    "title": "old man"
-   },
-   "status": 200
-  },
-  {
-   "q": {
-    "title": "elderly"
+    "language": "th",
+    "tag": "male"
    },
    "status": 200
   }
  ],
  "items": [
   {
-   "id": "90e65eaaf50e4470b8e6d43ee6afd7d5",
-   "title": "Super Smash Bros. 4/Ultimate Announcer",
+   "id": "a0fe0d1bea8b455abed879f84daae3e0",
+   "title": "เสียงเครดิตดีเจ",
    "tags": [
     "male",
-    "old",
-    "character-voice",
+    "middle-aged",
     "entertainment",
-    "deep",
-    "energetic",
-    "authoritative",
-    "dramatic",
-    "announcer",
-    "gaming",
-    "cinematic"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 22125551,
-   "like_count": 34701,
-   "desc": "A powerful and authoritative middle-aged male voice with a dramatic, cinematic quality. It features a deep, resonant tone perfectly suited for gaming announcers or high-energy sports commentary.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "8ec9973300874562962bbcb300f82213",
-   "title": "Guyzo",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "entertainment",
-    "advertisement",
-    "deep",
-    "low",
-    "authoritative",
-    "confident",
-    "dynamic",
-    "expressive",
-    "dramatic",
-    "clear",
-    "husky",
-    "energetic",
-    "storytelling",
-    "narrative"
-   ],
-   "languages": [
-    "it",
-    "en"
-   ],
-   "task_count": 5310795,
-   "like_count": 659,
-   "desc": "Una voce maschile profonda e sicura, ideale per narrazioni potenti e discorsi che richiedono impatto. Il tono è autorevole e vibrante.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "d13f84b987ad4f22b56d2b47f4eb838e",
-   "title": "Mortal Kombat",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "deep",
-    "low",
-    "dramatic",
-    "mysterious",
-    "cinematic"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 5040378,
-   "like_count": 8283,
-   "desc": "Pedro ",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "2a1036d645634680b3cc69aeeb60375b",
-   "title": "Спокойный женский голос",
-   "tags": [
-    "female",
-    "old",
-    "narration",
-    "entertainment",
-    "medium",
-    "calm",
-    "measured",
-    "smooth",
-    "clear",
-    "expressive",
-    "storytelling",
-    "narrative",
-    "friendly",
-    "neutral-tone"
-   ],
-   "languages": [
-    "ru"
-   ],
-   "task_count": 3419471,
-   "like_count": 13749,
-   "desc": "Спокойный, размеренный женский голос, идеально подходящий для повествования и создания уютной атмосферы.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "5b67899dc9a34685ae09c94c890a606f",
-   "title": "عصام الشوالي ",
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "energetic",
-    "dynamic",
-    "announcer",
-    "expressive",
-    "Arabic",
-    "Sports Commentary"
-   ],
-   "languages": [
-    "ar"
-   ],
-   "task_count": 3240722,
-   "like_count": 13530,
-   "desc": "عصام الشوالي انا التاريخ",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "8d2c17a9b26d4d83888ea67a1ee565b2",
-   "title": "Valentino Narración Biblica Fer",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "calm",
-    "serious",
-    "authoritative",
-    "professional",
-    "clear",
-    "Spanish"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 2471221,
-   "like_count": 13145,
-   "desc": "A mature and authoritative male voice with a calm, spiritual tone. It is well-suited for religious narration, educational content, and professional storytelling in Spanish.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "88872b3d83694d8490b55d75480205a0",
-   "title": "Mortal Kombat Announcer ",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "deep",
-    "authoritative",
-    "dramatic",
-    "cinematic",
-    "announcer",
-    "Video Game"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 1972569,
-   "like_count": 2562,
-   "desc": "SCORPION WINS!",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "4fb9539672c34e3cab46da3c5104fe85",
-   "title": "ميماتي باش",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "authoritative",
-    "dramatic",
-    "confident",
-    "Arabic",
-    "Intense"
-   ],
-   "languages": [
-    "ar"
-   ],
-   "task_count": 1779282,
-   "like_count": 1850,
-   "desc": "A powerful and authoritative middle-aged male voice with an intense, dramatic tone, ideal for epic character roles or storytelling in Arabic.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "92565bd2b241473eb8255cf392323cf4",
-   "title": "Smash Bros ",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "deep",
-    "energetic",
-    "announcer",
-    "gaming",
-    "dramatic",
-    "Video Game Announcer"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 1611727,
-   "like_count": 2944,
-   "desc": "Smash Bros voz ",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "b8a16ccac9ad4bc78f5f3f5dd46dc6b5",
-   "title": "ميماتي",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "entertainment",
-    "deep",
-    "low",
-    "warm",
-    "calm",
-    "measured",
-    "expressive",
-    "storytelling",
-    "confident",
-    "narrative",
-    "clear",
-    "professional"
-   ],
-   "languages": [
-    "ar"
-   ],
-   "task_count": 1552763,
-   "like_count": 5427,
-   "desc": "اريد صوت ميماتي يقول هذي سياره ادم الصنقري تيوتا  سكيواه 57سياره رعبت مافيا وزراه داخليه يمكن نستخدمه في مهمتنا يامراد على مدار اسئل بعد لحي ونشوف",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "a2346273eb314b6cb82ba83dbc9d9fee",
-   "title": "Markiplier.",
-   "tags": [
-    "male",
-    "old",
-    "conversational",
-    "narration",
-    "character-voice",
     "social-media",
-    "educational",
-    "advertisement",
-    "entertainment",
-    "deep",
-    "low",
-    "medium",
-    "high",
     "energetic",
     "dynamic",
-    "animated",
-    "expressive",
-    "Intense"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 1222512,
-   "like_count": 1349,
-   "desc": "Mark Edward's voice.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "a4ac1426e4a749839c86853ad613eebe",
-   "title": "Lula",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "advertisement",
-    "deep",
-    "professional",
-    "serious",
-    "confident",
-    "Portuguese"
-   ],
-   "languages": [
-    "pt"
-   ],
-   "task_count": 1154647,
-   "like_count": 2201,
-   "desc": "Lula",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "3f45a7fd7a614655a61eb7027b955783",
-   "title": "voz de locutor k",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "deep",
-    "serious",
-    "calm",
-    "authoritative",
-    "Spanish",
-    "documentary"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 1052513,
-   "like_count": 5030,
-   "desc": "A deep and authoritative middle-aged male voice with a calm, serious tone. It is well-suited for philosophical narration, educational content, and dramatic storytelling in Spanish.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "4c6a6762e4ac4bdebdb4fa8525d054a2",
-   "title": "ATOMIC ",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "educational",
-    "entertainment",
-    "deep",
     "clear",
     "crisp",
-    "dynamic",
-    "energetic",
-    "authoritative",
-    "dramatic",
-    "announcer",
-    "storytelling"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 842196,
-   "like_count": 1515,
-   "desc": "This voice delivers a loud and clear alphabet with dramatic flair, ideal for instructional or attention-grabbing content.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "04736e4d6a644abab81e601a7d2ae4b9",
-   "title": "Waldo Morais",
-   "tags": [
-    "male",
-    "old",
-    "advertisement",
-    "entertainment",
-    "announcer",
-    "deep",
-    "cinematic",
-    "authoritative",
-    "energetic"
-   ],
-   "languages": [
-    "pt"
-   ],
-   "task_count": 709107,
-   "like_count": 2665,
-   "desc": "A deep and resonant male voice with a dramatic, cinematic quality, ideal for impactful announcements and high-energy advertising. The delivery is confident, authoritative, and professional.",
-   "q": {
-    "title": "old man"
-   }
-  },
-  {
-   "id": "8867e81f31bc48d591749b1af0ac6fe0",
-   "title": "Slax",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "educational",
-    "deep",
-    "low",
-    "clear",
-    "measured",
-    "authoritative",
-    "calm",
     "professional",
-    "neutral-tone",
-    "storytelling"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 313904,
-   "like_count": 630,
-   "desc": "An elderly male voice with a deep, clear, and measured tone, ideal for articulate narration and educational content.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "d9b7d9631b1e46bf845ed07a95b74456",
-   "title": "Voce Guyzo",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "conversational",
-    "medium",
-    "energetic",
-    "confident",
-    "authoritative",
     "expressive",
-    "dynamic",
+    "announcer",
+    "host",
     "storytelling",
-    "character",
-    "raspy",
-    "warm"
-   ],
-   "languages": [
-    "it"
-   ],
-   "task_count": 231107,
-   "like_count": 61,
-   "desc": "Una voce maschile anziana, potente e autoritaria, che si presenta con grande sicurezza di sé e un forte accento.",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "9e54fbf0f7f24ffa9ce789053eedf034",
-   "title": "BCSE",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "high",
-    "energetic",
-    "dramatic",
-    "animated",
-    "character",
-    "expressive",
-    "storytelling"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 88148,
-   "like_count": 127,
-   "desc": "This voice features an elderly male character's energetic scream, suitable for dramatic or animated content.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "134d19eda4c64cb0b2a84d93e327be3b",
-   "title": "Homero",
-   "tags": [
-    "male",
-    "old"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 73848,
-   "like_count": 184,
-   "desc": "\"Y ahora... veremos una infografía de la familia Simpson. Empezamos con algo muy especial: nuestro álbum de fotos familiar... ¡Mira qué bonita foto! Hasta parecemos normales, jeje.\"\r\n\r\n\"Esta es mi que",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "507cad183278412687b3a4d37228560b",
-   "title": "Sukuna",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "serious",
-    "dramatic",
-    "cinematic",
-    "Spanish"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 63782,
-   "like_count": 391,
-   "desc": "“La mayoría de las personas se conforman… viven como sombras, sin dejar nada detrás.\r\n\r\nEl poder, la grandeza, no se regalan… se toman con las manos y con la voluntad de arriesgarlo todo.\r\n\r\nSi tiembl",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "bd08be872bc440918674af072944ba12",
-   "title": "Furina",
-   "tags": [
-    "female",
-    "young",
-    "character-voice",
-    "dramatic",
+    "cheerful",
     "confident",
-    "authoritative",
-    "expressive",
-    "cinematic",
-    "British Accent"
+    "animated"
    ],
    "languages": [
-    "en"
+    "th"
    ],
-   "task_count": 60043,
-   "like_count": 504,
-   "desc": "A sophisticated and authoritative male voice with a theatrical, dramatic delivery and a refined accent. This voice is elegant and measured, making it ideal for regal or grand character roles.",
+   "task_count": 110238,
+   "like_count": 41,
+   "desc": "เสียงประกาศที่เต็มไปด้วยพลังและความสนุกสนาน เหมาะสำหรับงานกิจกรรมและรายการบันเทิงต่างๆ",
    "q": {
-    "title": "grandpa"
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
-   "id": "621b752d0a93447bb0c203bffe9d0813",
-   "title": "PEDRO SANCHEZ",
+   "id": "75ee6a9bb6b5470ab343b8dfaf065541",
+   "title": "ดีเจพลังเสียง",
    "tags": [
     "male",
     "middle-aged",
-    "narration",
-    "deep",
-    "professional",
-    "serious",
-    "authoritative",
-    "Spanish Accent",
-    "documentary"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 47148,
-   "like_count": 80,
-   "desc": "Queridas compatriotas y compatriotas,\r\n\r\nHoy nos enfrentamos a desafíos sin precedentes, pero también a oportunidades únicas para construir un futuro mejor para nuestro país. La unidad, la solidaridad",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "88966fc4fe3141229dda5e4e33658c7f",
-   "title": "Siri",
-   "tags": [
-    "female",
-    "old",
-    "narration",
-    "educational",
-    "medium",
-    "clear",
-    "calm",
-    "measured",
-    "professional",
-    "serious",
-    "authoritative",
-    "neutral-tone",
-    "narrative"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 42007,
-   "like_count": 114,
-   "desc": "An elderly female voice with a clear and measured tone, suitable for serious and informative content.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "1f278d1516e54ff2b18189f5c71c9027",
-   "title": "Homero simpson",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "raspy",
-    "expressive",
-    "animated",
-    "playful",
-    "Spanish"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 39819,
-   "like_count": 121,
-   "desc": "\"Esta es mi querida familia... March, Bart, Lisa, Maggie... y por supuesto, yo, Homero.\"\r\n\"Juntos formamos una familia un poco caótica… algunos dirían disfuncional… ¡pero con mucho corazón!\"\r\n\r\n\"Aquí ",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "b7bf6ab569ee48b4ba9d1e98c3767ab9",
-   "title": "Stitch",
-   "tags": [
-    "female",
-    "middle-aged",
-    "character-voice",
-    "high",
-    "raspy",
-    "playful",
-    "animated",
-    "Spanish",
-    "Stitch"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 34495,
-   "like_count": 123,
-   "desc": "¿Qué es Stitch?\r\n\r\nStitch es un personaje ficticio de Disney, creado para la película Lilo & Stitch (2002). Es un experimento genético llamado Experimento 626, diseñado por el científico alienígena Ju",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "49be564951dc41f8896224b2ad138c46",
-   "title": "Shidou Ryusei",
-   "tags": [
-    "male",
-    "character-voice",
     "entertainment",
     "social-media",
-    "dynamic",
-    "expressive",
+    "advertisement",
     "energetic",
-    "cheerful",
-    "playful",
-    "storytelling",
-    "character",
-    "narrative",
-    "animated",
-    "friendly",
-    "warm",
+    "confident",
     "enthusiastic",
-    "clear",
-    "high",
-    "young"
-   ],
-   "languages": [
-    "pt"
-   ],
-   "task_count": 27778,
-   "like_count": 89,
-   "desc": "Uma voz masculina vibrante e expressiva, ideal para narrativas com muita emoção e humor, demonstrando grande versatilidade.",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "fda0125016c3487aaecafc8c09ce35dd",
-   "title": "waldemar",
-   "tags": [
-    "male",
-    "old",
-    "advertisement",
-    "deep",
-    "authoritative",
-    "announcer",
-    "Spanish",
-    "cinematic"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 22311,
-   "like_count": 15,
-   "desc": "¡QMAQ, el sonido que reina sin igual!  \r\nEscucha la diferencia, ¡QMAQ es el número uno!  \r\n¡QMAQ, donde la competencia se queda atrás!  \r\nSiente el ritmo, ¡QMAQ es imbatible!  \r\n¡QMAQ, el sonido que l",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "010a4fef25eb4116a8efbce7e6cfb5ef",
-   "title": "Slax Voice editor",
-   "tags": [
-    "male",
-    "old",
-    "educational",
-    "narration",
-    "low",
-    "deep",
-    "slow",
-    "monotone",
-    "measured",
-    "calm",
-    "clear",
-    "crisp",
-    "neutral-tone",
-    "professional"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 21217,
-   "like_count": 36,
-   "desc": "An elderly male voice with a slow, monotone delivery, ideal for clear, measured communication.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "6a0154900adb48e6b57e76a429b2775c",
-   "title": "Toji",
-   "tags": [
-    "male",
-    "middle-aged",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "smooth",
-    "confident",
-    "cinematic",
-    "Portuguese"
-   ],
-   "languages": [
-    "pt"
-   ],
-   "task_count": 20795,
-   "like_count": 95,
-   "desc": "Os monstros invadiram o mundo, e com isso, tudo foi pro brejo.A galera lutou atéoúltimo suspiro pra proteger o lugar que chamavam de lar.No meio dessa bagunça toda tava o protagonista da história, car",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "eee635bcaec64718a19d68fbc85174a0",
-   "title": "lamine yamal",
-   "tags": [
-    "male",
-    "young",
-    "conversational",
-    "calm",
-    "professional",
-    "smooth",
-    "measured",
-    "medium",
-    "Spanish"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 16553,
-   "like_count": 48,
-   "desc": "Bono, pa que se me pase má rapido el tiempo hasta o dia del partido, para entretenerme un pouco. Pero no, na verdade, no momento me está salindo bien, pero non se lo hago porque me aburro en mi casa, ",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "652576c337a6432cb01083e9d1cb17c7",
-   "title": "Bart",
-   "tags": [
-    "female",
-    "middle-aged",
-    "character-voice",
-    "social-media",
-    "energetic",
-    "cheerful",
-    "playful",
-    "animated",
-    "Spanish"
-   ],
-   "languages": [
-    "es"
-   ],
-   "task_count": 14222,
-   "like_count": 36,
-   "desc": "Hola amigos. Soy Bart, y vengo del futuro. ¿como están? un abrazo fuerte antes que nada, para ustedes guerreros de las maquinas pesadas. Mis grandes hermanos operadores luchadores y operadoras luchado",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "245aac5cae7640d88a0e81da89c1e0f3",
-   "title": "Grandpa Spencer",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "social-media",
-    "deep",
-    "raspy",
-    "husky",
-    "energetic",
     "dynamic",
-    "angry",
-    "expressive",
-    "storytelling",
-    "character"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 13478,
-   "like_count": 4,
-   "desc": "This is the voice of an old male speaker, ranging from calm narration to energetic and angry outbursts, suitable for character roles.",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "0c793bf68b534d168357c09a50e9b423",
-   "title": "Ariana Grande",
-   "tags": [
-    "female",
-    "young",
-    "ariana grande",
-    "celebrity",
-    "singer",
-    "vocalist",
-    "girl",
-    "conversational",
-    "soft",
-    "calm",
-    "friendly",
-    "relaxed",
-    "Nasal"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 12996,
-   "like_count": 38,
-   "desc": "a regular talking model",
-   "q": {
-    "title": "grandpa"
-   }
-  },
-  {
-   "id": "4d5ee8c101d74209abdca0e53e377784",
-   "title": "cava",
-   "tags": [
-    "male",
-    "old",
-    "advertisement",
-    "deep",
-    "professional",
-    "authoritative",
+    "animated",
     "announcer",
     "radio",
-    "Portuguese"
+    "bright",
+    "clear",
+    "crisp",
+    "fast",
+    "expressive",
+    "narration",
+    "character-voice"
    ],
    "languages": [
-    "pt"
+    "th"
    ],
-   "task_count": 11525,
-   "like_count": 32,
-   "desc": "\"Atenção, Chegou o grande dia! É com muita alegria que a Assembleia de Deus em Tapará dá as boas-vindas a todos para a nossa EBF 2025!\r\nO tema deste ano nos lembra de uma verdade poderosa e transforma",
+   "task_count": 57561,
+   "like_count": 18,
+   "desc": "เสียงดีเจชายพลังงานสูง เหมาะสำหรับรายการวิทยุและสื่อบันเทิงที่ต้องการความกระตือรือร้นและสดใส.",
    "q": {
-    "title": "grandpa"
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
-   "id": "add7076f270848259af91423fd768e45",
-   "title": "Arthur morgan",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "raspy",
-    "authoritative",
-    "serious",
-    "cinematic",
-    "Gruff",
-    "Rustic"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 10623,
-   "like_count": 29,
-   "desc": "An elderly male voice with a gruff, raspy tone and a rustic Southern accent, projecting authority and irritability.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "010df38029464c1ebb390634305bd28a",
-   "title": "鱗滝",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "raspy",
-    "authoritative",
-    "dramatic",
-    "Japanese"
-   ],
-   "languages": [
-    "ja"
-   ],
-   "task_count": 10131,
-   "like_count": 132,
-   "desc": "A deep and raspy male voice with an authoritative, weathered tone, characteristic of an elderly Japanese warrior or mentor. It conveys a serious, dramatic presence suitable for cinematic storytelling ",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "61c186f011d8421096e05effee1c85eb",
-   "title": "Elderly Wisdom (Old)",
+   "id": "50e6be145a954673898d80727c310325",
+   "title": "Mrbeast เถื่อน",
    "tags": [
     "male",
     "middle-aged",
-    "narration",
-    "calm",
-    "measured",
-    "professional",
-    "smooth",
-    "American",
-    "Sincere"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 9308,
-   "like_count": 14,
-   "desc": "A professional and calm middle-aged male voice with a clear American accent. It has a measured, sincere tone that feels authoritative yet approachable, making it well-suited for narration or education",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "702e924a7d20448baf1fbe0d225e9f69",
-   "title": "おばあちゃん",
-   "tags": [
-    "female",
-    "old",
-    "narration",
-    "calm",
-    "slow",
-    "warm",
-    "gentle",
-    "Japanese",
-    "storytelling"
-   ],
-   "languages": [
-    "ja"
-   ],
-   "task_count": 7294,
-   "like_count": 48,
-   "desc": "A calm and gentle elderly male voice with a warm, reflective tone. He speaks slowly and clearly in Japanese, conveying a sense of wisdom and comfort.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "d5b3a0954fba413b924daa64cf19fcf4",
-   "title": "FINN",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "educational",
     "entertainment",
-    "warm",
+    "advertisement",
+    "narration",
+    "energetic",
+    "dynamic",
+    "confident",
+    "authoritative",
+    "fast",
+    "clear",
+    "crisp",
+    "professional",
     "expressive",
     "storytelling",
-    "animated",
-    "friendly",
-    "calm",
-    "measured",
-    "clear",
-    "medium",
-    "neutral-tone"
+    "announcer"
    ],
    "languages": [
-    "en"
+    "th"
    ],
-   "task_count": 7195,
-   "like_count": 8,
-   "desc": "An elderly male voice with a warm, animated tone, perfect for engaging storytelling and educational content.",
+   "task_count": 40638,
+   "like_count": 75,
+   "desc": "วันนี้ผมจะ",
    "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "300683aa957b44dc860237a6aaa5f9ea",
-   "title": "Granny",
-   "tags": [
-    "female",
-    "middle-aged",
-    "character-voice",
-    "raspy",
-    "slow",
-    "measured",
-    "dramatic",
-    "Horror",
-    "Creepy"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 6712,
-   "like_count": 7,
-   "desc": "A creepy, elderly female voice with a raspy and dramatic tone, ideal for horror characters or suspenseful storytelling. The delivery is slow and measured, creating an unsettling and mysterious atmosph",
-   "q": {
-    "title": "elderly"
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
@@ -1108,132 +166,287 @@
    "like_count": 17,
    "desc": "เสียงผู้ชายสูงอายุที่เปี่ยมด้วยพลังและความสดใส เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและเป็นกันเอง",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
-   "id": "20df4641a65c49569d481e4257499fd4",
-   "title": "SLAX VOICE",
+   "id": "8785f7f945354aed8760086cbce8f7f9",
+   "title": "เสียงบรรยายชายไทย",
    "tags": [
     "male",
-    "old",
-    "character-voice",
-    "entertainment",
+    "middle-aged",
     "narration",
-    "dynamic",
-    "energetic",
-    "expressive",
+    "educational",
+    "entertainment",
+    "medium",
+    "warm",
+    "smooth",
     "clear",
-    "animated",
-    "dramatic",
+    "calm",
+    "professional",
     "confident",
-    "storytelling"
+    "authoritative",
+    "measured",
+    "storytelling",
+    "narrative"
    ],
    "languages": [
-    "en"
+    "th"
    ],
-   "task_count": 6258,
-   "like_count": 13,
-   "desc": "This elderly male voice offers a dynamic range, moving from quiet whispers to powerful, energetic shouts, perfect for dramatic narration.",
+   "task_count": 4291,
+   "like_count": 3,
+   "desc": "เสียงผู้ชายอบอุ่น ชัดเจน เหมาะสำหรับการบรรยายและนำเสนอข้อมูลอย่างมืออาชีพ.",
    "q": {
-    "title": "elderly"
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
-   "id": "0baf4054bf624d388ad755ed3da939fc",
-   "title": "Abuela",
+   "id": "bc7be6398f00418aacbab97d95b5e92d",
+   "title": "Mr.beastเถื่อน",
+   "tags": [
+    "male",
+    "middle-aged",
+    "entertainment",
+    "advertisement",
+    "social-media",
+    "energetic",
+    "professional",
+    "confident",
+    "clear",
+    "crisp",
+    "expressive",
+    "animated",
+    "announcer",
+    "host",
+    "storytelling",
+    "dynamic",
+    "bright"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 3479,
+   "like_count": 6,
+   "desc": "เสียงผู้ชายที่มีพลังงานและความชัดเจน เหมาะสำหรับการบรรยายที่น่าตื่นเต้นและมีชีวิตชีวา ทั้งยังเหมาะกับสื่อบันเทิงและโฆษณา",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "504fccd0293e4fc3bb9667984ca481c5",
+   "title": "มิสเตอร์บีด",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "entertainment",
+    "educational",
+    "clear",
+    "energetic",
+    "confident",
+    "authoritative",
+    "dynamic",
+    "expressive",
+    "storytelling",
+    "announcer",
+    "professional",
+    "medium"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 3094,
+   "like_count": 3,
+   "desc": "เสียงผู้บรรยายชายไทยที่ชัดเจนและมีพลัง เหมาะสำหรับการเล่าเรื่องราวการแข่งขันหรือสารคดี",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "4b8f7ac4afa945cf91448c491848eb08",
+   "title": "GOJO ไทย",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "narration",
+    "entertainment",
+    "deep",
+    "low",
+    "dark",
+    "raspy",
+    "husky",
+    "measured",
+    "dramatic",
+    "authoritative",
+    "serious",
+    "expressive",
+    "character",
+    "smooth",
+    "calm",
+    "mysterious",
+    "clear",
+    "narrative"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 3009,
+   "like_count": 22,
+   "desc": "ตึง",
+   "q": {
+    "language": "th",
+    "tag": "male"
+   }
+  },
+  {
+   "id": "3c021408c799418ea3e3983da33ffa68",
+   "title": "My Mate Nate",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "entertainment",
+    "deep",
+    "medium",
+    "energetic",
+    "confident",
+    "authoritative",
+    "expressive",
+    "clear",
+    "crisp",
+    "storytelling",
+    "narrative",
+    "professional",
+    "serious"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2699,
+   "like_count": 13,
+   "desc": "เสียงชายกลางคน ทุ้มลึก น่าตื่นเต้น เหมาะสำหรับการเล่าเรื่องผจญภัยและสารคดีที่ต้องเอาชีวิตรอด",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "6621dd498dc146e793f23d746c7e8e0c",
+   "title": "Mr beast เถื่อน",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "advertisement",
+    "entertainment",
+    "deep",
+    "clear",
+    "crisp",
+    "confident",
+    "authoritative",
+    "professional",
+    "storytelling",
+    "announcer"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2679,
+   "like_count": 4,
+   "desc": "เสียงผู้ชายที่ชัดเจนและหนักแน่น เหมาะสำหรับงานประกาศและบรรยายต่างๆ",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "acdcda16f2f84d8c8b21bab70533551f",
+   "title": "泰国女",
    "tags": [
     "female",
     "middle-aged",
-    "character-voice",
-    "raspy",
-    "slow",
-    "warm",
-    "dramatic",
-    "storytelling",
-    "Grandmother"
+    "advertisement",
+    "energetic",
+    "cheerful",
+    "confident",
+    "Thai",
+    "expressive",
+    "friendly"
    ],
    "languages": [
-    "es"
+    "th"
    ],
-   "task_count": 5996,
-   "like_count": 31,
-   "desc": "A mature female voice with the raspy, gentle qualities of an elderly grandmother. It is slow-paced and expressive, carrying a deeply emotional and dramatic tone suitable for heartfelt storytelling.",
+   "task_count": 2596,
+   "like_count": 8,
+   "desc": "A vibrant and energetic female voice in Thai, characterized by a friendly and confident tone that is well-suited for educational promotions and advertisements.",
    "q": {
-    "title": "elderly"
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
-   "id": "8b749799aa984f389bd75da652147e20",
-   "title": "Yoda",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "raspy",
-    "slow",
-    "measured",
-    "cinematic",
-    "storytelling"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 5957,
-   "like_count": 25,
-   "desc": "An elderly male voice with a highly distinctive, raspy, and gravelly texture. It features a slow, measured delivery with a wise and cinematic quality, characteristic of a fantasy mentor.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "d87dcfefd47345e4bd690bd493c21613",
-   "title": "Marcus the worm2",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "raspy",
-    "low",
-    "dramatic",
-    "storytelling",
-    "Eccentric",
-    "Grumpy"
-   ],
-   "languages": [
-    "en"
-   ],
-   "task_count": 5120,
-   "like_count": 10,
-   "desc": "A raspy and gravelly male voice with an elderly, eccentric tone. It features a unique, character-driven quality that is both grumpy and expressive.",
-   "q": {
-    "title": "elderly"
-   }
-  },
-  {
-   "id": "57b83582de5e4fe788bc6f8ad921ffb2",
-   "title": "ドーン博士",
+   "id": "12357bdc1c3c485181d09aebbfc77dbb",
+   "title": "เครดิต",
    "tags": [
     "male",
     "middle-aged",
-    "character-voice",
     "entertainment",
-    "raspy",
-    "energetic",
-    "dramatic",
-    "anime",
-    "Japanese"
+    "character-voice",
+    "social-media",
+    "deep",
+    "low",
+    "confident",
+    "authoritative",
+    "serious",
+    "smooth",
+    "narrative"
    ],
    "languages": [
-    "ja"
+    "th"
    ],
-   "task_count": 4970,
-   "like_count": 15,
-   "desc": "An energetic and authoritative Japanese male voice with a raspy, elderly tone, characteristic of an eccentric professor. The delivery is dramatic and animated, making it well-suited for character role",
+   "task_count": 2324,
+   "like_count": 2,
+   "desc": "เสียงผู้ชายไทยวัยกลางคนที่ดูมีความมั่นใจ หนักแน่น และมีเอกลักษณ์สไตล์นักเลงใจดี",
    "q": {
-    "title": "elderly"
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "59e081df603540b9bce4cb270c202ae8",
+   "title": "Energetic Thai Narrator",
+   "tags": [
+    "male",
+    "middle-aged",
+    "conversational",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dynamic",
+    "playful",
+    "expressive",
+    "animated",
+    "storytelling",
+    "character",
+    "medium",
+    "clear",
+    "friendly"
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "task_count": 2250,
+   "like_count": 9,
+   "desc": "An energetic male voice with a dynamic and playful tone, perfect for engaging storytelling and expressive character work in Thai.",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
@@ -1263,8 +476,114 @@
    "like_count": 11,
    "desc": "เสียงผู้ชายสูงวัยที่หนักแน่นและทุ้มต่ำ มีความรู้สึกจริงจังและทรงพลัง เหมาะสำหรับการเล่าเรื่องที่น่าติดตาม.",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
+   }
+  },
+  {
+   "id": "1498208177f74a30ac3a37d99e7a9607",
+   "title": "SAB VOICE-OVER ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "conversational",
+    "narration",
+    "character-voice",
+    "social-media",
+    "educational",
+    "advertisement",
+    "entertainment",
+    "calm",
+    "professional",
+    "dynamic",
+    "enthusiastic",
+    "authoritative",
+    "dramatic",
+    "crisp",
+    "announcer",
+    "deep",
+    "playful",
+    "energetic",
+    "expressive",
+    "Theatrical"
+   ],
+   "languages": [
+    "en",
+    "lt",
+    "ms",
+    "th",
+    "da",
+    "ro",
+    "cs",
+    "ar"
+   ],
+   "task_count": 1868,
+   "like_count": 7,
+   "desc": "This voice acting is very high quality and very similar to the original voice acting from the game. Steal a Brainrot ",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "25b6fc1cc6b74bbeb2dd0ffe01c218e6",
+   "title": "Mrbeast",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "entertainment",
+    "educational",
+    "clear",
+    "professional",
+    "energetic",
+    "confident",
+    "dynamic",
+    "expressive",
+    "storytelling",
+    "announcer",
+    "host",
+    "measured"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1850,
+   "like_count": 4,
+   "desc": "เสียงผู้บรรยายชายที่ชัดเจนและกระตือรือร้น เหมาะสำหรับการนำเสนอเรื่องราวเทคโนโลยีและอนาคตอันน่าตื่นเต้น",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
+   }
+  },
+  {
+   "id": "b06a73a74fb8465d806a541ca3672a0a",
+   "title": "泰国男",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "educational",
+    "conversational",
+    "medium",
+    "clear",
+    "calm",
+    "measured",
+    "friendly",
+    "professional",
+    "relaxed",
+    "neutral-tone",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1811,
+   "like_count": 2,
+   "desc": "เสียงบรรยายชายที่ชัดเจนและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและนำเสนอข้อมูลต่าง ๆ ด้วยน้ำเสียงที่น่าเชื่อถือ.",
+   "q": {
+    "language": "th",
+    "tag": "middle-aged"
    }
   },
   {
@@ -1293,34 +612,8 @@
    "like_count": 3,
    "desc": "สวัสดีครับผมดีเจลาเต้",
    "q": {
-    "title": "old man",
-    "language": "th"
-   }
-  },
-  {
-   "id": "52b8cc563df24fe5aae6f5acd28dc140",
-   "title": "กิตติ Kitti",
-   "tags": [
-    "male",
-    "young",
-    "educational",
-    "teacher",
-    "thai",
-    "th-th",
-    "clear",
-    "friendly",
-    "bright",
-    "voice-factory"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1778,
-   "like_count": 4,
-   "desc": "A Thai man's voice, in his late twenties. Clear, friendly, bright. A dedicated tutor from Chiang Mai who makes learning feel like a breeze. Best suited to lessons, tutoring and explainer content.",
-   "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1350,8 +643,8 @@
    "like_count": 10,
    "desc": "เสียงชายสูงวัยทุ้มทรงอำนาจ เหมาะสำหรับบทบาทที่จริงจังหรือสั่งการ เสียงนี้สื่อถึงความรอบรู้และความรับผิดชอบ",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1381,8 +674,8 @@
    "like_count": 10,
    "desc": "ลุงเอ",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1414,8 +707,8 @@
    "like_count": 3,
    "desc": "เสียงชายสูงวัยที่เต็มไปด้วยพลังและอารมณ์ขัน เหมาะสำหรับงานบรรยายที่ต้องการความมีชีวิตชีวาและการแสดงออกถึงตัวละคร",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1447,8 +740,8 @@
    "like_count": 1,
    "desc": "เสียงผู้หญิงสูงอายุที่สดใสและเต็มไปด้วยอารมณ์ขัน เหมาะสำหรับเรื่องเล่าที่ต้องการความสนุกสนานและเสียงหัวเราะ",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1478,8 +771,8 @@
    "like_count": 0,
    "desc": "เสียงผู้ชายพลังงานสูง เหมาะสำหรับประกาศหรือจัดกิจกรรมต่างๆ ด้วยความกระตือรือร้นและมั่นใจ.",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1510,8 +803,38 @@
    "like_count": 1,
    "desc": "เสียงชายทุ้มลึก วัยผู้ใหญ่ ที่เปี่ยมด้วยอารมณ์และเรื่องราว เล่าเรื่องได้อย่างน่าฟังและชวนติดตาม",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
+   }
+  },
+  {
+   "id": "761206e064964268942346b3a8232a69",
+   "title": "DJ ไทยรีมิกซ์ บาย…",
+   "tags": [
+    "male",
+    "old",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "deep",
+    "energetic",
+    "confident",
+    "enthusiastic",
+    "friendly",
+    "expressive",
+    "animated",
+    "dynamic",
+    "crisp"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 980,
+   "like_count": 1,
+   "desc": "บาย",
+   "q": {
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1541,8 +864,38 @@
    "like_count": 0,
    "desc": "เสียงผู้ชายไทยอบอุ่นและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและประกาศทั่วไป",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
+   }
+  },
+  {
+   "id": "a39976b113b249e99b6e0e9a49049ed9",
+   "title": "MrBeast [THAI VER.]",
+   "tags": [
+    "male",
+    "old",
+    "narration",
+    "entertainment",
+    "advertisement",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "storytelling",
+    "confident",
+    "clear",
+    "host",
+    "animated",
+    "professional"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 720,
+   "like_count": 0,
+   "desc": "GG",
+   "q": {
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1572,101 +925,71 @@
    "like_count": 2,
    "desc": "เสียงผู้ชายดีเจที่มีพลังและขี้เล่น เหมาะสำหรับคอนเทนต์ที่ต้องการความสนุกสนานและมีชีวิตชีวา",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
-   "id": "10cb8bd13465411696c3bec79a147dd6",
-   "title": "อนุทิน",
+   "id": "874ef39e5a5643799362cc5d6c317863",
+   "title": "มิสเตอร์บีน",
    "tags": [
     "male",
     "old",
-    "social-media",
-    "advertisement",
+    "narration",
+    "educational",
     "entertainment",
-    "energetic",
-    "authoritative",
-    "dynamic",
     "clear",
-    "expressive",
+    "measured",
+    "calm",
+    "professional",
+    "smooth",
+    "warm",
+    "medium",
     "storytelling",
-    "announcer",
-    "radio",
-    "podcast"
+    "narrative"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 550,
+   "task_count": 665,
    "like_count": 0,
-   "desc": "เสียงผู้ชายสูงวัยที่มีพลังและดัง เหมาะสำหรับการสื่อสารที่ต้องการความชัดเจนและเข้าถึงผู้ฟังจำนวนมาก",
+   "desc": "เสียงชายชัดเจนและนุ่มนวล เหมาะสำหรับการเล่าเรื่องและการบรรยายที่น่าติดตาม",
    "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
-   "id": "7f82104cfbff455380d2cfc82803d08c",
-   "title": "dr.strange",
+   "id": "f662cc9d33ea4287aef4b1577297703b",
+   "title": "Kamen rider Kabuto",
    "tags": [
     "male",
-    "old",
+    "middle-aged",
     "narration",
     "character-voice",
     "entertainment",
     "deep",
     "low",
-    "warm",
-    "measured",
     "serious",
-    "confident",
     "authoritative",
-    "dramatic",
+    "measured",
+    "calm",
+    "confident",
+    "expressive",
+    "clear",
     "storytelling",
     "narrative",
-    "character"
+    "old"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 497,
-   "like_count": 1,
-   "desc": "เสียงผู้ชายสูงวัยที่ทรงพลังและเปี่ยมด้วยอารมณ์ เหมาะสำหรับการเล่าเรื่องราวที่ลึกซึ้งและบทบาทตัวละครที่จริงจัง",
+   "task_count": 634,
+   "like_count": 2,
+   "desc": "เสียงผู้ชายสูงวัยที่มีความลึกซึ้งและจริงจัง เหมาะสำหรับการเล่าเรื่องหรือบรรยายอย่างมีพลัง.",
    "q": {
-    "title": "old man",
-    "language": "th"
-   }
-  },
-  {
-   "id": "f6a8be91038740b59040587acbbf37c7",
-   "title": "เสียงชายดุดัน",
-   "tags": [
-    "male",
-    "old",
-    "character-voice",
-    "entertainment",
-    "advertisement",
-    "medium",
-    "energetic",
-    "confident",
-    "authoritative",
-    "expressive",
-    "dramatic",
-    "animated",
-    "clear",
-    "crisp",
-    "storytelling"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 435,
-   "like_count": 1,
-   "desc": "เสียงผู้ชายสูงวัยที่เต็มไปด้วยพลังและความดุดัน เหมาะสำหรับการสร้างตัวละครที่แข็งแกร่งและมีชีวิตชีวา.",
-   "q": {
-    "title": "old man",
-    "language": "th"
+    "language": "th",
+    "tag": "old"
    }
   },
   {
@@ -1695,6 +1018,8 @@
    "like_count": 1,
    "desc": "เสียงชายสูงวัยที่มีความร่าเริงและมีชีวิตชีวา เหมาะสำหรับการเล่าเรื่องและตัวละครที่สนุกสนาน",
    "q": {
+    "language": "th",
+    "tag": "male",
     "title": "ลุง"
    }
   }
