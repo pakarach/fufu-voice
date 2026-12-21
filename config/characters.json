@@ -276,14 +276,14 @@
     "uncle monkey",
     "ลุงลิง"
    ],
-   "note": "Balloon vendor (bit part, new-year-market). Mr. Geo voice, shifted up.",
+   "note": "Balloon vendor (market episode), may recur. Own Fish voice 'ดีเจ' (public, Thai-native, bright energetic older man, median F0 ~192 Hz vs Mr. Geo ~115-136). Picked by Claude 21 Dec 2026 after Dan said the old voice (Mr. Geo pitched up) sounded the same as Mr. Geo. Alternates from the same search: ef8cdcdcd1024daf900cc12e1384ba67 (ลุงเอ), 7319687429bb4592a4b2ae3df1debed8 (Deadpool TH).",
    "post": {
-    "pitch_semitones": 2.5,
-    "formant": 0.95,
-    "speed": 1.05
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
    },
    "exaggeration_bias": 0.0,
-   "fish_id": "536d3a5e000945adb7038665781a4aca"
+   "fish_id": "e7d695302ee54861af92b7539ccb1998"
   },
   {
    "id": "daddyfufu",
