@@ -1,4 +1,3 @@
-search: voices 31 tested 16
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -39,6 +38,8 @@ kiki-santa-th lines 99 generated 0 errors 0
 kiki-santa-v2-en lines 101 generated 0 errors 0
 kiki-santa-v2-th lines 101 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
+market-monkey-en lines 3 generated 3 errors 0
+market-monkey-th lines 3 generated 3 errors 0
 market-title-en lines 2 generated 0 errors 0
 market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
@@ -48,10 +49,10 @@ mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
-new-year-market-en lines 110 generated 0 errors 0
+new-year-market-en lines 110 generated 1 errors 0
 new-year-market-fix-en lines 5 generated 0 errors 0
 new-year-market-fix-th lines 6 generated 0 errors 0
-new-year-market-th lines 110 generated 0 errors 0
+new-year-market-th lines 110 generated 1 errors 0
 ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
