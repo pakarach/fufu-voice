@@ -1,14 +1,9 @@
 {
  "project": "santa-hiding-th",
  "lines": 92,
- "generated": 83,
- "cached": 5,
- "errors": [
-  "#88 Grandpa Santa: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#89 Grandpa Santa: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#90 Grandpa Santa: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#91 Grandpa Santa: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
- ],
+ "generated": 4,
+ "cached": 88,
+ "errors": [],
  "warnings": [],
  "model": "s3-pro"
 }

@@ -86,8 +86,8 @@ no,character,emotion,text,file,seconds,hash
 85,Grandpa Santa,หัวเราะ,โฮ่!,085_GrandpaSanta_laugh.mp3,1.64,3ed4f446225429b19e71
 86,Grandpa Santa,กระซิบ,เอ๊ะ เมื่อกี้ เสียงซานต้านี่นา,086_GrandpaSanta_whisper.mp3,2.96,78a86208c2bec5bed26c
 87,Grandpa Santa,หัวเราะ,โฮ่ โฮ่!,087_GrandpaSanta_laugh.mp3,1.65,0b222b3da53ceb38bd33
-88,Grandpa Santa,กระซิบ,กลับมาแล้ว กลับมาทีละนิดแล้ว,,0,d659fcfe8b3c99e2f985
-89,Grandpa Santa,ใจดี,อยากพักสักแป๊บ กินคุกกี้สักชิ้น กับเพื่อนๆ,,0,0ff655741d048c1e86c2
-90,Grandpa Santa,หัวเราะ,โฮ่ โฮ่ โฮ่!,,0,e7b2aa7be31c53712b1a
-91,Grandpa Santa,ใจดี,ของขวัญที่ดีที่สุดปีนี้ คือมีคนถามว่า เป็นยังไงบ้าง,,0,f5f9f00dcecc3b56fb37
+88,Grandpa Santa Free,กระซิบ,กลับมาแล้ว กลับมาทีละนิดแล้ว,088_GrandpaSantaFree_whisper.mp3,2.49,3175124bc5867e05f2fe
+89,Grandpa Santa Free,ใจดี,อยากพักสักแป๊บ กินคุกกี้สักชิ้น กับเพื่อนๆ,089_GrandpaSantaFree_kind.mp3,3.9,942e7b2053b2c21c2e9d
+90,Grandpa Santa Free,หัวเราะ,โฮ่ โฮ่ โฮ่!,090_GrandpaSantaFree_laugh.mp3,3.48,df33d0ef5779b978529f
+91,Grandpa Santa Free,ใจดี,ของขวัญที่ดีที่สุดปีนี้ คือมีคนถามว่า เป็นยังไงบ้าง,091_GrandpaSantaFree_kind.mp3,4.37,b2794a85e83f4d2d2268
 92,Grandpa Santa,เชียร์,เมอร์รี่คริสต์มาส!,092_GrandpaSanta_cheer.mp3,1.64,96cd3ea7bbbc4c2cd6c2
