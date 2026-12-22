@@ -1,0 +1,31 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,หัวเราะ,ฮ่าๆๆๆ,001_Fufu_laugh.mp3,1.66,82b6e3cc186ef4997757
+2,Fufu,ตกใจ,ห๊ะ,002_Fufu_surprised.mp3,0.51,e5916bb25e576e8caa45
+3,Fufu,สงสัย,หืม,003_Fufu_curious.mp3,0.61,6b16be978993f7b414f3
+4,Fufu,เศร้า,เฮ้อ,004_Fufu_sad.mp3,0.79,fa2ee564b6dd62c0b08a
+5,Fufu,ตื่นเต้น,ว้าว,005_Fufu_excited.mp3,0.85,53a0e21be6661b5ba9e3
+6,Kiki,หัวเราะ,ฮ่าๆๆๆ,006_Kiki_laugh.mp3,1.76,7d5b2ffd94b9ea8df3bf
+7,Kiki,ตกใจ,ห๊ะ,007_Kiki_surprised.mp3,0.51,e2203f12e638b31eb43b
+8,Kiki,สงสัย,หืม,008_Kiki_curious.mp3,0.6,02917df5729532fe157c
+9,Kiki,เศร้า,เฮ้อ,009_Kiki_sad.mp3,0.83,bf7ecf53c7e4a7878991
+10,Kiki,ตื่นเต้น,ว้าว,010_Kiki_excited.mp3,0.76,ba32caa06287e31d517f
+11,Toby,หัวเราะ,ฮ่าๆๆๆ,011_Toby_laugh.mp3,1.65,c05d11c8add5b3041634
+12,Toby,ตกใจ,ห๊ะ,012_Toby_surprised.mp3,0.48,a2fc2f1d1d3da2217f99
+13,Toby,สงสัย,หืม,013_Toby_curious.mp3,0.57,e4918113ed6581b68ef7
+14,Toby,เศร้า,เฮ้อ,014_Toby_sad.mp3,0.64,17ae4339eb663c429257
+15,Toby,ตื่นเต้น,ว้าว,015_Toby_excited.mp3,0.77,4604457213743c1ade61
+16,Ollie,หัวเราะ,ฮ่าๆๆๆ,016_Ollie_laugh.mp3,2.06,9c1d9331d28514738d6b
+17,Ollie,ตกใจ,ห๊ะ,017_Ollie_surprised.mp3,0.49,8538eea27aed3d9f1297
+18,Ollie,สงสัย,หืม,018_Ollie_curious.mp3,0.46,c58f86eb0027167bf880
+19,Ollie,เศร้า,เฮ้อ,019_Ollie_sad.mp3,0.79,8e993eb0e93dcdee42d5
+20,Ollie,ตื่นเต้น,ว้าว,020_Ollie_excited.mp3,0.96,875850d135323f85ba02
+21,Bao Bao,หัวเราะ,ฮ่าๆๆๆ,021_BaoBao_laugh.mp3,2.13,7ded3eea1c6d15771435
+22,Bao Bao,ตกใจ,ห๊ะ,022_BaoBao_surprised.mp3,0.54,b1ef4832c00d5fbf3e76
+23,Bao Bao,สงสัย,หืม,023_BaoBao_curious.mp3,0.51,fed636ccd2d9f36fb4b1
+24,Bao Bao,เศร้า,เฮ้อ,024_BaoBao_sad.mp3,0.78,c11331c736e24c378676
+25,Bao Bao,ตื่นเต้น,ว้าว,025_BaoBao_excited.mp3,1.13,6c9a3d1646f78226a7bd
+26,Mimi,หัวเราะ,ฮ่าๆๆๆ,026_Mimi_laugh.mp3,1.71,00395d78b9e4e8d38ac9
+27,Mimi,ตกใจ,ห๊ะ,027_Mimi_surprised.mp3,0.48,88acdaf036748bae4fad
+28,Mimi,สงสัย,หืม,028_Mimi_curious.mp3,0.47,804552c00f0120a5b942
+29,Mimi,เศร้า,เฮ้อ,029_Mimi_sad.mp3,0.64,40fe5e4c9bf8233d546c
+30,Mimi,ตื่นเต้น,ว้าว,030_Mimi_excited.mp3,0.83,a6b5f9f345e67d40b147

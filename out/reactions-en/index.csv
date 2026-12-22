@@ -1,0 +1,31 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,laugh,Ha ha ha ha!,001_Fufu_laugh.mp3,1.63,08bed47d7fbcbc685761
+2,Fufu,surprised,Huh?,002_Fufu_surprised.mp3,0.5,d3d6eec2458cd99955af
+3,Fufu,curious,Hmm?,003_Fufu_curious.mp3,0.45,7a6a8200a7336893bc61
+4,Fufu,sad,Aww.,004_Fufu_sad.mp3,0.82,408c974f34b919de8a22
+5,Fufu,excited,Wow!,005_Fufu_excited.mp3,0.97,ba7099508b6cdb9d28ec
+6,Kiki,laugh,Ha ha ha ha!,006_Kiki_laugh.mp3,1.47,9f71da2da41a6edbb612
+7,Kiki,surprised,Huh?,007_Kiki_surprised.mp3,0.55,5c74ca6673803e835781
+8,Kiki,curious,Hmm?,008_Kiki_curious.mp3,0.43,4b60f20fc52efeb3997d
+9,Kiki,sad,Aww.,009_Kiki_sad.mp3,0.86,677d47a0f2104b34920c
+10,Kiki,excited,Wow!,010_Kiki_excited.mp3,1.04,feb46c057419b792a775
+11,Toby1x,laugh,Ha ha ha ha!,011_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
+12,Toby1x,surprised,Huh?,012_Toby1x_surprised.mp3,0.46,28c98431a185a2fc6528
+13,Toby1x,curious,Hmm?,013_Toby1x_curious.mp3,0.4,b893d2c3710325a84f9c
+14,Toby1x,sad,Aww.,014_Toby1x_sad.mp3,0.7,697efe57bd95dae40a5e
+15,Toby1x,excited,Wow!,015_Toby1x_excited.mp3,0.92,20853b6d6507b328ac17
+16,Ollie,laugh,Ha ha ha ha!,016_Ollie_laugh.mp3,2.02,d3b127da0e7cc01fd100
+17,Ollie,surprised,Huh?,017_Ollie_surprised.mp3,0.55,933243ce438cac597ba4
+18,Ollie,curious,Hmm?,018_Ollie_curious.mp3,0.58,4db60b33287380efcc6e
+19,Ollie,sad,Aww.,019_Ollie_sad.mp3,0.83,df195936dda62552c114
+20,Ollie,excited,Wow!,020_Ollie_excited.mp3,1.06,49c69e7e2ef83d60a74f
+21,Bao Bao,laugh,Ha ha ha ha!,021_BaoBao_laugh.mp3,1.98,e14c5225f3e604857663
+22,Bao Bao,surprised,Huh?,022_BaoBao_surprised.mp3,0.57,c4c7b1374fd84290efd3
+23,Bao Bao,curious,Hmm?,023_BaoBao_curious.mp3,0.47,25dc2ee9f7a32cb3403d
+24,Bao Bao,sad,Aww.,024_BaoBao_sad.mp3,0.91,0d7dafde8426fd5c7a20
+25,Bao Bao,excited,Wow!,025_BaoBao_excited.mp3,1.06,7fd76d54db27f48a22ca
+26,Mimi,laugh,Ha ha ha ha!,026_Mimi_laugh.mp3,1.5,38273be132b05c81df1e
+27,Mimi,surprised,Huh?,027_Mimi_surprised.mp3,0.5,a891ef4ba05b3e1aca9f
+28,Mimi,curious,Hmm?,028_Mimi_curious.mp3,0.41,3481a606043ff1d34323
+29,Mimi,sad,Aww.,029_Mimi_sad.mp3,0.78,d0bad735b9f00fdbee4f
+30,Mimi,excited,Wow!,030_Mimi_excited.mp3,0.9,160c6b7af27205a3f321

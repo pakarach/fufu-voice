@@ -59,6 +59,8 @@ ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
+reactions-en lines 30 generated 24 errors 0
+reactions-th lines 30 generated 30 errors 0
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
@@ -84,7 +86,7 @@ warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
-whispering-en lines 108 generated 5 errors 0
+whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 whose-turn-sled-en lines 115 generated 0 errors 0
 whose-turn-sled-th lines 115 generated 0 errors 0
