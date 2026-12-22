@@ -17,7 +17,7 @@ Fufu
 <excited> Everyone, get in the rocket!
 <cheer> Three, two, one, go!
 <happy> Let's fly home. Mr. Geo is waiting.
-<curious> Hm? Another whisper?
+<curious> Hm? Whispering again?
 <happy> This time, I'll just ask. What's the secret?
 <laugh> Let's go!
 <excited> Today I learned about getting things wrong, and asking a friend before I guess!
@@ -26,13 +26,13 @@ Fufu
 <neutral> Whisper.
 <curious> It has a pointy top, it goes whoosh, and it takes us to the stars. It is a...?
 <neutral> Rocket.
-<curious> We guess, we never ask, and we get it all wrong. That means we...?
+<curious> We guessed, we never asked, and we got it all wrong. That's when we...?
 <neutral> Misunderstand.
 
 Ollie
 <happy> I brought a star for my friends today!
 <excited> They are going to love it!
-<curious> Hm? Why is everyone in a whisper?
+<curious> Hm? Why is everyone whispering?
 <happy> Good morning, everyone!
 <curious> What were you talking about?
 <happy> Can I play too?
@@ -41,14 +41,14 @@ Ollie
 <sad> They don't want to play with me anymore.
 <sad> Then I'll just keep this star.
 <happy> Good morning, everyone!
-<sad> They whisper, and they say I can't get in.
+<sad> They were whispering, and they said I can't get in.
 <surprised> Not yet. I just guessed.
 <neutral> Misunderstand? Then I will go and ask them.
 <neutral> Everyone, I have something to ask.
 <curious> Is that a rocket behind you?
 <curious> But it has a pointy red top.
 <surprised> For me?
-<happy> Oh! So that's why you had to whisper.
+<happy> Oh! So that's what you were whispering about.
 <sorry> I got it wrong. I thought you didn't want to play with me.
 <kind> That's okay. Next time, I'll ask first.
 <happy> A star. I made it for all of you.
