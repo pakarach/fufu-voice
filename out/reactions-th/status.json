@@ -1,8 +1,8 @@
 {
  "project": "reactions-th",
  "lines": 30,
- "generated": 30,
- "cached": 0,
+ "generated": 0,
+ "cached": 30,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
