@@ -1,0 +1,53 @@
+Fufu
+<excited> Kiki's Mystery Box
+<curious> Hey Ollie, look! There is a red box on the stump.
+<excited> Maybe it is Bao Bao's crunchy snack!
+<sad> Kiki is whispering with Mimi so I do not find out.
+<sad> Did I do something to make Kiki upset?
+<sad> I heard you whisper not to tell me. Do you not want to play?
+<surprised> Whoa! A golden star bell for me?
+<happy> You are welcome! I love it. Thank you too, Kiki.
+<cheer> Yay! Let's ring the bell!
+<happy> Today I learned that friends are not always upset when they have a secret, and we can always say thank you out loud!
+<happy> Let's open Fufu's sticker book!
+<curious> You put a gift inside and close the lid to make a surprise for a friend. It's a...?
+<neutral> Box.
+<curious> Speaking very softly so others do not hear a secret is called a...?
+<neutral> Whisper.
+<curious> When a friend kindly helps us, what sweet words should we say...?
+<neutral> Thank you.
+
+Ollie
+<curious> Something jingles inside. Whose could it be?
+<surprised> Whoa, Kiki! Where did you come from?
+<curious> Why did Kiki hide it in such a hurry?
+<kind> Hang on, Fufu. Should we go ask Kiki?
+<laugh> So Kiki's big secret was a happy surprise all along!
+<cheer> Yay! Let's ring the bell!
+
+Kiki
+<surprised> Stop! Do not open that box!
+<scared> This is my secret! You cannot see it yet.
+<whisper> Mimi, can I have a gold star paper, please?
+<whisper> Shh! Whisper softly, or Fufu will hear us!
+<happy> All done! Now all that is left is...
+<curious> Huh? Fufu, why do you look so sad?
+<surprised> No! I am not upset with you at all!
+<shy> Yesterday, you helped pick up my mittens.
+<shy> I felt shy saying thank you out loud, so I made a gift box instead!
+<proud> Yes! Thank you, Fufu, for helping me yesterday.
+<cheer> Yay! Let's ring the bell!
+
+Mimi
+<whisper> Of course. When will you give it to Fufu?
+<happy> That is so sweet.
+<cheer> Yay! Let's ring the bell!
+
+Bao Bao
+<excited> Wow, Fufu's star bell sounds so bright!
+<cheer> Yay! Let's ring the bell!
+
+Mr. Geo
+<kind> Saying thank you warms the heart even more than a blanket.
+<happy> Let's ring the friendship bell together.
+<cheer> Yay! Let's ring the bell!
