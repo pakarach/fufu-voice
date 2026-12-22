@@ -3,1024 +3,693 @@
   {
    "q": {
     "language": "th",
-    "tag": "old"
+    "tag": "child"
    },
    "status": 200
   },
   {
    "q": {
     "language": "th",
-    "tag": "middle-aged"
+    "title": "เด็กผู้หญิง"
    },
    "status": 200
   },
   {
    "q": {
     "language": "th",
-    "tag": "male",
-    "title": "ลุง"
+    "title": "เด็กหญิง"
    },
    "status": 200
   },
   {
    "q": {
     "language": "th",
-    "tag": "male"
+    "title": "เสียงเด็ก"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "tag": "cute"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "title": "ซานต้า"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "title": "คุณปู่"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "language": "th",
+    "title": "คุณตา"
    },
    "status": 200
   }
  ],
  "items": [
   {
-   "id": "a0fe0d1bea8b455abed879f84daae3e0",
-   "title": "เสียงเครดิตดีเจ",
+   "id": "0697df171d004b08aa589a70d1964297",
+   "title": "เสียงเด็ก KUY",
    "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "social-media",
-    "energetic",
-    "dynamic",
-    "clear",
-    "crisp",
-    "professional",
-    "expressive",
-    "announcer",
-    "host",
-    "storytelling",
-    "cheerful",
-    "confident",
-    "animated"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 110238,
-   "like_count": 41,
-   "desc": "เสียงประกาศที่เต็มไปด้วยพลังและความสนุกสนาน เหมาะสำหรับงานกิจกรรมและรายการบันเทิงต่างๆ",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "75ee6a9bb6b5470ab343b8dfaf065541",
-   "title": "ดีเจพลังเสียง",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "social-media",
-    "advertisement",
-    "energetic",
-    "confident",
-    "enthusiastic",
-    "dynamic",
-    "animated",
-    "announcer",
-    "radio",
-    "bright",
-    "clear",
-    "crisp",
-    "fast",
-    "expressive",
-    "narration",
-    "character-voice"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 57561,
-   "like_count": 18,
-   "desc": "เสียงดีเจชายพลังงานสูง เหมาะสำหรับรายการวิทยุและสื่อบันเทิงที่ต้องการความกระตือรือร้นและสดใส.",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "50e6be145a954673898d80727c310325",
-   "title": "Mrbeast เถื่อน",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "advertisement",
-    "narration",
-    "energetic",
-    "dynamic",
-    "confident",
-    "authoritative",
-    "fast",
-    "clear",
-    "crisp",
-    "professional",
-    "expressive",
-    "storytelling",
-    "announcer"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 40638,
-   "like_count": 75,
-   "desc": "วันนี้ผมจะ",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "e7d695302ee54861af92b7539ccb1998",
-   "title": "ดีเจ",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "narration",
-    "social-media",
-    "medium",
-    "bright",
-    "energetic",
-    "cheerful",
-    "enthusiastic",
-    "friendly",
-    "expressive",
-    "clear",
-    "crisp",
-    "storytelling",
-    "host",
-    "old",
-    "conversational",
-    "warm",
-    "calm",
-    "confident",
-    "animated",
-    "narrative",
-    "announcer"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 6289,
-   "like_count": 17,
-   "desc": "เสียงผู้ชายสูงอายุที่เปี่ยมด้วยพลังและความสดใส เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและเป็นกันเอง",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "8785f7f945354aed8760086cbce8f7f9",
-   "title": "เสียงบรรยายชายไทย",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "educational",
-    "entertainment",
-    "medium",
-    "warm",
-    "smooth",
-    "clear",
-    "calm",
-    "professional",
-    "confident",
-    "authoritative",
-    "measured",
-    "storytelling",
-    "narrative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 4291,
-   "like_count": 3,
-   "desc": "เสียงผู้ชายอบอุ่น ชัดเจน เหมาะสำหรับการบรรยายและนำเสนอข้อมูลอย่างมืออาชีพ.",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "bc7be6398f00418aacbab97d95b5e92d",
-   "title": "Mr.beastเถื่อน",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "advertisement",
-    "social-media",
-    "energetic",
-    "professional",
-    "confident",
-    "clear",
-    "crisp",
-    "expressive",
-    "animated",
-    "announcer",
-    "host",
-    "storytelling",
-    "dynamic",
-    "bright"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 3479,
-   "like_count": 6,
-   "desc": "เสียงผู้ชายที่มีพลังงานและความชัดเจน เหมาะสำหรับการบรรยายที่น่าตื่นเต้นและมีชีวิตชีวา ทั้งยังเหมาะกับสื่อบันเทิงและโฆษณา",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "504fccd0293e4fc3bb9667984ca481c5",
-   "title": "มิสเตอร์บีด",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "entertainment",
-    "educational",
-    "clear",
-    "energetic",
-    "confident",
-    "authoritative",
-    "dynamic",
-    "expressive",
-    "storytelling",
-    "announcer",
-    "professional",
-    "medium"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 3094,
-   "like_count": 3,
-   "desc": "เสียงผู้บรรยายชายไทยที่ชัดเจนและมีพลัง เหมาะสำหรับการเล่าเรื่องราวการแข่งขันหรือสารคดี",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "4b8f7ac4afa945cf91448c491848eb08",
-   "title": "GOJO ไทย",
-   "tags": [
-    "male",
+    "neutral",
     "young",
     "character-voice",
-    "narration",
     "entertainment",
-    "deep",
-    "low",
-    "dark",
-    "raspy",
-    "husky",
-    "measured",
-    "dramatic",
-    "authoritative",
-    "serious",
-    "expressive",
-    "character",
-    "smooth",
-    "calm",
-    "mysterious",
-    "clear",
-    "narrative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 3009,
-   "like_count": 22,
-   "desc": "ตึง",
-   "q": {
-    "language": "th",
-    "tag": "male"
-   }
-  },
-  {
-   "id": "3c021408c799418ea3e3983da33ffa68",
-   "title": "My Mate Nate",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "entertainment",
-    "deep",
-    "medium",
+    "educational",
+    "high",
+    "bright",
     "energetic",
-    "confident",
-    "authoritative",
-    "expressive",
-    "clear",
-    "crisp",
-    "storytelling",
-    "narrative",
-    "professional",
-    "serious"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 2699,
-   "like_count": 13,
-   "desc": "เสียงชายกลางคน ทุ้มลึก น่าตื่นเต้น เหมาะสำหรับการเล่าเรื่องผจญภัยและสารคดีที่ต้องเอาชีวิตรอด",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "6621dd498dc146e793f23d746c7e8e0c",
-   "title": "Mr beast เถื่อน",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "advertisement",
-    "entertainment",
-    "deep",
-    "clear",
-    "crisp",
-    "confident",
-    "authoritative",
-    "professional",
-    "storytelling",
-    "announcer"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 2679,
-   "like_count": 4,
-   "desc": "เสียงผู้ชายที่ชัดเจนและหนักแน่น เหมาะสำหรับงานประกาศและบรรยายต่างๆ",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "acdcda16f2f84d8c8b21bab70533551f",
-   "title": "泰国女",
-   "tags": [
-    "female",
-    "middle-aged",
-    "advertisement",
-    "energetic",
-    "cheerful",
-    "confident",
-    "Thai",
-    "expressive",
-    "friendly"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 2596,
-   "like_count": 8,
-   "desc": "A vibrant and energetic female voice in Thai, characterized by a friendly and confident tone that is well-suited for educational promotions and advertisements.",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "12357bdc1c3c485181d09aebbfc77dbb",
-   "title": "เครดิต",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "character-voice",
-    "social-media",
-    "deep",
-    "low",
-    "confident",
-    "authoritative",
-    "serious",
-    "smooth",
-    "narrative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 2324,
-   "like_count": 2,
-   "desc": "เสียงผู้ชายไทยวัยกลางคนที่ดูมีความมั่นใจ หนักแน่น และมีเอกลักษณ์สไตล์นักเลงใจดี",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "59e081df603540b9bce4cb270c202ae8",
-   "title": "Energetic Thai Narrator",
-   "tags": [
-    "male",
-    "middle-aged",
-    "conversational",
-    "character-voice",
-    "entertainment",
-    "energetic",
-    "dynamic",
     "playful",
-    "expressive",
+    "clear",
     "animated",
-    "storytelling",
     "character",
-    "medium",
-    "clear",
-    "friendly"
-   ],
-   "languages": [
-    "th",
-    "en"
-   ],
-   "task_count": 2250,
-   "like_count": 9,
-   "desc": "An energetic male voice with a dynamic and playful tone, perfect for engaging storytelling and expressive character work in Thai.",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "e6f21863c80f40e8a7252405995db7cb",
-   "title": "iron man",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "low",
-    "raspy",
-    "measured",
-    "dramatic",
-    "serious",
-    "authoritative",
-    "expressive",
-    "storytelling",
-    "narrative"
+    "storytelling"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 2002,
-   "like_count": 11,
-   "desc": "เสียงผู้ชายสูงวัยที่หนักแน่นและทุ้มต่ำ มีความรู้สึกจริงจังและทรงพลัง เหมาะสำหรับการเล่าเรื่องที่น่าติดตาม.",
+   "task_count": 94,
+   "like_count": 0,
+   "desc": "เสียงเด็กที่ฟังดูมีชีวิตชีวาและขี้เล่น เหมาะสำหรับการเล่าเรื่องหรือสร้างตัวละคร",
    "q": {
     "language": "th",
-    "tag": "old"
+    "title": "เสียงเด็ก"
    }
   },
   {
-   "id": "1498208177f74a30ac3a37d99e7a9607",
-   "title": "SAB VOICE-OVER ",
+   "id": "c89530f8af9c430a8d152f2906ada418",
+   "title": "เสียงเด็กใส",
+   "tags": [
+    "neutral",
+    "young",
+    "educational",
+    "entertainment",
+    "character-voice",
+    "high",
+    "soft",
+    "bright",
+    "clear",
+    "friendly",
+    "cheerful",
+    "playful",
+    "animated",
+    "expressive",
+    "storytelling",
+    "character",
+    "female",
+    "male",
+    "middle-aged",
+    "old",
+    "advertisement",
+    "conversational",
+    "narration",
+    "social-media"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 45,
+   "like_count": 0,
+   "desc": "เสียงใสและร่าเริง เหมาะสำหรับเนื้อหาที่ต้องการความสดใสและความน่ารัก",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "cf4a4ea5421145ae97487dc16c836a27",
+   "title": "เสียงเก",
    "tags": [
     "male",
     "middle-aged",
     "conversational",
-    "narration",
-    "character-voice",
-    "social-media",
     "educational",
-    "advertisement",
     "entertainment",
-    "calm",
-    "professional",
-    "dynamic",
-    "enthusiastic",
-    "authoritative",
-    "dramatic",
-    "crisp",
-    "announcer",
-    "deep",
-    "playful",
-    "energetic",
-    "expressive",
-    "Theatrical"
-   ],
-   "languages": [
-    "en",
-    "lt",
-    "ms",
-    "th",
-    "da",
-    "ro",
-    "cs",
-    "ar"
-   ],
-   "task_count": 1868,
-   "like_count": 7,
-   "desc": "This voice acting is very high quality and very similar to the original voice acting from the game. Steal a Brainrot ",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "25b6fc1cc6b74bbeb2dd0ffe01c218e6",
-   "title": "Mrbeast",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "entertainment",
-    "educational",
     "clear",
-    "professional",
-    "energetic",
+    "crisp",
     "confident",
-    "dynamic",
-    "expressive",
+    "authoritative",
+    "energetic",
     "storytelling",
-    "announcer",
-    "host",
+    "professional",
+    "warm",
+    "expressive",
     "measured"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 1850,
-   "like_count": 4,
-   "desc": "เสียงผู้บรรยายชายที่ชัดเจนและกระตือรือร้น เหมาะสำหรับการนำเสนอเรื่องราวเทคโนโลยีและอนาคตอันน่าตื่นเต้น",
+   "task_count": 35,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายไทยที่ชัดเจนและหนักแน่น เหมาะสำหรับเนื้อหาที่ต้องการความน่าเชื่อถือและการนำเสนอที่ตรงไปตรงมา",
    "q": {
     "language": "th",
-    "tag": "middle-aged"
+    "title": "เสียงเด็ก"
    }
   },
   {
-   "id": "b06a73a74fb8465d806a541ca3672a0a",
-   "title": "泰国男",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "educational",
-    "conversational",
-    "medium",
-    "clear",
-    "calm",
-    "measured",
-    "friendly",
-    "professional",
-    "relaxed",
-    "neutral-tone",
-    "storytelling"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1811,
-   "like_count": 2,
-   "desc": "เสียงบรรยายชายที่ชัดเจนและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและนำเสนอข้อมูลต่าง ๆ ด้วยน้ำเสียงที่น่าเชื่อถือ.",
-   "q": {
-    "language": "th",
-    "tag": "middle-aged"
-   }
-  },
-  {
-   "id": "a5f77c0412f84ff790211e810005d563",
-   "title": "ดีเจเครดี",
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "advertisement",
-    "social-media",
-    "energetic",
-    "confident",
-    "announcer",
-    "dynamic",
-    "host",
-    "clear",
-    "crisp",
-    "expressive"
-   ],
-   "languages": [
-    "ko",
-    "th"
-   ],
-   "task_count": 1783,
-   "like_count": 3,
-   "desc": "สวัสดีครับผมดีเจลาเต้",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "10a49be0cf1a4da3a772a23accad18ff",
-   "title": "โทนี่",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "character-voice",
-    "educational",
-    "deep",
-    "low",
-    "serious",
-    "authoritative",
-    "confident",
-    "measured",
-    "expressive",
-    "clear",
-    "professional",
-    "storytelling"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1549,
-   "like_count": 10,
-   "desc": "เสียงชายสูงวัยทุ้มทรงอำนาจ เหมาะสำหรับบทบาทที่จริงจังหรือสั่งการ เสียงนี้สื่อถึงความรอบรู้และความรับผิดชอบ",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "ef8cdcdcd1024daf900cc12e1384ba67",
-   "title": "ลุงเอ",
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "character-voice",
-    "social-media",
-    "energetic",
-    "dynamic",
-    "expressive",
-    "animated",
-    "playful",
-    "clear",
-    "storytelling",
-    "character",
-    "friendly",
-    "confident"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1279,
-   "like_count": 10,
-   "desc": "ลุงเอ",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "7319687429bb4592a4b2ae3df1debed8",
-   "title": "Deadpool",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "low",
-    "husky",
-    "energetic",
-    "dynamic",
-    "expressive",
-    "animated",
-    "storytelling",
-    "narrative",
-    "cheerful",
-    "playful",
-    "authoritative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1126,
-   "like_count": 3,
-   "desc": "เสียงชายสูงวัยที่เต็มไปด้วยพลังและอารมณ์ขัน เหมาะสำหรับงานบรรยายที่ต้องการความมีชีวิตชีวาและการแสดงออกถึงตัวละคร",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "a4a7dfe582264045bcc07615a0765739",
-   "title": "โดเรม่อน",
+   "id": "392bf7c3c1574d8bb46f5295d26ff62c",
+   "title": "เสียงเด็กเข",
    "tags": [
     "male",
     "young",
-    "entertainment",
-    "social-media",
     "conversational",
-    "energetic",
-    "cheerful",
-    "expressive",
-    "animated",
-    "storytelling",
-    "friendly",
-    "dynamic",
-    "warm",
-    "playful",
-    "clear",
-    "female",
-    "old"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1076,
-   "like_count": 1,
-   "desc": "เสียงผู้หญิงสูงอายุที่สดใสและเต็มไปด้วยอารมณ์ขัน เหมาะสำหรับเรื่องเล่าที่ต้องการความสนุกสนานและเสียงหัวเราะ",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "3cdac5d3c5464b69a673cfc548c6ddc7",
-   "title": "ดีเจพลัง",
-   "tags": [
-    "male",
-    "old",
-    "advertisement",
-    "entertainment",
+    "educational",
     "social-media",
-    "energetic",
-    "confident",
-    "enthusiastic",
-    "fast",
-    "dynamic",
-    "expressive",
+    "medium",
     "clear",
-    "bright",
-    "announcer",
-    "radio"
+    "friendly",
+    "energetic",
+    "expressive",
+    "neutral-tone",
+    "smooth",
+    "relaxed",
+    "animated"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 1036,
+   "task_count": 26,
    "like_count": 0,
-   "desc": "เสียงผู้ชายพลังงานสูง เหมาะสำหรับประกาศหรือจัดกิจกรรมต่างๆ ด้วยความกระตือรือร้นและมั่นใจ.",
+   "desc": "เสียงเด็กหนุ่มชาวไทยที่ชัดเจนและสดใส เหมาะสำหรับการสื่อสารทั่วไปและเนื้อหาเพื่อการศึกษา",
    "q": {
     "language": "th",
-    "tag": "old"
+    "title": "เสียงเด็ก"
    }
   },
   {
-   "id": "d42dbce634784e6bb5e92d7c92e20e9b",
-   "title": "Tony Stark",
+   "id": "6c4e1e2dfbcb4bef8ea6682b70d274af",
+   "title": "เสียงเด็กซน",
    "tags": [
-    "male",
-    "old",
-    "narration",
-    "entertainment",
+    "neutral",
+    "young",
     "character-voice",
-    "deep",
-    "low",
-    "dark",
-    "husky",
-    "measured",
-    "dramatic",
-    "expressive",
-    "storytelling",
-    "serious",
-    "calm",
-    "authoritative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 1032,
-   "like_count": 1,
-   "desc": "เสียงชายทุ้มลึก วัยผู้ใหญ่ ที่เปี่ยมด้วยอารมณ์และเรื่องราว เล่าเรื่องได้อย่างน่าฟังและชวนติดตาม",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "761206e064964268942346b3a8232a69",
-   "title": "DJ ไทยรีมิกซ์ บาย…",
-   "tags": [
-    "male",
-    "old",
     "entertainment",
     "social-media",
-    "character-voice",
-    "deep",
+    "high",
+    "bright",
+    "smooth",
     "energetic",
-    "confident",
-    "enthusiastic",
-    "friendly",
-    "expressive",
+    "playful",
+    "cheerful",
     "animated",
-    "dynamic",
+    "storytelling",
+    "clear",
+    "expressive",
+    "conversational",
+    "educational",
+    "soft",
+    "calm",
+    "relaxed",
+    "friendly",
+    "gentle",
     "crisp"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 980,
-   "like_count": 1,
-   "desc": "บาย",
+   "task_count": 20,
+   "like_count": 0,
+   "desc": "เสียงสดใสของเด็กที่มีน้ำเสียงขี้เล่นและเป็นธรรมชาติ เหมาะสำหรับการเล่าเรื่องเบาๆ และบทบาทตัวละคร.",
    "q": {
     "language": "th",
-    "tag": "old"
+    "title": "เสียงเด็ก"
    }
   },
   {
-   "id": "ab0bd6a162f44608a233aa19afb73fb2",
-   "title": "เสียงชายไทยอบอุ่น",
+   "id": "256a8614afb2496db50b7fc7f4c568e7",
+   "title": "เสียงเก",
    "tags": [
-    "male",
-    "old",
-    "conversational",
-    "narration",
+    "neutral",
+    "young",
     "educational",
-    "medium",
-    "warm",
+    "entertainment",
+    "character-voice",
+    "soft",
+    "bright",
+    "calm",
     "friendly",
-    "calm",
-    "relaxed",
-    "clear",
-    "expressive",
-    "storytelling",
-    "professional",
-    "confident"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 723,
-   "like_count": 0,
-   "desc": "เสียงผู้ชายไทยอบอุ่นและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและประกาศทั่วไป",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "a39976b113b249e99b6e0e9a49049ed9",
-   "title": "MrBeast [THAI VER.]",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "entertainment",
-    "advertisement",
-    "energetic",
-    "dynamic",
-    "expressive",
-    "storytelling",
-    "confident",
-    "clear",
-    "host",
-    "animated",
-    "professional"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 720,
-   "like_count": 0,
-   "desc": "GG",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "e96fb65fbb4a40a4bcf978a3e59e8406",
-   "title": "ดีเจ",
-   "tags": [
-    "male",
-    "middle-aged",
-    "entertainment",
-    "social-media",
-    "advertisement",
-    "energetic",
-    "playful",
-    "confident",
-    "clear",
-    "expressive",
-    "dynamic",
-    "host",
-    "announcer",
-    "storytelling",
-    "old"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 696,
-   "like_count": 2,
-   "desc": "เสียงผู้ชายดีเจที่มีพลังและขี้เล่น เหมาะสำหรับคอนเทนต์ที่ต้องการความสนุกสนานและมีชีวิตชีวา",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "874ef39e5a5643799362cc5d6c317863",
-   "title": "มิสเตอร์บีน",
-   "tags": [
-    "male",
-    "old",
-    "narration",
-    "educational",
-    "entertainment",
-    "clear",
-    "measured",
-    "calm",
-    "professional",
-    "smooth",
-    "warm",
-    "medium",
-    "storytelling",
-    "narrative"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 665,
-   "like_count": 0,
-   "desc": "เสียงชายชัดเจนและนุ่มนวล เหมาะสำหรับการเล่าเรื่องและการบรรยายที่น่าติดตาม",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "f662cc9d33ea4287aef4b1577297703b",
-   "title": "Kamen rider Kabuto",
-   "tags": [
-    "male",
-    "middle-aged",
-    "narration",
-    "character-voice",
-    "entertainment",
-    "deep",
-    "low",
-    "serious",
-    "authoritative",
-    "measured",
-    "calm",
-    "confident",
-    "expressive",
-    "clear",
-    "storytelling",
-    "narrative",
-    "old"
-   ],
-   "languages": [
-    "th"
-   ],
-   "task_count": 634,
-   "like_count": 2,
-   "desc": "เสียงผู้ชายสูงวัยที่มีความลึกซึ้งและจริงจัง เหมาะสำหรับการเล่าเรื่องหรือบรรยายอย่างมีพลัง.",
-   "q": {
-    "language": "th",
-    "tag": "old"
-   }
-  },
-  {
-   "id": "dfab5f2b24914aa29d7535c5d796017d",
-   "title": "ลุง เอ",
-   "tags": [
-    "male",
-    "old",
-    "entertainment",
-    "character-voice",
-    "low",
-    "energetic",
-    "expressive",
-    "animated",
-    "playful",
     "cheerful",
-    "dynamic",
+    "playful",
+    "animated",
+    "storytelling",
     "clear",
+    "expressive"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 18,
+   "like_count": 0,
+   "desc": "เสียงวัยเยาว์ที่สดใสและร่าเริง เหมาะสำหรับเรื่องเล่าและสื่อการเรียนรู้",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "71e2d60d17604de6bfd8214a0063411a",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "animated",
+    "playful",
+    "bright",
+    "clear",
+    "crisp",
+    "friendly",
     "storytelling",
     "character"
    ],
    "languages": [
     "th"
    ],
-   "task_count": 237,
-   "like_count": 1,
-   "desc": "เสียงชายสูงวัยที่มีความร่าเริงและมีชีวิตชีวา เหมาะสำหรับการเล่าเรื่องและตัวละครที่สนุกสนาน",
+   "task_count": 14,
+   "like_count": 0,
+   "desc": "เสียงพูดที่ร่าเริงและมีชีวิตชีวา เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและเป็นกันเอง",
    "q": {
     "language": "th",
-    "tag": "male",
-    "title": "ลุง"
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "71ff5a8b9cfe4c7bbe1c8164e9f3eef6",
+   "title": "เสียงใสเด็ก",
+   "tags": [
+    "female",
+    "young",
+    "educational",
+    "social-media",
+    "character-voice",
+    "high",
+    "soft",
+    "clear",
+    "calm",
+    "gentle",
+    "friendly",
+    "playful",
+    "expressive",
+    "neutral"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงเด็กวัยใสที่ฟังดูเป็นธรรมชาติและชัดเจน เหมาะสำหรับเนื้อหาทั่วไป.",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "b54e252f6578483ba4e343c49bb4bb56",
+   "title": "เสียงเก",
+   "tags": [
+    "male",
+    "middle-aged",
+    "social-media",
+    "energetic",
+    "dynamic",
+    "confident",
+    "friendly",
+    "clear",
+    "expressive",
+    "animated",
+    "storytelling",
+    "medium",
+    "bright",
+    "enthusiastic",
+    "host",
+    "entertainment",
+    "narration",
+    "educational",
+    "crisp",
+    "professional"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 1,
+   "desc": "เสียงผู้ชายที่เต็มไปด้วยพลังและความตื่นเต้น เหมาะสำหรับการบรรยายเกมหรือเนื้อหาที\r\n\r\n",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "9266d15559034ce0b7cf262267bf0f89",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "neutral",
+    "young",
+    "social-media",
+    "entertainment",
+    "character-voice",
+    "high",
+    "energetic",
+    "friendly",
+    "playful",
+    "fast",
+    "clear",
+    "crisp",
+    "expressive",
+    "animated",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงเด็กวัยรุ่นที่เต็มไปด้วยพลังและความมั่นใจ เหมาะสำหรับเนื้อหาที่สนุกสนานและเป็นกันเอง",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "033a04cc45294986a34a84e94af2f14e",
+   "title": "เสียงเด็กใส",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "educational",
+    "entertainment",
+    "high",
+    "clear",
+    "bright",
+    "expressive",
+    "animated",
+    "storytelling",
+    "playful",
+    "friendly",
+    "neutral-tone",
+    "warm"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 11,
+   "like_count": 0,
+   "desc": "เสียงเด็กสดใสและชัดเจน เหมาะสำหรับเล่านิทานหรือเนื้อหาสำหรับเด็ก",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "5b947314bfed4f0ab455c704df384e28",
+   "title": "เสียงเก",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "entertainment",
+    "warm",
+    "calm",
+    "relaxed",
+    "gentle",
+    "empathetic",
+    "expressive",
+    "smooth",
+    "clear",
+    "narrative",
+    "storytelling",
+    "measured"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 10,
+   "like_count": 1,
+   "desc": "เสียงผู้ชายอบอุ่น นุ่มนวล ชวนฟัง เหมาะสำหรับถ่ายทอดเรื่องราวความรักและความทรงจำอันลึกซึ้ง",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "367d478048904f76ab71b5b0b89d0854",
+   "title": "เสียงเด็กใส",
+   "tags": [
+    "neutral",
+    "young",
+    "educational",
+    "social-media",
+    "character-voice",
+    "high",
+    "bright",
+    "clear",
+    "friendly",
+    "animated",
+    "playful",
+    "expressive",
+    "storytelling",
+    "neutral-tone"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 8,
+   "like_count": 0,
+   "desc": "เสียงเด็กใสและเป็นธรรมชาติ เหมาะสำหรับเนื้อหาที่ต้องการความน่ารักและสดใส.",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "d3cb851717864e3282497055f76d19c1",
+   "title": "เสียงเด็กดุ",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "energetic",
+    "dynamic",
+    "angry",
+    "expressive",
+    "dramatic",
+    "character",
+    "clear",
+    "animated"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 6,
+   "like_count": 0,
+   "desc": "เสียงเด็กที่แสดงอารมณ์โกรธและดุดันได้อย่างชัดเจน เหมาะสำหรับการสร้างตัวละครเด็กที่มีความขัดแย้ง",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "9eb06663e2d44d2a9800df5c23a4abfa",
+   "title": "เสียงเด็กใส",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "energetic",
+    "animated",
+    "expressive",
+    "dynamic",
+    "playful",
+    "storytelling",
+    "clear",
+    "crisp",
+    "medium",
+    "friendly",
+    "high",
+    "character"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงเด็กวัยใสที่เต็มไปด้วยพลังงานและความสดใส เหมาะสำหรับเนื้อหาที่ต้องการความร่าเริงและมีชีวิตชีวา",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "2811ef38976d4337befc84c36528fe41",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "cheerful",
+    "playful",
+    "animated",
+    "expressive",
+    "clear",
+    "crisp",
+    "character"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงเด็กหญิงวัยซน มีความร่าเริงและขี้เล่น เหมาะสำหรับเนื้อหาสนุกสนานและเป็นกันเอง",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "0ac32c0f3050471286cf12f694aaddcb",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "playful",
+    "animated",
+    "clear",
+    "expressive"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงของเด็กวัยซนที่เต็มไปด้วยพลังและความสนุกสนาน เหมาะสำหรับงานที่ต้องการความสดใสและขี้เล่น",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "7543f06be1d74206a0a78ca5af6ebd4a",
+   "title": "เสียงเด็กใส",
+   "tags": [
+    "neutral",
+    "young",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "clear",
+    "bright",
+    "friendly",
+    "playful",
+    "animated",
+    "expressive",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "เสียงเด็กที่สดใสและน่ารัก เหมาะสำหรับการเล่าเรื่องและการสื่อสารที่สนุกสนาน.",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "5f11ac8e753a40a6af3466a00b6e6cf2",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "energetic",
+    "playful",
+    "animated",
+    "expressive",
+    "clear",
+    "bright",
+    "dynamic",
+    "storytelling",
+    "character",
+    "cheerful",
+    "friendly"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1,
+   "like_count": 0,
+   "desc": "น้ำเสียงของเด็กผู้หญิงที่มีชีวิตชีวา สนุกสนาน และเต็มไปด้วยพลังงาน",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
+   }
+  },
+  {
+   "id": "576d60eab9e54be9a4b7d948bfe4c408",
+   "title": "เสียงเด็กซน",
+   "tags": [
+    "neutral",
+    "young",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "high",
+    "energetic",
+    "expressive",
+    "animated",
+    "clear",
+    "playful",
+    "friendly",
+    "dynamic",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1,
+   "like_count": 0,
+   "desc": "เสียงพูดของเด็กวัยรุ่นที่สดใสและมีชีวิตชีวา เหมาะสำหรับการเล่าเรื่องสนุกๆ หรือบทสนทนาที่มีพลัง",
+   "q": {
+    "language": "th",
+    "title": "เสียงเด็ก"
    }
   }
  ]
