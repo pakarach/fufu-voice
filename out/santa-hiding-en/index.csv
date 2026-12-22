@@ -73,8 +73,8 @@ no,character,emotion,text,file,seconds,hash
 72,Rennie,kind,"I do. With a laugh, or without a laugh.",072_Rennie_kind.mp3,2.93,4543871e55a579ad7080
 73,Rennie,curious,All four of them?,073_Rennie_curious.mp3,1.07,c24be424d919adbbf980
 74,Rennie,excited,Your laugh is back!,074_Rennie_excited.mp3,1.57,4f489b49d48dbc6606ef
-75,Grandpa Santa,laugh,Ho!,075_GrandpaSanta_laugh.mp3,1.72,387c5467ffdc72bc495c
-76,Grandpa Santa,laugh,"Ho, ho!",076_GrandpaSanta_laugh.mp3,1.77,096a3fba1483b593b0d1
+75,Grandpa Santa Free,laugh,Ho!,075_GrandpaSantaFree_laugh.mp3,1.75,c2d6dc82eb29cb7ae766
+76,Grandpa Santa Free,laugh,"Ho, ho!",076_GrandpaSantaFree_laugh.mp3,1.85,d0b17a4899cb52bd916b
 77,Grandpa Santa,neutral,"Yes, yes. Everything is ready.",077_GrandpaSanta_neutral.mp3,2.24,9f76355eab7e51386bea
 78,Grandpa Santa,sad,Ho... Oh. Where did my laugh go?,078_GrandpaSanta_sad.mp3,3.14,d7d4f94e09b717ccaf54
 79,Grandpa Santa,sad,I'm so tired today.,079_GrandpaSanta_sad.mp3,1.73,d4ad75e1b446f3f67ead
@@ -82,12 +82,12 @@ no,character,emotion,text,file,seconds,hash
 81,Grandpa Santa,sad,"I woke up this morning, and my laugh was gone.",081_GrandpaSanta_sad.mp3,3.64,7037ad3067c8b3445b82
 82,Grandpa Santa,shy,Who wants a Santa who can't laugh? So I hid.,082_GrandpaSanta_shy.mp3,3.67,91d61e550245db4115d3
 83,Grandpa Santa,surprised,"Oh! Well, here is what happened.",083_GrandpaSanta_surprised.mp3,2.5,d56b473ee6957dc32ffd
-84,Grandpa Santa,whisper,Nobody can see me. I'm a tree. I'm just a tree.,084_GrandpaSanta_whisper.mp3,4.67,d307f5d9884899f49e2d
-85,Grandpa Santa,laugh,Ho!,085_GrandpaSanta_laugh.mp3,1.72,387c5467ffdc72bc495c
-86,Grandpa Santa,whisper,Huh? Was that my laugh?,086_GrandpaSanta_whisper.mp3,2.04,137d27089961ac7c1b16
-87,Grandpa Santa,laugh,"Ho, ho!",087_GrandpaSanta_laugh.mp3,1.77,096a3fba1483b593b0d1
-88,Grandpa Santa,whisper,It's coming back. Little by little.,088_GrandpaSanta_whisper.mp3,3.0,ea1dacdd449e63f9d13d
+84,Grandpa Santa Free,whisper,Nobody can see me. I'm a tree. I'm just a tree.,084_GrandpaSantaFree_whisper.mp3,3.59,7231f96cc1d3fe724d36
+85,Grandpa Santa Free,laugh,Ho!,085_GrandpaSantaFree_laugh.mp3,1.75,c2d6dc82eb29cb7ae766
+86,Grandpa Santa Free,whisper,Huh? Was that my laugh?,086_GrandpaSantaFree_whisper.mp3,2.2,2819c5edc96c3dc9a2c7
+87,Grandpa Santa Free,laugh,"Ho, ho!",087_GrandpaSantaFree_laugh.mp3,1.85,d0b17a4899cb52bd916b
+88,Grandpa Santa Free,whisper,It's coming back. Little by little.,088_GrandpaSantaFree_whisper.mp3,2.41,c45dee7c13fad5a22a5b
 89,Grandpa Santa,kind,"I'd like a little rest, and one cookie, with friends.",089_GrandpaSanta_kind.mp3,3.66,727b1f604614ae64f739
-90,Grandpa Santa,laugh,"Ho, ho, ho!",090_GrandpaSanta_laugh.mp3,2.38,41023cd89901a552e77a
+90,Grandpa Santa Free,laugh,"Ho, ho, ho!",090_GrandpaSantaFree_laugh.mp3,2.34,e58a14d64b8bfa2e6c13
 91,Grandpa Santa,kind,"The best present this year was somebody asking me, how are you?",091_GrandpaSanta_kind.mp3,4.49,135a91f29d4277cd6fec
-92,Grandpa Santa,cheer,Merry Christmas!,092_GrandpaSanta_cheer.mp3,1.92,55fa683a57b035deef68
+92,Grandpa Santa Free,happy,Merry Christmas!,092_GrandpaSantaFree_happy.mp3,1.64,e54c1729b08168e660eb

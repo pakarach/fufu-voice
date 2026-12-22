@@ -73,8 +73,8 @@ no,character,emotion,text,file,seconds,hash
 72,Rennie,ใจดี,เรนนี่ไง หัวเราะไม่ได้ เรนนี่ก็อยากเจอ,072_Rennie_kind.mp3,3.61,8fb7ac5c8acc799697c2
 73,Rennie,สงสัย,ชิมทั้งสี่ชิ้นเลยเหรอ,073_Rennie_curious.mp3,1.35,c86c763d82b9d17fc54d
 74,Rennie,ตื่นเต้น,เสียงหัวเราะกลับมาแล้ว!,074_Rennie_excited.mp3,1.64,6fe59bbddb2151888021
-75,Grandpa Santa,หัวเราะ,โฮ่!,075_GrandpaSanta_laugh.mp3,1.64,3ed4f446225429b19e71
-76,Grandpa Santa,หัวเราะ,โฮ่ โฮ่!,076_GrandpaSanta_laugh.mp3,1.65,0b222b3da53ceb38bd33
+75,Grandpa Santa Free,หัวเราะ,โฮ่!,075_GrandpaSantaFree_laugh.mp3,1.77,d8e04252ed7eb37285e7
+76,Grandpa Santa Free,หัวเราะ,โฮ่ โฮ่!,076_GrandpaSantaFree_laugh.mp3,2.59,9c056506455a0442ef60
 77,Grandpa Santa,ปกติ,พร้อมแล้วจ้ะ พร้อมแล้ว,077_GrandpaSanta_neutral.mp3,1.39,7e0d5afb2e68cb757afd
 78,Grandpa Santa,เศร้า,โฮ่… เอ๊ะ เสียงหัวเราะหายไปไหนนะ,078_GrandpaSanta_sad.mp3,3.25,8cb8deb05c3900ceae01
 79,Grandpa Santa,เศร้า,วันนี้ซานต้าเหนื่อยจังเลย,079_GrandpaSanta_sad.mp3,2.02,d854a41c6a2f99618053
@@ -82,12 +82,12 @@ no,character,emotion,text,file,seconds,hash
 81,Grandpa Santa,เศร้า,เช้านี้ซานต้าตื่นมา แล้วเสียงหัวเราะก็หายไป,081_GrandpaSanta_sad.mp3,4.1,c7da063ea396b6ccafc0
 82,Grandpa Santa,เขิน,ซานต้าที่หัวเราะไม่ได้ ใครจะอยากเจอ ก็เลยซ่อน,082_GrandpaSanta_shy.mp3,4.04,e2829cd47eb5b5036875
 83,Grandpa Santa,ตกใจ,นั่นสิ เรื่องมันเป็นแบบนี้,083_GrandpaSanta_surprised.mp3,2.36,96b7f3cf4bdff4b32971
-84,Grandpa Santa,กระซิบ,ไม่มีใครเห็นหรอก ซานต้าเป็นต้นไม้ เป็นต้นไม้,084_GrandpaSanta_whisper.mp3,4.75,f9b4639b0d2c8d84abf2
-85,Grandpa Santa,หัวเราะ,โฮ่!,085_GrandpaSanta_laugh.mp3,1.64,3ed4f446225429b19e71
-86,Grandpa Santa,กระซิบ,เอ๊ะ เมื่อกี้ เสียงซานต้านี่นา,086_GrandpaSanta_whisper.mp3,2.96,78a86208c2bec5bed26c
-87,Grandpa Santa,หัวเราะ,โฮ่ โฮ่!,087_GrandpaSanta_laugh.mp3,1.65,0b222b3da53ceb38bd33
+84,Grandpa Santa Free,กระซิบ,ไม่มีใครเห็นหรอก ซานต้าเป็นต้นไม้ เป็นต้นไม้,084_GrandpaSantaFree_whisper.mp3,4.02,3b523803f846eb3ef065
+85,Grandpa Santa Free,หัวเราะ,โฮ่!,085_GrandpaSantaFree_laugh.mp3,1.77,d8e04252ed7eb37285e7
+86,Grandpa Santa Free,กระซิบ,เอ๊ะ เมื่อกี้ เสียงซานต้านี่นา,086_GrandpaSantaFree_whisper.mp3,2.84,44c1ccbed9f68ad38a13
+87,Grandpa Santa Free,หัวเราะ,โฮ่ โฮ่!,087_GrandpaSantaFree_laugh.mp3,2.59,9c056506455a0442ef60
 88,Grandpa Santa Free,กระซิบ,กลับมาแล้ว กลับมาทีละนิดแล้ว,088_GrandpaSantaFree_whisper.mp3,2.49,3175124bc5867e05f2fe
 89,Grandpa Santa Free,ใจดี,อยากพักสักแป๊บ กินคุกกี้สักชิ้น กับเพื่อนๆ,089_GrandpaSantaFree_kind.mp3,3.9,942e7b2053b2c21c2e9d
 90,Grandpa Santa Free,หัวเราะ,โฮ่ โฮ่ โฮ่!,090_GrandpaSantaFree_laugh.mp3,3.48,df33d0ef5779b978529f
 91,Grandpa Santa Free,ใจดี,ของขวัญที่ดีที่สุดปีนี้ คือมีคนถามว่า เป็นยังไงบ้าง,091_GrandpaSantaFree_kind.mp3,4.37,b2794a85e83f4d2d2268
-92,Grandpa Santa,เชียร์,เมอร์รี่คริสต์มาส!,092_GrandpaSanta_cheer.mp3,1.64,96cd3ea7bbbc4c2cd6c2
+92,Grandpa Santa Free,ดีใจ,เมอร์รี่คริสต์มาส!,092_GrandpaSantaFree_happy.mp3,1.76,fb89fa6b85c6c459ddee
