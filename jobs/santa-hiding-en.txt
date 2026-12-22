@@ -78,9 +78,11 @@ Rennie
 <curious> All four of them?
 <excited> Your laugh is back!
 
-Grandpa Santa
+Grandpa Santa Free
 <laugh> Ho!
 <laugh> Ho, ho!
+
+Grandpa Santa
 <neutral> Yes, yes. Everything is ready.
 <sad> Ho... Oh. Where did my laugh go?
 <sad> I'm so tired today.
@@ -88,12 +90,22 @@ Grandpa Santa
 <sad> I woke up this morning, and my laugh was gone.
 <shy> Who wants a Santa who can't laugh? So I hid.
 <surprised> Oh! Well, here is what happened.
+
+Grandpa Santa Free
 <whisper> Nobody can see me. I'm a tree. I'm just a tree.
 <laugh> Ho!
 <whisper> Huh? Was that my laugh?
 <laugh> Ho, ho!
 <whisper> It's coming back. Little by little.
+
+Grandpa Santa
 <kind> I'd like a little rest, and one cookie, with friends.
+
+Grandpa Santa Free
 <laugh> Ho, ho, ho!
+
+Grandpa Santa
 <kind> The best present this year was somebody asking me, how are you?
-<cheer> Merry Christmas!
+
+Grandpa Santa Free
+<happy> Merry Christmas!
