@@ -1,8 +1,8 @@
 {
  "project": "snow-day-loop-th",
  "lines": 100,
- "generated": 80,
- "cached": 20,
+ "generated": 0,
+ "cached": 100,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

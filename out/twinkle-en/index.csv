@@ -1,0 +1,101 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,A Snowflake Named Twinkle,001_Fufu_excited.mp3,2.02,92088b132890ce7ea613
+2,Fufu,excited,It's snowing! First one to catch some wins!,002_Fufu_excited.mp3,2.99,2206d228c14eb8d626bf
+3,Fufu,laugh,"Ollie, how many have you eaten?",003_Fufu_laugh.mp3,2.59,000da0e26a6363bdb590
+4,Fufu,curious,Let me take a closer look.,004_Fufu_curious.mp3,1.4,3278325c826a79e2cff9
+5,Fufu,surprised,"A snowflake! It has six points, just like a star.",005_Fufu_surprised.mp3,3.81,8bb79786c4e83e0e2cf4
+6,Fufu,happy,Let's go find some twigs and build Twinkle a house!,006_Fufu_happy.mp3,2.76,ae6bf8e3bf01803632a6
+7,Fufu,happy,"Toby, we're back!",007_Fufu_happy.mp3,1.4,db4cf4626be96c2fe4a3
+8,Fufu,curious,"Toby, what happened?",008_Fufu_curious.mp3,1.54,021512f311513429f80b
+9,Fufu,excited,Or maybe Twinkle is playing hide-and-seek!,009_Fufu_excited.mp3,2.22,820d02814c32e6c80e00
+10,Fufu,curious,"Friends at home, can you see Twinkle?",010_Fufu_curious.mp3,2.07,2ecc29f670a22d982c2c
+11,Fufu,curious,"Twinkle, are you in my tail?",011_Fufu_curious.mp3,2.05,9890b2b4acbfd92d4db5
+12,Fufu,kind,"Toby, why are you so quiet?",012_Fufu_kind.mp3,2.09,e9bc1394e1c5a9ffcb55
+13,Fufu,excited,Goggles on! Let's look in the jar.,013_Fufu_excited.mp3,2.28,4f97da146c2991704eb3
+14,Fufu,surprised,There's a drop of water. And it's smiling!,014_Fufu_surprised.mp3,2.88,7c5ff93ff44a8fcfd600
+15,Fufu,surprised,It's changing again! Now it's steam.,015_Fufu_surprised.mp3,2.47,2df0ae0b37c96e15dd4d
+16,Fufu,happy,"Bye-bye, Twinkle!",016_Fufu_happy.mp3,1.06,0acea4198afbe1a1ab13
+17,Fufu,curious,And what if the cloud gets really cold?,017_Fufu_curious.mp3,2.4,93365741ee04bce34c60
+18,Fufu,curious,"Mimi, should we get the jar?",018_Fufu_curious.mp3,1.63,2fc406c0e7de6f565a9a
+19,Fufu,laugh,Toby!,019_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
+20,Fufu,excited,"Today I learned how a snowflake can melt, and how to tell the truth!",020_Fufu_excited.mp3,3.8,1223cbd7ef7c4dd22722
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"What falls from the sky, and has six points like a star?",022_Fufu_curious.mp3,3.37,f3d957657de1b3f03b5e
+23,Fufu,happy,Snowflake.,023_Fufu_happy.mp3,1.03,37257be6bd8203f03353
+24,Fufu,curious,"When snow gets warm, what does it do?",024_Fufu_curious.mp3,2.45,6abddd787135ad769e25
+25,Fufu,happy,Melt.,025_Fufu_happy.mp3,0.72,4278c12644b768a55604
+26,Fufu,curious,"When we make a mistake, what should we be brave and do?",026_Fufu_curious.mp3,3.06,fc2318d1b869dafb6b4a
+27,Fufu,happy,Tell the truth.,027_Fufu_happy.mp3,0.87,895b106035e673e23dac
+28,Toby1x,excited,I got one! It's right here in my paw!,028_Toby1x_excited.mp3,2.29,fbbdc7dc67dbfe44cfff
+29,Toby1x,surprised,Huh? Where did it go?,029_Toby1x_surprised.mp3,1.49,45284564c336c534b16e
+30,Toby1x,curious,Oh! Something landed on my nose.,030_Toby1x_curious.mp3,1.78,caa5d6f34bc1dd2030f8
+31,Toby1x,surprised,"Ah, ah, achoo!",031_Toby1x_surprised.mp3,1.39,043ef17d9403a54c1e0b
+32,Toby1x,curious,Really? I missed it.,032_Toby1x_curious.mp3,1.43,033cd3460141e6a5719e
+33,Toby1x,proud,You bet! I'll take really good care of it.,033_Toby1x_proud.mp3,2.38,24180bbd7f93164baa40
+34,Toby1x,happy,"Hi, Twinkle. Are you comfy?",034_Toby1x_happy.mp3,1.62,3c213e508d4dd026ec00
+35,Toby1x,surprised,"Whoa, it's windy! Twinkle, you're shaking.",035_Toby1x_surprised.mp3,2.85,de47325de12317b47c09
+36,Toby1x,sad,You must be so cold.,036_Toby1x_sad.mp3,1.82,e3e542dd92ddd2f59b4f
+37,Toby1x,excited,I know! It's nice and warm by Mr. Geo's stove.,037_Toby1x_excited.mp3,3.14,9c07d5986bbc65da527a
+38,Toby1x,kind,Right here. Isn't that cozy?,038_Toby1x_kind.mp3,1.91,8c26e812f85278831e90
+39,Toby1x,sleepy,"So cozy, I'm getting sleepy.",039_Toby1x_sleepy.mp3,2.71,32bea7f392bb46555bf2
+40,Toby1x,surprised,What? Where's Twinkle?,040_Toby1x_surprised.mp3,1.55,0c0244eb5856f35588f7
+41,Toby1x,scared,There's only water in the jar.,041_Toby1x_scared.mp3,1.61,11b8149a999b3c385601
+42,Toby1x,scared,Oh no. What do I do?,042_Toby1x_scared.mp3,1.79,7bc5705ea0f769ecf88c
+43,Toby1x,shy,"Um. I, I don't know.",043_Toby1x_shy.mp3,2.81,9aabf7a3922dc0008e35
+44,Toby1x,whisper,"If I tell her, will she be mad?",044_Toby1x_whisper.mp3,2.04,4a4886fd9c39ff2a89d1
+45,Toby1x,sorry,"I, I have to tell the truth.",045_Toby1x_sorry.mp3,2.19,0b8b56b9e2c7e8afc1ac
+46,Toby1x,sorry,I'm the one who moved the jar next to the stove.,046_Toby1x_sorry.mp3,2.63,ab321244b50e87987c5b
+47,Toby1x,sad,I was scared Twinkle was cold.,047_Toby1x_sad.mp3,2.14,943bb2b624758d882658
+48,Toby1x,sorry,"I'm sorry, Mimi.",048_Toby1x_sorry.mp3,1.26,6eb41ffc4fb74700377a
+49,Toby1x,sad,I made Twinkle disappear.,049_Toby1x_sad.mp3,1.8,b9a892a171c5f70cdb8c
+50,Toby1x,happy,Twinkle isn't gone. It just melted!,050_Toby1x_happy.mp3,2.19,7c0cf433fde855291306
+51,Toby1x,kind,I thought Twinkle was cold. But I never asked.,051_Toby1x_kind.mp3,3.51,3f8b7ace8909dc91d055
+52,Toby1x,happy,"Bye-bye, Twinkle!",052_Toby1x_happy.mp3,1.04,b711df88e5e4b3946528
+53,Toby1x,curious,"Mr. Geo, where is Twinkle now?",053_Toby1x_curious.mp3,2.31,39ada9efdad9af15f7bf
+54,Toby1x,whisper,I'm holding in my sneeze.,054_Toby1x_whisper.mp3,1.85,7f71aeb02fafee7e5738
+55,Toby1x,surprised,"Ah, ah, achoo!",055_Toby1x_surprised.mp3,1.39,043ef17d9403a54c1e0b
+56,Ollie,happy,I'm just going to open my mouth. Aaah.,056_Ollie_happy.mp3,2.89,38064b6a5f48a5ea1178
+57,Ollie,proud,Three. They taste just like water.,057_Ollie_proud.mp3,2.83,dd2558b520025a0f445a
+58,Ollie,curious,"Hey, now it's on my trunk.",058_Ollie_curious.mp3,1.99,85a7d54744574e073ade
+59,Ollie,laugh,That tickles! Toot!,059_Ollie_laugh.mp3,2.49,832ad633a24beb09d4f5
+60,Ollie,curious,Why does it have to live in a jar?,060_Ollie_curious.mp3,1.93,f1c777d798abc4f392dc
+61,Ollie,curious,Maybe Twinkle went home to Mommy Cloud.,061_Ollie_curious.mp3,2.33,907a952fc5512fbd3efd
+62,Ollie,curious,"Twinkle, are you in my trunk?",062_Ollie_curious.mp3,2.04,3e5a575c0efe81114fdc
+63,Ollie,curious,It tasted like water.,063_Ollie_curious.mp3,1.64,f2404c6cf5a03d8ff50c
+64,Ollie,surprised,Wait. Water!,064_Ollie_surprised.mp3,1.5,a1f342cd78f8a176972d
+65,Ollie,surprised,"Hey, Twinkle is getting lighter and lighter.",065_Ollie_surprised.mp3,2.99,7125c0d1b1a772c8b165
+66,Ollie,sad,Twinkle looks sad.,066_Ollie_sad.mp3,1.56,0573d62d1862e720c829
+67,Ollie,happy,"Bye-bye, Twinkle!",067_Ollie_happy.mp3,1.3,2fe13a8d697060056610
+68,Ollie,excited,Mommy Cloud! I guessed right!,068_Ollie_excited.mp3,2.41,b13b6751c1c5a8c26013
+69,Ollie,laugh,Toby!,069_Ollie_laugh.mp3,1.73,dab9f12f30626b04c8ff
+70,Mimi,whisper,Shh. Nobody move.,070_Mimi_whisper.mp3,1.85,222cf1b0f2632f540920
+71,Mimi,whisper,It's sitting on my nose.,071_Mimi_whisper.mp3,1.76,2fedc2829b430c65c2e0
+72,Mimi,surprised,It just smiled at me!,072_Mimi_surprised.mp3,1.48,ab2ba48c75b0bd43a0eb
+73,Mimi,happy,I'm going to name you. You're Twinkle.,073_Mimi_happy.mp3,2.5,e239ad3be99ec5c264e4
+74,Mimi,shy,"Twinkle, will you be my friend?",074_Mimi_shy.mp3,2.35,5b030cf83a9f3fbb37fb
+75,Mimi,happy,"You can live in this jar, Twinkle.",075_Mimi_happy.mp3,1.87,44263c319d1a862d410c
+76,Mimi,neutral,So it can stay with me forever.,076_Mimi_neutral.mp3,1.83,02767ec09ddc6bdf670f
+77,Mimi,happy,"Toby, can you watch Twinkle for a minute?",077_Mimi_happy.mp3,2.34,d908df9f5bb4a15fd613
+78,Mimi,excited,"Twinkle, I'm back!",078_Mimi_excited.mp3,1.41,7a1df97f5eac7aeda39c
+79,Mimi,surprised,Where did Twinkle go?,079_Mimi_surprised.mp3,1.26,29c810b76d27740da006
+80,Mimi,curious,"Twinkle, are you behind the tree?",080_Mimi_curious.mp3,2.13,24c1f670038a40ec8f18
+81,Mimi,sad,Nowhere. Twinkle is gone.,081_Mimi_sad.mp3,2.55,d52f9a3ecf7372d62546
+82,Mimi,sad,I didn't even get to say goodbye.,082_Mimi_sad.mp3,2.04,ed9bf70234538ff25a86
+83,Mimi,angry,But Twinkle is snow! Snow likes the cold.,083_Mimi_angry.mp3,3.24,4e1c9f237c56ff696416
+84,Mimi,sad,I need a quiet minute.,084_Mimi_sad.mp3,1.57,8611b67ff1d27da88ae9
+85,Mimi,surprised,I know that smile. It's Twinkle!,085_Mimi_surprised.mp3,2.49,d1ac82195371919c70c6
+86,Mimi,kind,"Toby, I'm not mad anymore.",086_Mimi_kind.mp3,2.13,64c7e736a9d63309da11
+87,Mimi,kind,Thank you for telling the truth.,087_Mimi_kind.mp3,1.58,a20c24afbd470623c455
+88,Mimi,scared,"Wait, Twinkle! Don't go!",088_Mimi_scared.mp3,1.88,5830a3b2ad37f81ff724
+89,Mimi,curious,"I never asked, either.",089_Mimi_curious.mp3,1.47,67038587de2a9ee598ed
+90,Mimi,kind,"Twinkle, do you want to go back up to the sky?",090_Mimi_kind.mp3,2.72,7667023e135885730501
+91,Mimi,kind,Okay. I'm letting go now.,091_Mimi_kind.mp3,1.78,f2eb321e51662612f3cb
+92,Mimi,happy,"Bye-bye, Twinkle. This time I got to say goodbye.",092_Mimi_happy.mp3,2.98,e37fd1a66697ebf2d153
+93,Mimi,surprised,It's snowing again!,093_Mimi_surprised.mp3,1.44,ee8af05156f7633396eb
+94,Mimi,whisper,"Is that you, Twinkle?",094_Mimi_whisper.mp3,1.47,e5f65a2e137fbe072913
+95,Mimi,kind,No jar this time. Come and play whenever you like.,095_Mimi_kind.mp3,3.21,67faa33cc39706648690
+96,Mimi,laugh,Toby!,096_Mimi_laugh.mp3,1.35,6c2ea477cefe13f93396
+97,Mr. Geo,kind,"What's the matter, my friends?",097_MrGeo_kind.mp3,1.44,7789be0039baceac1b73
+98,Mr. Geo,curious,"Ollie, what did the snow taste like this morning?",098_MrGeo_curious.mp3,2.87,a9e252f61281ccb802ab
+99,Mr. Geo,happy,"When snow gets warm, it will melt. Then it's water.",099_MrGeo_happy.mp3,3.6,79742ce46f1a301599de
+100,Mr. Geo,kind,"The steam floats up and up, and turns into a cloud.",100_MrGeo_kind.mp3,4.29,40cae027adc6fcebfdcd

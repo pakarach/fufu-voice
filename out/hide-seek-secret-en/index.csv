@@ -1,0 +1,108 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Hide-and-Seek Secrets,001_Fufu_excited.mp3,1.88,210b7a060c44863a6a73
+2,Fufu,whisper,Today's game of hide-and-seek has three secrets.,002_Fufu_whisper.mp3,3.59,a96f6a7d0e81cfb908bf
+3,Fufu,excited,See if you can find them all. Watch closely!,003_Fufu_excited.mp3,2.58,39f7750d18ca2a2355d9
+4,Fufu,excited,"That's your breath. When it's really cold, we can see it.",004_Fufu_excited.mp3,3.54,dfa6093105bcb1b33d17
+5,Fufu,laugh,"Wow, that one's huge!",005_Fufu_laugh.mp3,2.56,8578d336b6ac23221e00
+6,Fufu,surprised,"Toby, that's amazing!",006_Fufu_surprised.mp3,1.99,7e3a485ed0e5ff36284d
+7,Fufu,cheer,Toby the wizard! Toby the wizard!,007_Fufu_cheer.mp3,2.5,9309dc12f3a636a03aa9
+8,Fufu,curious,"Now, who's left?",008_Fufu_curious.mp3,1.44,669610ee1ae2e07da99b
+9,Fufu,scared,It's getting late. What if Ollie is cold?,009_Fufu_scared.mp3,2.84,d43b5600af118e1ec0b9
+10,Fufu,surprised,What?,010_Fufu_surprised.mp3,0.65,7c76a00ca90c6fd05cc4
+11,Fufu,kind,But none of us saw those clouds. You were the only one.,011_Fufu_kind.mp3,3.42,4096a8fcdf4064c36889
+12,Fufu,excited,"Explorer goggles, ready.",012_Fufu_excited.mp3,1.88,77c3a0c5162215e64476
+13,Fufu,curious,Hmm. Where could Ollie be hiding his cloud?,013_Fufu_curious.mp3,3.1,ce3fbb4005826150a638
+14,Fufu,curious,What?,014_Fufu_curious.mp3,0.62,b96d9842f085985aa85c
+15,Fufu,excited,We found Ollie!,015_Fufu_excited.mp3,1.3,c9dcc5b3c7e77bcdf7d1
+16,Fufu,happy,We found everybody. Let's go home.,016_Fufu_happy.mp3,2.17,92a41eb7f3e0ea9d338a
+17,Fufu,cheer,Mr. Geo!,017_Fufu_cheer.mp3,1.4,ebf8a64242cff24c7a4f
+18,Fufu,surprised,What? Since this morning?,018_Fufu_surprised.mp3,1.85,3aec20eb8e8eb9e8b44e
+19,Fufu,excited,Did you spot Mr. Geo before we did?,019_Fufu_excited.mp3,2.26,d9565998e9b5a7e0076a
+20,Fufu,excited,"Today I learned about seeing our breath, and about being honest!",020_Fufu_excited.mp3,3.6,fcb45a96cee708b86551
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"On a cold day, a little white cloud comes out of our mouth. It's our...?",022_Fufu_curious.mp3,4.25,7240e0c2d4755992bf66
+23,Fufu,neutral,Breath.,023_Fufu_neutral.mp3,0.47,99de59c0a90968203116
+24,Fufu,curious,"When we make a mistake, we don't hide it. We tell the truth, and we are...?",024_Fufu_curious.mp3,4.25,813bac96b0b5583d7581
+25,Fufu,neutral,Honest.,025_Fufu_neutral.mp3,0.76,311c1ed712169409c98c
+26,Fufu,curious,"Toby looks closely, and sees little things that others miss. Toby is...?",026_Fufu_curious.mp3,4.87,3f13730a0ac236eb8292
+27,Fufu,neutral,Observant.,027_Fufu_neutral.mp3,0.89,04fe61ede1e53e01caa0
+28,Toby1x,proud,"I have magic powers. Wherever you hide, I can see you!",028_Toby1x_proud.mp3,3.63,1e79f26391bc6f9f5e33
+29,Toby1x,excited,Haaa! It's the coldest day in the whole world.,029_Toby1x_excited.mp3,2.83,f6eac8e9e0024246e3ea
+30,Toby1x,sad,"When I'm the seeker, I never find anybody.",030_Toby1x_sad.mp3,2.72,4f38ce3683f60f89f093
+31,Toby1x,happy,Okay. I'll count to five.,031_Toby1x_happy.mp3,1.37,4182be08132db1933217
+32,Toby1x,excited,"One, two, three, four, five!",032_Toby1x_excited.mp3,2.12,ab934ae8b607da5c66b0
+33,Toby1x,excited,"Ready or not, here I come!",033_Toby1x_excited.mp3,1.62,5b029824120947d7cbfd
+34,Toby1x,sad,It's so quiet. All I can see is snow.,034_Toby1x_sad.mp3,3.29,4d34dd3b4e2f1ce2385b
+35,Toby1x,curious,Huh? Where did that little cloud come from?,035_Toby1x_curious.mp3,2.36,3a50dc1c031057351216
+36,Toby1x,whisper,A cloud shaped like a heart. That has to be,036_Toby1x_whisper.mp3,3.21,2d8b8363ba204ac8bc21
+37,Toby1x,excited,Mimi! Found you!,037_Toby1x_excited.mp3,1.51,8bcacb1b63eb226d1813
+38,Toby1x,surprised,Magic powers? Me?,038_Toby1x_surprised.mp3,1.88,1d565139152e4ca086c0
+39,Toby1x,proud,"Um, yes. That's right. I have magic powers!",039_Toby1x_proud.mp3,3.09,2334844cecb780de6ddc
+40,Toby1x,whisper,"A round one, just like a bun. That has to be",040_Toby1x_whisper.mp3,3.39,60f9f7363284abcedff9
+41,Toby1x,excited,"Abracadabra! Bao Bao, right there!",041_Toby1x_excited.mp3,2.51,2881270b6b33d2747691
+42,Toby1x,excited,"Abracadabra! And Fufu, over there!",042_Toby1x_excited.mp3,2.8,f1067f0a2831ca99e017
+43,Toby1x,whisper,"Really, I just saw the clouds.",043_Toby1x_whisper.mp3,2.06,27221f6571c4deac1d23
+44,Toby1x,shy,"But if I tell them, will they still think I'm amazing?",044_Toby1x_shy.mp3,2.92,cf0e2eb431d5ab69b1d9
+45,Toby1x,proud,Easy. Abracadabra!,045_Toby1x_proud.mp3,2.22,3b3984ffb1a0ae8161b2
+46,Toby1x,surprised,Uh-oh. There isn't a single cloud.,046_Toby1x_surprised.mp3,2.53,18a9aa0c675dd54f2785
+47,Toby1x,shy,"Um, over there. Maybe.",047_Toby1x_shy.mp3,2.33,9b467fb5026961ce42d8
+48,Toby1x,scared,"Then, um, over there!",048_Toby1x_scared.mp3,1.8,cd1f974d231e16a6e9c2
+49,Toby1x,sad,I don't have any magic powers.,049_Toby1x_sad.mp3,1.97,5bd62c3cca1df38bc62b
+50,Toby1x,sorry,I only saw your breath in the cold air.,050_Toby1x_sorry.mp3,2.27,dbf0684171d56a958fad
+51,Toby1x,sorry,I'm sorry I wasn't honest.,051_Toby1x_sorry.mp3,1.73,dde814553fc78fb3ae74
+52,Toby1x,surprised,Really?,052_Toby1x_surprised.mp3,0.65,61e4b9351d6ea99b2b41
+53,Toby1x,excited,Then let's all be observant together!,053_Toby1x_excited.mp3,2.09,a404328752214427d91e
+54,Toby1x,excited,I know. We have to make him laugh!,054_Toby1x_excited.mp3,1.83,13ab7e3aae31150b4fff
+55,Toby1x,happy,What does a snowman eat for breakfast?,055_Toby1x_happy.mp3,2.06,a3ae31122b78251ac74a
+56,Toby1x,laugh,"Fried snow, with snow on top, and a side of snow!",056_Toby1x_laugh.mp3,4.26,3e4bd63aa0baee5d14bc
+57,Toby1x,excited,We found Ollie!,057_Toby1x_excited.mp3,1.22,9d1b9d773f22a187d8e5
+58,Toby1x,curious,But why didn't you have a cloud?,058_Toby1x_curious.mp3,1.58,36115b8a43bbd1b79b75
+59,Toby1x,surprised,You knew? Why didn't you tell anyone?,059_Toby1x_surprised.mp3,2.35,61ba3a19bbc908966ab7
+60,Toby1x,kind,"Thank you, Ollie.",060_Toby1x_kind.mp3,0.98,34d4eecc6845e40a9b32
+61,Toby1x,surprised,Wait! There's one more cloud.,061_Toby1x_surprised.mp3,1.86,b224aee492f5199ef952
+62,Toby1x,whisper,"Very tall, with two colored pencils. That has to be",062_Toby1x_whisper.mp3,4.01,ddd227ab2152ba08cad5
+63,Toby1x,cheer,Mr. Geo!,063_Toby1x_cheer.mp3,1.41,c495dbc99edf98a0e6cf
+64,Toby1x,excited,"Three, four, five!",064_Toby1x_excited.mp3,1.9,d4c3b2d1cd1ffc291570
+65,Toby1x,laugh,"Mr. Geo, you're taller than the tree!",065_Toby1x_laugh.mp3,3.06,fe572aac846593ae71d8
+66,Toby1x,happy,Then you're observant too!,066_Toby1x_happy.mp3,1.47,54cbfe21570d838494c7
+67,Mimi,surprised,Oh! A little cloud came out of your mouth!,067_Mimi_surprised.mp3,2.55,5babc4601443f06dd7d3
+68,Mimi,happy,Haaa. Mine looks like a heart.,068_Mimi_happy.mp3,2.07,8864c0b68fcd24c0f281
+69,Mimi,laugh,"Wow, that one's huge!",069_Mimi_laugh.mp3,2.59,537f8e7b4c2841a88c06
+70,Mimi,happy,No peeking!,070_Mimi_happy.mp3,1.01,a4b4a4891a7eaa599eba
+71,Mimi,surprised,What? How did you find me so fast?,071_Mimi_surprised.mp3,2.66,3cc0bae4b6309f1f64ce
+72,Mimi,excited,You must have magic powers!,072_Mimi_excited.mp3,2.21,a0ab831c867266bc158d
+73,Mimi,cheer,Toby the wizard! Toby the wizard!,073_Mimi_cheer.mp3,2.63,8886bf04211adb886e07
+74,Mimi,excited,"Ollie! Go on, Toby, use your magic!",074_Mimi_excited.mp3,3.05,9875863510e249b4c0c7
+75,Mimi,curious,Nobody's there.,075_Mimi_curious.mp3,1.12,fbb1f0e879dfd4011a5c
+76,Mimi,kind,"You'll find him, Toby. We believe in you.",076_Mimi_kind.mp3,2.57,7b4033fbd08a6464a746
+77,Mimi,surprised,What?,077_Mimi_surprised.mp3,0.71,8ee3b190b77ebe82ee05
+78,Mimi,happy,That's called being observant. It's better than magic.,078_Mimi_happy.mp3,3.34,ab4a0bf257befa1ecb65
+79,Mimi,curious,What?,079_Mimi_curious.mp3,0.58,de660db14ea9e650377b
+80,Mimi,excited,We found Ollie!,080_Mimi_excited.mp3,1.35,6034eb632cf62a2b853a
+81,Mimi,curious,But we're all right here.,081_Mimi_curious.mp3,1.25,baf2fadc7711fd239205
+82,Mimi,cheer,Mr. Geo!,082_Mimi_cheer.mp3,1.34,dc3bfe238e2d97383d70
+83,Bao Bao,happy,"Haaa. Mine is round, just like a bun.",083_BaoBao_happy.mp3,3.3,1d0f47a0cfc84803253d
+84,Bao Bao,laugh,"Wow, that one's huge!",084_BaoBao_laugh.mp3,3.0,81ae9a4a1658b133efa5
+85,Bao Bao,happy,Want to play hide-and-seek?,085_BaoBao_happy.mp3,1.48,c0a788a82bf317fde368
+86,Bao Bao,sleepy,Oh. I fell asleep in here.,086_BaoBao_sleepy.mp3,2.76,15964f1246a77777a592
+87,Bao Bao,cheer,Toby the wizard! Toby the wizard!,087_BaoBao_cheer.mp3,3.01,217554f4d36ea8a119cd
+88,Bao Bao,curious,"So where is he, Toby?",088_BaoBao_curious.mp3,1.59,3b5dd10173fec6af53ec
+89,Bao Bao,sad,Nobody's there either.,089_BaoBao_sad.mp3,1.9,d824710b102d0f111cab
+90,Bao Bao,surprised,What?,090_BaoBao_surprised.mp3,0.77,f19dcc69af68d5f7d670
+91,Bao Bao,curious,What?,091_BaoBao_curious.mp3,0.71,25a81c58590c34525bd9
+92,Bao Bao,excited,We found Ollie!,092_BaoBao_excited.mp3,1.62,19a73fc96bf7d18287f6
+93,Bao Bao,scared,And that cloud is way up high.,093_BaoBao_scared.mp3,2.51,b19c65de87e1e82f378d
+94,Bao Bao,cheer,Mr. Geo!,094_BaoBao_cheer.mp3,1.57,bda72e974b38aefe27d6
+95,Ollie,shy,Mine comes out of my trunk.,095_Ollie_shy.mp3,1.9,a098b7ac918008676d99
+96,Ollie,kind,Try one more time. I think you can do it.,096_Ollie_kind.mp3,2.74,3bcb1218192cdf73dd56
+97,Ollie,laugh,Ha ha ha! Fried snow!,097_Ollie_laugh.mp3,3.08,3ae446a44dff3d67bfc9
+98,Ollie,laugh,"You're so funny, Toby. I couldn't hold it in.",098_Ollie_laugh.mp3,3.87,3883231de9523405844e
+99,Ollie,shy,I hid it inside my scarf.,099_Ollie_shy.mp3,2.0,264e67db3da426cb310d
+100,Ollie,whisper,Because I knew your secret from the very start.,100_Ollie_whisper.mp3,3.24,76348d812efc409ca507
+101,Ollie,kind,"I wanted to wait, so you could be honest all by yourself.",101_Ollie_kind.mp3,3.53,d7a8308ee031d34f0ec3
+102,Ollie,cheer,Mr. Geo!,102_Ollie_cheer.mp3,1.58,261c41c872021f485fc2
+103,Mr. Geo,happy,You found me at last! I've been hiding since this morning.,103_MrGeo_happy.mp3,3.6,98bf4abea29ac226e39c
+104,Mr. Geo,happy,May I play too?,104_MrGeo_happy.mp3,1.07,23e6f5a14da7bc129502
+105,Mr. Geo,surprised,"Oh dear, I'd better hide.",105_MrGeo_surprised.mp3,1.99,b85a9c1457bcd11a8119
+106,Mr. Geo,proud,Nobody can see me. I'm very good at this.,106_MrGeo_proud.mp3,3.17,d617db549aae1fbdd6e8
+107,Mr. Geo,shy,Oh. Am I really?,107_MrGeo_shy.mp3,1.54,42cfbede5d411cabfa00
