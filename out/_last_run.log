@@ -1,4 +1,3 @@
-search: voices 20 tested 28
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -74,6 +73,8 @@ ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
+santa-hiding-en lines 92 generated 87 errors 0
+santa-hiding-th lines 92 generated 83 errors 4
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
@@ -111,3 +112,4 @@ winter-concert-en lines 88 generated 0 errors 0
 winter-concert-th lines 87 generated 0 errors 0
 winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
+FAILED

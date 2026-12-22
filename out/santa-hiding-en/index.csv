@@ -1,0 +1,93 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Where Is Santa Hiding?,001_Fufu_excited.mp3,1.51,f467131f9773774e1c53
+2,Fufu,happy,"Four cookies, all ready for Santa tonight.",002_Fufu_happy.mp3,2.66,d9266f700a7552f20b94
+3,Fufu,laugh,"That means you, too, Toby.",003_Fufu_laugh.mp3,2.4,7c5944d54083f5b36dc6
+4,Fufu,surprised,A reindeer!,004_Fufu_surprised.mp3,1.18,3dd2c040933ca99137e5
+5,Fufu,kind,Don't worry. Toby and I will help you find him.,005_Fufu_kind.mp3,2.66,3ad4f9ccd1253241213b
+6,Fufu,curious,Hm. Was this tree here before?,006_Fufu_curious.mp3,2.23,0a502a416e994d709340
+7,Fufu,surprised,Who said that?,007_Fufu_surprised.mp3,0.97,7fb27efbb06aeba8a77a
+8,Fufu,curious,Do you see Santa anywhere?,008_Fufu_curious.mp3,1.5,a4595d74cf63ac44968c
+9,Fufu,sad,We looked everywhere. No Santa.,009_Fufu_sad.mp3,2.74,7d2fb2a7f0598b465548
+10,Fufu,excited,There it is again! Two of them this time!,010_Fufu_excited.mp3,2.52,ab77a1010433e60a505f
+11,Fufu,laugh,"Ha ha! Santa doesn't bark, Toby.",011_Fufu_laugh.mp3,3.13,f50a55155ad740842ac7
+12,Fufu,curious,Not at all? Since when?,012_Fufu_curious.mp3,1.83,12f6a6fc03212d0a1288
+13,Fufu,kind,Maybe Santa isn't playing hide-and-seek.,013_Fufu_kind.mp3,2.43,74a90eedb5a9ec258dd2
+14,Fufu,kind,"Then let's stop looking, and just ask him.",014_Fufu_kind.mp3,2.4,651520e796d885567793
+15,Fufu,surprised,Santa!,015_Fufu_surprised.mp3,0.96,b66801113d71324511e1
+16,Fufu,excited,"Toby, you made Santa laugh!",016_Fufu_excited.mp3,2.08,d15b12d10a9c7050bb21
+17,Fufu,curious,"Santa, what do you want for Christmas?",017_Fufu_curious.mp3,2.23,5580ebef1c440134a2c2
+18,Fufu,excited,We have cookies! Four of them!,018_Fufu_excited.mp3,2.24,0c5bf891ecd608d230b6
+19,Fufu,surprised,Oh. They're all gone.,019_Fufu_surprised.mp3,1.72,b68aa467119d34f21f26
+20,Fufu,happy,"Bye-bye, Rennie! Bye-bye, Santa!",020_Fufu_happy.mp3,2.19,aff01e82208522bbf4c4
+21,Fufu,kind,"And you, Toby? How are you today?",021_Fufu_kind.mp3,2.12,21c953822cf65e291d2a
+22,Fufu,excited,"Today I learned about reindeer, and about asking, how are you?",022_Fufu_excited.mp3,3.73,deb0659307bf0e3c3f37
+23,Fufu,happy,Let's open Fufu's sticker book!,023_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+24,Fufu,curious,"It has antlers, and it pulls Santa's sleigh. It's a...?",024_Fufu_curious.mp3,3.86,e53a0385a6466233c1b7
+25,Fufu,happy,Reindeer,025_Fufu_happy.mp3,0.96,ec1d0f0077ee17863763
+26,Fufu,curious,"Santa dressed up like a tree, so nobody would know him. That is a...?",026_Fufu_curious.mp3,4.49,c2efeee419d8cb5e4594
+27,Fufu,happy,Disguise,027_Fufu_happy.mp3,1.1,90f3a7e635b7b6f5a17b
+28,Fufu,curious,"When you want to know if a friend is okay, you ask...?",028_Fufu_curious.mp3,2.88,19759d17e5d65eb4a765
+29,Fufu,happy,How are you,029_Fufu_happy.mp3,0.91,c1b7f56fc0f268ca78a2
+30,Toby1x,excited,I'll guard them! Nobody gets to touch these cookies.,030_Toby1x_excited.mp3,2.98,6898b7ee82fd32d30bf0
+31,Toby1x,shy,I'm only smelling them.,031_Toby1x_shy.mp3,1.55,81be385f7677f2293539
+32,Toby1x,curious,You have branches on your head! Are they for hanging hats?,032_Toby1x_curious.mp3,2.98,900fd1508a8b66b63388
+33,Toby1x,proud,My nose is the best finder on the whole island.,033_Toby1x_proud.mp3,2.87,369d50a2534120731d74
+34,Toby1x,curious,"Sniff, sniff. I can smell Santa.",034_Toby1x_curious.mp3,2.41,1f41f266f7deaa896237
+35,Toby1x,proud,Its feet must be cold.,035_Toby1x_proud.mp3,1.55,92fca5611753ce8cbdd8
+36,Toby1x,curious,"Not me. I say, woof!",036_Toby1x_curious.mp3,1.52,d429e3824c1e9b6aded5
+37,Toby1x,sleepy,Let's take a break. I'll lean on this snowman.,037_Toby1x_sleepy.mp3,2.84,7c16168b6bc5663f4c20
+38,Toby1x,surprised,Whoa. This snowman is so warm. And its tummy is so soft.,038_Toby1x_surprised.mp3,4.94,2733f9bcc261940b9c4a
+39,Toby1x,proud,Then this one must have a fever.,039_Toby1x_proud.mp3,1.69,f0d372e3f31002a50d87
+40,Toby1x,excited,"I have a plan. I'll put on a disguise, and call Santa out!",040_Toby1x_excited.mp3,3.5,f1a4fde025c158c5d4e8
+41,Toby1x,proud,"Ho, ho, woof!",041_Toby1x_proud.mp3,1.08,177d2ea709c378c21c34
+42,Toby1x,curious,But my disguise is so good. How did you know?,042_Toby1x_curious.mp3,2.74,250098075cfc1782c497
+43,Toby1x,sad,Maybe Santa is tired.,043_Toby1x_sad.mp3,1.75,22306e19f78edb628bf0
+44,Toby1x,whisper,Can a present cry?,044_Toby1x_whisper.mp3,1.43,66b4830764c64c3f85e0
+45,Toby1x,surprised,Santa!,045_Toby1x_surprised.mp3,0.93,9a3ae766bf6b8e96ac33
+46,Toby1x,curious,Wait. Then who was laughing just now?,046_Toby1x_curious.mp3,2.19,7315b088057b39075487
+47,Toby1x,proud,Its feet must be cold.,047_Toby1x_proud.mp3,1.55,92fca5611753ce8cbdd8
+48,Toby1x,proud,Then this one must have a fever.,048_Toby1x_proud.mp3,1.69,f0d372e3f31002a50d87
+49,Toby1x,proud,I was just worried about the tree.,049_Toby1x_proud.mp3,1.56,9a1e6889ff625f432242
+50,Toby1x,shy,I was only making sure they were good enough for Santa.,050_Toby1x_shy.mp3,2.7,c6084921182f3a567f18
+51,Toby1x,happy,Number four was the best one.,051_Toby1x_happy.mp3,1.92,fcf58043e74c44a0f1db
+52,Toby1x,happy,"Very, very full.",052_Toby1x_happy.mp3,1.63,3856127e187ff8dd739a
+53,Rennie,scared,Help! Please help!,053_Rennie_scared.mp3,1.86,9bf35cc18c987723b780
+54,Rennie,shy,These are antlers. I'm Rennie. I'm Santa's reindeer.,054_Rennie_shy.mp3,4.4,12d5233a3de8bb6714be
+55,Rennie,sad,But Santa is gone!,055_Rennie_sad.mp3,1.84,c7a8e6305d6c1a3ef302
+56,Rennie,sad,"I took one little bite of hay. When I looked up, there was only the sleigh.",056_Rennie_sad.mp3,5.75,1421e141127b99085d59
+57,Rennie,curious,This tree is wearing boots.,057_Rennie_curious.mp3,1.98,253295de8e6ffbb6010c
+58,Rennie,excited,That was Santa! It came from over there!,058_Rennie_excited.mp3,2.59,df2e6e7e2bb02b7806e5
+59,Rennie,curious,Aren't snowmen supposed to be cold?,059_Rennie_curious.mp3,2.29,919818b23c7e35f9be5d
+60,Rennie,happy,Santa must be playing hide-and-seek with us.,060_Rennie_happy.mp3,2.5,90f11e94a4d98aa75d16
+61,Rennie,laugh,"Ha ha! If Santa saw you, he would laugh so loud.",061_Rennie_laugh.mp3,4.81,109719eff56121714116
+62,Rennie,sad,But wait. Santa hasn't laughed at all today.,062_Rennie_sad.mp3,3.36,88560cba0b51d71f22ef
+63,Rennie,curious,Since this morning.,063_Rennie_curious.mp3,1.22,915bf99d95c40347ac40
+64,Rennie,excited,"Santa, did you shine my bells yet?",064_Rennie_excited.mp3,2.15,b340aa18a15b2001b67b
+65,Rennie,excited,"Santa, are the presents ready? Is the sleigh ready?",065_Rennie_excited.mp3,3.43,7db4648042b60adbe366
+66,Rennie,happy,"Santa, do your big laugh for me!",066_Rennie_happy.mp3,2.58,3904d74877711ca21975
+67,Rennie,happy,Okay! I am going to eat some hay.,067_Rennie_happy.mp3,2.67,ebb98fd3d28e1378876d
+68,Rennie,sad,"I asked about my bells, and the presents, and the sleigh.",068_Rennie_sad.mp3,4.18,8563c20482989e606770
+69,Rennie,sorry,"But I never asked him, how are you?",069_Rennie_sorry.mp3,2.84,d1593d141441bbd886b6
+70,Rennie,kind,Santa? How are you today?,070_Rennie_kind.mp3,2.02,bc8ab8f347451ce0d76c
+71,Rennie,surprised,Santa!,071_Rennie_surprised.mp3,0.98,48e0237450dcb5021a18
+72,Rennie,kind,"I do. With a laugh, or without a laugh.",072_Rennie_kind.mp3,2.93,4543871e55a579ad7080
+73,Rennie,curious,All four of them?,073_Rennie_curious.mp3,1.07,c24be424d919adbbf980
+74,Rennie,excited,Your laugh is back!,074_Rennie_excited.mp3,1.57,4f489b49d48dbc6606ef
+75,Grandpa Santa,laugh,Ho!,075_GrandpaSanta_laugh.mp3,1.72,387c5467ffdc72bc495c
+76,Grandpa Santa,laugh,"Ho, ho!",076_GrandpaSanta_laugh.mp3,1.77,096a3fba1483b593b0d1
+77,Grandpa Santa,neutral,"Yes, yes. Everything is ready.",077_GrandpaSanta_neutral.mp3,2.24,9f76355eab7e51386bea
+78,Grandpa Santa,sad,Ho... Oh. Where did my laugh go?,078_GrandpaSanta_sad.mp3,3.14,d7d4f94e09b717ccaf54
+79,Grandpa Santa,sad,I'm so tired today.,079_GrandpaSanta_sad.mp3,1.73,d4ad75e1b446f3f67ead
+80,Grandpa Santa,sad,Nobody ever asked me that before.,080_GrandpaSanta_sad.mp3,2.16,28d0424a8dd334d48e01
+81,Grandpa Santa,sad,"I woke up this morning, and my laugh was gone.",081_GrandpaSanta_sad.mp3,3.64,7037ad3067c8b3445b82
+82,Grandpa Santa,shy,Who wants a Santa who can't laugh? So I hid.,082_GrandpaSanta_shy.mp3,3.67,91d61e550245db4115d3
+83,Grandpa Santa,surprised,"Oh! Well, here is what happened.",083_GrandpaSanta_surprised.mp3,2.5,d56b473ee6957dc32ffd
+84,Grandpa Santa,whisper,Nobody can see me. I'm a tree. I'm just a tree.,084_GrandpaSanta_whisper.mp3,4.67,d307f5d9884899f49e2d
+85,Grandpa Santa,laugh,Ho!,085_GrandpaSanta_laugh.mp3,1.72,387c5467ffdc72bc495c
+86,Grandpa Santa,whisper,Huh? Was that my laugh?,086_GrandpaSanta_whisper.mp3,2.04,137d27089961ac7c1b16
+87,Grandpa Santa,laugh,"Ho, ho!",087_GrandpaSanta_laugh.mp3,1.77,096a3fba1483b593b0d1
+88,Grandpa Santa,whisper,It's coming back. Little by little.,088_GrandpaSanta_whisper.mp3,3.0,ea1dacdd449e63f9d13d
+89,Grandpa Santa,kind,"I'd like a little rest, and one cookie, with friends.",089_GrandpaSanta_kind.mp3,3.66,727b1f604614ae64f739
+90,Grandpa Santa,laugh,"Ho, ho, ho!",090_GrandpaSanta_laugh.mp3,2.38,41023cd89901a552e77a
+91,Grandpa Santa,kind,"The best present this year was somebody asking me, how are you?",091_GrandpaSanta_kind.mp3,4.49,135a91f29d4277cd6fec
+92,Grandpa Santa,cheer,Merry Christmas!,092_GrandpaSanta_cheer.mp3,1.92,55fa683a57b035deef68
