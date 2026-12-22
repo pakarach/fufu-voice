@@ -1,0 +1,99 @@
+Fufu
+<excited> Where Is Santa Hiding?
+<happy> Four cookies, all ready for Santa tonight.
+<laugh> That means you, too, Toby.
+<surprised> A reindeer!
+<kind> Don't worry. Toby and I will help you find him.
+<curious> Hm. Was this tree here before?
+<surprised> Who said that?
+<curious> Do you see Santa anywhere?
+<sad> We looked everywhere. No Santa.
+<excited> There it is again! Two of them this time!
+<laugh> Ha ha! Santa doesn't bark, Toby.
+<curious> Not at all? Since when?
+<kind> Maybe Santa isn't playing hide-and-seek.
+<kind> Then let's stop looking, and just ask him.
+<surprised> Santa!
+<excited> Toby, you made Santa laugh!
+<curious> Santa, what do you want for Christmas?
+<excited> We have cookies! Four of them!
+<surprised> Oh. They're all gone.
+<happy> Bye-bye, Rennie! Bye-bye, Santa!
+<kind> And you, Toby? How are you today?
+<excited> Today I learned about reindeer, and about asking, how are you?
+<happy> Let's open Fufu's sticker book!
+<curious> It has antlers, and it pulls Santa's sleigh. It's a...?
+<happy> Reindeer
+<curious> Santa dressed up like a tree, so nobody would know him. That is a...?
+<happy> Disguise
+<curious> When you want to know if a friend is okay, you ask...?
+<happy> How are you
+
+Toby1x
+<excited> I'll guard them! Nobody gets to touch these cookies.
+<shy> I'm only smelling them.
+<curious> You have branches on your head! Are they for hanging hats?
+<proud> My nose is the best finder on the whole island.
+<curious> Sniff, sniff. I can smell Santa.
+<proud> Its feet must be cold.
+<curious> Not me. I say, woof!
+<sleepy> Let's take a break. I'll lean on this snowman.
+<surprised> Whoa. This snowman is so warm. And its tummy is so soft.
+<proud> Then this one must have a fever.
+<excited> I have a plan. I'll put on a disguise, and call Santa out!
+<proud> Ho, ho, woof!
+<curious> But my disguise is so good. How did you know?
+<sad> Maybe Santa is tired.
+<whisper> Can a present cry?
+<surprised> Santa!
+<curious> Wait. Then who was laughing just now?
+<proud> Its feet must be cold.
+<proud> Then this one must have a fever.
+<proud> I was just worried about the tree.
+<shy> I was only making sure they were good enough for Santa.
+<happy> Number four was the best one.
+<happy> Very, very full.
+
+Rennie
+<scared> Help! Please help!
+<shy> These are antlers. I'm Rennie. I'm Santa's reindeer.
+<sad> But Santa is gone!
+<sad> I took one little bite of hay. When I looked up, there was only the sleigh.
+<curious> This tree is wearing boots.
+<excited> That was Santa! It came from over there!
+<curious> Aren't snowmen supposed to be cold?
+<happy> Santa must be playing hide-and-seek with us.
+<laugh> Ha ha! If Santa saw you, he would laugh so loud.
+<sad> But wait. Santa hasn't laughed at all today.
+<curious> Since this morning.
+<excited> Santa, did you shine my bells yet?
+<excited> Santa, are the presents ready? Is the sleigh ready?
+<happy> Santa, do your big laugh for me!
+<happy> Okay! I am going to eat some hay.
+<sad> I asked about my bells, and the presents, and the sleigh.
+<sorry> But I never asked him, how are you?
+<kind> Santa? How are you today?
+<surprised> Santa!
+<kind> I do. With a laugh, or without a laugh.
+<curious> All four of them?
+<excited> Your laugh is back!
+
+Grandpa Santa
+<laugh> Ho!
+<laugh> Ho, ho!
+<neutral> Yes, yes. Everything is ready.
+<sad> Ho... Oh. Where did my laugh go?
+<sad> I'm so tired today.
+<sad> Nobody ever asked me that before.
+<sad> I woke up this morning, and my laugh was gone.
+<shy> Who wants a Santa who can't laugh? So I hid.
+<surprised> Oh! Well, here is what happened.
+<whisper> Nobody can see me. I'm a tree. I'm just a tree.
+<laugh> Ho!
+<whisper> Huh? Was that my laugh?
+<laugh> Ho, ho!
+<whisper> It's coming back. Little by little.
+<kind> I'd like a little rest, and one cookie, with friends.
+<laugh> Ho, ho, ho!
+<kind> The best present this year was somebody asking me, how are you?
+<cheer> Merry Christmas!

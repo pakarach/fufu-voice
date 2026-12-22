@@ -1,6 +1,0 @@
-{"page_size": 20,
- "queries": [{"language":"th","tag":"child"},{"language":"th","title":"เด็กผู้หญิง"},{"language":"th","title":"เด็กหญิง"},{"language":"th","title":"เสียงเด็ก"},{"language":"th","tag":"cute"},{"language":"th","title":"ซานต้า"},{"language":"th","title":"คุณปู่"},{"language":"th","title":"คุณตา"}],
- "test_ids": ["ab0bd6a162f44608a233aa19afb73fb2","874ef39e5a5643799362cc5d6c317863"],
- "test_top": 12,
- "skip_ids": ["f71a7a350ec945a0888cc54f44a23830","ff7b6a4903e649ce8123bba341a21f02","ff40ef32d1634b32bd73db8791a12b2a","fd6912612c0c4096809ef017563ecaf6","cde8192699474b86847bcfd5914df301","32f5f7b797364dbd8ffcb0b048b584a7"],
- "test_lines": {"th":"ช่วยด้วยค่ะ ซานต้าหายไป เรนนี่หันมาก็ไม่เจอแล้ว","en":"Please help me! Santa is gone. I turned around, and he wasn't there."}}
