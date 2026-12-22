@@ -91,7 +91,7 @@ Bao Bao
 
 Toby1x
 <excited> Look out, here comes Toby!
-<happy> Sorry, Mimi! I couldn't stop!
+<run shout> Sorry, Mimi! I couldn't stop!
 <excited> Look out, here comes Toby!
 <whisper> Shh. Easy now. Nice and slow.
 <shy> Oh. You all saw that?

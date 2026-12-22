@@ -199,6 +199,29 @@
       "cfg": 0.3,
       "temperature": 0.85,
       "fish_tag": "[excited][cheerful]"
+    },
+    "shout": {
+      "aliases": [
+        "shouting",
+        "yell",
+        "yelling",
+        "ตะโกน"
+      ],
+      "exaggeration": 1.1,
+      "cfg": 0.3,
+      "temperature": 0.85,
+      "fish_tag": "[shouting]"
+    },
+    "run shout": {
+      "aliases": [
+        "shouting while running",
+        "วิ่งตะโกน",
+        "วิ่งไปตะโกนไป"
+      ],
+      "exaggeration": 1.1,
+      "cfg": 0.3,
+      "temperature": 0.85,
+      "fish_tag": "[shouting while running]"
     }
   }
 }
