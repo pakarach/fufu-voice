@@ -1,0 +1,109 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Why Is Everyone Whispering?,001_Fufu_curious.mp3,1.72,dc82a67b41a7719df6b9
+2,Fufu,surprised,Ollie!,002_Fufu_surprised.mp3,0.72,c7f9f689ec46613f63b4
+3,Fufu,shy,"Just wait a little bit, Ollie.",003_Fufu_shy.mp3,1.78,a4e32be63a7cad46460b
+4,Fufu,surprised,Wait a minute!,004_Fufu_surprised.mp3,0.86,c509f40e3aadad648028
+5,Fufu,curious,"Did you think so too, just like Ollie?",005_Fufu_curious.mp3,2.09,38a02faa707a756bd891
+6,Fufu,excited,"But this story has another side. Goggles on, and let's go back in time!",006_Fufu_excited.mp3,4.83,d07451d4c03e75e255a5
+7,Fufu,excited,"Back, back, back!",007_Fufu_excited.mp3,1.49,d69827cc40185e2bcefd
+8,Fufu,kind,Ollie always has to stand and watch.,008_Fufu_kind.mp3,2.3,0c3e9e74fc2673b633e1
+9,Fufu,curious,Just one thing left. Where is the start button?,009_Fufu_curious.mp3,2.96,5c9cb4fcccc1f80a4a13
+10,Fufu,surprised,Uh-oh. Both sides think the very same thing.,010_Fufu_surprised.mp3,3.09,ec1236f68e5c4c590859
+11,Fufu,curious,How? It's so much bigger than us.,011_Fufu_curious.mp3,2.47,5b5c958198629a77b6a3
+12,Fufu,surprised,No!,012_Fufu_surprised.mp3,0.86,0df8184c2ad770e7a2a7
+13,Fufu,kind,"The old one was too small, so we made you a new one.",013_Fufu_kind.mp3,2.99,7eaefb17e7e411ec5a23
+14,Fufu,curious,So what is that in your hand?,014_Fufu_curious.mp3,1.57,17b96c6626ede995c3a0
+15,Fufu,excited,The start button!,015_Fufu_excited.mp3,1.36,fc33e64e440a8aef44fb
+16,Fufu,excited,"Everyone, get in the rocket!",016_Fufu_excited.mp3,1.73,8f5ebce432afaa12146d
+17,Fufu,cheer,"Three, two, one, go!",017_Fufu_cheer.mp3,2.55,e585b3ef128aac41aaca
+18,Fufu,happy,Let's fly home. Mr. Geo is waiting.,018_Fufu_happy.mp3,2.8,86e5c7f12a1b411288da
+19,Fufu,curious,Hm? Another whisper?,019_Fufu_curious.mp3,1.54,623aca0e66fa6224ed95
+20,Fufu,happy,"This time, I'll just ask. What's the secret?",020_Fufu_happy.mp3,2.92,7c3a4bf01421324b75e4
+21,Fufu,laugh,Let's go!,021_Fufu_laugh.mp3,1.66,55999f1483ec6b773cdb
+22,Fufu,excited,"Today I learned about getting things wrong, and asking a friend before I guess!",022_Fufu_excited.mp3,4.35,cae8d8fe3aeab9f9cb14
+23,Fufu,happy,Let's open Fufu's sticker book!,023_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+24,Fufu,curious,"We talk very, very softly, close to a friend's ear. That's a...?",024_Fufu_curious.mp3,4.96,64aa2ebfa2dd37b1ddc6
+25,Fufu,neutral,Whisper.,025_Fufu_neutral.mp3,0.75,8487faaf399c8c25a078
+26,Fufu,curious,"It has a pointy top, it goes whoosh, and it takes us to the stars. It is a...?",026_Fufu_curious.mp3,5.14,96a71e9f0927e56eaa8e
+27,Fufu,neutral,Rocket.,027_Fufu_neutral.mp3,0.71,431eb2ea2c233572a21a
+28,Fufu,curious,"We guess, we never ask, and we get it all wrong. That means we...?",028_Fufu_curious.mp3,4.73,e8c3a9f830d6a374b442
+29,Fufu,neutral,Misunderstand.,029_Fufu_neutral.mp3,1.14,2694170e29eff4c388a2
+30,Ollie,happy,I brought a star for my friends today!,030_Ollie_happy.mp3,2.27,601c33623770e0de66cf
+31,Ollie,excited,They are going to love it!,031_Ollie_excited.mp3,1.99,8a279a3725c0633be4cf
+32,Ollie,curious,Hm? Why is everyone in a whisper?,032_Ollie_curious.mp3,2.4,ea91d66c48c4c3ac9fd2
+33,Ollie,happy,"Good morning, everyone!",033_Ollie_happy.mp3,1.42,551809c9bf15cbae2c17
+34,Ollie,curious,What were you talking about?,034_Ollie_curious.mp3,1.39,81e33182609915376118
+35,Ollie,happy,Can I play too?,035_Ollie_happy.mp3,1.08,a92476082ce28b278f3d
+36,Ollie,sad,Okay. I will wait over there.,036_Ollie_sad.mp3,2.62,e338bae311b1ab689335
+37,Ollie,surprised,I can't get in?,037_Ollie_surprised.mp3,1.14,8c0232a2774196742b4f
+38,Ollie,sad,They don't want to play with me anymore.,038_Ollie_sad.mp3,2.08,497734e8f65454e81d38
+39,Ollie,sad,Then I'll just keep this star.,039_Ollie_sad.mp3,1.85,90dcd4308c6bb48c7048
+40,Ollie,happy,"Good morning, everyone!",040_Ollie_happy.mp3,1.42,551809c9bf15cbae2c17
+41,Ollie,sad,"They whisper, and they say I can't get in.",041_Ollie_sad.mp3,3.32,f819760999d2780f732e
+42,Ollie,surprised,Not yet. I just guessed.,042_Ollie_surprised.mp3,1.9,07ba90727be4334b557f
+43,Ollie,neutral,Misunderstand? Then I will go and ask them.,043_Ollie_neutral.mp3,3.14,242f96c4ff056790d6e6
+44,Ollie,neutral,"Everyone, I have something to ask.",044_Ollie_neutral.mp3,2.22,958b4a0f4f66db5aaaea
+45,Ollie,curious,Is that a rocket behind you?,045_Ollie_curious.mp3,1.72,e4204be8b493e3d21aaf
+46,Ollie,curious,But it has a pointy red top.,046_Ollie_curious.mp3,2.13,42b2f7a49443da6fa59c
+47,Ollie,surprised,For me?,047_Ollie_surprised.mp3,0.87,33d1676aad4ccae58ce7
+48,Ollie,happy,Oh! So that's why you had to whisper.,048_Ollie_happy.mp3,2.63,3746d8fd2fe9c5674014
+49,Ollie,sorry,I got it wrong. I thought you didn't want to play with me.,049_Ollie_sorry.mp3,3.75,d10a5f746c261c39d392
+50,Ollie,kind,"That's okay. Next time, I'll ask first.",050_Ollie_kind.mp3,2.99,2f81b7ce729f0564b7a6
+51,Ollie,happy,A star. I made it for all of you.,051_Ollie_happy.mp3,2.55,b0247237c2a31e19b769
+52,Ollie,curious,Let me try it.,052_Ollie_curious.mp3,0.79,4997fc643e22d75ae158
+53,Ollie,proud,I fit! And there is so much room!,053_Ollie_proud.mp3,3.25,32425b53ab933abe49fd
+54,Ollie,cheer,"Three, two, one, go!",054_Ollie_cheer.mp3,2.95,97a4d6b020358f2088fd
+55,Ollie,laugh,"If Bao Bao were here, he would take a bite.",055_Ollie_laugh.mp3,3.36,1fa743b80a72be4ee663
+56,Ollie,happy,I have never been in a rocket before. This is the best day ever.,056_Ollie_happy.mp3,4.74,28519970dc86f3fdffc1
+57,Ollie,happy,"So much fun! And now I know. If I wonder, I ask.",057_Ollie_happy.mp3,4.81,5bed3262182f0030a219
+58,Ollie,laugh,Let's go!,058_Ollie_laugh.mp3,1.99,e4875713be2d1ade1315
+59,Kiki,whisper,Shh! Keep it down. Ollie will hear us.,059_Kiki_whisper.mp3,3.27,f2d0362b3e2d1aae134a
+60,Kiki,surprised,Ollie!,060_Kiki_surprised.mp3,0.82,b8689ad840f6b5c272c8
+61,Kiki,shy,"Oh, Ollie! The sky is very blue today, right?",061_Kiki_shy.mp3,3.86,c5ff27794902041c2581
+62,Kiki,surprised,A rock! Just a plain old rock!,062_Kiki_surprised.mp3,2.78,b76c92ba5df381aeb006
+63,Kiki,surprised,"No! I mean, yes! But not right now.",063_Kiki_surprised.mp3,3.02,676e9f7268b8ec909c18
+64,Kiki,whisper,It's too small. Ollie can't get in.,064_Kiki_whisper.mp3,2.83,f348cc19570443189dad
+65,Kiki,proud,The old one is too small. Ollie can't get in.,065_Kiki_proud.mp3,3.32,655712a798502a2b099b
+66,Kiki,happy,So the new one is big. Just right for Ollie.,066_Kiki_happy.mp3,3.24,8b3f9772ee4e7aac0c48
+67,Kiki,surprised,"No, no. It has to be a secret.",067_Kiki_surprised.mp3,2.72,2b42db04671706ae761b
+68,Kiki,sad,I looked all over the playground. Nothing.,068_Kiki_sad.mp3,3.08,109c2c7bcf851e9950bb
+69,Kiki,whisper,Shh! Keep it down. Ollie will hear us.,069_Kiki_whisper.mp3,3.27,f2d0362b3e2d1aae134a
+70,Kiki,surprised,A rock! Just a plain old rock!,070_Kiki_surprised.mp3,2.78,b76c92ba5df381aeb006
+71,Kiki,curious,And what was he holding? He didn't tell us.,071_Kiki_curious.mp3,2.77,755492703984ced14628
+72,Kiki,excited,Stand in front of it. Be wide!,072_Kiki_excited.mp3,2.23,f4f6464bf41e42be500e
+73,Kiki,shy,We are not hiding anything.,073_Kiki_shy.mp3,2.2,bd51f0d32a61cef9b8e3
+74,Kiki,surprised,No!,074_Kiki_surprised.mp3,0.93,c3b4832b8a0952a916b0
+75,Kiki,neutral,"Oh, that? That is my hat.",075_Kiki_neutral.mp3,1.95,87ede9a6e15035167fa5
+76,Kiki,surprised,Me too! I thought you didn't want to play with us.,076_Kiki_surprised.mp3,3.23,cc7cfb29296aed4e5cb0
+77,Kiki,sorry,"I'm sorry we made you sad, Ollie.",077_Kiki_sorry.mp3,2.36,36aa8708c86c10544c0c
+78,Kiki,surprised,Hold on. That star is just the right size.,078_Kiki_surprised.mp3,3.3,3e019bdca1752a7acd0d
+79,Kiki,excited,The start button!,079_Kiki_excited.mp3,1.28,7782d4754bda46573800
+80,Kiki,cheer,"Three, two, one, go!",080_Kiki_cheer.mp3,2.47,4b1c4a8eb70a92a44aa3
+81,Kiki,happy,Look at the moon! It looks like a giant cookie.,081_Kiki_happy.mp3,3.41,ab9a627be1790d03cf2a
+82,Kiki,whisper,Shh. Don't tell Fufu yet.,082_Kiki_whisper.mp3,2.33,051bf67b79450b51eed2
+83,Kiki,laugh,Let's go!,083_Kiki_laugh.mp3,1.69,b06864c3ea1fa5ccd196
+84,Toby1x,surprised,Ollie!,084_Toby1x_surprised.mp3,0.69,48dd2a479a3897425461
+85,Toby1x,excited,"Well, we are making a rock...",085_Toby1x_excited.mp3,1.83,f436773ac143fb9c61ad
+86,Toby1x,neutral,Yes. A rock. A rock that is not real.,086_Toby1x_neutral.mp3,2.91,e78a67f98f790b97e641
+87,Toby1x,whisper,And don't tell Ollie.,087_Toby1x_whisper.mp3,1.44,d05e043c079060668ff5
+88,Toby1x,excited,It's done! The biggest rocket in the playground!,088_Toby1x_excited.mp3,3.0,2a8e705e62658e7c5ce7
+89,Toby1x,excited,I want to tell Ollie right now!,089_Toby1x_excited.mp3,1.79,307c501d8fff25521ad4
+90,Toby1x,shy,But the secret is wiggling in my mouth.,090_Toby1x_shy.mp3,2.23,3fc254ded5cc90f2f799
+91,Toby1x,surprised,Ollie is coming!,091_Toby1x_surprised.mp3,1.08,fb371c53eaac664cfb77
+92,Toby1x,excited,"Well, we are making a rock...",092_Toby1x_excited.mp3,1.83,f436773ac143fb9c61ad
+93,Toby1x,sad,Ollie walked away. He looked sad.,093_Toby1x_sad.mp3,2.53,f596168e0e18a4fbc09c
+94,Toby1x,sad,Maybe Ollie doesn't want to play with us anymore.,094_Toby1x_sad.mp3,2.43,dcb26cc8c96b59e0379b
+95,Toby1x,surprised,Ollie is coming this way! Hide the rocket!,095_Toby1x_surprised.mp3,2.17,7dd6d636bb6b8f670e55
+96,Toby1x,surprised,No!,096_Toby1x_surprised.mp3,0.69,b1297d0f69ee5d3ae14c
+97,Toby1x,excited,I can't hold it in! It's a rocket for Ollie!,097_Toby1x_excited.mp3,2.8,3b8d75a3a936d967a7ad
+98,Toby1x,laugh,We all got it wrong!,098_Toby1x_laugh.mp3,2.01,8a3674a93d468f3682d6
+99,Toby1x,excited,The start button!,099_Toby1x_excited.mp3,1.16,40dbf30e7e3586474124
+100,Toby1x,excited,It fits!,100_Toby1x_excited.mp3,0.99,fb1c139ac1b0fd15a3c3
+101,Toby1x,cheer,"Three, two, one, go!",101_Toby1x_cheer.mp3,2.59,9d3b998223eb071547ab
+102,Toby1x,excited,"Wow, stars everywhere!",102_Toby1x_excited.mp3,1.94,dd8b20c0b26f34467726
+103,Toby1x,excited,We want to ride the rocket again!,103_Toby1x_excited.mp3,1.77,713bc04d335cbfe534a5
+104,Toby1x,laugh,Let's go!,104_Toby1x_laugh.mp3,1.33,76e589ee2d355d0648e7
+105,Mr. Geo,kind,"Ollie, why are you here all by yourself?",105_MrGeo_kind.mp3,2.48,789543bb7b54f724d6f4
+106,Mr. Geo,curious,Did you ask them what you can't get into?,106_MrGeo_curious.mp3,2.12,cad87716351d90d83e64
+107,Mr. Geo,kind,"If we never ask, we can misunderstand each other.",107_MrGeo_kind.mp3,3.0,fba340b3c53100f7e61f
+108,Mr. Geo,kind,"How was your trip, little astronauts?",108_MrGeo_kind.mp3,1.9,767eb3c28de06a58d543
