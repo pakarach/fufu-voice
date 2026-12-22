@@ -1,8 +1,8 @@
 {
  "project": "kiki-mystery-box-en",
  "lines": 80,
- "generated": 43,
- "cached": 37,
+ "generated": 0,
+ "cached": 80,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
