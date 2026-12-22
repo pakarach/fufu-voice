@@ -17,7 +17,7 @@ no,character,emotion,text,file,seconds,hash
 16,Fufu,excited,"Everyone, get in the rocket!",016_Fufu_excited.mp3,1.73,8f5ebce432afaa12146d
 17,Fufu,cheer,"Three, two, one, go!",017_Fufu_cheer.mp3,2.55,e585b3ef128aac41aaca
 18,Fufu,happy,Let's fly home. Mr. Geo is waiting.,018_Fufu_happy.mp3,2.8,86e5c7f12a1b411288da
-19,Fufu,curious,Hm? Another whisper?,019_Fufu_curious.mp3,1.54,623aca0e66fa6224ed95
+19,Fufu,curious,Hm? Whispering again?,019_Fufu_curious.mp3,1.52,25e6e1602b56390e6975
 20,Fufu,happy,"This time, I'll just ask. What's the secret?",020_Fufu_happy.mp3,2.92,7c3a4bf01421324b75e4
 21,Fufu,laugh,Let's go!,021_Fufu_laugh.mp3,1.66,55999f1483ec6b773cdb
 22,Fufu,excited,"Today I learned about getting things wrong, and asking a friend before I guess!",022_Fufu_excited.mp3,4.35,cae8d8fe3aeab9f9cb14
@@ -26,11 +26,11 @@ no,character,emotion,text,file,seconds,hash
 25,Fufu,neutral,Whisper.,025_Fufu_neutral.mp3,0.75,8487faaf399c8c25a078
 26,Fufu,curious,"It has a pointy top, it goes whoosh, and it takes us to the stars. It is a...?",026_Fufu_curious.mp3,5.14,96a71e9f0927e56eaa8e
 27,Fufu,neutral,Rocket.,027_Fufu_neutral.mp3,0.71,431eb2ea2c233572a21a
-28,Fufu,curious,"We guess, we never ask, and we get it all wrong. That means we...?",028_Fufu_curious.mp3,4.73,e8c3a9f830d6a374b442
+28,Fufu,curious,"We guessed, we never asked, and we got it all wrong. That's when we...?",028_Fufu_curious.mp3,4.68,264981c4d96f6f70e3bb
 29,Fufu,neutral,Misunderstand.,029_Fufu_neutral.mp3,1.14,2694170e29eff4c388a2
 30,Ollie,happy,I brought a star for my friends today!,030_Ollie_happy.mp3,2.27,601c33623770e0de66cf
 31,Ollie,excited,They are going to love it!,031_Ollie_excited.mp3,1.99,8a279a3725c0633be4cf
-32,Ollie,curious,Hm? Why is everyone in a whisper?,032_Ollie_curious.mp3,2.4,ea91d66c48c4c3ac9fd2
+32,Ollie,curious,Hm? Why is everyone whispering?,032_Ollie_curious.mp3,2.31,92337e4366ec9730298a
 33,Ollie,happy,"Good morning, everyone!",033_Ollie_happy.mp3,1.42,551809c9bf15cbae2c17
 34,Ollie,curious,What were you talking about?,034_Ollie_curious.mp3,1.39,81e33182609915376118
 35,Ollie,happy,Can I play too?,035_Ollie_happy.mp3,1.08,a92476082ce28b278f3d
@@ -39,14 +39,14 @@ no,character,emotion,text,file,seconds,hash
 38,Ollie,sad,They don't want to play with me anymore.,038_Ollie_sad.mp3,2.08,497734e8f65454e81d38
 39,Ollie,sad,Then I'll just keep this star.,039_Ollie_sad.mp3,1.85,90dcd4308c6bb48c7048
 40,Ollie,happy,"Good morning, everyone!",040_Ollie_happy.mp3,1.42,551809c9bf15cbae2c17
-41,Ollie,sad,"They whisper, and they say I can't get in.",041_Ollie_sad.mp3,3.32,f819760999d2780f732e
+41,Ollie,sad,"They were whispering, and they said I can't get in.",041_Ollie_sad.mp3,3.38,2df831c991c363121fc0
 42,Ollie,surprised,Not yet. I just guessed.,042_Ollie_surprised.mp3,1.9,07ba90727be4334b557f
 43,Ollie,neutral,Misunderstand? Then I will go and ask them.,043_Ollie_neutral.mp3,3.14,242f96c4ff056790d6e6
 44,Ollie,neutral,"Everyone, I have something to ask.",044_Ollie_neutral.mp3,2.22,958b4a0f4f66db5aaaea
 45,Ollie,curious,Is that a rocket behind you?,045_Ollie_curious.mp3,1.72,e4204be8b493e3d21aaf
 46,Ollie,curious,But it has a pointy red top.,046_Ollie_curious.mp3,2.13,42b2f7a49443da6fa59c
 47,Ollie,surprised,For me?,047_Ollie_surprised.mp3,0.87,33d1676aad4ccae58ce7
-48,Ollie,happy,Oh! So that's why you had to whisper.,048_Ollie_happy.mp3,2.63,3746d8fd2fe9c5674014
+48,Ollie,happy,Oh! So that's what you were whispering about.,048_Ollie_happy.mp3,3.09,e19a52f7532616d12039
 49,Ollie,sorry,I got it wrong. I thought you didn't want to play with me.,049_Ollie_sorry.mp3,3.75,d10a5f746c261c39d392
 50,Ollie,kind,"That's okay. Next time, I'll ask first.",050_Ollie_kind.mp3,2.99,2f81b7ce729f0564b7a6
 51,Ollie,happy,A star. I made it for all of you.,051_Ollie_happy.mp3,2.55,b0247237c2a31e19b769
