@@ -30,7 +30,7 @@ def run(job):
             warnings.append(f"#{ln.index} {ln.name}: unknown character")
         tag = eng.fish_tag(ln.emotion, ln.raw_emotion, ln.cues)
         spoken = eng.apply_pronounce(ln.text)
-        key = hashlib.sha1(json.dumps([c.get("fish_id"), E.fish_model(), f"{tag} {spoken}".strip(), c.get("post", {})], ensure_ascii=False).encode()).hexdigest()[:20]
+        key = hashlib.sha1(json.dumps([c.get("fish_id"), c.get("fish_model") or E.fish_model(), f"{tag} {spoken}".strip(), c.get("post", {})], ensure_ascii=False).encode()).hexdigest()[:20]
         cf = CACHE / f"{key}.mp3"
         if not cf.exists():
             try:

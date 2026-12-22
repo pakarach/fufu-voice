@@ -49,7 +49,7 @@ def fish_key():
     return k
 
 
-def fish_tts(text, reference_id=None, retries=3):
+def fish_tts(text, reference_id=None, retries=3, model=None):
     """Call Fish Audio TTS, return (sr, float32 mono)."""
     import io
     import requests
@@ -60,7 +60,7 @@ def fish_tts(text, reference_id=None, retries=3):
     body = {"text": text, "format": "wav", "latency": "normal", "normalize": True}
     if reference_id:
         body["reference_id"] = reference_id
-    headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "model": fish_model()}
+    headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "model": model or fish_model()}
     for attempt in range(retries):
         r = requests.post(FISH_URL, json=body, headers=headers, timeout=180)
         if r.status_code == 429 and attempt < retries - 1:
@@ -276,7 +276,7 @@ class Engine:
         c = self.chars.get(cid, {})
         tag = self.fish_tag(emotion, raw, cues)
         spoken = self.apply_pronounce(text)
-        sr, wav = fish_tts(f"{tag} {spoken}".strip(), c.get("fish_id") or None)
+        sr, wav = fish_tts(f"{tag} {spoken}".strip(), c.get("fish_id") or None, model=c.get("fish_model"))   # fish_model ในตัวละคร = ใช้รุ่นนั้นแทนค่ารวม
         if post:
             wav = self.post_process(wav, sr, cid)
         return sr, tidy(wav, sr)
