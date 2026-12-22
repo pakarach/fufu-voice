@@ -1,8 +1,8 @@
 {
  "project": "first-firework-th",
  "lines": 110,
- "generated": 104,
- "cached": 6,
+ "generated": 0,
+ "cached": 110,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

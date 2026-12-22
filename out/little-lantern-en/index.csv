@@ -1,0 +1,99 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Little Lantern That Came Back,001_Fufu_excited.mp3,2.09,7bedba5863c97919b79d
+2,Fufu,happy,"It's Christmas Eve, and the tree is all ready.",002_Fufu_happy.mp3,3.12,104e30218c6954cca8cf
+3,Fufu,excited,"Lights on! Three, two, one!",003_Fufu_excited.mp3,2.96,ddf2f994def825a7568a
+4,Fufu,surprised,Oh. No lights?,004_Fufu_surprised.mp3,1.5,2d0b7d0d289f3292fe67
+5,Fufu,sad,It's so dark. And nobody is here yet.,005_Fufu_sad.mp3,3.28,969107488c549cafd8af
+6,Fufu,curious,"Mr. Snowman, did you see my friends?",006_Fufu_curious.mp3,2.31,fec6def1e3f48d076ba1
+7,Fufu,sad,No answer. Then will you wait with me?,007_Fufu_sad.mp3,2.91,20bdc5d5ba49aa957166
+8,Fufu,surprised,Huh? What is that light behind me?,008_Fufu_surprised.mp3,2.14,d7acb2112d7b073e8b06
+9,Fufu,excited,A lantern!,009_Fufu_excited.mp3,1.13,68e6f496d191d4de997f
+10,Fufu,curious,Who put it here? It wasn't here before.,010_Fufu_curious.mp3,2.44,cab183b481f8dcf1a68e
+11,Fufu,curious,"It has a pink bow, a blue water drop, and a yellow flower.",011_Fufu_curious.mp3,3.97,29df111c448e8ce5829f
+12,Fufu,excited,A yellow flower like this? That has to be Kiki!,012_Fufu_excited.mp3,3.53,bb78dd09a40941afa4f7
+13,Fufu,happy,"Thank you, Kiki. This lantern is so pretty.",013_Fufu_happy.mp3,3.12,d2fd5588ee523045139c
+14,Fufu,surprised,It isn't? Then whose is it?,014_Fufu_surprised.mp3,2.11,535869d6b10023cec325
+15,Fufu,happy,"Tick-tock, tick-tock, back we go!",015_Fufu_happy.mp3,2.41,a1c567c974dc63d16204
+16,Fufu,curious,Kiki's flower. Ollie's water drop. So whose pink bow is this?,016_Fufu_curious.mp3,4.69,6381ead3e4ff0a229d1c
+17,Fufu,excited,Mimi! Back we go again!,017_Fufu_excited.mp3,1.95,c3b96a7af6b6b7572e64
+18,Fufu,curious,Then who gave the lantern to Mimi?,018_Fufu_curious.mp3,1.93,441bd834f915cce57009
+19,Fufu,surprised,Remember what?,019_Fufu_surprised.mp3,1.07,6f9a6483c29229dafda2
+20,Fufu,laugh,"Ha ha! It's only morning, Toby.",020_Fufu_laugh.mp3,3.14,291c8bb591b5d86d2ea2
+21,Fufu,sorry,"I want to watch, but I have to decorate the tree.",021_Fufu_sorry.mp3,3.06,a655ceadb5c53f2d788f
+22,Fufu,excited,I know! My lantern can watch you!,022_Fufu_excited.mp3,2.42,299a35f11d8bf869dfab
+23,Fufu,kind,Sure it can. See? It's smiling at you. Now you won't be lonely.,023_Fufu_kind.mp3,4.45,a8210f89cf0e290a08a9
+24,Fufu,surprised,It was my lantern all along!,024_Fufu_surprised.mp3,2.07,5762d5a238e7f8ad8b80
+25,Fufu,shy,"I gave it away, and then I forgot all about it.",025_Fufu_shy.mp3,3.06,b5d8f00eedcbf9eb9a3c
+26,Fufu,happy,"I passed it on just one time, and it went such a long way.",026_Fufu_happy.mp3,3.66,c07408ec72b5ca7aa5d3
+27,Fufu,curious,But why were you all so late? I thought nobody was coming.,027_Fufu_curious.mp3,3.19,052747610aaadc9859e6
+28,Fufu,surprised,"Wow! Lanterns, lanterns everywhere!",028_Fufu_surprised.mp3,3.08,fa2c66986d797e4ef1b4
+29,Fufu,cheer,Merry Christmas!,029_Fufu_cheer.mp3,1.42,96ce0ac8f9c7f5d50215
+30,Fufu,excited,The tree lights are on!,030_Fufu_excited.mp3,1.43,73601f7d5c97afec9431
+31,Fufu,curious,Will anybody be all alone tonight?,031_Fufu_curious.mp3,2.2,698106c9196eb24bd6e0
+32,Fufu,kind,Then I'll pass it on to Mr. Snowman.,032_Fufu_kind.mp3,2.13,83139cc1741b7051ebb5
+33,Fufu,happy,Now you won't be lonely. Good night.,033_Fufu_happy.mp3,2.16,f2f3eb1379a56736cbee
+34,Fufu,excited,"Today I learned about lanterns and shadows, and how to pass kindness on!",034_Fufu_excited.mp3,4.28,ef5f78bcaec0dd9774a2
+35,Fufu,happy,Let's open Fufu's sticker book!,035_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+36,Fufu,curious,"It has a little light inside, and you can carry it into the dark. It's a...?",036_Fufu_curious.mp3,4.29,13b816d5e959f1424fff
+37,Fufu,happy,Lantern.,037_Fufu_happy.mp3,0.97,8de567d1f3b64e6047a9
+38,Fufu,curious,"It's dark, it copies everything you do, and it comes out with the light. It's your...?",038_Fufu_curious.mp3,5.29,1b00fc0d3a32cb8527f2
+39,Fufu,happy,Shadow.,039_Fufu_happy.mp3,0.94,68767b3319b51e1a4154
+40,Fufu,curious,"Somebody was kind to you, so you are kind to somebody else. You...?",040_Fufu_curious.mp3,4.09,425c3e9525fa8a10d2f6
+41,Fufu,happy,Pass it on.,041_Fufu_happy.mp3,0.97,12806615cb831f346e3f
+42,Kiki,laugh,Ha ha! How did you know?,042_Kiki_laugh.mp3,2.55,a32b67b67b6bd1a5bcf2
+43,Kiki,shy,But it isn't really mine.,043_Kiki_shy.mp3,2.19,7f9bd84df794a29ca8a3
+44,Kiki,excited,"To find out, we have to go back in time.",044_Kiki_excited.mp3,3.05,b71c2f01b4b1293e1a50
+45,Kiki,happy,"Tick-tock, tick-tock, back we go!",045_Kiki_happy.mp3,2.69,0266b9334e5475ce3b22
+46,Kiki,happy,"Not yet, Toby. It's only evening.",046_Kiki_happy.mp3,2.65,55edaf05f4d373034ddd
+47,Kiki,surprised,Wait. What is that big dark thing?,047_Kiki_surprised.mp3,2.55,f37a5098765e6248b104
+48,Kiki,scared,It's a snow dragon! With a great big long nose!,048_Kiki_scared.mp3,4.01,11d02f01a541d182428d
+49,Kiki,surprised,Ollie?,049_Kiki_surprised.mp3,0.68,efe1bd5ff8f1c75b6899
+50,Kiki,curious,Your shadow? Then why is it so big?,050_Kiki_curious.mp3,2.91,887446fc0d7faa943128
+51,Kiki,excited,Then look at this! My shadow is a bunny!,051_Kiki_excited.mp3,3.12,f8ff784c13bda9a0c09d
+52,Kiki,shy,But the way to Fufu is so dark. I'm a little scared.,052_Kiki_shy.mp3,3.89,2fce0b4d3993e5832dd0
+53,Kiki,happy,"Thank you, Ollie. I'll put a flower on it, too.",053_Kiki_happy.mp3,2.96,a81d370de00da593acd7
+54,Kiki,curious,Do you know who loves pink?,054_Kiki_curious.mp3,1.71,4ae0ff0c4dc9245f981e
+55,Kiki,proud,"Then it walked me through the dark, right back to you.",055_Kiki_proud.mp3,3.43,353580f7aabe65be6c8a
+56,Kiki,whisper,Close your eyes first. No peeking.,056_Kiki_whisper.mp3,2.78,b87802262ce55b3ca539
+57,Kiki,cheer,Open your eyes!,057_Kiki_cheer.mp3,1.27,9958b2a4170d3e437722
+58,Kiki,cheer,Merry Christmas!,058_Kiki_cheer.mp3,1.69,a5e862afedbd017133fc
+59,Kiki,laugh,"Ha ha! Oh, Toby!",059_Kiki_laugh.mp3,2.44,a9c3142c584ff83651c1
+60,Toby1x,curious,Is it Christmas yet?,060_Toby1x_curious.mp3,1.07,a1fba9b24943c0503325
+61,Toby1x,excited,Is it Christmas yet?,061_Toby1x_excited.mp3,1.26,b2acb3086ae550e07643
+62,Toby1x,happy,Right here. The perfect spot for a snowman.,062_Toby1x_happy.mp3,2.64,ed338c9d4b5bef59d5e5
+63,Toby1x,curious,"So, is it Christmas yet?",063_Toby1x_curious.mp3,1.4,a53c49b3aef18d2a5423
+64,Toby1x,curious,"So, is it Christmas yet?",064_Toby1x_curious.mp3,1.4,a53c49b3aef18d2a5423
+65,Toby1x,cheer,Merry Christmas!,065_Toby1x_cheer.mp3,1.39,f902b3726b8c32714fdf
+66,Toby1x,shy,Oops. I built him right on top of the plug this morning.,066_Toby1x_shy.mp3,3.17,0e663cc199882d5da8cd
+67,Toby1x,sad,The snowman. He has to stand here all night long.,067_Toby1x_sad.mp3,3.61,9600ecc2f9ca2e9b401c
+68,Toby1x,surprised,Hey! He just winked at me!,068_Toby1x_surprised.mp3,1.8,c37ea6eef27ddd926975
+69,Ollie,curious,A dragon? Where? Where?,069_Ollie_curious.mp3,2.26,f1600c63deda1d30e95b
+70,Ollie,kind,That's not a dragon. That's just my shadow.,070_Ollie_kind.mp3,2.88,26b666f6b42a59f29f43
+71,Ollie,happy,"Close to the lantern, my shadow gets big. Step away, and it gets small.",071_Ollie_happy.mp3,5.14,df3c75e895a863ad4f95
+72,Ollie,laugh,Ha ha! A bunny with a curly tail!,072_Ollie_laugh.mp3,3.84,649a69dba31da31324cf
+73,Ollie,kind,Then take the lantern. You need it more than I do.,073_Ollie_kind.mp3,3.16,5dfbea785dae82e5f655
+74,Ollie,sad,Achoo! My trunk is freezing.,074_Ollie_sad.mp3,3.19,a3126c77d3efcf34b732
+75,Ollie,happy,So warm. It's like a tiny little sun.,075_Ollie_happy.mp3,3.53,a3173d1f10f0d893ddfa
+76,Ollie,surprised,For me? Really?,076_Ollie_surprised.mp3,1.76,11253ebea17948b2a09d
+77,Ollie,proud,"Then when I find somebody who needs it, I'll pass it on, too.",077_Ollie_proud.mp3,3.71,9949fa49fb65b4a1b870
+78,Ollie,happy,It kept Mimi company. Then it kept me warm.,078_Ollie_happy.mp3,3.2,fbd443a8ea81d87b37c4
+79,Ollie,cheer,Open your eyes!,079_Ollie_cheer.mp3,1.39,245e4a0db498b3cad4a5
+80,Ollie,happy,"We loved your lantern so much, we each made one.",080_Ollie_happy.mp3,3.39,238b04bd31ec5f3add78
+81,Ollie,cheer,Merry Christmas!,081_Ollie_cheer.mp3,1.59,af53862423458e279286
+82,Mimi,laugh,"Not yet, Toby. It's only the afternoon.",082_Mimi_laugh.mp3,3.34,83786b1a341ad76b942a
+83,Mimi,kind,"Ollie, come and warm your trunk right here.",083_Mimi_kind.mp3,2.73,3b0b6fbb55d8fceda4db
+84,Mimi,happy,"You take it, Ollie. I danced so much, I'm warm already.",084_Mimi_happy.mp3,3.82,24f0be67ee579d5e46f3
+85,Mimi,kind,"Really. When somebody needs it more, we pass it on.",085_Mimi_kind.mp3,3.49,3b4ec34043bef5219007
+86,Mimi,curious,"Fufu, you really don't remember?",086_Mimi_curious.mp3,2.28,759ce729119209364252
+87,Mimi,excited,Let's go all the way back to this morning!,087_Mimi_excited.mp3,2.4,fcd05f8d4676f23d7d1d
+88,Mimi,sad,I'm dancing all alone. Nobody is watching me.,088_Mimi_sad.mp3,3.5,25aadd664bd7c21decb7
+89,Mimi,curious,A lantern can watch me dance?,089_Mimi_curious.mp3,1.99,8d1dfa5837db6271d045
+90,Mimi,happy,"Thank you, Fufu. I'll tie a bow on it.",090_Mimi_happy.mp3,2.45,20f0fac71ae0c1d2a5a8
+91,Mimi,kind,But the lantern never forgot you.,091_Mimi_kind.mp3,2.0,d279def856b7b9af515a
+92,Mimi,cheer,Open your eyes!,092_Mimi_cheer.mp3,1.2,bf5aafe6a27b64de280c
+93,Mimi,cheer,Merry Christmas!,093_Mimi_cheer.mp3,1.37,274dc3c47aef3960dc48
+94,Bao Bao,proud,Mine looks like a steamed bun. It even smells yummy.,094_BaoBao_proud.mp3,4.13,6d6415cad19fe68c1a1f
+95,Bao Bao,cheer,Merry Christmas!,095_BaoBao_cheer.mp3,1.63,50ebb1b247b1bf9ef402
+96,Mr. Geo,kind,"The tree lights didn't work. But look, your friends' lights all do.",096_MrGeo_kind.mp3,4.14,7906c9d13f636076c5cd
+97,Mr. Geo,happy,"Yes, Toby. Right now, it is.",097_MrGeo_happy.mp3,2.43,1b259919447f2d4cbd56
+98,Mr. Geo,curious,Aha. The plug was under the snowman all this time.,098_MrGeo_curious.mp3,3.94,80140605da4f4147d5f5
