@@ -1,0 +1,101 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Snow Day That Wouldn't End,001_Fufu_curious.mp3,2.13,f687b5e26a68f6797ce2
+2,Fufu,surprised,Oh! Snow on my head!,002_Fufu_surprised.mp3,1.61,116a4107919cacf00167
+3,Fufu,happy,"Good morning, everyone! Look at all this snow!",003_Fufu_happy.mp3,3.12,73cab12c80eeb1b077a3
+4,Fufu,surprised,Oh! Snow on my head!,004_Fufu_surprised.mp3,1.61,116a4107919cacf00167
+5,Fufu,kind,Not yet. We have to wait for tomorrow.,005_Fufu_kind.mp3,2.48,325b48ae9a124c29c11d
+6,Fufu,curious,Hm? Something is sparkling right here.,006_Fufu_curious.mp3,2.35,379d79b9cbc1c1c6cc9b
+7,Fufu,excited,A snow globe!,007_Fufu_excited.mp3,1.33,26f013a418fa0d7db07a
+8,Fufu,happy,The sun is going down. Time to go home.,008_Fufu_happy.mp3,2.5,71d7000aab5bb06daf99
+9,Fufu,happy,"Good morning, everyone! Look at all this snow!",009_Fufu_happy.mp3,3.12,73cab12c80eeb1b077a3
+10,Fufu,surprised,Oh! Snow on my head!,010_Fufu_surprised.mp3,1.61,116a4107919cacf00167
+11,Fufu,happy,"Good morning, everyone! Look at all this snow!",011_Fufu_happy.mp3,3.12,73cab12c80eeb1b077a3
+12,Fufu,surprised,Oh! Snow on my head!,012_Fufu_surprised.mp3,1.61,116a4107919cacf00167
+13,Fufu,curious,Then why aren't you smiling?,013_Fufu_curious.mp3,1.51,1548c9795a19b5636a68
+14,Fufu,kind,Are you scared of tomorrow?,014_Fufu_kind.mp3,1.48,e625c21e1e1cb5b980e2
+15,Fufu,kind,"I don't know, either.",015_Fufu_kind.mp3,1.14,a38c8985f04f37d822a0
+16,Fufu,happy,"But tomorrow, I will be right next to you.",016_Fufu_happy.mp3,2.63,55905533afbd734c414b
+17,Fufu,cheer,"Wiggle, spin, jump!",017_Fufu_cheer.mp3,1.65,f159f1c6e7573b853407
+18,Fufu,happy,"Good morning, everyone! Look at all this snow!",018_Fufu_happy.mp3,3.12,73cab12c80eeb1b077a3
+19,Fufu,laugh,I'm just kidding!,019_Fufu_laugh.mp3,1.82,e0436872e8b83d95374f
+20,Fufu,excited,"Today I learned about snow globes, and about saying goodbye to today so we can meet tomorrow!",020_Fufu_excited.mp3,5.29,9f1d537270a3a3046b6c
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"It's round and clear, and it's snowing inside. It's a...?",022_Fufu_curious.mp3,3.86,68c4a83103e51c0b81fb
+23,Fufu,neutral,Snow globe.,023_Fufu_neutral.mp3,0.93,69d13a8b359e2be32143
+24,Fufu,curious,I sing my song. Then I sing the same song one more time. I sing it...?,024_Fufu_curious.mp3,4.76,b498f321dd064458232e
+25,Fufu,neutral,Again.,025_Fufu_neutral.mp3,0.7,abcdc44aeb6383f8e286
+26,Fufu,curious,"We sleep all night, and when we wake up, it is...?",026_Fufu_curious.mp3,2.98,df144ecba37974984fbd
+27,Fufu,neutral,Tomorrow.,027_Fufu_neutral.mp3,0.74,d256dd5574a62fa8b8e7
+28,Toby1x,neutral,"Three, two, one.",028_Toby1x_neutral.mp3,1.72,7630443b7ef0a4628b4a
+29,Toby1x,neutral,"Next, Bao Bao is going to sneeze.",029_Toby1x_neutral.mp3,2.14,f3d2ec4cfc8476b46c04
+30,Toby1x,neutral,Because this is my fourth time in today.,030_Toby1x_neutral.mp3,2.08,9e7042057508728b651c
+31,Toby1x,curious,"It all started this morning. Um, this very same morning.",031_Toby1x_curious.mp3,3.56,3193d844210e51be138a
+32,Toby1x,laugh,This is the best day in the whole world!,032_Toby1x_laugh.mp3,2.88,947596b6f7a487f8555b
+33,Toby1x,curious,Will it hatch today?,033_Toby1x_curious.mp3,1.07,74252683c8d2e01b837b
+34,Toby1x,sad,I don't want today to end.,034_Toby1x_sad.mp3,1.68,03563e87cdfeb0292e0c
+35,Toby1x,curious,"Little snow globe, can it be today one more time?",035_Toby1x_curious.mp3,2.78,3a0aa7720dec968ec42b
+36,Toby1x,curious,Huh? You all said that yesterday.,036_Toby1x_curious.mp3,2.07,118e557fce79281cb592
+37,Toby1x,surprised,Today is happening again!,037_Toby1x_surprised.mp3,1.77,c97cc3a1c8dee1bef43c
+38,Toby1x,excited,I can play forever and ever!,038_Toby1x_excited.mp3,1.79,9d542149f6ff5c5c2af7
+39,Toby1x,excited,"Yes! Wiggle, spin, and jump!",039_Toby1x_excited.mp3,2.31,b7035d09e93092f7ac65
+40,Toby1x,happy,"Wiggle, spin, jump!",040_Toby1x_happy.mp3,1.56,33e53a76da1cd395a7b0
+41,Toby1x,happy,"I never, ever will.",041_Toby1x_happy.mp3,1.59,c4c7cd92752e26ff6534
+42,Toby1x,happy,Just one more. Only one more.,042_Toby1x_happy.mp3,2.11,a2ef23354f1ba6c8c1ed
+43,Toby1x,excited,Mimi! Let's do our secret dance!,043_Toby1x_excited.mp3,2.05,d37fb0f98e875807aec6
+44,Toby1x,sad,You don't remember.,044_Toby1x_sad.mp3,1.3,ac675e293e17c4499e92
+45,Toby1x,sad,I'm the only one who remembers.,045_Toby1x_sad.mp3,1.92,55e90c7ba1dd7e174745
+46,Toby1x,sad,"One little crack, every single day. It never hatches.",046_Toby1x_sad.mp3,4.21,1d8199e8d3c29ed11779
+47,Toby1x,sad,But tomorrow never comes.,047_Toby1x_sad.mp3,1.68,c0a276a56bd003557bb7
+48,Toby1x,scared,And what if tomorrow isn't as fun as today?,048_Toby1x_scared.mp3,2.41,58c8ef308c12b48aa4f4
+49,Toby1x,neutral,"Three, two, one.",049_Toby1x_neutral.mp3,1.72,7630443b7ef0a4628b4a
+50,Toby1x,neutral,"Next, Bao Bao is going to sneeze.",050_Toby1x_neutral.mp3,2.14,f3d2ec4cfc8476b46c04
+51,Toby1x,neutral,Because this is my fourth time in today.,051_Toby1x_neutral.mp3,2.08,9e7042057508728b651c
+52,Toby1x,sad,Because everything happens again and again. Nothing is ever new.,052_Toby1x_sad.mp3,4.5,ea73302e731b491f9938
+53,Toby1x,sorry,I asked the snow globe to make today last forever.,053_Toby1x_sorry.mp3,2.92,8a2442d9020e70cd1c09
+54,Toby1x,sad,I don't know what's going to happen.,054_Toby1x_sad.mp3,1.57,7bec2f8580e9ccf86257
+55,Toby1x,surprised,"Oh! With no tomorrow, the egg can never hatch.",055_Toby1x_surprised.mp3,3.35,3917e1a3830168593186
+56,Toby1x,kind,"Thank you, today. You were so much fun.",056_Toby1x_kind.mp3,2.37,1212f6bfcf5e1f91ce2b
+57,Toby1x,happy,"Goodbye, my snow day.",057_Toby1x_happy.mp3,1.44,3281ea65d39d37e08600
+58,Toby1x,neutral,"Three, two, one.",058_Toby1x_neutral.mp3,1.72,7630443b7ef0a4628b4a
+59,Toby1x,curious,Huh? Nothing fell down.,059_Toby1x_curious.mp3,1.61,cb63cf2f71614c12febf
+60,Toby1x,surprised,Oh! It's on my head!,060_Toby1x_surprised.mp3,1.47,c027ffa40fd75879c4b5
+61,Toby1x,laugh,I did not see that coming!,061_Toby1x_laugh.mp3,2.2,bf691a169adb47bff711
+62,Toby1x,cheer,It's finally tomorrow!,062_Toby1x_cheer.mp3,1.79,3c2cd7b15209fd8b7e9d
+63,Toby1x,surprised,You remember!,063_Toby1x_surprised.mp3,1.06,9f0848108576b3a54cc2
+64,Toby1x,cheer,"Wiggle, spin, jump!",064_Toby1x_cheer.mp3,1.62,b638979fdfbb9d734adf
+65,Toby1x,scared,"No, don't shake it!",065_Toby1x_scared.mp3,1.32,bfa6c2c65c69c6978732
+66,Toby1x,scared,Oh no! Not again!,066_Toby1x_scared.mp3,1.94,ed1cb2cd3096e2ac252b
+67,Toby1x,laugh,"Oh, Fufu! You really got me!",067_Toby1x_laugh.mp3,2.87,0640529f0143d9f3b219
+68,Bao Bao,surprised,Achoo!,068_BaoBao_surprised.mp3,0.79,8522c4a1de39351f78c9
+69,Bao Bao,curious,"So, can we eat it?",069_BaoBao_curious.mp3,1.7,cec44ad02635ebf97327
+70,Bao Bao,surprised,Achoo!,070_BaoBao_surprised.mp3,0.79,8522c4a1de39351f78c9
+71,Bao Bao,excited,It's starting to crack!,071_BaoBao_excited.mp3,1.65,a85ee862abd9d94ef35b
+72,Bao Bao,curious,"So, can we eat it?",072_BaoBao_curious.mp3,1.7,cec44ad02635ebf97327
+73,Bao Bao,surprised,Achoo!,073_BaoBao_surprised.mp3,0.79,8522c4a1de39351f78c9
+74,Bao Bao,excited,It's starting to crack!,074_BaoBao_excited.mp3,1.65,a85ee862abd9d94ef35b
+75,Bao Bao,surprised,Achoo!,075_BaoBao_surprised.mp3,0.79,8522c4a1de39351f78c9
+76,Bao Bao,happy,And I'll bring the snacks.,076_BaoBao_happy.mp3,1.7,9cfee1b8364ba2baf451
+77,Bao Bao,excited,"Everybody, look at the egg!",077_BaoBao_excited.mp3,2.14,25b64adfc7572bca3394
+78,Bao Bao,laugh,It's wearing an eggshell hat!,078_BaoBao_laugh.mp3,3.08,0c10a540cef52b08757f
+79,Bao Bao,cheer,"Wiggle, spin, jump!",079_BaoBao_cheer.mp3,2.21,e8788ce608cfbb152e03
+80,Bao Bao,curious,What a pretty snow globe. Can I shake it?,080_BaoBao_curious.mp3,3.01,03d615c7d35932f783a2
+81,Bao Bao,shy,Um. I already did.,081_BaoBao_shy.mp3,2.31,83a1d9e11e50834d7e3e
+82,Mimi,surprised,"Toby, how did you know that?",082_Mimi_surprised.mp3,2.12,b6f3123572eb61e21c8f
+83,Mimi,happy,It's as fluffy as cotton candy.,083_Mimi_happy.mp3,2.28,fc578822fe918bb66f00
+84,Mimi,whisper,"Shh, look. Mama Bird has a teeny, tiny egg.",084_Mimi_whisper.mp3,4.16,b883b34dd670d9fabf6e
+85,Mimi,happy,It's snowing inside. So pretty!,085_Mimi_happy.mp3,2.95,c6c9cc856cec04893e8f
+86,Mimi,happy,"See you tomorrow, Toby!",086_Mimi_happy.mp3,1.36,2b94e8b04c8621c0aae8
+87,Mimi,happy,It's as fluffy as cotton candy.,087_Mimi_happy.mp3,2.28,fc578822fe918bb66f00
+88,Mimi,happy,"Toby, let's make up a secret dance.",088_Mimi_happy.mp3,2.58,9a3691baa3eb409c9863
+89,Mimi,happy,"Wiggle, spin, jump!",089_Mimi_happy.mp3,1.85,7a2481842649eed2f9ae
+90,Mimi,kind,This is our secret dance. Don't ever forget it.,090_Mimi_kind.mp3,3.06,388f65f7d249a7c8d067
+91,Mimi,happy,"See you tomorrow, Toby!",091_Mimi_happy.mp3,1.36,2b94e8b04c8621c0aae8
+92,Mimi,curious,What secret dance? I've never seen one.,092_Mimi_curious.mp3,2.55,f8d36379e227ddd3dd33
+93,Mimi,happy,"See you tomorrow, Toby!",093_Mimi_happy.mp3,1.36,2b94e8b04c8621c0aae8
+94,Mimi,surprised,"Toby, how did you know that?",094_Mimi_surprised.mp3,2.12,b6f3123572eb61e21c8f
+95,Mimi,happy,And so will I.,095_Mimi_happy.mp3,1.14,d056017b87553d7a98a5
+96,Mimi,kind,"Mama Bird is waiting for tomorrow, too.",096_Mimi_kind.mp3,2.27,ea9896eb90b79d09bb7e
+97,Mimi,excited,The baby bird is here! It is so fluffy!,097_Mimi_excited.mp3,3.45,783c461b138e9b179ea7
+98,Mimi,curious,"Toby, I dreamed about a dance last night.",098_Mimi_curious.mp3,2.95,429e617a0c1b2aeb920d
+99,Mimi,curious,"Wiggle, spin, and jump.",099_Mimi_curious.mp3,1.94,19c04833344838fba34a
+100,Mimi,cheer,"Wiggle, spin, jump!",100_Mimi_cheer.mp3,1.8,170a0591a63d21ac1808

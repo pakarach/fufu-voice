@@ -69,6 +69,8 @@ secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
 secret-santa-v2-th lines 109 generated 0 errors 0
+snow-day-loop-en lines 100 generated 80 errors 0
+snow-day-loop-th lines 100 generated 80 errors 0
 snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
