@@ -1,43 +1,81 @@
 no,character,emotion,text,file,seconds,hash
 1,Fufu,excited,Kiki's Mystery Box,001_Fufu_excited.mp3,1.76,562ee4de1d2155923a16
-2,Fufu,curious,"Hey Ollie, look! There is a red box on the stump.",002_Fufu_curious.mp3,3.21,68e5bd7b9764d886ab24
-3,Fufu,excited,Maybe it is Bao Bao's crunchy snack!,003_Fufu_excited.mp3,2.38,fc1bd72c52ba93944eb6
-4,Fufu,sad,Kiki is whispering with Mimi so I do not find out.,004_Fufu_sad.mp3,3.39,caa8d71b0faf1f13e757
-5,Fufu,sad,Did I do something to make Kiki upset?,005_Fufu_sad.mp3,2.41,60d3404e645e807ff734
-6,Fufu,sad,I heard you whisper not to tell me. Do you not want to play?,006_Fufu_sad.mp3,3.84,506f5e70d5ff633a42c4
-7,Fufu,surprised,Whoa! A golden star bell for me?,007_Fufu_surprised.mp3,2.67,e20cb8532755d3dfa531
-8,Fufu,happy,"You are welcome! I love it. Thank you too, Kiki.",008_Fufu_happy.mp3,3.58,7311d60dd5320d7444c4
-9,Fufu,cheer,Yay! Let's ring the bell!,009_Fufu_cheer.mp3,1.86,53de6cf94f5fce9c4c13
-10,Fufu,happy,"Today I learned that friends are not always upset when they have a secret, and we can always say thank you out loud!",010_Fufu_happy.mp3,5.92,203b34b7aa1552408e5a
-11,Fufu,happy,Let's open Fufu's sticker book!,011_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-12,Fufu,curious,You put a gift inside and close the lid to make a surprise for a friend. It's a...?,012_Fufu_curious.mp3,4.62,7252364fbcc86ab45a6a
-13,Fufu,neutral,Box.,013_Fufu_neutral.mp3,0.76,a995642d0c1232fa7738
-14,Fufu,curious,Speaking very softly so others do not hear a secret is called a...?,014_Fufu_curious.mp3,4.43,0f772832a0d7c45022cd
-15,Fufu,neutral,Whisper.,015_Fufu_neutral.mp3,0.75,8487faaf399c8c25a078
-16,Fufu,curious,"When a friend kindly helps us, what sweet words should we say...?",016_Fufu_curious.mp3,3.66,db54d84dfc926e3153b0
-17,Fufu,neutral,Thank you.,017_Fufu_neutral.mp3,0.78,0cad4e9967476a6e940a
-18,Ollie,curious,Something jingles inside. Whose could it be?,018_Ollie_curious.mp3,3.2,638af32ca9036dab1190
-19,Ollie,surprised,"Whoa, Kiki! Where did you come from?",019_Ollie_surprised.mp3,2.67,ae1cd14cb448caa953e1
-20,Ollie,curious,Why did Kiki hide it in such a hurry?,020_Ollie_curious.mp3,2.34,f1014260f2b5b30dd6b3
-21,Ollie,kind,"Hang on, Fufu. Should we go ask Kiki?",021_Ollie_kind.mp3,2.76,90d839404165c2275f98
-22,Ollie,laugh,So Kiki's big secret was a happy surprise all along!,022_Ollie_laugh.mp3,4.85,7bf5b81b2af3a655a00f
-23,Ollie,cheer,Yay! Let's ring the bell!,023_Ollie_cheer.mp3,2.11,a79547a1cefdb1cb990b
-24,Kiki,surprised,Stop! Do not open that box!,024_Kiki_surprised.mp3,2.45,1d4b87c34fbed222a8b6
-25,Kiki,scared,This is my secret! You cannot see it yet.,025_Kiki_scared.mp3,2.84,7da61adcdd973e26af28
-26,Kiki,whisper,"Mimi, can I have a gold star paper, please?",026_Kiki_whisper.mp3,3.37,1846b58c7b8bf80f6ae1
-27,Kiki,whisper,"Shh! Whisper softly, or Fufu will hear us!",027_Kiki_whisper.mp3,3.9,12ee15a3ad482afcdc35
-28,Kiki,happy,All done! Now all that is left is...,028_Kiki_happy.mp3,3.02,2206288cb950114d83b8
-29,Kiki,curious,"Huh? Fufu, why do you look so sad?",029_Kiki_curious.mp3,3.05,e2228272ec728898d408
-30,Kiki,surprised,No! I am not upset with you at all!,030_Kiki_surprised.mp3,2.89,7bd6730d3fc732699649
-31,Kiki,shy,"Yesterday, you helped pick up my mittens.",031_Kiki_shy.mp3,2.84,1b9f3851a7c787ffc6bc
-32,Kiki,shy,"I felt shy saying thank you out loud, so I made a gift box instead!",032_Kiki_shy.mp3,4.57,3f14e15783e52992b6ff
-33,Kiki,proud,"Yes! Thank you, Fufu, for helping me yesterday.",033_Kiki_proud.mp3,3.39,fdccb7179561532d3063
-34,Kiki,cheer,Yay! Let's ring the bell!,034_Kiki_cheer.mp3,2.2,6e3e351be39070d35630
-35,Mimi,whisper,Of course. When will you give it to Fufu?,035_Mimi_whisper.mp3,3.08,804c3b9c895cb5023373
-36,Mimi,happy,That is so sweet.,036_Mimi_happy.mp3,1.57,0b02f786640cf1583947
-37,Mimi,cheer,Yay! Let's ring the bell!,037_Mimi_cheer.mp3,1.98,231f6dda409968e0eaa8
-38,Bao Bao,excited,"Wow, Fufu's star bell sounds so bright!",038_BaoBao_excited.mp3,3.71,7609b6a63667eec2e8cd
-39,Bao Bao,cheer,Yay! Let's ring the bell!,039_BaoBao_cheer.mp3,2.4,fd6b5c02a2f72408f5cf
-40,Mr. Geo,kind,Saying thank you warms the heart even more than a blanket.,040_MrGeo_kind.mp3,3.38,7d819d5d95a55ff217f3
-41,Mr. Geo,happy,Let's ring the friendship bell together.,041_MrGeo_happy.mp3,2.23,935b9ef61940ed7f2d2f
-42,Mr. Geo,cheer,Yay! Let's ring the bell!,042_MrGeo_cheer.mp3,2.09,77fa1378271658b6f672
+2,Fufu,happy,"The snow is so soft this morning. Come play with me, Ollie!",002_Fufu_happy.mp3,3.66,a6eb7f832c8af18d06e3
+3,Fufu,curious,"Hey Ollie, look! There is a red box on the stump.",003_Fufu_curious.mp3,3.21,68e5bd7b9764d886ab24
+4,Fufu,excited,Maybe it is Bao Bao's crunchy snack!,004_Fufu_excited.mp3,2.38,fc1bd72c52ba93944eb6
+5,Fufu,excited,Listen closely! It jingles like a magic glass marble.,005_Fufu_excited.mp3,3.65,e88908748622eacf237d
+6,Fufu,curious,Should we peek inside just a tiny bit?,006_Fufu_curious.mp3,2.21,dfd6fc472a6250223852
+7,Fufu,curious,"Is this box yours, Kiki? Why did you stop us so fast?",007_Fufu_curious.mp3,3.56,4c5ea6870a11a1668088
+8,Fufu,curious,"Wait, could it really be Bao Bao's snack? Should we go ask him?",008_Fufu_curious.mp3,3.79,cb7e859120adeac939a0
+9,Fufu,laugh,"Thanks, Bao Bao! Right now we need to find Kiki first.",009_Fufu_laugh.mp3,4.16,dc218bf4365b2376830a
+10,Fufu,curious,Oh! Then why was Kiki running away with that red box?,010_Fufu_curious.mp3,3.45,b87e503a0aa822c8dfef
+11,Fufu,sad,Kiki is whispering with Mimi so I do not find out.,011_Fufu_sad.mp3,3.39,caa8d71b0faf1f13e757
+12,Fufu,sad,Did I do something to make Kiki upset?,012_Fufu_sad.mp3,2.41,60d3404e645e807ff734
+13,Fufu,sad,But Kiki said not to tell me anything...,013_Fufu_sad.mp3,2.38,96f459cca3a8bc24b049
+14,Fufu,sad,I heard you whisper not to tell anyone. Do you not want to play?,014_Fufu_sad.mp3,4.16,ff9bbbe48c7d6aaf9415
+15,Fufu,surprised,Whoa! A golden star bell for me?,015_Fufu_surprised.mp3,2.67,e20cb8532755d3dfa531
+16,Fufu,happy,"You are welcome! I love it. Thank you too, Kiki.",016_Fufu_happy.mp3,3.58,7311d60dd5320d7444c4
+17,Fufu,happy,So the red box was Kiki's thank-you box all along!,017_Fufu_happy.mp3,3.57,62ee905f7b2faabbf2ea
+18,Fufu,happy,"Jingle, jingle! It sounds as bright as a smiling heart.",018_Fufu_happy.mp3,3.46,19300eb92738e531a2da
+19,Fufu,cheer,Yay! Let's ring the bell!,019_Fufu_cheer.mp3,1.86,53de6cf94f5fce9c4c13
+20,Fufu,happy,"Today I learned that friends are not always upset when they have a secret, and we can always say thank you out loud!",020_Fufu_happy.mp3,5.92,203b34b7aa1552408e5a
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,You put a gift inside and close the lid to make a surprise for a friend. It's a...?,022_Fufu_curious.mp3,4.62,7252364fbcc86ab45a6a
+23,Fufu,neutral,Box.,023_Fufu_neutral.mp3,0.76,a995642d0c1232fa7738
+24,Fufu,curious,Speaking very softly so others do not hear a secret is called a...?,024_Fufu_curious.mp3,4.43,0f772832a0d7c45022cd
+25,Fufu,neutral,Whisper.,025_Fufu_neutral.mp3,0.75,8487faaf399c8c25a078
+26,Fufu,curious,"When a friend kindly helps us, what sweet words should we say...?",026_Fufu_curious.mp3,3.66,db54d84dfc926e3153b0
+27,Fufu,neutral,Thank you.,027_Fufu_neutral.mp3,0.78,0cad4e9967476a6e940a
+28,Ollie,happy,"Sure, Fufu! I am ready to play.",028_Ollie_happy.mp3,2.66,91009fed0b4012824cb5
+29,Ollie,curious,It is so bright red! Something jingles inside. Whose could it be?,029_Ollie_curious.mp3,5.48,78fd32588ee5f7854903
+30,Ollie,curious,Or maybe it is Mr. Geo's music bell that fell out of his bag.,030_Ollie_curious.mp3,3.86,429aef127831a05aad07
+31,Ollie,happy,Or maybe it is Mimi's little bell that went missing.,031_Ollie_happy.mp3,2.81,a0f066b7623f64be9b65
+32,Ollie,surprised,"Whoa, Kiki! Where did you come from?",032_Ollie_surprised.mp3,2.67,ae1cd14cb448caa953e1
+33,Ollie,curious,Why did Kiki hide it in such a hurry?,033_Ollie_curious.mp3,2.34,f1014260f2b5b30dd6b3
+34,Ollie,happy,"Bao Bao, did you lose a red snack box today?",034_Ollie_happy.mp3,2.98,03057e42a3511bf9f4de
+35,Ollie,curious,Did you see Kiki carrying something shiny and gold too?,035_Ollie_curious.mp3,3.52,2e09b6759f447be1960f
+36,Ollie,excited,"Let's go check by the big tree, Fufu!",036_Ollie_excited.mp3,2.44,2e794c945583309161da
+37,Ollie,kind,"Hang on, Fufu. Should we go ask Kiki?",037_Ollie_kind.mp3,2.76,90d839404165c2275f98
+38,Ollie,kind,"You are always kind to everyone, Fufu. I bet Kiki is not upset.",038_Ollie_kind.mp3,5.31,39db15b649c0bd6eeef6
+39,Ollie,laugh,So Kiki's big secret was a happy surprise all along!,039_Ollie_laugh.mp3,4.85,7bf5b81b2af3a655a00f
+40,Ollie,excited,I can hear it loud and clear!,040_Ollie_excited.mp3,2.09,ece171b64d02e619be43
+41,Ollie,cheer,Yay! Let's ring the bell!,041_Ollie_cheer.mp3,2.11,a79547a1cefdb1cb990b
+42,Kiki,surprised,Stop! Do not open that box!,042_Kiki_surprised.mp3,2.45,1d4b87c34fbed222a8b6
+43,Kiki,scared,This is my secret! You cannot see it yet.,043_Kiki_scared.mp3,2.84,7da61adcdd973e26af28
+44,Kiki,whisper,"Mimi, can I have a gold star paper, please?",044_Kiki_whisper.mp3,3.37,1846b58c7b8bf80f6ae1
+45,Kiki,whisper,"Shh! Whisper softly, or Fufu will hear us!",045_Kiki_whisper.mp3,3.9,12ee15a3ad482afcdc35
+46,Kiki,shy,"Mimi, I do not know how to say this out loud.",046_Kiki_shy.mp3,3.23,5df39ea8210742b4e785
+47,Kiki,shy,"Yesterday I dropped my mittens in the snow, and Fufu ran right over to pick them up.",047_Kiki_shy.mp3,5.15,67cf9554c2fafdecab96
+48,Kiki,shy,But I felt so shy right then that I could not say a single word.,048_Kiki_shy.mp3,4.23,fb3025a67df1e0fc9293
+49,Kiki,proud,"Yes! Let me practice first. Thank you, Fufu!",049_Kiki_proud.mp3,3.58,4408f837ec4acc78b109
+50,Kiki,surprised,"Oops! Was that too loud, Mimi?",050_Kiki_surprised.mp3,2.06,1942bd5d216b95058876
+51,Kiki,kind,"Thank you, Fufu. Let's play in the snow together today.",051_Kiki_kind.mp3,3.57,5de9e7054e44818a3fc6
+52,Kiki,happy,All done! Now all that is left is...,052_Kiki_happy.mp3,3.02,2206288cb950114d83b8
+53,Kiki,curious,"Huh? Fufu, why do you look so sad?",053_Kiki_curious.mp3,3.05,e2228272ec728898d408
+54,Kiki,surprised,No! I am not upset with you at all!,054_Kiki_surprised.mp3,2.89,7bd6730d3fc732699649
+55,Kiki,shy,"Yesterday, you helped pick up my mittens.",055_Kiki_shy.mp3,2.84,1b9f3851a7c787ffc6bc
+56,Kiki,shy,"I felt shy saying thank you out loud, so I made a gift box instead!",056_Kiki_shy.mp3,4.57,3f14e15783e52992b6ff
+57,Kiki,proud,"Yes! Thank you so much, Fufu, for helping me yesterday.",057_Kiki_proud.mp3,3.78,f66e3a7f381ac44df80c
+58,Kiki,happy,Next time I will not feel shy. I will say thank you right away!,058_Kiki_happy.mp3,4.23,abe843cc12927cda8820
+59,Kiki,cheer,Yay! Let's ring the bell!,059_Kiki_cheer.mp3,2.2,6e3e351be39070d35630
+60,Bao Bao,curious,Huh? A red snack box? That is not mine.,060_BaoBao_curious.mp3,4.42,4f157825df2f4e0ce29b
+61,Bao Bao,happy,All of my snacks are still safe right here in my pocket!,061_BaoBao_happy.mp3,3.56,2437315d794cd64b4ba5
+62,Bao Bao,excited,"But if you are hungry, I can share a cookie with each of you!",062_BaoBao_excited.mp3,3.64,220fdd728106f2669774
+63,Bao Bao,curious,"A minute ago, I saw Kiki running toward the big tree!",063_BaoBao_curious.mp3,3.81,01b8202bf55bc51433bb
+64,Bao Bao,happy,Yes! It sparkled just like a star in the sky.,064_BaoBao_happy.mp3,3.99,d8925b78a6dbfa2bcbdf
+65,Bao Bao,excited,"Wow, Fufu's star bell sounds so bright!",065_BaoBao_excited.mp3,3.71,7609b6a63667eec2e8cd
+66,Bao Bao,happy,"I am glad nobody lost snacks, and it turned out to be a sweet gift!",066_BaoBao_happy.mp3,4.87,c314cd3a5c0a0514a707
+67,Bao Bao,cheer,Yay! Let's ring the bell!,067_BaoBao_cheer.mp3,2.4,fd6b5c02a2f72408f5cf
+68,Mimi,whisper,Of course. This bell rings so sweetly. When will you give it to Fufu?,068_Mimi_whisper.mp3,5.17,7ef0c2d489b031bb948a
+69,Mimi,curious,Why is that? You worked so hard on this box for Fufu.,069_Mimi_curious.mp3,3.7,c3ea759bb7ee15195d97
+70,Mimi,kind,So you wanted to make a surprise box instead of saying it?,070_Mimi_kind.mp3,3.08,8bc925fdf077cf52ece0
+71,Mimi,laugh,That was cute! Try saying it softly with a big smile.,071_Mimi_laugh.mp3,4.76,faf50aec83794376a5c7
+72,Mimi,proud,"Wonderful! Now you are ready, Kiki.",072_Mimi_proud.mp3,2.89,7460db680911985b69ec
+73,Mimi,laugh,That sounded super clear! Fufu is going to love it.,073_Mimi_laugh.mp3,4.33,2d8a8f4076628a9a241a
+74,Mimi,happy,That is so sweet.,074_Mimi_happy.mp3,1.57,0b02f786640cf1583947
+75,Mimi,kind,Hearing friends thank each other feels so warm and sweet.,075_Mimi_kind.mp3,3.56,c1be65340c2222b38e20
+76,Mimi,cheer,Yay! Let's ring the bell!,076_Mimi_cheer.mp3,1.98,231f6dda409968e0eaa8
+77,Mr. Geo,kind,"Sometimes when a friend whispers a secret, it does not mean they are upset.",077_MrGeo_kind.mp3,4.32,3b526a7be69f017497ac
+78,Mr. Geo,kind,Saying thank you warms the heart even more than a blanket.,078_MrGeo_kind.mp3,3.38,7d819d5d95a55ff217f3
+79,Mr. Geo,happy,Let's ring the friendship bell together!,079_MrGeo_happy.mp3,2.33,0cc2dca764bdc7ae16e5
+80,Mr. Geo,cheer,Yay! Let's ring the bell!,080_MrGeo_cheer.mp3,2.09,77fa1378271658b6f672
