@@ -1,8 +1,8 @@
 {
  "project": "market-monkey-th",
  "lines": 3,
- "generated": 3,
- "cached": 0,
+ "generated": 0,
+ "cached": 3,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
