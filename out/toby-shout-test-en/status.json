@@ -1,0 +1,24 @@
+{
+ "project": "toby-shout-test-en",
+ "lines": 16,
+ "generated": 13,
+ "cached": 3,
+ "errors": [],
+ "warnings": [
+  "บรรทัด 2: ไม่รู้จักอารมณ์ <shouting while running> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 3: ไม่รู้จักอารมณ์ <shouting> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 4: ไม่รู้จักอารมณ์ <shouting][out of breath> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 5: ไม่รู้จักอารมณ์ <yelling loudly from far away> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 6: ไม่รู้จักอารมณ์ <shouting][excited> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 7: ไม่รู้จักอารมณ์ <screaming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 8: ไม่รู้จักอารมณ์ <loud> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 10: ไม่รู้จักอารมณ์ <shouting while running> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 11: ไม่รู้จักอารมณ์ <shouting> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 12: ไม่รู้จักอารมณ์ <shouting][out of breath> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 13: ไม่รู้จักอารมณ์ <yelling loudly from far away> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 14: ไม่รู้จักอารมณ์ <shouting][excited> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 15: ไม่รู้จักอารมณ์ <screaming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 16: ไม่รู้จักอารมณ์ <loud> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)"
+ ],
+ "model": "s3-pro"
+}
