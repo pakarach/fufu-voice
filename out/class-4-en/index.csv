@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Bao Bao's Donut Shop,001_MrGeo_happy.mp3,1.54,f2b96e414270125eb6b2
+2,Mr. Geo,happy,"Today, we're going to subtract by counting back.",002_MrGeo_happy.mp3,2.98,82f1555046929ab3b181
+3,Mr. Geo,happy,It's called Bao Bao's Donut Shop.,003_MrGeo_happy.mp3,2.14,16c569dd8ef5196a75f9
+4,Mr. Geo,excited,The shop is open. Let's go and play!,004_MrGeo_excited.mp3,2.59,19161b7946664d8444c7
+5,Mr. Geo,proud,"I built this bell. Tell it how many are left, and it rings.",005_MrGeo_proud.mp3,3.94,a916f50d560660957171
+6,Mr. Geo,curious,You had five. You sold one. How many are left?,006_MrGeo_curious.mp3,3.22,7d6a47748c95c1fd76b5
+7,Mr. Geo,curious,"Bao Bao, why are your eyes closed?",007_MrGeo_curious.mp3,2.28,6a245b50e08f48098a88
+8,Mr. Geo,kind,"Subtracting means taking some away, to see how many are left.",008_MrGeo_kind.mp3,3.68,34d3eae6fe25b532335d
+9,Mr. Geo,happy,We have five. Take away one. Count back. Four.,009_MrGeo_happy.mp3,4.14,46013ad6c2e4ce39a445
+10,Mr. Geo,curious,"Seven donuts, and two are sold. What is seven minus two?",010_MrGeo_curious.mp3,4.33,3fb0d99b04ba1140dfad
+11,Mr. Geo,laugh,Only the numbers go back. Not your feet!,011_MrGeo_laugh.mp3,3.73,75c6205b789a65e3d0bf
+12,Mr. Geo,excited,I have a rule for that!,012_MrGeo_excited.mp3,1.35,45ec9fb07ec75b645dcb
+13,Mr. Geo,neutral,"Mr. Geo's rule. Remember how many you have, then count back. One donut, one number.",013_MrGeo_neutral.mp3,6.63,32ab8832cc68a33bd25e
+14,Mr. Geo,curious,Can you help us? What is seven minus two?,014_MrGeo_curious.mp3,2.96,52539753b63d6cfa737a
+15,Mr. Geo,sad,"Kiki, the door is the other way.",015_MrGeo_sad.mp3,2.78,ac86b0ac0f5a3303524c
+16,Mr. Geo,curious,This is the hardest one. Ten minus three.,016_MrGeo_curious.mp3,3.38,dfa78982445eb45ebcf5
+17,Mr. Geo,neutral,How strange. I didn't see anyone.,017_MrGeo_neutral.mp3,2.55,ee989d068cc829976294
+18,Mr. Geo,shy,Um. I was only checking the quality.,018_MrGeo_shy.mp3,2.53,bf0f436bc1e16fda8cf8
+19,Mr. Geo,proud,I only sniffed it. I did not take a bite.,019_MrGeo_proud.mp3,2.52,e36a56ed9387fd511c64
+20,Mr. Geo,sad,"Goodbye, little Pinky.",020_MrGeo_sad.mp3,1.49,74a635134e75868f410d
+21,Mr. Geo,happy,"Let's practice. First, five minus one.",021_MrGeo_happy.mp3,3.23,747f44a3107ed7655362
+22,Mr. Geo,happy,"Next, seven minus two.",022_MrGeo_happy.mp3,2.2,f7f1af701ebaa50c7763
+23,Mr. Geo,happy,Last one. Ten minus three.,023_MrGeo_happy.mp3,2.56,e043e53b14a802a900cd
+24,Mr. Geo,excited,Now it's your turn to answer!,024_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+25,Mr. Geo,proud,Wonderful! You got every one.,025_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+26,Mr. Geo,happy,Seven minus seven leaves zero.,026_MrGeo_happy.mp3,2.33,7fe4acf057c7130d0700
+27,Mr. Geo,proud,This is the most delicious problem in all of math.,027_MrGeo_proud.mp3,3.64,664da1085d2e3ec5ffd6
+28,Mr. Geo,kind,"Remember. Start with what you have, then count back.",028_MrGeo_kind.mp3,3.88,2269e13300902b7d01d7
+29,Mr. Geo,curious,Ten minus ten. Then what will be left?,029_MrGeo_curious.mp3,3.0,d4dd1c0f385291196a7f
+30,Bao Bao,happy,Welcome to Bao Bao's Donut Shop!,030_BaoBao_happy.mp3,2.42,d9af50057cf2d7ab6feb
+31,Bao Bao,proud,Today I have five donuts. Every one is beautiful.,031_BaoBao_proud.mp3,4.66,bf1d10da4da1ed531b24
+32,Bao Bao,shy,You really want to buy one?,032_BaoBao_shy.mp3,2.11,d211704fb34a3d35b7f6
+33,Bao Bao,sad,"Okay. Take it. Goodbye, little Pinky.",033_BaoBao_sad.mp3,4.3,c70c1843d90039e0a750
+34,Bao Bao,neutral,Still five.,034_BaoBao_neutral.mp3,1.1,1fb1781c832c99149414
+35,Bao Bao,sad,I don't want to see the empty spot.,035_BaoBao_sad.mp3,2.38,944db08f5b5218229e1b
+36,Bao Bao,surprised,Five minus one leaves four!,036_BaoBao_surprised.mp3,2.19,648b0f23cee106dc899a
+37,Bao Bao,happy,I sold one! I'm good at this.,037_BaoBao_happy.mp3,2.66,4098f771cb7de6ebfb5e
+38,Bao Bao,whisper,Chew gently.,038_BaoBao_whisper.mp3,1.43,fcc966e4b47d4fe46646
+39,Bao Bao,proud,This time I have seven. Fresh from the oven!,039_BaoBao_proud.mp3,3.53,f4f51e0c5d513185691e
+40,Bao Bao,curious,But where do we stop?,040_BaoBao_curious.mp3,1.59,9c29e631a373cc2ab6ba
+41,Bao Bao,happy,It really is five! And I kept my eyes open.,041_BaoBao_happy.mp3,3.8,d3c33b176cd4929759b9
+42,Bao Bao,happy,One and two. That makes three.,042_BaoBao_happy.mp3,3.0,ed94e3370a66b52daafa
+43,Bao Bao,proud,I have ten now. The tray is full!,043_BaoBao_proud.mp3,2.92,59b5fa5b3d89df672606
+44,Bao Bao,curious,"Let me count. One, two, three, four, five, six.",044_BaoBao_curious.mp3,6.71,c0ea6e9091025743d7dc
+45,Bao Bao,surprised,Only six! One is missing!,045_BaoBao_surprised.mp3,2.69,de450cfba2f76d98c869
+46,Bao Bao,curious,Did you see? Who took the donut?,046_BaoBao_curious.mp3,2.48,018d8550d3b086a5321a
+47,Bao Bao,neutral,"Please put it back, Mr. Geo.",047_BaoBao_neutral.mp3,2.13,8f60d0b9c35ef578fc10
+48,Bao Bao,excited,There! Ten minus three leaves seven!,048_BaoBao_excited.mp3,2.98,09a33ef7c9697e899325
+49,Bao Bao,happy,Four! I looked this time.,049_BaoBao_happy.mp3,2.31,8e43592b5e418983f243
+50,Bao Bao,sleepy,Closing time. Seven donuts are left.,050_BaoBao_sleepy.mp3,3.84,b81b39aa151931f06ec1
+51,Bao Bao,kind,Then everybody gets one.,051_BaoBao_kind.mp3,1.71,e0174a113042f858362a
+52,Bao Bao,surprised,None at all.,052_BaoBao_surprised.mp3,1.25,f59d9515db4c33ea5ab4
+53,Bao Bao,shy,"Yes. But first, I have to taste ten.",053_BaoBao_shy.mp3,4.17,9afcc63ed84c0b0e38e2
+54,Bao Bao,laugh,"My big, round tummy!",054_BaoBao_laugh.mp3,3.09,a26b6b920577e6bdb086
+55,Fufu,excited,"One donut, please!",055_Fufu_excited.mp3,1.36,5f77eef510c04a711d32
+56,Fufu,curious,Isn't this a donut shop?,056_Fufu_curious.mp3,1.48,f830964271dcb2a4ba4c
+57,Fufu,happy,"Thank you, Bao Bao!",057_Fufu_happy.mp3,1.16,90946515d6e4d1f4f0ed
+58,Fufu,curious,The bell didn't ring.,058_Fufu_curious.mp3,1.27,196eaa0c0bd010eba200
+59,Fufu,excited,The bell rang!,059_Fufu_excited.mp3,1.25,21b3f29699ed198b2db1
+60,Fufu,curious,"So, may I eat Pinky now?",060_Fufu_curious.mp3,1.87,f65ab27c0d3021643cdb
+61,Fufu,excited,"Thank you, Bao Bao!",061_Fufu_excited.mp3,1.3,48b19acbe659b26f2dc7
+62,Fufu,curious,"Will you open tomorrow, Bao Bao?",062_Fufu_curious.mp3,1.72,a2aaa90d1c2f622b47b8
+63,Kiki,excited,I'm here for a donut!,063_Kiki_excited.mp3,1.68,1dd7bd51c361d5dc5d2f
+64,Kiki,proud,Easy! Just count backward.,064_Kiki_proud.mp3,2.17,4b107d7ebea67caabce1
+65,Kiki,happy,"Seven, six, five, four, three.",065_Kiki_happy.mp3,3.65,ba0d58635f9bc14e9815
+66,Kiki,curious,I'm going backward!,066_Kiki_curious.mp3,1.49,c377b8800496feeec0e5
+67,Kiki,shy,Oh. Really?,067_Kiki_shy.mp3,1.66,e90c85d72a3c3bb294a2
+68,Kiki,happy,Take one. Six!,068_Kiki_happy.mp3,1.68,168cc56773cb794ee559
+69,Kiki,excited,Seven minus two leaves five!,069_Kiki_excited.mp3,2.35,ae806b5550926261c5f9
+70,Kiki,excited,Now I'll walk home backward!,070_Kiki_excited.mp3,1.97,36fb1504684430af7ebb
+71,Kiki,excited,Five! And my feet stayed here.,071_Kiki_excited.mp3,2.43,542cb622e971078f0dc6
+72,Kiki,excited,"Thank you, Bao Bao!",072_Kiki_excited.mp3,1.27,44bf45d9c9c1078c2bfb
+73,Mimi,happy,"I would like one too, please.",073_Mimi_happy.mp3,1.58,3b3b53aabd6a7590e1e7
+74,Mimi,surprised,Kiki! You're walking out of the shop!,074_Mimi_surprised.mp3,2.41,850f5bea2a14b408d839
+75,Mimi,happy,Take one more. Five!,075_Mimi_happy.mp3,1.84,c8292d8338af5ce59b63
+76,Mimi,happy,And there are seven of us!,076_Mimi_happy.mp3,1.66,96bebc1c0eae6e918941
+77,Toby1x,excited,"I'm so hungry! One, please!",077_Toby1x_excited.mp3,2.3,f94172b80a36502de7bc
+78,Toby1x,happy,Nine!,078_Toby1x_happy.mp3,0.75,dfcabb17ad3d8499eb5b
+79,Toby1x,excited,Ten minus three leaves seven!,079_Toby1x_excited.mp3,1.88,8aef0de0693abb14d5c8
+80,Toby1x,scared,Is there a donut thief?,080_Toby1x_scared.mp3,1.4,63718b1a2d4e505cacac
+81,Toby1x,laugh,With your nose?,081_Toby1x_laugh.mp3,1.55,e0b31baac0ea38d0322c
+82,Toby1x,excited,"Thank you, Bao Bao!",082_Toby1x_excited.mp3,1.15,9fb11f557c541707e81e
+83,Toby1x,curious,So how many are left?,083_Toby1x_curious.mp3,1.15,e3f7aa7932e6d75290f4
+84,Ollie,shy,May I have two?,084_Ollie_shy.mp3,1.35,898c0c1e8d6cf0b2f9a4
+85,Ollie,proud,"Remember ten, then count back.",085_Ollie_proud.mp3,2.47,0b4331980c4ec299da06
+86,Ollie,happy,"Eight, seven!",086_Ollie_happy.mp3,1.65,886af7a5b307828b4e6a
+87,Ollie,curious,Why didn't the bell ring?,087_Ollie_curious.mp3,1.48,79c63e05d761dd2823d2
+88,Ollie,whisper,"Mr. Geo, your nose is pink.",088_Ollie_whisper.mp3,3.06,00d03e61653dd32bcb0b
+89,Ollie,excited,Seven!,089_Ollie_excited.mp3,0.86,bd549e8ef3e444dd6508
