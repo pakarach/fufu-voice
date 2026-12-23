@@ -51,28 +51,28 @@ no,character,emotion,text,file,seconds,hash
 50,Toby1x,เขิน,โทบี้แค่ชิม ให้แน่ใจว่าอร่อยพอสำหรับซานต้า,050_Toby1x_shy.mp3,3.2,f64b7d9d9d3a376af5fc
 51,Toby1x,ดีใจ,ชิ้นที่สี่ อร่อยที่สุดเลย,051_Toby1x_happy.mp3,2.01,a35952632e1fb3dc2ba9
 52,Toby1x,ดีใจ,อิ่มมากเลย,052_Toby1x_happy.mp3,1.27,331a657bcde52b65a32a
-53,Rennie,กลัว,ช่วยด้วย ช่วยด้วย!,053_Rennie_scared.mp3,1.79,8663ea445eafd5c531f3
-54,Rennie,เขิน,นี่เขาของเรนนี่ เรนนี่เป็นกวางเรนเดียร์ของซานต้า,054_Rennie_shy.mp3,3.79,723a2073b0480ce817cf
-55,Rennie,เศร้า,แต่ซานต้าหายไปแล้ว,055_Rennie_sad.mp3,1.71,fc303c0b0f94d4e20127
-56,Rennie,เศร้า,เรนนี่ก้มกินหญ้าแป๊บเดียว เงยหน้ามา เหลือแต่เลื่อน,056_Rennie_sad.mp3,4.24,c197ba588e46bbebc923
-57,Rennie,สงสัย,ต้นไม้ใส่รองเท้าบูทด้วย,057_Rennie_curious.mp3,1.69,97d2ca7ade01c48ba9a4
-58,Rennie,ตื่นเต้น,เสียงซานต้าแน่เลย มาจากทางโน้น!,058_Rennie_excited.mp3,2.26,ff47b084861e8eb6446b
-59,Rennie,สงสัย,ตุ๊กตาหิมะ ต้องเย็นไม่ใช่เหรอ,059_Rennie_curious.mp3,2.14,8aa0aaf39f9811efa14f
-60,Rennie,ดีใจ,ซานต้าเล่นซ่อนแอบกับพวกเราแน่เลย,060_Rennie_happy.mp3,2.49,c46a32edda71864ad505
-61,Rennie,หัวเราะ,ฮ่าๆ ถ้าซานต้าเห็น ต้องหัวเราะดังลั่นแน่เลย,061_Rennie_laugh.mp3,3.48,8fb10d484b24548e29fe
-62,Rennie,เศร้า,แต่ วันนี้ซานต้ายังไม่หัวเราะเลยนี่นา,062_Rennie_sad.mp3,2.94,a5e6d3e0e469bb2f99ba
-63,Rennie,สงสัย,ตั้งแต่เมื่อเช้า,063_Rennie_curious.mp3,1.05,fbc4914b1314db8700f3
-64,Rennie,ตื่นเต้น,ซานต้า ขัดกระดิ่งให้เรนนี่หรือยัง,064_Rennie_excited.mp3,2.53,cf7e6191bb35c2b87611
-65,Rennie,ตื่นเต้น,ซานต้า ของขวัญครบไหม เลื่อนพร้อมไหม,065_Rennie_excited.mp3,2.81,754217a6a6121e47146a
-66,Rennie,ดีใจ,ซานต้า หัวเราะให้ฟังหน่อย,066_Rennie_happy.mp3,2.27,58d3074ddc3ebabead4d
-67,Rennie,ดีใจ,เรนนี่ไปกินหญ้าก่อนนะ,067_Rennie_happy.mp3,1.52,ab189a777231bce7b74a
-68,Rennie,เศร้า,เรนนี่ถามถึงกระดิ่ง ถามถึงของขวัญ ถามถึงเลื่อน,068_Rennie_sad.mp3,4.62,e617c967d0f66dca9f99
-69,Rennie,ขอโทษ,แต่ไม่ได้ถามเลย ว่าซานต้าเป็นยังไงบ้าง,069_Rennie_sorry.mp3,2.78,889813eeba06eeed9567
-70,Rennie,ใจดี,ซานต้า วันนี้เป็นยังไงบ้าง,070_Rennie_kind.mp3,2.16,718d5bf1e3f7207fba0d
-71,Rennie,ตกใจ,ซานต้า!,071_Rennie_surprised.mp3,0.96,4b3a15c5498cfeb66e64
-72,Rennie,ใจดี,เรนนี่ไง หัวเราะไม่ได้ เรนนี่ก็อยากเจอ,072_Rennie_kind.mp3,3.61,8fb7ac5c8acc799697c2
-73,Rennie,สงสัย,ชิมทั้งสี่ชิ้นเลยเหรอ,073_Rennie_curious.mp3,1.35,c86c763d82b9d17fc54d
-74,Rennie,ตื่นเต้น,เสียงหัวเราะกลับมาแล้ว!,074_Rennie_excited.mp3,1.64,6fe59bbddb2151888021
+53,Rennie,กลัว,ช่วยด้วย ช่วยด้วย!,053_Rennie_scared.mp3,1.85,5c802b32dcc256fabe83
+54,Rennie,เขิน,นี่เขาของเรนนี่ เรนนี่เป็นกวางเรนเดียร์ของซานต้า,054_Rennie_shy.mp3,3.86,080df5e5512c634d81d3
+55,Rennie,เศร้า,แต่ซานต้าหายไปแล้ว,055_Rennie_sad.mp3,1.85,d12ee72682ae06bff99a
+56,Rennie,เศร้า,เรนนี่ก้มกินหญ้าแป๊บเดียว เงยหน้ามา เหลือแต่เลื่อน,056_Rennie_sad.mp3,4.42,5bfeb37452523eb2d249
+57,Rennie,สงสัย,ต้นไม้ใส่รองเท้าบูทด้วย,057_Rennie_curious.mp3,1.85,77f207fb337d2305ef32
+58,Rennie,ตื่นเต้น,เสียงซานต้าแน่เลย มาจากทางโน้น!,058_Rennie_excited.mp3,2.48,a3928720b672255401db
+59,Rennie,สงสัย,ตุ๊กตาหิมะ ต้องเย็นไม่ใช่เหรอ,059_Rennie_curious.mp3,2.31,e8a6e4588530fbca07b7
+60,Rennie,ดีใจ,ซานต้าเล่นซ่อนแอบกับพวกเราแน่เลย,060_Rennie_happy.mp3,2.49,7b57eddccb5f25082dbe
+61,Rennie,หัวเราะ,ฮ่าๆ ถ้าซานต้าเห็น ต้องหัวเราะดังลั่นแน่เลย,061_Rennie_laugh.mp3,4.47,d1bdbaa27b21c4fa9415
+62,Rennie,เศร้า,แต่ วันนี้ซานต้ายังไม่หัวเราะเลยนี่นา,062_Rennie_sad.mp3,2.8,54205d616639a82fc3ef
+63,Rennie,สงสัย,ตั้งแต่เมื่อเช้า,063_Rennie_curious.mp3,1.21,250c82a90682ecadf7a7
+64,Rennie,ตื่นเต้น,ซานต้า ขัดกระดิ่งให้เรนนี่หรือยัง,064_Rennie_excited.mp3,2.56,864f288f23c247a37ab5
+65,Rennie,ตื่นเต้น,ซานต้า ของขวัญครบไหม เลื่อนพร้อมไหม,065_Rennie_excited.mp3,3.14,edeb96a218dba4046254
+66,Rennie,ดีใจ,ซานต้า หัวเราะให้ฟังหน่อย,066_Rennie_happy.mp3,2.21,5044140687d056378b39
+67,Rennie,ดีใจ,เรนนี่ไปกินหญ้าก่อนนะ,067_Rennie_happy.mp3,1.54,7b1dc91f887ddb9915bc
+68,Rennie,เศร้า,เรนนี่ถามถึงกระดิ่ง ถามถึงของขวัญ ถามถึงเลื่อน,068_Rennie_sad.mp3,4.85,716ea5fe1941ff57347f
+69,Rennie,ขอโทษ,แต่ไม่ได้ถามเลย ว่าซานต้าเป็นยังไงบ้าง,069_Rennie_sorry.mp3,3.23,bc4506fe4044748bc60a
+70,Rennie,ใจดี,ซานต้า วันนี้เป็นยังไงบ้าง,070_Rennie_kind.mp3,2.19,3d55b324b13b7ce39b9f
+71,Rennie,ตกใจ,ซานต้า!,071_Rennie_surprised.mp3,1.0,8c0273d27f6ad46a924d
+72,Rennie,ใจดี,เรนนี่ไง หัวเราะไม่ได้ เรนนี่ก็อยากเจอ,072_Rennie_kind.mp3,3.82,961b42dccd79c2012d2a
+73,Rennie,สงสัย,ชิมทั้งสี่ชิ้นเลยเหรอ,073_Rennie_curious.mp3,1.56,59cdedab8465809dad55
+74,Rennie,ตื่นเต้น,เสียงหัวเราะกลับมาแล้ว!,074_Rennie_excited.mp3,1.69,b98ae08a0141dc5166ae
 75,Grandpa Santa Free,หัวเราะ,โฮ่!,075_GrandpaSantaFree_laugh.mp3,1.77,d8e04252ed7eb37285e7
 76,Grandpa Santa Free,หัวเราะ,โฮ่ โฮ่!,076_GrandpaSantaFree_laugh.mp3,2.59,9c056506455a0442ef60
 77,Grandpa Santa,ปกติ,พร้อมแล้วจ้ะ พร้อมแล้ว,077_GrandpaSanta_neutral.mp3,1.39,7e0d5afb2e68cb757afd

@@ -51,28 +51,28 @@ no,character,emotion,text,file,seconds,hash
 50,Toby1x,shy,I was only making sure they were good enough for Santa.,050_Toby1x_shy.mp3,2.7,c6084921182f3a567f18
 51,Toby1x,happy,Number four was the best one.,051_Toby1x_happy.mp3,1.92,fcf58043e74c44a0f1db
 52,Toby1x,happy,"Very, very full.",052_Toby1x_happy.mp3,1.63,3856127e187ff8dd739a
-53,Rennie,scared,Help! Please help!,053_Rennie_scared.mp3,1.86,9bf35cc18c987723b780
-54,Rennie,shy,These are antlers. I'm Rennie. I'm Santa's reindeer.,054_Rennie_shy.mp3,4.4,12d5233a3de8bb6714be
-55,Rennie,sad,But Santa is gone!,055_Rennie_sad.mp3,1.84,c7a8e6305d6c1a3ef302
-56,Rennie,sad,"I took one little bite of hay. When I looked up, there was only the sleigh.",056_Rennie_sad.mp3,5.75,1421e141127b99085d59
-57,Rennie,curious,This tree is wearing boots.,057_Rennie_curious.mp3,1.98,253295de8e6ffbb6010c
-58,Rennie,excited,That was Santa! It came from over there!,058_Rennie_excited.mp3,2.59,df2e6e7e2bb02b7806e5
-59,Rennie,curious,Aren't snowmen supposed to be cold?,059_Rennie_curious.mp3,2.29,919818b23c7e35f9be5d
-60,Rennie,happy,Santa must be playing hide-and-seek with us.,060_Rennie_happy.mp3,2.5,90f11e94a4d98aa75d16
-61,Rennie,laugh,"Ha ha! If Santa saw you, he would laugh so loud.",061_Rennie_laugh.mp3,4.81,109719eff56121714116
-62,Rennie,sad,But wait. Santa hasn't laughed at all today.,062_Rennie_sad.mp3,3.36,88560cba0b51d71f22ef
-63,Rennie,curious,Since this morning.,063_Rennie_curious.mp3,1.22,915bf99d95c40347ac40
-64,Rennie,excited,"Santa, did you shine my bells yet?",064_Rennie_excited.mp3,2.15,b340aa18a15b2001b67b
-65,Rennie,excited,"Santa, are the presents ready? Is the sleigh ready?",065_Rennie_excited.mp3,3.43,7db4648042b60adbe366
-66,Rennie,happy,"Santa, do your big laugh for me!",066_Rennie_happy.mp3,2.58,3904d74877711ca21975
-67,Rennie,happy,Okay! I am going to eat some hay.,067_Rennie_happy.mp3,2.67,ebb98fd3d28e1378876d
-68,Rennie,sad,"I asked about my bells, and the presents, and the sleigh.",068_Rennie_sad.mp3,4.18,8563c20482989e606770
-69,Rennie,sorry,"But I never asked him, how are you?",069_Rennie_sorry.mp3,2.84,d1593d141441bbd886b6
-70,Rennie,kind,Santa? How are you today?,070_Rennie_kind.mp3,2.02,bc8ab8f347451ce0d76c
-71,Rennie,surprised,Santa!,071_Rennie_surprised.mp3,0.98,48e0237450dcb5021a18
-72,Rennie,kind,"I do. With a laugh, or without a laugh.",072_Rennie_kind.mp3,2.93,4543871e55a579ad7080
-73,Rennie,curious,All four of them?,073_Rennie_curious.mp3,1.07,c24be424d919adbbf980
-74,Rennie,excited,Your laugh is back!,074_Rennie_excited.mp3,1.57,4f489b49d48dbc6606ef
+53,Rennie,scared,Help! Please help!,053_Rennie_scared.mp3,1.76,a0bfbf430cc6d047495a
+54,Rennie,shy,These are antlers. I'm Rennie. I'm Santa's reindeer.,054_Rennie_shy.mp3,4.52,11e0cd17ca3e594ce596
+55,Rennie,sad,But Santa is gone!,055_Rennie_sad.mp3,1.91,1cbefcd3da9987315e13
+56,Rennie,sad,"I took one little bite of hay. When I looked up, there was only the sleigh.",056_Rennie_sad.mp3,5.82,f8aed35817f78f91c53a
+57,Rennie,curious,This tree is wearing boots.,057_Rennie_curious.mp3,2.01,03abae646cbf7d5c971f
+58,Rennie,excited,That was Santa! It came from over there!,058_Rennie_excited.mp3,2.67,8b57be054c7e98b28259
+59,Rennie,curious,Aren't snowmen supposed to be cold?,059_Rennie_curious.mp3,2.19,51a59a7e4908eb58364e
+60,Rennie,happy,Santa must be playing hide-and-seek with us.,060_Rennie_happy.mp3,2.47,aefd9ae4127af8458ecb
+61,Rennie,laugh,"Ha ha! If Santa saw you, he would laugh so loud.",061_Rennie_laugh.mp3,4.91,f4e9bcd4dca671797b73
+62,Rennie,sad,But wait. Santa hasn't laughed at all today.,062_Rennie_sad.mp3,3.51,493b5ca9b63611adc941
+63,Rennie,curious,Since this morning.,063_Rennie_curious.mp3,1.28,34bdb2897f3e17692e8c
+64,Rennie,excited,"Santa, did you shine my bells yet?",064_Rennie_excited.mp3,2.41,17e6d7a92a90904fb53f
+65,Rennie,excited,"Santa, are the presents ready? Is the sleigh ready?",065_Rennie_excited.mp3,3.23,db61d837ce9b1166560a
+66,Rennie,happy,"Santa, do your big laugh for me!",066_Rennie_happy.mp3,2.56,de2af01345b063c98f11
+67,Rennie,happy,Okay! I am going to eat some hay.,067_Rennie_happy.mp3,2.56,92698b21adfc2b7ec61b
+68,Rennie,sad,"I asked about my bells, and the presents, and the sleigh.",068_Rennie_sad.mp3,4.11,da30b6eaa4f01bcc57a0
+69,Rennie,sorry,"But I never asked him, how are you?",069_Rennie_sorry.mp3,2.87,d1927f95b1e4866c786b
+70,Rennie,kind,Santa? How are you today?,070_Rennie_kind.mp3,2.19,1d8572711707815491a6
+71,Rennie,surprised,Santa!,071_Rennie_surprised.mp3,1.01,680ba0d676ddb8c24f79
+72,Rennie,kind,"I do. With a laugh, or without a laugh.",072_Rennie_kind.mp3,3.54,09112e2c47fc55babe22
+73,Rennie,curious,All four of them?,073_Rennie_curious.mp3,1.19,1c265e95663228bcc9de
+74,Rennie,excited,Your laugh is back!,074_Rennie_excited.mp3,1.36,78692f2b059e02be8954
 75,Grandpa Santa Free,laugh,Ho!,075_GrandpaSantaFree_laugh.mp3,1.75,c2d6dc82eb29cb7ae766
 76,Grandpa Santa Free,laugh,"Ho, ho!",076_GrandpaSantaFree_laugh.mp3,1.85,d0b17a4899cb52bd916b
 77,Grandpa Santa,neutral,"Yes, yes. Everything is ready.",077_GrandpaSanta_neutral.mp3,2.24,9f76355eab7e51386bea
