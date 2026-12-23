@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Toys to Bed,001_MrGeo_happy.mp3,1.15,7abc7cbcc927326f8009
+2,Mr. Geo,happy,"Today, we're going to learn eleven to fifteen.",002_MrGeo_happy.mp3,2.85,29c6ed9657c30f2cd362
+3,Mr. Geo,happy,It's called Toys to Bed.,003_MrGeo_happy.mp3,1.78,eb52ad9088545b8f96a0
+4,Mr. Geo,excited,It's bedtime. Let's go and tidy up!,004_MrGeo_excited.mp3,2.44,4d331e977551f322db77
+5,Mr. Geo,proud,"I built these star lamps. Say the right number, and one lights up.",005_MrGeo_proud.mp3,4.16,8a1925b3cb4ee0d297ad
+6,Mr. Geo,kind,"Light all three, and it's time for bed.",006_MrGeo_kind.mp3,2.43,fc170a7a40ef2a054ca8
+7,Mr. Geo,laugh,"Numbers never run out! After ten, we keep going.",007_MrGeo_laugh.mp3,4.93,b55b6b25f4cab1ddf357
+8,Mr. Geo,happy,"A full ten, and one more. That's eleven.",008_MrGeo_happy.mp3,3.34,03be97af34c6923a700e
+9,Mr. Geo,kind,It has a special name. Eleven.,009_MrGeo_kind.mp3,2.6,64fc0bfd907b7cb95718
+10,Mr. Geo,excited,I have a rule for that!,010_MrGeo_excited.mp3,1.35,45ec9fb07ec75b645dcb
+11,Mr. Geo,neutral,"Mr. Geo's rule. Fill up ten first, then keep counting.",011_MrGeo_neutral.mp3,4.35,68d2d1d7c4b1ea065729
+12,Mr. Geo,proud,Exactly! A full box is always ten.,012_MrGeo_proud.mp3,3.52,a3cb91fd5243dce88f70
+13,Mr. Geo,curious,Can you help us? What is ten and three more?,013_MrGeo_curious.mp3,3.23,fffaa67793356dc1ff1a
+14,Mr. Geo,sleepy,Aaah. I yawned for you.,014_MrGeo_sleepy.mp3,2.26,8a47c461f312f126eeac
+15,Mr. Geo,curious,This is the hardest one. Ten and five more.,015_MrGeo_curious.mp3,3.44,5d1846ff016a2a1af3ce
+16,Mr. Geo,curious,Can you see it? Where is ball number fifteen?,016_MrGeo_curious.mp3,3.03,bc0677bc2520bf629633
+17,Mr. Geo,whisper,Then let's put it to bed on the shelf. Gently.,017_MrGeo_whisper.mp3,3.28,6597ddcba60721201469
+18,Mr. Geo,happy,"One last practice. First, ten and one more.",018_MrGeo_happy.mp3,3.74,950a83cd4f6d62b506b3
+19,Mr. Geo,happy,"Next, ten and three more.",019_MrGeo_happy.mp3,2.35,2580dc1e5ab99b9e28cb
+20,Mr. Geo,happy,Last one. Ten and five more.,020_MrGeo_happy.mp3,2.76,4eb725e7046998f013fb
+21,Mr. Geo,excited,Now it's your turn to answer!,021_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+22,Mr. Geo,proud,Wonderful! You got every one.,022_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+23,Mr. Geo,proud,Then we count sheep. I have tested this myself.,023_MrGeo_proud.mp3,3.25,2bcd3d2d8be1cb76a918
+24,Mr. Geo,happy,This pen is full. Ten sheep. Now keep counting.,024_MrGeo_happy.mp3,3.75,4f2bac1cbc6e3168c0c5
+25,Mr. Geo,sleepy,"Eleven, twelve.",025_MrGeo_sleepy.mp3,2.21,9b1e9499a64c4820b570
+26,Mr. Geo,sleepy,Thirteen.,026_MrGeo_sleepy.mp3,1.34,ecd4c41ce361430fe942
+27,Mr. Geo,sleepy,"Fill up ten first, then keep counting.",027_MrGeo_sleepy.mp3,2.86,fac5262b59a4085e5033
+28,Mr. Geo,sleepy,No running in the sheep pen.,028_MrGeo_sleepy.mp3,2.11,7d4565ada03cbb47c45f
+29,Mimi,happy,There are nine balls in the box.,029_Mimi_happy.mp3,2.12,6aa8cfbfdf046fc079e2
+30,Mimi,excited,The box is full!,030_Mimi_excited.mp3,1.48,f87bff82b5c6a49b5ef2
+31,Mimi,curious,But the star is still dark.,031_Mimi_curious.mp3,1.75,3ae36a113d0ff52bfe6c
+32,Mimi,curious,"Fufu, what's behind your back?",032_Mimi_curious.mp3,2.08,aa1b2d9c68054ad4e52f
+33,Mimi,curious,"A round, blue tail?",033_Mimi_curious.mp3,1.78,96bb02f374d8c2e6230c
+34,Mimi,happy,The first star is on!,034_Mimi_happy.mp3,1.84,69bccb10f75598a77a99
+35,Mimi,laugh,Your real tail is still back there!,035_Mimi_laugh.mp3,2.81,81d7b09df2c7e9c1e6c4
+36,Mimi,laugh,Every yawn sends you back to one!,036_Mimi_laugh.mp3,2.94,eca4ec3cfdc12cdf7bfe
+37,Mimi,whisper,Mr. Geo fell asleep.,037_Mimi_whisper.mp3,1.98,16e8bdfa6817a221c8ea
+38,Mimi,proud,Giraffes can do that. It's in the books.,038_Mimi_proud.mp3,2.36,e70898bfb01594c5c0eb
+39,Mimi,whisper,"Good night, Mr. Geo.",039_Mimi_whisper.mp3,1.57,75dd1e3fb07f6f506249
+40,Fufu,excited,Here comes number ten!,040_Fufu_excited.mp3,1.55,a6c7b10dba69f18d53c0
+41,Fufu,happy,In it goes. Ten!,041_Fufu_happy.mp3,1.8,5dd4310bbf468a66b96d
+42,Fufu,sleepy,That's ten. All done. Good night!,042_Fufu_sleepy.mp3,3.12,27b59dbc9b74bf2da209
+43,Fufu,shy,Um. Just my tail.,043_Fufu_shy.mp3,2.19,ed3efc25103e599f69aa
+44,Fufu,sad,But the box is full. There are no more numbers!,044_Fufu_sad.mp3,3.61,3dcd71ba529c4426cb01
+45,Fufu,curious,Not ten-one?,045_Fufu_curious.mp3,1.19,762040bfd0ba522ba4d5
+46,Fufu,excited,Ten and one more is eleven!,046_Fufu_excited.mp3,2.04,bf09d71c58471de339e0
+47,Fufu,curious,And what about my tail?,047_Fufu_curious.mp3,1.4,0fce47b0667ca96d147d
+48,Fufu,happy,I have fifteen balls in all.,048_Fufu_happy.mp3,1.9,98f643c91f0e4fd41715
+49,Fufu,curious,One is missing.,049_Fufu_curious.mp3,1.22,2a5c2eef22a3b0837532
+50,Fufu,surprised,That blanket is moving!,050_Fufu_surprised.mp3,1.68,d4dc3b3d4fd0f141079e
+51,Fufu,excited,Ten and five more is fifteen!,051_Fufu_excited.mp3,2.26,bb2c37a57677cfaa5d1a
+52,Fufu,happy,Eleven! Not ten-one.,052_Fufu_happy.mp3,1.99,9c06d726e1533146177b
+53,Fufu,happy,Then we'll finish counting for him.,053_Fufu_happy.mp3,1.77,44504fdff040afa79697
+54,Fufu,happy,"Fourteen, fifteen.",054_Fufu_happy.mp3,1.73,9d8d9187d14dd565ba0a
+55,Fufu,whisper,"Perfect sleeping form, Mr. Geo.",055_Fufu_whisper.mp3,3.02,66c87b39a7202c3fd866
+56,Ollie,happy,Toby and I found three more.,056_Ollie_happy.mp3,1.97,2255774b1f339cb52450
+57,Ollie,surprised,Toby! You started over!,057_Ollie_surprised.mp3,2.29,d9d9483a21081713cce1
+58,Ollie,curious,The box is ten. So we don't count it again?,058_Ollie_curious.mp3,2.85,c7f56769d0b21c39d642
+59,Ollie,happy,One more. Twelve!,059_Ollie_happy.mp3,1.78,39af357576a865944432
+60,Ollie,excited,And one more. Thirteen!,060_Ollie_excited.mp3,2.26,f954cdd674655d53524c
+61,Ollie,happy,The second star is on!,061_Ollie_happy.mp3,1.84,a6e3a97e0cdd1e710ee4
+62,Ollie,sad,But I still can't sleep.,062_Ollie_sad.mp3,1.79,c188249f531bdde9fa68
+63,Ollie,happy,Fifteen sheep in all.,063_Ollie_happy.mp3,1.68,f3892f3b0c83c14bdef6
+64,Ollie,whisper,"Good night, Mr. Geo.",064_Ollie_whisper.mp3,1.64,a1e1ed99cea3b351ccd4
+65,Toby1x,proud,I'll count them!,065_Toby1x_proud.mp3,0.89,b462298bb53754f7bdc5
+66,Toby1x,happy,"Eleven, twelve.",066_Toby1x_happy.mp3,1.43,e00363f11c866050bf37
+67,Toby1x,sleepy,Aaah. So sleepy.,067_Toby1x_sleepy.mp3,2.17,a49548e5d7ae72ae9846
+68,Toby1x,curious,"Where was I? One, two.",068_Toby1x_curious.mp3,2.57,659440ca82b91f8faae2
+69,Toby1x,happy,"Okay. Eleven, twelve.",069_Toby1x_happy.mp3,2.06,f0e0bc8f67019ddbddfb
+70,Toby1x,sleepy,"Aaah. One, two.",070_Toby1x_sleepy.mp3,2.89,d07074e7c71a566f6c7b
+71,Toby1x,happy,One ball. Eleven!,071_Toby1x_happy.mp3,1.7,4f4bf1043b2fa7899c82
+72,Toby1x,excited,Ten and three more is thirteen!,072_Toby1x_excited.mp3,2.16,822c6f0b9d08b3ba53b7
+73,Toby1x,proud,And I didn't yawn!,073_Toby1x_proud.mp3,1.29,b915c2f2807918f13b25
+74,Toby1x,excited,Thirteen! And no yawning.,074_Toby1x_excited.mp3,2.0,d3c2224017a1bf41e36f
+75,Toby1x,surprised,Standing up!,075_Toby1x_surprised.mp3,0.87,11f940bd09f6c674cff6
+76,Toby1x,happy,"Fourteen, fifteen.",076_Toby1x_happy.mp3,1.51,740df332e13fca3852bc
+77,Kiki,excited,I picked up all the rest!,077_Kiki_excited.mp3,1.78,47bc01ff3b69bd1d8036
+78,Kiki,proud,The box is ten. Keep counting.,078_Kiki_proud.mp3,2.58,e48856f587d1faca5ed5
+79,Kiki,happy,"Eleven, twelve, thirteen, fourteen.",079_Kiki_happy.mp3,3.29,e1f8bf47c624303f17ae
+80,Kiki,surprised,Oh! Only fourteen.,080_Kiki_surprised.mp3,1.77,b4402f72532b89ede2c9
+81,Kiki,curious,Did it go to bed without us?,081_Kiki_curious.mp3,1.72,d33bed87c62af6e07ac8
+82,Kiki,laugh,Bao Bao! Are you hugging the ball?,082_Kiki_laugh.mp3,3.29,f15f97ce4dfa71956a82
+83,Kiki,happy,Nice and soft. Fifteen!,083_Kiki_happy.mp3,2.41,35741afb5dcfacd685bc
+84,Kiki,excited,All three stars are on!,084_Kiki_excited.mp3,1.94,d01b1563293800b713d0
+85,Kiki,excited,Fifteen!,085_Kiki_excited.mp3,1.1,2c6e3441faaddbf8d010
+86,Kiki,happy,"Fourteen, fifteen.",086_Kiki_happy.mp3,1.84,5247ee1724342b7fc706
+87,Kiki,laugh,He does math in his sleep!,087_Kiki_laugh.mp3,2.51,7816ddf74e7b107d2d74
+88,Bao Bao,sleepy,"Quiet, please. This ball is fast asleep.",088_BaoBao_sleepy.mp3,4.43,779d6fd3cdcd5cfaf61f
+89,Bao Bao,shy,"It's soft, like a steamed bun.",089_BaoBao_shy.mp3,3.0,807f88843a3c6676a8ab
+90,Bao Bao,whisper,"Sweet dreams, little Bun.",090_BaoBao_whisper.mp3,2.01,9b82d3fede60c25c5cc4
+91,Bao Bao,whisper,"Good night, Mr. Geo.",091_BaoBao_whisper.mp3,1.77,f7e88048f52a6d2fc47d
