@@ -1,0 +1,99 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Ten Bottle Bowling,001_MrGeo_happy.mp3,1.5,d698aab865137732d792
+2,Mr. Geo,happy,"Today, we're going to count on from five, all the way to ten.",002_MrGeo_happy.mp3,3.61,263644e513ffee7ebb68
+3,Mr. Geo,happy,It's called Ten Bottle Bowling.,003_MrGeo_happy.mp3,2.05,51647c38d92919792a18
+4,Mr. Geo,excited,Let's go inside and play!,004_MrGeo_excited.mp3,1.52,0c0c1337545ac466a075
+5,Mr. Geo,proud,My bowling needs exactly ten bottles. I measured the room.,005_MrGeo_proud.mp3,3.99,87e03066dde7f6dadd88
+6,Mr. Geo,excited,I have a rule for that!,006_MrGeo_excited.mp3,1.35,45ec9fb07ec75b645dcb
+7,Mr. Geo,neutral,"Mr. Geo's rule. When you get to five, keep going. No starting over.",007_MrGeo_neutral.mp3,5.23,74162579ba77a137206f
+8,Mr. Geo,kind,"To six, Toby.",008_MrGeo_kind.mp3,1.26,1c8648bdc0f2ad920a16
+9,Mr. Geo,kind,We already counted these. That's five.,009_MrGeo_kind.mp3,2.3,2dbed4956398ede1d003
+10,Mr. Geo,happy,"Then just keep counting. Six, seven.",010_MrGeo_happy.mp3,3.16,101852634811f8533b39
+11,Mr. Geo,curious,What number comes after nine?,011_MrGeo_curious.mp3,1.78,90cf7587c7ad6f224d9b
+12,Mr. Geo,proud,All ten bottles! Let's count on from five together.,012_MrGeo_proud.mp3,3.49,b575d0003a71346751e2
+13,Mr. Geo,neutral,"Wait. First, think about the angle, the force, and the wind.",013_MrGeo_neutral.mp3,4.49,031e5c04bc7ebe47f64e
+14,Mr. Geo,curious,"How many fell? Start at five, then keep going.",014_MrGeo_curious.mp3,3.24,7f947eece6e5e53c471b
+15,Mr. Geo,curious,How odd. This bottle has a tail.,015_MrGeo_curious.mp3,2.8,e89c99521fc6668f2e98
+16,Mr. Geo,neutral,I stop at ten. I do not count monkeys.,016_MrGeo_neutral.mp3,3.01,0c02f8dd9e1d910a08e5
+17,Mr. Geo,curious,Can you help us? Which number is missing?,017_MrGeo_curious.mp3,2.48,d8892f6ce5c45c4cf29e
+18,Mr. Geo,proud,That's right! Bottle ten is missing.,018_MrGeo_proud.mp3,2.74,22185165e788414529a4
+19,Mr. Geo,happy,Let's count on from five again. Clap along!,019_MrGeo_happy.mp3,2.74,ec67a93f6fffd0b5db2c
+20,Mr. Geo,excited,Now it's your turn to count!,020_MrGeo_excited.mp3,1.61,25306834e8af855f5790
+21,Mr. Geo,happy,Wonderful! You counted all the way to ten.,021_MrGeo_happy.mp3,2.95,379faf2daaa4f7f69866
+22,Mr. Geo,proud,I have done all the math.,022_MrGeo_proud.mp3,1.87,8f4f54fa861cb7dd2f96
+23,Mr. Geo,neutral,A little to the left. A little to the right.,023_MrGeo_neutral.mp3,2.58,3bef0f4d267290e6c5f7
+24,Mr. Geo,excited,"And, roll!",024_MrGeo_excited.mp3,1.41,2358b65a87629276500f
+25,Mr. Geo,sad,Haah. So close.,025_MrGeo_sad.mp3,1.94,01a333863c0851ea09da
+26,Mr. Geo,proud,Exactly as I calculated.,026_MrGeo_proud.mp3,1.91,af73ea8c4402fbc7a634
+27,Mr. Geo,kind,"Remember. After five, keep going. Six, seven, eight, nine, ten.",027_MrGeo_kind.mp3,7.18,33306938c86be01a82ed
+28,Mr. Geo,laugh,Ah. I did not calculate that.,028_MrGeo_laugh.mp3,3.25,54dc03bae8748bf0a869
+29,Fufu,excited,Let's go bowling in my living room!,029_Fufu_excited.mp3,2.02,562fbb22d94f6c2f0ebb
+30,Fufu,curious,How many do we have now?,030_Fufu_curious.mp3,1.34,78d6dabf8ca2fbb51966
+31,Fufu,happy,I'm adding one more.,031_Fufu_happy.mp3,1.41,474caf60057d05788070
+32,Fufu,laugh,You started over again!,032_Fufu_laugh.mp3,2.36,b8f969bb014ae7c8434e
+33,Fufu,happy,Then let's add some more!,033_Fufu_happy.mp3,1.49,d05c3c893da0c84e98d7
+34,Fufu,happy,Nine!,034_Fufu_happy.mp3,0.84,be7c59373676a4d98ebc
+35,Fufu,happy,"Six, seven, eight, nine, ten!",035_Fufu_happy.mp3,2.83,6ff9917a9b8dc6959149
+36,Fufu,curious,There's no wind in my house.,036_Fufu_curious.mp3,1.71,7df865fb91b8b77bd982
+37,Fufu,excited,The first five all fell. Keep counting!,037_Fufu_excited.mp3,2.79,5eaf06d34f03d71f13e7
+38,Fufu,laugh,And it's smiling!,038_Fufu_laugh.mp3,1.98,58b7f09f59fab8c6eef8
+39,Fufu,excited,Next round! Let's count the bottles first.,039_Fufu_excited.mp3,2.66,475ea5695e7b5e986a88
+40,Fufu,happy,"Five, six, seven, eight, nine.",040_Fufu_happy.mp3,2.56,edbd75a187ce640e6d49
+41,Fufu,surprised,That's all. One bottle is missing!,041_Fufu_surprised.mp3,2.57,6f684c9be82aa02ef7d3
+42,Fufu,curious,Why are you hugging it?,042_Fufu_curious.mp3,1.28,1e1172719ae3e8d669c2
+43,Fufu,happy,Seven!,043_Fufu_happy.mp3,0.85,9cef8c089386110b9b2d
+44,Fufu,surprised,They're falling! Five!,044_Fufu_surprised.mp3,1.82,418ac275e66caa8ff40a
+45,Fufu,excited,"Six, seven, eight, nine!",045_Fufu_excited.mp3,2.67,a13600897f4c2552911f
+46,Fufu,cheer,Ten!,046_Fufu_cheer.mp3,0.77,2651b8dd0b8426f5a3df
+47,Toby1x,curious,But there are only five bottles.,047_Toby1x_curious.mp3,1.79,a0227f09837d42e629d0
+48,Toby1x,excited,I've got one more! It goes right here.,048_Toby1x_excited.mp3,2.17,3a44d19d346e2f95cc5f
+49,Toby1x,happy,"One, two, three, four, five, six!",049_Toby1x_happy.mp3,3.37,578662469f09abbd2c96
+50,Toby1x,surprised,"One, two, three. Wait, where was I?",050_Toby1x_surprised.mp3,3.65,6a161c08da63f21cb436
+51,Toby1x,sleepy,Starting over makes me so tired.,051_Toby1x_sleepy.mp3,2.85,a64bd48cf89938fad9bf
+52,Toby1x,curious,Keep going? Going where?,052_Toby1x_curious.mp3,1.68,d2327317c7ca05430c78
+53,Toby1x,excited,No starting over! That was fast!,053_Toby1x_excited.mp3,2.27,9cbc753aec2a42cbeb4a
+54,Toby1x,happy,Eight!,054_Toby1x_happy.mp3,0.57,ff4971cab4b3438fbf4b
+55,Toby1x,happy,"Six, seven, eight, nine, ten!",055_Toby1x_happy.mp3,2.92,6aeb74f6b3263fce759c
+56,Toby1x,excited,Me first! I want to roll!,056_Toby1x_excited.mp3,1.57,9e732df735b2167375af
+57,Toby1x,excited,Here it goes!,057_Toby1x_excited.mp3,0.91,e74406325706880c4d3f
+58,Toby1x,surprised,Whoa! So many fell down!,058_Toby1x_surprised.mp3,1.94,3b42a8318f8376381405
+59,Toby1x,happy,"Five, six! Six bottles fell!",059_Toby1x_happy.mp3,2.37,eacfcd801a7359a65cb9
+60,Toby1x,happy,"All set up. Five, six, seven, eight, nine, ten.",060_Toby1x_happy.mp3,3.61,361be1105586fb0de43f
+61,Toby1x,curious,Hm? There's one extra bottle.,061_Toby1x_curious.mp3,1.78,2fb05e0c72e8e0a1f27d
+62,Toby1x,laugh,This one just did!,062_Toby1x_laugh.mp3,1.7,3dafb22c05588a698af8
+63,Toby1x,scared,Did it walk away?,063_Toby1x_scared.mp3,1.01,8b1acbb7106e8b1478c7
+64,Toby1x,surprised,Bao Bao has bottle ten!,064_Toby1x_surprised.mp3,1.7,2a7fecd152fbcb677647
+65,Toby1x,laugh,But falling down is the whole game!,065_Toby1x_laugh.mp3,2.63,6b98e9a0745b778703ac
+66,Toby1x,happy,Six!,066_Toby1x_happy.mp3,0.74,43625e63b54e8c79145d
+67,Toby1x,sleepy,You've been aiming forever.,067_Toby1x_sleepy.mp3,1.95,39a03e28929254c368d6
+68,Toby1x,excited,"Six, seven, eight, nine!",068_Toby1x_excited.mp3,2.3,bf69a5728c926ddb62c9
+69,Toby1x,cheer,Ten!,069_Toby1x_cheer.mp3,0.72,b2f3096b74bb9b3b5c12
+70,Toby1x,curious,"So, who's cleaning up?",070_Toby1x_curious.mp3,1.23,08dc21723dc811419364
+71,Kiki,excited,Ten! I brought it!,071_Kiki_excited.mp3,1.73,68f2c33680a58ec7450c
+72,Kiki,happy,"Six, seven, eight, nine, ten!",072_Kiki_happy.mp3,3.16,efd32dff39b994d6b3f1
+73,Kiki,surprised,That was gentle?,073_Kiki_surprised.mp3,1.37,24dd4f7a132ba70f17a7
+74,Kiki,whisper,I'm a bottle.,074_Kiki_whisper.mp3,1.05,e70923a4ed1add550236
+75,Kiki,whisper,No way. Bottles can't talk.,075_Kiki_whisper.mp3,2.43,6e46b9f75919d2343e10
+76,Kiki,laugh,But I was such a good bottle!,076_Kiki_laugh.mp3,2.85,febfd82b1ca61919a461
+77,Kiki,happy,Nine!,077_Kiki_happy.mp3,0.89,6bfd952964cfa0df88bd
+78,Kiki,whisper,Only bottle ten is left.,078_Kiki_whisper.mp3,2.08,2ac4043b2695f7f57d9d
+79,Kiki,cheer,Ten!,079_Kiki_cheer.mp3,0.84,cb90b299a88b01200ce5
+80,Ollie,shy,May I have a turn?,080_Ollie_shy.mp3,1.26,930b12f46e36cf66b9f4
+81,Ollie,kind,I'll roll it very gently.,081_Ollie_kind.mp3,1.91,5b9501cc7de6c8665538
+82,Ollie,happy,"Six, seven, eight!",082_Ollie_happy.mp3,1.82,b8da2eae6372766acdcb
+83,Ollie,proud,I knocked down eight bottles!,083_Ollie_proud.mp3,2.0,b42cefdab070f91619c3
+84,Ollie,happy,"After nine, it must be ten.",084_Ollie_happy.mp3,2.31,ef0878291a20fa52b221
+85,Ollie,happy,Eight!,085_Ollie_happy.mp3,0.64,7f5d4748d8369e47e6cd
+86,Bao Bao,kind,"Are you full yet, little bottle?",086_BaoBao_kind.mp3,1.91,a39ab131d5f6c192e5b6
+87,Bao Bao,happy,"It was empty, so I filled it up with water.",087_BaoBao_happy.mp3,2.77,0b2c9d67356e82106c21
+88,Bao Bao,kind,I don't want it to fall down.,088_BaoBao_kind.mp3,1.92,5430f0a62639429ec27f
+89,Bao Bao,surprised,Oh. Is it?,089_BaoBao_surprised.mp3,1.41,04aa00f37c141cc750df
+90,Bao Bao,happy,Then here you go. Ten!,090_BaoBao_happy.mp3,2.11,c79c5c3e4de627a73a26
+91,Bao Bao,excited,Ten!,091_BaoBao_excited.mp3,0.79,efa9f877644dd1e2d009
+92,Bao Bao,whisper,That one's heavy. It's full of water.,092_BaoBao_whisper.mp3,3.05,c5cb744ac6484f978011
+93,Bao Bao,cheer,Ten!,093_BaoBao_cheer.mp3,0.85,0fac448a92d85de851f7
+94,Mimi,happy,"Your turn, Mr. Geo!",094_Mimi_happy.mp3,1.51,25c905822b28a1c8c57a
+95,Mimi,surprised,It stopped right before the bottles!,095_Mimi_surprised.mp3,2.24,dab8f6ec31ee78bfa635
+96,Mimi,excited,"Six, seven, eight, nine!",096_Mimi_excited.mp3,2.44,6224cdc02e559609753b
+97,Mimi,cheer,Ten!,097_Mimi_cheer.mp3,0.74,a157827ba50b7b4891cb
+98,Mimi,laugh,"You just sighed, Mr. Geo!",098_Mimi_laugh.mp3,2.73,9b992e3b05d2f6bc3906

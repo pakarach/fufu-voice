@@ -1,0 +1,99 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,โบว์ลิ่งสิบขวด,001_MrGeo_happy.mp3,1.2,0de63e780dfb3952c8f0
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน นับต่อจากห้า ไปถึงสิบ,002_MrGeo_happy.mp3,3.29,8e13023c8edf8eac0122
+3,Mr. Geo,ดีใจ,ตอน โบว์ลิ่งสิบขวด,003_MrGeo_happy.mp3,2.15,58861942600192af98de
+4,Mr. Geo,ตื่นเต้น,เข้าบ้านฟูๆ กัน ไปเล่นกันเลย!,004_MrGeo_excited.mp3,2.35,b410a432feff2f8edaeb
+5,Mr. Geo,ภูมิใจ,โบว์ลิ่งของครู ต้องมีสิบขวดพอดี ครูวัดห้องมาแล้ว,005_MrGeo_proud.mp3,3.89,33dfc6a771923780e132
+6,Mr. Geo,ตื่นเต้น,เรื่องนี้ครูมีกฎ!,006_MrGeo_excited.mp3,1.35,662b58fc8f5e94657d39
+7,Mr. Geo,ปกติ,กฎของครูจีโอ้ ถึงห้าแล้วไปต่อ ไม่ต้องย้อนกลับ,007_MrGeo_neutral.mp3,3.56,d70c85a2c26c701f5901
+8,Mr. Geo,ใจดี,ไปที่เลขหกไง โทบี้,008_MrGeo_kind.mp3,1.93,a66969db1a3619f95b4c
+9,Mr. Geo,ใจดี,ตรงนี้นับแล้ว มีห้า,009_MrGeo_kind.mp3,2.04,ad84c2e2c33cedac72d4
+10,Mr. Geo,ดีใจ,แล้วนับต่อเลย หก เจ็ด,010_MrGeo_happy.mp3,2.77,b0b8080cb4fab78a6237
+11,Mr. Geo,สงสัย,ต่อจากเก้า คือเลขอะไรนะ,011_MrGeo_curious.mp3,1.68,d079187ed98c06c807d0
+12,Mr. Geo,ภูมิใจ,ครบสิบขวดแล้ว นับต่อจากห้าด้วยกันนะ,012_MrGeo_proud.mp3,2.95,2a33b8ed432fedcfddfa
+13,Mr. Geo,ปกติ,เดี๋ยวก่อน ต้องคิดมุม คิดแรง แล้วก็คิดทิศทางลม,013_MrGeo_neutral.mp3,4.07,0060984e123ace514dea
+14,Mr. Geo,สงสัย,ล้มกี่ขวดนะ เริ่มที่ห้า แล้วนับต่อ,014_MrGeo_curious.mp3,3.09,f4304ddd6ebc8efba6cf
+15,Mr. Geo,สงสัย,แปลกจัง ขวดนี้มีหางด้วย,015_MrGeo_curious.mp3,2.48,d48911ff4a5158407eed
+16,Mr. Geo,ปกติ,ครูนับถึงสิบพอ ครูไม่นับลิง,016_MrGeo_neutral.mp3,2.42,866ce964c762af471cda
+17,Mr. Geo,สงสัย,เพื่อนๆ ช่วยดูหน่อย ขวดเลขอะไรหายไป,017_MrGeo_curious.mp3,2.64,9d557906e61c78022cce
+18,Mr. Geo,ภูมิใจ,ถูกต้อง ขวดที่สิบหายไป,018_MrGeo_proud.mp3,2.34,f52921437d3ae429ff04
+19,Mr. Geo,ดีใจ,มานับต่อจากห้ากันอีกที ตบมือไปด้วยนะ,019_MrGeo_happy.mp3,2.74,3baf8d00690ab417129b
+20,Mr. Geo,ตื่นเต้น,ทีนี้ ตาเพื่อนๆ นับบ้างนะ,020_MrGeo_excited.mp3,1.82,dd2c2d0bcd71a86f3fda
+21,Mr. Geo,ดีใจ,เก่งมากเลย นับต่อไปได้ถึงสิบแล้ว,021_MrGeo_happy.mp3,2.78,00bc37fa2b58a8875967
+22,Mr. Geo,ภูมิใจ,ครูคำนวณไว้หมดแล้ว,022_MrGeo_proud.mp3,1.63,95f0c5fbad92b3e041ca
+23,Mr. Geo,ปกติ,ขยับซ้ายนิด ขยับขวาหน่อย,023_MrGeo_neutral.mp3,2.22,3b2e753112d063faac1a
+24,Mr. Geo,ตื่นเต้น,กลิ้งได้!,024_MrGeo_excited.mp3,0.97,2c7e4574a8be7c5ae755
+25,Mr. Geo,เศร้า,เฮ้อ เกือบไปแล้ว,025_MrGeo_sad.mp3,1.71,62c348f79e2c9bfbfcbe
+26,Mr. Geo,ภูมิใจ,ตรงตามที่ครูคำนวณไว้ทุกอย่าง,026_MrGeo_proud.mp3,2.33,fd35598141e3120fb007
+27,Mr. Geo,ใจดี,จำไว้นะ ถึงห้าแล้วไปต่อ หก เจ็ด แปด เก้า สิบ,027_MrGeo_kind.mp3,6.23,0d3daa4a664a87b60bd0
+28,Mr. Geo,หัวเราะ,อันนี้ ครูยังไม่ได้คำนวณ,028_MrGeo_laugh.mp3,2.57,b9022f2ddbd1a3110f6e
+29,Fufu,ตื่นเต้น,วันนี้มาเล่นโบว์ลิ่งในบ้านฟูๆ กัน!,029_Fufu_excited.mp3,2.36,ebc387c9e0458ef88860
+30,Fufu,สงสัย,ตอนนี้มีกี่ขวดแล้วนะ,030_Fufu_curious.mp3,1.34,fc7be8dab0e34b8dc298
+31,Fufu,ดีใจ,ฟูๆ วางเพิ่มอีกหนึ่งขวดนะ,031_Fufu_happy.mp3,2.09,d0342bffbaf3294d7e75
+32,Fufu,หัวเราะ,โทบี้เริ่มนับใหม่อีกแล้ว,032_Fufu_laugh.mp3,2.35,9cfe50cd77203ff8d074
+33,Fufu,ดีใจ,งั้นวางต่อเลยนะ,033_Fufu_happy.mp3,1.16,c697d2dcaffb95030e40
+34,Fufu,ดีใจ,เก้า!,034_Fufu_happy.mp3,0.67,7323671915fd9c16460d
+35,Fufu,ดีใจ,หก เจ็ด แปด เก้า สิบ!,035_Fufu_happy.mp3,2.43,4511eb847734fed17c71
+36,Fufu,สงสัย,ในบ้านฟูๆ ไม่มีลมนะครับ,036_Fufu_curious.mp3,1.94,079d1d69affe323f138a
+37,Fufu,ตื่นเต้น,ห้าขวดแรกล้มหมดเลย นับต่อเร็ว,037_Fufu_excited.mp3,2.4,1510219ed4433eaffc53
+38,Fufu,หัวเราะ,ขวดนี้ยิ้มได้ด้วย,038_Fufu_laugh.mp3,2.29,a1fc0ed552fd86cb193d
+39,Fufu,ตื่นเต้น,รอบต่อไป นับขวดก่อนนะ,039_Fufu_excited.mp3,1.85,a65c217a416b69dcdc4d
+40,Fufu,ดีใจ,ห้า หก เจ็ด แปด เก้า,040_Fufu_happy.mp3,2.59,761c6da88dff7564456a
+41,Fufu,ตกใจ,หมดแล้ว ขวดหายไปหนึ่งขวด!,041_Fufu_surprised.mp3,2.02,bff77a057ba175eeadba
+42,Fufu,สงสัย,แล้วเปาเปากอดขวดไว้ทำไม,042_Fufu_curious.mp3,1.87,7b4227eef7d966585bfa
+43,Fufu,ดีใจ,เจ็ด!,043_Fufu_happy.mp3,0.43,177ea287eb8f376bbd29
+44,Fufu,ตกใจ,ขวดล้มแล้ว ห้า!,044_Fufu_surprised.mp3,1.62,8da42e90bbf3d187e39c
+45,Fufu,ตื่นเต้น,หก เจ็ด แปด เก้า!,045_Fufu_excited.mp3,2.26,cde0da369cd2ff085488
+46,Fufu,เชียร์,สิบ!,046_Fufu_cheer.mp3,0.53,c2e28cfd72616d104b6a
+47,Toby1x,สงสัย,แต่ขวดมีแค่ห้าขวดเอง,047_Toby1x_curious.mp3,1.56,5b450d78c1dfb1f6743e
+48,Toby1x,ตื่นเต้น,โทบี้มีอีกหนึ่งขวด วางตรงนี้นะ,048_Toby1x_excited.mp3,1.91,27c0efaffd4cbb6b12d5
+49,Toby1x,ดีใจ,หนึ่ง สอง สาม สี่ ห้า หก!,049_Toby1x_happy.mp3,2.87,6ce71cd39da85759e0f7
+50,Toby1x,ตกใจ,หนึ่ง สอง สาม เอ๊ะ เมื่อกี้ถึงไหนแล้ว,050_Toby1x_surprised.mp3,2.98,dce7ee57ad5951db048f
+51,Toby1x,ง่วง,นับใหม่ทุกที โทบี้เหนื่อยแล้ว,051_Toby1x_sleepy.mp3,2.81,eacd4ce7fd3fb63ba3b4
+52,Toby1x,สงสัย,ไปต่อ ไปที่ไหนเหรอ,052_Toby1x_curious.mp3,1.2,a766b57d616b2f80ee3a
+53,Toby1x,ตื่นเต้น,ไม่ต้องเริ่มใหม่เลย เร็วจัง!,053_Toby1x_excited.mp3,1.98,25fe2339ea06e8388008
+54,Toby1x,ดีใจ,แปด!,054_Toby1x_happy.mp3,0.5,b7869c3c3e4b44527287
+55,Toby1x,ดีใจ,หก เจ็ด แปด เก้า สิบ!,055_Toby1x_happy.mp3,2.04,da297b16fa2eca6669d7
+56,Toby1x,ตื่นเต้น,โทบี้ขอกลิ้งก่อนนะ!,056_Toby1x_excited.mp3,1.33,e65ab833c9d409c389df
+57,Toby1x,ตื่นเต้น,ไปเลย!,057_Toby1x_excited.mp3,0.69,381821abd4abe37165d2
+58,Toby1x,ตกใจ,โอ้โห ล้มเยอะเลย,058_Toby1x_surprised.mp3,1.64,b8df2854a3aacbf0044f
+59,Toby1x,ดีใจ,ห้า หก! ล้มหกขวด,059_Toby1x_happy.mp3,1.95,11e2de2059235c88ca44
+60,Toby1x,ดีใจ,ตั้งใหม่แล้ว ห้า หก เจ็ด แปด เก้า สิบ,060_Toby1x_happy.mp3,4.11,a38d4ab3fdfaa2f15307
+61,Toby1x,สงสัย,เอ๊ะ มีเกินมาอีกหนึ่งขวด,061_Toby1x_curious.mp3,1.55,4f309b5edadef5b7973b
+62,Toby1x,หัวเราะ,แต่ขวดนี้พูดแล้ว!,062_Toby1x_laugh.mp3,1.93,173521b1fe59748ed2d2
+63,Toby1x,กลัว,ขวดเดินหนีไปแล้วเหรอ,063_Toby1x_scared.mp3,1.41,1360f4b7a8e936dd3fec
+64,Toby1x,ตกใจ,ขวดที่สิบอยู่กับเปาเปา!,064_Toby1x_surprised.mp3,1.73,326ee8809201d6edd1b9
+65,Toby1x,หัวเราะ,แต่เกมนี้ ขวดต้องล้มนะ,065_Toby1x_laugh.mp3,2.5,a1dfd6b9fbff48e49b03
+66,Toby1x,ดีใจ,หก!,066_Toby1x_happy.mp3,0.49,a4111df154a9ab9ca30c
+67,Toby1x,ง่วง,ครูจีโอ้เล็งนานจังเลย,067_Toby1x_sleepy.mp3,2.4,6cc90e83ec8219376b9e
+68,Toby1x,ตื่นเต้น,หก เจ็ด แปด เก้า!,068_Toby1x_excited.mp3,1.9,35abcdbcdad5146e542f
+69,Toby1x,เชียร์,สิบ!,069_Toby1x_cheer.mp3,0.5,55257bfbd78a3463a23a
+70,Toby1x,สงสัย,แล้วใครจะเก็บขวดเหรอ,070_Toby1x_curious.mp3,1.35,5ad5dfc9c1bbd24e6754
+71,Kiki,ตื่นเต้น,สิบ! กิกิเอามาให้แล้ว,071_Kiki_excited.mp3,2.07,e09e55fd6ffd439b2fb1
+72,Kiki,ดีใจ,หก เจ็ด แปด เก้า สิบ!,072_Kiki_happy.mp3,2.7,3077a6abf951867af6ba
+73,Kiki,ตกใจ,นั่นเบาแล้วเหรอ!,073_Kiki_surprised.mp3,1.25,1dcfb179be414706750a
+74,Kiki,กระซิบ,กิกิเป็นขวด,074_Kiki_whisper.mp3,1.26,a84ee78b275437621a7f
+75,Kiki,กระซิบ,ไม่จริง ขวดพูดไม่ได้นะ,075_Kiki_whisper.mp3,2.43,ce8ce8ebd74b6a2c12b7
+76,Kiki,หัวเราะ,กิกิเป็นขวดที่เก่งมากเลยนะ,076_Kiki_laugh.mp3,2.85,4ca552cc881787b73c73
+77,Kiki,ดีใจ,เก้า!,077_Kiki_happy.mp3,0.61,300f507a0adcf9675583
+78,Kiki,กระซิบ,เหลือขวดที่สิบ,078_Kiki_whisper.mp3,1.19,67c0a94d1e44957f25e8
+79,Kiki,เชียร์,สิบ!,079_Kiki_cheer.mp3,0.54,7bca191d521dca8aed94
+80,Ollie,เขิน,ออลลี่ขอเล่นบ้างได้ไหม,080_Ollie_shy.mp3,1.64,7fed817b5670cc6c980b
+81,Ollie,ใจดี,ออลลี่จะกลิ้งเบาๆ นะ,081_Ollie_kind.mp3,1.71,b52b83a346dd5f4124cb
+82,Ollie,ดีใจ,หก เจ็ด แปด!,082_Ollie_happy.mp3,1.76,e12f4e03aea2212f2a9f
+83,Ollie,ภูมิใจ,ออลลี่กลิ้งล้มตั้งแปดขวด,083_Ollie_proud.mp3,2.15,4c1f704334da57b6c262
+84,Ollie,ดีใจ,หลังเก้า ก็ต้องเป็นสิบ,084_Ollie_happy.mp3,1.76,2683ab9d620a595690ab
+85,Ollie,ดีใจ,แปด!,085_Ollie_happy.mp3,0.5,2950947d28ba4b0c7609
+86,Bao Bao,ใจดี,อิ่มหรือยัง ขวดน้อย,086_BaoBao_kind.mp3,1.75,2e9d1ca9f71b5b575bf7
+87,Bao Bao,ดีใจ,ขวดมันว่าง เปาเปาเลยเติมน้ำให้เต็มแล้ว,087_BaoBao_happy.mp3,3.38,b8d9b6e5e9350acfa8a9
+88,Bao Bao,ใจดี,เปาเปากลัวขวดล้ม,088_BaoBao_kind.mp3,2.02,7b8c71af57b714731f1d
+89,Bao Bao,ตกใจ,อ้าว เหรอ,089_BaoBao_surprised.mp3,1.3,acca6eb1ed9c24fd97ad
+90,Bao Bao,ดีใจ,งั้นวางให้เลย สิบ!,090_BaoBao_happy.mp3,1.64,e5ec958ce80d98e266d7
+91,Bao Bao,ตื่นเต้น,สิบ!,091_BaoBao_excited.mp3,0.54,f8647112a054e96514e4
+92,Bao Bao,กระซิบ,ขวดนั้นหนักนะ น้ำเต็มเลย,092_BaoBao_whisper.mp3,3.0,bbe35182d9807ba214bd
+93,Bao Bao,เชียร์,สิบ!,093_BaoBao_cheer.mp3,0.55,1e4b7e9e7daa8dbc4f6c
+94,Mimi,ดีใจ,ถึงตาครูจีโอ้แล้วค่ะ,094_Mimi_happy.mp3,1.65,bdbcaddcdf254d24c0c7
+95,Mimi,ตกใจ,หยุดก่อนถึงขวดนิดเดียวค่ะ,095_Mimi_surprised.mp3,1.78,212b4d9e0c6e38b25434
+96,Mimi,ตื่นเต้น,หก เจ็ด แปด เก้า!,096_Mimi_excited.mp3,1.92,18c160442e001ad429de
+97,Mimi,เชียร์,สิบ!,097_Mimi_cheer.mp3,0.48,8a167334b11722ef6590
+98,Mimi,หัวเราะ,ครูจีโอ้แค่ถอนหายใจเองนะคะ,098_Mimi_laugh.mp3,2.88,f65fdbf5a69a20d30279
