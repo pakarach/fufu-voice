@@ -16,73 +16,76 @@ no,character,emotion,text,file,seconds,hash
 15,Mr. Geo,curious,Do you see Kiki? Where is she?,015_MrGeo_curious.mp3,2.13,02a88bdcd6fcedf66486
 16,Mr. Geo,happy,Let's count everyone. Clap along!,016_MrGeo_happy.mp3,2.22,04bf66f392d1cf87a196
 17,Mr. Geo,proud,All five! Nobody's missing.,017_MrGeo_proud.mp3,2.21,245f127ad854861cb51d
-18,Mr. Geo,shy,"Um, may I hide too?",018_MrGeo_shy.mp3,1.98,b469b6e043798ab57dec
-19,Mr. Geo,curious,How odd. I followed every rule in my hiding book.,019_MrGeo_curious.mp3,3.56,129e7bc2991148fcdf60
-20,Mr. Geo,kind,"Remember. One number at a time. No skipping, no rushing, all the way to five.",020_MrGeo_kind.mp3,6.56,108062ab90e229a8020c
-21,Mr. Geo,excited,"Now, let me try that again!",021_MrGeo_excited.mp3,1.71,bd94ceb5d9042ff349dc
-22,Toby1x,excited,"I'm the seeker! Everybody, go hide!",022_Toby1x_excited.mp3,2.37,709b6b6c3d239082c677
-23,Toby1x,proud,Easy! My eyes are closed.,023_Toby1x_proud.mp3,1.76,e8474eba5e5427db395c
-24,Toby1x,excited,"One, two, five!",024_Toby1x_excited.mp3,1.93,b6c15db574382928af79
-25,Toby1x,laugh,I can see all of you! You're right there!,025_Toby1x_laugh.mp3,2.87,49b353c8ce41b1317198
-26,Toby1x,surprised,Missing? Who took my numbers?,026_Toby1x_surprised.mp3,2.17,48c24bbcd82bfbd88f3d
-27,Toby1x,excited,I won't skip this time. Let's try again!,027_Toby1x_excited.mp3,2.24,1c719dd5546c8b60845a
-28,Toby1x,excited,One-two-three-four-five!,028_Toby1x_excited.mp3,1.75,c8c034533eec374bcdf6
-29,Toby1x,neutral,Slow. Got it.,029_Toby1x_neutral.mp3,1.08,8523e126671ec3074cca
-30,Toby1x,sleepy,One.,030_Toby1x_sleepy.mp3,0.86,25cc0848c67fbdeef764
-31,Toby1x,sleepy,Two.,031_Toby1x_sleepy.mp3,0.97,460b16995ce5f29ff0a9
-32,Toby1x,surprised,Five!,032_Toby1x_surprised.mp3,0.62,1749dfcaba5a1c5d3e61
-33,Toby1x,happy,One!,033_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
-34,Toby1x,happy,Two!,034_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
-35,Toby1x,happy,Three!,035_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
-36,Toby1x,happy,Four!,036_Toby1x_happy.mp3,0.63,61993e53723df17b680f
-37,Toby1x,excited,Five!,037_Toby1x_excited.mp3,0.6,f10454892a8302e89802
-38,Toby1x,excited,"Ready or not, here I come!",038_Toby1x_excited.mp3,1.62,5b029824120947d7cbfd
-39,Toby1x,curious,Hm? This pole has ears.,039_Toby1x_curious.mp3,1.88,d31055789541505f1bcd
-40,Toby1x,happy,"One! Found you, Ollie!",040_Toby1x_happy.mp3,1.62,8205abdb11cfe529e641
-41,Toby1x,whisper,Shh. That bush is chewing something.,041_Toby1x_whisper.mp3,2.56,eb03cd7f3c87eeb0f1bd
-42,Toby1x,excited,"Two! Found you, Bao Bao!",042_Toby1x_excited.mp3,1.71,374ec2feead500f287c9
-43,Toby1x,curious,"Ooh, this house has a cat picture. So pretty!",043_Toby1x_curious.mp3,3.1,465a5ea6f8cdf3aa6072
-44,Toby1x,surprised,The picture can talk!,044_Toby1x_surprised.mp3,1.3,083ccef259ec67b5e231
-45,Toby1x,happy,"Three! Found you, Mimi!",045_Toby1x_happy.mp3,1.68,0ba4fd35739e4d4359d4
-46,Toby1x,curious,And whose fluffy broom is this?,046_Toby1x_curious.mp3,1.97,852a84f07b31ccce6062
-47,Toby1x,excited,"Four! Found you, Fufu!",047_Toby1x_excited.mp3,1.66,1072946ec6eb28d9d145
-48,Toby1x,curious,"One, two, three, four. Hey, that's not five yet.",048_Toby1x_curious.mp3,4.44,f308615a9b27db2b3d75
-49,Toby1x,curious,"Kiki, are you over here?",049_Toby1x_curious.mp3,1.47,f6eb9b29b509d78166e8
-50,Toby1x,curious,Or maybe over there?,050_Toby1x_curious.mp3,1.05,80f6e104c1b0a906e533
-51,Toby1x,surprised,Behind me?,051_Toby1x_surprised.mp3,0.79,6f268de0c36cdf52167a
-52,Toby1x,excited,"Five! Found you, Kiki!",052_Toby1x_excited.mp3,1.64,731bc9430928f6501d23
-53,Toby1x,happy,Yes!,053_Toby1x_happy.mp3,0.63,c87e68b173a6d1efb9fc
-54,Toby1x,happy,"One, two, three, four, five!",054_Toby1x_happy.mp3,2.64,c25dca7fabcc3883ef4e
-55,Toby1x,laugh,Found you!,055_Toby1x_laugh.mp3,1.35,c6d590a6ee06db888d2d
-56,Fufu,happy,"Count to five first, Toby.",056_Fufu_happy.mp3,1.61,60f33ef96b2e69313744
-57,Fufu,surprised,So fast! I didn't even lift my foot!,057_Fufu_surprised.mp3,2.69,09fdf8adce34e086bbbc
-58,Fufu,laugh,That tickles! That's my tail!,058_Fufu_laugh.mp3,2.78,ab5ddf330b0fe579a55d
-59,Fufu,surprised,Where is Kiki?,059_Fufu_surprised.mp3,1.19,3115ef5095c277c20fd3
-60,Fufu,happy,Four!,060_Fufu_happy.mp3,0.71,8c2910f94a0889d7ddc3
-61,Fufu,happy,Yes!,061_Fufu_happy.mp3,0.77,f061e9ee73c209e58574
-62,Fufu,happy,"One, two, three, four, five!",062_Fufu_happy.mp3,2.73,a4f2d04b9dd6c0c6d566
-63,Fufu,laugh,"Found you, Mr. Geo!",063_Fufu_laugh.mp3,2.28,f95ac9fba549e3e80844
-64,Fufu,laugh,Found you!,064_Fufu_laugh.mp3,1.43,aac2d7a5e05c0ad4c625
-65,Kiki,surprised,What? I just started running!,065_Kiki_surprised.mp3,2.34,86d62a5868ca712d9d36
-66,Kiki,curious,Did it take you long to make that rule?,066_Kiki_curious.mp3,2.05,4d356cbfc2f95f4afd28
-67,Kiki,excited,"Toby, wake up!",067_Kiki_excited.mp3,1.33,58b7e0c124d47768f792
-68,Kiki,whisper,Shh! Don't tell Toby.,068_Kiki_whisper.mp3,1.83,f78463e9fab60118fa17
-69,Kiki,laugh,I was behind you the whole time!,069_Kiki_laugh.mp3,2.86,b3364af9c2326add6c17
-70,Kiki,excited,Five!,070_Kiki_excited.mp3,0.75,271d688f4f223ff2d0d7
-71,Kiki,happy,Yes!,071_Kiki_happy.mp3,0.82,746d8543208749d88a89
-72,Kiki,happy,"One, two, three, four, five!",072_Kiki_happy.mp3,3.36,d20b6330791e4c4e8cd8
-73,Kiki,laugh,Found you!,073_Kiki_laugh.mp3,1.71,1543760be723cba3b1c7
-74,Bao Bao,curious,I was still picking a spot.,074_BaoBao_curious.mp3,1.9,d391e7951c3b358841c6
-75,Bao Bao,scared,You skipped snacks? You can never skip snacks!,075_BaoBao_scared.mp3,3.78,5e7d72d1c00192d0f8bc
-76,Bao Bao,whisper,He fell asleep.,076_BaoBao_whisper.mp3,1.43,d23a266bd1e8eb65e6fc
-77,Bao Bao,happy,"The bush is full, thank you.",077_BaoBao_happy.mp3,2.24,db6db8705f324d67760b
-78,Bao Bao,happy,Two!,078_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
-79,Ollie,whisper,"I'm hiding. Nobody can see me, right?",079_Ollie_whisper.mp3,3.02,3da944a83644f1eeb506
-80,Ollie,whisper,Nobody here. Just a pole.,080_Ollie_whisper.mp3,2.37,730c3cd0950ad2e26b5c
-81,Ollie,curious,That's strange. I had my eyes closed.,081_Ollie_curious.mp3,2.77,a2c3441e7385129e8c2a
-82,Ollie,happy,One!,082_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
-83,Mimi,happy,"Three, and four!",083_Mimi_happy.mp3,1.99,9fe147824cf05bceeeea
-84,Mimi,laugh,You skipped again!,084_Mimi_laugh.mp3,1.8,09a41315e8a9fb607d31
-85,Mimi,happy,"Why, thank you!",085_Mimi_happy.mp3,1.34,3aee4b97937dd38780d7
-86,Mimi,happy,Three!,086_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
-87,Mimi,kind,But your neck forgot to hide.,087_Mimi_kind.mp3,1.71,9db514e6be2af639d45a
+18,Mr. Geo,excited,Now it's your turn to count!,018_MrGeo_excited.mp3,1.61,25306834e8af855f5790
+19,Mr. Geo,happy,Wonderful! You made it to five.,019_MrGeo_happy.mp3,2.2,4c9c7ba95ace5bef9cdd
+20,Mr. Geo,shy,"Um, may I hide too?",020_MrGeo_shy.mp3,1.98,b469b6e043798ab57dec
+21,Mr. Geo,curious,How odd. I followed every rule in my hiding book.,021_MrGeo_curious.mp3,3.56,129e7bc2991148fcdf60
+22,Mr. Geo,kind,"Remember. One number at a time. No skipping, no rushing, all the way to five.",022_MrGeo_kind.mp3,6.56,108062ab90e229a8020c
+23,Mr. Geo,excited,"Now, let me try that again!",023_MrGeo_excited.mp3,1.71,bd94ceb5d9042ff349dc
+24,Toby1x,excited,"I'm the seeker! Everybody, go hide!",024_Toby1x_excited.mp3,2.37,709b6b6c3d239082c677
+25,Toby1x,proud,Easy! My eyes are closed.,025_Toby1x_proud.mp3,1.76,e8474eba5e5427db395c
+26,Toby1x,excited,"One, two, five!",026_Toby1x_excited.mp3,1.93,b6c15db574382928af79
+27,Toby1x,laugh,I can see all of you! You're right there!,027_Toby1x_laugh.mp3,2.87,49b353c8ce41b1317198
+28,Toby1x,surprised,Missing? Who took my numbers?,028_Toby1x_surprised.mp3,2.17,48c24bbcd82bfbd88f3d
+29,Toby1x,happy,"One, two, three, four, five! None are missing!",029_Toby1x_happy.mp3,3.68,d20ae374e47e3354f1cf
+30,Toby1x,excited,I won't skip this time. Let's try again!,030_Toby1x_excited.mp3,2.24,1c719dd5546c8b60845a
+31,Toby1x,excited,One-two-three-four-five!,031_Toby1x_excited.mp3,1.75,c8c034533eec374bcdf6
+32,Toby1x,neutral,Slow. Got it.,032_Toby1x_neutral.mp3,1.08,8523e126671ec3074cca
+33,Toby1x,sleepy,One.,033_Toby1x_sleepy.mp3,0.86,25cc0848c67fbdeef764
+34,Toby1x,sleepy,Two.,034_Toby1x_sleepy.mp3,0.97,460b16995ce5f29ff0a9
+35,Toby1x,surprised,Five!,035_Toby1x_surprised.mp3,0.62,1749dfcaba5a1c5d3e61
+36,Toby1x,happy,One!,036_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+37,Toby1x,happy,Two!,037_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+38,Toby1x,happy,Three!,038_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+39,Toby1x,happy,Four!,039_Toby1x_happy.mp3,0.63,61993e53723df17b680f
+40,Toby1x,excited,Five!,040_Toby1x_excited.mp3,0.6,f10454892a8302e89802
+41,Toby1x,excited,"Ready or not, here I come!",041_Toby1x_excited.mp3,1.62,5b029824120947d7cbfd
+42,Toby1x,curious,Hm? This pole has ears.,042_Toby1x_curious.mp3,1.88,d31055789541505f1bcd
+43,Toby1x,happy,"One! Found you, Ollie!",043_Toby1x_happy.mp3,1.62,8205abdb11cfe529e641
+44,Toby1x,whisper,Shh. That bush is chewing something.,044_Toby1x_whisper.mp3,2.56,eb03cd7f3c87eeb0f1bd
+45,Toby1x,excited,"Two! Found you, Bao Bao!",045_Toby1x_excited.mp3,1.71,374ec2feead500f287c9
+46,Toby1x,curious,"Ooh, this house has a cat picture. So pretty!",046_Toby1x_curious.mp3,3.1,465a5ea6f8cdf3aa6072
+47,Toby1x,surprised,The picture can talk!,047_Toby1x_surprised.mp3,1.3,083ccef259ec67b5e231
+48,Toby1x,happy,"Three! Found you, Mimi!",048_Toby1x_happy.mp3,1.68,0ba4fd35739e4d4359d4
+49,Toby1x,curious,And whose fluffy broom is this?,049_Toby1x_curious.mp3,1.97,852a84f07b31ccce6062
+50,Toby1x,excited,"Four! Found you, Fufu!",050_Toby1x_excited.mp3,1.66,1072946ec6eb28d9d145
+51,Toby1x,curious,"One, two, three, four. Hey, that's not five yet.",051_Toby1x_curious.mp3,4.44,f308615a9b27db2b3d75
+52,Toby1x,curious,"Kiki, are you over here?",052_Toby1x_curious.mp3,1.47,f6eb9b29b509d78166e8
+53,Toby1x,curious,Or maybe over there?,053_Toby1x_curious.mp3,1.05,80f6e104c1b0a906e533
+54,Toby1x,surprised,Behind me?,054_Toby1x_surprised.mp3,0.79,6f268de0c36cdf52167a
+55,Toby1x,excited,"Five! Found you, Kiki!",055_Toby1x_excited.mp3,1.64,731bc9430928f6501d23
+56,Toby1x,happy,Yes!,056_Toby1x_happy.mp3,0.63,c87e68b173a6d1efb9fc
+57,Toby1x,happy,"One, two, three, four, five!",057_Toby1x_happy.mp3,2.64,c25dca7fabcc3883ef4e
+58,Toby1x,laugh,Found you!,058_Toby1x_laugh.mp3,1.35,c6d590a6ee06db888d2d
+59,Fufu,happy,"Count to five first, Toby.",059_Fufu_happy.mp3,1.61,60f33ef96b2e69313744
+60,Fufu,surprised,So fast! I didn't even lift my foot!,060_Fufu_surprised.mp3,2.69,09fdf8adce34e086bbbc
+61,Fufu,laugh,That tickles! That's my tail!,061_Fufu_laugh.mp3,2.78,ab5ddf330b0fe579a55d
+62,Fufu,surprised,Where is Kiki?,062_Fufu_surprised.mp3,1.19,3115ef5095c277c20fd3
+63,Fufu,happy,Four!,063_Fufu_happy.mp3,0.71,8c2910f94a0889d7ddc3
+64,Fufu,happy,Yes!,064_Fufu_happy.mp3,0.77,f061e9ee73c209e58574
+65,Fufu,happy,"One, two, three, four, five!",065_Fufu_happy.mp3,2.73,a4f2d04b9dd6c0c6d566
+66,Fufu,laugh,"Found you, Mr. Geo!",066_Fufu_laugh.mp3,2.28,f95ac9fba549e3e80844
+67,Fufu,laugh,Found you!,067_Fufu_laugh.mp3,1.43,aac2d7a5e05c0ad4c625
+68,Kiki,surprised,What? I just started running!,068_Kiki_surprised.mp3,2.34,86d62a5868ca712d9d36
+69,Kiki,curious,Did it take you long to make that rule?,069_Kiki_curious.mp3,2.05,4d356cbfc2f95f4afd28
+70,Kiki,excited,"Toby, wake up!",070_Kiki_excited.mp3,1.33,58b7e0c124d47768f792
+71,Kiki,whisper,Shh! Don't tell Toby.,071_Kiki_whisper.mp3,1.83,f78463e9fab60118fa17
+72,Kiki,laugh,I was behind you the whole time!,072_Kiki_laugh.mp3,2.86,b3364af9c2326add6c17
+73,Kiki,excited,Five!,073_Kiki_excited.mp3,0.75,271d688f4f223ff2d0d7
+74,Kiki,happy,Yes!,074_Kiki_happy.mp3,0.82,746d8543208749d88a89
+75,Kiki,happy,"One, two, three, four, five!",075_Kiki_happy.mp3,3.36,d20b6330791e4c4e8cd8
+76,Kiki,laugh,Found you!,076_Kiki_laugh.mp3,1.71,1543760be723cba3b1c7
+77,Bao Bao,curious,I was still picking a spot.,077_BaoBao_curious.mp3,1.9,d391e7951c3b358841c6
+78,Bao Bao,scared,You skipped snacks? You can never skip snacks!,078_BaoBao_scared.mp3,3.78,5e7d72d1c00192d0f8bc
+79,Bao Bao,whisper,He fell asleep.,079_BaoBao_whisper.mp3,1.43,d23a266bd1e8eb65e6fc
+80,Bao Bao,happy,"The bush is full, thank you.",080_BaoBao_happy.mp3,2.24,db6db8705f324d67760b
+81,Bao Bao,happy,Two!,081_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+82,Ollie,whisper,"I'm hiding. Nobody can see me, right?",082_Ollie_whisper.mp3,3.02,3da944a83644f1eeb506
+83,Ollie,whisper,Nobody here. Just a pole.,083_Ollie_whisper.mp3,2.37,730c3cd0950ad2e26b5c
+84,Ollie,curious,That's strange. I had my eyes closed.,084_Ollie_curious.mp3,2.77,a2c3441e7385129e8c2a
+85,Ollie,happy,One!,085_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+86,Mimi,happy,"Three, and four!",086_Mimi_happy.mp3,1.99,9fe147824cf05bceeeea
+87,Mimi,laugh,You skipped again!,087_Mimi_laugh.mp3,1.8,09a41315e8a9fb607d31
+88,Mimi,happy,"Why, thank you!",088_Mimi_happy.mp3,1.34,3aee4b97937dd38780d7
+89,Mimi,happy,Three!,089_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+90,Mimi,kind,But your neck forgot to hide.,090_Mimi_kind.mp3,1.71,9db514e6be2af639d45a
