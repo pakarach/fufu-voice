@@ -1,0 +1,100 @@
+Mr. Geo
+<happy> Hide and Seek to Five
+<happy> Today, we're going to count from one to five.
+<happy> It's called Hide and Seek to Five.
+<excited> Ready? Let's go play!
+<curious> Hold on, Toby. Some numbers went missing.
+<kind> Let's take a look. One, two, and then five.
+<curious> There's a gap in the middle. Which numbers are missing?
+<proud> That's right! One, two, three, four, five. All here!
+<neutral> Mr. Geo's rule. Count every number. No skipping.
+<proud> All day long. I even skipped snack time.
+<kind> You said every number. Great! Now, a little slower.
+<happy> I know a trick. One clap, one number.
+<excited> Everyone at home, clap and count with us!
+<curious> We need five. Who is missing?
+<curious> Do you see Kiki? Where is she?
+<happy> Let's count everyone. Clap along!
+<proud> All five! Nobody's missing.
+<shy> Um, may I hide too?
+<curious> How odd. I followed every rule in my hiding book.
+<kind> Remember. One number at a time. No skipping, no rushing, all the way to five.
+<excited> Now, let me try that again!
+
+Toby1x
+<excited> I'm the seeker! Everybody, go hide!
+<proud> Easy! My eyes are closed.
+<excited> One, two, five!
+<laugh> I can see all of you! You're right there!
+<surprised> Missing? Who took my numbers?
+<excited> I won't skip this time. Let's try again!
+<excited> One-two-three-four-five!
+<neutral> Slow. Got it.
+<sleepy> One.
+<sleepy> Two.
+<surprised> Five!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<excited> Five!
+<excited> Ready or not, here I come!
+<curious> Hm? This pole has ears.
+<happy> One! Found you, Ollie!
+<whisper> Shh. That bush is chewing something.
+<excited> Two! Found you, Bao Bao!
+<curious> Ooh, this house has a cat picture. So pretty!
+<surprised> The picture can talk!
+<happy> Three! Found you, Mimi!
+<curious> And whose fluffy broom is this?
+<excited> Four! Found you, Fufu!
+<curious> One, two, three, four. Hey, that's not five yet.
+<curious> Kiki, are you over here?
+<curious> Or maybe over there?
+<surprised> Behind me?
+<excited> Five! Found you, Kiki!
+<happy> Yes!
+<happy> One, two, three, four, five!
+<laugh> Found you!
+
+Fufu
+<happy> Count to five first, Toby.
+<surprised> So fast! I didn't even lift my foot!
+<laugh> That tickles! That's my tail!
+<surprised> Where is Kiki?
+<happy> Four!
+<happy> Yes!
+<happy> One, two, three, four, five!
+<laugh> Found you, Mr. Geo!
+<laugh> Found you!
+
+Kiki
+<surprised> What? I just started running!
+<curious> Did it take you long to make that rule?
+<excited> Toby, wake up!
+<whisper> Shh! Don't tell Toby.
+<laugh> I was behind you the whole time!
+<excited> Five!
+<happy> Yes!
+<happy> One, two, three, four, five!
+<laugh> Found you!
+
+Bao Bao
+<curious> I was still picking a spot.
+<scared> You skipped snacks? You can never skip snacks!
+<whisper> He fell asleep.
+<happy> The bush is full, thank you.
+<happy> Two!
+
+Ollie
+<whisper> I'm hiding. Nobody can see me, right?
+<whisper> Nobody here. Just a pole.
+<curious> That's strange. I had my eyes closed.
+<happy> One!
+
+Mimi
+<happy> Three, and four!
+<laugh> You skipped again!
+<happy> Why, thank you!
+<happy> Three!
+<kind> But your neck forgot to hide.
