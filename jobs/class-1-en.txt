@@ -16,6 +16,8 @@ Mr. Geo
 <curious> Do you see Kiki? Where is she?
 <happy> Let's count everyone. Clap along!
 <proud> All five! Nobody's missing.
+<excited> Now it's your turn to count!
+<happy> Wonderful! You made it to five.
 <shy> Um, may I hide too?
 <curious> How odd. I followed every rule in my hiding book.
 <kind> Remember. One number at a time. No skipping, no rushing, all the way to five.
@@ -27,6 +29,7 @@ Toby1x
 <excited> One, two, five!
 <laugh> I can see all of you! You're right there!
 <surprised> Missing? Who took my numbers?
+<happy> One, two, three, four, five! None are missing!
 <excited> I won't skip this time. Let's try again!
 <excited> One-two-three-four-five!
 <neutral> Slow. Got it.
