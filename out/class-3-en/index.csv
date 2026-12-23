@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Ducks Go Home,001_MrGeo_happy.mp3,1.36,0d5bb3b41d685093d226
+2,Mr. Geo,happy,"Today, we're going to add by counting on.",002_MrGeo_happy.mp3,2.34,0b9378df25b417149c5d
+3,Mr. Geo,happy,It's called Ducks Go Home.,003_MrGeo_happy.mp3,1.86,d1755f388d18b0d0dd1b
+4,Mr. Geo,excited,Let's go to the pond and play!,004_MrGeo_excited.mp3,1.82,62a085cbe87f4632b36d
+5,Mr. Geo,proud,"I built that door myself. Tell it the right total, and it opens.",005_MrGeo_proud.mp3,4.3,55c9c06459545a8ed38a
+6,Mr. Geo,curious,"Two ducks, plus one duck. How many altogether?",006_MrGeo_curious.mp3,3.36,0acfbc982cb2253949dc
+7,Mr. Geo,neutral,Do you see twenty-one ducks in this pond?,007_MrGeo_neutral.mp3,2.41,9146bf6ec34256cab70d
+8,Mr. Geo,kind,"Adding means putting them together, to see how many in all.",008_MrGeo_kind.mp3,3.41,27bc500954bdda119d2b
+9,Mr. Geo,happy,We have two. Then count on. Three.,009_MrGeo_happy.mp3,3.06,8afc54e5e530dff58beb
+10,Mr. Geo,curious,"What is four plus two, Toby?",010_MrGeo_curious.mp3,1.92,36bac6e932aea861ef13
+11,Mr. Geo,excited,This calls for my rule!,011_MrGeo_excited.mp3,1.72,9aaa4073dd57cf14487d
+12,Mr. Geo,neutral,"Mr. Geo's rule. Remember the first number, then count on.",012_MrGeo_neutral.mp3,4.46,bb45955701518b85332d
+13,Mr. Geo,kind,"Right here, in your head. Four.",013_MrGeo_kind.mp3,3.03,3ce1c4513357a6044fde
+14,Mr. Geo,happy,Now count on. Just the blue rings.,014_MrGeo_happy.mp3,2.7,9f92383c20adc839acc1
+15,Mr. Geo,curious,Can you help us? What is four plus two?,015_MrGeo_curious.mp3,3.02,14c49d3fb4f5a893fbef
+16,Mr. Geo,laugh,"Yes, Toby. You can let it go.",016_MrGeo_laugh.mp3,3.08,4a54e9f4a70c859c11b8
+17,Mr. Geo,curious,This is the hardest one. Five plus four.,017_MrGeo_curious.mp3,3.46,1829d977e1e61ac78dbd
+18,Mr. Geo,curious,What do you think? Is that a duck?,018_MrGeo_curious.mp3,2.0,a8d0db0bb73e97f290e3
+19,Mr. Geo,neutral,"And what is your name, little duck?",019_MrGeo_neutral.mp3,1.65,81f60eed6eab514c700d
+20,Mr. Geo,proud,"Fufu is not a duck, so he doesn't count. Five plus four makes nine.",020_MrGeo_proud.mp3,5.05,6e4bbfef442f0d3c6ac6
+21,Mr. Geo,happy,"Let's practice. First, two plus one.",021_MrGeo_happy.mp3,3.09,7e12d0223661f791d93a
+22,Mr. Geo,happy,"Next, four plus two.",022_MrGeo_happy.mp3,2.06,4e33d9c3d548164703cc
+23,Mr. Geo,happy,Last one. Five plus four.,023_MrGeo_happy.mp3,2.5,35599c698c557bcab6ef
+24,Mr. Geo,excited,Now it's your turn to answer!,024_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+25,Mr. Geo,proud,Wonderful! You got every one.,025_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+26,Mr. Geo,neutral,Good question. Ducklings remember the first one they see.,026_MrGeo_neutral.mp3,3.45,426907890795d48007de
+27,Mr. Geo,proud,I have read three whole books about it.,027_MrGeo_proud.mp3,2.4,556bd82c5a89315d1b29
+28,Mr. Geo,neutral,One moment. I'm not finished.,028_MrGeo_neutral.mp3,1.87,7a190ce2ee086c7dace1
+29,Mr. Geo,surprised,But I am not a duck.,029_MrGeo_surprised.mp3,1.61,e16e29b8c5fafa891094
+30,Mr. Geo,sad,I can add ducks. I just can't subtract them.,030_MrGeo_sad.mp3,3.21,3de7d716cd4bffaf2997
+31,Mr. Geo,kind,"Remember. Hold on to the first number, then count on.",031_MrGeo_kind.mp3,3.97,b691667df9f7131e2530
+32,Mr. Geo,sleepy,Quack.,032_MrGeo_sleepy.mp3,1.04,2c1fb003966dfe658a53
+33,Mimi,excited,Look! A little duck house by the pond!,033_Mimi_excited.mp3,2.66,2efe903b82cd12f116e7
+34,Mimi,happy,"Here they come! One, two. Two ducks.",034_Mimi_happy.mp3,3.56,925e0cc6e504c36aa012
+35,Mimi,whisper,Why are all the ducks staring at you?,035_Mimi_whisper.mp3,2.38,2dd9b780bbce29268abc
+36,Mimi,excited,Two plus one makes three!,036_Mimi_excited.mp3,2.13,d8a39ddb0607324f9bb6
+37,Mimi,happy,All three ducks are home!,037_Mimi_happy.mp3,1.68,ad773b4bf9ad09478ee2
+38,Mimi,happy,"This time, there are four ducks with red rings.",038_Mimi_happy.mp3,2.89,113d21e86c79c5eaab79
+39,Mimi,happy,There are five red rings.,039_Mimi_happy.mp3,1.91,1a3f7a597dc5edf4ad3c
+40,Mimi,curious,That is a very big duck.,040_Mimi_curious.mp3,1.84,99a6b1d19bcbaa9d9697
+41,Mimi,laugh,It really is Fufu!,041_Mimi_laugh.mp3,2.43,1d4c18dc3033c9e31d77
+42,Mimi,curious,"Mr. Geo, why do ducklings follow their mom?",042_Mimi_curious.mp3,3.2,f68eacb01a706445fbc6
+43,Mimi,happy,"Six, seven, eight, nine!",043_Mimi_happy.mp3,2.62,84383726ef2a5380be3d
+44,Kiki,curious,But the door is shut. How do the ducks get in?,044_Kiki_curious.mp3,2.98,091dee0a53370e0122bf
+45,Kiki,excited,And here comes one more!,045_Kiki_excited.mp3,1.83,5bba91362d4e1070e1cf
+46,Kiki,proud,Easy! A two and a one. Twenty-one!,046_Kiki_proud.mp3,3.25,25a78f9746473b0964c8
+47,Kiki,proud,They can't believe how smart I am.,047_Kiki_proud.mp3,2.41,023ba1042308826d1f74
+48,Kiki,shy,Um. Not even close.,048_Kiki_shy.mp3,2.22,25f676954e85ae0e8c32
+49,Kiki,surprised,"The door opened! In you go, little ducks!",049_Kiki_surprised.mp3,2.74,981674988303973724a2
+50,Kiki,whisper,"I knew it all along, you know.",050_Kiki_whisper.mp3,2.02,0fef983f6c9b725e0f96
+51,Kiki,excited,Three! Not twenty-one.,051_Kiki_excited.mp3,1.92,1a47c6f3c3ab11608256
+52,Kiki,whisper,Mr. Geo. Behind you.,052_Kiki_whisper.mp3,2.59,20174b9399173e7c3ca1
+53,Kiki,happy,"Six, seven, eight, nine!",053_Kiki_happy.mp3,2.87,aea75f312007a057303e
+54,Toby1x,excited,I want to play too!,054_Toby1x_excited.mp3,1.25,a7828366097b73bc8a3c
+55,Toby1x,happy,"I'll count them. One, two, three.",055_Toby1x_happy.mp3,3.0,7a8b5a5494d8b97f89f4
+56,Toby1x,surprised,Hey! Stop trading places!,056_Toby1x_surprised.mp3,1.98,5fbfd8d02955c196888e
+57,Toby1x,neutral,"Start over. One, two.",057_Toby1x_neutral.mp3,1.95,a97b21da2f7ab09c4c2d
+58,Toby1x,sad,They did it again.,058_Toby1x_sad.mp3,1.36,64ab43e8ffdd90a2314f
+59,Toby1x,curious,Where do I put it?,059_Toby1x_curious.mp3,0.86,bdeeb8b034c114eb8bec
+60,Toby1x,happy,Four is in my head. Don't fall out!,060_Toby1x_happy.mp3,1.92,1bc56809fb3fd77a7b32
+61,Toby1x,excited,"Five, six!",061_Toby1x_excited.mp3,1.1,f98ccd10387013948673
+62,Toby1x,excited,Four plus two makes six!,062_Toby1x_excited.mp3,1.79,c43f0606b30f2a78b5b7
+63,Toby1x,curious,Can the four come out of my head now?,063_Toby1x_curious.mp3,1.57,ebaba206b34f47475ae0
+64,Toby1x,excited,And four more blue ones!,064_Toby1x_excited.mp3,1.63,b07daeaefeacdcd81a7f
+65,Toby1x,surprised,Wait. There's one extra.,065_Toby1x_surprised.mp3,1.48,b05b9e2660fd9d79eb82
+66,Toby1x,laugh,This duck said sir!,066_Toby1x_laugh.mp3,2.08,363673704a765c19e015
+67,Toby1x,excited,It's open! All nine ducks are going home!,067_Toby1x_excited.mp3,2.71,533cefd0b7b36e3832c3
+68,Toby1x,happy,Six!,068_Toby1x_happy.mp3,0.74,43625e63b54e8c79145d
+69,Toby1x,laugh,All nine of them!,069_Toby1x_laugh.mp3,1.91,2e8ebbb124f3ded72c37
+70,Bao Bao,happy,"Those ducks are round, just like me!",070_BaoBao_happy.mp3,3.0,6b6e3f8f7f5b583b6696
+71,Bao Bao,curious,And two more with blue rings.,071_BaoBao_curious.mp3,2.24,1072f693760f6940b1c2
+72,Bao Bao,laugh,I think they're teasing you.,072_BaoBao_laugh.mp3,2.47,f71a05c54db93910ced2
+73,Bao Bao,happy,The door is open! Time to go home!,073_BaoBao_happy.mp3,2.65,43d248446b689c6495e3
+74,Bao Bao,laugh,The ducks are all following you!,074_BaoBao_laugh.mp3,2.93,2013997ccdcbaac10ab1
+75,Ollie,happy,"I'm here to help! Wow, so many ducks!",075_Ollie_happy.mp3,3.34,1bb748389bc5ac38eeeb
+76,Ollie,proud,"Keep five in my head, then count on.",076_Ollie_proud.mp3,2.69,3df46aeb0878b3104a5c
+77,Ollie,happy,"Six, seven, eight, nine!",077_Ollie_happy.mp3,2.76,3855a42ba677ee2d394f
+78,Ollie,curious,And it's wearing pilot goggles.,078_Ollie_curious.mp3,2.06,a91b2f8f3055b79da867
+79,Ollie,kind,But the door is so tiny.,079_Ollie_kind.mp3,1.95,3634099807e2cf9b07eb
+80,Ollie,excited,Nine!,080_Ollie_excited.mp3,0.86,8f29fb7c2053c3ae3125
+81,Ollie,happy,"How many are there? Five, then count on.",081_Ollie_happy.mp3,3.35,7ce70d8bf1a75a9c084a
+82,Ollie,happy,"Six, seven, eight, nine!",082_Ollie_happy.mp3,2.76,3855a42ba677ee2d394f
+83,Fufu,whisper,"Quack, quack.",083_Fufu_whisper.mp3,1.19,7a6dcf7c71edef658c11
+84,Fufu,proud,"Quack, quack, sir.",084_Fufu_proud.mp3,1.19,1f1e2fe42d137e97ecb0
+85,Fufu,happy,"I'm Duck Fufu, sir.",085_Fufu_happy.mp3,1.51,d7951b71e1d679c10802
+86,Fufu,kind,I want to go in the duck house too.,086_Fufu_kind.mp3,1.92,8e479c9587b7b4e3a138
+87,Fufu,happy,Then I'll guard the door!,087_Fufu_happy.mp3,1.36,1e30e9ebc4a9ac7707a4
+88,Fufu,excited,"You're their mom now, Mr. Geo!",088_Fufu_excited.mp3,2.24,cdd716e257e11ac1e6de
+89,Fufu,laugh,"Quack, quack, Mommy Duck!",089_Fufu_laugh.mp3,2.12,be618de4692651125eac
