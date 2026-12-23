@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ซ่อนแอบหนึ่งถึงห้า,001_MrGeo_happy.mp3,1.76,5ce422e8458edbf5ac08
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน นับหนึ่งถึงห้า,002_MrGeo_happy.mp3,2.93,829138240f2e8f52928b
+3,Mr. Geo,ดีใจ,ตอน ซ่อนแอบหนึ่งถึงห้า,003_MrGeo_happy.mp3,2.13,8292cb11ef81042e04a0
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,สงสัย,เดี๋ยวก่อนนะ โทบี้ เมื่อกี้มีเลขหายไป,005_MrGeo_curious.mp3,2.73,d70bee4f15c7a64dfe84
+6,Mr. Geo,ใจดี,มาดูกัน หนึ่ง สอง แล้วก็ห้า,006_MrGeo_kind.mp3,3.52,039a690a4dfc8cf5df10
+7,Mr. Geo,สงสัย,ตรงกลางมีช่องว่าง เลขอะไรหายไปนะ,007_MrGeo_curious.mp3,2.72,038c6597729a7b4040bd
+8,Mr. Geo,ภูมิใจ,ถูกต้อง หนึ่ง สอง สาม สี่ ห้า ครบแล้ว,008_MrGeo_proud.mp3,4.5,78d75927b7e44b97757b
+9,Mr. Geo,ปกติ,กฎของครูจีโอ้ นับทีละเลข ห้ามข้าม,009_MrGeo_neutral.mp3,3.21,6fa75cc9efbba6a2c83c
+10,Mr. Geo,ภูมิใจ,ทั้งวันเลย ครูข้ามเวลากินขนมไปด้วย,010_MrGeo_proud.mp3,3.1,98157a2b97991f652783
+11,Mr. Geo,ใจดี,ครบทุกเลขแล้ว เก่งมาก แต่ช้าลงอีกนิดนะ,011_MrGeo_kind.mp3,3.68,d1d1c140f374ded86e45
+12,Mr. Geo,ดีใจ,ครูมีวิธี ตบมือทีละครั้ง นับทีละเลข,012_MrGeo_happy.mp3,3.31,5bfa93d8c4c53162b707
+13,Mr. Geo,ตื่นเต้น,เพื่อนๆ ตบมือแล้วนับไปพร้อมกันนะ,013_MrGeo_excited.mp3,1.95,a9bd97c41616d14a0158
+14,Mr. Geo,สงสัย,ยังไม่ครบห้า ขาดใครไปนะ,014_MrGeo_curious.mp3,2.27,8fc743b8e625762bc08e
+15,Mr. Geo,สงสัย,เพื่อนๆ เห็นกิกิไหม กิกิอยู่ตรงไหน,015_MrGeo_curious.mp3,2.62,17dd7ff93065cdbce36f
+16,Mr. Geo,ดีใจ,มานับกันอีกที ตบมือไปด้วยนะ,016_MrGeo_happy.mp3,2.16,757513785a1579fca849
+17,Mr. Geo,ภูมิใจ,ครบห้าพอดี ไม่มีใครหายแล้ว,017_MrGeo_proud.mp3,2.19,f4e54d9b3d3e96c501a3
+18,Mr. Geo,เขิน,เอ่อ ครูขอซ่อนบ้างได้ไหม,018_MrGeo_shy.mp3,2.3,be530fc754fd272040e1
+19,Mr. Geo,สงสัย,แปลกจัง ครูซ่อนถูกหลักวิชาการทุกข้อเลย,019_MrGeo_curious.mp3,3.53,809dcf3d2159c082b951
+20,Mr. Geo,ใจดี,จำไว้นะ นับทีละเลข ไม่ข้าม ไม่รีบ ถึงห้าแน่นอน,020_MrGeo_kind.mp3,5.41,59c61d06284b15ecc066
+21,Mr. Geo,ตื่นเต้น,ทีนี้ ครูขอซ่อนใหม่อีกที,021_MrGeo_excited.mp3,1.98,512adeea5fab4610b7b2
+22,Toby1x,ตื่นเต้น,โทบี้เป็นคนหานะ ทุกคนไปซ่อนเลย!,022_Toby1x_excited.mp3,2.36,5f3308d5c484ff7d0f30
+23,Toby1x,ภูมิใจ,ง่ายมาก ปิดตาแล้วนะ,023_Toby1x_proud.mp3,1.59,79b3df3643e5d210faa3
+24,Toby1x,ตื่นเต้น,หนึ่ง สอง ห้า!,024_Toby1x_excited.mp3,1.51,828008ac2250c798594a
+25,Toby1x,หัวเราะ,เห็นหมดเลย ยืนอยู่กลางสนามกันทุกคน,025_Toby1x_laugh.mp3,3.17,f84c1ec99a2b01c1ea2c
+26,Toby1x,ตกใจ,หายเหรอ ใครเอาเลขของโทบี้ไป,026_Toby1x_surprised.mp3,2.3,662a186048249d6b9323
+27,Toby1x,ตื่นเต้น,คราวนี้โทบี้จะไม่ข้ามแล้ว เอาใหม่นะ,027_Toby1x_excited.mp3,2.12,3582907604dd707cb73b
+28,Toby1x,ตื่นเต้น,หนึ่งสองสามสี่ห้า!,028_Toby1x_excited.mp3,1.77,961e1bda03dca0f2bad8
+29,Toby1x,ปกติ,ช้าๆ ได้เลย,029_Toby1x_neutral.mp3,1.15,614bde94779602da403e
+30,Toby1x,ง่วง,หนึ่ง,030_Toby1x_sleepy.mp3,0.98,141ba70799f49722a277
+31,Toby1x,ง่วง,สอง,031_Toby1x_sleepy.mp3,0.87,0a74af32105c79421196
+32,Toby1x,ตกใจ,ห้า!,032_Toby1x_surprised.mp3,0.51,3116309f60417213da81
+33,Toby1x,ดีใจ,หนึ่ง!,033_Toby1x_happy.mp3,0.61,217bd2dfa1ed2a4bafef
+34,Toby1x,ดีใจ,สอง!,034_Toby1x_happy.mp3,0.67,86fb8b7ad73b46a71cd7
+35,Toby1x,ดีใจ,สาม!,035_Toby1x_happy.mp3,0.68,e8ca30288d24013b66e9
+36,Toby1x,ดีใจ,สี่!,036_Toby1x_happy.mp3,0.69,99cd98877a2393a80661
+37,Toby1x,ตื่นเต้น,ห้า!,037_Toby1x_excited.mp3,0.5,dc6767694d9fff158a54
+38,Toby1x,ตื่นเต้น,โทบี้มาหาแล้วนะ!,038_Toby1x_excited.mp3,1.22,58765f473de55e306bbd
+39,Toby1x,สงสัย,เอ๊ะ เสาต้นนี้มีหูด้วย,039_Toby1x_curious.mp3,1.78,ef54988f167fe55a50e3
+40,Toby1x,ดีใจ,หนึ่ง เจอออลลี่แล้ว!,040_Toby1x_happy.mp3,1.73,a342181f5299f20ae7ee
+41,Toby1x,กระซิบ,ชู่ว พุ่มไม้กำลังเคี้ยวอะไรอยู่,041_Toby1x_whisper.mp3,2.58,8ab2cad26a0ecf61e859
+42,Toby1x,ตื่นเต้น,สอง เจอเปาเปาแล้ว!,042_Toby1x_excited.mp3,1.84,919388cd9dcae796d7ee
+43,Toby1x,สงสัย,บ้านหลังนี้มีรูปแมวด้วย สวยจัง,043_Toby1x_curious.mp3,2.3,159e275637a034342a8d
+44,Toby1x,ตกใจ,รูปพูดได้ด้วย!,044_Toby1x_surprised.mp3,1.2,f7217616ea56c4695766
+45,Toby1x,ดีใจ,สาม เจอมีมี่แล้ว!,045_Toby1x_happy.mp3,1.65,e3faab51d50396da5080
+46,Toby1x,สงสัย,แล้วไม้กวาดฟูๆ อันนี้ของใครนะ,046_Toby1x_curious.mp3,1.84,acd5753901e2f8daa264
+47,Toby1x,ตื่นเต้น,สี่ เจอฟูๆ แล้ว!,047_Toby1x_excited.mp3,1.44,59ec93f4d838c1e368ba
+48,Toby1x,สงสัย,หนึ่ง สอง สาม สี่ เอ๊ะ ยังไม่ถึงห้าเลย,048_Toby1x_curious.mp3,3.86,2f3a73a71a337630daa0
+49,Toby1x,สงสัย,กิกิ อยู่ทางนี้หรือเปล่า,049_Toby1x_curious.mp3,1.41,f7f05055830f97d05d8c
+50,Toby1x,สงสัย,หรือว่าอยู่ทางโน้น,050_Toby1x_curious.mp3,1.01,a74bc79f66e4b5ab66d7
+51,Toby1x,ตกใจ,ข้างหลังโทบี้เหรอ,051_Toby1x_surprised.mp3,1.18,4973ba5652a76ad61cf2
+52,Toby1x,ตื่นเต้น,ห้า เจอกิกิแล้ว!,052_Toby1x_excited.mp3,1.57,1fb2a757e189696e8cb4
+53,Toby1x,ดีใจ,ได้เลย!,053_Toby1x_happy.mp3,0.77,30b1d40d2555f7bfaa65
+54,Toby1x,ดีใจ,หนึ่ง สอง สาม สี่ ห้า!,054_Toby1x_happy.mp3,2.42,00bd177a8aedbfef3eca
+55,Toby1x,หัวเราะ,เจอแล้ว!,055_Toby1x_laugh.mp3,1.48,0a674068947afc736e85
+56,Fufu,ดีใจ,นับถึงห้าก่อนนะ โทบี้,056_Fufu_happy.mp3,1.8,c063d10972fa1ad678f2
+57,Fufu,ตกใจ,เร็วจัง ฟูๆ ยังไม่ได้ยกเท้าเลย,057_Fufu_surprised.mp3,2.67,4a0cf776f678073d465f
+58,Fufu,หัวเราะ,จั๊กจี้ นั่นหางฟูๆ เอง!,058_Fufu_laugh.mp3,3.1,7afcbeaf27c2f2b8ade2
+59,Fufu,ตกใจ,กิกิหายไปไหน,059_Fufu_surprised.mp3,1.23,53455071e1767efa2ecb
+60,Fufu,ดีใจ,สี่!,060_Fufu_happy.mp3,0.72,c7f5afeb8ebedd1c53c5
+61,Fufu,ดีใจ,ได้เลย!,061_Fufu_happy.mp3,0.9,660a778f04b9f2716f52
+62,Fufu,ดีใจ,หนึ่ง สอง สาม สี่ ห้า!,062_Fufu_happy.mp3,2.57,04bc5c18ea5b44709fa5
+63,Fufu,หัวเราะ,เจอครูจีโอ้แล้ว!,063_Fufu_laugh.mp3,2.08,287d6d60a25deb437715
+64,Fufu,หัวเราะ,เจอแล้ว!,064_Fufu_laugh.mp3,1.54,ace94fa4a83458be3da5
+65,Kiki,ตกใจ,หา! กิกิเพิ่งวิ่งได้นิดเดียวเอง,065_Kiki_surprised.mp3,2.66,5b0aae939a0b12c18c83
+66,Kiki,สงสัย,ครูจีโอ้คิดกฎนี้นานไหมคะ,066_Kiki_curious.mp3,2.09,c3060ac440911bd2de1a
+67,Kiki,ตื่นเต้น,โทบี้ ตื่นได้แล้ว!,067_Kiki_excited.mp3,1.66,c9668eb8808680bab097
+68,Kiki,กระซิบ,ชู่ว อย่าบอกโทบี้นะ,068_Kiki_whisper.mp3,2.27,a1077311698d64f358d7
+69,Kiki,หัวเราะ,กิกิเดินตามโทบี้มาตั้งนานแล้ว,069_Kiki_laugh.mp3,3.17,0ff2c65c78a1410bc886
+70,Kiki,ตื่นเต้น,ห้า!,070_Kiki_excited.mp3,0.58,efdad174535f49050523
+71,Kiki,ดีใจ,ได้เลย!,071_Kiki_happy.mp3,0.91,b61b3aa082546e55734d
+72,Kiki,ดีใจ,หนึ่ง สอง สาม สี่ ห้า!,072_Kiki_happy.mp3,3.06,de67371ece86fd7696ee
+73,Kiki,หัวเราะ,เจอแล้ว!,073_Kiki_laugh.mp3,1.51,b18572a8e5a5ddb6839b
+74,Bao Bao,สงสัย,เปาเปายังเลือกที่ซ่อนไม่เสร็จเลย,074_BaoBao_curious.mp3,2.44,08ab99122ac2a7ca78e8
+75,Bao Bao,กลัว,ข้ามขนมเหรอ อันนั้นยิ่งห้ามข้ามเลย,075_BaoBao_scared.mp3,3.12,4a419fd13294535ebcb5
+76,Bao Bao,กระซิบ,โทบี้หลับไปแล้ว,076_BaoBao_whisper.mp3,1.83,4b204fcf32c6c67d3a26
+77,Bao Bao,ดีใจ,พุ่มไม้อิ่มแล้ว ขอบคุณครับ,077_BaoBao_happy.mp3,2.06,41ac1801a4db5ffbfc69
+78,Bao Bao,ดีใจ,สอง!,078_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+79,Ollie,กระซิบ,ออลลี่ซ่อนอยู่นะ ไม่มีใครเห็นใช่ไหม,079_Ollie_whisper.mp3,3.24,d4457bff5fb953afec0d
+80,Ollie,กระซิบ,ตรงนี้ไม่มีใครเลย มีแต่เสา,080_Ollie_whisper.mp3,2.87,fcbcf36f635c296b8e81
+81,Ollie,สงสัย,แปลกจัง ออลลี่ก็หลับตาแล้วนี่นา,081_Ollie_curious.mp3,2.8,7b7463fabec650b18db4
+82,Ollie,ดีใจ,หนึ่ง!,082_Ollie_happy.mp3,0.69,e4f81f3f06e619d55e87
+83,Mimi,ดีใจ,เลขสาม กับเลขสี่ค่ะ,083_Mimi_happy.mp3,1.93,7f3918783ea58476bd4f
+84,Mimi,หัวเราะ,ข้ามอีกแล้วค่ะ,084_Mimi_laugh.mp3,1.69,a198dd5d4a1d600570b4
+85,Mimi,ดีใจ,ขอบคุณค่ะ,085_Mimi_happy.mp3,0.89,b0d826a1c44dc9263bac
+86,Mimi,ดีใจ,สาม!,086_Mimi_happy.mp3,0.76,9f67dbe2a4c041bdbdb4
+87,Mimi,ใจดี,แต่คอครูจีโอ้ลืมซ่อนค่ะ,087_Mimi_kind.mp3,1.95,d26522374248fcae48f7
