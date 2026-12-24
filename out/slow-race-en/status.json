@@ -1,8 +1,8 @@
 {
  "project": "slow-race-en",
  "lines": 130,
- "generated": 125,
- "cached": 5,
+ "generated": 0,
+ "cached": 130,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

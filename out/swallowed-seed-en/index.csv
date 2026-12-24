@@ -1,0 +1,134 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Fufu Swallowed a Seed!,001_Fufu_excited.mp3,1.7,9be74f375311e195449a
+2,Fufu,happy,"Here are mine. One, two, three, four.",002_Fufu_happy.mp3,3.41,f871aa3820d846324f1d
+3,Fufu,curious,Huh? Only four?,003_Fufu_curious.mp3,1.49,eb2396785efb4a6b73b6
+4,Fufu,curious,"I took a big bite. Munch, munch, and gulp!",004_Fufu_curious.mp3,3.21,bf4cacd1e17b81d3bd0a
+5,Fufu,scared,And what do seeds do in the ground?,005_Fufu_scared.mp3,2.3,c115d0526d16fb8eb320
+6,Fufu,scared,Sprout? Out of where?,006_Fufu_scared.mp3,2.0,73828915da6492873c3e
+7,Fufu,surprised,Out of my head!,007_Fufu_surprised.mp3,1.2,5cf3df376140688cbb79
+8,Fufu,surprised,And Kiki has a flower on her head!,008_Fufu_surprised.mp3,2.2,7c3e799c6a754036923f
+9,Fufu,surprised,A fan!,009_Fufu_surprised.mp3,0.96,7c50e404e4fb87013e31
+10,Fufu,scared,No! I don't want a tree on my head!,010_Fufu_scared.mp3,2.38,8c52874542e6f11ba32b
+11,Fufu,scared,It's weird! And it's scary!,011_Fufu_scared.mp3,2.43,a28dee6c2a6683837296
+12,Fufu,neutral,I'm hiding.,012_Fufu_neutral.mp3,0.94,a3da02126685cd9682ce
+13,Fufu,scared,I'm drooling a little. Does that count?,013_Fufu_scared.mp3,2.38,ec80becf651865872720
+14,Fufu,surprised,Kiki!,014_Fufu_surprised.mp3,0.84,4413b6a76b579de12b03
+15,Fufu,scared,What was that sound?,015_Fufu_scared.mp3,1.32,5315257d3ce3fc92c54a
+16,Fufu,scared,What do I do? What do I do?,016_Fufu_scared.mp3,2.01,648c7343066217eb2207
+17,Fufu,whisper,"Go to sleep, little seed.",017_Fufu_whisper.mp3,1.78,dd0335de92f19733ec58
+18,Fufu,curious,Huh? Why does my head tickle?,018_Fufu_curious.mp3,2.08,4b30deadd05cb507f88c
+19,Fufu,scared,It did?,019_Fufu_scared.mp3,0.8,bb4f23e93513d737a459
+20,Fufu,sad,I'm turning into a tree.,020_Fufu_sad.mp3,1.94,7e6a4dbc62e042d76054
+21,Fufu,curious,Like this?,021_Fufu_curious.mp3,0.85,c538dd453aa6c0dd1361
+22,Fufu,surprised,"Whoa, whoa, whoa!",022_Fufu_surprised.mp3,1.36,235105a3d0b483652ef9
+23,Fufu,surprised,A watermelon? On my head?,023_Fufu_surprised.mp3,2.26,b81d71512fd007d3c854
+24,Fufu,happy,Every single day?,024_Fufu_happy.mp3,1.32,022fbd39b8242430ea49
+25,Fufu,proud,"You know, being a tree is not so bad.",025_Fufu_proud.mp3,2.43,1d5c9f37eec6dd189169
+26,Fufu,proud,Isn't my leaf cool?,026_Fufu_proud.mp3,1.43,9129dc69b7808ceb5e59
+27,Fufu,happy,Let's ask Bao Bao. His leaves are the prettiest!,027_Fufu_happy.mp3,3.03,347684f2744ca55700c7
+28,Fufu,surprised,"Huh? Bao Bao, where are your leaves?",028_Fufu_surprised.mp3,2.66,97af1b27975867228922
+29,Fufu,surprised,Oh. I really did say that.,029_Fufu_surprised.mp3,2.11,9b5bcbd4d18ecf1a651b
+30,Fufu,sad,"Please don't hide them, Bao Bao.",030_Fufu_sad.mp3,1.86,5ea90f5cdd5f96fba80c
+31,Fufu,sorry,I'm sorry. I was only scared of the seed in my tummy.,031_Fufu_sorry.mp3,3.66,58e34c973dc400d9e297
+32,Fufu,kind,Your leaves are one of a kind.,032_Fufu_kind.mp3,2.08,5ddad330827d1f986df1
+33,Fufu,kind,"When I see them, I know my friend is here.",033_Fufu_kind.mp3,2.51,553b64d2ca0cdf46305d
+34,Fufu,happy,Really!,034_Fufu_happy.mp3,0.83,f0572fcbc135b96b873f
+35,Fufu,excited,They popped back up!,035_Fufu_excited.mp3,1.36,fc41ae72f08a2980c771
+36,Fufu,proud,It sprouted from the seed in my tummy.,036_Fufu_proud.mp3,2.44,5aa0c27cc60410069e01
+37,Fufu,surprised,Oh! It came off!,037_Fufu_surprised.mp3,1.33,b50b47a0d7e098295758
+38,Fufu,shy,"Um, I'm just still hungry.",038_Fufu_shy.mp3,2.28,1e22015d6ab009e91b3c
+39,Fufu,excited,This is a job for my explorer goggles!,039_Fufu_excited.mp3,2.69,b0c03223d97cf9f54396
+40,Fufu,surprised,"I see it! A giant seed, right on Toby's face!",040_Fufu_surprised.mp3,3.63,3f6d3418d8a7c83e78ac
+41,Fufu,surprised,Wait. Now it's on Kiki's face!,041_Fufu_surprised.mp3,2.35,30155e99a245955b3bdf
+42,Fufu,surprised,"It's in the sky, too! It's everywhere I look!",042_Fufu_surprised.mp3,3.15,f2d2eca5be36220eadb2
+43,Fufu,surprised,The goggles!,043_Fufu_surprised.mp3,1.03,d03a80eccb2c6a635db4
+44,Fufu,laugh,It was on my head the whole time!,044_Fufu_laugh.mp3,2.77,22881bdc9d3575657d8f
+45,Fufu,curious,How about now?,045_Fufu_curious.mp3,1.01,5fb03e0c93c3a49b3c90
+46,Fufu,happy,"La, la, la!",046_Fufu_happy.mp3,1.22,d8882a6255be9fce56a8
+47,Fufu,shy,Now there's nothing on my head.,047_Fufu_shy.mp3,1.88,d12001ba5215426dbe40
+48,Fufu,excited,You're right!,048_Fufu_excited.mp3,0.9,223e4def0ecfd08d3741
+49,Fufu,excited,"Today I learned about watermelon seeds, and about saying kind things about our friends!",049_Fufu_excited.mp3,4.73,8b793911741a8a71b78a
+50,Fufu,happy,Let's open Fufu's sticker book!,050_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+51,Fufu,curious,"It's tiny and black, it's inside a watermelon, and you can plant it. It's a...?",051_Fufu_curious.mp3,5.05,78e3d6baa03f4727d6b3
+52,Fufu,neutral,Seed.,052_Fufu_neutral.mp3,0.7,44677d7a017851b8e989
+53,Fufu,curious,"Put a seed in the soil, water it every day, and one day it will...?",053_Fufu_curious.mp3,4.08,c886c15dfd99444cc0cd
+54,Fufu,neutral,Sprout.,054_Fufu_neutral.mp3,0.78,dc46f396abacbefc84d3
+55,Fufu,curious,"Bao Bao's leaves, Kiki's flower, and my goggles. Everybody is...?",055_Fufu_curious.mp3,4.44,ae6296a5ca304cc3d007
+56,Fufu,neutral,One of a kind.,056_Fufu_neutral.mp3,1.07,20e567f4551c49382d2e
+57,Kiki,happy,This watermelon is so sweet!,057_Kiki_happy.mp3,2.43,600877949480124e45f5
+58,Kiki,curious,Look! Every slice has exactly five seeds.,058_Kiki_curious.mp3,3.65,b0c8fb0f0e546263da49
+59,Kiki,curious,Where's number five?,059_Kiki_curious.mp3,1.44,9786b63307a3ddbb7bd9
+60,Kiki,surprised,You swallowed it!,060_Kiki_surprised.mp3,1.4,fb25cf2a408eac623f8d
+61,Kiki,neutral,"It's dark in there, and warm, and wet.",061_Kiki_neutral.mp3,3.17,1645e02f2a74b891da94
+62,Kiki,surprised,They sprout!,062_Kiki_surprised.mp3,1.13,442ecb588d013a28235c
+63,Kiki,surprised,"Bao Bao must have swallowed a seed, too!",063_Kiki_surprised.mp3,2.52,c4100f648d08ae8ec91d
+64,Kiki,surprised,What? Did I swallow a flower?,064_Kiki_surprised.mp3,2.37,fcbe039c6b329c2798a4
+65,Kiki,surprised,A fan!,065_Kiki_surprised.mp3,1.03,2b3dabbd4f0aad533d57
+66,Kiki,proud,Number two. Plants love water. So don't get wet!,066_Kiki_proud.mp3,4.14,da8a6fe55e181ab6025d
+67,Kiki,happy,"La, la, la!",067_Kiki_happy.mp3,1.22,efb866d2071fa2adceee
+68,Kiki,sorry,Oops! It just came out.,068_Kiki_sorry.mp3,1.97,44ba61cb54f259977f0a
+69,Kiki,curious,"Ooh, let me listen.",069_Kiki_curious.mp3,1.42,432f709b0d9acb652dd3
+70,Kiki,surprised,"It says, grrrumble!",070_Kiki_surprised.mp3,1.9,3337864619e681764afa
+71,Kiki,surprised,It sprouted!,071_Kiki_surprised.mp3,1.2,3753b78b7525d5b481ab
+72,Kiki,curious,What do trees do all day?,072_Kiki_curious.mp3,1.88,8e9d755e6a456585f1b9
+73,Kiki,excited,Soon you'll grow a great big watermelon!,073_Kiki_excited.mp3,2.83,f16a2c577a30b21713a5
+74,Kiki,excited,So cool! I want one!,074_Kiki_excited.mp3,2.42,2d34346702e1563b9d70
+75,Kiki,curious,But it's so sunny today!,075_Kiki_curious.mp3,1.83,a7fd24514b5e9e49d7d7
+76,Kiki,kind,"Bao Bao, is something wrong?",076_Kiki_kind.mp3,1.8,07e905bfd56982013427
+77,Kiki,happy,Really!,077_Kiki_happy.mp3,0.84,d29039b4ab8a069f2406
+78,Kiki,happy,Can we see them again?,078_Kiki_happy.mp3,1.43,90729f98aadf2fea134a
+79,Kiki,excited,They popped back up!,079_Kiki_excited.mp3,1.47,8c1d6fe5af7c0e215ba6
+80,Kiki,curious,So where is seed number five?,080_Kiki_curious.mp3,2.09,9d6d4de9b9fa0f63f3c3
+81,Kiki,surprised,"No, it isn't!",081_Kiki_surprised.mp3,1.19,1313f20b8bfde3251d7c
+82,Kiki,surprised,The goggles!,082_Kiki_surprised.mp3,1.12,0d90a7e9efe36954d4ac
+83,Kiki,excited,Then let's sing to our seed!,083_Kiki_excited.mp3,1.93,78ae7969bf06a5c3cad5
+84,Kiki,happy,"La, la, la!",084_Kiki_happy.mp3,1.22,efb866d2071fa2adceee
+85,Toby1x,excited,All done!,085_Toby1x_excited.mp3,0.83,1d52ab2fc4303744120e
+86,Toby1x,proud,"One, two, three, four, five. Mine are all here!",086_Toby1x_proud.mp3,3.75,6fc001e2e9512a2674f0
+87,Toby1x,surprised,You swallowed it!,087_Toby1x_surprised.mp3,1.25,c4b1829411a7e5050fc7
+88,Toby1x,surprised,There's a seed in your tummy!,088_Toby1x_surprised.mp3,1.51,7ad95dbf8139db32f847
+89,Toby1x,surprised,Just like in the ground!,089_Toby1x_surprised.mp3,1.41,80991160039a98bdb159
+90,Toby1x,scared,Then what did I swallow?,090_Toby1x_scared.mp3,1.57,e62ff3199c11392eb957
+91,Toby1x,excited,Don't worry! We won't let it sprout!,091_Toby1x_excited.mp3,2.04,e4e64125598f175401ac
+92,Toby1x,proud,Number one. Plants love sunshine. So hide from the sun!,092_Toby1x_proud.mp3,4.0,73be794ed19a2c689084
+93,Toby1x,proud,Number three. Plants love music. So no singing!,093_Toby1x_proud.mp3,3.58,a845b3f7fa47d33cf6a9
+94,Toby1x,surprised,Kiki!,094_Toby1x_surprised.mp3,0.72,06cb187db6193951596a
+95,Toby1x,surprised,It came from your tummy!,095_Toby1x_surprised.mp3,1.54,9beaf0e4d69e9fb226f0
+96,Toby1x,surprised,The seed is stretching!,096_Toby1x_surprised.mp3,1.49,1092910cf516156cea81
+97,Toby1x,kind,"Close your eyes, and breathe softly. Don't wake it up.",097_Toby1x_kind.mp3,3.43,6592d67020430f1a8231
+98,Toby1x,surprised,It sprouted!,098_Toby1x_surprised.mp3,1.03,f975f4f7a2d04cab7813
+99,Toby1x,surprised,"Look, a leaf! A real leaf.",099_Toby1x_surprised.mp3,2.48,9edaaed8b00f03030eac
+100,Toby1x,neutral,"They stand still, and they hold out their arms.",100_Toby1x_neutral.mp3,2.28,57591c97da25f746a608
+101,Toby1x,excited,Here comes the wind! Whoosh!,101_Toby1x_excited.mp3,2.12,f73f754951f78412f8de
+102,Toby1x,excited,Then we can eat watermelon every day!,102_Toby1x_excited.mp3,2.28,b773f426639cdc6657ee
+103,Toby1x,excited,"I want a leaf on my head, too!",103_Toby1x_excited.mp3,1.71,8f47b14b9b2eb3396756
+104,Toby1x,curious,Then why are you wearing a watermelon?,104_Toby1x_curious.mp3,1.82,435a06bcfe9f238a0a9b
+105,Toby1x,happy,Really!,105_Toby1x_happy.mp3,0.72,d62abbc4e05f751045cf
+106,Toby1x,surprised,"Aw, they got all squished.",106_Toby1x_surprised.mp3,1.78,205740c8b0e209926225
+107,Toby1x,excited,They popped back up!,107_Toby1x_excited.mp3,1.22,aa21d34de390843b02c6
+108,Toby1x,curious,Then what was that grumble?,108_Toby1x_curious.mp3,1.46,bfdcf40a3a07d54a5d93
+109,Toby1x,surprised,What? Get it off!,109_Toby1x_surprised.mp3,1.41,5f7ec11f56b6430bbbf8
+110,Toby1x,surprised,The goggles!,110_Toby1x_surprised.mp3,0.98,6abb541202e97cfffe10
+111,Toby1x,laugh,So there really was a seed on your head!,111_Toby1x_laugh.mp3,2.71,166261e9e75e73968414
+112,Toby1x,curious,Did it sprout yet?,112_Toby1x_curious.mp3,0.92,a129a0be6f965466e24f
+113,Toby1x,happy,"La, la, la!",113_Toby1x_happy.mp3,1.18,dd7a6f9673e31684850b
+114,Bao Bao,kind,Take the seeds out before you eat.,114_BaoBao_kind.mp3,2.06,a13f7463b257a69d1ddf
+115,Bao Bao,happy,Mmm! So yummy.,115_BaoBao_happy.mp3,2.16,9563eda088066f5ae749
+116,Bao Bao,sad,Weird?,116_BaoBao_sad.mp3,0.93,23261ba8c0dbc321ead5
+117,Bao Bao,shy,What leaves? There's nothing on my head.,117_BaoBao_shy.mp3,3.0,928acbc3395cfeb38286
+118,Bao Bao,shy,My head is cold.,118_BaoBao_shy.mp3,1.72,2aeb8bdc2b64eceebd61
+119,Bao Bao,sad,Fufu said leaves on your head are weird.,119_BaoBao_sad.mp3,3.0,6301d7e2b7a89ae13ddc
+120,Bao Bao,sad,"And scary, too.",120_BaoBao_sad.mp3,1.78,8e327565cb5c6c4a145b
+121,Bao Bao,sad,I like my leaves.,121_BaoBao_sad.mp3,1.76,d37ef21b19d4b1b47ff3
+122,Bao Bao,sad,"But if they scare you, I can hide them.",122_BaoBao_sad.mp3,3.1,f00825f5423ed11b9cee
+123,Bao Bao,shy,Really?,123_BaoBao_shy.mp3,0.9,5943ddb404962ab26fa0
+124,Bao Bao,curious,"Fufu, where did that dry leaf come from?",124_BaoBao_curious.mp3,3.28,7566b91318b97830bd77
+125,Bao Bao,kind,This one? Phew!,125_BaoBao_kind.mp3,1.87,e8de8318f7bcd895c5a7
+126,Bao Bao,kind,The wind brought it. Seeds don't grow in tummies.,126_BaoBao_kind.mp3,3.77,0d7abee238f9d57ee388
+127,Bao Bao,happy,A seed needs soil to sprout.,127_BaoBao_happy.mp3,2.34,167e44741ddb7fe8d4e1
+128,Bao Bao,laugh,Fufu! It's stuck on your goggles!,128_BaoBao_laugh.mp3,4.04,380fb7dbfeb04b3bfae8
+129,Bao Bao,happy,It's all planted and watered.,129_BaoBao_happy.mp3,2.08,41fc8c695a2c67d7ee67
+130,Bao Bao,kind,Not yet.,130_BaoBao_kind.mp3,0.96,ba81e083f961179b6e5f
+131,Bao Bao,laugh,Not yet! It takes many days.,131_BaoBao_laugh.mp3,4.01,038fd5a86325bff6300a
+132,Bao Bao,happy,"La, la, la!",132_BaoBao_happy.mp3,1.27,04e0b6b8b86ab46dbc48
+133,Bao Bao,kind,"Yes, there is. Your goggles! They're one of a kind.",133_BaoBao_kind.mp3,4.53,0f2d018ff8b1e63cca4c

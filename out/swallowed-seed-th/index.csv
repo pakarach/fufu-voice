@@ -1,0 +1,134 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ฟูๆ กลืนเมล็ดแตงโม,001_Fufu_excited.mp3,2.01,8a5b5f669b0e771544db
+2,Fufu,ดีใจ,ของฟูฟู หนึ่ง สอง สาม สี่,002_Fufu_happy.mp3,3.35,f179e29749a037856e7f
+3,Fufu,สงสัย,เอ๊ะ มีแค่สี่,003_Fufu_curious.mp3,1.32,6992437c40e61254db66
+4,Fufu,สงสัย,ฟูๆ กัดคำใหญ่ เคี้ยว เคี้ยว แล้วก็กลืน,004_Fufu_curious.mp3,3.49,0f95616e20cee638d658
+5,Fufu,กลัว,แล้วเมล็ดในดิน มันทำอะไรเหรอ,005_Fufu_scared.mp3,2.26,9381f88b8cdcfc50d4ba
+6,Fufu,กลัว,งอกออกมาตรงไหน,006_Fufu_scared.mp3,1.36,0507063e3b2fbf9f5ca0
+7,Fufu,ตกใจ,บนหัว!,007_Fufu_surprised.mp3,0.92,20f0c6628e4b4a995d43
+8,Fufu,ตกใจ,กิกิก็มีดอกไม้บนหัว!,008_Fufu_surprised.mp3,1.85,766511e57f9d7e22bb2f
+9,Fufu,ตกใจ,พัดลม!,009_Fufu_surprised.mp3,0.83,5340f78725dc2ace7798
+10,Fufu,กลัว,ไม่เอานะ ไม่อยากมีต้นไม้บนหัว!,010_Fufu_scared.mp3,2.49,404a553d3977f95b85b3
+11,Fufu,กลัว,มันแปลก แล้วก็น่ากลัวด้วย!,011_Fufu_scared.mp3,2.21,a6ec2d637c5ff659427c
+12,Fufu,ปกติ,หลบแล้ว,012_Fufu_neutral.mp3,0.77,6924c4727b0cc7d55345
+13,Fufu,กลัว,ฟูๆ น้ำลายไหล นับไหม,013_Fufu_scared.mp3,2.41,2f21141791d2efd9b400
+14,Fufu,ตกใจ,กิกิ!,014_Fufu_surprised.mp3,0.75,23a335a650d196584bf8
+15,Fufu,กลัว,เสียงอะไรน่ะ,015_Fufu_scared.mp3,1.0,50d0d2d4689ac56ed698
+16,Fufu,กลัว,ทำไงดี ทำไงดี,016_Fufu_scared.mp3,1.55,0ad929d630d717a3c5b8
+17,Fufu,กระซิบ,นอนนะ เมล็ดน้อย,017_Fufu_whisper.mp3,1.93,7e13e51cdcf3076f18a4
+18,Fufu,สงสัย,เอ๊ะ ทำไมหัวจั๊กจี้,018_Fufu_curious.mp3,1.84,9c54c3046cd4f1547327
+19,Fufu,กลัว,งอกแล้วเหรอ!,019_Fufu_scared.mp3,1.22,ffb89149327f8034f4e3
+20,Fufu,เศร้า,ฟูๆ กลายเป็นต้นไม้แล้ว,020_Fufu_sad.mp3,2.21,13c70e9ebd90ead4d595
+21,Fufu,สงสัย,แบบนี้เหรอ,021_Fufu_curious.mp3,0.92,4173dc837d533f66a9ba
+22,Fufu,ตกใจ,โอ๊ะ โอ๊ะ โอ๊ะ!,022_Fufu_surprised.mp3,0.92,4daf2dff1b5ea3318581
+23,Fufu,ตกใจ,แตงโม บนหัวฟูๆ เหรอ,023_Fufu_surprised.mp3,2.06,362732eebcbe9600a339
+24,Fufu,ดีใจ,ทุกวันเลยเหรอ,024_Fufu_happy.mp3,1.05,4c04aac5708f83fbc5e1
+25,Fufu,ภูมิใจ,เป็นต้นไม้ ก็ดีเหมือนกันนะ,025_Fufu_proud.mp3,1.84,f41c295adedadf6cef83
+26,Fufu,ภูมิใจ,ใบของฟูฟู เท่ไหม,026_Fufu_proud.mp3,1.86,6f7d3af486062ebf027a
+27,Fufu,ดีใจ,ไปถามเปาเปากัน ใบของเปาเปาสวยที่สุด,027_Fufu_happy.mp3,3.17,6f6cf798947c4374e9b5
+28,Fufu,ตกใจ,อ้าว เปาเปา ใบหายไปไหน,028_Fufu_surprised.mp3,2.04,e415a7f3c915a81a3e07
+29,Fufu,ตกใจ,ฟูๆ พูดแบบนั้นจริงๆ ด้วย,029_Fufu_surprised.mp3,2.2,8b4643e5977106cd84ff
+30,Fufu,เศร้า,ไม่ต้องซ่อนนะ เปาเปา,030_Fufu_sad.mp3,2.14,1b3b4553441ed1205ff3
+31,Fufu,ขอโทษ,ฟูๆ ขอโทษ ฟูๆ แค่กลัวเมล็ดในท้อง,031_Fufu_sorry.mp3,3.37,db367463c3cac7372211
+32,Fufu,ใจดี,ใบของเปาเปา ไม่เหมือนใครเลย,032_Fufu_kind.mp3,2.4,6269e0b2a3ff0f647fb4
+33,Fufu,ใจดี,เห็นใบทีไร ก็รู้เลยว่าเปาเปามาแล้ว,033_Fufu_kind.mp3,2.62,319252b5eccdd4f77732
+34,Fufu,ดีใจ,จริงสิ!,034_Fufu_happy.mp3,0.74,4c281b50b2c590903b00
+35,Fufu,ตื่นเต้น,เด้งแล้ว!,035_Fufu_excited.mp3,0.97,24d4ff4ca2edbdd65956
+36,Fufu,ภูมิใจ,งอกจากเมล็ดในท้องไง,036_Fufu_proud.mp3,1.76,fbdbab3fba73bc73eeba
+37,Fufu,ตกใจ,อ้าว หลุดแล้ว,037_Fufu_surprised.mp3,1.11,c60dee52fef2042f71fe
+38,Fufu,เขิน,เอ่อ ฟูๆ แค่ยังไม่อิ่ม,038_Fufu_shy.mp3,3.06,dc1f33049457bc825ded
+39,Fufu,ตื่นเต้น,ต้องใช้แว่นนักสำรวจ!,039_Fufu_excited.mp3,1.4,f64ef5551551a157a3b8
+40,Fufu,ตกใจ,เจอแล้ว เมล็ดยักษ์ อยู่บนหน้าโทบี้!,040_Fufu_surprised.mp3,2.91,009b432834663cfa7c62
+41,Fufu,ตกใจ,เอ๊ะ ตอนนี้อยู่บนหน้ากิกิ!,041_Fufu_surprised.mp3,1.97,0fe069b767c81aa14204
+42,Fufu,ตกใจ,อยู่บนฟ้าด้วย มันตามฟูๆ ไปทุกที่เลย!,042_Fufu_surprised.mp3,3.12,413c8d94cb99a247a693
+43,Fufu,ตกใจ,ที่แว่น!,043_Fufu_surprised.mp3,0.84,f8c6b08144285c7f74fc
+44,Fufu,หัวเราะ,อยู่บนหัวฟูฟู ตั้งแต่แรกเลย,044_Fufu_laugh.mp3,2.8,e683c3cb595a04a03742
+45,Fufu,สงสัย,แล้วตอนนี้ล่ะ,045_Fufu_curious.mp3,0.97,0a143549c6de7b283cf4
+46,Fufu,ดีใจ,ลา ล้า ลา,046_Fufu_happy.mp3,1.15,49243dd0b4b23754ef37
+47,Fufu,เขิน,ตอนนี้ ฟูๆ ไม่มีอะไรบนหัวแล้ว,047_Fufu_shy.mp3,2.59,3447c9cff67e2f6095a5
+48,Fufu,ตื่นเต้น,จริงด้วย!,048_Fufu_excited.mp3,0.85,6afe105aac811aa626d7
+49,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องเมล็ดแตงโม กับการพูดดีๆ ถึงเพื่อนด้วย!,049_Fufu_excited.mp3,4.09,6373b2a7e61b99839469
+50,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,050_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+51,Fufu,สงสัย,เม็ดเล็กๆ สีดำ อยู่ในแตงโม เอาไปปลูกได้ เรียกว่า...?,051_Fufu_curious.mp3,4.02,cb4fc76bbd50f55cdf1f
+52,Fufu,ปกติ,เมล็ด,052_Fufu_neutral.mp3,0.5,5d45907f33d746012f97
+53,Fufu,สงสัย,ฝังเมล็ดในดิน รดน้ำทุกวัน แล้ววันหนึ่งมันก็...?,053_Fufu_curious.mp3,3.79,20fe7ba6568ce74aa489
+54,Fufu,ปกติ,งอก,054_Fufu_neutral.mp3,0.53,7fe3263917999d1d68d7
+55,Fufu,สงสัย,ใบของเปาเปา ดอกไม้ของกิกิ แว่นของฟูฟู ทุกคน...?,055_Fufu_curious.mp3,4.85,02dfcb02afa0cd80a3d4
+56,Fufu,ปกติ,ไม่เหมือนใคร,056_Fufu_neutral.mp3,1.1,17053936cfe4c1ec27c9
+57,Kiki,ดีใจ,แตงโมหวานจังเลย,057_Kiki_happy.mp3,1.66,e04a143b033ec2e6f7df
+58,Kiki,สงสัย,แตงโมของเปาเปา มีชิ้นละห้าเมล็ดเป๊ะเลย,058_Kiki_curious.mp3,3.36,924d27f906cbf1fbaf90
+59,Kiki,สงสัย,แล้วเมล็ดที่ห้าล่ะ,059_Kiki_curious.mp3,1.37,615e12fa16255956f0e2
+60,Kiki,ตกใจ,กลืนไปแล้ว!,060_Kiki_surprised.mp3,1.12,e2060db841eea4555adf
+61,Kiki,ปกติ,ในท้องมืดๆ อุ่นๆ แถมมีน้ำด้วย,061_Kiki_neutral.mp3,3.01,9050b7af42186c0b0b21
+62,Kiki,ตกใจ,มันก็งอกน่ะสิ!,062_Kiki_surprised.mp3,1.35,5d929ef3022f16841cac
+63,Kiki,ตกใจ,เปาเปาต้องเคยกลืนเมล็ดแน่ๆ เลย,063_Kiki_surprised.mp3,2.47,c01824ed1c2c1a644ef9
+64,Kiki,ตกใจ,หา กิกิกลืนดอกไม้เหรอ,064_Kiki_surprised.mp3,2.37,89dc4a7a8aed6b025943
+65,Kiki,ตกใจ,พัดลม!,065_Kiki_surprised.mp3,0.86,e4f2a4a06b7519e384e7
+66,Kiki,ภูมิใจ,ข้อสอง ต้นไม้ชอบน้ำ ห้ามเปียก,066_Kiki_proud.mp3,3.12,08b564f37c1c5bb015f5
+67,Kiki,ดีใจ,ลา ล้า ลา,067_Kiki_happy.mp3,1.12,113143783e02c7ffe580
+68,Kiki,ขอโทษ,อุ๊ย เพลงมันออกมาเอง,068_Kiki_sorry.mp3,1.9,9ade16b9b6099ebe1247
+69,Kiki,สงสัย,ไหน กิกิขอฟังหน่อย,069_Kiki_curious.mp3,1.93,3599acb150f71a8fdbcf
+70,Kiki,ตกใจ,มันร้องว่า โครก!,070_Kiki_surprised.mp3,1.35,25b8b11982a921a7722d
+71,Kiki,ตกใจ,งอกแล้ว!,071_Kiki_surprised.mp3,1.0,0d6c045c4288385abb25
+72,Kiki,สงสัย,เป็นต้นไม้ ต้องทำอะไรบ้างนะ,072_Kiki_curious.mp3,2.11,79deef262a94f793ae26
+73,Kiki,ตื่นเต้น,เดี๋ยวก็จะมีแตงโมลูกเบ้อเริ่มเลย!,073_Kiki_excited.mp3,2.51,889c0d0bb52b2e1e3e8a
+74,Kiki,ตื่นเต้น,เท่มาก กิกิอยากมีบ้าง!,074_Kiki_excited.mp3,2.41,ce77bdd94050f2edc5f0
+75,Kiki,สงสัย,แต่วันนี้แดดเปรี้ยงเลยนะ,075_Kiki_curious.mp3,1.72,e85175157d77a9742034
+76,Kiki,ใจดี,เปาเปา เป็นอะไรหรือเปล่า,076_Kiki_kind.mp3,1.9,0dc698b9f98b816aa27a
+77,Kiki,ดีใจ,จริงสิ!,077_Kiki_happy.mp3,0.77,d4f94a4089a0206f1777
+78,Kiki,ดีใจ,ขอดูใบอีกทีได้ไหม,078_Kiki_happy.mp3,1.58,af3e05665f19f2c8b1ed
+79,Kiki,ตื่นเต้น,เด้งแล้ว!,079_Kiki_excited.mp3,0.97,863695749b2fd085c0ed
+80,Kiki,สงสัย,งั้นเมล็ดที่ห้า อยู่ไหนล่ะ,080_Kiki_curious.mp3,1.91,21c6b52f89dff6da37f9
+81,Kiki,ตกใจ,ไม่มีนะ!,081_Kiki_surprised.mp3,0.89,5dbacf561b648615979b
+82,Kiki,ตกใจ,ที่แว่น!,082_Kiki_surprised.mp3,0.8,4fce56e7f1b28704ffc1
+83,Kiki,ตื่นเต้น,งั้นร้องเพลงให้เมล็ดฟังกัน!,083_Kiki_excited.mp3,1.98,7e74ce3dbcdc31bd6f6d
+84,Kiki,ดีใจ,ลา ล้า ลา,084_Kiki_happy.mp3,1.12,113143783e02c7ffe580
+85,Toby1x,ตื่นเต้น,โทบี้กินหมดแล้ว!,085_Toby1x_excited.mp3,1.32,7552399f7cfb90a6763f
+86,Toby1x,ภูมิใจ,หนึ่ง สอง สาม สี่ ห้า ของโทบี้ครบ!,086_Toby1x_proud.mp3,3.63,c1cd25a488c3047c4d4c
+87,Toby1x,ตกใจ,กลืนไปแล้ว!,087_Toby1x_surprised.mp3,0.98,e766ac3534ae3dd508ec
+88,Toby1x,ตกใจ,มีเมล็ดอยู่ในท้องฟูฟู!,088_Toby1x_surprised.mp3,1.72,922b35277cc89820e80f
+89,Toby1x,ตกใจ,เหมือนในดินเลย!,089_Toby1x_surprised.mp3,1.2,6b5af7ffeffc63ff5cd5
+90,Toby1x,กลัว,แล้วโทบี้ กลืนอะไรลงไป!,090_Toby1x_scared.mp3,1.98,644dc46306274164cfdf
+91,Toby1x,ตื่นเต้น,ไม่ต้องห่วง โทบี้จะไม่ให้มันงอก!,091_Toby1x_excited.mp3,2.16,38c5734e7e1c8cbe2767
+92,Toby1x,ภูมิใจ,ข้อหนึ่ง ต้นไม้ชอบแดด ต้องหลบแดด,092_Toby1x_proud.mp3,2.72,53ad106baeea20f83447
+93,Toby1x,ภูมิใจ,ข้อสาม ต้นไม้ชอบเพลง ห้ามร้องเพลง,093_Toby1x_proud.mp3,2.89,a487037c7ec2dab5b5d6
+94,Toby1x,ตกใจ,กิกิ!,094_Toby1x_surprised.mp3,0.69,4dbb7f0bb31ecb4a40c6
+95,Toby1x,ตกใจ,มาจากท้องฟูฟู!,095_Toby1x_surprised.mp3,1.39,d8289ee39d23873cc1c2
+96,Toby1x,ตกใจ,เมล็ดกำลังยืดตัว!,096_Toby1x_surprised.mp3,1.48,33bc18befcbf9b810c19
+97,Toby1x,ใจดี,หลับตา หายใจเบาๆ อย่าให้เมล็ดตื่น,097_Toby1x_kind.mp3,3.43,8d4897c05f56059b4ffb
+98,Toby1x,ตกใจ,งอกแล้ว!,098_Toby1x_surprised.mp3,0.9,5aced2b626dcc4af47eb
+99,Toby1x,ตกใจ,มีใบไม้ ใบไม้จริงๆ ด้วย!,099_Toby1x_surprised.mp3,2.11,7667291b64ce0866e694
+100,Toby1x,ปกติ,ยืนเฉยๆ แล้วก็กางแขน,100_Toby1x_neutral.mp3,1.68,50fae2252072ab6ee094
+101,Toby1x,ตื่นเต้น,ลมมาแล้ว ฟู่!,101_Toby1x_excited.mp3,1.83,dbf2a710b9e023ac5192
+102,Toby1x,ตื่นเต้น,จะได้กินแตงโมทุกวันเลย!,102_Toby1x_excited.mp3,1.87,ee030f7e9d9989f794e1
+103,Toby1x,ตื่นเต้น,โทบี้ก็อยากมีใบบนหัว!,103_Toby1x_excited.mp3,1.78,16136fc498c84e777d82
+104,Toby1x,สงสัย,แล้วทำไมใส่เปลือกแตงโมล่ะ,104_Toby1x_curious.mp3,1.55,0d1cfd2e451f77e29c86
+105,Toby1x,ดีใจ,จริงสิ!,105_Toby1x_happy.mp3,0.69,a1ad37df040382895388
+106,Toby1x,ตกใจ,โธ่ แบนแต๊ดแต๋เลย,106_Toby1x_surprised.mp3,1.71,284a414b8b861a7958f7
+107,Toby1x,ตื่นเต้น,เด้งแล้ว!,107_Toby1x_excited.mp3,0.78,71c975e42db55bb8ebb8
+108,Toby1x,สงสัย,แล้วเสียงโครกๆ ล่ะ,108_Toby1x_curious.mp3,1.34,bc5af367fa82282bd419
+109,Toby1x,ตกใจ,หา เอาออกที!,109_Toby1x_surprised.mp3,1.42,84766bd091df8bcf1f8c
+110,Toby1x,ตกใจ,ที่แว่น!,110_Toby1x_surprised.mp3,0.69,ddad9d602ab131cd4dcd
+111,Toby1x,หัวเราะ,มีเมล็ดบนหัว จริงๆ ด้วย!,111_Toby1x_laugh.mp3,2.27,3fdfa9e9a6cb020b224a
+112,Toby1x,สงสัย,งอกหรือยัง,112_Toby1x_curious.mp3,0.82,9f9d550d1d4e7d569a72
+113,Toby1x,ดีใจ,ลา ล้า ลา,113_Toby1x_happy.mp3,1.07,fd64a4604a76e0260a6c
+114,Bao Bao,ใจดี,เอาเมล็ดออกก่อนกินนะ,114_BaoBao_kind.mp3,1.73,9b66beb7e17df8adb99d
+115,Bao Bao,ดีใจ,อื้ม หวานอร่อย,115_BaoBao_happy.mp3,1.8,f61f646f47f2cc28781b
+116,Bao Bao,เศร้า,แปลกเหรอ,116_BaoBao_sad.mp3,1.0,8c654ec9b657146a76c6
+117,Bao Bao,เขิน,ไม่มีนะ บนหัวเปาเปาไม่มีอะไรเลย,117_BaoBao_shy.mp3,3.45,bf7d651332e67dcdde58
+118,Bao Bao,เขิน,เปาเปาหนาวหัว,118_BaoBao_shy.mp3,1.91,0f1af645a7776c29359b
+119,Bao Bao,เศร้า,ก็ฟูๆ บอกว่า มีใบบนหัวมันแปลก,119_BaoBao_sad.mp3,3.73,0018d7d3e1a4d85af17a
+120,Bao Bao,เศร้า,แล้วก็ น่ากลัวด้วย,120_BaoBao_sad.mp3,2.42,39e76aadded15c137395
+121,Bao Bao,เศร้า,เปาเปาชอบใบของเปาเปานะ,121_BaoBao_sad.mp3,2.63,50dd9c5837a6d7775949
+122,Bao Bao,เศร้า,แต่ถ้าเพื่อนกลัว เปาเปาซ่อนไว้ก็ได้,122_BaoBao_sad.mp3,3.44,f27193ea03fcd2e64b43
+123,Bao Bao,เขิน,จริงเหรอ,123_BaoBao_shy.mp3,1.04,316bd1bff159038c9251
+124,Bao Bao,สงสัย,แล้วใบไม้แห้งบนหัวฟูฟู มาจากไหน,124_BaoBao_curious.mp3,2.8,a4a40fb2d346bfddd262
+125,Bao Bao,ใจดี,อันนี้เหรอ ฟู่!,125_BaoBao_kind.mp3,2.09,07630c001eef4d74c2de
+126,Bao Bao,ใจดี,ลมพัดมาต่างหาก เมล็ดในท้องไม่งอกหรอก,126_BaoBao_kind.mp3,3.64,eda16a2f2d79a67bf1b0
+127,Bao Bao,ดีใจ,เมล็ดจะงอก ต้องอยู่ในดิน,127_BaoBao_happy.mp3,2.38,32acbb5e071ca58e3bd0
+128,Bao Bao,หัวเราะ,ฟูฟู มันติดอยู่ที่แว่น!,128_BaoBao_laugh.mp3,3.29,415dbdb8856d0b43dc73
+129,Bao Bao,ดีใจ,ปลูกแล้ว รดน้ำแล้ว,129_BaoBao_happy.mp3,2.07,9a6cc51a774f225a4ab0
+130,Bao Bao,ใจดี,ยังเลย,130_BaoBao_kind.mp3,1.06,3c3238934c71dec1c314
+131,Bao Bao,หัวเราะ,ยัง ต้องรอหลายวันเลย,131_BaoBao_laugh.mp3,2.92,d18f0739fb3913922f34
+132,Bao Bao,ดีใจ,ลา ล้า ลา,132_BaoBao_happy.mp3,1.37,7d38e60272a5219861ec
+133,Bao Bao,ใจดี,มีสิ แว่นของฟูๆ ไง ไม่เหมือนใครเลย,133_BaoBao_kind.mp3,3.99,e34b40857dd785418e8b
