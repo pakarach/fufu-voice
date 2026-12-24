@@ -1,0 +1,87 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Toby Has Something to Say,001_Fufu_excited.mp3,1.72,7ea1d6cecbe660800986
+2,Fufu,curious,A new hello? How does it go?,002_Fufu_curious.mp3,2.0,fd4be2d05f67d4567ce5
+3,Fufu,excited,That's so cute! Let me try!,003_Fufu_excited.mp3,2.19,73bed0b1e0865c71a856
+4,Fufu,happy,"Hop, wiggle, hello!",004_Fufu_happy.mp3,1.68,b17534c91aa168f20605
+5,Fufu,happy,You got it!,005_Fufu_happy.mp3,0.86,94bd493b4d3f7a65fa30
+6,Fufu,happy,"Hop, wiggle, hello!",006_Fufu_happy.mp3,1.68,b17534c91aa168f20605
+7,Fufu,curious,What is?,007_Fufu_curious.mp3,0.8,f15da5f51a35643dd5be
+8,Fufu,happy,"Hop, wiggle, twirl, hello!",008_Fufu_happy.mp3,1.97,fb84051c26cd9c7e11ad
+9,Fufu,cheer,"Hop, wiggle, twirl, toot, hello!",009_Fufu_cheer.mp3,2.76,90b5ef9430d961e46401
+10,Fufu,laugh,It gets longer every time!,010_Fufu_laugh.mp3,2.63,a08b2bdda4fa8cc6d892
+11,Fufu,surprised,Oh! That's right. What did you want to tell us?,011_Fufu_surprised.mp3,2.71,0e95812f6ea29ce69608
+12,Fufu,curious,So where is it now?,012_Fufu_curious.mp3,1.22,bb4a2845f184a19b096e
+13,Fufu,whisper,"If it does, how do we say hello?",013_Fufu_whisper.mp3,2.43,48f0e81a2209a858830e
+14,Fufu,surprised,Not now!,014_Fufu_surprised.mp3,1.03,5b0c2c8e15bd4c5d686e
+15,Fufu,laugh,That's what we were trying to tell you!,015_Fufu_laugh.mp3,2.58,6abbeeb77cf4ced875de
+16,Fufu,cheer,Hello!,016_Fufu_cheer.mp3,0.93,98038f47a7469c281e4c
+17,Fufu,excited,"Today I learned about saying hello, and letting a friend finish talking!",017_Fufu_excited.mp3,3.74,298641adc128f1863e51
+18,Fufu,happy,Let's open Fufu's sticker book!,018_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+19,Fufu,curious,"When we meet a friend, we wave and smile. That's how we...?",019_Fufu_curious.mp3,3.51,6d3b439f1dae5cc8ac8d
+20,Fufu,neutral,Say hello.,020_Fufu_neutral.mp3,0.89,21199babcb04671f05a2
+21,Fufu,curious,"A friend is telling us something, so we wait. We let them...?",021_Fufu_curious.mp3,3.41,96feb2139097db0bd2e5
+22,Fufu,neutral,Finish talking.,022_Fufu_neutral.mp3,0.96,aab918624d72dbee30b3
+23,Fufu,curious,"It has two pretty wings, and it loves to visit flowers. It's a...?",023_Fufu_curious.mp3,4.43,75aab3367e239aca423b
+24,Fufu,neutral,Butterfly.,024_Fufu_neutral.mp3,0.97,ed397b69a7e4013f74de
+25,Kiki,proud,Fufu! I made up a brand-new way to say hello!,025_Kiki_proud.mp3,3.38,0b407ee90af0f9405124
+26,Kiki,happy,"One hop, one wiggle, and then, hello!",026_Kiki_happy.mp3,3.53,46579cbed4ecc0c99868
+27,Kiki,excited,"From now on, this is how we say hello to everybody.",027_Kiki_excited.mp3,3.73,79782f7de04049558a45
+28,Kiki,excited,"Wait, Toby! First we say hello!",028_Kiki_excited.mp3,2.64,71e2d4e44ba1fc515080
+29,Kiki,kind,"No, no. Not like that. Like this!",029_Kiki_kind.mp3,2.99,ed4b59a280f8387465a3
+30,Kiki,happy,"Hop, wiggle, hello!",030_Kiki_happy.mp3,1.79,37c780812da7f1823bda
+31,Kiki,excited,Mimi's here! Let's say hello from the very beginning!,031_Kiki_excited.mp3,3.42,5e5444d5ae7fdd20649d
+32,Kiki,happy,"Sure! The longer, the better!",032_Kiki_happy.mp3,2.19,59f18129b15481939b65
+33,Kiki,happy,"Hop, wiggle, twirl, hello!",033_Kiki_happy.mp3,2.34,22efead1b1ec372bfae2
+34,Kiki,excited,Ollie's here! From the very beginning!,034_Kiki_excited.mp3,2.84,82a5fb4dac450541ba06
+35,Kiki,cheer,"Hop, wiggle, twirl, toot, hello!",035_Kiki_cheer.mp3,2.89,2de98c27d706ed997a32
+36,Kiki,curious,On whose head?,036_Kiki_curious.mp3,1.15,f4d6c162ce4ca8a4c709
+37,Kiki,sorry,"I'm sorry, Toby. I was too busy hopping.",037_Kiki_sorry.mp3,3.1,a76e3ae525db99e18116
+38,Kiki,sorry,I didn't let you finish talking.,038_Kiki_sorry.mp3,2.11,cade36bb9ef651c794ad
+39,Kiki,whisper,The shortest way ever. Hi.,039_Kiki_whisper.mp3,2.66,c9492f011ee9b810a97e
+40,Kiki,surprised,Not now!,040_Kiki_surprised.mp3,1.05,90ead99e1263daf6c3b6
+41,Kiki,laugh,The butterfly is riding a merry-go-round on your head!,041_Kiki_laugh.mp3,3.81,1a38a117400b03ad42ca
+42,Kiki,excited,"It's saying hello, just like me!",042_Kiki_excited.mp3,2.31,6a7c72e5f8e2dc6ef9da
+43,Kiki,cheer,Hello!,043_Kiki_cheer.mp3,0.97,d9f370fd7fadcfb82d59
+44,Toby1x,excited,"Fufu, Kiki, I have something to tell you!",044_Toby1x_excited.mp3,2.36,84042861be8d5f7b2a42
+45,Toby1x,happy,"Hello. So, on Fufu's head, there's a...",045_Toby1x_happy.mp3,2.79,6d9328a0921074c250c0
+46,Toby1x,neutral,"Oh. Hop, wiggle, hello.",046_Toby1x_neutral.mp3,1.87,a5217937a6f9d67738ad
+47,Toby1x,excited,"Okay, now listen. On Fufu's head, there's a...",047_Toby1x_excited.mp3,2.87,154c11c80fcafc1f35f4
+48,Toby1x,surprised,Huh? Now it's on Kiki's head.,048_Toby1x_surprised.mp3,2.02,c5ed628eb4e8b6ebedc9
+49,Toby1x,excited,"The little blue thing, with the wings, it's a...",049_Toby1x_excited.mp3,2.47,d3663bca58776ebda911
+50,Toby1x,sad,From the very beginning?,050_Toby1x_sad.mp3,1.52,ec6b51786eb253a5544b
+51,Toby1x,excited,"Mimi, hold still. On your crown, there's a...",051_Toby1x_excited.mp3,2.35,15d24d55b20eb23d5ba0
+52,Toby1x,neutral,"Yes. But on top of it, there's a...",052_Toby1x_neutral.mp3,2.15,c54a5c8678d976d10246
+53,Toby1x,scared,No! Don't say hello!,053_Toby1x_scared.mp3,1.51,fe9632b197450adcc09b
+54,Toby1x,angry,Stop!,054_Toby1x_angry.mp3,0.8,ecb5069e4f2d5c307228
+55,Toby1x,sad,I never get to finish.,055_Toby1x_sad.mp3,1.5,2b43cf2a6a446b135526
+56,Toby1x,excited,There's a blue butterfly on your head!,056_Toby1x_excited.mp3,1.94,b982ccd03ba438e0146d
+57,Toby1x,happy,First Fufu's. Then Kiki's. Then Mimi's. Then Ollie's.,057_Toby1x_happy.mp3,3.86,9a6543bf787e08af789e
+58,Toby1x,sad,It flew away.,058_Toby1x_sad.mp3,1.23,88c130f903db498e3993
+59,Toby1x,kind,That's okay. The hopping was fun.,059_Toby1x_kind.mp3,1.84,7ef8b73eafabc2d019a3
+60,Toby1x,whisper,It's not coming.,060_Toby1x_whisper.mp3,1.15,d0cbf00448d13b9a247f
+61,Toby1x,curious,Why not?,061_Toby1x_curious.mp3,0.62,70e8e1a485383e08dd2a
+62,Toby1x,excited,"Wait, Ollie! First we say hello!",062_Toby1x_excited.mp3,2.12,327e23c2a59d10579624
+63,Toby1x,happy,"Hop, wiggle, twirl, toot, hello!",063_Toby1x_happy.mp3,2.17,f159022e86c6f87d4847
+64,Toby1x,surprised,What? On my head?,064_Toby1x_surprised.mp3,1.58,986564d03d346d8340c4
+65,Toby1x,shy,"I guess I didn't let you finish talking, either.",065_Toby1x_shy.mp3,2.45,506924a17400a6028f50
+66,Toby1x,whisper,"Hi, butterfly.",066_Toby1x_whisper.mp3,1.25,7e45290f67c142547311
+67,Toby1x,cheer,Hello!,067_Toby1x_cheer.mp3,0.79,67e1d96190120ffff263
+68,Mimi,happy,"Hi, everyone! What are you doing?",068_Mimi_happy.mp3,1.91,b09e2eb9c63e9f30cf01
+69,Mimi,curious,Can I add a twirl?,069_Mimi_curious.mp3,1.15,1ad0470188f463d33633
+70,Mimi,happy,"Hop, wiggle, twirl, hello!",070_Mimi_happy.mp3,2.27,e54d0bddbaf6fbe88fe5
+71,Mimi,proud,"My crown? It's pretty, isn't it? Thank you!",071_Mimi_proud.mp3,3.27,169d5af79b2e37963085
+72,Mimi,cheer,"Hop, wiggle, twirl, toot, hello!",072_Mimi_cheer.mp3,2.55,fd8612f9cbe8371e6a63
+73,Mimi,surprised,There was a butterfly on my crown?,073_Mimi_surprised.mp3,2.09,98712ad3cabbbcab57b2
+74,Mimi,whisper,"Toby, don't move.",074_Mimi_whisper.mp3,1.52,bb6f1473fde9e94d684f
+75,Mimi,surprised,Not now!,075_Mimi_surprised.mp3,0.97,eaaedd0f439f39945e55
+76,Mimi,surprised,"Look! It's doing the hop, and the wiggle, and the twirl!",076_Mimi_surprised.mp3,3.97,302f64f714c5e40d1b3f
+77,Mimi,cheer,Hello!,077_Mimi_cheer.mp3,0.86,725fc9fc8dbe5fbde040
+78,Ollie,happy,"Hello, everybody.",078_Ollie_happy.mp3,1.12,2c3a51eea4cf7b2448dd
+79,Ollie,shy,Can I add a toot?,079_Ollie_shy.mp3,1.37,753d003e47d6c2c6df74
+80,Ollie,cheer,"Hop, wiggle, twirl, toot, hello!",080_Ollie_cheer.mp3,2.7,da8d7ff03c658e40298d
+81,Ollie,kind,Let's let Toby finish talking.,081_Ollie_kind.mp3,1.94,91d574ecd1a4bc6faa79
+82,Ollie,whisper,Let's be very quiet. Maybe the butterfly will come back.,082_Ollie_whisper.mp3,4.33,a6ebd20f24403c77f9e5
+83,Ollie,whisper,"On your head, there's a...",083_Ollie_whisper.mp3,1.84,74d1c605d18ace13dc78
+84,Ollie,surprised,Not now!,084_Ollie_surprised.mp3,1.12,032b699edae8cdf27e47
+85,Ollie,laugh,Now we're even.,085_Ollie_laugh.mp3,2.34,f604e22892cbd48902fd
+86,Ollie,cheer,Hello!,086_Ollie_cheer.mp3,1.07,39ce8140fddc5db82606

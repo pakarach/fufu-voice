@@ -30,8 +30,8 @@ closing-mitten-th lines 1 generated 0 errors 0
 closing-th lines 5 generated 0 errors 0
 color-1-en lines 85 generated 0 errors 0
 color-1-th lines 85 generated 0 errors 0
-copy-day-en lines 91 generated 90 errors 0
-copy-day-th lines 91 generated 90 errors 0
+copy-day-en lines 91 generated 0 errors 0
+copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 cozy-trade-up-v2-en lines 125 generated 0 errors 0
@@ -122,6 +122,8 @@ title-mitten-th lines 1 generated 0 errors 0
 title-ollie-countdown-en lines 1 generated 0 errors 0
 title-ollie-countdown-th lines 1 generated 0 errors 0
 title-th lines 12 generated 0 errors 0
+toby-tells-en lines 86 generated 83 errors 0
+toby-tells-th lines 86 generated 83 errors 0
 twinkle-en lines 100 generated 0 errors 0
 twinkle-th lines 100 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
