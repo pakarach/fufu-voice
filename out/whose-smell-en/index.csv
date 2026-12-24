@@ -1,0 +1,140 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,What's That Smell?,001_Fufu_curious.mp3,1.26,a93d15965124ea912f0b
+2,Fufu,happy,"Ready, Toby? Close your eyes and sniff!",002_Fufu_happy.mp3,2.47,f04794846ec4f666013b
+3,Fufu,curious,What about me? What do I smell like?,003_Fufu_curious.mp3,2.15,e735d89627e2b75d7317
+4,Fufu,excited,"Toby, you've got the best nose on the island!",004_Fufu_excited.mp3,2.98,0f1a867e9d3a800d2a5c
+5,Fufu,excited,It's Mr. Geo's giant flower. It only opens once a year!,005_Fufu_excited.mp3,4.56,a0312594b0bddda8b31b
+6,Fufu,laugh,"Mine's a crocodile. Chomp, chomp!",006_Fufu_laugh.mp3,2.89,5f8ba00f3fcf8d3f1e97
+7,Fufu,happy,I wonder who it's looking for.,007_Fufu_happy.mp3,1.69,b2adc9c72be4066908e0
+8,Fufu,surprised,What was that?,008_Fufu_surprised.mp3,0.89,8c34e1b5a4ed153cc7bd
+9,Fufu,scared,It smells like wet socks.,009_Fufu_scared.mp3,2.0,7e147a863d5598118767
+10,Fufu,happy,Let Toby find out! He's got the best nose.,010_Fufu_happy.mp3,2.85,5850b74c3c78f5312d31
+11,Fufu,surprised,Can a nose be broken?,011_Fufu_surprised.mp3,1.58,8d3cf2f4f8d8f6b42804
+12,Fufu,whisper,Maybe it's my tail. It fell in the mud yesterday.,012_Fufu_whisper.mp3,3.44,9cde64b9f8add30d0294
+13,Fufu,shy,"I'll back up a little, too.",013_Fufu_shy.mp3,1.49,248e078e75468aa23177
+14,Fufu,surprised,It wasn't me!,014_Fufu_surprised.mp3,1.22,7bcdc257e9a74c988fae
+15,Fufu,curious,Why is everybody standing so far apart?,015_Fufu_curious.mp3,2.26,f9294ed0625b311c989a
+16,Fufu,surprised,"Ah, ah, achoo!",016_Fufu_surprised.mp3,1.56,a1d6c5171783ba47afd9
+17,Fufu,sad,Now it smells like wet socks with roses on top.,017_Fufu_sad.mp3,3.19,14d0c6fa318d4e26a10e
+18,Fufu,surprised,What? Don't you want to see the flower open?,018_Fufu_surprised.mp3,2.45,7dda620691e3e60a835a
+19,Fufu,surprised,"No, it's because I'm stinky!",019_Fufu_surprised.mp3,2.24,59877bd95a7d7c687a6f
+20,Fufu,angry,I'm the stinkiest on the whole island!,020_Fufu_angry.mp3,2.42,53a3df97603f7f0f9762
+21,Fufu,curious,Huh. Good question.,021_Fufu_curious.mp3,1.43,351bc7901c2e8df2990a
+22,Fufu,surprised,So did I!,022_Fufu_surprised.mp3,1.04,cce57d1d166862d51dae
+23,Fufu,happy,Toby!,023_Fufu_happy.mp3,0.94,fea58ccfc422edfca554
+24,Fufu,curious,"So whose smell is it, really?",024_Fufu_curious.mp3,1.84,9f6b599a2d2a5d2ee36d
+25,Fufu,surprised,The flower!,025_Fufu_surprised.mp3,0.94,0d548672132bdcb46b89
+26,Fufu,surprised,It's open! When did that happen?,026_Fufu_surprised.mp3,2.22,61580db966753adc828d
+27,Fufu,scared,And so stinky!,027_Fufu_scared.mp3,1.7,ca9890c929f0ad809633
+28,Fufu,surprised,"Mr. Geo, why is that on your nose?",028_Fufu_surprised.mp3,2.78,ec059f2b80a4ef8cd75f
+29,Fufu,surprised,Ohhh!,029_Fufu_surprised.mp3,0.97,b1e94c8e0d3aaccce83f
+30,Fufu,happy,Look! The fly's got a great big smile.,030_Fufu_happy.mp3,2.95,0e94b1b1297dc5aabd0e
+31,Fufu,happy,You smell like the grass in the morning.,031_Fufu_happy.mp3,2.26,5db0428e5481d84412e2
+32,Fufu,laugh,The flower again!,032_Fufu_laugh.mp3,1.98,df01228a4a3cb708e10a
+33,Fufu,excited,"Today I learned about a very smelly flower, and about staying by a friend's side!",033_Fufu_excited.mp3,4.62,c196dc8b9104aec27f10
+34,Fufu,happy,Let's open Fufu's sticker book!,034_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+35,Fufu,curious,"When a flower is still closed up tight, and not open yet, it's a...?",035_Fufu_curious.mp3,3.92,07d2c3398435d8651927
+36,Fufu,neutral,Bud.,036_Fufu_neutral.mp3,0.6,3e7cd7038322e76b3365
+37,Fufu,curious,A wet sock that nobody washed for days and days smells very...?,037_Fufu_curious.mp3,4.47,aafe059fe2bc5f04e085
+38,Fufu,neutral,Stinky.,038_Fufu_neutral.mp3,0.98,52b691e897f2b8acc927
+39,Fufu,curious,"When a friend feels scared, or a little shy, we don't go away. We stay...?",039_Fufu_curious.mp3,5.01,a7d597c480e5a1de3886
+40,Fufu,neutral,By your side.,040_Fufu_neutral.mp3,1.03,db589727b0e8a5ee455d
+41,Toby1x,happy,"Sniff, sniff. Sniff, sniff.",041_Toby1x_happy.mp3,1.65,24562388cdf7ec7461d2
+42,Toby1x,excited,It smells like hot steamed buns. That's Bao Bao!,042_Toby1x_excited.mp3,3.16,0b75ed70ca4e1a543a0f
+43,Toby1x,proud,And this one smells like rose soap. Mimi!,043_Toby1x_proud.mp3,2.85,0bd23b2772eca1526fba
+44,Toby1x,happy,You smell like a blanket that's been out in the sun.,044_Toby1x_happy.mp3,2.4,56ab4c221431b2c1c156
+45,Toby1x,shy,"So, um, what do I smell like?",045_Toby1x_shy.mp3,2.36,0410c55745fb2e5c7e60
+46,Toby1x,laugh,They're for your ears! Look!,046_Toby1x_laugh.mp3,2.13,2bcaa1746cbc1a47ae65
+47,Toby1x,excited,"Hey, look! A teeny tiny fly!",047_Toby1x_excited.mp3,2.35,1eaef55c845709927e1a
+48,Toby1x,curious,"Sniff, sniff. Huh?",048_Toby1x_curious.mp3,1.47,1f31f08a0b306ff9e049
+49,Toby1x,surprised,It's so stinky!,049_Toby1x_surprised.mp3,1.43,860025a1d3e7da55c6f1
+50,Toby1x,proud,"You bet! Sniff, sniff.",050_Toby1x_proud.mp3,1.52,a89c21acf1716aa61cda
+51,Toby1x,curious,It's stinky by Bao Bao.,051_Toby1x_curious.mp3,1.68,b169d804403806259eae
+52,Toby1x,curious,"It's stinky by Mimi, too.",052_Toby1x_curious.mp3,1.83,9decb21453981e692f77
+53,Toby1x,surprised,And by Fufu. It's stinky everywhere I go!,053_Toby1x_surprised.mp3,3.23,0d9bf08da5986077762e
+54,Toby1x,scared,Wait a minute. What if it's me?,054_Toby1x_scared.mp3,2.07,d493085dd23385fdd9fa
+55,Toby1x,shy,Um. My nose is broken.,055_Toby1x_shy.mp3,2.17,ac972a935dac17169418
+56,Toby1x,sad,Mimi's moving away from me.,056_Toby1x_sad.mp3,1.78,13e4d574131d415c6a2e
+57,Toby1x,surprised,It wasn't me!,057_Toby1x_surprised.mp3,0.99,79a96d4c299abacb35c4
+58,Toby1x,sad,They're all staying away from me.,058_Toby1x_sad.mp3,1.75,b47014de2c4df5403fb1
+59,Toby1x,sad,"If I'm not here, it won't be stinky for them anymore.",059_Toby1x_sad.mp3,3.14,6976bf65d646f0cc6d5c
+60,Toby1x,shy,"I'm, um, going home now.",060_Toby1x_shy.mp3,2.11,df807511d1ed3a76ffdb
+61,Toby1x,sad,Not anymore.,061_Toby1x_sad.mp3,1.15,15d78a6ac469d15fb9a1
+62,Toby1x,sad,Nobody has to smell me over here.,062_Toby1x_sad.mp3,2.11,5464fbc51446a4841280
+63,Toby1x,curious,"Oh, it's you, little fly. Don't you think I'm stinky?",063_Toby1x_curious.mp3,2.79,fe35ce7efd362e4f7f11
+64,Toby1x,curious,"Sniff, sniff. Huh? It's not stinky anymore.",064_Toby1x_curious.mp3,3.08,dfbca3f6efe93e7d4c8e
+65,Toby1x,surprised,"If it was my smell, it would've come with me!",065_Toby1x_surprised.mp3,2.24,533d520148790e439e6e
+66,Toby1x,excited,"Hey, little fly, wait for me!",066_Toby1x_excited.mp3,1.71,5e18d51b0f4fc25a6df4
+67,Toby1x,excited,Everybody! It's not my smell!,067_Toby1x_excited.mp3,2.2,7ce7b930ea8a3d0e2df0
+68,Toby1x,surprised,What? I thought I was the stinky one!,068_Toby1x_surprised.mp3,2.51,e0232489600bd5d0f411
+69,Toby1x,sorry,My nose isn't really broken. I was just scared.,069_Toby1x_sorry.mp3,3.0,e29669c7c0127eabb867
+70,Toby1x,shy,"Scared that if I'm stinky, nobody will play with me.",070_Toby1x_shy.mp3,2.85,c185e4303d10d737e0ee
+71,Toby1x,proud,"Leave it to my nose. Sniff, sniff.",071_Toby1x_proud.mp3,2.26,9c0eddcb0ae0021f4966
+72,Toby1x,curious,"Stinkier, stinkier, stinkiest.",072_Toby1x_curious.mp3,2.43,5523075ff98f4d9f4e9b
+73,Toby1x,excited,Found it!,073_Toby1x_excited.mp3,0.6,ebba90d5946d2d3dfd2a
+74,Toby1x,scared,And so stinky!,074_Toby1x_scared.mp3,1.55,b7ad7420f6eafc8cdb7d
+75,Toby1x,surprised,Ohhh!,075_Toby1x_surprised.mp3,0.91,11500d9ccea4a6dc7c1d
+76,Toby1x,laugh,Now we all sound funny!,076_Toby1x_laugh.mp3,2.04,e73e58ba8fdaf0284505
+77,Toby1x,shy,"So, um, what do I smell like?",077_Toby1x_shy.mp3,2.36,0410c55745fb2e5c7e60
+78,Toby1x,happy,I like that smell.,078_Toby1x_happy.mp3,1.32,8d69da79bd0152574241
+79,Toby1x,laugh,The flower again!,079_Toby1x_laugh.mp3,1.84,b9d6d46e7b5361f3f97d
+80,Bao Bao,surprised,Whoa. He got it.,080_BaoBao_surprised.mp3,1.84,ec109bdf8d9c733025b9
+81,Bao Bao,surprised,Look! The flower moved!,081_BaoBao_surprised.mp3,2.04,cd2304fae5af870253d8
+82,Bao Bao,curious,Mr. Geo said it has a very special smell.,082_BaoBao_curious.mp3,3.56,c1484bed49b84943e424
+83,Bao Bao,curious,But why did he leave us all these clothespins?,083_BaoBao_curious.mp3,2.94,3841e566294cdff6ab06
+84,Bao Bao,sleepy,This is taking forever.,084_BaoBao_sleepy.mp3,2.58,21ccb69a7b0fb2b6d8da
+85,Bao Bao,shy,"It wasn't me, either.",085_BaoBao_shy.mp3,1.94,629254cee778aed67ac8
+86,Bao Bao,scared,Like an egg somebody forgot for three whole days.,086_BaoBao_scared.mp3,3.68,ea47e3d1c4750b7c2e71
+87,Bao Bao,surprised,Can a nose be broken?,087_BaoBao_surprised.mp3,1.85,2ffdd611ba7c50df8a51
+88,Bao Bao,whisper,Maybe it's yesterday's bun in my pocket.,088_BaoBao_whisper.mp3,2.76,b55d84863285a4440991
+89,Bao Bao,shy,I'll just stand over here.,089_BaoBao_shy.mp3,1.9,07dadfbf2636b899cec9
+90,Bao Bao,surprised,It wasn't me!,090_BaoBao_surprised.mp3,1.35,9d2a756e081d34109a52
+91,Bao Bao,shy,"It's, um, nice and breezy over here.",091_BaoBao_shy.mp3,3.58,b34edea39e5386efd8fb
+92,Bao Bao,sad,That's even worse.,092_BaoBao_sad.mp3,1.69,fa14fd7c353af627ed29
+93,Bao Bao,sad,"No, it's me. I'm the stinkiest.",093_BaoBao_sad.mp3,4.01,fee9befe277b29da879b
+94,Bao Bao,angry,That smell is mine!,094_BaoBao_angry.mp3,2.13,f1b21351eb5debf0de9c
+95,Bao Bao,surprised,"Me, too!",095_BaoBao_surprised.mp3,1.22,270c6d1d4a90cd2882f7
+96,Bao Bao,sad,Then what about Toby?,096_BaoBao_sad.mp3,1.86,6510dc51e17dabc2d49d
+97,Bao Bao,happy,Toby!,097_BaoBao_happy.mp3,1.0,b7c7796586ae88c0400a
+98,Bao Bao,kind,"Me, too. I might just have to hold my nose a little.",098_BaoBao_kind.mp3,4.0,19b3e5dff6d3a375f165
+99,Bao Bao,surprised,The flower!,099_BaoBao_surprised.mp3,1.18,70c8593f9b1e21cf1ca6
+100,Bao Bao,laugh,"We were so busy looking at each other, nobody saw it.",100_BaoBao_laugh.mp3,4.45,5585833a70f0a7acdd30
+101,Bao Bao,scared,And so stinky!,101_BaoBao_scared.mp3,2.02,6c018893b0158af73ba8
+102,Bao Bao,surprised,Ohhh!,102_BaoBao_surprised.mp3,0.97,f64a089144fecab8c2f0
+103,Bao Bao,laugh,"I'm a duck. Quack, quack!",103_BaoBao_laugh.mp3,2.87,36d332da44e7d22e43d0
+104,Bao Bao,happy,You smell like a Saturday.,104_BaoBao_happy.mp3,2.02,0dd5101a301d5449c3f4
+105,Bao Bao,laugh,The flower again!,105_BaoBao_laugh.mp3,2.4,eb35aad67fced04625c7
+106,Mimi,proud,"Well, I do take a bath every single morning.",106_Mimi_proud.mp3,2.88,c1c4fb84519ba06beec8
+107,Mimi,happy,"Right now, it's still a bud.",107_Mimi_happy.mp3,1.91,49099c6546a13d9a909e
+108,Mimi,excited,I bet it's the loveliest smell in the world!,108_Mimi_excited.mp3,2.74,dc6e7ca0e7b42b098b46
+109,Mimi,whisper,Shh. Let's watch the bud. And no blinking.,109_Mimi_whisper.mp3,3.45,bff2e8c9c4aacbe0a865
+110,Mimi,shy,It wasn't me.,110_Mimi_shy.mp3,1.19,5d17f4f4d214a3aeb89f
+111,Mimi,curious,But whose smell is it?,111_Mimi_curious.mp3,1.32,4f9f6da94d71124aa7ae
+112,Mimi,curious,"Did you find it, Toby? Whose smell is it?",112_Mimi_curious.mp3,2.59,de0e2be28f1e80c7a0bb
+113,Mimi,whisper,Why did the fly land on me?,113_Mimi_whisper.mp3,2.0,dcccbbed3679b601d639
+114,Mimi,scared,"Oh, no. Did I forget to use soap?",114_Mimi_scared.mp3,2.49,90273713971b510e737f
+115,Mimi,shy,I think I'll go stand over there.,115_Mimi_shy.mp3,1.73,05da8ebef6528a25c75b
+116,Mimi,surprised,It wasn't me!,116_Mimi_surprised.mp3,1.1,d18f7faed7edac121cf0
+117,Mimi,shy,I just like edges.,117_Mimi_shy.mp3,1.49,cd8fd1ad394f51678ad1
+118,Mimi,whisper,A little perfume should help.,118_Mimi_whisper.mp3,1.68,969413dfdd9de4e40ae3
+119,Mimi,sad,He left because I'm stinky.,119_Mimi_sad.mp3,1.93,ea27843fe138b7db905d
+120,Mimi,angry,I'm stinkier than you!,120_Mimi_angry.mp3,1.69,b3d4366c44b298982a28
+121,Mimi,curious,Wait. Why are we fighting over who's stinky?,121_Mimi_curious.mp3,2.83,ac9808a614ccbe461091
+122,Mimi,shy,I only moved away so you wouldn't have to smell me.,122_Mimi_shy.mp3,2.86,5905e7032610a5dd7aa8
+123,Mimi,sad,He must think we were running away from him.,123_Mimi_sad.mp3,2.34,9cc2fcffe74ff47206a4
+124,Mimi,happy,Toby!,124_Mimi_happy.mp3,0.86,8edf67fb59beb6eb4f72
+125,Mimi,sorry,I'm sorry. I wasn't running away from you.,125_Mimi_sorry.mp3,2.71,48b0024efbeeb32bb0df
+126,Mimi,shy,I thought I was the stinky one.,126_Mimi_shy.mp3,1.99,0c189ef2dbd1e61af559
+127,Mimi,kind,"Even if you're stinky, I'll be right by your side.",127_Mimi_kind.mp3,2.89,12f9bc57a983966e4dae
+128,Mimi,surprised,The flower!,128_Mimi_surprised.mp3,1.04,a9729cb5ee4d37bf90b3
+129,Mimi,happy,It's so pretty.,129_Mimi_happy.mp3,1.44,50fdf9642ec3bb591b4c
+130,Mimi,scared,And so stinky!,130_Mimi_scared.mp3,1.82,446b47f486747aee39f1
+131,Mimi,surprised,Ohhh!,131_Mimi_surprised.mp3,0.77,0de08aa253f55d21aa9c
+132,Mimi,curious,But why does a flower have to be stinky?,132_Mimi_curious.mp3,2.35,9ae870cf13466dc32da1
+133,Mimi,kind,"Oh! We never told you, did we?",133_Mimi_kind.mp3,2.13,78caa43503fb9e7428a1
+134,Mimi,kind,Like playing together all day long.,134_Mimi_kind.mp3,2.23,734844b82b3d1f33002f
+135,Mimi,laugh,The flower again!,135_Mimi_laugh.mp3,2.11,ef9164a522eebd39b7c1
+136,Mr. Geo,happy,"Children, is the flower open yet?",136_MrGeo_happy.mp3,2.05,effa5a9dddca05f5b035
+137,Mr. Geo,kind,"Why, that's what the clothespins are for.",137_MrGeo_kind.mp3,2.36,07a21b4dd9318923ad79
+138,Mr. Geo,kind,Because it's the fly's favorite smell.,138_MrGeo_kind.mp3,2.34,369651a9af134667e720
+139,Mr. Geo,shy,Um. That one was me.,139_MrGeo_shy.mp3,2.01,c502426ebf377876c64e
