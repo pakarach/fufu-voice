@@ -1,3 +1,4 @@
+search: voices 1279 tested 0
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -91,8 +92,8 @@ kiki-why-en lines 116 generated 0 errors 0
 kiki-why-th lines 116 generated 0 errors 0
 last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
-let-me-help-en lines 119 generated 116 errors 0
-let-me-help-th lines 119 generated 115 errors 0
+let-me-help-en lines 119 generated 0 errors 0
+let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
