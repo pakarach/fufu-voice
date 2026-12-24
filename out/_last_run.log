@@ -119,8 +119,8 @@ manners-5-en lines 70 generated 0 errors 0
 manners-5-th lines 70 generated 0 errors 0
 manners-6-en lines 65 generated 0 errors 0
 manners-6-th lines 65 generated 0 errors 0
-manners-7-en lines 70 generated 69 errors 0
-manners-7-th lines 70 generated 69 errors 0
+manners-7-en lines 70 generated 0 errors 0
+manners-7-th lines 70 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-monkey-en lines 3 generated 0 errors 0
 market-monkey-th lines 3 generated 0 errors 0
@@ -216,6 +216,8 @@ wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
 whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
+who-grew-en lines 118 generated 115 errors 0
+who-grew-th lines 118 generated 117 errors 0
 whose-smell-en lines 139 generated 0 errors 0
 whose-smell-th lines 139 generated 0 errors 0
 whose-turn-sled-en lines 115 generated 0 errors 0
