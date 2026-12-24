@@ -1,0 +1,174 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,นับหนึ่งถึงร้อย,001_MrGeo_happy.mp3,1.28,938435b6d1ceed0344a7
+2,Mr. Geo,ดีใจ,มานับหนึ่งถึงร้อยด้วยกันนะ,002_MrGeo_happy.mp3,1.59,07e9e2e08df2d86cfea7
+3,Mr. Geo,ดีใจ,หกสิบเอ็ด,003_MrGeo_happy.mp3,0.89,409ab7893b16a19b3fb1
+4,Mr. Geo,ดีใจ,หกสิบสอง,004_MrGeo_happy.mp3,1.11,474ecd1d3dac32cd92fb
+5,Mr. Geo,ดีใจ,หกสิบสาม,005_MrGeo_happy.mp3,1.06,9fb857ac94e77b4ba361
+6,Mr. Geo,ดีใจ,หกสิบสี่,006_MrGeo_happy.mp3,1.2,66546f38853f38a69749
+7,Mr. Geo,ดีใจ,หกสิบห้า,007_MrGeo_happy.mp3,1.2,8c7be93e3cb30d492f22
+8,Mr. Geo,ดีใจ,หกสิบหก,008_MrGeo_happy.mp3,0.99,3ac0fc2685c77a38b55b
+9,Mr. Geo,ดีใจ,หกสิบเจ็ด,009_MrGeo_happy.mp3,0.92,e886da8595d6367025f9
+10,Mr. Geo,ดีใจ,หกสิบแปด,010_MrGeo_happy.mp3,1.05,a197301c48d40ce38df2
+11,Mr. Geo,ดีใจ,หกสิบเก้า,011_MrGeo_happy.mp3,1.18,a1423df32815e5e19eaf
+12,Mr. Geo,ดีใจ,เจ็ดสิบ,012_MrGeo_happy.mp3,0.74,9000c9ab2ede50ec501f
+13,Mr. Geo,ดีใจ,เจ็ดสิบเจ็ด,013_MrGeo_happy.mp3,0.94,726da98dd3b410f8c5ce
+14,Mr. Geo,ดีใจ,เก้าสิบเอ็ด,014_MrGeo_happy.mp3,0.83,ac9bda804e833305473e
+15,Mr. Geo,ดีใจ,เก้าสิบสอง,015_MrGeo_happy.mp3,1.01,fb952e1e1b7914542131
+16,Mr. Geo,ดีใจ,เก้าสิบสาม,016_MrGeo_happy.mp3,1.03,51b9df02ca82590ef4cf
+17,Mr. Geo,ดีใจ,เก้าสิบสี่,017_MrGeo_happy.mp3,1.1,1f8e857d7b1a2d758072
+18,Mr. Geo,ดีใจ,เก้าสิบห้า,018_MrGeo_happy.mp3,0.97,4da010cc510ae7d469dc
+19,Mr. Geo,ดีใจ,เก้าสิบหก,019_MrGeo_happy.mp3,0.86,c7f217181b4cd15feef5
+20,Mr. Geo,ดีใจ,เก้าสิบเจ็ด,020_MrGeo_happy.mp3,0.82,d68f805db98984759cd7
+21,Mr. Geo,ดีใจ,เก้าสิบแปด,021_MrGeo_happy.mp3,0.94,526443b739d4966a71e2
+22,Mr. Geo,ดีใจ,เก้าสิบเก้า,022_MrGeo_happy.mp3,1.07,25b339bf90154999e89a
+23,Mr. Geo,ตื่นเต้น,หนึ่งร้อย,023_MrGeo_excited.mp3,0.86,b7256cf0f074d413243a
+24,Mr. Geo,ตื่นเต้น,ครบหนึ่งร้อยแล้ว เก่งมากเลย!,024_MrGeo_excited.mp3,2.27,c5cbee87e562c4096910
+25,Fufu,ดีใจ,หนึ่ง,025_Fufu_happy.mp3,0.65,0f292d063b00a978ea7b
+26,Fufu,ดีใจ,สอง,026_Fufu_happy.mp3,0.69,afbef43180b523aa027e
+27,Fufu,ดีใจ,สาม,027_Fufu_happy.mp3,0.71,255ec087ad40b72bc1e1
+28,Fufu,ดีใจ,สี่,028_Fufu_happy.mp3,0.65,c792dba2cbee19247fdf
+29,Fufu,ดีใจ,ห้า,029_Fufu_happy.mp3,0.57,23066da34c4ea42a5522
+30,Fufu,ดีใจ,หก,030_Fufu_happy.mp3,0.55,e13895af0908ec1e6145
+31,Fufu,ดีใจ,เจ็ด,031_Fufu_happy.mp3,0.38,98adf4c1b033c0b0056c
+32,Fufu,ดีใจ,แปด,032_Fufu_happy.mp3,0.46,6868f22cc714c46a01f5
+33,Fufu,ดีใจ,เก้า,033_Fufu_happy.mp3,0.61,74f09671578e72741805
+34,Fufu,ดีใจ,สิบ,034_Fufu_happy.mp3,0.61,3cf697173329b9f4c43f
+35,Fufu,ดีใจ,เจ็ดสิบเอ็ด,035_Fufu_happy.mp3,0.78,1af01651e496aa23de59
+36,Fufu,ดีใจ,เจ็ดสิบแปด,036_Fufu_happy.mp3,0.93,c663f231455278cd76bc
+37,Fufu,ดีใจ,เก้าสิบเอ็ด,037_Fufu_happy.mp3,0.79,fa996c2b8d73eddc93d2
+38,Fufu,ดีใจ,เก้าสิบสอง,038_Fufu_happy.mp3,0.97,c466fddc8c34a2cad7f2
+39,Fufu,ดีใจ,เก้าสิบสาม,039_Fufu_happy.mp3,1.0,222926ea63d944ce23b2
+40,Fufu,ดีใจ,เก้าสิบสี่,040_Fufu_happy.mp3,1.07,c7ba3a9f46bd9b4cfc8e
+41,Fufu,ดีใจ,เก้าสิบห้า,041_Fufu_happy.mp3,1.03,b2ef77fea504d18bce42
+42,Fufu,ดีใจ,เก้าสิบหก,042_Fufu_happy.mp3,0.96,65f653751931430a150b
+43,Fufu,ดีใจ,เก้าสิบเจ็ด,043_Fufu_happy.mp3,0.83,7d806fc05765a161667f
+44,Fufu,ดีใจ,เก้าสิบแปด,044_Fufu_happy.mp3,0.91,c26f5aa969f92ec3ed37
+45,Fufu,ดีใจ,เก้าสิบเก้า,045_Fufu_happy.mp3,1.04,1b494d40ac7c43d66e96
+46,Fufu,ตื่นเต้น,หนึ่งร้อย,046_Fufu_excited.mp3,0.91,5b2d7a48beb0c0a93185
+47,Mimi,ดีใจ,สิบเอ็ด,047_Mimi_happy.mp3,0.68,02bb491e61b9dfa8c84e
+48,Mimi,ดีใจ,สิบสอง,048_Mimi_happy.mp3,0.89,68d16782dd38d6a93b8c
+49,Mimi,ดีใจ,สิบสาม,049_Mimi_happy.mp3,0.9,53ff9d5f8d06e6899a3f
+50,Mimi,ดีใจ,สิบสี่,050_Mimi_happy.mp3,0.87,98163b21b7f579bc7211
+51,Mimi,ดีใจ,สิบห้า,051_Mimi_happy.mp3,0.87,496316ba46890926cec1
+52,Mimi,ดีใจ,สิบหก,052_Mimi_happy.mp3,0.84,af9318182793d14a55ba
+53,Mimi,ดีใจ,สิบเจ็ด,053_Mimi_happy.mp3,0.68,87867e1ef52e18dac469
+54,Mimi,ดีใจ,สิบแปด,054_Mimi_happy.mp3,0.77,0102fe1070eeab71fae9
+55,Mimi,ดีใจ,สิบเก้า,055_Mimi_happy.mp3,0.97,ce7a3651ed34e627e130
+56,Mimi,ดีใจ,ยี่สิบ,056_Mimi_happy.mp3,0.82,21d108182b2158e5d58e
+57,Mimi,ดีใจ,เจ็ดสิบสอง,057_Mimi_happy.mp3,1.03,efdb5c84183626599dc6
+58,Mimi,ดีใจ,เจ็ดสิบเก้า,058_Mimi_happy.mp3,1.06,83a82e12e640ec6c2b1b
+59,Mimi,ดีใจ,แปดสิบเอ็ด,059_Mimi_happy.mp3,0.78,bfb24386d856ba98876d
+60,Mimi,ดีใจ,แปดสิบสาม,060_Mimi_happy.mp3,1.01,b9e89fcffec96d685050
+61,Mimi,ดีใจ,แปดสิบห้า,061_Mimi_happy.mp3,0.87,9db1ce3baef06dbf448a
+62,Mimi,ดีใจ,แปดสิบเจ็ด,062_Mimi_happy.mp3,0.84,a24908337bdf597a1667
+63,Mimi,ดีใจ,แปดสิบเก้า,063_Mimi_happy.mp3,1.05,59abea754064f601a1f0
+64,Mimi,ดีใจ,เก้าสิบเอ็ด,064_Mimi_happy.mp3,0.77,80c5ce9e9b36223bac9f
+65,Mimi,ดีใจ,เก้าสิบสอง,065_Mimi_happy.mp3,0.98,05d0c55099f2a95e6de2
+66,Mimi,ดีใจ,เก้าสิบสาม,066_Mimi_happy.mp3,1.0,baac506a6223d41e7da1
+67,Mimi,ดีใจ,เก้าสิบสี่,067_Mimi_happy.mp3,0.98,a989c4e68ca12fb75f62
+68,Mimi,ดีใจ,เก้าสิบห้า,068_Mimi_happy.mp3,0.96,143479d3e69c4d33dac6
+69,Mimi,ดีใจ,เก้าสิบหก,069_Mimi_happy.mp3,0.77,363f14d413f56e11faed
+70,Mimi,ดีใจ,เก้าสิบเจ็ด,070_Mimi_happy.mp3,0.82,1906cac6151ac8f94c29
+71,Mimi,ดีใจ,เก้าสิบแปด,071_Mimi_happy.mp3,0.86,1da16ae43e9f1785aa32
+72,Mimi,ดีใจ,เก้าสิบเก้า,072_Mimi_happy.mp3,1.08,330d1d60ba6b35e67cf9
+73,Mimi,ตื่นเต้น,หนึ่งร้อย,073_Mimi_excited.mp3,0.96,9785a6e17e20484e5809
+74,Toby1x,ดีใจ,ยี่สิบเอ็ด,074_Toby1x_happy.mp3,0.82,4cd4c898cc0f4bcb652f
+75,Toby1x,ดีใจ,ยี่สิบสอง,075_Toby1x_happy.mp3,0.96,0463e7006f8da5e90e96
+76,Toby1x,ดีใจ,ยี่สิบสาม,076_Toby1x_happy.mp3,0.92,a403c5a279adbd14325c
+77,Toby1x,ดีใจ,ยี่สิบสี่,077_Toby1x_happy.mp3,0.96,6ec14588e481b499cf06
+78,Toby1x,ดีใจ,ยี่สิบห้า,078_Toby1x_happy.mp3,0.93,1e6ecc91a77eed863542
+79,Toby1x,ดีใจ,ยี่สิบหก,079_Toby1x_happy.mp3,0.84,869398d37caec4727c40
+80,Toby1x,ดีใจ,ยี่สิบเจ็ด,080_Toby1x_happy.mp3,0.83,ff8c2dbeff6b2b6d7960
+81,Toby1x,ดีใจ,ยี่สิบแปด,081_Toby1x_happy.mp3,0.96,fede7270df76fcf61ad0
+82,Toby1x,ดีใจ,ยี่สิบเก้า,082_Toby1x_happy.mp3,1.13,4588c8b8af3ef0a7af93
+83,Toby1x,ดีใจ,สามสิบ,083_Toby1x_happy.mp3,0.76,f66478a2ce4fee52f2d2
+84,Toby1x,ดีใจ,เจ็ดสิบสาม,084_Toby1x_happy.mp3,0.91,5338788233feddf8fca4
+85,Toby1x,ดีใจ,แปดสิบ,085_Toby1x_happy.mp3,0.64,721b49fcc955744d3b67
+86,Toby1x,ดีใจ,แปดสิบสอง,086_Toby1x_happy.mp3,0.93,fd42f0d5e03259ed0a2b
+87,Toby1x,ดีใจ,แปดสิบสี่,087_Toby1x_happy.mp3,0.86,c961dc4a5c77120eae21
+88,Toby1x,ดีใจ,แปดสิบหก,088_Toby1x_happy.mp3,0.67,70fc91ebdf51948b5a6b
+89,Toby1x,ดีใจ,แปดสิบแปด,089_Toby1x_happy.mp3,0.82,e7c31679cdec4649d413
+90,Toby1x,ดีใจ,เก้าสิบ,090_Toby1x_happy.mp3,0.63,e383655e1188342a91af
+91,Toby1x,ดีใจ,เก้าสิบเอ็ด,091_Toby1x_happy.mp3,0.75,34085c24e52d893cef44
+92,Toby1x,ดีใจ,เก้าสิบสอง,092_Toby1x_happy.mp3,0.89,561ab12f6ab82b2b9ca7
+93,Toby1x,ดีใจ,เก้าสิบสาม,093_Toby1x_happy.mp3,0.93,75fb7bf56d593bc9550b
+94,Toby1x,ดีใจ,เก้าสิบสี่,094_Toby1x_happy.mp3,0.91,34f0703f4d5c06781e44
+95,Toby1x,ดีใจ,เก้าสิบห้า,095_Toby1x_happy.mp3,0.85,1ecc0acbdc166cd6ba71
+96,Toby1x,ดีใจ,เก้าสิบหก,096_Toby1x_happy.mp3,0.7,6d0783410ddf2447cd64
+97,Toby1x,ดีใจ,เก้าสิบเจ็ด,097_Toby1x_happy.mp3,0.72,2345fade8b5b1c0ae964
+98,Toby1x,ดีใจ,เก้าสิบแปด,098_Toby1x_happy.mp3,0.92,95fdc9056c29690b8d2b
+99,Toby1x,ดีใจ,เก้าสิบเก้า,099_Toby1x_happy.mp3,0.86,238003bd41eb85f6eba9
+100,Toby1x,ตื่นเต้น,หนึ่งร้อย,100_Toby1x_excited.mp3,0.82,77276b7559f3b4c6543d
+101,Kiki,ดีใจ,สามสิบเอ็ด,101_Kiki_happy.mp3,0.92,76add7a97fad30a8df0f
+102,Kiki,ดีใจ,สามสิบสอง,102_Kiki_happy.mp3,1.18,1eb0e87bcbda28831476
+103,Kiki,ดีใจ,สามสิบสาม,103_Kiki_happy.mp3,1.14,88aa96a361b47949febd
+104,Kiki,ดีใจ,สามสิบสี่,104_Kiki_happy.mp3,1.15,4c89a8401aba5d3fcdab
+105,Kiki,ดีใจ,สามสิบห้า,105_Kiki_happy.mp3,1.12,82b44639943387377f2e
+106,Kiki,ดีใจ,สามสิบหก,106_Kiki_happy.mp3,0.96,9a8ff6f4bc82e927820d
+107,Kiki,ดีใจ,สามสิบเจ็ด,107_Kiki_happy.mp3,0.96,36a054a06c82a560c955
+108,Kiki,ดีใจ,สามสิบแปด,108_Kiki_happy.mp3,1.08,97844ed52367a9a7a61d
+109,Kiki,ดีใจ,สามสิบเก้า,109_Kiki_happy.mp3,1.21,bed900ebab79049cc6ac
+110,Kiki,ดีใจ,สี่สิบ,110_Kiki_happy.mp3,0.77,09a35b1499c76c70bdb8
+111,Kiki,ดีใจ,เจ็ดสิบสี่,111_Kiki_happy.mp3,1.07,e6ce5c3b0b6c06d44302
+112,Kiki,ดีใจ,แปดสิบเอ็ด,112_Kiki_happy.mp3,0.86,c7a7bf175d460fba9e49
+113,Kiki,ดีใจ,แปดสิบสาม,113_Kiki_happy.mp3,1.03,4fd57be29b1931660987
+114,Kiki,ดีใจ,แปดสิบห้า,114_Kiki_happy.mp3,1.0,b6fa39ff651724b5037a
+115,Kiki,ดีใจ,แปดสิบเจ็ด,115_Kiki_happy.mp3,0.9,e42a86dadb84bd5c619a
+116,Kiki,ดีใจ,แปดสิบเก้า,116_Kiki_happy.mp3,1.11,8ab2248eb2a422f222d5
+117,Kiki,ดีใจ,เก้าสิบเอ็ด,117_Kiki_happy.mp3,0.84,2c3fa3771e002b9d8a24
+118,Kiki,ดีใจ,เก้าสิบสอง,118_Kiki_happy.mp3,1.07,78b36812f42d9fd5fe48
+119,Kiki,ดีใจ,เก้าสิบสาม,119_Kiki_happy.mp3,1.06,14681a0de40334c7f136
+120,Kiki,ดีใจ,เก้าสิบสี่,120_Kiki_happy.mp3,1.03,80788c4f92cdfe0bdfa9
+121,Kiki,ดีใจ,เก้าสิบห้า,121_Kiki_happy.mp3,1.03,008761bbcc2f9e525fe4
+122,Kiki,ดีใจ,เก้าสิบหก,122_Kiki_happy.mp3,0.84,9e42068c4a022e98aca4
+123,Kiki,ดีใจ,เก้าสิบเจ็ด,123_Kiki_happy.mp3,0.89,51115f15f44ee2831f86
+124,Kiki,ดีใจ,เก้าสิบแปด,124_Kiki_happy.mp3,0.94,bb089c237f38058e5620
+125,Kiki,ดีใจ,เก้าสิบเก้า,125_Kiki_happy.mp3,1.07,bd407b46dec05eab67a0
+126,Kiki,ตื่นเต้น,หนึ่งร้อย,126_Kiki_excited.mp3,0.97,5cb0941fb30e95272cc6
+127,Ollie,ดีใจ,สี่สิบเอ็ด,127_Ollie_happy.mp3,1.08,71dfe4e6ea8f43f170ae
+128,Ollie,ดีใจ,สี่สิบสอง,128_Ollie_happy.mp3,1.16,2ba1ed139dd240407225
+129,Ollie,ดีใจ,สี่สิบสาม,129_Ollie_happy.mp3,1.18,26421652876ccf8c6c5d
+130,Ollie,ดีใจ,สี่สิบสี่,130_Ollie_happy.mp3,1.25,e1de9d1b56669c9dce43
+131,Ollie,ดีใจ,สี่สิบห้า,131_Ollie_happy.mp3,1.14,a4e0d7afbb5c40bf33fc
+132,Ollie,ดีใจ,สี่สิบหก,132_Ollie_happy.mp3,1.16,3d13e7a4e8dc9b6a6082
+133,Ollie,ดีใจ,สี่สิบเจ็ด,133_Ollie_happy.mp3,0.99,7dab99818669e609ebc1
+134,Ollie,ดีใจ,สี่สิบแปด,134_Ollie_happy.mp3,1.13,3badf63244e0cf911cdc
+135,Ollie,ดีใจ,สี่สิบเก้า,135_Ollie_happy.mp3,1.23,0d43c3407acd83537d25
+136,Ollie,ดีใจ,ห้าสิบ,136_Ollie_happy.mp3,0.78,f0e7f1041edeac98d244
+137,Ollie,ดีใจ,เจ็ดสิบห้า,137_Ollie_happy.mp3,1.06,e00cc75deb4568d601c5
+138,Ollie,ดีใจ,แปดสิบสอง,138_Ollie_happy.mp3,1.07,899e250ea950f9b133a7
+139,Ollie,ดีใจ,แปดสิบสี่,139_Ollie_happy.mp3,1.0,cf2a41947fd86fc4974a
+140,Ollie,ดีใจ,แปดสิบหก,140_Ollie_happy.mp3,0.8,ddba87958ba8c5a1203a
+141,Ollie,ดีใจ,แปดสิบแปด,141_Ollie_happy.mp3,0.98,8c364b1e9593903a7c18
+142,Ollie,ดีใจ,เก้าสิบ,142_Ollie_happy.mp3,0.72,46d0dbd051617494ba47
+143,Ollie,ดีใจ,เก้าสิบเอ็ด,143_Ollie_happy.mp3,0.76,9c275b8a8618154bd667
+144,Ollie,ดีใจ,เก้าสิบสอง,144_Ollie_happy.mp3,1.1,2265de758a7c4dc51ad8
+145,Ollie,ดีใจ,เก้าสิบสาม,145_Ollie_happy.mp3,1.11,c218c86073d04faa6db7
+146,Ollie,ดีใจ,เก้าสิบสี่,146_Ollie_happy.mp3,1.01,f9f4949639ec9b8c96be
+147,Ollie,ดีใจ,เก้าสิบห้า,147_Ollie_happy.mp3,1.1,fde55a24d011aa0715b4
+148,Ollie,ดีใจ,เก้าสิบหก,148_Ollie_happy.mp3,0.96,4ae2e2e5c3211f2028dd
+149,Ollie,ดีใจ,เก้าสิบเจ็ด,149_Ollie_happy.mp3,0.92,115cd24725c5420baf36
+150,Ollie,ดีใจ,เก้าสิบแปด,150_Ollie_happy.mp3,1.0,a43a55c49d064fba06a8
+151,Ollie,ดีใจ,เก้าสิบเก้า,151_Ollie_happy.mp3,1.19,970717ff06884e1c6352
+152,Ollie,ตื่นเต้น,หนึ่งร้อย,152_Ollie_excited.mp3,0.96,119fa3ce295cb29c0663
+153,Bao Bao,ดีใจ,ห้าสิบเอ็ด,153_BaoBao_happy.mp3,0.87,e62f744d02f79df4b7b4
+154,Bao Bao,ดีใจ,ห้าสิบสอง,154_BaoBao_happy.mp3,1.12,4b5a5e0dc40029d78389
+155,Bao Bao,ดีใจ,ห้าสิบสาม,155_BaoBao_happy.mp3,1.16,a731e8b4a953914ff7b7
+156,Bao Bao,ดีใจ,ห้าสิบสี่,156_BaoBao_happy.mp3,1.1,35e0f56fbd7589f2e2f1
+157,Bao Bao,ดีใจ,ห้าสิบห้า,157_BaoBao_happy.mp3,1.06,b1acfe6e76b618928886
+158,Bao Bao,ดีใจ,ห้าสิบหก,158_BaoBao_happy.mp3,1.08,3c0faf5c9df17ff1d024
+159,Bao Bao,ดีใจ,ห้าสิบเจ็ด,159_BaoBao_happy.mp3,0.86,9a32826693e0c1e776e1
+160,Bao Bao,ดีใจ,ห้าสิบแปด,160_BaoBao_happy.mp3,0.99,cefd153c6c51ab24ae97
+161,Bao Bao,ดีใจ,ห้าสิบเก้า,161_BaoBao_happy.mp3,1.11,6b8a67610c981f5fa5fb
+162,Bao Bao,ดีใจ,หกสิบ,162_BaoBao_happy.mp3,0.78,9f5c20a50ec5b5f1c55b
+163,Bao Bao,ดีใจ,เจ็ดสิบหก,163_BaoBao_happy.mp3,0.85,eccbbefbeb61818c5a49
+164,Bao Bao,ดีใจ,เก้าสิบเอ็ด,164_BaoBao_happy.mp3,0.8,eeb6e5b986b177226ebe
+165,Bao Bao,ดีใจ,เก้าสิบสอง,165_BaoBao_happy.mp3,1.11,ca977a035328294e6162
+166,Bao Bao,ดีใจ,เก้าสิบสาม,166_BaoBao_happy.mp3,1.1,a1fbbc290e9b56f593ab
+167,Bao Bao,ดีใจ,เก้าสิบสี่,167_BaoBao_happy.mp3,1.06,75c4851153de8b395b4a
+168,Bao Bao,ดีใจ,เก้าสิบห้า,168_BaoBao_happy.mp3,1.0,9302971dbd52943b02fc
+169,Bao Bao,ดีใจ,เก้าสิบหก,169_BaoBao_happy.mp3,0.85,deb3c466223d97bec9ec
+170,Bao Bao,ดีใจ,เก้าสิบเจ็ด,170_BaoBao_happy.mp3,0.84,7ae3bc56791add4501e0
+171,Bao Bao,ดีใจ,เก้าสิบแปด,171_BaoBao_happy.mp3,0.93,0bcd7d23d77756e04059
+172,Bao Bao,ดีใจ,เก้าสิบเก้า,172_BaoBao_happy.mp3,1.06,4d40a6de73aa07db0bf4
+173,Bao Bao,ตื่นเต้น,หนึ่งร้อย,173_BaoBao_excited.mp3,0.9,71c47f9c61eb6257cd95

@@ -1,0 +1,174 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Count to One Hundred,001_MrGeo_happy.mp3,1.46,fcb112962eb5c2311df4
+2,Mr. Geo,happy,Let's count to one hundred!,002_MrGeo_happy.mp3,1.63,d0358326f76ea5621c7f
+3,Mr. Geo,happy,Sixty-one.,003_MrGeo_happy.mp3,1.13,9d94ecb2f3305dfc07fa
+4,Mr. Geo,happy,Sixty-two.,004_MrGeo_happy.mp3,1.2,c80ca6a8e5ac60405cf2
+5,Mr. Geo,happy,Sixty-three.,005_MrGeo_happy.mp3,1.2,f8df621a5bdf788e06a9
+6,Mr. Geo,happy,Sixty-four.,006_MrGeo_happy.mp3,1.15,14dfcb136deabb7cdbb4
+7,Mr. Geo,happy,Sixty-five.,007_MrGeo_happy.mp3,1.13,530dfc5f96209b251eb5
+8,Mr. Geo,happy,Sixty-six.,008_MrGeo_happy.mp3,1.2,993b942942736d5a13c5
+9,Mr. Geo,happy,Sixty-seven.,009_MrGeo_happy.mp3,1.19,07b086074c44d8497ab9
+10,Mr. Geo,happy,Sixty-eight.,010_MrGeo_happy.mp3,1.07,e87077e7bd33e7817013
+11,Mr. Geo,happy,Sixty-nine.,011_MrGeo_happy.mp3,1.25,9eab624a7e9b0895b97d
+12,Mr. Geo,happy,Seventy.,012_MrGeo_happy.mp3,0.93,469f4f9a082fa3fd3bd5
+13,Mr. Geo,happy,Seventy-seven.,013_MrGeo_happy.mp3,1.26,862a6375c236f3096aa1
+14,Mr. Geo,happy,Ninety-one.,014_MrGeo_happy.mp3,1.1,f0e54e5c2f5443210d89
+15,Mr. Geo,happy,Ninety-two.,015_MrGeo_happy.mp3,1.19,7762aaff753556716df3
+16,Mr. Geo,happy,Ninety-three.,016_MrGeo_happy.mp3,1.14,910ae71905cffcba4d8d
+17,Mr. Geo,happy,Ninety-four.,017_MrGeo_happy.mp3,1.16,cd4d70e2f3954675f07d
+18,Mr. Geo,happy,Ninety-five.,018_MrGeo_happy.mp3,1.21,ae60ba56ae3c94beb7c0
+19,Mr. Geo,happy,Ninety-six.,019_MrGeo_happy.mp3,1.26,513d61441dfef5aabee6
+20,Mr. Geo,happy,Ninety-seven.,020_MrGeo_happy.mp3,1.19,734694bbdb25c0fe6ec2
+21,Mr. Geo,happy,Ninety-eight.,021_MrGeo_happy.mp3,1.07,9a73168b1bed244fee17
+22,Mr. Geo,happy,Ninety-nine.,022_MrGeo_happy.mp3,1.19,57384456d017d504aa59
+23,Mr. Geo,excited,One hundred.,023_MrGeo_excited.mp3,1.21,6caf6c3dd6473011bffb
+24,Mr. Geo,excited,We did it! Great counting!,024_MrGeo_excited.mp3,2.24,c2decd68ec03ad158d2f
+25,Fufu,happy,One.,025_Fufu_happy.mp3,0.71,08a531126dd849c106e4
+26,Fufu,happy,Two.,026_Fufu_happy.mp3,0.67,0cd022b851b0179db574
+27,Fufu,happy,Three.,027_Fufu_happy.mp3,0.65,3983a8bc4cf547bf4b99
+28,Fufu,happy,Four.,028_Fufu_happy.mp3,0.71,882605e3d0ba0a630587
+29,Fufu,happy,Five.,029_Fufu_happy.mp3,0.67,fb55a629578a63f994cc
+30,Fufu,happy,Six.,030_Fufu_happy.mp3,0.76,96b3c74f6e8880f645c3
+31,Fufu,happy,Seven.,031_Fufu_happy.mp3,0.84,0e0d642bd86cb5746475
+32,Fufu,happy,Eight.,032_Fufu_happy.mp3,0.62,c896db2cbf5887013852
+33,Fufu,happy,Nine.,033_Fufu_happy.mp3,0.78,799ed6bbbabfb59a5b65
+34,Fufu,happy,Ten.,034_Fufu_happy.mp3,0.7,1b22ca5749bec87186a6
+35,Fufu,happy,Seventy-one.,035_Fufu_happy.mp3,1.2,321fc654e98a36bbec53
+36,Fufu,happy,Seventy-eight.,036_Fufu_happy.mp3,1.12,dbea81f9cf8f16bb3c74
+37,Fufu,happy,Ninety-one.,037_Fufu_happy.mp3,1.07,0c2e4d462152a467950c
+38,Fufu,happy,Ninety-two.,038_Fufu_happy.mp3,1.13,8bed5674ca5408795845
+39,Fufu,happy,Ninety-three.,039_Fufu_happy.mp3,1.06,6aaa2434c864b8885b90
+40,Fufu,happy,Ninety-four.,040_Fufu_happy.mp3,1.14,76bcb002431c0c34c420
+41,Fufu,happy,Ninety-five.,041_Fufu_happy.mp3,1.11,d86f8eb24150832d01f0
+42,Fufu,happy,Ninety-six.,042_Fufu_happy.mp3,1.16,16e001fd17a6b230c04a
+43,Fufu,happy,Ninety-seven.,043_Fufu_happy.mp3,1.12,2c67b6af28695272de7b
+44,Fufu,happy,Ninety-eight.,044_Fufu_happy.mp3,1.08,f0e6cfb333daa8cc31fc
+45,Fufu,happy,Ninety-nine.,045_Fufu_happy.mp3,1.07,f833a9bb666f4bd6bae9
+46,Fufu,excited,One hundred.,046_Fufu_excited.mp3,1.19,191018440529cc029d9e
+47,Mimi,happy,Eleven.,047_Mimi_happy.mp3,0.82,8eb344f5512760780280
+48,Mimi,happy,Twelve.,048_Mimi_happy.mp3,0.75,87c70578ad095f4dbfcc
+49,Mimi,happy,Thirteen.,049_Mimi_happy.mp3,0.87,3fa35121abfee9a54f99
+50,Mimi,happy,Fourteen.,050_Mimi_happy.mp3,0.86,e29de6a1e0202a265a11
+51,Mimi,happy,Fifteen.,051_Mimi_happy.mp3,0.87,6c69f2626813961ecd4d
+52,Mimi,happy,Sixteen.,052_Mimi_happy.mp3,0.98,b898b1993179d120d12c
+53,Mimi,happy,Seventeen.,053_Mimi_happy.mp3,1.03,291ce4ac43730ae3d837
+54,Mimi,happy,Eighteen.,054_Mimi_happy.mp3,0.85,87c408c8686d766e1f52
+55,Mimi,happy,Nineteen.,055_Mimi_happy.mp3,0.98,1d119fe0ab640c3e6dc7
+56,Mimi,happy,Twenty.,056_Mimi_happy.mp3,0.7,120b50f78b51d2aa79a0
+57,Mimi,happy,Seventy-two.,057_Mimi_happy.mp3,1.19,494276f81bdd89e965c3
+58,Mimi,happy,Seventy-nine.,058_Mimi_happy.mp3,1.18,0db1b576353f3b261a85
+59,Mimi,happy,Eighty-one.,059_Mimi_happy.mp3,0.87,eaec8f9e7648891d0d9a
+60,Mimi,happy,Eighty-three.,060_Mimi_happy.mp3,0.98,74ad1bfb43a0d9416f3f
+61,Mimi,happy,Eighty-five.,061_Mimi_happy.mp3,0.97,cb248d17c10c8902897e
+62,Mimi,happy,Eighty-seven.,062_Mimi_happy.mp3,1.06,ad3cf919d8d32101b35f
+63,Mimi,happy,Eighty-nine.,063_Mimi_happy.mp3,0.93,f70bd45b1e739a4d490b
+64,Mimi,happy,Ninety-one.,064_Mimi_happy.mp3,1.12,8376d5d4427f281e724e
+65,Mimi,happy,Ninety-two.,065_Mimi_happy.mp3,1.13,bcd1c235e5773a2c2b59
+66,Mimi,happy,Ninety-three.,066_Mimi_happy.mp3,1.14,d3a6b07869a031d5883d
+67,Mimi,happy,Ninety-four.,067_Mimi_happy.mp3,1.14,1f6007c8d3fb9d31e4d0
+68,Mimi,happy,Ninety-five.,068_Mimi_happy.mp3,1.2,1d0699c7d4ebe455ce3b
+69,Mimi,happy,Ninety-six.,069_Mimi_happy.mp3,1.12,4ecfb3cdab2d054a58e3
+70,Mimi,happy,Ninety-seven.,070_Mimi_happy.mp3,1.15,51b1d1c89d76e7c464d7
+71,Mimi,happy,Ninety-eight.,071_Mimi_happy.mp3,1.08,e0a5edcb06232bbfedbf
+72,Mimi,happy,Ninety-nine.,072_Mimi_happy.mp3,1.05,364b553eef7d9ad41b31
+73,Mimi,excited,One hundred.,073_Mimi_excited.mp3,1.2,0dd5d340641b84a7e57f
+74,Toby1x,happy,Twenty-one.,074_Toby1x_happy.mp3,0.83,be5d4e5a0bebe72ba22d
+75,Toby1x,happy,Twenty-two.,075_Toby1x_happy.mp3,0.91,2592d8fdf3c259be6def
+76,Toby1x,happy,Twenty-three.,076_Toby1x_happy.mp3,0.92,aceb8bda857ef754b50a
+77,Toby1x,happy,Twenty-four.,077_Toby1x_happy.mp3,0.94,87e85a0c09f7bf67a354
+78,Toby1x,happy,Twenty-five.,078_Toby1x_happy.mp3,0.86,e1e80bd470218fad1f4d
+79,Toby1x,happy,Twenty-six.,079_Toby1x_happy.mp3,0.92,d4375bc0cea0e9cafc44
+80,Toby1x,happy,Twenty-seven.,080_Toby1x_happy.mp3,0.97,8854d1955377d496f1d3
+81,Toby1x,happy,Twenty-eight.,081_Toby1x_happy.mp3,0.87,41b62009b5c17675368a
+82,Toby1x,happy,Twenty-nine.,082_Toby1x_happy.mp3,0.89,cc3d1331f4729804ef6f
+83,Toby1x,happy,Thirty.,083_Toby1x_happy.mp3,0.65,18c82acfd76e4a1511f0
+84,Toby1x,happy,Seventy-three.,084_Toby1x_happy.mp3,1.11,f16565a636f57a7bf436
+85,Toby1x,happy,Eighty.,085_Toby1x_happy.mp3,0.6,04fffb4c7981f29a76e1
+86,Toby1x,happy,Eighty-two.,086_Toby1x_happy.mp3,0.93,79e589c724e9a54e8292
+87,Toby1x,happy,Eighty-four.,087_Toby1x_happy.mp3,0.86,cc3ad0a92960dfdaf64f
+88,Toby1x,happy,Eighty-six.,088_Toby1x_happy.mp3,0.94,2d73f8050a0e30fe617d
+89,Toby1x,happy,Eighty-eight.,089_Toby1x_happy.mp3,0.79,c69d365b3ec22ebfb26d
+90,Toby1x,happy,Ninety.,090_Toby1x_happy.mp3,0.75,dfe452e8d6698092e385
+91,Toby1x,happy,Ninety-one.,091_Toby1x_happy.mp3,1.0,c1af6180e09e8af5a09e
+92,Toby1x,happy,Ninety-two.,092_Toby1x_happy.mp3,1.05,d50cdd8f70344286eecf
+93,Toby1x,happy,Ninety-three.,093_Toby1x_happy.mp3,1.07,0757b70a8ece247aecd5
+94,Toby1x,happy,Ninety-four.,094_Toby1x_happy.mp3,1.12,4407031e768c427d5e36
+95,Toby1x,happy,Ninety-five.,095_Toby1x_happy.mp3,1.06,d1a4a4927067c518050d
+96,Toby1x,happy,Ninety-six.,096_Toby1x_happy.mp3,1.15,fa80a2041e822eb0f2cb
+97,Toby1x,happy,Ninety-seven.,097_Toby1x_happy.mp3,1.06,60016e90d5692e02f152
+98,Toby1x,happy,Ninety-eight.,098_Toby1x_happy.mp3,0.98,38b3f58f2d32891a4c50
+99,Toby1x,happy,Ninety-nine.,099_Toby1x_happy.mp3,1.07,335c40933f1235b1ce84
+100,Toby1x,excited,One hundred.,100_Toby1x_excited.mp3,1.2,383d93f42b50ee58e464
+101,Kiki,happy,Thirty-one.,101_Kiki_happy.mp3,0.94,3fff00be3bc8bad78832
+102,Kiki,happy,Thirty-two.,102_Kiki_happy.mp3,0.97,585a56755f2f2bb7ed92
+103,Kiki,happy,Thirty-three.,103_Kiki_happy.mp3,1.06,6ddebd632d548bcd1cb9
+104,Kiki,happy,Thirty-four.,104_Kiki_happy.mp3,1.08,da3615caca77058a2b80
+105,Kiki,happy,Thirty-five.,105_Kiki_happy.mp3,1.03,5a23a0874701e13f4ba7
+106,Kiki,happy,Thirty-six.,106_Kiki_happy.mp3,1.08,17a55108b4afbb5aff0c
+107,Kiki,happy,Thirty-seven.,107_Kiki_happy.mp3,1.1,bb525c35836b54bd5bc1
+108,Kiki,happy,Thirty-eight.,108_Kiki_happy.mp3,0.89,33f0f530af074883ef47
+109,Kiki,happy,Thirty-nine.,109_Kiki_happy.mp3,1.04,a5416ce3d485f7ffa905
+110,Kiki,happy,Forty.,110_Kiki_happy.mp3,0.77,df32ee26ea9857aeb12d
+111,Kiki,happy,Seventy-four.,111_Kiki_happy.mp3,1.26,d0f92f21cb0393f367e9
+112,Kiki,happy,Eighty-one.,112_Kiki_happy.mp3,1.0,3e7de089a7a5e4864bb7
+113,Kiki,happy,Eighty-three.,113_Kiki_happy.mp3,1.08,7e48c042c0450ec49ffb
+114,Kiki,happy,Eighty-five.,114_Kiki_happy.mp3,1.04,dd06e3f073b29456bbb8
+115,Kiki,happy,Eighty-seven.,115_Kiki_happy.mp3,1.11,1a163ff83562801f6336
+116,Kiki,happy,Eighty-nine.,116_Kiki_happy.mp3,1.11,40f63be681a57a7871e2
+117,Kiki,happy,Ninety-one.,117_Kiki_happy.mp3,1.1,fb5eb2a2b119122553e9
+118,Kiki,happy,Ninety-two.,118_Kiki_happy.mp3,1.22,141c2f67db7f885590f5
+119,Kiki,happy,Ninety-three.,119_Kiki_happy.mp3,1.25,e3d21108a7f1dbb9c889
+120,Kiki,happy,Ninety-four.,120_Kiki_happy.mp3,1.2,4a77e0476cfa3cc83dc6
+121,Kiki,happy,Ninety-five.,121_Kiki_happy.mp3,1.21,617860e19c8fe4d92d9b
+122,Kiki,happy,Ninety-six.,122_Kiki_happy.mp3,1.29,971b6c41acd6450d0971
+123,Kiki,happy,Ninety-seven.,123_Kiki_happy.mp3,1.23,888e91ca36a21e73034e
+124,Kiki,happy,Ninety-eight.,124_Kiki_happy.mp3,1.06,424a8ea8f354f414b5d1
+125,Kiki,happy,Ninety-nine.,125_Kiki_happy.mp3,1.25,3d4fed1e4e855c3ffc9d
+126,Kiki,excited,One hundred.,126_Kiki_excited.mp3,1.22,1918be283d0198d6b23c
+127,Ollie,happy,Forty-one.,127_Ollie_happy.mp3,1.07,6bac0f426c7bd8517c9e
+128,Ollie,happy,Forty-two.,128_Ollie_happy.mp3,1.1,fe28c22ed29f69d772d8
+129,Ollie,happy,Forty-three.,129_Ollie_happy.mp3,1.14,8f4f110808653dfbd2fd
+130,Ollie,happy,Forty-four.,130_Ollie_happy.mp3,1.22,f188c0feb271613d85ce
+131,Ollie,happy,Forty-five.,131_Ollie_happy.mp3,1.22,d5d561997b039e9bd8f3
+132,Ollie,happy,Forty-six.,132_Ollie_happy.mp3,1.27,3bd382d035eeeaa923b1
+133,Ollie,happy,Forty-seven.,133_Ollie_happy.mp3,1.19,fde4f12c07a1c87c5dea
+134,Ollie,happy,Forty-eight.,134_Ollie_happy.mp3,1.04,7ec8f85893ad6154a1d6
+135,Ollie,happy,Forty-nine.,135_Ollie_happy.mp3,1.13,af936aef4efe33883801
+136,Ollie,happy,Fifty.,136_Ollie_happy.mp3,0.74,b4e07f90c6dd021eb619
+137,Ollie,happy,Seventy-five.,137_Ollie_happy.mp3,1.32,c93bf77248a8559f8bbe
+138,Ollie,happy,Eighty-two.,138_Ollie_happy.mp3,0.99,02c5e57cc5f1fed8b10b
+139,Ollie,happy,Eighty-four.,139_Ollie_happy.mp3,1.03,e42328003eba6eaf6aaa
+140,Ollie,happy,Eighty-six.,140_Ollie_happy.mp3,1.06,653864e33a6cf6b16f74
+141,Ollie,happy,Eighty-eight.,141_Ollie_happy.mp3,0.92,11f7433b1f992a818534
+142,Ollie,happy,Ninety.,142_Ollie_happy.mp3,0.92,cb3fe9a8ad98424743e1
+143,Ollie,happy,Ninety-one.,143_Ollie_happy.mp3,1.12,a3bcd36e6034d39ec30b
+144,Ollie,happy,Ninety-two.,144_Ollie_happy.mp3,1.14,cbf53476cd40323cbde6
+145,Ollie,happy,Ninety-three.,145_Ollie_happy.mp3,1.2,181c3f6d058df8f9280e
+146,Ollie,happy,Ninety-four.,146_Ollie_happy.mp3,1.21,39904254b69b26779f78
+147,Ollie,happy,Ninety-five.,147_Ollie_happy.mp3,1.28,74cde4c282bc1bfe9558
+148,Ollie,happy,Ninety-six.,148_Ollie_happy.mp3,1.25,30f81e1c64621a75329a
+149,Ollie,happy,Ninety-seven.,149_Ollie_happy.mp3,1.21,35d3a363f0e44427461d
+150,Ollie,happy,Ninety-eight.,150_Ollie_happy.mp3,1.1,4a2cdd2f9b640bbf1d73
+151,Ollie,happy,Ninety-nine.,151_Ollie_happy.mp3,1.14,66d3e0a0bced7fb0082c
+152,Ollie,excited,One hundred.,152_Ollie_excited.mp3,1.14,21156816904261b69e09
+153,Bao Bao,happy,Fifty-one.,153_BaoBao_happy.mp3,1.05,423e3e5f198e2f50e405
+154,Bao Bao,happy,Fifty-two.,154_BaoBao_happy.mp3,1.1,40ca5d12fb6bfff47b79
+155,Bao Bao,happy,Fifty-three.,155_BaoBao_happy.mp3,1.12,20d6e569bc546d9bf60a
+156,Bao Bao,happy,Fifty-four.,156_BaoBao_happy.mp3,1.12,444cc8de18b5155520c9
+157,Bao Bao,happy,Fifty-five.,157_BaoBao_happy.mp3,1.26,f704f65a37f891bbbdad
+158,Bao Bao,happy,Fifty-six.,158_BaoBao_happy.mp3,1.19,2a29388848753af53a22
+159,Bao Bao,happy,Fifty-seven.,159_BaoBao_happy.mp3,1.16,e221fd647aff530976c4
+160,Bao Bao,happy,Fifty-eight.,160_BaoBao_happy.mp3,1.2,11710aa0b733975fa023
+161,Bao Bao,happy,Fifty-nine.,161_BaoBao_happy.mp3,1.12,ed3454a5fcfd261abeee
+162,Bao Bao,happy,Sixty.,162_BaoBao_happy.mp3,0.96,668e8e1c5bd5bd41df1c
+163,Bao Bao,happy,Seventy-six.,163_BaoBao_happy.mp3,1.39,9895390300f7fac342cf
+164,Bao Bao,happy,Ninety-one.,164_BaoBao_happy.mp3,1.2,c79f32136fff5294c560
+165,Bao Bao,happy,Ninety-two.,165_BaoBao_happy.mp3,1.28,433e15a16072b89fc14d
+166,Bao Bao,happy,Ninety-three.,166_BaoBao_happy.mp3,1.29,268a908181d45d0554dc
+167,Bao Bao,happy,Ninety-four.,167_BaoBao_happy.mp3,1.28,4078540d0348b65b1da0
+168,Bao Bao,happy,Ninety-five.,168_BaoBao_happy.mp3,1.26,d01c8312a71a65eee53e
+169,Bao Bao,happy,Ninety-six.,169_BaoBao_happy.mp3,1.34,da814fb660087bb79417
+170,Bao Bao,happy,Ninety-seven.,170_BaoBao_happy.mp3,1.26,02ab3bbba1de72edf7d3
+171,Bao Bao,happy,Ninety-eight.,171_BaoBao_happy.mp3,1.21,37876d3573bf8abe5a76
+172,Bao Bao,happy,Ninety-nine.,172_BaoBao_happy.mp3,1.22,de5d2facf46d99745dfb
+173,Bao Bao,excited,One hundred.,173_BaoBao_excited.mp3,1.3,942c363531bf12e6cca1
