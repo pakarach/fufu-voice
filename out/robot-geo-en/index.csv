@@ -1,0 +1,120 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Robot Mr. Geo!,001_Fufu_excited.mp3,1.71,53837a69decdeba39db7
+2,Fufu,happy,Okay!,002_Fufu_happy.mp3,0.67,6d386cefb7afee663215
+3,Fufu,surprised,Kiki! Did you just say that to Mr. Geo?,003_Fufu_surprised.mp3,2.83,0b0bd1e8bdb0b4ee8906
+4,Fufu,happy,"Robot, say hello to Toby.",004_Fufu_happy.mp3,2.0,e8afe9abae158974b56e
+5,Fufu,laugh,He says every single word!,005_Fufu_laugh.mp3,2.59,f3bc4cc5c90f941c74b7
+6,Fufu,curious,Huh? Why isn't he stopping?,006_Fufu_curious.mp3,2.02,5d1ca5463ceff3203b73
+7,Fufu,excited,"Not like that! The box! Put the box on, um...",007_Fufu_excited.mp3,3.84,0532c1408f2371b17e80
+8,Fufu,laugh,He really put the box on!,008_Fufu_laugh.mp3,2.45,80ab43540387f079768f
+9,Fufu,excited,"Robot, sit down!",009_Fufu_excited.mp3,1.57,63bdeceb2b7496c6a327
+10,Fufu,excited,"Robot, stand still!",010_Fufu_excited.mp3,1.65,01ca171d1a62f0f48c43
+11,Fufu,surprised,He stopped moving.,011_Fufu_surprised.mp3,1.28,a6c3a111374c0c91efe2
+12,Fufu,curious,Maybe he got mixed up. We were all talking at once.,012_Fufu_curious.mp3,3.02,dfc6c4f55b7ec3ab6883
+13,Fufu,excited,"It worked! That was so clear, Kiki!",013_Fufu_excited.mp3,2.85,260ecde2fe6d85d73338
+14,Fufu,excited,All done! The ground is all clear!,014_Fufu_excited.mp3,2.38,98b7f76a56dfc74e3b95
+15,Fufu,neutral,Beep. Ready!,015_Fufu_neutral.mp3,1.13,5dd78f030e88f37d3f2f
+16,Fufu,neutral,Turned. Just my head. Beep.,016_Fufu_neutral.mp3,2.29,843f0171c2f07b3ad2df
+17,Fufu,happy,"So you say it clearly. And if we're mixed up, we ask!",017_Fufu_happy.mp3,3.35,c82bdf03aa72ce3cf3f4
+18,Fufu,surprised,You've had your hand up this whole time?,018_Fufu_surprised.mp3,2.11,a4d1310eca37c883725a
+19,Fufu,excited,"Jump, jump, jump, and turn!",019_Fufu_excited.mp3,2.16,e70da1cc22c5759141a6
+20,Fufu,excited,"Today I learned about robots, and how to say it clearly!",020_Fufu_excited.mp3,3.24,e9a520c0c1e696d39a69
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"It walks all stiff, and it goes beep, beep. It's a...?",022_Fufu_curious.mp3,3.8,0a1d84f66545c1c0677d
+23,Fufu,neutral,Robot.,023_Fufu_neutral.mp3,0.77,f8a83d8e466d125952e3
+24,Fufu,curious,"You say, walk, or stop, and the robot does it. What you said is a...?",024_Fufu_curious.mp3,4.72,562b98ad95de815e0085
+25,Fufu,neutral,Command.,025_Fufu_neutral.mp3,0.74,976684fe4b3d30ee7aac
+26,Fufu,curious,"If you want your friends to understand, don't make them guess. You...?",026_Fufu_curious.mp3,4.07,68663c98fc5fcd03f9e5
+27,Fufu,neutral,Say it clearly.,027_Fufu_neutral.mp3,1.15,ab2f58084bf999c9fecc
+28,Mr. Geo,kind,"Children, please put the toys away nicely.",028_MrGeo_kind.mp3,2.8,85b8b987f31f1f14fc03
+29,Mr. Geo,curious,"Hmm. Not like that, Kiki.",029_MrGeo_curious.mp3,2.12,2fc41ea4d1fa93567b99
+30,Mr. Geo,neutral,"Put them away nicely, please. And stand nicely, too.",030_MrGeo_neutral.mp3,3.32,0687a5bfde97df92313e
+31,Mr. Geo,curious,Hmm? You want to tell me what to do?,031_MrGeo_curious.mp3,2.19,80cb751df66f7bb262a0
+32,Mr. Geo,happy,"All right. Today, I'll be your robot!",032_MrGeo_happy.mp3,2.73,4fab136bdc79415b329b
+33,Mr. Geo,kind,"Press this red button, and I'll do exactly what you say.",033_MrGeo_kind.mp3,3.52,fa1750681613efabdaef
+34,Mr. Geo,neutral,Beep! Robot Geo is ready for your command.,034_MrGeo_neutral.mp3,3.1,880fd24db5fef7a9ac2c
+35,Mr. Geo,neutral,Hand up. Beep.,035_MrGeo_neutral.mp3,1.44,6b94d773c09090c1617f
+36,Mr. Geo,neutral,Hello to Toby. Beep.,036_MrGeo_neutral.mp3,1.7,55642d0668b42a1256b2
+37,Mr. Geo,neutral,Walking forward. Beep.,037_MrGeo_neutral.mp3,1.83,46ee0c6d035a55eba79c
+38,Mr. Geo,neutral,Stopped. Beep.,038_MrGeo_neutral.mp3,1.64,21a4cadc90b616887b07
+39,Mr. Geo,neutral,Nobody said stop. Beep.,039_MrGeo_neutral.mp3,2.23,2e5e63daae72d996d5ab
+40,Mr. Geo,neutral,"Backing up. Beep, beep, beep.",040_MrGeo_neutral.mp3,2.64,81b30f63ebb00bd24aad
+41,Mr. Geo,neutral,Picking up. Beep.,041_MrGeo_neutral.mp3,1.47,0b0a54b0a67af32d4642
+42,Mr. Geo,neutral,Picked up. Beep.,042_MrGeo_neutral.mp3,1.35,48a5e6783a7fb7b6d577
+43,Mr. Geo,neutral,Put the box on. Beep.,043_MrGeo_neutral.mp3,1.78,b59862a2639cc8d70c15
+44,Mr. Geo,neutral,I followed your command. Beep.,044_MrGeo_neutral.mp3,2.21,96549a140109488d35b2
+45,Mr. Geo,neutral,"Turn. Sit. Stand. Dance. Still. Beep, beep, beep.",045_MrGeo_neutral.mp3,6.33,2780b85f164a3b7eaaa9
+46,Mr. Geo,neutral,Eyes open. Beep.,046_MrGeo_neutral.mp3,1.69,db6f997dd46090e4794c
+47,Mr. Geo,neutral,On the ground. Beep.,047_MrGeo_neutral.mp3,1.73,490d6d9726423c8cead0
+48,Mr. Geo,neutral,"Ball, inside the box. Beep.",048_MrGeo_neutral.mp3,2.73,c89c00cedc06d755d1ec
+49,Mr. Geo,happy,Now let's switch. My turn to press the button!,049_MrGeo_happy.mp3,2.73,bbca966a46785c833c1e
+50,Mr. Geo,happy,"Little robots, stand nicely, please.",050_MrGeo_happy.mp3,2.38,d04602df32ed50e4db88
+51,Mr. Geo,curious,Hmm? Is that standing nicely?,051_MrGeo_curious.mp3,1.98,313cf9ef2201a19889ea
+52,Mr. Geo,curious,"Then turn to me, please.",052_MrGeo_curious.mp3,1.4,c2f157ff3dc6eab051d3
+53,Mr. Geo,surprised,"Oh, my. You did exactly what I said.",053_MrGeo_surprised.mp3,2.87,0130a5af099643b63db7
+54,Mr. Geo,curious,Wait a minute. I told you to put the toys away nicely.,054_MrGeo_curious.mp3,3.31,cc1ffc0a0d55ff730a44
+55,Mr. Geo,surprised,That's right. You did just what I asked.,055_MrGeo_surprised.mp3,2.85,30af2c36c9d36e090754
+56,Mr. Geo,sorry,"I wasn't clear. I'm sorry, Kiki.",056_MrGeo_sorry.mp3,2.62,8cd7fff95cf63112b15b
+57,Mr. Geo,kind,"Yes, you are. I've been waiting for you, Toby.",057_MrGeo_kind.mp3,3.16,a065c8573dd5a47cda06
+58,Mr. Geo,laugh,"Well, nobody told me to put it down.",058_MrGeo_laugh.mp3,3.12,611c0f76901d6b24e6ee
+59,Mr. Geo,laugh,Phew! My arm is so tired.,059_MrGeo_laugh.mp3,3.65,9501133bf17b7bbd2794
+60,Mr. Geo,happy,"My left arm, please. Softly and slowly.",060_MrGeo_happy.mp3,3.19,46c05f5fc3ed0aff09c0
+61,Mr. Geo,happy,Perfect. What a good little robot!,061_MrGeo_happy.mp3,2.5,09962e36230271fc15fe
+62,Mr. Geo,excited,"Jump three times, turn around once, and laugh!",062_MrGeo_excited.mp3,3.64,5ac5e3dea31178b56de7
+63,Mr. Geo,curious,Hmm? Why are you still laughing?,063_MrGeo_curious.mp3,2.16,9b766d1a1c82b1166002
+64,Kiki,happy,Okay!,064_Kiki_happy.mp3,0.77,4e8b8bbe6a29d0e54813
+65,Kiki,proud,"All done. Look, Mr. Geo!",065_Kiki_proud.mp3,2.3,1be33de45d132bfb3f8b
+66,Kiki,happy,"I put them in a line, from big to small!",066_Kiki_happy.mp3,2.81,14d3ce3c2dbcbaa0f7bd
+67,Kiki,sad,But this is nice.,067_Kiki_sad.mp3,1.42,6f1f1bc0c84166585a4a
+68,Kiki,angry,You tell us what to do all day long. I want a turn!,068_Kiki_angry.mp3,3.71,34ed8d3a4cadee26d0ca
+69,Kiki,excited,"I'll press it! One, two, three!",069_Kiki_excited.mp3,3.17,bea70e99a90a1dfc84fc
+70,Kiki,excited,"My turn! Robot, walk forward!",070_Kiki_excited.mp3,3.0,d423e63127def97498a6
+71,Kiki,surprised,"Stop, stop, stop!",071_Kiki_surprised.mp3,1.5,886fc122e54465e90f19
+72,Kiki,curious,Why did you walk so far?,072_Kiki_curious.mp3,1.7,a91eab5ac89fd875b7fd
+73,Kiki,excited,"Okay, Robot. Walk backward, all the way back!",073_Kiki_excited.mp3,3.68,531d91eaedab88b7e361
+74,Kiki,excited,Stop right there!,074_Kiki_excited.mp3,1.34,f48d20ada4b12e09e988
+75,Kiki,proud,"Now, Robot, pick up the toys!",075_Kiki_proud.mp3,2.33,5fc4ddf3c457b350f769
+76,Kiki,curious,Just one ball? And you're still holding it!,076_Kiki_curious.mp3,3.19,853c3fe48149de17461d
+77,Kiki,surprised,"No, no! This robot doesn't get it at all.",077_Kiki_surprised.mp3,3.41,7b99d234b6a0f328533d
+78,Kiki,excited,"Robot, stand up!",078_Kiki_excited.mp3,1.62,a85c30b9045c2bead3f3
+79,Kiki,excited,Dance and stand still!,079_Kiki_excited.mp3,1.84,c4494be086e34ca2eea6
+80,Kiki,scared,Did I break Mr. Geo?,080_Kiki_scared.mp3,1.8,149514a67006c21a5c17
+81,Kiki,sad,I pressed it. Nothing's happening.,081_Kiki_sad.mp3,2.59,2189f4dc062d8518314f
+82,Kiki,sad,I don't want to be the boss anymore. I want Mr. Geo back.,082_Kiki_sad.mp3,4.38,61338ef3daf17dbdf8e7
+83,Kiki,curious,And we have to say it clearly.,083_Kiki_curious.mp3,1.91,d28d92624cec07a81ff7
+84,Kiki,kind,"Robot, open your eyes, please.",084_Kiki_kind.mp3,2.3,2357701a3f8f29ae85e9
+85,Kiki,kind,"Robot, take the box off your head, and put it on the ground.",085_Kiki_kind.mp3,3.65,54319f4fc2c6865adc95
+86,Kiki,proud,"Robot, take the ball in your hand, and put it inside the box.",086_Kiki_proud.mp3,4.14,57be3988fa15497ef6ab
+87,Kiki,excited,"Next, one toy at a time. Put them all inside the box!",087_Kiki_excited.mp3,4.52,2ea5ac14609125dc766c
+88,Kiki,surprised,Oh! So that's what he meant by nicely.,088_Kiki_surprised.mp3,2.89,c99428221c825685d58d
+89,Kiki,neutral,Beep. Ready!,089_Kiki_neutral.mp3,1.15,f8f477fa41f9e8cf59f0
+90,Kiki,neutral,I followed your command. Beep.,090_Kiki_neutral.mp3,2.07,c3bf6c451051ec0cd14d
+91,Kiki,shy,So I put them in a nice line.,091_Kiki_shy.mp3,2.36,0371dbc1f5bb2dd6a3aa
+92,Kiki,surprised,You're saying sorry to me?,092_Kiki_surprised.mp3,1.88,fb07c4734caec4f4da4f
+93,Kiki,shy,"I didn't ask you what you meant, either.",093_Kiki_shy.mp3,2.38,403c7c97f55c5d792131
+94,Kiki,excited,"Tell us more, Mr. Geo! Really, really clearly!",094_Kiki_excited.mp3,3.84,97a4b48e3735d6a980d7
+95,Kiki,excited,"Jump, jump, jump, and turn!",095_Kiki_excited.mp3,2.49,fbd0670f51c9da204aa6
+96,Kiki,laugh,"Well, nobody said stop. Beep!",096_Kiki_laugh.mp3,3.24,fb48296bda28b417414a
+97,Toby1x,happy,Okay!,097_Toby1x_happy.mp3,0.58,a3f5346445795641ef45
+98,Toby1x,curious,How do you stand nicely? Is it like this?,098_Toby1x_curious.mp3,2.3,7533f2bcfb5c0f5f6410
+99,Toby1x,excited,Yay! Mr. Geo is a robot!,099_Toby1x_excited.mp3,2.56,793768e3635c020dbe9f
+100,Toby1x,excited,"Me first. Robot, put your hand up!",100_Toby1x_excited.mp3,2.04,81a210130586f15fd9e2
+101,Toby1x,laugh,He really did it!,101_Toby1x_laugh.mp3,1.85,274485113ab282c7097a
+102,Toby1x,laugh,He sounds just like a truck!,102_Toby1x_laugh.mp3,2.26,313723d6f1e55e01811e
+103,Toby1x,curious,Hmm. Am I forgetting something?,103_Toby1x_curious.mp3,1.99,3c894d224f0593e8d52e
+104,Toby1x,surprised,He put the box on his head!,104_Toby1x_surprised.mp3,1.73,9bb40f211035d0c5c7ad
+105,Toby1x,excited,"Let me try! Robot, turn around!",105_Toby1x_excited.mp3,2.11,c426b8af796fd12a4370
+106,Toby1x,excited,"Robot, dance!",106_Toby1x_excited.mp3,1.36,cbb2f549bdf29459fcfd
+107,Toby1x,curious,Mr. Geo? Hello?,107_Toby1x_curious.mp3,1.49,8da2ae041a39511eb7d4
+108,Toby1x,curious,Try the button again.,108_Toby1x_curious.mp3,1.08,a339e736f90f36b50b63
+109,Toby1x,happy,"Then let's go one at a time. One person, one thing.",109_Toby1x_happy.mp3,3.17,2ac9aec53b9bf137d423
+110,Toby1x,excited,He's back!,110_Toby1x_excited.mp3,0.87,12342c2f79e740720183
+111,Toby1x,curious,Huh? Why did his hand go back up?,111_Toby1x_curious.mp3,2.07,a997d00d2b9f80c99663
+112,Toby1x,neutral,Beep. Ready!,112_Toby1x_neutral.mp3,1.0,d656030664f521b45e63
+113,Toby1x,neutral,Nobody said what nicely means. Beep.,113_Toby1x_neutral.mp3,2.41,9d4f5547ea64fa54c2e1
+114,Toby1x,curious,Hmm. But I really am forgetting something.,114_Toby1x_curious.mp3,2.45,000b8173db9e3bb45e71
+115,Toby1x,surprised,"Oh, your hand!",115_Toby1x_surprised.mp3,1.04,f2ef74618dbedf53bd5c
+116,Toby1x,sorry,"Robot, you can put your hand down now.",116_Toby1x_sorry.mp3,2.31,36a257f0e6e413b645f9
+117,Toby1x,kind,I'll rub it for you. Where? Say it clearly!,117_Toby1x_kind.mp3,2.44,50d6f18f907d2721f82d
+118,Toby1x,neutral,Left arm. Softly. Slowly. Beep.,118_Toby1x_neutral.mp3,3.25,febefd67b38b769f9386
+119,Toby1x,excited,"Jump, jump, jump, and turn!",119_Toby1x_excited.mp3,1.97,0dd074979c1d638d024a
