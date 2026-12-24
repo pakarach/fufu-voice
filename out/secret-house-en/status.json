@@ -1,8 +1,8 @@
 {
  "project": "secret-house-en",
  "lines": 126,
- "generated": 122,
- "cached": 4,
+ "generated": 0,
+ "cached": 126,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

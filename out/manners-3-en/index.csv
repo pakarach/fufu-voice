@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Longest Domino Line,001_MrGeo_happy.mp3,1.98,f727cc8826c8e594b855
+2,Mr. Geo,happy,"Today, we're learning how to say sorry.",002_MrGeo_happy.mp3,2.37,406139e6c53c233762cf
+3,Mr. Geo,happy,It's called The Longest Domino Line.,003_MrGeo_happy.mp3,2.52,81a4a9cb0a4e27e7d482
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,curious,"But the windows are closed, Fufu.",005_MrGeo_curious.mp3,1.98,c3cd5fcb81ae3f687263
+6,Mr. Geo,kind,Everyone makes mistakes. You don't have to hide.,006_MrGeo_kind.mp3,3.08,74099ddd3af132e185aa
+7,Mr. Geo,neutral,"Mr. Geo's rule. Stop, say sorry, and help.",007_MrGeo_neutral.mp3,4.23,9938dc1aa99a1d69b37a
+8,Mr. Geo,kind,One. Stop. Don't walk away.,008_MrGeo_kind.mp3,2.77,c410dd7e4f08ba21fbb9
+9,Mr. Geo,kind,"Two. Look at your friend, and say sorry.",009_MrGeo_kind.mp3,3.23,5896bdb163ac7fd72b16
+10,Mr. Geo,kind,Three. Help to make it right.,010_MrGeo_kind.mp3,2.45,535c1bf09e9f0ab4702a
+11,Mr. Geo,proud,"Three steps, and all three lights are on.",011_MrGeo_proud.mp3,2.73,1e54a783495cc95487e0
+12,Mr. Geo,curious,"Friends, look at the lights. What did Kiki forget to do?",012_MrGeo_curious.mp3,3.85,d0a6f5aa223ac0cf60b9
+13,Mr. Geo,kind,"One sorry is enough, when you mean it, and you help.",013_MrGeo_kind.mp3,3.46,d6ae8d6a2626f713c0a4
+14,Mr. Geo,curious,"This one's tricky. Friends, who should say sorry?",014_MrGeo_curious.mp3,3.79,280b13ddd2751a630b57
+15,Mr. Geo,curious,"Toby, Ollie, or both of them?",015_MrGeo_curious.mp3,2.26,e79355109fdb453f76d1
+16,Mr. Geo,kind,"Yes. You can say sorry, even for an accident.",016_MrGeo_kind.mp3,3.41,c48113b9b423745451ec
+17,Mr. Geo,happy,Let's practice. Look at the lights. Which step is missing?,017_MrGeo_happy.mp3,3.73,7d337e1542a12636fff5
+18,Mr. Geo,excited,Last one. You answer it all by yourself.,018_MrGeo_excited.mp3,2.89,a73354f1b7a74591673c
+19,Mr. Geo,cheer,Wonderful! You got them all!,019_MrGeo_cheer.mp3,2.05,c542c821a900557f40c7
+20,Mr. Geo,excited,"Amazing! I'm so happy, I could jump!",020_MrGeo_excited.mp3,3.12,d860dc435a151fae4286
+21,Mr. Geo,shy,I stopped.,021_MrGeo_shy.mp3,0.99,8fa9bc313f00cd3b17b5
+22,Mr. Geo,sorry,"Everyone, I'm sorry. I'll help to set it up again.",022_MrGeo_sorry.mp3,3.68,b88973713f519ac388ef
+23,Mr. Geo,proud,"Even lying down, I look handsome.",023_MrGeo_proud.mp3,2.38,e40e8820d45a4907c062
+24,Mr. Geo,kind,"Remember. Stop, say sorry, and help.",024_MrGeo_kind.mp3,3.86,aa8078e99e5d136ffa7b
+25,Mr. Geo,shy,"Um, I'm sorry. One more time, please.",025_MrGeo_shy.mp3,2.91,0b247ffeed6f9e6e2bb9
+26,Mimi,excited,Done! Our first row is perfectly straight!,026_Mimi_excited.mp3,3.2,68d508e6432ba2b26af9
+27,Mimi,surprised,Oh no! They all fell down!,027_Mimi_surprised.mp3,2.23,b0d8a91fea9d732fb344
+28,Mimi,laugh,Your tail is stronger than a fan!,028_Mimi_laugh.mp3,2.86,4a24c2cf1ee66ca74461
+29,Mimi,kind,That's okay.,029_Mimi_kind.mp3,0.83,154689f31c2e4dd83bfd
+30,Mimi,excited,They're up! Every single one!,030_Mimi_excited.mp3,2.22,c49e82a0d1deee1b48e1
+31,Mimi,curious,His sorry just walked away.,031_Mimi_curious.mp3,1.78,576bae51604ce2f4662a
+32,Mimi,happy,"Thank you, Bao Bao.",032_Mimi_happy.mp3,1.16,f00f522028c52cf219cf
+33,Mimi,curious,"Fufu, you're helping so quietly.",033_Mimi_curious.mp3,2.52,4fcea555239d208587b3
+34,Mimi,kind,"That's okay, Fufu.",034_Mimi_kind.mp3,1.3,fe37147fbb638cd14daa
+35,Mimi,laugh,"Today, everyone bumped my dominoes!",035_Mimi_laugh.mp3,3.48,4eefdd5855df086493b2
+36,Mimi,surprised,Mr. Geo's pencil is falling!,036_Mimi_surprised.mp3,2.13,1a3053816f837210b4f4
+37,Fufu,excited,Wow! Let me take a closer look.,037_Fufu_excited.mp3,2.19,9e2a67f665399b8be19c
+38,Fufu,shy,"Um, maybe it was the wind.",038_Fufu_shy.mp3,1.95,7bf88d0a0e905913f974
+39,Fufu,shy,"Then maybe, a wind from my tail.",039_Fufu_shy.mp3,2.78,f952ac1b9bbb283dd124
+40,Fufu,kind,Okay. I stopped.,040_Fufu_kind.mp3,1.42,c241b6528e3b78663699
+41,Fufu,sorry,"Mimi, I'm sorry. My tail bumped them.",041_Fufu_sorry.mp3,3.16,9ce640a44aaeef6b583f
+42,Fufu,happy,Let me help you fix it.,042_Fufu_happy.mp3,1.34,50e4b2972167e206d728
+43,Fufu,sorry,"I forgot to say sorry! I'm sorry, Mimi.",043_Fufu_sorry.mp3,3.13,e38e5f55f458883604f5
+44,Fufu,happy,That's okay!,044_Fufu_happy.mp3,0.93,4bea2aa28b7c1353ac34
+45,Fufu,happy,"Come on, let's set it up together!",045_Fufu_happy.mp3,1.91,c0fedd8cf38182908e57
+46,Bao Bao,excited,The line is longer! Bao Bao made this part!,046_BaoBao_excited.mp3,3.68,d1835d999c20a8be7f14
+47,Bao Bao,surprised,Oh! Bao Bao's dominoes!,047_BaoBao_surprised.mp3,2.41,475fc3c2851fe7552448
+48,Bao Bao,sad,But the dominoes are still lying down.,048_BaoBao_sad.mp3,2.69,86ed5788f7f310b243b3
+49,Bao Bao,happy,Thank you. Let's do it together.,049_BaoBao_happy.mp3,2.34,c965ace96f6c16b23a62
+50,Bao Bao,excited,They're all awake now!,050_BaoBao_excited.mp3,1.78,045192d9dd3e8d037a1c
+51,Bao Bao,happy,"Sorry, Mimi!",051_BaoBao_happy.mp3,1.3,c2c74de55f283d7cf7d4
+52,Bao Bao,kind,"Bao Bao forgot to stop! I'm sorry, Mimi. Let me help.",052_BaoBao_kind.mp3,4.66,91c862a12dd685a36e09
+53,Bao Bao,happy,That's okay!,053_BaoBao_happy.mp3,1.01,04efbbd7ba9f5b94a1a1
+54,Bao Bao,excited,It's Mr. Geo's face!,054_BaoBao_excited.mp3,2.04,66b7561feb85786fe43b
+55,Kiki,excited,Watch Kiki spin!,055_Kiki_excited.mp3,1.76,72a01689a0d7cdfa6672
+56,Kiki,sorry,"Sorry, sorry, sorry, sorry, sorry!",056_Kiki_sorry.mp3,2.45,bfb0f77046b1a8d0ed58
+57,Kiki,happy,That's five sorries! Now Kiki's going to play.,057_Kiki_happy.mp3,3.48,14cd3586ec80a6e402f6
+58,Kiki,curious,Maybe they are sleepy?,058_Kiki_curious.mp3,1.46,b47ed45e3579c86f6d82
+59,Kiki,happy,Oh! Kiki forgot to help!,059_Kiki_happy.mp3,2.13,033f0d51880b2e31c328
+60,Kiki,sorry,"Bao Bao, Kiki is sorry.",060_Kiki_sorry.mp3,2.33,3c5c15f46c01f840fa62
+61,Kiki,kind,"Here, let Kiki help.",061_Kiki_kind.mp3,1.75,81150e957d01208609e1
+62,Kiki,sorry,"Mimi, Kiki is sorry.",062_Kiki_sorry.mp3,2.29,7c143337ea10c8abd652
+63,Kiki,happy,And Kiki will help!,063_Kiki_happy.mp3,1.43,f3bf1fb3218355a2f16a
+64,Kiki,surprised,Wait! Look at it from up high.,064_Kiki_surprised.mp3,2.2,03b0979a53e1aa835294
+65,Toby1x,excited,Wow! It goes almost all the way around!,065_Toby1x_excited.mp3,2.56,b1cc2df987bc765567c6
+66,Toby1x,happy,Toby will step back too.,066_Toby1x_happy.mp3,1.39,2832a53bc35e1e719351
+67,Toby1x,surprised,Ollie bumped into Toby!,067_Toby1x_surprised.mp3,1.54,761c22ecbe16422c01ec
+68,Toby1x,curious,But Toby has no eyes in the back.,068_Toby1x_curious.mp3,1.98,7935886a9649c39fb66c
+69,Toby1x,happy,"We both walked backward. So, both of us!",069_Toby1x_happy.mp3,2.57,9ec15327380b49b7929b
+70,Toby1x,sorry,"Ollie, Toby is sorry.",070_Toby1x_sorry.mp3,2.02,306f630de88fdab79974
+71,Toby1x,excited,"Come on, let's fix it together!",071_Toby1x_excited.mp3,1.75,7f547f7a62ca9f97066a
+72,Toby1x,excited,It's done! All the way around the room!,072_Toby1x_excited.mp3,2.27,25a62be6b0ca16408cfe
+73,Toby1x,happy,That's okay!,073_Toby1x_happy.mp3,0.75,2dfdb4a1f2f35385bb64
+74,Toby1x,surprised,"Mr. Geo, behind you!",074_Toby1x_surprised.mp3,1.62,cfdcae7b4bfaea2ba264
+75,Ollie,happy,Ollie will step back for a better look.,075_Ollie_happy.mp3,2.34,77c3fba50d131a539835
+76,Ollie,surprised,"No, Toby bumped into Ollie!",076_Ollie_surprised.mp3,2.42,eec1cc158f98e0088785
+77,Ollie,shy,Ollie only has a tail back there.,077_Ollie_shy.mp3,2.21,d6297b415a2d90826c5d
+78,Ollie,sorry,"Ollie is sorry too, Toby.",078_Ollie_sorry.mp3,2.0,5eadadd86aa7cf7d8aeb
+79,Ollie,happy,"With two of us, it goes so fast!",079_Ollie_happy.mp3,2.48,f729158ba6115a731316
+80,Ollie,excited,All done! It's quick when everyone helps.,080_Ollie_excited.mp3,2.76,618b912453781fc65607
