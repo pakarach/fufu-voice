@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Bao Bao's Got the Hiccups,001_Fufu_excited.mp3,1.59,6a17e4fa2d04ff054948
+2,Fufu,excited,"Wow! Bao Bao, you've got ducklings following you!",002_Fufu_excited.mp3,3.51,df161c06add5b215abda
+3,Fufu,curious,Hmm. Let me take a closer look.,003_Fufu_curious.mp3,2.09,b30de1244934a24f9621
+4,Fufu,excited,I've got it! Your hic is a word in Duck!,004_Fufu_excited.mp3,2.8,c3dce6591a220489600f
+5,Fufu,happy,"I think it means, follow me.",005_Fufu_happy.mp3,1.9,1ee0d1662780d195c077
+6,Fufu,happy,The duck parade is here at the pond.,006_Fufu_happy.mp3,2.16,a2a983b0a8d279cd11bf
+7,Fufu,cheer,Yay! All gone!,007_Fufu_cheer.mp3,1.71,7173507036194a3f0b92
+8,Fufu,excited,"Today I learned about hiccups, and being kind when a friend does something by accident!",008_Fufu_excited.mp3,4.45,05d1a3fdcff1d48c90cf
+9,Fufu,happy,Let's open Fufu's sticker book!,009_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+10,Fufu,curious,"They go hic, hic, hic, and you just can't stop them. You've got the...?",010_Fufu_curious.mp3,4.45,023b245a260314c3921a
+11,Fufu,neutral,Hiccups.,011_Fufu_neutral.mp3,0.77,32a4526ee42150470fc0
+12,Fufu,curious,"Oops, the water spilled, but we didn't mean to. It happened...?",012_Fufu_curious.mp3,4.06,10b72cd8ed026e9e652a
+13,Fufu,neutral,By accident.,013_Fufu_neutral.mp3,1.11,362808808cd33417474c
+14,Fufu,curious,"We all march in a long, long line, one behind another. It's a...?",014_Fufu_curious.mp3,4.61,3f64e580dfec39d740d4
+15,Fufu,neutral,Parade.,015_Fufu_neutral.mp3,0.72,c32b1822aeac910138ec
+16,Mimi,whisper,"Shh, quiet now. The ducklings are asleep.",016_Mimi_whisper.mp3,3.38,8b31d54094f1e7ed6371
+17,Mimi,whisper,"We can't make a single sound, okay?",017_Mimi_whisper.mp3,2.65,433f1b0697dcd4fcf18e
+18,Mimi,curious,Huh? What was that?,018_Mimi_curious.mp3,1.36,8f53f267259c06d1f76d
+19,Mimi,surprised,"Bao Bao, you've got the hiccups!",019_Mimi_surprised.mp3,2.19,04aaed6867f44c88610f
+20,Mimi,kind,Hold your breath. I'll count to five.,020_Mimi_kind.mp3,2.2,6834ba82991c654f8a71
+21,Mimi,whisper,"One, two, three, four, five.",021_Mimi_whisper.mp3,3.32,2395c1f15ff8a45392b9
+22,Mimi,proud,See? Told you so.,022_Mimi_proud.mp3,1.54,c3fea827e86c16c4d898
+23,Mimi,whisper,Shh!,023_Mimi_whisper.mp3,0.79,a641ded0922526f4b736
+24,Mimi,neutral,That was not quiet.,024_Mimi_neutral.mp3,1.43,1693dbe512d472eeec4a
+25,Mimi,whisper,"Ready? Everybody, hold very still.",025_Mimi_whisper.mp3,3.28,cbcdddfc5b00aa016d1e
+26,Mimi,surprised,"Whoa, whoa, whoa!",026_Mimi_surprised.mp3,1.35,1482ea642964f5585a0e
+27,Mimi,scared,Mommy Duck is awake. Nobody move.,027_Mimi_scared.mp3,2.49,e92c2008a38ace008976
+28,Mimi,kind,"It just happened by accident, Bao Bao.",028_Mimi_kind.mp3,2.23,b1ee64a4498979b6fa07
+29,Mimi,surprised,They're answering you!,029_Mimi_surprised.mp3,1.39,defc721f90130f492900
+30,Mimi,curious,"What is it, Bao Bao?",030_Mimi_curious.mp3,1.07,ab691ce48ea00a953d1d
+31,Mimi,cheer,Yay! All gone!,031_Mimi_cheer.mp3,1.64,3be1abc598206b7a4b5d
+32,Mimi,laugh,"That one was on purpose, wasn't it?",032_Mimi_laugh.mp3,2.45,2c1abdf40e3fdec73234
+33,Bao Bao,whisper,So round and soft. Just like bread rolls.,033_BaoBao_whisper.mp3,4.57,132ef6c86d2d9890b050
+34,Bao Bao,proud,Easy. I'm the quietest one on the whole island.,034_BaoBao_proud.mp3,4.06,ac047da1cb0856679d2b
+35,Bao Bao,surprised,Hic!,035_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+36,Bao Bao,shy,I don't know. It wasn't me.,036_BaoBao_shy.mp3,2.69,3a2884722052b1125174
+37,Bao Bao,surprised,Hic!,037_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+38,Bao Bao,scared,Oh no. They just pop out! What do I do?,038_BaoBao_scared.mp3,3.89,dad4df1615ccb60d8357
+39,Bao Bao,happy,Phew. All gone.,039_BaoBao_happy.mp3,1.83,b226e488113a2537e819
+40,Bao Bao,surprised,Hic!,040_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+41,Bao Bao,whisper,Shh!,041_BaoBao_whisper.mp3,0.9,d2e754a1e6647a245d7e
+42,Bao Bao,surprised,Hic!,042_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+43,Bao Bao,neutral,You're behind me.,043_BaoBao_neutral.mp3,1.29,abf19cf0bb3e2edc5600
+44,Bao Bao,kind,You just told me.,044_BaoBao_kind.mp3,1.51,01d9ee2562a5d209e2a6
+45,Bao Bao,kind,Oh my. How scary.,045_BaoBao_kind.mp3,2.71,6943ceba062b2cc98ef0
+46,Bao Bao,surprised,Hic!,046_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+47,Bao Bao,sorry,Sorry. I tried my best.,047_BaoBao_sorry.mp3,2.62,427a4142360ab58ab2d2
+48,Bao Bao,whisper,I think it's working.,048_BaoBao_whisper.mp3,1.62,4ee64f335686ec9504f8
+49,Bao Bao,surprised,Hic!,049_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+50,Bao Bao,sad,I'd better go home. I'm going to wake them all up.,050_BaoBao_sad.mp3,3.92,60d2729991586a295d8a
+51,Bao Bao,sad,And I said I was the quietest one.,051_BaoBao_sad.mp3,2.95,3b9aafb4cde0cab789d2
+52,Bao Bao,kind,Thank you. But I want them to sleep.,052_BaoBao_kind.mp3,3.31,05c5d7e946721421ccb8
+53,Bao Bao,sad,Hic!,053_BaoBao_sad.mp3,0.8,8f8bd398b3326c9d8501
+54,Bao Bao,neutral,"Toby, I'm not falling for that again.",054_BaoBao_neutral.mp3,2.71,d28e6235accc9c6201e2
+55,Bao Bao,surprised,Hic!,055_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+56,Bao Bao,surprised,Huh? Ducklings!,056_BaoBao_surprised.mp3,1.83,f617a6e19e733208b056
+57,Bao Bao,curious,But why are they following me?,057_BaoBao_curious.mp3,1.83,a8b29099db1da7454467
+58,Bao Bao,surprised,Hic!,058_BaoBao_surprised.mp3,0.43,74a54477930ad0f62bb9
+59,Bao Bao,surprised,So... I can speak Duck?,059_BaoBao_surprised.mp3,2.26,0f4b692db5ae92dad4ef
+60,Bao Bao,happy,"Well then, let's have a parade!",060_BaoBao_happy.mp3,2.49,d1eaa4dc79be5fb1389f
+61,Bao Bao,excited,Hic!,061_BaoBao_excited.mp3,0.47,ad4c49b44fa2a877405b
+62,Bao Bao,laugh,Hic!,062_BaoBao_laugh.mp3,1.27,1f376b71a20533d061c7
+63,Bao Bao,happy,"Go to your mommy, little bread rolls.",063_BaoBao_happy.mp3,2.47,55a81a7066055b96885f
+64,Bao Bao,curious,Huh?,064_BaoBao_curious.mp3,0.6,0756b4949fc3470bd88c
+65,Bao Bao,surprised,My hiccups are gone.,065_BaoBao_surprised.mp3,1.43,0ff54bfcff745af2c391
+66,Bao Bao,sad,But look. They're still waiting to hear it.,066_BaoBao_sad.mp3,3.22,163f61644ec78aabcb15
+67,Bao Bao,kind,Hic.,067_BaoBao_kind.mp3,0.65,b12f115141be791f96cc
+68,Bao Bao,shy,That one was on purpose.,068_BaoBao_shy.mp3,1.95,bbe73a90a0c6d38203a3
+69,Bao Bao,excited,"One leg, Toby! Quick!",069_BaoBao_excited.mp3,2.15,1acd0cbb74e127eb48ec
+70,Toby1x,excited,Mimi! Bao Bao! What are you playing?,070_Toby1x_excited.mp3,2.19,6a798626b236714716d9
+71,Toby1x,excited,Okay! I'll talk really quietly!,071_Toby1x_excited.mp3,2.17,ec4cd32cc4657509ad03
+72,Toby1x,happy,Hiccups? That's easy. You need a big scare.,072_Toby1x_happy.mp3,2.88,f7185c0279ae37c74511
+73,Toby1x,proud,You stand still. I'll sneak up behind you.,073_Toby1x_proud.mp3,2.3,0614e905c7cd56518f13
+74,Toby1x,whisper,"I am not behind you, by the way.",074_Toby1x_whisper.mp3,1.95,686ea62423d4fe547b94
+75,Toby1x,surprised,What? How did you know?,075_Toby1x_surprised.mp3,1.69,83f44b39b43461f4693b
+76,Toby1x,whisper,Boo.,076_Toby1x_whisper.mp3,0.47,28b1a6c45bcaf57cc762
+77,Toby1x,sad,You weren't scared at all.,077_Toby1x_sad.mp3,1.57,ffafd2541db2ba529425
+78,Toby1x,curious,But your nose is so long. Which part do you touch?,078_Toby1x_curious.mp3,2.88,6c19ab73e6af7b9eb85e
+79,Toby1x,surprised,"Whoa, whoa, whoa!",079_Toby1x_surprised.mp3,1.37,1d1823cd7b53d3dfffac
+80,Toby1x,whisper,Phew. Back to sleep.,080_Toby1x_whisper.mp3,1.56,78abaa2f63203f2de35c
+81,Toby1x,surprised,Bao Bao! Behind you!,081_Toby1x_surprised.mp3,1.42,d510f5857b6cea303bf3
+82,Toby1x,excited,This time it's real!,082_Toby1x_excited.mp3,1.32,6a12562a3ddff73efc75
+83,Toby1x,curious,So what does hic mean?,083_Toby1x_curious.mp3,1.32,f021a43b36ecd4773544
+84,Toby1x,happy,This parade doesn't even need a drum.,084_Toby1x_happy.mp3,1.93,c0854974f8291551e330
+85,Toby1x,cheer,Yay! All gone!,085_Toby1x_cheer.mp3,1.51,4ba85a3f175608d8046c
+86,Toby1x,surprised,Hic!,086_Toby1x_surprised.mp3,0.31,d31771967ca17ba33f18
+87,Toby1x,scared,Oh! That was by accident!,087_Toby1x_scared.mp3,1.75,fbd5ebc20342211a878c
+88,Ollie,kind,"My grandma says, for hiccups, stand on one leg.",088_Ollie_kind.mp3,3.45,02feae4fd6f4a0daafd1
+89,Ollie,happy,And then you touch your nose.,089_Ollie_happy.mp3,1.97,4d31c5fe66595e8b2f9a
+90,Ollie,neutral,"Any part, I think.",090_Ollie_neutral.mp3,1.19,6a2c18163e07899c6de9
+91,Ollie,surprised,"Whoa, whoa, whoa!",091_Ollie_surprised.mp3,1.43,a4f2763fc51018da1041
+92,Ollie,kind,Right. It was by accident. Nobody is upset.,092_Ollie_kind.mp3,3.58,5f0db7273b88f22b864e
+93,Ollie,laugh,And you're really good at it.,093_Ollie_laugh.mp3,2.58,4fc25dc9edd36f5c7058
+94,Ollie,happy,We've got Bao Bao.,094_Ollie_happy.mp3,1.57,a77649ba2aa9394d3ca8
+95,Ollie,cheer,Yay! All gone!,095_Ollie_cheer.mp3,1.9,f5a1e83d2a2fc05bfba0

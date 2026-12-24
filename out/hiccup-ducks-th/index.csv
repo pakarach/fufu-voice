@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,เปาเปาสะอึก,001_Fufu_excited.mp3,1.13,5d852f7da3ea3d91b816
+2,Fufu,ตื่นเต้น,โอ้โห เปาเปามีลูกเป็ดเดินตามด้วย,002_Fufu_excited.mp3,2.89,bb3922e8c2bdb50c87d2
+3,Fufu,สงสัย,ไหน ฟูๆ ขอส่องดูหน่อย,003_Fufu_curious.mp3,1.99,d51a0393df39068af8b2
+4,Fufu,ตื่นเต้น,รู้แล้ว อึ๊กของเปาเปา เป็นภาษาเป็ดนี่เอง,004_Fufu_excited.mp3,3.2,ea826aea77eab51930e2
+5,Fufu,ดีใจ,น่าจะแปลว่า ตามมาเลย,005_Fufu_happy.mp3,1.9,9fec222bbd6ca2a12a30
+6,Fufu,ดีใจ,ขบวนเป็ด ถึงบ่อน้ำแล้ว,006_Fufu_happy.mp3,2.01,5203a65160d6e824081c
+7,Fufu,เชียร์,เย้ หายแล้ว!,007_Fufu_cheer.mp3,1.55,ce75c5390a84dddd7b2f
+8,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องสะอึก กับการไม่ว่ากัน เวลาเพื่อนไม่ได้ตั้งใจด้วย!,008_Fufu_excited.mp3,4.89,e137502dc93841bf7180
+9,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,009_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+10,Fufu,สงสัย,เสียงดังอึ๊ก เด้งออกมาเอง ห้ามไม่ได้เลย แบบนี้เรียกว่า...?,010_Fufu_curious.mp3,4.28,7af0d5ccccb305b62b62
+11,Fufu,ปกติ,สะอึก,011_Fufu_neutral.mp3,0.63,a0288219a008a2280e91
+12,Fufu,สงสัย,ทำน้ำหกไปแล้ว แต่ไม่ได้อยากให้หกเลย แบบนี้คือ...?,012_Fufu_curious.mp3,3.85,051983712a2aecbbec94
+13,Fufu,ปกติ,ไม่ได้ตั้งใจ,013_Fufu_neutral.mp3,1.13,90b3cc4c21cf5e119e89
+14,Fufu,สงสัย,เดินเรียงแถวตามกันไปยาวๆ สนุกมาก แบบนี้คือ...?,014_Fufu_curious.mp3,3.86,b4e6cca385a9cb365a02
+15,Fufu,ปกติ,ขบวน,015_Fufu_neutral.mp3,0.79,37c0dd91206d5fdb0760
+16,Mimi,กระซิบ,ชู่ว เบาๆ นะ ลูกเป็ดหลับอยู่,016_Mimi_whisper.mp3,3.34,7709e26c0c06f840770e
+17,Mimi,กระซิบ,ห้ามทำเสียงดังเด็ดขาดเลยนะ,017_Mimi_whisper.mp3,2.2,08077cd7492ccd250f4e
+18,Mimi,สงสัย,เอ๊ะ เสียงอะไรน่ะ,018_Mimi_curious.mp3,1.33,8a9b178385eea3135c77
+19,Mimi,ตกใจ,เปาเปาสะอึกนี่นา,019_Mimi_surprised.mp3,1.44,d2961c200cf9eb3fb1ff
+20,Mimi,ใจดี,กลั้นหายใจไว้ มีมี่จะนับถึงห้า,020_Mimi_kind.mp3,2.96,28c97461c5f33409b4d9
+21,Mimi,กระซิบ,หนึ่ง สอง สาม สี่ ห้า,021_Mimi_whisper.mp3,3.06,63695c5f95944124a7c4
+22,Mimi,ภูมิใจ,เห็นไหม มีมี่บอกแล้ว,022_Mimi_proud.mp3,1.95,dad2a0feda00edff8715
+23,Mimi,กระซิบ,ชู่ว,023_Mimi_whisper.mp3,0.77,74aa41893e36b8c8cbc8
+24,Mimi,ปกติ,อันนั้นไม่เบาเลย,024_Mimi_neutral.mp3,1.21,19a2ab2b7ecbe6a4fd28
+25,Mimi,กระซิบ,พร้อมนะ ยืนนิ่งๆ ทุกคนเลย,025_Mimi_whisper.mp3,2.48,2bf3cf1f271665419628
+26,Mimi,ตกใจ,โอ๊ะ โอ๊ะ โอ๊ะ,026_Mimi_surprised.mp3,0.86,e8b4bf75d3d811b8802f
+27,Mimi,กลัว,แม่เป็ดตื่นแล้ว อย่าขยับนะ,027_Mimi_scared.mp3,2.23,950786707d23240055c6
+28,Mimi,ใจดี,เปาเปาไม่ได้ตั้งใจสักหน่อย,028_Mimi_kind.mp3,1.95,505d5dcdf8447879569b
+29,Mimi,ตกใจ,ลูกเป็ดตอบเปาเปาด้วย!,029_Mimi_surprised.mp3,1.64,fd796c3bed16d05b2ab9
+30,Mimi,สงสัย,เป็นอะไรไป เปาเปา,030_Mimi_curious.mp3,1.49,d40ed26c57a37987973a
+31,Mimi,เชียร์,เย้ หายแล้ว!,031_Mimi_cheer.mp3,1.47,efb062aa161b51be9512
+32,Mimi,หัวเราะ,อันนี้ ตั้งใจใช่ไหม,032_Mimi_laugh.mp3,2.15,6ff28a54565a30965ca5
+33,Bao Bao,กระซิบ,กลมๆ นุ่มๆ เหมือนขนมปังเลย,033_BaoBao_whisper.mp3,3.39,01761ab46b9f5ed04be3
+34,Bao Bao,ภูมิใจ,สบายมาก เปาเปาเงียบเก่งที่สุดในเกาะ,034_BaoBao_proud.mp3,3.6,b965263ad94fb635fc74
+35,Bao Bao,ตกใจ,อึ๊ก!,035_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+36,Bao Bao,เขิน,ไม่รู้สิ ไม่ใช่เปาเปานะ,036_BaoBao_shy.mp3,2.7,7a20119a2cd7dfb426b0
+37,Bao Bao,ตกใจ,อึ๊ก!,037_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+38,Bao Bao,กลัว,แย่แล้ว มันออกมาเอง ทำยังไงดี,038_BaoBao_scared.mp3,2.99,2157c52833517b00307e
+39,Bao Bao,ดีใจ,ฟู่ หายแล้วล่ะ,039_BaoBao_happy.mp3,1.54,225a6f3e718759cfc197
+40,Bao Bao,ตกใจ,อึ๊ก!,040_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+41,Bao Bao,กระซิบ,ชู่ว,041_BaoBao_whisper.mp3,1.0,efe2a603f9e9f7a5859e
+42,Bao Bao,ตกใจ,อึ๊ก!,042_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+43,Bao Bao,ปกติ,โทบี้อยู่ข้างหลังเปาเปา,043_BaoBao_neutral.mp3,1.85,134b567474a22671c94e
+44,Bao Bao,ใจดี,ก็โทบี้เพิ่งบอกเอง,044_BaoBao_kind.mp3,1.91,fbfdc68ae8a6bc641dc6
+45,Bao Bao,ใจดี,อุ๊ย ตกใจจังเลย,045_BaoBao_kind.mp3,2.01,df36fed1e3e3014dff10
+46,Bao Bao,ตกใจ,อึ๊ก!,046_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+47,Bao Bao,ขอโทษ,ขอโทษนะ เปาเปาพยายามแล้ว,047_BaoBao_sorry.mp3,3.19,dcb2f463c3c4598979b5
+48,Bao Bao,กระซิบ,เหมือนจะหายแล้วนะ,048_BaoBao_whisper.mp3,1.54,9c1dbd251763b1d107e0
+49,Bao Bao,ตกใจ,อึ๊ก!,049_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+50,Bao Bao,เศร้า,เปาเปากลับบ้านดีกว่า เดี๋ยวลูกเป็ดตื่นหมด,050_BaoBao_sad.mp3,3.72,2411570fc77e7af4f133
+51,Bao Bao,เศร้า,บอกว่าเงียบเก่งที่สุดแท้ๆ,051_BaoBao_sad.mp3,2.65,273fbc030a0ea60507c9
+52,Bao Bao,ใจดี,ขอบใจนะ แต่ให้ลูกเป็ดหลับดีกว่า,052_BaoBao_kind.mp3,2.87,9aea9f591a33ffd5bca0
+53,Bao Bao,เศร้า,อึ๊ก!,053_BaoBao_sad.mp3,0.75,d7ea52f20d9aa63e1aee
+54,Bao Bao,ปกติ,โทบี้ เปาเปาไม่หลงกลแล้วนะ,054_BaoBao_neutral.mp3,2.49,e7dd0c0f1caf68950bd6
+55,Bao Bao,ตกใจ,อึ๊ก!,055_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+56,Bao Bao,ตกใจ,เอ๊ะ ลูกเป็ด!,056_BaoBao_surprised.mp3,1.22,6949e8981756991ed024
+57,Bao Bao,สงสัย,ตามเปาเปาทำไมล่ะ,057_BaoBao_curious.mp3,1.7,973ecc696190912173c4
+58,Bao Bao,ตกใจ,อึ๊ก!,058_BaoBao_surprised.mp3,0.47,fcd89af18e8b651a2707
+59,Bao Bao,ตกใจ,งั้นก็ เปาเปาพูดภาษาเป็ดได้เหรอ,059_BaoBao_surprised.mp3,2.91,42d481ae0bc45b26181c
+60,Bao Bao,ดีใจ,ถ้าอย่างนั้น ตั้งขบวนเลย!,060_BaoBao_happy.mp3,2.09,77f9fbf76fa449981500
+61,Bao Bao,ตื่นเต้น,อึ๊ก!,061_BaoBao_excited.mp3,0.53,5611cbb2a7df23cea6d2
+62,Bao Bao,หัวเราะ,อึ๊ก!,062_BaoBao_laugh.mp3,1.42,17588f43cd1d09124ed8
+63,Bao Bao,ดีใจ,ไปหาแม่นะ ตัวกลมๆ,063_BaoBao_happy.mp3,2.12,b68ec719c03ef89b1d1f
+64,Bao Bao,สงสัย,เอ๊ะ,064_BaoBao_curious.mp3,0.55,c8e3a78c7c511e128a95
+65,Bao Bao,ตกใจ,หายสะอึกแล้ว,065_BaoBao_surprised.mp3,1.19,46035640b2be65217788
+66,Bao Bao,เศร้า,แต่ลูกเป็ดยังรอฟังอยู่เลย,066_BaoBao_sad.mp3,2.47,f32e53a7bfaaf0834971
+67,Bao Bao,ใจดี,อึ๊ก,067_BaoBao_kind.mp3,0.45,8ff191287ca687247592
+68,Bao Bao,เขิน,อันนี้ตั้งใจ,068_BaoBao_shy.mp3,1.57,d84d00b6bb7166909159
+69,Bao Bao,ตื่นเต้น,ยืนขาเดียวเลย โทบี้!,069_BaoBao_excited.mp3,2.16,0618b0072fc39ed25677
+70,Toby1x,ตื่นเต้น,มีมี่! เปาเปา เล่นอะไรกันอยู่,070_Toby1x_excited.mp3,2.26,54fe54184c71ab935038
+71,Toby1x,ตื่นเต้น,ได้เลย โทบี้จะพูดเบาๆ,071_Toby1x_excited.mp3,1.83,c1decd2a94776bcdede6
+72,Toby1x,ดีใจ,สะอึกเหรอ ง่ายมาก ต้องทำให้ตกใจ,072_Toby1x_happy.mp3,2.69,5ad557dd618769ef0d70
+73,Toby1x,ภูมิใจ,เปาเปายืนเฉยๆ นะ เดี๋ยวโทบี้แอบไปข้างหลัง,073_Toby1x_proud.mp3,2.69,8aaf001626d7911610a4
+74,Toby1x,กระซิบ,โทบี้ไม่ได้อยู่ข้างหลังเปาเปานะ,074_Toby1x_whisper.mp3,2.15,45298cb5c71864f2b5d7
+75,Toby1x,ตกใจ,หา รู้ได้ยังไง,075_Toby1x_surprised.mp3,1.51,116399931fd8ef53b4a5
+76,Toby1x,กระซิบ,แฮ่,076_Toby1x_whisper.mp3,0.6,415f0c120dfa626385c0
+77,Toby1x,เศร้า,ไม่ตกใจจริงๆ นี่นา,077_Toby1x_sad.mp3,1.71,89a1f3141ea0cfecbceb
+78,Toby1x,สงสัย,จมูกออลลี่ยาวขนาดนี้ ต้องแตะตรงไหน,078_Toby1x_curious.mp3,2.33,f624c0cf527739c41092
+79,Toby1x,ตกใจ,โอ๊ะ โอ๊ะ โอ๊ะ,079_Toby1x_surprised.mp3,0.83,7463a26eb64378b71ef1
+80,Toby1x,กระซิบ,ฟู่ หลับต่อแล้ว,080_Toby1x_whisper.mp3,1.4,b4c68a5f68b6e3960bf4
+81,Toby1x,ตกใจ,เปาเปา ข้างหลัง!,081_Toby1x_surprised.mp3,1.2,ab89b48f363d3bbb3e19
+82,Toby1x,ตื่นเต้น,คราวนี้มีจริงๆ!,082_Toby1x_excited.mp3,1.37,a7f495a7976f1f01a08d
+83,Toby1x,สงสัย,แล้วอึ๊ก แปลว่าอะไร,083_Toby1x_curious.mp3,1.43,bab12cc0b0c81b7a9a40
+84,Toby1x,ดีใจ,ขบวนนี้ ไม่ต้องมีกลองเลย,084_Toby1x_happy.mp3,1.91,0967524503179dbfcba7
+85,Toby1x,เชียร์,เย้ หายแล้ว!,085_Toby1x_cheer.mp3,1.42,a0f6d27315175d213bab
+86,Toby1x,ตกใจ,อึ๊ก!,086_Toby1x_surprised.mp3,0.4,6106fedad294972bff8b
+87,Toby1x,กลัว,โอ๊ะ โทบี้ไม่ได้ตั้งใจนะ,087_Toby1x_scared.mp3,1.83,f9a164d7e1bf4145e4d5
+88,Ollie,ใจดี,คุณย่าบอกว่า ถ้าสะอึก ให้ยืนขาเดียว,088_Ollie_kind.mp3,3.34,e48a4e15b1765b6eb64e
+89,Ollie,ดีใจ,แล้วก็เอามือแตะจมูกไว้,089_Ollie_happy.mp3,1.83,61f2e82b9c3bdc913f6f
+90,Ollie,ปกติ,ตรงไหนก็ได้มั้ง,090_Ollie_neutral.mp3,1.08,c11afe2d7c3ade0bf5a3
+91,Ollie,ตกใจ,โอ๊ะ โอ๊ะ โอ๊ะ,091_Ollie_surprised.mp3,0.99,ec970ba4985c87377f1e
+92,Ollie,ใจดี,ใช่ ไม่ได้ตั้งใจ ไม่มีใครว่าหรอก,092_Ollie_kind.mp3,2.84,2dc4192b623db4e1789d
+93,Ollie,หัวเราะ,พูดเก่งด้วยนะ,093_Ollie_laugh.mp3,2.04,5af0b9e9f8d6c7fe1971
+94,Ollie,ดีใจ,ใช้เปาเปาแทนกลอง,094_Ollie_happy.mp3,1.76,44df6d97174883b444f7
+95,Ollie,เชียร์,เย้ หายแล้ว!,095_Ollie_cheer.mp3,1.68,33e3d704a48e4ed8372f
