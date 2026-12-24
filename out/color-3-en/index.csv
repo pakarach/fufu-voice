@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Soft Color Wall,001_MrGeo_happy.mp3,1.7,06223d1c5bee8d80dd98
+2,Mr. Geo,happy,"Today, we're going to make colors lighter.",002_MrGeo_happy.mp3,2.41,88abe924a89a626cd40c
+3,Mr. Geo,happy,It's called The Soft Color Wall.,003_MrGeo_happy.mp3,2.22,dea45d19c9d9b57b8e3d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Match the sample color, and the picture comes to life.",005_MrGeo_happy.mp3,3.16,fb56bc1292db08f3b762
+6,Mr. Geo,kind,It's not mad. The color is just too dark.,006_MrGeo_kind.mp3,3.17,c8381d4b33592cb5907b
+7,Mr. Geo,happy,We add white. White makes a color lighter.,007_MrGeo_happy.mp3,2.89,f2233f63be0db58ff041
+8,Mr. Geo,neutral,"Mr. Geo's rule. Add a little white, then stop and look.",008_MrGeo_neutral.mp3,4.53,9e40454d442a8aa9ea5a
+9,Mr. Geo,curious,"We stopped, and we looked. Now what?",009_MrGeo_curious.mp3,2.87,6491f43aa6348ecc2d4e
+10,Mr. Geo,happy,"Red, and white, make pink.",010_MrGeo_happy.mp3,2.33,247aad1aecad8873ae62
+11,Mr. Geo,proud,"I think it means, dinner, please.",011_MrGeo_proud.mp3,2.2,456570070d9ee58d4f21
+12,Mr. Geo,laugh,That's too much white. The color is almost gone.,012_MrGeo_laugh.mp3,4.08,711f2b7d4b15ca5cae8a
+13,Mr. Geo,kind,"Remember the rule? Add a little, then stop and look.",013_MrGeo_kind.mp3,3.89,1a41a586d161d4b06934
+14,Mr. Geo,happy,"Let's rinse it out, and start again with blue.",014_MrGeo_happy.mp3,2.63,9c27f5708aec5a1a2a22
+15,Mr. Geo,curious,Can you help us? What do blue and white make?,015_MrGeo_curious.mp3,3.0,062ee33c5785a1bdad39
+16,Mr. Geo,happy,"Blue, and white, make light blue.",016_MrGeo_happy.mp3,2.34,04f12a1c91f6ec3d878a
+17,Mr. Geo,kind,Then please don't rain on us today.,017_MrGeo_kind.mp3,2.07,2be19e7c3648ac2cfd9b
+18,Mr. Geo,curious,"Do you know? What color, with white, makes gray?",018_MrGeo_curious.mp3,3.58,acd24b0d805e4a990f49
+19,Mr. Geo,curious,And what does my rule say?,019_MrGeo_curious.mp3,1.46,bca1fbaa5d8c14905af7
+20,Mr. Geo,happy,"Black, and white, make gray.",020_MrGeo_happy.mp3,2.48,5ecd9f8b5b1e6d69212b
+21,Mr. Geo,kind,Nobody will. You're perfect just like that.,021_MrGeo_kind.mp3,3.21,6d45d0d97bde20ece46f
+22,Mr. Geo,happy,All three are done! Let's practice. What do red and white make?,022_MrGeo_happy.mp3,4.44,33eb3301154af890c616
+23,Mr. Geo,happy,What do blue and white make?,023_MrGeo_happy.mp3,1.71,7c6bb5f68dd16671c52a
+24,Mr. Geo,happy,What do black and white make?,024_MrGeo_happy.mp3,1.57,59884ed1e347af98dcbf
+25,Mr. Geo,excited,Now it's your turn to answer!,025_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+26,Mr. Geo,proud,Wonderful! You got every one.,026_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+27,Mr. Geo,proud,Now I want to make the perfect pink.,027_MrGeo_proud.mp3,2.52,1e8c2e1ffda91db2dcdf
+28,Mr. Geo,curious,"Kiki, a little more white, please.",028_MrGeo_curious.mp3,2.04,27feaba2f2f913c7334b
+29,Mr. Geo,curious,A little more.,029_MrGeo_curious.mp3,0.97,50e0a5f0d6988af73547
+30,Mr. Geo,excited,"Really, just one more.",030_MrGeo_excited.mp3,1.83,4359d0646a98fd131993
+31,Mr. Geo,neutral,The pig needs some alone time.,031_MrGeo_neutral.mp3,1.83,d57d1cc1dde24141619e
+32,Mr. Geo,shy,I added. But I forgot to stop and look.,032_MrGeo_shy.mp3,2.96,00373d01d1576242a0a7
+33,Mr. Geo,kind,"Remember. Add a little white, then stop and look.",033_MrGeo_kind.mp3,4.06,ba4b4719eeba0cab52ac
+34,Mr. Geo,proud,"That means, may I have my color back?",034_MrGeo_proud.mp3,2.55,9cebcbd26fc9dd187214
+35,Fufu,happy,Look at the big pictures on the playground wall!,035_Fufu_happy.mp3,2.44,63f8fae7c8194742d4f8
+36,Fufu,excited,The pig goes first! I'll press red!,036_Fufu_excited.mp3,2.5,4f9ac63018430537b9ee
+37,Fufu,shy,It wasn't me! I didn't even tickle it.,037_Fufu_shy.mp3,2.78,b6f8e4aafd8df4b01eaa
+38,Fufu,curious,It's lighter now. But it doesn't match yet.,038_Fufu_curious.mp3,2.86,14b1a6eba29f77257027
+39,Fufu,excited,Pink! It's pink!,039_Fufu_excited.mp3,1.64,375deb547d4bf395eb0e
+40,Fufu,laugh,"Look, the pig is wagging its tail!",040_Fufu_laugh.mp3,3.02,a9a033cf2ffbf812bb04
+41,Fufu,proud,"I can wag my tail, too. And mine is fluffier.",041_Fufu_proud.mp3,3.28,4ad4cf969961e9ff6d90
+42,Fufu,surprised,The pig is gone!,042_Fufu_surprised.mp3,1.35,1900a9bdafdfc416a4fa
+43,Mimi,curious,"A pig, the sky, and a rock. But they have no color!",043_Mimi_curious.mp3,4.14,a2c99f1497779b864747
+44,Mimi,surprised,That pig is so red! Who is it mad at?,044_Mimi_surprised.mp3,3.19,91802b2311b481cb4374
+45,Mimi,curious,So how do we make it lighter?,045_Mimi_curious.mp3,1.63,c6cfe78b8b4fed3a463f
+46,Mimi,excited,"White, just one press!",046_Mimi_excited.mp3,1.98,f3698d6be6da42d15e29
+47,Mimi,happy,We add a little more!,047_Mimi_happy.mp3,1.47,06aa207dd313bd607930
+48,Mimi,happy,"Pink, like my favorite bow.",048_Mimi_happy.mp3,2.09,73607af261b0644a9f51
+49,Mimi,laugh,The pig says oink. That means you win.,049_Mimi_laugh.mp3,3.34,2424a007f9a919aae8b2
+50,Mimi,excited,Pink!,050_Mimi_excited.mp3,0.68,a37bd33b860cbdad8a22
+51,Mimi,curious,But the pig already looks lovely.,051_Mimi_curious.mp3,2.08,e046c7da7a786c21f468
+52,Mimi,laugh,"The pig says, oink.",052_Mimi_laugh.mp3,2.24,0510079f89641d3f62bc
+53,Toby1x,excited,The sky is next! Let me do it!,053_Toby1x_excited.mp3,2.0,f47e6402e61670c9be04
+54,Toby1x,sleepy,Then it's bedtime. Good night.,054_Toby1x_sleepy.mp3,2.23,80533865c046c834907b
+55,Toby1x,excited,"You got it! White, white, white, white, white!",055_Toby1x_excited.mp3,2.42,a17c525149862f0d623a
+56,Toby1x,neutral,The sky took a day off.,056_Toby1x_neutral.mp3,1.55,4776c5eb080ad4ef1e3e
+57,Toby1x,shy,"I did add a little. Just very, very fast.",057_Toby1x_shy.mp3,3.12,28839c72aba7e7279218
+58,Toby1x,neutral,"One press. Then stop, and look.",058_Toby1x_neutral.mp3,2.4,fb71dc6c9f5c18b52220
+59,Toby1x,curious,Huh? Where did Ollie go?,059_Toby1x_curious.mp3,1.57,c28f015e8117ff27ef57
+60,Toby1x,laugh,You're the same color as the sky!,060_Toby1x_laugh.mp3,2.53,0cbbd5b2a96d2a07580f
+61,Toby1x,excited,Light blue!,061_Toby1x_excited.mp3,1.1,53cb679c322f60ee3151
+62,Toby1x,laugh,"There's only eyes, and a nose!",062_Toby1x_laugh.mp3,2.41,f8c80d1db3b35c5567bf
+63,Ollie,happy,I'll start us off with blue.,063_Ollie_happy.mp3,1.63,7a90025480a5797b647c
+64,Ollie,surprised,It's so dark! It looks like nighttime.,064_Ollie_surprised.mp3,3.13,31016a673edbaf08fd3d
+65,Ollie,laugh,"Wake up, Toby! We need to add white.",065_Ollie_laugh.mp3,3.42,4e6ad3a4be073ddb7b2a
+66,Ollie,curious,Huh? Where did the sky go?,066_Ollie_curious.mp3,2.2,045201e3287dea1fcafe
+67,Ollie,happy,So close! Just one more!,067_Ollie_happy.mp3,2.51,485938d5c3311b0e0f97
+68,Ollie,excited,Light blue! It's light blue!,068_Ollie_excited.mp3,2.53,b870fde48a072bacda51
+69,Ollie,happy,I'm right here!,069_Ollie_happy.mp3,1.1,6dd671b8e1c1fbf082ec
+70,Ollie,proud,I was just being the sky for a minute.,070_Ollie_proud.mp3,2.28,b95581af0f1743b5329f
+71,Ollie,curious,"Mr. Geo, where did the pig go?",071_Ollie_curious.mp3,2.38,0293b5a373ed6eac86c2
+72,Kiki,excited,"One more to go, the rock! I'm here to help!",072_Kiki_excited.mp3,3.13,8b428af6917c3fcaaa44
+73,Kiki,curious,But how do we make gray?,073_Kiki_curious.mp3,1.7,766a201131fe031d395d
+74,Kiki,neutral,Blue and white. That made light blue.,074_Kiki_neutral.mp3,2.72,b01705639a70154982cb
+75,Kiki,excited,Black!,075_Kiki_excited.mp3,0.76,6fe51aa4e3f86f128407
+76,Kiki,excited,"White, one press. Stop and look!",076_Kiki_excited.mp3,2.89,cfe73afd30c4443ab945
+77,Kiki,happy,"White, one more. Stop and look!",077_Kiki_happy.mp3,2.77,4b90272e9a252c1e1387
+78,Kiki,surprised,"Wow, the rock can roll!",078_Kiki_surprised.mp3,2.37,1c39f6045c662152181a
+79,Kiki,curious,"Bao Bao, you're black and white, too.",079_Kiki_curious.mp3,2.48,1f242921f79e0e7d3b72
+80,Bao Bao,curious,The sample color is gray.,080_BaoBao_curious.mp3,2.06,7d506d42b01cffca7593
+81,Bao Bao,neutral,Red and white. That made pink.,081_BaoBao_neutral.mp3,2.63,4440f88fc7ce66747288
+82,Bao Bao,surprised,It's so black! Like a burnt cookie.,082_BaoBao_surprised.mp3,3.27,39f191660172ec111def
+83,Bao Bao,proud,"Add a little, then stop and look.",083_BaoBao_proud.mp3,2.74,cf7c2023aedba43ffd09
+84,Bao Bao,curious,It's still a bit too dark.,084_BaoBao_curious.mp3,2.01,627841973987d52e03af
+85,Bao Bao,excited,Gray! It's gray!,085_BaoBao_excited.mp3,2.12,d03fb53c3ea762560708
+86,Bao Bao,scared,I am. But nobody gets to stir me!,086_BaoBao_scared.mp3,3.17,657a11efe6724ccde232
+87,Bao Bao,shy,"But for a cookie, I might think about it.",087_BaoBao_shy.mp3,3.7,aca100ce3a1fcb03fe3d
+88,Bao Bao,excited,Gray!,088_BaoBao_excited.mp3,0.91,496d4cba38d7dad0f4f2
+89,Bao Bao,curious,Did you forget your own rule?,089_BaoBao_curious.mp3,1.79,7d1da9dc45d8c908d580

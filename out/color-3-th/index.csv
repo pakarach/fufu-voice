@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กำแพงสีอ่อน,001_MrGeo_happy.mp3,1.39,dfbc9074f5f28e7aab54
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ทำสีให้อ่อนลง,002_MrGeo_happy.mp3,3.16,6aa23705cf717acd1526
+3,Mr. Geo,ดีใจ,ตอน กำแพงสีอ่อน,003_MrGeo_happy.mp3,1.9,6ac044bcb444d2cd3ec1
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ทำสีให้ตรงกับป้ายตัวอย่าง แล้วภาพจะขยับได้,005_MrGeo_happy.mp3,3.37,c165f2d5fe0fbbfe1354
+6,Mr. Geo,ใจดี,หมูไม่ได้โกรธ สีแค่เข้มไป,006_MrGeo_kind.mp3,2.67,f805a644bae086fe3d6d
+7,Mr. Geo,ดีใจ,เติมสีขาว สีก็จะอ่อนลง,007_MrGeo_happy.mp3,2.34,7b36d27189207e4e97e8
+8,Mr. Geo,ปกติ,กฎของครูจีโอ้ เติมสีขาวทีละนิด แล้วหยุดดู,008_MrGeo_neutral.mp3,4.07,40eb0848a89c7144eaaf
+9,Mr. Geo,สงสัย,หยุดดูแล้ว ทำอะไรต่อดี,009_MrGeo_curious.mp3,1.86,bc028ac20357fc925b88
+10,Mr. Geo,ดีใจ,แดง เติมขาว ได้สีชมพู,010_MrGeo_happy.mp3,2.47,b8c6f40c60ff17439c75
+11,Mr. Geo,ภูมิใจ,ครูแปลได้ว่า ขอข้าวเย็นหน่อย,011_MrGeo_proud.mp3,2.5,6f63a23f57ecdc95461c
+12,Mr. Geo,หัวเราะ,เติมเยอะไป สีก็หายไปเกือบหมด,012_MrGeo_laugh.mp3,3.42,0f4f78c4bc963d6ce8ad
+13,Mr. Geo,ใจดี,จำกฎได้ไหม เติมทีละนิด แล้วหยุดดู,013_MrGeo_kind.mp3,3.5,3a34d3310d8ff0acd505
+14,Mr. Geo,ดีใจ,ล้างถัง แล้วเริ่มใหม่ ด้วยสีน้ำเงิน,014_MrGeo_happy.mp3,2.55,b84f268ca8901e8116ef
+15,Mr. Geo,สงสัย,เพื่อนๆ ช่วยคิดหน่อย น้ำเงินเติมขาว ได้สีอะไร,015_MrGeo_curious.mp3,3.54,a28e692c26202228c1bf
+16,Mr. Geo,ดีใจ,น้ำเงิน เติมขาว ได้สีฟ้า,016_MrGeo_happy.mp3,2.62,0cebcd01a467696d95ac
+17,Mr. Geo,ใจดี,งั้นวันนี้ อย่าเพิ่งฝนตกนะ,017_MrGeo_kind.mp3,1.92,62a1903fd43b7e444cba
+18,Mr. Geo,สงสัย,เพื่อนๆ รู้ไหม สีอะไรเติมขาว แล้วได้สีเทา,018_MrGeo_curious.mp3,3.73,b810dbf6c7c6827ab440
+19,Mr. Geo,สงสัย,แล้วกฎของครู ว่ายังไงนะ,019_MrGeo_curious.mp3,1.77,e07dd6b6a7521bcb137d
+20,Mr. Geo,ดีใจ,ดำ เติมขาว ได้สีเทา,020_MrGeo_happy.mp3,2.52,e108515571c4a23acda1
+21,Mr. Geo,ใจดี,ไม่คนหรอก เปาเปาแบบนี้ ดีที่สุดแล้ว,021_MrGeo_kind.mp3,3.41,13e4d349b22fa382d8dc
+22,Mr. Geo,ดีใจ,ครบสามภาพแล้ว มาทวนกัน แดงเติมขาว ได้สีอะไร,022_MrGeo_happy.mp3,4.43,d02691cb5ba848b27fe7
+23,Mr. Geo,ดีใจ,น้ำเงินเติมขาว ได้สีอะไร,023_MrGeo_happy.mp3,2.2,a65ab13df5c22dd2ca47
+24,Mr. Geo,ดีใจ,ดำเติมขาว ได้สีอะไร,024_MrGeo_happy.mp3,2.04,e54c557c1c64b9143ae8
+25,Mr. Geo,ตื่นเต้น,ทีนี้ ตาเพื่อนๆ ตอบบ้างนะ,025_MrGeo_excited.mp3,1.86,36e4b3a94b23ac9bda1d
+26,Mr. Geo,ภูมิใจ,เก่งมากเลย ถูกทุกข้อ,026_MrGeo_proud.mp3,2.21,edb9d6c46aee2336a0e1
+27,Mr. Geo,ภูมิใจ,ครูอยากได้ ชมพูที่สมบูรณ์แบบ,027_MrGeo_proud.mp3,2.72,105c3dc5cdff3ea55307
+28,Mr. Geo,สงสัย,กิกิ เติมขาวอีกนิดเดียว,028_MrGeo_curious.mp3,2.13,24d7c6d387b8552480db
+29,Mr. Geo,สงสัย,อีกนิด,029_MrGeo_curious.mp3,0.6,f3c0e035a7bbfd38d362
+30,Mr. Geo,ตื่นเต้น,อีกนิดเดียวจริงๆ,030_MrGeo_excited.mp3,1.7,22005708c00d0f6f5b0a
+31,Mr. Geo,ปกติ,หมู ขอเวลาส่วนตัว,031_MrGeo_neutral.mp3,1.84,1c89d3c8516f8d5fe177
+32,Mr. Geo,เขิน,ครูเติม แต่ลืมหยุดดู,032_MrGeo_shy.mp3,2.13,7b051d4f2a07c4369b3a
+33,Mr. Geo,ใจดี,จำไว้นะ เติมสีขาวทีละนิด แล้วหยุดดู,033_MrGeo_kind.mp3,3.72,c045f0d77c213c434b23
+34,Mr. Geo,ภูมิใจ,แปลว่า ขอสีคืนด้วย,034_MrGeo_proud.mp3,2.06,3a226a12f1621ca68d08
+35,Fufu,ดีใจ,กำแพงสนามเด็กเล่น มีภาพใหญ่ด้วย,035_Fufu_happy.mp3,2.63,4ad884d9ecee08f3e978
+36,Fufu,ตื่นเต้น,เริ่มที่หมูก่อน ฟูๆ กดสีแดง!,036_Fufu_excited.mp3,2.69,1c60e1248921c8e842fa
+37,Fufu,เขิน,ฟูๆ ยังไม่ได้แกล้งหมูเลยนะ,037_Fufu_shy.mp3,2.49,ec720064f082fa5cc18e
+38,Fufu,สงสัย,อ่อนลงแล้ว แต่ยังไม่ตรงกับป้าย,038_Fufu_curious.mp3,2.37,77d16a1922fee6bebd47
+39,Fufu,ตื่นเต้น,สีชมพูแล้ว!,039_Fufu_excited.mp3,1.29,c54e85bb65bf4102cf42
+40,Fufu,หัวเราะ,ดูสิ หมูกระดิกหางแล้ว,040_Fufu_laugh.mp3,2.72,502cec4bc21688148a08
+41,Fufu,ภูมิใจ,หางฟูๆ ก็กระดิกได้ แถมฟูกว่าด้วย,041_Fufu_proud.mp3,3.0,14c16c92398fbf0d22c3
+42,Fufu,ตกใจ,หมูหายไปแล้ว!,042_Fufu_surprised.mp3,1.18,c51cd64654e3b6e7bd5e
+43,Mimi,สงสัย,หมู ท้องฟ้า แล้วก็ก้อนหิน แต่ยังไม่มีสีเลยค่ะ,043_Mimi_curious.mp3,4.29,f5155066ef92608bd816
+44,Mimi,ตกใจ,หมูแดงแจ๋เลยค่ะ หมูโกรธใครมา,044_Mimi_surprised.mp3,2.86,f2eb5b627773f4d3ede7
+45,Mimi,สงสัย,แล้วทำยังไง ให้อ่อนลงคะ,045_Mimi_curious.mp3,1.93,62e448e299d15b6844f3
+46,Mimi,ตื่นเต้น,สีขาว หนึ่งทีค่ะ,046_Mimi_excited.mp3,1.58,f46ba4461449ab5e45c2
+47,Mimi,ดีใจ,เติมอีกนิดค่ะ,047_Mimi_happy.mp3,0.97,4e55192c8b0ee67e10a9
+48,Mimi,ดีใจ,สีชมพู เหมือนโบว์ของมีมี่เลยค่ะ,048_Mimi_happy.mp3,2.69,7b458915ecb097bffb76
+49,Mimi,หัวเราะ,หมูบอกว่า อู๊ด แปลว่ายอมแพ้ค่ะ,049_Mimi_laugh.mp3,3.31,518dee790138c45ae35e
+50,Mimi,ตื่นเต้น,สีชมพูค่ะ!,050_Mimi_excited.mp3,1.15,d3d39c7a9c651b9ef351
+51,Mimi,สงสัย,หมูก็สวยอยู่แล้วนี่คะ,051_Mimi_curious.mp3,1.57,10f48082a1fdd41d22f9
+52,Mimi,หัวเราะ,หมูบอกว่า อู๊ดค่ะ,052_Mimi_laugh.mp3,2.38,8d664fb6afa2fb140e5e
+53,Toby1x,ตื่นเต้น,ต่อไป ท้องฟ้า โทบี้ขอทำเอง!,053_Toby1x_excited.mp3,2.3,3d68a2213c6c6c9865d3
+54,Toby1x,ง่วง,งั้นโทบี้ นอนก่อนนะ,054_Toby1x_sleepy.mp3,1.98,12e67f0b838031306847
+55,Toby1x,ตื่นเต้น,ได้เลย ขาว ขาว ขาว ขาว ขาว!,055_Toby1x_excited.mp3,2.35,18f73c6545115e893b0b
+56,Toby1x,ปกติ,ท้องฟ้า ลาหยุด,056_Toby1x_neutral.mp3,1.41,002896e29066fb2cffd5
+57,Toby1x,เขิน,โทบี้เติมทีละนิดนะ แต่นิดเร็วมาก,057_Toby1x_shy.mp3,2.81,0647fb4ffa700431f9ee
+58,Toby1x,ปกติ,กดหนึ่งที แล้วหยุดดู,058_Toby1x_neutral.mp3,1.52,adb5ebdfec3bfa6de5c8
+59,Toby1x,สงสัย,เอ๊ะ ออลลี่หายไปไหน,059_Toby1x_curious.mp3,1.56,96d84f49c2abfd71bd76
+60,Toby1x,หัวเราะ,ออลลี่ สีเดียวกับท้องฟ้าเลย,060_Toby1x_laugh.mp3,2.72,a220dba90519e23aa7dc
+61,Toby1x,ตื่นเต้น,สีฟ้า!,061_Toby1x_excited.mp3,0.84,614d625aa417f63f380d
+62,Toby1x,หัวเราะ,เหลือแต่ตา กับจมูก,062_Toby1x_laugh.mp3,2.07,ac8ac1b619c44ae8f42e
+63,Ollie,ดีใจ,ออลลี่ กดสีน้ำเงินให้ก่อน,063_Ollie_happy.mp3,1.87,973642fc59c2df370cb6
+64,Ollie,ตกใจ,มืดเลย เหมือนตอนกลางคืน,064_Ollie_surprised.mp3,2.28,8cc6bc4a0dd595995471
+65,Ollie,หัวเราะ,ตื่นก่อน โทบี้ ต้องเติมสีขาว,065_Ollie_laugh.mp3,3.73,c250ea3094e195c0e545
+66,Ollie,สงสัย,อ้าว ท้องฟ้าหายไปไหน,066_Ollie_curious.mp3,1.9,75fb4650cca24d072a16
+67,Ollie,ดีใจ,ใกล้แล้ว อีกทีเดียว,067_Ollie_happy.mp3,1.73,449bce1cb4aa0ab61ebc
+68,Ollie,ตื่นเต้น,สีฟ้าแล้ว!,068_Ollie_excited.mp3,1.23,1f5566d31a0bf61da0a8
+69,Ollie,ดีใจ,ออลลี่อยู่ตรงนี้ไง,069_Ollie_happy.mp3,1.42,9da58ad87ee7279266cf
+70,Ollie,ภูมิใจ,ออลลี่แค่ ลองเป็นท้องฟ้าดู,070_Ollie_proud.mp3,2.59,084eb457ecf6d5483fe8
+71,Ollie,สงสัย,ครูจีโอ้ หมูไปไหน,071_Ollie_curious.mp3,1.87,c80f5354e248c7821432
+72,Kiki,ตื่นเต้น,เหลือก้อนหิน กิกิมาช่วยแล้ว!,072_Kiki_excited.mp3,2.48,7e7cca5dcc80d7cac410
+73,Kiki,สงสัย,สีเทา ทำจากสีอะไรล่ะ,073_Kiki_curious.mp3,2.15,323fd88bffd67cc32010
+74,Kiki,ปกติ,น้ำเงินเติมขาว ก็ได้ฟ้าไปแล้ว,074_Kiki_neutral.mp3,2.45,bcabd83bfa7b74a247a2
+75,Kiki,ตื่นเต้น,สีดำ!,075_Kiki_excited.mp3,0.99,bcf772f9d0571e477fe5
+76,Kiki,ตื่นเต้น,ขาวหนึ่งที หยุดดู!,076_Kiki_excited.mp3,1.84,3184514e5c8fb6a79304
+77,Kiki,ดีใจ,ขาวอีกที หยุดดู!,077_Kiki_happy.mp3,1.91,ef6ff30f09ec103839a3
+78,Kiki,ตกใจ,ก้อนหิน กลิ้งได้ด้วย!,078_Kiki_surprised.mp3,1.82,c8b48e302645ce0ad115
+79,Kiki,สงสัย,เปาเปา ก็มีสีดำกับสีขาวนี่,079_Kiki_curious.mp3,2.27,d1abed512d7e4a506daf
+80,Bao Bao,สงสัย,ป้ายตัวอย่าง เป็นสีเทา,080_BaoBao_curious.mp3,1.99,5a27eef2e0e4eec0f9b8
+81,Bao Bao,ปกติ,แดงเติมขาว ได้ชมพูไปแล้ว,081_BaoBao_neutral.mp3,2.57,5e4acbc6c2c4c27ce810
+82,Bao Bao,ตกใจ,ดำปี๋เลย เหมือนขนมไหม้,082_BaoBao_surprised.mp3,2.6,9dfc6775e88dbca67407
+83,Bao Bao,ภูมิใจ,เติมทีละนิด แล้วหยุดดู,083_BaoBao_proud.mp3,2.3,fac903531832bafc6c5a
+84,Bao Bao,สงสัย,ยังเข้มไปนิดนึง,084_BaoBao_curious.mp3,1.51,ac44eaaac7f2c09a94d5
+85,Bao Bao,ตื่นเต้น,สีเทาแล้ว!,085_BaoBao_excited.mp3,1.29,a762a4f45f5bf2eb1b2f
+86,Bao Bao,กลัว,เปาเปามีครบ แต่ไม่ให้คนนะ,086_BaoBao_scared.mp3,2.85,c47daae20b82a8edcdeb
+87,Bao Bao,เขิน,แต่ถ้ามีขนม เปาเปาขอคิดดูก่อน,087_BaoBao_shy.mp3,3.41,9cf3bd5106148e9ffa29
+88,Bao Bao,ตื่นเต้น,สีเทา!,088_BaoBao_excited.mp3,1.08,8c2f1712170e6ba7b8a5
+89,Bao Bao,สงสัย,ครูลืมกฎ ของครูเองหรือเปล่า,089_BaoBao_curious.mp3,2.35,301e9a0428b37cf86964
