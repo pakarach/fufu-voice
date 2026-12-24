@@ -83,8 +83,8 @@ market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
 memory-box-th lines 125 generated 0 errors 0
-mimi-cloud-en lines 91 generated 90 errors 0
-mimi-cloud-th lines 91 generated 90 errors 0
+mimi-cloud-en lines 91 generated 0 errors 0
+mimi-cloud-th lines 91 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
@@ -103,6 +103,8 @@ reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
+say-banana-en lines 71 generated 70 errors 0
+say-banana-th lines 71 generated 70 errors 0
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0

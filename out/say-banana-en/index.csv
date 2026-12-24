@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Say Banana!,001_Fufu_excited.mp3,1.16,ebd52678199889aaf97a
+2,Fufu,curious,Where do you press it?,002_Fufu_curious.mp3,0.99,6303236526f2ba4192a6
+3,Fufu,curious,What's the magic word?,003_Fufu_curious.mp3,1.29,7861a413936d394bae4e
+4,Fufu,surprised,Whoa! It just took one!,004_Fufu_surprised.mp3,2.13,ebf6b4f2ac11fe969c60
+5,Fufu,excited,"Bao Bao, Toby! Come be in our picture!",005_Fufu_excited.mp3,2.55,35d2dae200ba17340160
+6,Fufu,curious,Wait! Is my tail in the picture?,006_Fufu_curious.mp3,1.99,500e6d46cd69da6953b3
+7,Fufu,shy,"Well, it's a pretty nice tail.",007_Fufu_shy.mp3,2.34,c90e11b2559fb8de1aa2
+8,Fufu,kind,"Okay, Kiki. This time, we'll all stand still for you.",008_Fufu_kind.mp3,3.51,0daf46d1c18900be208e
+9,Fufu,happy,Look at this one! It's all my tail!,009_Fufu_happy.mp3,2.52,16ad8cab9debb756d57a
+10,Fufu,surprised,Uh-oh!,010_Fufu_surprised.mp3,0.67,a2bbc9145e79d94126de
+11,Fufu,happy,"And my tail got in, too!",011_Fufu_happy.mp3,1.7,d3d5584305a4cb297181
+12,Fufu,excited,Want to take one more?,012_Fufu_excited.mp3,1.18,8729c283686cb267e43e
+13,Fufu,cheer,Banana!,013_Fufu_cheer.mp3,0.99,91fcb103297619e2c2a6
+14,Fufu,excited,"Today I learned about taking photos, and laughing together!",014_Fufu_excited.mp3,3.31,79f65d17ef4c9fb84024
+15,Fufu,happy,Let's open Fufu's sticker book!,015_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+16,Fufu,curious,"One little click, and you can keep your friends' smiles. It's a...?",016_Fufu_curious.mp3,3.73,391fb568e97c8f011256
+17,Fufu,neutral,Photo.,017_Fufu_neutral.mp3,0.64,c749a08619a1febf3e50
+18,Fufu,curious,"We don't move, not even a tiny bit. We're standing...?",018_Fufu_curious.mp3,4.04,babeafe79af2dbe25a9d
+19,Fufu,neutral,Still.,019_Fufu_neutral.mp3,0.62,721e5bf789d1d3e572ba
+20,Fufu,curious,"When something is really, really funny, we...?",020_Fufu_curious.mp3,2.99,177489a4ec54d25ccd9a
+21,Fufu,neutral,Laugh.,021_Fufu_neutral.mp3,0.71,144d5c0884e5ca7d06e3
+22,Kiki,excited,"Fufu, look! My very own camera!",022_Kiki_excited.mp3,3.05,6a3ad6bd4a1a2e282f7f
+23,Kiki,proud,"You don't! You just say the magic word, and it takes the picture all by itself.",023_Kiki_proud.mp3,5.0,2b623812635469b0de88
+24,Kiki,proud,Banana!,024_Kiki_proud.mp3,0.97,99bff8ea43e1ee069a68
+25,Kiki,happy,"That was just a test. I want a really nice photo, with everybody in it.",025_Kiki_happy.mp3,4.9,47525485b3aad26af640
+26,Kiki,happy,"Stand close, smile big, and don't move.",026_Kiki_happy.mp3,3.29,bf6e8af8e5fe5fa9cfdf
+27,Kiki,happy,Just like that! Ready? Everybody say...,027_Kiki_happy.mp3,3.07,967583a9a314e0c55cf9
+28,Kiki,surprised,Bao Bao! I didn't even count yet!,028_Kiki_surprised.mp3,2.56,a1c16eeffde6ce35a7e2
+29,Kiki,neutral,Let's try again. Nobody says the word till I count to three.,029_Kiki_neutral.mp3,3.9,4bc92f24add2411fad76
+30,Kiki,angry,Toby!,030_Kiki_angry.mp3,0.79,62c9c319a0d87d668f79
+31,Kiki,excited,"Again! One, two...",031_Kiki_excited.mp3,2.24,c200e2a182f3b094d6aa
+32,Kiki,cheer,Three! Banana!,032_Kiki_cheer.mp3,1.63,50638cafffb4c85b4a81
+33,Kiki,neutral,"No, no, no. Nobody can move at all.",033_Kiki_neutral.mp3,2.92,66d385b0a68ddad176b3
+34,Kiki,neutral,"One, two, three.",034_Kiki_neutral.mp3,1.88,a6975dd76c3f0e84508a
+35,Kiki,sad,I just wanted one nice picture.,035_Kiki_sad.mp3,2.49,6e90b58dbb1fcf8d3c7b
+36,Kiki,neutral,Stay still. No blinking. And no giggling.,036_Kiki_neutral.mp3,3.35,839a882b766c324061ec
+37,Kiki,whisper,"One, two, three. Banana.",037_Kiki_whisper.mp3,2.87,016abd46940ab7b33b85
+38,Kiki,excited,We got our photo! Everybody stood so still!,038_Kiki_excited.mp3,3.6,3309cb95992d3eb54797
+39,Kiki,curious,"Hmm. It's nice, but it doesn't look like us.",039_Kiki_curious.mp3,3.25,b10d4dd2807189c40974
+40,Kiki,laugh,"Oh, look at my face! That's so funny!",040_Kiki_laugh.mp3,3.82,5cfc17b08824fd0a17c5
+41,Kiki,surprised,Uh-oh!,041_Kiki_surprised.mp3,0.71,1b93831fe152e7dca81b
+42,Kiki,excited,That's the one! I love how we all laugh in it!,042_Kiki_excited.mp3,3.41,42b7c23b69c203816492
+43,Kiki,kind,Now that really looks like us.,043_Kiki_kind.mp3,2.24,eb37fbf6762bb40e6263
+44,Kiki,excited,"Yes! And this time, move any way you want!",044_Kiki_excited.mp3,3.6,9ac57f94b7b4de94bb5f
+45,Kiki,cheer,Banana!,045_Kiki_cheer.mp3,1.12,00422b0602e74b0b6067
+46,Kiki,laugh,Bao Bao!,046_Kiki_laugh.mp3,1.59,c039ac46e4dae1033cb7
+47,Toby1x,excited,A picture? I love pictures!,047_Toby1x_excited.mp3,2.29,070bae119473d3863393
+48,Toby1x,happy,Smile like this?,048_Toby1x_happy.mp3,1.08,da3322b04b0975b8a95e
+49,Toby1x,happy,Okay! You mean the word banana?,049_Toby1x_happy.mp3,1.98,fe2cd356fc502766f027
+50,Toby1x,sorry,Oops. I forgot.,050_Toby1x_sorry.mp3,1.64,e8bc2797ba3cec806e05
+51,Toby1x,cheer,Three! Banana!,051_Toby1x_cheer.mp3,1.59,323c8905bc1ab6cf94ed
+52,Toby1x,laugh,It's nothing but tail!,052_Toby1x_laugh.mp3,2.24,dbd0d46b96f48ae66b98
+53,Toby1x,whisper,I won't move one bit.,053_Toby1x_whisper.mp3,1.7,a319e766b2e8b3163789
+54,Toby1x,excited,Banana!,054_Toby1x_excited.mp3,0.9,3d51ee0d5a7d5b4eef57
+55,Toby1x,laugh,I'm up there! See my feet?,055_Toby1x_laugh.mp3,2.08,c60ac7e0a6cf388c7f0a
+56,Toby1x,curious,Is that really us?,056_Toby1x_curious.mp3,1.4,f3afe330353584c61caa
+57,Toby1x,laugh,"And here, everybody's staring at Bao Bao!",057_Toby1x_laugh.mp3,3.01,c0326fb2da29c2fd9467
+58,Toby1x,surprised,Uh-oh!,058_Toby1x_surprised.mp3,0.57,2120d62099651fae6678
+59,Toby1x,happy,My eyes are all squeezed shut!,059_Toby1x_happy.mp3,1.88,16f2da44889311ba9ffd
+60,Toby1x,cheer,Banana!,060_Toby1x_cheer.mp3,0.92,e34e6298718fc97af489
+61,Bao Bao,happy,"I'm coming, too.",061_BaoBao_happy.mp3,1.29,bc8e1d802ea7474fcb73
+62,Bao Bao,curious,"Wait, what do we say again? Is it banana?",062_BaoBao_curious.mp3,3.17,e283351c3a940e0e3220
+63,Bao Bao,shy,Oh. I was just asking.,063_BaoBao_shy.mp3,2.36,24734eb3e89c776abf6a
+64,Bao Bao,cheer,Three! Banana!,064_BaoBao_cheer.mp3,1.83,c634a96db8b76290e9a0
+65,Bao Bao,curious,Huh? Where did Toby go?,065_BaoBao_curious.mp3,2.33,440d457eb61576c516c7
+66,Bao Bao,curious,Why do I look like a log?,066_BaoBao_curious.mp3,1.91,d6e95f186d5bd1a8291f
+67,Bao Bao,happy,"And in this one, Toby's just feet!",067_BaoBao_happy.mp3,2.74,d3a1c983d655283e8278
+68,Bao Bao,laugh,Now I'm hungry. I really want a banana.,068_BaoBao_laugh.mp3,4.23,c623dc64c86308d95355
+69,Bao Bao,happy,My cheeks look like two little buns.,069_BaoBao_happy.mp3,2.59,36e6461237a4da5115e7
+70,Bao Bao,cheer,Banana!,070_BaoBao_cheer.mp3,1.19,676215825f300f7d7bef
+71,Bao Bao,curious,So where's the real banana?,071_BaoBao_curious.mp3,2.04,2b1744d2bc970ed23f89
