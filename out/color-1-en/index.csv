@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Wake Up, Colors!",001_MrGeo_happy.mp3,1.34,ca4c7c3b60c90164786e
+2,Mr. Geo,happy,"Today, we're going to learn red, yellow, and blue.",002_MrGeo_happy.mp3,3.27,b08d27bdc8d7a91b5693
+3,Mr. Geo,happy,"It's called Wake Up, Colors!",003_MrGeo_happy.mp3,2.07,924bf1b980cd2fa7c0aa
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"Give them the right color, and they'll wake up.",005_MrGeo_kind.mp3,2.5,50ee2064fe2be48be371
+6,Mr. Geo,proud,These are my paint pumps. Red. Yellow. Blue.,006_MrGeo_proud.mp3,4.51,6d19b65eb61e034e4e87
+7,Mr. Geo,curious,"Um, Kiki? Maybe open your eyes first?",007_MrGeo_curious.mp3,3.2,1fe4b272f2c13ca1c759
+8,Mr. Geo,kind,That's all right. I'll wash it off.,008_MrGeo_kind.mp3,1.94,d2c4a1e3b5338b4033d9
+9,Mr. Geo,neutral,"Mr. Geo's rule. Look first, then say the color.",009_MrGeo_neutral.mp3,3.93,38ab4a8bdbee7357471d
+10,Mr. Geo,kind,Open eyes help a lot.,010_MrGeo_kind.mp3,1.66,3e025c9facfb0bceb67a
+11,Mr. Geo,curious,Yes! So which pump is red?,011_MrGeo_curious.mp3,2.34,efae571a2220df16a576
+12,Mr. Geo,happy,"Red, like a strawberry. Like a fire truck.",012_MrGeo_happy.mp3,3.15,1cd391b8406893712487
+13,Mr. Geo,curious,Look first. What color is a ripe banana?,013_MrGeo_curious.mp3,2.98,f20ae3e9d24f74e8facc
+14,Mr. Geo,laugh,"In all my years of teaching, I've never met that one.",014_MrGeo_laugh.mp3,4.26,3dd889612dd2b9f6d067
+15,Mr. Geo,kind,This color has a name. It's yellow.,015_MrGeo_kind.mp3,2.64,1b3ed57ffdef178f63bd
+16,Mr. Geo,curious,Can you help us? Which pump is yellow?,016_MrGeo_curious.mp3,2.53,4655b28636a5d29696be
+17,Mr. Geo,curious,Very good. And what about yummy color?,017_MrGeo_curious.mp3,2.83,78b3f9d74ac905fe57c2
+18,Mr. Geo,happy,This whale needs the color blue.,018_MrGeo_happy.mp3,2.12,6a4f1b7dcf72027c392d
+19,Mr. Geo,proud,I switched them. So you have to look every time.,019_MrGeo_proud.mp3,3.25,ba1a2433faeb906e96a6
+20,Mr. Geo,kind,I call it secret homework.,020_MrGeo_kind.mp3,1.82,0a28a6a1ce8e111f4829
+21,Mr. Geo,happy,Let's wash that off and try again.,021_MrGeo_happy.mp3,1.97,f7b1639ea4ccf9748328
+22,Mr. Geo,curious,Can you see it? Where is blue?,022_MrGeo_curious.mp3,2.26,1d33c77953cc26065bcf
+23,Mr. Geo,happy,"Blue, like blue jeans. Like the deep sea.",023_MrGeo_happy.mp3,3.22,02646743a4b50bcd0671
+24,Mr. Geo,proud,Good. That means it's healthy.,024_MrGeo_proud.mp3,1.86,35d8989d88c25aa13629
+25,Mr. Geo,neutral,Very healthy indeed.,025_MrGeo_neutral.mp3,1.58,f8aea1dfe957f34f5ecf
+26,Mr. Geo,happy,"Let's practice. First, what color is the apple?",026_MrGeo_happy.mp3,3.44,ae8531b8e31c17eb2d6d
+27,Mr. Geo,happy,"Next, what color is the banana?",027_MrGeo_happy.mp3,2.34,aa0394ba05374d671d1e
+28,Mr. Geo,happy,Last one. What color is the whale?,028_MrGeo_happy.mp3,2.7,b441ee0c1106b531ca1c
+29,Mr. Geo,excited,Now it's your turn to answer!,029_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+30,Mr. Geo,proud,Wonderful! You got every one.,030_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+31,Mr. Geo,proud,They must want to say thank you.,031_MrGeo_proud.mp3,1.79,6e638e5757b90be85c24
+32,Mr. Geo,proud,Don't worry. I did the math. Paint can't reach me here.,032_MrGeo_proud.mp3,3.67,20ad8d9c7771ae4d241c
+33,Mr. Geo,neutral,Then tell me. What color is my nose?,033_MrGeo_neutral.mp3,2.5,981f3cea2d6fcc2659ed
+34,Mr. Geo,curious,And what about this cheek?,034_MrGeo_curious.mp3,1.4,aa087e43a2e1a2cc9ea4
+35,Mr. Geo,curious,And the other cheek?,035_MrGeo_curious.mp3,1.05,3758116c621b2aee39c0
+36,Mr. Geo,kind,"Remember. Look first, then say the color.",036_MrGeo_kind.mp3,3.5,b0937c86f4fc351e3cd5
+37,Mr. Geo,proud,"No, thank you. I think I look very handsome.",037_MrGeo_proud.mp3,2.92,7f3e167960e5434fd106
+38,Kiki,curious,All the toys are asleep.,038_Kiki_curious.mp3,1.73,93c399fd24511c430fed
+39,Kiki,proud,"I'm so good, I can do it with my eyes closed.",039_Kiki_proud.mp3,3.32,c7f53b6663252458b2a7
+40,Kiki,excited,No need. It's this one!,040_Kiki_excited.mp3,2.0,e9f7a1abddd05a0e09ca
+41,Kiki,shy,Maybe it's just cold.,041_Kiki_shy.mp3,1.59,5ad4494d656073ad343c
+42,Kiki,curious,With my eyes open?,042_Kiki_curious.mp3,1.34,e2665afb1525983bce52
+43,Kiki,excited,The apple is awake!,043_Kiki_excited.mp3,1.63,7733abf3e4bb0d52c429
+44,Kiki,proud,"No, it's smiling at me.",044_Kiki_proud.mp3,2.13,6bfe573896775f3c0f49
+45,Kiki,curious,"Mr. Geo, the toys are looking at you.",045_Kiki_curious.mp3,2.94,dfd72756a57e37a16843
+46,Kiki,excited,Blue! And I looked with my eyes open.,046_Kiki_excited.mp3,2.94,2d8086d8868fcc635e87
+47,Fufu,curious,And they're all white. No colors at all!,047_Fufu_curious.mp3,2.71,4d7b5e53579dac743a35
+48,Fufu,happy,Let's start with the apple.,048_Fufu_happy.mp3,1.47,9264dbf7957652d78fb6
+49,Fufu,surprised,The apple turned blue!,049_Fufu_surprised.mp3,1.73,0cf0de69109d8e17b5a3
+50,Fufu,happy,I'm looking. This apple should be red.,050_Fufu_happy.mp3,2.53,a913a031dcc20ca532d4
+51,Fufu,excited,This one. Red!,051_Fufu_excited.mp3,1.59,87a7670722a0778410ec
+52,Fufu,happy,It's smiling at me!,052_Fufu_happy.mp3,1.43,5264ec66a98dd136bcd2
+53,Fufu,excited,It's red!,053_Fufu_excited.mp3,1.03,ab000404720b92d823df
+54,Fufu,laugh,And never stand too close to a whale!,054_Fufu_laugh.mp3,2.95,a9e0439f71dcbc872887
+55,Toby1x,excited,I'm here to wake up the banana!,055_Toby1x_excited.mp3,1.62,731fc2df48d5675b32da
+56,Toby1x,proud,Banana color!,056_Toby1x_proud.mp3,1.15,66047330da194bc23030
+57,Toby1x,curious,"Then, yummy color?",057_Toby1x_curious.mp3,1.5,0e956a98d0099ec0c56c
+58,Toby1x,happy,"Yellow, like a sunflower, too!",058_Toby1x_happy.mp3,1.99,a9f1cbafad81905c544d
+59,Toby1x,excited,The banana is up. And it's dancing!,059_Toby1x_excited.mp3,2.55,941daf4ecaf6a58ac196
+60,Toby1x,proud,Now I know it. Yellow!,060_Toby1x_proud.mp3,1.8,95e9227951437ad8efa0
+61,Toby1x,happy,I'm saving that one for lunch.,061_Toby1x_happy.mp3,1.63,7eff33e52517b2c1dc32
+62,Toby1x,laugh,"Or maybe they want to paint you, too.",062_Toby1x_laugh.mp3,2.44,e055635d33c8a50727f1
+63,Toby1x,proud,Yellow! Not yummy color.,063_Toby1x_proud.mp3,1.91,710fe3cfc5da688e7bc7
+64,Mimi,happy,"I came to help, too!",064_Mimi_happy.mp3,1.27,fa60017051af9a94e6b8
+65,Mimi,laugh,"Toby, that's not the name of a color.",065_Mimi_laugh.mp3,3.1,7ec9840ce62d869ff97d
+66,Mimi,happy,"Yellow, like a baby chick.",066_Mimi_happy.mp3,2.01,c02d37fc6c8ad8600406
+67,Mimi,excited,The one in the middle. Yellow!,067_Mimi_excited.mp3,1.86,c3a211c64a81112bad3e
+68,Mimi,laugh,It slept so long. It needs a good stretch.,068_Mimi_laugh.mp3,3.94,129e53fa28a1c517ff24
+69,Mimi,excited,It's yellow!,069_Mimi_excited.mp3,1.12,ca41f8b2322597b91945
+70,Mimi,surprised,Now you have all three colors!,070_Mimi_surprised.mp3,2.12,34b0a383fa29b5b0729c
+71,Ollie,curious,Only the whale is still asleep.,071_Ollie_curious.mp3,2.04,48ef1cda468bced8a45d
+72,Ollie,surprised,"Bao Bao, that one is red!",072_Ollie_surprised.mp3,2.22,b7d69458f8ced67c6e13
+73,Ollie,curious,"Hey, the pumps have all moved!",073_Ollie_curious.mp3,2.02,3e3e0c09d2850ce693c1
+74,Ollie,happy,"Look first, then say the color.",074_Ollie_happy.mp3,2.14,1c6c4993a165cd7db3d5
+75,Ollie,excited,Found it. This one is blue!,075_Ollie_excited.mp3,2.29,f3e33598fd04a8ff18a0
+76,Ollie,curious,"Mr. Geo, the whale is taking a deep breath.",076_Ollie_curious.mp3,3.2,6112390ee7e6352fd888
+77,Ollie,excited,It's blue!,077_Ollie_excited.mp3,1.19,ea80b78f34d1cadcca72
+78,Ollie,curious,"Mr. Geo, aren't you going to wash your face?",078_Ollie_curious.mp3,2.69,d36d1ce1b931b963512b
+79,Bao Bao,laugh,And it's snoring!,079_BaoBao_laugh.mp3,2.42,f8eb3e224683255fe207
+80,Bao Bao,proud,I remember where it was. The one on the end!,080_BaoBao_proud.mp3,2.72,4a4a26a4c3d52f8f62c2
+81,Bao Bao,shy,Oh no. Now the whale is blushing.,081_BaoBao_shy.mp3,3.48,17c68f8817614b58739b
+82,Bao Bao,laugh,"Mr. Geo, that's so sneaky!",082_BaoBao_laugh.mp3,3.95,4504252fe85d303b2a32
+83,Bao Bao,excited,The whale is awake!,083_BaoBao_excited.mp3,1.65,eea55ac742cdc8a23b29
+84,Bao Bao,surprised,You're all wet!,084_BaoBao_surprised.mp3,1.42,ac7c9557c178ddbe6368
+85,Bao Bao,laugh,Your nose is red!,085_BaoBao_laugh.mp3,2.36,8facf0d13b8f33a5a3ce
