@@ -1,0 +1,104 @@
+Fufu
+<excited> Ollie Is Toby Today
+<happy> Ollie! Kiki! Toby! What are you playing?
+<surprised> Ollie, what did you have for breakfast?
+<excited> I get it! You're all copying each other!
+<curious> I don't ask that many questions. Why do you say that?
+<proud> Children, if you know the answer, raise your hand.
+<laugh> Yes, you are!
+<excited> Today I learned about copying my friends, and being yourself!
+<happy> Let's open Fufu's sticker book!
+<curious> My friend waves, so I wave. My friend twirls, so I twirl. I like to...?
+<neutral> Copy.
+<curious> Who is who? I think and think, but I still can't tell. I'm all...?
+<neutral> Mixed up.
+<curious> You can be quiet, or you can be loud. You don't have to be like anyone else. Just...?
+<neutral> Be yourself.
+
+Ollie
+<kind> Hi, Kiki. What are you doing?
+<curious> Huh? But I'm Ollie.
+<surprised> There are two of me?
+<laugh> That's a very short trunk.
+<shy> I don't know. I've only ever been me.
+<neutral> Also Ollie.
+<scared> But Toby is really, really loud.
+<whisper> Here I come. Toby's here.
+<sad> I can't do that.
+<curious> Oh, right. I'm Toby now.
+<cheer> Toby's here!
+<sorry> Sorry. Was that too loud?
+<excited> Then let's do it again!
+<excited> Fufu! Want to race? Go, go, go!
+<curious> Is that what I'm like?
+<shy> I thought you'd like me more if I was loud.
+<excited> Hello, Mr. Geo!
+<proud> Ollie's not here. I'm Toby.
+<laugh> Yes, you are!
+<kind> I'm back, too.
+<happy> It's still right here in my tummy.
+<cheer> Ollie's here!
+
+Kiki
+<shy> Um. I'm Ollie. I'm just standing here.
+<shy> Um. So am I.
+<excited> No, silly! I'm copying you!
+<proud> Watch. This is my trunk. Toot!
+<curious> What about you? Who do you want to be?
+<shy> Um. Don't run too fast. You might fall.
+<shy> Kiki's not here. I'm Ollie.
+<happy> Ollie, you can be Toby!
+<neutral> Somebody forgot to turn this Toby on.
+<kind> You don't have to. Let Toby do it.
+<happy> Ollie, that was amazing!
+<shy> Um. Ollie's over here.
+<shy> Um. You go first, Mimi. I can wait.
+<kind> Yes. You always let your friends go first.
+<surprised> I'm not that silly!
+<happy> Okay, everyone. Time to be yourself again!
+
+Toby1x
+<excited> Here I come! Here I come! Toby's here!
+<curious> Kiki, why are you talking so slowly?
+<curious> Then who's this?
+<excited> That looks fun! I'll be Mimi!
+<proud> Twirl, twirl, and twirl some more.
+<surprised> Whoa, whoa. Now everything's twirling.
+<sad> How does Mimi do this every day?
+<excited> I am not loud!
+<kind> You've got to get it from way down in your tummy.
+<surprised> Wow! That's louder than the real me!
+<happy> The real Toby never asks that.
+<proud> Not so loud, please. My poor little ears.
+<proud> Hey! I don't talk like that.
+<proud> Stop copying me.
+<kind> I like you both ways.
+<proud> And I'm Mimi.
+<laugh> Yes, you are!
+<curious> But where did your big voice go?
+<laugh> Now that's the real Ollie.
+
+Mimi
+<surprised> Hey! I don't talk like that.
+<angry> Stop copying me.
+<happy> Then I'm Bao Bao. I'm hungry. Where are the snacks?
+<kind> That's my favorite thing about you.
+<proud> I'm Bao Bao.
+<laugh> Yes, you are!
+
+Bao Bao
+<laugh> That's exactly like her.
+<neutral> I'm not hungry all the time.
+<shy> Um. Just most of the time.
+<curious> Then I'm Fufu. Why is the sky blue? Why is the grass green?
+<proud> I'm Fufu.
+<laugh> Yes, you are!
+<happy> Good. Now I can be hungry again.
+
+Mr. Geo
+<kind> Hello, everyone.
+<surprised> My goodness, Ollie. I heard that loud and clear.
+<curious> Hold on. Now I'm all mixed up.
+<surprised> Wait a minute. That's me.
+<curious> Then it's my turn. I'll be Kiki.
+<excited> Peekaboo! It's me, Kiki! Hee hee, hee hee!
