@@ -1,0 +1,186 @@
+Mr. Geo
+<happy> Count to One Hundred
+<happy> Let's count to one hundred!
+<happy> Sixty-one.
+<happy> Sixty-two.
+<happy> Sixty-three.
+<happy> Sixty-four.
+<happy> Sixty-five.
+<happy> Sixty-six.
+<happy> Sixty-seven.
+<happy> Sixty-eight.
+<happy> Sixty-nine.
+<happy> Seventy.
+<happy> Seventy-seven.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+<excited> We did it! Great counting!
+
+Fufu
+<happy> One.
+<happy> Two.
+<happy> Three.
+<happy> Four.
+<happy> Five.
+<happy> Six.
+<happy> Seven.
+<happy> Eight.
+<happy> Nine.
+<happy> Ten.
+<happy> Seventy-one.
+<happy> Seventy-eight.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+
+Mimi
+<happy> Eleven.
+<happy> Twelve.
+<happy> Thirteen.
+<happy> Fourteen.
+<happy> Fifteen.
+<happy> Sixteen.
+<happy> Seventeen.
+<happy> Eighteen.
+<happy> Nineteen.
+<happy> Twenty.
+<happy> Seventy-two.
+<happy> Seventy-nine.
+<happy> Eighty-one.
+<happy> Eighty-three.
+<happy> Eighty-five.
+<happy> Eighty-seven.
+<happy> Eighty-nine.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+
+Toby1x
+<happy> Twenty-one.
+<happy> Twenty-two.
+<happy> Twenty-three.
+<happy> Twenty-four.
+<happy> Twenty-five.
+<happy> Twenty-six.
+<happy> Twenty-seven.
+<happy> Twenty-eight.
+<happy> Twenty-nine.
+<happy> Thirty.
+<happy> Seventy-three.
+<happy> Eighty.
+<happy> Eighty-two.
+<happy> Eighty-four.
+<happy> Eighty-six.
+<happy> Eighty-eight.
+<happy> Ninety.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+
+Kiki
+<happy> Thirty-one.
+<happy> Thirty-two.
+<happy> Thirty-three.
+<happy> Thirty-four.
+<happy> Thirty-five.
+<happy> Thirty-six.
+<happy> Thirty-seven.
+<happy> Thirty-eight.
+<happy> Thirty-nine.
+<happy> Forty.
+<happy> Seventy-four.
+<happy> Eighty-one.
+<happy> Eighty-three.
+<happy> Eighty-five.
+<happy> Eighty-seven.
+<happy> Eighty-nine.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+
+Ollie
+<happy> Forty-one.
+<happy> Forty-two.
+<happy> Forty-three.
+<happy> Forty-four.
+<happy> Forty-five.
+<happy> Forty-six.
+<happy> Forty-seven.
+<happy> Forty-eight.
+<happy> Forty-nine.
+<happy> Fifty.
+<happy> Seventy-five.
+<happy> Eighty-two.
+<happy> Eighty-four.
+<happy> Eighty-six.
+<happy> Eighty-eight.
+<happy> Ninety.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
+
+Bao Bao
+<happy> Fifty-one.
+<happy> Fifty-two.
+<happy> Fifty-three.
+<happy> Fifty-four.
+<happy> Fifty-five.
+<happy> Fifty-six.
+<happy> Fifty-seven.
+<happy> Fifty-eight.
+<happy> Fifty-nine.
+<happy> Sixty.
+<happy> Seventy-six.
+<happy> Ninety-one.
+<happy> Ninety-two.
+<happy> Ninety-three.
+<happy> Ninety-four.
+<happy> Ninety-five.
+<happy> Ninety-six.
+<happy> Ninety-seven.
+<happy> Ninety-eight.
+<happy> Ninety-nine.
+<excited> One hundred.
