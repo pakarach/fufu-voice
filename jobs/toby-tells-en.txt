@@ -1,0 +1,95 @@
+Fufu
+<excited> Toby Has Something to Say
+<curious> A new hello? How does it go?
+<excited> That's so cute! Let me try!
+<happy> Hop, wiggle, hello!
+<happy> You got it!
+<happy> Hop, wiggle, hello!
+<curious> What is?
+<happy> Hop, wiggle, twirl, hello!
+<cheer> Hop, wiggle, twirl, toot, hello!
+<laugh> It gets longer every time!
+<surprised> Oh! That's right. What did you want to tell us?
+<curious> So where is it now?
+<whisper> If it does, how do we say hello?
+<surprised> Not now!
+<laugh> That's what we were trying to tell you!
+<cheer> Hello!
+<excited> Today I learned about saying hello, and letting a friend finish talking!
+<happy> Let's open Fufu's sticker book!
+<curious> When we meet a friend, we wave and smile. That's how we...?
+<neutral> Say hello.
+<curious> A friend is telling us something, so we wait. We let them...?
+<neutral> Finish talking.
+<curious> It has two pretty wings, and it loves to visit flowers. It's a...?
+<neutral> Butterfly.
+
+Kiki
+<proud> Fufu! I made up a brand-new way to say hello!
+<happy> One hop, one wiggle, and then, hello!
+<excited> From now on, this is how we say hello to everybody.
+<excited> Wait, Toby! First we say hello!
+<kind> No, no. Not like that. Like this!
+<happy> Hop, wiggle, hello!
+<excited> Mimi's here! Let's say hello from the very beginning!
+<happy> Sure! The longer, the better!
+<happy> Hop, wiggle, twirl, hello!
+<excited> Ollie's here! From the very beginning!
+<cheer> Hop, wiggle, twirl, toot, hello!
+<curious> On whose head?
+<sorry> I'm sorry, Toby. I was too busy hopping.
+<sorry> I didn't let you finish talking.
+<whisper> The shortest way ever. Hi.
+<surprised> Not now!
+<laugh> The butterfly is riding a merry-go-round on your head!
+<excited> It's saying hello, just like me!
+<cheer> Hello!
+
+Toby1x
+<excited> Fufu, Kiki, I have something to tell you!
+<happy> Hello. So, on Fufu's head, there's a...
+<neutral> Oh. Hop, wiggle, hello.
+<excited> Okay, now listen. On Fufu's head, there's a...
+<surprised> Huh? Now it's on Kiki's head.
+<excited> The little blue thing, with the wings, it's a...
+<sad> From the very beginning?
+<excited> Mimi, hold still. On your crown, there's a...
+<neutral> Yes. But on top of it, there's a...
+<scared> No! Don't say hello!
+<angry> Stop!
+<sad> I never get to finish.
+<excited> There's a blue butterfly on your head!
+<happy> First Fufu's. Then Kiki's. Then Mimi's. Then Ollie's.
+<sad> It flew away.
+<kind> That's okay. The hopping was fun.
+<whisper> It's not coming.
+<curious> Why not?
+<excited> Wait, Ollie! First we say hello!
+<happy> Hop, wiggle, twirl, toot, hello!
+<surprised> What? On my head?
+<shy> I guess I didn't let you finish talking, either.
+<whisper> Hi, butterfly.
+<cheer> Hello!
+
+Mimi
+<happy> Hi, everyone! What are you doing?
+<curious> Can I add a twirl?
+<happy> Hop, wiggle, twirl, hello!
+<proud> My crown? It's pretty, isn't it? Thank you!
+<cheer> Hop, wiggle, twirl, toot, hello!
+<surprised> There was a butterfly on my crown?
+<whisper> Toby, don't move.
+<surprised> Not now!
+<surprised> Look! It's doing the hop, and the wiggle, and the twirl!
+<cheer> Hello!
+
+Ollie
+<happy> Hello, everybody.
+<shy> Can I add a toot?
+<cheer> Hop, wiggle, twirl, toot, hello!
+<kind> Let's let Toby finish talking.
+<whisper> Let's be very quiet. Maybe the butterfly will come back.
+<whisper> On your head, there's a...
+<surprised> Not now!
+<laugh> Now we're even.
+<cheer> Hello!
