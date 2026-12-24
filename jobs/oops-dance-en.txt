@@ -1,11 +1,19 @@
 Fufu
 <excited> Mimi's Oops Dance!
+<curious> Is the beat in the music?
+<happy> Boom, boom, boom. It is!
 <surprised> Wow! What a beautiful spin!
+<laugh> When I spin, my tail wraps all around me!
 <excited> Me too! Oops!
+<kind> Do you want to try again?
 <curious> Hmm. I don't know, either.
 <surprised> You, Ollie?
 <laugh> And nobody noticed!
-<excited> Wiggle!
+<happy> Left, right, spin, oops!
+<surprised> Huh? An oops has to be pretty?
+<sad> Me neither. I don't want to dance anymore.
+<curious> Huh? But you didn't fall down.
+<excited> I'll do a fluffy tail oops!
 <excited> Keep going!
 <excited> Left, right, spin, oops!
 <surprised> But your left, right, and spin were all just right!
@@ -22,24 +30,43 @@ Fufu
 Mimi
 <happy> Today, I'm going to teach you a dance!
 <happy> First, listen to the beat. Boom, boom, boom, boom.
+<kind> It's in your feet, too. Try it! Stomp along.
 <happy> Watch me. Left, right, spin, ta-da!
 <proud> I never slip up when I dance. Not even once!
 <proud> Never! Now, let's all dance together.
 <happy> Left, right, spin, ta-da!
 <curious> Ollie, there's no toot in this dance.
+<kind> Great job, everyone. You know all the moves!
 <excited> One more time! Even faster!
 <excited> Left, right, spin, spin, spin...
 <surprised> Oops!
 <sad> It's not a new move. I fell down.
 <sad> No. But I made a mistake.
 <sad> I've never made one before. I don't know what to do next.
+<scared> No. What if I make another mistake?
 <curious> So, what do you do when you make one?
 <curious> Wiggle, toot, and keep going. Is that all?
 <shy> But I don't have a trunk.
 <neutral> Left, right, spin...
 <surprised> Oops!
 <laugh> I really can keep going!
-<excited> Okay! Left, right, spin, oops!
+<excited> Yes! We'll call it the oops dance!
+<curious> Wait a minute. That wasn't a pretty oops, Fufu.
+<proud> You have to fall like this. Back straight, and a sweet smile.
+<neutral> Too fast, Toby. Slow down.
+<neutral> Now that's too slow.
+<neutral> Fufu, that was one wiggle too many.
+<neutral> And Ollie, your toot was a little too long.
+<surprised> Oh. Why is nobody smiling anymore?
+<sad> Scared to make a mistake. Just like I was.
+<surprised> Oops! I made another mistake!
+<sorry> I was so busy telling you what to do, I took all the fun away.
+<sorry> I'm sorry.
+<shy> We wiggle, and then...
+<excited> Toot!
+<happy> That's right. And then we keep going!
+<kind> Now everyone can oops their own way!
+<laugh> As long as you like!
 <excited> Keep going!
 <excited> Last time! Everybody together!
 <excited> Left, right, spin, oops!
@@ -50,25 +77,36 @@ Mimi
 Toby1x
 <excited> Boom, boom, boom! I love this beat!
 <curious> And why did you wiggle your bottom?
+<laugh> When I spin, I see stars!
 <excited> Wow! A new move!
 <laugh> Oops! This is so much fun!
 <surprised> Oh! Are you hurt, Mimi?
 <curious> Then who would know?
 <surprised> You, Ollie?
+<curious> Every day?
 <surprised> Oh! So that's why you wiggled!
 <excited> Let's put the oops in the dance!
+<excited> My turn! Oops!
+<curious> Slowly, like this? Oops...
+<sad> The oops dance is hard. I can't get it right.
+<sad> Because we're scared to make a mistake.
+<laugh> Mimi can toot, too!
+<excited> I'll do a bouncy oops!
 <excited> Keep going!
 <excited> Left, right, spin, oops!
 <laugh> You made a mistake again!
+<excited> You got it right when you were supposed to get it wrong!
 <excited> Toot!
 
 Ollie
 <shy> Not even once?
+<shy> I'll stay here in the back.
 <excited> Toot!
 <sorry> Sorry. My trunk did it all by itself.
 <shy> Um... no reason. It's nothing.
 <shy> Um... I know.
 <shy> Yes. Because I make mistakes every single day!
+<happy> This morning, I put my shoes on the wrong feet.
 <happy> I wiggle my bottom, and then...
 <excited> Toot!
 <proud> And then I keep going.
@@ -76,8 +114,11 @@ Ollie
 <kind> That's all. Do you want to try?
 <kind> Then I'll toot for you!
 <excited> Toot!
-<excited> Toot!
+<sad> My toot is too long?
+<kind> And what do we do after a mistake?
+<happy> And I'll do a really, really long toot!
 <scared> Oops! I forgot to fall down!
 <surprised> Really?
 <happy> Wiggle!
 <excited> Toot!
+<proud> Today, I want to stand in the front.
