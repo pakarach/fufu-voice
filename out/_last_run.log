@@ -77,6 +77,8 @@ fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
+glass-glove-en lines 122 generated 117 errors 0
+glass-glove-th lines 122 generated 118 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
 hiccup-ducks-th lines 112 generated 0 errors 0
 hide-seek-secret-en lines 107 generated 0 errors 0
@@ -141,8 +143,8 @@ ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
-one-missing-en lines 126 generated 116 errors 0
-one-missing-th lines 126 generated 120 errors 0
+one-missing-en lines 126 generated 0 errors 0
+one-missing-th lines 126 generated 0 errors 0
 oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0

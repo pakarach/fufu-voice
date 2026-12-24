@@ -1,0 +1,123 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Kiki's Glass Glove,001_Fufu_excited.mp3,1.56,d8806b0a9637115c351e
+2,Fufu,happy,It's so pretty! Do you want to put it down?,002_Fufu_happy.mp3,2.67,bb757e4b7a604a1e2591
+3,Fufu,happy,Coming!,003_Fufu_happy.mp3,0.71,d0f87a9f0a30b8b2b123
+4,Fufu,surprised,Wow! A glass glove!,004_Fufu_surprised.mp3,2.15,192f6fa47e92c1528164
+5,Fufu,excited,"That's so cool! I want one, too!",005_Fufu_excited.mp3,2.58,86372559c5d8b019895c
+6,Fufu,excited,The Glass Glove Club is here!,006_Fufu_excited.mp3,2.14,ec339168ebdb23ff3e0e
+7,Fufu,happy,Clink!,007_Fufu_happy.mp3,0.58,c69b59b091b9aa7042f1
+8,Fufu,curious,But you've got another hand.,008_Fufu_curious.mp3,1.49,bda4392bfedefb73bdf9
+9,Fufu,happy,Then let's take off our gloves first.,009_Fufu_happy.mp3,1.93,e4e22685eb76053ab768
+10,Fufu,happy,Pop! It's off.,010_Fufu_happy.mp3,1.18,7d7251f4566b165e37d1
+11,Fufu,curious,"Kiki, take yours off.",011_Fufu_curious.mp3,1.47,ca17453046d6b1b5343d
+12,Fufu,happy,"One, two, three!",012_Fufu_happy.mp3,1.84,0e07d263e6fac846d2ff
+13,Fufu,curious,Where's that clanging coming from?,013_Fufu_curious.mp3,1.84,34925292112bb4370bf4
+14,Fufu,sad,"It smells so good, and we can't eat it.",014_Fufu_sad.mp3,3.16,e13bff22631ed098dcca
+15,Fufu,surprised,Oh! Why didn't you tell us?,015_Fufu_surprised.mp3,2.04,f8f5280d243914810cfe
+16,Fufu,excited,I'll pull. Heave!,016_Fufu_excited.mp3,1.83,6c45448917b6b5ba68aa
+17,Fufu,curious,Let me take a closer look.,017_Fufu_curious.mp3,1.4,3278325c826a79e2cff9
+18,Fufu,surprised,"Kiki, you're holding on to the candies!",018_Fufu_surprised.mp3,2.33,7d58e8f068214e614a07
+19,Fufu,happy,"Just let them go, and your hand will come out.",019_Fufu_happy.mp3,2.45,1b706c21ac58471de5fa
+20,Fufu,cheer,Yay!,020_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+21,Fufu,curious,But why did you take all five at once?,021_Fufu_curious.mp3,2.37,83ba5d0a4f38c7bd11bb
+22,Fufu,cheer,"One, two, three!",022_Fufu_cheer.mp3,1.73,c2537e5db456e9173694
+23,Fufu,laugh,One at a time!,023_Fufu_laugh.mp3,1.83,96d4e519227c5de1eed9
+24,Fufu,excited,"Today I learned about glass gloves, and about letting go!",024_Fufu_excited.mp3,3.48,d95e6ca003e4bce8d428
+25,Fufu,happy,Let's open Fufu's sticker book!,025_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+26,Fufu,curious,It's a round glass bottle with a lid. You can keep candies in it. It's a...?,026_Fufu_curious.mp3,4.28,0e5bad5dcb258e8fdfd4
+27,Fufu,neutral,Jar.,027_Fufu_neutral.mp3,0.7,d5dd9ef29625b1e013bd
+28,Fufu,curious,"When you pull and pull, and it won't come out, it's...?",028_Fufu_curious.mp3,3.36,0dcdf97a3f7a9e99f10f
+29,Fufu,neutral,Stuck.,029_Fufu_neutral.mp3,0.74,6b370b2c6a6aa5056551
+30,Fufu,curious,"When you're tired of holding on so tight, you can slowly...?",030_Fufu_curious.mp3,3.56,a62b5fbd6fa96e0a11c3
+31,Fufu,neutral,Let go.,031_Fufu_neutral.mp3,0.8,f91fb4b9bc04a45e3a8e
+32,Bao Bao,happy,Welcome to my snack shop!,032_BaoBao_happy.mp3,1.85,f124eac8379d68177ff1
+33,Bao Bao,happy,The donuts are almost ready. Can you smell them?,033_BaoBao_happy.mp3,3.48,5e699202c7bf9b35aa57
+34,Bao Bao,kind,Five candies. They're for after the donuts.,034_BaoBao_kind.mp3,3.07,194009e4a091771f7137
+35,Bao Bao,happy,"I'll go check the oven. Fufu, come help me!",035_BaoBao_happy.mp3,3.14,49cc418c3b1e25ff1d64
+36,Bao Bao,surprised,"Kiki, what's that on your hand?",036_BaoBao_surprised.mp3,2.47,cdb4d8265700f49e38e6
+37,Bao Bao,happy,I've got some empty jars!,037_BaoBao_happy.mp3,1.83,e7dd49a05cde4ad9bf55
+38,Bao Bao,happy,This is our club hello. We clink our jars!,038_BaoBao_happy.mp3,3.43,598aa657bf98c0e5daa5
+39,Bao Bao,happy,Clink!,039_BaoBao_happy.mp3,0.67,b1ebf60f12e9521cf70e
+40,Bao Bao,excited,Did you hear that? The donuts are ready!,040_BaoBao_excited.mp3,2.62,aa1aced779b2127f7802
+41,Bao Bao,proud,My oven opens when it hears us clap.,041_BaoBao_proud.mp3,2.7,42d2e67575e42af203bd
+42,Bao Bao,happy,"Everybody has to clap together, three times.",042_BaoBao_happy.mp3,3.15,3ee1b7d2939e172778f4
+43,Bao Bao,happy,"Pop! Mine's off, too.",043_BaoBao_happy.mp3,1.93,7df1ea935081dfa55643
+44,Bao Bao,kind,"Okay. Let's try clapping, then.",044_BaoBao_kind.mp3,2.48,2acd5c3fa78df1622f5c
+45,Bao Bao,happy,"One, two, three!",045_BaoBao_happy.mp3,2.35,60d3ed7f1c810a683795
+46,Bao Bao,sad,The oven won't open.,046_BaoBao_sad.mp3,1.69,38b92b8ef38c6fa9296b
+47,Bao Bao,kind,That's okay. We'll all help you.,047_BaoBao_kind.mp3,2.35,fd8848e07e8ba4a14869
+48,Bao Bao,whisper,The jar isn't answering.,048_BaoBao_whisper.mp3,2.06,4bc122511d590aff0305
+49,Bao Bao,curious,That's strange. Our hands came out so easily.,049_BaoBao_curious.mp3,3.68,f2d04c504ab825f3208e
+50,Bao Bao,surprised,The jar isn't holding you. You're holding the candies!,050_BaoBao_surprised.mp3,4.22,c660ebeaf4ec5d752582
+51,Bao Bao,cheer,Yay!,051_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+52,Bao Bao,surprised,Oh! They weren't all for you?,052_BaoBao_surprised.mp3,2.42,20bbd153b19c038b48f0
+53,Bao Bao,kind,"That's so kind of you, Kiki.",053_BaoBao_kind.mp3,2.23,c3a6880a5538c37019ca
+54,Bao Bao,excited,"Let's clap again, all together!",054_BaoBao_excited.mp3,2.34,cf96b0d569ac813358c2
+55,Bao Bao,cheer,"One, two, three!",055_BaoBao_cheer.mp3,2.28,f145a0d6f9193ee88b72
+56,Bao Bao,excited,The oven's open!,056_BaoBao_excited.mp3,1.37,ba22c53a7a1989766343
+57,Bao Bao,laugh,One at a time!,057_BaoBao_laugh.mp3,2.15,a937c5e158d28c970703
+58,Toby1x,happy,Look! I've got a balloon!,058_Toby1x_happy.mp3,1.69,5333da7f34bfe0f65d18
+59,Toby1x,scared,"No, no. I can't let go of it!",059_Toby1x_scared.mp3,2.19,a2995b50622337761506
+60,Toby1x,curious,"Kiki, what are you doing?",060_Toby1x_curious.mp3,1.37,1ac07779571a51cb3fc9
+61,Toby1x,curious,What about the candies inside?,061_Toby1x_curious.mp3,1.47,1e4f8cc21324b6612731
+62,Toby1x,sad,I can't wear one. My hands are full.,062_Toby1x_sad.mp3,2.51,fdb690586bd7d31e968e
+63,Toby1x,proud,This hand is holding the hand that's holding the balloon.,063_Toby1x_proud.mp3,2.67,c4a58d33d268bd174b34
+64,Toby1x,shy,"Oh, my nose itches! And I can't scratch it.",064_Toby1x_shy.mp3,3.28,27799ceab147a54d4f50
+65,Toby1x,sad,"I can't clap, either.",065_Toby1x_sad.mp3,1.51,603a66ee62c93b042891
+66,Toby1x,curious,Maybe you should ask the jar nicely.,066_Toby1x_curious.mp3,1.99,3e689046849a6170cbf0
+67,Toby1x,kind,"I know how you feel, Kiki.",067_Toby1x_kind.mp3,1.57,c9932c582bb9f5701d33
+68,Toby1x,sad,"Yesterday, I had a blue balloon.",068_Toby1x_sad.mp3,2.37,1caf821c984d9e5ccfa2
+69,Toby1x,sad,"I let go for just a second, and it floated away.",069_Toby1x_sad.mp3,3.32,9fcf93adf5fc3d6aff3f
+70,Toby1x,sad,"So today, I've been holding on all day long.",070_Toby1x_sad.mp3,3.16,2ab7e49bb1f484f16576
+71,Toby1x,shy,"Yes. And my nose is so, so itchy.",071_Toby1x_shy.mp3,3.74,f162f41e45ebbd43e218
+72,Toby1x,surprised,"You're right! If you let go, they'll still be in the jar.",072_Toby1x_surprised.mp3,3.09,a8fc9588af454698dd49
+73,Toby1x,kind,Nice and slow. I'm right here.,073_Toby1x_kind.mp3,2.37,af45ed1b64e32875e3bf
+74,Toby1x,cheer,Yay!,074_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+75,Toby1x,scared,I can't! Balloons really do float away.,075_Toby1x_scared.mp3,2.81,6303a7f331218a1e43ac
+76,Toby1x,scared,Are you sure it won't float away?,076_Toby1x_scared.mp3,1.66,4364aaacf4b9e058925f
+77,Toby1x,scared,One. Two. Three.,077_Toby1x_scared.mp3,2.48,2f27464df27c411553c0
+78,Toby1x,surprised,It isn't going anywhere!,078_Toby1x_surprised.mp3,1.46,046d6c1b31ae63184878
+79,Toby1x,laugh,Ahh! I can finally scratch my nose!,079_Toby1x_laugh.mp3,3.22,683b5b8ab6f5e20f3bc7
+80,Toby1x,cheer,"One, two, three!",080_Toby1x_cheer.mp3,1.97,9819de8b822b4cfbe974
+81,Toby1x,happy,Eating a donut with two hands is the best!,081_Toby1x_happy.mp3,2.49,e1aff91c06a469245456
+82,Toby1x,laugh,One at a time!,082_Toby1x_laugh.mp3,1.75,45f86da4968f6d944e94
+83,Kiki,curious,And what's in this jar?,083_Kiki_curious.mp3,1.55,2b5dd72f5e85e5a96d14
+84,Kiki,whisper,Nobody's looking.,084_Kiki_whisper.mp3,1.22,61446804cbb062695a65
+85,Kiki,whisper,"One, two, three, four, five.",085_Kiki_whisper.mp3,3.45,8af8829d7a1191a4dde8
+86,Kiki,surprised,Huh? It won't come out.,086_Kiki_surprised.mp3,1.87,6899538fe1aab83ce549
+87,Kiki,scared,"Oh, no. My hand is stuck!",087_Kiki_scared.mp3,2.34,d7a88dce1666acf167d7
+88,Kiki,shy,Nothing! I'm not doing anything.,088_Kiki_shy.mp3,2.13,1ea2f1a45fc582149f18
+89,Kiki,shy,"Um. This? This is, um...",089_Kiki_shy.mp3,3.45,c228640ff99711b2e04f
+90,Kiki,proud,A glass glove! It's the newest style.,090_Kiki_proud.mp3,3.09,048031bb97d221899781
+91,Kiki,proud,Those are the decorations.,091_Kiki_proud.mp3,1.8,74e0284590d4a5a43642
+92,Kiki,excited,"And when I shake it, it plays music!",092_Kiki_excited.mp3,2.43,9bd2fc2ae0a4e0e176fe
+93,Kiki,surprised,What? You really want to wear them?,093_Kiki_surprised.mp3,2.49,d5a235f89990193e322a
+94,Kiki,laugh,This is actually kind of fun.,094_Kiki_laugh.mp3,2.37,d64b46b8e5f2a965468f
+95,Kiki,laugh,Do you really have to hold on that tight?,095_Kiki_laugh.mp3,3.19,f1413ccad7ebd607230e
+96,Kiki,scared,"No, thanks. My hand is, um, cold.",096_Kiki_scared.mp3,2.92,5a4fdddca01fcafc4b07
+97,Kiki,sad,I'm sorry. It isn't really a glove.,097_Kiki_sad.mp3,2.86,2002bc53244e49e57047
+98,Kiki,sad,My hand is stuck in the jar.,098_Kiki_sad.mp3,2.19,e5145f172cf7913241de
+99,Kiki,shy,I was embarrassed.,099_Kiki_shy.mp3,1.43,3dbd6809660e8ca71e77
+100,Kiki,scared,Whoa! It won't come off!,100_Kiki_scared.mp3,1.94,8b2105773ec0dff13ac5
+101,Kiki,kind,"Dear jar, please let go of me.",101_Kiki_kind.mp3,2.5,e2f69e0655c3f2c37f89
+102,Kiki,angry,No! I won't let go!,102_Kiki_angry.mp3,1.98,6b468b6d4f24c1452cd5
+103,Kiki,sad,"If I let go, they'll all be gone.",103_Kiki_sad.mp3,2.76,a79d665171b9d3de72cb
+104,Kiki,curious,Aren't you tired?,104_Kiki_curious.mp3,1.14,f407c11708880cb5f0dd
+105,Kiki,curious,"Hey, wait. Candies can't float away.",105_Kiki_curious.mp3,2.74,888c98bf4928449c65fa
+106,Kiki,scared,Then I'll try letting go.,106_Kiki_scared.mp3,1.63,5c2583cfdb604477d333
+107,Kiki,neutral,"One, two, three, four, five.",107_Kiki_neutral.mp3,3.56,9c91bf848034cab2c171
+108,Kiki,surprised,My hand came out!,108_Kiki_surprised.mp3,1.44,70fbad65acc8c1ad499a
+109,Kiki,happy,All I had to do was let go.,109_Kiki_happy.mp3,2.0,0f10bb50d312ae78185c
+110,Kiki,shy,"I wanted to surprise everybody, with one candy each.",110_Kiki_shy.mp3,3.9,ddd5b93a3a1a0f97b379
+111,Kiki,proud,Just one for me. The rest are for my friends.,111_Kiki_proud.mp3,2.84,51a20a2075c7a6a98607
+112,Kiki,happy,"Now it's your turn to let go, Toby.",112_Kiki_happy.mp3,2.28,8acc77a7069b07613726
+113,Kiki,curious,That's true. They're not like candies.,113_Kiki_curious.mp3,2.42,b9a0b75a09030ea73d99
+114,Kiki,excited,I know! Let's tie it to the jar!,114_Kiki_excited.mp3,2.41,fb105bf28ce226be44ab
+115,Kiki,proud,"This jar is really heavy. Trust me, I know.",115_Kiki_proud.mp3,3.38,bc366a534eff901d2de2
+116,Kiki,kind,Nice and slow. I'm right here.,116_Kiki_kind.mp3,2.59,0991b3ef1f0d58a6b151
+117,Kiki,cheer,"One, two, three!",117_Kiki_cheer.mp3,2.11,0e6a158a9db1563bb20a
+118,Kiki,laugh,"Mr. Geo, just let go!",118_Kiki_laugh.mp3,2.96,cfc8f25a8290ad73a7eb
+119,Kiki,laugh,One at a time!,119_Kiki_laugh.mp3,2.01,9caf2391491e1cadc1fc
+120,Mr. Geo,happy,"Oh, my. Those candies look yummy.",120_MrGeo_happy.mp3,2.91,fb74b7f5eea7777b6e3c
+121,Mr. Geo,surprised,"Oh, no. My hand is stuck!",121_MrGeo_surprised.mp3,2.4,1975fd2bb7054a3327a7
+122,Mr. Geo,shy,But I wanted all five.,122_MrGeo_shy.mp3,1.65,a18e5b00c3b4c3dae485
