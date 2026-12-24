@@ -12,6 +12,7 @@ Fufu
 <excited> I know! Tell us what you like about each one!
 <curious> And the pink one?
 <curious> Huh. You had a lot more to say about pink.
+<laugh> You can't eat a hole, Kiki!
 <curious> Ollie, why do you look so sad?
 <excited> Ollie! You wanted pink all along!
 <happy> You said so many nice things about it!
@@ -40,6 +41,7 @@ Bao Bao
 <whisper> Shh. The donuts are thinking.
 <curious> Maybe the donuts are unsure, too.
 <neutral> All donuts are round.
+<proud> The hole comes free with every donut.
 <kind> And you looked so sad when you said bye-bye.
 <curious> Are you sure?
 <kind> And you get a free drink, too.
@@ -68,6 +70,7 @@ Ollie
 <happy> The yellow one is nice and round.
 <excited> The pink one is round, and sweet, and pretty like the morning sky, and it smiles at me!
 <neutral> But the yellow one is round.
+<excited> Then I pick the hole! That was easy!
 <happy> Really? Yes, please!
 <neutral> Oh. Yellow.
 <shy> I'm not sad. Yellow is fine.
@@ -92,6 +95,7 @@ Kiki
 <whisper> The yellow one moved!
 <shy> Hee hee. I just want to eat!
 <scared> All day?
+<curious> What about the hole in the middle? Who picks that?
 <sad> I'm so hungry, my tummy is talking.
 <excited> I know! I'll choose for you!
 <happy> You get yellow, and I get pink!

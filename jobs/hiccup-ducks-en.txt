@@ -29,6 +29,7 @@ Mimi
 <neutral> Ribbit.
 <happy> Ribbit, ribbit!
 <whisper> Shh, that's enough. That's too many frogs.
+<whisper> No. You're the hiccup.
 <whisper> Ready? Everybody, hold very still.
 <surprised> Whoa, whoa, whoa!
 <scared> Mommy Duck is awake. Nobody move.
@@ -60,6 +61,7 @@ Bao Bao
 <happy> It's working! They're still asleep.
 <surprised> Hic!
 <laugh> We sound like a band!
+<curious> Can I be a frog, too?
 <whisper> I think it's working.
 <surprised> Hic!
 <sad> I'd better go home. I'm going to wake them all up.

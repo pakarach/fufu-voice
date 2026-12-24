@@ -49,6 +49,7 @@ Kiki
 <sad> Because nobody said it right.
 <neutral> It's flip-flop noodles.
 <neutral> Okay, fine. Back to banana.
+<laugh> There aren't any real noodles, Bao Bao!
 <sad> I just wanted one nice picture.
 <neutral> Stay still. No blinking. And no giggling.
 <whisper> One, two, three. Banana.
@@ -78,6 +79,7 @@ Toby1x
 <sad> And my legs are all wobbly.
 <surprised> Uh-oh!
 <laugh> In this one, we're all as floppy as noodles!
+<laugh> You're always hungry!
 <curious> Is that really us?
 <laugh> And here, everybody's staring at Bao Bao!
 <surprised> Uh-oh!
@@ -96,6 +98,9 @@ Bao Bao
 <sleepy> My cheeks are so tired from smiling.
 <surprised> Uh-oh!
 <kind> Let's go back to banana. It's a lot easier.
+<curious> But can we still eat the noodles?
+<sad> Aw. I thought they were real.
+<happy> Well, my tummy's always empty.
 <curious> Why do I look like a log?
 <happy> And in this one, Toby's just feet!
 <laugh> Now I'm hungry. I really want a banana.

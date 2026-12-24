@@ -27,6 +27,8 @@ Fufu
 <happy> Then I'll laugh, too!
 <laugh> Ha, ha, ha!
 <sad> Not yet.
+<excited> Really? What do you see in there?
+<curious> Then where did mine go?
 <sad> I can't get it. The more I think, the more it goes away.
 <curious> How come?
 <excited> Then I'll go back. All the way backwards!
@@ -79,6 +81,7 @@ Mimi
 <laugh> We already knew that!
 <excited> Oh! A pencil! I was getting a pencil!
 <happy> I laughed, and it just came back.
+<laugh> Those are your own thoughts, Ollie!
 <laugh> You mean the ball that was in your way?
 <happy> Yeah!
 <laugh> Toby!
@@ -100,6 +103,9 @@ Ollie
 <neutral> Just your tail.
 <happy> It says, very fluffy.
 <curious> Did it come back?
+<curious> Maybe your thought got lost, and now it's in my head!
+<curious> I see a tower. And some toast.
+<shy> Oh. You're right.
 <kind> When I can't think of something, I go back to where I started.
 <kind> Sometimes the thing I forgot is still there, waiting for me.
 <happy> Yeah!
