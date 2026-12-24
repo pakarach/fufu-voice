@@ -64,8 +64,8 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
-floor-lava-en lines 132 generated 127 errors 0
-floor-lava-th lines 132 generated 127 errors 0
+floor-lava-en lines 132 generated 0 errors 0
+floor-lava-th lines 132 generated 0 errors 0
 follow-shade-en lines 101 generated 0 errors 0
 follow-shade-th lines 101 generated 0 errors 0
 footprints-en lines 105 generated 0 errors 0
@@ -111,6 +111,8 @@ manners-2-en lines 81 generated 0 errors 0
 manners-2-th lines 81 generated 0 errors 0
 manners-3-en lines 80 generated 0 errors 0
 manners-3-th lines 80 generated 0 errors 0
+manners-4-en lines 80 generated 78 errors 0
+manners-4-th lines 80 generated 78 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-monkey-en lines 3 generated 0 errors 0
 market-monkey-th lines 3 generated 0 errors 0

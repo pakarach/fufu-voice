@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Mixed-Up Speaker,001_MrGeo_happy.mp3,1.57,22ba9dbc0199a17c549f
+2,Mr. Geo,happy,"Today, we're learning how to listen.",002_MrGeo_happy.mp3,2.16,7c1b0de99951043d1ec3
+3,Mr. Geo,happy,It's called The Mixed-Up Speaker.,003_MrGeo_happy.mp3,2.11,e0764c57d694b0a61677
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"You both talked at once, so the words got mixed up.",005_MrGeo_kind.mp3,2.93,96939a50c25f0a240bed
+6,Mr. Geo,neutral,"Mr. Geo's rule. Listen, wait, then talk.",006_MrGeo_neutral.mp3,4.13,241397154ec5f618f053
+7,Mr. Geo,kind,One. Listen. Look at the one who is talking.,007_MrGeo_kind.mp3,3.77,4210dd03174c46dc9249
+8,Mr. Geo,kind,Two. Wait. Keep your lips closed.,008_MrGeo_kind.mp3,2.71,694f0897069cbb299b31
+9,Mr. Geo,kind,"Three. When your friend is done, then talk.",009_MrGeo_kind.mp3,3.22,8d9e96fffe8d16c527a5
+10,Mr. Geo,proud,"See? When you listen to the end, you find it.",010_MrGeo_proud.mp3,2.89,56149d9540aaf69c413d
+11,Mr. Geo,curious,"Friends, look at Ollie. Is he done talking?",011_MrGeo_curious.mp3,2.76,fd3942649f535db9d215
+12,Mr. Geo,kind,"That's right. When a friend is thinking, we wait.",012_MrGeo_kind.mp3,3.43,49463a651fa7841149f9
+13,Mr. Geo,proud,"Now, let me tell you about ears. Ears are for listening.",013_MrGeo_proud.mp3,4.37,349e737845cfde069d34
+14,Mr. Geo,happy,An elephant has big ears. A cat has small ears. And a giraffe,014_MrGeo_happy.mp3,5.47,45e020c8c1ca777da28e
+15,Mr. Geo,surprised,"Oh my! Thank you for telling me, Fufu!",015_MrGeo_surprised.mp3,2.86,ff5237765b58664fb34c
+16,Mr. Geo,kind,"Danger, someone is hurt, or you need the potty? Don't wait.",016_MrGeo_kind.mp3,3.95,2fc89174824ed5c7ebcd
+17,Mr. Geo,kind,"Just say, excuse me, and tell us right away.",017_MrGeo_kind.mp3,3.01,3b3db41d000a07a9dc67
+18,Mr. Geo,curious,"What is it, Bao Bao?",018_MrGeo_curious.mp3,1.12,83503f3e769938d4359f
+19,Mr. Geo,neutral,"That one, can wait.",019_MrGeo_neutral.mp3,1.48,462a5fda3b9f34598504
+20,Mr. Geo,happy,"Let's practice. Tell me, which step is missing?",020_MrGeo_happy.mp3,3.2,2337f9fd08a6f4a17c01
+21,Mr. Geo,excited,Last one. You answer it all by yourself.,021_MrGeo_excited.mp3,2.89,a73354f1b7a74591673c
+22,Mr. Geo,cheer,Wonderful! What great listeners!,022_MrGeo_cheer.mp3,2.59,aa8cc0942bdd9603f7a2
+23,Mr. Geo,kind,"Remember. Listen, wait, then talk.",023_MrGeo_kind.mp3,3.73,c465f4b8a7d073881c4b
+24,Mr. Geo,happy,"Before we go home, let me say, just a little more.",024_MrGeo_happy.mp3,3.08,133467d4f8ac0086d3f0
+25,Mr. Geo,proud,Story number twenty. A giraffe's ears.,025_MrGeo_proud.mp3,3.19,599fe37c9ec2817272e5
+26,Mr. Geo,excited,Story number ninety-nine. Earwax!,026_MrGeo_excited.mp3,3.17,33bcbb2b2f3d93ef34e4
+27,Mr. Geo,happy,Just a little more!,027_MrGeo_happy.mp3,1.36,75bc4d5550575f9e3af4
+28,Mr. Geo,shy,"Oh! Then, it's your turn to talk, everyone.",028_MrGeo_shy.mp3,2.69,e45b7468682df5b09236
+29,Narrator,happy,Hello! Did you lose something? Just tell me!,029_Narrator_happy.mp3,2.95,fda8e38e6afd21b1b5de
+30,Narrator,happy,"Attention, please! Has anyone seen, a banana hat?",030_Narrator_happy.mp3,3.75,34ee2abbbbe85e1e2f4f
+31,Narrator,happy,"Attention, please! Has anyone seen, a pink hat with a bow?",031_Narrator_happy.mp3,4.3,965e2b84bcfe6cb3d878
+32,Narrator,surprised,"Oh my! It was on my head, all this time!",032_Narrator_surprised.mp3,3.73,ca389e1b74bf53e01f47
+33,Narrator,happy,"Attention, please! Has anyone seen, a sausage umbrella?",033_Narrator_happy.mp3,4.22,d62acd1dee57a35941b0
+34,Narrator,happy,"Attention, please! Has anyone seen, a duck umbrella?",034_Narrator_happy.mp3,3.9,ffaa3b2581b2c494a1fe
+35,Narrator,surprised,"Excuse me, Mr. Geo! It's urgent! The market is closed!",035_Narrator_surprised.mp3,4.02,07e8cba9ff014758d433
+36,Narrator,surprised,"One at a time, please! One at a time!",036_Narrator_surprised.mp3,2.64,c602bda43e4296e414a4
+37,Mimi,sad,"Mimi did! Mimi lost her hat, and",037_Mimi_sad.mp3,3.32,37d42df81525e79863a8
+38,Mimi,surprised,A banana hat? That's not my hat!,038_Mimi_surprised.mp3,2.6,6bd7c8d8180d50fe5bb4
+39,Mimi,kind,"Mimi lost her hat. It's pink, and it has a bow.",039_Mimi_kind.mp3,3.51,a1240392351b47f9d154
+40,Mimi,happy,Mimi is done.,040_Mimi_happy.mp3,1.26,495f0c507cbf8073cb7e
+41,Mimi,laugh,It looks so cute on you. You can borrow it.,041_Mimi_laugh.mp3,3.41,4957fdaff3b776691d34
+42,Mimi,surprised,Oh! It's Mimi's turn to talk! Pink!,042_Mimi_surprised.mp3,2.89,0f607963a7ad1eb4a936
+43,Mimi,excited,Me first!,043_Mimi_excited.mp3,0.89,0c61968ba57f7405149c
+44,Kiki,excited,"Banana, Kiki wants a banana!",044_Kiki_excited.mp3,2.37,aad60582697bcf9a497e
+45,Kiki,laugh,Kiki wants one! You can eat it when you're hungry.,045_Kiki_laugh.mp3,3.71,f621bd5c09e682f5cd6f
+46,Kiki,happy,"Okay! Kiki will close her lips, very tight.",046_Kiki_happy.mp3,3.52,c4a80c177bc91ab184d0
+47,Kiki,excited,Kiki's turn now! The hat is on the speaker's head!,047_Kiki_excited.mp3,3.24,4d5ca95b3c716cb0e827
+48,Kiki,happy,Okay! The red bell!,048_Kiki_happy.mp3,1.85,eadb752a18895cfe0642
+49,Kiki,surprised,Kiki forgot to listen! She was looking at the balloons.,049_Kiki_surprised.mp3,3.6,63e2304b2b6a653fef1d
+50,Kiki,curious,The red ball. Did Kiki hear it right?,050_Kiki_curious.mp3,2.74,b2058e9ae4d663dcd194
+51,Kiki,excited,Me first!,051_Kiki_excited.mp3,1.06,518903e48518222e0118
+52,Ollie,kind,"Ollie lost his umbrella. It has little, um",052_Ollie_kind.mp3,3.59,458ea0046e630a0ad53c
+53,Ollie,surprised,"No, no! Ollie was still thinking.",053_Ollie_surprised.mp3,2.81,948be855a5a1f8f49163
+54,Ollie,curious,The umbrella has little,054_Ollie_curious.mp3,1.65,38f61407403e90e08722
+55,Ollie,excited,I remember! Little ducks! Ollie is done.,055_Ollie_excited.mp3,3.95,58b27fecf70d130d6945
+56,Ollie,kind,"Thank you, for waiting for Ollie.",056_Ollie_kind.mp3,2.01,2c99a2f6b56524e90f84
+57,Toby1x,excited,Sausages!,057_Toby1x_excited.mp3,1.25,864f55c84f528268abf0
+58,Toby1x,curious,But you got quiet. Toby thought you were done.,058_Toby1x_curious.mp3,2.49,b881c49e64a1519d662d
+59,Toby1x,happy,Not yet! He's still thinking!,059_Toby1x_happy.mp3,1.94,d3199e39af9eb41cd01c
+60,Toby1x,whisper,"Oh, waiting is so hard.",060_Toby1x_whisper.mp3,1.8,cdebd7ad4ea520d07442
+61,Toby1x,excited,"Toby's turn! It's right behind you, Ollie!",061_Toby1x_excited.mp3,2.45,660955b9efd81717c925
+62,Toby1x,laugh,"Toby waited so hard, his propeller spun!",062_Toby1x_laugh.mp3,3.37,76f4b35f7e71eeba791f
+63,Toby1x,happy,Toby lost something. His rain,063_Toby1x_happy.mp3,2.21,076ad55aeca943566a7e
+64,Toby1x,happy,His raincoat! Toby is done.,064_Toby1x_happy.mp3,2.43,1ac459b30d074f9f313c
+65,Toby1x,excited,Me first!,065_Toby1x_excited.mp3,0.83,2447f1debc317488be64
+66,Bao Bao,whisper,"Fufu, the boxes are going to fall on Mr. Geo!",066_BaoBao_whisper.mp3,4.09,c60f4f8e327e7fc1b8b8
+67,Bao Bao,excited,"Excuse me, Mr. Geo! It's very urgent!",067_BaoBao_excited.mp3,3.24,46208bb9eb374b68fd35
+68,Bao Bao,happy,Bao Bao is hungry.,068_BaoBao_happy.mp3,1.76,48b7788677ba4fe59e89
+69,Bao Bao,laugh,Bao Bao can wait. But his tummy can't.,069_BaoBao_laugh.mp3,4.04,ea2590acd26073fca464
+70,Bao Bao,excited,Rainbow!,070_BaoBao_excited.mp3,1.21,2697c803ad590e3f18e8
+71,Bao Bao,sorry,"Bao Bao forgot to wait! Sorry, Toby. Go on.",071_BaoBao_sorry.mp3,4.36,d4e69314dc61b58223e5
+72,Fufu,whisper,But he isn't done talking.,072_Fufu_whisper.mp3,1.75,a31b4a6975b3163be2c1
+73,Fufu,curious,"Friends, should we wait, or tell him now?",073_Fufu_curious.mp3,2.36,234b4978dcb6acbff9ee
+74,Fufu,excited,"Tell him now! Excuse me, Mr. Geo! The boxes are falling!",074_Fufu_excited.mp3,4.33,4cc577d907be870bba34
+75,Fufu,happy,"Kiki, I want the red ball.",075_Fufu_happy.mp3,2.07,dd4114086a1b1907dc01
+76,Fufu,happy,Exactly right!,076_Fufu_happy.mp3,1.3,90d033500ab22d156da7
+77,Fufu,curious,"Mimi, what color do you like? I'm done asking.",077_Fufu_curious.mp3,2.88,bb25e2183c1367e2e061
+78,Fufu,laugh,"My tail fell asleep, waiting!",078_Fufu_laugh.mp3,2.67,47dc1882a7339e0763b7
+79,Fufu,sleepy,"Mr. Geo, are you done?",079_Fufu_sleepy.mp3,2.45,60c1a9a89f0bd519b52d
+80,Fufu,excited,Me first!,080_Fufu_excited.mp3,0.94,5936534a24bb4787084e
