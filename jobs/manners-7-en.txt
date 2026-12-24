@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Going-Home Train
+<happy> Today, we're learning how to say goodbye.
+<happy> It's called The Going-Home Train.
+<excited> Ready? Let's go and play!
+<kind> Look! The train is here to take us home.
+<kind> Before we go home, there are three things to do.
+<neutral> Mr. Geo's rule. Tidy up, say thank you, then say goodbye.
+<kind> One. Tidy up. There are toys all over the yard.
+<kind> Two. Say thank you. Who invited Toby today?
+<kind> Three. Say goodbye. Look at your friend first.
+<curious> Friends, she hid the toys under the blanket. Is that tidying up?
+<kind> That's right. Put them away, and you can find them next time.
+<kind> It's okay to feel that way. I understand.
+<curious> Friends, should Mimi keep hiding, or say goodbye?
+<kind> Goodbye just means, see you again.
+<happy> Let's practice. The train comes back. Which step is missing?
+<cheer> Wonderful! The train doesn't have to come back!
+<kind> Remember. Tidy up, say thank you, then say goodbye.
+<proud> I'm the best at tidying up. Watch this!
+<shy> I'm in here. I tidied myself up, too.
+<curious> So that's why my neck wouldn't fit!
+<happy> Thank you, everyone, for learning with me.
+<happy> That's all our manners lessons. Goodbye!
+
+Fufu
+<happy> The party at Fufu's house was so much fun!
+<surprised> Oh! The train is coming back!
+<happy> Fufu is so glad that Toby came.
+<excited> All three lights are on! The train is leaving!
+<excited> All three lights! Bye-bye!
+<curious> Huh? Those balloons have cat ears!
+<happy> Of course we are! Come and play again!
+<curious> Huh? Where did Kiki go?
+<curious> But where did Mr. Geo go?
+
+Toby1x
+<excited> A train! Toby gets on first!
+<happy> Let's go home! Choo, choo!
+<curious> Mr. Train, did you forget something?
+<happy> The ball goes in the box. Mr. Duck goes in, too.
+<proud> All done! The yard is nice and clean!
+<happy> Fufu did! Thank you for inviting Toby.
+<happy> Bye-bye, Fufu, my friend!
+<kind> Goodbye, Mr. Geo!
+<laugh> Choo, choo! Toby is going home!
+<happy> All tidied up! Bye-bye!
+<surprised> Toby forgot to say thank you! Thank you so much, Fufu!
+<laugh> And Mr. Duck is sitting on your head!
+
+Kiki
+<excited> Kiki wants to get on the train. Quick, quick, tidy up!
+<proud> All done! You can't see a single toy!
+<shy> Oh, that. It's just a normal mountain.
+<sorry> No. The toys go in the box.
+<laugh> They're all in the box. No more mountain!
+<happy> Thank you, Fufu! Today was the best!
+<whisper> All tidied up. Said thank you. Now off Kiki goes.
+<surprised> Kiki forgot to say goodbye! Bye-bye, everyone!
+<surprised> Wow! The whole yard is empty!
+
+Ollie
+<curious> Kiki, why does the blanket look like a mountain?
+<surprised> Does a normal mountain say quack?
+<excited> Ollie will help! One, two, and lift!
+<happy> Thank you! The snacks were so yummy.
+<happy> Bye-bye, Fufu! Goodbye, Mr. Geo!
+<surprised> The flags went in! The balloons went in, too!
+
+Bao Bao
+<curious> Bao Bao is all tidied up. But where is Mimi?
+<happy> Thank you! Bye-bye, Fufu!
+<happy> Thank you! Bye-bye!
+<surprised> Bao Bao forgot to tidy up! The ball is still here!
+
+Mimi
+<whisper> Mimi isn't here.
+<sad> Mimi doesn't want to go yet. It was so much fun.
+<neutral> Say goodbye. Her friends are waiting.
+<curious> But if Mimi says goodbye, are we still friends?
+<happy> Thank you, Fufu! See you again!
+<laugh> Goodbye, Mr. Geo! Mimi is on the train!
+<laugh> Mr. Geo, you're not a toy!
