@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Missing Sock,001_MrGeo_happy.mp3,1.36,bf86cbd281e4eaa24b3a
+2,Mr. Geo,happy,"Today, we're learning to look for two colors at once.",002_MrGeo_happy.mp3,3.09,5eb26f674766363fac32
+3,Mr. Geo,happy,It's called The Missing Sock.,003_MrGeo_happy.mp3,1.9,faaf9f0f917fc7c3acb0
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"I fixed up the dryer. Press two colors, and out comes a sock.",005_MrGeo_proud.mp3,4.25,32c4c35f0e0d3deb22dd
+6,Mr. Geo,laugh,Then your feet will be half warm.,006_MrGeo_laugh.mp3,2.89,73befc77fa58b1c8e5e2
+7,Mr. Geo,neutral,"Mr. Geo's rule. Look at the sock color first, then the stripes. Both colors must match.",007_MrGeo_neutral.mp3,6.6,b0a1d8e46b2f8aeee2e5
+8,Mr. Geo,happy,The stripes are the bands that go around.,008_MrGeo_happy.mp3,2.19,46593706d75306f74f21
+9,Mr. Geo,kind,They're happy to be together again.,009_MrGeo_kind.mp3,1.82,aa9d095942298a05a32c
+10,Mr. Geo,neutral,Look closely. The new one is a blue sock with red stripes.,010_MrGeo_neutral.mp3,4.03,54d58e598548dee60c30
+11,Mr. Geo,kind,"If the colors trade places, it's not a pair.",011_MrGeo_kind.mp3,3.01,e7d55c7d183f4a1ac7ea
+12,Mr. Geo,curious,Can you help Kiki? What is the sock color here?,012_MrGeo_curious.mp3,3.14,538ba832aff0a1e27904
+13,Mr. Geo,kind,That's okay. Try to remember both colors.,013_MrGeo_kind.mp3,2.8,9d06922ed844a398d4ba
+14,Mr. Geo,curious,Do you remember? What was the sock color? And the stripes?,014_MrGeo_curious.mp3,3.6,3a694a435010acbdca81
+15,Mr. Geo,neutral,How strange. I haven't seen it.,015_MrGeo_neutral.mp3,2.13,a0d571fea611b80a333e
+16,Mr. Geo,shy,Oh. My pencil was cold.,016_MrGeo_shy.mp3,1.85,5f07b092e6e65d3cd97e
+17,Mr. Geo,proud,That one is very brave.,017_MrGeo_proud.mp3,1.95,3bbf89183c785cc2a686
+18,Mr. Geo,excited,"Let's practice! Sock color first, then the stripes.",018_MrGeo_excited.mp3,3.74,272419a35edc77422a60
+19,Mr. Geo,curious,What color is this sock? And the stripes?,019_MrGeo_curious.mp3,2.67,de07e059354ceb6d04b6
+20,Mr. Geo,curious,"Now, are these two a pair?",020_MrGeo_curious.mp3,1.87,05abef69a2ab8c697ba5
+21,Mr. Geo,excited,"Now it's your turn. Say the sock color, then the stripes!",021_MrGeo_excited.mp3,3.68,42121e02234e5302a46f
+22,Mr. Geo,proud,Amazing! Your eyes are faster than the dryer!,022_MrGeo_proud.mp3,3.35,110ed613bd136bbd8c4a
+23,Mr. Geo,proud,"I'm wearing my favorite pair, too.",023_MrGeo_proud.mp3,1.99,68dd1199251b2a0f8d8d
+24,Mr. Geo,proud,"It is a pair. I have another one at home, just like it.",024_MrGeo_proud.mp3,3.43,e585af9434e3a052fea9
+25,Mr. Geo,shy,I may need to check my drawer.,025_MrGeo_shy.mp3,1.78,d681ab58f3184170fff0
+26,Mr. Geo,kind,"Remember. Look at the sock color first, then the stripes. Both colors must match.",026_MrGeo_kind.mp3,6.1,b1949b22da915c6fc3de
+27,Mr. Geo,happy,That's all our color lessons. Look for colors every day!,027_MrGeo_happy.mp3,3.53,d56e0c5e549f5a25ff6b
+28,Ollie,happy,It's laundry day at Fufu's house!,028_Ollie_happy.mp3,2.45,7ae6a86482ad6955c35d
+29,Ollie,kind,Its partner is still in the dryer.,029_Ollie_kind.mp3,2.01,105494a0651e39e289a7
+30,Ollie,surprised,The dryer beeped. They're not a pair.,030_Ollie_surprised.mp3,2.64,1f80cf5cf110b05122c0
+31,Ollie,surprised,"Oh! This one has stripes, too.",031_Ollie_surprised.mp3,2.34,2f13140ebdc2993867c8
+32,Ollie,happy,The sock color is the one you see the most.,032_Ollie_happy.mp3,2.5,670fa9acc161b85fcf65
+33,Ollie,laugh,Look! They're tapping toes!,033_Ollie_laugh.mp3,2.88,14eb8784e0f873a4e70c
+34,Ollie,happy,"Three pairs, and both colors match.",034_Ollie_happy.mp3,2.56,6cd823722cb17584f572
+35,Fufu,curious,This sock is all alone.,035_Fufu_curious.mp3,1.73,f00c609668f1e0e20fe3
+36,Fufu,proud,A yellow sock. Easy!,036_Fufu_proud.mp3,1.97,27ce455011e9323bfe95
+37,Fufu,excited,"Yellow, and yellow!",037_Fufu_excited.mp3,1.77,034dce8536c1f658c68b
+38,Fufu,curious,But they're half the same!,038_Fufu_curious.mp3,1.54,589251f0996ef8b5e0de
+39,Fufu,excited,"Yellow sock, green stripes!",039_Fufu_excited.mp3,2.06,b3681cdab69ff0427c6a
+40,Fufu,happy,Now both colors match!,040_Fufu_happy.mp3,1.65,10c4afa07f174277243b
+41,Fufu,excited,Every sock found its partner!,041_Fufu_excited.mp3,1.87,1f408eb8325e908a7043
+42,Fufu,laugh,Then both of your pairs are mixed up!,042_Fufu_laugh.mp3,2.71,ab6731a8d3f261f9894d
+43,Kiki,excited,Next pair! I'll do it!,043_Kiki_excited.mp3,1.72,7e9dd3ba548941d8ad75
+44,Kiki,proud,"Blue, red, done!",044_Kiki_proud.mp3,1.94,e0d6eecb186247a1d5fa
+45,Kiki,curious,Huh? But it has both colors!,045_Kiki_curious.mp3,2.37,6739b50142142798a4f1
+46,Kiki,curious,Maybe it's inside out?,046_Kiki_curious.mp3,1.68,370534d2b91390a7ae7f
+47,Kiki,excited,Red!,047_Kiki_excited.mp3,0.79,5119d5221cf49dfb85c4
+48,Kiki,excited,"Red sock, blue stripes. A perfect match!",048_Kiki_excited.mp3,3.45,43c80898f704f07e4520
+49,Kiki,shy,I was just a tiny bit too fast.,049_Kiki_shy.mp3,2.4,9441ed7705f89fa8c132
+50,Kiki,proud,No! The colors traded places!,050_Kiki_proud.mp3,2.76,038625baccf86b9e1e0e
+51,Kiki,surprised,"Mr. Geo, those two don't match!",051_Kiki_surprised.mp3,2.77,d0dc0d473327097a09d8
+52,Mimi,happy,This one has red and blue.,052_Mimi_happy.mp3,1.91,2ef22c8f98f98a4e1f36
+53,Mimi,surprised,"Kiki, the dryer beeped.",053_Mimi_surprised.mp3,1.68,644ec52e7d5a5d28092c
+54,Mimi,curious,But they don't look the same.,054_Mimi_curious.mp3,1.4,aa5068f690522a1df746
+55,Mimi,happy,And the stripes are blue.,055_Mimi_happy.mp3,1.5,41f2d7255d2ac1fad49e
+56,Mimi,laugh,"A tiny bit, and it was all backwards!",056_Mimi_laugh.mp3,3.49,d537237f51cb81e39675
+57,Mimi,excited,"Green sock, blue stripes!",057_Mimi_excited.mp3,1.93,82ed83a4814eb372d62e
+58,Mimi,curious,This one is a red sock with blue stripes.,058_Mimi_curious.mp3,2.72,388a1f3f3e0b000440cb
+59,Toby1x,sleepy,"The last pair. Then, nap time.",059_Toby1x_sleepy.mp3,3.31,1b9ac1996559245323b2
+60,Toby1x,surprised,Hey! Now I can't see it.,060_Toby1x_surprised.mp3,1.61,5b4a7e282b336fcce5dd
+61,Toby1x,proud,I remember! It was a sock.,061_Toby1x_proud.mp3,1.97,58d6dadfd126b0a8ae12
+62,Toby1x,surprised,Only a peg came out. No sock!,062_Toby1x_surprised.mp3,2.21,7187d8bae1c3b76920bb
+63,Toby1x,curious,"Mr. Geo, what's that on your head?",063_Toby1x_curious.mp3,2.13,1fd0697ff9774f2b302e
+64,Toby1x,curious,What about your other pencil? Isn't it cold?,064_Toby1x_curious.mp3,2.2,23512e0393ad6a9b181e
+65,Toby1x,curious,And that one is a blue sock with red stripes.,065_Toby1x_curious.mp3,2.35,4116957cae0810e673c4
+66,Bao Bao,surprised,Look quickly! A towel is coming!,066_BaoBao_surprised.mp3,2.38,8b656ec156cf80571bf9
+67,Bao Bao,excited,"Blue sock, yellow stripes!",067_BaoBao_excited.mp3,2.33,35526f344f9925455b05
+68,Bao Bao,curious,Where did the sock go?,068_BaoBao_curious.mp3,1.49,927c75b1a202fa120f4c
+69,Bao Bao,happy,"Blue sock, yellow stripes. Found it!",069_BaoBao_happy.mp3,3.2,d24bcafd5d9fd27bf03a
+70,Bao Bao,kind,"Good job, pencil.",070_BaoBao_kind.mp3,1.52,bb59705751509439ad2d
+71,Bao Bao,kind,"They're mixed up, but your feet are warm.",071_BaoBao_kind.mp3,3.02,05cbc9cf5b76424ae72d

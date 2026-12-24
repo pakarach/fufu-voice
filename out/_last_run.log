@@ -40,6 +40,8 @@ color-4-en lines 82 generated 0 errors 0
 color-4-th lines 82 generated 0 errors 0
 color-5-en lines 75 generated 0 errors 0
 color-5-th lines 75 generated 0 errors 0
+color-6-en lines 71 generated 69 errors 0
+color-6-th lines 71 generated 69 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
@@ -113,8 +115,8 @@ ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
-oops-dance-en lines 117 generated 43 errors 0
-oops-dance-th lines 117 generated 43 errors 0
+oops-dance-en lines 117 generated 0 errors 0
+oops-dance-th lines 117 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
