@@ -41,6 +41,12 @@ def asr(path, lang):
 
 def run(cfg_path, out):
     cfg = json.loads(cfg_path.read_text(encoding="utf-8")); out.mkdir(parents=True, exist_ok=True)
+    for proj in cfg.get("check", []):      # {"check": ["<job>"]}: speech-to-text of every finished line -> out/_search/heard-<job>.json (no Fish cost)
+        import csv
+        d = out.parent / proj
+        rows = [{"no": r["no"], "who": r["character"], "text": r["text"], "sec": r["seconds"], "file": r["file"], "f0": f0(*sf.read(str(d / "lines" / r["file"]))), "heard": asr(d / "lines" / r["file"], proj.rsplit("-", 1)[-1])}
+                for r in csv.DictReader(open(d / "index.csv", encoding="utf-8")) if r["file"]]
+        (out / f"heard-{proj}.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     H = {"Authorization": f"Bearer {E.fish_key()}"}
     seen, log = {}, []
     for q in cfg.get("queries", []):
