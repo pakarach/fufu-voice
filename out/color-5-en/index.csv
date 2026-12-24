@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Mr. Geo's Long Necklace,001_MrGeo_happy.mp3,2.21,316f9fbbe01545c00c47
+2,Mr. Geo,happy,"Today, we're learning color patterns.",002_MrGeo_happy.mp3,2.31,9581e042c26f816fd574
+3,Mr. Geo,happy,It's called Mr. Geo's Long Necklace.,003_MrGeo_happy.mp3,2.7,14024b2bf4e522463158
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"So many, I built a bead machine.",005_MrGeo_proud.mp3,2.83,7453b931afcab9719c5b
+6,Mr. Geo,happy,"First pattern. Red, yellow, red, yellow.",006_MrGeo_happy.mp3,3.77,9979526d6908398f547d
+7,Mr. Geo,laugh,Nothing! It's just not red's turn.,007_MrGeo_laugh.mp3,3.31,c98ed991238369fb0153
+8,Mr. Geo,neutral,"Mr. Geo's rule. Look from the start, find the part that repeats, then add the next one.",008_MrGeo_neutral.mp3,6.01,02bf896a5c062b48bfc1
+9,Mr. Geo,happy,"Red, yellow. That's the part that repeats.",009_MrGeo_happy.mp3,2.84,a6388d0a3badaad55cfa
+10,Mr. Geo,curious,"So, what comes after red?",010_MrGeo_curious.mp3,1.97,e02e34dfb7e91e82571a
+11,Mr. Geo,proud,Six beads. That covers half of my neck.,011_MrGeo_proud.mp3,3.17,34c2fc7d14e0efe3c84e
+12,Mr. Geo,happy,"Red, yellow, blue, red, yellow.",012_MrGeo_happy.mp3,3.01,580aeba2e352829e8d7d
+13,Mr. Geo,kind,"The pattern changed. So we look again, from the start.",013_MrGeo_kind.mp3,3.65,a219bd95e152895960a8
+14,Mr. Geo,curious,Can you help Toby? What color comes next?,014_MrGeo_curious.mp3,2.84,5206846240b5834b850c
+15,Mr. Geo,happy,"Red, yellow, blue. Two times.",015_MrGeo_happy.mp3,2.67,e90e0bf31c7c066ba365
+16,Mr. Geo,proud,The last pattern. The hardest one.,016_MrGeo_proud.mp3,2.72,3023265d663a5a1e62d2
+17,Mr. Geo,happy,Bao Bao is right. The same color twice can be part of a pattern.,017_MrGeo_happy.mp3,4.04,6ef663566732010ddf8c
+18,Mr. Geo,neutral,"Green, green, yellow. That's the part that repeats.",018_MrGeo_neutral.mp3,3.87,6227f615c8dc521c0bbb
+19,Mr. Geo,curious,"Do you know? After two greens, what comes next?",019_MrGeo_curious.mp3,3.3,4fe7a8a74402a0c71941
+20,Mr. Geo,kind,"See? Look from the start, and the pattern tells you.",020_MrGeo_kind.mp3,3.41,338163b732f54ce371f4
+21,Mr. Geo,excited,Let's practice! Read the pattern with me.,021_MrGeo_excited.mp3,2.5,7ef41174edd65aba62ff
+22,Mr. Geo,happy,"Blue, red, blue, red, blue.",022_MrGeo_happy.mp3,3.12,cd679c65ceb51bfd87b2
+23,Mr. Geo,happy,"Yellow, yellow, blue, yellow, yellow.",023_MrGeo_happy.mp3,2.44,f9ad099e5000fcf44d48
+24,Mr. Geo,excited,Now it's your turn. Tell us what comes next!,024_MrGeo_excited.mp3,2.79,bac4d5905276c0e292b1
+25,Mr. Geo,proud,Amazing! You found every pattern!,025_MrGeo_proud.mp3,2.85,eac68ae3edb62b482f48
+26,Mr. Geo,proud,A perfect fit. Just as I measured.,026_MrGeo_proud.mp3,2.66,161962ef8d1487db20c8
+27,Mr. Geo,neutral,I can. I just choose not to.,027_MrGeo_neutral.mp3,2.36,aad4952c12f3b2714427
+28,Mr. Geo,proud,"I am simply turning, with style.",028_MrGeo_proud.mp3,2.66,319a31e07938474354da
+29,Mr. Geo,kind,"Remember. Look from the start, find the part that repeats, then add the next one.",029_MrGeo_kind.mp3,5.7,113b0fbbe46df4647970
+30,Mr. Geo,shy,I measured everything. Except that.,030_MrGeo_shy.mp3,3.17,a5688b21c96a186fb3d5
+31,Mimi,happy,We're making a bead necklace for Mr. Geo!,031_Mimi_happy.mp3,2.63,0cb1361ddf91be671895
+32,Mimi,curious,How many beads will we need?,032_Mimi_curious.mp3,1.49,aab05e1597067776a483
+33,Mimi,surprised,The bead rolled right back!,033_Mimi_surprised.mp3,1.83,de276f500bf4af9d80bb
+34,Mimi,happy,"Red, yellow, red, yellow, red.",034_Mimi_happy.mp3,2.53,a8b4ee7ab10d610e9ca7
+35,Mimi,excited,Yellow!,035_Mimi_excited.mp3,0.92,deeea0ada7903e1ecc59
+36,Mimi,excited,Red!,036_Mimi_excited.mp3,0.72,fda6edb254de6a18e15c
+37,Mimi,happy,"Red, yellow, blue, again and again!",037_Mimi_happy.mp3,3.31,348efe24139ae6d77951
+38,Mimi,kind,"It looks beautiful on you, Mr. Geo.",038_Mimi_kind.mp3,2.56,3d292b9b2397f7ad2117
+39,Fufu,surprised,But Mr. Geo's neck is so long!,039_Fufu_surprised.mp3,2.65,523d04ce500c28d63346
+40,Fufu,excited,Next is red!,040_Fufu_excited.mp3,1.27,95d394bbc0df776e9a10
+41,Fufu,excited,I love red! Let me press it again!,041_Fufu_excited.mp3,2.53,421d3998a04d18637e0e
+42,Fufu,curious,What's wrong with red?,042_Fufu_curious.mp3,1.22,2477ea70eef7635fe4c7
+43,Fufu,curious,How do I know whose turn it is?,043_Fufu_curious.mp3,1.77,43e70b1f3cd6e922554b
+44,Fufu,happy,Oh! The colors take turns!,044_Fufu_happy.mp3,2.15,d7b9da9e3fc8f4bd2b1b
+45,Fufu,proud,So red gets another turn soon!,045_Fufu_proud.mp3,2.22,e05b889436b3e8e8c5f1
+46,Fufu,excited,Mr. Geo's necklace is ready!,046_Fufu_excited.mp3,2.26,6d3ca9277e57f2e23784
+47,Kiki,excited,A new pattern! And it has three colors!,047_Kiki_excited.mp3,3.23,bd545bc98e8848f3845f
+48,Kiki,curious,"Toby, did you look at all of them?",048_Kiki_curious.mp3,2.11,00fe8fa51f2c6c6065e6
+49,Kiki,happy,"Red, yellow, blue.",049_Kiki_happy.mp3,2.04,a9037fddaa1f2d5027f8
+50,Kiki,excited,The pattern is complete!,050_Kiki_excited.mp3,1.72,d751c9fd6eb647e251f3
+51,Kiki,laugh,It was only six beads!,051_Kiki_laugh.mp3,2.48,fcb85e51311d0b635c5f
+52,Kiki,curious,"Mr. Geo, can you look down?",052_Kiki_curious.mp3,2.06,3eabf103d03b5f757ba8
+53,Kiki,laugh,His whole body turned!,053_Kiki_laugh.mp3,2.37,6f8710a0ada58211cb14
+54,Toby1x,proud,Easy! After yellow comes red.,054_Toby1x_proud.mp3,2.31,cb5fb3981daf80f4c0dc
+55,Toby1x,proud,Just the last one. It saves time.,055_Toby1x_proud.mp3,1.87,a51ace7b68678900a51e
+56,Toby1x,surprised,Hey! It worked last time!,056_Toby1x_surprised.mp3,1.58,c949ba90eefdc27f0aab
+57,Toby1x,curious,"Then, red, yellow.",057_Toby1x_curious.mp3,1.91,5a48cb561efb6d0e66e2
+58,Toby1x,excited,Blue!,058_Toby1x_excited.mp3,0.8,ce82082b7d91f61a78f5
+59,Toby1x,proud,I looked at every bead. My eyes need a nap.,059_Toby1x_proud.mp3,2.88,a461ff2a002ec938930c
+60,Toby1x,sleepy,Six is a lot.,060_Toby1x_sleepy.mp3,1.54,1db5f61fa363edd285a1
+61,Toby1x,excited,Blue!,061_Toby1x_excited.mp3,0.8,ce82082b7d91f61a78f5
+62,Toby1x,curious,"Mr. Geo, look over here!",062_Toby1x_curious.mp3,1.61,636145ee29476a49a347
+63,Ollie,happy,"Green, green, yellow, green, green.",063_Ollie_happy.mp3,2.92,58d349edd98342556acb
+64,Ollie,curious,Hm. There are two greens together.,064_Ollie_curious.mp3,2.6,30965f685b5da57945a4
+65,Ollie,kind,Maybe that's a mistake. Should we take one out?,065_Ollie_kind.mp3,2.87,32359fcc0b305bc0f0cd
+66,Ollie,curious,"Beads don't have hands, Bao Bao.",066_Ollie_curious.mp3,2.15,f4e4e6c20af0f22753ea
+67,Ollie,happy,"Green, green, yellow. All done!",067_Ollie_happy.mp3,2.81,4e0d935a458e579aecb3
+68,Ollie,laugh,You're even kind to beads.,068_Ollie_laugh.mp3,2.74,8e5519f3e3008d684432
+69,Ollie,surprised,"It's so long, it goes all the way up to your chin!",069_Ollie_surprised.mp3,3.56,9e9575cc3ddd40070350
+70,Bao Bao,surprised,No! The greens are holding hands!,070_BaoBao_surprised.mp3,2.93,ba0a1a0254f08cf03b67
+71,Bao Bao,proud,That's why they stay so close.,071_BaoBao_proud.mp3,2.33,126504b74a058a0bf15c
+72,Bao Bao,excited,Yellow!,072_BaoBao_excited.mp3,1.06,4edeb8aaaf9d092b7ff8
+73,Bao Bao,kind,Yellow is all alone. I'll hold its hand.,073_BaoBao_kind.mp3,3.32,b1deaaf9bc98d0de3b24
+74,Bao Bao,happy,Just like a robot.,074_BaoBao_happy.mp3,1.58,a4fb96432e9f9ff07887
+75,Bao Bao,curious,But how will you take it off?,075_BaoBao_curious.mp3,1.92,2fc2de7b4b6f0e0bab59

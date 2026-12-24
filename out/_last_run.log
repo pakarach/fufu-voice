@@ -36,8 +36,10 @@ color-2-en lines 90 generated 0 errors 0
 color-2-th lines 90 generated 0 errors 0
 color-3-en lines 89 generated 0 errors 0
 color-3-th lines 89 generated 0 errors 0
-color-4-en lines 82 generated 80 errors 0
-color-4-th lines 82 generated 80 errors 0
+color-4-en lines 82 generated 0 errors 0
+color-4-th lines 82 generated 0 errors 0
+color-5-en lines 75 generated 71 errors 0
+color-5-th lines 75 generated 71 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
