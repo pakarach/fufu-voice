@@ -52,8 +52,8 @@ cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 cozy-trade-up-v2-en lines 125 generated 0 errors 0
 cozy-trade-up-v2-th lines 125 generated 0 errors 0
-dino-1-en lines 91 generated 0 errors 0
-dino-1-th lines 91 generated 0 errors 0
+dino-1-en lines 91 generated 6 errors 0
+dino-1-th lines 91 generated 6 errors 0
 eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
 fire-truck-en lines 96 generated 0 errors 0
@@ -113,8 +113,8 @@ mimi-cloud-en lines 101 generated 0 errors 0
 mimi-cloud-th lines 101 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
-mimi-leaving-en lines 134 generated 122 errors 0
-mimi-leaving-th lines 134 generated 122 errors 0
+mimi-leaving-en lines 134 generated 0 errors 0
+mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
 mountain-echo-en lines 92 generated 0 errors 0

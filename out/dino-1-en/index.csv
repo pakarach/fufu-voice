@@ -69,7 +69,7 @@ no,character,emotion,text,file,seconds,hash
 68,Vivi,scared,"Monsters are on the island! Big tails, fluffy all over!",068_Vivi_scared.mp3,4.56,f0f0440c34fe14b2e3f8
 69,Vivi,curious,Huh? Why is Roro playing with the monsters?,069_Vivi_curious.mp3,3.27,882e3c0ca22d0a21836e
 70,Vivi,sorry,I'm sorry. I didn't ask first.,070_Vivi_sorry.mp3,2.56,50dd96413a6a64c5a1f8
-71,Vivi,excited,Breaking news! New friends are visiting the island!,071_Vivi_excited.mp3,3.48,9581a280b9ec59e30933
+71,Vivi,excited,Vivi the Pteranodon with breaking news! New friends are visiting the island!,071_Vivi_excited.mp3,5.04,c357cd5cf2711b5d2e34
 72,Roro,whisper,Hide by this rock.,072_Roro_whisper.mp3,1.35,555f0ec94c561a87685f
 73,Roro,scared,"I'm not scared. My legs are just, just shaky.",073_Roro_scared.mp3,4.1,d5be76b72b3f9ef1ee7e
 74,Roro,whisper,I don't know. Don't go out yet.,074_Roro_whisper.mp3,2.06,67abfa473e0786cdd5d0
@@ -77,16 +77,16 @@ no,character,emotion,text,file,seconds,hash
 76,Roro,scared,A monster!,076_Roro_scared.mp3,1.19,a754c410038efa3c3899
 77,Roro,scared,"Big tail, fluffy all over. Just like the news said!",077_Roro_scared.mp3,4.02,c8bfda996dfeed2d3393
 78,Roro,shy,I'm not mean. This is me smiling.,078_Roro_shy.mp3,2.74,fc5b9d737ac443052ba4
-79,Roro,proud,I'm Roro. I'm the loudest on the island!,079_Roro_proud.mp3,3.17,9f1ee9b2c9a7c7dd183e
+79,Roro,proud,"I'm Roro, and I'm a... T-Rex. Roar!",079_Roro_proud.mp3,4.42,5ec944b8c2501bc399be
 80,Roro,shy,But my arms are short. I can never reach for a hug.,080_Roro_shy.mp3,3.58,de1db6f149dd8da777a4
 81,Roro,excited,I reached! I really reached!,081_Roro_excited.mp3,2.24,f3389ab35008aa2cf02b
 82,Roro,excited,"Tap, tap, roar!",082_Roro_excited.mp3,1.78,5f2f16c860283bb2f5ee
 83,Roro,kind,They're not monsters. They're new friends.,083_Roro_kind.mp3,2.77,a9634ea8fa254c8973a8
 84,Roro,curious,"So until then, want to play?",084_Roro_curious.mp3,2.05,d3741158807226fde8e6
-85,Tata,excited,First one here wins! Tata is number one!,085_Tata_excited.mp3,3.66,7eba4b7ee39cb9f0589e
-86,Bongo,happy,I'll play a welcome song on my drums.,086_Bongo_happy.mp3,2.09,72307563205e517e5faf
-87,Stella,shy,"He, hello. I'm Stella.",087_Stella_shy.mp3,2.62,7b919bae4de530cc8b47
-88,Lulu,kind,"Nowhere, really. The island is out for a walk.",088_Lulu_kind.mp3,3.23,418430c96cf9352ae6f5
+85,Tata,excited,I'm Tata the Triceratops. Always number one!,085_Tata_excited.mp3,3.89,4aa173d3fd3c2d8fca0b
+86,Bongo,happy,I'm Bongo the Ankylosaurus. Here's my welcome drum!,086_Bongo_happy.mp3,3.58,c478002c54fd59ea1a94
+87,Stella,shy,"He, hello. I'm Stella. I'm a Stegosaurus.",087_Stella_shy.mp3,4.28,36ea9f9d7f9f016e053e
+88,Lulu,kind,"I'm Lulu the Brachiosaurus. From up here, I can see the island is walking.",088_Lulu_kind.mp3,6.03,63f9ae2f82a8fb45ab78
 89,Lulu,happy,Take a look down there.,089_Lulu_happy.mp3,1.47,63d13bcd49ca3281fb3d
 90,Lulu,kind,That's Grandpa Hoom. He's taking a walk around the sea.,090_Lulu_kind.mp3,3.73,2675af084273c9c00666
 91,Lulu,kind,"When he's gone all the way around, you'll be home.",091_Lulu_kind.mp3,3.31,ef02a55393c1efa7490f
