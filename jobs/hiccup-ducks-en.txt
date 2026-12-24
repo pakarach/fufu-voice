@@ -1,0 +1,104 @@
+Fufu
+<excited> Bao Bao's Got the Hiccups
+<excited> Wow! Bao Bao, you've got ducklings following you!
+<curious> Hmm. Let me take a closer look.
+<excited> I've got it! Your hic is a word in Duck!
+<happy> I think it means, follow me.
+<happy> The duck parade is here at the pond.
+<cheer> Yay! All gone!
+<excited> Today I learned about hiccups, and being kind when a friend does something by accident!
+<happy> Let's open Fufu's sticker book!
+<curious> They go hic, hic, hic, and you just can't stop them. You've got the...?
+<neutral> Hiccups.
+<curious> Oops, the water spilled, but we didn't mean to. It happened...?
+<neutral> By accident.
+<curious> We all march in a long, long line, one behind another. It's a...?
+<neutral> Parade.
+
+Mimi
+<whisper> Shh, quiet now. The ducklings are asleep.
+<whisper> We can't make a single sound, okay?
+<curious> Huh? What was that?
+<surprised> Bao Bao, you've got the hiccups!
+<kind> Hold your breath. I'll count to five.
+<whisper> One, two, three, four, five.
+<proud> See? Told you so.
+<whisper> Shh!
+<neutral> That was not quiet.
+<whisper> Ready? Everybody, hold very still.
+<surprised> Whoa, whoa, whoa!
+<scared> Mommy Duck is awake. Nobody move.
+<kind> It just happened by accident, Bao Bao.
+<surprised> They're answering you!
+<curious> What is it, Bao Bao?
+<cheer> Yay! All gone!
+<laugh> That one was on purpose, wasn't it?
+
+Bao Bao
+<whisper> So round and soft. Just like bread rolls.
+<proud> Easy. I'm the quietest one on the whole island.
+<surprised> Hic!
+<shy> I don't know. It wasn't me.
+<surprised> Hic!
+<scared> Oh no. They just pop out! What do I do?
+<happy> Phew. All gone.
+<surprised> Hic!
+<whisper> Shh!
+<surprised> Hic!
+<neutral> You're behind me.
+<kind> You just told me.
+<kind> Oh my. How scary.
+<surprised> Hic!
+<sorry> Sorry. I tried my best.
+<whisper> I think it's working.
+<surprised> Hic!
+<sad> I'd better go home. I'm going to wake them all up.
+<sad> And I said I was the quietest one.
+<kind> Thank you. But I want them to sleep.
+<sad> Hic!
+<neutral> Toby, I'm not falling for that again.
+<surprised> Hic!
+<surprised> Huh? Ducklings!
+<curious> But why are they following me?
+<surprised> Hic!
+<surprised> So... I can speak Duck?
+<happy> Well then, let's have a parade!
+<excited> Hic!
+<laugh> Hic!
+<happy> Go to your mommy, little bread rolls.
+<curious> Huh?
+<surprised> My hiccups are gone.
+<sad> But look. They're still waiting to hear it.
+<kind> Hic.
+<shy> That one was on purpose.
+<excited> One leg, Toby! Quick!
+
+Toby1x
+<excited> Mimi! Bao Bao! What are you playing?
+<excited> Okay! I'll talk really quietly!
+<happy> Hiccups? That's easy. You need a big scare.
+<proud> You stand still. I'll sneak up behind you.
+<whisper> I am not behind you, by the way.
+<surprised> What? How did you know?
+<whisper> Boo.
+<sad> You weren't scared at all.
+<curious> But your nose is so long. Which part do you touch?
+<surprised> Whoa, whoa, whoa!
+<whisper> Phew. Back to sleep.
+<surprised> Bao Bao! Behind you!
+<excited> This time it's real!
+<curious> So what does hic mean?
+<happy> This parade doesn't even need a drum.
+<cheer> Yay! All gone!
+<surprised> Hic!
+<scared> Oh! That was by accident!
+
+Ollie
+<kind> My grandma says, for hiccups, stand on one leg.
+<happy> And then you touch your nose.
+<neutral> Any part, I think.
+<surprised> Whoa, whoa, whoa!
+<kind> Right. It was by accident. Nobody is upset.
+<laugh> And you're really good at it.
+<happy> We've got Bao Bao.
+<cheer> Yay! All gone!
