@@ -40,8 +40,8 @@ color-4-en lines 82 generated 0 errors 0
 color-4-th lines 82 generated 0 errors 0
 color-5-en lines 75 generated 0 errors 0
 color-5-th lines 75 generated 0 errors 0
-color-6-en lines 71 generated 69 errors 0
-color-6-th lines 71 generated 69 errors 0
+color-6-en lines 71 generated 0 errors 0
+color-6-th lines 71 generated 0 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
@@ -146,6 +146,8 @@ title-mitten-th lines 1 generated 0 errors 0
 title-ollie-countdown-en lines 1 generated 0 errors 0
 title-ollie-countdown-th lines 1 generated 0 errors 0
 title-th lines 12 generated 0 errors 0
+toby-dream-en lines 122 generated 121 errors 0
+toby-dream-th lines 122 generated 120 errors 0
 toby-tells-en lines 86 generated 0 errors 0
 toby-tells-th lines 86 generated 0 errors 0
 twinkle-en lines 100 generated 0 errors 0
