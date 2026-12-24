@@ -1,0 +1,88 @@
+Mr. Geo
+<happy> Our Box House
+<happy> Today, we're learning three shapes.
+<happy> It's called Our Box House.
+<excited> Ready? Let's go and play!
+<proud> I brought a crane. Press a button, and it brings a piece to fill the hole.
+<kind> Pushing won't help. The corners are stuck.
+<happy> A corner is the pointy spot where two sides meet.
+<neutral> Mr. Geo's rule. Look at the edge, then count the corners.
+<happy> That's called a circle.
+<happy> Three corners. That's a triangle.
+<curious> Can you help us count? Upside down, how many corners does it have?
+<kind> Turn it any way you like. It's still a triangle.
+<kind> Count again, nice and slow. Every corner.
+<curious> You count, too. How many corners can you see?
+<happy> Four corners, and all the sides are the same. That's a square.
+<happy> Let's review. A leaf is hiding each piece. Watch the corners.
+<excited> Now it's your turn. Tell me the shape!
+<cheer> Excellent! You got them all!
+<proud> Me! I measured it. It's exactly my size.
+<shy> It fits my body. I forgot to measure my neck.
+<proud> You see? I can teach all three shapes at once.
+<neutral> Excellent question. I haven't thought about that.
+<kind> Remember. Look at the edge, then count the corners.
+<happy> All right. Puff, puff!
+
+Fufu
+<excited> Our box house is done!
+<surprised> Brr! The wind will get in.
+<proud> I'll pick this one. It's nice and big!
+<curious> Push a little more. It'll fit!
+<excited> The edge curves all the way around. No corners!
+<excited> Circle!
+<happy> It's round, just like the moon.
+<curious> This one has no corners at all.
+<excited> I know! Circle!
+<excited> The house is ready! Who wants to go in first?
+<laugh> Then you can be the chimney for now!
+
+Toby1x
+<curious> But it has holes. Three holes!
+<sleepy> Let's start with the window. It's the closest.
+<surprised> Bonk! It won't go in.
+<curious> What's a corner?
+<happy> But the window has no pointy spots.
+<happy> A perfect fit! No more wind.
+<sleepy> If the moon is up, it's bedtime.
+<curious> He went in. It's very quiet.
+<curious> But how will you get out?
+
+Kiki
+<excited> Next hole! Up on the roof!
+<excited> Triangle!
+<surprised> Whoa, it came upside down!
+<proud> So it's not a triangle anymore.
+<proud> A triangle with a headache.
+<excited> Then let's turn it, and fix that headache.
+<excited> It fits! The roof is done!
+<excited> Three corners. Triangle!
+<laugh> And the triangle roof is your hat!
+
+Mimi
+<happy> This one has corners. One, two, three.
+<curious> It won't fit like that.
+<curious> Then what is it?
+<happy> One, two, three. Still three corners!
+<laugh> The triangle feels much better now.
+<laugh> I can see your tummy in the circle window.
+
+Ollie
+<happy> Only the door is left.
+<curious> It's covering the hole. Only the corners are peeking out.
+<surprised> Bonk! That's not it.
+<excited> One, two, three, four!
+<happy> A perfect fit! The door is shut tight.
+<laugh> Bao Bao, please don't bite the door.
+<laugh> And your legs in the square door.
+
+Bao Bao
+<surprised> Uh-oh! A giant leaf is stuck on the door!
+<proud> I'll count! One, two, three.
+<excited> Three corners. Triangle!
+<curious> Huh? But I counted!
+<laugh> One was hiding at the bottom!
+<excited> Square!
+<happy> It looks like a piece of toast.
+<shy> I was only going to sniff it.
+<surprised> The house is shaking!
