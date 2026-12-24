@@ -14,6 +14,31 @@ def f0(wav, sr):
     except Exception:
         return None
 
+def quality(wav, sr):
+    """noise_db = loud frames minus quiet frames (higher = cleaner); formant = mean F2+F3 (higher = smaller/younger voice)."""
+    try:
+        import parselmouth
+        w = np.asarray(wav, dtype="float64"); n = int(sr * 0.03); r = np.array([np.sqrt(np.mean(w[i:i + n] ** 2) + 1e-12) for i in range(0, len(w) - n, n)])
+        fm = parselmouth.Sound(w, sr).to_formant_burg(maximum_formant=6000); t = np.arange(0.05, len(w) / sr - 0.05, 0.02)
+        q = [np.nanmedian([fm.get_value_at_time(k, x) for x in t]) for k in (2, 3)]
+        return {"noise_db": round(20 * np.log10(np.percentile(r, 90) / np.percentile(r, 5)), 1), "formant": round(float(np.mean(q)))}
+    except Exception as ex:
+        return {"qerr": str(ex)[:80]}
+
+_ASR = None
+def asr(path, lang):
+    """what a listener would hear: speech-to-text of the test line (cfg "asr": true)."""
+    global _ASR
+    try:
+        if _ASR is None:
+            import subprocess, sys
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "faster-whisper"], check=True)
+            from faster_whisper import WhisperModel
+            _ASR = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+        return "".join(x.text for x in _ASR.transcribe(str(path), language=lang, beam_size=1)[0]).strip()
+    except Exception as ex:
+        return "ERR " + str(ex)[:80]
+
 def run(cfg_path, out):
     cfg = json.loads(cfg_path.read_text(encoding="utf-8")); out.mkdir(parents=True, exist_ok=True)
     H = {"Authorization": f"Bearer {E.fish_key()}"}
@@ -41,7 +66,8 @@ def run(cfg_path, out):
             try:
                 sr, wav = E.fish_tts(text, reference_id=i)
                 sf.write(str(out / f"{i}_{lang}.mp3"), wav, sr, format="MP3")
-                pitch[f"{i}_{lang}"] = {"f0": f0(wav, sr), "sec": round(len(wav) / sr, 2)}
+                pitch[f"{i}_{lang}"] = {"f0": f0(wav, sr), "sec": round(len(wav) / sr, 2), **quality(wav, sr)}
+                if cfg.get("asr"): pitch[f"{i}_{lang}"]["heard"] = asr(out / f"{i}_{lang}.mp3", lang)
             except Exception as ex:
                 pitch[f"{i}_{lang}"] = {"err": str(ex)[:200]}
     (out / "pitch.json").write_text(json.dumps(pitch, indent=1), encoding="utf-8")

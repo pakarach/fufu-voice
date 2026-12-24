@@ -1,2 +1,35 @@
-{"page_size": 100, "test_top": 0, "test_lines": {},
- "queries": [{"tag": "anime", "page_number": 1}, {"tag": "anime", "page_number": 2}, {"tag": "anime", "page_number": 3}, {"tag": "anime", "page_number": 4}, {"tag": "anime", "page_number": 5}, {"tag": "anime", "language": "th"}, {"tag": "anime", "language": "en", "page_number": 1}, {"tag": "anime", "language": "en", "page_number": 2}, {"tag": "anime", "language": "en", "page_number": 3}, {"tag": "cartoon"}, {"tag": "child"}, {"tag": "kid"}, {"tag": ["anime", "child"]}, {"title": "cartoon boy"}, {"title": "cartoon kid"}, {"title": "little boy"}, {"title": "little girl"}, {"title": "cartoon girl"}, {"title": "dinosaur"}, {"title": "dragon"}, {"title": "monster"}]}
+{
+ "queries": [],
+ "asr": true,
+ "test_ids": [
+  "59c69a469e1d4748992e37a4ce08c2ec",
+  "3842c8aeb26f43bd99978de1807cf3d0",
+  "a28df5e43fae4e1e95ff87b30fbee38f",
+  "4883547c074342e18ece009f077d3717",
+  "829184c635314c9485e48690116ff8ad",
+  "c8b3ce43daa74df1a5964014f865d815",
+  "92326799527d4774b46faae3d4e7a375",
+  "da2e2ad36caf4ec19d6d49ea59b90f2e",
+  "dc7e9b192bbb4a328ff8efe6d510c575",
+  "4a828ba98e5c42d0877d0b87b7d2f863",
+  "9a7d766edaf141e69bf9f9edbbe8b640",
+  "4c048e4b6a994655ada5e469a0b17155",
+  "f693e0d49dda4156a60ba25b1841155a",
+  "f88f4a28bb1d4cd7b34bc191b2202eb5",
+  "c5d8a284092847df9e3c7308aeedc5f2",
+  "51aafe9937f44d0c98db515264c8217a",
+  "0b77d57a4eca4c479d641eac696598a1",
+  "7ebb4b7b864a4833bdb79894f5e32880",
+  "88aef4a31fd94aaa874c32252245b43f",
+  "be303d6416484c518ee4dcd5a96cea8e",
+  "4f3a3a8509694ac2af65415fe5d57b95",
+  "3b5a0392305445109fdb29ea1ad14357",
+  "f71a7a350ec945a0888cc54f44a23830",
+  "cde8192699474b86847bcfd5914df301",
+  "ff40ef32d1634b32bd73db8791a12b2a"
+ ],
+ "test_lines": {
+  "th": "[happy] สวัสดีเพื่อนใหม่ มาเล่นด้วยกันไหม เกาะนี้สนุกมากเลย",
+  "en": "[happy] Hi, new friend! Do you want to play? This island is so much fun."
+ }
+}
