@@ -117,8 +117,8 @@ manners-4-en lines 80 generated 0 errors 0
 manners-4-th lines 80 generated 0 errors 0
 manners-5-en lines 70 generated 0 errors 0
 manners-5-th lines 70 generated 0 errors 0
-manners-6-en lines 65 generated 63 errors 0
-manners-6-th lines 65 generated 63 errors 0
+manners-6-en lines 65 generated 0 errors 0
+manners-6-th lines 65 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-monkey-en lines 3 generated 0 errors 0
 market-monkey-th lines 3 generated 0 errors 0
@@ -204,6 +204,8 @@ toby-dream-en lines 122 generated 0 errors 0
 toby-dream-th lines 122 generated 0 errors 0
 toby-tells-en lines 114 generated 0 errors 0
 toby-tells-th lines 114 generated 0 errors 0
+too-pretty-en lines 117 generated 110 errors 0
+too-pretty-th lines 117 generated 110 errors 0
 twinkle-en lines 100 generated 0 errors 0
 twinkle-th lines 100 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0

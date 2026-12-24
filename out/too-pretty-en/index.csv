@@ -1,0 +1,118 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Too Pretty to Open,001_Fufu_excited.mp3,1.52,55aac499be4f02779f46
+2,Fufu,excited,"Let's do the duck dance! Down, down, down!",002_Fufu_excited.mp3,3.08,ac0e6f4e0d5d48c736b4
+3,Fufu,happy,"Mr. Geo, come and bend down with us!",003_Fufu_happy.mp3,2.49,d0b334269b140b53c5e6
+4,Fufu,curious,Hm? Your glasses are sliding down.,004_Fufu_curious.mp3,2.15,32e8a46248994e10a884
+5,Fufu,happy,And the paper has stars on it! So shiny!,005_Fufu_happy.mp3,3.09,1214f6f6c6ab01f72c6a
+6,Fufu,excited,Open it! Open it!,006_Fufu_excited.mp3,1.4,c3990f01bed6e71968cb
+7,Fufu,surprised,What?,007_Fufu_surprised.mp3,0.65,7c76a00ca90c6fd05cc4
+8,Fufu,curious,"So, what's inside, Mimi?",008_Fufu_curious.mp3,1.69,50843a347b47d4a329e3
+9,Fufu,excited,Then let's shake it and listen!,009_Fufu_excited.mp3,1.94,c433438f006d8d86d562
+10,Fufu,whisper,"Then let's open it just a teeny, tiny bit.",010_Fufu_whisper.mp3,3.19,b0ce7f68dc9f96bc2149
+11,Fufu,sad,"But I'm so curious, my tail is shaking!",011_Fufu_sad.mp3,3.22,d8df7ab543f923752443
+12,Fufu,curious,"Mimi, why don't you want him to open it?",012_Fufu_curious.mp3,2.22,359665aca65687cddfaf
+13,Fufu,surprised,You? You made something crooked?,013_Fufu_surprised.mp3,2.4,4fb50b18bd0b07f9499a
+14,Fufu,curious,But then Mr. Geo will never know what it is.,014_Fufu_curious.mp3,2.55,cf3b0e2aedb229f16106
+15,Fufu,surprised,Your glasses are on the duck!,015_Fufu_surprised.mp3,1.7,56f3c7b7fc16b2879aa9
+16,Fufu,laugh,That's a duck!,016_Fufu_laugh.mp3,1.95,17ede9ce193979385112
+17,Fufu,happy,"May we have the glasses back, Mama Duck?",017_Fufu_happy.mp3,2.08,bdbf07a9fff59c836341
+18,Fufu,surprised,Your glasses are too loose!,018_Fufu_surprised.mp3,1.73,6ca54e04ae775e19c0e9
+19,Fufu,surprised,Oh! So that's why you've been standing so straight!,019_Fufu_surprised.mp3,2.99,974d3e3d66a6780d251b
+20,Fufu,excited,Now we have to open it!,020_Fufu_excited.mp3,1.47,408da8aff8914c9540be
+21,Fufu,curious,"Mr. Geo, can you see the bow right now?",021_Fufu_curious.mp3,2.45,a1b1961c550a5d2c8f25
+22,Fufu,happy,Then you can open it!,022_Fufu_happy.mp3,1.32,31d63255e7b3229281dd
+23,Fufu,excited,"One, two, three!",023_Fufu_excited.mp3,2.02,3ed9a6ff1f91576e7f24
+24,Fufu,excited,"Mr. Geo, try bending down!",024_Fufu_excited.mp3,2.22,01eec2f34949c0c6ba29
+25,Fufu,cheer,"Down, down, quack!",025_Fufu_cheer.mp3,1.61,6baeca2102a520e4193a
+26,Fufu,laugh,So that's what she wanted all along!,026_Fufu_laugh.mp3,2.95,7daa8ae580ad5c5745e6
+27,Fufu,laugh,That's a duck!,027_Fufu_laugh.mp3,1.95,17ede9ce193979385112
+28,Fufu,excited,"Today I learned about a very pretty bow, and about things made with love!",028_Fufu_excited.mp3,4.16,5768a1d50ec9bb7aa95c
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,It's a ribbon tied into two loops. You can put it on a present. It's a...?,030_Fufu_curious.mp3,4.28,220b5c3afa19b7d3472c
+31,Fufu,neutral,Bow.,031_Fufu_neutral.mp3,0.56,2d84824c0c852c877911
+32,Fufu,curious,"When you can't see things clearly, everything looks...?",032_Fufu_curious.mp3,3.03,8bcca93b3ed8653eef19
+33,Fufu,neutral,Blurry.,033_Fufu_neutral.mp3,0.78,0985f19cbcbfa55bff83
+34,Fufu,curious,"It may be a little crooked, but you made it for a friend you care about. It's...?",034_Fufu_curious.mp3,4.4,a44bf6b9b4f105da3709
+35,Fufu,neutral,Made with love.,035_Fufu_neutral.mp3,1.15,22aed21a669904bf71e0
+36,Bao Bao,happy,"Down, down, quack!",036_BaoBao_happy.mp3,1.78,dd13c59ce2e409e7495c
+37,Bao Bao,curious,Why are you standing so straight?,037_BaoBao_curious.mp3,2.02,b1fb3407cc1db0e8856d
+38,Bao Bao,surprised,Wow! What a big bow!,038_BaoBao_surprised.mp3,2.65,3fcd02bf2fea24c0f534
+39,Bao Bao,surprised,What?,039_BaoBao_surprised.mp3,0.77,f19dcc69af68d5f7d670
+40,Bao Bao,happy,I know! It must be a steamed bun.,040_BaoBao_happy.mp3,3.17,fc86b6f5c7da4bbf1674
+41,Bao Bao,curious,"Sniff, sniff. It doesn't smell like a bun.",041_BaoBao_curious.mp3,3.45,1e0b880312f0e1f74b62
+42,Bao Bao,curious,"Never, ever?",042_BaoBao_curious.mp3,1.49,b963d35b9fc0cd4c3eda
+43,Bao Bao,surprised,"Hey, look! Mama Duck wants to open it, too.",043_BaoBao_surprised.mp3,3.36,a4208b0a36b0bc2ca23c
+44,Bao Bao,scared,"Mr. Geo, your glasses are sliding again!",044_BaoBao_scared.mp3,3.34,86b445647b7d52bb177b
+45,Bao Bao,excited,"Wait, Mama Duck! Don't go!",045_BaoBao_excited.mp3,2.45,81a3551e21406fca96a9
+46,Bao Bao,curious,"Mr. Geo, that's a bush.",046_BaoBao_curious.mp3,2.87,0ae04e67d586f6939278
+47,Bao Bao,laugh,That's a duck!,047_BaoBao_laugh.mp3,2.13,0d49117a57c0c4671ed7
+48,Bao Bao,surprised,"Look! They slid right off, all by themselves.",048_BaoBao_surprised.mp3,3.64,690e1009dfb857f3d0e5
+49,Bao Bao,surprised,What? So the thing in the box can help him?,049_BaoBao_surprised.mp3,3.25,87c34134209769c261fa
+50,Bao Bao,excited,"One, two, three!",050_BaoBao_excited.mp3,2.33,e738bff3422e8a31e0ba
+51,Bao Bao,curious,"So, what is it?",051_BaoBao_curious.mp3,1.51,970d9ae6a65825e3d133
+52,Bao Bao,excited,Let's do the duck dance!,052_BaoBao_excited.mp3,1.88,1bd26bce2990fe0c46cf
+53,Bao Bao,cheer,"Down, down, quack!",053_BaoBao_cheer.mp3,1.87,6a0cc57523f83ebee2e9
+54,Bao Bao,curious,"Hey, where did the bow go?",054_BaoBao_curious.mp3,2.08,5383577d316273860fbe
+55,Bao Bao,laugh,That's a duck!,055_BaoBao_laugh.mp3,2.13,0d49117a57c0c4671ed7
+56,Mr. Geo,shy,"Um, I think I'll stand up nice and straight today.",056_MrGeo_shy.mp3,3.19,9548f49ff0bdb8f3f398
+57,Mr. Geo,proud,I like it. It's very straight.,057_MrGeo_proud.mp3,2.17,48e9c9d4cad51612882d
+58,Mr. Geo,surprised,"No, no. My glasses are just fine.",058_MrGeo_surprised.mp3,2.43,925fc2ec5bea44219495
+59,Mr. Geo,surprised,For me? Is it somebody's birthday?,059_MrGeo_surprised.mp3,2.41,69279ddbef20a493e31d
+60,Mr. Geo,happy,It's the prettiest present I've ever seen.,060_MrGeo_happy.mp3,2.71,daa9429bfeec82c9a7be
+61,Mr. Geo,happy,All right. Here I go.,061_MrGeo_happy.mp3,1.91,1d4674744560bb015c34
+62,Mr. Geo,sad,I can't do it. It's just too pretty.,062_MrGeo_sad.mp3,3.13,65e5e3fcd4c7d61ecf51
+63,Mr. Geo,scared,Please don't shake it! You'll bend the bow.,063_MrGeo_scared.mp3,2.49,46bfd4dcd2c049aa2634
+64,Mr. Geo,scared,"No, no. The stars will get wrinkled.",064_MrGeo_scared.mp3,2.76,068018797e7e60c33628
+65,Mr. Geo,happy,I'll put it on my shelf and look at it every day.,065_MrGeo_happy.mp3,2.73,3b3a953d26a1d8e2841b
+66,Mr. Geo,scared,"Oh, no, no, Mama Duck.",066_MrGeo_scared.mp3,2.08,b310da4a291c0c21075d
+67,Mr. Geo,happy,Let me take a closer look at those stars.,067_MrGeo_happy.mp3,2.16,c704e3826c31e882d23a
+68,Mr. Geo,surprised,Oh! Why is everything so blurry?,068_MrGeo_surprised.mp3,2.28,782e60c488d7d28d7044
+69,Mr. Geo,happy,"Bao Bao, you look extra fluffy today.",069_MrGeo_happy.mp3,2.65,dd5156b2bedab06163cb
+70,Mr. Geo,shy,"Oh! I beg your pardon, Mr. Bush.",070_MrGeo_shy.mp3,2.31,b079a75c0269f35cd98e
+71,Mr. Geo,excited,"Oh, my! What a big strawberry ice cream!",071_MrGeo_excited.mp3,3.37,605df1894691d993c931
+72,Mr. Geo,happy,"Oh, hello there! You must be the new teacher.",072_MrGeo_happy.mp3,2.66,d27112fd14f017b8672b
+73,Mr. Geo,curious,"Yes, yes. I think so, too.",073_MrGeo_curious.mp3,2.22,8701bfca2dcbc46c91f3
+74,Mr. Geo,happy,You speak so well.,074_MrGeo_happy.mp3,1.72,4a859c9f5cbad2135c42
+75,Mr. Geo,happy,Thank you. There. Now I can see.,075_MrGeo_happy.mp3,2.51,2ed0f9f8bda3ea736791
+76,Mr. Geo,surprised,"Oh, dear. There they go again.",076_MrGeo_surprised.mp3,2.4,afffcc39dbe56b2c22ab
+77,Mr. Geo,shy,"Yes. Yesterday, I sat on them by accident.",077_MrGeo_shy.mp3,3.57,2ff591dca041b872c4e6
+78,Mr. Geo,sad,"I was embarrassed, so I didn't tell anybody.",078_MrGeo_sad.mp3,2.76,a19166b22bbf8c8bde23
+79,Mr. Geo,sad,"If I bend down, they fall off.",079_MrGeo_sad.mp3,2.59,5aee757fcb36e7288ffa
+80,Mr. Geo,sad,"But it's so, so pretty.",080_MrGeo_sad.mp3,2.34,88974267ab7f267cb8ec
+81,Mr. Geo,curious,Not at all. It's just a big blur.,081_MrGeo_curious.mp3,2.44,a2b2f7b329d11a78fe36
+82,Mr. Geo,surprised,You're right!,082_MrGeo_surprised.mp3,0.9,867fd34b268a608c37aa
+83,Mr. Geo,kind,I don't have my glasses. I'll look with my hands.,083_MrGeo_kind.mp3,2.91,ea738107d683f3b6ea02
+84,Mr. Geo,curious,"It's soft, and long, with little round balls.",084_MrGeo_curious.mp3,3.71,fed1015466cc8fd4cd3f
+85,Mr. Geo,happy,This one's big. It's easy to find.,085_MrGeo_happy.mp3,2.48,406d9e91130db38ac7bb
+86,Mr. Geo,curious,And how many knots did you tie here?,086_MrGeo_curious.mp3,1.94,17348aca929d636f2b0d
+87,Mr. Geo,kind,"You made this with love, Mimi.",087_MrGeo_kind.mp3,1.94,3ae1c1b9af32cfee22ef
+88,Mr. Geo,surprised,"Oh, my! I can see everything!",088_MrGeo_surprised.mp3,2.92,893d0851affbab061f1f
+89,Mr. Geo,happy,And the crooked part is the cutest part of all.,089_MrGeo_happy.mp3,2.89,ea8edfe0c163435f92ae
+90,Mr. Geo,proud,I won't just look at it. I'll wear it every day.,090_MrGeo_proud.mp3,3.29,c4763ed89a8a33294d86
+91,Mr. Geo,scared,Down. And down some more.,091_MrGeo_scared.mp3,2.37,87504b5dbd8da8c5d5aa
+92,Mr. Geo,excited,They're not falling! They're not falling at all!,092_MrGeo_excited.mp3,2.86,2ad5110c3903f75179e6
+93,Mr. Geo,cheer,"Down, down, quack!",093_MrGeo_cheer.mp3,1.7,0d4d57aef905f8cd863c
+94,Mr. Geo,happy,"You look lovely, new teacher.",094_MrGeo_happy.mp3,1.87,a237fd2929156e2df5ee
+95,Mr. Geo,laugh,"I know, I know.",095_MrGeo_laugh.mp3,2.05,1d5e701a81e0b4ea7df5
+96,Mimi,excited,"Mr. Geo, I have something for you!",096_Mimi_excited.mp3,2.57,3a2c1d43493064cd219b
+97,Mimi,happy,It's nobody's birthday. I just wanted to give you something.,097_Mimi_happy.mp3,3.41,4c65c425f0ce9dc6f0ae
+98,Mimi,happy,That's okay! You don't have to open it.,098_Mimi_happy.mp3,2.11,eb392d52087b3362f54b
+99,Mimi,whisper,Phew. That was close.,099_Mimi_whisper.mp3,1.76,e2cc46cfca54901c548e
+100,Mimi,shy,"Oh, nothing much. Just look at the outside.",100_Mimi_shy.mp3,2.71,ebb5dcc8475305c7726f
+101,Mimi,excited,"That's right! Never, ever open it!",101_Mimi_excited.mp3,2.73,648b21729e890a592d62
+102,Mimi,sad,"Well, what's inside isn't pretty at all.",102_Mimi_sad.mp3,2.94,58febeb11ef87b27bfde
+103,Mimi,sad,"I made it myself, and it came out all crooked.",103_Mimi_sad.mp3,3.24,1861ae87a34ae5a26286
+104,Mimi,shy,So I made the outside super pretty. Then nobody would open it.,104_Mimi_shy.mp3,4.29,463a6ef54073064fcad6
+105,Mimi,sad,Maybe that's better.,105_Mimi_sad.mp3,1.25,930be32163a9078fe695
+106,Mimi,surprised,"That's me, Mr. Geo!",106_Mimi_surprised.mp3,1.58,5752cc0dbf7f64581c49
+107,Mimi,laugh,That's a duck!,107_Mimi_laugh.mp3,1.71,5c1eaf2770a7bd9041c9
+108,Mimi,shy,I know. I saw you yesterday.,108_Mimi_shy.mp3,2.63,60370923a1a6b3d9337b
+109,Mimi,kind,That's why I made what's in the box.,109_Mimi_kind.mp3,1.95,3bee18eaca097a3cef18
+110,Mimi,scared,"Wait! It's really, really crooked.",110_Mimi_scared.mp3,2.71,acd0f0917ef5bc3ea131
+111,Mimi,shy,"Some are big, and some are small. They don't match.",111_Mimi_shy.mp3,3.95,b7ac71aaee0b13382b43
+112,Mimi,shy,Ten. I was afraid it would come off.,112_Mimi_shy.mp3,2.83,4e5edb56947f9468bfc0
+113,Mimi,proud,It's a strap for his glasses!,113_Mimi_proud.mp3,2.06,ced4c63202f75b38dc8e
+114,Mimi,surprised,Really?,114_Mimi_surprised.mp3,0.7,1b3bb42fece8efaa3adf
+115,Mimi,cheer,"Down, down, quack!",115_Mimi_cheer.mp3,1.56,a69e90e7fe74e0f505b7
+116,Mimi,surprised,It's on Mama Duck's head!,116_Mimi_surprised.mp3,1.7,788ff41f809501e577e2
+117,Mimi,laugh,That's a duck!,117_Mimi_laugh.mp3,1.71,5c1eaf2770a7bd9041c9
