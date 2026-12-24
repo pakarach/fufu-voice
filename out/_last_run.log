@@ -8,8 +8,8 @@ blanket-v2-th lines 100 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
-cant-choose-en lines 71 generated 66 errors 0
-cant-choose-th lines 71 generated 66 errors 0
+cant-choose-en lines 71 generated 0 errors 0
+cant-choose-th lines 71 generated 0 errors 0
 class-1-en lines 90 generated 0 errors 0
 class-1-th lines 90 generated 0 errors 0
 class-2-en lines 98 generated 0 errors 0
@@ -34,8 +34,8 @@ color-1-en lines 85 generated 0 errors 0
 color-1-th lines 85 generated 0 errors 0
 color-2-en lines 90 generated 0 errors 0
 color-2-th lines 90 generated 0 errors 0
-color-3-en lines 89 generated 0 errors 0
-color-3-th lines 89 generated 0 errors 0
+color-3-en lines 89 generated 1 errors 0
+color-3-th lines 89 generated 1 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
