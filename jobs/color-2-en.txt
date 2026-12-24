@@ -1,0 +1,103 @@
+Mr. Geo
+<happy> The Color Juice Stand
+<happy> Today, we're going to mix two colors to make a new one.
+<happy> It's called The Color Juice Stand.
+<excited> Ready? Let's go and play!
+<happy> Light up all three lamps, and you're open for business.
+<kind> No orange? Then let's mix some.
+<neutral> Mr. Geo's rule. Two colors in, stir it up, then look.
+<kind> Red first. Then yellow.
+<curious> So what does the rule say next?
+<happy> Red, and yellow, make orange.
+<laugh> Yellow and yellow just makes a lot of yellow.
+<kind> We need two different colors.
+<curious> Can you help us? Yellow and what make green?
+<happy> Yellow, and blue, make green.
+<curious> Off your plate? I heard that.
+<proud> Think. Which two colors haven't we mixed yet?
+<curious> Do you know which two are left?
+<happy> Blue, and red, make purple.
+<curious> Did anyone see who drank it?
+<curious> And what did you find out?
+<happy> All three lamps are on! Let's practice. What do red and yellow make?
+<happy> What do yellow and blue make?
+<happy> What do blue and red make?
+<excited> Now it's your turn to answer!
+<proud> Wonderful! You got every one.
+<proud> I did the math. It will be a rainbow, for sure.
+<neutral> That's all right. I'll taste it myself.
+<neutral> It tastes very educational.
+<kind> Remember. Two colors in, stir it up, then look.
+<proud> Happy to help. But a very small cup, please.
+
+Mimi
+<happy> My juice stand is almost open!
+<surprised> Kiki, we haven't even opened yet!
+<curious> Which one goes in first?
+<excited> Red goes in!
+<happy> Yellow goes in, too!
+<happy> Orange, like a carrot.
+<curious> But there's no green in our jars.
+<excited> Stir it, Ollie!
+<curious> Can we have a hint, Mr. Geo?
+<curious> Yellow and blue. We did that, too.
+<excited> And red!
+<excited> Purple! It's purple!
+<happy> Purple, like grapes.
+<laugh> Bao Bao, you have a purple mustache!
+<excited> In go all three!
+
+Kiki
+<proud> We've got red, yellow, and blue.
+<curious> Orange? Let me have a look.
+<curious> Not red. Not yellow. Not blue.
+<neutral> Sold out. Come back tomorrow.
+<surprised> That's not orange. It's just two stripes!
+<excited> Stir it up! I'll do it!
+<proud> See? I told you we had orange.
+<shy> That was the old Kiki. This is the new Kiki.
+<curious> Purple? How do we make purple?
+<curious> Red and yellow. We did that.
+<excited> Blue!
+<surprised> Hey! Half the juice is gone!
+<curious> Mr. Geo, what if we use all three?
+<laugh> That means it's yucky.
+
+Fufu
+<excited> Can I have an orange one, please?
+<sad> But I came such a long way, and I'm so thirsty.
+<excited> Orange! It's orange!
+<curious> You told me it was sold out.
+<laugh> Yum! I can feel it all the way down to my tail.
+<excited> Orange!
+<excited> Stir it! Rainbow, rainbow!
+<laugh> And let Mr. Geo taste it first!
+
+Toby1x
+<excited> I want a green one!
+<proud> I know. Yellow goes in!
+<excited> And then, more yellow!
+<curious> Maybe it's not yellow enough.
+<happy> Oh! Yellow needs a new friend.
+<excited> Green! It's green!
+<laugh> Like the veggies I push off my plate, too.
+<shy> Off my plate, and into my tummy!
+<excited> Green!
+<surprised> Brown! It's brown!
+
+Ollie
+<happy> And I'm here to help stir.
+<happy> Here I go, stirring!
+<curious> It's still yellow.
+<excited> Blue!
+<happy> Green, like a frog. Like a leaf.
+<excited> Purple!
+<curious> What does it taste like?
+
+Bao Bao
+<happy> The last one is for me. Purple, please!
+<excited> Stir it! Stir it!
+<neutral> I didn't see anybody.
+<shy> I was just checking the color.
+<proud> It's purple. And very tasty.
+<curious> Did the rainbow fall in the mud?
