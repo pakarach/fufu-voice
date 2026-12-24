@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Who's in the Tent?,001_MrGeo_happy.mp3,1.04,a67a272a580bbcecd15d
+2,Mr. Geo,happy,"Today, we're learning how to ask first.",002_MrGeo_happy.mp3,2.56,cb11290a2639ea35951c
+3,Mr. Geo,happy,It's called Who's in the Tent?,003_MrGeo_happy.mp3,1.69,dfb5ad3e0246aea07393
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Tonight, we're camping. Let's call our friends to see the fireflies!",005_MrGeo_happy.mp3,3.97,78f2cb65eedc14c54678
+6,Mr. Geo,kind,"When you rush in, your friend jumps. And so does the tent!",006_MrGeo_kind.mp3,3.84,86c13acc7c5ea86d909c
+7,Mr. Geo,neutral,"Mr. Geo's rule. Knock, ask, and wait.",007_MrGeo_neutral.mp3,3.97,084db060cc9af00b28aa
+8,Mr. Geo,kind,"One. Knock. Knock, knock!",008_MrGeo_kind.mp3,2.81,756ff3b8745d566ec3c6
+9,Mr. Geo,kind,Two. Ask. May I come in?,009_MrGeo_kind.mp3,2.99,4d377446f46055ae6162
+10,Mr. Geo,kind,Three. Wait for the answer. Don't go in yet.,010_MrGeo_kind.mp3,3.45,2877d626f23ae8c4cc7e
+11,Mr. Geo,proud,"Just a little wait, and nobody jumped. And the lantern is on!",011_MrGeo_proud.mp3,4.0,b36341c6f07eacdfc117
+12,Mr. Geo,curious,"Friends, Toby knocked, and Toby asked. What did he forget?",012_MrGeo_curious.mp3,4.49,540b32511b51f25aab58
+13,Mr. Geo,kind,"That's right. After you ask, listen for the answer.",013_MrGeo_kind.mp3,3.65,d1d02fba7f3c73ba2ab0
+14,Mr. Geo,curious,"Friends, should Kiki go in, or come back later?",014_MrGeo_curious.mp3,3.19,12ee9079c2fe2330eb33
+15,Mr. Geo,proud,"Well done. If a friend says not yet, we don't go in.",015_MrGeo_proud.mp3,4.28,3fe3f2c1af8f237cb462
+16,Mr. Geo,happy,All three lanterns are on!,016_MrGeo_happy.mp3,1.75,a9b33f90eb4bb53f09d8
+17,Mr. Geo,happy,Let's practice. Look closely. Which step is missing?,017_MrGeo_happy.mp3,3.61,676d61dd7f6e95c17161
+18,Mr. Geo,excited,Last one. No door to knock on? Then say their name.,018_MrGeo_excited.mp3,3.93,71ded8f0cb601b57c5c4
+19,Mr. Geo,cheer,Wonderful! You all asked so nicely!,019_MrGeo_cheer.mp3,3.1,d3ff42c11ea64f96d8b4
+20,Mr. Geo,kind,"Remember. Knock, ask, and wait.",020_MrGeo_kind.mp3,3.49,4f4f1f7f7f756fe07a98
+21,Mr. Geo,happy,So pretty! Let me go and get my pillow.,021_MrGeo_happy.mp3,2.99,b7b6f01cc5a90db806ff
+22,Mr. Geo,kind,"Knock, knock! May I come in?",022_MrGeo_kind.mp3,1.85,6820201ccf070925e7dd
+23,Mr. Geo,whisper,"No answer. That's okay, I can wait.",023_MrGeo_whisper.mp3,3.12,4e41ef74145c3691cb6c
+24,Mr. Geo,surprised,"Oh! Then, yes, I may!",024_MrGeo_surprised.mp3,2.45,50601425fd0c7a9f0589
+25,Fufu,curious,Huh? What's that shadow in the tent?,025_Fufu_curious.mp3,2.3,c90b1c42a0f9f95a03f5
+26,Fufu,surprised,It has horns! So many horns!,026_Fufu_surprised.mp3,2.93,1bc45119c16ef3ac8368
+27,Fufu,excited,"Oh, it's Mimi's tent! Mimi, come see the fireflies!",027_Fufu_excited.mp3,3.71,e578637e14081fdeb913
+28,Fufu,sorry,"Oh! Not horns. Curlers! I'm sorry, Mimi.",028_Fufu_sorry.mp3,3.94,ca26547c6da92cea45ba
+29,Fufu,happy,"Knock, knock! Mimi, may I come in?",029_Fufu_happy.mp3,2.4,02a8212acc17d0a77d66
+30,Fufu,whisper,"Wait, wait, wait.",030_Fufu_whisper.mp3,1.15,8a109f4472004c838109
+31,Fufu,excited,So pretty! Just like curly spaghetti!,031_Fufu_excited.mp3,2.88,5e38f7d2c6c5086e0076
+32,Fufu,laugh,"Munch, munch, munch. That's Bao Bao, for sure.",032_Fufu_laugh.mp3,3.82,dd4fecdba2025f9c1f57
+33,Fufu,kind,Go ahead. But my tail is ticklish!,033_Fufu_kind.mp3,2.59,04340eecfddc39d9bff5
+34,Fufu,excited,The fireflies are here! They're everywhere!,034_Fufu_excited.mp3,2.71,9b5b043f3111d383879b
+35,Fufu,laugh,Mr. Geo asked himself!,035_Fufu_laugh.mp3,2.53,c92fcc54ed40913cda8e
+36,Mimi,surprised,Eek! You scared Mimi!,036_Mimi_surprised.mp3,1.87,86b56098ca7bb98b1cdc
+37,Mimi,shy,Mimi was curling her fur.,037_Mimi_shy.mp3,2.02,b8b356571e2bd9029948
+38,Mimi,happy,Yes! Come on in!,038_Mimi_happy.mp3,1.46,b168438094f272570e0f
+39,Mimi,proud,All done! Does Mimi look pretty?,039_Mimi_proud.mp3,2.24,e2a391b1c6c8d5d8e2de
+40,Mimi,sleepy,Come on in.,040_Mimi_sleepy.mp3,0.91,26bd341bca530ccbe1a2
+41,Mimi,excited,"Fufu, your tail is so fluffy. May Mimi touch it?",041_Mimi_excited.mp3,4.06,58f8200c74caea607dad
+42,Mimi,sorry,Oops! Mimi has to wait for the answer.,042_Mimi_sorry.mp3,2.72,00e3a70a5f15fd6d7aca
+43,Toby1x,curious,What's in this tent? Is it a giant worm?,043_Toby1x_curious.mp3,2.69,c1245ac5873a4acb605e
+44,Toby1x,excited,"Knock, knock! Ollie, may Toby come in?",044_Toby1x_excited.mp3,2.38,1e07ce21bd06cd842378
+45,Toby1x,laugh,Oh! Not a giant worm.,045_Toby1x_laugh.mp3,2.59,266bc4f7a582c8e9aa25
+46,Toby1x,surprised,Wait! Toby forgot to wait for the answer!,046_Toby1x_surprised.mp3,2.26,6b5d8f626c7705bccefd
+47,Toby1x,happy,"Try again. Knock, knock! May Toby come in?",047_Toby1x_happy.mp3,2.86,9623b7828526258535a4
+48,Toby1x,whisper,Toby can wait. He can wait. He can wait.,048_Toby1x_whisper.mp3,2.72,8815e082e7028214a53a
+49,Toby1x,curious,"Ollie, may Toby try your sleeping bag?",049_Toby1x_curious.mp3,2.13,b1fc559d124aba485001
+50,Toby1x,excited,"Here comes Toby, the giant worm!",050_Toby1x_excited.mp3,2.27,9c5627fb1fe8a6439132
+51,Ollie,surprised,Wait! Ollie is stuck in his sleeping bag!,051_Ollie_surprised.mp3,2.81,b627fdb9a9dc252e0bc5
+52,Ollie,kind,One moment. Ollie is wiggling out.,052_Ollie_kind.mp3,2.69,f16b30aeba7ff8f2b9d2
+53,Ollie,excited,Phew! All done! Come on in!,053_Ollie_excited.mp3,2.23,a4031c51d169a4be477f
+54,Ollie,kind,Sure! Go ahead.,054_Ollie_kind.mp3,1.46,6ccc33c900db627d4960
+55,Ollie,laugh,Sure! Ollie thought it was raining.,055_Ollie_laugh.mp3,3.24,e95d71209e16eaff0d6b
+56,Kiki,curious,This shadow has puffy cheeks. Who is it?,056_Kiki_curious.mp3,2.93,6261ead15f6584308691
+57,Kiki,happy,"Knock, knock! Bao Bao, may Kiki come in?",057_Kiki_happy.mp3,3.05,c8429095be65efcd6e35
+58,Kiki,sad,"Oh. He said, not yet.",058_Kiki_sad.mp3,2.71,a861ec2721a9e5233f3d
+59,Kiki,happy,Come back later! That's okay. Kiki can wait.,059_Kiki_happy.mp3,3.23,1e2d6a31a5f3a0a79a9a
+60,Kiki,whisper,Is Bao Bao eating all the snacks by himself?,060_Kiki_whisper.mp3,3.21,950a9ea8791e94b9e412
+61,Kiki,surprised,Wow! But why does every cookie have a bite?,061_Kiki_surprised.mp3,3.3,f4b58dd682b69354fd08
+62,Kiki,happy,"Mimi, may Kiki come in?",062_Kiki_happy.mp3,1.98,148e6b575e63abdca530
+63,Kiki,surprised,Kiki forgot to knock! Mimi is asleep. She can't hear.,063_Kiki_surprised.mp3,3.95,c7e7d84ab8c4a43d2aed
+64,Kiki,sleepy,"Mr. Geo, that's your own tent.",064_Kiki_sleepy.mp3,2.79,741d516f659ab3e8095a
+65,Bao Bao,surprised,Not yet!,065_BaoBao_surprised.mp3,1.0,2c234be31c559dfb25f1
+66,Bao Bao,excited,All ready! Come on in!,066_BaoBao_excited.mp3,1.91,2623d68f3393ddae8ecb
+67,Bao Bao,proud,Bao Bao made cookies for everyone.,067_BaoBao_proud.mp3,2.47,c28c2eb604233b19fbeb
+68,Bao Bao,shy,Bao Bao tasted them first. Just one bite each.,068_BaoBao_shy.mp3,4.0,dcdd5ac692731ea4246c
+69,Bao Bao,happy,"Knock, knock, knock!",069_BaoBao_happy.mp3,1.32,67b15811811d27f4c635
+70,Bao Bao,surprised,"Bao Bao forgot to ask! Ollie, may Bao Bao come in?",070_BaoBao_surprised.mp3,4.09,4da2c52332b524926b46
