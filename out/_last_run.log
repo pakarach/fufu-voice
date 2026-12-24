@@ -32,8 +32,8 @@ color-1-en lines 85 generated 0 errors 0
 color-1-th lines 85 generated 0 errors 0
 color-2-en lines 90 generated 0 errors 0
 color-2-th lines 90 generated 0 errors 0
-color-3-en lines 89 generated 86 errors 0
-color-3-th lines 89 generated 86 errors 0
+color-3-en lines 89 generated 0 errors 0
+color-3-th lines 89 generated 0 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
@@ -50,6 +50,8 @@ first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
 footprints-en lines 105 generated 0 errors 0
 footprints-th lines 105 generated 0 errors 0
+forgot-what-en lines 67 generated 61 errors 0
+forgot-what-th lines 67 generated 63 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
