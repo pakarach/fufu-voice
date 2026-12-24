@@ -2,15 +2,27 @@ Fufu
 <excited> Kiki Asks Why!
 <surprised> Kiki, you never stop asking!
 <surprised> Huh? That's the first question again!
+<excited> They were hungry!
+<excited> Lots of friends!
+<cheer> And why is your neck long?
 <kind> Mr. Geo ran out of becauses.
+<curious> Hey, Bao Bao, why are you sweating?
+<laugh> Mr. Geo turned into Kiki!
 <curious> But my tail isn't curly at all. Why not?
 <excited> Let me take a closer look!
 <curious> It goes round and round, just like a snail.
 <surprised> Look! The basket doesn't fall!
+<excited> I want a curly tail, too! Watch this!
+<surprised> Whoa! It bounced right back!
+<proud> I take my blanket everywhere!
+<excited> Then let's do a tail dance!
+<surprised> Huh? There's a leaf on Bao Bao's bottom!
 <curious> Someone very hungry, who played all day.
 <surprised> Bao Bao!
+<scared> No! That one was on his bottom!
 <excited> Why are they bitter?
 <laugh> You don't know!
+<happy> We love you, Mr. Geo!
 <excited> Today I learned about asking questions, and finding out together!
 <happy> Let's open Fufu's sticker book!
 <curious> When you want to know something, you raise your hand and ask. What you ask is a...?
@@ -31,16 +43,25 @@ Mr. Geo
 <neutral> Because they have a question for the teacher.
 <surprised> Mr. Geo, why is your neck so long?
 <scared> Um, wait a minute!
+<surprised> To eat leaves!
+<surprised> They played all day!
+<scared> They come to school!
+<surprised> Oh my. I'm so dizzy!
 <sleepy> I need a little rest.
 <curious> Then may I ask you a question, Kiki?
 <curious> Why is your tail so curly?
+<excited> Why is curly cute?
+<excited> Why does it look like a cinnamon roll?
 <kind> It's okay not to know. There are lots of things I don't know.
 <happy> When we don't know, we find out together!
 <kind> A monkey's curly tail is for hanging on, and holding things.
-<happy> So, no more questions?
+<kind> A red panda's tail is a blanket. It keeps you warm.
 <kind> So you went to find out, too!
 <shy> Because... because... um, because...
 <laugh> Then let's go and find out!
+<happy> So, no more questions?
+<scared> Oh no!
+<shy> Because I have all of you.
 
 Kiki
 <excited> Me! Me! I do!
@@ -53,6 +74,12 @@ Kiki
 <excited> Why do they come to school?
 <curious> What question?
 <laugh> Yay! Let's start all over again!
+<excited> Why is your neck long?
+<excited> Why?
+<excited> Why?
+<excited> Why?
+<excited> Why?
+<cheer> And why is your neck long?
 <proud> Sure! I know all the answers!
 <happy> Because curly is cute!
 <happy> Because it looks like a cinnamon roll.
@@ -64,22 +91,33 @@ Kiki
 <surprised> It's true! And both my hands are free!
 <excited> We found the answer!
 <happy> Not knowing is even more fun than knowing!
-<happy> Just one more.
-<curious> Who ate all the leaves at the bottom?
+<laugh> Your tail won't listen!
+<curious> What about Bao Bao's tail?
+<excited> Yes, you do! Turn around!
+<curious> Why won't you turn around?
 <curious> With lots of friends, who comes to school.
 <surprised> Bao Bao!
 <excited> Were they yummy?
+<excited> I want to try this one!
+<surprised> Eww!
 <excited> Why are they bitter?
 <laugh> You don't know!
+<happy> Just one more.
+<kind> Why are you so nice, Mr. Geo?
+<happy> We love you, Mr. Geo!
 
 Bao Bao
 <shy> It wasn't me. I only eat bamboo.
 <happy> It goes all the way around!
-<curious> Why is curly cute?
+<scared> It's hot! It's so hot today!
 <happy> I love cinnamon rolls!
 <curious> What if we hang the basket on it?
 <excited> Kiki's tail can hold things!
+<scared> Me? I don't have a tail.
+<shy> No, thank you.
+<scared> What leaf?
 <sorry> I'm sorry. It was me.
 <shy> I just wanted to know what they taste like.
 <sad> They were very, very bitter.
 <laugh> You don't know!
+<happy> We love you, Mr. Geo!
