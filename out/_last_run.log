@@ -87,8 +87,8 @@ kiki-santa-en lines 99 generated 0 errors 0
 kiki-santa-th lines 99 generated 0 errors 0
 kiki-santa-v2-en lines 101 generated 0 errors 0
 kiki-santa-v2-th lines 101 generated 0 errors 0
-kiki-why-en lines 78 generated 0 errors 0
-kiki-why-th lines 78 generated 0 errors 0
+kiki-why-en lines 116 generated 36 errors 0
+kiki-why-th lines 116 generated 36 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
@@ -146,8 +146,8 @@ title-mitten-th lines 1 generated 0 errors 0
 title-ollie-countdown-en lines 1 generated 0 errors 0
 title-ollie-countdown-th lines 1 generated 0 errors 0
 title-th lines 12 generated 0 errors 0
-toby-dream-en lines 122 generated 121 errors 0
-toby-dream-th lines 122 generated 120 errors 0
+toby-dream-en lines 122 generated 0 errors 0
+toby-dream-th lines 122 generated 0 errors 0
 toby-tells-en lines 86 generated 0 errors 0
 toby-tells-th lines 86 generated 0 errors 0
 twinkle-en lines 100 generated 0 errors 0

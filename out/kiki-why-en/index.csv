@@ -2,78 +2,116 @@ no,character,emotion,text,file,seconds,hash
 1,Fufu,excited,Kiki Asks Why!,001_Fufu_excited.mp3,1.68,8efdacd00e109360488c
 2,Fufu,surprised,"Kiki, you never stop asking!",002_Fufu_surprised.mp3,2.31,685213278bb76ad4d8ed
 3,Fufu,surprised,Huh? That's the first question again!,003_Fufu_surprised.mp3,2.51,5e5a151f765f9fc8577d
-4,Fufu,kind,Mr. Geo ran out of becauses.,004_Fufu_kind.mp3,2.26,b2a47ee566bd0585f3b6
-5,Fufu,curious,But my tail isn't curly at all. Why not?,005_Fufu_curious.mp3,2.84,384bc0b2f9115540a027
-6,Fufu,excited,Let me take a closer look!,006_Fufu_excited.mp3,1.51,9f55f1e408e409d887fd
-7,Fufu,curious,"It goes round and round, just like a snail.",007_Fufu_curious.mp3,2.66,526e1d4b3199f0faffb4
-8,Fufu,surprised,Look! The basket doesn't fall!,008_Fufu_surprised.mp3,2.21,1c46e07c3911df6c42a1
-9,Fufu,curious,"Someone very hungry, who played all day.",009_Fufu_curious.mp3,2.95,2786c751e6e3fa34dda6
-10,Fufu,surprised,Bao Bao!,010_Fufu_surprised.mp3,0.89,f43afff96c759e0aae81
-11,Fufu,excited,Why are they bitter?,011_Fufu_excited.mp3,1.25,e0065bb045e94c79367c
-12,Fufu,laugh,You don't know!,012_Fufu_laugh.mp3,1.7,dad9ecf4ba269e7c1bdf
-13,Fufu,excited,"Today I learned about asking questions, and finding out together!",013_Fufu_excited.mp3,3.88,e72fa0f62d622a49cfe8
-14,Fufu,happy,Let's open Fufu's sticker book!,014_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-15,Fufu,curious,"When you want to know something, you raise your hand and ask. What you ask is a...?",015_Fufu_curious.mp3,4.75,4393666de1c099475eb2
-16,Fufu,neutral,Question.,016_Fufu_neutral.mp3,0.71,4938dd9c5c99c8d22f42
-17,Fufu,curious,Kiki's tail isn't straight. It goes round and round. It is...?,017_Fufu_curious.mp3,4.1,47451e8a1a5a13542ba0
-18,Fufu,neutral,Curly.,018_Fufu_neutral.mp3,0.65,857cf0d1474f8dec5708
-19,Fufu,curious,"If you don't know, that's okay. Ask your friends, and go...?",019_Fufu_curious.mp3,3.34,a5a04bda01c70e066548
-20,Fufu,neutral,Find out.,020_Fufu_neutral.mp3,0.71,b2d1d5fd96de129997bd
-21,Mr. Geo,happy,"Children, does anyone have a question today?",021_MrGeo_happy.mp3,2.28,1dfa2e6276564cce9763
-22,Mr. Geo,kind,So I can eat the leaves at the top of the tree.,022_MrGeo_kind.mp3,2.48,4a22881c9a346555688d
-23,Mr. Geo,kind,Because someone ate all the leaves at the bottom.,023_MrGeo_kind.mp3,2.67,a06b2df15e764a65c6dd
-24,Mr. Geo,kind,Because they were very hungry.,024_MrGeo_kind.mp3,1.97,2a95285dcf9a5bd47a72
-25,Mr. Geo,neutral,Because they ran and played all day.,025_MrGeo_neutral.mp3,2.33,2136f69c370215dd034a
-26,Mr. Geo,shy,"Because, um, they have lots of friends.",026_MrGeo_shy.mp3,3.05,bc3ef32b4a64900f2519
-27,Mr. Geo,shy,Because they come to school.,027_MrGeo_shy.mp3,1.92,e3c702a3f8c2f586da98
-28,Mr. Geo,neutral,Because they have a question for the teacher.,028_MrGeo_neutral.mp3,2.04,2bf918fd379d10e65673
-29,Mr. Geo,surprised,"Mr. Geo, why is your neck so long?",029_MrGeo_surprised.mp3,2.73,860e8546efaafd0db946
-30,Mr. Geo,scared,"Um, wait a minute!",030_MrGeo_scared.mp3,1.59,051fbd7d6e074968ca93
-31,Mr. Geo,sleepy,I need a little rest.,031_MrGeo_sleepy.mp3,1.8,bf7b8542bdca87add4ec
-32,Mr. Geo,curious,"Then may I ask you a question, Kiki?",032_MrGeo_curious.mp3,2.24,f6781adaf5f59f7e5a20
-33,Mr. Geo,curious,Why is your tail so curly?,033_MrGeo_curious.mp3,1.86,c05771d6249afcc6ee17
-34,Mr. Geo,kind,It's okay not to know. There are lots of things I don't know.,034_MrGeo_kind.mp3,3.7,4ce4920994d6567e5e94
-35,Mr. Geo,happy,"When we don't know, we find out together!",035_MrGeo_happy.mp3,2.56,cd63b2b78d97421c08bc
-36,Mr. Geo,kind,"A monkey's curly tail is for hanging on, and holding things.",036_MrGeo_kind.mp3,3.78,ae8196155b6db2f70dff
-37,Mr. Geo,happy,"So, no more questions?",037_MrGeo_happy.mp3,1.59,5c93ffaa11280e56a1e8
-38,Mr. Geo,kind,"So you went to find out, too!",038_MrGeo_kind.mp3,1.78,29d8175fbb86f725fe77
-39,Mr. Geo,shy,"Because... because... um, because...",039_MrGeo_shy.mp3,3.53,bfbfda4fd31fffe3c813
-40,Mr. Geo,laugh,Then let's go and find out!,040_MrGeo_laugh.mp3,2.64,b4249b76a55434499396
-41,Kiki,excited,Me! Me! I do!,041_Kiki_excited.mp3,1.69,437c00418e9959898127
-42,Kiki,curious,"Mr. Geo, why is your neck so long?",042_Kiki_curious.mp3,2.99,a3df5974bf04d9270095
-43,Kiki,curious,Why do you eat the leaves at the top?,043_Kiki_curious.mp3,2.12,96334101bf0d57524587
-44,Kiki,curious,Why did they eat them all?,044_Kiki_curious.mp3,1.52,85a5487478bf053f651b
-45,Kiki,curious,Why were they so hungry?,045_Kiki_curious.mp3,1.73,c5bc813acc296f8708d3
-46,Kiki,excited,Why did they play all day?,046_Kiki_excited.mp3,1.63,c4ee2bd1e597f6fb7771
-47,Kiki,excited,Why do they have lots of friends?,047_Kiki_excited.mp3,2.22,1418a14806d1507941d7
-48,Kiki,excited,Why do they come to school?,048_Kiki_excited.mp3,1.71,dff1779bab670f1651f6
-49,Kiki,curious,What question?,049_Kiki_curious.mp3,1.04,7f9719b4be5f92ac6a8f
-50,Kiki,laugh,Yay! Let's start all over again!,050_Kiki_laugh.mp3,3.36,215e9b76e964c23b301d
-51,Kiki,proud,Sure! I know all the answers!,051_Kiki_proud.mp3,2.42,b0c978f634f5f9737020
-52,Kiki,happy,Because curly is cute!,052_Kiki_happy.mp3,1.84,0346245592ee08e4e8f7
-53,Kiki,happy,Because it looks like a cinnamon roll.,053_Kiki_happy.mp3,2.14,f7c105e243f6b515c14b
-54,Kiki,curious,"Because... because... um, because...",054_Kiki_curious.mp3,3.67,2ee65d50594bb825e827
-55,Kiki,sad,I don't know.,055_Kiki_sad.mp3,1.14,eceac1cc03a9e1624092
-56,Kiki,sad,I can't answer it. I'm not so smart after all.,056_Kiki_sad.mp3,3.56,ed10411d3986dafc4cff
-57,Kiki,surprised,"Even you, Mr. Geo?",057_Kiki_surprised.mp3,1.76,01b0ce4de0afc2f80cd2
-58,Kiki,laugh,Hee hee! That tickles!,058_Kiki_laugh.mp3,2.35,530d5e2534f1ed553c63
-59,Kiki,surprised,It's true! And both my hands are free!,059_Kiki_surprised.mp3,3.05,15f7ec519f5355d202b1
-60,Kiki,excited,We found the answer!,060_Kiki_excited.mp3,1.54,654108726bcbb53d1394
-61,Kiki,happy,Not knowing is even more fun than knowing!,061_Kiki_happy.mp3,2.88,678ab27bc97e768c7431
-62,Kiki,happy,Just one more.,062_Kiki_happy.mp3,1.22,479b1860336827186f10
-63,Kiki,curious,Who ate all the leaves at the bottom?,063_Kiki_curious.mp3,2.17,469362fa54fc93947485
-64,Kiki,curious,"With lots of friends, who comes to school.",064_Kiki_curious.mp3,2.66,b58016118e3ce405b269
-65,Kiki,surprised,Bao Bao!,065_Kiki_surprised.mp3,0.93,39562d5230d161ffe79d
-66,Kiki,excited,Were they yummy?,066_Kiki_excited.mp3,1.08,96e3bbe7e5a3fdd4f92c
-67,Kiki,excited,Why are they bitter?,067_Kiki_excited.mp3,1.4,0077e14c0f179ef6a055
-68,Kiki,laugh,You don't know!,068_Kiki_laugh.mp3,1.84,5d9513a522c112f605d9
-69,Bao Bao,shy,It wasn't me. I only eat bamboo.,069_BaoBao_shy.mp3,3.37,7b17c76972d6b331c299
-70,Bao Bao,happy,It goes all the way around!,070_BaoBao_happy.mp3,2.02,64f86deb829af4d084b6
-71,Bao Bao,curious,Why is curly cute?,071_BaoBao_curious.mp3,1.91,30d1067d442021cdf485
-72,Bao Bao,happy,I love cinnamon rolls!,072_BaoBao_happy.mp3,2.14,39b4d09e83a6bad43294
-73,Bao Bao,curious,What if we hang the basket on it?,073_BaoBao_curious.mp3,2.09,e662694a1d8d6c2c5ac3
-74,Bao Bao,excited,Kiki's tail can hold things!,074_BaoBao_excited.mp3,2.19,2ef4edc27be6322e2daa
-75,Bao Bao,sorry,I'm sorry. It was me.,075_BaoBao_sorry.mp3,2.55,e5527b29f9c4198466a2
-76,Bao Bao,shy,I just wanted to know what they taste like.,076_BaoBao_shy.mp3,2.7,227397b56c08641762be
-77,Bao Bao,sad,"They were very, very bitter.",077_BaoBao_sad.mp3,2.95,dcdb2494cd6a32700317
-78,Bao Bao,laugh,You don't know!,078_BaoBao_laugh.mp3,2.27,abe45ad5c7594c3e61e4
+4,Fufu,excited,They were hungry!,004_Fufu_excited.mp3,1.25,4d3ef39d703acde55a47
+5,Fufu,excited,Lots of friends!,005_Fufu_excited.mp3,1.36,d408127bea53072efc34
+6,Fufu,cheer,And why is your neck long?,006_Fufu_cheer.mp3,1.71,c5c69aa66a58cd800521
+7,Fufu,kind,Mr. Geo ran out of becauses.,007_Fufu_kind.mp3,2.26,b2a47ee566bd0585f3b6
+8,Fufu,curious,"Hey, Bao Bao, why are you sweating?",008_Fufu_curious.mp3,2.05,ff7a1fffe529936ca7c9
+9,Fufu,laugh,Mr. Geo turned into Kiki!,009_Fufu_laugh.mp3,2.88,54093e5f493a7a06ac4f
+10,Fufu,curious,But my tail isn't curly at all. Why not?,010_Fufu_curious.mp3,2.84,384bc0b2f9115540a027
+11,Fufu,excited,Let me take a closer look!,011_Fufu_excited.mp3,1.51,9f55f1e408e409d887fd
+12,Fufu,curious,"It goes round and round, just like a snail.",012_Fufu_curious.mp3,2.66,526e1d4b3199f0faffb4
+13,Fufu,surprised,Look! The basket doesn't fall!,013_Fufu_surprised.mp3,2.21,1c46e07c3911df6c42a1
+14,Fufu,excited,"I want a curly tail, too! Watch this!",014_Fufu_excited.mp3,2.62,7c1b2f37417175fd8576
+15,Fufu,surprised,Whoa! It bounced right back!,015_Fufu_surprised.mp3,2.14,7fb4c428c79aaedd20ce
+16,Fufu,proud,I take my blanket everywhere!,016_Fufu_proud.mp3,1.95,eb98fe43d69a5a48a0ac
+17,Fufu,excited,Then let's do a tail dance!,017_Fufu_excited.mp3,1.82,5f937a09dce9079658d9
+18,Fufu,surprised,Huh? There's a leaf on Bao Bao's bottom!,018_Fufu_surprised.mp3,2.72,17c86d48eb5126b52aa3
+19,Fufu,curious,"Someone very hungry, who played all day.",019_Fufu_curious.mp3,2.95,2786c751e6e3fa34dda6
+20,Fufu,surprised,Bao Bao!,020_Fufu_surprised.mp3,0.89,f43afff96c759e0aae81
+21,Fufu,scared,No! That one was on his bottom!,021_Fufu_scared.mp3,2.35,4f9ac79b10dd87ebf511
+22,Fufu,excited,Why are they bitter?,022_Fufu_excited.mp3,1.25,e0065bb045e94c79367c
+23,Fufu,laugh,You don't know!,023_Fufu_laugh.mp3,1.7,dad9ecf4ba269e7c1bdf
+24,Fufu,happy,"We love you, Mr. Geo!",024_Fufu_happy.mp3,1.87,b34d5f9bff4785c5625c
+25,Fufu,excited,"Today I learned about asking questions, and finding out together!",025_Fufu_excited.mp3,3.88,e72fa0f62d622a49cfe8
+26,Fufu,happy,Let's open Fufu's sticker book!,026_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+27,Fufu,curious,"When you want to know something, you raise your hand and ask. What you ask is a...?",027_Fufu_curious.mp3,4.75,4393666de1c099475eb2
+28,Fufu,neutral,Question.,028_Fufu_neutral.mp3,0.71,4938dd9c5c99c8d22f42
+29,Fufu,curious,Kiki's tail isn't straight. It goes round and round. It is...?,029_Fufu_curious.mp3,4.1,47451e8a1a5a13542ba0
+30,Fufu,neutral,Curly.,030_Fufu_neutral.mp3,0.65,857cf0d1474f8dec5708
+31,Fufu,curious,"If you don't know, that's okay. Ask your friends, and go...?",031_Fufu_curious.mp3,3.34,a5a04bda01c70e066548
+32,Fufu,neutral,Find out.,032_Fufu_neutral.mp3,0.71,b2d1d5fd96de129997bd
+33,Mr. Geo,happy,"Children, does anyone have a question today?",033_MrGeo_happy.mp3,2.28,1dfa2e6276564cce9763
+34,Mr. Geo,kind,So I can eat the leaves at the top of the tree.,034_MrGeo_kind.mp3,2.48,4a22881c9a346555688d
+35,Mr. Geo,kind,Because someone ate all the leaves at the bottom.,035_MrGeo_kind.mp3,2.67,a06b2df15e764a65c6dd
+36,Mr. Geo,kind,Because they were very hungry.,036_MrGeo_kind.mp3,1.97,2a95285dcf9a5bd47a72
+37,Mr. Geo,neutral,Because they ran and played all day.,037_MrGeo_neutral.mp3,2.33,2136f69c370215dd034a
+38,Mr. Geo,shy,"Because, um, they have lots of friends.",038_MrGeo_shy.mp3,3.05,bc3ef32b4a64900f2519
+39,Mr. Geo,shy,Because they come to school.,039_MrGeo_shy.mp3,1.92,e3c702a3f8c2f586da98
+40,Mr. Geo,neutral,Because they have a question for the teacher.,040_MrGeo_neutral.mp3,2.04,2bf918fd379d10e65673
+41,Mr. Geo,surprised,"Mr. Geo, why is your neck so long?",041_MrGeo_surprised.mp3,2.73,860e8546efaafd0db946
+42,Mr. Geo,scared,"Um, wait a minute!",042_MrGeo_scared.mp3,1.59,051fbd7d6e074968ca93
+43,Mr. Geo,surprised,To eat leaves!,043_MrGeo_surprised.mp3,1.39,74aed6fa5e0fa3c4652c
+44,Mr. Geo,surprised,They played all day!,044_MrGeo_surprised.mp3,1.63,9746c8a32ef5314adde9
+45,Mr. Geo,scared,They come to school!,045_MrGeo_scared.mp3,1.41,8b0e1dcfa9af81bb0d05
+46,Mr. Geo,surprised,Oh my. I'm so dizzy!,046_MrGeo_surprised.mp3,2.67,90f92528e668c99544c4
+47,Mr. Geo,sleepy,I need a little rest.,047_MrGeo_sleepy.mp3,1.8,bf7b8542bdca87add4ec
+48,Mr. Geo,curious,"Then may I ask you a question, Kiki?",048_MrGeo_curious.mp3,2.24,f6781adaf5f59f7e5a20
+49,Mr. Geo,curious,Why is your tail so curly?,049_MrGeo_curious.mp3,1.86,c05771d6249afcc6ee17
+50,Mr. Geo,excited,Why is curly cute?,050_MrGeo_excited.mp3,1.71,38995fcff98f52f20df9
+51,Mr. Geo,excited,Why does it look like a cinnamon roll?,051_MrGeo_excited.mp3,1.9,1a25f9d56c6e6be041a6
+52,Mr. Geo,kind,It's okay not to know. There are lots of things I don't know.,052_MrGeo_kind.mp3,3.7,4ce4920994d6567e5e94
+53,Mr. Geo,happy,"When we don't know, we find out together!",053_MrGeo_happy.mp3,2.56,cd63b2b78d97421c08bc
+54,Mr. Geo,kind,"A monkey's curly tail is for hanging on, and holding things.",054_MrGeo_kind.mp3,3.78,ae8196155b6db2f70dff
+55,Mr. Geo,kind,A red panda's tail is a blanket. It keeps you warm.,055_MrGeo_kind.mp3,3.79,c011df244c0acb58e128
+56,Mr. Geo,kind,"So you went to find out, too!",056_MrGeo_kind.mp3,1.78,29d8175fbb86f725fe77
+57,Mr. Geo,shy,"Because... because... um, because...",057_MrGeo_shy.mp3,3.53,bfbfda4fd31fffe3c813
+58,Mr. Geo,laugh,Then let's go and find out!,058_MrGeo_laugh.mp3,2.64,b4249b76a55434499396
+59,Mr. Geo,happy,"So, no more questions?",059_MrGeo_happy.mp3,1.59,5c93ffaa11280e56a1e8
+60,Mr. Geo,scared,Oh no!,060_MrGeo_scared.mp3,1.1,8fcaefc860995ce749b2
+61,Mr. Geo,shy,Because I have all of you.,061_MrGeo_shy.mp3,1.95,00e7b2d65caaff04fc51
+62,Kiki,excited,Me! Me! I do!,062_Kiki_excited.mp3,1.69,437c00418e9959898127
+63,Kiki,curious,"Mr. Geo, why is your neck so long?",063_Kiki_curious.mp3,2.99,a3df5974bf04d9270095
+64,Kiki,curious,Why do you eat the leaves at the top?,064_Kiki_curious.mp3,2.12,96334101bf0d57524587
+65,Kiki,curious,Why did they eat them all?,065_Kiki_curious.mp3,1.52,85a5487478bf053f651b
+66,Kiki,curious,Why were they so hungry?,066_Kiki_curious.mp3,1.73,c5bc813acc296f8708d3
+67,Kiki,excited,Why did they play all day?,067_Kiki_excited.mp3,1.63,c4ee2bd1e597f6fb7771
+68,Kiki,excited,Why do they have lots of friends?,068_Kiki_excited.mp3,2.22,1418a14806d1507941d7
+69,Kiki,excited,Why do they come to school?,069_Kiki_excited.mp3,1.71,dff1779bab670f1651f6
+70,Kiki,curious,What question?,070_Kiki_curious.mp3,1.04,7f9719b4be5f92ac6a8f
+71,Kiki,laugh,Yay! Let's start all over again!,071_Kiki_laugh.mp3,3.36,215e9b76e964c23b301d
+72,Kiki,excited,Why is your neck long?,072_Kiki_excited.mp3,1.73,9906d90c1e4dc521fc6c
+73,Kiki,excited,Why?,073_Kiki_excited.mp3,0.85,1968a6306982ff27a84f
+74,Kiki,excited,Why?,074_Kiki_excited.mp3,0.85,1968a6306982ff27a84f
+75,Kiki,excited,Why?,075_Kiki_excited.mp3,0.85,1968a6306982ff27a84f
+76,Kiki,excited,Why?,076_Kiki_excited.mp3,0.85,1968a6306982ff27a84f
+77,Kiki,cheer,And why is your neck long?,077_Kiki_cheer.mp3,1.79,7f9893e8bf3fa35081f2
+78,Kiki,proud,Sure! I know all the answers!,078_Kiki_proud.mp3,2.42,b0c978f634f5f9737020
+79,Kiki,happy,Because curly is cute!,079_Kiki_happy.mp3,1.84,0346245592ee08e4e8f7
+80,Kiki,happy,Because it looks like a cinnamon roll.,080_Kiki_happy.mp3,2.14,f7c105e243f6b515c14b
+81,Kiki,curious,"Because... because... um, because...",081_Kiki_curious.mp3,3.67,2ee65d50594bb825e827
+82,Kiki,sad,I don't know.,082_Kiki_sad.mp3,1.14,eceac1cc03a9e1624092
+83,Kiki,sad,I can't answer it. I'm not so smart after all.,083_Kiki_sad.mp3,3.56,ed10411d3986dafc4cff
+84,Kiki,surprised,"Even you, Mr. Geo?",084_Kiki_surprised.mp3,1.76,01b0ce4de0afc2f80cd2
+85,Kiki,laugh,Hee hee! That tickles!,085_Kiki_laugh.mp3,2.35,530d5e2534f1ed553c63
+86,Kiki,surprised,It's true! And both my hands are free!,086_Kiki_surprised.mp3,3.05,15f7ec519f5355d202b1
+87,Kiki,excited,We found the answer!,087_Kiki_excited.mp3,1.54,654108726bcbb53d1394
+88,Kiki,happy,Not knowing is even more fun than knowing!,088_Kiki_happy.mp3,2.88,678ab27bc97e768c7431
+89,Kiki,laugh,Your tail won't listen!,089_Kiki_laugh.mp3,2.28,e51c85acc3d016f656cb
+90,Kiki,curious,What about Bao Bao's tail?,090_Kiki_curious.mp3,1.73,75e6fc3a591dcbf46265
+91,Kiki,excited,"Yes, you do! Turn around!",091_Kiki_excited.mp3,2.05,312a4ebb4c28f2a71582
+92,Kiki,curious,Why won't you turn around?,092_Kiki_curious.mp3,1.59,1dba48c4b78c4f2f7404
+93,Kiki,curious,"With lots of friends, who comes to school.",093_Kiki_curious.mp3,2.66,b58016118e3ce405b269
+94,Kiki,surprised,Bao Bao!,094_Kiki_surprised.mp3,0.93,39562d5230d161ffe79d
+95,Kiki,excited,Were they yummy?,095_Kiki_excited.mp3,1.08,96e3bbe7e5a3fdd4f92c
+96,Kiki,excited,I want to try this one!,096_Kiki_excited.mp3,1.64,d744c61c63b52c9e418b
+97,Kiki,surprised,Eww!,097_Kiki_surprised.mp3,0.93,ddf90ad4dbc80f391bf0
+98,Kiki,excited,Why are they bitter?,098_Kiki_excited.mp3,1.4,0077e14c0f179ef6a055
+99,Kiki,laugh,You don't know!,099_Kiki_laugh.mp3,1.84,5d9513a522c112f605d9
+100,Kiki,happy,Just one more.,100_Kiki_happy.mp3,1.22,479b1860336827186f10
+101,Kiki,kind,"Why are you so nice, Mr. Geo?",101_Kiki_kind.mp3,2.35,f5e18d7f77efd2352b6a
+102,Kiki,happy,"We love you, Mr. Geo!",102_Kiki_happy.mp3,1.91,db8e2962a563a2aac447
+103,Bao Bao,shy,It wasn't me. I only eat bamboo.,103_BaoBao_shy.mp3,3.37,7b17c76972d6b331c299
+104,Bao Bao,happy,It goes all the way around!,104_BaoBao_happy.mp3,2.02,64f86deb829af4d084b6
+105,Bao Bao,scared,It's hot! It's so hot today!,105_BaoBao_scared.mp3,3.06,49735fe5e90a8454e901
+106,Bao Bao,happy,I love cinnamon rolls!,106_BaoBao_happy.mp3,2.14,39b4d09e83a6bad43294
+107,Bao Bao,curious,What if we hang the basket on it?,107_BaoBao_curious.mp3,2.09,e662694a1d8d6c2c5ac3
+108,Bao Bao,excited,Kiki's tail can hold things!,108_BaoBao_excited.mp3,2.19,2ef4edc27be6322e2daa
+109,Bao Bao,scared,Me? I don't have a tail.,109_BaoBao_scared.mp3,2.45,cfa9a5aa716537aaef51
+110,Bao Bao,shy,"No, thank you.",110_BaoBao_shy.mp3,1.58,6a8c7d53de37154c36ec
+111,Bao Bao,scared,What leaf?,111_BaoBao_scared.mp3,1.0,194b7c9b6cb28f29f000
+112,Bao Bao,sorry,I'm sorry. It was me.,112_BaoBao_sorry.mp3,2.55,e5527b29f9c4198466a2
+113,Bao Bao,shy,I just wanted to know what they taste like.,113_BaoBao_shy.mp3,2.7,227397b56c08641762be
+114,Bao Bao,sad,"They were very, very bitter.",114_BaoBao_sad.mp3,2.95,dcdb2494cd6a32700317
+115,Bao Bao,laugh,You don't know!,115_BaoBao_laugh.mp3,2.27,abe45ad5c7594c3e61e4
+116,Bao Bao,happy,"We love you, Mr. Geo!",116_BaoBao_happy.mp3,2.05,4509f8d711172a03b8e4
