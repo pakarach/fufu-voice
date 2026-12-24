@@ -422,8 +422,185 @@
    "exaggeration_bias": 0.0,
    "fish_id": "bf322df2096a46f18c579d0baa36f41d"
   },
-    {"id": "grandpasanta", "name": "Grandpa Santa", "aliases": ["grandpa santa", "ซานต้าคุณปู่"], "note": "Santa, new sculpt (santa-hiding, 22 Dec 2026). Own Fish voice (public, Thai, warm gentle middle-aged male), lowered a little. Picked by Claude. The old 'Santa' entry (Mr. Geo lowered) stays for kiki-santa.", "post": {"pitch_semitones": -2.0, "formant": 0.96, "speed": 0.95}, "exaggeration_bias": 0.0, "fish_id": "5b947314bfed4f0ab455c704df384e28"},
-    {"id": "rennie", "name": "Rennie", "aliases": ["rennie", "เรนนี่"], "note": "Santa's little reindeer girl, may recur (santa-hiding, 22 Dec 2026). Fish voice chosen by Dan, 23 Dec 2026 (replaces 71ff5a8b9cfe4c7bbe1c8164e9f3eef6).", "post": {"pitch_semitones": 0, "formant": 1.0, "speed": 1.0}, "exaggeration_bias": 0.0, "fish_id": "2c50074572374568a79e3e38ad5c6147"},
-    {"id": "grandpasantafree", "name": "Grandpa Santa Free", "aliases": ["grandpa santa free"], "note": "Same as Grandpa Santa on Fish's free model s2.1-pro-free: laughs, whispers and a few lines of santa-hiding (paid credit ran out with 402 on 22 Dec 2026; the paid model's laughs also came out about an octave too high).", "post": {"pitch_semitones": -2.0, "formant": 0.96, "speed": 0.95}, "exaggeration_bias": 0.0, "fish_id": "5b947314bfed4f0ab455c704df384e28", "fish_model": "s2.1-pro-free"}
-  ]
+  {
+   "id": "grandpasanta",
+   "name": "Grandpa Santa",
+   "aliases": [
+    "grandpa santa",
+    "ซานต้าคุณปู่"
+   ],
+   "note": "Santa, new sculpt (santa-hiding, 22 Dec 2026). Own Fish voice (public, Thai, warm gentle middle-aged male), lowered a little. Picked by Claude. The old 'Santa' entry (Mr. Geo lowered) stays for kiki-santa.",
+   "post": {
+    "pitch_semitones": -2.0,
+    "formant": 0.96,
+    "speed": 0.95
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "5b947314bfed4f0ab455c704df384e28"
+  },
+  {
+   "id": "rennie",
+   "name": "Rennie",
+   "aliases": [
+    "rennie",
+    "เรนนี่"
+   ],
+   "note": "Santa's little reindeer girl, may recur (santa-hiding, 22 Dec 2026). Fish voice chosen by Dan, 23 Dec 2026 (replaces 71ff5a8b9cfe4c7bbe1c8164e9f3eef6).",
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "2c50074572374568a79e3e38ad5c6147"
+  },
+  {
+   "id": "grandpasantafree",
+   "name": "Grandpa Santa Free",
+   "aliases": [
+    "grandpa santa free"
+   ],
+   "note": "Same as Grandpa Santa on Fish's free model s2.1-pro-free: laughs, whispers and a few lines of santa-hiding (paid credit ran out with 402 on 22 Dec 2026; the paid model's laughs also came out about an octave too high).",
+   "post": {
+    "pitch_semitones": -2.0,
+    "formant": 0.96,
+    "speed": 0.95
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "5b947314bfed4f0ab455c704df384e28",
+   "fish_model": "s2.1-pro-free"
+  },
+  {
+   "id": "roro",
+   "name": "Roro",
+   "aliases": [
+    "roro",
+    "โรโร่"
+   ],
+   "note": "T-rex boy (red). Loud and cool-looking, secretly timid and kind. Husky, lower than Fufu. Dino Island. Voice 'เสียงหนุ่มขี้เล่น' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/roro.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "da2e2ad36caf4ec19d6d49ea59b90f2e"
+  },
+  {
+   "id": "tata",
+   "name": "Tata",
+   "aliases": [
+    "tata",
+    "ทาทา"
+   ],
+   "note": "Triceratops boy (orange). Racer, impatient, always wants to be first. High and quick. Dino Island. Voice 'เสียงเด็กชายร่าเริง' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/tata.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "a28df5e43fae4e1e95ff87b30fbee38f"
+  },
+  {
+   "id": "bongo",
+   "name": "Bongo",
+   "aliases": [
+    "bongo",
+    "บงโก้"
+   ],
+   "note": "Ankylosaurus boy (purple). Drummer, easy-going. Low and round. Dino Island. Voice 'Rex The Dino' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/bongo.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "59c69a469e1d4748992e37a4ce08c2ec"
+  },
+  {
+   "id": "vivi",
+   "name": "Vivi",
+   "aliases": [
+    "vivi",
+    "วีวี่"
+   ],
+   "note": "Pteranodon girl (yellow). News reporter, excitable. Bright and assertive. Dino Island. Voice 'Energetic Anime girl' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/vivi.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "c5d8a284092847df9e3c7308aeedc5f2"
+  },
+  {
+   "id": "lulu",
+   "name": "Lulu",
+   "aliases": [
+    "lulu",
+    "ลูลู่"
+   ],
+   "note": "Long-neck girl (blue). Calm big sister who knows the island. Lowest of the girls. Dino Island. Voice 'เสียงใสวัยเยาว์สไตล์อนิเมะ' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/lulu.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "9a7d766edaf141e69bf9f9edbbe8b640"
+  },
+  {
+   "id": "stella",
+   "name": "Stella",
+   "aliases": [
+    "stella",
+    "สเตลล่า"
+   ],
+   "note": "Stegosaurus girl (pink). Shy, back plates change colour. Soft and sweet. Dino Island. Voice 'เสียงหญิงสาวขี้เล่นและอ่อนโยน' picked by Claude from Fish (24 Dec 2026).",
+   "ref": "voices/stella.wav",
+   "make_ref": {
+    "pitch_hz": 0,
+    "formant": 1.0,
+    "pitch_range": 1.0
+   },
+   "post": {
+    "pitch_semitones": 0,
+    "formant": 1.0,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "51aafe9937f44d0c98db515264c8217a"
+  }
+ ]
 }
