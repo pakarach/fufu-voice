@@ -1,0 +1,91 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Color Juice Stand,001_MrGeo_happy.mp3,1.59,1fd8672bbd82bef06a57
+2,Mr. Geo,happy,"Today, we're going to mix two colors to make a new one.",002_MrGeo_happy.mp3,3.15,9f727d574cf4c1f52ed8
+3,Mr. Geo,happy,It's called The Color Juice Stand.,003_MrGeo_happy.mp3,2.04,e8dcb7d156fd9c81bc0d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Light up all three lamps, and you're open for business.",005_MrGeo_happy.mp3,3.21,699e2ce1a1c1558a95f4
+6,Mr. Geo,kind,No orange? Then let's mix some.,006_MrGeo_kind.mp3,2.44,76a8f4531c7d9000ad3f
+7,Mr. Geo,neutral,"Mr. Geo's rule. Two colors in, stir it up, then look.",007_MrGeo_neutral.mp3,4.73,4fd9064b15c3a50d9f7c
+8,Mr. Geo,kind,Red first. Then yellow.,008_MrGeo_kind.mp3,2.36,c2f64f1c16436836a72c
+9,Mr. Geo,curious,So what does the rule say next?,009_MrGeo_curious.mp3,1.72,b840a49d4e280388ed2a
+10,Mr. Geo,happy,"Red, and yellow, make orange.",010_MrGeo_happy.mp3,2.35,45dbdef0aaaef1627cc2
+11,Mr. Geo,laugh,Yellow and yellow just makes a lot of yellow.,011_MrGeo_laugh.mp3,3.52,ca1d67f5808c0a27d849
+12,Mr. Geo,kind,We need two different colors.,012_MrGeo_kind.mp3,1.86,409c84b87eba1cf5c83a
+13,Mr. Geo,curious,Can you help us? Yellow and what make green?,013_MrGeo_curious.mp3,3.23,df3d7d187438bd8b0a09
+14,Mr. Geo,happy,"Yellow, and blue, make green.",014_MrGeo_happy.mp3,2.4,3e2ed48a9e3361905326
+15,Mr. Geo,curious,Off your plate? I heard that.,015_MrGeo_curious.mp3,2.16,78a04741bc083437d81c
+16,Mr. Geo,proud,Think. Which two colors haven't we mixed yet?,016_MrGeo_proud.mp3,2.99,e53f64d24252d565f797
+17,Mr. Geo,curious,Do you know which two are left?,017_MrGeo_curious.mp3,1.61,ff3b04d958c1e74534b2
+18,Mr. Geo,happy,"Blue, and red, make purple.",018_MrGeo_happy.mp3,2.23,70df96d5be34d45c7d63
+19,Mr. Geo,curious,Did anyone see who drank it?,019_MrGeo_curious.mp3,1.44,9d8161777ff3422b179d
+20,Mr. Geo,curious,And what did you find out?,020_MrGeo_curious.mp3,1.23,21ac262bb3e810497f2f
+21,Mr. Geo,happy,All three lamps are on! Let's practice. What do red and yellow make?,021_MrGeo_happy.mp3,4.69,7421de368c2f6abf5b20
+22,Mr. Geo,happy,What do yellow and blue make?,022_MrGeo_happy.mp3,1.65,aa102196e60106135ca8
+23,Mr. Geo,happy,What do blue and red make?,023_MrGeo_happy.mp3,1.7,f19728a8d412fe669155
+24,Mr. Geo,excited,Now it's your turn to answer!,024_MrGeo_excited.mp3,1.69,d3d34c7b6ddc277cc351
+25,Mr. Geo,proud,Wonderful! You got every one.,025_MrGeo_proud.mp3,2.35,22a4645269070b6a0bf4
+26,Mr. Geo,proud,"I did the math. It will be a rainbow, for sure.",026_MrGeo_proud.mp3,3.49,461e3a26a58cdea2cb71
+27,Mr. Geo,neutral,That's all right. I'll taste it myself.,027_MrGeo_neutral.mp3,2.14,36bde4d95eb79a056917
+28,Mr. Geo,neutral,It tastes very educational.,028_MrGeo_neutral.mp3,1.99,ed3c1d3a71269817af64
+29,Mr. Geo,kind,"Remember. Two colors in, stir it up, then look.",029_MrGeo_kind.mp3,4.23,a4368ff8a6f896dfc391
+30,Mr. Geo,proud,"Happy to help. But a very small cup, please.",030_MrGeo_proud.mp3,3.12,43ed70adce6c72a84134
+31,Mimi,happy,My juice stand is almost open!,031_Mimi_happy.mp3,2.2,7c10d4ab576ab5118397
+32,Mimi,surprised,"Kiki, we haven't even opened yet!",032_Mimi_surprised.mp3,2.35,271cf67e52bc36f8ffcf
+33,Mimi,curious,Which one goes in first?,033_Mimi_curious.mp3,1.47,67aee948fc7d09e75868
+34,Mimi,excited,Red goes in!,034_Mimi_excited.mp3,1.14,2a993f050c30cb378fa6
+35,Mimi,happy,"Yellow goes in, too!",035_Mimi_happy.mp3,1.48,c4341c2e7e96e21efb55
+36,Mimi,happy,"Orange, like a carrot.",036_Mimi_happy.mp3,1.75,7c3e4e932fac6aed8d31
+37,Mimi,curious,But there's no green in our jars.,037_Mimi_curious.mp3,1.92,bd35a6e11ee5b02ddb60
+38,Mimi,excited,"Stir it, Ollie!",038_Mimi_excited.mp3,1.2,5a74da228d72dd2598d8
+39,Mimi,curious,"Can we have a hint, Mr. Geo?",039_Mimi_curious.mp3,1.77,9167874b4d2d400aba01
+40,Mimi,curious,"Yellow and blue. We did that, too.",040_Mimi_curious.mp3,2.44,68af0633a648a4a7dc86
+41,Mimi,excited,And red!,041_Mimi_excited.mp3,0.99,2f906b61bc359c306e63
+42,Mimi,excited,Purple! It's purple!,042_Mimi_excited.mp3,1.84,eb9ea8932e5d1c93715e
+43,Mimi,happy,"Purple, like grapes.",043_Mimi_happy.mp3,1.63,8a6ad734b4780bf57973
+44,Mimi,laugh,"Bao Bao, you have a purple mustache!",044_Mimi_laugh.mp3,3.53,ce1bf8a2493e36ecbeb6
+45,Mimi,excited,In go all three!,045_Mimi_excited.mp3,1.48,4b73cef8097fb43cffdb
+46,Kiki,proud,"We've got red, yellow, and blue.",046_Kiki_proud.mp3,2.79,226690e72f1051596fae
+47,Kiki,curious,Orange? Let me have a look.,047_Kiki_curious.mp3,1.9,0cf32048198c0a5df4ee
+48,Kiki,curious,Not red. Not yellow. Not blue.,048_Kiki_curious.mp3,3.27,47a9910dd8dc430d3e79
+49,Kiki,neutral,Sold out. Come back tomorrow.,049_Kiki_neutral.mp3,2.06,102ffeeabb8445163557
+50,Kiki,surprised,That's not orange. It's just two stripes!,050_Kiki_surprised.mp3,3.13,2031fedceeb63d5f5832
+51,Kiki,excited,Stir it up! I'll do it!,051_Kiki_excited.mp3,1.78,45aed748aa77eac2f7cc
+52,Kiki,proud,See? I told you we had orange.,052_Kiki_proud.mp3,2.35,9efa3bfcb5cbc9533e22
+53,Kiki,shy,That was the old Kiki. This is the new Kiki.,053_Kiki_shy.mp3,3.75,ad80611e0baaa420804b
+54,Kiki,curious,Purple? How do we make purple?,054_Kiki_curious.mp3,2.26,28e64c6af2407b80f7a4
+55,Kiki,curious,Red and yellow. We did that.,055_Kiki_curious.mp3,2.23,5a15e7c4e25f6375e7dd
+56,Kiki,excited,Blue!,056_Kiki_excited.mp3,0.84,8b1e0de068bd8aad093e
+57,Kiki,surprised,Hey! Half the juice is gone!,057_Kiki_surprised.mp3,2.09,6dfcfeba264a57f8813a
+58,Kiki,curious,"Mr. Geo, what if we use all three?",058_Kiki_curious.mp3,3.15,0984123544c12bd7df71
+59,Kiki,laugh,That means it's yucky.,059_Kiki_laugh.mp3,2.2,77290c56a0fcf9e0d93b
+60,Fufu,excited,"Can I have an orange one, please?",060_Fufu_excited.mp3,1.71,567c0078ad6dcc45f65d
+61,Fufu,sad,"But I came such a long way, and I'm so thirsty.",061_Fufu_sad.mp3,4.16,87f2459cbdd601a8b803
+62,Fufu,excited,Orange! It's orange!,062_Fufu_excited.mp3,1.94,6e2adfb2cd7c4d7ea91d
+63,Fufu,curious,You told me it was sold out.,063_Fufu_curious.mp3,1.78,513f204658b0a4ea32a4
+64,Fufu,laugh,Yum! I can feel it all the way down to my tail.,064_Fufu_laugh.mp3,3.94,3fdb47dd627e73121744
+65,Fufu,excited,Orange!,065_Fufu_excited.mp3,0.9,d9f30d0bc6673dc14929
+66,Fufu,excited,"Stir it! Rainbow, rainbow!",066_Fufu_excited.mp3,2.4,4b3dd6a9f2f48ff0f5da
+67,Fufu,laugh,And let Mr. Geo taste it first!,067_Fufu_laugh.mp3,2.93,c795c26e38c983893d9f
+68,Toby1x,excited,I want a green one!,068_Toby1x_excited.mp3,1.33,5201c0abf660cbc9ec7d
+69,Toby1x,proud,I know. Yellow goes in!,069_Toby1x_proud.mp3,1.84,18152f321676cda99de1
+70,Toby1x,excited,"And then, more yellow!",070_Toby1x_excited.mp3,1.8,59c9ca347947504529d5
+71,Toby1x,curious,Maybe it's not yellow enough.,071_Toby1x_curious.mp3,1.51,623fe43c25f042d76f01
+72,Toby1x,happy,Oh! Yellow needs a new friend.,072_Toby1x_happy.mp3,2.01,b7e603132de39c944a13
+73,Toby1x,excited,Green! It's green!,073_Toby1x_excited.mp3,1.58,0057d53189afc57ab3c7
+74,Toby1x,laugh,"Like the veggies I push off my plate, too.",074_Toby1x_laugh.mp3,2.65,33de70e4fc076a0ae533
+75,Toby1x,shy,"Off my plate, and into my tummy!",075_Toby1x_shy.mp3,2.29,a0dbb57730073f4ec431
+76,Toby1x,excited,Green!,076_Toby1x_excited.mp3,0.76,6f4579cdcc81f8a8e89e
+77,Toby1x,surprised,Brown! It's brown!,077_Toby1x_surprised.mp3,1.59,9e920a77ec07a32007dd
+78,Ollie,happy,And I'm here to help stir.,078_Ollie_happy.mp3,1.69,909d3fb798b5f40a02f9
+79,Ollie,happy,"Here I go, stirring!",079_Ollie_happy.mp3,1.8,1d3de58e6a9024fb6e75
+80,Ollie,curious,It's still yellow.,080_Ollie_curious.mp3,1.36,71eba10f40430769555e
+81,Ollie,excited,Blue!,081_Ollie_excited.mp3,0.9,28d163031c1986334a50
+82,Ollie,happy,"Green, like a frog. Like a leaf.",082_Ollie_happy.mp3,2.85,a81da81c48366bd5fe9e
+83,Ollie,excited,Purple!,083_Ollie_excited.mp3,0.86,6aa6245ed6c9baf56ca0
+84,Ollie,curious,What does it taste like?,084_Ollie_curious.mp3,1.22,01221a44944e0607f693
+85,Bao Bao,happy,"The last one is for me. Purple, please!",085_BaoBao_happy.mp3,3.02,bcc5e1399eb75021be68
+86,Bao Bao,excited,Stir it! Stir it!,086_BaoBao_excited.mp3,1.64,74623b3ef4a590e1fe05
+87,Bao Bao,neutral,I didn't see anybody.,087_BaoBao_neutral.mp3,1.42,c4fbb738cbdf0f247e5e
+88,Bao Bao,shy,I was just checking the color.,088_BaoBao_shy.mp3,2.13,cc6f319c0e1e9b74b2cc
+89,Bao Bao,proud,It's purple. And very tasty.,089_BaoBao_proud.mp3,2.87,a89a35ab5bbbadcc5b6d
+90,Bao Bao,curious,Did the rainbow fall in the mud?,090_BaoBao_curious.mp3,2.07,8cd2112b667407faebef
