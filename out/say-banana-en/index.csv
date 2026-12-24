@@ -47,52 +47,57 @@ no,character,emotion,text,file,seconds,hash
 46,Kiki,sad,Because nobody said it right.,046_Kiki_sad.mp3,2.21,00e5c8db39d07e582525
 47,Kiki,neutral,It's flip-flop noodles.,047_Kiki_neutral.mp3,1.66,38834f78c175af7d6253
 48,Kiki,neutral,"Okay, fine. Back to banana.",048_Kiki_neutral.mp3,2.11,2e94e8f2a4ce780bc4a6
-49,Kiki,sad,I just wanted one nice picture.,049_Kiki_sad.mp3,2.49,6e90b58dbb1fcf8d3c7b
-50,Kiki,neutral,Stay still. No blinking. And no giggling.,050_Kiki_neutral.mp3,3.35,839a882b766c324061ec
-51,Kiki,whisper,"One, two, three. Banana.",051_Kiki_whisper.mp3,2.87,016abd46940ab7b33b85
-52,Kiki,excited,We got our photo! Everybody stood so still!,052_Kiki_excited.mp3,3.6,3309cb95992d3eb54797
-53,Kiki,curious,"Hmm. It's nice, but it doesn't look like us.",053_Kiki_curious.mp3,3.25,b10d4dd2807189c40974
-54,Kiki,laugh,"Oh, look at my face! That's so funny!",054_Kiki_laugh.mp3,3.82,5cfc17b08824fd0a17c5
-55,Kiki,surprised,Uh-oh!,055_Kiki_surprised.mp3,0.71,1b93831fe152e7dca81b
-56,Kiki,excited,That's the one! I love how we all laugh in it!,056_Kiki_excited.mp3,3.41,42b7c23b69c203816492
-57,Kiki,kind,Now that really looks like us.,057_Kiki_kind.mp3,2.24,eb37fbf6762bb40e6263
-58,Kiki,excited,"Yes! And this time, move any way you want!",058_Kiki_excited.mp3,3.6,9ac57f94b7b4de94bb5f
-59,Kiki,cheer,Banana!,059_Kiki_cheer.mp3,1.12,00422b0602e74b0b6067
-60,Kiki,laugh,Bao Bao!,060_Kiki_laugh.mp3,1.59,c039ac46e4dae1033cb7
-61,Toby1x,excited,A picture? I love pictures!,061_Toby1x_excited.mp3,2.29,070bae119473d3863393
-62,Toby1x,happy,Smile like this?,062_Toby1x_happy.mp3,1.08,da3322b04b0975b8a95e
-63,Toby1x,happy,Okay! You mean the word banana?,063_Toby1x_happy.mp3,1.98,fe2cd356fc502766f027
-64,Toby1x,sorry,Oops. I forgot.,064_Toby1x_sorry.mp3,1.64,e8bc2797ba3cec806e05
-65,Toby1x,cheer,Three! Banana!,065_Toby1x_cheer.mp3,1.59,323c8905bc1ab6cf94ed
-66,Toby1x,laugh,It's nothing but tail!,066_Toby1x_laugh.mp3,2.24,dbd0d46b96f48ae66b98
-67,Toby1x,whisper,I won't move one bit.,067_Toby1x_whisper.mp3,1.7,a319e766b2e8b3163789
-68,Toby1x,excited,Banana!,068_Toby1x_excited.mp3,0.9,3d51ee0d5a7d5b4eef57
-69,Toby1x,laugh,I'm up there! See my feet?,069_Toby1x_laugh.mp3,2.08,c60ac7e0a6cf388c7f0a
-70,Toby1x,curious,Flippy what?,070_Toby1x_curious.mp3,0.93,b1649850ac5a797dd1de
-71,Toby1x,excited,Noodle flop flips!,071_Toby1x_excited.mp3,1.63,504b6751d31a37aed0ab
-72,Toby1x,curious,Why won't it take the picture?,072_Toby1x_curious.mp3,1.41,7a64a148d54c18f2cb8d
-73,Toby1x,sad,And my legs are all wobbly.,073_Toby1x_sad.mp3,1.88,4fcac9e6645a1a2e275a
-74,Toby1x,surprised,Uh-oh!,074_Toby1x_surprised.mp3,0.57,2120d62099651fae6678
-75,Toby1x,laugh,"In this one, we're all as floppy as noodles!",075_Toby1x_laugh.mp3,3.15,8a1aee2abab13b0f9c15
-76,Toby1x,curious,Is that really us?,076_Toby1x_curious.mp3,1.4,f3afe330353584c61caa
-77,Toby1x,laugh,"And here, everybody's staring at Bao Bao!",077_Toby1x_laugh.mp3,3.01,c0326fb2da29c2fd9467
-78,Toby1x,surprised,Uh-oh!,078_Toby1x_surprised.mp3,0.57,2120d62099651fae6678
-79,Toby1x,happy,My eyes are all squeezed shut!,079_Toby1x_happy.mp3,1.88,16f2da44889311ba9ffd
-80,Toby1x,cheer,Banana!,080_Toby1x_cheer.mp3,0.92,e34e6298718fc97af489
-81,Bao Bao,happy,"I'm coming, too.",081_BaoBao_happy.mp3,1.29,bc8e1d802ea7474fcb73
-82,Bao Bao,curious,"Wait, what do we say again? Is it banana?",082_BaoBao_curious.mp3,3.17,e283351c3a940e0e3220
-83,Bao Bao,shy,Oh. I was just asking.,083_BaoBao_shy.mp3,2.36,24734eb3e89c776abf6a
-84,Bao Bao,cheer,Three! Banana!,084_BaoBao_cheer.mp3,1.83,c634a96db8b76290e9a0
-85,Bao Bao,curious,Huh? Where did Toby go?,085_BaoBao_curious.mp3,2.33,440d457eb61576c516c7
-86,Bao Bao,curious,Change it to what?,086_BaoBao_curious.mp3,1.29,c44aa6b231238c9e2416
-87,Bao Bao,happy,Any noodles are fine with me.,087_BaoBao_happy.mp3,1.91,599336d4cf581792d9f4
-88,Bao Bao,excited,Flop noodle flips!,088_BaoBao_excited.mp3,1.91,a9f404555af1a8d4c6d1
-89,Bao Bao,sleepy,My cheeks are so tired from smiling.,089_BaoBao_sleepy.mp3,3.73,1e65390a7f4d11ac62d9
-90,Bao Bao,surprised,Uh-oh!,090_BaoBao_surprised.mp3,0.84,1e031366263bfcdff8fd
-91,Bao Bao,kind,Let's go back to banana. It's a lot easier.,091_BaoBao_kind.mp3,3.06,1271f1a4402b13e05b1a
-92,Bao Bao,curious,Why do I look like a log?,092_BaoBao_curious.mp3,1.91,d6e95f186d5bd1a8291f
-93,Bao Bao,happy,"And in this one, Toby's just feet!",093_BaoBao_happy.mp3,2.74,d3a1c983d655283e8278
-94,Bao Bao,laugh,Now I'm hungry. I really want a banana.,094_BaoBao_laugh.mp3,4.23,c623dc64c86308d95355
-95,Bao Bao,happy,My cheeks look like two little buns.,095_BaoBao_happy.mp3,2.59,36e6461237a4da5115e7
-96,Bao Bao,cheer,Banana!,096_BaoBao_cheer.mp3,1.19,676215825f300f7d7bef
-97,Bao Bao,curious,So where's the real banana?,097_BaoBao_curious.mp3,2.04,2b1744d2bc970ed23f89
+49,Kiki,laugh,"There aren't any real noodles, Bao Bao!",049_Kiki_laugh.mp3,3.19,6912b8b338c024f1daee
+50,Kiki,sad,I just wanted one nice picture.,050_Kiki_sad.mp3,2.49,6e90b58dbb1fcf8d3c7b
+51,Kiki,neutral,Stay still. No blinking. And no giggling.,051_Kiki_neutral.mp3,3.35,839a882b766c324061ec
+52,Kiki,whisper,"One, two, three. Banana.",052_Kiki_whisper.mp3,2.87,016abd46940ab7b33b85
+53,Kiki,excited,We got our photo! Everybody stood so still!,053_Kiki_excited.mp3,3.6,3309cb95992d3eb54797
+54,Kiki,curious,"Hmm. It's nice, but it doesn't look like us.",054_Kiki_curious.mp3,3.25,b10d4dd2807189c40974
+55,Kiki,laugh,"Oh, look at my face! That's so funny!",055_Kiki_laugh.mp3,3.82,5cfc17b08824fd0a17c5
+56,Kiki,surprised,Uh-oh!,056_Kiki_surprised.mp3,0.71,1b93831fe152e7dca81b
+57,Kiki,excited,That's the one! I love how we all laugh in it!,057_Kiki_excited.mp3,3.41,42b7c23b69c203816492
+58,Kiki,kind,Now that really looks like us.,058_Kiki_kind.mp3,2.24,eb37fbf6762bb40e6263
+59,Kiki,excited,"Yes! And this time, move any way you want!",059_Kiki_excited.mp3,3.6,9ac57f94b7b4de94bb5f
+60,Kiki,cheer,Banana!,060_Kiki_cheer.mp3,1.12,00422b0602e74b0b6067
+61,Kiki,laugh,Bao Bao!,061_Kiki_laugh.mp3,1.59,c039ac46e4dae1033cb7
+62,Toby1x,excited,A picture? I love pictures!,062_Toby1x_excited.mp3,2.29,070bae119473d3863393
+63,Toby1x,happy,Smile like this?,063_Toby1x_happy.mp3,1.08,da3322b04b0975b8a95e
+64,Toby1x,happy,Okay! You mean the word banana?,064_Toby1x_happy.mp3,1.98,fe2cd356fc502766f027
+65,Toby1x,sorry,Oops. I forgot.,065_Toby1x_sorry.mp3,1.64,e8bc2797ba3cec806e05
+66,Toby1x,cheer,Three! Banana!,066_Toby1x_cheer.mp3,1.59,323c8905bc1ab6cf94ed
+67,Toby1x,laugh,It's nothing but tail!,067_Toby1x_laugh.mp3,2.24,dbd0d46b96f48ae66b98
+68,Toby1x,whisper,I won't move one bit.,068_Toby1x_whisper.mp3,1.7,a319e766b2e8b3163789
+69,Toby1x,excited,Banana!,069_Toby1x_excited.mp3,0.9,3d51ee0d5a7d5b4eef57
+70,Toby1x,laugh,I'm up there! See my feet?,070_Toby1x_laugh.mp3,2.08,c60ac7e0a6cf388c7f0a
+71,Toby1x,curious,Flippy what?,071_Toby1x_curious.mp3,0.93,b1649850ac5a797dd1de
+72,Toby1x,excited,Noodle flop flips!,072_Toby1x_excited.mp3,1.63,504b6751d31a37aed0ab
+73,Toby1x,curious,Why won't it take the picture?,073_Toby1x_curious.mp3,1.41,7a64a148d54c18f2cb8d
+74,Toby1x,sad,And my legs are all wobbly.,074_Toby1x_sad.mp3,1.88,4fcac9e6645a1a2e275a
+75,Toby1x,surprised,Uh-oh!,075_Toby1x_surprised.mp3,0.57,2120d62099651fae6678
+76,Toby1x,laugh,"In this one, we're all as floppy as noodles!",076_Toby1x_laugh.mp3,3.15,8a1aee2abab13b0f9c15
+77,Toby1x,laugh,You're always hungry!,077_Toby1x_laugh.mp3,2.12,28b59bf3431ac270d516
+78,Toby1x,curious,Is that really us?,078_Toby1x_curious.mp3,1.4,f3afe330353584c61caa
+79,Toby1x,laugh,"And here, everybody's staring at Bao Bao!",079_Toby1x_laugh.mp3,3.01,c0326fb2da29c2fd9467
+80,Toby1x,surprised,Uh-oh!,080_Toby1x_surprised.mp3,0.57,2120d62099651fae6678
+81,Toby1x,happy,My eyes are all squeezed shut!,081_Toby1x_happy.mp3,1.88,16f2da44889311ba9ffd
+82,Toby1x,cheer,Banana!,082_Toby1x_cheer.mp3,0.92,e34e6298718fc97af489
+83,Bao Bao,happy,"I'm coming, too.",083_BaoBao_happy.mp3,1.29,bc8e1d802ea7474fcb73
+84,Bao Bao,curious,"Wait, what do we say again? Is it banana?",084_BaoBao_curious.mp3,3.17,e283351c3a940e0e3220
+85,Bao Bao,shy,Oh. I was just asking.,085_BaoBao_shy.mp3,2.36,24734eb3e89c776abf6a
+86,Bao Bao,cheer,Three! Banana!,086_BaoBao_cheer.mp3,1.83,c634a96db8b76290e9a0
+87,Bao Bao,curious,Huh? Where did Toby go?,087_BaoBao_curious.mp3,2.33,440d457eb61576c516c7
+88,Bao Bao,curious,Change it to what?,088_BaoBao_curious.mp3,1.29,c44aa6b231238c9e2416
+89,Bao Bao,happy,Any noodles are fine with me.,089_BaoBao_happy.mp3,1.91,599336d4cf581792d9f4
+90,Bao Bao,excited,Flop noodle flips!,090_BaoBao_excited.mp3,1.91,a9f404555af1a8d4c6d1
+91,Bao Bao,sleepy,My cheeks are so tired from smiling.,091_BaoBao_sleepy.mp3,3.73,1e65390a7f4d11ac62d9
+92,Bao Bao,surprised,Uh-oh!,092_BaoBao_surprised.mp3,0.84,1e031366263bfcdff8fd
+93,Bao Bao,kind,Let's go back to banana. It's a lot easier.,093_BaoBao_kind.mp3,3.06,1271f1a4402b13e05b1a
+94,Bao Bao,curious,But can we still eat the noodles?,094_BaoBao_curious.mp3,2.08,5d55dddf1b38cdbcca77
+95,Bao Bao,sad,Aw. I thought they were real.,095_BaoBao_sad.mp3,2.56,025ea695a83b7c2c05bc
+96,Bao Bao,happy,"Well, my tummy's always empty.",096_BaoBao_happy.mp3,2.86,711801168dd31eca3fa4
+97,Bao Bao,curious,Why do I look like a log?,097_BaoBao_curious.mp3,1.91,d6e95f186d5bd1a8291f
+98,Bao Bao,happy,"And in this one, Toby's just feet!",098_BaoBao_happy.mp3,2.74,d3a1c983d655283e8278
+99,Bao Bao,laugh,Now I'm hungry. I really want a banana.,099_BaoBao_laugh.mp3,4.23,c623dc64c86308d95355
+100,Bao Bao,happy,My cheeks look like two little buns.,100_BaoBao_happy.mp3,2.59,36e6461237a4da5115e7
+101,Bao Bao,cheer,Banana!,101_BaoBao_cheer.mp3,1.19,676215825f300f7d7bef
+102,Bao Bao,curious,So where's the real banana?,102_BaoBao_curious.mp3,2.04,2b1744d2bc970ed23f89

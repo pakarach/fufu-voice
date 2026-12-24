@@ -1,8 +1,8 @@
 {
  "project": "mimi-cloud-th",
  "lines": 101,
- "generated": 10,
- "cached": 91,
+ "generated": 0,
+ "cached": 101,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

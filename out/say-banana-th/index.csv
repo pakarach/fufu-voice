@@ -47,52 +47,57 @@ no,character,emotion,text,file,seconds,hash
 46,Kiki,เศร้า,เพราะไม่มีใครพูดถูกเลย,046_Kiki_sad.mp3,2.16,2368fea480d97ca72f76
 47,Kiki,ปกติ,ก็บะหมี่ตีลังกาไง,047_Kiki_neutral.mp3,1.69,fb662cc6273cc246300f
 48,Kiki,ปกติ,ก็ได้ กล้วยเหมือนเดิม,048_Kiki_neutral.mp3,1.64,36b2639780802ae98451
-49,Kiki,เศร้า,กิกิอยากได้รูปสวยๆ แค่รูปเดียวเอง,049_Kiki_sad.mp3,3.08,76f6cb6e607386aabcdc
-50,Kiki,ปกติ,นิ่งๆ นะ ห้ามกะพริบตา ห้ามหัวเราะ,050_Kiki_neutral.mp3,2.95,c2bcb313f0b91fc677c4
-51,Kiki,กระซิบ,หนึ่ง สอง สาม กล้วย,051_Kiki_whisper.mp3,3.12,1d7c440366c0b75547f9
-52,Kiki,ตื่นเต้น,ได้รูปถ่ายแล้ว! ทุกคนยืนนิ่งๆ เลย,052_Kiki_excited.mp3,2.96,546813f3b03bc9b6fe2c
-53,Kiki,สงสัย,อืม ก็สวยนะ แต่ไม่เหมือนพวกเราเลย,053_Kiki_curious.mp3,2.88,a376466c7416782e7a52
-54,Kiki,หัวเราะ,ดูหน้ากิกิสิ ตลกจังเลย,054_Kiki_laugh.mp3,3.31,ab312a2a8e3d0ffc7b63
-55,Kiki,ตกใจ,อ้าว!,055_Kiki_surprised.mp3,0.56,3a1179705fe9dc844c38
-56,Kiki,ตื่นเต้น,รูปนี้แหละ! ทุกคนกำลังหัวเราะ สวยที่สุดเลย,056_Kiki_excited.mp3,3.67,11a3c3a7dc25913838d5
-57,Kiki,ใจดี,แบบนี้แหละ พวกเราจริงๆ,057_Kiki_kind.mp3,1.91,0f6cdc585b279f456da5
-58,Kiki,ตื่นเต้น,เอาสิ คราวนี้ ใครอยากขยับ ขยับได้เลย!,058_Kiki_excited.mp3,3.56,2f9154009c9759f5a79f
-59,Kiki,เชียร์,กล้วย!,059_Kiki_cheer.mp3,0.85,dc062a3468d3f705e966
-60,Kiki,หัวเราะ,เปาเปา!,060_Kiki_laugh.mp3,1.62,e4b8d0700b690df19718
-61,Toby1x,ตื่นเต้น,ถ่ายรูปเหรอ โทบี้ชอบ!,061_Toby1x_excited.mp3,1.75,192eb05adc621f8d8598
-62,Toby1x,ดีใจ,ยิ้มแบบนี้เหรอ,062_Toby1x_happy.mp3,1.12,4dcfa1a7155e7700d311
-63,Toby1x,ดีใจ,ได้เลย คำว่ากล้วยใช่ไหม,063_Toby1x_happy.mp3,1.73,d959c7dfde70eb1422c8
-64,Toby1x,ขอโทษ,อุ๊ย โทบี้ลืม,064_Toby1x_sorry.mp3,1.42,b11b53a8e3c23c438a74
-65,Toby1x,เชียร์,สาม กล้วย!,065_Toby1x_cheer.mp3,1.19,bbc03f53f5cf2f36a38f
-66,Toby1x,หัวเราะ,มีแต่หางฟูๆ เต็มไปหมดเลย,066_Toby1x_laugh.mp3,2.73,487fe89bf6942c8a8c7a
-67,Toby1x,กระซิบ,โทบี้จะไม่ขยับเลย,067_Toby1x_whisper.mp3,1.57,c42ce249353aaae301ea
-68,Toby1x,ตื่นเต้น,กล้วย!,068_Toby1x_excited.mp3,0.74,7fab0498ee261f33505a
-69,Toby1x,หัวเราะ,อยู่ข้างบนไง เห็นเท้าโทบี้ไหม,069_Toby1x_laugh.mp3,2.71,1fa65602934459da70b5
-70,Toby1x,สงสัย,บะหมี่กี่ลังนะ,070_Toby1x_curious.mp3,1.15,2137cf99b132f99597d0
-71,Toby1x,ตื่นเต้น,ลังกาตีบะหมี่!,071_Toby1x_excited.mp3,1.27,739a0fc841f81f869cfc
-72,Toby1x,สงสัย,ทำไมมันไม่ถ่ายล่ะ,072_Toby1x_curious.mp3,1.19,bc410db540e9ead5ca5a
-73,Toby1x,เศร้า,โทบี้ยืนจนขาอ่อนแล้ว,073_Toby1x_sad.mp3,1.99,3357c0504fe07f22190b
-74,Toby1x,ตกใจ,อ้าว!,074_Toby1x_surprised.mp3,0.49,fcc8e43c68a12909fec5
-75,Toby1x,หัวเราะ,รูปนี้ ทุกคนย้วยเหมือนบะหมี่เลย,075_Toby1x_laugh.mp3,2.96,5d0f1bb3daac0ce1ea79
-76,Toby1x,สงสัย,นี่พวกเราจริงๆ เหรอ,076_Toby1x_curious.mp3,1.28,f20d00a54b7f6a00f4c2
-77,Toby1x,หัวเราะ,รูปนี้ ทุกคนหันมามองเปาเปา,077_Toby1x_laugh.mp3,2.78,f73e05bf499f561c5bc0
-78,Toby1x,ตกใจ,อ้าว!,078_Toby1x_surprised.mp3,0.49,fcc8e43c68a12909fec5
-79,Toby1x,ดีใจ,โทบี้ตาหยีเลย,079_Toby1x_happy.mp3,1.43,88459a9d3387691ecb31
-80,Toby1x,เชียร์,กล้วย!,080_Toby1x_cheer.mp3,0.8,1ff747b5e6d8940f002c
-81,Bao Bao,ดีใจ,เปาเปามาด้วย,081_BaoBao_happy.mp3,1.15,fafdcdc50400c0204020
-82,Bao Bao,สงสัย,เดี๋ยวนะ ต้องพูดว่าอะไรนะ กล้วยเหรอ,082_BaoBao_curious.mp3,3.44,8c993a6a7cd8e2754128
-83,Bao Bao,เขิน,อ้าว เปาเปาแค่ถามเอง,083_BaoBao_shy.mp3,2.62,e128fff497c3694103b2
-84,Bao Bao,เชียร์,สาม กล้วย!,084_BaoBao_cheer.mp3,1.4,f9de80a781691513c2e1
-85,Bao Bao,สงสัย,เอ๊ะ โทบี้หายไปไหน,085_BaoBao_curious.mp3,1.9,84caac4435b9eba4b1ab
-86,Bao Bao,สงสัย,เปลี่ยนเป็นอะไรเหรอ,086_BaoBao_curious.mp3,1.19,6fc6be6200dde042f5e9
-87,Bao Bao,ดีใจ,บะหมี่กี่ชามก็ได้,087_BaoBao_happy.mp3,1.68,fd1be92ac65bbd72b61e
-88,Bao Bao,ตื่นเต้น,บะหมี่ลังกาตี!,088_BaoBao_excited.mp3,1.65,0c014d4dd68aa2375912
-89,Bao Bao,ง่วง,เปาเปายิ้มจนเมื่อยแก้มแล้ว,089_BaoBao_sleepy.mp3,2.7,dec056609d0bf65453d1
-90,Bao Bao,ตกใจ,อ้าว!,090_BaoBao_surprised.mp3,0.56,cdb151fda54098be9ec4
-91,Bao Bao,ใจดี,กลับไปใช้กล้วยดีกว่า จำง่ายกว่าเยอะเลย,091_BaoBao_kind.mp3,3.02,4c6fbdb1b968f0c09ec8
-92,Bao Bao,สงสัย,ทำไมหน้าเปาเปา เหมือนท่อนไม้เลย,092_BaoBao_curious.mp3,2.95,a7488a79469171f417eb
-93,Bao Bao,ดีใจ,รูปนี้ โทบี้มีแต่เท้า,093_BaoBao_happy.mp3,2.2,4652efacd58c65d04f51
-94,Bao Bao,หัวเราะ,เปาเปาหิวแล้ว อยากกินกล้วยจังเลย,094_BaoBao_laugh.mp3,4.14,61d66effa457d7038313
-95,Bao Bao,ดีใจ,เปาเปาแก้มกลมเหมือนซาลาเปา,095_BaoBao_happy.mp3,2.5,955e9b06a5a5649b68bc
-96,Bao Bao,เชียร์,กล้วย!,096_BaoBao_cheer.mp3,0.91,65f1e3b49a2acf7f9803
-97,Bao Bao,สงสัย,แล้วกล้วยจริงๆ อยู่ไหนเหรอ,097_BaoBao_curious.mp3,1.83,d46fd96f5802e62cd9e9
+49,Kiki,หัวเราะ,ไม่มีบะหมี่จริงๆ นะ เปาเปา,049_Kiki_laugh.mp3,3.02,8ec03a033aec35b1ded1
+50,Kiki,เศร้า,กิกิอยากได้รูปสวยๆ แค่รูปเดียวเอง,050_Kiki_sad.mp3,3.08,76f6cb6e607386aabcdc
+51,Kiki,ปกติ,นิ่งๆ นะ ห้ามกะพริบตา ห้ามหัวเราะ,051_Kiki_neutral.mp3,2.95,c2bcb313f0b91fc677c4
+52,Kiki,กระซิบ,หนึ่ง สอง สาม กล้วย,052_Kiki_whisper.mp3,3.12,1d7c440366c0b75547f9
+53,Kiki,ตื่นเต้น,ได้รูปถ่ายแล้ว! ทุกคนยืนนิ่งๆ เลย,053_Kiki_excited.mp3,2.96,546813f3b03bc9b6fe2c
+54,Kiki,สงสัย,อืม ก็สวยนะ แต่ไม่เหมือนพวกเราเลย,054_Kiki_curious.mp3,2.88,a376466c7416782e7a52
+55,Kiki,หัวเราะ,ดูหน้ากิกิสิ ตลกจังเลย,055_Kiki_laugh.mp3,3.31,ab312a2a8e3d0ffc7b63
+56,Kiki,ตกใจ,อ้าว!,056_Kiki_surprised.mp3,0.56,3a1179705fe9dc844c38
+57,Kiki,ตื่นเต้น,รูปนี้แหละ! ทุกคนกำลังหัวเราะ สวยที่สุดเลย,057_Kiki_excited.mp3,3.67,11a3c3a7dc25913838d5
+58,Kiki,ใจดี,แบบนี้แหละ พวกเราจริงๆ,058_Kiki_kind.mp3,1.91,0f6cdc585b279f456da5
+59,Kiki,ตื่นเต้น,เอาสิ คราวนี้ ใครอยากขยับ ขยับได้เลย!,059_Kiki_excited.mp3,3.56,2f9154009c9759f5a79f
+60,Kiki,เชียร์,กล้วย!,060_Kiki_cheer.mp3,0.85,dc062a3468d3f705e966
+61,Kiki,หัวเราะ,เปาเปา!,061_Kiki_laugh.mp3,1.62,e4b8d0700b690df19718
+62,Toby1x,ตื่นเต้น,ถ่ายรูปเหรอ โทบี้ชอบ!,062_Toby1x_excited.mp3,1.75,192eb05adc621f8d8598
+63,Toby1x,ดีใจ,ยิ้มแบบนี้เหรอ,063_Toby1x_happy.mp3,1.12,4dcfa1a7155e7700d311
+64,Toby1x,ดีใจ,ได้เลย คำว่ากล้วยใช่ไหม,064_Toby1x_happy.mp3,1.73,d959c7dfde70eb1422c8
+65,Toby1x,ขอโทษ,อุ๊ย โทบี้ลืม,065_Toby1x_sorry.mp3,1.42,b11b53a8e3c23c438a74
+66,Toby1x,เชียร์,สาม กล้วย!,066_Toby1x_cheer.mp3,1.19,bbc03f53f5cf2f36a38f
+67,Toby1x,หัวเราะ,มีแต่หางฟูๆ เต็มไปหมดเลย,067_Toby1x_laugh.mp3,2.73,487fe89bf6942c8a8c7a
+68,Toby1x,กระซิบ,โทบี้จะไม่ขยับเลย,068_Toby1x_whisper.mp3,1.57,c42ce249353aaae301ea
+69,Toby1x,ตื่นเต้น,กล้วย!,069_Toby1x_excited.mp3,0.74,7fab0498ee261f33505a
+70,Toby1x,หัวเราะ,อยู่ข้างบนไง เห็นเท้าโทบี้ไหม,070_Toby1x_laugh.mp3,2.71,1fa65602934459da70b5
+71,Toby1x,สงสัย,บะหมี่กี่ลังนะ,071_Toby1x_curious.mp3,1.15,2137cf99b132f99597d0
+72,Toby1x,ตื่นเต้น,ลังกาตีบะหมี่!,072_Toby1x_excited.mp3,1.27,739a0fc841f81f869cfc
+73,Toby1x,สงสัย,ทำไมมันไม่ถ่ายล่ะ,073_Toby1x_curious.mp3,1.19,bc410db540e9ead5ca5a
+74,Toby1x,เศร้า,โทบี้ยืนจนขาอ่อนแล้ว,074_Toby1x_sad.mp3,1.99,3357c0504fe07f22190b
+75,Toby1x,ตกใจ,อ้าว!,075_Toby1x_surprised.mp3,0.49,fcc8e43c68a12909fec5
+76,Toby1x,หัวเราะ,รูปนี้ ทุกคนย้วยเหมือนบะหมี่เลย,076_Toby1x_laugh.mp3,2.96,5d0f1bb3daac0ce1ea79
+77,Toby1x,หัวเราะ,เปาเปาหิวตลอดเลย,077_Toby1x_laugh.mp3,2.36,4aa974ae7638278f48da
+78,Toby1x,สงสัย,นี่พวกเราจริงๆ เหรอ,078_Toby1x_curious.mp3,1.28,f20d00a54b7f6a00f4c2
+79,Toby1x,หัวเราะ,รูปนี้ ทุกคนหันมามองเปาเปา,079_Toby1x_laugh.mp3,2.78,f73e05bf499f561c5bc0
+80,Toby1x,ตกใจ,อ้าว!,080_Toby1x_surprised.mp3,0.49,fcc8e43c68a12909fec5
+81,Toby1x,ดีใจ,โทบี้ตาหยีเลย,081_Toby1x_happy.mp3,1.43,88459a9d3387691ecb31
+82,Toby1x,เชียร์,กล้วย!,082_Toby1x_cheer.mp3,0.8,1ff747b5e6d8940f002c
+83,Bao Bao,ดีใจ,เปาเปามาด้วย,083_BaoBao_happy.mp3,1.15,fafdcdc50400c0204020
+84,Bao Bao,สงสัย,เดี๋ยวนะ ต้องพูดว่าอะไรนะ กล้วยเหรอ,084_BaoBao_curious.mp3,3.44,8c993a6a7cd8e2754128
+85,Bao Bao,เขิน,อ้าว เปาเปาแค่ถามเอง,085_BaoBao_shy.mp3,2.62,e128fff497c3694103b2
+86,Bao Bao,เชียร์,สาม กล้วย!,086_BaoBao_cheer.mp3,1.4,f9de80a781691513c2e1
+87,Bao Bao,สงสัย,เอ๊ะ โทบี้หายไปไหน,087_BaoBao_curious.mp3,1.9,84caac4435b9eba4b1ab
+88,Bao Bao,สงสัย,เปลี่ยนเป็นอะไรเหรอ,088_BaoBao_curious.mp3,1.19,6fc6be6200dde042f5e9
+89,Bao Bao,ดีใจ,บะหมี่กี่ชามก็ได้,089_BaoBao_happy.mp3,1.68,fd1be92ac65bbd72b61e
+90,Bao Bao,ตื่นเต้น,บะหมี่ลังกาตี!,090_BaoBao_excited.mp3,1.65,0c014d4dd68aa2375912
+91,Bao Bao,ง่วง,เปาเปายิ้มจนเมื่อยแก้มแล้ว,091_BaoBao_sleepy.mp3,2.7,dec056609d0bf65453d1
+92,Bao Bao,ตกใจ,อ้าว!,092_BaoBao_surprised.mp3,0.56,cdb151fda54098be9ec4
+93,Bao Bao,ใจดี,กลับไปใช้กล้วยดีกว่า จำง่ายกว่าเยอะเลย,093_BaoBao_kind.mp3,3.02,4c6fbdb1b968f0c09ec8
+94,Bao Bao,สงสัย,แล้วบะหมี่ล่ะ ยังกินได้ไหม,094_BaoBao_curious.mp3,2.04,b0ce10d8baaa2505e7bb
+95,Bao Bao,เศร้า,อ้าว เปาเปานึกว่ามีจริงๆ,095_BaoBao_sad.mp3,2.91,b225befc4dba00ad1d74
+96,Bao Bao,ดีใจ,ก็ท้องเปาเปาว่างตลอดนี่นา,096_BaoBao_happy.mp3,2.41,76e1185ceaf0790307f6
+97,Bao Bao,สงสัย,ทำไมหน้าเปาเปา เหมือนท่อนไม้เลย,097_BaoBao_curious.mp3,2.95,a7488a79469171f417eb
+98,Bao Bao,ดีใจ,รูปนี้ โทบี้มีแต่เท้า,098_BaoBao_happy.mp3,2.2,4652efacd58c65d04f51
+99,Bao Bao,หัวเราะ,เปาเปาหิวแล้ว อยากกินกล้วยจังเลย,099_BaoBao_laugh.mp3,4.14,61d66effa457d7038313
+100,Bao Bao,ดีใจ,เปาเปาแก้มกลมเหมือนซาลาเปา,100_BaoBao_happy.mp3,2.5,955e9b06a5a5649b68bc
+101,Bao Bao,เชียร์,กล้วย!,101_BaoBao_cheer.mp3,0.91,65f1e3b49a2acf7f9803
+102,Bao Bao,สงสัย,แล้วกล้วยจริงๆ อยู่ไหนเหรอ,102_BaoBao_curious.mp3,1.83,d46fd96f5802e62cd9e9

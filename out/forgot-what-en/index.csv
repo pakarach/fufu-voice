@@ -27,76 +27,82 @@ no,character,emotion,text,file,seconds,hash
 26,Fufu,happy,"Then I'll laugh, too!",026_Fufu_happy.mp3,1.35,8c599b3c4ae7c08f2b31
 27,Fufu,laugh,"Ha, ha, ha!",027_Fufu_laugh.mp3,1.48,b008baffc2b39a8aadec
 28,Fufu,sad,Not yet.,028_Fufu_sad.mp3,1.04,c89ccb35749c6ebcd4cc
-29,Fufu,sad,"I can't get it. The more I think, the more it goes away.",029_Fufu_sad.mp3,4.14,4d4a66d5ac2c5312cb9b
-30,Fufu,curious,How come?,030_Fufu_curious.mp3,0.76,498f9f9481a60ee00da4
-31,Fufu,excited,Then I'll go back. All the way backwards!,031_Fufu_excited.mp3,2.8,77039eb56e4887018578
-32,Fufu,curious,"First, I was looking at the tower.",032_Fufu_curious.mp3,1.99,f5735875c2d9b1beca1a
-33,Fufu,curious,"Before that, I came this way.",033_Fufu_curious.mp3,1.93,40760b0b6eac43f09993
-34,Fufu,curious,"And before that, I was right here at the door.",034_Fufu_curious.mp3,2.42,6c1a2f2d591ec9fd73d8
-35,Fufu,surprised,Huh? Somebody's knocking!,035_Fufu_surprised.mp3,1.79,ca21789fc749bd367650
-36,Fufu,surprised,The ball!,036_Fufu_surprised.mp3,0.97,aad83c4cf3c4ae7897fb
-37,Fufu,excited,I remember! I came in to get the ball!,037_Fufu_excited.mp3,2.5,64258e3b113280929b1d
-38,Fufu,shy,Hee hee. It was right there the whole time.,038_Fufu_shy.mp3,2.81,e5b8f230f463c96d2720
-39,Fufu,sorry,"Sorry I made you wait so long, Toby.",039_Fufu_sorry.mp3,2.23,32b3993a914b6e6c0fcd
-40,Fufu,excited,Let's all go play ball together!,040_Fufu_excited.mp3,1.83,8c137cd7f0e190fefdff
-41,Fufu,laugh,Toby!,041_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
-42,Fufu,excited,"Today I learned about forgetting, and going back to where I started!",042_Fufu_excited.mp3,3.75,e1c19c3e68c601024680
-43,Fufu,happy,Let's open Fufu's sticker book!,043_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-44,Fufu,curious,"I knew it a second ago, but now it's gone. Oh no, did I...?",044_Fufu_curious.mp3,4.72,6079a8b8b9786c0f2f4a
-45,Fufu,neutral,Forget.,045_Fufu_neutral.mp3,0.7,1823a0250ac2e677596d
-46,Fufu,curious,Can't think of it? Try going back to...?,046_Fufu_curious.mp3,2.43,76f2a71fc7abc6875afa
-47,Fufu,neutral,Where I started.,047_Fufu_neutral.mp3,1.05,ecf200817d2167560617
-48,Fufu,curious,"I think and think, and then it pops right back! Now I...?",048_Fufu_curious.mp3,4.0,fe726eddc9761ca6e904
-49,Fufu,neutral,Remember.,049_Fufu_neutral.mp3,0.76,79fa3d6dc9c8e748b02e
-50,Toby1x,excited,"Fufu, let's go play outside!",050_Toby1x_excited.mp3,1.95,96b16abd66a07bffdbe0
-51,Toby1x,happy,I'll be right out here!,051_Toby1x_happy.mp3,1.14,83165c307eb2901ae073
-52,Toby1x,excited,Fufu! I'm out here!,052_Toby1x_excited.mp3,1.65,9c4a1f920708fd055052
-53,Toby1x,happy,Fufu! Did you get the ball yet?,053_Toby1x_happy.mp3,1.72,89d4cc06964349d6ae10
-54,Toby1x,kind,"That's okay. I forget stuff all the time, too.",054_Toby1x_kind.mp3,2.35,39e08d25fffdc6f3fe44
-55,Toby1x,surprised,Hold on. Whose tower is that?,055_Toby1x_surprised.mp3,2.06,6617aa71a52ace7a8f43
-56,Toby1x,excited,It's so tall! It's even taller than me!,056_Toby1x_excited.mp3,2.77,63a0e54edafb4923b6f2
-57,Toby1x,curious,Huh. Wait. What did I come in here for?,057_Toby1x_curious.mp3,2.44,27b95e45804d331e1888
-58,Mimi,excited,"Fufu, come look at Ollie's tower!",058_Mimi_excited.mp3,2.44,678a7b50d06ac7d4b51b
-59,Mimi,curious,You don't know?,059_Mimi_curious.mp3,0.87,f8c0674c6894d2fc998e
-60,Mimi,kind,That's okay. I'll help you till you remember.,060_Mimi_kind.mp3,2.47,4395eb2958763ac12f4f
-61,Mimi,curious,Did you come in to dance?,061_Mimi_curious.mp3,1.46,869f8d12591789b0e238
-62,Mimi,curious,Think hard. What was it like?,062_Mimi_curious.mp3,1.98,4c4e1aea4ad027c3277c
-63,Mimi,excited,Round and bouncy? I know! A bunny!,063_Mimi_excited.mp3,3.38,d104c0366f9cee4c5691
-64,Mimi,curious,What do you see?,064_Mimi_curious.mp3,0.89,2f8fbba630d7df93407a
-65,Mimi,excited,See? I told you it was a bunny!,065_Mimi_excited.mp3,2.24,e3031a38de521daf8523
-66,Mimi,excited,"I know! Write it down, and you won't forget!",066_Mimi_excited.mp3,2.95,a5563af95e434297d442
-67,Mimi,proud,The thing you forgot!,067_Mimi_proud.mp3,1.44,bd525884c20e4a8d525c
-68,Mimi,happy,Let me just get a pencil.,068_Mimi_happy.mp3,1.32,2a7060615d0d1a0a27d7
-69,Mimi,curious,Huh? Why did I turn around?,069_Mimi_curious.mp3,2.13,dfcb6fb199b9a88e8d70
-70,Mimi,scared,Oh no! I caught it from Fufu!,070_Mimi_scared.mp3,2.45,daaa65aecac7bf49d282
-71,Mimi,whisper,Good. Keep going.,071_Mimi_whisper.mp3,1.51,92130ad1b8e795658844
-72,Mimi,scared,Oh no!,072_Mimi_scared.mp3,0.97,715de95287c3ba5ce1ff
-73,Mimi,curious,Wait. There are toast crumbs on your cheek.,073_Mimi_curious.mp3,2.58,625c8a13cbcbb4530a6a
-74,Mimi,laugh,We already knew that!,074_Mimi_laugh.mp3,2.01,037d1fdce1784be437d3
-75,Mimi,excited,Oh! A pencil! I was getting a pencil!,075_Mimi_excited.mp3,3.1,f941ae7421588cb1168d
-76,Mimi,happy,"I laughed, and it just came back.",076_Mimi_happy.mp3,2.13,9266b56cd75650afdaec
-77,Mimi,laugh,You mean the ball that was in your way?,077_Mimi_laugh.mp3,2.66,750e4677e33645527823
-78,Mimi,happy,Yeah!,078_Mimi_happy.mp3,0.75,24d82a964d010b276ac9
-79,Mimi,laugh,Toby!,079_Mimi_laugh.mp3,1.35,6c2ea477cefe13f93396
-80,Ollie,shy,I've been building it all morning.,080_Ollie_shy.mp3,2.09,5020dc889eb8ab4e632f
-81,Ollie,curious,What's that knocking sound?,081_Ollie_curious.mp3,1.56,f312f2620eb3fd02e388
-82,Ollie,curious,Maybe you came in for some water?,082_Ollie_curious.mp3,1.79,43c015a2b3a26fcc7175
-83,Ollie,excited,I say it's pudding!,083_Ollie_excited.mp3,1.56,153b2df4c1f9a1a4feb4
-84,Ollie,curious,What about pudding?,084_Ollie_curious.mp3,1.1,c7e7136df43003e7e98a
-85,Ollie,surprised,Something just bounced by the window!,085_Ollie_surprised.mp3,1.94,def3076385aff6f5c06d
-86,Ollie,surprised,"You forgot, too?",086_Ollie_surprised.mp3,1.43,cfd548fb06c9bb69f27d
-87,Ollie,scared,I don't want to forget!,087_Ollie_scared.mp3,1.54,db047e99c65700b89214
-88,Ollie,neutral,I'll keep saying it. I'm Ollie. I have a trunk. I built a tower.,088_Ollie_neutral.mp3,4.83,e7c8ec7fe017347a19fe
-89,Ollie,neutral,I'm Ollie. I have a trunk. I built a tower.,089_Ollie_neutral.mp3,3.21,56ac1ee84f48cd5ff7f7
-90,Ollie,curious,Breakfast? Um...,090_Ollie_curious.mp3,1.78,4bcac7fc96313935357b
-91,Ollie,scared,I forgot!,091_Ollie_scared.mp3,1.29,24d63f3e37600b892afe
-92,Ollie,happy,Oh! I did eat. I had toast!,092_Ollie_happy.mp3,2.47,516c230020c07d7733e0
-93,Ollie,neutral,Just your tail.,093_Ollie_neutral.mp3,1.1,3c37ecbf9beb3d72147c
-94,Ollie,happy,"It says, very fluffy.",094_Ollie_happy.mp3,2.02,05ba5199bcbc17576e33
-95,Ollie,curious,Did it come back?,095_Ollie_curious.mp3,1.0,026a154e97ae061ac781
-96,Ollie,kind,"When I can't think of something, I go back to where I started.",096_Ollie_kind.mp3,3.48,4657483de36fae79d493
-97,Ollie,kind,"Sometimes the thing I forgot is still there, waiting for me.",097_Ollie_kind.mp3,3.8,8e093c5ff9f7e1736ddb
-98,Ollie,happy,Yeah!,098_Ollie_happy.mp3,0.78,038701963299e48df062
-99,Ollie,proud,It's mine.,099_Ollie_proud.mp3,1.15,792e9dcaa45ef5ded9cd
-100,Ollie,scared,"Toby caught it, too!",100_Ollie_scared.mp3,1.58,fcf3185dfa2e8745b980
-101,Ollie,laugh,Toby!,101_Ollie_laugh.mp3,1.73,dab9f12f30626b04c8ff
+29,Fufu,excited,Really? What do you see in there?,029_Fufu_excited.mp3,1.95,c66edfab855730fb2f67
+30,Fufu,curious,Then where did mine go?,030_Fufu_curious.mp3,1.32,b518a8303cecb8409348
+31,Fufu,sad,"I can't get it. The more I think, the more it goes away.",031_Fufu_sad.mp3,4.14,4d4a66d5ac2c5312cb9b
+32,Fufu,curious,How come?,032_Fufu_curious.mp3,0.76,498f9f9481a60ee00da4
+33,Fufu,excited,Then I'll go back. All the way backwards!,033_Fufu_excited.mp3,2.8,77039eb56e4887018578
+34,Fufu,curious,"First, I was looking at the tower.",034_Fufu_curious.mp3,1.99,f5735875c2d9b1beca1a
+35,Fufu,curious,"Before that, I came this way.",035_Fufu_curious.mp3,1.93,40760b0b6eac43f09993
+36,Fufu,curious,"And before that, I was right here at the door.",036_Fufu_curious.mp3,2.42,6c1a2f2d591ec9fd73d8
+37,Fufu,surprised,Huh? Somebody's knocking!,037_Fufu_surprised.mp3,1.79,ca21789fc749bd367650
+38,Fufu,surprised,The ball!,038_Fufu_surprised.mp3,0.97,aad83c4cf3c4ae7897fb
+39,Fufu,excited,I remember! I came in to get the ball!,039_Fufu_excited.mp3,2.5,64258e3b113280929b1d
+40,Fufu,shy,Hee hee. It was right there the whole time.,040_Fufu_shy.mp3,2.81,e5b8f230f463c96d2720
+41,Fufu,sorry,"Sorry I made you wait so long, Toby.",041_Fufu_sorry.mp3,2.23,32b3993a914b6e6c0fcd
+42,Fufu,excited,Let's all go play ball together!,042_Fufu_excited.mp3,1.83,8c137cd7f0e190fefdff
+43,Fufu,laugh,Toby!,043_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
+44,Fufu,excited,"Today I learned about forgetting, and going back to where I started!",044_Fufu_excited.mp3,3.75,e1c19c3e68c601024680
+45,Fufu,happy,Let's open Fufu's sticker book!,045_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+46,Fufu,curious,"I knew it a second ago, but now it's gone. Oh no, did I...?",046_Fufu_curious.mp3,4.72,6079a8b8b9786c0f2f4a
+47,Fufu,neutral,Forget.,047_Fufu_neutral.mp3,0.7,1823a0250ac2e677596d
+48,Fufu,curious,Can't think of it? Try going back to...?,048_Fufu_curious.mp3,2.43,76f2a71fc7abc6875afa
+49,Fufu,neutral,Where I started.,049_Fufu_neutral.mp3,1.05,ecf200817d2167560617
+50,Fufu,curious,"I think and think, and then it pops right back! Now I...?",050_Fufu_curious.mp3,4.0,fe726eddc9761ca6e904
+51,Fufu,neutral,Remember.,051_Fufu_neutral.mp3,0.76,79fa3d6dc9c8e748b02e
+52,Toby1x,excited,"Fufu, let's go play outside!",052_Toby1x_excited.mp3,1.95,96b16abd66a07bffdbe0
+53,Toby1x,happy,I'll be right out here!,053_Toby1x_happy.mp3,1.14,83165c307eb2901ae073
+54,Toby1x,excited,Fufu! I'm out here!,054_Toby1x_excited.mp3,1.65,9c4a1f920708fd055052
+55,Toby1x,happy,Fufu! Did you get the ball yet?,055_Toby1x_happy.mp3,1.72,89d4cc06964349d6ae10
+56,Toby1x,kind,"That's okay. I forget stuff all the time, too.",056_Toby1x_kind.mp3,2.35,39e08d25fffdc6f3fe44
+57,Toby1x,surprised,Hold on. Whose tower is that?,057_Toby1x_surprised.mp3,2.06,6617aa71a52ace7a8f43
+58,Toby1x,excited,It's so tall! It's even taller than me!,058_Toby1x_excited.mp3,2.77,63a0e54edafb4923b6f2
+59,Toby1x,curious,Huh. Wait. What did I come in here for?,059_Toby1x_curious.mp3,2.44,27b95e45804d331e1888
+60,Mimi,excited,"Fufu, come look at Ollie's tower!",060_Mimi_excited.mp3,2.44,678a7b50d06ac7d4b51b
+61,Mimi,curious,You don't know?,061_Mimi_curious.mp3,0.87,f8c0674c6894d2fc998e
+62,Mimi,kind,That's okay. I'll help you till you remember.,062_Mimi_kind.mp3,2.47,4395eb2958763ac12f4f
+63,Mimi,curious,Did you come in to dance?,063_Mimi_curious.mp3,1.46,869f8d12591789b0e238
+64,Mimi,curious,Think hard. What was it like?,064_Mimi_curious.mp3,1.98,4c4e1aea4ad027c3277c
+65,Mimi,excited,Round and bouncy? I know! A bunny!,065_Mimi_excited.mp3,3.38,d104c0366f9cee4c5691
+66,Mimi,curious,What do you see?,066_Mimi_curious.mp3,0.89,2f8fbba630d7df93407a
+67,Mimi,excited,See? I told you it was a bunny!,067_Mimi_excited.mp3,2.24,e3031a38de521daf8523
+68,Mimi,excited,"I know! Write it down, and you won't forget!",068_Mimi_excited.mp3,2.95,a5563af95e434297d442
+69,Mimi,proud,The thing you forgot!,069_Mimi_proud.mp3,1.44,bd525884c20e4a8d525c
+70,Mimi,happy,Let me just get a pencil.,070_Mimi_happy.mp3,1.32,2a7060615d0d1a0a27d7
+71,Mimi,curious,Huh? Why did I turn around?,071_Mimi_curious.mp3,2.13,dfcb6fb199b9a88e8d70
+72,Mimi,scared,Oh no! I caught it from Fufu!,072_Mimi_scared.mp3,2.45,daaa65aecac7bf49d282
+73,Mimi,whisper,Good. Keep going.,073_Mimi_whisper.mp3,1.51,92130ad1b8e795658844
+74,Mimi,scared,Oh no!,074_Mimi_scared.mp3,0.97,715de95287c3ba5ce1ff
+75,Mimi,curious,Wait. There are toast crumbs on your cheek.,075_Mimi_curious.mp3,2.58,625c8a13cbcbb4530a6a
+76,Mimi,laugh,We already knew that!,076_Mimi_laugh.mp3,2.01,037d1fdce1784be437d3
+77,Mimi,excited,Oh! A pencil! I was getting a pencil!,077_Mimi_excited.mp3,3.1,f941ae7421588cb1168d
+78,Mimi,happy,"I laughed, and it just came back.",078_Mimi_happy.mp3,2.13,9266b56cd75650afdaec
+79,Mimi,laugh,"Those are your own thoughts, Ollie!",079_Mimi_laugh.mp3,2.55,ce16e6c9ed8e7aaf2ea5
+80,Mimi,laugh,You mean the ball that was in your way?,080_Mimi_laugh.mp3,2.66,750e4677e33645527823
+81,Mimi,happy,Yeah!,081_Mimi_happy.mp3,0.75,24d82a964d010b276ac9
+82,Mimi,laugh,Toby!,082_Mimi_laugh.mp3,1.35,6c2ea477cefe13f93396
+83,Ollie,shy,I've been building it all morning.,083_Ollie_shy.mp3,2.09,5020dc889eb8ab4e632f
+84,Ollie,curious,What's that knocking sound?,084_Ollie_curious.mp3,1.56,f312f2620eb3fd02e388
+85,Ollie,curious,Maybe you came in for some water?,085_Ollie_curious.mp3,1.79,43c015a2b3a26fcc7175
+86,Ollie,excited,I say it's pudding!,086_Ollie_excited.mp3,1.56,153b2df4c1f9a1a4feb4
+87,Ollie,curious,What about pudding?,087_Ollie_curious.mp3,1.1,c7e7136df43003e7e98a
+88,Ollie,surprised,Something just bounced by the window!,088_Ollie_surprised.mp3,1.94,def3076385aff6f5c06d
+89,Ollie,surprised,"You forgot, too?",089_Ollie_surprised.mp3,1.43,cfd548fb06c9bb69f27d
+90,Ollie,scared,I don't want to forget!,090_Ollie_scared.mp3,1.54,db047e99c65700b89214
+91,Ollie,neutral,I'll keep saying it. I'm Ollie. I have a trunk. I built a tower.,091_Ollie_neutral.mp3,4.83,e7c8ec7fe017347a19fe
+92,Ollie,neutral,I'm Ollie. I have a trunk. I built a tower.,092_Ollie_neutral.mp3,3.21,56ac1ee84f48cd5ff7f7
+93,Ollie,curious,Breakfast? Um...,093_Ollie_curious.mp3,1.78,4bcac7fc96313935357b
+94,Ollie,scared,I forgot!,094_Ollie_scared.mp3,1.29,24d63f3e37600b892afe
+95,Ollie,happy,Oh! I did eat. I had toast!,095_Ollie_happy.mp3,2.47,516c230020c07d7733e0
+96,Ollie,neutral,Just your tail.,096_Ollie_neutral.mp3,1.1,3c37ecbf9beb3d72147c
+97,Ollie,happy,"It says, very fluffy.",097_Ollie_happy.mp3,2.02,05ba5199bcbc17576e33
+98,Ollie,curious,Did it come back?,098_Ollie_curious.mp3,1.0,026a154e97ae061ac781
+99,Ollie,curious,"Maybe your thought got lost, and now it's in my head!",099_Ollie_curious.mp3,3.65,d7ca1dda0c09f9460b3f
+100,Ollie,curious,I see a tower. And some toast.,100_Ollie_curious.mp3,2.79,d0ea8ce0892a2e07a545
+101,Ollie,shy,Oh. You're right.,101_Ollie_shy.mp3,1.54,1d4b39f12f4d50be7522
+102,Ollie,kind,"When I can't think of something, I go back to where I started.",102_Ollie_kind.mp3,3.48,4657483de36fae79d493
+103,Ollie,kind,"Sometimes the thing I forgot is still there, waiting for me.",103_Ollie_kind.mp3,3.8,8e093c5ff9f7e1736ddb
+104,Ollie,happy,Yeah!,104_Ollie_happy.mp3,0.78,038701963299e48df062
+105,Ollie,proud,It's mine.,105_Ollie_proud.mp3,1.15,792e9dcaa45ef5ded9cd
+106,Ollie,scared,"Toby caught it, too!",106_Ollie_scared.mp3,1.58,fcf3185dfa2e8745b980
+107,Ollie,laugh,Toby!,107_Ollie_laugh.mp3,1.73,dab9f12f30626b04c8ff

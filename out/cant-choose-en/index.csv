@@ -12,86 +12,90 @@ no,character,emotion,text,file,seconds,hash
 11,Fufu,excited,I know! Tell us what you like about each one!,011_Fufu_excited.mp3,2.72,89d73632d3d3b9dd6bab
 12,Fufu,curious,And the pink one?,012_Fufu_curious.mp3,0.92,56078419bde2a6e745f9
 13,Fufu,curious,Huh. You had a lot more to say about pink.,013_Fufu_curious.mp3,2.74,774fd19066f051308037
-14,Fufu,curious,"Ollie, why do you look so sad?",014_Fufu_curious.mp3,2.16,84da2b473059721c43f1
-15,Fufu,excited,Ollie! You wanted pink all along!,015_Fufu_excited.mp3,2.55,fedd7e99b9b5b8727006
-16,Fufu,happy,You said so many nice things about it!,016_Fufu_happy.mp3,2.29,5b7e87a42edb02682454
-17,Fufu,kind,Try and listen to your heart.,017_Fufu_kind.mp3,1.63,467c6528da05c07396c5
-18,Fufu,laugh,We could have just shared from the start!,018_Fufu_laugh.mp3,2.67,abc20f628ad415250c38
-19,Fufu,scared,Oh no!,019_Fufu_scared.mp3,0.96,03458a4e64d3a7d56566
-20,Fufu,cheer,Yay!,020_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
-21,Fufu,laugh,Ollie!,021_Fufu_laugh.mp3,1.43,73e973e22386fa6023fa
-22,Fufu,excited,"Today I learned about being unsure, and listening to my heart!",022_Fufu_excited.mp3,3.67,57f2bb071e91c4a7a383
-23,Fufu,happy,Let's open Fufu's sticker book!,023_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-24,Fufu,curious,"There are two things, but you can only take one. So you have to...?",024_Fufu_curious.mp3,4.18,406d1de5d4ad5505b557
-25,Fufu,neutral,Choose.,025_Fufu_neutral.mp3,0.75,8cafff8d3e6d0b097f3f
-26,Fufu,curious,"This one? Or that one? When you just can't decide, you feel...?",026_Fufu_curious.mp3,3.97,4d18332915a8033dcc4b
-27,Fufu,neutral,Unsure.,027_Fufu_neutral.mp3,0.85,c3f747f9049c1bdf518e
-28,Fufu,curious,"If you want to know what you really like, get quiet, and...?",028_Fufu_curious.mp3,3.61,0f87e43d3f8ebc1b7fe2
-29,Fufu,neutral,Listen to your heart.,029_Fufu_neutral.mp3,1.21,a9173f4b9a4b6caf36fc
-30,Bao Bao,happy,Welcome to Bao Bao's donut shop!,030_BaoBao_happy.mp3,2.37,ddfb38608e50503eb422
-31,Bao Bao,kind,"I have just two left. Pink is strawberry, and yellow is banana.",031_BaoBao_kind.mp3,5.39,8733a65e11a4f0165999
-32,Bao Bao,happy,One pink donut!,032_BaoBao_happy.mp3,1.79,05d45ab68645c2054596
-33,Bao Bao,happy,Okay. One yellow donut!,033_BaoBao_happy.mp3,2.59,d67b3b9055c8d9ab493a
-34,Bao Bao,kind,Why don't you try smelling them?,034_BaoBao_kind.mp3,1.88,6ae67a5d9252ca6aa441
-35,Bao Bao,happy,I say yellow!,035_BaoBao_happy.mp3,1.36,c585e5cc0f15d97b6f37
-36,Bao Bao,sleepy,Take your time. We close at dinner time.,036_BaoBao_sleepy.mp3,3.23,c0ad6df0f963e0693e79
-37,Bao Bao,whisper,Shh. The donuts are thinking.,037_BaoBao_whisper.mp3,2.69,da56c922c94f3c6276c8
-38,Bao Bao,curious,"Maybe the donuts are unsure, too.",038_BaoBao_curious.mp3,2.28,9764591cbaec9a13db8c
-39,Bao Bao,neutral,All donuts are round.,039_BaoBao_neutral.mp3,1.64,a08ec71b7b5c2994f963
-40,Bao Bao,kind,And you looked so sad when you said bye-bye.,040_BaoBao_kind.mp3,3.13,a69e170ca190f8552a72
-41,Bao Bao,curious,Are you sure?,041_BaoBao_curious.mp3,1.1,e4ea9fba1b85899980eb
-42,Bao Bao,kind,"And you get a free drink, too.",042_BaoBao_kind.mp3,1.86,c39af747857bd3777a55
-43,Bao Bao,happy,"Milk, or orange juice?",043_BaoBao_happy.mp3,1.88,df6a979aeda40956889f
-44,Bao Bao,cheer,Yay!,044_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
-45,Bao Bao,laugh,Ollie!,045_BaoBao_laugh.mp3,1.85,3887c26a9823b68c52bd
-46,Ollie,happy,"One donut for me, please!",046_Ollie_happy.mp3,1.72,b4e8280a4ff70793d5cf
-47,Ollie,excited,Then I choose... pink!,047_Ollie_excited.mp3,2.2,bc0e11afe9c41ab70e15
-48,Ollie,surprised,"Wait! The yellow one looks yummy, too.",048_Ollie_surprised.mp3,2.84,4c151d7fad40e38a86dc
-49,Ollie,surprised,Wait! The pink one is looking at me.,049_Ollie_surprised.mp3,2.57,d2eb84af1426bd4605d4
-50,Ollie,sad,"Look at him. If I don't pick him, he'll be so sad.",050_Ollie_sad.mp3,4.26,edcc916ddc7b18169e0c
-51,Ollie,shy,I want the pink one. I want the yellow one. I just can't choose!,051_Ollie_shy.mp3,5.12,9fe3d4eae1cbb3678105
-52,Ollie,curious,So what do I do when I'm unsure?,052_Ollie_curious.mp3,2.05,c0bcc40fd72d64a58963
-53,Ollie,happy,Eyes closed. And spin!,053_Ollie_happy.mp3,2.5,63733eb36b1e28a29027
-54,Ollie,excited,This one!,054_Ollie_excited.mp3,0.89,d00db5c5d19f26c070b4
-55,Ollie,curious,Huh? Why does this donut have ears?,055_Ollie_curious.mp3,3.03,668c7f94f02c4a23ab9e
-56,Ollie,happy,Mmm. The pink one smells so good.,056_Ollie_happy.mp3,3.09,e765341a892df6f85ffa
-57,Ollie,sad,"And the yellow one smells so good, too.",057_Ollie_sad.mp3,2.87,637f2c6a3ea413404c47
-58,Ollie,sad,Two different colors. Again!,058_Ollie_sad.mp3,2.8,c54fee422b3811862948
-59,Ollie,curious,"If I can't choose, maybe a donut can choose me.",059_Ollie_curious.mp3,3.71,8599e2c0b52bbb853299
-60,Ollie,happy,The first one to move picks me.,060_Ollie_happy.mp3,1.91,c452e13f8505d00afd3b
-61,Ollie,whisper,"Little donuts, please pick me.",061_Ollie_whisper.mp3,2.34,15adc5cff53f5169e7a5
-62,Ollie,curious,Why won't they move?,062_Ollie_curious.mp3,1.42,51d336808a67586d933f
-63,Ollie,happy,The yellow one is nice and round.,063_Ollie_happy.mp3,2.28,072a9a65092be9e5666e
-64,Ollie,excited,"The pink one is round, and sweet, and pretty like the morning sky, and it smiles at me!",064_Ollie_excited.mp3,6.3,2feadef71d6692515ccd
-65,Ollie,neutral,But the yellow one is round.,065_Ollie_neutral.mp3,1.77,f58290a43ff34779df13
-66,Ollie,happy,"Really? Yes, please!",066_Ollie_happy.mp3,2.22,bd6a7f134dfb935073f1
-67,Ollie,neutral,Oh. Yellow.,067_Ollie_neutral.mp3,1.41,7a56661ffb16321a6d96
-68,Ollie,shy,I'm not sad. Yellow is fine.,068_Ollie_shy.mp3,2.8,76b9035c5201edc1babd
-69,Ollie,sad,"Bye-bye, little pink donut.",069_Ollie_sad.mp3,2.05,b35a9d5519c380434031
-70,Ollie,curious,Huh? I did?,070_Ollie_curious.mp3,1.32,a797e4d57a85674534e5
-71,Ollie,whisper,My heart says...,071_Ollie_whisper.mp3,1.41,1237be96f3c211819374
-72,Ollie,excited,Pink!,072_Ollie_excited.mp3,0.72,2fe684ecaf2d2fd69c9a
-73,Ollie,proud,I'm sure!,073_Ollie_proud.mp3,1.12,36b6bc7a953553c19d9b
-74,Ollie,sorry,"But Kiki, you wanted the pink one, too.",074_Ollie_sorry.mp3,3.16,f13c882b1fc0f45a29d5
-75,Ollie,surprised,What? Why didn't you say so?,075_Ollie_surprised.mp3,2.27,7df0f1d503f379c4e58c
-76,Ollie,happy,This is the best donut ever!,076_Ollie_happy.mp3,2.44,66b46f7b329b8a3289cf
-77,Ollie,surprised,What? I can taste both?,077_Ollie_surprised.mp3,2.22,175c0880831889c6bcb9
-78,Ollie,shy,I never thought of that.,078_Ollie_shy.mp3,1.49,f979c36a05b0d7723d77
-79,Ollie,curious,Um...,079_Ollie_curious.mp3,0.91,6dba98d61f31436410e7
-80,Ollie,excited,Orange juice!,080_Ollie_excited.mp3,1.26,c2f081fcd56640e962d2
-81,Ollie,curious,Or... maybe milk?,081_Ollie_curious.mp3,2.0,bb91ec69e0587b4806e2
-82,Kiki,happy,"You go first, Ollie. The other one is mine!",082_Kiki_happy.mp3,2.88,bbed77ea70d167ba7620
-83,Kiki,excited,"Close your eyes, spin around, and point!",083_Kiki_excited.mp3,2.84,bae09391f7c0268040f8
-84,Kiki,laugh,"Such a long nose, and it still can't choose?",084_Kiki_laugh.mp3,3.92,dbcf38cce1a2f2fb28df
-85,Kiki,whisper,The yellow one moved!,085_Kiki_whisper.mp3,1.62,a94af7d4ed6a16151432
-86,Kiki,shy,Hee hee. I just want to eat!,086_Kiki_shy.mp3,2.27,835b8faf87ed330cffac
-87,Kiki,scared,All day?,087_Kiki_scared.mp3,1.11,281563d10a9ba6f3b99c
-88,Kiki,sad,"I'm so hungry, my tummy is talking.",088_Kiki_sad.mp3,3.43,75520c2cc24f8aa71ecf
-89,Kiki,excited,I know! I'll choose for you!,089_Kiki_excited.mp3,2.12,e6fb4abbeefc2505d6b3
-90,Kiki,happy,"You get yellow, and I get pink!",090_Kiki_happy.mp3,2.34,ae3b28961f803576a2bb
-91,Kiki,laugh,Me? I love banana the most!,091_Kiki_laugh.mp3,3.41,74a51e033dbb254a0e88
-92,Kiki,happy,Because you were still choosing!,092_Kiki_happy.mp3,2.01,10a17eb247910dee9185
-93,Kiki,kind,"Do you want a taste of mine, too?",093_Kiki_kind.mp3,1.8,25a18f6a6c629bc3e256
-94,Kiki,scared,Oh no!,094_Kiki_scared.mp3,0.98,0a85cefd7acdb9c723c4
-95,Kiki,cheer,Yay!,095_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
-96,Kiki,laugh,Ollie!,096_Kiki_laugh.mp3,1.56,ed2fbcbc732919ae3e18
+14,Fufu,laugh,"You can't eat a hole, Kiki!",014_Fufu_laugh.mp3,2.5,1aaaf7a9eff4088224ee
+15,Fufu,curious,"Ollie, why do you look so sad?",015_Fufu_curious.mp3,2.16,84da2b473059721c43f1
+16,Fufu,excited,Ollie! You wanted pink all along!,016_Fufu_excited.mp3,2.55,fedd7e99b9b5b8727006
+17,Fufu,happy,You said so many nice things about it!,017_Fufu_happy.mp3,2.29,5b7e87a42edb02682454
+18,Fufu,kind,Try and listen to your heart.,018_Fufu_kind.mp3,1.63,467c6528da05c07396c5
+19,Fufu,laugh,We could have just shared from the start!,019_Fufu_laugh.mp3,2.67,abc20f628ad415250c38
+20,Fufu,scared,Oh no!,020_Fufu_scared.mp3,0.96,03458a4e64d3a7d56566
+21,Fufu,cheer,Yay!,021_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+22,Fufu,laugh,Ollie!,022_Fufu_laugh.mp3,1.43,73e973e22386fa6023fa
+23,Fufu,excited,"Today I learned about being unsure, and listening to my heart!",023_Fufu_excited.mp3,3.67,57f2bb071e91c4a7a383
+24,Fufu,happy,Let's open Fufu's sticker book!,024_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+25,Fufu,curious,"There are two things, but you can only take one. So you have to...?",025_Fufu_curious.mp3,4.18,406d1de5d4ad5505b557
+26,Fufu,neutral,Choose.,026_Fufu_neutral.mp3,0.75,8cafff8d3e6d0b097f3f
+27,Fufu,curious,"This one? Or that one? When you just can't decide, you feel...?",027_Fufu_curious.mp3,3.97,4d18332915a8033dcc4b
+28,Fufu,neutral,Unsure.,028_Fufu_neutral.mp3,0.85,c3f747f9049c1bdf518e
+29,Fufu,curious,"If you want to know what you really like, get quiet, and...?",029_Fufu_curious.mp3,3.61,0f87e43d3f8ebc1b7fe2
+30,Fufu,neutral,Listen to your heart.,030_Fufu_neutral.mp3,1.21,a9173f4b9a4b6caf36fc
+31,Bao Bao,happy,Welcome to Bao Bao's donut shop!,031_BaoBao_happy.mp3,2.37,ddfb38608e50503eb422
+32,Bao Bao,kind,"I have just two left. Pink is strawberry, and yellow is banana.",032_BaoBao_kind.mp3,5.39,8733a65e11a4f0165999
+33,Bao Bao,happy,One pink donut!,033_BaoBao_happy.mp3,1.79,05d45ab68645c2054596
+34,Bao Bao,happy,Okay. One yellow donut!,034_BaoBao_happy.mp3,2.59,d67b3b9055c8d9ab493a
+35,Bao Bao,kind,Why don't you try smelling them?,035_BaoBao_kind.mp3,1.88,6ae67a5d9252ca6aa441
+36,Bao Bao,happy,I say yellow!,036_BaoBao_happy.mp3,1.36,c585e5cc0f15d97b6f37
+37,Bao Bao,sleepy,Take your time. We close at dinner time.,037_BaoBao_sleepy.mp3,3.23,c0ad6df0f963e0693e79
+38,Bao Bao,whisper,Shh. The donuts are thinking.,038_BaoBao_whisper.mp3,2.69,da56c922c94f3c6276c8
+39,Bao Bao,curious,"Maybe the donuts are unsure, too.",039_BaoBao_curious.mp3,2.28,9764591cbaec9a13db8c
+40,Bao Bao,neutral,All donuts are round.,040_BaoBao_neutral.mp3,1.64,a08ec71b7b5c2994f963
+41,Bao Bao,proud,The hole comes free with every donut.,041_BaoBao_proud.mp3,2.91,660c2ec66f424e54a965
+42,Bao Bao,kind,And you looked so sad when you said bye-bye.,042_BaoBao_kind.mp3,3.13,a69e170ca190f8552a72
+43,Bao Bao,curious,Are you sure?,043_BaoBao_curious.mp3,1.1,e4ea9fba1b85899980eb
+44,Bao Bao,kind,"And you get a free drink, too.",044_BaoBao_kind.mp3,1.86,c39af747857bd3777a55
+45,Bao Bao,happy,"Milk, or orange juice?",045_BaoBao_happy.mp3,1.88,df6a979aeda40956889f
+46,Bao Bao,cheer,Yay!,046_BaoBao_cheer.mp3,1.04,a6401c6f99494e8c59fe
+47,Bao Bao,laugh,Ollie!,047_BaoBao_laugh.mp3,1.85,3887c26a9823b68c52bd
+48,Ollie,happy,"One donut for me, please!",048_Ollie_happy.mp3,1.72,b4e8280a4ff70793d5cf
+49,Ollie,excited,Then I choose... pink!,049_Ollie_excited.mp3,2.2,bc0e11afe9c41ab70e15
+50,Ollie,surprised,"Wait! The yellow one looks yummy, too.",050_Ollie_surprised.mp3,2.84,4c151d7fad40e38a86dc
+51,Ollie,surprised,Wait! The pink one is looking at me.,051_Ollie_surprised.mp3,2.57,d2eb84af1426bd4605d4
+52,Ollie,sad,"Look at him. If I don't pick him, he'll be so sad.",052_Ollie_sad.mp3,4.26,edcc916ddc7b18169e0c
+53,Ollie,shy,I want the pink one. I want the yellow one. I just can't choose!,053_Ollie_shy.mp3,5.12,9fe3d4eae1cbb3678105
+54,Ollie,curious,So what do I do when I'm unsure?,054_Ollie_curious.mp3,2.05,c0bcc40fd72d64a58963
+55,Ollie,happy,Eyes closed. And spin!,055_Ollie_happy.mp3,2.5,63733eb36b1e28a29027
+56,Ollie,excited,This one!,056_Ollie_excited.mp3,0.89,d00db5c5d19f26c070b4
+57,Ollie,curious,Huh? Why does this donut have ears?,057_Ollie_curious.mp3,3.03,668c7f94f02c4a23ab9e
+58,Ollie,happy,Mmm. The pink one smells so good.,058_Ollie_happy.mp3,3.09,e765341a892df6f85ffa
+59,Ollie,sad,"And the yellow one smells so good, too.",059_Ollie_sad.mp3,2.87,637f2c6a3ea413404c47
+60,Ollie,sad,Two different colors. Again!,060_Ollie_sad.mp3,2.8,c54fee422b3811862948
+61,Ollie,curious,"If I can't choose, maybe a donut can choose me.",061_Ollie_curious.mp3,3.71,8599e2c0b52bbb853299
+62,Ollie,happy,The first one to move picks me.,062_Ollie_happy.mp3,1.91,c452e13f8505d00afd3b
+63,Ollie,whisper,"Little donuts, please pick me.",063_Ollie_whisper.mp3,2.34,15adc5cff53f5169e7a5
+64,Ollie,curious,Why won't they move?,064_Ollie_curious.mp3,1.42,51d336808a67586d933f
+65,Ollie,happy,The yellow one is nice and round.,065_Ollie_happy.mp3,2.28,072a9a65092be9e5666e
+66,Ollie,excited,"The pink one is round, and sweet, and pretty like the morning sky, and it smiles at me!",066_Ollie_excited.mp3,6.3,2feadef71d6692515ccd
+67,Ollie,neutral,But the yellow one is round.,067_Ollie_neutral.mp3,1.77,f58290a43ff34779df13
+68,Ollie,excited,Then I pick the hole! That was easy!,068_Ollie_excited.mp3,2.87,c9ec19c7b43919ee467a
+69,Ollie,happy,"Really? Yes, please!",069_Ollie_happy.mp3,2.22,bd6a7f134dfb935073f1
+70,Ollie,neutral,Oh. Yellow.,070_Ollie_neutral.mp3,1.41,7a56661ffb16321a6d96
+71,Ollie,shy,I'm not sad. Yellow is fine.,071_Ollie_shy.mp3,2.8,76b9035c5201edc1babd
+72,Ollie,sad,"Bye-bye, little pink donut.",072_Ollie_sad.mp3,2.05,b35a9d5519c380434031
+73,Ollie,curious,Huh? I did?,073_Ollie_curious.mp3,1.32,a797e4d57a85674534e5
+74,Ollie,whisper,My heart says...,074_Ollie_whisper.mp3,1.41,1237be96f3c211819374
+75,Ollie,excited,Pink!,075_Ollie_excited.mp3,0.72,2fe684ecaf2d2fd69c9a
+76,Ollie,proud,I'm sure!,076_Ollie_proud.mp3,1.12,36b6bc7a953553c19d9b
+77,Ollie,sorry,"But Kiki, you wanted the pink one, too.",077_Ollie_sorry.mp3,3.16,f13c882b1fc0f45a29d5
+78,Ollie,surprised,What? Why didn't you say so?,078_Ollie_surprised.mp3,2.27,7df0f1d503f379c4e58c
+79,Ollie,happy,This is the best donut ever!,079_Ollie_happy.mp3,2.44,66b46f7b329b8a3289cf
+80,Ollie,surprised,What? I can taste both?,080_Ollie_surprised.mp3,2.22,175c0880831889c6bcb9
+81,Ollie,shy,I never thought of that.,081_Ollie_shy.mp3,1.49,f979c36a05b0d7723d77
+82,Ollie,curious,Um...,082_Ollie_curious.mp3,0.91,6dba98d61f31436410e7
+83,Ollie,excited,Orange juice!,083_Ollie_excited.mp3,1.26,c2f081fcd56640e962d2
+84,Ollie,curious,Or... maybe milk?,084_Ollie_curious.mp3,2.0,bb91ec69e0587b4806e2
+85,Kiki,happy,"You go first, Ollie. The other one is mine!",085_Kiki_happy.mp3,2.88,bbed77ea70d167ba7620
+86,Kiki,excited,"Close your eyes, spin around, and point!",086_Kiki_excited.mp3,2.84,bae09391f7c0268040f8
+87,Kiki,laugh,"Such a long nose, and it still can't choose?",087_Kiki_laugh.mp3,3.92,dbcf38cce1a2f2fb28df
+88,Kiki,whisper,The yellow one moved!,088_Kiki_whisper.mp3,1.62,a94af7d4ed6a16151432
+89,Kiki,shy,Hee hee. I just want to eat!,089_Kiki_shy.mp3,2.27,835b8faf87ed330cffac
+90,Kiki,scared,All day?,090_Kiki_scared.mp3,1.11,281563d10a9ba6f3b99c
+91,Kiki,curious,What about the hole in the middle? Who picks that?,091_Kiki_curious.mp3,2.78,8892480b93ae07b30f2f
+92,Kiki,sad,"I'm so hungry, my tummy is talking.",092_Kiki_sad.mp3,3.43,75520c2cc24f8aa71ecf
+93,Kiki,excited,I know! I'll choose for you!,093_Kiki_excited.mp3,2.12,e6fb4abbeefc2505d6b3
+94,Kiki,happy,"You get yellow, and I get pink!",094_Kiki_happy.mp3,2.34,ae3b28961f803576a2bb
+95,Kiki,laugh,Me? I love banana the most!,095_Kiki_laugh.mp3,3.41,74a51e033dbb254a0e88
+96,Kiki,happy,Because you were still choosing!,096_Kiki_happy.mp3,2.01,10a17eb247910dee9185
+97,Kiki,kind,"Do you want a taste of mine, too?",097_Kiki_kind.mp3,1.8,25a18f6a6c629bc3e256
+98,Kiki,scared,Oh no!,098_Kiki_scared.mp3,0.98,0a85cefd7acdb9c723c4
+99,Kiki,cheer,Yay!,099_Kiki_cheer.mp3,1.0,50fab587b0b497e4717a
+100,Kiki,laugh,Ollie!,100_Kiki_laugh.mp3,1.56,ed2fbcbc732919ae3e18
