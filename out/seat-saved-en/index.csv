@@ -1,0 +1,123 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,This Seat Is Saved!,001_Fufu_excited.mp3,1.57,9a34b69c371fcf422980
+2,Fufu,surprised,Somebody invisible?,002_Fufu_surprised.mp3,1.41,2aaf98257b0e02ec8842
+3,Fufu,curious,Where is he?,003_Fufu_curious.mp3,0.87,bdda785a82fbe4cf9096
+4,Fufu,excited,This is a job for my explorer goggles!,004_Fufu_excited.mp3,2.69,b0c03223d97cf9f54396
+5,Fufu,proud,These goggles can see everything.,005_Fufu_proud.mp3,2.35,88894a7695386ee84598
+6,Fufu,curious,Hmm. All I see is a cushion.,006_Fufu_curious.mp3,2.2,c64ed2ed60a1c4308fd6
+7,Fufu,curious,"Let's ask him. If the answer is yes, don't say a word.",007_Fufu_curious.mp3,3.6,db51cd5edc0c56338035
+8,Fufu,curious,Are you invisible?,008_Fufu_curious.mp3,1.29,e9c373a359809146051f
+9,Fufu,curious,Do you like me even more?,009_Fufu_curious.mp3,1.58,20cbab74a612a68a8759
+10,Fufu,proud,He likes me even more!,010_Fufu_proud.mp3,1.8,fd331d30305290e05775
+11,Fufu,curious,But I don't see a mouth. How will he eat it?,011_Fufu_curious.mp3,2.58,20fc57cb828c0582d8ea
+12,Fufu,surprised,The cookie's gone!,012_Fufu_surprised.mp3,1.33,abc79dffa7398beccd2f
+13,Fufu,scared,The cushion moved!,013_Fufu_scared.mp3,1.28,017cb0475d2a31bee376
+14,Fufu,surprised,Oh! Is it raining?,014_Fufu_surprised.mp3,1.39,ac97a86a3d5faf909bde
+15,Fufu,happy,Right there. But he's invisible.,015_Fufu_happy.mp3,2.43,08ec7e7fd9d234a4a866
+16,Fufu,surprised,He really is invisible!,016_Fufu_surprised.mp3,1.76,7aacec17f62a3e7805e2
+17,Fufu,kind,"Don't be scared, Bao Bao. We'll help you.",017_Fufu_kind.mp3,2.43,eaf1c9500ad087016077
+18,Fufu,surprised,Bao Bao!,018_Fufu_surprised.mp3,0.89,f43afff96c759e0aae81
+19,Fufu,curious,And who moved the cushion?,019_Fufu_curious.mp3,1.55,2831cab55435fbc9409e
+20,Fufu,surprised,Mommy Duck!,020_Fufu_surprised.mp3,0.98,510ecb751f4e6b744fe1
+21,Fufu,curious,Then who splashed us?,021_Fufu_curious.mp3,1.56,e72156c0c7b56ef0ce67
+22,Fufu,excited,Wow!,022_Fufu_excited.mp3,0.97,ba7099508b6cdb9d28ec
+23,Fufu,curious,Hm? Who's that behind us?,023_Fufu_curious.mp3,1.8,b3005d9f74bec5fb9ba4
+24,Fufu,happy,"Yes, please!",024_Fufu_happy.mp3,1.21,267fb56fdaaa518af078
+25,Fufu,excited,"Today I learned about a mystery seat, and about looking at our friends!",025_Fufu_excited.mp3,3.89,9ce296471578adca59a5
+26,Fufu,happy,Let's open Fufu's sticker book!,026_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+27,Fufu,curious,"Your friend isn't here yet, but you keep a spot for them. You...?",027_Fufu_curious.mp3,3.56,99aaaee6d06a732f831b
+28,Fufu,neutral,Save a seat.,028_Fufu_neutral.mp3,0.89,aa3f664a329f04f2db1e
+29,Fufu,curious,"He's right here, but nobody can see him. He's...?",029_Fufu_curious.mp3,3.44,a428de82af80e116a390
+30,Fufu,neutral,Invisible.,030_Fufu_neutral.mp3,0.97,56c1e8f23c981bc8bd87
+31,Fufu,curious,"When you talk with a friend, and want to know how they feel, you...?",031_Fufu_curious.mp3,3.46,aa688c1440c617c6b92d
+32,Fufu,neutral,Look at each other.,032_Fufu_neutral.mp3,1.04,74f02529b4e9dee3869b
+33,Mimi,happy,"La la la. One soft cushion, right here.",033_Mimi_happy.mp3,3.5,9d1942132f79127f5350
+34,Mimi,proud,"There! The prettiest seat ever, right next to me.",034_Mimi_proud.mp3,3.36,761fe2c578c980d6bc47
+35,Mimi,happy,I'll close my eyes and wait. It's more exciting that way.,035_Mimi_happy.mp3,3.31,15664e1840082625d590
+36,Mimi,kind,"Oh, sorry! I have to save a seat here.",036_Mimi_kind.mp3,2.4,8050460d7e2a86fcfea1
+37,Mimi,happy,Yes! It's for a very special friend.,037_Mimi_happy.mp3,2.73,7d4b5c59fc371ce8f348
+38,Mimi,curious,Huh? Still not here?,038_Mimi_curious.mp3,1.62,e3969f5456c72d1bf443
+39,Mimi,surprised,Wait! Don't sit there!,039_Mimi_surprised.mp3,1.49,494b923089ea1f972f94
+40,Mimi,neutral,Somebody's sitting there.,040_Mimi_neutral.mp3,1.35,2f843d43115b097d15db
+41,Mimi,happy,"Oh, you just can't see him yet.",041_Mimi_happy.mp3,1.91,3995d85342746bb7007d
+42,Mimi,kind,I'll go look over there. Please watch the seat for me.,042_Mimi_kind.mp3,2.8,06aca7c4850ba59973e2
+43,Mimi,sad,I looked everywhere. My special friend didn't come.,043_Mimi_sad.mp3,3.37,a3704badc7c36540a290
+44,Mimi,excited,He's here? Where?,044_Mimi_excited.mp3,1.56,1c2314ad22c226948f76
+45,Mimi,surprised,Invisible?,045_Mimi_surprised.mp3,1.0,e9e8e6132b3fe2877e20
+46,Mimi,curious,He loves to eat? Then it has to be him!,046_Mimi_curious.mp3,2.89,e0f61ee52d59ae14a00a
+47,Mimi,surprised,Bao Bao! Why are you invisible?,047_Mimi_surprised.mp3,2.36,1373fb70d62f2c078dab
+48,Mimi,sad,"Oh, no. He doesn't even know!",048_Mimi_sad.mp3,2.48,89d3e5876086fd376104
+49,Mimi,kind,Is your seat nice and soft? I saved it just for you.,049_Mimi_kind.mp3,3.56,df9e505919326dbc3031
+50,Mimi,surprised,This morning?,050_Mimi_surprised.mp3,0.94,ba5a2de83df01ab7cd34
+51,Mimi,sad,That tiny little voice was you?,051_Mimi_sad.mp3,2.33,4cce341d0d440e75167b
+52,Mimi,sad,My eyes were closed. I never even looked.,052_Mimi_sad.mp3,3.03,aa36dd95369994359479
+53,Mimi,curious,And your voice just now came from behind us.,053_Mimi_curious.mp3,2.49,650fe4876153c04bef13
+54,Mimi,surprised,Bao Bao!,054_Mimi_surprised.mp3,0.85,d72b50f0c44d97372dec
+55,Mimi,sad,You were never invisible. I just didn't turn and look.,055_Mimi_sad.mp3,3.67,8e7594a120c9ef192de7
+56,Mimi,sorry,"I'm sorry, Bao Bao.",056_Mimi_sorry.mp3,1.47,8ca6aa37de207a714fdd
+57,Mimi,surprised,And I thought you didn't want to come!,057_Mimi_surprised.mp3,1.94,1f7539ead3decad3d728
+58,Mimi,happy,"And when we talk, let's look at each other.",058_Mimi_happy.mp3,2.27,971ddbb6f8758a4231b3
+59,Mimi,happy,See? Bamboo leaves. It was yours from the very start.,059_Mimi_happy.mp3,3.99,25314d02b6dcc365e5a1
+60,Mimi,excited,"Yes, please!",060_Mimi_excited.mp3,1.06,96fe072853a20d3177f7
+61,Mimi,excited,Then let's all turn around and watch!,061_Mimi_excited.mp3,2.09,fc48d32640f5792ab8fd
+62,Mimi,excited,Wow!,062_Mimi_excited.mp3,0.9,160c6b7af27205a3f321
+63,Mimi,happy,"This time, let's look first.",063_Mimi_happy.mp3,1.86,7620d7c140b6e2d03639
+64,Mimi,happy,"Yes, please!",064_Mimi_happy.mp3,1.07,dc2b18b6f6c60e5102e0
+65,Bao Bao,shy,"Um, may I sit here?",065_BaoBao_shy.mp3,2.04,d2f6a4e6784be3954903
+66,Bao Bao,sad,Oh. It's already saved.,066_BaoBao_sad.mp3,2.36,1b2f482fe1702213cd45
+67,Bao Bao,sad,"Okay. I'll go sit by the pond, then.",067_BaoBao_sad.mp3,3.36,20956dd44cf635afad22
+68,Bao Bao,neutral,That's all right. I have my bread to keep me company.,068_BaoBao_neutral.mp3,3.13,4a64ef3a1436ad202226
+69,Bao Bao,curious,Hm? I'm right here.,069_BaoBao_curious.mp3,1.79,3237868dbd8fe426f3fd
+70,Bao Bao,curious,I'm not invisible.,070_BaoBao_curious.mp3,1.66,2ed6947f3a41d43192da
+71,Bao Bao,laugh,That's just air.,071_BaoBao_laugh.mp3,2.17,a56d12c8dd5fc20f75a4
+72,Bao Bao,surprised,You saved it for me?,072_BaoBao_surprised.mp3,1.71,9235354b2a2f0650cc24
+73,Bao Bao,sad,"But this morning, you said I couldn't sit there.",073_BaoBao_sad.mp3,3.3,9877115f6aba88a16e72
+74,Bao Bao,sad,"I came and asked you, may I sit here?",074_BaoBao_sad.mp3,3.41,6affddcfe6910951d3e5
+75,Bao Bao,shy,Hi.,075_BaoBao_shy.mp3,0.87,656a87c96059add18a41
+76,Bao Bao,shy,I thought you didn't want to sit with me.,076_BaoBao_shy.mp3,2.36,9eb2f2362860ff3bbb00
+77,Bao Bao,kind,"I was too quiet, too. Next time, I'll call your name.",077_BaoBao_kind.mp3,4.21,d43516877892315278a5
+78,Bao Bao,laugh,"Look at each other, but not that close!",078_BaoBao_laugh.mp3,3.64,361763dec0acb0a7ef34
+79,Bao Bao,happy,"Mimi, may I sit here?",079_BaoBao_happy.mp3,2.02,ae6f5419407ca2298315
+80,Bao Bao,happy,It's so soft!,080_BaoBao_happy.mp3,1.85,12a7fe94f4d8989efb9f
+81,Bao Bao,happy,"Oh, that was the fish. What a beautiful jump!",081_BaoBao_happy.mp3,3.9,1c8ffed297e1ac13a2f5
+82,Bao Bao,kind,Two times. Right behind you.,082_BaoBao_kind.mp3,2.34,20e4f4792a7d709b1b6a
+83,Bao Bao,happy,It loves my bread. It'll be back.,083_BaoBao_happy.mp3,2.84,d5917882935754640508
+84,Bao Bao,whisper,Wait for it.,084_BaoBao_whisper.mp3,1.2,751d71f671dc01f0fce4
+85,Bao Bao,excited,Wow!,085_BaoBao_excited.mp3,1.06,7fd76d54db27f48a22ca
+86,Bao Bao,laugh,"Mommy Duck wants a seat, too!",086_BaoBao_laugh.mp3,2.88,1769d40d3b4e993d8640
+87,Bao Bao,happy,"Yes, please!",087_BaoBao_happy.mp3,1.49,fa3fa911921e7c7f3126
+88,Toby1x,excited,Mimi! I came to see the jumping fish!,088_Toby1x_excited.mp3,2.51,0ac867293b7ea4b3ffec
+89,Toby1x,happy,"Oh, wow, an empty seat!",089_Toby1x_happy.mp3,1.69,3a2e1c76d994af247572
+90,Toby1x,curious,Somebody's sitting there?,090_Toby1x_curious.mp3,1.18,8d12e6e7ef2b1717ce82
+91,Toby1x,curious,I don't see anybody.,091_Toby1x_curious.mp3,1.16,78a7e2eee9e6613341bb
+92,Toby1x,surprised,I can't see him?,092_Toby1x_surprised.mp3,1.19,6725aa0957a953731fb3
+93,Toby1x,scared,Watch somebody I can't see?,093_Toby1x_scared.mp3,1.7,e58c6e2b009e6e7cf77a
+94,Toby1x,whisper,"Um, hello?",094_Toby1x_whisper.mp3,1.06,da26fbe1a5e5585490f0
+95,Toby1x,surprised,He answered me!,095_Toby1x_surprised.mp3,1.16,7239066bb95dc305bc64
+96,Toby1x,excited,"Fufu, come quick! Somebody invisible is sitting here!",096_Toby1x_excited.mp3,3.08,49abdb44ad41beab459a
+97,Toby1x,happy,Right there. Mimi told me so.,097_Toby1x_happy.mp3,1.85,1ec9cf5faf5af1c4fa1f
+98,Toby1x,excited,See? He really is invisible!,098_Toby1x_excited.mp3,2.12,aecb6d722e1ad910d2c6
+99,Toby1x,excited,Not a word. That's a yes!,099_Toby1x_excited.mp3,1.92,bb6c7a0d9f213cee8141
+100,Toby1x,curious,And do you like me?,100_Toby1x_curious.mp3,0.89,775cb810137fceca18d4
+101,Toby1x,laugh,He likes me!,101_Toby1x_laugh.mp3,1.76,904e5a67a9fb67a5a3bb
+102,Toby1x,angry,Hey! No way!,102_Toby1x_angry.mp3,1.29,ee48660ccd26587c0f4c
+103,Toby1x,curious,"Okay, are you hungry?",103_Toby1x_curious.mp3,1.22,d2ff4ecf90887a97c5c9
+104,Toby1x,excited,He is! And I have a cookie!,104_Toby1x_excited.mp3,2.08,a997f861234ccc76f11a
+105,Toby1x,kind,I'll put it right here for you.,105_Toby1x_kind.mp3,1.49,6ad4b99a3a7d92b817db
+106,Toby1x,proud,"He has a mouth. It's invisible, too!",106_Toby1x_proud.mp3,2.41,c35b17cbfd5aa877516e
+107,Toby1x,surprised,He really ate it!,107_Toby1x_surprised.mp3,1.35,e8ebe605fc340694ad28
+108,Toby1x,laugh,I bet he's laughing!,108_Toby1x_laugh.mp3,1.88,7098c4d265d57109aaec
+109,Toby1x,laugh,He splashed me!,109_Toby1x_laugh.mp3,1.75,66c04f57610c8391a501
+110,Toby1x,excited,He did! He's been here all along!,110_Toby1x_excited.mp3,2.3,77d8deb86746bf3a2ed3
+111,Toby1x,happy,"He ate the whole cookie, too.",111_Toby1x_happy.mp3,1.85,64752ad12313a8aad73d
+112,Toby1x,surprised,That's Bao Bao's voice!,112_Toby1x_surprised.mp3,1.46,fbeb70d33a7cbf30793a
+113,Toby1x,excited,I'll hold your hand. Did I get it?,113_Toby1x_excited.mp3,1.72,2aa3d82313db0b921476
+114,Toby1x,surprised,Bao Bao!,114_Toby1x_surprised.mp3,0.8,85071427f2cc7604b174
+115,Toby1x,curious,"Hey, you're not invisible!",115_Toby1x_curious.mp3,1.62,10444f9a6c0d81d6f2c8
+116,Toby1x,curious,Wait a minute. Then who ate my cookie?,116_Toby1x_curious.mp3,2.21,cb3c9c7bd8478fec0cd0
+117,Toby1x,laugh,So he was a duck all along!,117_Toby1x_laugh.mp3,2.45,27ed121b1c4f651702d8
+118,Toby1x,surprised,The fish jumped? When?,118_Toby1x_surprised.mp3,1.83,eedbffe14f3afa146d2a
+119,Toby1x,sad,"I came to see the fish, and I never turned around.",119_Toby1x_sad.mp3,2.81,8864934a74465a7f8b38
+120,Toby1x,excited,Wow!,120_Toby1x_excited.mp3,0.92,20853b6d6507b328ac17
+121,Toby1x,excited,I saw it! I saw the whole thing!,121_Toby1x_excited.mp3,2.13,ff362a103846277bcb8e
+122,Toby1x,happy,"Yes, please!",122_Toby1x_happy.mp3,1.15,e21e95535ecfc75ff4de

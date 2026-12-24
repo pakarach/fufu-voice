@@ -1,5 +1,5 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-search: voices 0 tested 0
+/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -10,8 +10,8 @@ blanket-v2-th lines 100 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
-cant-choose-en lines 71 generated 0 errors 0
-cant-choose-th lines 71 generated 0 errors 0
+cant-choose-en lines 96 generated 25 errors 0
+cant-choose-th lines 96 generated 25 errors 0
 class-1-en lines 90 generated 0 errors 0
 class-1-th lines 90 generated 0 errors 0
 class-2-en lines 98 generated 0 errors 0
@@ -44,8 +44,10 @@ color-5-en lines 75 generated 0 errors 0
 color-5-th lines 75 generated 0 errors 0
 color-6-en lines 71 generated 0 errors 0
 color-6-th lines 71 generated 0 errors 0
-copy-day-en lines 91 generated 0 errors 0
-copy-day-th lines 91 generated 0 errors 0
+color-7-en lines 32 generated 30 errors 0
+color-7-th lines 32 generated 30 errors 0
+copy-day-en lines 103 generated 12 errors 0
+copy-day-th lines 103 generated 12 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 cozy-trade-up-v2-en lines 125 generated 0 errors 0
@@ -60,19 +62,19 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
-follow-shade-en lines 83 generated 0 errors 0
-follow-shade-th lines 83 generated 0 errors 0
+follow-shade-en lines 101 generated 18 errors 0
+follow-shade-th lines 101 generated 18 errors 0
 footprints-en lines 105 generated 0 errors 0
 footprints-th lines 105 generated 0 errors 0
-forgot-what-en lines 67 generated 0 errors 0
-forgot-what-th lines 67 generated 0 errors 0
+forgot-what-en lines 101 generated 33 errors 0
+forgot-what-th lines 101 generated 34 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
-hiccup-ducks-en lines 95 generated 0 errors 0
-hiccup-ducks-th lines 95 generated 0 errors 0
+hiccup-ducks-en lines 110 generated 12 errors 0
+hiccup-ducks-th lines 110 generated 12 errors 0
 hide-seek-secret-en lines 107 generated 0 errors 0
 hide-seek-secret-th lines 107 generated 0 errors 0
 hold-hands-ice-en lines 101 generated 0 errors 0
@@ -107,8 +109,8 @@ market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
 memory-box-th lines 125 generated 0 errors 0
-mimi-cloud-en lines 91 generated 0 errors 0
-mimi-cloud-th lines 91 generated 0 errors 0
+mimi-cloud-en lines 101 generated 10 errors 0
+mimi-cloud-th lines 101 generated 10 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
@@ -131,16 +133,18 @@ robot-geo-en lines 119 generated 0 errors 0
 robot-geo-th lines 119 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
-say-banana-en lines 71 generated 0 errors 0
-say-banana-th lines 71 generated 0 errors 0
+say-banana-en lines 97 generated 24 errors 0
+say-banana-th lines 97 generated 24 errors 0
+seat-saved-en lines 122 generated 116 errors 0
+seat-saved-th lines 122 generated 111 errors 0
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
 secret-santa-v2-th lines 109 generated 0 errors 0
 shape-1-en lines 75 generated 0 errors 0
 shape-1-th lines 75 generated 0 errors 0
-shape-2-en lines 73 generated 71 errors 0
-shape-2-th lines 73 generated 71 errors 0
+shape-2-en lines 73 generated 0 errors 0
+shape-2-th lines 73 generated 0 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0
 snow-day-loop-th lines 100 generated 0 errors 0
 snowball-chain-en lines 110 generated 0 errors 0
@@ -162,8 +166,8 @@ title-ollie-countdown-th lines 1 generated 0 errors 0
 title-th lines 12 generated 0 errors 0
 toby-dream-en lines 122 generated 0 errors 0
 toby-dream-th lines 122 generated 0 errors 0
-toby-tells-en lines 86 generated 0 errors 0
-toby-tells-th lines 86 generated 0 errors 0
+toby-tells-en lines 114 generated 28 errors 0
+toby-tells-th lines 114 generated 28 errors 0
 twinkle-en lines 100 generated 0 errors 0
 twinkle-th lines 100 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0

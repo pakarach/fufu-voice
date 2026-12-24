@@ -6,79 +6,97 @@ no,character,emotion,text,file,seconds,hash
 5,Fufu,happy,One step that way!,005_Fufu_happy.mp3,1.42,16c2f6e2c168c4b2a17c
 6,Fufu,neutral,Nope. Just your mustache.,006_Fufu_neutral.mp3,1.8,3e23107824bdf5ec347d
 7,Fufu,happy,You're perfect when you just stand still.,007_Fufu_happy.mp3,2.31,7d756aff86fe9564fdc6
-8,Fufu,surprised,Don't sit down!,008_Fufu_surprised.mp3,1.05,fc24fe3466b32744144c
-9,Fufu,whisper,Should we tell him?,009_Fufu_whisper.mp3,1.22,4bd66a4d2f990ceb7c08
-10,Fufu,proud,Your head is right here. I called it!,010_Fufu_proud.mp3,2.59,abadb9923de16947ecfa
-11,Fufu,surprised,Oh no! You're the only one standing in the sun!,011_Fufu_surprised.mp3,3.07,f8f410944e958925a009
-12,Fufu,excited,Then I'll make some for you!,012_Fufu_excited.mp3,1.51,131b599118f1aafa228e
-13,Fufu,curious,Are you cool now?,013_Fufu_curious.mp3,1.06,6b20757f6e0952f65207
-14,Fufu,excited,"Little shades, all put together, make a big one!",014_Fufu_excited.mp3,3.06,2081d707dcfcd63c54f3
-15,Fufu,happy,Now you can sit all you want!,015_Fufu_happy.mp3,1.87,a7f85192a57893667419
-16,Fufu,curious,"Who are you following, little crab?",016_Fufu_curious.mp3,1.73,e4a4f694a82a6e34e8d2
-17,Fufu,excited,"Today I learned about shade, and putting it all together!",017_Fufu_excited.mp3,3.29,cfc62c6d781c8260a3b7
-18,Fufu,happy,Let's open Fufu's sticker book!,018_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-19,Fufu,curious,"Wherever my friend goes, I go, too. That means I...?",019_Fufu_curious.mp3,3.39,034a27a47e4d48e2e6f7
-20,Fufu,neutral,Follow.,020_Fufu_neutral.mp3,0.63,a30a6b2b62a068b107d0
-21,Fufu,curious,"It's so sunny! But under the tree, it's nice and cool. That's the...?",021_Fufu_curious.mp3,4.82,1bb55ce5f24730ef8df4
-22,Fufu,neutral,Shade.,022_Fufu_neutral.mp3,0.65,9c2e82f7fc7918d5c58d
-23,Fufu,curious,"Lots of little pieces can make one big thing, when they're all...?",023_Fufu_curious.mp3,3.81,d9ae550f388887f38e81
-24,Fufu,neutral,Put together.,024_Fufu_neutral.mp3,0.85,f86c730e22041a728d38
-25,Mr. Geo,happy,"The sea is so pretty today. But oh, that sun is strong!",025_MrGeo_happy.mp3,4.72,21173f57a95094b869f8
-26,Mr. Geo,kind,I think I'll stand right here and rest.,026_MrGeo_kind.mp3,2.31,ec223f4d1820eef74f28
-27,Mr. Geo,curious,"Oh, Kiki! Did you come to see the sea, too?",027_MrGeo_curious.mp3,2.87,32cd5cc88c7f7d01962e
-28,Mr. Geo,curious,But the sea is behind you.,028_MrGeo_curious.mp3,1.61,f28244bd0a6db0a7e366
-29,Mr. Geo,kind,Of course. There's lots of room.,029_MrGeo_kind.mp3,2.06,4c233a3599cb6aef3e11
-30,Mr. Geo,curious,It's such a big beach. Why are you all lined up right here?,030_MrGeo_curious.mp3,3.65,7ce7cdd92e4d2f91c823
-31,Mr. Geo,happy,"Then let me scoot over, so nobody gets squished.",031_MrGeo_happy.mp3,2.59,ce59f6732f8f34c83285
-32,Mr. Geo,surprised,Huh? Why does everybody follow me?,032_MrGeo_surprised.mp3,2.47,9067c06ee079ec4d159a
-33,Mr. Geo,whisper,How strange. Let me try something.,033_MrGeo_whisper.mp3,2.78,292fc13ffa00bd0f3661
-34,Mr. Geo,neutral,One step this way.,034_MrGeo_neutral.mp3,1.28,668f3e2ffb86bc9c27e0
-35,Mr. Geo,neutral,One step that way.,035_MrGeo_neutral.mp3,1.28,58ad3593fa5e62edf827
-36,Mr. Geo,excited,I know! You're playing follow the teacher!,036_MrGeo_excited.mp3,2.73,040a303ef4d9afcf5941
-37,Mr. Geo,excited,Now do what I do. Seagull!,037_MrGeo_excited.mp3,2.17,6c39ed25c8f192f2648a
-38,Mr. Geo,happy,Dancing crab.,038_MrGeo_happy.mp3,1.21,778dc8d0deeea3b2fb49
-39,Mr. Geo,curious,Oh. So it's not a game?,039_MrGeo_curious.mp3,1.78,7553cc517bbe7c030e15
-40,Mr. Geo,curious,Is there something on my face?,040_MrGeo_curious.mp3,1.5,69e4e3632ca6843719fa
-41,Mr. Geo,whisper,"Then I'll tiptoe away. Very, very quietly.",041_MrGeo_whisper.mp3,3.94,c8cd893688d8e543f22c
-42,Mr. Geo,surprised,They're still here. All three of them!,042_MrGeo_surprised.mp3,2.47,58445a6001d6df1ebb15
-43,Mr. Geo,sleepy,But my legs are so tired. I'll just sit down.,043_MrGeo_sleepy.mp3,4.03,e50c7a1b25acedf1b50f
-44,Mr. Geo,surprised,Oh! Why not?,044_MrGeo_surprised.mp3,1.39,31d038ad50cb792be561
-45,Mr. Geo,curious,What's back?,045_MrGeo_curious.mp3,0.85,4a7adbdcd662b479bc50
-46,Mr. Geo,surprised,Oh! That's me! Look how long my neck is!,046_MrGeo_surprised.mp3,3.16,1ca409bc8d213c7be068
-47,Mr. Geo,laugh,I thought you were following me. You were following the shade!,047_MrGeo_laugh.mp3,4.33,130f2f14b6afa39c2c9b
-48,Mr. Geo,kind,Then I'll stand here as long as you like. I'll even stretch my neck.,048_MrGeo_kind.mp3,4.02,ab8864f563e35b0e6758
-49,Mr. Geo,shy,"Oh, I'm just a little hot.",049_MrGeo_shy.mp3,1.79,329069cf3d8263a6b11b
-50,Mr. Geo,happy,I am! My toes are.,050_MrGeo_happy.mp3,1.92,d74f7ad731d4717467b5
-51,Mr. Geo,happy,Now I'm cool up to my knees.,051_MrGeo_happy.mp3,1.9,133655a7b532f79b4f16
-52,Mr. Geo,excited,"If the shade can't come up to me, I'll go down to the shade!",052_MrGeo_excited.mp3,3.9,d1041f9be4a04571ca02
-53,Mr. Geo,happy,Ahh. That's the best.,053_MrGeo_happy.mp3,1.76,3d3bd33b6a9a5b55d03d
-54,Mr. Geo,kind,Thank you. You're amazing when you put it all together.,054_MrGeo_kind.mp3,3.13,d0e1dfa2183737cdd003
-55,Mr. Geo,laugh,Nobody! He's following the shade.,055_MrGeo_laugh.mp3,3.68,6d1b1e2ffe99f4e50263
-56,Kiki,happy,Ahh. This is the spot.,056_Kiki_happy.mp3,1.77,edf13807e8150378c27b
-57,Kiki,shy,"Um, yes. The sea.",057_Kiki_shy.mp3,2.2,ae34776fe7d7509480c5
-58,Kiki,laugh,Hee hee. I just like it here.,058_Kiki_laugh.mp3,2.64,8e74ffdb7e57631ad455
-59,Kiki,surprised,Oh! It's leaving! It's leaving!,059_Kiki_surprised.mp3,2.53,b229604c156dd8edbf1a
-60,Kiki,happy,One step this way!,060_Kiki_happy.mp3,1.51,0d250b19b36eb3f19188
-61,Kiki,happy,One step that way!,061_Kiki_happy.mp3,1.58,139af476fbf34edca1e8
-62,Kiki,curious,What game?,062_Kiki_curious.mp3,0.85,3aff6b1af4722f1346d4
-63,Kiki,happy,You're a very good walker. But maybe stop now.,063_Kiki_happy.mp3,3.53,1830bd2b2b249d0266d6
-64,Kiki,surprised,Don't sit down!,064_Kiki_surprised.mp3,1.0,dc4a23ab224d870e8914
-65,Kiki,shy,"Mr. Geo, look down at the ground.",065_Kiki_shy.mp3,2.84,af5fd80072e2cc2d274b
-66,Kiki,happy,"You're so tall, you make the longest shade on the beach!",066_Kiki_happy.mp3,3.79,2f677d9a1b665edca3cb
-67,Kiki,sad,You make shade for everybody. But nobody makes shade for you.,067_Kiki_sad.mp3,4.33,386b23b69b33009700ce
-68,Kiki,laugh,Just your toes?,068_Kiki_laugh.mp3,2.01,e202125a93c0b8d4fd75
-69,Kiki,excited,I'll help!,069_Kiki_excited.mp3,0.77,8d5323ac8a8db06d9401
-70,Kiki,curious,What do we do?,070_Kiki_curious.mp3,1.21,5dac4745905d7afed34b
-71,Kiki,surprised,Huh? Who else is in our shade?,071_Kiki_surprised.mp3,2.12,27b8aa6f9ede94c4c34a
-72,Bao Bao,happy,"Can I stand here, too?",072_BaoBao_happy.mp3,1.46,ebb0aee5960bd5f55de2
-73,Bao Bao,excited,"Quick, go after it!",073_BaoBao_excited.mp3,1.65,e8c94e32b784e5d3d340
-74,Bao Bao,happy,One step this way!,074_BaoBao_happy.mp3,1.48,c8e0caac79155b9f7372
-75,Bao Bao,happy,One step that way!,075_BaoBao_happy.mp3,1.64,f2b91dc1e5a86b67ba86
-76,Bao Bao,neutral,"You go ahead, Mr. Geo. I'll just stand here.",076_BaoBao_neutral.mp3,3.27,ef9b25bbd35c090f8d64
-77,Bao Bao,surprised,Don't sit down!,077_BaoBao_surprised.mp3,0.99,1467a998859db03f8843
-78,Bao Bao,happy,Phew. It's back.,078_BaoBao_happy.mp3,1.75,f1df37261261726c78f5
-79,Bao Bao,kind,It's nice and cool in the shade.,079_BaoBao_kind.mp3,2.34,a74fd612fbaef0356229
-80,Bao Bao,curious,"Mr. Geo, why is your face all wet?",080_BaoBao_curious.mp3,3.14,47ae29774d9de71bb4be
-81,Bao Bao,proud,Me too! I'm nice and wide.,081_BaoBao_proud.mp3,2.79,258271d44f9f5374d4b5
-82,Bao Bao,curious,But your head is so high up.,082_BaoBao_curious.mp3,2.07,6b7366c2ff20454043f6
-83,Bao Bao,happy,"It's a crab! He's hot, too.",083_BaoBao_happy.mp3,2.89,16111529db18ed802558
+8,Fufu,scared,This rabbit walks way too much!,008_Fufu_scared.mp3,2.34,84466c1a50769fd3e6d4
+9,Fufu,scared,No!,009_Fufu_scared.mp3,0.84,577ab58a18ffede5eaac
+10,Fufu,happy,That's the best ending ever!,010_Fufu_happy.mp3,2.07,59bf4707739e15bbf1c4
+11,Fufu,surprised,Don't sit down!,011_Fufu_surprised.mp3,1.05,fc24fe3466b32744144c
+12,Fufu,whisper,Should we tell him?,012_Fufu_whisper.mp3,1.22,4bd66a4d2f990ceb7c08
+13,Fufu,proud,Your head is right here. I called it!,013_Fufu_proud.mp3,2.59,abadb9923de16947ecfa
+14,Fufu,surprised,Oh no! You're the only one standing in the sun!,014_Fufu_surprised.mp3,3.07,f8f410944e958925a009
+15,Fufu,excited,Then I'll make some for you!,015_Fufu_excited.mp3,1.51,131b599118f1aafa228e
+16,Fufu,curious,Are you cool now?,016_Fufu_curious.mp3,1.06,6b20757f6e0952f65207
+17,Fufu,excited,"Little shades, all put together, make a big one!",017_Fufu_excited.mp3,3.06,2081d707dcfcd63c54f3
+18,Fufu,happy,Now you can sit all you want!,018_Fufu_happy.mp3,1.87,a7f85192a57893667419
+19,Fufu,curious,"Who are you following, little crab?",019_Fufu_curious.mp3,1.73,e4a4f694a82a6e34e8d2
+20,Fufu,excited,"Today I learned about shade, and putting it all together!",020_Fufu_excited.mp3,3.29,cfc62c6d781c8260a3b7
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"Wherever my friend goes, I go, too. That means I...?",022_Fufu_curious.mp3,3.39,034a27a47e4d48e2e6f7
+23,Fufu,neutral,Follow.,023_Fufu_neutral.mp3,0.63,a30a6b2b62a068b107d0
+24,Fufu,curious,"It's so sunny! But under the tree, it's nice and cool. That's the...?",024_Fufu_curious.mp3,4.82,1bb55ce5f24730ef8df4
+25,Fufu,neutral,Shade.,025_Fufu_neutral.mp3,0.65,9c2e82f7fc7918d5c58d
+26,Fufu,curious,"Lots of little pieces can make one big thing, when they're all...?",026_Fufu_curious.mp3,3.81,d9ae550f388887f38e81
+27,Fufu,neutral,Put together.,027_Fufu_neutral.mp3,0.85,f86c730e22041a728d38
+28,Mr. Geo,happy,"The sea is so pretty today. But oh, that sun is strong!",028_MrGeo_happy.mp3,4.72,21173f57a95094b869f8
+29,Mr. Geo,kind,I think I'll stand right here and rest.,029_MrGeo_kind.mp3,2.31,ec223f4d1820eef74f28
+30,Mr. Geo,curious,"Oh, Kiki! Did you come to see the sea, too?",030_MrGeo_curious.mp3,2.87,32cd5cc88c7f7d01962e
+31,Mr. Geo,curious,But the sea is behind you.,031_MrGeo_curious.mp3,1.61,f28244bd0a6db0a7e366
+32,Mr. Geo,kind,Of course. There's lots of room.,032_MrGeo_kind.mp3,2.06,4c233a3599cb6aef3e11
+33,Mr. Geo,curious,It's such a big beach. Why are you all lined up right here?,033_MrGeo_curious.mp3,3.65,7ce7cdd92e4d2f91c823
+34,Mr. Geo,happy,"Then let me scoot over, so nobody gets squished.",034_MrGeo_happy.mp3,2.59,ce59f6732f8f34c83285
+35,Mr. Geo,surprised,Huh? Why does everybody follow me?,035_MrGeo_surprised.mp3,2.47,9067c06ee079ec4d159a
+36,Mr. Geo,whisper,How strange. Let me try something.,036_MrGeo_whisper.mp3,2.78,292fc13ffa00bd0f3661
+37,Mr. Geo,neutral,One step this way.,037_MrGeo_neutral.mp3,1.28,668f3e2ffb86bc9c27e0
+38,Mr. Geo,neutral,One step that way.,038_MrGeo_neutral.mp3,1.28,58ad3593fa5e62edf827
+39,Mr. Geo,excited,I know! You're playing follow the teacher!,039_MrGeo_excited.mp3,2.73,040a303ef4d9afcf5941
+40,Mr. Geo,excited,Now do what I do. Seagull!,040_MrGeo_excited.mp3,2.17,6c39ed25c8f192f2648a
+41,Mr. Geo,happy,Dancing crab.,041_MrGeo_happy.mp3,1.21,778dc8d0deeea3b2fb49
+42,Mr. Geo,curious,Oh. So it's not a game?,042_MrGeo_curious.mp3,1.78,7553cc517bbe7c030e15
+43,Mr. Geo,curious,Is there something on my face?,043_MrGeo_curious.mp3,1.5,69e4e3632ca6843719fa
+44,Mr. Geo,whisper,"Then I'll tiptoe away. Very, very quietly.",044_MrGeo_whisper.mp3,3.94,c8cd893688d8e543f22c
+45,Mr. Geo,surprised,They're still here. All three of them!,045_MrGeo_surprised.mp3,2.47,58445a6001d6df1ebb15
+46,Mr. Geo,happy,"Of course! Once upon a time, there was a rabbit.",046_MrGeo_happy.mp3,3.59,86a3faa2ffa82445fc96
+47,Mr. Geo,excited,Oh no. The rabbit went that way!,047_MrGeo_excited.mp3,2.51,5f9bf1a66edcfb0077fb
+48,Mr. Geo,excited,And then the rabbit came back this way!,048_MrGeo_excited.mp3,2.17,f04806c403dcc0dd9191
+49,Mr. Geo,happy,Not at all! The rabbit is going all around the world!,049_MrGeo_happy.mp3,3.57,24e618e1e6d63f0e177e
+50,Mr. Geo,surprised,Oh. You don't like the story?,050_MrGeo_surprised.mp3,1.83,749e6cf2a2c3fe77929c
+51,Mr. Geo,curious,"If the rabbit naps, the story is over.",051_MrGeo_curious.mp3,2.62,cd1950e250ef3acbf9f0
+52,Mr. Geo,whisper,So they like short stories.,052_MrGeo_whisper.mp3,2.08,f09a47fc424a95ea9e16
+53,Mr. Geo,sleepy,But my legs are so tired. I'll just sit down.,053_MrGeo_sleepy.mp3,4.03,e50c7a1b25acedf1b50f
+54,Mr. Geo,surprised,Oh! Why not?,054_MrGeo_surprised.mp3,1.39,31d038ad50cb792be561
+55,Mr. Geo,curious,What's back?,055_MrGeo_curious.mp3,0.85,4a7adbdcd662b479bc50
+56,Mr. Geo,surprised,Oh! That's me! Look how long my neck is!,056_MrGeo_surprised.mp3,3.16,1ca409bc8d213c7be068
+57,Mr. Geo,laugh,I thought you were following me. You were following the shade!,057_MrGeo_laugh.mp3,4.33,130f2f14b6afa39c2c9b
+58,Mr. Geo,kind,Then I'll stand here as long as you like. I'll even stretch my neck.,058_MrGeo_kind.mp3,4.02,ab8864f563e35b0e6758
+59,Mr. Geo,shy,"Oh, I'm just a little hot.",059_MrGeo_shy.mp3,1.79,329069cf3d8263a6b11b
+60,Mr. Geo,happy,I am! My toes are.,060_MrGeo_happy.mp3,1.92,d74f7ad731d4717467b5
+61,Mr. Geo,happy,Now I'm cool up to my knees.,061_MrGeo_happy.mp3,1.9,133655a7b532f79b4f16
+62,Mr. Geo,excited,"If the shade can't come up to me, I'll go down to the shade!",062_MrGeo_excited.mp3,3.9,d1041f9be4a04571ca02
+63,Mr. Geo,happy,Ahh. That's the best.,063_MrGeo_happy.mp3,1.76,3d3bd33b6a9a5b55d03d
+64,Mr. Geo,kind,Thank you. You're amazing when you put it all together.,064_MrGeo_kind.mp3,3.13,d0e1dfa2183737cdd003
+65,Mr. Geo,laugh,Nobody! He's following the shade.,065_MrGeo_laugh.mp3,3.68,6d1b1e2ffe99f4e50263
+66,Kiki,happy,Ahh. This is the spot.,066_Kiki_happy.mp3,1.77,edf13807e8150378c27b
+67,Kiki,shy,"Um, yes. The sea.",067_Kiki_shy.mp3,2.2,ae34776fe7d7509480c5
+68,Kiki,laugh,Hee hee. I just like it here.,068_Kiki_laugh.mp3,2.64,8e74ffdb7e57631ad455
+69,Kiki,surprised,Oh! It's leaving! It's leaving!,069_Kiki_surprised.mp3,2.53,b229604c156dd8edbf1a
+70,Kiki,happy,One step this way!,070_Kiki_happy.mp3,1.51,0d250b19b36eb3f19188
+71,Kiki,happy,One step that way!,071_Kiki_happy.mp3,1.58,139af476fbf34edca1e8
+72,Kiki,curious,What game?,072_Kiki_curious.mp3,0.85,3aff6b1af4722f1346d4
+73,Kiki,happy,You're a very good walker. But maybe stop now.,073_Kiki_happy.mp3,3.53,1830bd2b2b249d0266d6
+74,Kiki,happy,"Mr. Geo, tell us a story! A really long one!",074_Kiki_happy.mp3,3.96,820ef078ac4659abc3f3
+75,Kiki,surprised,"Quick, follow that rabbit!",075_Kiki_surprised.mp3,1.87,aaef10605815c99e5dc3
+76,Kiki,scared,No!,076_Kiki_scared.mp3,1.04,f38f79413a903c13c21f
+77,Kiki,shy,We do. But we want the rabbit to take a nap.,077_Kiki_shy.mp3,3.38,4d75748cf28bf8457382
+78,Kiki,surprised,Don't sit down!,078_Kiki_surprised.mp3,1.0,dc4a23ab224d870e8914
+79,Kiki,shy,"Mr. Geo, look down at the ground.",079_Kiki_shy.mp3,2.84,af5fd80072e2cc2d274b
+80,Kiki,happy,"You're so tall, you make the longest shade on the beach!",080_Kiki_happy.mp3,3.79,2f677d9a1b665edca3cb
+81,Kiki,sad,You make shade for everybody. But nobody makes shade for you.,081_Kiki_sad.mp3,4.33,386b23b69b33009700ce
+82,Kiki,laugh,Just your toes?,082_Kiki_laugh.mp3,2.01,e202125a93c0b8d4fd75
+83,Kiki,excited,I'll help!,083_Kiki_excited.mp3,0.77,8d5323ac8a8db06d9401
+84,Kiki,curious,What do we do?,084_Kiki_curious.mp3,1.21,5dac4745905d7afed34b
+85,Kiki,surprised,Huh? Who else is in our shade?,085_Kiki_surprised.mp3,2.12,27b8aa6f9ede94c4c34a
+86,Bao Bao,happy,"Can I stand here, too?",086_BaoBao_happy.mp3,1.46,ebb0aee5960bd5f55de2
+87,Bao Bao,excited,"Quick, go after it!",087_BaoBao_excited.mp3,1.65,e8c94e32b784e5d3d340
+88,Bao Bao,happy,One step this way!,088_BaoBao_happy.mp3,1.48,c8e0caac79155b9f7372
+89,Bao Bao,happy,One step that way!,089_BaoBao_happy.mp3,1.64,f2b91dc1e5a86b67ba86
+90,Bao Bao,neutral,"You go ahead, Mr. Geo. I'll just stand here.",090_BaoBao_neutral.mp3,3.27,ef9b25bbd35c090f8d64
+91,Bao Bao,curious,"And the rabbit stood very still, right?",091_BaoBao_curious.mp3,2.81,c127872d33ac00d34a1f
+92,Bao Bao,curious,Isn't the rabbit tired yet?,092_BaoBao_curious.mp3,1.86,c293d914260f63742b12
+93,Bao Bao,scared,No!,093_BaoBao_scared.mp3,0.9,22c9d6fc38b6c963f25c
+94,Bao Bao,sleepy,The rabbit fell asleep. The end.,094_BaoBao_sleepy.mp3,3.5,afd199801ea3ea0b6f06
+95,Bao Bao,surprised,Don't sit down!,095_BaoBao_surprised.mp3,0.99,1467a998859db03f8843
+96,Bao Bao,happy,Phew. It's back.,096_BaoBao_happy.mp3,1.75,f1df37261261726c78f5
+97,Bao Bao,kind,It's nice and cool in the shade.,097_BaoBao_kind.mp3,2.34,a74fd612fbaef0356229
+98,Bao Bao,curious,"Mr. Geo, why is your face all wet?",098_BaoBao_curious.mp3,3.14,47ae29774d9de71bb4be
+99,Bao Bao,proud,Me too! I'm nice and wide.,099_BaoBao_proud.mp3,2.79,258271d44f9f5374d4b5
+100,Bao Bao,curious,But your head is so high up.,100_BaoBao_curious.mp3,2.07,6b7366c2ff20454043f6
+101,Bao Bao,happy,"It's a crab! He's hot, too.",101_BaoBao_happy.mp3,2.89,16111529db18ed802558
