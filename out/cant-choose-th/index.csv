@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ออลลี่เลือกไม่ถูก,001_Fufu_excited.mp3,1.49,c6a3d7bb02c2d52b7c19
+2,Fufu,สงสัย,โดนัทมีตาด้วยเหรอ,002_Fufu_curious.mp3,1.47,f6008fa7273d61fda674
+3,Fufu,ตื่นเต้น,ขอฟูๆ ส่องดูหน่อย,003_Fufu_excited.mp3,1.52,d24908dda7f1fe8b553b
+4,Fufu,ปกติ,ไม่มีตานะ มีแต่น้ำตาล,004_Fufu_neutral.mp3,2.21,f2ea269a7ebec0df27c2
+5,Fufu,ใจดี,แบบนี้เรียกว่าลังเลไง,005_Fufu_kind.mp3,1.83,beb0d4a5fb48011fe158
+6,Fufu,ตกใจ,นี่ฟูๆ เอง ไม่ใช่โดนัทนะ,006_Fufu_surprised.mp3,2.24,8c5b7953e816f05a76f3
+7,Fufu,ดีใจ,ฟูๆ ว่าสีชมพูนะ,007_Fufu_happy.mp3,1.77,d93455b7186cc30d726d
+8,Fufu,สงสัย,ออลลี่ ทำไมหน้าเศร้าล่ะ,008_Fufu_curious.mp3,1.78,7e649095fe151cde3ca4
+9,Fufu,ตื่นเต้น,ออลลี่อยากได้สีชมพูนี่นา!,009_Fufu_excited.mp3,1.88,719b0ddbb1ecf61da65d
+10,Fufu,ใจดี,ลองฟังเสียงหัวใจดูสิ,010_Fufu_kind.mp3,1.69,a1b7e576d2d86b8ea830
+11,Fufu,กลัว,ไม่นะ!,011_Fufu_scared.mp3,0.77,af5583ff37bf33b30b50
+12,Fufu,เชียร์,เย้!,012_Fufu_cheer.mp3,0.97,e1f6034d9ac0c1c6be6c
+13,Fufu,หัวเราะ,ออลลี่!,013_Fufu_laugh.mp3,1.44,f256a594183f60cf717b
+14,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องความลังเล กับการฟังเสียงหัวใจด้วย!,014_Fufu_excited.mp3,4.02,262db397545ded410eca
+15,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,015_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+16,Fufu,สงสัย,มีของสองอย่าง แต่หยิบได้อย่างเดียว ก็ต้อง...?,016_Fufu_curious.mp3,3.14,5d07e84470eff53b2df3
+17,Fufu,ปกติ,เลือก,017_Fufu_neutral.mp3,0.67,2aecf75a48890c0efc99
+18,Fufu,สงสัย,เอาอันนี้ดี หรืออันนั้นดีนะ คิดไม่ออกเลย แบบนี้คือ...?,018_Fufu_curious.mp3,4.3,2bf6fdf38f76b2acbd0b
+19,Fufu,ปกติ,ลังเล,019_Fufu_neutral.mp3,0.83,5b15f799d9cbf28e68d1
+20,Fufu,สงสัย,อยากรู้ว่าตัวเองชอบอะไรจริงๆ ลองเงียบๆ แล้ว...?,020_Fufu_curious.mp3,3.32,c86dbe4e759217fc2132
+21,Fufu,ปกติ,ฟังเสียงหัวใจ,021_Fufu_neutral.mp3,1.28,637615945a45859aeef7
+22,Bao Bao,ดีใจ,ร้านโดนัทเปาเปา เชิญครับ,022_BaoBao_happy.mp3,2.0,6a0f63896447f66e7f50
+23,Bao Bao,ใจดี,เหลือสองชิ้นสุดท้ายพอดี สีชมพูรสสตรอว์เบอร์รี สีเหลืองรสกล้วย,023_BaoBao_kind.mp3,5.63,777a4320cec7203afae2
+24,Bao Bao,ดีใจ,สีชมพูหนึ่งชิ้นครับ,024_BaoBao_happy.mp3,1.57,148168c70b20a1859662
+25,Bao Bao,ดีใจ,งั้นสีเหลืองหนึ่งชิ้นครับ,025_BaoBao_happy.mp3,1.71,f81739b2bf2265d8b6af
+26,Bao Bao,ใจดี,งั้นลองดมดูไหมครับ,026_BaoBao_kind.mp3,1.5,21ec2e5621b01579c645
+27,Bao Bao,ดีใจ,เปาเปาว่าสีเหลืองครับ,027_BaoBao_happy.mp3,1.57,42275734eb13cecc39bd
+28,Bao Bao,ง่วง,ค่อยๆ คิดนะครับ ร้านปิดตอนเย็น,028_BaoBao_sleepy.mp3,3.58,a10bd3cf2a129890ffa3
+29,Bao Bao,สงสัย,แน่ใจนะครับ,029_BaoBao_curious.mp3,0.97,d21f3f5841c068a4bfe0
+30,Bao Bao,ใจดี,เปาเปาแถมน้ำให้หนึ่งแก้วครับ,030_BaoBao_kind.mp3,2.08,4cd2aab92106dcc9ebf3
+31,Bao Bao,ดีใจ,นม หรือน้ำส้มดีครับ,031_BaoBao_happy.mp3,1.68,17d84d55b37c7c94187b
+32,Bao Bao,เชียร์,เย้!,032_BaoBao_cheer.mp3,1.18,a0231be17df7355d7d55
+33,Bao Bao,หัวเราะ,ออลลี่!,033_BaoBao_laugh.mp3,1.86,1a48065917e660bc5c68
+34,Ollie,ดีใจ,ออลลี่ขอโดนัทหนึ่งชิ้นครับ,034_Ollie_happy.mp3,1.71,241735bb34d056aaac02
+35,Ollie,ตื่นเต้น,งั้นออลลี่เลือก สีชมพู!,035_Ollie_excited.mp3,2.08,41d0e928edec43c41858
+36,Ollie,ตกใจ,เดี๋ยวก่อน สีเหลืองก็น่ากินเหมือนกัน,036_Ollie_surprised.mp3,2.58,a7868523ef54ceb2f7b1
+37,Ollie,ตกใจ,เดี๋ยวก่อน สีชมพูมองออลลี่อยู่,037_Ollie_surprised.mp3,2.7,48e2e64127267d1eba5c
+38,Ollie,เศร้า,ดูสิ ถ้าออลลี่ไม่เลือก เขาต้องเสียใจแน่เลย,038_Ollie_sad.mp3,4.04,f4aed8ce0edc62b451e1
+39,Ollie,เขิน,สีชมพูก็อยากได้ สีเหลืองก็อยากได้ ออลลี่เลือกไม่ถูกเลย,039_Ollie_shy.mp3,5.48,657432ca1e8d74292827
+40,Ollie,สงสัย,ลังเลแล้ว ต้องทำยังไงดี,040_Ollie_curious.mp3,2.15,729d9f4a762bfdae9852
+41,Ollie,ดีใจ,หลับตา แล้วก็หมุน,041_Ollie_happy.mp3,1.71,5e411625c14bc348e775
+42,Ollie,ตื่นเต้น,เอาชิ้นนี้!,042_Ollie_excited.mp3,0.89,58488ad752a3eafc8781
+43,Ollie,สงสัย,เอ๊ะ ทำไมโดนัทชิ้นนี้มีหูล่ะ,043_Ollie_curious.mp3,2.53,4b2ddf2acca8fb238e0c
+44,Ollie,ดีใจ,สีชมพู หอมจังเลย,044_Ollie_happy.mp3,2.16,0c162edf7bd29b3796a6
+45,Ollie,เศร้า,สีเหลือง ก็หอมจังเลย,045_Ollie_sad.mp3,2.52,e7ee991d432e3fa4c0b3
+46,Ollie,เศร้า,คนละสีอีกแล้ว,046_Ollie_sad.mp3,1.54,77ac49572d9bbe8726b1
+47,Ollie,ดีใจ,จริงเหรอ ดีเลย,047_Ollie_happy.mp3,1.66,9e3ed68b54c4c14d2066
+48,Ollie,ปกติ,อ๋อ สีเหลืองเหรอ,048_Ollie_neutral.mp3,1.56,4080287c360df56e6c29
+49,Ollie,เขิน,เปล่านะ สีเหลืองก็ดีแล้ว,049_Ollie_shy.mp3,2.45,149de7ca55f40a89d61f
+50,Ollie,เศร้า,ลาก่อนนะ เจ้าสีชมพู,050_Ollie_sad.mp3,2.31,a56286281756e5c64178
+51,Ollie,สงสัย,เอ๊ะ จริงเหรอ,051_Ollie_curious.mp3,1.23,fc0a1b23ead58c3ae2be
+52,Ollie,กระซิบ,หัวใจบอกว่า,052_Ollie_whisper.mp3,1.44,c7f58a0a326258610abd
+53,Ollie,ตื่นเต้น,สีชมพู!,053_Ollie_excited.mp3,1.23,891512a801c8f387f2f4
+54,Ollie,ภูมิใจ,แน่ใจครับ!,054_Ollie_proud.mp3,1.01,c26c738b97d1cdcab492
+55,Ollie,ขอโทษ,แต่ว่า กิกิก็อยากได้สีชมพูใช่ไหม,055_Ollie_sorry.mp3,3.03,306a45ee005a0b83c39f
+56,Ollie,ตกใจ,อ้าว ทำไมไม่บอกล่ะ,056_Ollie_surprised.mp3,1.55,ad3e1bee6231eab5f80b
+57,Ollie,ดีใจ,อร่อยที่สุดเลย,057_Ollie_happy.mp3,1.39,49756d61d65b0fe380c9
+58,Ollie,สงสัย,เอ่อ,058_Ollie_curious.mp3,0.7,828cd4f180e3a6842b29
+59,Ollie,ตื่นเต้น,น้ำส้มครับ!,059_Ollie_excited.mp3,0.9,3687caf9e928f43d555b
+60,Ollie,สงสัย,หรือว่า นมดีนะ,060_Ollie_curious.mp3,1.83,0661de78d56b5ac131c5
+61,Kiki,ดีใจ,ออลลี่เลือกก่อนเลย อีกชิ้นเป็นของกิกิ,061_Kiki_happy.mp3,2.93,83b5a550c1f835e8d79f
+62,Kiki,ตื่นเต้น,หลับตา หมุนหนึ่งรอบ แล้วจิ้มเลย!,062_Kiki_excited.mp3,3.06,1b366ff33076fcc99d9a
+63,Kiki,หัวเราะ,จมูกยาวขนาดนี้ ยังเลือกไม่ได้อีกเหรอ,063_Kiki_laugh.mp3,3.49,96de1921ebeb1506036d
+64,Kiki,เศร้า,กิกิหิวจนท้องร้องแล้ว,064_Kiki_sad.mp3,2.47,b00e4e672f67cd362b93
+65,Kiki,ตื่นเต้น,รู้แล้ว กิกิเลือกให้เอง,065_Kiki_excited.mp3,2.2,5d333f4e328106c4cb9b
+66,Kiki,ดีใจ,ออลลี่เอาสีเหลือง กิกิเอาสีชมพู,066_Kiki_happy.mp3,2.95,d9674c0824e7527ae3d9
+67,Kiki,หัวเราะ,กิกิชอบกล้วยที่สุดอยู่แล้ว,067_Kiki_laugh.mp3,2.74,4c8b2e0fd3f272bb5d24
+68,Kiki,ดีใจ,ก็ออลลี่ยังเลือกไม่เสร็จนี่นา,068_Kiki_happy.mp3,2.09,9534dfeb51ac3d23fe57
+69,Kiki,กลัว,ไม่นะ!,069_Kiki_scared.mp3,0.78,b5261835c7af8eb0ef61
+70,Kiki,เชียร์,เย้!,070_Kiki_cheer.mp3,1.01,8b614335f08a16a981a3
+71,Kiki,หัวเราะ,ออลลี่!,071_Kiki_laugh.mp3,1.5,b206c9c2b811e4dd0647

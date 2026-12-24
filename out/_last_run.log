@@ -8,6 +8,8 @@ blanket-v2-th lines 100 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
+cant-choose-en lines 71 generated 66 errors 0
+cant-choose-th lines 71 generated 66 errors 0
 class-1-en lines 90 generated 0 errors 0
 class-1-th lines 90 generated 0 errors 0
 class-2-en lines 98 generated 0 errors 0
@@ -48,8 +50,8 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
-follow-shade-en lines 83 generated 82 errors 0
-follow-shade-th lines 83 generated 82 errors 0
+follow-shade-en lines 83 generated 0 errors 0
+follow-shade-th lines 83 generated 0 errors 0
 footprints-en lines 105 generated 0 errors 0
 footprints-th lines 105 generated 0 errors 0
 forgot-what-en lines 67 generated 0 errors 0
