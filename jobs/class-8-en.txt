@@ -33,7 +33,7 @@ Fufu
 <happy> Six.
 <happy> Seven.
 <happy> Eight.
-<excited> Nine.
+<happy> Nine.
 <happy> Ten.
 <happy> Seventy-one.
 <happy> Seventy-eight.
@@ -61,7 +61,7 @@ Mimi
 <happy> Twenty.
 <happy> Seventy-two.
 <happy> Seventy-nine.
-<excited> Eighty-one.
+<happy> Eighty-one.
 <happy> Eighty-three.
 <happy> Eighty-five.
 <happy> Eighty-seven.
@@ -118,7 +118,6 @@ Kiki
 <happy> Thirty-nine.
 <happy> Forty.
 <happy> Seventy-four.
-<excited> Eighty-one.
 <happy> Eighty-three.
 <happy> Eighty-five.
 <happy> Eighty-seven.
