@@ -31,7 +31,7 @@ no,character,emotion,text,file,seconds,hash
 30,Fufu,happy,Six.,030_Fufu_happy.mp3,0.76,96b3c74f6e8880f645c3
 31,Fufu,happy,Seven.,031_Fufu_happy.mp3,0.84,0e0d642bd86cb5746475
 32,Fufu,happy,Eight.,032_Fufu_happy.mp3,0.62,c896db2cbf5887013852
-33,Fufu,happy,Nine.,033_Fufu_happy.mp3,0.78,799ed6bbbabfb59a5b65
+33,Fufu,excited,Nine.,033_Fufu_excited.mp3,0.77,c583d233fe4648e14a0f
 34,Fufu,happy,Ten.,034_Fufu_happy.mp3,0.7,1b22ca5749bec87186a6
 35,Fufu,happy,Seventy-one.,035_Fufu_happy.mp3,1.2,321fc654e98a36bbec53
 36,Fufu,happy,Seventy-eight.,036_Fufu_happy.mp3,1.12,dbea81f9cf8f16bb3c74
@@ -57,7 +57,7 @@ no,character,emotion,text,file,seconds,hash
 56,Mimi,happy,Twenty.,056_Mimi_happy.mp3,0.7,120b50f78b51d2aa79a0
 57,Mimi,happy,Seventy-two.,057_Mimi_happy.mp3,1.19,494276f81bdd89e965c3
 58,Mimi,happy,Seventy-nine.,058_Mimi_happy.mp3,1.18,0db1b576353f3b261a85
-59,Mimi,happy,Eighty-one.,059_Mimi_happy.mp3,0.87,eaec8f9e7648891d0d9a
+59,Mimi,excited,Eighty-one.,059_Mimi_excited.mp3,0.97,3e391d2173e688e3b1bd
 60,Mimi,happy,Eighty-three.,060_Mimi_happy.mp3,0.98,74ad1bfb43a0d9416f3f
 61,Mimi,happy,Eighty-five.,061_Mimi_happy.mp3,0.97,cb248d17c10c8902897e
 62,Mimi,happy,Eighty-seven.,062_Mimi_happy.mp3,1.06,ad3cf919d8d32101b35f
@@ -110,7 +110,7 @@ no,character,emotion,text,file,seconds,hash
 109,Kiki,happy,Thirty-nine.,109_Kiki_happy.mp3,1.04,a5416ce3d485f7ffa905
 110,Kiki,happy,Forty.,110_Kiki_happy.mp3,0.77,df32ee26ea9857aeb12d
 111,Kiki,happy,Seventy-four.,111_Kiki_happy.mp3,1.26,d0f92f21cb0393f367e9
-112,Kiki,happy,Eighty-one.,112_Kiki_happy.mp3,1.0,3e7de089a7a5e4864bb7
+112,Kiki,excited,Eighty-one.,112_Kiki_excited.mp3,1.04,98ee6ba3ee89f279af76
 113,Kiki,happy,Eighty-three.,113_Kiki_happy.mp3,1.08,7e48c042c0450ec49ffb
 114,Kiki,happy,Eighty-five.,114_Kiki_happy.mp3,1.04,dd06e3f073b29456bbb8
 115,Kiki,happy,Eighty-seven.,115_Kiki_happy.mp3,1.11,1a163ff83562801f6336

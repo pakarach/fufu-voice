@@ -31,7 +31,7 @@ no,character,emotion,text,file,seconds,hash
 30,Fufu,ดีใจ,หก,030_Fufu_happy.mp3,0.55,e13895af0908ec1e6145
 31,Fufu,ดีใจ,เจ็ด,031_Fufu_happy.mp3,0.38,98adf4c1b033c0b0056c
 32,Fufu,ดีใจ,แปด,032_Fufu_happy.mp3,0.46,6868f22cc714c46a01f5
-33,Fufu,ดีใจ,เก้า,033_Fufu_happy.mp3,0.61,74f09671578e72741805
+33,Fufu,ตื่นเต้น,เก้า,033_Fufu_excited.mp3,0.6,2372630dd5dbf2623f3b
 34,Fufu,ดีใจ,สิบ,034_Fufu_happy.mp3,0.61,3cf697173329b9f4c43f
 35,Fufu,ดีใจ,เจ็ดสิบเอ็ด,035_Fufu_happy.mp3,0.78,1af01651e496aa23de59
 36,Fufu,ดีใจ,เจ็ดสิบแปด,036_Fufu_happy.mp3,0.93,c663f231455278cd76bc
@@ -57,7 +57,7 @@ no,character,emotion,text,file,seconds,hash
 56,Mimi,ดีใจ,ยี่สิบ,056_Mimi_happy.mp3,0.82,21d108182b2158e5d58e
 57,Mimi,ดีใจ,เจ็ดสิบสอง,057_Mimi_happy.mp3,1.03,efdb5c84183626599dc6
 58,Mimi,ดีใจ,เจ็ดสิบเก้า,058_Mimi_happy.mp3,1.06,83a82e12e640ec6c2b1b
-59,Mimi,ดีใจ,แปดสิบเอ็ด,059_Mimi_happy.mp3,0.78,bfb24386d856ba98876d
+59,Mimi,ตื่นเต้น,แปดสิบเอ็ด,059_Mimi_excited.mp3,0.72,0763bb8c93517830ca2f
 60,Mimi,ดีใจ,แปดสิบสาม,060_Mimi_happy.mp3,1.01,b9e89fcffec96d685050
 61,Mimi,ดีใจ,แปดสิบห้า,061_Mimi_happy.mp3,0.87,9db1ce3baef06dbf448a
 62,Mimi,ดีใจ,แปดสิบเจ็ด,062_Mimi_happy.mp3,0.84,a24908337bdf597a1667
@@ -110,7 +110,7 @@ no,character,emotion,text,file,seconds,hash
 109,Kiki,ดีใจ,สามสิบเก้า,109_Kiki_happy.mp3,1.21,bed900ebab79049cc6ac
 110,Kiki,ดีใจ,สี่สิบ,110_Kiki_happy.mp3,0.77,09a35b1499c76c70bdb8
 111,Kiki,ดีใจ,เจ็ดสิบสี่,111_Kiki_happy.mp3,1.07,e6ce5c3b0b6c06d44302
-112,Kiki,ดีใจ,แปดสิบเอ็ด,112_Kiki_happy.mp3,0.86,c7a7bf175d460fba9e49
+112,Kiki,ตื่นเต้น,แปดสิบเอ็ด,112_Kiki_excited.mp3,0.85,6a51cf917ff8d7a53d44
 113,Kiki,ดีใจ,แปดสิบสาม,113_Kiki_happy.mp3,1.03,4fd57be29b1931660987
 114,Kiki,ดีใจ,แปดสิบห้า,114_Kiki_happy.mp3,1.0,b6fa39ff651724b5037a
 115,Kiki,ดีใจ,แปดสิบเจ็ด,115_Kiki_happy.mp3,0.9,e42a86dadb84bd5c619a
