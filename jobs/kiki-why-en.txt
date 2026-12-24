@@ -7,7 +7,9 @@ Fufu
 <excited> Let me take a closer look!
 <curious> It goes round and round, just like a snail.
 <surprised> Look! The basket doesn't fall!
-<excited> Why?
+<curious> Someone very hungry, who played all day.
+<surprised> Bao Bao!
+<excited> Why are they bitter?
 <laugh> You don't know!
 <excited> Today I learned about asking questions, and finding out together!
 <happy> Let's open Fufu's sticker book!
@@ -36,7 +38,7 @@ Mr. Geo
 <happy> When we don't know, we find out together!
 <kind> A monkey's curly tail is for hanging on, and holding things.
 <happy> So, no more questions?
-<kind> Because I can't see very well.
+<kind> So you went to find out, too!
 <shy> Because... because... um, because...
 <laugh> Then let's go and find out!
 
@@ -63,8 +65,11 @@ Kiki
 <excited> We found the answer!
 <happy> Not knowing is even more fun than knowing!
 <happy> Just one more.
-<curious> Why do you wear glasses, Mr. Geo?
-<excited> Why?
+<curious> Who ate all the leaves at the bottom?
+<curious> With lots of friends, who comes to school.
+<surprised> Bao Bao!
+<excited> Were they yummy?
+<excited> Why are they bitter?
 <laugh> You don't know!
 
 Bao Bao
@@ -74,5 +79,7 @@ Bao Bao
 <happy> I love cinnamon rolls!
 <curious> What if we hang the basket on it?
 <excited> Kiki's tail can hold things!
-<excited> Why?
+<sorry> I'm sorry. It was me.
+<shy> I just wanted to know what they taste like.
+<sad> They were very, very bitter.
 <laugh> You don't know!
