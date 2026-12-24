@@ -9,61 +9,66 @@ no,character,emotion,text,file,seconds,hash
 8,Mr. Geo,neutral,"Mr. Geo's rule. If the sides are equal, test the corners too.",008_MrGeo_neutral.mp3,4.68,226d3d07f1a5a69e3a71
 9,Mr. Geo,happy,This is a corner tool. A square fits it at every corner.,009_MrGeo_happy.mp3,3.85,dcf849091e9a29395a05
 10,Mr. Geo,happy,"Equal sides, with pointy corners and wide corners. That's a diamond.",010_MrGeo_happy.mp3,4.94,0f12691f80cbd6f6b9b0
-11,Mr. Geo,kind,The sides are equal. So what do we do next?,011_MrGeo_kind.mp3,2.87,6d4638f64478f6763676
-12,Mr. Geo,curious,Can you help us? Does the tool fit the corner?,012_MrGeo_curious.mp3,2.7,87c1c335450decb33a5e
-13,Mr. Geo,happy,Tip it any way you like. It's still a square.,013_MrGeo_happy.mp3,2.84,32329e45a2720a4d2fe7
-14,Mr. Geo,curious,What do you think? How can we fill the whole frame?,014_MrGeo_curious.mp3,2.91,7f65be89bf2b93f764ee
-15,Mr. Geo,proud,All three kites are up. Well done!,015_MrGeo_proud.mp3,2.63,dd7eba15ca4862b3101e
-16,Mr. Geo,happy,"Let's review. Test the corner, then say the name.",016_MrGeo_happy.mp3,3.42,cf4e82ec035640e4b5d8
-17,Mr. Geo,excited,Now it's your turn. Tell me the shape!,017_MrGeo_excited.mp3,2.31,281a969fe11871642f5f
-18,Mr. Geo,cheer,Amazing! You really know your corners!,018_MrGeo_cheer.mp3,2.96,43adae313a901101ba4d
-19,Mr. Geo,proud,I tied it to my pencil horn. Now my hands are free.,019_MrGeo_proud.mp3,3.48,e07960feccdf26ddbc1f
-20,Mr. Geo,surprised,"Whoa, whoa, whoa!",020_MrGeo_surprised.mp3,1.32,67ae955c5a3cc587750c
-21,Mr. Geo,proud,I'm just taking my kite for a walk.,021_MrGeo_proud.mp3,1.94,3daf1fb12d0c7e3d9b8f
-22,Mr. Geo,neutral,"Remember. If the sides are equal, test the corners too.",022_MrGeo_neutral.mp3,3.89,fc172b135379e26fa4ca
-23,Mr. Geo,laugh,Excuse me! My kite wants to go home!,023_MrGeo_laugh.mp3,3.64,b7cdce9846ed27d9496c
-24,Kiki,excited,It's so windy! Let's fly some kites!,024_Kiki_excited.mp3,3.06,6ab90adeeabee92fd251
-25,Kiki,proud,Easy! I know how to measure sides.,025_Kiki_proud.mp3,2.49,1b71baa5824c2787452b
-26,Kiki,happy,"Three, three, three, three. All the same!",026_Kiki_happy.mp3,3.43,fc7599a105970cec250e
-27,Kiki,proud,"Four corners, equal sides. It must be a square!",027_Kiki_proud.mp3,3.72,322dd1abae5e69b97a56
-28,Kiki,proud,That's okay. The wind won't notice.,028_Kiki_proud.mp3,2.36,f71f372e5031728f6032
-29,Kiki,surprised,And the side corner is too wide!,029_Kiki_surprised.mp3,2.53,105aa61eb1fc8fdac800
-30,Kiki,excited,Let's press the diamond!,030_Kiki_excited.mp3,1.66,821f48c354f2aef9d435
-31,Kiki,excited,It's flying! That's kite number one!,031_Kiki_excited.mp3,3.02,70a32431e7e64b28e05a
-32,Kiki,excited,It doesn't fit. Too pointy. It's a diamond!,032_Kiki_excited.mp3,3.64,41980442575f8fec02a9
-33,Kiki,laugh,I think the kite is walking you!,033_Kiki_laugh.mp3,2.76,502ce65c3d52926ed10a
-34,Ollie,curious,But this kite is just a frame. There's no cloth.,034_Ollie_curious.mp3,3.06,28445759e7687cf97e41
-35,Ollie,surprised,The corners don't match.,035_Ollie_surprised.mp3,1.7,81ffe276d20d50d77884
-36,Ollie,curious,I think the wind noticed.,036_Ollie_curious.mp3,1.71,74f3898314fa1da00301
-37,Ollie,curious,But the top of the frame is too pointy.,037_Ollie_curious.mp3,2.49,649e5bc87fefd5355ea0
-38,Ollie,happy,It fits the frame!,038_Ollie_happy.mp3,1.5,bc111573bfb360df945b
-39,Ollie,happy,I tested the corner. Too pointy. It's a diamond.,039_Ollie_happy.mp3,3.82,e3ad8afdf5d5aa40415e
-40,Toby1x,curious,This frame is standing on one corner.,040_Toby1x_curious.mp3,1.95,3e86de2f0383496fd927
-41,Toby1x,happy,Let me measure. Every side is three.,041_Toby1x_happy.mp3,2.24,21ac4aedc707cafb36b8
-42,Toby1x,excited,It fits. It fits. It fits. Every corner fits!,042_Toby1x_excited.mp3,3.29,80f84b051615a30986d2
-43,Toby1x,happy,"The cloth tipped over, and it fits!",043_Toby1x_happy.mp3,2.11,9da3a0c163321ab9fb6d
-44,Toby1x,surprised,Mr. Geo's kite is the biggest one!,044_Toby1x_surprised.mp3,2.52,914f7b32981fbc66a1d0
-45,Toby1x,sleepy,The wind stopped.,045_Toby1x_sleepy.mp3,1.29,3f47f9bf432d1b06e374
-46,Bao Bao,excited,It's pointing at the sky. It must be a diamond!,046_BaoBao_excited.mp3,3.71,8a1ba113cf31e5de19a6
-47,Bao Bao,happy,I remember diamonds. They sound so fancy.,047_BaoBao_happy.mp3,3.77,33e62dbb290659fbbc3a
-48,Bao Bao,excited,Test the corners!,048_BaoBao_excited.mp3,1.39,969a7769587470ffc9cd
-49,Bao Bao,surprised,"Oh! It's a square, standing on its corner!",049_BaoBao_surprised.mp3,3.3,5b91a4594865be2b6521
-50,Bao Bao,excited,Let's press the square!,050_BaoBao_excited.mp3,1.65,01d36bb164b32aa42d01
-51,Bao Bao,excited,There it goes! Kite number two!,051_BaoBao_excited.mp3,2.62,74c935d2a766b30816f6
-52,Bao Bao,shy,But I still want a fancy diamond.,052_BaoBao_shy.mp3,2.71,211e328fae26b4282f6a
-53,Bao Bao,excited,Every corner fits. It's a square!,053_BaoBao_excited.mp3,3.08,8505f4835b03436c7034
-54,Bao Bao,curious,That's the third time he went by.,054_BaoBao_curious.mp3,2.26,f3bd083e45bf5081adc0
-55,Mimi,curious,"This one is pointy on top, and wide on the side.",055_Mimi_curious.mp3,3.36,4f1ea310f46e2c767fee
-56,Mimi,surprised,Oh no. We're all out of diamonds.,056_Mimi_surprised.mp3,2.49,c851db812508c6c5b9db
-57,Mimi,curious,There are only triangles left.,057_Mimi_curious.mp3,1.86,f39840167d1eef0bca33
-58,Mimi,curious,That's only half.,058_Mimi_curious.mp3,1.21,4740df61b62186a0bcf0
-59,Mimi,laugh,It really did go halfway!,059_Mimi_laugh.mp3,2.52,1c3573d0c5e5c901b2ad
-60,Mimi,excited,"Add one more, and turn it upside down!",060_Mimi_excited.mp3,2.69,650f4550bce62fc9a637
-61,Mimi,excited,It's flying! Kite number three!,061_Mimi_excited.mp3,2.5,0723215cccbe4fde4262
-62,Mimi,curious,Here comes the wind.,062_Mimi_curious.mp3,1.19,77f74e8fed21519cfd42
-63,Mimi,surprised,The wind is back!,063_Mimi_surprised.mp3,1.29,ae8b78982c2259f834b6
-64,Fufu,excited,It's a diamond!,064_Fufu_excited.mp3,1.33,2630a3d27296845ebb24
-65,Fufu,excited,Let's try one triangle!,065_Fufu_excited.mp3,1.71,e4eed8cf344441a2d4d7
-66,Fufu,proud,Half a kite can fly halfway.,066_Fufu_proud.mp3,2.05,59f3751ed863aa75eabc
-67,Fufu,excited,Two triangles make a diamond!,067_Fufu_excited.mp3,2.08,cccdc45e12120fc0414f
-68,Fufu,curious,"Mr. Geo, where are you going?",068_Fufu_curious.mp3,1.97,d86b0d8d5c7b3cf6ad05
+11,Mr. Geo,kind,"This one is a kite, not a crown.",011_MrGeo_kind.mp3,2.2,a92d802d96ddf7e045f0
+12,Mr. Geo,kind,The sides are equal. So what do we do next?,012_MrGeo_kind.mp3,2.87,6d4638f64478f6763676
+13,Mr. Geo,curious,Can you help us? Does the tool fit the corner?,013_MrGeo_curious.mp3,2.7,87c1c335450decb33a5e
+14,Mr. Geo,happy,Tip it any way you like. It's still a square.,014_MrGeo_happy.mp3,2.84,32329e45a2720a4d2fe7
+15,Mr. Geo,curious,What do you think? How can we fill the whole frame?,015_MrGeo_curious.mp3,2.91,7f65be89bf2b93f764ee
+16,Mr. Geo,happy,Two small shapes can join up to make a new shape.,016_MrGeo_happy.mp3,2.88,778e5ddb78e5f7b85ff7
+17,Mr. Geo,proud,All three kites are up. Well done!,017_MrGeo_proud.mp3,2.63,dd7eba15ca4862b3101e
+18,Mr. Geo,happy,"Let's review. Test the corner, then say the name.",018_MrGeo_happy.mp3,3.42,cf4e82ec035640e4b5d8
+19,Mr. Geo,excited,Now it's your turn. Tell me the shape!,019_MrGeo_excited.mp3,2.31,281a969fe11871642f5f
+20,Mr. Geo,cheer,Amazing! You really know your corners!,020_MrGeo_cheer.mp3,2.96,43adae313a901101ba4d
+21,Mr. Geo,proud,I tied it to my pencil horn. Now my hands are free.,021_MrGeo_proud.mp3,3.48,e07960feccdf26ddbc1f
+22,Mr. Geo,proud,Don't worry. I did the math. The wind is no problem.,022_MrGeo_proud.mp3,3.82,5c2a189299ad0fe19e69
+23,Mr. Geo,surprised,"Whoa, whoa, whoa!",023_MrGeo_surprised.mp3,1.32,67ae955c5a3cc587750c
+24,Mr. Geo,proud,I'm just taking my kite for a walk.,024_MrGeo_proud.mp3,1.94,3daf1fb12d0c7e3d9b8f
+25,Mr. Geo,neutral,"Remember. If the sides are equal, test the corners too.",025_MrGeo_neutral.mp3,3.89,fc172b135379e26fa4ca
+26,Mr. Geo,laugh,Excuse me! My kite wants to go home!,026_MrGeo_laugh.mp3,3.64,b7cdce9846ed27d9496c
+27,Kiki,excited,It's so windy! Let's fly some kites!,027_Kiki_excited.mp3,3.06,6ab90adeeabee92fd251
+28,Kiki,proud,Easy! I know how to measure sides.,028_Kiki_proud.mp3,2.49,1b71baa5824c2787452b
+29,Kiki,happy,"Three, three, three, three. All the same!",029_Kiki_happy.mp3,3.43,fc7599a105970cec250e
+30,Kiki,proud,"Four corners, equal sides. It must be a square!",030_Kiki_proud.mp3,3.72,322dd1abae5e69b97a56
+31,Kiki,proud,That's okay. The wind won't notice.,031_Kiki_proud.mp3,2.36,f71f372e5031728f6032
+32,Kiki,surprised,And the side corner is too wide!,032_Kiki_surprised.mp3,2.53,105aa61eb1fc8fdac800
+33,Kiki,excited,Let's press the diamond!,033_Kiki_excited.mp3,1.66,821f48c354f2aef9d435
+34,Kiki,excited,It's flying! That's kite number one!,034_Kiki_excited.mp3,3.02,70a32431e7e64b28e05a
+35,Kiki,excited,It doesn't fit. Too pointy. It's a diamond!,035_Kiki_excited.mp3,3.64,41980442575f8fec02a9
+36,Kiki,laugh,I think the kite is walking you!,036_Kiki_laugh.mp3,2.76,502ce65c3d52926ed10a
+37,Ollie,curious,But this kite is just a frame. There's no cloth.,037_Ollie_curious.mp3,3.06,28445759e7687cf97e41
+38,Ollie,surprised,The corners don't match.,038_Ollie_surprised.mp3,1.7,81ffe276d20d50d77884
+39,Ollie,curious,I think the wind noticed.,039_Ollie_curious.mp3,1.71,74f3898314fa1da00301
+40,Ollie,curious,But the top of the frame is too pointy.,040_Ollie_curious.mp3,2.49,649e5bc87fefd5355ea0
+41,Ollie,happy,It fits the frame!,041_Ollie_happy.mp3,1.5,bc111573bfb360df945b
+42,Ollie,happy,I tested the corner. Too pointy. It's a diamond.,042_Ollie_happy.mp3,3.82,e3ad8afdf5d5aa40415e
+43,Toby1x,curious,This frame is standing on one corner.,043_Toby1x_curious.mp3,1.95,3e86de2f0383496fd927
+44,Toby1x,happy,Let me measure. Every side is three.,044_Toby1x_happy.mp3,2.24,21ac4aedc707cafb36b8
+45,Toby1x,excited,It fits. It fits. It fits. Every corner fits!,045_Toby1x_excited.mp3,3.29,80f84b051615a30986d2
+46,Toby1x,laugh,"So if I tip over, I'm still Toby!",046_Toby1x_laugh.mp3,2.89,5443febc52603ec83907
+47,Toby1x,happy,"The cloth tipped over, and it fits!",047_Toby1x_happy.mp3,2.11,9da3a0c163321ab9fb6d
+48,Toby1x,surprised,Mr. Geo's kite is the biggest one!,048_Toby1x_surprised.mp3,2.52,914f7b32981fbc66a1d0
+49,Toby1x,sleepy,The wind stopped.,049_Toby1x_sleepy.mp3,1.29,3f47f9bf432d1b06e374
+50,Bao Bao,excited,It's pointing at the sky. It must be a diamond!,050_BaoBao_excited.mp3,3.71,8a1ba113cf31e5de19a6
+51,Bao Bao,happy,I remember diamonds. They sound so fancy.,051_BaoBao_happy.mp3,3.77,33e62dbb290659fbbc3a
+52,Bao Bao,excited,Test the corners!,052_BaoBao_excited.mp3,1.39,969a7769587470ffc9cd
+53,Bao Bao,surprised,"Oh! It's a square, standing on its corner!",053_BaoBao_surprised.mp3,3.3,5b91a4594865be2b6521
+54,Bao Bao,excited,Let's press the square!,054_BaoBao_excited.mp3,1.65,01d36bb164b32aa42d01
+55,Bao Bao,excited,There it goes! Kite number two!,055_BaoBao_excited.mp3,2.62,74c935d2a766b30816f6
+56,Bao Bao,shy,But I still want a fancy diamond.,056_BaoBao_shy.mp3,2.71,211e328fae26b4282f6a
+57,Bao Bao,excited,Every corner fits. It's a square!,057_BaoBao_excited.mp3,3.08,8505f4835b03436c7034
+58,Bao Bao,curious,But what if the wind comes?,058_BaoBao_curious.mp3,1.77,81f223a5fc66b44693a6
+59,Bao Bao,curious,That's the third time he went by.,059_BaoBao_curious.mp3,2.26,f3bd083e45bf5081adc0
+60,Mimi,curious,"This one is pointy on top, and wide on the side.",060_Mimi_curious.mp3,3.36,4f1ea310f46e2c767fee
+61,Mimi,surprised,Oh no. We're all out of diamonds.,061_Mimi_surprised.mp3,2.49,c851db812508c6c5b9db
+62,Mimi,curious,There are only triangles left.,062_Mimi_curious.mp3,1.86,f39840167d1eef0bca33
+63,Mimi,curious,That's only half.,063_Mimi_curious.mp3,1.21,4740df61b62186a0bcf0
+64,Mimi,laugh,It really did go halfway!,064_Mimi_laugh.mp3,2.52,1c3573d0c5e5c901b2ad
+65,Mimi,excited,"Add one more, and turn it upside down!",065_Mimi_excited.mp3,2.69,650f4550bce62fc9a637
+66,Mimi,excited,It's flying! Kite number three!,066_Mimi_excited.mp3,2.5,0723215cccbe4fde4262
+67,Mimi,curious,Here comes the wind.,067_Mimi_curious.mp3,1.19,77f74e8fed21519cfd42
+68,Mimi,surprised,The wind is back!,068_Mimi_surprised.mp3,1.29,ae8b78982c2259f834b6
+69,Fufu,excited,It's a diamond!,069_Fufu_excited.mp3,1.33,2630a3d27296845ebb24
+70,Fufu,excited,Let's try one triangle!,070_Fufu_excited.mp3,1.71,e4eed8cf344441a2d4d7
+71,Fufu,proud,Half a kite can fly halfway.,071_Fufu_proud.mp3,2.05,59f3751ed863aa75eabc
+72,Fufu,excited,Two triangles make a diamond!,072_Fufu_excited.mp3,2.08,cccdc45e12120fc0414f
+73,Fufu,curious,"Mr. Geo, where are you going?",073_Fufu_curious.mp3,1.97,d86b0d8d5c7b3cf6ad05

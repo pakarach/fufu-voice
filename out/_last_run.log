@@ -145,8 +145,8 @@ shape-2-en lines 73 generated 0 errors 0
 shape-2-th lines 73 generated 0 errors 0
 shape-3-en lines 71 generated 0 errors 0
 shape-3-th lines 71 generated 0 errors 0
-shape-4-en lines 68 generated 66 errors 0
-shape-4-th lines 68 generated 66 errors 0
+shape-4-en lines 73 generated 5 errors 0
+shape-4-th lines 73 generated 5 errors 0
 slow-race-en lines 130 generated 0 errors 0
 slow-race-th lines 130 generated 0 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0
