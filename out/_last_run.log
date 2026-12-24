@@ -10,6 +10,8 @@ bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
 cant-choose-en lines 100 generated 0 errors 0
 cant-choose-th lines 100 generated 0 errors 0
+catch-tomorrow-en lines 133 generated 124 errors 0
+catch-tomorrow-th lines 133 generated 124 errors 0
 class-1-en lines 90 generated 0 errors 0
 class-1-th lines 90 generated 0 errors 0
 class-2-en lines 98 generated 0 errors 0
@@ -145,8 +147,8 @@ shape-2-en lines 73 generated 0 errors 0
 shape-2-th lines 73 generated 0 errors 0
 shape-3-en lines 71 generated 0 errors 0
 shape-3-th lines 71 generated 0 errors 0
-shape-4-en lines 73 generated 5 errors 0
-shape-4-th lines 73 generated 5 errors 0
+shape-4-en lines 73 generated 0 errors 0
+shape-4-th lines 73 generated 0 errors 0
 slow-race-en lines 130 generated 0 errors 0
 slow-race-th lines 130 generated 0 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0

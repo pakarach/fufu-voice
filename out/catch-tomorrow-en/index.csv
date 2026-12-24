@@ -1,0 +1,134 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Let's Catch Tomorrow!,001_Fufu_excited.mp3,1.52,e7b4d90f3e8ac4d43dc3
+2,Fufu,curious,How giant?,002_Fufu_curious.mp3,0.92,94121a5d21f53296632f
+3,Fufu,surprised,Wow!,003_Fufu_surprised.mp3,0.93,0148952f3010dc80c7ed
+4,Fufu,curious,What are all the suns for?,004_Fufu_curious.mp3,1.52,258de2532c651d0bf4f5
+5,Fufu,curious,"So, when does tomorrow get here?",005_Fufu_curious.mp3,2.08,40b1987c5525153c92e5
+6,Fufu,surprised,Tomorrow likes bananas?,006_Fufu_surprised.mp3,1.78,75892f4223ecab13fd35
+7,Fufu,excited,I'm awake! Is it tomorrow?,007_Fufu_excited.mp3,1.8,cebb7ac8549ca21ccf17
+8,Fufu,excited,We're awake!,008_Fufu_excited.mp3,1.01,d1002acd2e8d50bdae65
+9,Fufu,sleepy,All night long?,009_Fufu_sleepy.mp3,1.36,9747c4e4cc3fd85ec124
+10,Fufu,excited,"Hello, tomorrow!",010_Fufu_excited.mp3,1.52,d3acd7ee173be4fed443
+11,Fufu,surprised,What? Then where's tomorrow?,011_Fufu_surprised.mp3,2.06,0de9e40beb9a194c0ac2
+12,Fufu,curious,"Mr. Geo, have you seen tomorrow?",012_Fufu_curious.mp3,2.23,70c01bfa6182b4ce0aa6
+13,Fufu,curious,Huh? Where did this bubble come from?,013_Fufu_curious.mp3,2.34,de149cad97d9659b9297
+14,Fufu,surprised,Catch tomorrow?,014_Fufu_surprised.mp3,1.05,be25ff3b25da4f60a266
+15,Fufu,proud,It runs away so fast. It must have long legs!,015_Fufu_proud.mp3,3.53,1221fcf2dae7bf6a0145
+16,Fufu,happy,"And big round glasses, to see far away!",016_Fufu_happy.mp3,2.95,96116dd79131ba00a6d3
+17,Fufu,curious,It looks kind of familiar.,017_Fufu_curious.mp3,1.8,17c5ded28e36beaf1949
+18,Fufu,curious,But how do we get tomorrow to walk in?,018_Fufu_curious.mp3,2.15,89bd52f211b5a030202b
+19,Fufu,excited,Bananas!,019_Fufu_excited.mp3,1.21,3919439c970a38dca54d
+20,Fufu,whisper,Do you hear footsteps?,020_Fufu_whisper.mp3,1.58,73d4ac2f85c8c04bc31f
+21,Fufu,excited,We caught tomorrow!,021_Fufu_excited.mp3,1.49,1c72a1bcb30d73de77ad
+22,Fufu,surprised,Long legs. Long neck. Round glasses.,022_Fufu_surprised.mp3,3.42,c31cc89abf940dfa0362
+23,Fufu,surprised,"Mr. Geo, are you tomorrow?",023_Fufu_surprised.mp3,2.27,375b56956ce88c0227a7
+24,Fufu,surprised,You can't?,024_Fufu_surprised.mp3,0.84,667bacbc7410d8f1c8f2
+25,Fufu,surprised,And that's why you were wet!,025_Fufu_surprised.mp3,1.84,02e1658ea0c98c9e6310
+26,Fufu,happy,Yay!,026_Fufu_happy.mp3,0.83,ea6805ce05a627f96a80
+27,Fufu,curious,What if we had a bigger ring?,027_Fufu_curious.mp3,1.68,cbb73ca238bb6c7d80fa
+28,Fufu,surprised,Wow!,028_Fufu_surprised.mp3,0.93,0148952f3010dc80c7ed
+29,Fufu,excited,It really is giant!,029_Fufu_excited.mp3,2.02,600e83471aac2f7f6a1e
+30,Fufu,curious,So the banana had to wait?,030_Fufu_curious.mp3,1.66,4ace6835caa3b8d7c38b
+31,Fufu,surprised,Kiki!,031_Fufu_surprised.mp3,0.84,4413b6a76b579de12b03
+32,Fufu,excited,"Today I learned about giant bubbles, and about not leaving things for tomorrow!",032_Fufu_excited.mp3,4.5,49fe6075c80c81662d25
+33,Fufu,happy,Let's open Fufu's sticker book!,033_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+34,Fufu,curious,"It's round and shiny. It floats, and pops when you touch it. It's a...?",034_Fufu_curious.mp3,4.64,7cbdd92f5cb04ee4ba01
+35,Fufu,neutral,Bubble.,035_Fufu_neutral.mp3,0.64,7e414e5247a70bad1f7c
+36,Fufu,curious,"A ring up high, a banana down low, and we wait to catch someone. It's a...?",036_Fufu_curious.mp3,4.89,50962861441b2c87f481
+37,Fufu,neutral,Trap.,037_Fufu_neutral.mp3,0.57,1bf4b675c729c7ae9036
+38,Fufu,curious,A friend is waiting to play. Don't wait for tomorrow. Let's play...?,038_Fufu_curious.mp3,3.7,9359db0732653310e563
+39,Fufu,neutral,Right now.,039_Fufu_neutral.mp3,0.83,784007a3fc11229dcfca
+40,Kiki,excited,"Mr. Geo, let's blow a giant bubble!",040_Kiki_excited.mp3,3.21,e9859c17fc22484a6c53
+41,Kiki,proud,"So giant, you can stand inside it!",041_Kiki_proud.mp3,2.85,9feea20b66d2aa48cb37
+42,Kiki,sad,Tomorrow again?,042_Kiki_sad.mp3,1.54,4703c12265fb7ed53db2
+43,Kiki,neutral,One more sun for the board.,043_Kiki_neutral.mp3,1.78,25dbd1ec2f3a188cbfe6
+44,Kiki,shy,"Oh, it's nothing.",044_Kiki_shy.mp3,1.5,f04b8272665f15c645b1
+45,Kiki,proud,"Easy! You sleep, you wake up, and it's tomorrow.",045_Kiki_proud.mp3,3.84,7514f8b217b7ca281d12
+46,Kiki,excited,"Then let's sleep right now, so it comes faster!",046_Kiki_excited.mp3,3.24,d4fe9dc82118a7162f58
+47,Kiki,excited,Sleep again!,047_Kiki_excited.mp3,1.12,fa1006bd4241ca6a2719
+48,Kiki,excited,We're awake!,048_Kiki_excited.mp3,1.05,1a73f780c7dc3bc087a4
+49,Kiki,sleepy,All night long?,049_Kiki_sleepy.mp3,1.4,3f4a672d2d8a9853d33c
+50,Kiki,excited,It's morning! Tomorrow is here!,050_Kiki_excited.mp3,2.43,7841bc3d7ed4499867be
+51,Kiki,surprised,It ran away again!,051_Kiki_surprised.mp3,1.52,0d3e9e3ab0b940079d46
+52,Kiki,excited,Mr. Geo is here! Giant bubble time!,052_Kiki_excited.mp3,3.37,2a621eae9dc2059b2e67
+53,Kiki,proud,No more waiting. I'm going to catch tomorrow!,053_Kiki_proud.mp3,3.15,45fe85a5dd3e3b9f85ed
+54,Kiki,curious,What does tomorrow look like?,054_Kiki_curious.mp3,1.71,2b23fdf5301e9c49896c
+55,Kiki,excited,Long legs!,055_Kiki_excited.mp3,1.28,3f67dab0e6d4b33582a9
+56,Kiki,excited,Long neck!,056_Kiki_excited.mp3,1.15,98017d15db57db4a4cdf
+57,Kiki,excited,All done! This is tomorrow!,057_Kiki_excited.mp3,2.52,3a460b1df84febd54b83
+58,Kiki,proud,Never mind. Let's build a trap!,058_Kiki_proud.mp3,2.22,a1f28bddece696521e81
+59,Kiki,excited,"Hang a giant ring up high. When tomorrow comes, we drop it!",059_Kiki_excited.mp3,4.32,220e56321fc24ad0ed42
+60,Kiki,curious,What does tomorrow like to eat?,060_Kiki_curious.mp3,1.86,67fc9377a78bdddb164f
+61,Kiki,excited,Bananas!,061_Kiki_excited.mp3,1.12,657701bf3b06964711b7
+62,Kiki,whisper,"It's morning. Everybody, hush.",062_Kiki_whisper.mp3,2.51,b7fdafd7da5342ebfb74
+63,Kiki,excited,Drop it!,063_Kiki_excited.mp3,0.91,39a9e8abcb666a665808
+64,Kiki,excited,We caught tomorrow!,064_Kiki_excited.mp3,1.56,1e6cf7e413c300bfa3b7
+65,Kiki,sad,But you say tomorrow every single day.,065_Kiki_sad.mp3,3.12,f0d700bd176a2629492a
+66,Kiki,sad,"Every time you said it, I drew one sun.",066_Kiki_sad.mp3,3.01,3dd0adc2a9b57f5fbe3d
+67,Kiki,sad,I don't really want to catch tomorrow.,067_Kiki_sad.mp3,2.34,4a1e1b5089d442f20f8c
+68,Kiki,shy,I just want to play with you.,068_Kiki_shy.mp3,1.72,f1c210def28cde9e3bf0
+69,Kiki,surprised,You can't?,069_Kiki_surprised.mp3,0.94,2bb36db82cfeb1939600
+70,Kiki,kind,"A little bubble is fine. It can pop, too.",070_Kiki_kind.mp3,2.91,dd48fc41dc7ac8266822
+71,Kiki,kind,"Just, please, not tomorrow.",071_Kiki_kind.mp3,2.45,88f001542f637715df71
+72,Kiki,happy,Yay!,072_Kiki_happy.mp3,0.94,160dfc24b9e24419c1c7
+73,Kiki,surprised,The trap!,073_Kiki_surprised.mp3,0.94,3138d7b15f7067f3ba29
+74,Kiki,excited,"Ollie, pull the rope!",074_Kiki_excited.mp3,1.55,5e03b237cc8afe9fee83
+75,Kiki,surprised,Wow!,075_Kiki_surprised.mp3,0.99,61abb4005cea7022e86a
+76,Kiki,excited,My turn! My turn!,076_Kiki_excited.mp3,1.51,87122806079e3876fe3c
+77,Kiki,excited,Look! I'm inside!,077_Kiki_excited.mp3,1.84,75b8008dba8a0f1cc4dd
+78,Kiki,shy,Can we do it tomorrow?,078_Kiki_shy.mp3,1.47,2ab8ff04098eda49207a
+79,Kiki,laugh,Just kidding! Right now!,079_Kiki_laugh.mp3,2.56,adf988841d551a1ba962
+80,Ollie,surprised,Wow!,080_Ollie_surprised.mp3,0.98,ef872fd7b7f004e2cce7
+81,Ollie,curious,"Mr. Geo, why is there foam on your mustache?",081_Ollie_curious.mp3,3.45,f092312cf40c0029f0fe
+82,Ollie,happy,"I'm waiting for tomorrow, too.",082_Ollie_happy.mp3,1.91,cc0320d86f9479418ded
+83,Ollie,kind,This banana is still green. I'm saving it for tomorrow.,083_Ollie_kind.mp3,3.57,87d0713d5f7155c3665e
+84,Ollie,curious,Hmm. I guess so.,084_Ollie_curious.mp3,1.57,0af4ad827ca2053ad968
+85,Ollie,neutral,Not yet.,085_Ollie_neutral.mp3,0.85,ec41a800979ae0ef3dcb
+86,Ollie,laugh,It's still today!,086_Ollie_laugh.mp3,2.35,7c530d8ccc450bf3bb2c
+87,Ollie,kind,You have to sleep all night.,087_Ollie_kind.mp3,2.16,1de3d9e34d94f44c2793
+88,Ollie,curious,Huh? But today is today.,088_Ollie_curious.mp3,2.19,c06bf0d6593a25119c63
+89,Ollie,neutral,"Tomorrow is, well, tomorrow.",089_Ollie_neutral.mp3,2.65,6f284e98063138b92ad7
+90,Ollie,curious,And why are you all wet?,090_Ollie_curious.mp3,1.62,90ae1ea3e399ca9afbfb
+91,Ollie,neutral,"From the dishes, I guess.",091_Ollie_neutral.mp3,1.51,35660687d5a045d7609b
+92,Ollie,surprised,Catch tomorrow?,092_Ollie_surprised.mp3,1.15,58759c2983478cf6d4b7
+93,Ollie,curious,It always sees us first. So it needs a long neck.,093_Ollie_curious.mp3,3.71,0fb8f40050db32cab590
+94,Ollie,curious,Where have we seen that face?,094_Ollie_curious.mp3,1.98,9ca5a060058c73ef5438
+95,Ollie,proud,I'm strong. I'll hold the rope.,095_Ollie_proud.mp3,2.43,4a9f66c3a83955df5fe4
+96,Ollie,surprised,My banana?,096_Ollie_surprised.mp3,1.14,2c4238fcfb56a54581f6
+97,Ollie,kind,"Okay. I was saving it for tomorrow, anyway.",097_Ollie_kind.mp3,2.83,02ea74f05a421f874ea6
+98,Ollie,whisper,It's coming. It's coming!,098_Ollie_whisper.mp3,2.22,5595c83fde70480dd03b
+99,Ollie,excited,We caught tomorrow!,099_Ollie_excited.mp3,1.56,dac14db11d8b01ad2fb3
+100,Ollie,surprised,Just like the picture!,100_Ollie_surprised.mp3,1.48,bdea16f9e972d27c428d
+101,Ollie,surprised,You can't?,101_Ollie_surprised.mp3,0.89,1503c3155f00beffc26a
+102,Ollie,surprised,The foam on your mustache!,102_Ollie_surprised.mp3,1.93,22142165d5260c636be3
+103,Ollie,happy,Yay!,103_Ollie_happy.mp3,0.94,b803d56b48363b21cc77
+104,Ollie,curious,Maybe the ring is too small?,104_Ollie_curious.mp3,1.77,6f7e4ae7b04a06f19543
+105,Ollie,proud,Heave-ho!,105_Ollie_proud.mp3,1.41,deac3e41c1dc061a3897
+106,Ollie,happy,And my banana is yellow. It's just right!,106_Ollie_happy.mp3,3.5,d493105e5cf7c8578503
+107,Ollie,kind,Bananas need to wait. Bubbles don't!,107_Ollie_kind.mp3,2.89,8174b3fc2675ca963b26
+108,Ollie,surprised,Kiki!,108_Ollie_surprised.mp3,0.8,0a6c50169bf71c1867e3
+109,Mr. Geo,shy,"Um, I'm very busy today.",109_MrGeo_shy.mp3,2.4,5534a9415e818e02603d
+110,Mr. Geo,kind,"Tomorrow, okay?",110_MrGeo_kind.mp3,0.99,35cb1037061758677500
+111,Mr. Geo,shy,"Um, I just brushed my teeth!",111_MrGeo_shy.mp3,2.38,124305fbcea67075c692
+112,Mr. Geo,neutral,I have to go now.,112_MrGeo_neutral.mp3,1.01,ce6672aa49e871ba3646
+113,Mr. Geo,shy,"Um, tomorrow, Kiki.",113_MrGeo_shy.mp3,2.0,3c986a61be392bd4311e
+114,Mr. Geo,surprised,"Tomorrow? No, I haven't!",114_MrGeo_surprised.mp3,2.26,7cbc81ec9ba803a0c7a2
+115,Mr. Geo,shy,"Um, I was washing dishes!",115_MrGeo_shy.mp3,2.29,8c65136eaaa7b358b563
+116,Mr. Geo,neutral,Got to go!,116_MrGeo_neutral.mp3,0.69,3e4861c9ae5db7ebe28c
+117,Mr. Geo,curious,Hm? Whose banana is this?,117_MrGeo_curious.mp3,2.11,8dd01aedead3e8d092fa
+118,Mr. Geo,surprised,Huh? You caught who?,118_MrGeo_surprised.mp3,1.62,eaf48b9873b83d71aa55
+119,Mr. Geo,laugh,I'm just me. I'm not tomorrow!,119_MrGeo_laugh.mp3,3.24,194b1f82e2d2a6624672
+120,Mr. Geo,surprised,Every single day?,120_MrGeo_surprised.mp3,1.57,c7770ce28fdffc210b2d
+121,Mr. Geo,sad,"One, two, three, four, five.",121_MrGeo_sad.mp3,4.42,8435252b9ba993b96707
+122,Mr. Geo,sorry,You waited for me for five whole days. I'm so sorry.,122_MrGeo_sorry.mp3,4.3,2ca1d9e4f192522cf926
+123,Mr. Geo,shy,I have something to tell you.,123_MrGeo_shy.mp3,1.59,794abb303dfdc3bae750
+124,Mr. Geo,shy,I wasn't really busy. I can't blow a big bubble.,124_MrGeo_shy.mp3,3.5,becd35e8adf6e88964be
+125,Mr. Geo,sad,"I practice in secret, every day. But this always happens.",125_MrGeo_sad.mp3,4.73,b03ef27c244f968c9d5b
+126,Mr. Geo,sad,I was embarrassed. So I just kept saying tomorrow.,126_MrGeo_sad.mp3,3.22,4b0efa4636912192a92a
+127,Mr. Geo,happy,Then let's do it right now!,127_MrGeo_happy.mp3,1.57,c65b4d9f451adf5dedeb
+128,Mr. Geo,curious,Here I go. Phew!,128_MrGeo_curious.mp3,1.8,46f7172933ecb62464bf
+129,Mr. Geo,shy,It popped again.,129_MrGeo_shy.mp3,1.33,b8b5e2c6fb76a1104763
+130,Mr. Geo,surprised,I'm inside a bubble!,130_MrGeo_surprised.mp3,1.43,9faf6b4476b713b331fa
+131,Mr. Geo,kind,"Thank you for waiting for me, Kiki.",131_MrGeo_kind.mp3,1.88,044be29505ca0d675947
+132,Mr. Geo,happy,"Now, who will help me mop the floor?",132_MrGeo_happy.mp3,2.36,077151213bc5c0219962
+133,Mr. Geo,surprised,Kiki!,133_MrGeo_surprised.mp3,0.78,0f7b73ed8a13e7a69f59

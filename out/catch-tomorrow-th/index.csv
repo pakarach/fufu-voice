@@ -1,0 +1,134 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,จับพรุ่งนี้ให้ได้!,001_Fufu_excited.mp3,1.3,9687dec7bf58ac87e32e
+2,Fufu,สงสัย,ยักษ์แค่ไหนเหรอ,002_Fufu_curious.mp3,1.13,04d585cfb883aa39cbf9
+3,Fufu,ตกใจ,ว้าว!,003_Fufu_surprised.mp3,0.9,75e8efb8af50d94777a4
+4,Fufu,สงสัย,วาดพระอาทิตย์ทำไมเหรอ,004_Fufu_curious.mp3,1.54,bba433fa0a3a80c70177
+5,Fufu,สงสัย,แล้วพรุ่งนี้ จะมาเมื่อไหร่,005_Fufu_curious.mp3,1.7,143d26442ca49886522c
+6,Fufu,ตกใจ,พรุ่งนี้ชอบกินกล้วยเหรอ,006_Fufu_surprised.mp3,1.5,c842f4bdd53638f1984c
+7,Fufu,ตื่นเต้น,ตื่นแล้ว! พรุ่งนี้หรือยัง,007_Fufu_excited.mp3,1.75,3c025b474480b40c7347
+8,Fufu,ตื่นเต้น,ตื่นแล้ว!,008_Fufu_excited.mp3,0.86,8530c200c3cd169da023
+9,Fufu,ง่วง,ทั้งคืนเลยเหรอ,009_Fufu_sleepy.mp3,1.62,30c1ec1dbfbd817a7ef9
+10,Fufu,ตื่นเต้น,สวัสดี พรุ่งนี้!,010_Fufu_excited.mp3,1.55,dee3a5b8771510d177ad
+11,Fufu,ตกใจ,อ้าว แล้วพรุ่งนี้ล่ะ,011_Fufu_surprised.mp3,1.32,567b682d9d0e16e348c2
+12,Fufu,สงสัย,ครูครับ เจอพรุ่งนี้บ้างไหม,012_Fufu_curious.mp3,1.86,de0f53443a0c9bfbc7aa
+13,Fufu,สงสัย,เอ๊ะ ฟองอะไรลอยมา,013_Fufu_curious.mp3,1.71,2baa633045305ce45dba
+14,Fufu,ตกใจ,จับพรุ่งนี้!,014_Fufu_surprised.mp3,0.96,5368a6bd393d8dfb9831
+15,Fufu,ภูมิใจ,วิ่งหนีเก่งแบบนี้ ต้องขายาวแน่ๆ,015_Fufu_proud.mp3,2.55,1c4b8dd23f638c88473e
+16,Fufu,ดีใจ,แล้วก็ใส่แว่นกลมๆ จะได้มองเห็นไกลๆ,016_Fufu_happy.mp3,2.73,48362d7d17f22aab75bf
+17,Fufu,สงสัย,หน้าคุ้นๆ นะ,017_Fufu_curious.mp3,1.2,4d1220d1a4a1ed6e70fd
+18,Fufu,สงสัย,แล้วจะหลอกให้พรุ่งนี้เดินเข้ามายังไง,018_Fufu_curious.mp3,2.06,01d64e892d307fc9ea62
+19,Fufu,ตื่นเต้น,กล้วย!,019_Fufu_excited.mp3,0.78,4b2a4e126fb7a826c5a7
+20,Fufu,กระซิบ,ได้ยินเสียงเท้าไหม,020_Fufu_whisper.mp3,1.51,99f8ecb9fd79d848f3cf
+21,Fufu,ตื่นเต้น,จับพรุ่งนี้ได้แล้ว!,021_Fufu_excited.mp3,1.32,93ecc09c8a312226b043
+22,Fufu,ตกใจ,ขายาว คอยาว แว่นกลมๆ,022_Fufu_surprised.mp3,2.44,e73a1b120751b5008c45
+23,Fufu,ตกใจ,ครูจีโอ้ คือพรุ่งนี้เหรอครับ,023_Fufu_surprised.mp3,2.0,25c33080a32c5c488c72
+24,Fufu,ตกใจ,เป่าไม่เป็น!,024_Fufu_surprised.mp3,1.04,bc816ccd54adf433d440
+25,Fufu,ตกใจ,ตัวเปียกด้วย!,025_Fufu_surprised.mp3,1.12,259884b379102c97c740
+26,Fufu,ดีใจ,เย้!,026_Fufu_happy.mp3,0.92,8bcd1404a519c32a6859
+27,Fufu,สงสัย,ถ้ามีห่วงใหญ่กว่านี้ล่ะ,027_Fufu_curious.mp3,1.42,f88f6a7f9bbc646ffde4
+28,Fufu,ตกใจ,ว้าว!,028_Fufu_surprised.mp3,0.9,75e8efb8af50d94777a4
+29,Fufu,ตื่นเต้น,ยักษ์จริงๆ ด้วย!,029_Fufu_excited.mp3,1.29,f6c046b68aba3cb46965
+30,Fufu,สงสัย,กล้วย ต้องรอเหรอ,030_Fufu_curious.mp3,1.44,0252e691b633203c9796
+31,Fufu,ตกใจ,กิกิ!,031_Fufu_surprised.mp3,0.75,23a335a650d196584bf8
+32,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องฟองสบู่ยักษ์ กับการไม่ผัดไปพรุ่งนี้ด้วย!,032_Fufu_excited.mp3,4.32,50604b38d6edbd93e300
+33,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,033_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+34,Fufu,สงสัย,กลมๆ ใสๆ ลอยได้ แตะปุ๊บก็แตกปั๊บ เรียกว่า...?,034_Fufu_curious.mp3,4.35,5b0ff17fb54fe7aa63c0
+35,Fufu,ปกติ,ฟองสบู่,035_Fufu_neutral.mp3,0.86,6a4a67246b2867348e77
+36,Fufu,สงสัย,แขวนห่วงไว้ข้างบน วางกล้วยไว้ข้างล่าง แล้วรอจับ เรียกว่า...?,036_Fufu_curious.mp3,4.58,ba59e22d1230c7110b52
+37,Fufu,ปกติ,กับดัก,037_Fufu_neutral.mp3,0.58,e5a99804035b19569ff2
+38,Fufu,สงสัย,เพื่อนกำลังรอเล่นด้วย ไม่ต้องรอพรุ่งนี้ เล่นกัน...?,038_Fufu_curious.mp3,3.31,710c802849e21c3e2dbb
+39,Fufu,ปกติ,ตอนนี้เลย,039_Fufu_neutral.mp3,0.9,f963868d5583754dcf05
+40,Kiki,ตื่นเต้น,ครูจีโอ้คะ เป่าฟองสบู่ยักษ์กันค่ะ!,040_Kiki_excited.mp3,2.94,2dcf70293a7262fe8188
+41,Kiki,ภูมิใจ,ยักษ์จนเข้าไปยืนข้างในได้เลย!,041_Kiki_proud.mp3,2.38,d1c261ef8febba1ef729
+42,Kiki,เศร้า,พรุ่งนี้อีกแล้วเหรอคะ,042_Kiki_sad.mp3,1.79,9d8934c3bf383643ca5a
+43,Kiki,ปกติ,วาดพระอาทิตย์เพิ่มอีกดวง,043_Kiki_neutral.mp3,1.82,1f18d5eef3ee26deb6c9
+44,Kiki,เขิน,ไม่มีอะไรหรอก,044_Kiki_shy.mp3,1.04,6db0bb8c67fdf2177bbb
+45,Kiki,ภูมิใจ,ง่ายนิดเดียว หลับแล้วตื่น พรุ่งนี้ก็มา,045_Kiki_proud.mp3,3.17,13b6e3a6bdf6d2687b5a
+46,Kiki,ตื่นเต้น,งั้นหลับเลย พรุ่งนี้จะได้มาเร็วๆ!,046_Kiki_excited.mp3,2.52,b79f9fa57ff5c6eca53d
+47,Kiki,ตื่นเต้น,หลับอีกที!,047_Kiki_excited.mp3,1.08,35ff26258b46bb2093bb
+48,Kiki,ตื่นเต้น,ตื่นแล้ว!,048_Kiki_excited.mp3,0.87,1005bf5f5f82f15fd251
+49,Kiki,ง่วง,ทั้งคืนเลยเหรอ,049_Kiki_sleepy.mp3,1.56,7b6a2a985fe5e8d5ca4d
+50,Kiki,ตื่นเต้น,เช้าแล้ว พรุ่งนี้มาแล้ว!,050_Kiki_excited.mp3,2.11,cbc94e929ac58e0f1057
+51,Kiki,ตกใจ,มันหนีไปอีกแล้ว!,051_Kiki_surprised.mp3,1.29,cada9c430bd71abaf470
+52,Kiki,ตื่นเต้น,ครูจีโอ้มาแล้ว ฟองสบู่ยักษ์ค่ะ!,052_Kiki_excited.mp3,2.91,a55a72e5649158ca999a
+53,Kiki,ภูมิใจ,กิกิไม่รอแล้ว กิกิจะจับพรุ่งนี้!,053_Kiki_proud.mp3,2.88,a2adc4e29a50440ee777
+54,Kiki,สงสัย,พรุ่งนี้หน้าตาเป็นยังไงนะ,054_Kiki_curious.mp3,1.73,ff79e76d418c1596e5a7
+55,Kiki,ตื่นเต้น,ขายาว!,055_Kiki_excited.mp3,1.05,a6fc984588db16885dc1
+56,Kiki,ตื่นเต้น,คอยาว!,056_Kiki_excited.mp3,1.1,6ef0a481fdfb7667f09b
+57,Kiki,ตื่นเต้น,เสร็จแล้ว นี่แหละ พรุ่งนี้!,057_Kiki_excited.mp3,2.21,e527634aea53245ecc0f
+58,Kiki,ภูมิใจ,ช่างเถอะ มาทำกับดักกัน!,058_Kiki_proud.mp3,2.02,d399223727723df7b3d8
+59,Kiki,ตื่นเต้น,แขวนห่วงยักษ์ไว้ข้างบน พอพรุ่งนี้มา ก็ปล่อย!,059_Kiki_excited.mp3,3.64,10fde0857e70fabc010f
+60,Kiki,สงสัย,พรุ่งนี้ชอบกินอะไรนะ,060_Kiki_curious.mp3,1.48,cce3c250b866caa6a88d
+61,Kiki,ตื่นเต้น,กล้วย!,061_Kiki_excited.mp3,0.8,e48b4830420cd2ac25f1
+62,Kiki,กระซิบ,เช้าแล้ว ทุกคนเงียบๆ นะ,062_Kiki_whisper.mp3,2.34,ab1e21e1f1614e07c52e
+63,Kiki,ตื่นเต้น,ปล่อยเลย!,063_Kiki_excited.mp3,0.96,88d505b6ea69f98cd089
+64,Kiki,ตื่นเต้น,จับพรุ่งนี้ได้แล้ว!,064_Kiki_excited.mp3,1.4,3cebd3154ad12e363f47
+65,Kiki,เศร้า,แต่ครูพูดว่าพรุ่งนี้ ทุกวันเลย,065_Kiki_sad.mp3,2.94,83a98337a669ca77f2a7
+66,Kiki,เศร้า,ครูพูดหนึ่งครั้ง กิกิก็วาดพระอาทิตย์หนึ่งดวง,066_Kiki_sad.mp3,3.92,d36eab27166ae18682ff
+67,Kiki,เศร้า,กิกิไม่ได้อยากจับพรุ่งนี้หรอก,067_Kiki_sad.mp3,2.24,cc82ccbd99a3af3de163
+68,Kiki,เขิน,กิกิแค่อยากเล่นกับครู,068_Kiki_shy.mp3,2.15,a87ed6089e9ee38ce4bd
+69,Kiki,ตกใจ,เป่าไม่เป็น!,069_Kiki_surprised.mp3,1.07,87f6173b5330195252d4
+70,Kiki,ใจดี,ฟองเล็กก็ได้ค่ะ แตกก็ได้,070_Kiki_kind.mp3,2.23,405d3862e3fded4ec6c5
+71,Kiki,ใจดี,ขอแค่ ไม่ใช่พรุ่งนี้,071_Kiki_kind.mp3,2.11,872f8d69afab151478b4
+72,Kiki,ดีใจ,เย้!,072_Kiki_happy.mp3,0.93,11a41691c711bca34eeb
+73,Kiki,ตกใจ,กับดัก!,073_Kiki_surprised.mp3,0.63,521e17be931a6219e8e6
+74,Kiki,ตื่นเต้น,ออลลี่ ดึงเชือกเลย!,074_Kiki_excited.mp3,1.79,b3912c033f331e4f000c
+75,Kiki,ตกใจ,ว้าว!,075_Kiki_surprised.mp3,0.92,23f20732c273a6a1bbfa
+76,Kiki,ตื่นเต้น,ตากิกิบ้าง ตากิกิบ้าง!,076_Kiki_excited.mp3,1.97,2621a970ef74cca03c78
+77,Kiki,ตื่นเต้น,กิกิอยู่ข้างในแล้ว!,077_Kiki_excited.mp3,1.54,f46ee241d1eb8ece1c71
+78,Kiki,เขิน,พรุ่งนี้ได้ไหมคะ,078_Kiki_shy.mp3,1.26,62bf2a60bd3d872a73e3
+79,Kiki,หัวเราะ,ล้อเล่นค่ะ ตอนนี้เลย!,079_Kiki_laugh.mp3,2.57,5865ccebe2bf46f95cb1
+80,Ollie,ตกใจ,ว้าว!,080_Ollie_surprised.mp3,0.96,6401f8ce408ce2b86180
+81,Ollie,สงสัย,ครูครับ ทำไมหนวดมีฟองล่ะ,081_Ollie_curious.mp3,2.38,a4765d1e754d0229f2e9
+82,Ollie,ดีใจ,ออลลี่ก็รอพรุ่งนี้เหมือนกัน,082_Ollie_happy.mp3,1.77,90969ac6ab20a3e5c4df
+83,Ollie,ใจดี,กล้วยลูกนี้ยังเขียวอยู่ เก็บไว้ให้พรุ่งนี้,083_Ollie_kind.mp3,2.8,2436aefdb88f8b95a58b
+84,Ollie,สงสัย,อืม น่าจะชอบนะ,084_Ollie_curious.mp3,1.75,07eedf1a903a42609f60
+85,Ollie,ปกติ,ยังเลย,085_Ollie_neutral.mp3,0.91,382b115b06db16e9e281
+86,Ollie,หัวเราะ,ก็ยังเป็นวันนี้อยู่ดี,086_Ollie_laugh.mp3,2.36,39978fb4b73a63bddb9f
+87,Ollie,ใจดี,ต้องหลับทั้งคืนนะ,087_Ollie_kind.mp3,1.4,9ad61fced3ac5d0cb63c
+88,Ollie,สงสัย,เอ๊ะ แต่วันนี้ ก็คือวันนี้นะ,088_Ollie_curious.mp3,2.59,0406e766a20579dba0cf
+89,Ollie,ปกติ,พรุ่งนี้ ก็อยู่พรุ่งนี้ไง,089_Ollie_neutral.mp3,1.87,1cead813bbd43c73f7f3
+90,Ollie,สงสัย,แล้วทำไมครูตัวเปียกล่ะครับ,090_Ollie_curious.mp3,1.73,1aee3f619fd447471cbe
+91,Ollie,ปกติ,ฟองล้างจานมั้ง,091_Ollie_neutral.mp3,1.36,5135f34fd755a230f13f
+92,Ollie,ตกใจ,จับพรุ่งนี้!,092_Ollie_surprised.mp3,1.06,de7f26efd0e370d0f72a
+93,Ollie,สงสัย,เห็นพวกเราก่อนทุกที คอต้องยาวด้วย,093_Ollie_curious.mp3,2.87,095a5d4c6cfcc2e50123
+94,Ollie,สงสัย,เหมือนเคยเห็นที่ไหนนะ,094_Ollie_curious.mp3,1.58,ae4a64030833fab69fe5
+95,Ollie,ภูมิใจ,ออลลี่แข็งแรง ออลลี่ถือเชือกเอง,095_Ollie_proud.mp3,2.56,68974297b52535b66374
+96,Ollie,ตกใจ,กล้วยของออลลี่เหรอ,096_Ollie_surprised.mp3,1.33,ac8697f7bcab5c4fafaf
+97,Ollie,ใจดี,ก็ได้ ยังไงก็เก็บไว้ให้พรุ่งนี้อยู่แล้ว,097_Ollie_kind.mp3,2.79,1c13e8f8ad29391ada4c
+98,Ollie,กระซิบ,มาแล้ว มาแล้ว,098_Ollie_whisper.mp3,1.59,f8619c432c318c85de73
+99,Ollie,ตื่นเต้น,จับพรุ่งนี้ได้แล้ว!,099_Ollie_excited.mp3,1.34,38c68ed736366c2b6baa
+100,Ollie,ตกใจ,เหมือนในรูปเป๊ะเลย!,100_Ollie_surprised.mp3,1.62,fa69cb977921c4e25481
+101,Ollie,ตกใจ,เป่าไม่เป็น!,101_Ollie_surprised.mp3,1.11,e22f8d811b0a55f6ab79
+102,Ollie,ตกใจ,ฟองที่หนวด!,102_Ollie_surprised.mp3,1.14,9789ccec773ec6a78b12
+103,Ollie,ดีใจ,เย้!,103_Ollie_happy.mp3,0.97,604f5b170575617859d8
+104,Ollie,สงสัย,ห่วงเล็กไปหรือเปล่าครับ,104_Ollie_curious.mp3,1.3,7626742e65528702b255
+105,Ollie,ภูมิใจ,ฮึบ!,105_Ollie_proud.mp3,0.5,1e800386ea470da71a60
+106,Ollie,ดีใจ,กล้วยก็เหลืองแล้ว หวานพอดีเลย,106_Ollie_happy.mp3,2.58,2c611faa5a00b78a0546
+107,Ollie,ใจดี,กล้วยต้องรอ แต่ฟองสบู่ไม่ต้องรอ,107_Ollie_kind.mp3,3.15,025b6dfee2f748f0002e
+108,Ollie,ตกใจ,กิกิ!,108_Ollie_surprised.mp3,0.7,e2f61f25932b2f38df65
+109,Mr. Geo,เขิน,เอ่อ วันนี้ครูยุ่งมากเลยครับ,109_MrGeo_shy.mp3,2.36,076d1ab22e05c3e1d247
+110,Mr. Geo,ใจดี,พรุ่งนี้นะครับ,110_MrGeo_kind.mp3,0.9,85cfde48bc9537d68e2a
+111,Mr. Geo,เขิน,เอ่อ ครูเพิ่งแปรงฟันมาครับ,111_MrGeo_shy.mp3,2.02,63a21e35429f3faf6f9b
+112,Mr. Geo,ปกติ,ครูไปก่อนนะครับ,112_MrGeo_neutral.mp3,1.03,c0f8eda7accbec6c9a83
+113,Mr. Geo,เขิน,เอ่อ พรุ่งนี้นะครับ กิกิ,113_MrGeo_shy.mp3,2.14,bf309dfce61338e98b59
+114,Mr. Geo,ตกใจ,พรุ่งนี้เหรอ ไม่เห็นเลยครับ,114_MrGeo_surprised.mp3,1.92,92e9a76aff327e01b2c5
+115,Mr. Geo,เขิน,เอ่อ ครูล้างจานมาครับ,115_MrGeo_shy.mp3,1.87,fb5aff0486aa7d9dfa63
+116,Mr. Geo,ปกติ,ครูไปก่อนนะครับ!,116_MrGeo_neutral.mp3,0.96,58873b4c47a70c24cfdf
+117,Mr. Geo,สงสัย,เอ๊ะ กล้วยของใครครับ,117_MrGeo_curious.mp3,1.5,4f30236c31b79cc4bcec
+118,Mr. Geo,ตกใจ,หา จับใครนะครับ,118_MrGeo_surprised.mp3,1.47,509d4fe387e09b08203a
+119,Mr. Geo,หัวเราะ,ครูก็คือครูครับ ไม่ใช่พรุ่งนี้,119_MrGeo_laugh.mp3,3.36,7d972965e8350380e74c
+120,Mr. Geo,ตกใจ,ทุกวันเลยเหรอครับ,120_MrGeo_surprised.mp3,1.04,40de1d5a2eac61cc4326
+121,Mr. Geo,เศร้า,หนึ่ง สอง สาม สี่ ห้า,121_MrGeo_sad.mp3,3.84,b950b896c06d49263e8d
+122,Mr. Geo,ขอโทษ,กิกิรอครูมาห้าวันแล้ว ครูขอโทษนะครับ,122_MrGeo_sorry.mp3,3.66,d2076f95bc428a1a14b0
+123,Mr. Geo,เขิน,ครูมีเรื่องจะบอกครับ,123_MrGeo_shy.mp3,1.43,636e2bc47a3a65242ffc
+124,Mr. Geo,เขิน,ครูไม่ได้ยุ่งหรอก ครูเป่าฟองใหญ่ไม่เป็น,124_MrGeo_shy.mp3,3.25,f57a4bf28b851d3d4516
+125,Mr. Geo,เศร้า,ครูแอบซ้อมทุกวัน แต่มันก็แบบนี้ทุกที,125_MrGeo_sad.mp3,3.61,1e4a235f1ddac35a942f
+126,Mr. Geo,เศร้า,ครูอาย เลยพูดว่าพรุ่งนี้ไปเรื่อยๆ,126_MrGeo_sad.mp3,3.51,80a2afdd25adfb374567
+127,Mr. Geo,ดีใจ,งั้น ตอนนี้เลยครับ!,127_MrGeo_happy.mp3,1.25,dcceb105300002eef885
+128,Mr. Geo,สงสัย,ครูจะเป่าแล้วนะครับ ฟู่,128_MrGeo_curious.mp3,2.35,88db9170ea25c91e1aa5
+129,Mr. Geo,เขิน,แตกอีกแล้ว,129_MrGeo_shy.mp3,1.25,94a9d78064a12d71181c
+130,Mr. Geo,ตกใจ,ครูอยู่ในฟองสบู่!,130_MrGeo_surprised.mp3,1.52,40d53c3d623f93e74785
+131,Mr. Geo,ใจดี,ขอบคุณที่รอครูนะครับ กิกิ,131_MrGeo_kind.mp3,2.22,3be9c1010090a5c288e5
+132,Mr. Geo,ดีใจ,ใครจะช่วยครูเช็ดพื้นบ้างครับ,132_MrGeo_happy.mp3,1.78,97dd57cbd9963e11eb60
+133,Mr. Geo,ตกใจ,กิกิ!,133_MrGeo_surprised.mp3,0.82,c48a6af462555735e280
