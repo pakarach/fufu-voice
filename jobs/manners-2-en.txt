@@ -1,0 +1,94 @@
+Mr. Geo
+<happy> A Sandwich as Tall as Mr. Geo
+<happy> Today, we're learning how to ask nicely.
+<happy> It's called A Sandwich as Tall as Mr. Geo.
+<excited> Ready? Let's go and play!
+<happy> The giant tongs will help. But first, ask nicely, in three steps.
+<kind> Light all three lights, and the new layer comes down.
+<kind> Fufu couldn't tell what you wanted.
+<neutral> Mr. Geo's rule. Say the name, say please, and say thank you.
+<kind> One. Say your friend's name.
+<kind> Two. Say what you want, and say please.
+<kind> Three. Say thank you.
+<proud> Ask clearly, and your friend knows what to give.
+<happy> This time, Toby asks for cheese. Mimi has it.
+<curious> Friends, look at the lights. What did Toby forget to say?
+<kind> A thank-you makes the giver happy too.
+<happy> This one's trickier. Kiki, ask Ollie for the tomato.
+<kind> You did. But a friend can still say, not yet. And that's okay.
+<curious> Friends, what should Kiki do? Grab it, or wait?
+<laugh> That was two seconds.
+<happy> Let's practice. Look at the lights. Which step is missing?
+<excited> Last one. You answer it all by yourself.
+<cheer> Wonderful! You all asked so nicely!
+<kind> Everyone, may I have one bite, please?
+<happy> Thank you.
+<proud> It was one bite. Just like I asked.
+<kind> Remember. Say the name, say please, and say thank you.
+<shy> You asked so nicely. But it's in my tummy now.
+
+Bao Bao
+<excited> Today we're making a sandwich as tall as Mr. Geo!
+<excited> Bao Bao is hungry. Give me that!
+<happy> That one! The soft yellow one.
+<surprised> That's the sponge for the dishes!
+<kind> Fufu, may I have the bread, please?
+<happy> Thank you, Fufu.
+<excited> Only the top bread is left!
+<kind> Fufu, may I have the bread, please?
+<happy> Thank you, Fufu.
+<happy> Sure!
+<kind> Mr. Geo, may we have the sandwich back, please?
+
+Fufu
+<surprised> That tall? Who could ever eat it all?
+<curious> That? Which one is that?
+<happy> Oh, this one!
+<laugh> No wonder it smells like plates.
+<happy> Sure!
+<happy> May I have the egg, please?
+<happy> I forgot the name! Mimi, may I have the egg, please?
+<happy> Thank you, Mimi.
+<happy> Mimi, may I have the lettuce, please?
+<kind> Thank you so much, Mimi.
+<proud> Sure! And this time, it's not the sponge.
+<happy> Sure!
+
+Toby1x
+<excited> It's up to Toby's chin already!
+<happy> Mimi, may I have the cheese, please?
+<excited> Yay! Toby got the cheese!
+<surprised> Hey! The cheese went back to Mimi!
+<happy> Oh! Toby forgot to say thank you!
+<kind> Mimi, may I have the cheese again, please?
+<happy> Thank you, Mimi!
+<excited> It's exactly as tall as Mr. Geo!
+<surprised> It's all gone!
+
+Mimi
+<happy> Here you go!
+<curious> Did we hurt its feelings?
+<happy> Of course!
+<laugh> Look! Even the cheese is smiling.
+<curious> Who are you asking? Mimi, or Ollie?
+<happy> Here it is!
+<curious> You said my name, and now you just smile.
+<happy> Sure!
+
+Kiki
+<excited> Wow! It's as tall as Kiki now!
+<kind> Ollie, may I have the tomato, please?
+<surprised> But Kiki asked so nicely!
+<kind> That's okay. Kiki can wait.
+<sleepy> Kiki has been waiting for a very long time.
+<happy> Thank you, Ollie!
+<happy> Sure!
+
+Ollie
+<shy> Not yet. Ollie is still counting the seeds.
+<happy> Eight, nine, ten. All done!
+<kind> Kiki, you can have the tomato now.
+<happy> Thank you for waiting, Kiki.
+<shy> Mimi. Mimi. Mimi.
+<happy> Mimi, may I have the cucumber, please?
+<happy> Thank you!
