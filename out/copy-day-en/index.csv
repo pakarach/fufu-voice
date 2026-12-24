@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Ollie Is Toby Today,001_Fufu_excited.mp3,1.77,0979e473a94d82f6cd9f
+2,Fufu,happy,Ollie! Kiki! Toby! What are you playing?,002_Fufu_happy.mp3,3.06,2fa5b5229dcbfab3cf24
+3,Fufu,surprised,"Ollie, what did you have for breakfast?",003_Fufu_surprised.mp3,2.16,a54a681544f9ccfc316d
+4,Fufu,excited,I get it! You're all copying each other!,004_Fufu_excited.mp3,2.83,055d4516084603f61da0
+5,Fufu,curious,I don't ask that many questions. Why do you say that?,005_Fufu_curious.mp3,2.83,f087fb2130fe2f27aed8
+6,Fufu,proud,"Children, if you know the answer, raise your hand.",006_Fufu_proud.mp3,2.91,12daf3277b5ac19fc24d
+7,Fufu,laugh,"Yes, you are!",007_Fufu_laugh.mp3,1.78,b3dbf0c3b6beb1750fd2
+8,Fufu,excited,"Today I learned about copying my friends, and being yourself!",008_Fufu_excited.mp3,3.74,8d798f6794f3673a3a19
+9,Fufu,happy,Let's open Fufu's sticker book!,009_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+10,Fufu,curious,"My friend waves, so I wave. My friend twirls, so I twirl. I like to...?",010_Fufu_curious.mp3,5.33,12b624ffbc3aefd92de9
+11,Fufu,neutral,Copy.,011_Fufu_neutral.mp3,0.57,faa3da460f6b8c482ba8
+12,Fufu,curious,"Who is who? I think and think, but I still can't tell. I'm all...?",012_Fufu_curious.mp3,5.09,136c046dea35ed1b3623
+13,Fufu,neutral,Mixed up.,013_Fufu_neutral.mp3,0.8,19c4ca7b182b67a55fa8
+14,Fufu,curious,"You can be quiet, or you can be loud. You don't have to be like anyone else. Just...?",014_Fufu_curious.mp3,4.96,d3138c66be70e8fa6db3
+15,Fufu,neutral,Be yourself.,015_Fufu_neutral.mp3,0.96,f3248a98b9514adca678
+16,Ollie,kind,"Hi, Kiki. What are you doing?",016_Ollie_kind.mp3,2.08,5104fdac31d6d68748d8
+17,Ollie,curious,Huh? But I'm Ollie.,017_Ollie_curious.mp3,1.77,f8ce4743b8bcf95164cc
+18,Ollie,surprised,There are two of me?,018_Ollie_surprised.mp3,1.3,df5b09b1428e2b91147b
+19,Ollie,laugh,That's a very short trunk.,019_Ollie_laugh.mp3,2.85,a027d5c352dde2571b93
+20,Ollie,shy,I don't know. I've only ever been me.,020_Ollie_shy.mp3,2.96,8440ae1f4fe32b5a2ad1
+21,Ollie,neutral,Also Ollie.,021_Ollie_neutral.mp3,1.05,8bce73eea6c8cc873283
+22,Ollie,scared,"But Toby is really, really loud.",022_Ollie_scared.mp3,3.08,d83ff361756ff48880c3
+23,Ollie,whisper,Here I come. Toby's here.,023_Ollie_whisper.mp3,2.43,c893380e1c0fbc5f1bbe
+24,Ollie,sad,I can't do that.,024_Ollie_sad.mp3,1.46,48d5db2f52ba33c32c97
+25,Ollie,curious,"Oh, right. I'm Toby now.",025_Ollie_curious.mp3,2.09,966cd8246f2e952c0b84
+26,Ollie,cheer,Toby's here!,026_Ollie_cheer.mp3,1.15,40702bd71e24afd484d5
+27,Ollie,sorry,Sorry. Was that too loud?,027_Ollie_sorry.mp3,2.05,97962ae4a344f1a20644
+28,Ollie,excited,Then let's do it again!,028_Ollie_excited.mp3,1.52,007a6adb87b90e91e620
+29,Ollie,excited,"Fufu! Want to race? Go, go, go!",029_Ollie_excited.mp3,2.74,ed7995194826180fd8b8
+30,Ollie,curious,Is that what I'm like?,030_Ollie_curious.mp3,1.22,9f27a92311f5c2d2a369
+31,Ollie,shy,I thought you'd like me more if I was loud.,031_Ollie_shy.mp3,2.55,c90047edaa1ce653e6a2
+32,Ollie,excited,"Hello, Mr. Geo!",032_Ollie_excited.mp3,1.77,05497d5f985877d12edd
+33,Ollie,proud,Ollie's not here. I'm Toby.,033_Ollie_proud.mp3,2.11,ce21dbbbde0d56167569
+34,Ollie,laugh,"Yes, you are!",034_Ollie_laugh.mp3,2.21,9f99d8340db538408722
+35,Ollie,kind,"I'm back, too.",035_Ollie_kind.mp3,1.08,3436282875eac22222f9
+36,Ollie,happy,It's still right here in my tummy.,036_Ollie_happy.mp3,2.0,bce0d89b123bc0da72a7
+37,Ollie,cheer,Ollie's here!,037_Ollie_cheer.mp3,1.19,26a7c7c4145f599f04e6
+38,Kiki,shy,Um. I'm Ollie. I'm just standing here.,038_Kiki_shy.mp3,3.28,b4551ade57e81973fd18
+39,Kiki,shy,Um. So am I.,039_Kiki_shy.mp3,1.73,2f94018e8835ce8033d4
+40,Kiki,excited,"No, silly! I'm copying you!",040_Kiki_excited.mp3,2.53,cfae9aba8aa5bcbcd4f6
+41,Kiki,proud,Watch. This is my trunk. Toot!,041_Kiki_proud.mp3,2.87,257d67ba075a833f20fd
+42,Kiki,curious,What about you? Who do you want to be?,042_Kiki_curious.mp3,2.29,c6304e682560f52d7206
+43,Kiki,shy,Um. Don't run too fast. You might fall.,043_Kiki_shy.mp3,3.06,12f2349016301b9e6340
+44,Kiki,shy,Kiki's not here. I'm Ollie.,044_Kiki_shy.mp3,2.37,b1e16bdec9f24e872d01
+45,Kiki,happy,"Ollie, you can be Toby!",045_Kiki_happy.mp3,1.88,3bb84029785f5c0470b3
+46,Kiki,neutral,Somebody forgot to turn this Toby on.,046_Kiki_neutral.mp3,2.49,2b9b706e3f803b19a196
+47,Kiki,kind,You don't have to. Let Toby do it.,047_Kiki_kind.mp3,2.35,fe3d0c5cb7e7b121e574
+48,Kiki,happy,"Ollie, that was amazing!",048_Kiki_happy.mp3,2.11,6b9035ca5f5280e81c24
+49,Kiki,shy,Um. Ollie's over here.,049_Kiki_shy.mp3,2.14,bb621721ed31d7ae8933
+50,Kiki,shy,"Um. You go first, Mimi. I can wait.",050_Kiki_shy.mp3,3.1,28f5f18f2cada206ed6d
+51,Kiki,kind,Yes. You always let your friends go first.,051_Kiki_kind.mp3,3.02,4b791e21886d4bbf8932
+52,Kiki,surprised,I'm not that silly!,052_Kiki_surprised.mp3,1.54,90cc93cffc049e032cf5
+53,Kiki,happy,"Okay, everyone. Time to be yourself again!",053_Kiki_happy.mp3,2.8,6afa30c71953de295feb
+54,Toby1x,excited,Here I come! Here I come! Toby's here!,054_Toby1x_excited.mp3,2.36,dbb4d6ac6b5377ef4556
+55,Toby1x,curious,"Kiki, why are you talking so slowly?",055_Toby1x_curious.mp3,2.31,0599fb1b7abe8be1ee57
+56,Toby1x,curious,Then who's this?,056_Toby1x_curious.mp3,0.93,e9b0d153d242c4e4b17d
+57,Toby1x,excited,That looks fun! I'll be Mimi!,057_Toby1x_excited.mp3,2.0,9afcb96b7020b175a6f7
+58,Toby1x,proud,"Twirl, twirl, and twirl some more.",058_Toby1x_proud.mp3,2.17,f8cd30713d171dd929ed
+59,Toby1x,surprised,"Whoa, whoa. Now everything's twirling.",059_Toby1x_surprised.mp3,2.63,0eb0a97776393c4ff570
+60,Toby1x,sad,How does Mimi do this every day?,060_Toby1x_sad.mp3,2.27,823252c809e026d45e0f
+61,Toby1x,excited,I am not loud!,061_Toby1x_excited.mp3,1.34,afd9f68c6dae5e707978
+62,Toby1x,kind,You've got to get it from way down in your tummy.,062_Toby1x_kind.mp3,2.31,b44e98f71cff81b61496
+63,Toby1x,surprised,Wow! That's louder than the real me!,063_Toby1x_surprised.mp3,2.27,8252cb57d25f8379db91
+64,Toby1x,happy,The real Toby never asks that.,064_Toby1x_happy.mp3,2.0,7e5ebd5075b80c670b9a
+65,Toby1x,proud,"Not so loud, please. My poor little ears.",065_Toby1x_proud.mp3,2.98,b86ee665c3d1ea26ba23
+66,Toby1x,proud,Hey! I don't talk like that.,066_Toby1x_proud.mp3,1.73,c7a3d946f2238d9aa907
+67,Toby1x,proud,Stop copying me.,067_Toby1x_proud.mp3,1.32,35afe21499bba59d0060
+68,Toby1x,kind,I like you both ways.,068_Toby1x_kind.mp3,1.35,0aebedc74650c0844e15
+69,Toby1x,proud,And I'm Mimi.,069_Toby1x_proud.mp3,1.06,561b91950ec0b863fd44
+70,Toby1x,laugh,"Yes, you are!",070_Toby1x_laugh.mp3,1.75,ea08293c2c728ef30c59
+71,Toby1x,curious,But where did your big voice go?,071_Toby1x_curious.mp3,1.68,a633b6077850e548599c
+72,Toby1x,laugh,Now that's the real Ollie.,072_Toby1x_laugh.mp3,2.38,7e1d033c5d2c74d5657b
+73,Mimi,surprised,Hey! I don't talk like that.,073_Mimi_surprised.mp3,1.92,1f411f4dfd4c1950df31
+74,Mimi,angry,Stop copying me.,074_Mimi_angry.mp3,1.49,beb4bf20c7c2baf68d53
+75,Mimi,happy,Then I'm Bao Bao. I'm hungry. Where are the snacks?,075_Mimi_happy.mp3,3.64,a1b19bb8412059f567ef
+76,Mimi,kind,That's my favorite thing about you.,076_Mimi_kind.mp3,1.85,ed0b23f54cdcb49a82ec
+77,Mimi,proud,I'm Bao Bao.,077_Mimi_proud.mp3,1.0,0626c74d8024eda6822e
+78,Mimi,laugh,"Yes, you are!",078_Mimi_laugh.mp3,1.79,b7a64947684a95b6dee9
+79,Bao Bao,laugh,That's exactly like her.,079_BaoBao_laugh.mp3,2.65,5ea24096e50346509d7d
+80,Bao Bao,neutral,I'm not hungry all the time.,080_BaoBao_neutral.mp3,2.2,d615585753a1a4ae48ed
+81,Bao Bao,shy,Um. Just most of the time.,081_BaoBao_shy.mp3,2.74,3fac7af2261b2334ebf9
+82,Bao Bao,curious,Then I'm Fufu. Why is the sky blue? Why is the grass green?,082_BaoBao_curious.mp3,5.5,067e3f107c31fdaed961
+83,Bao Bao,proud,I'm Fufu.,083_BaoBao_proud.mp3,1.34,a83be3e38ea2cce5bca9
+84,Bao Bao,laugh,"Yes, you are!",084_BaoBao_laugh.mp3,2.29,d36a0f3b244afe8e0224
+85,Bao Bao,happy,Good. Now I can be hungry again.,085_BaoBao_happy.mp3,2.76,7739d1b4ebdfec887f0e
+86,Mr. Geo,kind,"Hello, everyone.",086_MrGeo_kind.mp3,1.03,4671164d3e63715901be
+87,Mr. Geo,surprised,"My goodness, Ollie. I heard that loud and clear.",087_MrGeo_surprised.mp3,3.36,5965553fefc7a96ad1b9
+88,Mr. Geo,curious,Hold on. Now I'm all mixed up.,088_MrGeo_curious.mp3,2.08,8b3c1fa466f487069f63
+89,Mr. Geo,surprised,Wait a minute. That's me.,089_MrGeo_surprised.mp3,1.87,f02e690cc66df38fc2dd
+90,Mr. Geo,curious,Then it's my turn. I'll be Kiki.,090_MrGeo_curious.mp3,2.22,bfcc3702bfa6bdea23be
+91,Mr. Geo,excited,"Peekaboo! It's me, Kiki! Hee hee, hee hee!",091_MrGeo_excited.mp3,3.25,649a349302339fb4ca16

@@ -28,8 +28,10 @@ closing-en lines 4 generated 0 errors 0
 closing-mitten-en lines 1 generated 0 errors 0
 closing-mitten-th lines 1 generated 0 errors 0
 closing-th lines 5 generated 0 errors 0
-color-1-en lines 85 generated 82 errors 0
-color-1-th lines 85 generated 82 errors 0
+color-1-en lines 85 generated 0 errors 0
+color-1-th lines 85 generated 0 errors 0
+copy-day-en lines 91 generated 90 errors 0
+copy-day-th lines 91 generated 90 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 cozy-trade-up-v2-en lines 125 generated 0 errors 0

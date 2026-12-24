@@ -1,8 +1,8 @@
 {
  "project": "color-1-en",
  "lines": 85,
- "generated": 82,
- "cached": 3,
+ "generated": 0,
+ "cached": 85,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
