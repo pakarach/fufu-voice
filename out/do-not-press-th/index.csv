@@ -1,0 +1,125 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,สงสัย,ห้ามกดปุ่มนี้นะ,001_Fufu_curious.mp3,1.27,4718430e26c84070d495
+2,Fufu,สงสัย,ปุ่มอะไรเหรอ แล้วของใคร,002_Fufu_curious.mp3,1.86,3d97f9ae68feca93db47
+3,Fufu,ตกใจ,เดี๋ยวก่อน มีป้ายด้วย,003_Fufu_surprised.mp3,1.51,aaf3db0efd18a726c973
+4,Fufu,ปกติ,ห้าม กด,004_Fufu_neutral.mp3,1.08,fbecc7c2be2ec442ae9a
+5,Fufu,สงสัย,แล้วออลลี่ล่ะ ออลลี่นัดพวกเรามาที่นี่นี่นา,005_Fufu_curious.mp3,2.95,c065881aa46593af9c05
+6,Fufu,สงสัย,แต่ฟูๆ อยากรู้จัง กดแล้วจะเป็นยังไง,006_Fufu_curious.mp3,2.59,24117787052967ba2210
+7,Fufu,ดีใจ,หรือขนมอาจจะตกลงมาจากฟ้า,007_Fufu_happy.mp3,2.12,b2d27bac927f19d3cd57
+8,Fufu,ตกใจ,โทบี้!,008_Fufu_surprised.mp3,0.89,50612e39d745bd44936b
+9,Fufu,ตกใจ,เสียงอะไรน่ะ,009_Fufu_surprised.mp3,0.98,d73252ea2c605e8da55e
+10,Fufu,หัวเราะ,ปู๊ดอีกแล้ว!,010_Fufu_laugh.mp3,1.69,46fcfca703bc11667559
+11,Fufu,สงสัย,เหมือนเสียงคนกรนเลย,011_Fufu_curious.mp3,1.51,59d7c2bebd15a26e2e44
+12,Fufu,สงสัย,กิกิก็ไม่ได้หลับ โทบี้ก็ไม่ได้หลับ,012_Fufu_curious.mp3,2.35,f279078b7c53f24ff94f
+13,Fufu,กลัว,งั้นก็เหลือแต่ ปุ่ม,013_Fufu_scared.mp3,1.87,538a4f3706fa376fa291
+14,Fufu,กระซิบ,โทบี้ อย่าขยับนะ,014_Fufu_whisper.mp3,1.9,4dcfd2085b7bcb99e137
+15,Fufu,ใจดี,นอนนะ ปุ่มน้อย หลับให้สบาย,015_Fufu_kind.mp3,2.73,978fd03e4b13f5fcd99a
+16,Fufu,สงสัย,เอ๊ะ ทำไมอยู่ๆ ก็ร่มล่ะ,016_Fufu_curious.mp3,1.93,df011af7fd8c26d0ae0f
+17,Fufu,ตกใจ,โอ้โห!,017_Fufu_surprised.mp3,0.98,6554d382dc2f61af7a80
+18,Fufu,ตกใจ,เมื่อกี้ยังไม่มีเลยนะ,018_Fufu_surprised.mp3,1.44,cae1f981d8d3a0b29f40
+19,Fufu,ใจดี,ค่อยๆ คิดก่อนนะ ปุ่มอยู่ตรงไหน,019_Fufu_kind.mp3,2.5,ed6cac8d28b43f65746d
+20,Fufu,สงสัย,แล้วใครนั่งอยู่บนปุ่ม,020_Fufu_curious.mp3,1.52,d0568d3340abe3658550
+21,Fufu,ปกติ,โทบี้ ลุก,021_Fufu_neutral.mp3,0.87,948f23c7bec4fe1c20bc
+22,Fufu,ปกติ,นั่ง,022_Fufu_neutral.mp3,0.58,1306b2a5122fbe35c02f
+23,Fufu,ตกใจ,เสียงออลลี่! อยู่ไหนน่ะ,023_Fufu_surprised.mp3,1.68,95f69f74fa20f2c72490
+24,Fufu,ตกใจ,ดูสิ ป้ายมันพับอยู่!,024_Fufu_surprised.mp3,1.83,7e6bf95fac2dc837ee00
+25,Fufu,สงสัย,ห้ามกด คนเดียว,025_Fufu_curious.mp3,1.58,6d3db720f04792f0de24
+26,Fufu,ตื่นเต้น,หนึ่ง สอง สาม กด!,026_Fufu_excited.mp3,1.93,6b455781d68f8a5aec99
+27,Fufu,สงสัย,เสียงอะไรน่ะ,027_Fufu_curious.mp3,0.97,e790f6c0a17412752f38
+28,Fufu,หัวเราะ,โทบี้!,028_Fufu_laugh.mp3,1.42,108bdf8c12fa556cd269
+29,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องปุ่มสีแดง กับการไม่โทษเพื่อนด้วย!,029_Fufu_excited.mp3,3.86,fe91a5a5fe399305cba5
+30,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,030_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+31,Fufu,สงสัย,กลมๆ เอานิ้วจิ้มลงไป แล้วของเล่นก็ทำงาน เรียกว่า...?,031_Fufu_curious.mp3,4.57,c969b581a660fa6c24ea
+32,Fufu,ปกติ,ปุ่ม,032_Fufu_neutral.mp3,0.51,6374d704137f10bf22e7
+33,Fufu,สงสัย,คุณพ่อหลับสนิท แล้วมีเสียงดัง คร่อก ฟี้ แปลว่าคุณพ่อกำลัง...?,033_Fufu_curious.mp3,4.86,b6b8540ccc10eb3fae49
+34,Fufu,ปกติ,กรน,034_Fufu_neutral.mp3,0.62,38b821c62e3dbbb9cfa7
+35,Fufu,สงสัย,เวลาของพัง แล้วยังไม่รู้ว่าใครทำ พวกเราต้อง...?,035_Fufu_curious.mp3,3.73,114edfd57b97b1cfc8b3
+36,Fufu,ปกติ,ไม่โทษกัน,036_Fufu_neutral.mp3,1.01,bc5fc34ba3422744274e
+37,Toby1x,ตกใจ,โอ้โห ดูนั่นสิ!,037_Toby1x_surprised.mp3,1.33,e8476c17d7de45224ca3
+38,Toby1x,ภูมิใจ,ป้ายบอกว่าห้าม ก็คือห้าม,038_Toby1x_proud.mp3,1.75,8e3ccca70e34d54e8560
+39,Toby1x,ปกติ,สงสัยยังมาไม่ถึง,039_Toby1x_neutral.mp3,1.25,d81911ebff60c4165334
+40,Toby1x,ภูมิใจ,ไม่ได้! โทบี้จะเฝ้าปุ่มนี้เอง,040_Toby1x_proud.mp3,2.26,73f25d54e0f147f2d57e
+41,Toby1x,เศร้า,ใครๆ ก็พูดแบบนี้,041_Toby1x_sad.mp3,1.49,9d498f7c8932a3497bc7
+42,Toby1x,ภูมิใจ,คอยดูนะ วันนี้โทบี้จะนิ่งที่สุดเลย!,042_Toby1x_proud.mp3,2.72,7d109464bc0aa3cb4370
+43,Toby1x,ปกติ,ไม่ดู,043_Toby1x_neutral.mp3,0.61,004d179bc6a42a003147
+44,Toby1x,กลัว,ไม่ ดู,044_Toby1x_scared.mp3,1.0,1735bdb8d6f4b673e7a6
+45,Toby1x,ตกใจ,เช็ดก็ไม่ได้!,045_Toby1x_surprised.mp3,1.11,941081c107c126d713a1
+46,Toby1x,สงสัย,ขนม จากฟ้าเหรอ,046_Toby1x_curious.mp3,1.35,cf99cfa0d815f275595e
+47,Toby1x,เขิน,มือมันไปเอง!,047_Toby1x_shy.mp3,1.22,3718ca2ac165b9a757cc
+48,Toby1x,ตื่นเต้น,รู้แล้ว นั่งทับไว้เลย ไม่มีใครกดได้แน่,048_Toby1x_excited.mp3,2.77,0c2b5829130945c1f33a
+49,Toby1x,เขิน,โทบี้ไม่ได้ปู๊ดนะ,049_Toby1x_shy.mp3,1.46,18899ce528138ba749aa
+50,Toby1x,โกรธ,ก็บอกว่าไม่ได้ปู๊ดไง!,050_Toby1x_angry.mp3,1.37,35034678772b1ae3e9be
+51,Toby1x,กลัว,เสียงอะไรอีกแล้ว,051_Toby1x_scared.mp3,1.06,a19dd353bdc252a26940
+52,Toby1x,กลัว,แล้วโทบี้นั่งทับตัวอะไรอยู่เนี่ย,052_Toby1x_scared.mp3,1.97,bae935a5da8144d7cb39
+53,Toby1x,กลัว,แม่จ๋า,053_Toby1x_scared.mp3,0.78,7e300f1ed2e1af2f9748
+54,Toby1x,กระซิบ,โทบี้ไม่ได้ขยับ หางมันขยับเอง,054_Toby1x_whisper.mp3,2.83,4b45ac2f76e1a0f3503e
+55,Toby1x,ง่วง,เพลงเพราะจัง โยกตามเลย,055_Toby1x_sleepy.mp3,2.16,9f5452717193f1bb2e7c
+56,Toby1x,ตกใจ,โอ้โห!,056_Toby1x_surprised.mp3,0.89,8dde3670ddd7723de116
+57,Toby1x,ตกใจ,ต้องมีคนแอบกดปุ่มแน่ๆ,057_Toby1x_surprised.mp3,1.62,f55037140c716ba69f67
+58,Toby1x,โกรธ,กิกิ!,058_Toby1x_angry.mp3,0.7,a54a91c465ce36e4128a
+59,Toby1x,โกรธ,ก็กิกิอยากกดที่สุดเลยนี่,059_Toby1x_angry.mp3,1.77,50b1fea8f12bc20d1537
+60,Toby1x,โกรธ,แล้วกิกิก็ชอบแกล้งด้วย,060_Toby1x_angry.mp3,1.71,e652f9c83dbce4a6025c
+61,Toby1x,ปกติ,เอ๊ะ เหมือนที่โทบี้โดนเลย,061_Toby1x_neutral.mp3,1.76,84fd14aaf2d5afeca1dd
+62,Toby1x,ปกติ,อยู่ใต้ก้นโทบี้ไง,062_Toby1x_neutral.mp3,1.41,25ace02f37b209c6494c
+63,Toby1x,ตกใจ,โทบี้,063_Toby1x_surprised.mp3,0.79,dcfc2b90a9e6f39e7c96
+64,Toby1x,ตกใจ,โทบี้เองเหรอเนี่ย!,064_Toby1x_surprised.mp3,1.29,b03f868e320d00cd0419
+65,Toby1x,ตกใจ,คนเฝ้าปุ่ม กดปุ่มเองทั้งวันเลย!,065_Toby1x_surprised.mp3,2.35,74df0c67ced54f03dd49
+66,Toby1x,ขอโทษ,กิกิ โทบี้ขอโทษนะ,066_Toby1x_sorry.mp3,1.99,bf0578b2ecdbf5eef7f9
+67,Toby1x,ขอโทษ,ยังไม่รู้ว่าใครทำ ก็โทษกิกิซะแล้ว,067_Toby1x_sorry.mp3,2.7,498f88b1da92cb0afca3
+68,Toby1x,ดีใจ,ตกลง! ไม่โทษกัน,068_Toby1x_happy.mp3,1.4,52c50005ddfa72441949
+69,Toby1x,ตกใจ,นั่นเสียงปุ่ม!,069_Toby1x_surprised.mp3,1.03,f84a25a13deca1ccb598
+70,Toby1x,สงสัย,งั้นเสียงกรนเมื่อกี้,070_Toby1x_curious.mp3,1.23,4f29a8fe37183884ad93
+71,Toby1x,ตื่นเต้น,โทบี้ช่วยเอง กดอีกทีนะ!,071_Toby1x_excited.mp3,1.71,46bb6d3350161c61cd91
+72,Toby1x,เขิน,อุ๊ย,072_Toby1x_shy.mp3,0.51,03ee65a9952b0e63d11a
+73,Toby1x,ใจดี,กิกิ มากดด้วยกันนะ,073_Toby1x_kind.mp3,1.46,74abade4df2d12db90a4
+74,Toby1x,ตื่นเต้น,หนึ่ง สอง สาม กด!,074_Toby1x_excited.mp3,1.8,6a8127a112522967f1ea
+75,Toby1x,ตื่นเต้น,ในที่สุด!,075_Toby1x_excited.mp3,0.82,ca05fd9b26a9f0483b20
+76,Toby1x,เขิน,เอ่อ อันนี้ โทบี้เอง,076_Toby1x_shy.mp3,2.37,314036211c0c0fd3d6ff
+77,Kiki,ตื่นเต้น,ปุ่มสีแดง ใหญ่เบ้อเริ่มเลย!,077_Kiki_excited.mp3,2.26,823d5ec2097626c5c935
+78,Kiki,ตื่นเต้น,กดเลย กดเลย!,078_Kiki_excited.mp3,1.22,89ace9caba718a41681e
+79,Kiki,เศร้า,โธ่ ปุ่มมีไว้ให้กดนะ,079_Kiki_sad.mp3,2.3,a1e0c596f5bae2a58d8f
+80,Kiki,กระซิบ,กดนิดเดียวเอง ไม่มีใครรู้หรอก,080_Kiki_whisper.mp3,2.5,f6a5cc6dd44d3d8f080f
+81,Kiki,หัวเราะ,โทบี้เนี่ยนะ โทบี้อยู่นิ่งไม่ได้หรอก,081_Kiki_laugh.mp3,3.59,46501660bd7641dbd87c
+82,Kiki,ตื่นเต้น,โทบี้ ดูนั่น ผีเสื้อ!,082_Kiki_excited.mp3,2.28,1a061660bbe18b6ac67c
+83,Kiki,ตื่นเต้น,โทบี้ ลูกบอล!,083_Kiki_excited.mp3,1.51,4700a784e7555706fdab
+84,Kiki,ใจดี,ปุ่มเลอะฝุ่นนะ กิกิเช็ดให้,084_Kiki_kind.mp3,2.37,bc94780893a804591bfc
+85,Kiki,ตื่นเต้น,จรวดอาจจะพุ่งออกมา!,085_Kiki_excited.mp3,1.71,554982a6140c8e948d8a
+86,Kiki,ตกใจ,โทบี้!,086_Kiki_surprised.mp3,0.87,fb322901a6e933d9d73a
+87,Kiki,หัวเราะ,โทบี้ ปู๊ดเหรอ,087_Kiki_laugh.mp3,2.05,35dabd90cd905140db85
+88,Kiki,ใจดี,ไม่เป็นไร ใครๆ ก็ปู๊ด,088_Kiki_kind.mp3,2.04,0956abd9527e9e90b933
+89,Kiki,หัวเราะ,ปู๊ดอีกแล้ว!,089_Kiki_laugh.mp3,1.7,8a2513773ab1b57e8c48
+90,Kiki,สงสัย,ใครกรนล่ะ,090_Kiki_curious.mp3,1.01,b695489e6e8a5d2fcb96
+91,Kiki,ตกใจ,ปุ่มมันหลับอยู่!,091_Kiki_surprised.mp3,1.28,cf398c54b6de977fbc6f
+92,Kiki,กระซิบ,ป้ายถึงบอกว่าห้ามกดไง เดี๋ยวมันตื่น,092_Kiki_whisper.mp3,2.79,77b7068e0485c5cfb793
+93,Kiki,กระซิบ,งั้นต้องกล่อมมันนอน,093_Kiki_whisper.mp3,1.62,f0e1c0e2954d61e1c58d
+94,Kiki,ใจดี,นอนนะ ปุ่มน้อย หลับให้สบาย,094_Kiki_kind.mp3,2.81,777c89f37ff719eae7ce
+95,Kiki,ตกใจ,โอ้โห!,095_Kiki_surprised.mp3,1.06,24b84b5309d06956c695
+96,Kiki,ตื่นเต้น,ปราสาทเด้ง!,096_Kiki_excited.mp3,1.15,c4c2d1792f2eb6deacfb
+97,Kiki,ตกใจ,กิกิเปล่านะ!,097_Kiki_surprised.mp3,1.18,735b3b949c843f9cb3a6
+98,Kiki,เศร้า,แต่กิกิไม่ได้กด ไม่ได้กดจริงๆ,098_Kiki_sad.mp3,3.08,aa2aa537767309b39589
+99,Kiki,เศร้า,วันนี้กิกิอดใจไว้ตั้งนาน,099_Kiki_sad.mp3,2.57,85e60fe1ed22ddcccc5d
+100,Kiki,เศร้า,ใครๆ ก็คิดว่าต้องเป็นกิกิ,100_Kiki_sad.mp3,2.29,9941306c1003d77f3e87
+101,Kiki,ตื่นเต้น,ลุก!,101_Kiki_excited.mp3,0.45,cafd879ff0190b808309
+102,Kiki,ตื่นเต้น,นั่ง!,102_Kiki_excited.mp3,0.62,a0d310f64a144e476000
+103,Kiki,ใจดี,คราวหน้า ไม่โทษกันแล้วนะ,103_Kiki_kind.mp3,2.0,a5469d0aa13ef6bb4e4e
+104,Kiki,หัวเราะ,แต่โทบี้ปู๊ดเก่งมากเลย,104_Kiki_laugh.mp3,2.64,0e3c451678db63909251
+105,Kiki,ตกใจ,ออลลี่อยู่บนยอดปราสาท!,105_Kiki_surprised.mp3,1.73,ca35858cbc08f7ac54cc
+106,Kiki,ตื่นเต้น,แปลว่า ต้องกดด้วยกัน!,106_Kiki_excited.mp3,1.85,d2d34a5ce30624fcb213
+107,Kiki,ตื่นเต้น,กิกิกดได้แล้วเหรอ!,107_Kiki_excited.mp3,1.49,31aff5eac004502bb3e0
+108,Kiki,ตื่นเต้น,หนึ่ง สอง สาม กด!,108_Kiki_excited.mp3,2.12,b0fdd81cff25301d9bd9
+109,Kiki,ตื่นเต้น,ไปเด้งกันเถอะ!,109_Kiki_excited.mp3,1.03,cccd5885ea8d2b179034
+110,Kiki,ดีใจ,โทบี้ ไม่ต้องนิ่งแล้วนะ,110_Kiki_happy.mp3,1.83,2b78393a221b5d8b81d9
+111,Kiki,สงสัย,ปุ่มเหรอ,111_Kiki_curious.mp3,0.79,c17c034be98e0ffa30f4
+112,Kiki,หัวเราะ,โทบี้!,112_Kiki_laugh.mp3,1.56,aa79dc6ee9611137f324
+113,Ollie,ง่วง,คร่อก ฟี้ คร่อก ฟี้,113_Ollie_sleepy.mp3,4.25,eae5896eb95830085f7f
+114,Ollie,ง่วง,คร่อก ฟี้,114_Ollie_sleepy.mp3,2.28,0bc670f2e363a8bc916f
+115,Ollie,ง่วง,ฮ้าว เช้าแล้วเหรอ,115_Ollie_sleepy.mp3,1.93,cb6ff0c247df502beb53
+116,Ollie,กลัว,ทำไมพื้นมันอยู่ไกลจัง,116_Ollie_scared.mp3,1.94,578e9f500e66d21b3b86
+117,Ollie,เขิน,เสียงออลลี่เอง,117_Ollie_shy.mp3,1.44,36f63cab978840e0a2a4
+118,Ollie,เขิน,ออลลี่เตรียมปราสาทไว้ให้ทุกคน รอจนหลับไปเลย,118_Ollie_shy.mp3,3.6,0fc8c90f0c977231019e
+119,Ollie,กลัว,แล้วออลลี่จะลงยังไงล่ะ,119_Ollie_scared.mp3,1.77,99325d49dcbbe12d5377
+120,Ollie,กลัว,สูงขึ้นอีกแล้ว!,120_Ollie_scared.mp3,1.3,5568c739a787b1a09a8c
+121,Ollie,ดีใจ,ใช่แล้ว กดพร้อมกัน สไลเดอร์ถึงจะออกมา,121_Ollie_happy.mp3,3.22,07c8125bb83b09fd20b5
+122,Ollie,ตื่นเต้น,สนุกจังเลย!,122_Ollie_excited.mp3,1.25,3214e6b04793b1e1a86d
+123,Ollie,สงสัย,แต่ไม่มีใครนั่งบนปุ่มนะ,123_Ollie_curious.mp3,1.82,d2133c54572062378128
+124,Ollie,หัวเราะ,โทบี้!,124_Ollie_laugh.mp3,1.77,20cb4864f3677c3b1358

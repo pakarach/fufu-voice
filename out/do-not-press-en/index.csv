@@ -1,0 +1,125 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Do Not Press!,001_Fufu_curious.mp3,1.33,aa6695838dbb214e951b
+2,Fufu,curious,What does it do? And whose is it?,002_Fufu_curious.mp3,2.12,25136514bb3e2b0ad949
+3,Fufu,surprised,Wait! There's a sign.,003_Fufu_surprised.mp3,1.7,3741a77084404c9dde94
+4,Fufu,neutral,Do. Not. Press.,004_Fufu_neutral.mp3,2.13,e5c932cdcb01fc19a8ef
+5,Fufu,curious,Where's Ollie? He told us to meet him here.,005_Fufu_curious.mp3,2.3,cda4ad0eee25f0fa5606
+6,Fufu,curious,But I wonder. What happens if you press it?,006_Fufu_curious.mp3,2.8,078efd423c1fe0697545
+7,Fufu,happy,Or maybe snacks fall from the sky!,007_Fufu_happy.mp3,2.23,683cba20e5bcdc524bac
+8,Fufu,surprised,Toby!,008_Fufu_surprised.mp3,0.83,d7e2e29e762038f20d6b
+9,Fufu,surprised,What was that noise?,009_Fufu_surprised.mp3,1.29,61f0d3698ec1a46b481d
+10,Fufu,laugh,You did it again!,010_Fufu_laugh.mp3,1.87,49011c3adfd4a81cb1a4
+11,Fufu,curious,"It sounds like somebody's snoring. Snore, snore.",011_Fufu_curious.mp3,3.61,1e577325f2c5b7026f99
+12,Fufu,curious,Kiki's awake. Toby's awake.,012_Fufu_curious.mp3,2.02,713877d9f2ab168afdb9
+13,Fufu,scared,"So that only leaves, the button.",013_Fufu_scared.mp3,2.37,37813bc1af4ec072ffdb
+14,Fufu,whisper,"Toby, don't move.",014_Fufu_whisper.mp3,1.65,6f0f95986ae10e0263b4
+15,Fufu,kind,"Sleep, little button. Sleep, sleep tight.",015_Fufu_kind.mp3,3.24,1ac8df12784a9d18aed2
+16,Fufu,curious,Huh? Why is it shady all of a sudden?,016_Fufu_curious.mp3,2.44,ba19dca4fd76992f17ed
+17,Fufu,surprised,Whoa!,017_Fufu_surprised.mp3,0.89,0e54a39dbaf9de7a223f
+18,Fufu,surprised,It wasn't there before!,018_Fufu_surprised.mp3,1.36,a5f8fec115ce53704633
+19,Fufu,kind,Let's think first. Where is the button?,019_Fufu_kind.mp3,2.56,ee1cd53a06e7f52b8b32
+20,Fufu,curious,And who is sitting on the button?,020_Fufu_curious.mp3,1.71,54a1539ada5cfa2a577e
+21,Fufu,neutral,"Toby, up.",021_Fufu_neutral.mp3,1.05,34cf447c2a5637cf8408
+22,Fufu,neutral,And down.,022_Fufu_neutral.mp3,0.98,9a114d0d649e6ee1f823
+23,Fufu,surprised,That's Ollie! Where is he?,023_Fufu_surprised.mp3,1.91,705efbac850088284a40
+24,Fufu,surprised,Look! The sign was folded!,024_Fufu_surprised.mp3,2.05,951d6d6343c6003d6210
+25,Fufu,curious,"Do not press, alone.",025_Fufu_curious.mp3,2.06,d175538c9d3d859eac5e
+26,Fufu,excited,"One, two, three, press!",026_Fufu_excited.mp3,2.48,376b92e5ec1124d734eb
+27,Fufu,curious,What was that noise?,027_Fufu_curious.mp3,1.27,50e86b239db9fa829e6b
+28,Fufu,laugh,Toby!,028_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
+29,Fufu,excited,"Today I learned about a big red button, and about not blaming my friends!",029_Fufu_excited.mp3,4.22,838db72e7e9d99395708
+30,Fufu,happy,Let's open Fufu's sticker book!,030_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+31,Fufu,curious,"It's round, you push it with your finger, and your toy turns on. It's a...?",031_Fufu_curious.mp3,4.26,1a7dedabc530a120129e
+32,Fufu,neutral,Button.,032_Fufu_neutral.mp3,0.68,9a6d000af8a04b62ac49
+33,Fufu,curious,"Daddy is fast asleep, and he goes, honk, shoo. He likes to...?",033_Fufu_curious.mp3,4.49,387f72e5bf5b1b78a498
+34,Fufu,neutral,Snore.,034_Fufu_neutral.mp3,0.79,aaae0cf59a44f2932b46
+35,Fufu,curious,"When something breaks, and we don't know who did it, we say...?",035_Fufu_curious.mp3,3.29,98b0037a0759aa611238
+36,Fufu,neutral,No blaming.,036_Fufu_neutral.mp3,1.0,97d4d512b90bc71811d4
+37,Toby1x,surprised,Whoa! Look at that!,037_Toby1x_surprised.mp3,1.46,45a145291602dfcbc9ee
+38,Toby1x,proud,"The sign says no, so it's a no.",038_Toby1x_proud.mp3,2.05,cfcd059862ed0aa4623a
+39,Toby1x,neutral,I guess he's not here yet.,039_Toby1x_neutral.mp3,1.21,5c1273ae92c949537a81
+40,Toby1x,proud,No way! I will guard this button!,040_Toby1x_proud.mp3,2.45,0d098710f17dba5fa727
+41,Toby1x,sad,Everybody always says that.,041_Toby1x_sad.mp3,1.73,3420640070a5d670d85b
+42,Toby1x,proud,"Just watch. Today, I'm going to be the stillest dog ever!",042_Toby1x_proud.mp3,3.87,95bd7b513caaca38fbf0
+43,Toby1x,neutral,Not looking.,043_Toby1x_neutral.mp3,0.76,bbb575bd800587d7a919
+44,Toby1x,scared,Not. Looking.,044_Toby1x_scared.mp3,1.34,99e54a1fa1c3c6779d7d
+45,Toby1x,surprised,"No wiping, either!",045_Toby1x_surprised.mp3,1.28,b5831000792daffe34d9
+46,Toby1x,curious,Snacks? From the sky?,046_Toby1x_curious.mp3,1.71,7ac6f09b752c5206ccb7
+47,Toby1x,shy,My paw did that by itself!,047_Toby1x_shy.mp3,2.02,f6436e8c65a607e53237
+48,Toby1x,excited,I know! I'll sit on it. Then nobody can press it!,048_Toby1x_excited.mp3,2.87,e63bf6626153d926359a
+49,Toby1x,shy,I did not toot!,049_Toby1x_shy.mp3,1.44,21a5174899ec86936670
+50,Toby1x,angry,"I said, I didn't toot!",050_Toby1x_angry.mp3,1.73,55bb632d22ea6e752059
+51,Toby1x,scared,Now what was that?,051_Toby1x_scared.mp3,1.19,080cecb8b4676d28632b
+52,Toby1x,scared,Then what am I sitting on?,052_Toby1x_scared.mp3,1.39,268a3f30e0421fa46a68
+53,Toby1x,scared,Mommy!,053_Toby1x_scared.mp3,0.74,ec68b86aec681bd49dd6
+54,Toby1x,whisper,I'm not moving. My tail is moving.,054_Toby1x_whisper.mp3,2.59,ca2e988b1edf053c2d89
+55,Toby1x,sleepy,What a nice song. It makes me sway.,055_Toby1x_sleepy.mp3,2.89,8a5125a490916e18251a
+56,Toby1x,surprised,Whoa!,056_Toby1x_surprised.mp3,0.84,856a89048b7eea4fba8b
+57,Toby1x,surprised,Somebody pressed the button!,057_Toby1x_surprised.mp3,1.42,ff832f62b2122dcf5214
+58,Toby1x,angry,Kiki!,058_Toby1x_angry.mp3,0.71,4d3829e6d47ad75cf708
+59,Toby1x,angry,But you wanted to press it the most!,059_Toby1x_angry.mp3,1.94,bbf6ae785b054f733f8f
+60,Toby1x,angry,And you're always playing tricks!,060_Toby1x_angry.mp3,1.73,c221cc88950919132b31
+61,Toby1x,neutral,Oh. That's just what they do to me.,061_Toby1x_neutral.mp3,2.35,4697e6e2ac21a610d686
+62,Toby1x,neutral,It's under my bottom.,062_Toby1x_neutral.mp3,1.18,709d0859743b52357704
+63,Toby1x,surprised,Me.,063_Toby1x_surprised.mp3,0.67,fd70d481a34aed39a493
+64,Toby1x,surprised,It was me!,064_Toby1x_surprised.mp3,0.99,0656eab329c859a57a53
+65,Toby1x,surprised,The guard was pressing the button! All day long!,065_Toby1x_surprised.mp3,3.14,4c676a4e04429178c212
+66,Toby1x,sorry,"I'm sorry, Kiki.",066_Toby1x_sorry.mp3,1.36,1973fd95057089c5317d
+67,Toby1x,sorry,"I didn't know who did it, and I still blamed you.",067_Toby1x_sorry.mp3,2.65,a435bb5edef315d5f000
+68,Toby1x,happy,Okay! No blaming!,068_Toby1x_happy.mp3,1.52,09197d200806768594be
+69,Toby1x,surprised,That was the button!,069_Toby1x_surprised.mp3,1.15,94ea33c125150e863752
+70,Toby1x,curious,Then all that snoring...,070_Toby1x_curious.mp3,1.62,ff58a0446b0b50ef4570
+71,Toby1x,excited,I'll help! One more press!,071_Toby1x_excited.mp3,1.88,8ed30961fa29d30f1889
+72,Toby1x,shy,Oops.,072_Toby1x_shy.mp3,0.62,1ff0985860939bd59cfe
+73,Toby1x,kind,"Kiki, will you press it with me?",073_Toby1x_kind.mp3,1.61,a55018d90827fd7682b9
+74,Toby1x,excited,"One, two, three, press!",074_Toby1x_excited.mp3,1.82,b8766a3d7f140945f603
+75,Toby1x,excited,Finally!,075_Toby1x_excited.mp3,0.78,d7dce0865989a68c588e
+76,Toby1x,shy,Um. That one really was me.,076_Toby1x_shy.mp3,2.6,5de7fe76c4dd8d2ba8fb
+77,Kiki,excited,A button! A big red button!,077_Kiki_excited.mp3,2.8,76a9c8e4677bf7a768c7
+78,Kiki,excited,Press it! Press it!,078_Kiki_excited.mp3,1.3,14d0f97b7ba9f2a3ee85
+79,Kiki,sad,Aww. But buttons are for pressing!,079_Kiki_sad.mp3,2.74,51f50262b20db4644f16
+80,Kiki,whisper,Just one tiny press. Nobody will know.,080_Kiki_whisper.mp3,3.44,7579a2dfcad19421075d
+81,Kiki,laugh,You? You can't even stand still!,081_Kiki_laugh.mp3,3.31,beb5b5a095909551944e
+82,Kiki,excited,"Toby, look! A butterfly!",082_Kiki_excited.mp3,2.51,d68369c88ad405cef270
+83,Kiki,excited,Toby! A ball!,083_Kiki_excited.mp3,1.68,397527c381a5e2a5a2af
+84,Kiki,kind,The button is dusty. Let me wipe it.,084_Kiki_kind.mp3,2.37,f0ed45dfc650f6e43164
+85,Kiki,excited,Maybe a rocket shoots out!,085_Kiki_excited.mp3,1.99,6f73ca10cb527f959f91
+86,Kiki,surprised,Toby!,086_Kiki_surprised.mp3,0.89,882ce25cfd33fd0d730a
+87,Kiki,laugh,"Toby, did you toot?",087_Kiki_laugh.mp3,2.37,ed697c439d29cc01d04c
+88,Kiki,kind,It's okay. Everybody toots.,088_Kiki_kind.mp3,2.34,41a6e22604bdcbe9fa6c
+89,Kiki,laugh,You did it again!,089_Kiki_laugh.mp3,2.06,539a3a65b6b8015727c9
+90,Kiki,curious,But who's snoring?,090_Kiki_curious.mp3,1.39,835e13b73efc43b78108
+91,Kiki,surprised,The button is asleep!,091_Kiki_surprised.mp3,1.51,3d18dbb8f5d68149923a
+92,Kiki,whisper,That's why it says don't press. You'll wake it up!,092_Kiki_whisper.mp3,3.12,1af7df2ab6fdc4aabe58
+93,Kiki,whisper,Then we have to sing it back to sleep.,093_Kiki_whisper.mp3,2.28,6ac4bb9c5c11a61cc803
+94,Kiki,kind,"Sleep, little button. Sleep, sleep tight.",094_Kiki_kind.mp3,3.52,eba00b36c6aa0c8d9272
+95,Kiki,surprised,Whoa!,095_Kiki_surprised.mp3,1.07,20ce70fc78e8406f63fc
+96,Kiki,excited,A bouncy castle!,096_Kiki_excited.mp3,1.7,6e7e5636a07e1cf2f721
+97,Kiki,surprised,It wasn't me!,097_Kiki_surprised.mp3,1.18,f69ebb57eea79cd6ef90
+98,Kiki,sad,But I didn't press it. I really didn't.,098_Kiki_sad.mp3,2.94,5df807137b6ef26670af
+99,Kiki,sad,And I tried so hard today.,099_Kiki_sad.mp3,2.38,90a9a14f4c8eb2c697b4
+100,Kiki,sad,Everybody always thinks it's me.,100_Kiki_sad.mp3,2.4,70794c517522d3041532
+101,Kiki,excited,Up!,101_Kiki_excited.mp3,0.51,d25299faeb1a3e0ee1a5
+102,Kiki,excited,Down!,102_Kiki_excited.mp3,0.78,47d9cd9c2dc7a4b7b464
+103,Kiki,kind,"Next time, no blaming. Okay?",103_Kiki_kind.mp3,2.49,ddfd94438bb8bfed2c7d
+104,Kiki,laugh,But you're a really good tooter.,104_Kiki_laugh.mp3,2.69,d121e0555266774c4cfe
+105,Kiki,surprised,Ollie's on top of the castle!,105_Kiki_surprised.mp3,1.9,d67c2bf0f39825ff8925
+106,Kiki,excited,"That means, press it together!",106_Kiki_excited.mp3,2.2,c52f3341e279a03078b6
+107,Kiki,excited,I finally get to press it?,107_Kiki_excited.mp3,1.88,4f2727c2498dca7f6595
+108,Kiki,excited,"One, two, three, press!",108_Kiki_excited.mp3,2.72,4187c26f64ab0d3d7146
+109,Kiki,excited,Let's go bounce!,109_Kiki_excited.mp3,1.4,40e81a56d26cde312b7c
+110,Kiki,happy,"Toby, you don't have to be still anymore!",110_Kiki_happy.mp3,2.69,cbe4aca699ecc1ce221e
+111,Kiki,curious,The button?,111_Kiki_curious.mp3,0.89,87ddef54ff5654f47c24
+112,Kiki,laugh,Toby!,112_Kiki_laugh.mp3,1.52,c0a3da67abd3f50de5d3
+113,Ollie,sleepy,"Honk, shoo. Honk, shoo.",113_Ollie_sleepy.mp3,3.79,980fd9b205b61fd12f54
+114,Ollie,sleepy,"Honk, shoo.",114_Ollie_sleepy.mp3,1.84,2cb3f567b6e8facc190f
+115,Ollie,sleepy,Is it morning already?,115_Ollie_sleepy.mp3,1.64,5a5c6b89ac59456afd35
+116,Ollie,scared,Why is the ground so far away?,116_Ollie_scared.mp3,2.19,be6d0173a253878a4b72
+117,Ollie,shy,That was me.,117_Ollie_shy.mp3,1.08,ad1e88e2b114a810c632
+118,Ollie,shy,I got the castle ready for everybody. Then I fell asleep waiting.,118_Ollie_shy.mp3,4.38,47c31ec83e41842f5ee5
+119,Ollie,scared,But how do I get down?,119_Ollie_scared.mp3,1.51,05756ca67c6e21b2a217
+120,Ollie,scared,I'm going up again!,120_Ollie_scared.mp3,1.28,8c64c69e3c66097cc779
+121,Ollie,happy,"That's right! Press it together, and the slide comes out!",121_Ollie_happy.mp3,3.74,7f879fb5f7f58a24188a
+122,Ollie,excited,That was so much fun!,122_Ollie_excited.mp3,1.92,c73da9547930f93f3db3
+123,Ollie,curious,But nobody's sitting on the button.,123_Ollie_curious.mp3,1.9,ddf24b63968b801116ec
+124,Ollie,laugh,Toby!,124_Ollie_laugh.mp3,1.73,dab9f12f30626b04c8ff
