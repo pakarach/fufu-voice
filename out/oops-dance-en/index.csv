@@ -1,77 +1,118 @@
 no,character,emotion,text,file,seconds,hash
 1,Fufu,excited,Mimi's Oops Dance!,001_Fufu_excited.mp3,1.73,758f209636c4163b4fc6
-2,Fufu,surprised,Wow! What a beautiful spin!,002_Fufu_surprised.mp3,2.43,9437c31d457d0d0fab1d
-3,Fufu,excited,Me too! Oops!,003_Fufu_excited.mp3,1.64,6b3a887ce6cd4219427c
-4,Fufu,curious,"Hmm. I don't know, either.",004_Fufu_curious.mp3,1.78,24d5e8b4eda66e20c82c
-5,Fufu,surprised,"You, Ollie?",005_Fufu_surprised.mp3,1.11,f72d1702c6f21b44b4e2
-6,Fufu,laugh,And nobody noticed!,006_Fufu_laugh.mp3,2.12,cd8bd1257301bc3ac7a5
-7,Fufu,excited,Wiggle!,007_Fufu_excited.mp3,0.77,2fb6dd16e6e0c6b9ea8c
-8,Fufu,excited,Keep going!,008_Fufu_excited.mp3,0.99,08eb0b2598807d22d175
-9,Fufu,excited,"Left, right, spin, oops!",009_Fufu_excited.mp3,2.24,e1a5e539183b1f6cf6e4
-10,Fufu,surprised,"But your left, right, and spin were all just right!",010_Fufu_surprised.mp3,3.3,a117ec3af5d962185392
-11,Fufu,excited,Toot!,011_Fufu_excited.mp3,0.64,f20791de4abd9e4f5d32
-12,Fufu,excited,"Today I learned about the beat, and how to keep going after a mistake!",012_Fufu_excited.mp3,3.74,8ec0647a47024c30d449
-13,Fufu,happy,Let's open Fufu's sticker book!,013_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-14,Fufu,curious,"The drum goes boom, boom, boom, and we dance along. That's the...?",014_Fufu_curious.mp3,4.18,56b6f9a77cf2040a332c
-15,Fufu,neutral,Beat.,015_Fufu_neutral.mp3,0.64,ad57186aefb46cca78bf
-16,Fufu,curious,"You tried your best, but it came out wrong. That's a...?",016_Fufu_curious.mp3,3.58,cfd2c79d5f2930537775
-17,Fufu,neutral,Mistake.,017_Fufu_neutral.mp3,0.79,815bac1e0a20686fb32a
-18,Fufu,curious,"A mistake is okay. Give a little wiggle, and then...?",018_Fufu_curious.mp3,2.96,77b5bee09feb84455997
-19,Fufu,neutral,Keep going.,019_Fufu_neutral.mp3,0.86,06b5e5f262648f5c153b
-20,Mimi,happy,"Today, I'm going to teach you a dance!",020_Mimi_happy.mp3,2.44,6f4d25d5718230ee2c7f
-21,Mimi,happy,"First, listen to the beat. Boom, boom, boom, boom.",021_Mimi_happy.mp3,3.89,5f56732714f32f0b239f
-22,Mimi,happy,"Watch me. Left, right, spin, ta-da!",022_Mimi_happy.mp3,3.46,ebe9e7ce16de183a73b6
-23,Mimi,proud,I never slip up when I dance. Not even once!,023_Mimi_proud.mp3,3.23,c0936bf980c7cf910fd0
-24,Mimi,proud,"Never! Now, let's all dance together.",024_Mimi_proud.mp3,2.89,523fcfd8eb8ae89c5a28
-25,Mimi,happy,"Left, right, spin, ta-da!",025_Mimi_happy.mp3,2.67,b8760690b0e1ee183b53
-26,Mimi,curious,"Ollie, there's no toot in this dance.",026_Mimi_curious.mp3,2.38,fb86b86637b3237e0d0d
-27,Mimi,excited,One more time! Even faster!,027_Mimi_excited.mp3,1.99,b7b0b95c889d249e0540
-28,Mimi,excited,"Left, right, spin, spin, spin...",028_Mimi_excited.mp3,2.79,9c768ebda86e5677ebf2
-29,Mimi,surprised,Oops!,029_Mimi_surprised.mp3,0.6,0ca0c3e80b668ad80887
-30,Mimi,sad,It's not a new move. I fell down.,030_Mimi_sad.mp3,2.71,9dae005fe78c04b8a4ca
-31,Mimi,sad,No. But I made a mistake.,031_Mimi_sad.mp3,2.34,fc4181102fd7221730f5
-32,Mimi,sad,I've never made one before. I don't know what to do next.,032_Mimi_sad.mp3,3.57,44adb78affa45b05c195
-33,Mimi,curious,"So, what do you do when you make one?",033_Mimi_curious.mp3,2.17,14fec0c068d6641b1ca6
-34,Mimi,curious,"Wiggle, toot, and keep going. Is that all?",034_Mimi_curious.mp3,2.83,3775c7c3d8e9401909ad
-35,Mimi,shy,But I don't have a trunk.,035_Mimi_shy.mp3,1.62,a5dac3e79bd244fb80a7
-36,Mimi,neutral,"Left, right, spin...",036_Mimi_neutral.mp3,2.05,7d7de7c7245ce9b12a5c
-37,Mimi,surprised,Oops!,037_Mimi_surprised.mp3,0.6,0ca0c3e80b668ad80887
-38,Mimi,laugh,I really can keep going!,038_Mimi_laugh.mp3,2.55,9e379870c64c8ad5be0f
-39,Mimi,excited,"Okay! Left, right, spin, oops!",039_Mimi_excited.mp3,3.06,ac3a87fea1f4e76f998d
-40,Mimi,excited,Keep going!,040_Mimi_excited.mp3,0.93,bdcda5af0d6ff3b4e1dc
-41,Mimi,excited,Last time! Everybody together!,041_Mimi_excited.mp3,2.29,aedb1d2f8b3b77d9ed3f
-42,Mimi,excited,"Left, right, spin, oops!",042_Mimi_excited.mp3,2.4,d2ee389133b88b71c25d
-43,Mimi,happy,"So, what do we do when we make a mistake, Ollie?",043_Mimi_happy.mp3,2.99,ac61b47d918e7b7ff837
-44,Mimi,excited,Toot!,044_Mimi_excited.mp3,0.62,c16f3eaa4903b0e6b763
-45,Mimi,laugh,I love the oops dance best of all!,045_Mimi_laugh.mp3,2.96,bcc3e8e816a61c976389
-46,Toby1x,excited,"Boom, boom, boom! I love this beat!",046_Toby1x_excited.mp3,2.38,e6551b60d367ddb76bee
-47,Toby1x,curious,And why did you wiggle your bottom?,047_Toby1x_curious.mp3,1.79,ccb580b1cdf637a3d437
-48,Toby1x,excited,Wow! A new move!,048_Toby1x_excited.mp3,1.61,9580719ceae4ba514672
-49,Toby1x,laugh,Oops! This is so much fun!,049_Toby1x_laugh.mp3,2.53,b84e59d84305e932969b
-50,Toby1x,surprised,"Oh! Are you hurt, Mimi?",050_Toby1x_surprised.mp3,1.64,12fecd6b2cd30e81463a
-51,Toby1x,curious,Then who would know?,051_Toby1x_curious.mp3,1.12,c0b0944c99ad9018e72f
-52,Toby1x,surprised,"You, Ollie?",052_Toby1x_surprised.mp3,1.05,caf2fbda98c419417705
-53,Toby1x,surprised,Oh! So that's why you wiggled!,053_Toby1x_surprised.mp3,1.92,2fd8ebd299b504ca5942
-54,Toby1x,excited,Let's put the oops in the dance!,054_Toby1x_excited.mp3,1.88,b5a05f93bbef7c6f79f9
-55,Toby1x,excited,Keep going!,055_Toby1x_excited.mp3,0.89,c4385df5a40b75dac082
-56,Toby1x,excited,"Left, right, spin, oops!",056_Toby1x_excited.mp3,2.07,efef7deb66b5c51c14bf
-57,Toby1x,laugh,You made a mistake again!,057_Toby1x_laugh.mp3,2.05,6000319039356e993a03
-58,Toby1x,excited,Toot!,058_Toby1x_excited.mp3,0.71,c655b0c58267046bad5b
-59,Ollie,shy,Not even once?,059_Ollie_shy.mp3,1.41,671ce0aa20fdbadfc38e
-60,Ollie,excited,Toot!,060_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
-61,Ollie,sorry,Sorry. My trunk did it all by itself.,061_Ollie_sorry.mp3,3.27,5a72e66648db8134a598
-62,Ollie,shy,Um... no reason. It's nothing.,062_Ollie_shy.mp3,2.63,1c912545f4645539fda7
-63,Ollie,shy,Um... I know.,063_Ollie_shy.mp3,1.71,60f9ac619eeefe24c521
-64,Ollie,shy,Yes. Because I make mistakes every single day!,064_Ollie_shy.mp3,4.3,fc0de274424ea1e40ffb
-65,Ollie,happy,"I wiggle my bottom, and then...",065_Ollie_happy.mp3,2.19,fbcd4dcb8c69d2fba3d7
-66,Ollie,excited,Toot!,066_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
-67,Ollie,proud,And then I keep going.,067_Ollie_proud.mp3,2.16,0a63bab7bf5e7997df96
-68,Ollie,shy,I went the wrong way. Every single time.,068_Ollie_shy.mp3,3.63,cc16bdb480e5086d1ad4
-69,Ollie,kind,That's all. Do you want to try?,069_Ollie_kind.mp3,2.0,5d8ef3a27057dcb3fa9d
-70,Ollie,kind,Then I'll toot for you!,070_Ollie_kind.mp3,1.39,378b92e533419e82247e
-71,Ollie,excited,Toot!,071_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
-72,Ollie,excited,Toot!,072_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
-73,Ollie,scared,Oops! I forgot to fall down!,073_Ollie_scared.mp3,2.21,4c010c944a8f54fc9368
-74,Ollie,surprised,Really?,074_Ollie_surprised.mp3,0.74,66ae3d5480d3f82b5b2d
-75,Ollie,happy,Wiggle!,075_Ollie_happy.mp3,0.84,01e39d5f5a8547011e57
-76,Ollie,excited,Toot!,076_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+2,Fufu,curious,Is the beat in the music?,002_Fufu_curious.mp3,1.58,c6b27ce2635605ff08f3
+3,Fufu,happy,"Boom, boom, boom. It is!",003_Fufu_happy.mp3,2.13,b6b431af19a69d69256d
+4,Fufu,surprised,Wow! What a beautiful spin!,004_Fufu_surprised.mp3,2.43,9437c31d457d0d0fab1d
+5,Fufu,laugh,"When I spin, my tail wraps all around me!",005_Fufu_laugh.mp3,3.48,7a4755de8bd3fba2d190
+6,Fufu,excited,Me too! Oops!,006_Fufu_excited.mp3,1.64,6b3a887ce6cd4219427c
+7,Fufu,kind,Do you want to try again?,007_Fufu_kind.mp3,1.2,79fbdc501b49547b4150
+8,Fufu,curious,"Hmm. I don't know, either.",008_Fufu_curious.mp3,1.78,24d5e8b4eda66e20c82c
+9,Fufu,surprised,"You, Ollie?",009_Fufu_surprised.mp3,1.11,f72d1702c6f21b44b4e2
+10,Fufu,laugh,And nobody noticed!,010_Fufu_laugh.mp3,2.12,cd8bd1257301bc3ac7a5
+11,Fufu,happy,"Left, right, spin, oops!",011_Fufu_happy.mp3,2.2,9d527b5238bdbfdcf335
+12,Fufu,surprised,Huh? An oops has to be pretty?,012_Fufu_surprised.mp3,2.31,7d8c7a27932d13abded9
+13,Fufu,sad,Me neither. I don't want to dance anymore.,013_Fufu_sad.mp3,2.92,96858c03ab0e4ca92d10
+14,Fufu,curious,Huh? But you didn't fall down.,014_Fufu_curious.mp3,2.05,8cf4f202faf8b2062d26
+15,Fufu,excited,I'll do a fluffy tail oops!,015_Fufu_excited.mp3,1.86,e3305a8d75624de7355d
+16,Fufu,excited,Keep going!,016_Fufu_excited.mp3,0.99,08eb0b2598807d22d175
+17,Fufu,excited,"Left, right, spin, oops!",017_Fufu_excited.mp3,2.24,e1a5e539183b1f6cf6e4
+18,Fufu,surprised,"But your left, right, and spin were all just right!",018_Fufu_surprised.mp3,3.3,a117ec3af5d962185392
+19,Fufu,excited,Toot!,019_Fufu_excited.mp3,0.64,f20791de4abd9e4f5d32
+20,Fufu,excited,"Today I learned about the beat, and how to keep going after a mistake!",020_Fufu_excited.mp3,3.74,8ec0647a47024c30d449
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"The drum goes boom, boom, boom, and we dance along. That's the...?",022_Fufu_curious.mp3,4.18,56b6f9a77cf2040a332c
+23,Fufu,neutral,Beat.,023_Fufu_neutral.mp3,0.64,ad57186aefb46cca78bf
+24,Fufu,curious,"You tried your best, but it came out wrong. That's a...?",024_Fufu_curious.mp3,3.58,cfd2c79d5f2930537775
+25,Fufu,neutral,Mistake.,025_Fufu_neutral.mp3,0.79,815bac1e0a20686fb32a
+26,Fufu,curious,"A mistake is okay. Give a little wiggle, and then...?",026_Fufu_curious.mp3,2.96,77b5bee09feb84455997
+27,Fufu,neutral,Keep going.,027_Fufu_neutral.mp3,0.86,06b5e5f262648f5c153b
+28,Mimi,happy,"Today, I'm going to teach you a dance!",028_Mimi_happy.mp3,2.44,6f4d25d5718230ee2c7f
+29,Mimi,happy,"First, listen to the beat. Boom, boom, boom, boom.",029_Mimi_happy.mp3,3.89,5f56732714f32f0b239f
+30,Mimi,kind,"It's in your feet, too. Try it! Stomp along.",030_Mimi_kind.mp3,3.1,a722c02712e6b7bc2c41
+31,Mimi,happy,"Watch me. Left, right, spin, ta-da!",031_Mimi_happy.mp3,3.46,ebe9e7ce16de183a73b6
+32,Mimi,proud,I never slip up when I dance. Not even once!,032_Mimi_proud.mp3,3.23,c0936bf980c7cf910fd0
+33,Mimi,proud,"Never! Now, let's all dance together.",033_Mimi_proud.mp3,2.89,523fcfd8eb8ae89c5a28
+34,Mimi,happy,"Left, right, spin, ta-da!",034_Mimi_happy.mp3,2.67,b8760690b0e1ee183b53
+35,Mimi,curious,"Ollie, there's no toot in this dance.",035_Mimi_curious.mp3,2.38,fb86b86637b3237e0d0d
+36,Mimi,kind,"Great job, everyone. You know all the moves!",036_Mimi_kind.mp3,3.02,0983c214e523eed1e336
+37,Mimi,excited,One more time! Even faster!,037_Mimi_excited.mp3,1.99,b7b0b95c889d249e0540
+38,Mimi,excited,"Left, right, spin, spin, spin...",038_Mimi_excited.mp3,2.79,9c768ebda86e5677ebf2
+39,Mimi,surprised,Oops!,039_Mimi_surprised.mp3,0.6,0ca0c3e80b668ad80887
+40,Mimi,sad,It's not a new move. I fell down.,040_Mimi_sad.mp3,2.71,9dae005fe78c04b8a4ca
+41,Mimi,sad,No. But I made a mistake.,041_Mimi_sad.mp3,2.34,fc4181102fd7221730f5
+42,Mimi,sad,I've never made one before. I don't know what to do next.,042_Mimi_sad.mp3,3.57,44adb78affa45b05c195
+43,Mimi,scared,No. What if I make another mistake?,043_Mimi_scared.mp3,2.7,ff83b125d8999a2c33d6
+44,Mimi,curious,"So, what do you do when you make one?",044_Mimi_curious.mp3,2.17,14fec0c068d6641b1ca6
+45,Mimi,curious,"Wiggle, toot, and keep going. Is that all?",045_Mimi_curious.mp3,2.83,3775c7c3d8e9401909ad
+46,Mimi,shy,But I don't have a trunk.,046_Mimi_shy.mp3,1.62,a5dac3e79bd244fb80a7
+47,Mimi,neutral,"Left, right, spin...",047_Mimi_neutral.mp3,2.05,7d7de7c7245ce9b12a5c
+48,Mimi,surprised,Oops!,048_Mimi_surprised.mp3,0.6,0ca0c3e80b668ad80887
+49,Mimi,laugh,I really can keep going!,049_Mimi_laugh.mp3,2.55,9e379870c64c8ad5be0f
+50,Mimi,excited,Yes! We'll call it the oops dance!,050_Mimi_excited.mp3,2.7,76ed26518a1b3722a376
+51,Mimi,curious,"Wait a minute. That wasn't a pretty oops, Fufu.",051_Mimi_curious.mp3,3.08,eb7a395c37faef0f92f4
+52,Mimi,proud,"You have to fall like this. Back straight, and a sweet smile.",052_Mimi_proud.mp3,4.3,7aec10a4ce375e32fe4d
+53,Mimi,neutral,"Too fast, Toby. Slow down.",053_Mimi_neutral.mp3,2.2,d1d8e45e79e7520f4010
+54,Mimi,neutral,Now that's too slow.,054_Mimi_neutral.mp3,1.51,cdb78ab47f67d2028a02
+55,Mimi,neutral,"Fufu, that was one wiggle too many.",055_Mimi_neutral.mp3,2.51,efa5e18a5f718e772d7e
+56,Mimi,neutral,"And Ollie, your toot was a little too long.",056_Mimi_neutral.mp3,2.88,83b61e59b6b7aa9c3a29
+57,Mimi,surprised,Oh. Why is nobody smiling anymore?,057_Mimi_surprised.mp3,2.62,25fc49a5c27d2e6c3a35
+58,Mimi,sad,Scared to make a mistake. Just like I was.,058_Mimi_sad.mp3,3.12,1b15e9c84893dcc54bca
+59,Mimi,surprised,Oops! I made another mistake!,059_Mimi_surprised.mp3,2.21,568f6cdc0f3291ba1882
+60,Mimi,sorry,"I was so busy telling you what to do, I took all the fun away.",060_Mimi_sorry.mp3,4.18,8a8bf2c51fa3ab06c2e6
+61,Mimi,sorry,I'm sorry.,061_Mimi_sorry.mp3,1.05,8a57bc9628478600f0c7
+62,Mimi,shy,"We wiggle, and then...",062_Mimi_shy.mp3,2.01,4840cbf8dc3d78f12362
+63,Mimi,excited,Toot!,063_Mimi_excited.mp3,0.62,c16f3eaa4903b0e6b763
+64,Mimi,happy,That's right. And then we keep going!,064_Mimi_happy.mp3,2.51,34b920609a959aeed21d
+65,Mimi,kind,Now everyone can oops their own way!,065_Mimi_kind.mp3,2.28,4a2bfe120f8dd3915bcb
+66,Mimi,laugh,As long as you like!,066_Mimi_laugh.mp3,1.87,72e6342373fffef0f9c6
+67,Mimi,excited,Keep going!,067_Mimi_excited.mp3,0.93,bdcda5af0d6ff3b4e1dc
+68,Mimi,excited,Last time! Everybody together!,068_Mimi_excited.mp3,2.29,aedb1d2f8b3b77d9ed3f
+69,Mimi,excited,"Left, right, spin, oops!",069_Mimi_excited.mp3,2.4,d2ee389133b88b71c25d
+70,Mimi,happy,"So, what do we do when we make a mistake, Ollie?",070_Mimi_happy.mp3,2.99,ac61b47d918e7b7ff837
+71,Mimi,excited,Toot!,071_Mimi_excited.mp3,0.62,c16f3eaa4903b0e6b763
+72,Mimi,laugh,I love the oops dance best of all!,072_Mimi_laugh.mp3,2.96,bcc3e8e816a61c976389
+73,Toby1x,excited,"Boom, boom, boom! I love this beat!",073_Toby1x_excited.mp3,2.38,e6551b60d367ddb76bee
+74,Toby1x,curious,And why did you wiggle your bottom?,074_Toby1x_curious.mp3,1.79,ccb580b1cdf637a3d437
+75,Toby1x,laugh,"When I spin, I see stars!",075_Toby1x_laugh.mp3,2.79,90ddbf4a3d57c707f99e
+76,Toby1x,excited,Wow! A new move!,076_Toby1x_excited.mp3,1.61,9580719ceae4ba514672
+77,Toby1x,laugh,Oops! This is so much fun!,077_Toby1x_laugh.mp3,2.53,b84e59d84305e932969b
+78,Toby1x,surprised,"Oh! Are you hurt, Mimi?",078_Toby1x_surprised.mp3,1.64,12fecd6b2cd30e81463a
+79,Toby1x,curious,Then who would know?,079_Toby1x_curious.mp3,1.12,c0b0944c99ad9018e72f
+80,Toby1x,surprised,"You, Ollie?",080_Toby1x_surprised.mp3,1.05,caf2fbda98c419417705
+81,Toby1x,curious,Every day?,081_Toby1x_curious.mp3,0.98,f2ebed362137414729a8
+82,Toby1x,surprised,Oh! So that's why you wiggled!,082_Toby1x_surprised.mp3,1.92,2fd8ebd299b504ca5942
+83,Toby1x,excited,Let's put the oops in the dance!,083_Toby1x_excited.mp3,1.88,b5a05f93bbef7c6f79f9
+84,Toby1x,excited,My turn! Oops!,084_Toby1x_excited.mp3,1.41,44e62a6038adeb81c9c5
+85,Toby1x,curious,"Slowly, like this? Oops...",085_Toby1x_curious.mp3,2.19,5c96ed5cabb4d7977bc5
+86,Toby1x,sad,The oops dance is hard. I can't get it right.,086_Toby1x_sad.mp3,3.15,3d7bbdb8019544dbdbde
+87,Toby1x,sad,Because we're scared to make a mistake.,087_Toby1x_sad.mp3,2.09,8fdaaea861f5d795668e
+88,Toby1x,laugh,"Mimi can toot, too!",088_Toby1x_laugh.mp3,2.16,2e615d019a89193e44b1
+89,Toby1x,excited,I'll do a bouncy oops!,089_Toby1x_excited.mp3,1.58,b037a41d611679e9eae1
+90,Toby1x,excited,Keep going!,090_Toby1x_excited.mp3,0.89,c4385df5a40b75dac082
+91,Toby1x,excited,"Left, right, spin, oops!",091_Toby1x_excited.mp3,2.07,efef7deb66b5c51c14bf
+92,Toby1x,laugh,You made a mistake again!,092_Toby1x_laugh.mp3,2.05,6000319039356e993a03
+93,Toby1x,excited,You got it right when you were supposed to get it wrong!,093_Toby1x_excited.mp3,2.43,6c3723c7492d48b4dcd2
+94,Toby1x,excited,Toot!,094_Toby1x_excited.mp3,0.71,c655b0c58267046bad5b
+95,Ollie,shy,Not even once?,095_Ollie_shy.mp3,1.41,671ce0aa20fdbadfc38e
+96,Ollie,shy,I'll stay here in the back.,096_Ollie_shy.mp3,1.61,c2f1950f1e39e12b18d0
+97,Ollie,excited,Toot!,097_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+98,Ollie,sorry,Sorry. My trunk did it all by itself.,098_Ollie_sorry.mp3,3.27,5a72e66648db8134a598
+99,Ollie,shy,Um... no reason. It's nothing.,099_Ollie_shy.mp3,2.63,1c912545f4645539fda7
+100,Ollie,shy,Um... I know.,100_Ollie_shy.mp3,1.71,60f9ac619eeefe24c521
+101,Ollie,shy,Yes. Because I make mistakes every single day!,101_Ollie_shy.mp3,4.3,fc0de274424ea1e40ffb
+102,Ollie,happy,"This morning, I put my shoes on the wrong feet.",102_Ollie_happy.mp3,2.98,4c3bf3230bf6c1d069d6
+103,Ollie,happy,"I wiggle my bottom, and then...",103_Ollie_happy.mp3,2.19,fbcd4dcb8c69d2fba3d7
+104,Ollie,excited,Toot!,104_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+105,Ollie,proud,And then I keep going.,105_Ollie_proud.mp3,2.16,0a63bab7bf5e7997df96
+106,Ollie,shy,I went the wrong way. Every single time.,106_Ollie_shy.mp3,3.63,cc16bdb480e5086d1ad4
+107,Ollie,kind,That's all. Do you want to try?,107_Ollie_kind.mp3,2.0,5d8ef3a27057dcb3fa9d
+108,Ollie,kind,Then I'll toot for you!,108_Ollie_kind.mp3,1.39,378b92e533419e82247e
+109,Ollie,excited,Toot!,109_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+110,Ollie,sad,My toot is too long?,110_Ollie_sad.mp3,2.01,b968e5f31292aad62e96
+111,Ollie,kind,And what do we do after a mistake?,111_Ollie_kind.mp3,2.17,276d9da59fcebd41775a
+112,Ollie,happy,"And I'll do a really, really long toot!",112_Ollie_happy.mp3,3.06,ad1e92fafa382e34a616
+113,Ollie,scared,Oops! I forgot to fall down!,113_Ollie_scared.mp3,2.21,4c010c944a8f54fc9368
+114,Ollie,surprised,Really?,114_Ollie_surprised.mp3,0.74,66ae3d5480d3f82b5b2d
+115,Ollie,happy,Wiggle!,115_Ollie_happy.mp3,0.84,01e39d5f5a8547011e57
+116,Ollie,excited,Toot!,116_Ollie_excited.mp3,0.67,510115ff7b9922ae4a29
+117,Ollie,proud,"Today, I want to stand in the front.",117_Ollie_proud.mp3,2.7,79b0b2ba145ede6e1dcf
