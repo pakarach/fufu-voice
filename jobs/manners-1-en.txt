@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Sleepy School Gate
+<happy> Today, we're learning how to say hello.
+<happy> It's called The Sleepy School Gate.
+<excited> Ready? Let's go and play!
+<happy> This gate wakes up for a good hello. It has three parts.
+<kind> See the three lights? Light them all, and the gate opens.
+<kind> You ran right past. All I saw was your tail.
+<neutral> Mr. Geo's rule. Look, wave, and say hello.
+<kind> One. Stop, and look.
+<kind> Two. Wave your hand.
+<kind> Three. Say good morning.
+<happy> Fufu did all three. Now the gate is smiling.
+<laugh> Now I see your face. It's even nicer than your tail!
+<kind> This time, let's say hello to a friend.
+<happy> For a grown-up, say good morning. For a friend, just say hi.
+<curious> Friends, can you help? What did Ollie forget?
+<kind> It's okay to be shy. You can start by looking at her nose.
+<proud> Ollie said hi, and Mimi said hi back. Well done.
+<kind> This time, there are two of us. Mr. Geo, and Bao Bao.
+<curious> Who gets a good morning, and who gets a hi?
+<happy> Good morning, Kiki.
+<happy> Let's practice. Watch the lights. What did we forget?
+<excited> Now it's your turn.
+<cheer> Wonderful! You lit up every light!
+<proud> When someone greets me, I always greet them back.
+<happy> Good morning, Mimi.
+<happy> Good morning, again.
+<sleepy> Good morning, number one hundred.
+<kind> Remember. Look, wave, and say hello.
+<whisper> Well then. Good night, gate.
+
+Toby1x
+<curious> The school gate is still asleep.
+<excited> Easy! Toby says hello the fastest!
+<excited> Good morning!
+<curious> But why? Toby said good morning.
+<excited> The gate woke up!
+<happy> Toby wants another try. No running this time.
+<proud> Mr. Geo, good morning.
+<surprised> It's dark outside. School is over!
+
+Fufu
+<curious> So how do we get in?
+<surprised> Only one light came on.
+<happy> Fufu will try first. Stop, and look.
+<kind> Good morning, Mr. Geo.
+<curious> Toby looked, and he waved. But it's so quiet.
+<happy> He forgot to say hi!
+<whisper> The gate is asleep again.
+
+Mimi
+<curious> The gate fell asleep again.
+<curious> Who are you talking to, Ollie? Your shoes?
+<happy> He forgot to look.
+<happy> Hi, Ollie.
+<happy> Good morning, Mr. Geo.
+
+Ollie
+<shy> Ollie feels a little shy.
+<whisper> Hi.
+<shy> Shoes are nice. They never look back at Ollie.
+<curious> Mimi's nose is pink. It's cute.
+<happy> Hi, Mimi.
+<laugh> Faces are much more fun than shoes!
+<happy> Ollie wants to say it again, too.
+
+Bao Bao
+<sleepy> Now it's fast asleep. Listen to it snore.
+<curious> Kiki, the trash can won't say it back.
+<happy> Hi, Kiki.
+<laugh> The gate is awake. The trash can is still asleep.
+<laugh> We studied hello all day long!
+
+Kiki
+<proud> Kiki will greet everyone. That will wake it up!
+<excited> Good morning, tree. Good morning, trash can.
+<surprised> Oh. Kiki was waiting for it.
+<happy> Mr. Geo is a grown-up. That's a good morning.
+<kind> Good morning, Mr. Geo.
+<happy> Bao Bao is a friend. That's a hi.
+<excited> Hi, Bao Bao!
+<laugh> Good morning, again!
