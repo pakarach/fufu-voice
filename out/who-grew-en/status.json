@@ -2,12 +2,8 @@
  "project": "who-grew-en",
  "lines": 118,
  "generated": 0,
- "cached": 115,
- "errors": [
-  "#10 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#51 Toby1x: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#52 Toby1x: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
- ],
+ "cached": 118,
+ "errors": [],
  "warnings": [],
  "model": "s3-pro"
 }

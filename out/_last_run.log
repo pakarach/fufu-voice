@@ -216,8 +216,8 @@ wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
 whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
-who-grew-en lines 118 generated 0 errors 3
-who-grew-th lines 118 generated 0 errors 3
+who-grew-en lines 118 generated 0 errors 0
+who-grew-th lines 118 generated 0 errors 0
 whose-smell-en lines 139 generated 0 errors 0
 whose-smell-th lines 139 generated 0 errors 0
 whose-turn-sled-en lines 115 generated 0 errors 0
@@ -226,4 +226,3 @@ winter-concert-en lines 88 generated 0 errors 0
 winter-concert-th lines 87 generated 0 errors 0
 winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
-FAILED
