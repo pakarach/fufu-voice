@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Rainbow Bus,001_MrGeo_happy.mp3,1.49,bed58bd8172ad5ade67a
+2,Mr. Geo,happy,"Today, we're learning six rainbow colors, in order.",002_MrGeo_happy.mp3,3.5,70b3ad165239d0b2b7ab
+3,Mr. Geo,happy,It's called The Rainbow Bus.,003_MrGeo_happy.mp3,1.98,47327264da1b4c863b23
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Fill all six windows, in rainbow order, and off it goes.",005_MrGeo_happy.mp3,3.95,3cee57b09313238f6b0f
+6,Mr. Geo,curious,"Toby, why did you start with purple?",006_MrGeo_curious.mp3,2.26,092cd38937f02b40b430
+7,Mr. Geo,laugh,Rainbows don't go by how hungry you are.,007_MrGeo_laugh.mp3,3.27,638ce5d7c0152b4f38c9
+8,Mr. Geo,neutral,"Mr. Geo's rule. Start with red, go one by one, and never skip.",008_MrGeo_neutral.mp3,5.45,276695c0c44ae9aa75d7
+9,Mr. Geo,happy,"After red, comes orange.",009_MrGeo_happy.mp3,1.97,c0fd3d92485df7b1ba10
+10,Mr. Geo,happy,"Red, orange, yellow. That's right!",010_MrGeo_happy.mp3,2.85,913a27bf355b8deec3cd
+11,Mr. Geo,curious,I need to write that down. For science.,011_MrGeo_curious.mp3,2.49,981046d1cc39ca1d579f
+12,Mr. Geo,kind,Fast is fine. But we can't skip a color.,012_MrGeo_kind.mp3,3.07,8d907de56cb5d214d581
+13,Mr. Geo,happy,"Let's start again, with red.",013_MrGeo_happy.mp3,1.83,815375f77a849397ff78
+14,Mr. Geo,curious,Can you help Kiki? What color comes after yellow?,014_MrGeo_curious.mp3,3.24,667efbbf686c11014b6b
+15,Mr. Geo,happy,"Red, orange, yellow, green, blue.",015_MrGeo_happy.mp3,3.44,5b31850070a052153c2a
+16,Mr. Geo,kind,You can try asking red nicely.,016_MrGeo_kind.mp3,1.94,530b8281c37141083a0e
+17,Mr. Geo,neutral,Look closely. One window is empty.,017_MrGeo_neutral.mp3,2.66,619509c4f9c25ed64d55
+18,Mr. Geo,curious,Do you know? Which rainbow color is missing?,018_MrGeo_curious.mp3,2.87,51bb70c0e91d429eef61
+19,Mr. Geo,kind,"Without yellow, the rainbow isn't complete.",019_MrGeo_kind.mp3,2.7,6c6c8ee52f9d669ac1d1
+20,Mr. Geo,happy,"Red, orange, yellow, green, blue, purple.",020_MrGeo_happy.mp3,4.25,c9931d81de99c410b286
+21,Mr. Geo,happy,Let's practice! What color comes before orange?,021_MrGeo_happy.mp3,3.13,c26e6147c35a01edf722
+22,Mr. Geo,happy,What color comes after green?,022_MrGeo_happy.mp3,1.72,e3abd665f044d4d1a2bd
+23,Mr. Geo,happy,And what's the very last color?,023_MrGeo_happy.mp3,1.93,a83f3fc117f47cd0172b
+24,Mr. Geo,excited,Now it's your turn. Tell us the missing color!,024_MrGeo_excited.mp3,3.03,0b308676f78bc2145733
+25,Mr. Geo,proud,Amazing! You know the rainbow order!,025_MrGeo_proud.mp3,2.78,d3dc1de7864e6c4f6946
+26,Mr. Geo,proud,One moment. I have to check the order.,026_MrGeo_proud.mp3,1.93,6b3203374648bc5b2a09
+27,Mr. Geo,neutral,Red. Correct.,027_MrGeo_neutral.mp3,1.5,396259c23e67582000a8
+28,Mr. Geo,proud,Orange. Very correct.,028_MrGeo_proud.mp3,1.94,c3405d230a2bff8978fc
+29,Mr. Geo,proud,Purple. The most correct of all.,029_MrGeo_proud.mp3,2.79,e5f07912bf92d42f1200
+30,Mr. Geo,curious,"Every color is here. The only thing missing is, the bus.",030_MrGeo_curious.mp3,4.69,76c696b1392906692180
+31,Mr. Geo,kind,"Remember. Start with red, go one by one, and never skip.",031_MrGeo_kind.mp3,4.91,5ad247d60ae75c193587
+32,Mr. Geo,shy,Last in line. But I made it!,032_MrGeo_shy.mp3,2.49,5156f6412f4890ab97ac
+33,Mimi,happy,"The rain stopped, and the school bus is here!",033_Mimi_happy.mp3,2.64,1faa36e8cdaa8851300c
+34,Mimi,surprised,The bus went honk!,034_Mimi_surprised.mp3,1.4,a186f8a41aeab07cc967
+35,Mimi,excited,Red!,035_Mimi_excited.mp3,0.72,fda6edb254de6a18e15c
+36,Mimi,happy,"And then, yellow!",036_Mimi_happy.mp3,1.48,afe3ab7a30631e2046a0
+37,Mimi,laugh,You remember everything as food!,037_Mimi_laugh.mp3,2.93,f23c5a14a9605e80da9e
+38,Mimi,happy,"After blue, comes purple.",038_Mimi_happy.mp3,1.88,c650250e35df2a1e7c3f
+39,Mimi,excited,Yellow!,039_Mimi_excited.mp3,0.92,deeea0ada7903e1ecc59
+40,Mimi,curious,But where did yellow go?,040_Mimi_curious.mp3,1.44,bb06590b8ae21b166e1c
+41,Mimi,surprised,Look up! There's a rainbow in the sky!,041_Mimi_surprised.mp3,2.55,a645d6b26777313849b3
+42,Mimi,surprised,The bus is moving!,042_Mimi_surprised.mp3,1.41,34f0a22b354779e5d7c8
+43,Toby1x,curious,But it won't go. Is it asleep?,043_Toby1x_curious.mp3,1.98,80bde0f237bd5751c17e
+44,Toby1x,excited,Me first! Purple!,044_Toby1x_excited.mp3,1.48,4fa4c756415d321a2d29
+45,Toby1x,shy,I was thinking about grapes.,045_Toby1x_shy.mp3,1.75,8a397b5dd60d51cb10f7
+46,Toby1x,curious,One window is open! What's next?,046_Toby1x_curious.mp3,2.14,8a127ca2073830d66ca6
+47,Toby1x,excited,Orange!,047_Toby1x_excited.mp3,0.82,f7cd031c847787cf9742
+48,Toby1x,proud,"Watermelon, orange, banana! Now I'll remember.",048_Toby1x_proud.mp3,3.31,cdeaabb9e222b566266f
+49,Toby1x,proud,My brain is in my tummy.,049_Toby1x_proud.mp3,1.71,a2bb51724985c4fe12c0
+50,Toby1x,happy,Orange.,050_Toby1x_happy.mp3,0.76,2cab3a95858013d548f7
+51,Toby1x,neutral,Red already took the first spot.,051_Toby1x_neutral.mp3,1.51,8b98c8a5a7a8068ea6b5
+52,Toby1x,surprised,Wait! Mr. Geo isn't on the bus!,052_Toby1x_surprised.mp3,2.31,d466a60d5d753d68703d
+53,Kiki,excited,I'm here to help! Only three colors left!,053_Kiki_excited.mp3,3.0,e9ecc8060c33cecd13c7
+54,Kiki,excited,I'm the fastest! Blue!,054_Kiki_excited.mp3,2.09,22dd3bb25267b07238fc
+55,Kiki,shy,Oops. I was a little too fast.,055_Kiki_shy.mp3,2.53,3193cce6aae5f46bf7bb
+56,Kiki,curious,It's my turn. But what comes next?,056_Kiki_curious.mp3,2.52,a06ee8143acc40af8e33
+57,Kiki,excited,Green!,057_Kiki_excited.mp3,0.84,134b42a6a81fe7a5b9c2
+58,Kiki,happy,"And then, blue!",058_Kiki_happy.mp3,1.58,99b81bb3865e4ef0a5cb
+59,Kiki,proud,I'm great at standing in line. If I'm first.,059_Kiki_proud.mp3,3.28,fe61b4c484e0edc3d440
+60,Kiki,excited,Red!,060_Kiki_excited.mp3,0.79,5119d5221cf49dfb85c4
+61,Kiki,sleepy,This is taking forever.,061_Kiki_sleepy.mp3,2.05,b6c686bb198b095ef786
+62,Ollie,kind,"Slow down and look first, Kiki.",062_Ollie_kind.mp3,2.47,0a669a3d92baa336756e
+63,Ollie,surprised,"Oh no, all the windows closed!",063_Ollie_surprised.mp3,2.65,7dd62704216005e6b799
+64,Ollie,happy,Red.,064_Ollie_happy.mp3,0.74,235d9ec8832cfde06bf2
+65,Ollie,happy,Yellow.,065_Ollie_happy.mp3,0.83,c0e3a466ad226f23bc09
+66,Ollie,proud,"One by one, just like standing in line.",066_Ollie_proud.mp3,3.09,13bb6487d7b3397cc955
+67,Ollie,excited,Blue!,067_Ollie_excited.mp3,0.9,28d163031c1986334a50
+68,Ollie,laugh,The bus came back for you!,068_Ollie_laugh.mp3,2.58,7100e076aec4ea9e99fd
+69,Fufu,excited,Just one more! Let me press it!,069_Fufu_excited.mp3,2.15,497c5ee119983b563960
+70,Fufu,excited,Purple!,070_Fufu_excited.mp3,0.84,97e97306d09be8f00b98
+71,Fufu,curious,We pressed them all. Why won't it go?,071_Fufu_curious.mp3,2.41,2eaf2cd3f207738b2f8b
+72,Fufu,happy,"Yellow goes after orange, and before green.",072_Fufu_happy.mp3,2.64,9c49a2c42dd7b481b62c
+73,Fufu,surprised,A giant banana!,073_Fufu_surprised.mp3,1.62,7cd0a696e5e243d83c8d
+74,Fufu,laugh,The banana can talk!,074_Fufu_laugh.mp3,2.27,b2b94c0354ca2c9b6d2a
+75,Fufu,excited,All six colors!,075_Fufu_excited.mp3,1.59,f8627680bc534267041a
+76,Fufu,excited,Everyone's on the bus! Let's go!,076_Fufu_excited.mp3,2.26,7ad7a7a6fa6cca7aa52a
+77,Bao Bao,happy,It's me! I'm being a banana.,077_BaoBao_happy.mp3,2.42,a9d3eee2e97d038ec5c3
+78,Bao Bao,shy,The curtain was so soft. I had to wear it.,078_BaoBao_shy.mp3,4.02,17ad157648eb33c95bad
+79,Bao Bao,sorry,Okay. I'll give yellow back.,079_BaoBao_sorry.mp3,2.8,1ef6fad5422188d0b99f
+80,Bao Bao,neutral,So now this banana is out of a job.,080_BaoBao_neutral.mp3,2.87,216dfe6ee112830225a5
+81,Bao Bao,excited,Purple!,081_BaoBao_excited.mp3,0.98,c88cbbfb3bebd8258494
+82,Bao Bao,proud,"And after purple, comes Mr. Geo!",082_BaoBao_proud.mp3,3.54,a147b8f25744c30f4a4d
