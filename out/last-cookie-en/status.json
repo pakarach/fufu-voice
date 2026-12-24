@@ -1,8 +1,8 @@
 {
  "project": "last-cookie-en",
  "lines": 121,
- "generated": 120,
- "cached": 1,
+ "generated": 0,
+ "cached": 121,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

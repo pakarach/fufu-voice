@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Our Box House,001_MrGeo_happy.mp3,1.3,455c1dfa17438d45cbf8
+2,Mr. Geo,happy,"Today, we're learning three shapes.",002_MrGeo_happy.mp3,2.16,9345b6831d45b681b9fc
+3,Mr. Geo,happy,It's called Our Box House.,003_MrGeo_happy.mp3,2.06,5d50899ebfe90842bf62
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"I brought a crane. Press a button, and it brings a piece to fill the hole.",005_MrGeo_proud.mp3,4.6,aacaaf05821529217fe0
+6,Mr. Geo,kind,Pushing won't help. The corners are stuck.,006_MrGeo_kind.mp3,2.66,5949296eb95d6f7b75b5
+7,Mr. Geo,happy,A corner is the pointy spot where two sides meet.,007_MrGeo_happy.mp3,3.03,8e0609f9ceb592eaca10
+8,Mr. Geo,neutral,"Mr. Geo's rule. Look at the edge, then count the corners.",008_MrGeo_neutral.mp3,4.24,e3e0d93ee75b5abcf835
+9,Mr. Geo,happy,That's called a circle.,009_MrGeo_happy.mp3,1.49,1bcc7d08e1113b1b4b18
+10,Mr. Geo,happy,Three corners. That's a triangle.,010_MrGeo_happy.mp3,2.42,7d37206b196c1cc752f0
+11,Mr. Geo,curious,"Can you help us count? Upside down, how many corners does it have?",011_MrGeo_curious.mp3,4.35,f3907b4bc316db4a602a
+12,Mr. Geo,kind,Turn it any way you like. It's still a triangle.,012_MrGeo_kind.mp3,3.1,17e10730ce43f707dc70
+13,Mr. Geo,kind,"Count again, nice and slow. Every corner.",013_MrGeo_kind.mp3,3.57,b7e6741c267300f370af
+14,Mr. Geo,curious,"You count, too. How many corners can you see?",014_MrGeo_curious.mp3,2.94,109ea727fec6eca15288
+15,Mr. Geo,happy,"Four corners, and all the sides are the same. That's a square.",015_MrGeo_happy.mp3,3.99,d0f8205d6baf8c817fc3
+16,Mr. Geo,happy,Let's review. A leaf is hiding each piece. Watch the corners.,016_MrGeo_happy.mp3,4.4,8c284b9bf2407b79eb37
+17,Mr. Geo,excited,Now it's your turn. Tell me the shape!,017_MrGeo_excited.mp3,2.31,281a969fe11871642f5f
+18,Mr. Geo,cheer,Excellent! You got them all!,018_MrGeo_cheer.mp3,1.98,57549a17055bebb747ce
+19,Mr. Geo,proud,Me! I measured it. It's exactly my size.,019_MrGeo_proud.mp3,3.53,37be7b09c95740cb7017
+20,Mr. Geo,shy,It fits my body. I forgot to measure my neck.,020_MrGeo_shy.mp3,3.32,5a0243ff2c9da6cb863c
+21,Mr. Geo,proud,You see? I can teach all three shapes at once.,021_MrGeo_proud.mp3,3.16,5b68e8f1e6e0824173c3
+22,Mr. Geo,neutral,Excellent question. I haven't thought about that.,022_MrGeo_neutral.mp3,2.58,8a4c4168052475f17ebe
+23,Mr. Geo,kind,"Remember. Look at the edge, then count the corners.",023_MrGeo_kind.mp3,4.0,c5706cbe82f308208541
+24,Mr. Geo,happy,"All right. Puff, puff!",024_MrGeo_happy.mp3,1.9,98c2ddb31514d477304a
+25,Fufu,excited,Our box house is done!,025_Fufu_excited.mp3,1.71,5b359e2f48709a4bf258
+26,Fufu,surprised,Brr! The wind will get in.,026_Fufu_surprised.mp3,2.11,af4db4a3f4a3c611a0d3
+27,Fufu,proud,I'll pick this one. It's nice and big!,027_Fufu_proud.mp3,2.49,10ff9862696ea9817384
+28,Fufu,curious,Push a little more. It'll fit!,028_Fufu_curious.mp3,1.99,3d0562ea3221e1cc9c61
+29,Fufu,excited,The edge curves all the way around. No corners!,029_Fufu_excited.mp3,3.42,626e0872417d6d1d1388
+30,Fufu,excited,Circle!,030_Fufu_excited.mp3,0.92,5ae4db203c38603a263b
+31,Fufu,happy,"It's round, just like the moon.",031_Fufu_happy.mp3,2.04,426fbd1026d052105e68
+32,Fufu,curious,This one has no corners at all.,032_Fufu_curious.mp3,2.07,1c46be97d7079b2c5415
+33,Fufu,excited,I know! Circle!,033_Fufu_excited.mp3,1.57,cfeb6cf91c869a7830b2
+34,Fufu,excited,The house is ready! Who wants to go in first?,034_Fufu_excited.mp3,2.57,9f3b7627eb4917016801
+35,Fufu,laugh,Then you can be the chimney for now!,035_Fufu_laugh.mp3,2.53,9e40c45fb838a98d227e
+36,Toby1x,curious,But it has holes. Three holes!,036_Toby1x_curious.mp3,2.28,adb518114450d4e7443f
+37,Toby1x,sleepy,Let's start with the window. It's the closest.,037_Toby1x_sleepy.mp3,2.57,3efe1658412819d58aed
+38,Toby1x,surprised,Bonk! It won't go in.,038_Toby1x_surprised.mp3,1.56,d2548d393d3d7c9c3dcf
+39,Toby1x,curious,What's a corner?,039_Toby1x_curious.mp3,1.0,4b43d6c253d50c9223cb
+40,Toby1x,happy,But the window has no pointy spots.,040_Toby1x_happy.mp3,2.04,cec8e2038cb503b9931d
+41,Toby1x,happy,A perfect fit! No more wind.,041_Toby1x_happy.mp3,2.3,307157686bfb88f54aa8
+42,Toby1x,sleepy,"If the moon is up, it's bedtime.",042_Toby1x_sleepy.mp3,2.51,90cca3ac138b730ce539
+43,Toby1x,curious,He went in. It's very quiet.,043_Toby1x_curious.mp3,2.17,af1e9d409bf434e22781
+44,Toby1x,curious,But how will you get out?,044_Toby1x_curious.mp3,1.2,0446b25f09adb474d1b0
+45,Kiki,excited,Next hole! Up on the roof!,045_Kiki_excited.mp3,2.08,291b2289c55eab21177b
+46,Kiki,excited,Triangle!,046_Kiki_excited.mp3,1.08,90b2ed369b4e593b6619
+47,Kiki,surprised,"Whoa, it came upside down!",047_Kiki_surprised.mp3,2.29,b3ab71865ebaf4fdf542
+48,Kiki,proud,So it's not a triangle anymore.,048_Kiki_proud.mp3,2.12,508c73a2f11615072822
+49,Kiki,proud,A triangle with a headache.,049_Kiki_proud.mp3,1.87,85e35f8be49be2f167de
+50,Kiki,excited,"Then let's turn it, and fix that headache.",050_Kiki_excited.mp3,2.71,09b72682d79cd1073359
+51,Kiki,excited,It fits! The roof is done!,051_Kiki_excited.mp3,2.5,d06d73efb8bba4bdb631
+52,Kiki,excited,Three corners. Triangle!,052_Kiki_excited.mp3,2.22,a0f0fe286ffbd83e6970
+53,Kiki,laugh,And the triangle roof is your hat!,053_Kiki_laugh.mp3,2.95,86762a228e467dd1b735
+54,Mimi,happy,"This one has corners. One, two, three.",054_Mimi_happy.mp3,3.6,67f551cddf2deed659ac
+55,Mimi,curious,It won't fit like that.,055_Mimi_curious.mp3,1.39,003245afaeda3da078a3
+56,Mimi,curious,Then what is it?,056_Mimi_curious.mp3,1.05,1ae6c499c914a399de43
+57,Mimi,happy,"One, two, three. Still three corners!",057_Mimi_happy.mp3,3.74,745e407bd72019c13da6
+58,Mimi,laugh,The triangle feels much better now.,058_Mimi_laugh.mp3,2.77,1bf18f1babd39b9fc558
+59,Mimi,laugh,I can see your tummy in the circle window.,059_Mimi_laugh.mp3,2.95,98cb2f07962fd2bd7454
+60,Ollie,happy,Only the door is left.,060_Ollie_happy.mp3,1.61,a776c6d761a30d0a4568
+61,Ollie,curious,It's covering the hole. Only the corners are peeking out.,061_Ollie_curious.mp3,3.81,1e57fbe1d6570961c9f6
+62,Ollie,surprised,Bonk! That's not it.,062_Ollie_surprised.mp3,1.7,746269742181cee7a3b9
+63,Ollie,excited,"One, two, three, four!",063_Ollie_excited.mp3,2.78,44523391eeb5e65826da
+64,Ollie,happy,A perfect fit! The door is shut tight.,064_Ollie_happy.mp3,3.34,25ae6d0a13d541cdab1d
+65,Ollie,laugh,"Bao Bao, please don't bite the door.",065_Ollie_laugh.mp3,3.24,ea7060103afaf240a5bd
+66,Ollie,laugh,And your legs in the square door.,066_Ollie_laugh.mp3,3.02,3920981751a045c91c71
+67,Bao Bao,surprised,Uh-oh! A giant leaf is stuck on the door!,067_BaoBao_surprised.mp3,3.34,1be26a1b233097781ae3
+68,Bao Bao,proud,"I'll count! One, two, three.",068_BaoBao_proud.mp3,4.03,7bfde752d538eafd2344
+69,Bao Bao,excited,Three corners. Triangle!,069_BaoBao_excited.mp3,2.29,0e302022f2740a20beae
+70,Bao Bao,curious,Huh? But I counted!,070_BaoBao_curious.mp3,2.09,a8b48b328f279330d61c
+71,Bao Bao,laugh,One was hiding at the bottom!,071_BaoBao_laugh.mp3,2.86,1847ae569b2095eca9a6
+72,Bao Bao,excited,Square!,072_BaoBao_excited.mp3,1.12,819252c081a814244e8d
+73,Bao Bao,happy,It looks like a piece of toast.,073_BaoBao_happy.mp3,1.97,4b4da5e9790f2da62bb6
+74,Bao Bao,shy,I was only going to sniff it.,074_BaoBao_shy.mp3,2.16,b7e58b47ef5f90178550
+75,Bao Bao,surprised,The house is shaking!,075_BaoBao_surprised.mp3,1.58,88d7bee2adf5f92ede94
