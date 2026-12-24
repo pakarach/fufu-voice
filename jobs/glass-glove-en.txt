@@ -1,0 +1,131 @@
+Fufu
+<excited> Kiki's Glass Glove
+<happy> It's so pretty! Do you want to put it down?
+<happy> Coming!
+<surprised> Wow! A glass glove!
+<excited> That's so cool! I want one, too!
+<excited> The Glass Glove Club is here!
+<happy> Clink!
+<curious> But you've got another hand.
+<happy> Then let's take off our gloves first.
+<happy> Pop! It's off.
+<curious> Kiki, take yours off.
+<happy> One, two, three!
+<curious> Where's that clanging coming from?
+<sad> It smells so good, and we can't eat it.
+<surprised> Oh! Why didn't you tell us?
+<excited> I'll pull. Heave!
+<curious> Let me take a closer look.
+<surprised> Kiki, you're holding on to the candies!
+<happy> Just let them go, and your hand will come out.
+<cheer> Yay!
+<curious> But why did you take all five at once?
+<cheer> One, two, three!
+<laugh> One at a time!
+<excited> Today I learned about glass gloves, and about letting go!
+<happy> Let's open Fufu's sticker book!
+<curious> It's a round glass bottle with a lid. You can keep candies in it. It's a...?
+<neutral> Jar.
+<curious> When you pull and pull, and it won't come out, it's...?
+<neutral> Stuck.
+<curious> When you're tired of holding on so tight, you can slowly...?
+<neutral> Let go.
+
+Bao Bao
+<happy> Welcome to my snack shop!
+<happy> The donuts are almost ready. Can you smell them?
+<kind> Five candies. They're for after the donuts.
+<happy> I'll go check the oven. Fufu, come help me!
+<surprised> Kiki, what's that on your hand?
+<happy> I've got some empty jars!
+<happy> This is our club hello. We clink our jars!
+<happy> Clink!
+<excited> Did you hear that? The donuts are ready!
+<proud> My oven opens when it hears us clap.
+<happy> Everybody has to clap together, three times.
+<happy> Pop! Mine's off, too.
+<kind> Okay. Let's try clapping, then.
+<happy> One, two, three!
+<sad> The oven won't open.
+<kind> That's okay. We'll all help you.
+<whisper> The jar isn't answering.
+<curious> That's strange. Our hands came out so easily.
+<surprised> The jar isn't holding you. You're holding the candies!
+<cheer> Yay!
+<surprised> Oh! They weren't all for you?
+<kind> That's so kind of you, Kiki.
+<excited> Let's clap again, all together!
+<cheer> One, two, three!
+<excited> The oven's open!
+<laugh> One at a time!
+
+Toby1x
+<happy> Look! I've got a balloon!
+<scared> No, no. I can't let go of it!
+<curious> Kiki, what are you doing?
+<curious> What about the candies inside?
+<sad> I can't wear one. My hands are full.
+<proud> This hand is holding the hand that's holding the balloon.
+<shy> Oh, my nose itches! And I can't scratch it.
+<sad> I can't clap, either.
+<curious> Maybe you should ask the jar nicely.
+<kind> I know how you feel, Kiki.
+<sad> Yesterday, I had a blue balloon.
+<sad> I let go for just a second, and it floated away.
+<sad> So today, I've been holding on all day long.
+<shy> Yes. And my nose is so, so itchy.
+<surprised> You're right! If you let go, they'll still be in the jar.
+<kind> Nice and slow. I'm right here.
+<cheer> Yay!
+<scared> I can't! Balloons really do float away.
+<scared> Are you sure it won't float away?
+<scared> One. Two. Three.
+<surprised> It isn't going anywhere!
+<laugh> Ahh! I can finally scratch my nose!
+<cheer> One, two, three!
+<happy> Eating a donut with two hands is the best!
+<laugh> One at a time!
+
+Kiki
+<curious> And what's in this jar?
+<whisper> Nobody's looking.
+<whisper> One, two, three, four, five.
+<surprised> Huh? It won't come out.
+<scared> Oh, no. My hand is stuck!
+<shy> Nothing! I'm not doing anything.
+<shy> Um. This? This is, um...
+<proud> A glass glove! It's the newest style.
+<proud> Those are the decorations.
+<excited> And when I shake it, it plays music!
+<surprised> What? You really want to wear them?
+<laugh> This is actually kind of fun.
+<laugh> Do you really have to hold on that tight?
+<scared> No, thanks. My hand is, um, cold.
+<sad> I'm sorry. It isn't really a glove.
+<sad> My hand is stuck in the jar.
+<shy> I was embarrassed.
+<scared> Whoa! It won't come off!
+<kind> Dear jar, please let go of me.
+<angry> No! I won't let go!
+<sad> If I let go, they'll all be gone.
+<curious> Aren't you tired?
+<curious> Hey, wait. Candies can't float away.
+<scared> Then I'll try letting go.
+<neutral> One, two, three, four, five.
+<surprised> My hand came out!
+<happy> All I had to do was let go.
+<shy> I wanted to surprise everybody, with one candy each.
+<proud> Just one for me. The rest are for my friends.
+<happy> Now it's your turn to let go, Toby.
+<curious> That's true. They're not like candies.
+<excited> I know! Let's tie it to the jar!
+<proud> This jar is really heavy. Trust me, I know.
+<kind> Nice and slow. I'm right here.
+<cheer> One, two, three!
+<laugh> Mr. Geo, just let go!
+<laugh> One at a time!
+
+Mr. Geo
+<happy> Oh, my. Those candies look yummy.
+<surprised> Oh, no. My hand is stuck!
+<shy> But I wanted all five.
