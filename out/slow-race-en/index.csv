@@ -1,0 +1,131 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Slowest Race!,001_Fufu_excited.mp3,1.76,09a675d1320171ec365e
+2,Fufu,excited,"Ready, set, go!",002_Fufu_excited.mp3,1.98,b7f32d78656ab4f014c0
+3,Fufu,curious,And where's Ollie?,003_Fufu_curious.mp3,1.1,fe2c674e5374c8f13ab9
+4,Fufu,happy,Ollie made it to the finish line!,004_Fufu_happy.mp3,1.9,117777e537e5264a0d3d
+5,Fufu,excited,"Set, go!",005_Fufu_excited.mp3,1.39,1a88586db6287cb59f4a
+6,Fufu,curious,Hmm. What if the slowest one wins?,006_Fufu_curious.mp3,2.74,ece9a06a86a12a0e6ca7
+7,Fufu,excited,"Yes, a slow race! Whoever gets there last is the winner!",007_Fufu_excited.mp3,3.99,9ed918f919178f0ad250
+8,Fufu,proud,And the prize is a giant ice pop!,008_Fufu_proud.mp3,2.23,86ad529e6ae3d03d1534
+9,Fufu,excited,"Ready, set, go!",009_Fufu_excited.mp3,1.98,b7f32d78656ab4f014c0
+10,Fufu,curious,"Um, I said go.",010_Fufu_curious.mp3,1.72,db19f0a81b9b12f58a96
+11,Fufu,happy,"No, no. You have to really walk. No stopping!",011_Fufu_happy.mp3,3.25,535bd1935a4d5e0a9735
+12,Fufu,laugh,"First means you lose, Toby.",012_Fufu_laugh.mp3,2.63,4c8b76b09be91e63cc64
+13,Fufu,excited,Only Ollie is left!,013_Fufu_excited.mp3,1.72,b4617d6d6437b959a050
+14,Fufu,excited,Ollie wins!,014_Fufu_excited.mp3,1.28,e461c1b79175feb5c12b
+15,Fufu,excited,"This is the real race. Ready, set, go!",015_Fufu_excited.mp3,3.61,7cac1333bc55c3654b3f
+16,Fufu,surprised,Wow! Toby is so slow!,016_Fufu_surprised.mp3,2.64,a6aad1ac62bebf6f5268
+17,Fufu,curious,Hm? What's that dripping?,017_Fufu_curious.mp3,1.72,10eff362dff34bb4661d
+18,Fufu,surprised,The ice pop is melting!,018_Fufu_surprised.mp3,1.72,123ebaa4b0de2e416518
+19,Fufu,scared,"Somebody, run! Hurry!",019_Fufu_scared.mp3,2.08,793db3ff9b84534ad598
+20,Fufu,scared,There's only half left!,020_Fufu_scared.mp3,1.52,e24e6a1620999a071534
+21,Fufu,scared,It's tipping! It's going to fall!,021_Fufu_scared.mp3,2.23,5c4e4fcc86931f2be9f4
+22,Fufu,kind,"But you got here first, Ollie. That means you lose.",022_Fufu_kind.mp3,3.07,749835c50b706651c882
+23,Fufu,curious,Wait. Everybody is here. So who won?,023_Fufu_curious.mp3,2.7,50b6c2be27baa966c98c
+24,Fufu,surprised,The snail!,024_Fufu_surprised.mp3,0.94,0438361d4dde3103c18b
+25,Fufu,excited,The snail made it!,025_Fufu_excited.mp3,1.37,594ada36473552b9c273
+26,Fufu,excited,The snail wins!,026_Fufu_excited.mp3,1.52,dc56ac8df1bdd017a275
+27,Fufu,sad,There's only a stick left.,027_Fufu_sad.mp3,1.88,4dd9edefae6d366d3d98
+28,Fufu,shy,"Um, actually, there are four more in the box.",028_Fufu_shy.mp3,3.17,4574a43d135f69b99709
+29,Fufu,surprised,Uh-oh! They're melting again!,029_Fufu_surprised.mp3,2.04,7fc576f2ecae653173c2
+30,Fufu,surprised,Brain freeze!,030_Fufu_surprised.mp3,1.08,a189267c0b10fc5305f5
+31,Fufu,excited,"Today I learned about a very slow race, and about waiting for our friends!",031_Fufu_excited.mp3,4.43,a02a722254c93239dfca
+32,Fufu,happy,Let's open Fufu's sticker book!,032_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+33,Fufu,curious,"In a race, the line at the very end is called the...?",033_Fufu_curious.mp3,3.16,12b7e7003babf1a7164a
+34,Fufu,neutral,Finish line.,034_Fufu_neutral.mp3,0.94,fd26bf1a4cb319e374de
+35,Fufu,curious,"It's tiny, it's slow, and it carries its house on its back. It's a...?",035_Fufu_curious.mp3,4.94,42777760d9aaf4cb4195
+36,Fufu,neutral,Snail.,036_Fufu_neutral.mp3,0.78,b61366a0eed7150bf368
+37,Fufu,curious,"When a friend is slow, and we can wait, we say...?",037_Fufu_curious.mp3,3.15,6344ec63ee70f3411cf3
+38,Fufu,neutral,Take your time.,038_Fufu_neutral.mp3,0.89,8500080c9173de8c4309
+39,Toby1x,excited,I made it! I'm first!,039_Toby1x_excited.mp3,1.65,6155daecd1ee538a92a9
+40,Toby1x,curious,Huh? Why did he stop?,040_Toby1x_curious.mp3,1.55,ae68d795715c02714dc2
+41,Toby1x,excited,Let's race again!,041_Toby1x_excited.mp3,1.2,57ab4837d0ec5d284dc6
+42,Toby1x,proud,"First place, again!",042_Toby1x_proud.mp3,1.49,49a83e8e2c7e0054d05e
+43,Toby1x,curious,"Ollie, what are you looking at?",043_Toby1x_curious.mp3,1.42,6cb9143596f1276c806d
+44,Toby1x,excited,"Come on, one more race!",044_Toby1x_excited.mp3,1.52,43f282e09feb4fe06194
+45,Toby1x,excited,Wow!,045_Toby1x_excited.mp3,0.92,20853b6d6507b328ac17
+46,Toby1x,proud,Go slow? That's easy!,046_Toby1x_proud.mp3,1.88,d693bad205a15a868d64
+47,Toby1x,scared,I really want to run.,047_Toby1x_scared.mp3,1.46,0209d671839c40938453
+48,Toby1x,surprised,Oh no! My legs are going!,048_Toby1x_surprised.mp3,2.04,81ff8d828311c809ea47
+49,Toby1x,excited,I'm first!,049_Toby1x_excited.mp3,0.98,c6914eb8042a69403c8c
+50,Toby1x,surprised,What? I lost?,050_Toby1x_surprised.mp3,1.71,12b5aa6f8babe3cb8e44
+51,Toby1x,sad,Why can't I do it?,051_Toby1x_sad.mp3,1.47,e29d3df0c8c282e67f8c
+52,Toby1x,sad,"Losing kind of stings, right here.",052_Toby1x_sad.mp3,2.34,d9bf1a59e6202af48e1f
+53,Toby1x,surprised,All morning?,053_Toby1x_surprised.mp3,0.97,a685fd0343278bff4511
+54,Toby1x,sorry,"I didn't know. I'm sorry, Ollie.",054_Toby1x_sorry.mp3,2.42,dff6f88c4561d4f7fc07
+55,Toby1x,curious,One step. Then look.,055_Toby1x_curious.mp3,1.66,b2c30de41b8916ba5d39
+56,Toby1x,happy,Oh! A teeny tiny flower!,056_Toby1x_happy.mp3,2.41,6c656259cdadf7675e6b
+57,Toby1x,curious,I see a round little stone.,057_Toby1x_curious.mp3,1.61,ca003f1f9b3f943ee446
+58,Toby1x,surprised,Huh? The stone is walking!,058_Toby1x_surprised.mp3,2.05,34266c8eccac85728fcd
+59,Toby1x,happy,"Hello there, snail.",059_Toby1x_happy.mp3,1.11,ffaa4b4c9c2424dbf6fd
+60,Toby1x,surprised,"I run by here every day, and I never saw you.",060_Toby1x_surprised.mp3,2.77,466f7f9d6aab76acaf37
+61,Toby1x,excited,"The snail is in the race, too!",061_Toby1x_excited.mp3,1.73,d7135914656f2678c900
+62,Toby1x,neutral,"One step, then look.",062_Toby1x_neutral.mp3,1.42,d9da461042983f158052
+63,Toby1x,proud,Thank you.,063_Toby1x_proud.mp3,0.79,98bcc392f4909f524728
+64,Toby1x,excited,Yay! We got passed!,064_Toby1x_excited.mp3,1.57,f73f05391fbcdcf22a03
+65,Toby1x,neutral,"You go, Kiki.",065_Toby1x_neutral.mp3,1.18,b7abe202c96ab0a88ab5
+66,Toby1x,surprised,Ollie ran so fast!,066_Toby1x_surprised.mp3,1.68,8e7c4b7cd7de3e82943a
+67,Toby1x,excited,"Then I don't want to be slow, either!",067_Toby1x_excited.mp3,1.8,8d3bc10070e4d059b805
+68,Toby1x,surprised,The snail!,068_Toby1x_surprised.mp3,0.97,bea1b03ff370137f6ac2
+69,Toby1x,excited,Hurry! You're almost there!,069_Toby1x_excited.mp3,1.57,5a49d14b0aa0b51a37cc
+70,Toby1x,kind,"Oops! I mean, take your time, little snail.",070_Toby1x_kind.mp3,2.3,8ead067787492dd5d15c
+71,Toby1x,curious,Hm? Where does this shiny trail come from?,071_Toby1x_curious.mp3,2.55,ae37efbc6a8e1fc65488
+72,Toby1x,surprised,From the spot where Ollie stopped this morning!,072_Toby1x_surprised.mp3,2.17,92167bdb7ced9d484def
+73,Toby1x,surprised,So you were never slow at all!,073_Toby1x_surprised.mp3,1.75,71a1d7b19489d32f19f1
+74,Toby1x,happy,You see all the things that I miss.,074_Toby1x_happy.mp3,1.8,5b9d8a0869b950ec7b4d
+75,Toby1x,excited,The snail wins!,075_Toby1x_excited.mp3,1.33,58143f7dfc7edda9c32d
+76,Toby1x,sad,"I wanted some, too.",076_Toby1x_sad.mp3,1.41,3663dd19b0271042ab9d
+77,Toby1x,surprised,Why didn't you say so?,077_Toby1x_surprised.mp3,1.25,3147cb8a15975b50b933
+78,Toby1x,excited,"This time, hurry!",078_Toby1x_excited.mp3,1.18,86c8829697753be04693
+79,Toby1x,surprised,Brain freeze!,079_Toby1x_surprised.mp3,1.03,13e3c45ce3f20bc128f9
+80,Kiki,happy,And I'm second!,080_Kiki_happy.mp3,1.49,e5e5fc0a63eefea62148
+81,Kiki,laugh,Third place! That means last!,081_Kiki_laugh.mp3,3.16,37651c0ea5a456b9caa1
+82,Kiki,curious,Ollie stopped at the very same spot.,082_Kiki_curious.mp3,2.44,c303a399633603059bc8
+83,Kiki,excited,Wow!,083_Kiki_excited.mp3,1.04,feb46c057419b792a775
+84,Kiki,proud,I am going. I wiggled one toe.,084_Kiki_proud.mp3,2.85,101f3ae332094a7c5059
+85,Kiki,neutral,I am so slow.,085_Kiki_neutral.mp3,1.64,a16f327faf47fcf9077b
+86,Kiki,surprised,Uh-oh. My nose tickles.,086_Kiki_surprised.mp3,2.07,4b3baff55fb19f490a32
+87,Kiki,surprised,Achoo!,087_Kiki_surprised.mp3,0.71,87f04f0e01b1ec25b83d
+88,Kiki,sad,"Aw! One sneeze, and I'm over the line.",088_Kiki_sad.mp3,3.41,b661d1e3db67231f293a
+89,Kiki,excited,Yay! We get another try!,089_Kiki_excited.mp3,2.3,90a5d7711824ae968e88
+90,Kiki,curious,Where is the snail going?,090_Kiki_curious.mp3,1.62,cce48e7ebfb3c96395a9
+91,Kiki,surprised,The snail is passing us!,091_Kiki_surprised.mp3,1.82,1776fc0b96e3024a72f3
+92,Kiki,excited,Yay! We got passed!,092_Kiki_excited.mp3,1.99,720b367ff6f4467b38b5
+93,Kiki,curious,"But if I run, I lose.",093_Kiki_curious.mp3,2.17,bddb73cf12dcb15336b0
+94,Kiki,neutral,"No, you go, Toby.",094_Kiki_neutral.mp3,1.52,24976aef2552985cabd9
+95,Kiki,surprised,Even faster than Toby!,095_Kiki_surprised.mp3,1.84,96fa56f2845f4a377b45
+96,Kiki,excited,"Me, too!",096_Kiki_excited.mp3,1.08,b4fd60871b267bd13d5f
+97,Kiki,surprised,The snail!,097_Kiki_surprised.mp3,1.05,6f16769b22c6dcf37256
+98,Kiki,surprised,"Ollie, did you stop for the snail?",098_Kiki_surprised.mp3,2.14,6fd62185cfc0b60facd5
+99,Kiki,excited,The snail wins!,099_Kiki_excited.mp3,1.64,d8b43f180f1fc517d286
+100,Kiki,curious,What about the prize?,100_Kiki_curious.mp3,1.48,636c647915ee518479b2
+101,Kiki,surprised,Brain freeze!,101_Kiki_surprised.mp3,1.23,c6c36502c9c51d12ff8e
+102,Ollie,shy,Coming! I'm coming!,102_Ollie_shy.mp3,1.7,7917bdb4c21f96c2addd
+103,Ollie,shy,"Um, well, right here, there's a",103_Ollie_shy.mp3,2.89,b2602cfbad7a7bb64dbc
+104,Ollie,sad,I don't want to race anymore.,104_Ollie_sad.mp3,1.9,bae41acdc4f9e84a8afb
+105,Ollie,sad,I'm last every single time.,105_Ollie_sad.mp3,2.7,610df768f2b2fa4c8d53
+106,Ollie,surprised,The slowest one?,106_Ollie_surprised.mp3,1.37,5f3e037983fc2559b5b0
+107,Ollie,excited,Wow!,107_Ollie_excited.mp3,1.06,49c69e7e2ef83d60a74f
+108,Ollie,happy,"I am slow, too.",108_Ollie_happy.mp3,1.48,bf658bdf85c9bf58111a
+109,Ollie,happy,Just one more step.,109_Ollie_happy.mp3,1.64,7d64668778ff9e83b4f7
+110,Ollie,surprised,I won?,110_Ollie_surprised.mp3,0.94,dfa0ae1ce0c8d3bcb03a
+111,Ollie,excited,I've never won before!,111_Ollie_excited.mp3,1.84,4f50b45ef378bd23cf0a
+112,Ollie,curious,Toby? What's the matter?,112_Ollie_curious.mp3,1.82,4692e9c84c6e395f5dae
+113,Ollie,kind,I know. It stung me all morning.,113_Ollie_kind.mp3,2.62,6b5c8e77a068f789a189
+114,Ollie,kind,Then let's say that one was just for practice.,114_Ollie_kind.mp3,2.66,ba2277875de7b164e0c9
+115,Ollie,happy,Come here. I'll teach you how to go slow.,115_Ollie_happy.mp3,2.21,f34d65186afe3a02b623
+116,Ollie,kind,"Take one step, then find one little thing.",116_Ollie_kind.mp3,3.54,1e7182cc4324e8774ef5
+117,Ollie,happy,Good job! One more step.,117_Ollie_happy.mp3,2.02,809de7579b0410a7aa3d
+118,Ollie,laugh,That's not a stone. That's a snail!,118_Ollie_laugh.mp3,3.34,a3b3c5a79cac4b36e193
+119,Ollie,curious,It's going to the finish line!,119_Ollie_curious.mp3,1.78,4b681cf344dc37c1d063
+120,Ollie,excited,Yay! We got passed!,120_Ollie_excited.mp3,2.09,b928e83b8ee3b9a9a5d7
+121,Ollie,surprised,The snail is right there!,121_Ollie_surprised.mp3,1.88,85f8d509d94d18f22b00
+122,Ollie,excited,I've got it!,122_Ollie_excited.mp3,0.97,d4e21e200f83bb698338
+123,Ollie,happy,Phew. Caught it.,123_Ollie_happy.mp3,1.39,8fc22d4899a8949af13c
+124,Ollie,kind,That's okay. The snail is safe.,124_Ollie_kind.mp3,2.51,f64d080e71f16ee53b70
+125,Ollie,happy,Not everybody.,125_Ollie_happy.mp3,1.21,092d1756edf05c71b671
+126,Ollie,shy,"Yes. I didn't want to step on it. So I waited, every time.",126_Ollie_shy.mp3,5.22,de6deeb829edc27f3273
+127,Ollie,excited,The snail wins!,127_Ollie_excited.mp3,1.76,8fead879c8510ea336a4
+128,Ollie,happy,Look! The snail loves the sweet puddle.,128_Ollie_happy.mp3,3.08,026c523b9f1b81a75a4a
+129,Ollie,kind,Eat slowly. Take your time.,129_Ollie_kind.mp3,2.21,2c1e31ed184d889e6bd8
+130,Ollie,surprised,Brain freeze!,130_Ollie_surprised.mp3,1.13,321c8d10079e5e769f96

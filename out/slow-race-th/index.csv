@@ -1,0 +1,131 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,แข่งกันช้า,001_Fufu_excited.mp3,1.05,de97e502dcc615c572b1
+2,Fufu,ตื่นเต้น,ระวัง เตรียม ไป!,002_Fufu_excited.mp3,1.85,7b5cbc5ce5e5295f5d76
+3,Fufu,สงสัย,แล้วออลลี่ล่ะ,003_Fufu_curious.mp3,0.97,5fade1844875f212f73e
+4,Fufu,ดีใจ,ออลลี่ถึงเส้นชัยแล้ว,004_Fufu_happy.mp3,1.61,e2cb58afd975c1f01702
+5,Fufu,ตื่นเต้น,เตรียม ไป!,005_Fufu_excited.mp3,1.23,37142bc455dd7281fe0c
+6,Fufu,สงสัย,อืม แล้วถ้าคนที่ช้าที่สุด เป็นคนชนะล่ะ,006_Fufu_curious.mp3,3.05,78d5f0d94c2fe2c3a68e
+7,Fufu,ตื่นเต้น,ใช่ แข่งกันช้า! ใครถึงทีหลังสุด คนนั้นชนะ,007_Fufu_excited.mp3,3.36,26b58c786d8e92ac821f
+8,Fufu,ภูมิใจ,รางวัลคือ ไอศกรีมแท่งยักษ์!,008_Fufu_proud.mp3,2.24,c865b5aaab04135d0b51
+9,Fufu,ตื่นเต้น,ระวัง เตรียม ไป!,009_Fufu_excited.mp3,1.85,7b5cbc5ce5e5295f5d76
+10,Fufu,สงสัย,เอ่อ ไปแล้วนะ,010_Fufu_curious.mp3,1.22,516fe28b91331464ef5c
+11,Fufu,ดีใจ,ไม่ได้ ต้องเดินจริงๆ ห้ามหยุดเดิน,011_Fufu_happy.mp3,2.63,bf94536a5d25b088a982
+12,Fufu,หัวเราะ,ที่หนึ่ง แปลว่าแพ้นะโทบี้,012_Fufu_laugh.mp3,2.73,e7c2c1c32a33eadc8586
+13,Fufu,ตื่นเต้น,เหลือออลลี่ คนสุดท้าย!,013_Fufu_excited.mp3,1.76,00c17549a750df899c63
+14,Fufu,ตื่นเต้น,ออลลี่ชนะแล้ว!,014_Fufu_excited.mp3,1.37,065562b858b8c4785ab9
+15,Fufu,ตื่นเต้น,รอบนี้รอบจริง ระวัง เตรียม ไป!,015_Fufu_excited.mp3,2.95,da1a0aa1507ee3dd2f1a
+16,Fufu,ตกใจ,โอ้โห โทบี้ช้ามาก!,016_Fufu_surprised.mp3,2.04,fbc1f8993cfef0e5bb28
+17,Fufu,สงสัย,เอ๊ะ เสียงอะไรหยดๆ,017_Fufu_curious.mp3,1.5,af64ca098f61262b1e75
+18,Fufu,ตกใจ,ไอศกรีมกำลังละลาย!,018_Fufu_surprised.mp3,1.52,dadec8b5683b4bb54e6e
+19,Fufu,กลัว,ใครก็ได้ วิ่งมาเร็ว!,019_Fufu_scared.mp3,1.71,14e12a8032b600a77597
+20,Fufu,กลัว,เหลือครึ่งแท่งแล้วนะ!,020_Fufu_scared.mp3,1.39,d74f9348ba30a2957c0d
+21,Fufu,กลัว,ไม้เอียงแล้ว จะล้มแล้ว!,021_Fufu_scared.mp3,1.97,8fd8dc29020d631039e4
+22,Fufu,ใจดี,แต่ออลลี่ถึงคนแรก ก็แพ้นะ,022_Fufu_kind.mp3,2.29,ecf5e64256132fd1c56f
+23,Fufu,สงสัย,เดี๋ยวนะ ถึงกันหมดแล้ว แล้วใครชนะล่ะ,023_Fufu_curious.mp3,2.7,be38822301481d7390c8
+24,Fufu,ตกใจ,หอยทาก!,024_Fufu_surprised.mp3,0.93,ceb10b3a647320c087a4
+25,Fufu,ตื่นเต้น,หอยทากถึงเส้นชัยแล้ว!,025_Fufu_excited.mp3,1.7,b3e8ef28c0642549b3c2
+26,Fufu,ตื่นเต้น,หอยทากชนะ!,026_Fufu_excited.mp3,1.15,de184a5f10cc0f3bb8c4
+27,Fufu,เศร้า,เหลือแต่ไม้แล้ว,027_Fufu_sad.mp3,1.42,7f1ed8c0e3d0a39e4375
+28,Fufu,เขิน,เอ่อ ที่จริง ในกล่องมีอีกสี่แท่งนะ,028_Fufu_shy.mp3,3.05,90b84fe18980bd18a749
+29,Fufu,ตกใจ,อ๊ะ ละลายอีกแล้ว!,029_Fufu_surprised.mp3,1.56,db3d0dc8581a1f39d41d
+30,Fufu,ตกใจ,จี๊ด!,030_Fufu_surprised.mp3,0.57,42b195bf8a365fd2c111
+31,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องการแข่งกันช้า กับการรอเพื่อนด้วย!,031_Fufu_excited.mp3,3.86,9718c8ddc2ac6f1c4c39
+32,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,032_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+33,Fufu,สงสัย,เวลาแข่งกัน วิ่งไปถึงเส้นตรงสุดทาง เรียกว่า...?,033_Fufu_curious.mp3,3.49,63b19d8d6cd38494b68e
+34,Fufu,ปกติ,เส้นชัย,034_Fufu_neutral.mp3,0.96,9254483fdcf8dfa45a2d
+35,Fufu,สงสัย,ตัวเล็กๆ เดินช้าๆ แบกบ้านไว้บนหลัง คือ...?,035_Fufu_curious.mp3,4.02,6f9b9060145b54b75c8f
+36,Fufu,ปกติ,หอยทาก,036_Fufu_neutral.mp3,0.85,34a2479977610623d446
+37,Fufu,สงสัย,ถ้าเพื่อนทำช้า แต่พวกเรารอได้ ก็บอกเพื่อนว่า...?,037_Fufu_curious.mp3,3.28,9e5b2839c455647f9b01
+38,Fufu,ปกติ,ไม่ต้องรีบ,038_Fufu_neutral.mp3,0.78,a019b254b3341adfea3d
+39,Toby1x,ตื่นเต้น,โทบี้ถึงแล้ว ที่หนึ่ง!,039_Toby1x_excited.mp3,1.54,52d91de49742400bce7d
+40,Toby1x,สงสัย,อ้าว หยุดทำไมน่ะ,040_Toby1x_curious.mp3,1.12,1f03fea2cbe2d4def5db
+41,Toby1x,ตื่นเต้น,แข่งอีกรอบนะ!,041_Toby1x_excited.mp3,0.89,0539d8fcf6265d200073
+42,Toby1x,ภูมิใจ,โทบี้ที่หนึ่ง อีกแล้ว!,042_Toby1x_proud.mp3,1.87,fdb2905d35b85f54991e
+43,Toby1x,สงสัย,ออลลี่ มองอะไรอยู่เหรอ,043_Toby1x_curious.mp3,1.41,43238dc1a99a919c5203
+44,Toby1x,ตื่นเต้น,เร็วเข้า แข่งอีกรอบ!,044_Toby1x_excited.mp3,1.25,f5d2165caccd843f928c
+45,Toby1x,ตื่นเต้น,ว้าว!,045_Toby1x_excited.mp3,0.85,5cd0e753c941a41d2051
+46,Toby1x,ภูมิใจ,เดินช้าๆ เหรอ ง่ายมาก,046_Toby1x_proud.mp3,1.95,356b330a61f0a5b7d58c
+47,Toby1x,กลัว,โทบี้ อยากวิ่งแล้ว,047_Toby1x_scared.mp3,1.88,8497597b4a9877c65402
+48,Toby1x,ตกใจ,ไม่นะ ขามันไปเองแล้ว!,048_Toby1x_surprised.mp3,2.04,f698f7c397e686bcf128
+49,Toby1x,ตื่นเต้น,โทบี้ที่หนึ่ง!,049_Toby1x_excited.mp3,1.15,e0b5ce2f0d083500f74f
+50,Toby1x,ตกใจ,หา แพ้เหรอ!,050_Toby1x_surprised.mp3,1.35,6dab56175cbfd39461f9
+51,Toby1x,เศร้า,ทำไมโทบี้ทำไม่ได้นะ,051_Toby1x_sad.mp3,1.88,f12a0d34399742750efa
+52,Toby1x,เศร้า,แพ้แล้ว มันจี๊ดตรงนี้,052_Toby1x_sad.mp3,2.09,94cb1b921310eecff188
+53,Toby1x,ตกใจ,ทั้งเช้าเลยเหรอ,053_Toby1x_surprised.mp3,1.18,ffd76cf7cbfc488d4c80
+54,Toby1x,ขอโทษ,โทบี้ไม่รู้เลย ขอโทษนะ,054_Toby1x_sorry.mp3,2.33,20d38806b0100e710f3b
+55,Toby1x,สงสัย,ก้าวหนึ่งก้าว แล้วมองหา,055_Toby1x_curious.mp3,1.77,a579c388c6a6b31593bb
+56,Toby1x,ดีใจ,อ๊ะ เห็นดอกไม้จิ๋ว!,056_Toby1x_happy.mp3,1.49,1a2d3393fab4873c1932
+57,Toby1x,สงสัย,เห็นก้อนหินกลมๆ,057_Toby1x_curious.mp3,1.35,76b6fd0787edb4269663
+58,Toby1x,ตกใจ,เอ๊ะ ก้อนหินเดินได้!,058_Toby1x_surprised.mp3,1.58,5a858a78da39bc64fce8
+59,Toby1x,ดีใจ,สวัสดี หอยทาก,059_Toby1x_happy.mp3,1.34,9637176b7b731dea0e38
+60,Toby1x,ตกใจ,โทบี้วิ่งผ่านทุกวัน ไม่เคยเห็นเลย,060_Toby1x_surprised.mp3,2.24,0df83b506e40e1ff2b96
+61,Toby1x,ตื่นเต้น,หอยทากก็มาแข่งด้วย!,061_Toby1x_excited.mp3,1.43,33708a4552c8efa53140
+62,Toby1x,ปกติ,หนึ่งก้าว แล้วมอง,062_Toby1x_neutral.mp3,1.52,bcddb0d2c47d22deb3f6
+63,Toby1x,ภูมิใจ,ขอบคุณนะ,063_Toby1x_proud.mp3,0.76,709885532a45ac45a829
+64,Toby1x,ตื่นเต้น,เย้ โดนแซงแล้ว!,064_Toby1x_excited.mp3,1.54,d76dbfe8add27a108ede
+65,Toby1x,ปกติ,กิกิ ไปสิ,065_Toby1x_neutral.mp3,1.03,0ce0cc909112eea0f701
+66,Toby1x,ตกใจ,ออลลี่วิ่งเร็วมาก!,066_Toby1x_surprised.mp3,1.3,f26c5d24fdb2e268cdbf
+67,Toby1x,ตื่นเต้น,งั้นโทบี้ก็ไม่ช้าแล้ว!,067_Toby1x_excited.mp3,1.4,9158d2c7ef591f011f63
+68,Toby1x,ตกใจ,หอยทาก!,068_Toby1x_surprised.mp3,0.87,eee98b5ac29c21b4dc73
+69,Toby1x,ตื่นเต้น,เร็วเข้า อีกนิดเดียว!,069_Toby1x_excited.mp3,1.33,4d7b79052a1677c5380d
+70,Toby1x,ใจดี,เอ๊ย ไม่ต้องรีบนะ หอยทาก,070_Toby1x_kind.mp3,2.06,f9c9a8146b59b826e14c
+71,Toby1x,สงสัย,เอ๊ะ รอยวาวๆ นี่ มาจากไหน,071_Toby1x_curious.mp3,2.16,dab0718fb3610f69d0d3
+72,Toby1x,ตกใจ,มาจากตรงที่ออลลี่หยุดเมื่อเช้า!,072_Toby1x_surprised.mp3,1.79,d1dc2aba47bc37adea94
+73,Toby1x,ตกใจ,ออลลี่ไม่ได้ช้านี่นา,073_Toby1x_surprised.mp3,1.47,ec3d474e258102038415
+74,Toby1x,ดีใจ,ออลลี่มองเห็น สิ่งที่โทบี้ไม่เห็น,074_Toby1x_happy.mp3,2.49,3eced4356bc6045c7621
+75,Toby1x,ตื่นเต้น,หอยทากชนะ!,075_Toby1x_excited.mp3,1.06,db4dc8c89dd447d71928
+76,Toby1x,เศร้า,โทบี้ก็อยากกินบ้าง,076_Toby1x_sad.mp3,1.71,d033ac0f3d2d98f23e6d
+77,Toby1x,ตกใจ,ทำไมไม่บอกตั้งแต่แรก!,077_Toby1x_surprised.mp3,1.37,5018c5d08c08953a4123
+78,Toby1x,ตื่นเต้น,อันนี้ ต้องรีบ!,078_Toby1x_excited.mp3,1.14,69e9ffa36af800e40be0
+79,Toby1x,ตกใจ,จี๊ด!,079_Toby1x_surprised.mp3,0.63,29946a85a664e70e4e4e
+80,Kiki,ดีใจ,กิกิ ที่สอง!,080_Kiki_happy.mp3,1.29,c19ae94fd7c8c48877fe
+81,Kiki,หัวเราะ,ที่สาม แปลว่าที่โหล่!,081_Kiki_laugh.mp3,2.64,74e8de4430b4f64911a8
+82,Kiki,สงสัย,ออลลี่หยุดตรงเดิมอีกแล้ว,082_Kiki_curious.mp3,1.87,08055c6209a703399768
+83,Kiki,ตื่นเต้น,ว้าว!,083_Kiki_excited.mp3,0.93,b05040038664688001d2
+84,Kiki,ภูมิใจ,กิกิไปอยู่นะ ขยับนิ้วเท้าแล้ว,084_Kiki_proud.mp3,2.51,de293b18bc61d472a65c
+85,Kiki,ปกติ,กิกิ ช้ามากเลย,085_Kiki_neutral.mp3,1.71,9c84131e799e010760f9
+86,Kiki,ตกใจ,อุ๊ย คันจมูก,086_Kiki_surprised.mp3,1.3,c76161c6bcd535558e6f
+87,Kiki,ตกใจ,ฮัดชิ้ว!,087_Kiki_surprised.mp3,0.82,67d29b2d854053b035f2
+88,Kiki,เศร้า,โธ่ จามทีเดียว ถึงเส้นชัยเลย,088_Kiki_sad.mp3,2.96,35a597fcf9bbb799fcb3
+89,Kiki,ตื่นเต้น,เย้ ได้แข่งใหม่!,089_Kiki_excited.mp3,1.68,61aea322babf6b481af8
+90,Kiki,สงสัย,แล้วหอยทากจะไปไหนนะ,090_Kiki_curious.mp3,1.66,7aad7755b6f681dd2d2e
+91,Kiki,ตกใจ,หอยทากแซงแล้ว!,091_Kiki_surprised.mp3,1.4,173694e2b6b1e6240cff
+92,Kiki,ตื่นเต้น,เย้ โดนแซงแล้ว!,092_Kiki_excited.mp3,1.87,ed3e7c0f17e99aab511a
+93,Kiki,สงสัย,แต่ถ้าวิ่ง ก็แพ้สิ,093_Kiki_curious.mp3,1.69,34cf0c6fd1199150408e
+94,Kiki,ปกติ,โทบี้นั่นแหละ ไปสิ,094_Kiki_neutral.mp3,1.63,fe87cddf2de8b37012f8
+95,Kiki,ตกใจ,เร็วกว่าโทบี้อีก!,095_Kiki_surprised.mp3,1.43,ca76b2e9e95fea6f3783
+96,Kiki,ตื่นเต้น,กิกิด้วย!,096_Kiki_excited.mp3,1.11,760d24fb6d75a25cf6d4
+97,Kiki,ตกใจ,หอยทาก!,097_Kiki_surprised.mp3,0.89,ec1e6a93a41be0c53045
+98,Kiki,ตกใจ,ออลลี่หยุดรอหอยทากเหรอ,098_Kiki_surprised.mp3,2.14,c4ba726541c2760051ee
+99,Kiki,ตื่นเต้น,หอยทากชนะ!,099_Kiki_excited.mp3,1.19,a43b2b70d9c8577db5fe
+100,Kiki,สงสัย,แล้วรางวัลล่ะ,100_Kiki_curious.mp3,1.08,27eb723b8782f173d50a
+101,Kiki,ตกใจ,จี๊ด!,101_Kiki_surprised.mp3,0.5,d17c4e3be9b56b3a86f9
+102,Ollie,เขิน,มาแล้ว มาแล้ว,102_Ollie_shy.mp3,1.43,c1fe75911ca83c84a39c
+103,Ollie,เขิน,เอ่อ คือตรงนี้ มันมี,103_Ollie_shy.mp3,2.36,1fcc236447600264bdcf
+104,Ollie,เศร้า,ออลลี่ไม่แข่งแล้ว,104_Ollie_sad.mp3,1.54,92c36f414e8ce81b517c
+105,Ollie,เศร้า,ออลลี่ที่โหล่ทุกรอบเลย,105_Ollie_sad.mp3,2.23,dadb85b5dea397b27f7c
+106,Ollie,ตกใจ,คนที่ช้าที่สุดเหรอ,106_Ollie_surprised.mp3,1.55,1a2f022760214f3dc3ec
+107,Ollie,ตื่นเต้น,ว้าว!,107_Ollie_excited.mp3,0.99,5e2b4c8e100f0fc533e8
+108,Ollie,ดีใจ,ออลลี่ ก็ช้า,108_Ollie_happy.mp3,1.5,bcda8f1f0afd00100c32
+109,Ollie,ดีใจ,อีก ก้าวเดียว,109_Ollie_happy.mp3,1.18,4f45a8416a4c1d25ebde
+110,Ollie,ตกใจ,ออลลี่ชนะเหรอ,110_Ollie_surprised.mp3,1.3,bad58a4d30bfce55a431
+111,Ollie,ตื่นเต้น,ออลลี่ไม่เคยชนะเลยนะ!,111_Ollie_excited.mp3,1.73,3545bee967effc707dc3
+112,Ollie,สงสัย,โทบี้ เป็นอะไรไป,112_Ollie_curious.mp3,1.47,fe648ab11fc1419c6d61
+113,Ollie,ใจดี,ออลลี่รู้ ออลลี่จี๊ดมาทั้งเช้าเลย,113_Ollie_kind.mp3,3.29,8295b877711cfc944fb8
+114,Ollie,ใจดี,งั้นเมื่อกี้ เป็นรอบซ้อมก็ได้,114_Ollie_kind.mp3,2.14,7359cb4a654b07532df4
+115,Ollie,ดีใจ,มานี่ ออลลี่สอนเดินช้าให้,115_Ollie_happy.mp3,2.29,dfa394ae0a52b89ac3b4
+116,Ollie,ใจดี,ก้าวหนึ่งก้าว แล้วมองหาของหนึ่งอย่าง,116_Ollie_kind.mp3,3.37,1bf044cb5843014109dc
+117,Ollie,ดีใจ,เก่งมาก อีกก้าวนะ,117_Ollie_happy.mp3,1.61,4aceb2b3d8b1c5138c09
+118,Ollie,หัวเราะ,ไม่ใช่ก้อนหิน นั่นหอยทาก,118_Ollie_laugh.mp3,2.96,ec1251c6cdd273b70047
+119,Ollie,สงสัย,ไปทางเส้นชัยนี่นา,119_Ollie_curious.mp3,1.55,19b67f9ad89830736c1d
+120,Ollie,ตื่นเต้น,เย้ โดนแซงแล้ว!,120_Ollie_excited.mp3,1.94,51b2ad02d7d0fc2afbad
+121,Ollie,ตกใจ,หอยทากอยู่ตรงนั้น!,121_Ollie_surprised.mp3,1.35,b101f0a69e681f979e12
+122,Ollie,ตื่นเต้น,ออลลี่ไปเอง!,122_Ollie_excited.mp3,1.27,b451170e43262da86568
+123,Ollie,ดีใจ,จับทันแล้ว,123_Ollie_happy.mp3,1.19,e1bf18913d56a27a8bd5
+124,Ollie,ใจดี,ไม่เป็นไร หอยทากไม่เจ็บก็พอ,124_Ollie_kind.mp3,2.87,cd654020bd0722ad5ce7
+125,Ollie,ดีใจ,ยังไม่หมดนะ,125_Ollie_happy.mp3,1.15,ac4cc165b44aed3d3bc0
+126,Ollie,เขิน,ใช่ ออลลี่กลัวเหยียบเขา เลยรอทุกรอบ,126_Ollie_shy.mp3,3.52,ae63f2e852e4039433f3
+127,Ollie,ตื่นเต้น,หอยทากชนะ!,127_Ollie_excited.mp3,1.22,c1c7ae62d5e928b0a3cb
+128,Ollie,ดีใจ,ดูสิ หอยทากชอบน้ำหวาน,128_Ollie_happy.mp3,2.51,ea0615aba05eb678e3e2
+129,Ollie,ใจดี,ค่อยๆ กินนะ ไม่ต้องรีบ,129_Ollie_kind.mp3,2.0,0a29a2af974555624855
+130,Ollie,ตกใจ,จี๊ด!,130_Ollie_surprised.mp3,0.65,953cbed7e83717557a96
