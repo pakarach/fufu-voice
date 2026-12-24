@@ -1,0 +1,86 @@
+Mr. Geo
+<happy> Fix the Beehive
+<happy> Today, we're learning pentagons and hexagons.
+<happy> It's called Fix the Beehive.
+<excited> Ready? Let's go and play!
+<proud> Fill each hole just right, and one bee comes home. Let's do all three!
+<happy> Press a button, and a piece slides in.
+<kind> That was a lot of counting! You just need one more thing.
+<neutral> Mr. Geo's rule. Put a flag on the first corner, then count until you're back at the flag.
+<happy> Six corners. That's a hexagon.
+<kind> They both have lots of corners. You have to count to know.
+<curious> Can you help us count? Start at the flag. How many corners does this piece have?
+<happy> Five corners. That's a pentagon.
+<kind> Let's not guess. Let's use the rule.
+<curious> You count, too. How many corners does this skinny hole have?
+<happy> Skinny or wide, if it has six corners, it's a hexagon.
+<proud> All three holes are fixed. Well done!
+<happy> Let's review. Start at the flag, count the corners, then say the name.
+<excited> Now it's your turn. Tell me the shape!
+<cheer> Amazing! You're so good at counting corners!
+<proud> I made a party hat. It's a hexagon.
+<shy> Now I can't move my head.
+<proud> That's fine. I was just about to open a bee hotel.
+<neutral> Remember. Put a flag on the first corner, then count until you're back at the flag.
+<laugh> Good! Now the bees will never get lost!
+
+Mimi
+<excited> There's a giant beehive in the garden!
+<curious> Aren't you done yet?
+<laugh> Toby, you went around two times!
+<happy> The flag is in. Let's count again.
+<happy> A perfect fit! No gaps at all.
+<happy> One, two, three, four, five. It's a pentagon.
+<surprised> They're moving into Mr. Geo's hat!
+<curious> The flag is still on your hat!
+
+Toby1x
+<curious> But it's broken. There are three holes.
+<happy> I'll count the corners on this hole.
+<neutral> One, two, three, four, five, six, seven, eight, nine, ten.
+<surprised> Eleven, twelve. This hole has the most corners in the world.
+<shy> Oops. I forgot where I started.
+<happy> One, two, three, four, five, six.
+<excited> We're back at the flag. Stop!
+<excited> Let's press the hexagon!
+<excited> He's home! That's bee number one!
+<happy> One, two, three, four, five, six. That's the flag, so I stop.
+
+Ollie
+<curious> The next hole has lots of corners, too.
+<curious> But there's a gap. A bee is peeking out.
+<curious> I think he's saying no.
+<excited> One, two, three, four, five. Five corners!
+<curious> But this hole has six corners.
+<happy> This time, there are no gaps.
+<laugh> They just paid. Right on his nose!
+
+Kiki
+<proud> I don't need to count. I'll just pick one with lots of corners.
+<excited> It's in! All done!
+<proud> This bee gets a free window.
+<surprised> I was only one corner off!
+<excited> Then let's press the hexagon!
+<excited> He's home! That's bee number two!
+<laugh> But no free window for him.
+<excited> One, two, three, four, five, six. It's a hexagon!
+<laugh> They think your hat is a new house!
+
+Fufu
+<surprised> The last hole is so skinny.
+<excited> Put a flag on the first corner!
+<excited> One, two, three, four, five, six. Back at the flag!
+<curious> This one is a little too wide.
+<laugh> It squeezed right in!
+<excited> He's home! That's bee number three!
+<curious> But how will the bees pay?
+
+Bao Bao
+<curious> It got squished. It's not a hexagon anymore.
+<sad> Maybe it's skinny because it's hungry.
+<surprised> It still has six corners!
+<excited> Let's press the hexagon!
+<proud> Suck in your tummy. And squeeze!
+<excited> Here comes the honey! I'll wait right here.
+<surprised> The bees are coming out again!
+<shy> Can I help collect the rent?
