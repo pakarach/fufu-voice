@@ -1,0 +1,127 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,สงสัย,บ้านลับของเปาเปา,001_Fufu_curious.mp3,1.66,0655898ec42b29cbc68e
+2,Fufu,ตกใจ,โอ้โห เปาเปา นี่บ้านอะไรน่ะ,002_Fufu_surprised.mp3,2.58,668274671913205ca248
+3,Fufu,สงสัย,มีปล่องไฟด้วย ตั้งสองอันแน่ะ,003_Fufu_curious.mp3,2.12,ed40f38f8d1c1b5a5623
+4,Fufu,ตกใจ,เอ๊ะ เมื่อกี้ยังอยู่เลย,004_Fufu_surprised.mp3,1.7,a9b063418c639213da41
+5,Fufu,ตื่นเต้น,แตงโม!,005_Fufu_excited.mp3,0.85,4f88a4de253d826122f1
+6,Fufu,ดีใจ,เปาเปาน่ารัก,006_Fufu_happy.mp3,1.25,049efbd9d9da42cb6fb0
+7,Fufu,ปกติ,ไม่มีนะ มีแต่ขน,007_Fufu_neutral.mp3,1.59,31972dfa6893deea6bf8
+8,Fufu,ปกติ,ไม่เห็นเลย ทำไมเหรอ,008_Fufu_neutral.mp3,1.62,7e61b65bb35cb92dbb59
+9,Fufu,กระซิบ,งั้นก็เดินเข้าไปได้เลยน่ะสิ,009_Fufu_whisper.mp3,2.15,0499c4d481f2c8bbbd33
+10,Fufu,สงสัย,ใครน่ะ,010_Fufu_curious.mp3,0.7,efddeaafc5d5df99ab1c
+11,Fufu,ดีใจ,ขอบคุณนะ!,011_Fufu_happy.mp3,0.82,5d3e1c6fb0deaa935207
+12,Fufu,ดีใจ,ก็เปาเปาพูดว่ายินดีต้อนรับนี่,012_Fufu_happy.mp3,2.36,f628764c7fe399b63e28
+13,Fufu,ปกติ,นั่นสิ พวกเราไม่รู้รหัสนี่นา,013_Fufu_neutral.mp3,2.29,1f12cc2a59ecdc76f057
+14,Fufu,หัวเราะ,เด้งได้ด้วย สนุกจัง!,014_Fufu_laugh.mp3,2.48,3d0891637e8a7f5be9f7
+15,Fufu,ตกใจ,ถูกจริงๆ ด้วย!,015_Fufu_surprised.mp3,1.14,be60456c35e69e899de8
+16,Fufu,ใจดี,เปาเปา ยินดีต้อนรับ!,016_Fufu_kind.mp3,1.65,474e8c8a110abf8c4316
+17,Fufu,ตกใจ,บ้านเปิดหมดเลย!,017_Fufu_surprised.mp3,1.34,24610006f42c937dc23b
+18,Fufu,ตกใจ,ปล่องไฟ คือเขาของครูเหรอ!,018_Fufu_surprised.mp3,2.31,48d7358880c4de8621dd
+19,Fufu,เชียร์,ยินดีต้อนรับ!,019_Fufu_cheer.mp3,1.05,d092d78028f5ccb9dbc5
+20,Fufu,หัวเราะ,ใกล้มากๆ เลย!,020_Fufu_laugh.mp3,1.93,1e12351568709c419585
+21,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องรหัสลับ กับการต้อนรับเพื่อนด้วย!,021_Fufu_excited.mp3,3.79,35285600755bb24f25f8
+22,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,022_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+23,Fufu,สงสัย,อยู่บนหลังคาบ้าน มีควันลอยออกมา เรียกว่า...?,023_Fufu_curious.mp3,3.12,cdb3acb8a9eca1f6a130
+24,Fufu,ปกติ,ปล่องไฟ,024_Fufu_neutral.mp3,0.9,572aa338ad138a66c0c6
+25,Fufu,สงสัย,คำพิเศษที่ต้องบอกให้ถูก ประตูลับถึงจะเปิด เรียกว่า...?,025_Fufu_curious.mp3,3.79,7351268b64519e5a1ce6
+26,Fufu,ปกติ,รหัสลับ,026_Fufu_neutral.mp3,0.76,bf7e1876219eb4827be1
+27,Fufu,สงสัย,เวลาเพื่อนมาหาที่บ้าน แล้วพวกเราดีใจมากๆ พวกเราพูดว่า...?,027_Fufu_curious.mp3,3.99,67001eeadd9595573233
+28,Fufu,ปกติ,ยินดีต้อนรับ,028_Fufu_neutral.mp3,1.03,0547f1c1679fd5f1baf4
+29,Bao Bao,ภูมิใจ,บ้านลับของเปาเปาเอง ทำจากกล่องใบใหญ่,029_BaoBao_proud.mp3,3.7,b46a7e7c84216e15dd9a
+30,Bao Bao,สงสัย,ปล่องไฟเหรอ เปาเปาไม่ได้ทำนะ,030_BaoBao_curious.mp3,2.95,b6b1821c6cbef99919ce
+31,Bao Bao,ปกติ,ไม่เห็นมีเลย,031_BaoBao_neutral.mp3,1.23,a2805df21a2ef57a8d97
+32,Bao Bao,โกรธ,หยุดก่อน!,032_BaoBao_angry.mp3,0.86,95c09d4f1247501184ce
+33,Bao Bao,ภูมิใจ,บ้านลับ ต้องมีรหัสลับ,033_BaoBao_proud.mp3,2.26,5ddcabce84f1a8d7142d
+34,Bao Bao,หัวเราะ,ก็มันลับไง บอกไม่ได้,034_BaoBao_laugh.mp3,3.24,cd1dda7d40f2dcf4c65f
+35,Bao Bao,ใจดี,แต่เดาได้นะ,035_BaoBao_kind.mp3,1.18,7f777c3f8bc2fb5238de
+36,Bao Bao,ดีใจ,ไม่ใช่,036_BaoBao_happy.mp3,1.04,2670a3561aa717146867
+37,Bao Bao,ดีใจ,ไม่ใช่,037_BaoBao_happy.mp3,1.04,2670a3561aa717146867
+38,Bao Bao,หัวเราะ,ก็ยังไม่ใช่,038_BaoBao_laugh.mp3,2.09,ac84b3bda8d2a8599a56
+39,Bao Bao,เขิน,ไม่ใช่ แต่พูดอีกทีก็ได้นะ,039_BaoBao_shy.mp3,2.86,23cd2a5aa9a09a9af71a
+40,Bao Bao,ภูมิใจ,รหัสลับอยู่ใกล้ๆ นี่เอง ใกล้มากๆ เลย,040_BaoBao_proud.mp3,3.77,8e3269cf11a9df354731
+41,Bao Bao,ปกติ,เดาไม่ถูก ก็เข้าไม่ได้นะ,041_BaoBao_neutral.mp3,2.19,5e0bcbd26e2df14bd1eb
+42,Bao Bao,ตกใจ,เปาเปาไม่ได้ทำปล่องไฟ!,042_BaoBao_surprised.mp3,1.86,902f35bf4b2e6953df13
+43,Bao Bao,ภูมิใจ,ไม่มีใครเข้าบ้านลับได้เลย เปาเปาเฝ้าเก่งที่สุด,043_BaoBao_proud.mp3,4.06,7a445984dad6e093eab9
+44,Bao Bao,สงสัย,ข้างหลังเหรอ,044_BaoBao_curious.mp3,1.1,a8069879271b47f83e57
+45,Bao Bao,ปกติ,ไม่เห็นมีใครเลย,045_BaoBao_neutral.mp3,1.48,1f27ee92c05f69de1a9f
+46,Bao Bao,ตกใจ,ไหน ไหน,046_BaoBao_surprised.mp3,1.37,07a66c0106695f993518
+47,Bao Bao,ใจดี,มีมี่ตาลายแล้ว หาครูนานไปแน่ๆ,047_BaoBao_kind.mp3,3.72,c7919bcbf82f0d67b7a4
+48,Bao Bao,ดีใจ,เฝ้าบ้านเหนื่อยจัง ไปกินซาลาเปาดีกว่า,048_BaoBao_happy.mp3,3.06,3761c3d3dcc072442308
+49,Bao Bao,ปกติ,ซาลาเปาอยู่ในบ้าน,049_BaoBao_neutral.mp3,1.56,ee80dcea8488f7bae169
+50,Bao Bao,สงสัย,เอ๊ะ ประตูเปิดไม่ออก,050_BaoBao_curious.mp3,2.04,c0f6fa8e42d4d791bda0
+51,Bao Bao,กลัว,บ้านพูดได้!,051_BaoBao_scared.mp3,1.29,a6767dff1d5673850b53
+52,Bao Bao,ตกใจ,แต่นี่บ้านเปาเปานะ เปาเปาสร้างเอง!,052_BaoBao_surprised.mp3,3.19,f442e992a8cbe98db765
+53,Bao Bao,เศร้า,พูดเหมือนเปาเปาเปี๊ยบเลย,053_BaoBao_sad.mp3,2.36,dd546074559e98d7f84c
+54,Bao Bao,ปกติ,ก็ได้ รหัสลับคือ ยินดีต้อนรับ,054_BaoBao_neutral.mp3,3.3,d70209208a65dfaff7de
+55,Bao Bao,ตกใจ,ฟูฟู กิกิ เข้าไปได้ยังไง!,055_BaoBao_surprised.mp3,2.77,221085d9b41d14664773
+56,Bao Bao,โกรธ,ไม่ใช่แบบนั้น นั่นมันรหัสลับ!,056_BaoBao_angry.mp3,2.4,705b489ccea1c7937d5c
+57,Bao Bao,ภูมิใจ,ถูกสิ เปาเปาตั้งเองเลย!,057_BaoBao_proud.mp3,2.45,57f617bd8b46f01aa01c
+58,Bao Bao,ตื่นเต้น,เปาเปาเขียนไว้บนพรมด้วย นี่ไง!,058_BaoBao_excited.mp3,2.62,0dce12c489b496d84611
+59,Bao Bao,ตกใจ,อ้าว หายไปไหนแล้ว,059_BaoBao_surprised.mp3,1.51,cb5b3874edc2f3b88c28
+60,Bao Bao,เศร้า,ในบ้านเปาเปา มีเสียงหัวเราะเต็มเลย,060_BaoBao_sad.mp3,3.41,7ef146e7d87852fe00bd
+61,Bao Bao,เศร้า,แต่เปาเปาอยู่ข้างนอก,061_BaoBao_sad.mp3,1.87,2001c7f92ab9e4473cc9
+62,Bao Bao,ขอโทษ,เมื่อกี้ฟูๆ กับกิกิ ก็คงเหงาแบบนี้,062_BaoBao_sorry.mp3,3.44,a5accfbb70459e68e357
+63,Bao Bao,เศร้า,อยากสิ อยากมากๆ เลย,063_BaoBao_sad.mp3,2.77,25395bfeee07cca84f87
+64,Bao Bao,เศร้า,เฮ้อ,064_BaoBao_sad.mp3,0.78,c11331c736e24c378676
+65,Bao Bao,เขิน,เออ จริงด้วย,065_BaoBao_shy.mp3,1.43,42cc2e75520d27e9e366
+66,Bao Bao,ดีใจ,แต่นี่บ้านเปาเปานะ,066_BaoBao_happy.mp3,1.73,b6f9c7d71c691e5af831
+67,Bao Bao,ตื่นเต้น,มีมี่ก็มาด้วยกันสิ บ้านนี้ต้อนรับทุกคนเลย!,067_BaoBao_excited.mp3,3.61,57e73636994295042f36
+68,Bao Bao,ดีใจ,สนุกกว่าอยู่คนเดียวตั้งเยอะ,068_BaoBao_happy.mp3,1.97,f0e576223761eeeb0db5
+69,Bao Bao,ดีใจ,เหมือนรหัสลับของเปาเปาเลย,069_BaoBao_happy.mp3,2.29,e9bd54f9a1a89680d13e
+70,Bao Bao,ปกติ,แต่บ้านเปาเปา ไม่มีประตูแล้ว,070_BaoBao_neutral.mp3,2.51,7c9d6d65ecb8863c63ee
+71,Bao Bao,เชียร์,ยินดีต้อนรับ!,071_BaoBao_cheer.mp3,1.16,fe5301a3f21d8e1421fe
+72,Bao Bao,กระซิบ,ครู เอาคำใบ้ไหม,072_BaoBao_whisper.mp3,2.27,6548cd2d1e0475da1b3c
+73,Bao Bao,หัวเราะ,ใกล้มากๆ เลย!,073_BaoBao_laugh.mp3,2.44,7b13aeb4e1f5738bc1a6
+74,Kiki,ตื่นเต้น,มีหน้าต่างด้วย มีประตูด้วย!,074_Kiki_excited.mp3,2.33,d93a13e425dd377d11d5
+75,Kiki,ตื่นเต้น,ช่างเถอะ เข้าไปเล่นกัน!,075_Kiki_excited.mp3,1.68,25c6fbc048c16ac978de
+76,Kiki,สงสัย,รหัสลับคืออะไร,076_Kiki_curious.mp3,1.39,a37a37b08f72b2d14887
+77,Kiki,ตื่นเต้น,กล้วย!,077_Kiki_excited.mp3,0.8,e48b4830420cd2ac25f1
+78,Kiki,ตื่นเต้น,กล้วยสองลูก!,078_Kiki_excited.mp3,1.11,c3025bd6b348151e3b3c
+79,Kiki,สงสัย,ใบ้หน่อยสิ,079_Kiki_curious.mp3,0.97,f7fb34fec624c2e0bfa7
+80,Kiki,สงสัย,อยู่ในหูฟูๆ หรือเปล่า,080_Kiki_curious.mp3,1.76,d39964a3f9c4fe16ed3a
+81,Kiki,เศร้า,บ้านลับนี่ยากจัง,081_Kiki_sad.mp3,1.85,adf0bfd8449763d9b55a
+82,Kiki,สงสัย,ครูตัวสูงขนาดนั้น จะซ่อนที่ไหนได้,082_Kiki_curious.mp3,2.92,1151bd7872400d63dbb3
+83,Kiki,กระซิบ,ฟูฟู ดูนี่สิ ข้างบ้านไม่มีผนัง,083_Kiki_whisper.mp3,3.25,8f57bd8cd5ec3732d8ce
+84,Kiki,หัวเราะ,ชู่ว์,084_Kiki_laugh.mp3,1.4,8fdc90e336c9e524f7a3
+85,Kiki,กระซิบ,จ๊ะเอ๋,085_Kiki_whisper.mp3,0.85,1d691c8c00989e1ad3d2
+86,Kiki,ภูมิใจ,รหัสลับคืออะไร,086_Kiki_proud.mp3,1.4,fb9f5c5b586b10ef71ad
+87,Kiki,ภูมิใจ,เดาไม่ถูก ก็เข้าไม่ได้นะ,087_Kiki_proud.mp3,1.98,f489d993509234cb2d75
+88,Kiki,ดีใจ,ขอบคุณนะ!,088_Kiki_happy.mp3,0.86,1ae194d5b414c05ca95f
+89,Kiki,สงสัย,จริงเหรอ จะรู้ได้ยังไงว่าถูก,089_Kiki_curious.mp3,2.23,5050f3cf373d16302187
+90,Kiki,หัวเราะ,ใครๆ ก็พูดแบบนี้แหละ,090_Kiki_laugh.mp3,2.3,48df23e2357ef5d807eb
+91,Kiki,ตื่นเต้น,ฟูฟู มาเร็ว ในนี้มีเบาะนุ่มๆ ด้วย!,091_Kiki_excited.mp3,3.36,2794e5ac8bcf82b19bb8
+92,Kiki,หัวเราะ,รหัสคือยินดีต้อนรับ แต่ไม่ให้ใครเข้าเลยเนี่ยนะ,092_Kiki_laugh.mp3,4.67,1994ab564022897e00ce
+93,Kiki,ใจดี,ก็ใช่ไง เลยต้องต้อนรับเปาเปาก่อนใคร,093_Kiki_kind.mp3,3.14,822c9f7f860714d28c41
+94,Kiki,ดีใจ,อยู่กันครบเลย อุ่นจัง,094_Kiki_happy.mp3,2.34,c344a71a813ffdc88fd2
+95,Kiki,ตกใจ,ปล่องไฟจามได้ด้วย!,095_Kiki_surprised.mp3,1.63,5830f526a47419effacd
+96,Kiki,ดีใจ,ไม่มีประตู ก็ไม่ต้องมีรหัสแล้วสิ,096_Kiki_happy.mp3,2.43,bfca63ecd63b1ce89eb5
+97,Kiki,เชียร์,ยินดีต้อนรับ!,097_Kiki_cheer.mp3,1.12,ca23a7bfdc8a74931597
+98,Kiki,หัวเราะ,ใกล้มากๆ เลย!,098_Kiki_laugh.mp3,2.07,e68f235b2064537a2b8d
+99,Mimi,สงสัย,ทุกคน เห็นครูจีโอ้ไหม,099_Mimi_curious.mp3,1.84,5905c75ca7a32650694c
+100,Mimi,เศร้า,มีมี่เล่นซ่อนหากับครูตั้งแต่เช้า ยังหาไม่เจอเลย,100_Mimi_sad.mp3,4.49,bb9fa958ffd74b9c9da0
+101,Mimi,สงสัย,นั่นสิ,101_Mimi_curious.mp3,0.72,4ca55a13e5c0e0e56e5d
+102,Mimi,ดีใจ,ว่าแต่ ปล่องไฟบ้านเปาเปาสวยจัง,102_Mimi_happy.mp3,2.69,c94be512bfd97a1532bb
+103,Mimi,ตกใจ,อ้าว หายไปแล้ว,103_Mimi_surprised.mp3,1.26,4cb0b029243a206e99cd
+104,Mimi,ตกใจ,เปาเปา ข้างหลัง!,104_Mimi_surprised.mp3,1.25,aee28aaa0eb2cdcdbcc8
+105,Mimi,ตื่นเต้น,นั่นไง นั่นไง!,105_Mimi_excited.mp3,1.14,b5f56d6f2d2f6c15eff7
+106,Mimi,เศร้า,แต่มีมี่เห็นจริงๆ นะ,106_Mimi_sad.mp3,1.83,da851f842697e16e9376
+107,Mimi,ง่วง,มีมี่ไม่บอกแล้ว,107_Mimi_sleepy.mp3,1.54,a2ed4cbc12c2c4c0b6e1
+108,Mimi,ปกติ,มีแต่ใบไผ่นะ เปาเปา,108_Mimi_neutral.mp3,2.11,637cc5681f3503fca69a
+109,Mimi,ใจดี,อยู่ข้างนอก มันเหงาเนอะ,109_Mimi_kind.mp3,1.73,7640123fc55b064f3295
+110,Mimi,สงสัย,แล้วเปาเปา อยากให้มีคนเดาถูกไหม,110_Mimi_curious.mp3,2.24,3a1b7e8fc62334c5f78f
+111,Mimi,ตกใจ,เปาเปา ดูพรมสิ!,111_Mimi_surprised.mp3,1.84,a7e07d9a7c24c9fb8ea8
+112,Mimi,สงสัย,ตรงนี้เขียนว่า ยินดีต้อนรับ,112_Mimi_curious.mp3,2.28,9ec173bc9c3f6406d379
+113,Mimi,เศร้า,แต่มีมี่ยังหาครูไม่เจอเลย,113_Mimi_sad.mp3,2.47,1064484f9c658187d1cc
+114,Mimi,ตื่นเต้น,ครูจีโอ้ เจอแล้ว!,114_Mimi_excited.mp3,1.7,6f319f0db6f8f1a4379b
+115,Mimi,ใจดี,ซ่อนไว้ ก็เพราะอยากให้มีคนหาเจอ,115_Mimi_kind.mp3,2.73,88ea96544a2752b03acb
+116,Mimi,เชียร์,ยินดีต้อนรับ!,116_Mimi_cheer.mp3,1.01,9a8e411fb794e11f2be2
+117,Mimi,ตื่นเต้น,คราวนี้ ครูเป็นคนหานะ!,117_Mimi_excited.mp3,1.83,492a93d5da7ea53623f6
+118,Mimi,หัวเราะ,ใกล้มากๆ เลย!,118_Mimi_laugh.mp3,1.95,b9cd7c570c77232f7a58
+119,Mr. Geo,ตกใจ,ฮะ ฮะ ฮัดชิ่ว!,119_MrGeo_surprised.mp3,1.5,876c960e10ee82f57359
+120,Mr. Geo,เขิน,ขอโทษครับ ครูเองครับ,120_MrGeo_shy.mp3,2.04,b679a79c7c5d0da1a527
+121,Mr. Geo,ดีใจ,ครูซ่อนอยู่หลังบ้านนี้ ตั้งแต่เช้าเลยครับ,121_MrGeo_happy.mp3,2.51,a78ca6b04e996812a94b
+122,Mr. Geo,เขิน,ซ่อนเก่งไปหน่อย เลยเหงานิดนึงครับ,122_MrGeo_shy.mp3,2.4,512633713ddeea6d18b3
+123,Mr. Geo,สงสัย,แล้วครูเข้าไปด้วยได้ไหมครับ,123_MrGeo_curious.mp3,1.5,f8ed3bbf422842afdcbf
+124,Mr. Geo,ดีใจ,หนึ่ง สอง สาม หาแล้วนะครับ,124_MrGeo_happy.mp3,2.62,4421a1e3be6c27209498
+125,Mr. Geo,สงสัย,เอ ไปซ่อนกันที่ไหนหมดนะ,125_MrGeo_curious.mp3,1.99,981dae074321ed74d41e
+126,Mr. Geo,สงสัย,ใกล้หรือไกลครับ,126_MrGeo_curious.mp3,1.05,c9d405f4349fb28d4d98

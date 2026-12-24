@@ -1,0 +1,127 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Bao Bao's Secret House,001_Fufu_curious.mp3,1.66,d6a8355297eb375defb6
+2,Fufu,surprised,"Wow, Bao Bao! What's this house?",002_Fufu_surprised.mp3,2.6,d89103040718ac719115
+3,Fufu,curious,"And a chimney. Two chimneys, even!",003_Fufu_curious.mp3,2.34,db1a8eeebe5929128d07
+4,Fufu,surprised,Huh? It was there a second ago.,004_Fufu_surprised.mp3,2.16,885e1cec82cb892a88cb
+5,Fufu,excited,Watermelon!,005_Fufu_excited.mp3,1.2,b982943524ab0f9f3d8c
+6,Fufu,happy,Bao Bao is cute?,006_Fufu_happy.mp3,1.32,41df3f1d9d5c6e40a72e
+7,Fufu,neutral,Nope. Just fluff.,007_Fufu_neutral.mp3,1.42,0d2e6bf75b1bd062925e
+8,Fufu,neutral,No. Why?,008_Fufu_neutral.mp3,1.14,fb645341e50318e17f42
+9,Fufu,whisper,So we can just walk right in?,009_Fufu_whisper.mp3,2.05,05b4c1c1e27a8bc46720
+10,Fufu,curious,Who is it?,010_Fufu_curious.mp3,0.78,157714ada79f33b5da3d
+11,Fufu,happy,Thank you!,011_Fufu_happy.mp3,0.85,6f33e80549ac75d18145
+12,Fufu,happy,"Well, you just said welcome.",012_Fufu_happy.mp3,1.8,18ba3ce06d85172d0ca7
+13,Fufu,neutral,Good point. We don't know the password.,013_Fufu_neutral.mp3,2.15,e8301d9ec2ee71acc812
+14,Fufu,laugh,They're bouncy! This is so fun!,014_Fufu_laugh.mp3,3.34,ff5d94c2442db5df93d4
+15,Fufu,surprised,It really was right!,015_Fufu_surprised.mp3,1.54,b25221a172eb68b33218
+16,Fufu,kind,"Bao Bao, welcome!",016_Fufu_kind.mp3,1.63,aa83dc884663ca75549d
+17,Fufu,surprised,The whole house fell open!,017_Fufu_surprised.mp3,1.65,4cc53c68e85a482e0caf
+18,Fufu,surprised,The chimneys were your horns!,018_Fufu_surprised.mp3,1.95,07613238df15fee2cc48
+19,Fufu,cheer,Welcome!,019_Fufu_cheer.mp3,0.9,f5da1b7d92e9411e4b4c
+20,Fufu,laugh,"Very, very close!",020_Fufu_laugh.mp3,2.38,b9c272a096ec4bbf184e
+21,Fufu,excited,"Today I learned about secret passwords, and about making friends feel welcome!",021_Fufu_excited.mp3,4.23,7e51e5b36774c24d0c0b
+22,Fufu,happy,Let's open Fufu's sticker book!,022_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+23,Fufu,curious,"It sits on top of a house, and smoke comes out of it. It's a...?",023_Fufu_curious.mp3,4.09,702584d0f88ebdf81254
+24,Fufu,neutral,Chimney.,024_Fufu_neutral.mp3,0.68,bd705f1bc579d950ff76
+25,Fufu,curious,"It's a special word. Say it right, and the secret door opens. It's a...?",025_Fufu_curious.mp3,4.64,bfbb5b92dfd33ae5ab40
+26,Fufu,neutral,Password.,026_Fufu_neutral.mp3,0.8,df39fcb39a6612ac219e
+27,Fufu,curious,"When a friend comes to our house, and we're so happy to see them, we say...?",027_Fufu_curious.mp3,3.89,5729accbc20d7aeda9b9
+28,Fufu,neutral,Welcome.,028_Fufu_neutral.mp3,0.83,5444fffce3d8e332be73
+29,Bao Bao,proud,It's my secret house! I made it from a great big box.,029_BaoBao_proud.mp3,4.32,ad02eb61f9c43a9998de
+30,Bao Bao,curious,A chimney? I didn't make a chimney.,030_BaoBao_curious.mp3,3.03,4f5d6138521bcb346b41
+31,Bao Bao,neutral,I don't see one.,031_BaoBao_neutral.mp3,1.25,5dbb53a65e28a97becb2
+32,Bao Bao,angry,Stop right there!,032_BaoBao_angry.mp3,1.36,5f32d79a000d46ba3ab5
+33,Bao Bao,proud,A secret house has a secret password.,033_BaoBao_proud.mp3,3.06,90f7874e3ba8ae2eb849
+34,Bao Bao,laugh,It's a secret! I can't tell you.,034_BaoBao_laugh.mp3,3.49,50aec1de93ca680339a4
+35,Bao Bao,kind,But you can guess.,035_BaoBao_kind.mp3,1.27,c287d4b806987b8eb10c
+36,Bao Bao,happy,Nope.,036_BaoBao_happy.mp3,0.62,48657581448d01942ce7
+37,Bao Bao,happy,Nope.,037_BaoBao_happy.mp3,0.62,48657581448d01942ce7
+38,Bao Bao,laugh,Still nope.,038_BaoBao_laugh.mp3,1.93,9234e58b58a52897aadc
+39,Bao Bao,shy,No. But you can say it again.,039_BaoBao_shy.mp3,3.08,26b03fb317d9b4e8798f
+40,Bao Bao,proud,"The password is close. Very, very close.",040_BaoBao_proud.mp3,4.58,9d0cc9c16f1d0254a2e2
+41,Bao Bao,neutral,"No password, no going in.",041_BaoBao_neutral.mp3,2.29,017b0d59d0a7402af03e
+42,Bao Bao,surprised,I didn't make a chimney!,042_BaoBao_surprised.mp3,1.55,c6b38afd31ee1724ccca
+43,Bao Bao,proud,Nobody can get into my secret house. I'm the best guard ever.,043_BaoBao_proud.mp3,4.73,035c0cebe93bd3b5cb92
+44,Bao Bao,curious,Behind me?,044_BaoBao_curious.mp3,1.05,781aff0ca1714f0643b7
+45,Bao Bao,neutral,There's nobody there.,045_BaoBao_neutral.mp3,1.5,5306186a3534d6e0097c
+46,Bao Bao,surprised,Where? Where?,046_BaoBao_surprised.mp3,1.39,bf81b006feac153fa671
+47,Bao Bao,kind,"You're seeing things, Mimi. You've been searching too long.",047_BaoBao_kind.mp3,4.04,fcbbb0d8fb9a914e0e31
+48,Bao Bao,happy,Guarding is hard work. Time for a bun.,048_BaoBao_happy.mp3,3.09,a82dff20fc276b511297
+49,Bao Bao,neutral,My bun is in the house.,049_BaoBao_neutral.mp3,1.8,9b2f91e3463a9b7de776
+50,Bao Bao,curious,Huh? The door won't open.,050_BaoBao_curious.mp3,2.26,f84be6904bd269e521a6
+51,Bao Bao,scared,My house can talk!,051_BaoBao_scared.mp3,1.82,7775a28eb166c11df2ae
+52,Bao Bao,surprised,But this is my house! I built it!,052_BaoBao_surprised.mp3,2.88,a2a3be13dd2d075af985
+53,Bao Bao,sad,That's exactly what I said.,053_BaoBao_sad.mp3,2.06,ff95f29df293b1ecb84a
+54,Bao Bao,neutral,"Fine. The password is, welcome.",054_BaoBao_neutral.mp3,3.05,c3261864cc5997c08a19
+55,Bao Bao,surprised,Fufu! Kiki! How did you get in there?,055_BaoBao_surprised.mp3,3.58,ae08b9195470d00bd3d9
+56,Bao Bao,angry,Not like that! That's the password!,056_BaoBao_angry.mp3,2.86,23ea4aac684c6913aa35
+57,Bao Bao,proud,It's right! I made it up myself!,057_BaoBao_proud.mp3,2.71,cf9d70c04b78977df1d2
+58,Bao Bao,excited,I even wrote it on the mat. Right here!,058_BaoBao_excited.mp3,2.81,4c23b0c266165fb358d7
+59,Bao Bao,surprised,Huh? Where did it go?,059_BaoBao_surprised.mp3,2.06,bb9bd3b90bd576a0d7bb
+60,Bao Bao,sad,My house is full of laughing.,060_BaoBao_sad.mp3,2.59,79163d8d0b7b491ecc95
+61,Bao Bao,sad,But I'm out here.,061_BaoBao_sad.mp3,1.4,fb7f3292aa36a90e7898
+62,Bao Bao,sorry,"I bet Fufu and Kiki felt like this, too.",062_BaoBao_sorry.mp3,3.23,f6bce620541b5d273293
+63,Bao Bao,sad,"I did. I really, really did.",063_BaoBao_sad.mp3,3.68,9eb960217b86b03beb71
+64,Bao Bao,sad,"Oh, well.",064_BaoBao_sad.mp3,1.1,fe7b257a757c562cda87
+65,Bao Bao,shy,Oh. Good point.,065_BaoBao_shy.mp3,1.84,90e3cfb837d767d34313
+66,Bao Bao,happy,But it's my own house.,066_BaoBao_happy.mp3,1.84,a84703cad25c0f4e3873
+67,Bao Bao,excited,"You come too, Mimi! Everybody's welcome here!",067_BaoBao_excited.mp3,3.24,7fdbccc01616ad9a98b7
+68,Bao Bao,happy,This is way more fun than being in here alone.,068_BaoBao_happy.mp3,2.98,348ec739b6ca39c3dd98
+69,Bao Bao,happy,Just like my password.,069_BaoBao_happy.mp3,1.68,58eaa3465020bab39bd5
+70,Bao Bao,neutral,But now my house doesn't have a door.,070_BaoBao_neutral.mp3,2.36,4c1fbf409321a5c7de97
+71,Bao Bao,cheer,Welcome!,071_BaoBao_cheer.mp3,0.99,f2e9463fd98a3e1d36e3
+72,Bao Bao,whisper,"Mr. Geo, do you want a hint?",072_BaoBao_whisper.mp3,2.89,2ee36cbac9c82ebd8439
+73,Bao Bao,laugh,"Very, very close!",073_BaoBao_laugh.mp3,2.91,b254de99f4b12c8bb805
+74,Kiki,excited,It's got windows! And a door!,074_Kiki_excited.mp3,2.62,425807a1b5a0eea211cc
+75,Kiki,excited,Never mind. Let's go in and play!,075_Kiki_excited.mp3,2.31,27fc04944741e9bc089a
+76,Kiki,curious,What's the password?,076_Kiki_curious.mp3,1.22,736fc7a5b042957bae1f
+77,Kiki,excited,Banana!,077_Kiki_excited.mp3,1.1,da9dcaea7decc1c322f2
+78,Kiki,excited,Two bananas!,078_Kiki_excited.mp3,1.32,ef17a9ca92a41ea3e370
+79,Kiki,curious,Give us a hint!,079_Kiki_curious.mp3,1.1,0a0fc8e3fa57753585e3
+80,Kiki,curious,Is it in Fufu's ear?,080_Kiki_curious.mp3,1.57,6557c4e7e69b1968c002
+81,Kiki,sad,Secret houses are hard.,081_Kiki_sad.mp3,2.06,5cb6e398214541d99b50
+82,Kiki,curious,But he's so tall! Where could he hide?,082_Kiki_curious.mp3,2.93,01b9372162df8dd3041d
+83,Kiki,whisper,"Fufu, look. There's no wall on this side.",083_Kiki_whisper.mp3,3.49,deb8547e9f1f022b5401
+84,Kiki,laugh,Shh!,084_Kiki_laugh.mp3,1.26,3a4085c594db7c930810
+85,Kiki,whisper,Peekaboo!,085_Kiki_whisper.mp3,0.84,3377f03f7c0d7500c328
+86,Kiki,proud,What's the password?,086_Kiki_proud.mp3,1.35,c071590f6f9bac453904
+87,Kiki,proud,"No password, no going in.",087_Kiki_proud.mp3,2.34,593b160549497b6c24bd
+88,Kiki,happy,Thank you!,088_Kiki_happy.mp3,0.99,4d9e0394b2f9b28b5c87
+89,Kiki,curious,Really? How do we know it's right?,089_Kiki_curious.mp3,2.4,da84721db5152caceda9
+90,Kiki,laugh,That's what they all say.,090_Kiki_laugh.mp3,2.13,887fdf89ec36fac67847
+91,Kiki,excited,"Fufu, come here! There are comfy cushions in here!",091_Kiki_excited.mp3,3.32,1940fcc1be9bff0b6b6c
+92,Kiki,laugh,"The password is welcome, and you didn't let anybody in?",092_Kiki_laugh.mp3,4.37,1cce96d78a9fe8ef9d26
+93,Kiki,kind,That's why you get the very first welcome.,093_Kiki_kind.mp3,2.71,acdb8cf2834ee0cccc0e
+94,Kiki,happy,Everybody's in! It's so cozy.,094_Kiki_happy.mp3,2.78,5219fd71bf2579fecd1d
+95,Kiki,surprised,The chimney can sneeze!,095_Kiki_surprised.mp3,1.97,e25561660904c2e2ed6f
+96,Kiki,happy,No door means no password!,096_Kiki_happy.mp3,2.34,649a43e383954210bde1
+97,Kiki,cheer,Welcome!,097_Kiki_cheer.mp3,0.96,fe2733e95679a09a0ca1
+98,Kiki,laugh,"Very, very close!",098_Kiki_laugh.mp3,2.51,ebcd55cd08dcdcbac1e9
+99,Mimi,curious,Has anybody seen Mr. Geo?,099_Mimi_curious.mp3,1.79,7a4783fe786eed3549c6
+100,Mimi,sad,"We've been playing hide-and-seek all morning, and I still can't find him.",100_Mimi_sad.mp3,4.2,3c954c9b0c05426a3606
+101,Mimi,curious,I know!,101_Mimi_curious.mp3,0.69,45718e5a9b150b9ef3c0
+102,Mimi,happy,"By the way, Bao Bao, I love your chimney.",102_Mimi_happy.mp3,2.67,b524c8601bc0ab0c534c
+103,Mimi,surprised,Oh. It's gone.,103_Mimi_surprised.mp3,1.35,cbb11b8eee34f89acb31
+104,Mimi,surprised,Bao Bao! Behind you!,104_Mimi_surprised.mp3,1.64,959c027c3c58e86fbcb2
+105,Mimi,excited,There! Right there!,105_Mimi_excited.mp3,1.47,78cf499773d5d892712e
+106,Mimi,sad,But I really did see them.,106_Mimi_sad.mp3,1.92,e5ee6cf01c8d9e83056b
+107,Mimi,sleepy,Okay. I give up.,107_Mimi_sleepy.mp3,1.8,a73e2d912901a58568e4
+108,Mimi,neutral,"It's all leaves, Bao Bao.",108_Mimi_neutral.mp3,1.68,27c873ce6a2825b1210a
+109,Mimi,kind,"It's lonely out here, isn't it?",109_Mimi_kind.mp3,2.04,4372359a35fb4f137321
+110,Mimi,curious,"So, Bao Bao, did you want somebody to guess it?",110_Mimi_curious.mp3,2.66,c6915d63dd531265bf6f
+111,Mimi,surprised,"Bao Bao, look at the mat!",111_Mimi_surprised.mp3,1.88,dad5002ab28829d28822
+112,Mimi,curious,"It says, welcome.",112_Mimi_curious.mp3,1.52,a68be9e64efaeab96832
+113,Mimi,sad,But I still haven't found Mr. Geo.,113_Mimi_sad.mp3,2.53,54abc7a58edb36a4851d
+114,Mimi,excited,Mr. Geo! I found you!,114_Mimi_excited.mp3,2.3,02c7777b4dc1b904b451
+115,Mimi,kind,We hide because we want somebody to find us.,115_Mimi_kind.mp3,2.64,7501f8a0e5568b5eaf3d
+116,Mimi,cheer,Welcome!,116_Mimi_cheer.mp3,0.93,d084acd54cbe3c06da33
+117,Mimi,excited,Now it's your turn to find us!,117_Mimi_excited.mp3,1.78,4745881b825eb5c954e4
+118,Mimi,laugh,"Very, very close!",118_Mimi_laugh.mp3,2.29,bb77f42548c257ec01bc
+119,Mr. Geo,surprised,"Ah, ah, achoo!",119_MrGeo_surprised.mp3,1.62,0bb71a595dcd8d93d23b
+120,Mr. Geo,shy,Excuse me. That was me.,120_MrGeo_shy.mp3,2.0,ebae4c704f5ec3098709
+121,Mr. Geo,happy,I've been hiding behind this house all morning.,121_MrGeo_happy.mp3,2.6,6dedcd50b73334ce2be4
+122,Mr. Geo,shy,I hid a little too well. It got a bit lonely.,122_MrGeo_shy.mp3,3.31,95719cc00b8affb890bc
+123,Mr. Geo,curious,"Then may I come in, too?",123_MrGeo_curious.mp3,1.47,5993650aa94e4bad06f6
+124,Mr. Geo,happy,"One, two, three. Here I come!",124_MrGeo_happy.mp3,2.72,4fc18da8bd01dd7c2e10
+125,Mr. Geo,curious,Hmm. Where could they all be?,125_MrGeo_curious.mp3,2.06,408fc62496fd447c1625
+126,Mr. Geo,curious,"Are you near, or far?",126_MrGeo_curious.mp3,1.69,b82da57ec7fa9072a2f4
