@@ -1,0 +1,78 @@
+Fufu
+<excited> Ollie Can't Choose!
+<curious> Donuts have eyes?
+<excited> Let me take a closer look!
+<neutral> No eyes. Just sprinkles.
+<kind> That means you're unsure.
+<surprised> That's me! I'm not a donut!
+<happy> I say pink!
+<curious> Ollie, why do you look so sad?
+<excited> Ollie! You wanted pink all along!
+<kind> Try and listen to your heart.
+<scared> Oh no!
+<cheer> Yay!
+<laugh> Ollie!
+<excited> Today I learned about being unsure, and listening to my heart!
+<happy> Let's open Fufu's sticker book!
+<curious> There are two things, but you can only take one. So you have to...?
+<neutral> Choose.
+<curious> This one? Or that one? When you just can't decide, you feel...?
+<neutral> Unsure.
+<curious> If you want to know what you really like, get quiet, and...?
+<neutral> Listen to your heart.
+
+Bao Bao
+<happy> Welcome to Bao Bao's donut shop!
+<kind> I have just two left. Pink is strawberry, and yellow is banana.
+<happy> One pink donut!
+<happy> Okay. One yellow donut!
+<kind> Why don't you try smelling them?
+<happy> I say yellow!
+<sleepy> Take your time. We close at dinner time.
+<curious> Are you sure?
+<kind> And you get a free drink, too.
+<happy> Milk, or orange juice?
+<cheer> Yay!
+<laugh> Ollie!
+
+Ollie
+<happy> One donut for me, please!
+<excited> Then I choose... pink!
+<surprised> Wait! The yellow one looks yummy, too.
+<surprised> Wait! The pink one is looking at me.
+<sad> Look at him. If I don't pick him, he'll be so sad.
+<shy> I want the pink one. I want the yellow one. I just can't choose!
+<curious> So what do I do when I'm unsure?
+<happy> Eyes closed. And spin!
+<excited> This one!
+<curious> Huh? Why does this donut have ears?
+<happy> Mmm. The pink one smells so good.
+<sad> And the yellow one smells so good, too.
+<sad> Two different colors. Again!
+<happy> Really? Yes, please!
+<neutral> Oh. Yellow.
+<shy> I'm not sad. Yellow is fine.
+<sad> Bye-bye, little pink donut.
+<curious> Huh? I did?
+<whisper> My heart says...
+<excited> Pink!
+<proud> I'm sure!
+<sorry> But Kiki, you wanted the pink one, too.
+<surprised> What? Why didn't you say so?
+<happy> This is the best donut ever!
+<curious> Um...
+<excited> Orange juice!
+<curious> Or... maybe milk?
+
+Kiki
+<happy> You go first, Ollie. The other one is mine!
+<excited> Close your eyes, spin around, and point!
+<laugh> Such a long nose, and it still can't choose?
+<sad> I'm so hungry, my tummy is talking.
+<excited> I know! I'll choose for you!
+<happy> You get yellow, and I get pink!
+<laugh> Me? I love banana the most!
+<happy> Because you were still choosing!
+<scared> Oh no!
+<cheer> Yay!
+<laugh> Ollie!
