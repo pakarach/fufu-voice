@@ -10,8 +10,8 @@ bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
 cant-choose-en lines 100 generated 0 errors 0
 cant-choose-th lines 100 generated 0 errors 0
-catch-tomorrow-en lines 133 generated 124 errors 0
-catch-tomorrow-th lines 133 generated 124 errors 0
+catch-tomorrow-en lines 133 generated 0 errors 0
+catch-tomorrow-th lines 133 generated 0 errors 0
 class-1-en lines 90 generated 0 errors 0
 class-1-th lines 90 generated 0 errors 0
 class-2-en lines 98 generated 0 errors 0
@@ -113,6 +113,8 @@ mimi-cloud-en lines 101 generated 0 errors 0
 mimi-cloud-th lines 101 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
+mimi-leaving-en lines 134 generated 122 errors 0
+mimi-leaving-th lines 134 generated 122 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
 mountain-echo-en lines 92 generated 0 errors 0
