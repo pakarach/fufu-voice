@@ -1,0 +1,88 @@
+Mr. Geo
+<happy> Mr. Geo's Long Necklace
+<happy> Today, we're learning color patterns.
+<happy> It's called Mr. Geo's Long Necklace.
+<excited> Ready? Let's go and play!
+<proud> So many, I built a bead machine.
+<happy> First pattern. Red, yellow, red, yellow.
+<laugh> Nothing! It's just not red's turn.
+<neutral> Mr. Geo's rule. Look from the start, find the part that repeats, then add the next one.
+<happy> Red, yellow. That's the part that repeats.
+<curious> So, what comes after red?
+<proud> Six beads. That covers half of my neck.
+<happy> Red, yellow, blue, red, yellow.
+<kind> The pattern changed. So we look again, from the start.
+<curious> Can you help Toby? What color comes next?
+<happy> Red, yellow, blue. Two times.
+<proud> The last pattern. The hardest one.
+<happy> Bao Bao is right. The same color twice can be part of a pattern.
+<neutral> Green, green, yellow. That's the part that repeats.
+<curious> Do you know? After two greens, what comes next?
+<kind> See? Look from the start, and the pattern tells you.
+<excited> Let's practice! Read the pattern with me.
+<happy> Blue, red, blue, red, blue.
+<happy> Yellow, yellow, blue, yellow, yellow.
+<excited> Now it's your turn. Tell us what comes next!
+<proud> Amazing! You found every pattern!
+<proud> A perfect fit. Just as I measured.
+<neutral> I can. I just choose not to.
+<proud> I am simply turning, with style.
+<kind> Remember. Look from the start, find the part that repeats, then add the next one.
+<shy> I measured everything. Except that.
+
+Mimi
+<happy> We're making a bead necklace for Mr. Geo!
+<curious> How many beads will we need?
+<surprised> The bead rolled right back!
+<happy> Red, yellow, red, yellow, red.
+<excited> Yellow!
+<excited> Red!
+<happy> Red, yellow, blue, again and again!
+<kind> It looks beautiful on you, Mr. Geo.
+
+Fufu
+<surprised> But Mr. Geo's neck is so long!
+<excited> Next is red!
+<excited> I love red! Let me press it again!
+<curious> What's wrong with red?
+<curious> How do I know whose turn it is?
+<happy> Oh! The colors take turns!
+<proud> So red gets another turn soon!
+<excited> Mr. Geo's necklace is ready!
+
+Kiki
+<excited> A new pattern! And it has three colors!
+<curious> Toby, did you look at all of them?
+<happy> Red, yellow, blue.
+<excited> The pattern is complete!
+<laugh> It was only six beads!
+<curious> Mr. Geo, can you look down?
+<laugh> His whole body turned!
+
+Toby1x
+<proud> Easy! After yellow comes red.
+<proud> Just the last one. It saves time.
+<surprised> Hey! It worked last time!
+<curious> Then, red, yellow.
+<excited> Blue!
+<proud> I looked at every bead. My eyes need a nap.
+<sleepy> Six is a lot.
+<excited> Blue!
+<curious> Mr. Geo, look over here!
+
+Ollie
+<happy> Green, green, yellow, green, green.
+<curious> Hm. There are two greens together.
+<kind> Maybe that's a mistake. Should we take one out?
+<curious> Beads don't have hands, Bao Bao.
+<happy> Green, green, yellow. All done!
+<laugh> You're even kind to beads.
+<surprised> It's so long, it goes all the way up to your chin!
+
+Bao Bao
+<surprised> No! The greens are holding hands!
+<proud> That's why they stay so close.
+<excited> Yellow!
+<kind> Yellow is all alone. I'll hold its hand.
+<happy> Just like a robot.
+<curious> But how will you take it off?
