@@ -1,0 +1,95 @@
+Mr. Geo
+<happy> The Mixed-Up Speaker
+<happy> Today, we're learning how to listen.
+<happy> It's called The Mixed-Up Speaker.
+<excited> Ready? Let's go and play!
+<kind> You both talked at once, so the words got mixed up.
+<neutral> Mr. Geo's rule. Listen, wait, then talk.
+<kind> One. Listen. Look at the one who is talking.
+<kind> Two. Wait. Keep your lips closed.
+<kind> Three. When your friend is done, then talk.
+<proud> See? When you listen to the end, you find it.
+<curious> Friends, look at Ollie. Is he done talking?
+<kind> That's right. When a friend is thinking, we wait.
+<proud> Now, let me tell you about ears. Ears are for listening.
+<happy> An elephant has big ears. A cat has small ears. And a giraffe
+<surprised> Oh my! Thank you for telling me, Fufu!
+<kind> Danger, someone is hurt, or you need the potty? Don't wait.
+<kind> Just say, excuse me, and tell us right away.
+<curious> What is it, Bao Bao?
+<neutral> That one, can wait.
+<happy> Let's practice. Tell me, which step is missing?
+<excited> Last one. You answer it all by yourself.
+<cheer> Wonderful! What great listeners!
+<kind> Remember. Listen, wait, then talk.
+<happy> Before we go home, let me say, just a little more.
+<proud> Story number twenty. A giraffe's ears.
+<excited> Story number ninety-nine. Earwax!
+<happy> Just a little more!
+<shy> Oh! Then, it's your turn to talk, everyone.
+
+Narrator
+<happy> Hello! Did you lose something? Just tell me!
+<happy> Attention, please! Has anyone seen, a banana hat?
+<happy> Attention, please! Has anyone seen, a pink hat with a bow?
+<surprised> Oh my! It was on my head, all this time!
+<happy> Attention, please! Has anyone seen, a sausage umbrella?
+<happy> Attention, please! Has anyone seen, a duck umbrella?
+<surprised> Excuse me, Mr. Geo! It's urgent! The market is closed!
+<surprised> One at a time, please! One at a time!
+
+Mimi
+<sad> Mimi did! Mimi lost her hat, and
+<surprised> A banana hat? That's not my hat!
+<kind> Mimi lost her hat. It's pink, and it has a bow.
+<happy> Mimi is done.
+<laugh> It looks so cute on you. You can borrow it.
+<surprised> Oh! It's Mimi's turn to talk! Pink!
+<excited> Me first!
+
+Kiki
+<excited> Banana, Kiki wants a banana!
+<laugh> Kiki wants one! You can eat it when you're hungry.
+<happy> Okay! Kiki will close her lips, very tight.
+<excited> Kiki's turn now! The hat is on the speaker's head!
+<happy> Okay! The red bell!
+<surprised> Kiki forgot to listen! She was looking at the balloons.
+<curious> The red ball. Did Kiki hear it right?
+<excited> Me first!
+
+Ollie
+<kind> Ollie lost his umbrella. It has little, um
+<surprised> No, no! Ollie was still thinking.
+<curious> The umbrella has little
+<excited> I remember! Little ducks! Ollie is done.
+<kind> Thank you, for waiting for Ollie.
+
+Toby1x
+<excited> Sausages!
+<curious> But you got quiet. Toby thought you were done.
+<happy> Not yet! He's still thinking!
+<whisper> Oh, waiting is so hard.
+<excited> Toby's turn! It's right behind you, Ollie!
+<laugh> Toby waited so hard, his propeller spun!
+<happy> Toby lost something. His rain
+<happy> His raincoat! Toby is done.
+<excited> Me first!
+
+Bao Bao
+<whisper> Fufu, the boxes are going to fall on Mr. Geo!
+<excited> Excuse me, Mr. Geo! It's very urgent!
+<happy> Bao Bao is hungry.
+<laugh> Bao Bao can wait. But his tummy can't.
+<excited> Rainbow!
+<sorry> Bao Bao forgot to wait! Sorry, Toby. Go on.
+
+Fufu
+<whisper> But he isn't done talking.
+<curious> Friends, should we wait, or tell him now?
+<excited> Tell him now! Excuse me, Mr. Geo! The boxes are falling!
+<happy> Kiki, I want the red ball.
+<happy> Exactly right!
+<curious> Mimi, what color do you like? I'm done asking.
+<laugh> My tail fell asleep, waiting!
+<sleepy> Mr. Geo, are you done?
+<excited> Me first!
