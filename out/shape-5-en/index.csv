@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Fix the Beehive,001_MrGeo_happy.mp3,1.41,05f7ced1846fc9f02ad5
+2,Mr. Geo,happy,"Today, we're learning pentagons and hexagons.",002_MrGeo_happy.mp3,2.96,425762f4cdd20a6af468
+3,Mr. Geo,happy,It's called Fix the Beehive.,003_MrGeo_happy.mp3,1.9,c2f67ef8d36c4f69149d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"Fill each hole just right, and one bee comes home. Let's do all three!",005_MrGeo_proud.mp3,5.23,3ec89344ed95c9a2f868
+6,Mr. Geo,happy,"Press a button, and a piece slides in.",006_MrGeo_happy.mp3,2.29,39e0a81761526f1651df
+7,Mr. Geo,kind,That was a lot of counting! You just need one more thing.,007_MrGeo_kind.mp3,3.71,d7d65b0192eabaa25332
+8,Mr. Geo,neutral,"Mr. Geo's rule. Put a flag on the first corner, then count until you're back at the flag.",008_MrGeo_neutral.mp3,5.75,7defb2b472014133fad3
+9,Mr. Geo,happy,Six corners. That's a hexagon.,009_MrGeo_happy.mp3,2.49,7bd30d0987c14ba1a0e4
+10,Mr. Geo,kind,They both have lots of corners. You have to count to know.,010_MrGeo_kind.mp3,3.58,b2a240e42c2f8ef9a9db
+11,Mr. Geo,curious,Can you help us count? Start at the flag. How many corners does this piece have?,011_MrGeo_curious.mp3,4.74,62bee925565f5954b9fd
+12,Mr. Geo,happy,Five corners. That's a pentagon.,012_MrGeo_happy.mp3,2.41,18f7d866a8d868860383
+13,Mr. Geo,kind,Let's not guess. Let's use the rule.,013_MrGeo_kind.mp3,2.47,9dbdd62970a9b7b01edc
+14,Mr. Geo,curious,"You count, too. How many corners does this skinny hole have?",014_MrGeo_curious.mp3,3.96,0cd809d9dfc72d24a27e
+15,Mr. Geo,happy,"Skinny or wide, if it has six corners, it's a hexagon.",015_MrGeo_happy.mp3,3.92,295142e27ec209322e43
+16,Mr. Geo,proud,All three holes are fixed. Well done!,016_MrGeo_proud.mp3,2.58,e95d12cd66bbf293e6ec
+17,Mr. Geo,happy,"Let's review. Start at the flag, count the corners, then say the name.",017_MrGeo_happy.mp3,4.75,cf57f3cd22b0cfd7a706
+18,Mr. Geo,excited,Now it's your turn. Tell me the shape!,018_MrGeo_excited.mp3,2.31,281a969fe11871642f5f
+19,Mr. Geo,cheer,Amazing! You're so good at counting corners!,019_MrGeo_cheer.mp3,3.25,d77e6678024389566120
+20,Mr. Geo,proud,I made a party hat. It's a hexagon.,020_MrGeo_proud.mp3,2.64,235e6a916241988a4cc8
+21,Mr. Geo,shy,Now I can't move my head.,021_MrGeo_shy.mp3,2.13,59f3d571b4a84ae59441
+22,Mr. Geo,proud,That's fine. I was just about to open a bee hotel.,022_MrGeo_proud.mp3,3.17,f73a70ce43cb19c827b9
+23,Mr. Geo,neutral,"Remember. Put a flag on the first corner, then count until you're back at the flag.",023_MrGeo_neutral.mp3,5.04,0cf763120f662881142a
+24,Mr. Geo,laugh,Good! Now the bees will never get lost!,024_MrGeo_laugh.mp3,3.82,15de2004c20ab4e6fccf
+25,Mimi,excited,There's a giant beehive in the garden!,025_Mimi_excited.mp3,2.5,3a4560a3ce6cd6f227fa
+26,Mimi,curious,Aren't you done yet?,026_Mimi_curious.mp3,1.1,10c8a9dc7321373a0837
+27,Mimi,laugh,"Toby, you went around two times!",027_Mimi_laugh.mp3,3.51,bb294ea5720b6b9cd3bc
+28,Mimi,happy,The flag is in. Let's count again.,028_Mimi_happy.mp3,2.31,498c96af670702ee7ad9
+29,Mimi,happy,A perfect fit! No gaps at all.,029_Mimi_happy.mp3,2.72,9d3edbeeae3f8f82a249
+30,Mimi,happy,"One, two, three, four, five. It's a pentagon.",030_Mimi_happy.mp3,4.79,d25e5ca451b2f37f08ea
+31,Mimi,surprised,They're moving into Mr. Geo's hat!,031_Mimi_surprised.mp3,2.33,3ba520dcda03c1b77513
+32,Mimi,curious,The flag is still on your hat!,032_Mimi_curious.mp3,1.84,c4599d6a64aa04dea8e9
+33,Toby1x,curious,But it's broken. There are three holes.,033_Toby1x_curious.mp3,2.24,fd69c1c76721c311b01b
+34,Toby1x,happy,I'll count the corners on this hole.,034_Toby1x_happy.mp3,1.62,a8e997667d34f319aee8
+35,Toby1x,neutral,"One, two, three, four, five, six, seven, eight, nine, ten.",035_Toby1x_neutral.mp3,5.32,321cde678a04251484e5
+36,Toby1x,surprised,"Eleven, twelve. This hole has the most corners in the world.",036_Toby1x_surprised.mp3,4.36,ff8a545d54cd5b8f887e
+37,Toby1x,shy,Oops. I forgot where I started.,037_Toby1x_shy.mp3,2.11,6845d35ea76940cb519c
+38,Toby1x,happy,"One, two, three, four, five, six.",038_Toby1x_happy.mp3,3.31,76e4d536a94de0e6eece
+39,Toby1x,excited,We're back at the flag. Stop!,039_Toby1x_excited.mp3,1.61,f61eb7a37a09f1c120d8
+40,Toby1x,excited,Let's press the hexagon!,040_Toby1x_excited.mp3,1.52,8d03acaa4945036b1a70
+41,Toby1x,excited,He's home! That's bee number one!,041_Toby1x_excited.mp3,2.13,d909b8112bbb2a0502c1
+42,Toby1x,happy,"One, two, three, four, five, six. That's the flag, so I stop.",042_Toby1x_happy.mp3,4.57,ac541191822144bdc9fd
+43,Ollie,curious,"The next hole has lots of corners, too.",043_Ollie_curious.mp3,2.44,289eda9d4e029b85a209
+44,Ollie,curious,But there's a gap. A bee is peeking out.,044_Ollie_curious.mp3,2.83,853dcf1b22bdeb90ca17
+45,Ollie,curious,I think he's saying no.,045_Ollie_curious.mp3,1.66,198339a5ad569480c4a2
+46,Ollie,excited,"One, two, three, four, five. Five corners!",046_Ollie_excited.mp3,4.35,739da36dfdbb76d0d8a2
+47,Ollie,curious,But this hole has six corners.,047_Ollie_curious.mp3,2.16,b1face96ba247ac8d4a5
+48,Ollie,happy,"This time, there are no gaps.",048_Ollie_happy.mp3,2.19,a2918b0c656c9e332b1c
+49,Ollie,laugh,They just paid. Right on his nose!,049_Ollie_laugh.mp3,3.56,d09024fce3d2148ffa24
+50,Kiki,proud,I don't need to count. I'll just pick one with lots of corners.,050_Kiki_proud.mp3,3.51,412d72f737ce5b7f5cd1
+51,Kiki,excited,It's in! All done!,051_Kiki_excited.mp3,1.83,b6bcd9b8503a180da8ac
+52,Kiki,proud,This bee gets a free window.,052_Kiki_proud.mp3,2.17,5cd57ade86469383c5c7
+53,Kiki,surprised,I was only one corner off!,053_Kiki_surprised.mp3,2.08,9d7f0e20d226a59bffe8
+54,Kiki,excited,Then let's press the hexagon!,054_Kiki_excited.mp3,2.0,d33533727b71bb1546e7
+55,Kiki,excited,He's home! That's bee number two!,055_Kiki_excited.mp3,2.6,16372dcde860a025287a
+56,Kiki,laugh,But no free window for him.,056_Kiki_laugh.mp3,2.72,3259e76adb6523b32a0d
+57,Kiki,excited,"One, two, three, four, five, six. It's a hexagon!",057_Kiki_excited.mp3,5.14,de8e827657f52f1c8995
+58,Kiki,laugh,They think your hat is a new house!,058_Kiki_laugh.mp3,3.03,2998bf6df6c67a786ab2
+59,Fufu,surprised,The last hole is so skinny.,059_Fufu_surprised.mp3,2.09,cb3d8ade8d59a8815d15
+60,Fufu,excited,Put a flag on the first corner!,060_Fufu_excited.mp3,1.83,2eb304dda4f97eb405d7
+61,Fufu,excited,"One, two, three, four, five, six. Back at the flag!",061_Fufu_excited.mp3,4.21,7bb8c880c30c15b3f83a
+62,Fufu,curious,This one is a little too wide.,062_Fufu_curious.mp3,2.05,206591b5f69a5143cb41
+63,Fufu,laugh,It squeezed right in!,063_Fufu_laugh.mp3,2.33,30745d114d11c0904ffc
+64,Fufu,excited,He's home! That's bee number three!,064_Fufu_excited.mp3,2.5,49f99ecced9cbe7e7ee0
+65,Fufu,curious,But how will the bees pay?,065_Fufu_curious.mp3,1.5,6c8813324bb1ed96097a
+66,Bao Bao,curious,It got squished. It's not a hexagon anymore.,066_BaoBao_curious.mp3,3.51,7cf39941dc1de9ba48ad
+67,Bao Bao,sad,Maybe it's skinny because it's hungry.,067_BaoBao_sad.mp3,2.63,d209d108c1f04a181c1e
+68,Bao Bao,surprised,It still has six corners!,068_BaoBao_surprised.mp3,2.33,c0fb47f7e0b7abaa33b9
+69,Bao Bao,excited,Let's press the hexagon!,069_BaoBao_excited.mp3,1.83,7246ae9ae10594671d92
+70,Bao Bao,proud,Suck in your tummy. And squeeze!,070_BaoBao_proud.mp3,2.77,1020a452219bc39a61b3
+71,Bao Bao,excited,Here comes the honey! I'll wait right here.,071_BaoBao_excited.mp3,2.83,8cae218beff7f8b68f44
+72,Bao Bao,surprised,The bees are coming out again!,072_BaoBao_surprised.mp3,1.88,83936fa17755debd04c7
+73,Bao Bao,shy,Can I help collect the rent?,073_BaoBao_shy.mp3,1.9,5300f8dd0e922b42dd80

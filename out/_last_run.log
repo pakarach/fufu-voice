@@ -101,8 +101,8 @@ let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
-manners-1-en lines 70 generated 69 errors 0
-manners-1-th lines 70 generated 68 errors 0
+manners-1-en lines 70 generated 0 errors 0
+manners-1-th lines 70 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-monkey-en lines 3 generated 0 errors 0
 market-monkey-th lines 3 generated 0 errors 0
@@ -153,6 +153,8 @@ shape-3-en lines 71 generated 0 errors 0
 shape-3-th lines 71 generated 0 errors 0
 shape-4-en lines 73 generated 0 errors 0
 shape-4-th lines 73 generated 0 errors 0
+shape-5-en lines 73 generated 71 errors 0
+shape-5-th lines 73 generated 71 errors 0
 slow-race-en lines 130 generated 0 errors 0
 slow-race-th lines 130 generated 0 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0
