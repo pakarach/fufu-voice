@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Riddle Door on the Ice,001_MrGeo_happy.mp3,1.86,e1e86ee951bf161d77a7
+2,Mr. Geo,happy,"Today, we're learning to guess shapes from clues.",002_MrGeo_happy.mp3,2.94,ca7a64ed070425e27221
+3,Mr. Geo,happy,It's called The Riddle Door on the Ice.,003_MrGeo_happy.mp3,2.38,dc95abbae1bca565a3b8
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"This door loves shape riddles. Get three right, and it opens.",005_MrGeo_proud.mp3,4.35,78b215dc9d7da669c11f
+6,Mr. Geo,happy,"Listen to the clues, then press a button to feed it a shape.",006_MrGeo_happy.mp3,3.45,0e29535f23ae1fbba015
+7,Mr. Geo,curious,Clue number one. It has no corners.,007_MrGeo_curious.mp3,3.03,3566a98391e3241a9441
+8,Mr. Geo,kind,That was fast. Faster than the clues!,008_MrGeo_kind.mp3,2.76,8dfa70feed0069b05cf0
+9,Mr. Geo,neutral,"Mr. Geo's rule. Use one clue at a time, and take away the shapes that don't match.",009_MrGeo_neutral.mp3,5.69,05e3e9dbc51eee66a43f
+10,Mr. Geo,curious,"Clue number two. It's long one way, and short the other way.",010_MrGeo_curious.mp3,4.37,59dd76882e3fcbb674b0
+11,Mr. Geo,neutral,Clue number one. It has four corners.,011_MrGeo_neutral.mp3,2.94,b3da9b8da31333afba42
+12,Mr. Geo,kind,Only take away the ones that don't match the clue.,012_MrGeo_kind.mp3,2.6,e344ffa1ce74f862a9d7
+13,Mr. Geo,curious,Clue number two. It has long sides and short sides.,013_MrGeo_curious.mp3,4.09,d7da0261de0dcd5099f9
+14,Mr. Geo,curious,Can you help us? Which shape is it?,014_MrGeo_curious.mp3,2.28,c7c7d4e508d334dd9e5a
+15,Mr. Geo,curious,Here is the first clue. It has four corners.,015_MrGeo_curious.mp3,3.31,1f13f6ad0b79c30c4f4a
+16,Mr. Geo,curious,Clue number two. All the sides are the same.,016_MrGeo_curious.mp3,3.32,369968448ae682f9ed52
+17,Mr. Geo,curious,Clue number three. The corner tool doesn't fit it.,017_MrGeo_curious.mp3,3.38,811186f027e10cea4872
+18,Mr. Geo,curious,What do you think? Which shape is it?,018_MrGeo_curious.mp3,2.05,0f2def606deaf50be687
+19,Mr. Geo,happy,"Let's review. Listen to the clues, and take away the shapes that don't match.",019_MrGeo_happy.mp3,4.52,3049f83f3f3c0f3a2e05
+20,Mr. Geo,curious,It has five corners.,020_MrGeo_curious.mp3,1.52,13cc0255ec6d68ab68df
+21,Mr. Geo,curious,"No corners, and the same every way.",021_MrGeo_curious.mp3,2.78,d806797d97bf121b3a9c
+22,Mr. Geo,happy,Now it's your turn. Tell me the shape!,022_MrGeo_happy.mp3,2.24,043be12b1643213ac687
+23,Mr. Geo,curious,It has three corners.,023_MrGeo_curious.mp3,1.52,fe92b67ba70a4b614c5e
+24,Mr. Geo,curious,It has six corners.,024_MrGeo_curious.mp3,1.52,643aab2c172e756bfd98
+25,Mr. Geo,curious,Four corners. All the sides are the same. And the corner tool fits.,025_MrGeo_curious.mp3,4.79,a2cc1387471a1cd483eb
+26,Mr. Geo,cheer,Amazing! You're better at riddles than the door!,026_MrGeo_cheer.mp3,3.13,bb8990b2653327194783
+27,Mr. Geo,proud,Watch this. I will skate a perfect circle.,027_MrGeo_proud.mp3,3.29,b074e258274c0dd91754
+28,Mr. Geo,scared,I can't stop! I can't stop!,028_MrGeo_scared.mp3,2.45,ecc0f41e767b6dac27e8
+29,Mr. Geo,proud,That's exactly the shape I wanted to make.,029_MrGeo_proud.mp3,2.28,1ea91090540b5d8be892
+30,Mr. Geo,neutral,"Remember. Use one clue at a time, and take away the shapes that don't match.",030_MrGeo_neutral.mp3,4.98,0385d86b91ac39ff8b51
+31,Mr. Geo,happy,That's all our shape lessons. Look for shapes every day!,031_MrGeo_happy.mp3,3.41,95a5d5c713ddda12c700
+32,Fufu,surprised,This ice door has a face!,032_Fufu_surprised.mp3,1.85,dfb38f962e9532b11765
+33,Fufu,excited,I know! This one!,033_Fufu_excited.mp3,1.5,635937229757c244aad4
+34,Fufu,curious,Huh? But it has no corners!,034_Fufu_curious.mp3,2.27,8ad9926883a140119cdb
+35,Fufu,excited,Only one is left. The oval!,035_Fufu_excited.mp3,2.43,dc0444ac221acf93f285
+36,Fufu,excited,A light came on! That's number one!,036_Fufu_excited.mp3,2.47,b3483deeca1bae86f219
+37,Fufu,excited,"This time, it really is the circle!",037_Fufu_excited.mp3,2.52,b974e9f6e5fa40eb1da8
+38,Fufu,curious,"Count the corners. One, two, three.",038_Fufu_curious.mp3,3.35,ae8cd512e687803be5ae
+39,Mimi,curious,"The skating rink is behind it, but the door is shut.",039_Mimi_curious.mp3,3.13,19af21c4f1cee3e6d440
+40,Mimi,surprised,The door spat it out!,040_Mimi_surprised.mp3,1.65,04f993377cc44ca9381f
+41,Mimi,curious,There's one more clue.,041_Mimi_curious.mp3,1.41,5ff9e0bc886930f63cc0
+42,Mimi,happy,The triangle has corners. Take it away.,042_Mimi_happy.mp3,2.78,d2dab29ee63d4d286446
+43,Mimi,happy,The circle is the same every way. Take it away.,043_Mimi_happy.mp3,3.17,290499b45ff6fe8eb639
+44,Mimi,laugh,Look! It's chewing!,044_Mimi_laugh.mp3,2.34,03021e078f5b29fe3004
+45,Mimi,excited,The skating rink is so big!,045_Mimi_excited.mp3,2.27,526bae4b4c7e8f615eee
+46,Mimi,laugh,I don't think the door can chew that one.,046_Mimi_laugh.mp3,2.8,03dc8cb75ef63f580b52
+47,Bao Bao,curious,"Is the door hungry? I'm hungry, too.",047_BaoBao_curious.mp3,3.28,7e28b2a399f5613c9f60
+48,Bao Bao,surprised,They're all gone!,048_BaoBao_surprised.mp3,1.22,22b7c7231d29e1bef1bc
+49,Bao Bao,sad,But what will the door eat?,049_BaoBao_sad.mp3,1.91,9445a5d5411936cded3d
+50,Bao Bao,happy,"Count the corners. One, two, three, four, five.",050_BaoBao_happy.mp3,5.67,8a3cccf472e568a2233f
+51,Bao Bao,excited,The long side is four. The short side is two. This one!,051_BaoBao_excited.mp3,4.68,5619f59f6dbe8324aae4
+52,Bao Bao,excited,It must be yummy! Light number two is on!,052_BaoBao_excited.mp3,3.41,ea160665dfe04b223a69
+53,Bao Bao,shy,I've never eaten a rectangle.,053_BaoBao_shy.mp3,2.47,64a87c3ef93049f3be10
+54,Bao Bao,surprised,Nothing matches. Take them all away!,054_BaoBao_surprised.mp3,2.94,f466a474e8c75dbd9cf4
+55,Kiki,proud,"I know! Take it away, take it away, take it away!",055_Kiki_proud.mp3,3.77,de8e4b80ef1fcf4d8e48
+56,Kiki,proud,"That was quick, right?",056_Kiki_proud.mp3,1.62,34e1e631268d1e5bdfb4
+57,Kiki,excited,Five corners. No match. Take it away!,057_Kiki_excited.mp3,3.15,627c23933f2428d81dc0
+58,Kiki,happy,The square is the same on every side. Take it away!,058_Kiki_happy.mp3,3.72,1ac9f3144b6ec263dc0f
+59,Kiki,excited,That leaves the rectangle. Let's press it!,059_Kiki_excited.mp3,2.83,b9874cfab5d098f4434f
+60,Kiki,laugh,You had a sandwich this morning!,060_Kiki_laugh.mp3,2.62,11cd3896449d90c1e7b2
+61,Kiki,laugh,What shape did you make?,061_Kiki_laugh.mp3,2.02,b008b476ef83f12fdcf0
+62,Ollie,happy,"Just one more light, and the door opens.",062_Ollie_happy.mp3,2.89,86f1d435e0d465d74d7a
+63,Ollie,surprised,Three on every side. Both of them!,063_Ollie_surprised.mp3,2.84,4e6d252d034d7556ac59
+64,Ollie,kind,Not yet. Let's hear the next clue.,064_Ollie_kind.mp3,2.48,645f02f550798ae4c485
+65,Ollie,excited,This one is too pointy. No fit!,065_Ollie_excited.mp3,2.65,1c764264187e17a84348
+66,Ollie,cheer,Three lights! The door is opening!,066_Ollie_cheer.mp3,2.45,2c5d8ae2d1cf58e903f3
+67,Ollie,excited,The pentagon!,067_Ollie_excited.mp3,1.32,a7477745ca9d55988c36
+68,Ollie,curious,"Look at the edges. Some are curvy, and some are straight.",068_Ollie_curious.mp3,3.78,10fc43c9d15c498cdf24
+69,Toby1x,surprised,"But this time, there are three clues!",069_Toby1x_surprised.mp3,2.14,09913c4a5a2c4833a1a9
+70,Toby1x,happy,The hexagon has six corners. Take it away.,070_Toby1x_happy.mp3,2.7,0f9889b75a409ce71fa2
+71,Toby1x,curious,So which one do we take away?,071_Toby1x_curious.mp3,1.55,7a8b749fe0154ea03f8e
+72,Toby1x,happy,The square fits the tool. Take it away.,072_Toby1x_happy.mp3,2.26,c57af35e69c6b4dc7cb2
+73,Toby1x,excited,It's the diamond! Let's press it!,073_Toby1x_excited.mp3,2.09,d596cc2a1f1740769cb0
+74,Toby1x,sleepy,It got full and fell asleep. I know that feeling.,074_Toby1x_sleepy.mp3,3.2,9ea397e4c5027a7eb6ac
+75,Toby1x,happy,Then let's give it a name. The Mr. Geo!,075_Toby1x_happy.mp3,2.81,2d9ab8991850783aafa4
