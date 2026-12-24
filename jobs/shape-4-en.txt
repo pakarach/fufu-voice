@@ -9,15 +9,18 @@ Mr. Geo
 <neutral> Mr. Geo's rule. If the sides are equal, test the corners too.
 <happy> This is a corner tool. A square fits it at every corner.
 <happy> Equal sides, with pointy corners and wide corners. That's a diamond.
+<kind> This one is a kite, not a crown.
 <kind> The sides are equal. So what do we do next?
 <curious> Can you help us? Does the tool fit the corner?
 <happy> Tip it any way you like. It's still a square.
 <curious> What do you think? How can we fill the whole frame?
+<happy> Two small shapes can join up to make a new shape.
 <proud> All three kites are up. Well done!
 <happy> Let's review. Test the corner, then say the name.
 <excited> Now it's your turn. Tell me the shape!
 <cheer> Amazing! You really know your corners!
 <proud> I tied it to my pencil horn. Now my hands are free.
+<proud> Don't worry. I did the math. The wind is no problem.
 <surprised> Whoa, whoa, whoa!
 <proud> I'm just taking my kite for a walk.
 <neutral> Remember. If the sides are equal, test the corners too.
@@ -47,6 +50,7 @@ Toby1x
 <curious> This frame is standing on one corner.
 <happy> Let me measure. Every side is three.
 <excited> It fits. It fits. It fits. Every corner fits!
+<laugh> So if I tip over, I'm still Toby!
 <happy> The cloth tipped over, and it fits!
 <surprised> Mr. Geo's kite is the biggest one!
 <sleepy> The wind stopped.
@@ -60,6 +64,7 @@ Bao Bao
 <excited> There it goes! Kite number two!
 <shy> But I still want a fancy diamond.
 <excited> Every corner fits. It's a square!
+<curious> But what if the wind comes?
 <curious> That's the third time he went by.
 
 Mimi
