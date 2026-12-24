@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Going-Home Train,001_MrGeo_happy.mp3,1.61,096e9f5f068eed07ba92
+2,Mr. Geo,happy,"Today, we're learning how to say goodbye.",002_MrGeo_happy.mp3,2.29,5818c530edaa98b7dc3b
+3,Mr. Geo,happy,It's called The Going-Home Train.,003_MrGeo_happy.mp3,2.24,d17ac8a5f0aa371615dc
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,Look! The train is here to take us home.,005_MrGeo_kind.mp3,2.48,9569408097e0877f5758
+6,Mr. Geo,kind,"Before we go home, there are three things to do.",006_MrGeo_kind.mp3,2.77,7e0e5efb93147aa1cb05
+7,Mr. Geo,neutral,"Mr. Geo's rule. Tidy up, say thank you, then say goodbye.",007_MrGeo_neutral.mp3,4.85,0a47dd78621b9b3411dc
+8,Mr. Geo,kind,One. Tidy up. There are toys all over the yard.,008_MrGeo_kind.mp3,3.93,48c07b60be22a748205d
+9,Mr. Geo,kind,Two. Say thank you. Who invited Toby today?,009_MrGeo_kind.mp3,3.73,56403e2d698168f76da1
+10,Mr. Geo,kind,Three. Say goodbye. Look at your friend first.,010_MrGeo_kind.mp3,3.78,12dde8133ea5b4b56883
+11,Mr. Geo,curious,"Friends, she hid the toys under the blanket. Is that tidying up?",011_MrGeo_curious.mp3,4.35,792a4e97f5b4a24e3443
+12,Mr. Geo,kind,"That's right. Put them away, and you can find them next time.",012_MrGeo_kind.mp3,3.46,528f30384d8d05395711
+13,Mr. Geo,kind,It's okay to feel that way. I understand.,013_MrGeo_kind.mp3,2.78,dc3e8f87188348c84972
+14,Mr. Geo,curious,"Friends, should Mimi keep hiding, or say goodbye?",014_MrGeo_curious.mp3,3.41,050d1a248eb6547a2bf7
+15,Mr. Geo,kind,"Goodbye just means, see you again.",015_MrGeo_kind.mp3,2.43,7b7848191e5a2aabfb22
+16,Mr. Geo,happy,Let's practice. The train comes back. Which step is missing?,016_MrGeo_happy.mp3,3.81,3dd4dfadf685f6c212a8
+17,Mr. Geo,cheer,Wonderful! The train doesn't have to come back!,017_MrGeo_cheer.mp3,2.87,8c162337f79456ffb8b7
+18,Mr. Geo,kind,"Remember. Tidy up, say thank you, then say goodbye.",018_MrGeo_kind.mp3,4.46,15276f5b54d2337a4fd0
+19,Mr. Geo,proud,I'm the best at tidying up. Watch this!,019_MrGeo_proud.mp3,2.8,ac39fb4ec0e4e14a2b6f
+20,Mr. Geo,shy,"I'm in here. I tidied myself up, too.",020_MrGeo_shy.mp3,3.27,977c632b6f4fa009f6e0
+21,Mr. Geo,curious,So that's why my neck wouldn't fit!,021_MrGeo_curious.mp3,2.21,c4acbee7f9c81c926289
+22,Mr. Geo,happy,"Thank you, everyone, for learning with me.",022_MrGeo_happy.mp3,1.98,0ffae6d96ab20eb861a3
+23,Mr. Geo,happy,That's all our manners lessons. Goodbye!,023_MrGeo_happy.mp3,2.33,4325e87092a9fc5877e8
+24,Fufu,happy,The party at Fufu's house was so much fun!,024_Fufu_happy.mp3,2.98,102071e76bbf429472da
+25,Fufu,surprised,Oh! The train is coming back!,025_Fufu_surprised.mp3,1.88,b4400bf13155dd46d272
+26,Fufu,happy,Fufu is so glad that Toby came.,026_Fufu_happy.mp3,2.28,1a0094d6a9ccaf492cc8
+27,Fufu,excited,All three lights are on! The train is leaving!,027_Fufu_excited.mp3,2.7,36b8c77fe5ba0c886133
+28,Fufu,excited,All three lights! Bye-bye!,028_Fufu_excited.mp3,2.06,2047b2acb012fec245a6
+29,Fufu,curious,Huh? Those balloons have cat ears!,029_Fufu_curious.mp3,2.51,eeb02df7fb366675032f
+30,Fufu,happy,Of course we are! Come and play again!,030_Fufu_happy.mp3,2.57,fc65a705fa47315e3432
+31,Fufu,curious,Huh? Where did Kiki go?,031_Fufu_curious.mp3,1.9,b996ce824bd48b744b76
+32,Fufu,curious,But where did Mr. Geo go?,032_Fufu_curious.mp3,1.78,a32b2aaba3659cf16733
+33,Toby1x,excited,A train! Toby gets on first!,033_Toby1x_excited.mp3,2.21,3584404787dce1e66cfb
+34,Toby1x,happy,"Let's go home! Choo, choo!",034_Toby1x_happy.mp3,1.94,22b771b429a82b0c34d5
+35,Toby1x,curious,"Mr. Train, did you forget something?",035_Toby1x_curious.mp3,1.83,772eef3ed7fff5a919c6
+36,Toby1x,happy,"The ball goes in the box. Mr. Duck goes in, too.",036_Toby1x_happy.mp3,2.94,fe79871baffe8770fe61
+37,Toby1x,proud,All done! The yard is nice and clean!,037_Toby1x_proud.mp3,2.53,5c6ec0b6de5115e64a06
+38,Toby1x,happy,Fufu did! Thank you for inviting Toby.,038_Toby1x_happy.mp3,2.63,e2b35deb964dbb419a83
+39,Toby1x,happy,"Bye-bye, Fufu, my friend!",039_Toby1x_happy.mp3,1.54,8bb30535e4b3567e0af2
+40,Toby1x,kind,"Goodbye, Mr. Geo!",040_Toby1x_kind.mp3,1.29,e85f969bca06ca0ee7d9
+41,Toby1x,laugh,"Choo, choo! Toby is going home!",041_Toby1x_laugh.mp3,2.8,4325fa54f46a2b798d64
+42,Toby1x,happy,All tidied up! Bye-bye!,042_Toby1x_happy.mp3,1.78,89461af685be2e276c33
+43,Toby1x,surprised,"Toby forgot to say thank you! Thank you so much, Fufu!",043_Toby1x_surprised.mp3,3.6,62dac7bf2eef48ddf71f
+44,Toby1x,laugh,And Mr. Duck is sitting on your head!,044_Toby1x_laugh.mp3,2.52,5ec4ccd769e7a570896c
+45,Kiki,excited,"Kiki wants to get on the train. Quick, quick, tidy up!",045_Kiki_excited.mp3,3.37,650565345b91da653c0d
+46,Kiki,proud,All done! You can't see a single toy!,046_Kiki_proud.mp3,2.91,958b408ad9b4778b2e3f
+47,Kiki,shy,"Oh, that. It's just a normal mountain.",047_Kiki_shy.mp3,2.85,151bf817a271af804bed
+48,Kiki,sorry,No. The toys go in the box.,048_Kiki_sorry.mp3,2.65,046645b202312ce7bc3b
+49,Kiki,laugh,They're all in the box. No more mountain!,049_Kiki_laugh.mp3,3.56,5fd720ec751f8abd10c9
+50,Kiki,happy,"Thank you, Fufu! Today was the best!",050_Kiki_happy.mp3,3.01,6a266eeb6d48a3b8970d
+51,Kiki,whisper,All tidied up. Said thank you. Now off Kiki goes.,051_Kiki_whisper.mp3,4.15,9905135dd70c4e8adb3f
+52,Kiki,surprised,"Kiki forgot to say goodbye! Bye-bye, everyone!",052_Kiki_surprised.mp3,3.22,2d8b150845f519b37e94
+53,Kiki,surprised,Wow! The whole yard is empty!,053_Kiki_surprised.mp3,2.71,f6eff6592e4b5832d54a
+54,Ollie,curious,"Kiki, why does the blanket look like a mountain?",054_Ollie_curious.mp3,3.08,994a962738fdde545cbc
+55,Ollie,surprised,Does a normal mountain say quack?,055_Ollie_surprised.mp3,2.29,d88ce2ae66cce68e0cf2
+56,Ollie,excited,"Ollie will help! One, two, and lift!",056_Ollie_excited.mp3,3.64,9f48816af6b29819629d
+57,Ollie,happy,Thank you! The snacks were so yummy.,057_Ollie_happy.mp3,2.67,0d93ca688f12fe83c5b1
+58,Ollie,happy,"Bye-bye, Fufu! Goodbye, Mr. Geo!",058_Ollie_happy.mp3,2.98,20190e329faf425413e0
+59,Ollie,surprised,"The flags went in! The balloons went in, too!",059_Ollie_surprised.mp3,3.02,c9a0a895dcf2bec8f2b9
+60,Bao Bao,curious,Bao Bao is all tidied up. But where is Mimi?,060_BaoBao_curious.mp3,3.7,e57f3bb12e6acc332b27
+61,Bao Bao,happy,"Thank you! Bye-bye, Fufu!",061_BaoBao_happy.mp3,2.44,17002650845f1423807d
+62,Bao Bao,happy,Thank you! Bye-bye!,062_BaoBao_happy.mp3,1.85,5cb9e1460082771cd2a9
+63,Bao Bao,surprised,Bao Bao forgot to tidy up! The ball is still here!,063_BaoBao_surprised.mp3,3.6,7d4f003df335707588b2
+64,Mimi,whisper,Mimi isn't here.,064_Mimi_whisper.mp3,1.42,b9f476c1bc0535e9dc77
+65,Mimi,sad,Mimi doesn't want to go yet. It was so much fun.,065_Mimi_sad.mp3,3.63,75fadfd0e7a084e6bef6
+66,Mimi,neutral,Say goodbye. Her friends are waiting.,066_Mimi_neutral.mp3,2.08,04da37ae1ed9f554ac3e
+67,Mimi,curious,"But if Mimi says goodbye, are we still friends?",067_Mimi_curious.mp3,2.96,9e3af4a9ccbf3799bd3e
+68,Mimi,happy,"Thank you, Fufu! See you again!",068_Mimi_happy.mp3,2.19,d2ac813dfc0ef9a2ef78
+69,Mimi,laugh,"Goodbye, Mr. Geo! Mimi is on the train!",069_Mimi_laugh.mp3,3.61,2a31cab3fce907fba8c8
+70,Mimi,laugh,"Mr. Geo, you're not a toy!",070_Mimi_laugh.mp3,3.06,55192968cb344339e82d
