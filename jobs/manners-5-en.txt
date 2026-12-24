@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> Who's in the Tent?
+<happy> Today, we're learning how to ask first.
+<happy> It's called Who's in the Tent?
+<excited> Ready? Let's go and play!
+<happy> Tonight, we're camping. Let's call our friends to see the fireflies!
+<kind> When you rush in, your friend jumps. And so does the tent!
+<neutral> Mr. Geo's rule. Knock, ask, and wait.
+<kind> One. Knock. Knock, knock!
+<kind> Two. Ask. May I come in?
+<kind> Three. Wait for the answer. Don't go in yet.
+<proud> Just a little wait, and nobody jumped. And the lantern is on!
+<curious> Friends, Toby knocked, and Toby asked. What did he forget?
+<kind> That's right. After you ask, listen for the answer.
+<curious> Friends, should Kiki go in, or come back later?
+<proud> Well done. If a friend says not yet, we don't go in.
+<happy> All three lanterns are on!
+<happy> Let's practice. Look closely. Which step is missing?
+<excited> Last one. No door to knock on? Then say their name.
+<cheer> Wonderful! You all asked so nicely!
+<kind> Remember. Knock, ask, and wait.
+<happy> So pretty! Let me go and get my pillow.
+<kind> Knock, knock! May I come in?
+<whisper> No answer. That's okay, I can wait.
+<surprised> Oh! Then, yes, I may!
+
+Fufu
+<curious> Huh? What's that shadow in the tent?
+<surprised> It has horns! So many horns!
+<excited> Oh, it's Mimi's tent! Mimi, come see the fireflies!
+<sorry> Oh! Not horns. Curlers! I'm sorry, Mimi.
+<happy> Knock, knock! Mimi, may I come in?
+<whisper> Wait, wait, wait.
+<excited> So pretty! Just like curly spaghetti!
+<laugh> Munch, munch, munch. That's Bao Bao, for sure.
+<kind> Go ahead. But my tail is ticklish!
+<excited> The fireflies are here! They're everywhere!
+<laugh> Mr. Geo asked himself!
+
+Mimi
+<surprised> Eek! You scared Mimi!
+<shy> Mimi was curling her fur.
+<happy> Yes! Come on in!
+<proud> All done! Does Mimi look pretty?
+<sleepy> Come on in.
+<excited> Fufu, your tail is so fluffy. May Mimi touch it?
+<sorry> Oops! Mimi has to wait for the answer.
+
+Toby1x
+<curious> What's in this tent? Is it a giant worm?
+<excited> Knock, knock! Ollie, may Toby come in?
+<laugh> Oh! Not a giant worm.
+<surprised> Wait! Toby forgot to wait for the answer!
+<happy> Try again. Knock, knock! May Toby come in?
+<whisper> Toby can wait. He can wait. He can wait.
+<curious> Ollie, may Toby try your sleeping bag?
+<excited> Here comes Toby, the giant worm!
+
+Ollie
+<surprised> Wait! Ollie is stuck in his sleeping bag!
+<kind> One moment. Ollie is wiggling out.
+<excited> Phew! All done! Come on in!
+<kind> Sure! Go ahead.
+<laugh> Sure! Ollie thought it was raining.
+
+Kiki
+<curious> This shadow has puffy cheeks. Who is it?
+<happy> Knock, knock! Bao Bao, may Kiki come in?
+<sad> Oh. He said, not yet.
+<happy> Come back later! That's okay. Kiki can wait.
+<whisper> Is Bao Bao eating all the snacks by himself?
+<surprised> Wow! But why does every cookie have a bite?
+<happy> Mimi, may Kiki come in?
+<surprised> Kiki forgot to knock! Mimi is asleep. She can't hear.
+<sleepy> Mr. Geo, that's your own tent.
+
+Bao Bao
+<surprised> Not yet!
+<excited> All ready! Come on in!
+<proud> Bao Bao made cookies for everyone.
+<shy> Bao Bao tasted them first. Just one bite each.
+<happy> Knock, knock, knock!
+<surprised> Bao Bao forgot to ask! Ollie, may Bao Bao come in?
