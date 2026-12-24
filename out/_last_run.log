@@ -38,8 +38,8 @@ color-3-en lines 89 generated 0 errors 0
 color-3-th lines 89 generated 0 errors 0
 color-4-en lines 82 generated 0 errors 0
 color-4-th lines 82 generated 0 errors 0
-color-5-en lines 75 generated 71 errors 0
-color-5-th lines 75 generated 71 errors 0
+color-5-en lines 75 generated 0 errors 0
+color-5-th lines 75 generated 0 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
@@ -85,6 +85,8 @@ kiki-santa-en lines 99 generated 0 errors 0
 kiki-santa-th lines 99 generated 0 errors 0
 kiki-santa-v2-en lines 101 generated 0 errors 0
 kiki-santa-v2-th lines 101 generated 0 errors 0
+kiki-why-en lines 71 generated 69 errors 0
+kiki-why-th lines 71 generated 70 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
 market-fix2-th lines 14 generated 0 errors 0
