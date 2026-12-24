@@ -83,7 +83,7 @@ Vivi
 <scared> Monsters are on the island! Big tails, fluffy all over!
 <curious> Huh? Why is Roro playing with the monsters?
 <sorry> I'm sorry. I didn't ask first.
-<excited> Breaking news! New friends are visiting the island!
+<excited> Vivi the Pteranodon with breaking news! New friends are visiting the island!
 
 Roro
 <whisper> Hide by this rock.
@@ -93,7 +93,7 @@ Roro
 <scared> A monster!
 <scared> Big tail, fluffy all over. Just like the news said!
 <shy> I'm not mean. This is me smiling.
-<proud> I'm Roro. I'm the loudest on the island!
+<proud> I'm Roro, and I'm a... T-Rex. Roar!
 <shy> But my arms are short. I can never reach for a hug.
 <excited> I reached! I really reached!
 <excited> Tap, tap, roar!
@@ -101,16 +101,16 @@ Roro
 <curious> So until then, want to play?
 
 Tata
-<excited> First one here wins! Tata is number one!
+<excited> I'm Tata the Triceratops. Always number one!
 
 Bongo
-<happy> I'll play a welcome song on my drums.
+<happy> I'm Bongo the Ankylosaurus. Here's my welcome drum!
 
 Stella
-<shy> He, hello. I'm Stella.
+<shy> He, hello. I'm Stella. I'm a Stegosaurus.
 
 Lulu
-<kind> Nowhere, really. The island is out for a walk.
+<kind> I'm Lulu the Brachiosaurus. From up here, I can see the island is walking.
 <happy> Take a look down there.
 <kind> That's Grandpa Hoom. He's taking a walk around the sea.
 <kind> When he's gone all the way around, you'll be home.
