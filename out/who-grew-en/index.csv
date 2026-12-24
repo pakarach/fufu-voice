@@ -8,49 +8,49 @@ no,character,emotion,text,file,seconds,hash
 7,Fufu,surprised,"Whoa! Toby, you grew this much!",007_Fufu_surprised.mp3,2.99,50bd354fa8fdc27e4cc7
 8,Fufu,excited,"Now me! Whoa! I grew, too!",008_Fufu_excited.mp3,2.95,7c91d805c74d7d5bce57
 9,Fufu,happy,"Your turn, Ollie.",009_Fufu_happy.mp3,1.06,3d0652c7dd732ed76f8f
-10,Fufu,curious,Let me measure myself one more time.,010_Fufu_curious.mp3,2.13,a3e92afd08e51b4e4de4
-11,Fufu,surprised,What? I grew again!,011_Fufu_surprised.mp3,2.01,b35d7c509a5e603a48d2
-12,Fufu,happy,"Bao Bao, come and try again!",012_Fufu_happy.mp3,1.93,bc8bfabfc333fd2e2f77
-13,Fufu,scared,"Oh, no! Oh, no! I grew again!",013_Fufu_scared.mp3,2.79,20e6023d840e0669675e
-14,Fufu,scared,"What if we never, ever stop growing?",014_Fufu_scared.mp3,2.58,1d214f63d6ec6f810ef3
-15,Fufu,sad,I won't fit in my bed anymore.,015_Fufu_sad.mp3,2.06,b7f7f842636a85901146
-16,Fufu,scared,"Legs, stop growing right now!",016_Fufu_scared.mp3,2.31,ffe7d0a9afba5bdc1a30
-17,Fufu,scared,Squat down! Lower! Lower!,017_Fufu_scared.mp3,2.3,d0743b4725ba9e931075
-18,Fufu,sad,A little taller is nice. But I don't want to be tall all alone.,018_Fufu_sad.mp3,4.14,8ef4fa461938c4259f93
-19,Fufu,surprised,All day long? Aren't your legs tired?,019_Fufu_surprised.mp3,2.58,fb40408661f193daab4b
-20,Fufu,surprised,You're right! It had legs this morning!,020_Fufu_surprised.mp3,2.51,9740e3260cc77681a6d0
-21,Fufu,surprised,It slid down!,021_Fufu_surprised.mp3,1.3,52d17b4a6c4e70905bc4
-22,Fufu,happy,Phew! I still fit in my bed!,022_Fufu_happy.mp3,2.28,7427211f4536d9007b92
-23,Fufu,curious,But the ring is way up high. Who can reach it?,023_Fufu_curious.mp3,3.03,b007b7aa10b42ee4c0c4
-24,Fufu,excited,Ollie!,024_Fufu_excited.mp3,0.8,7847557e505630c7db98
-25,Fufu,excited,Let's measure again!,025_Fufu_excited.mp3,1.36,894f26f77c2401d41438
-26,Fufu,excited,"I'm the same, too! Yay!",026_Fufu_excited.mp3,2.07,7062c930ac113936fccc
-27,Fufu,happy,"Ollie, this time, stand up nice and tall.",027_Fufu_happy.mp3,2.8,baad2e4ff4e5b62139bf
-28,Fufu,cheer,The tallest in the whole gang!,028_Fufu_cheer.mp3,2.08,ac03f724438ea5bce6d7
-29,Fufu,surprised,Hey! The bird stopped at your leaf!,029_Fufu_surprised.mp3,2.23,dfd391dda66a54a3f7d0
-30,Fufu,scared,"No, wait!",030_Fufu_scared.mp3,1.13,92f07af535ad40e48032
-31,Fufu,surprised,Uh-oh. Now the giraffe is just a head.,031_Fufu_surprised.mp3,2.64,0e42587070877e47779c
-32,Fufu,cheer,"Ho, ho! Here come the giants!",032_Fufu_cheer.mp3,2.52,885586a7d0e8d5608da1
-33,Fufu,excited,"Today I learned about height, and about growing little by little!",033_Fufu_excited.mp3,3.37,d2559aefee2008ce9f5a
-34,Fufu,happy,Let's open Fufu's sticker book!,034_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-35,Fufu,curious,Measure from your feet to the top of your head. That's your...?,035_Fufu_curious.mp3,3.24,dc2a2007f56f03a106cb
-36,Fufu,neutral,Height.,036_Fufu_neutral.mp3,0.58,5cb3c0094ac684288688
-37,Fufu,curious,"It didn't go up, and it didn't go down. It's still...?",037_Fufu_curious.mp3,3.44,61b22e3ba1269605429f
-38,Fufu,neutral,The same.,038_Fufu_neutral.mp3,0.79,a31751913c69978e1975
-39,Fufu,curious,A tree doesn't get tall in one day. It grows...?,039_Fufu_curious.mp3,3.35,ce6f5799fded8922202c
-40,Fufu,neutral,Little by little.,040_Fufu_neutral.mp3,1.12,855f779dc07a49753dd5
-41,Toby1x,excited,"Wow! What a long, long neck!",041_Toby1x_excited.mp3,2.51,908af72bd9866f9d644e
-42,Toby1x,excited,I bet we're taller now! Measure us! Measure us!,042_Toby1x_excited.mp3,2.7,9ae2bc459efb93efb2da
-43,Toby1x,excited,"My turn! But first, some jumps! Boing, boing!",043_Toby1x_excited.mp3,3.49,3dd567af321021ae71c4
-44,Toby1x,curious,Did I grow? Did I grow?,044_Toby1x_curious.mp3,1.54,f7ef18528c11d1c66ac0
-45,Toby1x,excited,Yay! I'm tall!,045_Toby1x_excited.mp3,1.46,ab4bc5884e2bd6c1e8da
-46,Toby1x,surprised,Hey! Ollie shrank!,046_Toby1x_surprised.mp3,1.56,5fed02892fc7f06b476f
-47,Toby1x,proud,Don't worry! I'll teach you how to get tall!,047_Toby1x_proud.mp3,2.07,3b48c3e4c6519ddc5469
-48,Toby1x,excited,Step one! Reach for the sky!,048_Toby1x_excited.mp3,2.36,12d48a3fab52f93c0d62
-49,Toby1x,excited,Step two! Up on your tippy-toes!,049_Toby1x_excited.mp3,2.37,c8bc2853ae67c2a64df8
-50,Toby1x,excited,Step three! Jump until you're long!,050_Toby1x_excited.mp3,2.37,19d80ad4c3c410aa0ae9
-51,Toby1x,happy,"Boing, boing, boing!",051_Toby1x_happy.mp3,1.37,685cb4a885e977b9ae0b
-52,Toby1x,excited,"I grew again, too!",052_Toby1x_excited.mp3,1.39,fef8163c651ccba67dce
+10,Fufu,excited,"I grew again, too!",,0,95ae0a929a5e96e21435
+11,Fufu,happy,"Bao Bao, come and try again!",011_Fufu_happy.mp3,1.93,bc8bfabfc333fd2e2f77
+12,Fufu,scared,"Oh, no! Oh, no! I grew again!",012_Fufu_scared.mp3,2.79,20e6023d840e0669675e
+13,Fufu,scared,"What if we never, ever stop growing?",013_Fufu_scared.mp3,2.58,1d214f63d6ec6f810ef3
+14,Fufu,sad,I won't fit in my bed anymore.,014_Fufu_sad.mp3,2.06,b7f7f842636a85901146
+15,Fufu,scared,"Legs, stop growing right now!",015_Fufu_scared.mp3,2.31,ffe7d0a9afba5bdc1a30
+16,Fufu,scared,Squat down! Lower! Lower!,016_Fufu_scared.mp3,2.3,d0743b4725ba9e931075
+17,Fufu,sad,A little taller is nice. But I don't want to be tall all alone.,017_Fufu_sad.mp3,4.14,8ef4fa461938c4259f93
+18,Fufu,surprised,All day long? Aren't your legs tired?,018_Fufu_surprised.mp3,2.58,fb40408661f193daab4b
+19,Fufu,surprised,You're right! It had legs this morning!,019_Fufu_surprised.mp3,2.51,9740e3260cc77681a6d0
+20,Fufu,surprised,It slid down!,020_Fufu_surprised.mp3,1.3,52d17b4a6c4e70905bc4
+21,Fufu,happy,Phew! I still fit in my bed!,021_Fufu_happy.mp3,2.28,7427211f4536d9007b92
+22,Fufu,curious,But the ring is way up high. Who can reach it?,022_Fufu_curious.mp3,3.03,b007b7aa10b42ee4c0c4
+23,Fufu,excited,Ollie!,023_Fufu_excited.mp3,0.8,7847557e505630c7db98
+24,Fufu,excited,Let's measure again!,024_Fufu_excited.mp3,1.36,894f26f77c2401d41438
+25,Fufu,excited,"I'm the same, too! Yay!",025_Fufu_excited.mp3,2.07,7062c930ac113936fccc
+26,Fufu,happy,"Ollie, this time, stand up nice and tall.",026_Fufu_happy.mp3,2.8,baad2e4ff4e5b62139bf
+27,Fufu,cheer,The tallest in the whole gang!,027_Fufu_cheer.mp3,2.08,ac03f724438ea5bce6d7
+28,Fufu,surprised,Hey! The bird stopped at your leaf!,028_Fufu_surprised.mp3,2.23,dfd391dda66a54a3f7d0
+29,Fufu,scared,"No, wait!",029_Fufu_scared.mp3,1.13,92f07af535ad40e48032
+30,Fufu,surprised,Uh-oh. Now the giraffe is just a head.,030_Fufu_surprised.mp3,2.64,0e42587070877e47779c
+31,Fufu,cheer,"Ho, ho! Here come the giants!",031_Fufu_cheer.mp3,2.52,885586a7d0e8d5608da1
+32,Fufu,excited,"Today I learned about height, and about growing little by little!",032_Fufu_excited.mp3,3.37,d2559aefee2008ce9f5a
+33,Fufu,happy,Let's open Fufu's sticker book!,033_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+34,Fufu,curious,Measure from your feet to the top of your head. That's your...?,034_Fufu_curious.mp3,3.24,dc2a2007f56f03a106cb
+35,Fufu,neutral,Height.,035_Fufu_neutral.mp3,0.58,5cb3c0094ac684288688
+36,Fufu,curious,"It didn't go up, and it didn't go down. It's still...?",036_Fufu_curious.mp3,3.44,61b22e3ba1269605429f
+37,Fufu,neutral,The same.,037_Fufu_neutral.mp3,0.79,a31751913c69978e1975
+38,Fufu,curious,A tree doesn't get tall in one day. It grows...?,038_Fufu_curious.mp3,3.35,ce6f5799fded8922202c
+39,Fufu,neutral,Little by little.,039_Fufu_neutral.mp3,1.12,855f779dc07a49753dd5
+40,Toby1x,excited,"Wow! What a long, long neck!",040_Toby1x_excited.mp3,2.51,908af72bd9866f9d644e
+41,Toby1x,excited,I bet we're taller now! Measure us! Measure us!,041_Toby1x_excited.mp3,2.7,9ae2bc459efb93efb2da
+42,Toby1x,excited,"My turn! But first, some jumps! Boing, boing!",042_Toby1x_excited.mp3,3.49,3dd567af321021ae71c4
+43,Toby1x,curious,Did I grow? Did I grow?,043_Toby1x_curious.mp3,1.54,f7ef18528c11d1c66ac0
+44,Toby1x,excited,Yay! I'm tall!,044_Toby1x_excited.mp3,1.46,ab4bc5884e2bd6c1e8da
+45,Toby1x,surprised,Hey! Ollie shrank!,045_Toby1x_surprised.mp3,1.56,5fed02892fc7f06b476f
+46,Toby1x,proud,Don't worry! I'll teach you how to get tall!,046_Toby1x_proud.mp3,2.07,3b48c3e4c6519ddc5469
+47,Toby1x,excited,Step one! Reach for the sky!,047_Toby1x_excited.mp3,2.36,12d48a3fab52f93c0d62
+48,Toby1x,excited,Step two! Up on your tippy-toes!,048_Toby1x_excited.mp3,2.37,c8bc2853ae67c2a64df8
+49,Toby1x,excited,Step three! Jump until you're long!,049_Toby1x_excited.mp3,2.37,19d80ad4c3c410aa0ae9
+50,Toby1x,happy,"Boing, boing, boing!",050_Toby1x_happy.mp3,1.37,685cb4a885e977b9ae0b
+51,Toby1x,curious,Let me measure myself one more time.,,0,3cc49384f04670a8002b
+52,Toby1x,surprised,What? I grew again!,,0,3ffe6da067452b2c4d49
 53,Toby1x,scared,I'm all the way up to the giraffe's chin!,053_Toby1x_scared.mp3,2.19,a4acacb9be66dc9950b3
 54,Toby1x,scared,Our heads will go right through the roof!,054_Toby1x_scared.mp3,2.12,33cbfb42b092ef2d1e24
 55,Toby1x,sad,And I might squash our school flat!,055_Toby1x_sad.mp3,2.37,1631119ad6d3a70ce09c
