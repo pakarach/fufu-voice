@@ -6,6 +6,11 @@ Fufu
 <excited> Bao Bao, Toby! Come be in our picture!
 <curious> Wait! Is my tail in the picture?
 <shy> Well, it's a pretty nice tail.
+<curious> But how will the camera know?
+<excited> Flip noodle flops!
+<curious> So what was the right word again?
+<surprised> Uh-oh!
+<laugh> We really are noodles!
 <kind> Okay, Kiki. This time, we'll all stand still for you.
 <happy> Look at this one! It's all my tail!
 <surprised> Uh-oh!
@@ -35,6 +40,15 @@ Kiki
 <cheer> Three! Banana!
 <neutral> No, no, no. Nobody can move at all.
 <neutral> One, two, three.
+<excited> I know! We need a new magic word!
+<proud> Something nobody ever says by accident. Flip-flop noodles!
+<neutral> No, no. Flip-flop noodles.
+<angry> Bao Bao!
+<proud> Camera, the new word is, flip-flop noodles!
+<excited> Ready? One, two, three!
+<sad> Because nobody said it right.
+<neutral> It's flip-flop noodles.
+<neutral> Okay, fine. Back to banana.
 <sad> I just wanted one nice picture.
 <neutral> Stay still. No blinking. And no giggling.
 <whisper> One, two, three. Banana.
@@ -58,6 +72,12 @@ Toby1x
 <whisper> I won't move one bit.
 <excited> Banana!
 <laugh> I'm up there! See my feet?
+<curious> Flippy what?
+<excited> Noodle flop flips!
+<curious> Why won't it take the picture?
+<sad> And my legs are all wobbly.
+<surprised> Uh-oh!
+<laugh> In this one, we're all as floppy as noodles!
 <curious> Is that really us?
 <laugh> And here, everybody's staring at Bao Bao!
 <surprised> Uh-oh!
@@ -70,6 +90,12 @@ Bao Bao
 <shy> Oh. I was just asking.
 <cheer> Three! Banana!
 <curious> Huh? Where did Toby go?
+<curious> Change it to what?
+<happy> Any noodles are fine with me.
+<excited> Flop noodle flips!
+<sleepy> My cheeks are so tired from smiling.
+<surprised> Uh-oh!
+<kind> Let's go back to banana. It's a lot easier.
 <curious> Why do I look like a log?
 <happy> And in this one, Toby's just feet!
 <laugh> Now I'm hungry. I really want a banana.

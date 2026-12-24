@@ -6,6 +6,9 @@ Fufu
 <happy> One step that way!
 <neutral> Nope. Just your mustache.
 <happy> You're perfect when you just stand still.
+<scared> This rabbit walks way too much!
+<scared> No!
+<happy> That's the best ending ever!
 <surprised> Don't sit down!
 <whisper> Should we tell him?
 <proud> Your head is right here. I called it!
@@ -43,6 +46,13 @@ Mr. Geo
 <curious> Is there something on my face?
 <whisper> Then I'll tiptoe away. Very, very quietly.
 <surprised> They're still here. All three of them!
+<happy> Of course! Once upon a time, there was a rabbit.
+<excited> Oh no. The rabbit went that way!
+<excited> And then the rabbit came back this way!
+<happy> Not at all! The rabbit is going all around the world!
+<surprised> Oh. You don't like the story?
+<curious> If the rabbit naps, the story is over.
+<whisper> So they like short stories.
 <sleepy> But my legs are so tired. I'll just sit down.
 <surprised> Oh! Why not?
 <curious> What's back?
@@ -66,6 +76,10 @@ Kiki
 <happy> One step that way!
 <curious> What game?
 <happy> You're a very good walker. But maybe stop now.
+<happy> Mr. Geo, tell us a story! A really long one!
+<surprised> Quick, follow that rabbit!
+<scared> No!
+<shy> We do. But we want the rabbit to take a nap.
 <surprised> Don't sit down!
 <shy> Mr. Geo, look down at the ground.
 <happy> You're so tall, you make the longest shade on the beach!
@@ -81,6 +95,10 @@ Bao Bao
 <happy> One step this way!
 <happy> One step that way!
 <neutral> You go ahead, Mr. Geo. I'll just stand here.
+<curious> And the rabbit stood very still, right?
+<curious> Isn't the rabbit tired yet?
+<scared> No!
+<sleepy> The rabbit fell asleep. The end.
 <surprised> Don't sit down!
 <happy> Phew. It's back.
 <kind> It's nice and cool in the shade.

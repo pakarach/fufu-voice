@@ -15,6 +15,18 @@ Fufu
 <curious> I know. I'll look with my explorer goggles.
 <neutral> Just this ball. It's right in my way.
 <happy> Scoot over, ball.
+<curious> Write what down?
+<neutral> But I already forgot it.
+<surprised> You can catch forgetting?
+<curious> Ollie, did you eat breakfast?
+<scared> Oh no!
+<excited> The crumbs told us!
+<curious> So is there anything stuck on me?
+<curious> And what does my tail say?
+<surprised> You're all better!
+<happy> Then I'll laugh, too!
+<laugh> Ha, ha, ha!
+<sad> Not yet.
 <sad> I can't get it. The more I think, the more it goes away.
 <curious> How come?
 <excited> Then I'll go back. All the way backwards!
@@ -56,6 +68,17 @@ Mimi
 <excited> Round and bouncy? I know! A bunny!
 <curious> What do you see?
 <excited> See? I told you it was a bunny!
+<excited> I know! Write it down, and you won't forget!
+<proud> The thing you forgot!
+<happy> Let me just get a pencil.
+<curious> Huh? Why did I turn around?
+<scared> Oh no! I caught it from Fufu!
+<whisper> Good. Keep going.
+<scared> Oh no!
+<curious> Wait. There are toast crumbs on your cheek.
+<laugh> We already knew that!
+<excited> Oh! A pencil! I was getting a pencil!
+<happy> I laughed, and it just came back.
 <laugh> You mean the ball that was in your way?
 <happy> Yeah!
 <laugh> Toby!
@@ -67,8 +90,19 @@ Ollie
 <excited> I say it's pudding!
 <curious> What about pudding?
 <surprised> Something just bounced by the window!
+<surprised> You forgot, too?
+<scared> I don't want to forget!
+<neutral> I'll keep saying it. I'm Ollie. I have a trunk. I built a tower.
+<neutral> I'm Ollie. I have a trunk. I built a tower.
+<curious> Breakfast? Um...
+<scared> I forgot!
+<happy> Oh! I did eat. I had toast!
+<neutral> Just your tail.
+<happy> It says, very fluffy.
+<curious> Did it come back?
 <kind> When I can't think of something, I go back to where I started.
 <kind> Sometimes the thing I forgot is still there, waiting for me.
 <happy> Yeah!
 <proud> It's mine.
+<scared> Toby caught it, too!
 <laugh> Toby!

@@ -6,9 +6,17 @@ Fufu
 <kind> That means you're unsure.
 <surprised> That's me! I'm not a donut!
 <happy> I say pink!
+<surprised> Donuts can choose?
+<neutral> No, you blew on it.
+<laugh> Then we'll be here all day!
+<excited> I know! Tell us what you like about each one!
+<curious> And the pink one?
+<curious> Huh. You had a lot more to say about pink.
 <curious> Ollie, why do you look so sad?
 <excited> Ollie! You wanted pink all along!
+<happy> You said so many nice things about it!
 <kind> Try and listen to your heart.
+<laugh> We could have just shared from the start!
 <scared> Oh no!
 <cheer> Yay!
 <laugh> Ollie!
@@ -29,6 +37,10 @@ Bao Bao
 <kind> Why don't you try smelling them?
 <happy> I say yellow!
 <sleepy> Take your time. We close at dinner time.
+<whisper> Shh. The donuts are thinking.
+<curious> Maybe the donuts are unsure, too.
+<neutral> All donuts are round.
+<kind> And you looked so sad when you said bye-bye.
 <curious> Are you sure?
 <kind> And you get a free drink, too.
 <happy> Milk, or orange juice?
@@ -49,6 +61,13 @@ Ollie
 <happy> Mmm. The pink one smells so good.
 <sad> And the yellow one smells so good, too.
 <sad> Two different colors. Again!
+<curious> If I can't choose, maybe a donut can choose me.
+<happy> The first one to move picks me.
+<whisper> Little donuts, please pick me.
+<curious> Why won't they move?
+<happy> The yellow one is nice and round.
+<excited> The pink one is round, and sweet, and pretty like the morning sky, and it smiles at me!
+<neutral> But the yellow one is round.
 <happy> Really? Yes, please!
 <neutral> Oh. Yellow.
 <shy> I'm not sad. Yellow is fine.
@@ -60,6 +79,8 @@ Ollie
 <sorry> But Kiki, you wanted the pink one, too.
 <surprised> What? Why didn't you say so?
 <happy> This is the best donut ever!
+<surprised> What? I can taste both?
+<shy> I never thought of that.
 <curious> Um...
 <excited> Orange juice!
 <curious> Or... maybe milk?
@@ -68,11 +89,15 @@ Kiki
 <happy> You go first, Ollie. The other one is mine!
 <excited> Close your eyes, spin around, and point!
 <laugh> Such a long nose, and it still can't choose?
+<whisper> The yellow one moved!
+<shy> Hee hee. I just want to eat!
+<scared> All day?
 <sad> I'm so hungry, my tummy is talking.
 <excited> I know! I'll choose for you!
 <happy> You get yellow, and I get pink!
 <laugh> Me? I love banana the most!
 <happy> Because you were still choosing!
+<kind> Do you want a taste of mine, too?
 <scared> Oh no!
 <cheer> Yay!
 <laugh> Ollie!

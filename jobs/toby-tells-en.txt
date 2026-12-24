@@ -12,6 +12,13 @@ Fufu
 <surprised> Oh! That's right. What did you want to tell us?
 <curious> So where is it now?
 <whisper> If it does, how do we say hello?
+<whisper> Got it.
+<excited> You want to fly!
+<laugh> That's all it was?
+<curious> A robot?
+<excited> Now me! Now me!
+<proud> No! I'm being me!
+<whisper> Shh.
 <surprised> Not now!
 <laugh> That's what we were trying to tell you!
 <cheer> Hello!
@@ -40,6 +47,11 @@ Kiki
 <sorry> I'm sorry, Toby. I was too busy hopping.
 <sorry> I didn't let you finish talking.
 <whisper> The shortest way ever. Hi.
+<excited> I know! You're a penguin!
+<curious> Are you cold?
+<excited> My turn! Guess this one!
+<excited> Yes! Toby, you're so good at this!
+<whisper> Shh.
 <surprised> Not now!
 <laugh> The butterfly is riding a merry-go-round on your head!
 <excited> It's saying hello, just like me!
@@ -62,6 +74,12 @@ Toby1x
 <happy> First Fufu's. Then Kiki's. Then Mimi's. Then Ollie's.
 <sad> It flew away.
 <kind> That's okay. The hopping was fun.
+<curious> What's Ollie doing?
+<kind> Hold on. Let Ollie finish.
+<kind> I know just how that feels.
+<excited> A butterfly doing the hop and the wiggle!
+<proud> That's because I watched till the very end.
+<whisper> Shh.
 <whisper> It's not coming.
 <curious> Why not?
 <excited> Wait, Ollie! First we say hello!
@@ -78,6 +96,10 @@ Mimi
 <proud> My crown? It's pretty, isn't it? Thank you!
 <cheer> Hop, wiggle, twirl, toot, hello!
 <surprised> There was a butterfly on my crown?
+<whisper> Then no talking at all. If you want to say something, act it out.
+<happy> You're dancing!
+<curious> An owl?
+<whisper> Shh. Or the butterfly won't come back.
 <whisper> Toby, don't move.
 <surprised> Not now!
 <surprised> Look! It's doing the hop, and the wiggle, and the twirl!
@@ -89,6 +111,12 @@ Ollie
 <cheer> Hop, wiggle, twirl, toot, hello!
 <kind> Let's let Toby finish talking.
 <whisper> Let's be very quiet. Maybe the butterfly will come back.
+<shy> My back is itchy.
+<sad> I tried and tried, and nobody got it.
+<happy> I finally said it, and now the itch is gone!
+<curious> A steamed bun?
+<curious> Two donuts?
+<whisper> Shh.
 <whisper> On your head, there's a...
 <surprised> Not now!
 <laugh> Now we're even.

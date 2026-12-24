@@ -4,6 +4,10 @@ Fufu
 <surprised> Ollie, what did you have for breakfast?
 <excited> I get it! You're all copying each other!
 <curious> I don't ask that many questions. Why do you say that?
+<excited> Okay, roll call! Where's Mimi?
+<curious> Where's Bao Bao?
+<curious> Where's Toby?
+<curious> And where's Kiki?
 <proud> Children, if you know the answer, raise your hand.
 <laugh> Yes, you are!
 <excited> Today I learned about copying my friends, and being yourself!
@@ -30,6 +34,8 @@ Ollie
 <sorry> Sorry. Was that too loud?
 <excited> Then let's do it again!
 <excited> Fufu! Want to race? Go, go, go!
+<excited> Here! Here! Here!
+<kind> You're just really hard to copy.
 <curious> Is that what I'm like?
 <shy> I thought you'd like me more if I was loud.
 <excited> Hello, Mr. Geo!
@@ -52,9 +58,11 @@ Kiki
 <kind> You don't have to. Let Toby do it.
 <happy> Ollie, that was amazing!
 <shy> Um. Ollie's over here.
+<sad> Doesn't anybody want to be me?
 <shy> Um. You go first, Mimi. I can wait.
 <kind> Yes. You always let your friends go first.
 <surprised> I'm not that silly!
+<happy> But I'm happy. Somebody finally got to be me!
 <happy> Okay, everyone. Time to be yourself again!
 
 Toby1x
@@ -72,6 +80,7 @@ Toby1x
 <proud> Not so loud, please. My poor little ears.
 <proud> Hey! I don't talk like that.
 <proud> Stop copying me.
+<proud> Right here! Don't I look pretty?
 <kind> I like you both ways.
 <proud> And I'm Mimi.
 <laugh> Yes, you are!
@@ -82,6 +91,7 @@ Mimi
 <surprised> Hey! I don't talk like that.
 <angry> Stop copying me.
 <happy> Then I'm Bao Bao. I'm hungry. Where are the snacks?
+<happy> Here! And hungry!
 <kind> That's my favorite thing about you.
 <proud> I'm Bao Bao.
 <laugh> Yes, you are!
@@ -91,6 +101,7 @@ Bao Bao
 <neutral> I'm not hungry all the time.
 <shy> Um. Just most of the time.
 <curious> Then I'm Fufu. Why is the sky blue? Why is the grass green?
+<surprised> Huh? Nobody is being Kiki.
 <proud> I'm Fufu.
 <laugh> Yes, you are!
 <happy> Good. Now I can be hungry again.
@@ -102,3 +113,4 @@ Mr. Geo
 <surprised> Wait a minute. That's me.
 <curious> Then it's my turn. I'll be Kiki.
 <excited> Peekaboo! It's me, Kiki! Hee hee, hee hee!
+<laugh> Being Kiki is a lot of fun!

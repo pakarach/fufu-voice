@@ -10,6 +10,8 @@ Fufu
 <surprised> It was the same cloud. We just see it differently.
 <excited> Now my rocket! Three, two, one!
 <cheer> Blast off!
+<curious> Then what should we look at?
+<excited> I see a mountain!
 <excited> It's so round.
 <cheer> It's a steamed bun!
 <excited> Today I learned about clouds, and seeing things a friend's way!
@@ -46,6 +48,9 @@ Mimi
 <excited> With cream inside!
 <laugh> It's an octopus in a tutu!
 <cheer> Blast off!
+<happy> We can still imagine, even without a cloud.
+<happy> I see a big full moon.
+<laugh> Bao Bao, you're so good at this!
 <happy> Ollie, what do you see in that cloud?
 <kind> Nobody's wrong. It's fun when we all see it differently.
 <cheer> It's a steamed bun!
@@ -69,6 +74,8 @@ Bao Bao
 <surprised> Cream? Wow, I missed that!
 <cheer> Blast off!
 <surprised> My bun can fly!
+<surprised> What? My tummy?
+<proud> I see a house for buns.
 <curious> No, it's not.
 <proud> That's Mimi's dancer.
 <kind> And look at that big fluffy skirt.
@@ -84,6 +91,9 @@ Kiki
 <excited> Now try mine! Imagine it has eight legs.
 <laugh> Then it needs eight ballet shoes!
 <cheer> Blast off!
+<sad> Aw. Now there are no clouds left.
+<excited> Bao Bao's tummy!
+<excited> I see a great big drum!
 <whisper> Ooh, this is going to be good.
 <laugh> Well, he's right!
 <surprised> Look! Here comes a great big one!
