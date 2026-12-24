@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,A Sandwich as Tall as Mr. Geo,001_MrGeo_happy.mp3,2.78,47999930e27e863be0d3
+2,Mr. Geo,happy,"Today, we're learning how to ask nicely.",002_MrGeo_happy.mp3,2.63,b165dfe0ae97dbcfe177
+3,Mr. Geo,happy,It's called A Sandwich as Tall as Mr. Geo.,003_MrGeo_happy.mp3,3.29,28381f6ea786b6d07040
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"The giant tongs will help. But first, ask nicely, in three steps.",005_MrGeo_happy.mp3,5.0,01f246659feeda2ea2cb
+6,Mr. Geo,kind,"Light all three lights, and the new layer comes down.",006_MrGeo_kind.mp3,3.28,715adf922ea0021ebd71
+7,Mr. Geo,kind,Fufu couldn't tell what you wanted.,007_MrGeo_kind.mp3,1.9,00d7026a890adafdf1cc
+8,Mr. Geo,neutral,"Mr. Geo's rule. Say the name, say please, and say thank you.",008_MrGeo_neutral.mp3,4.86,8aec980b3e7f3a031ae0
+9,Mr. Geo,kind,One. Say your friend's name.,009_MrGeo_kind.mp3,2.33,895c9c1e57ebed55584d
+10,Mr. Geo,kind,"Two. Say what you want, and say please.",010_MrGeo_kind.mp3,3.29,17b912cfa6d54ff7b2f3
+11,Mr. Geo,kind,Three. Say thank you.,011_MrGeo_kind.mp3,2.01,fb1e04fa20f4711a42c9
+12,Mr. Geo,proud,"Ask clearly, and your friend knows what to give.",012_MrGeo_proud.mp3,3.02,4d9d48869a5e561c2116
+13,Mr. Geo,happy,"This time, Toby asks for cheese. Mimi has it.",013_MrGeo_happy.mp3,3.65,9cfe80e13c021cd38145
+14,Mr. Geo,curious,"Friends, look at the lights. What did Toby forget to say?",014_MrGeo_curious.mp3,3.86,9a4631c2d46043593a0e
+15,Mr. Geo,kind,A thank-you makes the giver happy too.,015_MrGeo_kind.mp3,2.31,ba7d90572dd625955831
+16,Mr. Geo,happy,"This one's trickier. Kiki, ask Ollie for the tomato.",016_MrGeo_happy.mp3,3.8,2f284a0da26c39050264
+17,Mr. Geo,kind,"You did. But a friend can still say, not yet. And that's okay.",017_MrGeo_kind.mp3,4.94,4344831592ab43af1a2e
+18,Mr. Geo,curious,"Friends, what should Kiki do? Grab it, or wait?",018_MrGeo_curious.mp3,3.77,05ac5d50c5f13a3f1cca
+19,Mr. Geo,laugh,That was two seconds.,019_MrGeo_laugh.mp3,2.33,0962672ff91dc8e57a5f
+20,Mr. Geo,happy,Let's practice. Look at the lights. Which step is missing?,020_MrGeo_happy.mp3,3.73,7d337e1542a12636fff5
+21,Mr. Geo,excited,Last one. You answer it all by yourself.,021_MrGeo_excited.mp3,2.89,a73354f1b7a74591673c
+22,Mr. Geo,cheer,Wonderful! You all asked so nicely!,022_MrGeo_cheer.mp3,3.1,d3ff42c11ea64f96d8b4
+23,Mr. Geo,kind,"Everyone, may I have one bite, please?",023_MrGeo_kind.mp3,2.62,41a2be453eced789237a
+24,Mr. Geo,happy,Thank you.,024_MrGeo_happy.mp3,0.78,332c11b1fdea398a8d78
+25,Mr. Geo,proud,It was one bite. Just like I asked.,025_MrGeo_proud.mp3,2.74,5bfe6473091a083902cb
+26,Mr. Geo,kind,"Remember. Say the name, say please, and say thank you.",026_MrGeo_kind.mp3,4.61,2bee630816b1cbc59c38
+27,Mr. Geo,shy,You asked so nicely. But it's in my tummy now.,027_MrGeo_shy.mp3,4.06,6daee4aef23397505fd2
+28,Bao Bao,excited,Today we're making a sandwich as tall as Mr. Geo!,028_BaoBao_excited.mp3,4.04,05f16e1bf625ec65cbeb
+29,Bao Bao,excited,Bao Bao is hungry. Give me that!,029_BaoBao_excited.mp3,2.53,d5c0d6b8aa642a4c5e16
+30,Bao Bao,happy,That one! The soft yellow one.,030_BaoBao_happy.mp3,2.49,9a6fd6eae6bff6495e2e
+31,Bao Bao,surprised,That's the sponge for the dishes!,031_BaoBao_surprised.mp3,2.05,f989388532cfc1554bda
+32,Bao Bao,kind,"Fufu, may I have the bread, please?",032_BaoBao_kind.mp3,2.81,ea5c0cc3d9c43974de1d
+33,Bao Bao,happy,"Thank you, Fufu.",033_BaoBao_happy.mp3,1.4,e44b4d5df62522034e9d
+34,Bao Bao,excited,Only the top bread is left!,034_BaoBao_excited.mp3,2.12,20a157971572ef41d4b2
+35,Bao Bao,kind,"Fufu, may I have the bread, please?",035_BaoBao_kind.mp3,2.81,ea5c0cc3d9c43974de1d
+36,Bao Bao,happy,"Thank you, Fufu.",036_BaoBao_happy.mp3,1.4,e44b4d5df62522034e9d
+37,Bao Bao,happy,Sure!,037_BaoBao_happy.mp3,0.87,544f49877dd6c9441f0d
+38,Bao Bao,kind,"Mr. Geo, may we have the sandwich back, please?",038_BaoBao_kind.mp3,3.65,700cf10707cd092d66e7
+39,Fufu,surprised,That tall? Who could ever eat it all?,039_Fufu_surprised.mp3,2.69,5f069a7b9a367705541d
+40,Fufu,curious,That? Which one is that?,040_Fufu_curious.mp3,1.82,c21627892725706d1964
+41,Fufu,happy,"Oh, this one!",041_Fufu_happy.mp3,1.15,6b90b16ababa80b90dcd
+42,Fufu,laugh,No wonder it smells like plates.,042_Fufu_laugh.mp3,2.67,3e1eb4d925e0c67fd112
+43,Fufu,happy,Sure!,043_Fufu_happy.mp3,0.67,ff461e024cf19ce83c2b
+44,Fufu,happy,"May I have the egg, please?",044_Fufu_happy.mp3,1.49,f959fffc84b26f022020
+45,Fufu,happy,"I forgot the name! Mimi, may I have the egg, please?",045_Fufu_happy.mp3,3.5,f9e3e3ee66adec740f3c
+46,Fufu,happy,"Thank you, Mimi.",046_Fufu_happy.mp3,1.05,9d453b1fd1ee2e0cc23f
+47,Fufu,happy,"Mimi, may I have the lettuce, please?",047_Fufu_happy.mp3,2.04,61fd943201206681338e
+48,Fufu,kind,"Thank you so much, Mimi.",048_Fufu_kind.mp3,1.59,607c8cdd9ebffe2c9425
+49,Fufu,proud,"Sure! And this time, it's not the sponge.",049_Fufu_proud.mp3,2.98,1f94a005074c6e0caeb9
+50,Fufu,happy,Sure!,050_Fufu_happy.mp3,0.67,ff461e024cf19ce83c2b
+51,Toby1x,excited,It's up to Toby's chin already!,051_Toby1x_excited.mp3,1.86,ca6a38672af73894e8ba
+52,Toby1x,happy,"Mimi, may I have the cheese, please?",052_Toby1x_happy.mp3,1.78,dc6ea834a8662cdf46a0
+53,Toby1x,excited,Yay! Toby got the cheese!,053_Toby1x_excited.mp3,1.87,8fb56dcda0cac6145d1b
+54,Toby1x,surprised,Hey! The cheese went back to Mimi!,054_Toby1x_surprised.mp3,1.93,9f9b273f01a66f33a8bd
+55,Toby1x,happy,Oh! Toby forgot to say thank you!,055_Toby1x_happy.mp3,2.12,5501ba1f835ad53bf000
+56,Toby1x,kind,"Mimi, may I have the cheese again, please?",056_Toby1x_kind.mp3,2.19,a7ffad25c5aeb26e9935
+57,Toby1x,happy,"Thank you, Mimi!",057_Toby1x_happy.mp3,1.0,2bda4e49b5072131d42e
+58,Toby1x,excited,It's exactly as tall as Mr. Geo!,058_Toby1x_excited.mp3,2.42,15efa69ad76db15b6be0
+59,Toby1x,surprised,It's all gone!,059_Toby1x_surprised.mp3,1.21,6b630cf401295dd2c9d0
+60,Mimi,happy,Here you go!,060_Mimi_happy.mp3,0.8,193f051cc16915d55a76
+61,Mimi,curious,Did we hurt its feelings?,061_Mimi_curious.mp3,1.54,4bbdc8fed56c309e93bb
+62,Mimi,happy,Of course!,062_Mimi_happy.mp3,1.04,b419911ce32804e7e2a6
+63,Mimi,laugh,Look! Even the cheese is smiling.,063_Mimi_laugh.mp3,3.0,3eabe562fa9009736a38
+64,Mimi,curious,"Who are you asking? Mimi, or Ollie?",064_Mimi_curious.mp3,2.52,10e82b2a6376dc031f7b
+65,Mimi,happy,Here it is!,065_Mimi_happy.mp3,0.86,71f68fed06382a24a4a2
+66,Mimi,curious,"You said my name, and now you just smile.",066_Mimi_curious.mp3,2.8,583087f72757caa3da45
+67,Mimi,happy,Sure!,067_Mimi_happy.mp3,0.65,4ccf08ec3135f1c464d6
+68,Kiki,excited,Wow! It's as tall as Kiki now!,068_Kiki_excited.mp3,2.84,ed08e8c01fb3f40a793e
+69,Kiki,kind,"Ollie, may I have the tomato, please?",069_Kiki_kind.mp3,2.4,e969dbc92b53c3bcbe70
+70,Kiki,surprised,But Kiki asked so nicely!,070_Kiki_surprised.mp3,2.24,986631aa9d3c99834808
+71,Kiki,kind,That's okay. Kiki can wait.,071_Kiki_kind.mp3,2.13,a30b3507f6cad0f41ad2
+72,Kiki,sleepy,Kiki has been waiting for a very long time.,072_Kiki_sleepy.mp3,3.13,9da373474add8647e932
+73,Kiki,happy,"Thank you, Ollie!",073_Kiki_happy.mp3,1.18,e89e967d73b5ffe65286
+74,Kiki,happy,Sure!,074_Kiki_happy.mp3,0.71,2822dbfeccccc75969d9
+75,Ollie,shy,Not yet. Ollie is still counting the seeds.,075_Ollie_shy.mp3,3.3,f034157418c24ac3c277
+76,Ollie,happy,"Eight, nine, ten. All done!",076_Ollie_happy.mp3,3.01,4e842b0ca18a96e327d1
+77,Ollie,kind,"Kiki, you can have the tomato now.",077_Ollie_kind.mp3,2.29,31130bc1f5442cfa6c85
+78,Ollie,happy,"Thank you for waiting, Kiki.",078_Ollie_happy.mp3,1.59,d28e7b01ab70e60e5216
+79,Ollie,shy,Mimi. Mimi. Mimi.,079_Ollie_shy.mp3,2.73,0fad0addf11d81840b66
+80,Ollie,happy,"Mimi, may I have the cucumber, please?",080_Ollie_happy.mp3,2.26,3a035b42981ffd0d25da
+81,Ollie,happy,Thank you!,081_Ollie_happy.mp3,0.9,498b344b86a6c6ec355e
