@@ -139,6 +139,8 @@ secret-santa-v2-en lines 109 generated 0 errors 0
 secret-santa-v2-th lines 109 generated 0 errors 0
 shape-1-en lines 75 generated 0 errors 0
 shape-1-th lines 75 generated 0 errors 0
+shape-2-en lines 73 generated 71 errors 0
+shape-2-th lines 73 generated 71 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0
 snow-day-loop-th lines 100 generated 0 errors 0
 snowball-chain-en lines 110 generated 0 errors 0
