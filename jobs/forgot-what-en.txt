@@ -1,0 +1,74 @@
+Fufu
+<excited> What Did I Come In For?
+<happy> Okay! Wait out front, Toby. I'll just grab my ball. It'll only take a second!
+<happy> Ball, ball, ball, ball.
+<surprised> Whoa! It's so tall!
+<happy> That's amazing, Ollie!
+<curious> Huh. Wait. What did I come in here for?
+<sad> I forgot! I knew it just a second ago.
+<curious> To dance? Let me try it.
+<laugh> Nope, that's not it. But it was fun!
+<neutral> I don't know. I'm busy thinking.
+<neutral> But I'm not thirsty.
+<curious> Hmm. It was round. And it was bouncy!
+<laugh> There's no bunny in my house!
+<curious> I know. I'll look with my explorer goggles.
+<neutral> Just this ball. It's right in my way.
+<happy> Scoot over, ball.
+<sad> I can't get it. The more I think, the more it goes away.
+<curious> How come?
+<excited> Then I'll go back. All the way backwards!
+<curious> First, I was looking at the tower.
+<curious> Before that, I came this way.
+<curious> And before that, I was right here at the door.
+<surprised> Huh? Somebody's knocking!
+<surprised> The ball!
+<excited> I remember! I came in to get the ball!
+<shy> Hee hee. It was right there the whole time.
+<sorry> Sorry I made you wait so long, Toby.
+<excited> Let's all go play ball together!
+<laugh> Toby!
+<excited> Today I learned about forgetting, and going back to where I started!
+<happy> Let's open Fufu's sticker book!
+<curious> I knew it a second ago, but now it's gone. Oh no, did I...?
+<neutral> Forget.
+<curious> Can't think of it? Try going back to...?
+<neutral> Where I started.
+<curious> I think and think, and then it pops right back! Now I...?
+<neutral> Remember.
+
+Toby1x
+<excited> Fufu, let's go play outside!
+<happy> I'll be right out here!
+<excited> Fufu! I'm out here!
+<happy> Fufu! Did you get the ball yet?
+<kind> That's okay. I forget stuff all the time, too.
+<surprised> Hold on. Whose tower is that?
+<excited> It's so tall! It's even taller than me!
+<curious> Huh. Wait. What did I come in here for?
+
+Mimi
+<excited> Fufu, come look at Ollie's tower!
+<curious> You don't know?
+<kind> That's okay. I'll help you till you remember.
+<curious> Did you come in to dance?
+<curious> Think hard. What was it like?
+<excited> Round and bouncy? I know! A bunny!
+<curious> What do you see?
+<excited> See? I told you it was a bunny!
+<laugh> You mean the ball that was in your way?
+<happy> Yeah!
+<laugh> Toby!
+
+Ollie
+<shy> I've been building it all morning.
+<curious> What's that knocking sound?
+<curious> Maybe you came in for some water?
+<excited> I say it's pudding!
+<curious> What about pudding?
+<surprised> Something just bounced by the window!
+<kind> When I can't think of something, I go back to where I started.
+<kind> Sometimes the thing I forgot is still there, waiting for me.
+<happy> Yeah!
+<proud> It's mine.
+<laugh> Toby!
