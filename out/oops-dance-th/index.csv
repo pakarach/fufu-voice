@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ท่าอุ๊ยของมีมี่,001_Fufu_excited.mp3,1.44,8fc719a8892ea6a0ea2b
+2,Fufu,ตกใจ,ว้าว มีมี่หมุนสวยจังเลย,002_Fufu_surprised.mp3,2.37,b9ebbe373d4028428794
+3,Fufu,ตื่นเต้น,ฟูๆ ทำด้วย อุ๊ย!,003_Fufu_excited.mp3,1.65,6a645a59ba152fd07670
+4,Fufu,สงสัย,เอ ฟูๆ ก็ไม่รู้เหมือนกัน,004_Fufu_curious.mp3,1.92,d20c9830e075271cff40
+5,Fufu,ตกใจ,ออลลี่เหรอ!,005_Fufu_surprised.mp3,1.01,fc04c536bc2170943d12
+6,Fufu,หัวเราะ,ไม่มีใครรู้เลย!,006_Fufu_laugh.mp3,1.91,26631bba8362fb803c03
+7,Fufu,ตื่นเต้น,ส่ายก้น!,007_Fufu_excited.mp3,0.94,7f01e5ad279f4b71880b
+8,Fufu,ตื่นเต้น,ไปต่อ!,008_Fufu_excited.mp3,0.79,62e0a92e3cea511d3304
+9,Fufu,ตื่นเต้น,ซ้าย ขวา หมุน อุ๊ย!,009_Fufu_excited.mp3,2.19,a190ba6e0e08238ad84c
+10,Fufu,ตกใจ,แต่ซ้าย ขวา หมุน ออลลี่ถูกหมดเลยนะ!,010_Fufu_surprised.mp3,3.1,91dd35bfa0fc50b754fd
+11,Fufu,ตื่นเต้น,ปู๊น!,011_Fufu_excited.mp3,0.69,0193333d8653c20ddd61
+12,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องจังหวะ กับการพลาดแล้วไปต่อด้วย!,012_Fufu_excited.mp3,3.67,156790fda68502ab2218
+13,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,013_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+14,Fufu,สงสัย,เสียงกลองดัง ตึก ตึก ตึก ให้เต้นตาม เรียกว่า...?,014_Fufu_curious.mp3,3.52,27b568cd9d45950e29cb
+15,Fufu,ปกติ,จังหวะ,015_Fufu_neutral.mp3,0.56,71c3e89f8a76fb4e4cbd
+16,Fufu,สงสัย,ตั้งใจทำแล้ว แต่ไม่เป็นแบบที่คิด แบบนี้เรียกว่า...?,016_Fufu_curious.mp3,3.49,4f28744a2d71d3537201
+17,Fufu,ปกติ,พลาด,017_Fufu_neutral.mp3,0.55,90db35ec9b392161bfed
+18,Fufu,สงสัย,พลาดแล้วก็ไม่เป็นไร ส่ายก้นหนึ่งที แล้วก็...?,018_Fufu_curious.mp3,3.35,abc74d39bbe9bce85508
+19,Fufu,ปกติ,ไปต่อ,019_Fufu_neutral.mp3,0.63,1b129a72a37e7fbd047f
+20,Mimi,ดีใจ,วันนี้มีมี่จะสอนเพื่อนๆ เต้นค่ะ,020_Mimi_happy.mp3,2.2,f6ff5d5687c67f5cf9c7
+21,Mimi,ดีใจ,ฟังจังหวะก่อนนะ ตึก ตึก ตึก ตึก,021_Mimi_happy.mp3,3.22,3776d17b4034376d1241
+22,Mimi,ดีใจ,ดูมีมี่นะ ซ้าย ขวา หมุน ชูมือ!,022_Mimi_happy.mp3,4.01,48b66621324389adc5c5
+23,Mimi,ภูมิใจ,มีมี่ไม่เคยเต้นพลาดเลยสักครั้ง,023_Mimi_proud.mp3,2.2,8597fdf2411460722b6a
+24,Mimi,ภูมิใจ,ไม่เคยเลยค่ะ ทีนี้เต้นพร้อมกันนะ,024_Mimi_proud.mp3,2.53,2f1b2f2611378db7c916
+25,Mimi,ดีใจ,ซ้าย ขวา หมุน ชูมือ!,025_Mimi_happy.mp3,2.62,05a5e9ea4b8985295c51
+26,Mimi,สงสัย,ออลลี่ ท่านี้ไม่มีปู๊นนะ,026_Mimi_curious.mp3,2.02,325dd35b612f37ec6674
+27,Mimi,ตื่นเต้น,อีกครั้งนะ คราวนี้เร็วขึ้นอีก!,027_Mimi_excited.mp3,2.08,ccf8af9e6ea601be7546
+28,Mimi,ตื่นเต้น,ซ้าย ขวา หมุน หมุน หมุน,028_Mimi_excited.mp3,2.53,29a1078461df0a9f73a8
+29,Mimi,ตกใจ,อุ๊ย!,029_Mimi_surprised.mp3,0.58,c43459b0d30e6efbe64f
+30,Mimi,เศร้า,ไม่ใช่ท่าใหม่ มีมี่ล้มต่างหาก,030_Mimi_sad.mp3,2.94,3df3b0b8e5e9892de684
+31,Mimi,เศร้า,ไม่เจ็บค่ะ แต่มีมี่เต้นพลาด,031_Mimi_sad.mp3,2.76,2d6222e64a0066dcdfa5
+32,Mimi,เศร้า,มีมี่ไม่เคยพลาด ก็เลยไม่รู้ว่าต้องทำยังไง,032_Mimi_sad.mp3,3.45,02c17ef5fe9315515dee
+33,Mimi,สงสัย,แล้วพอพลาด ออลลี่ทำยังไงคะ,033_Mimi_curious.mp3,2.13,80e6ef9075266aba4d96
+34,Mimi,สงสัย,ส่ายก้น ปู๊น แล้วก็ไปต่อ แค่นั้นเองเหรอ,034_Mimi_curious.mp3,3.21,064c60704c6c2558fde3
+35,Mimi,เขิน,แต่มีมี่ไม่มีงวงนี่นา,035_Mimi_shy.mp3,2.06,26734569fc4b926810e5
+36,Mimi,ปกติ,ซ้าย ขวา หมุน,036_Mimi_neutral.mp3,1.82,95ef1857ffe0ae8dd58d
+37,Mimi,ตกใจ,อุ๊ย!,037_Mimi_surprised.mp3,0.58,c43459b0d30e6efbe64f
+38,Mimi,หัวเราะ,ไปต่อได้จริงๆ ด้วย!,038_Mimi_laugh.mp3,2.22,09b220ac4c7e8ef82edc
+39,Mimi,ตื่นเต้น,ได้เลย ซ้าย ขวา หมุน อุ๊ย!,039_Mimi_excited.mp3,3.24,18cfaff3a7846e355f7e
+40,Mimi,ตื่นเต้น,ไปต่อ!,040_Mimi_excited.mp3,0.78,c4c3d16fa129d8e40ee9
+41,Mimi,ตื่นเต้น,รอบสุดท้าย พร้อมกันทุกคนนะ!,041_Mimi_excited.mp3,2.05,9722482bd4493d69f595
+42,Mimi,ตื่นเต้น,ซ้าย ขวา หมุน อุ๊ย!,042_Mimi_excited.mp3,2.15,7a941667074b3afdfa4e
+43,Mimi,ดีใจ,แล้วพอพลาด ต้องทำยังไงนะ ออลลี่,043_Mimi_happy.mp3,2.43,11b9559edfc6672772f5
+44,Mimi,ตื่นเต้น,ปู๊น!,044_Mimi_excited.mp3,0.72,aeb979ba43f1555aa059
+45,Mimi,หัวเราะ,มีมี่ชอบท่าอุ๊ยที่สุดเลย!,045_Mimi_laugh.mp3,2.81,f2354d36fd634a2892a3
+46,Toby1x,ตื่นเต้น,ตึก ตึก ตึก โทบี้ชอบจังหวะนี้!,046_Toby1x_excited.mp3,2.48,72acd146ddd312b6205b
+47,Toby1x,สงสัย,แล้วออลลี่ส่ายก้นทำไมล่ะ,047_Toby1x_curious.mp3,1.49,f0550fb3b3ffeb0e81e6
+48,Toby1x,ตื่นเต้น,ว้าว ท่าใหม่!,048_Toby1x_excited.mp3,1.37,4993f739187f17ea5f5e
+49,Toby1x,หัวเราะ,อุ๊ย สนุกจังเลย!,049_Toby1x_laugh.mp3,2.09,f88054f90af98fdbeb55
+50,Toby1x,ตกใจ,อ้าว มีมี่เจ็บไหม,050_Toby1x_surprised.mp3,1.48,39e9f8cf42ff1c0fd1ac
+51,Toby1x,สงสัย,แล้วใครจะรู้ล่ะ,051_Toby1x_curious.mp3,1.07,34713ff433e42753b579
+52,Toby1x,ตกใจ,ออลลี่เหรอ!,052_Toby1x_surprised.mp3,0.92,79fa1cb1abc7acab5caa
+53,Toby1x,ตกใจ,อ๋อ ที่ส่ายก้นเมื่อกี้!,053_Toby1x_surprised.mp3,1.75,0b26ce03d8a28e75f71b
+54,Toby1x,ตื่นเต้น,งั้นใส่อุ๊ยไว้ในท่าเต้นเลย!,054_Toby1x_excited.mp3,1.82,f7b2795ac5dee9a6390b
+55,Toby1x,ตื่นเต้น,ไปต่อ!,055_Toby1x_excited.mp3,0.69,d8ee141c5dda8fcf7e5c
+56,Toby1x,ตื่นเต้น,ซ้าย ขวา หมุน อุ๊ย!,056_Toby1x_excited.mp3,1.93,fa18fecad14fe86bf8a0
+57,Toby1x,หัวเราะ,ออลลี่พลาดอีกแล้ว!,057_Toby1x_laugh.mp3,1.86,33250d9c0fd7325299b8
+58,Toby1x,ตื่นเต้น,ปู๊น!,058_Toby1x_excited.mp3,0.72,e48ed8958d12b2a10931
+59,Ollie,เขิน,ไม่เคยเลยเหรอครับ,059_Ollie_shy.mp3,1.25,a144730dd4d4d5c43809
+60,Ollie,ตื่นเต้น,ปู๊น!,060_Ollie_excited.mp3,0.78,91ae967c9b1c940551b6
+61,Ollie,ขอโทษ,ขอโทษครับ งวงร้องเองเลย,061_Ollie_sorry.mp3,2.76,02454f9827591e27143f
+62,Ollie,เขิน,เปล่าครับ ไม่มีอะไร,062_Ollie_shy.mp3,1.57,624f453a52879c0dd274
+63,Ollie,เขิน,เอ่อ ออลลี่รู้ครับ,063_Ollie_shy.mp3,2.0,48fcb587e719275ed3ba
+64,Ollie,เขิน,ครับ เพราะออลลี่พลาดทุกวันเลย,064_Ollie_shy.mp3,2.78,fab7fba12a442508236e
+65,Ollie,ดีใจ,ออลลี่ก็ส่ายก้น แล้วก็,065_Ollie_happy.mp3,2.08,b6bfd06d0fb6cd1b2d4a
+66,Ollie,ตื่นเต้น,ปู๊น!,066_Ollie_excited.mp3,0.78,91ae967c9b1c940551b6
+67,Ollie,ภูมิใจ,แล้วก็ไปต่อครับ,067_Ollie_proud.mp3,1.15,ac101b0db8cbcc9cc3bc
+68,Ollie,เขิน,เมื่อกี้ออลลี่ไปผิดข้าง ทุกครั้งเลยครับ,068_Ollie_shy.mp3,2.86,d66cb5b358e1afbc9426
+69,Ollie,ใจดี,แค่นั้นเองครับ มีมี่ลองไหม,069_Ollie_kind.mp3,2.11,592c89fc5eaccee21791
+70,Ollie,ใจดี,เดี๋ยวออลลี่ช่วยปู๊นให้,070_Ollie_kind.mp3,1.7,a2977dd33b1b051d5aa8
+71,Ollie,ตื่นเต้น,ปู๊น!,071_Ollie_excited.mp3,0.78,91ae967c9b1c940551b6
+72,Ollie,ตื่นเต้น,ปู๊น!,072_Ollie_excited.mp3,0.78,91ae967c9b1c940551b6
+73,Ollie,กลัว,อุ๊ย ออลลี่ลืมล้มครับ!,073_Ollie_scared.mp3,1.83,279ab5d3bbd52acd3f6b
+74,Ollie,ตกใจ,จริงเหรอครับ,074_Ollie_surprised.mp3,0.77,2ac2989976795a6aa5f2
+75,Ollie,ดีใจ,ส่ายก้น!,075_Ollie_happy.mp3,0.97,e91723b8e66213ef4202
+76,Ollie,ตื่นเต้น,ปู๊น!,076_Ollie_excited.mp3,0.78,91ae967c9b1c940551b6
