@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Roll Down the Snowy Hill,001_MrGeo_happy.mp3,1.94,6fee1ee26b3e1dd8cd26
+2,Mr. Geo,happy,"Today, we're learning circles and ovals.",002_MrGeo_happy.mp3,2.67,37b45e52f99bfeb577e8
+3,Mr. Geo,happy,It's called Roll Down the Snowy Hill.,003_MrGeo_happy.mp3,2.4,8785a06b2b43dde91118
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,Roll a disc down and ring the bell. Let's get three rings.,005_MrGeo_proud.mp3,3.92,35d79441de6e6cec74dd
+6,Mr. Geo,happy,"Press a button. A disc comes out, and the tray tips up.",006_MrGeo_happy.mp3,3.9,c43dffd5bab872c7b420
+7,Mr. Geo,kind,There's more than one curvy shape with no corners.,007_MrGeo_kind.mp3,2.98,33914bbee382de52c1cf
+8,Mr. Geo,neutral,"Mr. Geo's rule. If it's curvy, measure it every way.",008_MrGeo_neutral.mp3,4.56,f35c733f828d9c9fe76b
+9,Mr. Geo,happy,"Long one way, short the other way. That's an oval.",009_MrGeo_happy.mp3,3.24,2700bc2e8d26c607dd32
+10,Mr. Geo,kind,"Press the circle, and let's measure it.",010_MrGeo_kind.mp3,2.01,a51ec74810fb7d9cb448
+11,Mr. Geo,happy,A circle is the same every way you measure it.,011_MrGeo_happy.mp3,2.87,2dd5b682d8a387b2bcc0
+12,Mr. Geo,curious,Can you help us? Is it the same across as it is up and down?,012_MrGeo_curious.mp3,3.68,2e3879d785fb739d6d4b
+13,Mr. Geo,happy,"Lying down or standing up, it's an oval.",013_MrGeo_happy.mp3,2.69,9f3f5493d5d660ddf3d4
+14,Mr. Geo,kind,"A circle is three tall. Turn it any way, and it's still three.",014_MrGeo_kind.mp3,4.46,ac3730aead3abcc3f354
+15,Mr. Geo,curious,What do you think? Which shape can stand up taller?,015_MrGeo_curious.mp3,2.94,8ee35ebe1840eb8824c0
+16,Mr. Geo,proud,That's three rings. Well done!,016_MrGeo_proud.mp3,2.4,e4098deb15acf05fd0fc
+17,Mr. Geo,happy,"Let's review. Look at the blocks both ways, then say the name.",017_MrGeo_happy.mp3,4.11,dac90d461a3f0582b307
+18,Mr. Geo,excited,Now it's your turn. Tell me the shape!,018_MrGeo_excited.mp3,2.31,281a969fe11871642f5f
+19,Mr. Geo,cheer,Amazing! No guessing at all!,019_MrGeo_cheer.mp3,2.55,52f37c78acc0ce950c7f
+20,Mr. Geo,proud,I made the wheels all by myself.,020_MrGeo_proud.mp3,2.35,a20274b05ef1cc4a1d3b
+21,Mr. Geo,shy,"I'm just, very, very, happy.",021_MrGeo_shy.mp3,3.01,09ce63309e28c96b29ee
+22,Mr. Geo,shy,I forgot to follow my own rule.,022_MrGeo_shy.mp3,2.12,088711e0e458eb905a3e
+23,Mr. Geo,happy,So smooth. No more bumps.,023_MrGeo_happy.mp3,2.77,a05cb306a8718867af87
+24,Mr. Geo,neutral,"Remember. If it's curvy, measure it every way.",024_MrGeo_neutral.mp3,3.56,5c916ddfcd0960b0ad48
+25,Mr. Geo,laugh,I got used to it. I can't stop!,025_MrGeo_laugh.mp3,3.29,11713a4b59e40d7b6529
+26,Bao Bao,excited,So much snow! And there's a rolling track!,026_BaoBao_excited.mp3,3.74,62a7f98cb651d75261df
+27,Bao Bao,proud,"This one is curvy, with no corners. It must be a circle!",027_BaoBao_proud.mp3,4.46,2d0e7d469887f858ef84
+28,Bao Bao,excited,Roll away!,028_BaoBao_excited.mp3,1.32,af2f209092c14e5b4c7b
+29,Bao Bao,curious,Maybe it's tired.,029_BaoBao_curious.mp3,1.47,07fe74e74a698b2c4272
+30,Bao Bao,happy,"Up and down. One, two. That's all.",030_BaoBao_happy.mp3,3.79,1a70c01130890368fc18
+31,Bao Bao,curious,Then what about a circle?,031_BaoBao_curious.mp3,1.84,1fc96d4c716252268839
+32,Bao Bao,excited,"Go, circle, go!",032_BaoBao_excited.mp3,1.73,55bbbdac6d5c71903e94
+33,Bao Bao,laugh,The oval is good too. It's good at lying down.,033_BaoBao_laugh.mp3,4.32,ea444294db966f59a240
+34,Bao Bao,curious,Why are you going up and down?,034_BaoBao_curious.mp3,2.0,c42a71f844b29c69820a
+35,Fufu,curious,There's a bell at the end.,035_Fufu_curious.mp3,1.28,0e879f082f14f732cfa9
+36,Fufu,happy,We need one that rolls well.,036_Fufu_happy.mp3,1.79,3bd88ccd9f8d8965ee40
+37,Fufu,surprised,"It went bumpity bump, and then it stopped.",037_Fufu_surprised.mp3,2.73,5dc1e53bbcf611acdbd4
+38,Fufu,happy,"Across. One, two, three, four.",038_Fufu_happy.mp3,3.43,48318fd935c4300a60fb
+39,Fufu,surprised,Across is longer. They're not the same!,039_Fufu_surprised.mp3,2.81,5413421a47b8c6a40d6b
+40,Fufu,happy,Three across. Three up and down. The same!,040_Fufu_happy.mp3,3.06,b24c04f6e2d6f43ec4c3
+41,Fufu,excited,It made it! That's one ring!,041_Fufu_excited.mp3,2.22,467f9717e6b2fc79a986
+42,Fufu,excited,Four and four. The same! It's a circle.,042_Fufu_excited.mp3,3.12,de24895973862799ee2d
+43,Fufu,laugh,Your wheels are ovals!,043_Fufu_laugh.mp3,2.47,7e111af8b0ea662fc15a
+44,Mimi,curious,Oh no. Snow is covering the buttons.,044_Mimi_curious.mp3,2.85,573eadc0fadd6c6c3a1d
+45,Mimi,curious,Can a circle be skinny?,045_Mimi_curious.mp3,1.56,5b94022607b038ea8204
+46,Mimi,happy,"Across. One, two.",046_Mimi_happy.mp3,2.44,316d79dc72a8adab4f28
+47,Mimi,excited,"Up and down. One, two, three, four. Not the same!",047_Mimi_excited.mp3,4.33,31105a4a81e44b5622f8
+48,Mimi,laugh,It went right back to bed.,048_Mimi_laugh.mp3,2.28,439e8345b3e35e2d787e
+49,Mimi,excited,That's two rings!,049_Mimi_excited.mp3,1.46,40556019456ced4717d0
+50,Mimi,curious,"Let me measure the wheel. Four across, two up and down.",050_Mimi_curious.mp3,3.97,ec0772ec7bf0fa10c9e1
+51,Ollie,excited,That's okay. I'll just guess!,051_Ollie_excited.mp3,1.95,06fceb9bb138426f0115
+52,Ollie,curious,Here it comes. It's a skinny circle.,052_Ollie_curious.mp3,2.89,083c627d1640f4d772a6
+53,Ollie,proud,"It's cold out here, so it shrank.",053_Ollie_proud.mp3,2.37,28c0bbb7af8b18da1589
+54,Ollie,surprised,"Oh! It's an oval, standing up!",054_Ollie_surprised.mp3,2.62,4e6a802579467dfdfcdb
+55,Ollie,curious,Let it go anyway. Maybe it changed its mind.,055_Ollie_curious.mp3,2.95,16ce6cb6f68adcc6c3d4
+56,Ollie,excited,No more guessing. Circle!,056_Ollie_excited.mp3,2.17,18bf9647d5c1106db9b5
+57,Ollie,happy,Measuring is so much easier than guessing.,057_Ollie_happy.mp3,2.81,16901dd128010a76f286
+58,Ollie,curious,"Two across, three up and down. Not the same.",058_Ollie_curious.mp3,3.58,bdff9ae9818ad4a81602
+59,Ollie,happy,It's an oval!,059_Ollie_happy.mp3,1.23,055f16de42da03c9f253
+60,Ollie,happy,Three and three. The same. They're circles now!,060_Ollie_happy.mp3,3.48,342b8e703d361e582065
+61,Toby1x,curious,The bell moved. Now it's hanging up high.,061_Toby1x_curious.mp3,2.41,2e015ed6b32c23b44eab
+62,Toby1x,sleepy,It went right under.,062_Toby1x_sleepy.mp3,1.61,9a7fc90d6e0c74e7668c
+63,Toby1x,excited,"The oval! Standing up, it's four tall!",063_Toby1x_excited.mp3,2.79,2023d35e91016feba514
+64,Toby1x,happy,It stood up and bumped the bell.,064_Toby1x_happy.mp3,1.75,ac84dad7b048fe86971a
+65,Toby1x,surprised,Look! Mr. Geo is driving a cart!,065_Toby1x_surprised.mp3,2.4,37007f21add570154adb
+66,Toby1x,sleepy,The cart stopped bouncing. But Mr. Geo didn't.,066_Toby1x_sleepy.mp3,3.75,6c8615d12beff1891a69
+67,Kiki,proud,Easy! Circles are the best rollers.,067_Kiki_proud.mp3,2.84,e5a4961921e5f22338d0
+68,Kiki,surprised,The circle is too short. It can't reach!,068_Kiki_surprised.mp3,2.91,057ed0b553c636eb4c72
+69,Kiki,excited,"Oval, stand up!",069_Kiki_excited.mp3,1.39,5e5ed6876607a92d7118
+70,Kiki,laugh,"It woke up, rang the bell, and went back to sleep.",070_Kiki_laugh.mp3,3.97,b7b563e7d46bbb702298
+71,Kiki,excited,Let's change them to circles!,071_Kiki_excited.mp3,1.93,ca884521727cd92d8023

@@ -1,8 +1,8 @@
 {
  "project": "say-banana-th",
  "lines": 102,
- "generated": 5,
- "cached": 97,
+ "generated": 0,
+ "cached": 102,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
