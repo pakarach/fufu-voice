@@ -1,0 +1,133 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Floor Is Lava,001_Fufu_curious.mp3,1.57,23e746c8b5136c720dd4
+2,Fufu,sad,It's been raining all day. We can't go out and run around.,002_Fufu_sad.mp3,3.96,8805a209b18843668f01
+3,Fufu,surprised,Whoa! It's bubbling hot!,003_Fufu_surprised.mp3,2.16,3bdb634417693176ec8a
+4,Fufu,happy,"I'm safe, too!",004_Fufu_happy.mp3,1.15,0e2e7e7fed49338504c1
+5,Fufu,curious,But what about Ollie? Which island is he on?,005_Fufu_curious.mp3,2.64,15bfa138dfc0fad4d069
+6,Fufu,surprised,Ollie's in the lava!,006_Fufu_surprised.mp3,1.41,1df09499d61065eec6a1
+7,Fufu,excited,A giant jelly! And it's all wobbly!,007_Fufu_excited.mp3,3.06,1ec7e2b7c97b63b965d8
+8,Fufu,surprised,Whoa! Toby's island can walk!,008_Fufu_surprised.mp3,2.5,83a699b85cbec32724dd
+9,Fufu,happy,"Then here I come, too!",009_Fufu_happy.mp3,1.55,16ff7e11e7d7d632203a
+10,Fufu,excited,Then I'll get there first!,010_Fufu_excited.mp3,1.54,16b130233e3b5dad11d9
+11,Fufu,surprised,Three whole times?,011_Fufu_surprised.mp3,1.49,11816a9890f32bc45417
+12,Fufu,sleepy,Everything's going round and round.,012_Fufu_sleepy.mp3,2.81,fdac315dc9afba1b6567
+13,Fufu,sad,That's not fair at all.,013_Fufu_sad.mp3,1.7,466fb96782a1055aab4f
+14,Fufu,excited,My turn! Whoever's closest to the jelly can't move!,014_Fufu_excited.mp3,3.41,b918eb599cbca54896b3
+15,Fufu,neutral,The jelly can.,015_Fufu_neutral.mp3,1.13,8ade76df8a442c70317f
+16,Fufu,sad,"My nose is itchy, but I still have to hold my ears.",016_Fufu_sad.mp3,3.68,478766d0431a9c8dbb61
+17,Fufu,surprised,Ollie!,017_Fufu_surprised.mp3,0.72,c7f9f689ec46613f63b4
+18,Fufu,curious,"Hey, wait. There are only three cushions.",018_Fufu_curious.mp3,2.72,286967cd1ea7d2f12c7d
+19,Fufu,curious,"Then whose is the blue one, with the water drop?",019_Fufu_curious.mp3,2.41,db640b2a84f8c6404246
+20,Fufu,sad,Not again.,020_Fufu_sad.mp3,1.23,5e34aa376dc46e752b7a
+21,Fufu,happy,And I can scratch my nose!,021_Fufu_happy.mp3,1.83,38ec2ab6401b4abcb15e
+22,Fufu,kind,Then let's make the rules together. One each.,022_Fufu_kind.mp3,2.84,d9e15126c140a2159701
+23,Fufu,excited,Rule one! Everybody gets an island!,023_Fufu_excited.mp3,2.84,daf616dd9ce2c31b99fc
+24,Fufu,happy,Hop!,024_Fufu_happy.mp3,0.55,0ba8b2bc8bbad09a3c84
+25,Fufu,excited,The boat's moving!,025_Fufu_excited.mp3,1.42,825b80c6a293feff16eb
+26,Fufu,cheer,We made it!,026_Fufu_cheer.mp3,1.14,4d223f640c5279913608
+27,Fufu,surprised,Mr. Geo! The floor is lava!,027_Fufu_surprised.mp3,2.53,213a4e7ec4739945fc27
+28,Fufu,surprised,Kiki! Now you're standing in the lava!,028_Fufu_surprised.mp3,2.48,ba0f684aa6568c4d4002
+29,Fufu,excited,"Me, too!",029_Fufu_excited.mp3,1.06,3fe125cd5b9975d671db
+30,Fufu,cheer,Ollie!,030_Fufu_cheer.mp3,0.8,b9cc3d24f47d58869dfb
+31,Fufu,laugh,Not yet!,031_Fufu_laugh.mp3,1.46,6748859a8640ca7c22a7
+32,Fufu,excited,"Today I learned about the lava game, and about making rules that are fair!",032_Fufu_excited.mp3,4.01,a91221e648000fbdc074
+33,Fufu,happy,Let's open Fufu's sticker book!,033_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+34,Fufu,curious,"It's red, and it's very, very hot, and it flows out of a volcano. It's...?",034_Fufu_curious.mp3,5.58,1e66635a7793dadaf560
+35,Fufu,neutral,Lava.,035_Fufu_neutral.mp3,0.74,e46c9b5e100d7cbff5b4
+36,Fufu,curious,"Before a game, we agree on what we can do, and what we can't. Each one is called a...?",036_Fufu_curious.mp3,5.26,35dedc87b1aa82d4825d
+37,Fufu,neutral,Rule.,037_Fufu_neutral.mp3,0.69,32251c807480ff8f2ee6
+38,Fufu,curious,"When it's the same for everybody, and nobody gets left out, that's...?",038_Fufu_curious.mp3,3.88,8b3b9f2a341826dae051
+39,Fufu,neutral,Fair.,039_Fufu_neutral.mp3,0.55,663e385b56396cefccdd
+40,Toby1x,sad,"I've been sitting so long, my bottom went flat.",040_Toby1x_sad.mp3,2.96,88e5157946974cadacb9
+41,Toby1x,excited,I'm on an island! I'm safe!,041_Toby1x_excited.mp3,1.86,247c063f9e320fabc382
+42,Toby1x,surprised,Ollie's in the lava!,042_Toby1x_surprised.mp3,1.25,4cde70023a84e96352ad
+43,Toby1x,laugh,That's a very polite rock.,043_Toby1x_laugh.mp3,2.26,0fd587a731fd798ade13
+44,Toby1x,surprised,Look over there! Jelly!,044_Toby1x_surprised.mp3,1.71,874b0978dba4dd117b3f
+45,Toby1x,proud,"Easy! You just hop, cushion and all. Watch this!",045_Toby1x_proud.mp3,3.28,a03f0df7cf32c790ec95
+46,Toby1x,excited,"Almost there, almost there! Just one more hop!",046_Toby1x_excited.mp3,2.67,5ee0274d55cd2bd285fb
+47,Toby1x,curious,A new rule?,047_Toby1x_curious.mp3,0.94,f03419fe0b8c64e67ed1
+48,Toby1x,surprised,But that's only me!,048_Toby1x_surprised.mp3,1.21,3c033e255a563358ee03
+49,Toby1x,laugh,Fufu! The jelly's over this way!,049_Toby1x_laugh.mp3,2.87,96f2e0eff98d83ecb84b
+50,Toby1x,angry,But that's only you!,050_Toby1x_angry.mp3,1.28,371e3a597dea3cf313ae
+51,Toby1x,excited,"Well, I've got a rule, too!",051_Toby1x_excited.mp3,1.65,7272bb26a10c1c01c45f
+52,Toby1x,proud,Anybody wearing yellow has to say eek before they talk.,052_Toby1x_proud.mp3,2.89,f3eb0cfcc4ef9a2968e5
+53,Toby1x,curious,So who can still move?,053_Toby1x_curious.mp3,1.25,4dbe670ec8eb0befa786
+54,Toby1x,scared,"I've been on one leg so long, it's shaking.",054_Toby1x_scared.mp3,2.45,08cae3f26802b7660196
+55,Toby1x,neutral,We can't. You said nobody can move.,055_Toby1x_neutral.mp3,2.28,7537c54906f41afb64a3
+56,Toby1x,surprised,Ollie!,056_Toby1x_surprised.mp3,0.69,48dd2a479a3897425461
+57,Toby1x,curious,The red one's mine. The yellow one's Fufu's.,057_Toby1x_curious.mp3,2.37,c2ce640ef2cf525fe814
+58,Toby1x,sad,Not again.,058_Toby1x_sad.mp3,1.15,a33e21d8bfd9a510c914
+59,Toby1x,happy,Phew! I can put my foot down.,059_Toby1x_happy.mp3,1.95,f59c4a959a989630b0e3
+60,Toby1x,proud,And they have to be the same for everybody.,060_Toby1x_proud.mp3,2.11,b206b36e1960922be1dc
+61,Toby1x,curious,"But there are three cushions, and four of us.",061_Toby1x_curious.mp3,2.52,838d6a5d917c6e706851
+62,Toby1x,excited,Rule two! We all hop together!,062_Toby1x_excited.mp3,2.44,7e98a7c3d6f428d319c4
+63,Toby1x,laugh,Oops. I hopped too soon.,063_Toby1x_laugh.mp3,2.27,7a79dfb2617c55361c8a
+64,Toby1x,happy,Hop!,064_Toby1x_happy.mp3,0.33,38ec74ab827deabccdfb
+65,Toby1x,cheer,We made it!,065_Toby1x_cheer.mp3,1.1,1e8231d5cec7d940e970
+66,Toby1x,surprised,Mr. Geo! The floor is lava!,066_Toby1x_surprised.mp3,2.42,7855a5ed107173879f86
+67,Toby1x,curious,What's the rule for falling in the lava again?,067_Toby1x_curious.mp3,2.12,496353f5f635da8a1535
+68,Toby1x,excited,"Then I'm coming in, too!",068_Toby1x_excited.mp3,1.4,5a482fb9dbab312aa5fc
+69,Toby1x,cheer,Ollie!,069_Toby1x_cheer.mp3,0.7,a2c413cc6cc4de803063
+70,Toby1x,laugh,Not yet!,070_Toby1x_laugh.mp3,1.27,0d18dd2a4abef6230e8d
+71,Kiki,excited,I know! This floor is lava!,071_Kiki_excited.mp3,2.48,6215695dfdcda4de5a8a
+72,Kiki,proud,So am I. Wasn't that a great jump?,072_Kiki_proud.mp3,2.85,d10991bd0c68df452c21
+73,Kiki,proud,"Rule number one! If you fall in the lava, you turn into a rock.",073_Kiki_proud.mp3,4.47,c291cd08b056d2f3426a
+74,Kiki,neutral,Nothing at all. Rocks can't even move.,074_Kiki_neutral.mp3,2.87,385bf9d0e8aa843585e2
+75,Kiki,happy,Nope.,075_Kiki_happy.mp3,0.61,e47ce3c5418c27111ef1
+76,Kiki,angry,"Rocks can't say okay, either!",076_Kiki_angry.mp3,2.21,df8c930629e8b9ef69db
+77,Kiki,excited,First one across the lava gets the first bite!,077_Kiki_excited.mp3,2.8,f378017fce8dcf09082f
+78,Kiki,surprised,Wait for me! I'm the farthest away!,078_Kiki_surprised.mp3,2.7,aa22105ad7d1bd27e94e
+79,Kiki,excited,Hold it! New rule!,079_Kiki_excited.mp3,1.61,7e5ca7c87761c2672b3e
+80,Kiki,proud,Anybody with a propeller on their head has to stand on one leg.,080_Kiki_proud.mp3,3.93,30452593977d79d556b9
+81,Kiki,laugh,Rules are rules.,081_Kiki_laugh.mp3,2.11,e7eeed4d04541209903f
+82,Kiki,excited,New rule! Anybody with goggles has to hold their ears and spin three times.,082_Kiki_excited.mp3,5.03,eaf29ad3ccd3adfdf93c
+83,Kiki,proud,And anybody with a flower on their head can hop as much as they want.,083_Kiki_proud.mp3,3.97,a07efe7eb8eed707e100
+84,Kiki,laugh,"Bye-bye, everybody!",084_Kiki_laugh.mp3,2.14,cf124bd192501fc32699
+85,Kiki,laugh,Eek! I'm a monkey. That's easy.,085_Kiki_laugh.mp3,3.42,5be80f929e0363be0f43
+86,Kiki,surprised,Eek! I'm so close!,086_Kiki_surprised.mp3,1.95,dee8788200ff710db777
+87,Kiki,angry,"Eek! Then nobody else can move, either!",087_Kiki_angry.mp3,2.71,44ad1f87a3a280e2400a
+88,Kiki,sad,Eek. My arm is so tired.,088_Kiki_sad.mp3,2.99,b27dcec00bf4748afc73
+89,Kiki,sad,"Eek. Somebody, please help me.",089_Kiki_sad.mp3,2.65,f6db4822e739ec986ec2
+90,Kiki,surprised,Ollie!,090_Kiki_surprised.mp3,0.82,b8689ad840f6b5c272c8
+91,Kiki,happy,"Eek! Ollie, come and help me!",091_Kiki_happy.mp3,2.2,d923cedd0bcc0c0c2c9e
+92,Kiki,sad,Eek. That's right.,092_Kiki_sad.mp3,1.87,dd3a13aa59d205891ef5
+93,Kiki,surprised,A water drop. Just like the one on Ollie's shirt.,093_Kiki_surprised.mp3,3.36,e5b750304ffb8e1bc062
+94,Kiki,sad,"Ollie, did you slide it over to me?",094_Kiki_sad.mp3,2.52,af41e99dab756c705288
+95,Kiki,sorry,And then I went and turned you into a rock.,095_Kiki_sorry.mp3,2.63,cbb62a245a66830eef14
+96,Kiki,excited,New rule!,096_Kiki_excited.mp3,1.04,206f2572456dfad1f802
+97,Kiki,sorry,All of my rules are cancelled.,097_Kiki_sorry.mp3,2.11,2b341a717f7417a92f68
+98,Kiki,sorry,I'm sorry. I was just scared of losing.,098_Kiki_sorry.mp3,3.03,8500ff4f299476db1cca
+99,Kiki,excited,It's one great big boat!,099_Kiki_excited.mp3,2.24,493987fde780aca3527d
+100,Kiki,happy,Hop!,100_Kiki_happy.mp3,0.57,044cef2d1089104359d6
+101,Kiki,happy,It's so much more fun together!,101_Kiki_happy.mp3,2.12,02a62b1547362a12b1bb
+102,Kiki,cheer,We made it!,102_Kiki_cheer.mp3,1.21,ccaff53c72b55c3ba810
+103,Kiki,surprised,Mr. Geo! The floor is lava!,103_Kiki_surprised.mp3,2.79,0e80bad0bd13d0405c29
+104,Kiki,curious,"You have to be, you have to be,",104_Kiki_curious.mp3,2.29,d148082657cab91026c2
+105,Kiki,kind,You have to be helped!,105_Kiki_kind.mp3,1.56,8092d0ef2af204fcfff8
+106,Kiki,happy,It's nice and warm.,106_Kiki_happy.mp3,1.59,848dc5c284d744fab8c7
+107,Kiki,curious,So who gets the first bite of jelly?,107_Kiki_curious.mp3,2.26,59c910bd1cf863d117e9
+108,Kiki,cheer,Ollie!,108_Kiki_cheer.mp3,0.9,8da1deecfe09770f9032
+109,Kiki,laugh,Not yet!,109_Kiki_laugh.mp3,1.68,f27e5bab361a53e7bda2
+110,Ollie,shy,Um. It's nice and warm.,110_Ollie_shy.mp3,2.34,73b0b332ae69f1d4b4e7
+111,Ollie,curious,What can a rock do?,111_Ollie_curious.mp3,1.44,55d7d39f3b05353a5d84
+112,Ollie,curious,Can rocks talk?,112_Ollie_curious.mp3,1.39,afb268e7a1dfb32835ea
+113,Ollie,neutral,Okay.,113_Ollie_neutral.mp3,0.67,76b4318d49d9694cceeb
+114,Ollie,whisper,May the rock say something?,114_Ollie_whisper.mp3,1.79,3d32b08792f2a07d6dc5
+115,Ollie,kind,But rocks can't move. You said so.,115_Ollie_kind.mp3,2.72,1a70227a4934c64ef11f
+116,Ollie,shy,"Well, you were about to fall in the lava.",116_Ollie_shy.mp3,2.85,520cfffac63b3feca760
+117,Ollie,kind,That's okay. Being a rock isn't so bad.,117_Ollie_kind.mp3,2.98,16175ad78f82f8691567
+118,Ollie,shy,"But the rock would like some jelly, too.",118_Ollie_shy.mp3,2.45,639a821ca348673a12cc
+119,Ollie,happy,"Now, that's fair.",119_Ollie_happy.mp3,1.28,05e1fac54b89dece8f29
+120,Ollie,curious,What if we put them together?,120_Ollie_curious.mp3,1.83,3f3e7f6922caad5ce592
+121,Ollie,happy,"I'll count for us. One, two,",121_Ollie_happy.mp3,3.01,ffbce573896111872af2
+122,Ollie,kind,"Let's try again. Nice and slow. One, two,",122_Ollie_kind.mp3,5.24,ac16527293050802f51b
+123,Ollie,cheer,We made it!,123_Ollie_cheer.mp3,1.08,dff1ac2bc7eee0e69006
+124,Ollie,surprised,Mr. Geo! The floor is lava!,124_Ollie_surprised.mp3,2.71,29f5e87928ebaea63c02
+125,Ollie,laugh,See? I told you.,125_Ollie_laugh.mp3,2.27,bd20f90c8eb48d627e0d
+126,Ollie,happy,Now we're all rocks!,126_Ollie_happy.mp3,1.82,1da3d38ea2c3b1efec35
+127,Ollie,excited,Yum! It wobbles in my mouth!,127_Ollie_excited.mp3,2.72,e564e7ea4007bbbc4b7f
+128,Ollie,laugh,Not yet!,128_Ollie_laugh.mp3,1.82,e9a2fcb31f12207f47fd
+129,Mr. Geo,happy,"Children, I brought you some spoons.",129_MrGeo_happy.mp3,2.2,b05c2eff778fe6b99ad7
+130,Mr. Geo,scared,"Oh, dear! What should I do?",130_MrGeo_scared.mp3,2.5,4de3eaa52f8183fd1f5f
+131,Mr. Geo,curious,May I come down now?,131_MrGeo_curious.mp3,1.16,ba2bbe3fd3c0fa2272fb
+132,Mr. Geo,shy,"Well, rules are rules.",132_MrGeo_shy.mp3,1.95,49261132dabef6315bd3

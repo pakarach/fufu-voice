@@ -1,8 +1,8 @@
 {
  "project": "manners-3-th",
  "lines": 80,
- "generated": 77,
- "cached": 3,
+ "generated": 0,
+ "cached": 80,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
