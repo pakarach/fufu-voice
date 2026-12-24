@@ -30,8 +30,8 @@ closing-mitten-th lines 1 generated 0 errors 0
 closing-th lines 5 generated 0 errors 0
 color-1-en lines 85 generated 0 errors 0
 color-1-th lines 85 generated 0 errors 0
-color-2-en lines 90 generated 86 errors 0
-color-2-th lines 90 generated 86 errors 0
+color-2-en lines 90 generated 0 errors 0
+color-2-th lines 90 generated 0 errors 0
 copy-day-en lines 91 generated 0 errors 0
 copy-day-th lines 91 generated 0 errors 0
 cozy-trade-up-en lines 82 generated 0 errors 0
@@ -83,6 +83,8 @@ market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
 memory-box-th lines 125 generated 0 errors 0
+mimi-cloud-en lines 91 generated 90 errors 0
+mimi-cloud-th lines 91 generated 90 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0

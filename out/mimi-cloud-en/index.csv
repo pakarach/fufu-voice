@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Mimi's Cloud,001_Fufu_excited.mp3,1.27,2e6b51dba427aba44378
+2,Fufu,happy,What's everybody looking at?,002_Fufu_happy.mp3,1.41,1027bb9d95772230b1c4
+3,Fufu,curious,"A head, two arms, and a skirt.",003_Fufu_curious.mp3,2.53,57518906478c59fbee92
+4,Fufu,excited,I see it!,004_Fufu_excited.mp3,1.0,75b9a275e9e653394e84
+5,Fufu,excited,It's a rocket blowing smoke!,005_Fufu_excited.mp3,1.95,64df7b0f3a41764488fa
+6,Fufu,curious,Oh. It's not?,006_Fufu_curious.mp3,1.21,835da68b2a21193d3bcb
+7,Fufu,sad,And my rocket. Bye-bye.,007_Fufu_sad.mp3,2.56,407b5f1c68783739b8de
+8,Fufu,happy,You liked your dancer. I liked my rocket.,008_Fufu_happy.mp3,2.55,b45f0cd0878c2c83e99f
+9,Fufu,surprised,It was the same cloud. We just see it differently.,009_Fufu_surprised.mp3,2.98,21d89ae726569f13c9d9
+10,Fufu,excited,"Now my rocket! Three, two, one!",010_Fufu_excited.mp3,3.5,85ae657316a46845488f
+11,Fufu,cheer,Blast off!,011_Fufu_cheer.mp3,1.12,9dc04a9796de535c923f
+12,Fufu,excited,It's so round.,012_Fufu_excited.mp3,1.42,ba0462b43367114c3629
+13,Fufu,cheer,It's a steamed bun!,013_Fufu_cheer.mp3,1.56,4dffaea06e091428265a
+14,Fufu,excited,"Today I learned about clouds, and seeing things a friend's way!",014_Fufu_excited.mp3,3.42,b499612aee8f318edfc4
+15,Fufu,happy,Let's open Fufu's sticker book!,015_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+16,Fufu,curious,"It's white and puffy, and it floats up in the sky. It's a...?",016_Fufu_curious.mp3,4.03,6ae6c90444742bc56a74
+17,Fufu,neutral,Cloud.,017_Fufu_neutral.mp3,0.68,f113de02b17fdbb87769
+18,Fufu,curious,"We look at the same thing, but you see one thing, and I see another. We...?",018_Fufu_curious.mp3,4.95,5745dd1a9c28550542d9
+19,Fufu,neutral,See it differently.,019_Fufu_neutral.mp3,1.18,56c6ff58ea6507f36662
+20,Fufu,curious,"We make a picture in our head, and it can be anything. That's how we...?",020_Fufu_curious.mp3,4.02,88bbe515bb1848e9024f
+21,Fufu,neutral,Imagine.,021_Fufu_neutral.mp3,0.91,32084527737964aa374b
+22,Mimi,happy,"Bao Bao, look up! What a pretty cloud!",022_Mimi_happy.mp3,3.2,ae0cb7fab7ebe7942dbf
+23,Mimi,excited,"That one! It's got a head, and arms, and a big fluffy skirt.",023_Mimi_excited.mp3,4.65,7003e75ac0352abbd4a6
+24,Mimi,proud,It's a dancer in the sky!,024_Mimi_proud.mp3,1.92,d533340285505d62cc92
+25,Mimi,surprised,What? A bun?,025_Mimi_surprised.mp3,1.7,40b748693dd6b2221620
+26,Mimi,surprised,That's not a twist. That's her head!,026_Mimi_surprised.mp3,2.41,66d787aad61b3b915dee
+27,Mimi,angry,It's not a bun!,027_Mimi_angry.mp3,1.47,7083819e541e2200d099
+28,Mimi,proud,I'll ask somebody else. They'll see the dancer for sure.,028_Mimi_proud.mp3,3.05,2dccb1dce6b4d3b9ef86
+29,Mimi,happy,"Kiki, what does that cloud look like?",029_Mimi_happy.mp3,2.3,4da2eb19e231d53246de
+30,Mimi,whisper,Here's a hint. It can dance.,030_Mimi_whisper.mp3,2.48,d5f27760c17ca22ea02f
+31,Mimi,surprised,What? An octopus?,031_Mimi_surprised.mp3,2.04,7141f270d46378f4c580
+32,Mimi,angry,No octopus! And no bun!,032_Mimi_angry.mp3,2.7,09a3d532595df8732095
+33,Mimi,excited,"Fufu! Perfect! You'll see what I see, I just know it.",033_Mimi_excited.mp3,4.01,ebf14b6b05e9ebadd420
+34,Mimi,happy,"Look. A head, two arms, and a skirt.",034_Mimi_happy.mp3,3.29,8dc424f817431772a3a0
+35,Mimi,excited,You do?,035_Mimi_excited.mp3,0.9,ffed0faf80c75474565e
+36,Mimi,sad,It's not a rocket.,036_Mimi_sad.mp3,1.49,4965b9918f5eaa2ad8c1
+37,Mimi,sad,Why can't anybody see my dancer?,037_Mimi_sad.mp3,2.24,31f3008bd16bef250d8a
+38,Mimi,scared,"Wait! Dancer, don't go!",038_Mimi_scared.mp3,2.17,b4d87496d6e43778daa9
+39,Mimi,curious,"Huh? You're all sad about it, too?",039_Mimi_curious.mp3,2.3,990f504b0cc891a95342
+40,Mimi,curious,"So, Bao Bao, how did you see a bun?",040_Mimi_curious.mp3,2.65,54aa6711b02c00baf888
+41,Mimi,neutral,"Hungry. Really, really hungry.",041_Mimi_neutral.mp3,2.79,7e4f104b1115c0aaf02f
+42,Mimi,surprised,Oh my! It really is a bun!,042_Mimi_surprised.mp3,2.58,d09765d9a354d30c4a93
+43,Mimi,excited,With cream inside!,043_Mimi_excited.mp3,1.52,9c4037e7fed86c1a2b38
+44,Mimi,laugh,It's an octopus in a tutu!,044_Mimi_laugh.mp3,2.81,f15239186b4366cb0e4d
+45,Mimi,cheer,Blast off!,045_Mimi_cheer.mp3,1.21,a856b2441c26f28f7330
+46,Mimi,happy,"Ollie, what do you see in that cloud?",046_Mimi_happy.mp3,2.22,6ed999608be19a119121
+47,Mimi,kind,Nobody's wrong. It's fun when we all see it differently.,047_Mimi_kind.mp3,3.3,f5194cbd084e27c58a90
+48,Mimi,cheer,It's a steamed bun!,048_Mimi_cheer.mp3,1.48,ab7710619e005a00f488
+49,Mimi,surprised,What? It's not?,049_Mimi_surprised.mp3,1.61,e895e2aedf4c3d359ac1
+50,Mimi,excited,It is! She came back!,050_Mimi_excited.mp3,1.94,e77f46be5e363695e3bb
+51,Mimi,happy,"Bao Bao, come dance with me!",051_Mimi_happy.mp3,1.92,be9a4b53d8104c0f6158
+52,Mimi,laugh,You bet!,052_Mimi_laugh.mp3,1.4,30ad74be6c733aa04ed4
+53,Bao Bao,curious,Which one?,053_BaoBao_curious.mp3,0.89,308059c76d5ec17eff5a
+54,Bao Bao,neutral,Hmm. Let me see.,054_BaoBao_neutral.mp3,1.92,034219ac9e7842b4f483
+55,Bao Bao,happy,It's a steamed bun.,055_BaoBao_happy.mp3,1.66,62daf39f8e80bd00abf8
+56,Bao Bao,happy,"It's round, it's soft, and it has a little twist on top. Yum.",056_BaoBao_happy.mp3,5.67,d9e1de05049478690d44
+57,Bao Bao,curious,Buns have heads?,057_BaoBao_curious.mp3,1.7,4cb0084da50fec9fee5c
+58,Bao Bao,happy,An octopus with a bun.,058_BaoBao_happy.mp3,2.02,d80c1d24513a8c47a7d9
+59,Bao Bao,sad,There goes my bun.,059_BaoBao_sad.mp3,1.7,f4437ac5dc6cb4c2a149
+60,Bao Bao,kind,That was the yummiest bun I ever saw.,060_BaoBao_kind.mp3,3.2,4f71b7fc5fed6faef163
+61,Bao Bao,excited,Here comes a new one!,061_BaoBao_excited.mp3,1.48,449662c7b132426f571a
+62,Bao Bao,kind,"Just imagine you're really, really hungry.",062_BaoBao_kind.mp3,3.34,dfcee4509f0f14fe2842
+63,Bao Bao,happy,See?,063_BaoBao_happy.mp3,0.63,2c901102846ab1ab91b9
+64,Bao Bao,surprised,"Cream? Wow, I missed that!",064_BaoBao_surprised.mp3,3.0,24240fcb74d2ea91554a
+65,Bao Bao,cheer,Blast off!,065_BaoBao_cheer.mp3,1.37,5ec2f8805ca443c13ff3
+66,Bao Bao,surprised,My bun can fly!,066_BaoBao_surprised.mp3,1.92,5453e83f5ce1e470f6ff
+67,Bao Bao,curious,"No, it's not.",067_BaoBao_curious.mp3,1.4,f9d7bcf12dbff049fe2b
+68,Bao Bao,proud,That's Mimi's dancer.,068_BaoBao_proud.mp3,1.91,f39e79787f6233c69157
+69,Bao Bao,kind,And look at that big fluffy skirt.,069_BaoBao_kind.mp3,3.01,565c0872f2093cfca27f
+70,Bao Bao,shy,"And after that, can we get a bun?",070_BaoBao_shy.mp3,2.74,fb1b03088ca4208a4e56
+71,Kiki,excited,Ask what? Ask me!,071_Kiki_excited.mp3,1.95,823a13db1d0efc955416
+72,Kiki,curious,It can dance?,072_Kiki_curious.mp3,1.22,ea0683ae7152244fc3a6
+73,Kiki,excited,I know! A giant octopus!,073_Kiki_excited.mp3,2.63,7a88489313094299b28b
+74,Kiki,proud,Yep! Octopuses are great dancers. They've got eight legs!,074_Kiki_proud.mp3,4.39,3d318e2129530015c22f
+75,Kiki,surprised,Uh-oh. The cloud is floating away.,075_Kiki_surprised.mp3,2.63,2c509e6a2e6d54aabd14
+76,Kiki,sad,And my octopus.,076_Kiki_sad.mp3,1.72,6577db6798bad973333b
+77,Kiki,excited,Now try mine! Imagine it has eight legs.,077_Kiki_excited.mp3,3.46,506085d2644de1b2e6b3
+78,Kiki,laugh,Then it needs eight ballet shoes!,078_Kiki_laugh.mp3,2.78,3005cba3f2402e46c851
+79,Kiki,cheer,Blast off!,079_Kiki_cheer.mp3,1.27,13eec053b513dae4525b
+80,Kiki,whisper,"Ooh, this is going to be good.",080_Kiki_whisper.mp3,2.47,ece97cf90ac4b8385a61
+81,Kiki,laugh,"Well, he's right!",081_Kiki_laugh.mp3,2.0,4d044661adb5ca8ef7bb
+82,Kiki,surprised,Look! Here comes a great big one!,082_Kiki_surprised.mp3,2.53,bda918fec50fb7c09152
+83,Kiki,excited,And it has a twist on top!,083_Kiki_excited.mp3,1.84,bd92cd8802c83fbcec19
+84,Kiki,cheer,It's a steamed bun!,084_Kiki_cheer.mp3,1.65,835ef21e1440835c4e29
+85,Ollie,happy,Hi. What are you playing?,085_Ollie_happy.mp3,1.48,350807ce0f9726010580
+86,Ollie,curious,Hmm. Let me look.,086_Ollie_curious.mp3,1.49,dde80fed826c18de6124
+87,Ollie,neutral,Hmm.,087_Ollie_neutral.mp3,0.68,d7f71146508f4bd678ea
+88,Ollie,happy,It's a cloud.,088_Ollie_happy.mp3,1.12,701915e5244dfde60c09
+89,Ollie,shy,Did I get it wrong?,089_Ollie_shy.mp3,1.21,8c8241a0e0167e529cb6
+90,Ollie,happy,And so soft.,090_Ollie_happy.mp3,1.78,23f2425fbf11c1ed1a4c
+91,Ollie,cheer,It's a steamed bun!,091_Ollie_cheer.mp3,1.75,0660cd1627127ccf16f1

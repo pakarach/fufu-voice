@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ก้อนเมฆของมีมี่,001_Fufu_excited.mp3,1.46,6d8d7f84d55514fa77ef
+2,Fufu,ดีใจ,มองอะไรกันอยู่เหรอ,002_Fufu_happy.mp3,1.21,d7e7fe3681282d87da0d
+3,Fufu,สงสัย,หัว แขน กระโปรง,003_Fufu_curious.mp3,1.85,85c68b39df095bf2a8b5
+4,Fufu,ตื่นเต้น,เห็นแล้ว!,004_Fufu_excited.mp3,0.83,1199ae3fcb4f81332210
+5,Fufu,ตื่นเต้น,จรวดกำลังพ่นควัน!,005_Fufu_excited.mp3,1.56,8cc72b87ff266cc2db13
+6,Fufu,สงสัย,อ้าว ไม่ใช่เหรอ,006_Fufu_curious.mp3,1.23,0b6f15f540d9861cef3d
+7,Fufu,เศร้า,จรวดด้วย บ๊ายบาย,007_Fufu_sad.mp3,2.2,01ec4820a8b1da03edcb
+8,Fufu,ดีใจ,มีมี่ชอบนักเต้น ฟูๆ ก็ชอบจรวด,008_Fufu_happy.mp3,2.56,fec9edf6e1c6317de7ee
+9,Fufu,ตกใจ,เมฆก้อนเดียวกัน แต่มองคนละแบบ,009_Fufu_surprised.mp3,2.33,9555c35f91c2fe6b953b
+10,Fufu,ตื่นเต้น,ต่อไป จรวดของฟูฟู สาม สอง หนึ่ง!,010_Fufu_excited.mp3,4.06,26e71b0505936b70dc3c
+11,Fufu,เชียร์,พุ่งเลย!,011_Fufu_cheer.mp3,0.93,f43ac90fa507c7abfee7
+12,Fufu,ตื่นเต้น,กลมมากเลย,012_Fufu_excited.mp3,1.33,ce54d36faca9914dfd86
+13,Fufu,เชียร์,ซาลาเปา!,013_Fufu_cheer.mp3,1.12,9b521c18905d65e21ddb
+14,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่องก้อนเมฆ กับการลองมองแบบเพื่อนด้วย!,014_Fufu_excited.mp3,3.92,8d7bf1c28dfc21437ad2
+15,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,015_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+16,Fufu,สงสัย,ขาวๆ ปุยๆ ลอยอยู่บนฟ้า มันคือ...?,016_Fufu_curious.mp3,3.09,ce23e243154156000819
+17,Fufu,ปกติ,ก้อนเมฆ,017_Fufu_neutral.mp3,0.75,d1a26d04680e5c719174
+18,Fufu,สงสัย,ของอย่างเดียวกัน แต่เพื่อนเห็นไม่เหมือนกัน เพราะแต่ละคน...?,018_Fufu_curious.mp3,3.49,d44eb553a12e89f12cc3
+19,Fufu,ปกติ,มองคนละแบบ,019_Fufu_neutral.mp3,0.99,dc7058e794318f65ef0f
+20,Fufu,สงสัย,คิดภาพในหัว ให้เป็นอะไรก็ได้ แบบนี้คือการ...?,020_Fufu_curious.mp3,3.53,63b61c74568f341ce7aa
+21,Fufu,ปกติ,จินตนาการ,021_Fufu_neutral.mp3,1.13,2bf0182f127c3dc61b31
+22,Mimi,ดีใจ,เปาเปา ดูสิ ก้อนเมฆน่ารักจังเลย,022_Mimi_happy.mp3,3.0,eb8eea3397c6674303c7
+23,Mimi,ตื่นเต้น,ก้อนนี้ไง มีหัว มีแขน มีกระโปรงบานๆ ด้วย,023_Mimi_excited.mp3,4.21,e0ea3b02873fc4abe6e1
+24,Mimi,ภูมิใจ,เป็นนักเต้นบนฟ้า!,024_Mimi_proud.mp3,1.46,162966b3b2fb1b85d30a
+25,Mimi,ตกใจ,หา ซาลาเปาเหรอ,025_Mimi_surprised.mp3,1.62,fcaa92094e2644fcdce8
+26,Mimi,ตกใจ,นั่นไม่ใช่จุก นั่นหัวนักเต้น,026_Mimi_surprised.mp3,2.27,a3cddfb32ee533c4ba11
+27,Mimi,โกรธ,ไม่ใช่ซาลาเปา!,027_Mimi_angry.mp3,1.22,fc5f2da8f273813ff8d0
+28,Mimi,ภูมิใจ,มีมี่จะถามเพื่อนคนอื่น ต้องมีคนเห็นนักเต้นแน่ๆ,028_Mimi_proud.mp3,3.54,e7d0311af18fe398642c
+29,Mimi,ดีใจ,กิกิ ก้อนเมฆก้อนนี้ เหมือนอะไร,029_Mimi_happy.mp3,2.4,5edbfba7e8d4cd2d7900
+30,Mimi,กระซิบ,ใบ้ให้นะ มันเต้นได้,030_Mimi_whisper.mp3,2.27,6aad88f408146dd4388a
+31,Mimi,ตกใจ,หา ปลาหมึกเหรอ,031_Mimi_surprised.mp3,1.57,341549a3a3dda85015c2
+32,Mimi,โกรธ,ไม่มีปลาหมึก ไม่มีซาลาเปา!,032_Mimi_angry.mp3,2.14,6a46683b26dc657ef5dc
+33,Mimi,ตื่นเต้น,ฟูๆ มาพอดีเลย ฟูๆ ต้องเห็นเหมือนมีมี่แน่ๆ,033_Mimi_excited.mp3,3.82,e0efa50fe5a92384633a
+34,Mimi,ดีใจ,ดูนะ มีหัว มีแขน มีกระโปรง,034_Mimi_happy.mp3,3.38,2f634b0e5924086643fa
+35,Mimi,ตื่นเต้น,เห็นแล้วใช่ไหม!,035_Mimi_excited.mp3,0.97,42043dfb4a0b6e7cedb1
+36,Mimi,เศร้า,ไม่ใช่จรวด,036_Mimi_sad.mp3,1.08,e9c6e8306752b623800c
+37,Mimi,เศร้า,ทำไมไม่มีใครเห็นนักเต้นของมีมี่เลย,037_Mimi_sad.mp3,2.84,fba9fb732407ecefaeb5
+38,Mimi,กลัว,เดี๋ยวก่อน นักเต้นอย่าเพิ่งไป,038_Mimi_scared.mp3,1.98,85574545d4e22f333fad
+39,Mimi,สงสัย,เอ๊ะ ทุกคนก็เสียดายเหมือนกันเหรอ,039_Mimi_curious.mp3,2.2,f36ad1b40340796cde43
+40,Mimi,สงสัย,แล้วซาลาเปาของเปาเปา เป็นยังไงนะ,040_Mimi_curious.mp3,2.26,ff15ebe34045358b2794
+41,Mimi,ปกติ,หิว หิวมากๆ,041_Mimi_neutral.mp3,1.75,a7c1c8d1cb0e65ca2eff
+42,Mimi,ตกใจ,อุ๊ย ซาลาเปาจริงๆ ด้วย!,042_Mimi_surprised.mp3,1.88,cdcfb0fe017177395392
+43,Mimi,ตื่นเต้น,มีไส้ครีมด้วย!,043_Mimi_excited.mp3,1.47,e3c4f19028e8c962d972
+44,Mimi,หัวเราะ,ปลาหมึกใส่กระโปรงบัลเลต์!,044_Mimi_laugh.mp3,2.41,a9842e0a074c6592a820
+45,Mimi,เชียร์,พุ่งเลย!,045_Mimi_cheer.mp3,1.01,15cfadbb460993280e90
+46,Mimi,ดีใจ,ออลลี่ ก้อนเมฆก้อนนั้น เห็นเป็นอะไร,046_Mimi_happy.mp3,2.73,2b8dab87461c4fadd8f6
+47,Mimi,ใจดี,ไม่มีใครผิดเลย มองคนละแบบก็สนุกดี,047_Mimi_kind.mp3,3.25,2126c36649a89e39f927
+48,Mimi,เชียร์,ซาลาเปา!,048_Mimi_cheer.mp3,1.08,0c70e45369fdf59a1892
+49,Mimi,ตกใจ,หา ไม่ใช่เหรอ,049_Mimi_surprised.mp3,1.52,b8adbb3c3462e81d5a61
+50,Mimi,ตื่นเต้น,จริงด้วย นักเต้นกลับมาแล้ว!,050_Mimi_excited.mp3,2.15,a6e2d39cb1a6a9d081da
+51,Mimi,ดีใจ,เปาเปา มาเต้นด้วยกันนะ,051_Mimi_happy.mp3,1.73,767eab8be0a211451eb0
+52,Mimi,หัวเราะ,ได้เลย!,052_Mimi_laugh.mp3,1.51,d26ed5a007f6ffb484cc
+53,Bao Bao,สงสัย,ก้อนไหนเหรอ,053_BaoBao_curious.mp3,0.96,348aa676b3917b6cc76a
+54,Bao Bao,ปกติ,อืม ไหนดูซิ,054_BaoBao_neutral.mp3,1.69,6293a68c3c7875be4e90
+55,Bao Bao,ดีใจ,ซาลาเปา,055_BaoBao_happy.mp3,1.16,20dd9a7a305630d5837f
+56,Bao Bao,ดีใจ,ลูกกลมๆ นุ่มๆ มีจุกอยู่ข้างบน น่ากินด้วย,056_BaoBao_happy.mp3,4.58,34bab856474aeaef8b8f
+57,Bao Bao,สงสัย,ซาลาเปามีหัวด้วยเหรอ,057_BaoBao_curious.mp3,1.85,babbc8a4b51ee0ea8817
+58,Bao Bao,ดีใจ,ปลาหมึกถือซาลาเปา,058_BaoBao_happy.mp3,1.79,39b62caa8e5d5576c254
+59,Bao Bao,เศร้า,ซาลาเปาก็ไปแล้ว,059_BaoBao_sad.mp3,1.95,5fd6459d65573b1e2d36
+60,Bao Bao,ใจดี,ก็ซาลาเปาลูกนั้น น่ากินที่สุดเลยนี่นา,060_BaoBao_kind.mp3,3.42,f90fa4cdaccb5afaf7cf
+61,Bao Bao,ตื่นเต้น,ก้อนใหม่มาพอดีเลย,061_BaoBao_excited.mp3,1.65,89e350e47decf99902da
+62,Bao Bao,ใจดี,มีมี่ลองจินตนาการนะ ว่ากำลังหิวมากๆ,062_BaoBao_kind.mp3,3.92,36b5b53316aeb4e46612
+63,Bao Bao,ดีใจ,เห็นไหมล่ะ,063_BaoBao_happy.mp3,0.85,1ee666d80990c9d8cd42
+64,Bao Bao,ตกใจ,ไส้ครีมเหรอ เปาเปายังไม่เห็นเลย,064_BaoBao_surprised.mp3,2.98,69b8e20838c23d354df6
+65,Bao Bao,เชียร์,พุ่งเลย!,065_BaoBao_cheer.mp3,1.04,e74ea29ec96879a41d40
+66,Bao Bao,ตกใจ,ซาลาเปาบินได้ด้วย,066_BaoBao_surprised.mp3,1.69,10d4e5cb6e3c27b1f522
+67,Bao Bao,สงสัย,ไม่ใช่นะ,067_BaoBao_curious.mp3,1.14,197c8e397c78e964d485
+68,Bao Bao,ภูมิใจ,นั่นนักเต้นของมีมี่ต่างหาก,068_BaoBao_proud.mp3,2.16,781ab13f511f040a8c80
+69,Bao Bao,ใจดี,กระโปรงบานๆ สวยจังเลย,069_BaoBao_kind.mp3,2.31,7cd40031160c886dc444
+70,Bao Bao,เขิน,เต้นเสร็จแล้ว ไปกินซาลาเปานะ,070_BaoBao_shy.mp3,2.44,c13e21088a5f37bc41c0
+71,Kiki,ตื่นเต้น,ถามอะไร ถามกิกิสิ!,071_Kiki_excited.mp3,1.86,8ceccdadff33fbfa6cd7
+72,Kiki,สงสัย,เต้นได้เหรอ,072_Kiki_curious.mp3,0.94,61c75a968e0b85a4a661
+73,Kiki,ตื่นเต้น,รู้แล้ว ปลาหมึกยักษ์!,073_Kiki_excited.mp3,1.71,5fdb15181dd5a245c364
+74,Kiki,ภูมิใจ,ใช่ ปลาหมึกเต้นเก่งนะ มีตั้งแปดขา,074_Kiki_proud.mp3,3.5,d6098cdb0d98437f14df
+75,Kiki,ตกใจ,อ้าว ก้อนเมฆลอยไปแล้ว,075_Kiki_surprised.mp3,1.92,47ef22cf94947312c2e4
+76,Kiki,เศร้า,ปลาหมึกของกิกิด้วย,076_Kiki_sad.mp3,1.92,cbbc6fbabd412281a450
+77,Kiki,ตื่นเต้น,ดูแบบกิกิบ้าง จินตนาการว่ามีแปดขา,077_Kiki_excited.mp3,3.5,955a4afa5d12a05c47c4
+78,Kiki,หัวเราะ,งั้นต้องใส่รองเท้าตั้งแปดข้างเลย,078_Kiki_laugh.mp3,3.14,6bcf9b692eb200f10b53
+79,Kiki,เชียร์,พุ่งเลย!,079_Kiki_cheer.mp3,1.06,12218ce05c3166c035c6
+80,Kiki,กระซิบ,ต้องสนุกแน่เลย,080_Kiki_whisper.mp3,1.61,5c5f8b346a9d66779412
+81,Kiki,หัวเราะ,ก็ถูกของออลลี่นะ,081_Kiki_laugh.mp3,2.17,e194bcdc134ced862392
+82,Kiki,ตกใจ,ดูนั่น ก้อนใหญ่มาแล้ว,082_Kiki_surprised.mp3,1.99,8262da2b49472d3eb00e
+83,Kiki,ตื่นเต้น,มีจุกอยู่ข้างบนด้วย,083_Kiki_excited.mp3,1.79,a8d46d4bc79d355e186f
+84,Kiki,เชียร์,ซาลาเปา!,084_Kiki_cheer.mp3,1.19,77862382f22b14902969
+85,Ollie,ดีใจ,หวัดดี เล่นอะไรกันอยู่เหรอ,085_Ollie_happy.mp3,1.87,e804c9710f2d8f2995d7
+86,Ollie,สงสัย,อืม ขอดูก่อนนะ,086_Ollie_curious.mp3,1.76,7c259bbc2c1f18f5aa77
+87,Ollie,ปกติ,อืม,087_Ollie_neutral.mp3,0.64,9c73430beeb90887b859
+88,Ollie,ดีใจ,ก้อนเมฆ,088_Ollie_happy.mp3,0.87,336b49081bd35c0f94bb
+89,Ollie,เขิน,ออลลี่ตอบผิดเหรอ,089_Ollie_shy.mp3,1.43,3bfe5ab171bd36408630
+90,Ollie,ดีใจ,นุ่มด้วย,090_Ollie_happy.mp3,0.98,5562edfc10972ada322c
+91,Ollie,เชียร์,ซาลาเปา!,091_Ollie_cheer.mp3,1.21,ff576af816c5b968cfd8
