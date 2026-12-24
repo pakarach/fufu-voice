@@ -8,8 +8,7 @@ Fufu
 <surprised> Whoa! Toby, you grew this much!
 <excited> Now me! Whoa! I grew, too!
 <happy> Your turn, Ollie.
-<curious> Let me measure myself one more time.
-<surprised> What? I grew again!
+<excited> I grew again, too!
 <happy> Bao Bao, come and try again!
 <scared> Oh, no! Oh, no! I grew again!
 <scared> What if we never, ever stop growing?
@@ -52,7 +51,8 @@ Toby1x
 <excited> Step two! Up on your tippy-toes!
 <excited> Step three! Jump until you're long!
 <happy> Boing, boing, boing!
-<excited> I grew again, too!
+<curious> Let me measure myself one more time.
+<surprised> What? I grew again!
 <scared> I'm all the way up to the giraffe's chin!
 <scared> Our heads will go right through the roof!
 <sad> And I might squash our school flat!
