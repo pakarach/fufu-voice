@@ -77,8 +77,8 @@ fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
-glass-glove-en lines 122 generated 117 errors 0
-glass-glove-th lines 122 generated 118 errors 0
+glass-glove-en lines 122 generated 0 errors 0
+glass-glove-th lines 122 generated 0 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
 hiccup-ducks-th lines 112 generated 0 errors 0
 hide-seek-secret-en lines 107 generated 0 errors 0
@@ -117,6 +117,8 @@ manners-4-en lines 80 generated 0 errors 0
 manners-4-th lines 80 generated 0 errors 0
 manners-5-en lines 70 generated 0 errors 0
 manners-5-th lines 70 generated 0 errors 0
+manners-6-en lines 65 generated 63 errors 0
+manners-6-th lines 65 generated 63 errors 0
 market-fix2-th lines 14 generated 0 errors 0
 market-monkey-en lines 3 generated 0 errors 0
 market-monkey-th lines 3 generated 0 errors 0

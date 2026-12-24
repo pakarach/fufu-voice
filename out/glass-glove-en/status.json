@@ -1,8 +1,8 @@
 {
  "project": "glass-glove-en",
  "lines": 122,
- "generated": 117,
- "cached": 5,
+ "generated": 0,
+ "cached": 122,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

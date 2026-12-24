@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Whale Slide,001_MrGeo_happy.mp3,1.41,314216973f026dfe67ce
+2,Mr. Geo,happy,"Today, we're learning how to wait in line.",002_MrGeo_happy.mp3,2.51,b471692e255487ee0edd
+3,Mr. Geo,happy,It's called The Whale Slide.,003_MrGeo_happy.mp3,1.88,1d643710f226e164ad3a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"This is Mr. Whale, the giant beach slide!",005_MrGeo_happy.mp3,3.42,c76df35026f65655964a
+6,Mr. Geo,kind,"Up the stairs, into the top, and out of the mouth.",006_MrGeo_kind.mp3,3.59,9a41aac46386ad1af0aa
+7,Mr. Geo,kind,He hiccups when someone cuts in line.,007_MrGeo_kind.mp3,2.14,b55b8010dc9d618a4a3b
+8,Mr. Geo,neutral,"Mr. Geo's rule. Join the end, wait your turn, then play.",008_MrGeo_neutral.mp3,4.87,92a8ad45a2c628d2748b
+9,Mr. Geo,kind,"One. Join the end. So, where is the end?",009_MrGeo_kind.mp3,4.45,7af83217f26d5f145b9c
+10,Mr. Geo,kind,Two. Wait your turn. The front goes first.,010_MrGeo_kind.mp3,3.48,313d486cbab07b4af778
+11,Mr. Geo,excited,Three. Then play! Down you go!,011_MrGeo_excited.mp3,3.16,23bfdf7a692eed59a238
+12,Mr. Geo,proud,A good line makes a happy whale. No more hiccups!,012_MrGeo_proud.mp3,3.64,90a50bd90824406b0eee
+13,Mr. Geo,curious,"Friends, can a duck wait in line for Toby?",013_MrGeo_curious.mp3,2.99,b004aaf4a56552a48c9f
+14,Mr. Geo,kind,"That's right. If you want to play, you do the waiting.",014_MrGeo_kind.mp3,3.68,a1f5de182607b301045e
+15,Mr. Geo,curious,"Friends, it's his turn. Should he keep sitting, or slide?",015_MrGeo_curious.mp3,3.85,5a924f2fb1472d7734a1
+16,Mr. Geo,happy,"Of course! Join the end, and wait again.",016_MrGeo_happy.mp3,3.05,086ea6496d91dddcf6c1
+17,Mr. Geo,proud,"We each wait a little, and everyone gets to play.",017_MrGeo_proud.mp3,3.0,b0a5fa004721d197f359
+18,Mr. Geo,happy,Let's practice. Look closely. Which step is missing?,018_MrGeo_happy.mp3,3.61,676d61dd7f6e95c17161
+19,Mr. Geo,excited,"Last one. It's Mimi's turn, but what is she doing?",019_MrGeo_excited.mp3,3.65,f8e2f4872086281663a4
+20,Mr. Geo,cheer,Wonderful! You're all great at waiting in line!,020_MrGeo_cheer.mp3,3.16,1ca437cee533637c0844
+21,Mr. Geo,kind,"Remember. Join the end, wait your turn, then play.",021_MrGeo_kind.mp3,4.69,6a1b9de95e2077c3b12b
+22,Mr. Geo,excited,I've waited so long. Here I go!,022_MrGeo_excited.mp3,2.85,5ad64109803166f4a58e
+23,Mr. Geo,curious,"Oh? Legs, please come along.",023_MrGeo_curious.mp3,2.41,b54b490933ccf05d9559
+24,Mr. Geo,sorry,"I'm so sorry, legs. After you!",024_MrGeo_sorry.mp3,2.69,c0731572f04982e05afe
+25,Fufu,excited,Wow! Out of the whale's mouth!,025_Fufu_excited.mp3,2.12,6fe23c58af0ed23e19c2
+26,Fufu,surprised,Mr. Whale has the hiccups! His mouth is shut!,026_Fufu_surprised.mp3,3.06,7973b02d4834f1504587
+27,Fufu,happy,"Right here, behind Fufu!",027_Fufu_happy.mp3,1.88,657903319655b32c815a
+28,Fufu,excited,Now it's Fufu's turn! Here he goes!,028_Fufu_excited.mp3,2.64,ba3c49eb3a8f71eb7431
+29,Fufu,curious,"Bao Bao, are you coming down yet?",029_Fufu_curious.mp3,1.8,13dea74d156bd0874b37
+30,Fufu,sleepy,Even Mr. Whale is yawning.,030_Fufu_sleepy.mp3,2.2,058062ebc557a45e7f83
+31,Fufu,surprised,Mr. Geo's head is out!,031_Fufu_surprised.mp3,1.76,2baad0f2f7f8c447511f
+32,Fufu,laugh,"Mr. Geo, your head cut in front of your legs!",032_Fufu_laugh.mp3,3.57,58b463e5871d69c1b914
+33,Mimi,happy,"Mimi came first, so Mimi is at the front.",033_Mimi_happy.mp3,2.8,2921ae063df127f5a4ec
+34,Mimi,surprised,Hey! Mimi was standing here.,034_Mimi_surprised.mp3,2.17,23b9a4a4339c3da72d53
+35,Mimi,excited,It's Mimi's turn! Off she goes!,035_Mimi_excited.mp3,2.41,d09dc0b30d9d6795cc57
+36,Mimi,laugh,So fun! Just like a whale sneeze!,036_Mimi_laugh.mp3,3.59,d8d6eb068c4eee22091a
+37,Mimi,curious,"Mr. Duck, it's your turn. Please go.",037_Mimi_curious.mp3,2.64,8352556eac92e5d6bdda
+38,Mimi,sad,Mr. Duck won't move at all.,038_Mimi_sad.mp3,2.13,0e35c0798480ac85cba7
+39,Mimi,happy,"La, la, la. What a pretty butterfly!",039_Mimi_happy.mp3,2.92,cab829a671de8a24c107
+40,Mimi,surprised,"Oops! It's Mimi's turn, and she forgot to play!",040_Mimi_surprised.mp3,3.14,ab1fa12d7d6e31e32d4d
+41,Kiki,excited,Kiki is here! Kiki goes first!,041_Kiki_excited.mp3,2.59,20bdb0b370cc03cdb825
+42,Kiki,sorry,"Sorry, Mimi. Kiki will go to the end.",042_Kiki_sorry.mp3,2.81,ec3349f1b3a74c1cb973
+43,Kiki,excited,It's Kiki's turn! That was a quick wait!,043_Kiki_excited.mp3,3.0,1f397280734e3345a5fc
+44,Kiki,sleepy,"Kiki waited so long, plants are growing by her feet!",044_Kiki_sleepy.mp3,4.11,f30be17870f3a9fb6fac
+45,Kiki,happy,"Mr. Geo, it's your turn now!",045_Kiki_happy.mp3,2.42,41162c90c365e6189d3a
+46,Kiki,surprised,But his legs are still up there!,046_Kiki_surprised.mp3,1.84,a5b0cac0319a905b56a0
+47,Toby1x,curious,"Toby wants to slide, and he wants to splash.",047_Toby1x_curious.mp3,2.64,1a7092a42515f46c1e8f
+48,Toby1x,proud,"Mr. Duck, please wait in line for Toby.",048_Toby1x_proud.mp3,2.27,abd70e1f0d9d14cf2632
+49,Toby1x,excited,Toby is back! Is it his turn?,049_Toby1x_excited.mp3,2.04,c460358198c9b048dd22
+50,Toby1x,surprised,No! Toby has to wait by himself.,050_Toby1x_surprised.mp3,2.21,157599b373059ec6f5bb
+51,Toby1x,happy,"Toby will join the end. Come along, Mr. Duck!",051_Toby1x_happy.mp3,2.63,93786642c3b6179f8494
+52,Toby1x,whisper,"Toby can wait. Quack, quack.",052_Toby1x_whisper.mp3,1.8,b27bafcb055290f05191
+53,Toby1x,excited,It's our turn! Let's slide together!,053_Toby1x_excited.mp3,2.3,f02c0ac7b0c43450b593
+54,Toby1x,excited,"Kiki, hurry, hurry! Toby wants to play now!",054_Toby1x_excited.mp3,2.79,29f55b438def9ef661b9
+55,Toby1x,sorry,"Toby forgot to wait. No rushing, no pushing.",055_Toby1x_sorry.mp3,3.54,a3535f338131314badc2
+56,Toby1x,laugh,"Mr. Duck joined the end! Good job, duck!",056_Toby1x_laugh.mp3,3.38,5ba65a4b00654daea652
+57,Ollie,excited,Ollie went down! His ears were flying!,057_Ollie_excited.mp3,3.1,5750b76b379f54a0043f
+58,Ollie,laugh,"Toby went down, and so did the duck! Quack!",058_Ollie_laugh.mp3,4.5,902e250d2795d29bc432
+59,Ollie,happy,Ollie is here! Right at the front!,059_Ollie_happy.mp3,2.36,8328de5e84faf09252fe
+60,Ollie,surprised,Ollie forgot to join the end! To the back he goes!,060_Ollie_surprised.mp3,3.42,43efb9b2a2c64e02aba4
+61,Bao Bao,happy,The view is so pretty up here!,061_BaoBao_happy.mp3,2.57,c96151bfde95c7300e6c
+62,Bao Bao,shy,Just a bit longer. Bao Bao is counting clouds.,062_BaoBao_shy.mp3,3.79,28fcbd95a0699db1d655
+63,Bao Bao,surprised,Slide! Friends are waiting for Bao Bao.,063_BaoBao_surprised.mp3,2.98,ec61c95e79479cf95828
+64,Bao Bao,laugh,That was fun! Can Bao Bao go again?,064_BaoBao_laugh.mp3,3.82,459c9d576fc999f85d1c
+65,Bao Bao,excited,"Okay! This time, Bao Bao will count clouds in line!",065_BaoBao_excited.mp3,4.36,8742309dee91fb603144
