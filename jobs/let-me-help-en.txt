@@ -1,0 +1,126 @@
+Fufu
+<excited> Let Me Help!
+<excited> Sure! I love helping!
+<curious> How come there's nothing on them?
+<proud> We need a ribbon! I'm really good at tying bows.
+<happy> Hold on to this. I'll go find a ribbon. I'll be right back!
+<curious> Ribbon, ribbon, where are you?
+<surprised> Huh? Toby's stones are all wiggly and crooked.
+<whisper> He's busy. I'll fix them for him!
+<proud> All done! Nice and straight!
+<proud> I made it straight for you. You don't even have to thank me!
+<shy> Um... I meant well.
+<happy> Not yet! Just a minute!
+<surprised> Oh, no! This plate is covered in mud!
+<whisper> Kiki's going to be so happy. I'll wash it for her!
+<proud> Squeaky clean!
+<curious> Cake? What cake?
+<surprised> What? That lump of mud was a cake?
+<sorry> I thought it was a dirty plate. I'm sorry, Kiki.
+<sad> But I meant well.
+<sad> Every time I help, something goes wrong.
+<sad> If I'm not good at helping, what am I good at?
+<surprised> Wait, what are you doing to my tail?
+<laugh> That tickles! Stop! That tickles!
+<angry> But I didn't ask for any help!
+<surprised> Oh.
+<curious> Is this how you felt before, Toby?
+<sorry> It was fun for me, but it wasn't fun for you.
+<happy> "Can I help?" That's so easy!
+<kind> Toby, can I help?
+<laugh> Crooked really is more fun!
+<kind> Kiki, can I help?
+<curious> Just being here is helping?
+<laugh> I promise I won't wash this one.
+<proud> There! Now I've asked everybody.
+<surprised> Ollie!
+<surprised> You're still holding it?
+<sad> You're the only one who asked me for help.
+<sorry> But I was busy helping everybody who didn't ask. I'm sorry, Ollie.
+<kind> Ollie, can I help?
+<sad> But I never found a ribbon.
+<surprised> The ribbon! I had it all along!
+<happy> Wrap it around, tie a bow, and pull it tight!
+<proud> It's nice and tight. You can let go now, Ollie.
+<kind> Ollie, can we help?
+<excited> One, two, push!
+<surprised> Wow! That's my tail!
+<curious> Why is this one empty?
+<kind> Then can we help?
+<curious> Hey, where did the real bird go?
+<whisper> Shh. I'm a tree.
+<excited> Today I learned about meaning well, and asking before I help!
+<happy> Let's open Fufu's sticker book!
+<curious> It's long and soft, and you can tie it in a bow. It's a...?
+<neutral> Ribbon.
+<curious> You wanted to do something nice, even if it went wrong. That means you...?
+<neutral> Mean well.
+<curious> Before you help a friend, ask first. You can say...?
+<neutral> Can I help?
+
+Ollie
+<shy> Fufu, can you help me, please?
+<shy> I want to hang up my flags, but I can't tie the rope.
+<shy> There is, on the other side. You can look when they're all up.
+<kind> Okay. I'll hold it, and I won't let go.
+<happy> Fufu, did you find a ribbon?
+<whisper> My arm's getting tired. But I'm not letting go.
+<happy> Fufu, did you find a ribbon?
+<kind> I told you I wouldn't let go.
+<shy> A bird even sat on my head. It thinks I'm a tree.
+<kind> That's okay. You came back.
+<happy> Yes, please! My arm's about to get stuck!
+<surprised> Okay, letting go. Huh? My arm won't come down!
+<laugh> Yes, please!
+<surprised> Uh-oh! Now the other one's up!
+<happy> Here comes the wind! Now you can look at my flags.
+<shy> I painted one for each of my friends.
+<shy> That one's mine. But I didn't know how to paint myself.
+<happy> Yes, please! I can't wait to see it!
+<laugh> It even has the bird on my head!
+
+Toby1x
+<excited> One, two! Stretch my arms! Stretch my legs!
+<happy> Three, four! Stretch my ears! Stretch my tail!
+<excited> I'm ready to race!
+<surprised> Huh? Where did my curvy road go?
+<sad> But I wanted it curvy. The turns are the fun part.
+<sad> It took me a really long time.
+<neutral> That's okay. I'll do it again.
+<curious> You meant well with me, too.
+<whisper> Then let's cheer him up!
+<excited> Your tail's all messy! I'll brush it!
+<happy> Hold still! We mean well!
+<laugh> Yep! Just like that.
+<excited> Yes, please! Make it super, super curvy!
+<excited> Turn left! Turn right! Vroom!
+<curious> Are you sure? Everybody?
+<laugh> Fufu, look at your tail!
+<laugh> It really is stuck!
+<kind> Ollie, can we help?
+<excited> One, two, push!
+<excited> And that's my propeller!
+<proud> All done! There you are, Ollie!
+
+Kiki
+<happy> A ribbon here, a flower there. So pretty!
+<excited> I'll go pick one more flower. Stay right there, cake!
+<happy> This one's pretty. That one's pretty, too.
+<excited> Oh, cake! I'm back!
+<surprised> My cake!
+<sad> My mud cake. I've been making it all morning.
+<curious> Why didn't you ask me first?
+<whisper> Toby, look. Fufu's really sad.
+<excited> And I'll tie a bow on it! A great big one!
+<proud> All done! Super cute!
+<laugh> Me, too!
+<kind> So before you help, just ask, "Can I help?"
+<curious> Hmm, I can make it myself. Just keep me company.
+<happy> Sure it is! Look, my new cake is even bigger!
+<curious> What about Ollie?
+<curious> A ribbon?
+<kind> Ollie, can we help?
+<excited> One, two, push!
+<laugh> Now you really are a tree!
+<excited> There's my flower, too!
+<whisper> Fufu, don't move.
