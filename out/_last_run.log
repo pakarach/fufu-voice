@@ -54,6 +54,7 @@ cozy-trade-up-v2-en lines 125 generated 0 errors 0
 cozy-trade-up-v2-th lines 125 generated 0 errors 0
 dino-1-en lines 91 generated 0 errors 0
 dino-1-th lines 91 generated 0 errors 0
+dino-hum lines 8 generated 8 errors 0
 dino-roar lines 11 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
 do-not-press-th lines 124 generated 0 errors 0
@@ -162,8 +163,8 @@ routine-2-en lines 66 generated 0 errors 0
 routine-2-th lines 66 generated 0 errors 0
 routine-3-en lines 67 generated 0 errors 0
 routine-3-th lines 67 generated 0 errors 0
-routine-4-en lines 71 generated 68 errors 0
-routine-4-th lines 71 generated 68 errors 0
+routine-4-en lines 71 generated 0 errors 0
+routine-4-th lines 71 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0

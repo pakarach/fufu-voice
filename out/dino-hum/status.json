@@ -1,0 +1,17 @@
+{
+ "project": "dino-hum",
+ "lines": 8,
+ "generated": 8,
+ "cached": 0,
+ "errors": [],
+ "warnings": [
+  "บรรทัด 2: ไม่รู้จักอารมณ์ <deep humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 3: ไม่รู้จักอารมณ์ <calm and deep> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 4: ไม่รู้จักอารมณ์ <humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 7: ไม่รู้จักอารมณ์ <cute humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 9: ไม่รู้จักอารมณ์ <cute humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 12: ไม่รู้จักอารมณ์ <humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 13: ไม่รู้จักอารมณ์ <cute humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)"
+ ],
+ "model": "s3-pro"
+}
