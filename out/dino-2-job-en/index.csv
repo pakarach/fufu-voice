@@ -1,0 +1,89 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Listening Team and Echo Cave,001_Fufu_excited.mp3,2.3,f90f2bfc9572460eedf0
+2,Fufu,surprised,An old friend?,002_Fufu_surprised.mp3,1.22,bf849990931074c19a8c
+3,Fufu,excited,Then let's help him find his friend!,003_Fufu_excited.mp3,1.93,1fec53a57b4aed3003c8
+4,Fufu,proud,We use our ears! Let's be the Listening Team!,004_Fufu_proud.mp3,3.23,f5df55cbd672cabc7c77
+5,Fufu,kind,"We can't see them, but you can still hear.",005_Fufu_kind.mp3,2.72,3a3f087bd7ab5ff10b7b
+6,Fufu,excited,"Listening Team, let's go!",006_Fufu_excited.mp3,2.01,c2b3dfaa602918b9ec6f
+7,Fufu,kind,"Listeners have to be very, very quiet.",007_Fufu_kind.mp3,2.93,17e885dca01e98f1aed9
+8,Fufu,whisper,"Try again. Quiet, now.",008_Fufu_whisper.mp3,2.29,f23b55577fc109452666
+9,Fufu,laugh,Maybe you two can guard this spot.,009_Fufu_laugh.mp3,2.66,9b1623ecaa3eb7cf1425
+10,Fufu,whisper,Shh. The Listening Team is working.,010_Fufu_whisper.mp3,2.43,8ec22bacf6013c82a051
+11,Fufu,whisper,"Friends at home, help us listen.",011_Fufu_whisper.mp3,2.43,2095a859246d97abbd5f
+12,Fufu,excited,There it is! Did you hear it?,012_Fufu_excited.mp3,1.69,d48d76eaa05540e676c7
+13,Fufu,curious,Let me try calling.,013_Fufu_curious.mp3,1.11,a9d8ced2fe67da5bec04
+14,Fufu,excited,Hello!,014_Fufu_excited.mp3,0.89,1801a86963c488fb4f6e
+15,Fufu,excited,"Grandpa's friend, are you here?",015_Fufu_excited.mp3,1.83,23c85d04d447665e988a
+16,Fufu,surprised,Huh? The cave answered by itself.,016_Fufu_surprised.mp3,2.41,fcee7190a706f64035bd
+17,Fufu,curious,"Mr. Cave, what's your name?",017_Fufu_curious.mp3,1.75,70ea49d561f3c000f96c
+18,Fufu,curious,Bananas? Who does that sound like?,018_Fufu_curious.mp3,2.35,57c5cd839f126607a4c6
+19,Fufu,proud,"Mr. Cave, who's the best climber?",019_Fufu_proud.mp3,2.49,1f9e69661a343236b612
+20,Fufu,laugh,Kiki!,020_Fufu_laugh.mp3,1.55,4dd4db69efaf671d2f11
+21,Fufu,whisper,Then who was it?,021_Fufu_whisper.mp3,1.28,c18922583238582143a4
+22,Fufu,surprised,Giant footprints! They are all over the bottom!,022_Fufu_surprised.mp3,3.16,5d970a049f20db653f4a
+23,Fufu,curious,"That's strange. If his friend is far away,",023_Fufu_curious.mp3,2.74,a6b6963796534f818a17
+24,Fufu,curious,why doesn't he walk far away?,024_Fufu_curious.mp3,1.86,162b41d71b660d9e9a57
+25,Toby1x,whisper,That little voice really answered him.,025_Toby1x_whisper.mp3,2.29,600a405c9cd11228553c
+26,Toby1x,curious,But how? All we have is one tiny sound.,026_Toby1x_curious.mp3,2.91,e77c44b75a4ac77ad19e
+27,Kiki,whisper,But who was it?,027_Kiki_whisper.mp3,1.34,fdee0fbf9b04d8c996db
+28,Kiki,excited,My ears are big. I'm in!,028_Kiki_excited.mp3,2.36,668d5005fa3cbaa467d9
+29,Kiki,excited,I'll get there before anyone!,029_Kiki_excited.mp3,1.88,90e245dc58e8024ff6dc
+30,Kiki,excited,Nope!,030_Kiki_excited.mp3,0.65,e8c1a3bd0f7561b66b59
+31,Kiki,proud,My name is Cave!,031_Kiki_proud.mp3,1.47,6d8c7c9d3abf150781bd
+32,Kiki,excited,Bananas!,032_Kiki_excited.mp3,1.12,657701bf3b06964711b7
+33,Kiki,proud,Kiki!,033_Kiki_proud.mp3,0.91,2228486f42cb58e9163b
+34,Kiki,laugh,"Oh no, you got me!",034_Kiki_laugh.mp3,2.57,f90a88e12be8748903c9
+35,Kiki,surprised,That wasn't me.,035_Kiki_surprised.mp3,1.08,ba4a6791e42c0b152bd1
+36,Kiki,curious,There's a round window over there. You can see the sea.,036_Kiki_curious.mp3,3.15,f360c6fe258f9a12fa17
+37,Kiki,surprised,And they go around in a circle.,037_Kiki_surprised.mp3,2.01,2d2414ea0d446d4ef506
+38,Kiki,whisper,"Fufu, that was even closer.",038_Kiki_whisper.mp3,2.44,812628d7df8a158e595e
+39,Lulu,curious,I looked all the way across the sea. I don't see anyone.,039_Lulu_curious.mp3,4.11,9ef9ad45cfd5f3f603b3
+40,Lulu,kind,I think the little voice came from Echo Cave.,040_Lulu_kind.mp3,2.87,a88dddea655d9adec246
+41,Vivi,excited,Breaking news! Breaking news!,041_Vivi_excited.mp3,2.07,f7cd50e44375834c08c9
+42,Vivi,excited,Grandpa Hoom is looking for an old friend!,042_Vivi_excited.mp3,2.69,d0b600be835fd741e90e
+43,Vivi,proud,"Yes! A friend who is far, far away.",043_Vivi_proud.mp3,3.46,7a9303a84376d05e89c1
+44,Vivi,shy,"Um, well, breaking news can't wait!",044_Vivi_shy.mp3,3.28,106a6beadc577f01af44
+45,Ollie,curious,Did Grandpa tell you that himself?,045_Ollie_curious.mp3,2.04,b9a7ae4162180eac6f9c
+46,Ollie,laugh,"If it's about big ears, I win.",046_Ollie_laugh.mp3,3.29,8b539d69d1d99d86731c
+47,Mr. Geo,kind,His call does sound like he misses someone.,047_MrGeo_kind.mp3,2.41,6a61c5a64360fb7edc0e
+48,Mr. Geo,surprised,The walls are glowing. How beautiful!,048_MrGeo_surprised.mp3,3.06,ceb1be08131f070d7d8d
+49,Mr. Geo,kind,That's an echo. Fufu's voice hit the wall and bounced back.,049_MrGeo_kind.mp3,4.04,d637a80218b2ac6b45bc
+50,Mr. Geo,surprised,"I, I've never met one like this.",050_MrGeo_surprised.mp3,2.37,58c7cf556bb17ab0de6b
+51,Mr. Geo,kind,"Careful, everyone. Stay back from the edge.",051_MrGeo_kind.mp3,2.6,e6e1a56f31d84acc8bab
+52,Mr. Geo,curious,New ones on top of old ones. So many layers.,052_MrGeo_curious.mp3,3.52,3c3682d959b7a739c2b5
+53,Roro,sad,He must be so lonely.,053_Roro_sad.mp3,1.9,e4d3e3d05e2adda0fc60
+54,Roro,shy,So where are my ears?,054_Roro_shy.mp3,1.79,2497efa2c06beeaaae3a
+55,Roro,whisper,"Tata, that was really loud.",055_Roro_whisper.mp3,2.5,54fd1542065201bf47f3
+56,Roro,whisper,"A tiny voice that goes, hum.",056_Roro_whisper.mp3,2.42,2f061dd59c3e199ce4d6
+57,Roro,excited,I heard something! It was huge!,057_Roro_excited.mp3,2.44,c61e12eeea5242ded85c
+58,Roro,excited,It must be in the cave up ahead.,058_Roro_excited.mp3,2.02,57e80f8e3a33bec87036
+59,Roro,scared,I'm not scared. I'm just walking slowly.,059_Roro_scared.mp3,3.13,019a7b13e37a1d8220e8
+60,Roro,surprised,Somebody answered!,060_Roro_surprised.mp3,1.27,351befc39d05e299dfb3
+61,Roro,proud,Roro is the best!,061_Roro_proud.mp3,1.83,8df0cba2bf0bedc777c8
+62,Roro,happy,"See? The cave thinks so, too.",062_Roro_happy.mp3,2.35,818a70b87b31945f4cd2
+63,Roro,scared,Isn't an echo supposed to say the same thing?,063_Roro_scared.mp3,2.57,c8c08dce328fc659d03c
+64,Roro,laugh,Kiki!,064_Roro_laugh.mp3,1.79,f34dbd531b209800151c
+65,Roro,proud,I knew it all along.,065_Roro_proud.mp3,1.65,e13507ca67a19c84a00e
+66,Roro,happy,"Wow, Kiki. You can even do the hum.",066_Roro_happy.mp3,2.94,7a04eca47f5b436895e8
+67,Roro,surprised,Those are Grandpa Hoom's footprints.,067_Roro_surprised.mp3,2.22,68865d97f7e7bf0a13e5
+68,Roro,sad,"All this time, and he still hasn't found his friend?",068_Roro_sad.mp3,3.6,dc2c050924ac53927c64
+69,Bongo,happy,"I want to be a listener, too.",069_Bongo_happy.mp3,1.59,01863486f6bc87ec4783
+70,Bongo,shy,My tail did it all by itself.,070_Bongo_shy.mp3,2.3,3be6e436267f19abbfda
+71,Bongo,happy,You got it!,071_Bongo_happy.mp3,0.96,500f0bf3e10a6ca35dc2
+72,Tata,excited,I'm number one at being quiet!,072_Tata_excited.mp3,2.36,e66ccc9dbb81cbc7d732
+73,Tata,laugh,I win! I was quieter!,073_Tata_laugh.mp3,3.05,fd83e9fbf5e47e34f9d2
+74,Mimi,curious,"Bao Bao, why are you leaning on that rock?",074_Mimi_curious.mp3,2.47,ce7b0276c77b5b457557
+75,Mimi,laugh,Everything is bread to you!,075_Mimi_laugh.mp3,2.43,c214af00e0d8b1a39e9f
+76,Mimi,whisper,What are you listening for?,076_Mimi_whisper.mp3,1.59,9bb9fd8105fceecbf866
+77,Mimi,surprised,It sounded so close.,077_Mimi_surprised.mp3,1.86,521b212458594008c977
+78,Bao Bao,happy,"This rock is warm, too. Just like bread again.",078_BaoBao_happy.mp3,3.59,cf6829aa85e07b01458b
+79,Bao Bao,shy,"Well, I'm hungry.",079_BaoBao_shy.mp3,2.33,5173f8fa2ecd4a18dcad
+80,Bao Bao,shy,That was my tummy.,080_BaoBao_shy.mp3,1.68,77d8d05e197c0beb763d
+81,Bao Bao,happy,"I'm coming, too. Maybe the cave has snacks.",081_BaoBao_happy.mp3,3.28,be81f5b92a4a49eab950
+82,Bao Bao,excited,Any snacks?,082_BaoBao_excited.mp3,1.1,783ec2fbe767ee7893e9
+83,Bao Bao,sad,"Aw. The cave is looking for snacks, too.",083_BaoBao_sad.mp3,3.49,fdbf7402f1c460282868
+84,Bao Bao,curious,What do you like to eat?,084_BaoBao_curious.mp3,1.26,eabc502a05e5ae244b9d
+85,Bao Bao,surprised,Caves eat bananas!,085_BaoBao_surprised.mp3,1.91,a41ae9a0dde1ab92e0e1
+86,Bao Bao,laugh,Kiki!,086_BaoBao_laugh.mp3,1.73,68e0902fd08b7a7da0ce
+87,Bao Bao,curious,But your legs are still shaking.,087_BaoBao_curious.mp3,2.02,f1ec3c5ec8fd34e4d73b
+88,Bao Bao,curious,He keeps walking the same circle?,088_BaoBao_curious.mp3,2.5,d41194e759c32bc4677e
