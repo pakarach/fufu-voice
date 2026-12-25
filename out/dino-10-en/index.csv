@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,surprised,Don't Turn Around!,001_Fufu_surprised.mp3,1.11,27e32c75caeccdb56592
+2,Fufu,kind,"Don't be scared, little one.",002_Fufu_kind.mp3,1.54,86665feffcbd37a2b9a7
+3,Fufu,excited,It is! It's what Grandpa's been looking for!,003_Fufu_excited.mp3,2.84,4f6f96a10897ee0f6eb3
+4,Fufu,happy,Yes! Go and tell him!,004_Fufu_happy.mp3,1.66,14cef5bda05a336222d8
+5,Fufu,excited,"Come on, after it!",005_Fufu_excited.mp3,1.4,b1ac23ba4d7801c9444a
+6,Fufu,surprised,"Tata, you ran right past it!",006_Fufu_surprised.mp3,2.22,378f9f73752a055b5362
+7,Fufu,happy,"Stella, your fan is so soft!",007_Fufu_happy.mp3,2.55,ad3e1bd17f2bf581a8a6
+8,Fufu,surprised,"Too fast, Bongo! Too fast!",008_Fufu_surprised.mp3,2.51,2f35825bd1b45c44e49d
+9,Fufu,kind,"You at home, clap with us, nice and slow.",009_Fufu_kind.mp3,3.08,8631710d20ac8c9270c6
+10,Fufu,whisper,Slower. Slower.,010_Fufu_whisper.mp3,2.19,7e2102fcf353dc366843
+11,Fufu,surprised,Grandpa's tail is so slippery!,011_Fufu_surprised.mp3,2.2,c86cb348c82fedece2e0
+12,Fufu,curious,What's that sound?,012_Fufu_curious.mp3,1.14,a8e1fe02f4abd0b1b222
+13,Fufu,whisper,There's nothing below but the sea.,013_Fufu_whisper.mp3,2.3,8ca9cbb29123282f88d7
+14,Fufu,curious,"Only one of us can go, or the egg will fall.",014_Fufu_curious.mp3,2.79,e191bf8e4bfd2a8b9214
+15,Fufu,kind,"Take your time, Roro. We're right here.",015_Fufu_kind.mp3,2.38,94222346be0dfbf70c86
+16,Fufu,whisper,"Almost there, Roro.",016_Fufu_whisper.mp3,1.57,26219b886656a0b494b4
+17,Fufu,surprised,Roro!,017_Fufu_surprised.mp3,0.98,be7cc41b26f3b4f333c6
+18,Roro,whisper,Nobody move.,018_Roro_whisper.mp3,1.2,053fecb8e985fab18942
+19,Roro,curious,Who do you think is in there?,019_Roro_curious.mp3,1.51,a697b49d96b911ca6f5a
+20,Roro,proud,I'll watch the egg.,020_Roro_proud.mp3,1.25,08283dcf752468573271
+21,Roro,surprised,The egg is rolling away!,021_Roro_surprised.mp3,1.82,04494012af9335edee23
+22,Roro,excited,"Egg, wait for me!",022_Roro_excited.mp3,1.56,688c7fdc06c47203aebc
+23,Roro,whisper,It stopped.,023_Roro_whisper.mp3,0.93,707ccded5e325107910d
+24,Roro,happy,"Good job, little one.",024_Roro_happy.mp3,1.51,233d4139a2d508fc9d8c
+25,Roro,laugh,"This is fun! I mean, get the egg!",025_Roro_laugh.mp3,3.65,d50bba0f4ffba4c50843
+26,Roro,scared,They're going to bump the egg!,026_Roro_scared.mp3,1.68,c72aa98a23a2356a4694
+27,Roro,surprised,You will?,027_Roro_surprised.mp3,0.71,a1db54a02083d56cb9f8
+28,Roro,surprised,Me?,028_Roro_surprised.mp3,0.6,e70a4eeeec1aefbacc3f
+29,Roro,sad,But my arms are so short.,029_Roro_sad.mp3,1.92,fef87b5fd2c2c06babcd
+30,Roro,curious,"Are you scared too, little one?",030_Roro_curious.mp3,1.79,76c9e606acc9d5d07d1e
+31,Roro,kind,It's okay. I'm coming to you.,031_Roro_kind.mp3,2.08,424f3e1c4d6adfa5cb5f
+32,Bao Bao,whisper,Can I breathe?,032_BaoBao_whisper.mp3,1.28,714d55ab1e166c550ecc
+33,Bao Bao,scared,Egg! Egg! Egg!,033_BaoBao_scared.mp3,2.11,4e12b7fbb9cdfb73d0f3
+34,Bao Bao,curious,Is he happy?,034_BaoBao_curious.mp3,1.0,44d9ed827f0ec32e96b5
+35,Mimi,whisper,You can. Just do it quietly.,035_Mimi_whisper.mp3,2.48,5691be0cddf3fe5e7844
+36,Mimi,proud,The case of the walking rock is closed!,036_Mimi_proud.mp3,2.91,71bdf45225e16c690750
+37,Mimi,surprised,The island is tipping again!,037_Mimi_surprised.mp3,1.84,6208de87debab19fe4a6
+38,Mimi,excited,It's humming along!,038_Mimi_excited.mp3,1.32,d2739b215b398e54b824
+39,Stella,happy,"Somebody little, I'm sure of it.",039_Stella_happy.mp3,2.65,253aa6ac2cf8da45f6d8
+40,Stella,excited,I'm right here!,040_Stella_excited.mp3,1.19,260a876558ba7870e563
+41,Vivi,curious,May I ask first? Is that really an egg?,041_Vivi_curious.mp3,3.36,d9669dc551a0fe2796ce
+42,Vivi,excited,This is the biggest news ever!,042_Vivi_excited.mp3,2.45,2ecdec22e01d6c95cacf
+43,Vivi,shy,"So, may I tell Grandpa?",043_Vivi_shy.mp3,2.23,7b92eaa625fc3ecc6d25
+44,Vivi,excited,"I have news! But first, Lulu, are you busy?",044_Vivi_excited.mp3,3.38,38ee551b137ccae63f8c
+45,Vivi,excited,Please tell Grandpa that we found it!,045_Vivi_excited.mp3,2.19,bbf296939174e4baa0d3
+46,Vivi,proud,"Right here, on Grandpa's back.",046_Vivi_proud.mp3,2.17,72be36c530ea787977d1
+47,Vivi,excited,I'll fly up and ask him to hold still!,047_Vivi_excited.mp3,2.43,a733d53d958a6be63e22
+48,Toby1x,whisper,Tata's been quiet all night long.,048_Toby1x_whisper.mp3,2.34,b72bf732673355fbd8c1
+49,Toby1x,curious,See his own back?,049_Toby1x_curious.mp3,1.33,8df8f7bdd142d964f01d
+50,Toby1x,curious,Did an egg just roll by?,050_Toby1x_curious.mp3,1.33,83655a32890552951427
+51,Toby1x,surprised,It's going down Grandpa's tail!,051_Toby1x_surprised.mp3,1.88,b269c72bb9b8b0945a92
+52,Toby1x,excited,Then let's slide!,052_Toby1x_excited.mp3,1.21,739b21bb64bac4aca364
+53,Toby1x,surprised,The bouncy fruit is following us!,053_Toby1x_surprised.mp3,1.95,fdcfd7f93911cb9e3ef9
+54,Toby1x,cheer,"Tata, you're the best!",054_Toby1x_cheer.mp3,1.56,4db4b47f491d601fc6cb
+55,Toby1x,whisper,It stopped. Right at the very tip.,055_Toby1x_whisper.mp3,2.8,531b151914347763ad79
+56,Toby1x,scared,Stop! The tail is swinging!,056_Toby1x_scared.mp3,1.95,0ed303e5ce0f6d8150c2
+57,Toby1x,curious,So who's the closest?,057_Toby1x_curious.mp3,1.25,df90181732b6527f971e
+58,Toby1x,surprised,The egg is falling!,058_Toby1x_surprised.mp3,1.32,ec50b12772438a792975
+59,Bongo,laugh,That's because she's asleep!,059_Bongo_laugh.mp3,2.43,00a9d3f9aee9527ee473
+60,Bongo,curious,What did he say?,060_Bongo_curious.mp3,0.83,113b6927eab929651000
+61,Bongo,curious,"Lulu, did you tell him not to turn?",061_Bongo_curious.mp3,2.04,376262cb4b3d8a806eee
+62,Bongo,curious,Wait. Is the egg dancing to my drum?,062_Bongo_curious.mp3,2.65,4db2f3aac81bfe82e6b0
+63,Bongo,sorry,Sorry! I got carried away.,063_Bongo_sorry.mp3,1.99,9b868dc1bfdd099b7ff3
+64,Bongo,kind,Okay. Nice and slow.,064_Bongo_kind.mp3,1.93,be7467014e5f7de4130d
+65,Tata,surprised,I'm up first!,065_Tata_surprised.mp3,1.19,696c5a1ed42da1cc87dc
+66,Tata,scared,"Grandpa, don't turn around!",066_Tata_scared.mp3,2.17,887577e9089e17ab0c35
+67,Tata,excited,Racing an egg? I'm in!,067_Tata_excited.mp3,2.42,7b6754bb4e8c1ea58cca
+68,Tata,proud,I'm in the lead!,068_Tata_proud.mp3,1.37,323930f68b46a65a57b7
+69,Tata,curious,Huh? Isn't this a race?,069_Tata_curious.mp3,2.01,aa4163b5b29f0f7d493d
+70,Tata,proud,I'll be first to the egg!,070_Tata_proud.mp3,1.58,bec0a01e6bc50d3fb3b9
+71,Tata,curious,First place is right up there.,071_Tata_curious.mp3,1.93,83cbd85116b74afc7722
+72,Tata,kind,Never mind. I'll take last.,072_Tata_kind.mp3,2.21,6e7b4e84790e28e8a755
+73,Tata,excited,Go on! I've got this!,073_Tata_excited.mp3,1.99,e0c40bca8415840ad711
+74,Tata,laugh,"Come on, give me more!",074_Tata_laugh.mp3,2.56,4cf45a8801e1dcfcdf13
+75,Tata,happy,"You know, last place is pretty cool.",075_Tata_happy.mp3,2.74,f1f60da99002ce77472d
+76,Lulu,neutral,"Not at all, dear.",076_Lulu_neutral.mp3,1.46,dfa6cd58691cd0260688
+77,Lulu,surprised,You found it? Where?,077_Lulu_surprised.mp3,1.76,bb93fe612476fda9b1e0
+78,Lulu,excited,I'll tell him right away!,078_Lulu_excited.mp3,1.63,8a90da79b098159860c8
+79,Lulu,happy,"He said, let me see it!",079_Lulu_happy.mp3,1.98,872b52253a99816de444
+80,Lulu,sorry,I did. And he asked me why not.,080_Lulu_sorry.mp3,2.94,f738412c53272e4ca289
+81,Lulu,sad,He turned around to ask.,081_Lulu_sad.mp3,1.83,b04f34d49835a4ca53c9
+82,Lulu,surprised,Grandpa heard that.,082_Lulu_surprised.mp3,1.48,5154c1fb3145d1d1cef4
+83,Lulu,scared,"So happy, he's wagging his tail!",083_Lulu_scared.mp3,3.09,e49a596622e288776e65
+84,Mr. Geo,neutral,"Just so you know, I'm not walking.",084_MrGeo_neutral.mp3,2.14,32efe2d8bbbb65657bf4
+85,Kiki,laugh,Again! Again!,085_Kiki_laugh.mp3,2.09,8fd111174871fa927c45

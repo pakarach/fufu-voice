@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตกใจ,อย่าเพิ่งหันนะ,001_Fufu_surprised.mp3,1.0,178fa35a91b8253527e4
+2,Fufu,ใจดี,เจ้าตัวเล็ก ไม่ต้องกลัวนะ,002_Fufu_kind.mp3,1.92,e70aae232b403f1d45f5
+3,Fufu,ตื่นเต้น,จริงสิ ของที่ปู่ตามหาเลย,003_Fufu_excited.mp3,2.23,93a12dd8a111842bad7f
+4,Fufu,ดีใจ,บอกเลย บอกเลย!,004_Fufu_happy.mp3,1.59,640332d10f6744b3e560
+5,Fufu,ตื่นเต้น,ตามไปเร็ว!,005_Fufu_excited.mp3,0.83,4ba470da8ce898e27a67
+6,Fufu,ตกใจ,ทาทาวิ่งเลยไข่ไปแล้ว,006_Fufu_surprised.mp3,1.84,b1c75ec05ba1f8786d14
+7,Fufu,ดีใจ,ร่มสเตลล่า นุ่มที่สุดเลย,007_Fufu_happy.mp3,2.04,a92d860cb9b10b34d1d0
+8,Fufu,ตกใจ,เร็วไป บงโก้ เร็วไป!,008_Fufu_surprised.mp3,1.92,4f4fa50dec9f1c4b15e1
+9,Fufu,ใจดี,เพื่อนๆ ที่บ้าน ตบมือช้าๆ ไปด้วยกันนะ,009_Fufu_kind.mp3,2.5,6a2069213d76984fd0b7
+10,Fufu,กระซิบ,ช้าลงอีก ช้าลงอีก,010_Fufu_whisper.mp3,2.22,508928725ef3df244170
+11,Fufu,ตกใจ,หางปู่ลื่นจังเลย,011_Fufu_surprised.mp3,1.52,0055d5dd6a12cc32e32a
+12,Fufu,สงสัย,เสียงอะไรน่ะ,012_Fufu_curious.mp3,0.97,e790f6c0a17412752f38
+13,Fufu,กระซิบ,ข้างล่าง ทะเลทั้งนั้นเลย,013_Fufu_whisper.mp3,2.56,d8520f80282b1674b414
+14,Fufu,สงสัย,ไปได้แค่คนเดียว ไข่ถึงจะไม่ตก,014_Fufu_curious.mp3,2.12,4f18e6b665fa7ec04c18
+15,Fufu,ใจดี,โรโร่ไม่ต้องรีบนะ พวกเราอยู่ตรงนี้,015_Fufu_kind.mp3,2.53,d92ad98daf30e9713b65
+16,Fufu,กระซิบ,อีกนิดเดียว โรโร่,016_Fufu_whisper.mp3,1.91,d008e05ce446693431f1
+17,Fufu,ตกใจ,โรโร่!,017_Fufu_surprised.mp3,0.93,4d8ab597a2ca3afa0961
+18,Roro,กระซิบ,ทุกคน อย่าเพิ่งขยับนะ,018_Roro_whisper.mp3,1.9,0306213668e34380923a
+19,Roro,สงสัย,ข้างในเป็นใครกันนะ,019_Roro_curious.mp3,1.44,c3d20d485568da1df5ab
+20,Roro,ภูมิใจ,โรโร่จะเฝ้าไข่เอง,020_Roro_proud.mp3,1.82,bae47323b93481b81e0c
+21,Roro,ตกใจ,ไข่กลิ้งไปแล้ว!,021_Roro_surprised.mp3,1.37,e1a8957696696710193d
+22,Roro,ตื่นเต้น,ไข่ รอโรโร่ด้วย!,022_Roro_excited.mp3,1.87,85e52f23d40be01a98d5
+23,Roro,กระซิบ,หยุดแล้ว,023_Roro_whisper.mp3,0.96,8d3fbf97c30e0963a24f
+24,Roro,ดีใจ,เก่งมากเลย เจ้าตัวเล็ก,024_Roro_happy.mp3,1.7,4fecfcc643c680d416d8
+25,Roro,หัวเราะ,สนุกจัง เอ๊ย ไม่ใช่ ตามไข่ก่อน,025_Roro_laugh.mp3,3.65,7aa4332a3f8b390b1cde
+26,Roro,กลัว,เดี๋ยวก็ชนไข่หรอก,026_Roro_scared.mp3,1.29,b83775a8bb18843bee89
+27,Roro,ตกใจ,ทาทาเนี่ยนะ,027_Roro_surprised.mp3,1.13,43cda61eb5db682438a8
+28,Roro,ตกใจ,โรโร่เหรอ,028_Roro_surprised.mp3,0.99,725b82e9a1c1dafe72ec
+29,Roro,เศร้า,แต่แขนโรโร่ สั้นนิดเดียวเอง,029_Roro_sad.mp3,2.57,25a9549aa6eedb74411e
+30,Roro,สงสัย,เจ้าตัวเล็ก กลัวเหมือนกันเหรอ,030_Roro_curious.mp3,1.88,d25298519816a41bd701
+31,Roro,ใจดี,ไม่เป็นไรนะ โรโร่กำลังไปหา,031_Roro_kind.mp3,2.44,0c94c9a0667974e4c8ed
+32,Bao Bao,กระซิบ,เปาเปาหายใจได้ไหม,032_BaoBao_whisper.mp3,1.8,5e752ac8bba250c7f67a
+33,Bao Bao,กลัว,ไข่ ไข่ ไข่!,033_BaoBao_scared.mp3,2.0,fd7e62b6453164631d73
+34,Bao Bao,สงสัย,ปู่ดีใจไหม,034_BaoBao_curious.mp3,1.06,19b5901b358f1eda3e75
+35,Mimi,กระซิบ,หายใจได้ แต่เบาๆ,035_Mimi_whisper.mp3,1.91,4877905dd2f1290836b7
+36,Mimi,ภูมิใจ,ปิดคดีหินเดินได้!,036_Mimi_proud.mp3,1.64,6f299df35fc51deaf6ad
+37,Mimi,ตกใจ,เกาะเอียงอีกแล้ว!,037_Mimi_surprised.mp3,1.32,2d5337d5f8e6edd300dd
+38,Mimi,ตื่นเต้น,ฮุมตามด้วย!,038_Mimi_excited.mp3,1.01,c6bddeae5796275b4c2b
+39,Stella,ดีใจ,ต้องเป็นตัวเล็กๆ แน่เลยจ้ะ,039_Stella_happy.mp3,1.85,b9053efa852bfa5a6ef9
+40,Stella,ตื่นเต้น,สเตลล่าอยู่ตรงนี้จ้ะ!,040_Stella_excited.mp3,1.56,bb2d1d252401ce746e4e
+41,Vivi,สงสัย,วีวี่ขอถามก่อนนะ นี่ไข่จริงๆ เหรอ,041_Vivi_curious.mp3,2.93,8d4fa4b5f84b69489f5a
+42,Vivi,ตื่นเต้น,ข่าวนี้ใหญ่ที่สุดเลย!,042_Vivi_excited.mp3,1.77,58b240118f7dc12cc185
+43,Vivi,เขิน,แล้ว วีวี่บอกปู่ได้ไหม,043_Vivi_shy.mp3,2.29,a3026139aced6ee249d2
+44,Vivi,ตื่นเต้น,วีวี่มีข่าว แต่ขอถามก่อน ลูลู่ว่างไหม,044_Vivi_excited.mp3,3.12,533a7c0b5d3bcd4f0e89
+45,Vivi,ตื่นเต้น,ช่วยบอกปู่ที ว่าเจอแล้ว!,045_Vivi_excited.mp3,2.15,161a3becb1a37e463513
+46,Vivi,ภูมิใจ,อยู่บนหลังปู่นี่เอง,046_Vivi_proud.mp3,1.64,c0c3038ad083e6b967aa
+47,Vivi,ตื่นเต้น,วีวี่จะบินไปบอกปู่ ให้อยู่นิ่งๆ,047_Vivi_excited.mp3,2.51,a16037d416fd82314d79
+48,Toby1x,กระซิบ,ทาทาเงียบมาทั้งคืนเลยนะ,048_Toby1x_whisper.mp3,1.92,2763d66facfb27f2214b
+49,Toby1x,สงสัย,ดูหลังตัวเองน่ะเหรอ,049_Toby1x_curious.mp3,1.23,8ee415308649f4a9f414
+50,Toby1x,สงสัย,เมื่อกี้ ไข่กลิ้งผ่านไปใช่ไหม,050_Toby1x_curious.mp3,1.9,d566789b05d2a8d0feb6
+51,Toby1x,ตกใจ,ไข่ไปทางหางปู่แล้ว!,051_Toby1x_surprised.mp3,1.47,726760db8ff5aafa2a46
+52,Toby1x,ตื่นเต้น,งั้นก็ไถลเลยสิ!,052_Toby1x_excited.mp3,1.37,330ae2fbee2babb7e5b0
+53,Toby1x,ตกใจ,ลูกไม้เด้งตามมาเพียบเลย!,053_Toby1x_surprised.mp3,1.8,e9c1fb8dd3d1474b6f4f
+54,Toby1x,เชียร์,ทาทาเก่งที่สุดเลย!,054_Toby1x_cheer.mp3,1.49,e3cb083db9cdfdb071e4
+55,Toby1x,กระซิบ,ไข่หยุดแล้ว อยู่ปลายหางเลย,055_Toby1x_whisper.mp3,2.44,8fafd229f37f2e3379bb
+56,Toby1x,กลัว,อย่าเพิ่งเดิน หางมันแกว่ง!,056_Toby1x_scared.mp3,1.78,516c99cd4a9b03ed5486
+57,Toby1x,สงสัย,ใครอยู่ใกล้ที่สุดล่ะ,057_Toby1x_curious.mp3,1.15,6016b9a8604ec404d88e
+58,Toby1x,ตกใจ,ไข่จะตกแล้ว!,058_Toby1x_surprised.mp3,1.05,15fdcabef9d1689b3abe
+59,Bongo,หัวเราะ,หลับอยู่ต่างหาก,059_Bongo_laugh.mp3,1.95,8bd8f5081e7ce0ecf9ff
+60,Bongo,สงสัย,ปู่ว่ายังไงบ้าง,060_Bongo_curious.mp3,1.0,473b4070757fc972b0dc
+61,Bongo,สงสัย,ลูลู่บอกปู่หรือยัง ว่าอย่าหัน,061_Bongo_curious.mp3,2.05,30487a97824abd3a5f5f
+62,Bongo,สงสัย,เดี๋ยวนะ ไข่เต้นตามกลองหรือเปล่า,062_Bongo_curious.mp3,2.5,064ad37cbffa8cdda49a
+63,Bongo,ขอโทษ,ขอโทษที บงโก้ตีเพลินไปหน่อย,063_Bongo_sorry.mp3,2.55,1276c6393dda24a9d4ed
+64,Bongo,ใจดี,งั้นเอาช้าๆ นะ,064_Bongo_kind.mp3,1.2,2a3d5a199102725356fc
+65,Tata,ตกใจ,ทาทาตื่นคนแรก!,065_Tata_surprised.mp3,1.47,d5b4ce314bbafa11edb8
+66,Tata,กลัว,ปู่ฮูม อย่าเพิ่งหันนะ!,066_Tata_scared.mp3,2.12,9c928c87ffdbc612eee4
+67,Tata,ตื่นเต้น,แข่งกับไข่เหรอ ทาทาเอาด้วย!,067_Tata_excited.mp3,2.37,d615604129105b059f0f
+68,Tata,ภูมิใจ,ทาทานำแล้ว!,068_Tata_proud.mp3,1.52,d5b50381f89647505cad
+69,Tata,สงสัย,อ้าว ไม่ได้แข่งกันเหรอ,069_Tata_curious.mp3,1.64,7325a8cef224cf5a1220
+70,Tata,ภูมิใจ,ทาทาจะถึงไข่เป็นที่หนึ่ง!,070_Tata_proud.mp3,2.14,82f41377f8bf457194e2
+71,Tata,สงสัย,ที่หนึ่ง อยู่ข้างหน้านี่เอง,071_Tata_curious.mp3,2.01,98d3e5d5211a843cf085
+72,Tata,ใจดี,ไม่เอาแล้ว ทาทาขออยู่หลังสุด,072_Tata_kind.mp3,2.67,8260a69c35e6c48e9f00
+73,Tata,ตื่นเต้น,ไปเลย ตรงนี้ทาทากันให้!,073_Tata_excited.mp3,2.31,a732ccc27a37324e8914
+74,Tata,หัวเราะ,มาอีก มาอีกเลย!,074_Tata_laugh.mp3,2.49,434f3e37c8f65fae3e9e
+75,Tata,ดีใจ,อยู่หลังสุด ก็เท่เหมือนกันนะ,075_Tata_happy.mp3,2.2,f0516519ceb6e6f156c7
+76,Lulu,ปกติ,ลูลู่ว่างจ้ะ,076_Lulu_neutral.mp3,1.2,20590a86cbb8f70dc11a
+77,Lulu,ตกใจ,เจอแล้วเหรอ อยู่ไหนจ๊ะ,077_Lulu_surprised.mp3,1.71,0d6a1e53136b028db463
+78,Lulu,ตื่นเต้น,ลูลู่จะบอกปู่เดี๋ยวนี้เลยจ้ะ,078_Lulu_excited.mp3,2.0,dc25db02b0c2fc5f3e0e
+79,Lulu,ดีใจ,ปู่บอกว่า ขอดูหน่อย,079_Lulu_happy.mp3,2.01,384ca0e5b5f294568827
+80,Lulu,ขอโทษ,บอกแล้วจ้ะ ปู่ถามว่า ทำไมล่ะ,080_Lulu_sorry.mp3,3.19,1035ac767aeb535ca8dd
+81,Lulu,เศร้า,แล้วก็หันมาถาม,081_Lulu_sad.mp3,1.51,6b9860612a84efa9d42f
+82,Lulu,ตกใจ,ปู่ได้ยินแล้วจ้ะ,082_Lulu_surprised.mp3,1.2,4af36fca737c57cda248
+83,Lulu,กลัว,ดีใจมาก จนกระดิกหางแล้ว!,083_Lulu_scared.mp3,2.65,168a7789a76fc3ccfaa0
+84,Mr. Geo,ปกติ,ครูไม่ได้เดินนะครับ,084_MrGeo_neutral.mp3,1.26,c4f4c131ec7553da31b6
+85,Kiki,หัวเราะ,อีกรอบ อีกรอบ!,085_Kiki_laugh.mp3,1.87,fb2c48c49702d57502dd
