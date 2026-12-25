@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Giant Duck Bath,001_MrGeo_happy.mp3,1.73,daf2ddb393e5d056fabc
+2,Mr. Geo,happy,"Today, we're learning how to take a bath.",002_MrGeo_happy.mp3,2.33,8fa131b6a7781550ec72
+3,Mr. Geo,happy,It's called The Giant Duck Bath.,003_MrGeo_happy.mp3,2.16,1734be74394a62e56981
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"Pull a rope, and the water pours right there.",005_MrGeo_kind.mp3,2.89,5aae22340296198fbea9
+6,Mr. Geo,kind,Water always runs down. So we start at the top.,006_MrGeo_kind.mp3,3.31,bea64073fea7062d86f1
+7,Mr. Geo,neutral,"Mr. Geo's rule. Head, body, then feet.",007_MrGeo_neutral.mp3,4.0,52516f703958113d8201
+8,Mr. Geo,kind,"One. Head. It's at the top, so it goes first.",008_MrGeo_kind.mp3,3.87,c880f0514226be1ca376
+9,Mr. Geo,kind,Two. Body. The water takes the jam down.,009_MrGeo_kind.mp3,3.96,9a3535b7bfb855a035f8
+10,Mr. Geo,kind,"Three. Feet. They're at the bottom, so they go last.",010_MrGeo_kind.mp3,3.9,32d25fd3cdc009d6089d
+11,Mr. Geo,curious,"Friends, can you help? What did Toby skip?",011_MrGeo_curious.mp3,3.06,0f9e4fece887538471a3
+12,Mr. Geo,proud,"Head, body, feet. That's all of it.",012_MrGeo_proud.mp3,3.12,77e61cc8db8c19ae1e86
+13,Mr. Geo,laugh,The duck says quack. That means yes.,013_MrGeo_laugh.mp3,3.64,388af4f102d54f43905c
+14,Mr. Geo,curious,"What do you think? All at once, or one at a time?",014_MrGeo_curious.mp3,3.17,f93e8c99cd11342a8f8c
+15,Mr. Geo,kind,"One step at a time, the water carries all the dirt down.",015_MrGeo_kind.mp3,3.96,bea8e24607dd23e478a6
+16,Mr. Geo,happy,Let's practice. Look at the duck. What do we wash next?,016_MrGeo_happy.mp3,3.68,e16e5e92eabaea555933
+17,Mr. Geo,excited,Now it's your turn.,017_MrGeo_excited.mp3,1.34,717a387d0b34223479de
+18,Mr. Geo,cheer,Wonderful! You got every one!,018_MrGeo_cheer.mp3,2.37,7530df61c2ec66f51ec2
+19,Mr. Geo,excited,"Now, stand up. Let's pretend to take a bath together.",019_MrGeo_excited.mp3,3.2,823a324da2d8812284cd
+20,Mr. Geo,kind,"Head. Rub gently, all over.",020_MrGeo_kind.mp3,2.87,f501dcb6e0efaaf6da82
+21,Mr. Geo,kind,Body. Rub your round tummy.,021_MrGeo_kind.mp3,2.73,6bde81acb2a7ef0d6829
+22,Mr. Geo,happy,Then feet. Bend down and rub them.,022_MrGeo_happy.mp3,2.5,9a3886213b81346cbdc1
+23,Mr. Geo,kind,"For a real bath, always have a grown-up with you.",023_MrGeo_kind.mp3,3.08,54ce2db1adfe1dbb150c
+24,Mr. Geo,kind,"Remember. Head, body, then feet.",024_MrGeo_kind.mp3,3.43,a14008f09574bbe9069f
+25,Mr. Geo,happy,"No problem. A quick blow-dry, and I'll be dry.",025_MrGeo_happy.mp3,3.16,44cf026481a836ccfd66
+26,Mr. Geo,curious,"My head is dry. My body is dry. Hmm, where are my feet?",026_MrGeo_curious.mp3,5.33,6b10407d335df0bf07c8
+27,Kiki,surprised,Wow! That duck is as big as a house!,027_Kiki_surprised.mp3,3.21,36b9c9a50ebf7717059c
+28,Kiki,happy,The feet are clean.,028_Kiki_happy.mp3,1.47,d658b96d34f7aac325e6
+29,Kiki,surprised,Wait. The jam is sliding down.,029_Kiki_surprised.mp3,2.37,34807eddc790cda57868
+30,Kiki,laugh,Its feet look like toast with jam!,030_Kiki_laugh.mp3,3.14,1bdcf5b75478de6d81ae
+31,Kiki,surprised,Quack! The duck is spraying a rainbow!,031_Kiki_surprised.mp3,2.93,580b1206914f365b2e4b
+32,Kiki,happy,You smell so nice and clean!,032_Kiki_happy.mp3,2.35,ffcb83beb74de5de5922
+33,Kiki,curious,His fur is getting fluffy.,033_Kiki_curious.mp3,1.92,41c1d32bdbf6a1bc5126
+34,Bao Bao,curious,It's dirty all over. There's even jam on its head.,034_BaoBao_curious.mp3,4.26,29918471c7f14cffdd9b
+35,Bao Bao,excited,The feet are the closest. Bao Bao will wash the feet first!,035_BaoBao_excited.mp3,4.11,6eb08e1aa257ec5cc1d9
+36,Bao Bao,happy,"Now, the head. Whoosh!",036_BaoBao_happy.mp3,2.38,3e0fe1e55d3234910f18
+37,Bao Bao,surprised,Oh no. The feet are dirty again!,037_BaoBao_surprised.mp3,3.24,5517f38b9002bf20b1cb
+38,Bao Bao,happy,Wash the head. Whoosh!,038_BaoBao_happy.mp3,2.11,b981c311594fae00e40e
+39,Bao Bao,happy,Wash the body. Big round tummy. Whoosh!,039_BaoBao_happy.mp3,4.14,180ced13692e1ac0ec96
+40,Bao Bao,excited,"Wash the feet. Whoosh! This time, they stay clean.",040_BaoBao_excited.mp3,4.66,525621f0307390a64c67
+41,Bao Bao,curious,So pretty. Can Bao Bao eat a rainbow?,041_BaoBao_curious.mp3,3.73,e86e3082158b49f88ac5
+42,Bao Bao,surprised,Mr. Geo turned into a ball!,042_BaoBao_surprised.mp3,2.65,1a529788154981a5bfef
+43,Ollie,surprised,The duck rolled in the garden. It's dirty again.,043_Ollie_surprised.mp3,3.51,1f2357e61acc8b256b0f
+44,Ollie,curious,Really? Let's wait and see.,044_Ollie_curious.mp3,2.06,cebdab05b87d1df12a17
+45,Ollie,surprised,The mud is sliding down to the feet again!,045_Ollie_surprised.mp3,2.51,89e89f0855e2ab476b61
+46,Ollie,excited,The body! He didn't wash the body!,046_Ollie_excited.mp3,2.84,80d26435007af28b925e
+47,Ollie,cheer,Clean from head to toe!,047_Ollie_cheer.mp3,1.9,d630647aca8ae4c08378
+48,Ollie,surprised,"Fluffier, and fluffier.",048_Ollie_surprised.mp3,2.35,481546486a8ffbe1a1fa
+49,Toby1x,excited,Toby will do it. Super fast!,049_Toby1x_excited.mp3,1.92,194c755e78b430856785
+50,Toby1x,happy,Head. Whoosh!,050_Toby1x_happy.mp3,1.21,32a2bc378c171d535e8d
+51,Toby1x,proud,Then feet. Whoosh! All done.,051_Toby1x_proud.mp3,2.43,baa2d29962d2a3bd00de
+52,Toby1x,surprised,Huh? Where did that come from?,052_Toby1x_surprised.mp3,1.8,32148b34e7a6e32c1827
+53,Toby1x,shy,Too fast. Toby will try again.,053_Toby1x_shy.mp3,2.12,2f82aa4fdc8bf885a492
+54,Toby1x,happy,Wash the body. Whoosh!,054_Toby1x_happy.mp3,1.84,13e24f61c1fef7d35be8
+55,Toby1x,happy,And then the feet. Whoosh!,055_Toby1x_happy.mp3,1.82,664192c5e47eb6c4f75c
+56,Toby1x,laugh,One step at a time is faster than washing twice.,056_Toby1x_laugh.mp3,3.29,6a394603707b4d2ea507
+57,Toby1x,surprised,Quack! The duck sprayed Mr. Geo!,057_Toby1x_surprised.mp3,2.43,654ea92a9d58168ea679
+58,Mimi,surprised,This time it's extra messy. Jam and mud.,058_Mimi_surprised.mp3,3.63,86358c2320da1abf7c37
+59,Mimi,surprised,Wait! That's too much water.,059_Mimi_surprised.mp3,1.99,172918ca77a1180f0cbd
+60,Mimi,surprised,The duck is floating away.,060_Mimi_surprised.mp3,1.7,798058a6e5b07eea2cf0
+61,Mimi,excited,One at a time!,061_Mimi_excited.mp3,1.28,63a45733ad58c8d9ec93
+62,Mimi,cheer,Now the whole splash park smells nice!,062_Mimi_cheer.mp3,2.71,34038bf3dce461f64abe
+63,Mimi,laugh,We can't find them. It's all fluff.,063_Mimi_laugh.mp3,2.88,3cd5d4d422b0cb0fb3f4
+64,Fufu,excited,Fufu has an idea. Pull all the ropes at once!,064_Fufu_excited.mp3,3.23,480e55ded971a1d091df
+65,Fufu,surprised,The tub is flowing over!,065_Fufu_surprised.mp3,1.79,b04bc42920c3435db9ec
+66,Fufu,excited,"Ducky, come back!",066_Fufu_excited.mp3,1.43,cab14c65f3ed62ec03da
+67,Fufu,shy,Okay. Fufu will do it in order.,067_Fufu_shy.mp3,2.77,4b63f362fa2cea90a87b
+68,Fufu,happy,Head first. Whoosh!,068_Fufu_happy.mp3,1.78,27cd3e7c6583e13b31d2
+69,Fufu,happy,"Next, the body. Whoosh!",069_Fufu_happy.mp3,2.15,ba2f62a9143b8f9248bb
+70,Fufu,excited,"Last, the feet. Whoosh!",070_Fufu_excited.mp3,2.26,ae434921af6dd85b50c4
+71,Fufu,laugh,"Fufu wants to float like a duck, too. Quack!",071_Fufu_laugh.mp3,3.6,a628593c595d7995fe98
+72,Fufu,laugh,Now he's fluffier than Fufu. Quack!,072_Fufu_laugh.mp3,3.35,2cd0b04cb67d6cdc738f
