@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,ร่มสีรุ้งของสเตลล่า,001_Fufu_excited.mp3,1.73,53267d02e0c7c72758e4
+2,Fufu,ใจดี,ไม่เป็นไร ลูลู่ ข้างบนเป็นยังไงบ้าง,002_Fufu_kind.mp3,2.51,cf679185d209a06ab8bc
+3,Fufu,ตื่นเต้น,รีบหาที่หลบฝนกันเถอะ,003_Fufu_excited.mp3,1.57,480a8ae97a00c7f8820a
+4,Fufu,สงสัย,งั้นหลบใต้อะไรดีล่ะ,004_Fufu_curious.mp3,1.4,56d3b000607f64f5fe60
+5,Fufu,ดีใจ,เปาเปา มาอยู่ด้วยกันนะ,005_Fufu_happy.mp3,1.75,4352fc4dd11a2d58b611
+6,Fufu,เขิน,แต่ฟูๆ ยังเปียกอยู่ครึ่งตัวเลย,006_Fufu_shy.mp3,2.43,0e0659950e63ff0e7462
+7,Fufu,สงสัย,นับทำไมเหรอครับ,007_Fufu_curious.mp3,1.0,72fd4aefc907b5399932
+8,Fufu,ตื่นเต้น,เพื่อนๆ ที่บ้าน ช่วยกันนับนะ,008_Fufu_excited.mp3,1.72,d5a2d9feff19f6305b76
+9,Fufu,ปกติ,หนึ่ง สอง,009_Fufu_neutral.mp3,1.46,48c1d1675667a02723f7
+10,Fufu,ปกติ,หนึ่ง สอง สาม สี่,010_Fufu_neutral.mp3,2.6,6607ff4a049e7b5bbd07
+11,Fufu,สงสัย,เอ๊ะ แล้วมีมี่กับโรโร่ มีร่มหรือยังนะ,011_Fufu_curious.mp3,2.73,fd74012e031ffec12d30
+12,Fufu,ตื่นเต้น,มีมี่ โรโร่ อยู่นี่เอง,012_Fufu_excited.mp3,1.84,384aaca0ba3b3eca2c0f
+13,Fufu,ใจดี,สเตลล่าไม่ชอบให้ชมเหรอ,013_Fufu_kind.mp3,1.76,c24c80a00fb9d6fd1582
+14,Fufu,ใจดี,งั้นพวกเราหันไปทางอื่นก็ได้นะ,014_Fufu_kind.mp3,1.93,640fbede425fb1cf0fb0
+15,Fufu,สงสัย,อะไรเหรอ สเตลล่า,015_Fufu_curious.mp3,1.21,faebc17a77bbde9f1969
+16,Fufu,ตื่นเต้น,แสงมาแล้ว นับเลย,016_Fufu_excited.mp3,1.69,b7b6b1d0d0043838ede0
+17,Fufu,ปกติ,หนึ่ง สอง สาม สี่ ห้า หก,017_Fufu_neutral.mp3,3.58,731f890ba20908c1234c
+18,Fufu,ดีใจ,สีเหมือนร่มของสเตลล่าเลย,018_Fufu_happy.mp3,1.99,ab5a7fd2dc224c8a25e3
+19,Fufu,ตกใจ,เมื่อกี้ยังอยู่ตรงนี้เลย,019_Fufu_surprised.mp3,1.57,79448ac545ea7310068d
+20,Bao Bao,ตกใจ,ฝนมาแล้ว เปียกหมดเลย!,020_BaoBao_surprised.mp3,2.49,ee76776c97b2dddb8947
+21,Bao Bao,สงสัย,แล้วทำไมข้างล่าง ไม่มีแดดบ้างล่ะ,021_BaoBao_curious.mp3,2.4,fa10aef28145e8af259e
+22,Bao Bao,สงสัย,มีใบของเปาเปาไหม,022_BaoBao_curious.mp3,1.57,db64acbd4e50e25833b5
+23,Bao Bao,ดีใจ,ไม่เปียกแล้ว สบายจังเลย,023_BaoBao_happy.mp3,2.37,0cdcfe705acd97f69c14
+24,Bao Bao,ขอโทษ,ขอโทษนะ ขยับมาชิดๆ อีกสิ,024_BaoBao_sorry.mp3,3.17,45c3ce3b86b11d02b024
+25,Bao Bao,ตื่นเต้น,โห ร่มสีรุ้ง,025_BaoBao_excited.mp3,1.97,437c3300813f7b58bb3a
+26,Bao Bao,ตื่นเต้น,สวยที่สุดเลย!,026_BaoBao_excited.mp3,1.52,7c63576b441041510cb3
+27,Bao Bao,ขอโทษ,ขอโทษนะ ก็มันสวยจริงๆ นี่นา,027_BaoBao_sorry.mp3,3.44,84d91b21d32d2f8903cb
+28,Bao Bao,หัวเราะ,หุบอีกแล้ว,028_BaoBao_laugh.mp3,2.21,a1bda96877fbaa83bbd5
+29,Bao Bao,ปกติ,หนึ่ง สอง สาม สี่ ห้า หก,029_BaoBao_neutral.mp3,4.35,3b5ec10daba3528f794c
+30,Bao Bao,ดีใจ,เดี๋ยวนะ เปาเปาขอพิงหินอุ่นๆ ก่อน,030_BaoBao_happy.mp3,3.29,5e086f9b5215b9169dcc
+31,Bao Bao,ตกใจ,อ้าว หินหายไปไหนล่ะ,031_BaoBao_surprised.mp3,1.85,7b43a9f5592a1edf15e8
+32,Tata,ตื่นเต้น,ทาทาเปียกก่อน ทาทาที่หนึ่ง!,032_Tata_excited.mp3,2.85,e14d9889af1a8486512f
+33,Tata,เขิน,ทาทาไม่ได้กลัวนะ แค่ แค่มาอยู่เป็นเพื่อน,033_Tata_shy.mp3,3.68,1d5780b2f48be1a515bb
+34,Tata,ตื่นเต้น,หัวทาทาก็ดังนะ ดังที่หนึ่งเลย,034_Tata_excited.mp3,2.96,952a384111c259ae2e74
+35,Toby1x,หัวเราะ,อันนี้ก็แข่งด้วยเหรอ,035_Toby1x_laugh.mp3,2.02,8151295bcc0b14fa42f4
+36,Toby1x,กลัว,เสียงอะไร ดังจังเลย,036_Toby1x_scared.mp3,1.84,c4bae2a3b0319b3af40f
+37,Toby1x,สงสัย,ใต้ต้นไม้ใหญ่ดีไหม,037_Toby1x_curious.mp3,1.18,5e20bb8fff39bdde8061
+38,Toby1x,สงสัย,เสียงอะไร เหมือนมีคนตีกลอง,038_Toby1x_curious.mp3,2.02,0e3da4b7c8875c780e83
+39,Toby1x,หัวเราะ,ฝนเล่นดนตรีเก่งจัง,039_Toby1x_laugh.mp3,2.26,5032edbd40d6f64d1d9b
+40,Lulu,ขอโทษ,ขอโทษนะจ๊ะ ลูลู่ดึงเมฆเพลินไปหน่อย,040_Lulu_sorry.mp3,3.56,f32b93d397890274b25b
+41,Lulu,ตกใจ,ข้างบนนี้ แดดออกอยู่เลยจ้ะ,041_Lulu_surprised.mp3,2.28,cfd29275a9a131f0f33b
+42,Lulu,ใจดี,ฟ้าร้องอยู่ อย่าหลบใต้ต้นไม้ใหญ่นะจ๊ะ,042_Lulu_kind.mp3,3.03,abdcb87c952d1d82e218
+43,Kiki,ตื่นเต้น,ร่มใบไม้ยักษ์ มาแล้ว!,043_Kiki_excited.mp3,2.15,0073c9c12a022ae8422e
+44,Kiki,หัวเราะ,ครูคะ หัวครูอยู่นอกร่มค่ะ,044_Kiki_laugh.mp3,3.12,64f619230bf7f65cf52e
+45,Kiki,ตื่นเต้น,เหลือใบใหญ่ที่สุด อยู่ได้สองคนเลย,045_Kiki_excited.mp3,2.92,35452fa57a379a24d305
+46,Kiki,ปกติ,หนึ่ง สอง,046_Kiki_neutral.mp3,1.46,ff0ae4aba93687aa859a
+47,Kiki,ปกติ,หนึ่ง สอง สาม สี่,047_Kiki_neutral.mp3,2.77,b6fdadb033874db9c3cb
+48,Kiki,ตื่นเต้น,ได้ตั้งสี่ มันไปไกลแล้ว!,048_Kiki_excited.mp3,2.47,1d563f518161a0eaf691
+49,Ollie,ดีใจ,ใบนี้กว้างเท่าหูออลลี่เลย,049_Ollie_happy.mp3,2.16,ec7e2f1263859428848c
+50,Ollie,กลัว,ฟ้าร้องอีกแล้ว ใกล้มากเลย,050_Ollie_scared.mp3,2.51,985beb1bf4116ebd6b18
+51,Ollie,ปกติ,หนึ่ง สอง,051_Ollie_neutral.mp3,1.42,bd870443a0d1281d083e
+52,Ollie,ตกใจ,นับได้แค่สองเอง,052_Ollie_surprised.mp3,1.51,f96c14d93d502eaeefe7
+53,Ollie,ปกติ,หนึ่ง สอง สาม สี่,053_Ollie_neutral.mp3,2.91,7d4e56e82be5b45c8395
+54,Ollie,ภูมิใจ,ออลลี่ไม่กลัวแล้ว นับสนุกดี,054_Ollie_proud.mp3,2.49,051396fe505701fe50fc
+55,Mr. Geo,ใจดี,ครูก็ได้มาใบหนึ่งครับ,055_MrGeo_kind.mp3,1.4,8dd5a0b738e7534c05ae
+56,Mr. Geo,เขิน,มิน่าล่ะ ครูถึงยังเปียกอยู่,056_MrGeo_shy.mp3,2.63,aafd15b871774f35dbf7
+57,Mr. Geo,ใจดี,ครูมีเกมครับ เห็นแสงวาบเมื่อไหร่ ให้เริ่มนับ,057_MrGeo_kind.mp3,3.52,e217f43eea7ae89ca2a3
+58,Mr. Geo,ใจดี,นับจนได้ยินเสียง ยิ่งนับได้เยอะ ฟ้าร้องยิ่งอยู่ไกล,058_MrGeo_kind.mp3,4.82,9fcc5283e6cabc61c071
+59,Bongo,หัวเราะ,บงโก้ไม่ได้ตีนะ ฝนตีให้เอง!,059_Bongo_laugh.mp3,3.59,bf0e184b329f197e917a
+60,Bongo,ตื่นเต้น,งั้นบงโก้ตีคู่กับฝนเลยนะ,060_Bongo_excited.mp3,1.85,8bde3257f436e8f92738
+61,Roro,เศร้า,ใบไม้ของโรโร่ ยกไม่ถึงหัว,061_Roro_sad.mp3,2.93,8c14a1ef95104c5b4f79
+62,Roro,ตกใจ,โห ร่มยักษ์เลย!,062_Roro_surprised.mp3,2.0,e4ff83d5d9e417abae14
+63,Roro,ตื่นเต้น,ฟ้าแลบ แล้วสีก็เปลี่ยนด้วย!,063_Roro_excited.mp3,2.22,343e8a7ba02556785cf7
+64,Roro,ตกใจ,อ้าว ร่มหุบแล้ว,064_Roro_surprised.mp3,1.49,3c73704c5cedd94257be
+65,Roro,กระซิบ,ได้เลย ห้ามชมเด็ดขาด,065_Roro_whisper.mp3,2.42,5c0177166e465e6ec692
+66,Roro,เขิน,ร่มนี้ ก็ ธรรมดามากเลย,066_Roro_shy.mp3,2.57,2c751ee9f96e4c5090c5
+67,Roro,ตกใจ,ห้ามชมนะ!,067_Roro_surprised.mp3,0.96,9ca5622ac8ec84e0170a
+68,Roro,หัวเราะ,บอกแล้วไง,068_Roro_laugh.mp3,1.78,d0b1f9af2d4fb0a5ed2b
+69,Roro,ดีใจ,ไม่มีใครมองแล้วนะ,069_Roro_happy.mp3,1.49,277376a91491fbf31be5
+70,Roro,ตื่นเต้น,ฝนหยุดแล้วด้วย!,070_Roro_excited.mp3,1.23,ac4e6c18dc7ac13ff546
+71,Roro,ตกใจ,คราวนี้ไม่หุบแล้ว!,071_Roro_surprised.mp3,1.44,e6867acf171a2710f1d9
+72,Roro,สงสัย,เมื่อกี้ สเตลล่าจะบอกอะไรเหรอ,072_Roro_curious.mp3,1.92,2f03345ca78656f8fa03
+73,Roro,กลัว,โรโร่ไม่ได้กลัวนะ แต่ หินเดินได้เหรอ,073_Roro_scared.mp3,3.5,bfb4b26a50aad9063c08
+74,Mimi,เศร้า,ของมีมี่ก็ใบเล็กนิดเดียว,074_Mimi_sad.mp3,2.42,37ac11d4190992c2ddf5
+75,Mimi,สงสัย,แต่สเตลล่าก็ไม่มีร่มเหมือนกันนี่,075_Mimi_curious.mp3,2.0,93d59321e08ad772a84e
+76,Mimi,ดีใจ,ไม่เปียกเลยสักนิด,076_Mimi_happy.mp3,1.26,95d2d3a22b2cecb0b56b
+77,Mimi,ตื่นเต้น,สวยจังเลย สเตลล่า!,077_Mimi_excited.mp3,1.75,3bb8f4ebfa553b33e242
+78,Mimi,กระซิบ,งั้นห้ามชมนะ โรโร่,078_Mimi_whisper.mp3,2.23,0cd412180c427df89a0e
+79,Mimi,หัวเราะ,ใช่ ธรรมดาที่สุดในโลก,079_Mimi_laugh.mp3,2.65,4d9dd1bda5bd0b6892be
+80,Mimi,ตกใจ,ห้ามชมนะ!,080_Mimi_surprised.mp3,0.96,c5215cc58fd2d7bf9052
+81,Mimi,ปกติ,หนึ่ง สอง สาม สี่ ห้า หก,081_Mimi_neutral.mp3,3.88,80bc09674a86db3c56e6
+82,Mimi,กระซิบ,ไม่มีเสียงแล้ว,082_Mimi_whisper.mp3,1.22,a3842de37c31fac6e81a
+83,Mimi,ตื่นเต้น,ดูนั่นสิ รุ้งกินน้ำ!,083_Mimi_excited.mp3,2.04,fedb07b240ca512c3d7d
+84,Mimi,สงสัย,พื้นตรงนี้แห้งเป็นวงกลมเลย,084_Mimi_curious.mp3,2.05,7de38ebe67e0d3ecbee6
+85,Stella,เขิน,เอ่อ ม มาหลบข้างๆ สเตลล่าไหมจ๊ะ,085_Stella_shy.mp3,2.77,b09810eaee635327e5b1
+86,Stella,เขิน,ลองดูก่อนนะจ๊ะ,086_Stella_shy.mp3,1.33,034b82f7bf63590f2c36
+87,Stella,ขอโทษ,ขอโทษนะจ๊ะ พอเขินแล้ว มันหุบเองเลย,087_Stella_sorry.mp3,3.65,6d3d45011757d72f7bd4
+88,Stella,หัวเราะ,ธรรมดาก็ดีจ้ะ,088_Stella_laugh.mp3,2.13,63a459dd46eaad05376d
+89,Stella,เขิน,ชอบจ้ะ แต่พอทุกคนมองพร้อมกัน ใจมันเต้นตึกตัก,089_Stella_shy.mp3,4.35,ebfc430704ed0ec976c6
+90,Stella,ใจดี,ขอบคุณนะจ๊ะ,090_Stella_kind.mp3,1.03,95ca40907c5a83a5c459
+91,Stella,ตกใจ,เอ๊ะ เมื่อกี้,091_Stella_surprised.mp3,1.16,abe2745657d5af8985a9
+92,Stella,เขิน,เอ่อ ม ไม่มีอะไรจ้ะ,092_Stella_shy.mp3,1.57,7ad6aad50ef31dbd20db
+93,Stella,เขิน,ข ขอบคุณจ้ะ,093_Stella_shy.mp3,1.51,33200b42ce472b7df811
+94,Stella,ดีใจ,ก็เขินนิดเดียวเองจ้ะ,094_Stella_happy.mp3,1.7,ef1e4979b34261ad8561
+95,Stella,เขิน,คือว่า เมื่อกี้ สเตลล่าเห็น,095_Stella_shy.mp3,2.71,2fb09429421a23cebe03

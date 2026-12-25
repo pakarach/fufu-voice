@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Stella's Rainbow Umbrella,001_Fufu_excited.mp3,1.88,c18651cad0c644ec774a
+2,Fufu,kind,"It's okay, Lulu. What's it like up there?",002_Fufu_kind.mp3,2.51,b34a5678f0b534779d86
+3,Fufu,excited,Let's find somewhere dry!,003_Fufu_excited.mp3,1.62,113f91d3af46c2c4602e
+4,Fufu,curious,Then what can we hide under?,004_Fufu_curious.mp3,1.63,91957c9fe872eea6890c
+5,Fufu,happy,"Let's share it, Bao Bao.",005_Fufu_happy.mp3,1.43,b43b66424936558e2239
+6,Fufu,shy,But half of me is still getting wet.,006_Fufu_shy.mp3,2.21,0fcc8be6d593c773318c
+7,Fufu,curious,What are we counting for?,007_Fufu_curious.mp3,1.35,e9a3cea9292a7d38f6fb
+8,Fufu,excited,"Friends at home, count with us.",008_Fufu_excited.mp3,1.95,307df474e9c5d6284271
+9,Fufu,neutral,"One, two.",009_Fufu_neutral.mp3,1.35,3083af5a741f2cc9b813
+10,Fufu,neutral,"One, two, three, four.",010_Fufu_neutral.mp3,2.36,2e118bff3ef4e73738e9
+11,Fufu,curious,Wait. Do Mimi and Roro have an umbrella?,011_Fufu_curious.mp3,2.77,dc97052a8aac03670224
+12,Fufu,excited,Mimi! Roro! There you are!,012_Fufu_excited.mp3,2.34,35777c7aba718e270cf7
+13,Fufu,kind,"Stella, don't you like it when we say nice things?",013_Fufu_kind.mp3,2.77,b652f948d1baaa81af52
+14,Fufu,kind,Then we can all look the other way.,014_Fufu_kind.mp3,1.91,ebad51fbadc210bdc220
+15,Fufu,curious,"What is it, Stella?",015_Fufu_curious.mp3,1.01,6f6b432497c3f1e61514
+16,Fufu,excited,There's the flash. Start counting!,016_Fufu_excited.mp3,2.06,f57d5308171c1c987f33
+17,Fufu,neutral,"One, two, three, four, five, six.",017_Fufu_neutral.mp3,3.49,ac0125f519f9a6859ad6
+18,Fufu,happy,It has the same colors as Stella's umbrella.,018_Fufu_happy.mp3,2.49,faab1829638ee6e71b12
+19,Fufu,surprised,It was right here a minute ago.,019_Fufu_surprised.mp3,1.77,891ae09a901b69df36c2
+20,Bao Bao,surprised,Here it comes! I'm all wet!,020_BaoBao_surprised.mp3,2.58,cdee45ff2d821cae946e
+21,Bao Bao,curious,Then why don't we get any sun down here?,021_BaoBao_curious.mp3,2.5,fedac228f4c582717429
+22,Bao Bao,curious,Is there one for me?,022_BaoBao_curious.mp3,1.23,c0dcb24b000835bf239b
+23,Bao Bao,happy,No more rain. This is so nice.,023_BaoBao_happy.mp3,3.24,5a5b3544849e24fd339b
+24,Bao Bao,sorry,"Oops, sorry. Come in closer.",024_BaoBao_sorry.mp3,2.93,9fbec1d089ba842c7825
+25,Bao Bao,excited,"Wow, a rainbow umbrella!",025_BaoBao_excited.mp3,2.57,552714ded857cb5e640a
+26,Bao Bao,excited,It's so beautiful!,026_BaoBao_excited.mp3,2.13,92cecc8643bd43d9fc56
+27,Bao Bao,sorry,Sorry. But it really is beautiful.,027_BaoBao_sorry.mp3,3.7,f8c11f4c8952af3bf4f0
+28,Bao Bao,laugh,It closed again!,028_BaoBao_laugh.mp3,2.21,f88b576fd577243cd0e3
+29,Bao Bao,neutral,"One, two, three, four, five, six.",029_BaoBao_neutral.mp3,5.22,70d1f4c725c20d32fb18
+30,Bao Bao,happy,Hold on. I just need to lean on that warm rock first.,030_BaoBao_happy.mp3,3.81,a2fb51185d6522b212de
+31,Bao Bao,surprised,Hey! Where did the rock go?,031_BaoBao_surprised.mp3,2.24,33cb9083a0c08dc8f1b1
+32,Tata,excited,I got wet first! I'm number one!,032_Tata_excited.mp3,2.76,91f4b3e375a4f0a14e11
+33,Tata,shy,"I'm not scared. I'm just, just keeping you company.",033_Tata_shy.mp3,4.49,c90fed16eec02cba7a01
+34,Tata,excited,"My head makes a sound, too. The loudest one!",034_Tata_excited.mp3,3.28,fb7f05c5284a88a33df4
+35,Toby1x,laugh,"That's a race, too?",035_Toby1x_laugh.mp3,1.82,90b42d58b8ce4ed35b10
+36,Toby1x,scared,What was that? It's so loud!,036_Toby1x_scared.mp3,2.05,fdedeeb17b66df42685d
+37,Toby1x,curious,How about under a big tree?,037_Toby1x_curious.mp3,1.56,760de374fee6498b8b50
+38,Toby1x,curious,What's that? It sounds like somebody's drumming.,038_Toby1x_curious.mp3,2.43,e54aefab55058f0fd30f
+39,Toby1x,laugh,The rain is a great musician!,039_Toby1x_laugh.mp3,2.6,7d7d842b29483303cd58
+40,Lulu,sorry,I'm so sorry. I got carried away with the clouds.,040_Lulu_sorry.mp3,3.99,32d317dc4f456adb5b7d
+41,Lulu,surprised,"Up here, it's still sunny!",041_Lulu_surprised.mp3,2.23,eee55a0e2775de64818c
+42,Lulu,kind,Not under a tall tree. Not when there's thunder.,042_Lulu_kind.mp3,3.57,0a1ed0f1806ea4a829e7
+43,Kiki,excited,"Giant leaf umbrellas, coming right up!",043_Kiki_excited.mp3,2.55,6f00f8ef11c8059468f9
+44,Kiki,laugh,"Mr. Geo, your head is outside the umbrella!",044_Kiki_laugh.mp3,3.81,490753474b3c5b7df8d6
+45,Kiki,excited,The biggest one is left. It's big enough for two!,045_Kiki_excited.mp3,3.51,4730d89b58625f846698
+46,Kiki,neutral,"One, two.",046_Kiki_neutral.mp3,1.32,22659a064921a3d8c2e4
+47,Kiki,neutral,"One, two, three, four.",047_Kiki_neutral.mp3,2.69,368e21daa2c24156e5bf
+48,Kiki,excited,Four! It's moving away!,048_Kiki_excited.mp3,2.0,35bb2c30095faa44d383
+49,Ollie,happy,This one is as big as my ears!,049_Ollie_happy.mp3,2.3,ba2e222f7f28b76a5bf1
+50,Ollie,scared,There's the thunder again. It sounds so close.,050_Ollie_scared.mp3,3.49,025a94dbe073cbfee8e9
+51,Ollie,neutral,"One, two.",051_Ollie_neutral.mp3,1.47,94246264a31b47411e96
+52,Ollie,surprised,We only got to two.,052_Ollie_surprised.mp3,1.52,0545d39b543237545baf
+53,Ollie,neutral,"One, two, three, four.",053_Ollie_neutral.mp3,3.02,88262ca28f26bdc13dd5
+54,Ollie,proud,I'm not scared anymore. Counting is fun.,054_Ollie_proud.mp3,3.28,dc4f1b2b7648150d0039
+55,Mr. Geo,kind,"I found one, too.",055_MrGeo_kind.mp3,1.19,2b957db6542c12def8fe
+56,Mr. Geo,shy,No wonder I'm still wet.,056_MrGeo_shy.mp3,1.71,e6110d7316bdc200db8c
+57,Mr. Geo,kind,"I know a game. When you see the flash, start counting.",057_MrGeo_kind.mp3,3.63,52155566f8b1c7cffb7f
+58,Mr. Geo,kind,"Count until you hear the boom. The more you count, the farther away it is.",058_MrGeo_kind.mp3,4.96,fc8a7930dbaef367ed90
+59,Bongo,laugh,It's not me! The rain is playing my drums!,059_Bongo_laugh.mp3,3.81,332c6e42c6dc79412117
+60,Bongo,excited,Then I'll play along with the rain!,060_Bongo_excited.mp3,1.94,7322850f2a62ec4edbe8
+61,Roro,sad,I can't get my leaf over my head.,061_Roro_sad.mp3,2.52,0856e2b4d8efbe98f994
+62,Roro,surprised,Whoa! A giant umbrella!,062_Roro_surprised.mp3,2.81,c9ff330b22d7f739176c
+63,Roro,excited,"The sky flashed, and the colors changed!",063_Roro_excited.mp3,2.96,6a396c20b7f827a55b28
+64,Roro,surprised,Hey! The umbrella closed!,064_Roro_surprised.mp3,1.88,2e5a269369fed0645374
+65,Roro,whisper,Got it. Not one nice word.,065_Roro_whisper.mp3,2.65,e0277f48d8f48a84cb66
+66,Roro,shy,"This umbrella is, um, very ordinary.",066_Roro_shy.mp3,3.45,fee1e631a8140e2fb61e
+67,Roro,surprised,Don't say it!,067_Roro_surprised.mp3,1.06,6d528b0b202d80813143
+68,Roro,laugh,We told you.,068_Roro_laugh.mp3,2.12,747500600d5797a616e7
+69,Roro,happy,Nobody is looking now.,069_Roro_happy.mp3,1.71,34fee09e6d01cb4bb88e
+70,Roro,excited,"And the rain stopped, too!",070_Roro_excited.mp3,1.79,a41f1ec9940191d77ae8
+71,Roro,surprised,It didn't close this time!,071_Roro_surprised.mp3,1.65,c35541bc624c507a1c0d
+72,Roro,curious,What were you going to tell us before?,072_Roro_curious.mp3,1.94,43ff8a2c9682231e2727
+73,Roro,scared,"I'm not scared. But, can a rock walk?",073_Roro_scared.mp3,3.75,452d356c50adff1bb7c3
+74,Mimi,sad,And mine is much too small.,074_Mimi_sad.mp3,2.3,4ac6f172682d0e06aefb
+75,Mimi,curious,"But you don't have an umbrella, either.",075_Mimi_curious.mp3,1.92,ad0ca16ddb74e8776165
+76,Mimi,happy,Not a single drop gets in.,076_Mimi_happy.mp3,1.88,82d80c3dea326578d0f1
+77,Mimi,excited,"You're so pretty, Stella!",077_Mimi_excited.mp3,1.88,cb4ef29d5c7ab2246cc6
+78,Mimi,whisper,"Okay, Roro. No more compliments.",078_Mimi_whisper.mp3,2.74,5caadc8a8cadc8a5370d
+79,Mimi,laugh,Yes. The most ordinary one in the whole world.,079_Mimi_laugh.mp3,4.09,05ade4ecff9a049bcadf
+80,Mimi,surprised,Don't say it!,080_Mimi_surprised.mp3,0.98,c62cfd156df4a1f3a94c
+81,Mimi,neutral,"One, two, three, four, five, six.",081_Mimi_neutral.mp3,4.22,9aef92fbe297b195a8a1
+82,Mimi,whisper,No more thunder.,082_Mimi_whisper.mp3,1.33,d1a8259d31de88c9b1df
+83,Mimi,excited,Look over there! A rainbow!,083_Mimi_excited.mp3,2.15,8eca44f635c06f016835
+84,Mimi,curious,Look. There's a dry circle on the ground.,084_Mimi_curious.mp3,2.64,4093f131b20ae522e7eb
+85,Stella,shy,"Um, w, would you like to stand by me?",085_Stella_shy.mp3,2.37,eaf2a62b30b6b9e135c8
+86,Stella,shy,"Well, let me try something.",086_Stella_shy.mp3,2.04,4e7718c0324cf0277975
+87,Stella,sorry,"I'm sorry. When I get shy, it closes by itself.",087_Stella_sorry.mp3,4.21,43127aac5065d16a7e6b
+88,Stella,laugh,Ordinary is nice.,088_Stella_laugh.mp3,2.52,3b4eb523efa5570e461b
+89,Stella,shy,"I do. But when everybody looks at me, my heart goes thump, thump.",089_Stella_shy.mp3,5.31,8eee0521d8e2706bb012
+90,Stella,kind,Thank you.,090_Stella_kind.mp3,0.91,073cc3eab1948e639997
+91,Stella,surprised,Huh? Did it just...,091_Stella_surprised.mp3,1.68,b34c81c19150b6aaa9a6
+92,Stella,shy,"Um, n, nothing.",092_Stella_shy.mp3,1.33,37f1d8c887b14f27cf0a
+93,Stella,shy,"Th, thank you.",093_Stella_shy.mp3,1.41,01a5897ec5202ead51e7
+94,Stella,happy,I was only a little bit shy.,094_Stella_happy.mp3,2.09,ff2c8a2deb8078c586ed
+95,Stella,shy,"Well, just now, I saw...",095_Stella_shy.mp3,2.79,de2cdbbd20b11c25e5fd
