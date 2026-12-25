@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> The Sunrise Clock
+<happy> Today, we're learning how to wake up.
+<happy> It's called The Sunrise Clock.
+<excited> Ready? Let's go and play!
+<whisper> Shh. Fufu and Toby are still asleep.
+<happy> This is the Sunrise Clock. The sun is asleep, too.
+<kind> Wake up in three steps, and the sun climbs to the top.
+<laugh> Your mouth is awake. But your eyes are still asleep.
+<neutral> Mr. Geo's rule. Open your eyes, stretch, and get up.
+<kind> One. Open your eyes.
+<kind> Two. Stretch your arms up high.
+<kind> Three. Get out of bed.
+<proud> All three steps. The sun made it to the top!
+<happy> Good morning, both of you.
+<curious> Friends, can you help? Which step did Ollie forget?
+<kind> Stretch first. It wakes up your arms and legs.
+<proud> Now your whole body is awake. Well done.
+<laugh> Bao Bao's five minutes always last until noon.
+<curious> What do you think? Stay in bed, or get up?
+<kind> If it's hard, count to three. Then get up.
+<happy> Getting up is only hard for a moment.
+<happy> Let's practice. Watch the lights. Which step is missing?
+<excited> Now it's your turn.
+<cheer> Wonderful! You got every one!
+<excited> Now, let's all wake up together.
+<kind> Open your eyes.
+<kind> Stretch.
+<happy> And get up.
+<kind> Remember. Open your eyes, stretch, and get up.
+<curious> This bed looks so soft. Let me try it, just for a second.
+<sleepy> Five more minutes, please.
+
+Toby1x
+<sleepy> Toby is awake.
+<sleepy> Oh. That's why it's so dark.
+<excited> It's bright! Toby can see you!
+<happy> Oof. Toby feels so long.
+<excited> Toby is up!
+<curious> But Fufu is still asleep.
+<laugh> Toby was only dreaming that he was awake.
+<whisper> Mr. Geo fell asleep.
+
+Fufu
+<whisper> Fufu heard it all. Open your eyes. Stretch.
+<excited> And get up!
+<happy> You're all awake. Good morning.
+<surprised> And so did the sun.
+
+Kiki
+<happy> Kiki's eyes are open. That's step one.
+<laugh> Ollie, you wobble like jelly.
+<happy> He forgot to stretch.
+<proud> Kiki's turn. Stretch left. Stretch right.
+<excited> And get up!
+<happy> Now stretch.
+
+Ollie
+<excited> Ollie's eyes are open, too. Up we go!
+<surprised> Whoa. Ollie's legs are still asleep.
+<kind> Stretch up, all the way to the clouds.
+<happy> Now Ollie's legs are awake.
+<laugh> Ollie's legs say thank you, too.
+<happy> And get up.
+
+Mimi
+<happy> Mimi did all three. Now it's Bao Bao's turn.
+<surprised> Look! The sun is going back to bed, too.
+<excited> Get up!
+<happy> One, two, three.
+<happy> Mr. Geo, open your eyes.
+
+Bao Bao
+<sleepy> Eyes open. Big stretch.
+<sleepy> But this blanket is so warm. Five more minutes.
+<excited> Oof. Bao Bao is up!
+<happy> That's funny. Bao Bao isn't sleepy anymore.
+<laugh> Blanket, you can stay in bed.
+<laugh> Hey! That's what Bao Bao said!
