@@ -1,0 +1,86 @@
+Mr. Geo
+<happy> The Veggie Detectives
+<happy> Today, we're learning to use clues to name fruits and veggies.
+<happy> It's called The Veggie Detectives.
+<excited> Ready? Let's go and play!
+<kind> That was too fast. We don't have any clues yet!
+<proud> Mr. Geo's rule! Find three clues, then say the name!
+<happy> Turn on the detective light!
+<happy> That's three clues. Now, say the name!
+<happy> A coconut. It grows in a tree, has a hard shell, and is white inside.
+<curious> Long. Purple. White inside. Who do you think it is?
+<happy> An eggplant. It is long, purple, and white inside.
+<kind> Red is just one clue. Let's find two more!
+<curious> Red. Seeds on the outside. Sweet and sour. Who do you think it is?
+<happy> A strawberry. It is red, with seeds outside, and it tastes sweet and sour.
+<excited> Old friends are hiding under the lid! Listen for three clues, then say the name.
+<happy> Big. Green with stripes. Red inside. Who is it?
+<kind> Now it's your turn to answer!
+<curious> Orange. Long. Grows under the ground. Who is it?
+<curious> Green. Small. Super sour. Who is it?
+<curious> Red. Hairy all over. We have to peel it. Who is it?
+<cheer> Well done! You named every one of them!
+<shy> Don't mind me, class. I'm a green onion!
+<shy> And I thought I looked just like a green onion!
+<proud> Remember, find three clues, then say the name.
+<happy> That's all for fruits and veggies! So, what would you like to eat today?
+
+Mimi
+<surprised> Ollie! Who is that in our lunchroom, wearing a hat?
+<laugh> It's laughing at us! And now it has a new hat!
+<surprised> Wow! It shows us clues on the wall!
+<curious> Clue number two! It has a very hard shell!
+<laugh> Off goes the hat, and off goes the mustache!
+<excited> A watermelon!
+<laugh> A lime! Just thinking about it is sour!
+<surprised> There's one more! It has a great big hat!
+<laugh> Mr. Geo!
+
+Ollie
+<proud> It's round and brown. Ollie knows! It's a ball!
+<excited> Clue number one! It grows way up in a tall tree!
+<surprised> Clue number three! It's white inside, and there's water, too!
+<excited> A coconut!
+<laugh> Good thing Ollie didn't kick it!
+<proud> Don't guess yet! Three clues first!
+<laugh> Mr. Geo!
+
+Fufu
+<excited> Here comes another one! This one has a yellow coat!
+<laugh> Kiki! We don't even have one clue yet!
+<surprised> Clue number two! Under the coat, it's purple!
+<excited> An eggplant!
+<curious> Hey, where did Mr. Geo go?
+<excited> Clue number three! A pencil on its head!
+<laugh> Mr. Geo!
+
+Kiki
+<excited> Long and yellow! It has to be a banana!
+<happy> Oh, right! Light first! Clue number one! It's long!
+<surprised> Huh? So it isn't yellow?
+<curious> Clue number three! It's white and soft inside!
+<laugh> The yellow coat is gone! It's purple all over!
+<laugh> Dressed up like a banana! It almost tricked Kiki!
+<excited> Clue number one! A very long neck!
+<laugh> Mr. Geo!
+<laugh> A green onion with glasses?
+
+Toby1x
+<surprised> This one is a chef! Is it here to cook?
+<laugh> It changed its hat again! So it's not a tomato!
+<surprised> Clue number two! It has tiny seeds all over the outside!
+<laugh> There were green leaves hiding under that hat!
+<excited> A carrot! So crunchy!
+<laugh> A rambutan! Its hair is still so messy!
+<laugh> Clue number two! It called us class!
+<laugh> Mr. Geo!
+
+Bao Bao
+<excited> It's red! It must be a tomato!
+<happy> That's right! Lots of things are red!
+<happy> Clue number three! It tastes sweet and sour!
+<excited> A strawberry!
+<laugh> Nice costume! But it smells so good, Bao Bao is hungry!
+<curious> What kind of veggie is that tall?
+<laugh> Mr. Geo!
+<happy> Now we know them all! Bao Bao wants to eat everything!
