@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Funny-Face Popsicle Truck,001_MrGeo_happy.mp3,2.11,8d1700d33e7a9569934a
+2,Mr. Geo,happy,"Today, we're learning how fruits and veggies taste.",002_MrGeo_happy.mp3,3.14,04d04b9f96fae76e45fe
+3,Mr. Geo,happy,It's called The Funny-Face Popsicle Truck.,003_MrGeo_happy.mp3,2.6,99c3201fa659b9ea1b61
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,That tongue serves popsicles. You can't see which fruit it is. You have to taste it.,005_MrGeo_happy.mp3,5.19,7d7a39f5e993a779a29b
+6,Mr. Geo,happy,"Today we have three tastes. Sour, sweet, and bitter.",006_MrGeo_happy.mp3,4.14,5fd3e3f643c28ca94a68
+7,Mr. Geo,proud,"Mr. Geo's rule! Smell it first, take a tiny taste, then name the taste!",007_MrGeo_proud.mp3,5.92,4b639f76d80d9acc9a28
+8,Mr. Geo,happy,It's a lime.,008_MrGeo_happy.mp3,1.11,c2314fce98680888ba0f
+9,Mr. Geo,kind,"Now you try, Mimi. Smell it first.",009_MrGeo_kind.mp3,2.44,ca7544ee17b93afd1ba6
+10,Mr. Geo,kind,"And now, a tiny taste.",010_MrGeo_kind.mp3,2.02,94111a0095ffc1a25482
+11,Mr. Geo,happy,That's all right. We can read the taster's face.,011_MrGeo_happy.mp3,2.78,f06d39b297d6c4bdc575
+12,Mr. Geo,curious,Look at Kiki's face. Which taste is it?,012_MrGeo_curious.mp3,2.66,a7af2cc23822c596a7c7
+13,Mr. Geo,happy,It's a bunch of grapes. Ripe grapes taste sweet.,013_MrGeo_happy.mp3,3.82,1989e30730efd4fae40b
+14,Mr. Geo,kind,You can say how it really tastes. The truck won't be mad.,014_MrGeo_kind.mp3,3.45,52599af58a18c5efe612
+15,Mr. Geo,curious,Look at Ollie's face. Which taste is it?,015_MrGeo_curious.mp3,2.58,ecbb977ecd0f3d2193f4
+16,Mr. Geo,happy,It's a bitter melon. Bitter melons taste bitter.,016_MrGeo_happy.mp3,3.34,65e3164f3500ffa0e3f8
+17,Mr. Geo,kind,Everyone likes different tastes. And that's just fine.,017_MrGeo_kind.mp3,3.32,1ab8d13a00fbe5e2fa7a
+18,Mr. Geo,excited,"Let's play again. Look at the face, then name the taste.",018_MrGeo_excited.mp3,3.73,4e891c3b9f13344ab4e4
+19,Mr. Geo,happy,Fufu took a taste. Which taste is it?,019_MrGeo_happy.mp3,2.65,bb2c8c581e8250718eef
+20,Mr. Geo,kind,Now it's your turn to answer!,020_MrGeo_kind.mp3,1.56,88178544400aef335556
+21,Mr. Geo,curious,Mimi took a taste. Which taste is it?,021_MrGeo_curious.mp3,2.64,c2e4e5b2bfd47dc07f0b
+22,Mr. Geo,curious,Fufu took a taste. Which taste is it?,022_MrGeo_curious.mp3,2.76,3ef851900817450f7e30
+23,Mr. Geo,curious,Mimi took a taste. Which taste is it?,023_MrGeo_curious.mp3,2.64,c2e4e5b2bfd47dc07f0b
+24,Mr. Geo,cheer,Well done! You can read every face!,024_MrGeo_cheer.mp3,3.07,f6e2e75c5587c6943c24
+25,Mr. Geo,happy,"Smell it first. Then, a tiny taste.",025_MrGeo_happy.mp3,3.12,227d9aa378e2d6d12f53
+26,Mr. Geo,proud,It's both!,026_MrGeo_proud.mp3,1.11,03dacd28a95df8d5bd98
+27,Mr. Geo,kind,"Smell it first, take a tiny taste, then name the taste.",027_MrGeo_kind.mp3,4.33,d5c38af8ec85fb03da44
+28,Mr. Geo,surprised,I do not make a face like that!,028_MrGeo_surprised.mp3,2.02,cb933d4adcc510b6d6d3
+29,Toby1x,excited,It's so hot! And here's the popsicle truck!,029_Toby1x_excited.mp3,2.79,da7199938e86168781d4
+30,Toby1x,excited,Toby wants a great big bite!,030_Toby1x_excited.mp3,2.13,c64fac49a6a085885f0d
+31,Toby1x,surprised,Sour! Even Toby's ears feel sour!,031_Toby1x_surprised.mp3,2.83,c4ae4be25c617990172a
+32,Toby1x,laugh,"Such a little fruit, and so very sour!",032_Toby1x_laugh.mp3,3.46,cff9a2c48037f7573caf
+33,Toby1x,surprised,This side of his face is sour!,033_Toby1x_surprised.mp3,1.78,6731723b4f4075705435
+34,Mimi,surprised,It stuck out its tongue at Mimi!,034_Mimi_surprised.mp3,2.16,f32408b118a8d5441a3c
+35,Mimi,surprised,Toby! What happened to your face?,035_Mimi_surprised.mp3,2.47,7959532c028b4d006a72
+36,Mimi,curious,His eyes are squeezed shut. His lips are tiny. He can't even talk!,036_Mimi_curious.mp3,5.05,4c19c3f06ddf18c8c5c3
+37,Mimi,excited,It's sour. So what fruit is it?,037_Mimi_excited.mp3,2.31,7210f9092f4d47fa9479
+38,Mimi,happy,Mmm. It smells so fresh.,038_Mimi_happy.mp3,2.4,6fb100dcc428e8303271
+39,Mimi,laugh,"Ooh, zingy! That was fun!",039_Mimi_laugh.mp3,2.66,4ca1be25e80133c230d6
+40,Mimi,excited,Sweet! It's a ripe mango!,040_Mimi_excited.mp3,2.51,2e323ade0ab04d612f22
+41,Mimi,happy,Bitter! It's the bitter melon!,041_Mimi_happy.mp3,2.17,9f18a38b6f3cf3dc6ae0
+42,Mimi,surprised,But this side is sweet!,042_Mimi_surprised.mp3,1.64,f58f36b05796c0606077
+43,Kiki,curious,Kiki can't tell which fruit this one is.,043_Kiki_curious.mp3,2.48,853ab1a4ddc8a2bde07b
+44,Kiki,excited,"Kiki will be the taster! Smell it first, right?",044_Kiki_excited.mp3,3.03,c1086755b01e5b7c33e7
+45,Kiki,cheer,So sweet! Kiki could float away!,045_Kiki_cheer.mp3,3.12,72ad9f9663d67b205b0b
+46,Kiki,happy,"There are so many! Fufu can have some, too.",046_Kiki_happy.mp3,3.28,ab05ff89205f94d80f4c
+47,Kiki,laugh,Fufu's face looks just like Kiki's!,047_Kiki_laugh.mp3,3.38,fcfcacadcc7620b41998
+48,Kiki,curious,Mr. Geo hasn't had a taste yet!,048_Kiki_curious.mp3,2.43,ae0e986f69adb6026b13
+49,Fufu,happy,"That's right. Then, a tiny taste.",049_Fufu_happy.mp3,2.77,5854d335ef86b99b12e4
+50,Fufu,surprised,Kiki's eyes are sparkling! And her cheeks are pink!,050_Fufu_surprised.mp3,3.51,73739f84cdedd909e7db
+51,Fufu,excited,It's sweet!,051_Fufu_excited.mp3,1.16,b0a1bf363d54cee2aa81
+52,Fufu,happy,"Smell it first. Then, a tiny taste.",052_Fufu_happy.mp3,2.92,f8a4e930c00ddd8b0a42
+53,Fufu,laugh,"The truck has a sweet face, too!",053_Fufu_laugh.mp3,2.8,4ecf7fbbfd339053c5fa
+54,Fufu,happy,Sour! It's the lime!,054_Fufu_happy.mp3,1.97,b194b637a0b432ff97ce
+55,Fufu,excited,Sweet! It's a juicy watermelon!,055_Fufu_excited.mp3,2.74,6d5400c6c43b0dc32e8d
+56,Fufu,excited,It's a pineapple! Sweet and sour!,056_Fufu_excited.mp3,2.69,eb71dee937edeec2aeec
+57,Ollie,happy,It's Ollie's turn. Smell it first.,057_Ollie_happy.mp3,2.44,5223dcada08a0c6838d5
+58,Ollie,shy,Yummy. Very yummy.,058_Ollie_shy.mp3,2.28,db6ff65c08c140e0d1d3
+59,Ollie,sorry,Ollie didn't want the truck to feel sad.,059_Ollie_sorry.mp3,2.51,97957f296f5a8b4c8cb5
+60,Ollie,surprised,Yes! So very bitter!,060_Ollie_surprised.mp3,2.64,a081e1726aea26797b22
+61,Ollie,surprised,You like bitter things?,061_Ollie_surprised.mp3,1.63,98168e1225b2e1880c50
+62,Ollie,laugh,"The truck had a taste, too! It has Mr. Geo's face!",062_Ollie_laugh.mp3,4.86,62c142098ab545c1057e
+63,Bao Bao,curious,"Then, a tiny taste.",063_BaoBao_curious.mp3,2.35,4fb3d9227d8c426cd98c
+64,Bao Bao,curious,"You say it's yummy, but your trunk is all curled up!",064_BaoBao_curious.mp3,3.82,a87f45caca65d63f0529
+65,Bao Bao,excited,It's bitter!,065_BaoBao_excited.mp3,1.34,ba7e3e2f725cee4625d6
+66,Bao Bao,surprised,What is it? It's as bumpy as a crocodile!,066_BaoBao_surprised.mp3,3.38,0b86bc985b681121d479
+67,Bao Bao,excited,"Bao Bao wants a taste, too! Smell it first.",067_BaoBao_excited.mp3,3.29,5b8ca9573f0939bc7e3e
+68,Bao Bao,happy,"It's bitter, and Bao Bao loves it! More, please!",068_BaoBao_happy.mp3,4.21,9f0e853c798ca4260457
+69,Bao Bao,laugh,Then Bao Bao will help finish Ollie's!,069_BaoBao_laugh.mp3,3.39,82d7da29d8de3a7834a9
+70,Bao Bao,curious,So which one is it?,070_BaoBao_curious.mp3,1.57,634da0a5523f00aab388
