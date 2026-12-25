@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Scarecrow's New Face,001_MrGeo_happy.mp3,1.95,16fd146621cf43b121b3
+2,Mr. Geo,happy,"Today, we're learning fruit and vegetable names.",002_MrGeo_happy.mp3,2.69,1788be085d7435bae242
+3,Mr. Geo,happy,It's called The Scarecrow's New Face.,003_MrGeo_happy.mp3,2.51,6b8c5271c40a7624611d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"The fruits and veggies are over there. Say a name, and he'll use it for his face!",005_MrGeo_kind.mp3,4.66,83b7df1afdd667213b4b
+6,Mr. Geo,happy,"Those are chili peppers. Red, long, and very hot.",006_MrGeo_happy.mp3,4.26,59e1cec7f62fe9c28571
+7,Mr. Geo,proud,"Mr. Geo's rule! Check the color, check the shape, then say the name.",007_MrGeo_proud.mp3,5.02,2d66409eb6388436cfa7
+8,Mr. Geo,happy,"Red, round, and leafy on top. That's a tomato.",008_MrGeo_happy.mp3,3.97,ab6c78b0b5ca630fb21c
+9,Mr. Geo,happy,"That's an orange. It's orange, and it's round.",009_MrGeo_happy.mp3,3.41,dde76549607162d5fbe7
+10,Mr. Geo,kind,"Colors can be the same. So we check the shape, too.",010_MrGeo_kind.mp3,3.25,bbd87ebb37d168c460ac
+11,Mr. Geo,curious,"Can you help us? Orange, long, with a pointy tip. What is it?",011_MrGeo_curious.mp3,4.82,01454b1b1314915d4c27
+12,Mr. Geo,kind,Good color. Good shape. But that's not the name.,012_MrGeo_kind.mp3,3.75,086747bf36a22a25432c
+13,Mr. Geo,curious,"Can you say its name? Yellow, long, and curvy. What is it?",013_MrGeo_curious.mp3,4.8,3176f97deee2d8517d0a
+14,Mr. Geo,happy,"Upside down, it's still a banana. Just turn it around.",014_MrGeo_happy.mp3,3.71,c36596e9d9162f473e92
+15,Mr. Geo,excited,"Let's guess! Listen to the color and the shape, then say the name.",015_MrGeo_excited.mp3,4.25,dd2d15301ac6decf9c70
+16,Mr. Geo,happy,"Red, round, and leafy on top.",016_MrGeo_happy.mp3,2.55,63d800f23960c0f6bc9e
+17,Mr. Geo,happy,"Red, long, and very hot.",017_MrGeo_happy.mp3,2.65,9bc041f027b890fb5f0a
+18,Mr. Geo,kind,Now it's your turn to answer!,018_MrGeo_kind.mp3,1.56,88178544400aef335556
+19,Mr. Geo,curious,"Orange, and round.",019_MrGeo_curious.mp3,1.88,d4e8ff47ef1758fd232e
+20,Mr. Geo,curious,"Orange, long, with a pointy tip.",020_MrGeo_curious.mp3,2.85,b9b4a2b90572e0f984b8
+21,Mr. Geo,curious,"Yellow, long, and curvy.",021_MrGeo_curious.mp3,2.45,8d861493273cd76e3ff6
+22,Mr. Geo,cheer,Well done! You know all five!,022_MrGeo_cheer.mp3,2.56,0ffa8341c17ed84456f4
+23,Mr. Geo,curious,I'm over here.,023_MrGeo_curious.mp3,0.98,026786b6391cbdf6a537
+24,Mr. Geo,proud,"Check the color, check the shape, then say the name. That works for teachers, too.",024_MrGeo_proud.mp3,5.26,025f4c4e64398b1b9494
+25,Mr. Geo,surprised,I'm not a banana!,025_MrGeo_surprised.mp3,1.37,40fe82eddb1c2139c881
+26,Mr. Geo,laugh,"Put me down, please. I'm not for eating!",026_MrGeo_laugh.mp3,3.71,f9a493a562a6f4820670
+27,Fufu,surprised,This scarecrow has no face!,027_Fufu_surprised.mp3,2.02,d9f98cd3c08678cc4b68
+28,Fufu,happy,Let's start with the eyes. Two eyes!,028_Fufu_happy.mp3,2.51,be99770de467c197a2b1
+29,Fufu,curious,Huh? Why are his eyes so long?,029_Fufu_curious.mp3,2.45,a26e3ea1e5155ca2eced
+30,Fufu,curious,"Same color, but not the same thing!",030_Fufu_curious.mp3,2.27,7fe371034a7f437b874b
+31,Fufu,cheer,He has eyes! He can see us!,031_Fufu_cheer.mp3,2.34,b641d5020e75cd6040c0
+32,Fufu,excited,Chili pepper!,032_Fufu_excited.mp3,1.14,c381753f0fdaf440e97d
+33,Fufu,happy,It's a carrot!,033_Fufu_happy.mp3,1.15,e0037d8b5c1b14b130b8
+34,Fufu,happy,Glasses and a bow tie! He looks just like Mr. Geo.,034_Fufu_happy.mp3,3.84,d5ccb7969d384a047ed7
+35,Fufu,laugh,He picked Mr. Geo!,035_Fufu_laugh.mp3,2.29,8a66ac4a5261e019b2fb
+36,Toby1x,curious,He can't see. He can't even smile!,036_Toby1x_curious.mp3,2.56,89b42a5f67c47353ed9e
+37,Toby1x,surprised,Hey! That's my head!,037_Toby1x_surprised.mp3,1.48,f58bd26863702ed45f34
+38,Toby1x,excited,Get the red ones!,038_Toby1x_excited.mp3,1.18,bbc192b847e252c204b3
+39,Toby1x,surprised,His head is steaming!,039_Toby1x_surprised.mp3,1.5,4a79c9321dcf8ee9ba2e
+40,Toby1x,curious,Red. And round.,040_Toby1x_curious.mp3,1.61,88e0c7b7b580acecae70
+41,Toby1x,excited,"Tomatoes! Two, please!",041_Toby1x_excited.mp3,1.68,0182b5f6ced32a9bbd16
+42,Toby1x,laugh,"Hi! That was my head, you know.",042_Toby1x_laugh.mp3,2.38,3ef8ee3d13d3986bf627
+43,Toby1x,happy,"Mr. Geo, I'm hungry!",043_Toby1x_happy.mp3,1.9,36b4e9de9ba8381bc1a5
+44,Toby1x,curious,Yellow. And long.,044_Toby1x_curious.mp3,1.93,05456fbff7c652d63062
+45,Toby1x,excited,A banana!,045_Toby1x_excited.mp3,1.06,5efbbc6cc1ee89e5cd59
+46,Kiki,excited,Now the nose! Kiki will choose!,046_Kiki_excited.mp3,2.57,d5a7c3be332fb72b0a18
+47,Kiki,excited,The orange one!,047_Kiki_excited.mp3,1.35,f181ee2526b489ca2e58
+48,Kiki,excited,A carrot! Grab the carrot!,048_Kiki_excited.mp3,2.06,a8881a30689f1ac5eb26
+49,Kiki,laugh,He's sniffing Kiki! That tickles!,049_Kiki_laugh.mp3,3.42,d89454d32b5c739d8699
+50,Kiki,proud,Of course! Yesterday.,050_Kiki_proud.mp3,1.87,be4c41c100f98eb3babf
+51,Kiki,excited,Tomato!,051_Kiki_excited.mp3,1.08,de17505e6f17dfb75ba4
+52,Kiki,happy,It's an orange!,052_Kiki_happy.mp3,1.35,0432e223a8a1b9a59f9f
+53,Kiki,cheer,It's a banana!,053_Kiki_cheer.mp3,1.3,5237a9448f53afebf17b
+54,Ollie,kind,It should be long and pointy.,054_Ollie_kind.mp3,2.26,da2f9ee5973d0f91e05e
+55,Ollie,laugh,A round nose! He looks like a clown!,055_Ollie_laugh.mp3,3.71,aba64bd9bc9f09b61db5
+56,Ollie,curious,"Orange is its name, and its color? I'm confused.",056_Ollie_curious.mp3,4.13,0847844d4a6d80d1899f
+57,Ollie,happy,It's a carrot!,057_Ollie_happy.mp3,1.28,44bf8d6d31a2e6200052
+58,Ollie,happy,What a lovely long nose!,058_Ollie_happy.mp3,2.27,7703fb5e002c9ae3a8fd
+59,Ollie,curious,"Kiki, did you take a bath?",059_Ollie_curious.mp3,1.97,55d155823f965b277633
+60,Mimi,happy,"Now a mouth, so he can smile.",060_Mimi_happy.mp3,2.11,e83747cca6b1d569f229
+61,Mimi,surprised,His arm is going up to the sky!,061_Mimi_surprised.mp3,2.24,686056db7a4ddecade92
+62,Mimi,happy,It's a banana!,062_Mimi_happy.mp3,1.2,9365348ab968fdda408a
+63,Mimi,surprised,Oh no! Why is he frowning?,063_Mimi_surprised.mp3,2.27,5f6830718d58308ffd5e
+64,Mimi,cheer,He's smiling!,064_Mimi_cheer.mp3,1.26,2ba7a9f65eee01dbd19e
+65,Mimi,laugh,"Bao Bao, don't eat his face!",065_Mimi_laugh.mp3,2.87,7b01428adb91deaf60b1
+66,Bao Bao,proud,"Yellow, long, and curvy. Bao Bao knows!",066_BaoBao_proud.mp3,4.01,fe0ca50a0f1964f9867d
+67,Bao Bao,excited,The moon!,067_BaoBao_excited.mp3,1.2,2f7e9344b9884c7476cf
+68,Bao Bao,shy,"Oh, right. You can't eat the moon.",068_BaoBao_shy.mp3,2.96,e8077f1fd2a05d5686c9
+69,Bao Bao,excited,"One banana, please!",069_BaoBao_excited.mp3,1.55,5a7751a9b594451749a9
+70,Bao Bao,happy,What a yummy face!,070_BaoBao_happy.mp3,1.91,da293727dad4242eb84a

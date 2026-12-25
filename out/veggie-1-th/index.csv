@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,หน้าใหม่ของหุ่นไล่กา,001_MrGeo_happy.mp3,1.73,66547580d56fbb856b5c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ชื่อผักและผลไม้,002_MrGeo_happy.mp3,3.25,08ea196fe3abafcaf65f
+3,Mr. Geo,ดีใจ,ตอน หน้าใหม่ของหุ่นไล่กา,003_MrGeo_happy.mp3,2.48,c49c596af982a0829d39
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ใจดี,ผักผลไม้อยู่ทางโน้นครับ บอกชื่อมา แล้วเขาจะหยิบมาทำหน้า,005_MrGeo_kind.mp3,4.22,d84618bf4f8959f2b270
+6,Mr. Geo,ดีใจ,นั่นคือ พริก สีแดง ยาวๆ แล้วก็เผ็ดมาก,006_MrGeo_happy.mp3,3.54,8b7e5dc944f97e80c21b
+7,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ดูสี ดูรูป แล้วเรียกชื่อ,007_MrGeo_proud.mp3,4.39,e8a4d80ac62ad412b841
+8,Mr. Geo,ดีใจ,แดง กลม มีใบเขียวบนหัว นี่คือ มะเขือเทศ,008_MrGeo_happy.mp3,4.33,41134e65dfb8c857763f
+9,Mr. Geo,ดีใจ,นั่นคือ ส้ม สีส้ม แล้วก็กลม,009_MrGeo_happy.mp3,3.2,9139dbb0ffbcf6d9ded3
+10,Mr. Geo,ใจดี,สีเหมือนกันได้ เลยต้องดูรูปด้วย,010_MrGeo_kind.mp3,2.58,f116b2ee551c3bdff76d
+11,Mr. Geo,สงสัย,เพื่อนๆ ช่วยดูหน่อย สีส้ม ยาว ปลายแหลม คืออะไร,011_MrGeo_curious.mp3,3.9,724873183bf885be54b7
+12,Mr. Geo,ใจดี,ดูสีแล้ว ดูรูปแล้ว แต่ชื่อยังไม่ถูกนะครับ,012_MrGeo_kind.mp3,3.82,5d2eff9abb4688cc2104
+13,Mr. Geo,สงสัย,เพื่อนๆ ช่วยบอกชื่อหน่อย สีเหลือง ยาว โค้งๆ คืออะไร,013_MrGeo_curious.mp3,4.43,b1a2451f9ccaa8ce1183
+14,Mr. Geo,ดีใจ,กลับหัวก็ยังเป็น กล้วย แค่หมุนนิดเดียว,014_MrGeo_happy.mp3,3.09,d6f9722f1ab0b588aa18
+15,Mr. Geo,ตื่นเต้น,มาทายกัน ฟังสี ฟังรูป แล้วบอกชื่อ,015_MrGeo_excited.mp3,3.43,aa6108bcb5ea08ca7202
+16,Mr. Geo,ดีใจ,สีแดง กลมๆ มีใบเขียวบนหัว,016_MrGeo_happy.mp3,3.06,0dbe27e6db27a0b110cd
+17,Mr. Geo,ดีใจ,สีแดง ยาวๆ เผ็ดมาก,017_MrGeo_happy.mp3,2.79,4176833b405415ad6da2
+18,Mr. Geo,ใจดี,ต่อไป เพื่อนๆ ตอบเองนะครับ,018_MrGeo_kind.mp3,1.92,405a8533ab526d89a7db
+19,Mr. Geo,สงสัย,สีส้ม กลมๆ,019_MrGeo_curious.mp3,1.7,36ab3c2e7ed57280b2c8
+20,Mr. Geo,สงสัย,สีส้ม ยาว ปลายแหลม,020_MrGeo_curious.mp3,2.41,572904a508dd171f8eab
+21,Mr. Geo,สงสัย,สีเหลือง ยาว โค้งๆ,021_MrGeo_curious.mp3,2.63,aa59cc8f61a0f04d81b0
+22,Mr. Geo,เชียร์,เก่งมาก รู้จักครบห้าอย่างเลย!,022_MrGeo_cheer.mp3,2.64,bc3dcce44ec8fb2eb3ee
+23,Mr. Geo,สงสัย,ครูอยู่ทางนี้ครับ,023_MrGeo_curious.mp3,0.99,6d920b1924a481c37283
+24,Mr. Geo,ภูมิใจ,ดูสี ดูรูป แล้วเรียกชื่อ เรียกครูก็ต้องให้ถูกนะครับ,024_MrGeo_proud.mp3,4.46,33e79be5fb731c7bc68e
+25,Mr. Geo,ตกใจ,ครูไม่ใช่กล้วยครับ!,025_MrGeo_surprised.mp3,1.33,7b63ff59a06a6195fe5e
+26,Mr. Geo,หัวเราะ,วางครูก่อนครับ ครูกินไม่ได้!,026_MrGeo_laugh.mp3,3.36,ef95e7694a095b03909e
+27,Fufu,ตกใจ,หุ่นไล่กาตัวนี้ ไม่มีหน้า!,027_Fufu_surprised.mp3,2.14,4ec7d15a3c76c31b2f91
+28,Fufu,ดีใจ,เริ่มที่ตาก่อน ตาสองข้าง,028_Fufu_happy.mp3,2.16,7474bff224580992aa89
+29,Fufu,สงสัย,เอ๊ะ ทำไมตายาวแบบนี้,029_Fufu_curious.mp3,1.88,0f8f814dfff5bd6fab1d
+30,Fufu,สงสัย,แดงเหมือนกัน แต่คนละอย่าง,030_Fufu_curious.mp3,1.9,8497002fce6b1aafa028
+31,Fufu,เชียร์,มีตาแล้ว เขามองเห็นแล้ว!,031_Fufu_cheer.mp3,2.17,4bb70f88a8ec30d2cb19
+32,Fufu,ตื่นเต้น,พริก!,032_Fufu_excited.mp3,0.58,3ed726289c760a4fc3f8
+33,Fufu,ดีใจ,แครอท!,033_Fufu_happy.mp3,0.74,1607b6080c81cf3f40bc
+34,Fufu,ดีใจ,ใส่แว่นกับโบว์ หล่อเหมือนครูเลย,034_Fufu_happy.mp3,2.45,b3cb7f0aad523af29921
+35,Fufu,หัวเราะ,เขาหยิบครูแล้ว!,035_Fufu_laugh.mp3,1.91,550ecf631143c15efb51
+36,Toby1x,สงสัย,มองก็ไม่เห็น ยิ้มก็ไม่ได้,036_Toby1x_curious.mp3,2.17,e302efe17d1ba4b17b9b
+37,Toby1x,ตกใจ,อุ๊ย! นั่นหัวโทบี้นะ,037_Toby1x_surprised.mp3,1.59,952e64fd460e2ef3ccfe
+38,Toby1x,ตื่นเต้น,เอา อันสีแดงๆ!,038_Toby1x_excited.mp3,1.32,151df43b140849e70bd8
+39,Toby1x,ตกใจ,หัวเขาร้อนจนควันออกแล้ว!,039_Toby1x_surprised.mp3,1.76,9e8c477472f4721dae1a
+40,Toby1x,สงสัย,สีแดง แล้วก็กลมๆ,040_Toby1x_curious.mp3,1.71,4e64070351595e18fd79
+41,Toby1x,ตื่นเต้น,มะเขือเทศ สองลูกเลย!,041_Toby1x_excited.mp3,1.76,7d1ecd0046a084828eb9
+42,Toby1x,หัวเราะ,สวัสดี เมื่อกี้หัวโทบี้เองนะ,042_Toby1x_laugh.mp3,2.99,2465f0ff4b98a5fa449e
+43,Toby1x,ดีใจ,ครูจีโอ้ครับ โทบี้หิวแล้ว,043_Toby1x_happy.mp3,2.16,3f3d50d0cb3e50110be0
+44,Toby1x,สงสัย,สีเหลือง ยาวๆ,044_Toby1x_curious.mp3,1.5,dfde59fa4321210647d0
+45,Toby1x,ตื่นเต้น,กล้วย!,045_Toby1x_excited.mp3,0.74,7fab0498ee261f33505a
+46,Kiki,ตื่นเต้น,ต่อไป จมูก! กิกิเลือกเอง,046_Kiki_excited.mp3,2.69,e1af6aeed81007624264
+47,Kiki,ตื่นเต้น,เอา อันสีส้ม!,047_Kiki_excited.mp3,1.49,c98c8a7edc34ba21061c
+48,Kiki,ตื่นเต้น,แครอทนี่เอง หยิบแครอทเลย!,048_Kiki_excited.mp3,2.34,b2394c1552df2435d83e
+49,Kiki,หัวเราะ,เขาดมกิกิด้วย จั๊กจี้!,049_Kiki_laugh.mp3,3.0,9677b2c4a3e0646a6541
+50,Kiki,ภูมิใจ,อาบแล้ว เมื่อวาน,050_Kiki_proud.mp3,1.56,6d9ed2926f25e4b53828
+51,Kiki,ตื่นเต้น,มะเขือเทศ!,051_Kiki_excited.mp3,1.05,8e9467aa56d7d75a0922
+52,Kiki,ดีใจ,ส้ม!,052_Kiki_happy.mp3,0.77,9494d360f5a0bc1c949b
+53,Kiki,เชียร์,กล้วย!,053_Kiki_cheer.mp3,0.85,dc062a3468d3f705e966
+54,Ollie,ใจดี,ต้องยาวๆ แหลมๆ ด้วยนะ,054_Ollie_kind.mp3,2.0,708f1341d4e76756b770
+55,Ollie,หัวเราะ,จมูกกลม เหมือนตัวตลกเลย,055_Ollie_laugh.mp3,3.17,45e224eb0d4c2971c7d9
+56,Ollie,สงสัย,ชื่อก็ส้ม สีก็ส้ม งงเลย,056_Ollie_curious.mp3,3.12,db0c147dac14d6a91efb
+57,Ollie,ดีใจ,แครอท!,057_Ollie_happy.mp3,0.82,bf0ecdea3f68d6482d61
+58,Ollie,ดีใจ,จมูกยาวสวยเลย,058_Ollie_happy.mp3,1.71,6040c1b9af8d727a49d3
+59,Ollie,สงสัย,กิกิ อาบน้ำหรือยัง,059_Ollie_curious.mp3,1.63,3d113e63849696495ee3
+60,Mimi,ดีใจ,เหลือปาก เขาจะได้ยิ้ม,060_Mimi_happy.mp3,1.79,e26dc04aa6ff2fcccef0
+61,Mimi,ตกใจ,แขนยืดไปถึงฟ้าแล้ว!,061_Mimi_surprised.mp3,1.79,b7fd6254b80021a9e6b5
+62,Mimi,ดีใจ,กล้วย!,062_Mimi_happy.mp3,0.67,10ecf64454a2f45255f0
+63,Mimi,ตกใจ,อุ๊ย ทำไมเขาหน้าบึ้ง,063_Mimi_surprised.mp3,1.8,53b37e64d3ff620af2b8
+64,Mimi,เชียร์,ยิ้มแล้ว!,064_Mimi_cheer.mp3,0.99,0458f88f7d23dde6892c
+65,Mimi,หัวเราะ,เปาเปา ห้ามกินหน้าเขานะ,065_Mimi_laugh.mp3,2.74,7fa299d95bdcfddb4a77
+66,Bao Bao,ภูมิใจ,สีเหลือง ยาว โค้งๆ เปาเปารู้แล้ว,066_BaoBao_proud.mp3,4.07,beb594a4e43c2be0a065
+67,Bao Bao,ตื่นเต้น,พระจันทร์!,067_BaoBao_excited.mp3,1.0,6d57fc1b519ed866d44a
+68,Bao Bao,เขิน,จริงด้วย พระจันทร์กินไม่ได้,068_BaoBao_shy.mp3,2.67,aba7826edeffa0887e3d
+69,Bao Bao,ตื่นเต้น,ขอกล้วย หนึ่งลูก!,069_BaoBao_excited.mp3,1.59,be6733432d30a7b8309d
+70,Bao Bao,ดีใจ,หน้าน่ากินมากเลย,070_BaoBao_happy.mp3,1.92,4e4d5488ab4d89732179
