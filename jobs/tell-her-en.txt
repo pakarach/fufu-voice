@@ -1,0 +1,130 @@
+Mimi
+<angry> Tell Her I Said So!
+<excited> I'm going to ride the seesaw with Kiki today!
+<happy> There she is. There's Kiki!
+<surprised> Huh? Kiki didn't say hi to me.
+<angry> Hmph! Then I won't say hi, either.
+<angry> No!
+<angry> I'm just sitting here.
+<angry> Because I'm sulking.
+<angry> Fufu, I have a message for Kiki. Pass it on.
+<angry> Well, I'm not speaking to Kiki.
+<angry> Tell Kiki that I'm so cross!
+<angry> So cross. Not applesauce!
+<surprised> A wet shoe?
+<angry> Tell her, I'm not talking to you!
+<whisper> A kangaroo with a crown. Hee, hee! No laughing, Mimi.
+<scared> Fufu, is Kiki crying?
+<sad> Ask Kiki if she's hurt.
+<sad> And ask Kiki if she's cold!
+<happy> Not thirsty. Not lonely!
+<surprised> Wait! Then who's going to tell Kiki?
+<sad> It's so quiet. Maybe I'll just get off.
+<surprised> But if I get off, Kiki will go bump!
+<shy> I guess I'll stay a little longer.
+<shy> Um, you know what?
+<sad> Why didn't you say hi to me this morning?
+<surprised> I said hi, too. I even waved!
+<curious> Huh? What did you say?
+<surprised> Oh. It was Toby's car!
+<happy> Hi, Kiki!
+<laugh> We said it at the very same time! The car was too loud.
+<sorry> I'm sorry, too, Kiki.
+<happy> Yeah. We made up!
+<laugh> I wasn't crying. I was laughing at the kangaroo!
+<excited> Up I go!
+<cheer> Up, down, up, down!
+<kind> Toby, what's the matter?
+<surprised> What? You were saying hello to us?
+<excited> Then let's say it back, nice and loud!
+<cheer> Beep, beep!
+<happy> No, thanks. I can tell Kiki myself.
+<kind> Then pass this on to Toby. Come and play with us!
+<laugh> Kangaroo. Ha, ha, ha!
+
+Kiki
+<excited> I'm going to ride the seesaw with Mimi today!
+<happy> There she is. There's Mimi!
+<surprised> Huh? Mimi didn't say hi to me.
+<angry> Hmph! Me neither.
+<angry> No!
+<angry> I'm just sitting here, too.
+<angry> I was sulking first!
+<surprised> What? Applesauce?
+<angry> Well, tell Mimi that I'm upset, too!
+<angry> Upset, too. Not a wet shoe!
+<laugh> A walking kangaroo? Hee, hee, hee!
+<whisper> Oops. I'm not laughing. I'm sulking.
+<scared> Fufu, is Mimi crying?
+<sad> Ask Mimi if she's thirsty.
+<sad> And ask Mimi if she's lonely!
+<happy> Not hurt. Not cold!
+<surprised> And who's going to tell Mimi?
+<sad> I want to get off now, too.
+<surprised> But if I get off, Mimi will get hurt!
+<shy> I guess I'll stay, too.
+<shy> Um, you know what?
+<shy> You go first, Mimi.
+<surprised> I did say hi! You're the one who didn't.
+<curious> If we both said hi, why didn't anybody hear it?
+<surprised> Oh. It was Toby's car!
+<happy> Hi, Mimi!
+<sorry> I'm sorry, Mimi. I sulked before I asked.
+<happy> So, let's make up.
+<curious> But why were you crying before?
+<laugh> So was I!
+<excited> Now up I go!
+<cheer> Up, down, up, down!
+<curious> Hey, why did Toby stop? He looks sad.
+<curious> Answered what?
+<kind> You said hello and nobody heard. Just like us.
+<cheer> Beep, beep!
+<happy> And I can tell Mimi myself.
+<laugh> Kangaroo. Ha, ha, ha!
+
+Toby1x
+<excited> Beep, beep. Vroom, vroom, vroom!
+<excited> Beep, beep. Vroom, vroom!
+<excited> Beep, beep. Beep, beep, beep!
+<excited> Beep, beep. Vroom!
+<excited> Beep, beep. Vroom, vroom, vroom!
+<sad> I beeped all day long, and nobody answered me.
+<sad> Beep, beep means hello.
+<sad> Since this morning! I was just about to sulk.
+<excited> Yay. You answered. Beep, beep!
+<excited> Beep, beep!
+<excited> Sure! How do I be a kangaroo?
+<laugh> Kangaroo. Ha, ha, ha!
+
+Fufu
+<happy> Ooh! Are you two playing on the seesaw?
+<curious> But you're sitting on it. One on each side.
+<curious> Then why are you turning your backs on each other?
+<surprised> Wow. Sulking on both sides.
+<curious> But Kiki is right there.
+<proud> Okay. I'll be your messenger!
+<curious> Huh? You're so what?
+<proud> Kiki! Mimi says she's applesauce.
+<proud> Mimi! Kiki says she's a wet shoe.
+<shy> Heh heh. That car is just so loud.
+<excited> Kiki. Mimi's a walking kangaroo!
+<curious> Hm? Why are Mimi's shoulders shaking?
+<surprised> Kiki's shoulders, too!
+<scared> Wait, wait. One at a time!
+<excited> Kiki, are you hurt? Mimi, are you thirsty? Kiki, are you cold? Mimi, are you lonely?
+<sleepy> Ooh, my head is spinning.
+<sleepy> This messenger is all worn out. I need a rest.
+<kind> You know, you're only this far apart.
+<excited> Your messenger is back! Any messages?
+<sad> Aw. Then what do I get to deliver?
+<proud> You got it! Toby, Mimi says...
+<curious> Um, come and be a kangaroo with us?
+<laugh> Kangaroo. Ha, ha, ha!
+<excited> Today I learned about passing on messages, and about making up!
+<happy> Let's open Fufu's sticker book!
+<curious> You feel hurt, so you turn away and won't talk. You are...?
+<neutral> Sulking.
+<curious> You hear a message, and you tell it to the next friend. You...?
+<neutral> Pass it on.
+<curious> You were cross, but you talked. Now you play together again. You...?
+<neutral> Make up.
