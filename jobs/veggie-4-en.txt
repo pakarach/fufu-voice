@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Funny-Face Popsicle Truck
+<happy> Today, we're learning how fruits and veggies taste.
+<happy> It's called The Funny-Face Popsicle Truck.
+<excited> Ready? Let's go and play!
+<happy> That tongue serves popsicles. You can't see which fruit it is. You have to taste it.
+<happy> Today we have three tastes. Sour, sweet, and bitter.
+<proud> Mr. Geo's rule! Smell it first, take a tiny taste, then name the taste!
+<happy> It's a lime.
+<kind> Now you try, Mimi. Smell it first.
+<kind> And now, a tiny taste.
+<happy> That's all right. We can read the taster's face.
+<curious> Look at Kiki's face. Which taste is it?
+<happy> It's a bunch of grapes. Ripe grapes taste sweet.
+<kind> You can say how it really tastes. The truck won't be mad.
+<curious> Look at Ollie's face. Which taste is it?
+<happy> It's a bitter melon. Bitter melons taste bitter.
+<kind> Everyone likes different tastes. And that's just fine.
+<excited> Let's play again. Look at the face, then name the taste.
+<happy> Fufu took a taste. Which taste is it?
+<kind> Now it's your turn to answer!
+<curious> Mimi took a taste. Which taste is it?
+<curious> Fufu took a taste. Which taste is it?
+<curious> Mimi took a taste. Which taste is it?
+<cheer> Well done! You can read every face!
+<happy> Smell it first. Then, a tiny taste.
+<proud> It's both!
+<kind> Smell it first, take a tiny taste, then name the taste.
+<surprised> I do not make a face like that!
+
+Toby1x
+<excited> It's so hot! And here's the popsicle truck!
+<excited> Toby wants a great big bite!
+<surprised> Sour! Even Toby's ears feel sour!
+<laugh> Such a little fruit, and so very sour!
+<surprised> This side of his face is sour!
+
+Mimi
+<surprised> It stuck out its tongue at Mimi!
+<surprised> Toby! What happened to your face?
+<curious> His eyes are squeezed shut. His lips are tiny. He can't even talk!
+<excited> It's sour. So what fruit is it?
+<happy> Mmm. It smells so fresh.
+<laugh> Ooh, zingy! That was fun!
+<excited> Sweet! It's a ripe mango!
+<happy> Bitter! It's the bitter melon!
+<surprised> But this side is sweet!
+
+Kiki
+<curious> Kiki can't tell which fruit this one is.
+<excited> Kiki will be the taster! Smell it first, right?
+<cheer> So sweet! Kiki could float away!
+<happy> There are so many! Fufu can have some, too.
+<laugh> Fufu's face looks just like Kiki's!
+<curious> Mr. Geo hasn't had a taste yet!
+
+Fufu
+<happy> That's right. Then, a tiny taste.
+<surprised> Kiki's eyes are sparkling! And her cheeks are pink!
+<excited> It's sweet!
+<happy> Smell it first. Then, a tiny taste.
+<laugh> The truck has a sweet face, too!
+<happy> Sour! It's the lime!
+<excited> Sweet! It's a juicy watermelon!
+<excited> It's a pineapple! Sweet and sour!
+
+Ollie
+<happy> It's Ollie's turn. Smell it first.
+<shy> Yummy. Very yummy.
+<sorry> Ollie didn't want the truck to feel sad.
+<surprised> Yes! So very bitter!
+<surprised> You like bitter things?
+<laugh> The truck had a taste, too! It has Mr. Geo's face!
+
+Bao Bao
+<curious> Then, a tiny taste.
+<curious> You say it's yummy, but your trunk is all curled up!
+<excited> It's bitter!
+<surprised> What is it? It's as bumpy as a crocodile!
+<excited> Bao Bao wants a taste, too! Smell it first.
+<happy> It's bitter, and Bao Bao loves it! More, please!
+<laugh> Then Bao Bao will help finish Ollie's!
+<curious> So which one is it?
