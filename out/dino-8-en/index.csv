@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Night of Falling Stars,001_Fufu_excited.mp3,2.12,2d836da63393f2130252
+2,Fufu,whisper,"Did you hear that, too?",002_Fufu_whisper.mp3,1.32,aee13751f02a95247dc0
+3,Fufu,excited,You can make a wish on it!,003_Fufu_excited.mp3,1.48,8b0f1aae34c5f4fa8187
+4,Fufu,kind,"What will you wish for, Roro?",004_Fufu_kind.mp3,1.63,6bf1cd94aa44423df8e8
+5,Fufu,curious,"Was that you we heard, Bongo?",005_Fufu_curious.mp3,1.7,8eca7c292b7324cc0c1d
+6,Fufu,curious,"Roro, where are you going?",006_Fufu_curious.mp3,1.76,c61e09be78c6cd91e95e
+7,Fufu,kind,Can I sit with you?,007_Fufu_kind.mp3,1.01,5b9bf28b21fae986ae3b
+8,Fufu,kind,You can tell me. I won't tell anyone.,008_Fufu_kind.mp3,2.29,e8785046d6c9ce6bb9a5
+9,Fufu,kind,Try hugging me.,009_Fufu_kind.mp3,1.05,52d7344220af27395a35
+10,Fufu,kind,Then I'll hug you instead.,010_Fufu_kind.mp3,1.51,cd3a8d8df170b2e3a947
+11,Fufu,kind,Maybe you just haven't met the right size yet.,011_Fufu_kind.mp3,2.36,490f997434ae3b64fa4d
+12,Fufu,sad,"He sings all alone, every night.",012_Fufu_sad.mp3,2.62,7af78b4f8094007eb30a
+13,Fufu,happy,"If you can't see, that's quite all right.",013_Fufu_happy.mp3,2.17,712a0c15e82606f75d8a
+14,Fufu,happy,"Everyone's here, everyone's near.",014_Fufu_happy.mp3,2.3,a34382ffe381753fa4cf
+15,Fufu,happy,Fufu is right here.,015_Fufu_happy.mp3,1.5,9a222e2bb3803cdef36b
+16,Fufu,happy,"All of us friends, we are right here.",016_Fufu_happy.mp3,2.29,817a92d552666a32b7e5
+17,Fufu,curious,That tiny voice near the end was so cute. Who was it?,017_Fufu_curious.mp3,3.77,c0c1d3a7e0bd35c2f386
+18,Fufu,whisper,Then who else is right here?,018_Fufu_whisper.mp3,1.86,6357876baea0108e1afe
+19,Toby1x,whisper,It came from down there.,019_Toby1x_whisper.mp3,1.57,290ad96dc50e502de2fc
+20,Toby1x,curious,Where did it land? I'll sniff it out.,020_Toby1x_curious.mp3,1.93,f1bc9fc0115349c318f3
+21,Toby1x,happy,"Sing it out loud, into the night.",021_Toby1x_happy.mp3,1.93,975967c1b335f7aa5fb4
+22,Toby1x,happy,"Everyone's here, everyone's near.",022_Toby1x_happy.mp3,1.94,74bd4d88c404d06ff1a0
+23,Toby1x,happy,Toby is right here.,023_Toby1x_happy.mp3,1.26,963f6beb3de58d4c5767
+24,Toby1x,curious,Then it must be Tata.,024_Toby1x_curious.mp3,1.41,8c2cfb8929fa97146499
+25,Toby1x,surprised,Even Tata says no?,025_Toby1x_surprised.mp3,1.49,e8b5344ad4e03e1a4cc1
+26,Tata,excited,It must be dinner time!,026_Tata_excited.mp3,1.79,76e371e42b68db8bf2b6
+27,Tata,excited,Me first! I wish to be the first one to wish!,027_Tata_excited.mp3,3.1,b23bb931e8449575ed03
+28,Tata,surprised,Whoa. It really works!,028_Tata_surprised.mp3,2.24,35368073deca64126cd9
+29,Tata,surprised,That was even faster than mine.,029_Tata_surprised.mp3,2.09,6c145420dfed4a9adc00
+30,Tata,excited,Tata is right here! Done! I win!,030_Tata_excited.mp3,3.34,ab8f05544870fff0be84
+31,Tata,excited,Tata is right here.,031_Tata_excited.mp3,1.57,913a9ea85d86e040a10f
+32,Tata,neutral,Nope. Not me.,032_Tata_neutral.mp3,1.54,e8956cedbe7b82ee1581
+33,Bao Bao,excited,Let's go!,033_BaoBao_excited.mp3,1.08,41940c8e5c132af0220c
+34,Bao Bao,excited,I wish for a snack!,034_BaoBao_excited.mp3,1.65,ca8d2f30bc46e5994661
+35,Bao Bao,surprised,My wish came true!,035_BaoBao_surprised.mp3,1.91,b16ba8004d5f172d6981
+36,Bao Bao,happy,Bao Bao is right here.,036_BaoBao_happy.mp3,1.76,67bd57e5976596defd8b
+37,Bao Bao,curious,Whose is it?,037_BaoBao_curious.mp3,0.97,f724a224274f76600b71
+38,Roro,surprised,A star fell down!,038_Roro_surprised.mp3,1.34,fccb139714ced20b4039
+39,Roro,curious,Can you wish for anything?,039_Roro_curious.mp3,1.68,979e7f65ff8d144a2b65
+40,Roro,shy,It's a secret.,040_Roro_shy.mp3,1.37,5f5044901c9b050c5379
+41,Roro,shy,Somewhere quiet. Just for a minute.,041_Roro_shy.mp3,2.51,bf357c2568264f04aee0
+42,Roro,neutral,Sure. It's nice and warm here.,042_Roro_neutral.mp3,2.15,c70a4538b3848ba4ca57
+43,Roro,sad,I wished three times. Nothing happened.,043_Roro_sad.mp3,3.25,a3ea86e0d30370232ac0
+44,Roro,shy,"I want to hug somebody, all the way around. Just once.",044_Roro_shy.mp3,4.45,a0c1bcf69496e7880ae0
+45,Roro,sad,But my arms are so short. They never reach.,045_Roro_sad.mp3,3.51,13bce435e4a6e91d1e96
+46,Roro,sorry,I only got your tummy.,046_Roro_sorry.mp3,1.66,3814deecd01479532fab
+47,Roro,happy,That's so warm.,047_Roro_happy.mp3,1.42,c59acb6d5a6d7d1dd23b
+48,Roro,shy,But I want to be the one who hugs.,048_Roro_shy.mp3,2.17,7ea92ec772903ad59e24
+49,Roro,whisper,"Okay. One more wish, then.",049_Roro_whisper.mp3,2.29,f434ba1c4a7b1f86dab7
+50,Roro,curious,Grandpa is still calling.,050_Roro_curious.mp3,1.65,fb759c61251255ebabb0
+51,Roro,excited,Then let's all sing with him!,051_Roro_excited.mp3,1.85,c7e60974e4151f691ac8
+52,Roro,happy,"My roar means, I'm right here. Let's sing that!",052_Roro_happy.mp3,3.68,fd8387af09c6688b3183
+53,Roro,happy,"If you can't see, that's quite all right.",053_Roro_happy.mp3,2.52,7baeb47b327e631d84aa
+54,Roro,happy,"Everyone's here, everyone's near.",054_Roro_happy.mp3,2.52,6facb831eef908c4851c
+55,Roro,happy,Roro is right here.,055_Roro_happy.mp3,1.76,6cb31c69ff4c24d63b7a
+56,Roro,happy,"All of us friends, we are right here.",056_Roro_happy.mp3,2.56,0b8e1252ff7c9e83a271
+57,Lulu,kind,It's a shooting star. They'll be falling all night long.,057_Lulu_kind.mp3,3.77,0728d1ec95e4a847a3bd
+58,Lulu,happy,Who's over there? Let us all hear.,058_Lulu_happy.mp3,2.81,5ade3fb492c7d0baae9d
+59,Lulu,happy,Lulu is right here.,059_Lulu_happy.mp3,1.72,44cc23296c2c505ab638
+60,Lulu,kind,"Grandpa says, it was beautiful.",060_Lulu_kind.mp3,2.83,12391ed3c69df145ef42
+61,Vivi,laugh,"Well, you just were.",061_Vivi_laugh.mp3,2.05,aa29507697658ecf6d70
+62,Vivi,excited,"I asked, and it's true! Tonight, we're singing for Grandpa!",062_Vivi_excited.mp3,4.23,4de052805f7d0d4ae259
+63,Vivi,laugh,The song hasn't even started.,063_Vivi_laugh.mp3,2.71,adee6f4f805eeed6e5cf
+64,Vivi,happy,"Sing it out loud, into the night.",064_Vivi_happy.mp3,2.22,d6f2d3431e00b6c51868
+65,Vivi,happy,"Everyone's here, everyone's near.",065_Vivi_happy.mp3,2.51,b180a72b9da3343e6317
+66,Vivi,happy,Vivi is right here.,066_Vivi_happy.mp3,1.62,c46340c3bd3b37444060
+67,Vivi,happy,"All of us friends, we are right here.",067_Vivi_happy.mp3,2.34,49621ad5ddf7ea8cecce
+68,Bongo,excited,You're here! I've been drumming for ages!,068_Bongo_excited.mp3,2.84,d056ef7eeb44bcd33c69
+69,Bongo,proud,"No, I sound like this.",069_Bongo_proud.mp3,1.76,9de5a9e406820435f364
+70,Bongo,excited,"I'll play the drum. Tap, tap, boom!",070_Bongo_excited.mp3,2.69,a3b87280e9c2a673eaef
+71,Bongo,kind,We'll still hear you.,071_Bongo_kind.mp3,1.06,528e7c471afa33040838
+72,Bongo,happy,Who's over there? Let us all hear.,072_Bongo_happy.mp3,2.4,822838f97710f8995a95
+73,Bongo,happy,Bongo is right here.,073_Bongo_happy.mp3,1.47,d47a0b379d7ab0c03eaa
+74,Bongo,happy,"All of us friends, we are right here.",074_Bongo_happy.mp3,2.34,218b89eff382f5ada61b
+75,Ollie,kind,I got some bananas ready for everybody.,075_Ollie_kind.mp3,2.23,165a53fab1bd038fa402
+76,Ollie,curious,What are you counting for?,076_Ollie_curious.mp3,1.36,8dec35026e3220dd0bb2
+77,Ollie,happy,Ollie is right here.,077_Ollie_happy.mp3,1.44,747f9c2e45987aa81ced
+78,Kiki,curious,What should we sing?,078_Kiki_curious.mp3,1.23,6105d6ad45b925e3554b
+79,Kiki,happy,Kiki is right here.,079_Kiki_happy.mp3,1.63,defe802eb28101209738
+80,Kiki,curious,"Was it you, Stella?",080_Kiki_curious.mp3,1.37,c7b6bc4164ecd076a61e
+81,Stella,shy,Can I sing really quietly?,081_Stella_shy.mp3,2.41,e38a796c5d1bf6c68e37
+82,Stella,happy,Stella is right here.,082_Stella_happy.mp3,1.68,1e398284452735392430
+83,Stella,shy,It wasn't me.,083_Stella_shy.mp3,1.34,7a5d560903f1fbc65057
+84,Mimi,proud,I'll put down one pebble for every voice.,084_Mimi_proud.mp3,2.64,a2202aeb3a23f01ba55f
+85,Mimi,proud,A detective always counts.,085_Mimi_proud.mp3,2.01,cdb1f310b7da3927d3f3
+86,Mimi,happy,Mimi is right here.,086_Mimi_happy.mp3,1.47,917b7b217ef70146274d
+87,Mimi,curious,Raise your hand if one of these is yours.,087_Mimi_curious.mp3,2.06,d67d357f364b3784f8fc
+88,Mimi,surprised,There's one left.,088_Mimi_surprised.mp3,1.32,49ea0bffeb83132a12f1
+89,Mimi,whisper,Thirteen friends. But fourteen voices.,089_Mimi_whisper.mp3,3.35,ac85b0260d169661943d
+90,Mr. Geo,kind,"Ready? Sing, and listen to your friends, too.",090_MrGeo_kind.mp3,3.35,5118a40afcc8242c8817
+91,Mr. Geo,happy,Mr. Geo is right here.,091_MrGeo_happy.mp3,1.83,8fad25ec24634a05b2fe

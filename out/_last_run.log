@@ -64,8 +64,10 @@ dino-5-en lines 98 generated 0 errors 0
 dino-5-th lines 98 generated 0 errors 0
 dino-6-en lines 90 generated 0 errors 0
 dino-6-th lines 90 generated 0 errors 0
-dino-7-en lines 96 generated 93 errors 0
-dino-7-th lines 96 generated 92 errors 0
+dino-7-en lines 96 generated 0 errors 0
+dino-7-th lines 96 generated 0 errors 0
+dino-8-en lines 91 generated 90 errors 0
+dino-8-th lines 91 generated 91 errors 0
 dino-hum lines 8 generated 0 errors 0
 dino-roar lines 11 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
