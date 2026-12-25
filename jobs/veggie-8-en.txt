@@ -1,0 +1,63 @@
+Mr. Geo
+<happy> Name the Fruits and Veggies
+<happy> Today, let's name lots of fruits and veggies.
+<happy> It's called Name the Fruits and Veggies.
+<excited> Ready? Let's go and play!
+<excited> When you hear the beep, say the name with us!
+<happy> Ollie and Bao Bao, your turn!
+<happy> Toby and Kiki, your turn!
+<proud> That's twenty-four names! Now it's your turn to say them!
+<cheer> Well done! You said every name!
+<shy> Well, I bought one of everything!
+<happy> Next time you go shopping, try saying all the names!
+
+Fufu
+<excited> Apple!
+<happy> Orange!
+<excited> Strawberry!
+<happy> Watermelon!
+<excited> Banana!
+<happy> Watermelon!
+<excited> Grapes!
+<happy> Mango!
+<excited> Tomato!
+<happy> Eggplant!
+
+Mimi
+<happy> Banana!
+<happy> Mango!
+<happy> Grapes!
+<happy> Pineapple!
+<surprised> Here comes the receipt! It just won't stop!
+
+Ollie
+<excited> Papaya!
+<happy> Lime!
+<excited> Tomato!
+<happy> Cucumber!
+<curious> So who is going to carry it all home?
+
+Bao Bao
+<happy> Coconut!
+<happy> Kiwi!
+<happy> Corn!
+<happy> Pumpkin!
+
+Toby1x
+<excited> Carrot!
+<happy> Cabbage!
+<excited> Cauliflower!
+<happy> Onion!
+<laugh> It's even longer than Mr. Geo's neck!
+
+Kiki
+<happy> Potato!
+<happy> Broccoli!
+<happy> Eggplant!
+<happy> Chili!
+<happy> Carrot!
+<happy> Corn!
+<happy> Broccoli!
+<happy> Pumpkin!
+<happy> Pineapple!
+<happy> Strawberry!
