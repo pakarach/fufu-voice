@@ -158,8 +158,8 @@ robot-geo-en lines 119 generated 0 errors 0
 robot-geo-th lines 119 generated 0 errors 0
 routine-1-en lines 66 generated 0 errors 0
 routine-1-th lines 66 generated 0 errors 0
-routine-2-en lines 66 generated 63 errors 0
-routine-2-th lines 66 generated 63 errors 0
+routine-2-en lines 66 generated 0 errors 0
+routine-2-th lines 66 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
@@ -227,6 +227,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
+whose-birthday-en lines 123 generated 120 errors 0
+whose-birthday-th lines 123 generated 122 errors 0
 whose-smell-en lines 139 generated 0 errors 0
 whose-smell-th lines 139 generated 0 errors 0
 whose-turn-sled-en lines 115 generated 0 errors 0
