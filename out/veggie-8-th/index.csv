@@ -1,0 +1,51 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เรียกชื่อผักผลไม้,001_MrGeo_happy.mp3,1.58,9a3451960db731634374
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะพาเรียกชื่อ ผักกับผลไม้,002_MrGeo_happy.mp3,3.3,0da36585d8a195c96994
+3,Mr. Geo,ดีใจ,ตอน เรียกชื่อผักผลไม้,003_MrGeo_happy.mp3,2.37,208de622bb146c77b133
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ตื่นเต้น,ได้ยินเสียงติ๊ด แล้วเรียกชื่อพร้อมกันเลยครับ,005_MrGeo_excited.mp3,2.59,a7341ffb47146529ad65
+6,Mr. Geo,ดีใจ,ตาออลลี่กับเปาเปาครับ,006_MrGeo_happy.mp3,1.52,6ec14c15e57ec758d9ea
+7,Mr. Geo,ดีใจ,ตาโทบี้กับกิกิครับ,007_MrGeo_happy.mp3,1.5,f317d84768b7dc699fb3
+8,Mr. Geo,ภูมิใจ,ครบยี่สิบสี่ชื่อแล้ว! ทีนี้ ตาเพื่อนๆ เรียกเองบ้าง,008_MrGeo_proud.mp3,4.01,419c9eb42445769f641e
+9,Mr. Geo,เชียร์,เก่งมาก! เรียกถูกทุกชื่อเลย,009_MrGeo_cheer.mp3,2.45,a5c1158a7ca07d48d03d
+10,Mr. Geo,เขิน,ก็ครูซื้อครบทุกอย่างเลยครับ,010_MrGeo_shy.mp3,2.53,852ba7d1a78fd185b1d7
+11,Mr. Geo,ดีใจ,ไปซื้อของครั้งหน้า เพื่อนๆ ลองเรียกชื่อให้ครบนะครับ,011_MrGeo_happy.mp3,3.1,7d8badcd3c603f9115d9
+12,Fufu,ตื่นเต้น,แอปเปิล!,012_Fufu_excited.mp3,0.78,297bab070633f4681bcb
+13,Fufu,ดีใจ,ส้ม!,013_Fufu_happy.mp3,0.75,f836478784f738382f98
+14,Fufu,ตื่นเต้น,สตรอว์เบอร์รี!,014_Fufu_excited.mp3,1.15,968e1c009eef572766a2
+15,Fufu,ดีใจ,แตงโม!,015_Fufu_happy.mp3,0.92,b4e31002f9c2a865b26e
+16,Fufu,ตื่นเต้น,กล้วย!,016_Fufu_excited.mp3,0.78,4b2a4e126fb7a826c5a7
+17,Fufu,ดีใจ,แตงโม!,017_Fufu_happy.mp3,0.92,b4e31002f9c2a865b26e
+18,Fufu,ตื่นเต้น,องุ่น!,018_Fufu_excited.mp3,0.83,c345663aa63818f5803a
+19,Fufu,ดีใจ,มะม่วง!,019_Fufu_happy.mp3,0.92,325c34f506383c77ae01
+20,Fufu,ตื่นเต้น,มะเขือเทศ!,020_Fufu_excited.mp3,0.97,dd6fc4a8ff8d039c5cb3
+21,Fufu,ดีใจ,มะเขือยาว!,021_Fufu_happy.mp3,1.14,e0372574f6d2fb54653f
+22,Mimi,ดีใจ,กล้วย!,022_Mimi_happy.mp3,0.67,10ecf64454a2f45255f0
+23,Mimi,ดีใจ,มะม่วง!,023_Mimi_happy.mp3,0.91,ed27e5df60163749caac
+24,Mimi,ดีใจ,องุ่น!,024_Mimi_happy.mp3,0.8,1ed4296475f320cd5214
+25,Mimi,ดีใจ,สับปะรด!,025_Mimi_happy.mp3,0.78,15b2d9c6c086fe40bbfb
+26,Mimi,ตกใจ,ใบเสร็จออกมาแล้ว ยาวไม่หยุดเลย,026_Mimi_surprised.mp3,2.53,bce1bda9a21d7449b96a
+27,Ollie,ตื่นเต้น,มะละกอ!,027_Ollie_excited.mp3,1.01,8b4b18911d233252826f
+28,Ollie,ดีใจ,มะนาว!,028_Ollie_happy.mp3,0.86,195316297884d815f592
+29,Ollie,ตื่นเต้น,มะเขือเทศ!,029_Ollie_excited.mp3,1.01,1ac5be0608a6b05e0149
+30,Ollie,ดีใจ,แตงกวา!,030_Ollie_happy.mp3,0.94,b53b63e264183c9bea33
+31,Ollie,สงสัย,แล้วใครจะหิ้วกลับบ้านล่ะ,031_Ollie_curious.mp3,1.71,6747717b5d6a07bf0211
+32,Bao Bao,ดีใจ,มะพร้าว!,032_BaoBao_happy.mp3,1.04,f1698c8ecb62ceba42f9
+33,Bao Bao,ดีใจ,กีวี!,033_BaoBao_happy.mp3,1.12,b7494e5a1359ea7058c8
+34,Bao Bao,ดีใจ,ข้าวโพด!,034_BaoBao_happy.mp3,0.94,2b9b6f0f696c21de6a86
+35,Bao Bao,ดีใจ,ฟักทอง!,035_BaoBao_happy.mp3,1.1,3485b1aab7ca1199cfa7
+36,Toby1x,ตื่นเต้น,แครอท!,036_Toby1x_excited.mp3,0.72,39f927c665009dd23866
+37,Toby1x,ดีใจ,กะหล่ำปลี!,037_Toby1x_happy.mp3,1.01,f593778139aae2cc96f5
+38,Toby1x,ตื่นเต้น,ดอกกะหล่ำ!,038_Toby1x_excited.mp3,1.01,03ab269d26d214041f1b
+39,Toby1x,ดีใจ,หอมใหญ่!,039_Toby1x_happy.mp3,0.96,094a4e90741eecd853df
+40,Toby1x,หัวเราะ,ยาวกว่าคอครูจีโอ้อีก!,040_Toby1x_laugh.mp3,2.26,1ed0795ebb9ab165260b
+41,Kiki,ดีใจ,มันฝรั่ง!,041_Kiki_happy.mp3,1.1,8163892ad58f208a982e
+42,Kiki,ดีใจ,บรอกโคลี!,042_Kiki_happy.mp3,1.01,06df4a36ddaab2a394a9
+43,Kiki,ดีใจ,มะเขือยาว!,043_Kiki_happy.mp3,1.15,fb2b1021e8511e77d2d1
+44,Kiki,ดีใจ,พริก!,044_Kiki_happy.mp3,0.62,e3df681df1e3acacc8c8
+45,Kiki,ดีใจ,แครอท!,045_Kiki_happy.mp3,0.77,21dede3bb572003cb3f5
+46,Kiki,ดีใจ,ข้าวโพด!,046_Kiki_happy.mp3,0.84,d4be6e0794888c647fa4
+47,Kiki,ดีใจ,บรอกโคลี!,047_Kiki_happy.mp3,1.01,06df4a36ddaab2a394a9
+48,Kiki,ดีใจ,ฟักทอง!,048_Kiki_happy.mp3,1.04,a02520017895c445b07c
+49,Kiki,ดีใจ,สับปะรด!,049_Kiki_happy.mp3,0.82,24c48d7e02247fffea03
+50,Kiki,ดีใจ,สตรอว์เบอร์รี!,050_Kiki_happy.mp3,1.2,687e20870bbc840c3ceb

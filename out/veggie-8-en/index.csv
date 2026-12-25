@@ -1,0 +1,51 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Name the Fruits and Veggies,001_MrGeo_happy.mp3,1.69,9dc8a47bdccf81ebe6e7
+2,Mr. Geo,happy,"Today, let's name lots of fruits and veggies.",002_MrGeo_happy.mp3,3.08,7b2407cc61b1587f8db5
+3,Mr. Geo,happy,It's called Name the Fruits and Veggies.,003_MrGeo_happy.mp3,2.31,b9a8a5d6b5bd025ca7bb
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,excited,"When you hear the beep, say the name with us!",005_MrGeo_excited.mp3,2.51,f6b4051a532305c0cb7b
+6,Mr. Geo,happy,"Ollie and Bao Bao, your turn!",006_MrGeo_happy.mp3,1.87,55b78f0ee64e80e336a5
+7,Mr. Geo,happy,"Toby and Kiki, your turn!",007_MrGeo_happy.mp3,1.93,1ac61c52294d022fb09a
+8,Mr. Geo,proud,That's twenty-four names! Now it's your turn to say them!,008_MrGeo_proud.mp3,3.65,e798549551671c028e7a
+9,Mr. Geo,cheer,Well done! You said every name!,009_MrGeo_cheer.mp3,2.77,32d3512701dc2fca30c6
+10,Mr. Geo,shy,"Well, I bought one of everything!",010_MrGeo_shy.mp3,2.5,2ad8c19bea357a3d60b7
+11,Mr. Geo,happy,"Next time you go shopping, try saying all the names!",011_MrGeo_happy.mp3,3.2,c07906e74f1ed7d6062a
+12,Fufu,excited,Apple!,012_Fufu_excited.mp3,0.8,4ef32889fef7722fffec
+13,Fufu,happy,Orange!,013_Fufu_happy.mp3,0.92,3ed4ee0a8917b05839bc
+14,Fufu,excited,Strawberry!,014_Fufu_excited.mp3,1.21,689a93929382b5258c39
+15,Fufu,happy,Watermelon!,015_Fufu_happy.mp3,1.08,d0ffc1e6af1bc14746dd
+16,Fufu,excited,Banana!,016_Fufu_excited.mp3,1.05,64f32828409ee6ded1c1
+17,Fufu,happy,Watermelon!,017_Fufu_happy.mp3,1.08,d0ffc1e6af1bc14746dd
+18,Fufu,excited,Grapes!,018_Fufu_excited.mp3,0.9,dc5a841babb542a2b2a8
+19,Fufu,happy,Mango!,019_Fufu_happy.mp3,1.05,d142574c91a33304afe7
+20,Fufu,excited,Tomato!,020_Fufu_excited.mp3,1.05,292c3ae152927e1bc6db
+21,Fufu,happy,Eggplant!,021_Fufu_happy.mp3,0.94,fa26c4b10016f27332b7
+22,Mimi,happy,Banana!,022_Mimi_happy.mp3,1.0,8d624a7d27c37c3eb7ca
+23,Mimi,happy,Mango!,023_Mimi_happy.mp3,0.94,5797eab016e46eb349e6
+24,Mimi,happy,Grapes!,024_Mimi_happy.mp3,0.79,2e4194875c47e147f9db
+25,Mimi,happy,Pineapple!,025_Mimi_happy.mp3,0.99,21c0d3f59ebec6f49aa0
+26,Mimi,surprised,Here comes the receipt! It just won't stop!,026_Mimi_surprised.mp3,2.85,831417a0dacff42a9393
+27,Ollie,excited,Papaya!,027_Ollie_excited.mp3,1.19,775228dc419cbf01e684
+28,Ollie,happy,Lime!,028_Ollie_happy.mp3,0.83,632ca3ee93d3e7b99451
+29,Ollie,excited,Tomato!,029_Ollie_excited.mp3,1.05,57672ac8cabf3d27e1f8
+30,Ollie,happy,Cucumber!,030_Ollie_happy.mp3,1.06,85d491627028c1a5b03f
+31,Ollie,curious,So who is going to carry it all home?,031_Ollie_curious.mp3,2.08,673a936715095d588c87
+32,Bao Bao,happy,Coconut!,032_BaoBao_happy.mp3,1.05,f708a2ea5ae82e833e35
+33,Bao Bao,happy,Kiwi!,033_BaoBao_happy.mp3,1.08,dd2f8c905c88e2387e4f
+34,Bao Bao,happy,Corn!,034_BaoBao_happy.mp3,0.99,99221952cdbb923fa57a
+35,Bao Bao,happy,Pumpkin!,035_BaoBao_happy.mp3,1.01,3cb4be3cc2d9323afcc9
+36,Toby1x,excited,Carrot!,036_Toby1x_excited.mp3,0.79,8604dadcf091d434ea91
+37,Toby1x,happy,Cabbage!,037_Toby1x_happy.mp3,0.8,4e590588edb6f1301a6b
+38,Toby1x,excited,Cauliflower!,038_Toby1x_excited.mp3,1.13,0b2d41f30a59551d1ecd
+39,Toby1x,happy,Onion!,039_Toby1x_happy.mp3,0.85,ea73e0492965629d06f3
+40,Toby1x,laugh,It's even longer than Mr. Geo's neck!,040_Toby1x_laugh.mp3,2.85,f87073d1bef907a3791c
+41,Kiki,happy,Potato!,041_Kiki_happy.mp3,1.15,a94ef720758e3b3e3cdb
+42,Kiki,happy,Broccoli!,042_Kiki_happy.mp3,1.08,8c9492a5aeff1e2ca257
+43,Kiki,happy,Eggplant!,043_Kiki_happy.mp3,1.11,abddcd91079e2e88287f
+44,Kiki,happy,Chili!,044_Kiki_happy.mp3,0.94,3afc810d7e7559ae6b2a
+45,Kiki,happy,Carrot!,045_Kiki_happy.mp3,0.89,0ed70c7cef2bd53b47f6
+46,Kiki,happy,Corn!,046_Kiki_happy.mp3,0.91,c2285bc64849fed1d0e7
+47,Kiki,happy,Broccoli!,047_Kiki_happy.mp3,1.08,8c9492a5aeff1e2ca257
+48,Kiki,happy,Pumpkin!,048_Kiki_happy.mp3,1.01,e7b1b8d68e901c167e66
+49,Kiki,happy,Pineapple!,049_Kiki_happy.mp3,1.05,8b10afc454063661dfe7
+50,Kiki,happy,Strawberry!,050_Kiki_happy.mp3,1.21,47893a4ea354789a39f1
