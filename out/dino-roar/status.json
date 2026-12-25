@@ -1,8 +1,8 @@
 {
  "project": "dino-roar",
  "lines": 11,
- "generated": 11,
- "cached": 0,
+ "generated": 0,
+ "cached": 11,
  "errors": [],
  "warnings": [
   "บรรทัด 2: ไม่รู้จักอารมณ์ <loud roaring> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",

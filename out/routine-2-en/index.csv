@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Sparkly Hippo,001_MrGeo_happy.mp3,1.56,ed45b667b995a66ade3b
+2,Mr. Geo,happy,"Today, we're learning how to brush our teeth.",002_MrGeo_happy.mp3,2.4,1b323ae7df98d2ac88ed
+3,Mr. Geo,happy,It's called The Sparkly Hippo.,003_MrGeo_happy.mp3,2.15,d72743793ab2f80bf04e
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"This is the hippo sink. Open wide, please.",005_MrGeo_happy.mp3,3.08,80c7eb9df6695e82ee5d
+6,Mr. Geo,kind,"Pretend to brush, and the giant brush will copy you.",006_MrGeo_kind.mp3,3.32,1007155bc8e4b0b3f61f
+7,Mr. Geo,happy,"What a nice smile. Now, open up again.",007_MrGeo_happy.mp3,3.06,86496c09ad4579956d65
+8,Mr. Geo,kind,Teeth have three sides. We brush them all.,008_MrGeo_kind.mp3,2.99,68612af37086e5bb58b8
+9,Mr. Geo,neutral,"Mr. Geo's rule. Outside, inside, and on top.",009_MrGeo_neutral.mp3,4.47,aba2a4ea7f9b3808e484
+10,Mr. Geo,kind,One. Outside. The side we see when we smile.,010_MrGeo_kind.mp3,4.03,36d61f2d1e5e08ae713e
+11,Mr. Geo,kind,Two. Inside. The side next to the tongue.,011_MrGeo_kind.mp3,3.51,52edab671e9afa60c2cd
+12,Mr. Geo,kind,Three. On top. The side we chew with.,012_MrGeo_kind.mp3,3.17,13c93071f84cf1958814
+13,Mr. Geo,proud,All three sides. Now the whole mouth sparkles.,013_MrGeo_proud.mp3,3.7,cd5cbd36b447291249df
+14,Mr. Geo,laugh,"That was so fast, the teeth didn't even notice.",014_MrGeo_laugh.mp3,3.96,0f110c2f4958c5173661
+15,Mr. Geo,kind,Go slowly. Four brushes on each side. Count with me.,015_MrGeo_kind.mp3,4.4,da16f6b344cc2e22282e
+16,Mr. Geo,curious,"Friends, can you help? Which side did Toby forget?",016_MrGeo_curious.mp3,3.38,3bcfc018611f11dc14e2
+17,Mr. Geo,proud,"Slow, but clean on every side. Well done.",017_MrGeo_proud.mp3,3.51,07c0cb6fb670759214c0
+18,Mr. Geo,kind,Teeth are not a fridge. They can't keep snacks.,018_MrGeo_kind.mp3,3.32,30b373693ee5995d4e37
+19,Mr. Geo,curious,"What do you think? Keep it, or brush it off?",019_MrGeo_curious.mp3,2.74,04f07788b50675aec9f0
+20,Mr. Geo,happy,Snacks go in the fridge. Teeth are for smiling.,020_MrGeo_happy.mp3,3.06,4fb1561de94cf2532190
+21,Mr. Geo,happy,Let's practice. Look at the teeth. Which side is left?,021_MrGeo_happy.mp3,3.57,5803cfcab84ffe7d61ec
+22,Mr. Geo,excited,Now it's your turn.,022_MrGeo_excited.mp3,1.34,717a387d0b34223479de
+23,Mr. Geo,cheer,Wonderful! You got every one!,023_MrGeo_cheer.mp3,2.37,7530df61c2ec66f51ec2
+24,Mr. Geo,excited,"Now, grab your brush, or just use a finger. Let's brush together.",024_MrGeo_excited.mp3,3.94,2d71e59b749497169cf0
+25,Mr. Geo,kind,Outside. Nice and slow.,025_MrGeo_kind.mp3,2.48,c143cc23476d0a2e1aa1
+26,Mr. Geo,kind,Inside. Next to the tongue.,026_MrGeo_kind.mp3,2.28,ee92f8e9ee078ad73c58
+27,Mr. Geo,happy,And on top. Back and forth.,027_MrGeo_happy.mp3,2.53,1feca45b8da455368507
+28,Mr. Geo,kind,"Remember. Outside, inside, and on top.",028_MrGeo_kind.mp3,4.08,77b9920f862050a4e586
+29,Mr. Geo,happy,"Mr. Geo is all brushed, too. Just one quick gargle.",029_MrGeo_happy.mp3,3.86,c2559715838d1b7d211a
+30,Mr. Geo,proud,All done. That was quick.,030_MrGeo_proud.mp3,1.82,949b2783ff8aade8d601
+31,Mimi,surprised,Wow. What big teeth!,031_Mimi_surprised.mp3,2.45,7d5aa6381c2ae7754041
+32,Mimi,curious,But there's food stuck in three places.,032_Mimi_curious.mp3,2.45,88de50baa2637f6057d8
+33,Mimi,surprised,"There's still broccoli, hiding inside!",033_Mimi_surprised.mp3,2.52,c512e7de1af445c02ecb
+34,Mimi,happy,Mimi will brush the inside.,034_Mimi_happy.mp3,1.75,ce4899348300fa45998a
+35,Mimi,excited,"Bye-bye, broccoli!",035_Mimi_excited.mp3,1.25,60ecb2210d294fde7525
+36,Mimi,whisper,Where is the water now?,036_Mimi_whisper.mp3,1.61,21cf37756e66d0091885
+37,Fufu,excited,"Fufu will do it. Brush, brush, brush.",037_Fufu_excited.mp3,2.64,6ab8f09983822c55b5de
+38,Fufu,proud,All done! The front is so shiny!,038_Fufu_proud.mp3,2.78,6365a282d3cdfe6dff5e
+39,Fufu,laugh,That broccoli is really good at hide and seek.,039_Fufu_laugh.mp3,3.17,6fee58a95186be4e9360
+40,Fufu,happy,On top. Back and forth.,040_Fufu_happy.mp3,2.11,8843f34f27f3fe43eee7
+41,Fufu,laugh,That smile is wider than a front door.,041_Fufu_laugh.mp3,3.1,e24db49bdedbee350259
+42,Fufu,happy,Your teeth are sparkling. Show us your smile.,042_Fufu_happy.mp3,2.81,47891e05c50ba4a30f13
+43,Kiki,curious,The hippo had dinner. Its teeth are messy again.,043_Kiki_curious.mp3,3.42,a9463ab904cd4f738632
+44,Kiki,surprised,Not one crumb moved.,044_Kiki_surprised.mp3,2.06,73b92aee397b1204d07f
+45,Kiki,happy,He forgot the inside.,045_Kiki_happy.mp3,1.65,d478c049dda1807fe3f3
+46,Kiki,happy,"Inside. One, two, three, four.",046_Kiki_happy.mp3,3.49,dec6b15098567e89669f
+47,Kiki,curious,Only halfway down his neck.,047_Kiki_curious.mp3,2.02,0b555de89a686f8272b4
+48,Toby1x,excited,Toby is the fastest brusher ever!,048_Toby1x_excited.mp3,2.33,926b526b4c0888956842
+49,Toby1x,excited,"Outside, inside, on top. Done.",049_Toby1x_excited.mp3,2.48,2cd5469d4fd0486a3e14
+50,Toby1x,happy,"Outside. One, two, three, four.",050_Toby1x_happy.mp3,3.23,0da8224735b277455417
+51,Toby1x,happy,"On top. One, two, three, four.",051_Toby1x_happy.mp3,2.94,df6eb4fbdc1144b40677
+52,Toby1x,proud,Now Toby did every side.,052_Toby1x_proud.mp3,1.95,ec5eb5345dee99294016
+53,Toby1x,surprised,Whoa. So that's where the pea was hiding.,053_Toby1x_surprised.mp3,2.59,dbf5c8c22f56cfa511a2
+54,Toby1x,laugh,Then Toby will be the slowest brusher in the world.,054_Toby1x_laugh.mp3,3.52,210efcbb396c302ef8c6
+55,Toby1x,sleepy,Toby is getting sleepy.,055_Toby1x_sleepy.mp3,2.01,c8fd1435fa8366942483
+56,Ollie,happy,"Outside is done. Inside is done, too.",056_Ollie_happy.mp3,2.98,8091d30bf8a75398980f
+57,Ollie,laugh,But that jelly is the hippo's.,057_Ollie_laugh.mp3,2.98,3603754c523aa63be4fb
+58,Ollie,excited,Brush it off!,058_Ollie_excited.mp3,1.07,76da97442859c053afe4
+59,Ollie,laugh,"With a neck that long, one gargle takes until tomorrow!",059_Ollie_laugh.mp3,4.75,f9d0848d37f3407f6738
+60,Bao Bao,excited,Wait! There's jelly stuck on top!,060_BaoBao_excited.mp3,2.6,7faa9194d0cae74c6c58
+61,Bao Bao,shy,Can we save it? Bao Bao wants it for later.,061_BaoBao_shy.mp3,3.32,038d2d6569ea5f720a2e
+62,Bao Bao,sad,"Okay. Goodbye, jelly.",062_BaoBao_sad.mp3,2.62,1ce16d1bf2b8989acbbd
+63,Bao Bao,happy,"On top. One, two, three, four.",063_BaoBao_happy.mp3,3.68,4fcf3adb322c747e049e
+64,Bao Bao,surprised,That's funny. The smile looks even better without it.,064_BaoBao_surprised.mp3,3.72,af9943e4f2429cd1d57f
+65,Bao Bao,laugh,Then Bao Bao has to go and check the fridge.,065_BaoBao_laugh.mp3,3.85,1824262da58431627b2b
+66,Bao Bao,curious,Bao Bao went to the fridge and back. Still not done?,066_BaoBao_curious.mp3,3.25,029d8e6bca7f870ba131
