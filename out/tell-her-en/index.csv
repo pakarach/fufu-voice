@@ -1,0 +1,124 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,angry,Tell Her I Said So!,001_Mimi_angry.mp3,1.4,ea877a5638ed29390d13
+2,Mimi,excited,I'm going to ride the seesaw with Kiki today!,002_Mimi_excited.mp3,2.59,924dcea6afb3ddb0daf3
+3,Mimi,happy,There she is. There's Kiki!,003_Mimi_happy.mp3,2.23,b7e7948a20b025d3a2a4
+4,Mimi,surprised,Huh? Kiki didn't say hi to me.,004_Mimi_surprised.mp3,2.3,d949b4db8efe2a72743d
+5,Mimi,angry,"Hmph! Then I won't say hi, either.",005_Mimi_angry.mp3,2.38,61deb29e845c0b6d0303
+6,Mimi,angry,No!,006_Mimi_angry.mp3,0.77,2f6b562631c5fe1d8af2
+7,Mimi,angry,I'm just sitting here.,007_Mimi_angry.mp3,1.35,b93d18b943543f1761d6
+8,Mimi,angry,Because I'm sulking.,008_Mimi_angry.mp3,1.37,f838f5f0c5d43c31dc25
+9,Mimi,angry,"Fufu, I have a message for Kiki. Pass it on.",009_Mimi_angry.mp3,3.37,0fd51d06abe5176c46c7
+10,Mimi,angry,"Well, I'm not speaking to Kiki.",010_Mimi_angry.mp3,2.05,a852c3b905cb2c25ff2e
+11,Mimi,angry,Tell Kiki that I'm so cross!,011_Mimi_angry.mp3,2.26,f360450fd5dd004e357a
+12,Mimi,angry,So cross. Not applesauce!,012_Mimi_angry.mp3,2.76,fd05e4b168859b1dc70a
+13,Mimi,surprised,A wet shoe?,013_Mimi_surprised.mp3,1.2,ceb4c84d160d4836b65d
+14,Mimi,angry,"Tell her, I'm not talking to you!",014_Mimi_angry.mp3,2.26,534d8fda8fb77ba207fb
+15,Mimi,whisper,"A kangaroo with a crown. Hee, hee! No laughing, Mimi.",015_Mimi_whisper.mp3,4.21,2c6abd34fb2b7c7da769
+16,Mimi,scared,"Fufu, is Kiki crying?",016_Mimi_scared.mp3,2.37,770788fef553d723ce7c
+17,Mimi,sad,Ask Kiki if she's hurt.,017_Mimi_sad.mp3,1.88,ddc76fe999fdb278d5bd
+18,Mimi,sad,And ask Kiki if she's cold!,018_Mimi_sad.mp3,2.17,91e31faa84d51c2af0ec
+19,Mimi,happy,Not thirsty. Not lonely!,019_Mimi_happy.mp3,2.01,9706afed0df2d2399ad7
+20,Mimi,surprised,Wait! Then who's going to tell Kiki?,020_Mimi_surprised.mp3,2.51,0aabca16c5fed55361a0
+21,Mimi,sad,It's so quiet. Maybe I'll just get off.,021_Mimi_sad.mp3,3.28,fc097326afc4e6648b62
+22,Mimi,surprised,"But if I get off, Kiki will go bump!",022_Mimi_surprised.mp3,2.52,2676a903b7c3b53f70f1
+23,Mimi,shy,I guess I'll stay a little longer.,023_Mimi_shy.mp3,1.97,a93f95e2244aabdb9924
+24,Mimi,shy,"Um, you know what?",024_Mimi_shy.mp3,1.43,3df3deeb24e6364f9127
+25,Mimi,sad,Why didn't you say hi to me this morning?,025_Mimi_sad.mp3,2.21,e9813e68fc25d4b87a47
+26,Mimi,surprised,"I said hi, too. I even waved!",026_Mimi_surprised.mp3,2.56,a2901a521fc3341aa839
+27,Mimi,curious,Huh? What did you say?,027_Mimi_curious.mp3,1.42,2abd0c2fe810cbf6b3f7
+28,Mimi,surprised,Oh. It was Toby's car!,028_Mimi_surprised.mp3,2.08,c792a58412aae18aac25
+29,Mimi,happy,"Hi, Kiki!",029_Mimi_happy.mp3,0.93,fb1e1af7e2ca6cc88643
+30,Mimi,laugh,We said it at the very same time! The car was too loud.,030_Mimi_laugh.mp3,4.52,e5a821d68ad68ff0451d
+31,Mimi,sorry,"I'm sorry, too, Kiki.",031_Mimi_sorry.mp3,1.61,a615658ca0966780fd34
+32,Mimi,happy,Yeah. We made up!,032_Mimi_happy.mp3,1.46,30e2cfc202928a607212
+33,Mimi,laugh,I wasn't crying. I was laughing at the kangaroo!,033_Mimi_laugh.mp3,4.08,e56ea879bb8111906dc0
+34,Mimi,excited,Up I go!,034_Mimi_excited.mp3,1.07,3fd90bb9e51dc91c9be9
+35,Mimi,cheer,"Up, down, up, down!",035_Mimi_cheer.mp3,2.02,b7ccdc41b6f1335e038d
+36,Mimi,kind,"Toby, what's the matter?",036_Mimi_kind.mp3,1.77,4534b63e1c59ccb8a072
+37,Mimi,surprised,What? You were saying hello to us?,037_Mimi_surprised.mp3,2.52,410d385ae666c637b210
+38,Mimi,excited,"Then let's say it back, nice and loud!",038_Mimi_excited.mp3,2.23,a36f1b0991f9814df131
+39,Mimi,cheer,"Beep, beep!",039_Mimi_cheer.mp3,0.77,841a5d93dfebc79159da
+40,Mimi,happy,"No, thanks. I can tell Kiki myself.",040_Mimi_happy.mp3,2.6,ed8e4e2ce79961c3b16b
+41,Mimi,kind,Then pass this on to Toby. Come and play with us!,041_Mimi_kind.mp3,3.05,9a475366f38671ea58f2
+42,Mimi,laugh,"Kangaroo. Ha, ha, ha!",042_Mimi_laugh.mp3,2.63,190c36411828600dc41b
+43,Kiki,excited,I'm going to ride the seesaw with Mimi today!,043_Kiki_excited.mp3,2.69,dffc4913d8a87442df34
+44,Kiki,happy,There she is. There's Mimi!,044_Kiki_happy.mp3,2.31,984426b3f275bdc54068
+45,Kiki,surprised,Huh? Mimi didn't say hi to me.,045_Kiki_surprised.mp3,2.44,b15da5b012c8257b210e
+46,Kiki,angry,Hmph! Me neither.,046_Kiki_angry.mp3,1.71,824bd27fdd31735949db
+47,Kiki,angry,No!,047_Kiki_angry.mp3,0.98,56c0210b173bdc742948
+48,Kiki,angry,"I'm just sitting here, too.",048_Kiki_angry.mp3,1.66,0729bc74677f766c7028
+49,Kiki,angry,I was sulking first!,049_Kiki_angry.mp3,1.73,08152d73f0baec315bee
+50,Kiki,surprised,What? Applesauce?,050_Kiki_surprised.mp3,1.88,2aa72140d75a30fb1623
+51,Kiki,angry,"Well, tell Mimi that I'm upset, too!",051_Kiki_angry.mp3,2.73,6590be757ef269428dd7
+52,Kiki,angry,"Upset, too. Not a wet shoe!",052_Kiki_angry.mp3,2.7,d27a3fffbe173f81d672
+53,Kiki,laugh,"A walking kangaroo? Hee, hee, hee!",053_Kiki_laugh.mp3,2.99,ef71fbfbf6618990b649
+54,Kiki,whisper,Oops. I'm not laughing. I'm sulking.,054_Kiki_whisper.mp3,2.84,517027e9dad4446294f7
+55,Kiki,scared,"Fufu, is Mimi crying?",055_Kiki_scared.mp3,2.2,dcfd419f6d053735ba96
+56,Kiki,sad,Ask Mimi if she's thirsty.,056_Kiki_sad.mp3,2.07,881f2b723e86a752bed9
+57,Kiki,sad,And ask Mimi if she's lonely!,057_Kiki_sad.mp3,2.23,ce1fc2cdb60d17439a5c
+58,Kiki,happy,Not hurt. Not cold!,058_Kiki_happy.mp3,2.06,a05cda81af49a42d55b5
+59,Kiki,surprised,And who's going to tell Mimi?,059_Kiki_surprised.mp3,1.73,d84d6af99a06cf5adb53
+60,Kiki,sad,"I want to get off now, too.",060_Kiki_sad.mp3,1.92,617d8fe93c6fe954b95a
+61,Kiki,surprised,"But if I get off, Mimi will get hurt!",061_Kiki_surprised.mp3,2.58,83d5744943ed7bcd7c8c
+62,Kiki,shy,"I guess I'll stay, too.",062_Kiki_shy.mp3,1.75,35981c7fccc62699e2e7
+63,Kiki,shy,"Um, you know what?",063_Kiki_shy.mp3,1.58,e7bb1ce39cdbb0150a7a
+64,Kiki,shy,"You go first, Mimi.",064_Kiki_shy.mp3,1.41,846c35ac18b1c206cd2a
+65,Kiki,surprised,I did say hi! You're the one who didn't.,065_Kiki_surprised.mp3,2.86,12bae0cdb29cebb1f768
+66,Kiki,curious,"If we both said hi, why didn't anybody hear it?",066_Kiki_curious.mp3,3.31,6b9402fc4ed01fe16a10
+67,Kiki,surprised,Oh. It was Toby's car!,067_Kiki_surprised.mp3,2.16,62f7e419da0092607c29
+68,Kiki,happy,"Hi, Mimi!",068_Kiki_happy.mp3,0.86,71a4219d1c7f1a4ddd49
+69,Kiki,sorry,"I'm sorry, Mimi. I sulked before I asked.",069_Kiki_sorry.mp3,3.29,33c9a519bab8f4460e0f
+70,Kiki,happy,"So, let's make up.",070_Kiki_happy.mp3,1.51,024c897d78587bedf55e
+71,Kiki,curious,But why were you crying before?,071_Kiki_curious.mp3,1.9,93a7bd2d0f74e009ac98
+72,Kiki,laugh,So was I!,072_Kiki_laugh.mp3,1.77,fbe62eaef9e6a8fb8346
+73,Kiki,excited,Now up I go!,073_Kiki_excited.mp3,1.48,aadba26ed277d7518b9c
+74,Kiki,cheer,"Up, down, up, down!",074_Kiki_cheer.mp3,2.17,f3a84187884c4a6243cc
+75,Kiki,curious,"Hey, why did Toby stop? He looks sad.",075_Kiki_curious.mp3,3.19,153791a3e6cf37879e9f
+76,Kiki,curious,Answered what?,076_Kiki_curious.mp3,1.11,fc0f0c0ae02f202ee108
+77,Kiki,kind,You said hello and nobody heard. Just like us.,077_Kiki_kind.mp3,3.41,c49c440458586f90246f
+78,Kiki,cheer,"Beep, beep!",078_Kiki_cheer.mp3,0.86,2c0737174b607c52ee7c
+79,Kiki,happy,And I can tell Mimi myself.,079_Kiki_happy.mp3,1.88,4ff6463fb904d2aa35fc
+80,Kiki,laugh,"Kangaroo. Ha, ha, ha!",080_Kiki_laugh.mp3,2.48,b6501006f2a1b513d047
+81,Toby1x,excited,"Beep, beep. Vroom, vroom, vroom!",081_Toby1x_excited.mp3,1.84,b4f75f010b324bb42513
+82,Toby1x,excited,"Beep, beep. Vroom, vroom!",082_Toby1x_excited.mp3,1.68,d098eba784737c90b907
+83,Toby1x,excited,"Beep, beep. Beep, beep, beep!",083_Toby1x_excited.mp3,1.57,e9d8a19d37f160b1df90
+84,Toby1x,excited,"Beep, beep. Vroom!",084_Toby1x_excited.mp3,1.55,55291ccbd82482f581cf
+85,Toby1x,excited,"Beep, beep. Vroom, vroom, vroom!",085_Toby1x_excited.mp3,1.84,b4f75f010b324bb42513
+86,Toby1x,sad,"I beeped all day long, and nobody answered me.",086_Toby1x_sad.mp3,2.99,82cbd9e34736f93a8a1d
+87,Toby1x,sad,"Beep, beep means hello.",087_Toby1x_sad.mp3,1.72,b120addb0983418be2af
+88,Toby1x,sad,Since this morning! I was just about to sulk.,088_Toby1x_sad.mp3,3.24,af436478394f0db8d684
+89,Toby1x,excited,"Yay. You answered. Beep, beep!",089_Toby1x_excited.mp3,2.04,af3de740409caa4ab0fa
+90,Toby1x,excited,"Beep, beep!",090_Toby1x_excited.mp3,0.69,3d301338edc9e1438f35
+91,Toby1x,excited,Sure! How do I be a kangaroo?,091_Toby1x_excited.mp3,2.02,6321d54da996d66beb3b
+92,Toby1x,laugh,"Kangaroo. Ha, ha, ha!",092_Toby1x_laugh.mp3,2.27,5cd41d2bb875fd560f35
+93,Fufu,happy,Ooh! Are you two playing on the seesaw?,093_Fufu_happy.mp3,2.26,a2512dcaab9a0c1da4e8
+94,Fufu,curious,But you're sitting on it. One on each side.,094_Fufu_curious.mp3,2.34,2efbbc3421a0169bfb76
+95,Fufu,curious,Then why are you turning your backs on each other?,095_Fufu_curious.mp3,2.31,e676fd071e3f9f79be16
+96,Fufu,surprised,Wow. Sulking on both sides.,096_Fufu_surprised.mp3,2.45,cecb3ae9041b6ec50745
+97,Fufu,curious,But Kiki is right there.,097_Fufu_curious.mp3,1.63,ab18a7cb6fd6767d7343
+98,Fufu,proud,Okay. I'll be your messenger!,098_Fufu_proud.mp3,1.93,6dcebe9a51c337543782
+99,Fufu,curious,Huh? You're so what?,099_Fufu_curious.mp3,1.76,c252809e27a6b38c33c8
+100,Fufu,proud,Kiki! Mimi says she's applesauce.,100_Fufu_proud.mp3,2.7,3ed318cec021a3a47924
+101,Fufu,proud,Mimi! Kiki says she's a wet shoe.,101_Fufu_proud.mp3,2.7,50342c3ffc717fa877b5
+102,Fufu,shy,Heh heh. That car is just so loud.,102_Fufu_shy.mp3,2.91,77cefe312e6167880af0
+103,Fufu,excited,Kiki. Mimi's a walking kangaroo!,103_Fufu_excited.mp3,2.72,ffbfce0e1de3d9c18aa6
+104,Fufu,curious,Hm? Why are Mimi's shoulders shaking?,104_Fufu_curious.mp3,2.51,0e9f0d5cb2409bb04ac7
+105,Fufu,surprised,"Kiki's shoulders, too!",105_Fufu_surprised.mp3,1.56,3b67086b91b7041ba7d9
+106,Fufu,scared,"Wait, wait. One at a time!",106_Fufu_scared.mp3,1.71,d4465072fd97c54096fb
+107,Fufu,excited,"Kiki, are you hurt? Mimi, are you thirsty? Kiki, are you cold? Mimi, are you lonely?",107_Fufu_excited.mp3,6.06,244ab9fe7160f1ab3e0d
+108,Fufu,sleepy,"Ooh, my head is spinning.",108_Fufu_sleepy.mp3,2.21,0f8b1a09bb14606c6c12
+109,Fufu,sleepy,This messenger is all worn out. I need a rest.,109_Fufu_sleepy.mp3,3.63,4e0d9684589fb8d5ddd7
+110,Fufu,kind,"You know, you're only this far apart.",110_Fufu_kind.mp3,2.45,8d6d4d97062ee3dfb039
+111,Fufu,excited,Your messenger is back! Any messages?,111_Fufu_excited.mp3,2.4,1ae6b6f943e00fba5266
+112,Fufu,sad,Aw. Then what do I get to deliver?,112_Fufu_sad.mp3,2.65,dac929d89abeea01b936
+113,Fufu,proud,"You got it! Toby, Mimi says...",113_Fufu_proud.mp3,2.67,4a0147a51fd8609a5500
+114,Fufu,curious,"Um, come and be a kangaroo with us?",114_Fufu_curious.mp3,2.3,4e041d1f879bfbbe9d72
+115,Fufu,laugh,"Kangaroo. Ha, ha, ha!",115_Fufu_laugh.mp3,2.41,c499ff86b6b14a3ff3b0
+116,Fufu,excited,"Today I learned about passing on messages, and about making up!",116_Fufu_excited.mp3,3.65,843e4552881e70adc2c0
+117,Fufu,happy,Let's open Fufu's sticker book!,117_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+118,Fufu,curious,"You feel hurt, so you turn away and won't talk. You are...?",118_Fufu_curious.mp3,3.9,6ec9e671547aef0e2532
+119,Fufu,neutral,Sulking.,119_Fufu_neutral.mp3,0.86,04f2aa718f37a9ddb0a6
+120,Fufu,curious,"You hear a message, and you tell it to the next friend. You...?",120_Fufu_curious.mp3,3.43,cd4f30c80c1337c39211
+121,Fufu,neutral,Pass it on.,121_Fufu_neutral.mp3,0.9,17e04afafd587fedad66
+122,Fufu,curious,"You were cross, but you talked. Now you play together again. You...?",122_Fufu_curious.mp3,4.69,65373821f55a333a4f99
+123,Fufu,neutral,Make up.,123_Fufu_neutral.mp3,0.7,4c26ca3888668ced024d

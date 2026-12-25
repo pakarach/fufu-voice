@@ -52,7 +52,6 @@ cozy-trade-up-en lines 82 generated 0 errors 0
 cozy-trade-up-th lines 82 generated 0 errors 0
 cozy-trade-up-v2-en lines 125 generated 0 errors 0
 cozy-trade-up-v2-th lines 125 generated 0 errors 0
-credit-check-th lines 1 generated 0 errors 0
 dino-1-en lines 91 generated 0 errors 0
 dino-1-th lines 91 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
@@ -156,6 +155,8 @@ reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
 robot-geo-th lines 119 generated 0 errors 0
+routine-1-en lines 66 generated 64 errors 0
+routine-1-th lines 66 generated 64 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
@@ -190,6 +191,8 @@ stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
 swallowed-seed-en lines 133 generated 0 errors 0
 swallowed-seed-th lines 133 generated 0 errors 0
+tell-her-en lines 123 generated 121 errors 0
+tell-her-th lines 123 generated 121 errors 0
 test-snowy-th lines 15 generated 0 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
@@ -211,8 +214,8 @@ too-pretty-en lines 117 generated 0 errors 0
 too-pretty-th lines 117 generated 0 errors 0
 twinkle-en lines 100 generated 0 errors 0
 twinkle-th lines 100 generated 0 errors 0
-veggie-1-en lines 70 generated 69 errors 0
-veggie-1-th lines 70 generated 67 errors 0
+veggie-1-en lines 70 generated 0 errors 0
+veggie-1-th lines 70 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
