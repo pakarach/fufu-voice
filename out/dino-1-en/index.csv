@@ -17,76 +17,72 @@ no,character,emotion,text,file,seconds,hash
 16,Fufu,curious,"If a hug won't reach, how about a paw tap?",016_Fufu_curious.mp3,2.64,0b9e8746572bf576a300
 17,Fufu,cheer,"Friends at home, do it with us! Tap, tap, roar!",017_Fufu_cheer.mp3,3.73,37b056271f884029862f
 18,Fufu,excited,Yes!,018_Fufu_excited.mp3,0.77,d2c533da021fbf0368ef
-19,Fufu,excited,"Today I learned about fog, a dinosaur, and how to introduce myself!",019_Fufu_excited.mp3,4.25,0d50028381747393d2b8
-20,Fufu,happy,Let's open Fufu's sticker book!,020_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-21,Fufu,curious,"What's white and floaty, and can hide the whole sea?",021_Fufu_curious.mp3,3.29,f5eebd82edc9540c95e4
-22,Fufu,happy,Fog.,022_Fufu_happy.mp3,0.68,71efbaaef2c6b5d00dbf
-23,Fufu,curious,"Some roar, and some have necks longer than Mr. Geo's. What are they?",023_Fufu_curious.mp3,4.68,6974a8ef6617d47cefd1
-24,Fufu,happy,Dinosaur.,024_Fufu_happy.mp3,1.06,4ed2ff08917b9e1a39c2
-25,Fufu,curious,"When you meet someone new, what should you do first?",025_Fufu_curious.mp3,2.8,8c19448190559eb1b8ac
-26,Fufu,happy,Introduce yourself.,026_Fufu_happy.mp3,1.18,f64abf98625f78b6b957
-27,Mr. Geo,excited,Today we're learning about dinosaurs!,027_MrGeo_excited.mp3,2.42,a431eadd32d906bbea76
-28,Mr. Geo,proud,Some had necks even longer than mine.,028_MrGeo_proud.mp3,2.62,aab64d3c78d057b2c3e6
-29,Mr. Geo,whisper,And there's a legend. One Dino Island is still hiding somewhere.,029_MrGeo_whisper.mp3,5.01,513e337bd9fdfa3dfd8a
-30,Mr. Geo,kind,Because it's never in the same place twice.,030_MrGeo_kind.mp3,2.4,ad3f98170c646d5ccc11
-31,Mr. Geo,kind,I've never seen it. But I really hope it is.,031_MrGeo_kind.mp3,2.98,d4413e1fce1bd829de7e
-32,Mr. Geo,surprised,Fufu! Toby! Wait for me!,032_MrGeo_surprised.mp3,2.49,9e188caf96589f2e9d97
-33,Mr. Geo,surprised,"Everybody, hold on tight!",033_MrGeo_surprised.mp3,1.85,d02d8abdf4d9e63619ae
-34,Mr. Geo,surprised,Giant trees. A volcano. And three-toed footprints!,034_MrGeo_surprised.mp3,4.97,a792ea0a339580b814e1
-35,Mr. Geo,excited,Could this be Dino Island?,035_MrGeo_excited.mp3,1.95,919502e02098dc4b708a
-36,Mr. Geo,surprised,"Real dinosaurs! I, I need to sit down for a minute.",036_MrGeo_surprised.mp3,4.32,5b274f8db74ebf272ae1
-37,Mr. Geo,happy,Just in time for dinner.,037_MrGeo_happy.mp3,1.42,f3f831a704f13808b7f2
-38,Toby1x,curious,"Were they big, Mr. Geo?",038_Toby1x_curious.mp3,1.55,16e34b18e552edaf22d6
-39,Toby1x,surprised,The fog is so thick. I can't even see the sea.,039_Toby1x_surprised.mp3,2.99,9c2dd5ca3af625969ad6
-40,Toby1x,curious,Huh? What was that sound?,040_Toby1x_curious.mp3,1.55,5caaf782420568e51a50
-41,Toby1x,curious,It wasn't here a minute ago.,041_Toby1x_curious.mp3,1.4,9cb233237586a384884a
-42,Toby1x,excited,We're going up!,042_Toby1x_excited.mp3,0.91,82dd84698a82df8ce056
-43,Toby1x,laugh,"Mr. Geo is so happy, his legs went wobbly!",043_Toby1x_laugh.mp3,3.64,67de38ef5d000da6dd05
-44,Toby1x,excited,Yes!,044_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
-45,Kiki,surprised,Longer than yours?,045_Kiki_surprised.mp3,1.42,4dd3ceaeeab6aae49bf1
-46,Kiki,excited,"I'm coming, too!",046_Kiki_excited.mp3,1.26,4bbb03bb38692875edba
-47,Kiki,curious,Where are we?,047_Kiki_curious.mp3,1.2,649546840905ea7dd53d
-48,Kiki,scared,"Quick, hide!",048_Kiki_scared.mp3,1.21,2b368a7247eeba77f5a9
-49,Kiki,curious,"Fufu, who are you talking to?",049_Kiki_curious.mp3,2.07,b22a8d0c28a649800580
-50,Kiki,curious,Then what about the red one with the big teeth?,050_Kiki_curious.mp3,2.64,c221304531a80487462b
-51,Kiki,proud,I'm Kiki. I'm the best climber!,051_Kiki_proud.mp3,2.77,193765be47006127cfe9
-52,Kiki,excited,Yes!,052_Kiki_excited.mp3,0.85,ab0515856ffd5caaa0f0
-53,Bao Bao,curious,Why can't anyone find it?,053_BaoBao_curious.mp3,1.97,1a474df43e1bd83b59c0
-54,Bao Bao,happy,This hill is soft and warm. Just like bread.,054_BaoBao_happy.mp3,3.95,33441d39159c52f73aa1
-55,Bao Bao,scared,Monsters? Where?,055_BaoBao_scared.mp3,1.91,0ac6b719fa48a67aab02
-56,Bao Bao,curious,So there's no monster at all.,056_BaoBao_curious.mp3,2.41,8a49198727818a517b8c
-57,Bao Bao,kind,I'm Bao Bao. I like sharing snacks with friends.,057_BaoBao_kind.mp3,3.52,57e8c36c2e2bcbf751d3
-58,Bao Bao,kind,That's okay. So what's the new headline?,058_BaoBao_kind.mp3,2.81,404b7b5b9bf85966b775
-59,Mimi,curious,Can an island go for a walk?,059_Mimi_curious.mp3,1.91,1340961d337cf30d4a2a
-60,Mimi,curious,Then why is the hill moving?,060_Mimi_curious.mp3,1.71,b3809bf52f0e06c0fe5a
-61,Mimi,surprised,Your back changes color! It's so pretty!,061_Mimi_surprised.mp3,3.48,30f98c363b631b72622d
-62,Ollie,laugh,Islands don't have legs!,062_Ollie_laugh.mp3,2.69,c237939a6b6f33b295f4
-63,Ollie,scared,It's not me! I didn't stomp.,063_Ollie_scared.mp3,2.29,07a43afbd149c4748d00
-64,Ollie,curious,So where in the sea is this island?,064_Ollie_curious.mp3,2.34,463bd965db62bd89668b
-65,Ollie,curious,But islands don't have legs.,065_Ollie_curious.mp3,1.9,f6ff1f092d209e7752be
-66,Ollie,surprised,The island really has legs!,066_Ollie_surprised.mp3,2.2,53e11ab00f0e88e22b51
-67,Vivi,excited,Breaking news! Breaking news!,067_Vivi_excited.mp3,2.07,f7cd50e44375834c08c9
-68,Vivi,scared,"Monsters are on the island! Big tails, fluffy all over!",068_Vivi_scared.mp3,4.56,f0f0440c34fe14b2e3f8
-69,Vivi,curious,Huh? Why is Roro playing with the monsters?,069_Vivi_curious.mp3,3.27,882e3c0ca22d0a21836e
-70,Vivi,sorry,I'm sorry. I didn't ask first.,070_Vivi_sorry.mp3,2.56,50dd96413a6a64c5a1f8
-71,Vivi,excited,Vivi the Pteranodon with breaking news! New friends are visiting the island!,071_Vivi_excited.mp3,5.04,c357cd5cf2711b5d2e34
-72,Roro,whisper,Hide by this rock.,072_Roro_whisper.mp3,1.35,555f0ec94c561a87685f
-73,Roro,scared,"I'm not scared. My legs are just, just shaky.",073_Roro_scared.mp3,4.1,d5be76b72b3f9ef1ee7e
-74,Roro,whisper,I don't know. Don't go out yet.,074_Roro_whisper.mp3,2.06,67abfa473e0786cdd5d0
-75,Roro,whisper,You're welcome.,075_Roro_whisper.mp3,0.99,d6d69959464d21ebcc74
-76,Roro,scared,A monster!,076_Roro_scared.mp3,1.19,a754c410038efa3c3899
-77,Roro,scared,"Big tail, fluffy all over. Just like the news said!",077_Roro_scared.mp3,4.02,c8bfda996dfeed2d3393
-78,Roro,shy,I'm not mean. This is me smiling.,078_Roro_shy.mp3,2.74,fc5b9d737ac443052ba4
-79,Roro,proud,"I'm Roro, and I'm a... T-Rex. Roar!",079_Roro_proud.mp3,4.42,5ec944b8c2501bc399be
-80,Roro,shy,But my arms are short. I can never reach for a hug.,080_Roro_shy.mp3,3.58,de1db6f149dd8da777a4
-81,Roro,excited,I reached! I really reached!,081_Roro_excited.mp3,2.24,f3389ab35008aa2cf02b
-82,Roro,excited,"Tap, tap, roar!",082_Roro_excited.mp3,1.78,5f2f16c860283bb2f5ee
-83,Roro,kind,They're not monsters. They're new friends.,083_Roro_kind.mp3,2.77,a9634ea8fa254c8973a8
-84,Roro,curious,"So until then, want to play?",084_Roro_curious.mp3,2.05,d3741158807226fde8e6
-85,Tata,excited,I'm Tata the Triceratops. Always number one!,085_Tata_excited.mp3,3.89,4aa173d3fd3c2d8fca0b
-86,Bongo,happy,I'm Bongo the Ankylosaurus. Here's my welcome drum!,086_Bongo_happy.mp3,3.58,c478002c54fd59ea1a94
-87,Stella,shy,"He, hello. I'm Stella. I'm a Stegosaurus.",087_Stella_shy.mp3,4.28,36ea9f9d7f9f016e053e
-88,Lulu,kind,"I'm Lulu the Brachiosaurus. From up here, I can see the island is walking.",088_Lulu_kind.mp3,6.03,63f9ae2f82a8fb45ab78
-89,Lulu,happy,Take a look down there.,089_Lulu_happy.mp3,1.47,63d13bcd49ca3281fb3d
-90,Lulu,kind,That's Grandpa Hoom. He's taking a walk around the sea.,090_Lulu_kind.mp3,3.73,2675af084273c9c00666
-91,Lulu,kind,"When he's gone all the way around, you'll be home.",091_Lulu_kind.mp3,3.31,ef02a55393c1efa7490f
+19,Fufu,curious,Who could that be?,019_Fufu_curious.mp3,1.01,c48a6cbaadfb0eff08ca
+20,Mr. Geo,excited,Today we're learning about dinosaurs!,020_MrGeo_excited.mp3,2.42,a431eadd32d906bbea76
+21,Mr. Geo,proud,Some had necks even longer than mine.,021_MrGeo_proud.mp3,2.62,aab64d3c78d057b2c3e6
+22,Mr. Geo,whisper,And there's a legend. One Dino Island is still hiding somewhere.,022_MrGeo_whisper.mp3,5.01,513e337bd9fdfa3dfd8a
+23,Mr. Geo,kind,Because it's never in the same place twice.,023_MrGeo_kind.mp3,2.4,ad3f98170c646d5ccc11
+24,Mr. Geo,kind,I've never seen it. But I really hope it is.,024_MrGeo_kind.mp3,2.98,d4413e1fce1bd829de7e
+25,Mr. Geo,surprised,Fufu! Toby! Wait for me!,025_MrGeo_surprised.mp3,2.49,9e188caf96589f2e9d97
+26,Mr. Geo,surprised,"Everybody, hold on tight!",026_MrGeo_surprised.mp3,1.85,d02d8abdf4d9e63619ae
+27,Mr. Geo,surprised,Giant trees. A volcano. And three-toed footprints!,027_MrGeo_surprised.mp3,4.97,a792ea0a339580b814e1
+28,Mr. Geo,excited,Could this be Dino Island?,028_MrGeo_excited.mp3,1.95,919502e02098dc4b708a
+29,Mr. Geo,surprised,"Real dinosaurs! I, I need to sit down for a minute.",029_MrGeo_surprised.mp3,4.32,5b274f8db74ebf272ae1
+30,Mr. Geo,happy,Just in time for dinner.,030_MrGeo_happy.mp3,1.42,f3f831a704f13808b7f2
+31,Toby1x,curious,"Were they big, Mr. Geo?",031_Toby1x_curious.mp3,1.55,16e34b18e552edaf22d6
+32,Toby1x,surprised,The fog is so thick. I can't even see the sea.,032_Toby1x_surprised.mp3,2.99,9c2dd5ca3af625969ad6
+33,Toby1x,curious,Huh? What was that sound?,033_Toby1x_curious.mp3,1.55,5caaf782420568e51a50
+34,Toby1x,curious,It wasn't here a minute ago.,034_Toby1x_curious.mp3,1.4,9cb233237586a384884a
+35,Toby1x,excited,We're going up!,035_Toby1x_excited.mp3,0.91,82dd84698a82df8ce056
+36,Toby1x,laugh,"Mr. Geo is so happy, his legs went wobbly!",036_Toby1x_laugh.mp3,3.64,67de38ef5d000da6dd05
+37,Toby1x,excited,Yes!,037_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
+38,Toby1x,surprised,Huh? Why did the island stop?,038_Toby1x_surprised.mp3,2.04,e4512ea8c56e2134c1f7
+39,Kiki,surprised,Longer than yours?,039_Kiki_surprised.mp3,1.42,4dd3ceaeeab6aae49bf1
+40,Kiki,excited,"I'm coming, too!",040_Kiki_excited.mp3,1.26,4bbb03bb38692875edba
+41,Kiki,curious,Where are we?,041_Kiki_curious.mp3,1.2,649546840905ea7dd53d
+42,Kiki,scared,"Quick, hide!",042_Kiki_scared.mp3,1.21,2b368a7247eeba77f5a9
+43,Kiki,curious,"Fufu, who are you talking to?",043_Kiki_curious.mp3,2.07,b22a8d0c28a649800580
+44,Kiki,curious,Then what about the red one with the big teeth?,044_Kiki_curious.mp3,2.64,c221304531a80487462b
+45,Kiki,proud,I'm Kiki. I'm the best climber!,045_Kiki_proud.mp3,2.77,193765be47006127cfe9
+46,Kiki,excited,Yes!,046_Kiki_excited.mp3,0.85,ab0515856ffd5caaa0f0
+47,Kiki,surprised,Somebody answered him!,047_Kiki_surprised.mp3,1.56,9e3f667fed4b699e64f6
+48,Bao Bao,curious,Why can't anyone find it?,048_BaoBao_curious.mp3,1.97,1a474df43e1bd83b59c0
+49,Bao Bao,happy,This hill is soft and warm. Just like bread.,049_BaoBao_happy.mp3,3.95,33441d39159c52f73aa1
+50,Bao Bao,scared,Monsters? Where?,050_BaoBao_scared.mp3,1.91,0ac6b719fa48a67aab02
+51,Bao Bao,curious,So there's no monster at all.,051_BaoBao_curious.mp3,2.41,8a49198727818a517b8c
+52,Bao Bao,kind,I'm Bao Bao. I like sharing snacks with friends.,052_BaoBao_kind.mp3,3.52,57e8c36c2e2bcbf751d3
+53,Bao Bao,kind,That's okay. So what's the new headline?,053_BaoBao_kind.mp3,2.81,404b7b5b9bf85966b775
+54,Mimi,curious,Can an island go for a walk?,054_Mimi_curious.mp3,1.91,1340961d337cf30d4a2a
+55,Mimi,curious,Then why is the hill moving?,055_Mimi_curious.mp3,1.71,b3809bf52f0e06c0fe5a
+56,Mimi,surprised,Your back changes color! It's so pretty!,056_Mimi_surprised.mp3,3.48,30f98c363b631b72622d
+57,Ollie,laugh,Islands don't have legs!,057_Ollie_laugh.mp3,2.69,c237939a6b6f33b295f4
+58,Ollie,scared,It's not me! I didn't stomp.,058_Ollie_scared.mp3,2.29,07a43afbd149c4748d00
+59,Ollie,curious,So where in the sea is this island?,059_Ollie_curious.mp3,2.34,463bd965db62bd89668b
+60,Ollie,curious,But islands don't have legs.,060_Ollie_curious.mp3,1.9,f6ff1f092d209e7752be
+61,Ollie,surprised,The island really has legs!,061_Ollie_surprised.mp3,2.2,53e11ab00f0e88e22b51
+62,Vivi,excited,Breaking news! Breaking news!,062_Vivi_excited.mp3,2.07,f7cd50e44375834c08c9
+63,Vivi,scared,"Monsters are on the island! Big tails, fluffy all over!",063_Vivi_scared.mp3,4.56,f0f0440c34fe14b2e3f8
+64,Vivi,curious,Huh? Why is Roro playing with the monsters?,064_Vivi_curious.mp3,3.27,882e3c0ca22d0a21836e
+65,Vivi,sorry,I'm sorry. I didn't ask first.,065_Vivi_sorry.mp3,2.56,50dd96413a6a64c5a1f8
+66,Vivi,excited,Vivi the Pteranodon with breaking news! New friends are visiting the island!,066_Vivi_excited.mp3,5.04,c357cd5cf2711b5d2e34
+67,Roro,whisper,Hide by this rock.,067_Roro_whisper.mp3,1.35,555f0ec94c561a87685f
+68,Roro,scared,"I'm not scared. My legs are just, just shaky.",068_Roro_scared.mp3,4.1,d5be76b72b3f9ef1ee7e
+69,Roro,whisper,I don't know. Don't go out yet.,069_Roro_whisper.mp3,2.06,67abfa473e0786cdd5d0
+70,Roro,whisper,You're welcome.,070_Roro_whisper.mp3,0.99,d6d69959464d21ebcc74
+71,Roro,scared,A monster!,071_Roro_scared.mp3,1.19,a754c410038efa3c3899
+72,Roro,scared,"Big tail, fluffy all over. Just like the news said!",072_Roro_scared.mp3,4.02,c8bfda996dfeed2d3393
+73,Roro,shy,I'm not mean. This is me smiling.,073_Roro_shy.mp3,2.74,fc5b9d737ac443052ba4
+74,Roro,proud,"I'm Roro, and I'm a... T-Rex. Roar!",074_Roro_proud.mp3,4.42,5ec944b8c2501bc399be
+75,Roro,shy,But my arms are short. I can never reach for a hug.,075_Roro_shy.mp3,3.58,de1db6f149dd8da777a4
+76,Roro,excited,I reached! I really reached!,076_Roro_excited.mp3,2.24,f3389ab35008aa2cf02b
+77,Roro,excited,"Tap, tap, roar!",077_Roro_excited.mp3,1.78,5f2f16c860283bb2f5ee
+78,Roro,kind,They're not monsters. They're new friends.,078_Roro_kind.mp3,2.77,a9634ea8fa254c8973a8
+79,Roro,curious,"So until then, want to play?",079_Roro_curious.mp3,2.05,d3741158807226fde8e6
+80,Tata,excited,I'm Tata the Triceratops. Always number one!,080_Tata_excited.mp3,3.89,4aa173d3fd3c2d8fca0b
+81,Bongo,happy,I'm Bongo the Ankylosaurus. Here's my welcome drum!,081_Bongo_happy.mp3,3.58,c478002c54fd59ea1a94
+82,Stella,shy,"He, hello. I'm Stella. I'm a Stegosaurus.",082_Stella_shy.mp3,4.28,36ea9f9d7f9f016e053e
+83,Lulu,kind,"I'm Lulu the Brachiosaurus. From up here, I can see the island is walking.",083_Lulu_kind.mp3,6.03,63f9ae2f82a8fb45ab78
+84,Lulu,happy,Take a look down there.,084_Lulu_happy.mp3,1.47,63d13bcd49ca3281fb3d
+85,Lulu,kind,That's Grandpa Hoom. He's taking a walk around the sea.,085_Lulu_kind.mp3,3.73,2675af084273c9c00666
+86,Lulu,kind,"When he's gone all the way around, you'll be home.",086_Lulu_kind.mp3,3.31,ef02a55393c1efa7490f
+87,Lulu,surprised,Grandpa Hoom never stops walking.,087_Lulu_surprised.mp3,2.5,10dddc09adf122942a12
