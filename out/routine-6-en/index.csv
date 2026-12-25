@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Hungry Backpack,001_MrGeo_happy.mp3,1.62,e53bdd7f519f856950a4
+2,Mr. Geo,happy,"Today, we're learning how to pack a school bag.",002_MrGeo_happy.mp3,2.71,dab53bfcda5929ec3dc2
+3,Mr. Geo,happy,It's called The Hungry Backpack.,003_MrGeo_happy.mp3,2.07,e380e25a4e33fca76787
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"Press the button, and things hop right into its mouth.",005_MrGeo_kind.mp3,3.09,3557d3f902990514a3c4
+6,Mr. Geo,kind,It only eats what's in the pictures. Look at its tummy.,006_MrGeo_kind.mp3,3.29,186dd6862dac9ec32dad
+7,Mr. Geo,neutral,"Mr. Geo's rule. Look, pack, and check.",007_MrGeo_neutral.mp3,3.59,e9f1ee37807790ec05fb
+8,Mr. Geo,kind,One. Look. What's in the pictures?,008_MrGeo_kind.mp3,2.94,6cbeb39663e87bb6e2c8
+9,Mr. Geo,kind,Two. Pack. One thing at a time.,009_MrGeo_kind.mp3,3.28,01fa9e53c2a85698c63f
+10,Mr. Geo,kind,Three. Check. Match them with the pictures.,010_MrGeo_kind.mp3,3.14,bf75ceddae1ce648ece4
+11,Mr. Geo,curious,"Friends, can you help us check? What's missing?",011_MrGeo_curious.mp3,3.16,05d5a1eec570df2ef82c
+12,Mr. Geo,kind,"One quick check, and nobody has to run back.",012_MrGeo_kind.mp3,2.73,ee89be5ef2e127f49587
+13,Mr. Geo,curious,"Look at the pictures, friends. What is not in the pictures?",013_MrGeo_curious.mp3,3.56,e490639f52df00f9a717
+14,Mr. Geo,kind,What we need goes in first. Snacks can wait.,014_MrGeo_kind.mp3,3.14,1d93680e6930599f3e0b
+15,Mr. Geo,happy,Let's practice. Look at the pictures. What's missing?,015_MrGeo_happy.mp3,3.27,13df185506f8f3725c14
+16,Mr. Geo,excited,Now it's your turn.,016_MrGeo_excited.mp3,1.34,717a387d0b34223479de
+17,Mr. Geo,cheer,Wonderful! You found every one!,017_MrGeo_cheer.mp3,2.59,121000f4093b540838ce
+18,Mr. Geo,excited,"Now, stand up. Let's pretend to pack a bag together.",018_MrGeo_excited.mp3,3.14,02d7bb35c5adb5c795da
+19,Mr. Geo,kind,"Look. Hand over your eyes, and look all around.",019_MrGeo_kind.mp3,3.7,b903c083ee304befaa41
+20,Mr. Geo,kind,"Pack. Pick it up, put it in. Pick it up, put it in.",020_MrGeo_kind.mp3,4.64,951a044129041822dee2
+21,Mr. Geo,happy,Then check. Point at each one.,021_MrGeo_happy.mp3,2.23,218151a5411d7b062028
+22,Mr. Geo,kind,"At home, ask a grown-up to help you draw the pictures.",022_MrGeo_kind.mp3,3.23,dcf8c4cc98501e29d454
+23,Mr. Geo,kind,"Remember. Look, pack, and check.",023_MrGeo_kind.mp3,3.23,23eea3cc0e6c99bec4e5
+24,Mr. Geo,curious,"I checked my things, too. Hmm, where are my glasses?",024_MrGeo_curious.mp3,3.53,574d4e5948f5e9b38d2d
+25,Mr. Geo,curious,Not on the left. Not on the right.,025_MrGeo_curious.mp3,2.55,8477c549cc9af9af26fb
+26,Mr. Geo,surprised,That's me. And I'm wearing glasses.,026_MrGeo_surprised.mp3,2.49,5a7443068a57b461f971
+27,Mr. Geo,laugh,Oh! They're on my face.,027_MrGeo_laugh.mp3,2.73,671d884a596d22063e44
+28,Kiki,surprised,Wow! The backpack has a face!,028_Kiki_surprised.mp3,2.69,45f13646057114ede718
+29,Kiki,curious,"A pillow? And a frying pan, too?",029_Kiki_curious.mp3,2.8,dc7d743fa46f998a3f8b
+30,Kiki,laugh,It burped everything back out!,030_Kiki_laugh.mp3,2.79,c2666097177cfb6c89b9
+31,Kiki,happy,"A water bottle, a lunch box, and a notebook.",031_Kiki_happy.mp3,3.38,56ca9c32bc9e28fcff4e
+32,Kiki,excited,"Water bottle, lunch box, notebook. All here!",032_Kiki_excited.mp3,3.54,77fcc1f5e1bed6ed684e
+33,Kiki,happy,Your bag is ready for school!,033_Kiki_happy.mp3,1.95,bcbd3a9934da773a40a8
+34,Kiki,laugh,He wore his glasses to look for his glasses!,034_Kiki_laugh.mp3,3.87,8934aae2303e106d8d91
+35,Ollie,curious,Its mouth is wide open. It must be hungry.,035_Ollie_curious.mp3,3.53,3e07d8d4d65de102ecff
+36,Ollie,excited,Then Ollie will pack everything!,036_Ollie_excited.mp3,2.2,495feffad9f0a043f8f6
+37,Ollie,surprised,It's too full. The zipper won't close!,037_Ollie_surprised.mp3,2.91,6e821b42398c4095e010
+38,Ollie,shy,Ollie thought it could eat anything.,038_Ollie_shy.mp3,2.16,3a574edb40b6fda0677e
+39,Ollie,happy,Water bottle. Yum!,039_Ollie_happy.mp3,1.93,822095f1df07c3afe035
+40,Ollie,happy,Lunch box. Yum!,040_Ollie_happy.mp3,1.94,ebaf5dc2727772d3514f
+41,Ollie,proud,A pillow? Not in the pictures. Not today.,041_Ollie_proud.mp3,3.51,4ea51733680b6f440f5f
+42,Ollie,happy,Notebook. Yum!,042_Ollie_happy.mp3,1.84,953960382a50d79b6321
+43,Ollie,cheer,"The zipper closed, and it jumped onto the hook!",043_Ollie_cheer.mp3,2.94,2bbea0e3d5950a7fda8b
+44,Ollie,kind,"Mr. Geo, look at the picture first.",044_Ollie_kind.mp3,2.92,c334e5caaf8ea72815ae
+45,Mimi,curious,It's hungry again. And the pictures are different.,045_Mimi_curious.mp3,3.06,d6f9fd6f4f48c770bef7
+46,Mimi,surprised,Wait. The zipper won't close.,046_Mimi_surprised.mp3,2.12,c0c57e3bd13d6bc9effe
+47,Mimi,excited,The umbrella! We forgot the umbrella!,047_Mimi_excited.mp3,2.58,20c587c025c8f12b6d65
+48,Mimi,curious,Your glasses?,048_Mimi_curious.mp3,1.01,e9336eac3df6ed562fd0
+49,Toby1x,excited,"Toby looked. Notebook, lunch box, umbrella.",049_Toby1x_excited.mp3,3.13,8c5e86f3dd9d6d0b4a5b
+50,Toby1x,happy,Notebook. Yum!,050_Toby1x_happy.mp3,1.55,b5b365e091233df36144
+51,Toby1x,proud,Lunch box. Yum! All done. Off to school.,051_Toby1x_proud.mp3,3.15,9f1266e1d8ab86a12e1f
+52,Toby1x,surprised,Huh? Why not?,052_Toby1x_surprised.mp3,1.23,82d6782e16c370c16f9f
+53,Toby1x,shy,Too fast. Toby forgot to check.,053_Toby1x_shy.mp3,2.48,6353132cedce90ca7658
+54,Toby1x,happy,Umbrella. Yum!,054_Toby1x_happy.mp3,1.57,6b450322a62448d95177
+55,Toby1x,cheer,"Notebook, lunch box, umbrella. All here!",055_Toby1x_cheer.mp3,2.84,c7e3e080bd0af4b8a58a
+56,Toby1x,laugh,Toby loves running. But not running back!,056_Toby1x_laugh.mp3,3.15,dc48af8ce06f5c3794f8
+57,Fufu,happy,"The pictures show crayons, a water bottle, and a lunch box.",057_Fufu_happy.mp3,3.65,93b889db2a5fbd6509e5
+58,Fufu,surprised,Just a few? That's a whole parade!,058_Fufu_surprised.mp3,2.52,20d2eec0f890cc358fba
+59,Fufu,surprised,Now the lunch box can't get in!,059_Fufu_surprised.mp3,2.0,290a9be505a710fcef18
+60,Fufu,excited,The donuts! They're not in the pictures.,060_Fufu_excited.mp3,2.64,7523c55bd052ef3f487a
+61,Fufu,cheer,"Crayons, water bottle, lunch box. All here!",061_Fufu_cheer.mp3,3.36,1b0ae9a2f6b04eedfe7c
+62,Fufu,laugh,"The backpack is laughing so hard, its zipper popped open!",062_Fufu_laugh.mp3,4.14,17b29b36cae2775381d0
+63,Bao Bao,happy,Crayons. Yum!,063_BaoBao_happy.mp3,2.02,2f656147bf06e10489e3
+64,Bao Bao,happy,Water bottle. Yum!,064_BaoBao_happy.mp3,2.08,2da6589be8a6220e94e3
+65,Bao Bao,whisper,And Bao Bao's donuts. Just a few.,065_BaoBao_whisper.mp3,3.35,bb6e434fdd3023674035
+66,Bao Bao,excited,One more. One more. Just one more!,066_BaoBao_excited.mp3,3.21,99ae0a0fe5b79d04a90f
+67,Bao Bao,shy,Okay. Bao Bao will take them out.,067_BaoBao_shy.mp3,2.99,def41ed0aa613e826c7a
+68,Bao Bao,happy,Lunch box. Yum!,068_BaoBao_happy.mp3,2.07,ede1bb6566468a5335c6
+69,Bao Bao,curious,Then can the donuts go in Bao Bao's tummy?,069_BaoBao_curious.mp3,2.78,e2747e559a65a5fcea16

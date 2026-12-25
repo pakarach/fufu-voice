@@ -1,8 +1,8 @@
 {
  "project": "dino-3-th",
  "lines": 95,
- "generated": 95,
- "cached": 0,
+ "generated": 0,
+ "cached": 95,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
