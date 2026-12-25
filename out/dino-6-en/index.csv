@@ -1,0 +1,91 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Let's Ask Grandpa Hoom,001_Fufu_excited.mp3,1.72,5fc39c415dcb719beab7
+2,Fufu,laugh,Oops. You're right!,002_Fufu_laugh.mp3,2.13,f6a232319cdcc8c05ffa
+3,Fufu,curious,He's such a good walker. Something must be on his mind.,003_Fufu_curious.mp3,3.31,16d1306597fd275e31b2
+4,Fufu,excited,Then let's go and ask Grandpa Hoom!,004_Fufu_excited.mp3,2.09,f249d4fc579007eef1c3
+5,Fufu,curious,Did you ask him?,005_Fufu_curious.mp3,0.94,92444032b89151889072
+6,Fufu,excited,"Come on, everybody! We're going to see Grandpa!",006_Fufu_excited.mp3,2.73,ba71c9a38d3c54c47bab
+7,Fufu,curious,"Tata, where are you going?",007_Fufu_curious.mp3,1.66,7b8e460d2943ff193677
+8,Fufu,kind,You could just close them.,008_Fufu_kind.mp3,1.4,c3b29f8ae9bf3c0a7ca0
+9,Fufu,laugh,Not yet!,009_Fufu_laugh.mp3,1.46,6748859a8640ca7c22a7
+10,Fufu,happy,"Hello, Grandpa Hoom!",010_Fufu_happy.mp3,1.33,70dfdbfd848b91db5b34
+11,Fufu,curious,"Friends at home, help us call Grandpa Hoom, nice and loud!",011_Fufu_curious.mp3,3.63,e41742668c2b3e9e5e59
+12,Fufu,excited,Grandpa Hoom!,012_Fufu_excited.mp3,1.28,4c2c119f3e0ab476c99e
+13,Fufu,curious,That was so long. What did he say?,013_Fufu_curious.mp3,2.45,a75f483e0a3e94aba983
+14,Fufu,kind,"Grandpa, are you looking for an old friend?",014_Fufu_kind.mp3,2.36,7f57b838ed0e3e4a15a4
+15,Fufu,curious,"Then what are you looking for, Grandpa?",015_Fufu_curious.mp3,1.87,7d4e834013bc3a7ed865
+16,Fufu,scared,"Grandpa, you don't have to shake your head this time!",016_Fufu_scared.mp3,2.69,9d45e6ff5bf2d3f297d7
+17,Fufu,kind,It's okay. Now we know.,017_Fufu_kind.mp3,1.84,1053fb240cc6ba14d471
+18,Fufu,surprised,"Vivi, wait!",018_Fufu_surprised.mp3,1.07,9f9512de51b0edec5701
+19,Fufu,scared,Vivi!,019_Fufu_scared.mp3,0.8,533b11cbfd4ce9783536
+20,Tata,scared,Did it stop tilting?,020_Tata_scared.mp3,1.37,85d13309049b7c9ecbd0
+21,Tata,curious,Sure like me? Or really sure?,021_Tata_curious.mp3,2.69,811280274f846baec717
+22,Tata,excited,I'll get there first!,022_Tata_excited.mp3,1.49,4cecd221daad70543137
+23,Tata,proud,"I'm just, um, coming back to wait for you.",023_Tata_proud.mp3,2.99,573b60b94eb3f44dcc2e
+24,Tata,excited,I'm louder! Grandpa Hoom!,024_Tata_excited.mp3,2.31,cea9cc4dbba31bceb353
+25,Tata,excited,Grandpa Hoom!,025_Tata_excited.mp3,1.23,d3c69d707576c279cb3d
+26,Tata,scared,Why is he shaking his head?,026_Tata_scared.mp3,1.8,f447045e7640c35be030
+27,Tata,excited,I bet it was a bouncy fruit!,027_Tata_excited.mp3,1.95,e4f556edd5a3322fd99f
+28,Mimi,curious,The ground is flat now. So why are we still leaning?,028_Mimi_curious.mp3,3.43,1bb50cdabde38cfaf352
+29,Mimi,surprised,Wait. We asked everybody on the island.,029_Mimi_surprised.mp3,2.8,0b497cd4f522e8bc7528
+30,Mimi,surprised,"Roro, look! The rock is back!",030_Mimi_surprised.mp3,2.57,50d79afb0415f34e0b08
+31,Mimi,curious,"Bao Bao, who brought it back?",031_Mimi_curious.mp3,1.76,876692899b10f533fd64
+32,Roro,curious,How did Grandpa Hoom trip?,032_Roro_curious.mp3,1.68,b9e1be41b8510c494325
+33,Roro,surprised,But we never asked the island!,033_Roro_surprised.mp3,1.79,0a54c19e8c723534a606
+34,Roro,proud,Aha! I see!,034_Roro_proud.mp3,1.88,57c0e945e38d9de55119
+35,Roro,scared,"I want to cover my eyes, but my hands won't reach.",035_Roro_scared.mp3,3.35,cb88e4e02cdc7464174d
+36,Roro,happy,"Oh, wow. That works, too!",036_Roro_happy.mp3,2.08,b0892ed8f5fe28e4e1c9
+37,Roro,whisper,Maybe nobody's home. Let's go back.,037_Roro_whisper.mp3,2.62,534ef333c34c1815d314
+38,Roro,surprised,That's even bigger than Mimi's magnifying glass!,038_Roro_surprised.mp3,2.92,be8da09495105d64cf74
+39,Roro,sad,"He can't remember it, but he still looks for it every day?",039_Roro_sad.mp3,3.87,42fcd1f5247f997701e5
+40,Roro,kind,"You didn't mean to, Vivi.",040_Roro_kind.mp3,1.9,b62d8442b80cdcd7b684
+41,Roro,scared,Vivi!,041_Roro_scared.mp3,0.7,bad4017e6bc2883826c7
+42,Roro,scared,I'm not scared of the fog.,042_Roro_scared.mp3,1.78,b5114a80c0601b5e6470
+43,Roro,sad,But maybe Vivi is. And she's all alone.,043_Roro_sad.mp3,3.43,5cbdb26280f40d99db21
+44,Vivi,excited,Breaking news! Breaking news!,044_Vivi_excited.mp3,2.07,f7cd50e44375834c08c9
+45,Vivi,excited,Grandpa tripped because he's so excited to see his old friend!,045_Vivi_excited.mp3,3.84,27d0ce1464e3a3fff01b
+46,Vivi,shy,"Not yet. But I'm very, very sure.",046_Vivi_shy.mp3,3.65,36005020d81df681b256
+47,Vivi,proud,"Go ahead and ask him. He'll say yes, you'll see.",047_Vivi_proud.mp3,2.67,108617b14d9b335eb400
+48,Vivi,proud,"I've been waiting for ages. Ask him, ask him!",048_Vivi_proud.mp3,3.22,21ce3218390dfc1774b9
+49,Vivi,proud,Of course he is. Write that down.,049_Vivi_proud.mp3,2.36,dd6adb8d8d1c24bee8ce
+50,Vivi,surprised,No?,050_Vivi_surprised.mp3,0.69,c83579cbe987747b7f75
+51,Vivi,sad,It was never an old friend.,051_Vivi_sad.mp3,2.0,56172c8194ccf013aeb4
+52,Vivi,sad,But I told everybody it was.,052_Vivi_sad.mp3,2.37,b3e1c8fc6dd56b95b551
+53,Vivi,sorry,I didn't ask first. Again.,053_Vivi_sorry.mp3,2.79,1edea182147809bbfb06
+54,Vivi,sad,You all looked in the wrong places because of me.,054_Vivi_sad.mp3,3.1,2cb1c8aa5190593612ab
+55,Vivi,sad,Nobody will want to hear my news anymore.,055_Vivi_sad.mp3,2.66,3bf8b7fa480cd9dfa9a7
+56,Ollie,curious,But his head is way up there.,056_Ollie_curious.mp3,1.88,3c0b987875bbfee1d330
+57,Ollie,sad,I'm heavy. Will his neck get tired?,057_Ollie_sad.mp3,3.22,bffe9e605f540ad6209d
+58,Kiki,excited,Then we climb up his neck!,058_Kiki_excited.mp3,1.88,3df9edc944e70dd6d08a
+59,Kiki,excited,His neck is as long as a road!,059_Kiki_excited.mp3,2.38,d0780aed4887f7af1bbd
+60,Kiki,laugh,Not yet!,060_Kiki_laugh.mp3,1.68,f27e5bab361a53e7bda2
+61,Kiki,excited,We're here!,061_Kiki_excited.mp3,0.99,967c4f98fad1bc9adb87
+62,Lulu,kind,I can tell you what he says. I speak Hoom.,062_Lulu_kind.mp3,2.99,d9cf4021b5ac40c3bbee
+63,Lulu,happy,It has only one word. Hoom.,063_Lulu_happy.mp3,2.87,a5f5393cf37dd6ab3a6d
+64,Lulu,laugh,"Oh, Ollie. He's carrying a whole volcano.",064_Lulu_laugh.mp3,4.57,e7690eb039413e01a7ba
+65,Lulu,kind,"He said, hi.",065_Lulu_kind.mp3,1.46,b2b8b784d7f6ead666a0
+66,Lulu,kind,"He said, I'm so sorry I tipped the island. I was listening for a tiny voice, and I didn't watch where I was going.",066_Lulu_kind.mp3,8.5,1580f55c35f7bbcb635f
+67,Lulu,surprised,"He says, no.",067_Lulu_surprised.mp3,1.58,3c179ff3ba77a49c77e8
+68,Lulu,kind,Something small. Something he left behind.,068_Lulu_kind.mp3,3.3,6ec433267763a7833743
+69,Lulu,sad,He can't remember anymore. It was so long ago.,069_Lulu_sad.mp3,4.23,16f157ab12011659faeb
+70,Lulu,kind,"He only knows it's round, and very, very important.",070_Lulu_kind.mp3,4.56,9c95509f1ba393b9453a
+71,Lulu,kind,He says it can't be far. That's why he keeps walking in circles.,071_Lulu_kind.mp3,4.11,6240e0074ebdd23bb01d
+72,Lulu,surprised,The fog is coming in over there!,072_Lulu_surprised.mp3,1.92,1a965529d8e7f7560866
+73,Toby1x,curious,Is Hoom hard to learn?,073_Toby1x_curious.mp3,1.27,7fa01630a5877e8a5b97
+74,Toby1x,curious,So which part of Grandpa is this?,074_Toby1x_curious.mp3,1.71,3e123369a184b8c33406
+75,Toby1x,excited,Grandpa Hoom!,075_Toby1x_excited.mp3,1.19,f82c7b33d2c771057b95
+76,Toby1x,whisper,"Roro, behind you.",076_Toby1x_whisper.mp3,1.68,b0dbc94416496d3a04c7
+77,Toby1x,curious,And that short one?,077_Toby1x_curious.mp3,0.91,d1aba414503fb3e8b68d
+78,Toby1x,surprised,All that in one hoom?,078_Toby1x_surprised.mp3,1.72,5d29e974570c15f46b2e
+79,Toby1x,curious,What is it?,079_Toby1x_curious.mp3,0.63,345d0593ecf0cff11d88
+80,Toby1x,sad,She's not answering.,080_Toby1x_sad.mp3,1.27,54fbb16d93168c3d18ba
+81,Bao Bao,sleepy,Nobody came. I'm guarding very carefully.,081_BaoBao_sleepy.mp3,4.58,3ebf84345e095e02a13d
+82,Bao Bao,curious,Are there snacks up there?,082_BaoBao_curious.mp3,1.54,b55263296ee77fb533c4
+83,Bao Bao,curious,Are we there yet?,083_BaoBao_curious.mp3,1.23,f802956b22c54eddce33
+84,Bao Bao,curious,Are we there yet?,084_BaoBao_curious.mp3,1.23,f802956b22c54eddce33
+85,Bao Bao,sad,Aw. I was just about to ask.,085_BaoBao_sad.mp3,2.88,8cd51b09019affab7c98
+86,Bao Bao,curious,Was it a bun?,086_BaoBao_curious.mp3,1.12,22118b57942a13abd4ab
+87,Mr. Geo,surprised,"For the first time ever, my neck feels short.",087_MrGeo_surprised.mp3,3.38,b3a273fbaba74aa7147d
+88,Mr. Geo,kind,We've only taken three steps.,088_MrGeo_kind.mp3,1.84,0172df3a6b218e63d36f
+89,Mr. Geo,surprised,"Everyone, we're standing on Grandpa's nose.",089_MrGeo_surprised.mp3,3.14,30d17f56ca99677f3d98
+90,Stella,shy,Something round?,090_Stella_shy.mp3,1.4,d98c7e43bd1f181c6a90
