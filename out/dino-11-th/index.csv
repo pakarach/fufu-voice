@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,กระซิบ,อีกนิดเดียว,001_Fufu_whisper.mp3,1.05,4ed79d0f154dc6517e36
+2,Fufu,กระซิบ,ฟูๆ ยังไม่กล้าลืมตาเลย,002_Fufu_whisper.mp3,2.76,6bf137a325ee65a87512
+3,Fufu,สงสัย,แล้วใครฮุมล่ะ,003_Fufu_curious.mp3,1.13,b23f57c7dc6ba1f06927
+4,Fufu,ตกใจ,โรโร่ ลืมตาสิ ลืมตา!,004_Fufu_surprised.mp3,2.34,dcdb1b88668360f89298
+5,Fufu,ดีใจ,แขนโรโร่ โอบถึงพอดีเลย,005_Fufu_happy.mp3,2.19,1c63abf0ad096854ef1b
+6,Fufu,สงสัย,เป็นยังไงบ้าง โรโร่,006_Fufu_curious.mp3,1.36,80dfc5b8a4fb6ba82c6b
+7,Fufu,กระซิบ,ดีใจได้นะ แต่ต้องเบาๆ,007_Fufu_whisper.mp3,2.51,7922dc599e76bab9b692
+8,Fufu,ดีใจ,ทันพอดีเลย ทาทา,008_Fufu_happy.mp3,1.65,9bf6652e875ee01f49d3
+9,Fufu,ใจดี,เพื่อนๆ ที่บ้าน ช่วยกันเรียกเบาๆ นะ,009_Fufu_kind.mp3,2.27,dd5f42d3f10e81db3f67
+10,Fufu,กระซิบ,แตะ แตะ,010_Fufu_whisper.mp3,0.82,2231a75a30b68290901a
+11,Fufu,กระซิบ,อีกที แตะ แตะ,011_Fufu_whisper.mp3,1.92,3957c2a9871bb7c93bf9
+12,Fufu,ดีใจ,สวัสดี น้องฮุม,012_Fufu_happy.mp3,1.42,94fef1466d3f0059f49f
+13,Fufu,ใจดี,โรโร่,013_Fufu_kind.mp3,0.87,dc26528fe26561bd7724
+14,Fufu,หัวเราะ,น้องฮุมต่างหาก ที่ไม่ปล่อย,014_Fufu_laugh.mp3,2.65,06a1298d233dcb08ae8c
+15,Fufu,เศร้า,โรโร่,015_Fufu_sad.mp3,1.05,a4a8463488196bffc49d
+16,Toby1x,กระซิบ,ไข่ตกหรือยังนะ,016_Toby1x_whisper.mp3,1.34,2722198040674ed6b256
+17,Toby1x,ตื่นเต้น,รับทันแล้ว!,017_Toby1x_excited.mp3,0.93,0305465cd0cc0328ee02
+18,Toby1x,กระซิบ,เย้,018_Toby1x_whisper.mp3,0.63,d25342524b134c826f3d
+19,Toby1x,ตกใจ,ไข่จะแตกแล้ว!,019_Toby1x_surprised.mp3,1.12,2e8d358bd44158da9a42
+20,Toby1x,กระซิบ,อีกนิดเดียว,020_Toby1x_whisper.mp3,0.99,6e933f7b4cb8a43dd98e
+21,Toby1x,สงสัย,ปู่ว่ายังไงบ้าง,021_Toby1x_curious.mp3,0.97,787cfa013db8c9465f03
+22,Toby1x,สงสัย,โรโร่ปล่อยแล้วนี่,022_Toby1x_curious.mp3,1.16,23aa98d85875b8c22785
+23,Toby1x,เชียร์,ได้กลับบ้านแล้ว!,023_Toby1x_cheer.mp3,1.32,2b1404187badeaf9183b
+24,Roro,กระซิบ,โรโร่ก็หลับตาอยู่,024_Roro_whisper.mp3,1.84,147a20f484396cd44bc6
+25,Roro,ตกใจ,ไข่ อยู่ในแขนโรโร่,025_Roro_surprised.mp3,1.95,f04aa2df3c6a4a291dfb
+26,Roro,เขิน,ถึงแล้ว ถึงจริงๆ ด้วย,026_Roro_shy.mp3,2.08,3e4592397523d9f8e7a7
+27,Roro,ดีใจ,อุ่นมากเลย,027_Roro_happy.mp3,1.21,50bed065b7fa3bd93fd5
+28,Roro,กระซิบ,เย้,028_Roro_whisper.mp3,0.68,e01a2b48b5817a5429f1
+29,Roro,ตกใจ,เดี๋ยวนะ ไข่ขยับ!,029_Roro_surprised.mp3,1.5,279aca34db0c5be88877
+30,Roro,กลัว,โรโร่ไม่ได้กอดแรงนะ,030_Roro_scared.mp3,1.88,be76bcf1892c34a8f754
+31,Roro,กลัว,ออกมาตอนนี้เลยเหรอ,031_Roro_scared.mp3,1.41,ba8a7fe8b8aa6d0cb82b
+32,Roro,ใจดี,ไม่ต้องรีบนะ โรโร่อยู่ตรงนี้,032_Roro_kind.mp3,2.49,c9f83c9d6a4a0665e847
+33,Roro,สงสัย,น้องฮุมเป็นหลานปู่,033_Roro_curious.mp3,1.64,87659ed6e613f7210346
+34,Roro,เศร้า,งั้น โรโร่ต้องคืนให้ปู่แล้วสิ,034_Roro_sad.mp3,2.52,8824fd98d72caf0e662c
+35,Roro,ใจดี,ไปนะ ไปหาปู่นะ,035_Roro_kind.mp3,1.88,4c240f51d9e382f1f63e
+36,Roro,ตกใจ,น้องฮุม กอดโรโร่เหรอ,036_Roro_surprised.mp3,2.05,5b7650b22acabe304956
+37,Roro,ดีใจ,ได้เลย นานแค่ไหนก็ได้!,037_Roro_happy.mp3,1.98,589a1fe606eb5390cd5b
+38,Roro,เศร้า,กลับบ้านเหรอ,038_Roro_sad.mp3,1.12,8c6b7f5d181d3df8166d
+39,Tata,สงสัย,ทาทามาคนสุดท้าย ทันไหม,039_Tata_curious.mp3,2.11,07b044ca37c12e87d3e2
+40,Tata,ใจดี,เจ้าตัวเล็ก อยากออกมาหาโรโร่ต่างหาก,040_Tata_kind.mp3,2.99,e6b45a2e81f67a616d8c
+41,Tata,ใจดี,ทาทาขอดูคนสุดท้ายก็ได้,041_Tata_kind.mp3,2.08,2366f2d8ba593f6f5a71
+42,Tata,หัวเราะ,เรื่องนี้ ทาทายอมแพ้,042_Tata_laugh.mp3,3.05,3ccc19f0cafa8209a6e2
+43,Bao Bao,กระซิบ,นุ่มเหมือนขนมปังเลย,043_BaoBao_whisper.mp3,2.16,e28a6989e81300d2fd9b
+44,Bao Bao,สงสัย,นิดเดียว นานแค่ไหน,044_BaoBao_curious.mp3,1.97,3b86f7236895eace1711
+45,Bao Bao,ง่วง,เปาเปาก็หาวด้วย,045_BaoBao_sleepy.mp3,2.27,875e7f0539fb60d2a717
+46,Kiki,ตื่นเต้น,ตัวเล็กกว่ากิกิอีก!,046_Kiki_excited.mp3,1.43,e40848599181cf9471b4
+47,Kiki,หัวเราะ,บอกชื่อเองด้วย!,047_Kiki_laugh.mp3,2.04,a6bd7d8db024d445b9e2
+48,Kiki,ตื่นเต้น,บ้านของแก๊งขนฟูไง!,048_Kiki_excited.mp3,1.85,6bf3eb4cba6e18b9167a
+49,Mimi,เขิน,คดีนี้ มีมี่ขอดูต่ออีกนิดนะ,049_Mimi_shy.mp3,2.51,3a450d6546778ce129ab
+50,Mimi,ใจดี,น้องฮุมหาวแล้ว,050_Mimi_kind.mp3,1.33,30356349f27ea2abcd5c
+51,Stella,ดีใจ,ตากลมแป๋วเลยจ้ะ,051_Stella_happy.mp3,1.36,707fe455cbd29a83de4c
+52,Stella,ใจดี,ปู่เดินหามาตลอดเลยนะจ๊ะ,052_Stella_kind.mp3,1.9,60c9b8e37b3800ac2d0c
+53,Ollie,ใจดี,ชื่ออะไรเหรอ,053_Ollie_kind.mp3,0.99,787cac823115dea033ab
+54,Ollie,สงสัย,ฮุมเหรอ,054_Ollie_curious.mp3,0.9,0d56a7f276c3692b7314
+55,Ollie,สงสัย,เอ๊ะ ปู่เดินอีกแล้ว,055_Ollie_curious.mp3,1.75,bab82fac4040c93d094e
+56,Vivi,สงสัย,ปู่ฮูม วีวี่ขอถามหน่อยนะ,056_Vivi_curious.mp3,2.35,81357b0f36ed133e45cf
+57,Vivi,ใจดี,น้องฮุมเป็นใครเหรอ,057_Vivi_kind.mp3,1.49,de5abf03a3adc2ce19ff
+58,Vivi,ตื่นเต้น,วีวี่ขอไปดูให้นะ,058_Vivi_excited.mp3,1.46,1e0b1800b40428acc140
+59,Vivi,ตกใจ,ข้างหน้ามีหาดทราย มีบ้านด้วย!,059_Vivi_surprised.mp3,2.56,7b37be49ec4ca2df28b3
+60,Lulu,เศร้า,ปู่บอกว่า,060_Lulu_sad.mp3,1.25,f687931644bd0d9cf846
+61,Lulu,ดีใจ,หลานของปู่เองจ้ะ,061_Lulu_happy.mp3,1.48,0b4aa0d51241e717bc16
+62,Lulu,ใจดี,ปู่วางไข่ไว้ ตรงที่อุ่นที่สุด,062_Lulu_kind.mp3,2.66,47081cacb1039a1226bf
+63,Lulu,ปกติ,แล้วปู่ก็งีบไปนิดเดียว,063_Lulu_neutral.mp3,2.0,565ca890e562b9c32fe4
+64,Lulu,เขิน,จนต้นไม้ขึ้นเต็มหลังเลยจ้ะ,064_Lulu_shy.mp3,2.21,6ab0ce3cd40686a623ef
+65,Lulu,ดีใจ,ปู่ฝากโรโร่ กอดต่ออีกหน่อยนะ,065_Lulu_happy.mp3,2.56,989db4facb4567bb8554
+66,Lulu,ใจดี,ปู่บอกว่า จะไปส่งก่อนมืดจ้ะ,066_Lulu_kind.mp3,2.44,977b32418b9ea3efbd93
+67,Bongo,ตกใจ,หลานปู่เหรอ!,067_Bongo_surprised.mp3,1.12,83d6abcf9789be3a8913
+68,Bongo,หัวเราะ,หลับเก่งกว่าทาทาอีก!,068_Bongo_laugh.mp3,2.45,6ce92d4c9860cb354467
+69,Bongo,สงสัย,เจอแล้ว จะเดินไปไหนอีกล่ะ,069_Bongo_curious.mp3,1.8,f1a497a20c6928421f56
+70,Mr. Geo,สงสัย,แล้วทำไม ไปอยู่บนหลังปู่ล่ะครับ,070_MrGeo_curious.mp3,2.06,b7f22f1ec9c214f37c35
+71,Mr. Geo,ดีใจ,เกาะถึงไม่เคยอยู่ที่เดิมเลย,071_MrGeo_happy.mp3,1.97,b442280fea53882a79c9
+72,Mr. Geo,ดีใจ,ปู่เดินครบรอบพอดีเลยครับ,072_MrGeo_happy.mp3,1.62,cbd383166661b11e7f42

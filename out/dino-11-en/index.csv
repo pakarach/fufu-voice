@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,whisper,Almost There,001_Fufu_whisper.mp3,1.2,9ee44dddfcb9648c901b
+2,Fufu,whisper,I'm too scared to look.,002_Fufu_whisper.mp3,1.73,ff91f6cc5678d78da01c
+3,Fufu,curious,Then who's humming?,003_Fufu_curious.mp3,1.14,db188a6d41c3af38cbcf
+4,Fufu,surprised,Roro! Open your eyes!,004_Fufu_surprised.mp3,1.95,08da83a77c12fd759f03
+5,Fufu,happy,Your arms go all the way around!,005_Fufu_happy.mp3,2.17,7a02e2040966f4a4c4b8
+6,Fufu,curious,"How does it feel, Roro?",006_Fufu_curious.mp3,1.39,5e35796a293a00ff4ad9
+7,Fufu,whisper,"We can cheer. But very, very quietly.",007_Fufu_whisper.mp3,3.51,cf27bf56fb42c45dc248
+8,Fufu,happy,"You're right on time, Tata.",008_Fufu_happy.mp3,1.71,b4302613becb6d18d5e6
+9,Fufu,kind,"You at home, help us call it. Softly now.",009_Fufu_kind.mp3,3.0,51c4b5bbdafa56bdc0e7
+10,Fufu,whisper,"Tap, tap.",010_Fufu_whisper.mp3,0.83,a53b9f5120c3f926efcf
+11,Fufu,whisper,"One more time. Tap, tap.",011_Fufu_whisper.mp3,2.24,8f2bf04af7891ab491b5
+12,Fufu,happy,"Hello, little Hum.",012_Fufu_happy.mp3,1.25,99011ce9a09fdba35a76
+13,Fufu,kind,Roro...,013_Fufu_kind.mp3,1.03,9cf5cc67c41331bd94de
+14,Fufu,laugh,It's little Hum who won't let go!,014_Fufu_laugh.mp3,2.67,90a0ef5ef0f1458bedd2
+15,Fufu,sad,Roro...,015_Fufu_sad.mp3,1.19,083ac131143ef0514874
+16,Toby1x,whisper,"Fufu, did it fall?",016_Toby1x_whisper.mp3,1.73,621007abd723b2066ada
+17,Toby1x,excited,You caught it!,017_Toby1x_excited.mp3,1.01,8a87094055cea28848ea
+18,Toby1x,whisper,Yay.,018_Toby1x_whisper.mp3,0.7,cfc9472f20b05dcb0435
+19,Toby1x,surprised,It's cracking!,019_Toby1x_surprised.mp3,1.41,89aa3a215036e98e41f4
+20,Toby1x,whisper,Almost there.,020_Toby1x_whisper.mp3,0.98,c70ac1cb3aafb10be540
+21,Toby1x,curious,What did he say?,021_Toby1x_curious.mp3,0.86,a64f49cb47b71d70bfe5
+22,Toby1x,curious,But Roro let go.,022_Toby1x_curious.mp3,1.34,6d1c572946375712b147
+23,Toby1x,cheer,We're going home!,023_Toby1x_cheer.mp3,1.16,5cafa2911adb8a8b84c2
+24,Roro,whisper,I've got my eyes shut too.,024_Roro_whisper.mp3,1.84,496ac3e25338cd3b27d4
+25,Roro,surprised,The egg. It's in my arms.,025_Roro_surprised.mp3,2.12,fef2d254e7e38c34ea32
+26,Roro,shy,They reach. They really do.,026_Roro_shy.mp3,2.48,08bf6ca27dc81c9d101c
+27,Roro,happy,So warm.,027_Roro_happy.mp3,1.27,3bb4bfa163dadc53d742
+28,Roro,whisper,Yay.,028_Roro_whisper.mp3,0.68,1ca25e61348c9bd66b39
+29,Roro,surprised,Wait. The egg just moved!,029_Roro_surprised.mp3,1.79,39274bf7d87e15875a3c
+30,Roro,scared,"I didn't squeeze it, I promise!",030_Roro_scared.mp3,2.16,c7def24beba93c5ef1a9
+31,Roro,scared,"What, right now?",031_Roro_scared.mp3,1.37,27965c20bcfca99a4afd
+32,Roro,kind,Take your time. I'm right here.,032_Roro_kind.mp3,2.02,e43fdcc6603be13ea5cb
+33,Roro,curious,Little Hum is Grandpa's.,033_Roro_curious.mp3,1.85,dd7fab5eda6156903c38
+34,Roro,sad,Then I have to give him back.,034_Roro_sad.mp3,1.83,9ee9aee4f537080a8216
+35,Roro,kind,"Go on, now. Go to Grandpa.",035_Roro_kind.mp3,2.21,cbb900ddf71219fd704b
+36,Roro,surprised,You're hugging me?,036_Roro_surprised.mp3,1.08,367d3522fce24fea50cc
+37,Roro,happy,Okay! For as long as he wants!,037_Roro_happy.mp3,2.22,8596a136ef723148a696
+38,Roro,sad,You're going home?,038_Roro_sad.mp3,1.25,2d4981cefe16e50d1872
+39,Tata,curious,I'm the last one here! Did I miss it?,039_Tata_curious.mp3,2.47,2e0ad8c8514300ea4d40
+40,Tata,kind,It just wants to come out and see you.,040_Tata_kind.mp3,2.24,7e4981525e6c821c0f55
+41,Tata,kind,I can wait. I'll look last.,041_Tata_kind.mp3,2.23,1f156ca89b0c889d021d
+42,Tata,laugh,Okay. He wins that one.,042_Tata_laugh.mp3,2.85,3fcce02f90464f7c87ca
+43,Bao Bao,whisper,Soft as fresh bread.,043_BaoBao_whisper.mp3,2.19,9b26dc4ee345454a5c2f
+44,Bao Bao,curious,How tiny?,044_BaoBao_curious.mp3,1.03,65e1884dfbd89a018317
+45,Bao Bao,sleepy,Now I'm yawning too.,045_BaoBao_sleepy.mp3,2.38,0e4780fe36f2317515eb
+46,Kiki,excited,Even smaller than me!,046_Kiki_excited.mp3,1.8,56e45e193100fb096d0d
+47,Kiki,laugh,It told us itself!,047_Kiki_laugh.mp3,2.17,98cd03fef093725daee9
+48,Kiki,excited,That's our home!,048_Kiki_excited.mp3,1.28,2f7f356ec6b1f49abec7
+49,Mimi,shy,I need to keep looking. For the case.,049_Mimi_shy.mp3,2.47,440ec05ab6c1a7408278
+50,Mimi,kind,"Aw, little Hum is yawning.",050_Mimi_kind.mp3,2.2,1546577697f9e3fe18c7
+51,Stella,happy,What big round eyes!,051_Stella_happy.mp3,2.06,a3167f6ac29ff0d680a6
+52,Stella,kind,He's been looking all this time.,052_Stella_kind.mp3,2.22,d256e057030f25a5c59f
+53,Ollie,kind,What's your name?,053_Ollie_kind.mp3,0.92,a2846787cf89f0676e53
+54,Ollie,curious,Hum?,054_Ollie_curious.mp3,0.47,0d7a97c8b5577b98db2d
+55,Ollie,curious,Huh? Grandpa's walking again.,055_Ollie_curious.mp3,2.34,a43195a6a57f1b61a2c6
+56,Vivi,curious,"Grandpa Hoom, may I ask you something?",056_Vivi_curious.mp3,2.28,3391a81cbc0375ae452a
+57,Vivi,kind,Who is little Hum?,057_Vivi_kind.mp3,1.34,d43bb8ec2f8ba304e9f4
+58,Vivi,excited,Shall I go and look?,058_Vivi_excited.mp3,1.12,23602f6850a66b94fcd8
+59,Vivi,surprised,There's a beach up ahead! And houses!,059_Vivi_surprised.mp3,2.73,b3836b25c9ea25e80c95
+60,Lulu,sad,He said...,060_Lulu_sad.mp3,1.0,79ff65271ecc71e424c0
+61,Lulu,happy,That's my grandchild.,061_Lulu_happy.mp3,1.77,be1339d118cb00ee49ea
+62,Lulu,kind,He put it in the warmest place he knew.,062_Lulu_kind.mp3,2.6,915563806e83e76c51d7
+63,Lulu,neutral,And then he took a tiny little nap.,063_Lulu_neutral.mp3,2.64,e78c4fe578211b365fd8
+64,Lulu,shy,Long enough to grow a forest.,064_Lulu_shy.mp3,2.43,633e09f7eb56d68e3c4f
+65,Lulu,happy,"Grandpa says, please keep hugging, Roro.",065_Lulu_happy.mp3,3.13,85b50e696e5f58c9030c
+66,Lulu,kind,He says he'll have you home before dark.,066_Lulu_kind.mp3,2.23,627c0e4eca7b9b92b876
+67,Bongo,surprised,His grandchild?,067_Bongo_surprised.mp3,1.35,14cd8bfdebb6cd7e17b9
+68,Bongo,laugh,He even out-napped Tata!,068_Bongo_laugh.mp3,2.79,71feca2c3367efdad56e
+69,Bongo,curious,But he found him. So where's he going?,069_Bongo_curious.mp3,2.33,d3cff9f9f401a450db4a
+70,Mr. Geo,curious,But how did the egg end up on his back?,070_MrGeo_curious.mp3,2.22,9101775e23156ba095aa
+71,Mr. Geo,happy,So that's why the island never stays put.,071_MrGeo_happy.mp3,2.56,0058969b77f2408a6c26
+72,Mr. Geo,happy,Grandpa has walked all the way around.,072_MrGeo_happy.mp3,2.35,a16c4a242b9001aeb90d

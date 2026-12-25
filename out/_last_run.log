@@ -56,6 +56,8 @@ dino-1-en lines 87 generated 0 errors 0
 dino-1-th lines 87 generated 0 errors 0
 dino-10-en lines 85 generated 0 errors 0
 dino-10-th lines 85 generated 0 errors 0
+dino-11-en lines 72 generated 72 errors 0
+dino-11-th lines 72 generated 72 errors 0
 dino-2-job-en lines 88 generated 0 errors 0
 dino-2-job-th lines 88 generated 0 errors 0
 dino-3-en lines 95 generated 0 errors 0
@@ -290,7 +292,7 @@ workout-moves-en lines 20 generated 0 errors 0
 workout-moves-th lines 20 generated 0 errors 0
 workout-moves2-en lines 31 generated 0 errors 0
 workout-moves2-th lines 31 generated 0 errors 0
-workout-tour-cards-en lines 6 generated 6 errors 0
-workout-tour-cards-th lines 6 generated 6 errors 0
+workout-tour-cards-en lines 6 generated 0 errors 0
+workout-tour-cards-th lines 6 generated 0 errors 0
 workout-tour-thailand-en lines 46 generated 0 errors 0
 workout-tour-thailand-th lines 46 generated 0 errors 0
