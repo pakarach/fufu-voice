@@ -1,0 +1,99 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Case of the Walking Rock,001_Fufu_excited.mp3,2.06,f9e531b1c1895ae41622
+2,Fufu,curious,Then how did it get away?,002_Fufu_curious.mp3,1.4,6fce8b63ab54f4cc9bed
+3,Fufu,curious,"Bao Bao, did something just go by?",003_Fufu_curious.mp3,1.93,cef68bfdb1fc748a41f2
+4,Fufu,curious,"Mimi, Roro, why are you walking in circles?",004_Fufu_curious.mp3,2.95,14767b1fd41c54e0ec6a
+5,Fufu,laugh,But these are your own footprints.,005_Fufu_laugh.mp3,2.59,d1d57f318a4afc3b88ae
+6,Fufu,curious,"If nobody dragged the rock, then how did it go?",006_Fufu_curious.mp3,3.08,8378a15ca978bfa7369c
+7,Fufu,laugh,"Not you, Tata!",007_Fufu_laugh.mp3,2.05,36ae6899d46ad000efc7
+8,Fufu,surprised,Grandpa Hoom is walking again!,008_Fufu_surprised.mp3,2.06,fb5cbad7d12ee1971d4c
+9,Fufu,scared,"Everybody, hold on to each other!",009_Fufu_scared.mp3,1.92,a9ed75d1cafefa7e865a
+10,Fufu,curious,"Grandpa Hoom, what happened to you?",010_Fufu_curious.mp3,2.19,12820142dec842360b51
+11,Bao Bao,curious,But rocks don't have legs.,011_BaoBao_curious.mp3,2.2,5a21fa281a5b30fa4ed4
+12,Bao Bao,sorry,Oops. Then I'll sit over here and guard it.,012_BaoBao_sorry.mp3,3.45,e36c424f17fb91efa53b
+13,Bao Bao,sleepy,Not a thing. I'm guarding very carefully.,013_BaoBao_sleepy.mp3,4.09,fe5780c1bce240316aff
+14,Bao Bao,sleepy,Mmm. So warm. Just like bread.,014_BaoBao_sleepy.mp3,3.85,22c1ed25b552bda390ba
+15,Mimi,excited,Detective Mimi is on the case!,015_Mimi_excited.mp3,2.4,98a1eac5c5ddc420e70d
+16,Mimi,happy,Sure. You can be my helper.,016_Mimi_happy.mp3,1.94,00b9e4627d887621545f
+17,Mimi,proud,"You follow me, and you say, aha, I see.",017_Mimi_proud.mp3,3.24,4b270de9d71d19c7a6a1
+18,Mimi,laugh,"Very good, helper.",018_Mimi_laugh.mp3,1.97,b08dc28c837ceead20a9
+19,Mimi,kind,"Just a moment, Stella. First, I need a clue.",019_Mimi_kind.mp3,3.09,0ec69f25cb3a077f12cc
+20,Mimi,surprised,"Bao Bao, you're sitting on the clue.",020_Mimi_surprised.mp3,2.09,6c66ae10a37611a2fecd
+21,Mimi,excited,"Raindrop magnifying glass, ready!",021_Mimi_excited.mp3,2.43,a2e5c3d7aaab70fa7ab0
+22,Mimi,curious,Look here. Drag marks on the ground.,022_Mimi_curious.mp3,2.22,e11729df6efb10809ecb
+23,Mimi,curious,You figured it out?,023_Mimi_curious.mp3,1.11,f54248e83545c18c8fc3
+24,Mimi,excited,Drag marks mean somebody dragged the rock away!,024_Mimi_excited.mp3,2.92,0b88e83a23b38987aad3
+25,Mimi,curious,"Mr. Geo, where were you when it was raining?",025_Mimi_curious.mp3,2.86,bb2ada7dad32f415de82
+26,Mimi,whisper,Very suspicious.,026_Mimi_whisper.mp3,1.64,96e38c1141cd5bef09d8
+27,Mimi,curious,"Then we need somebody very, very strong.",027_Mimi_curious.mp3,2.86,9f9834d6429d29bc24b9
+28,Mimi,curious,"Tata, Toby, who dragged the rock away?",028_Mimi_curious.mp3,2.79,0b9f01a7387da8664445
+29,Mimi,excited,So where did you put the rock?,029_Mimi_excited.mp3,1.62,d060deef8a598d140fba
+30,Mimi,sad,Then it wasn't Tata.,030_Mimi_sad.mp3,1.51,c398c50e076d5ff138d9
+31,Mimi,whisper,"It must be the rock. Tiptoe, tiptoe.",031_Mimi_whisper.mp3,3.66,ad2e5b23c3bf5e448119
+32,Mimi,curious,What kind of rock has ears?,032_Mimi_curious.mp3,1.88,9e91c090f83424408452
+33,Mimi,surprised,Ollie!,033_Mimi_surprised.mp3,0.68,35cb5595830ff61e8dd4
+34,Mimi,curious,So where is Kiki?,034_Mimi_curious.mp3,1.36,b06e0d8ad98aa1c9fe43
+35,Mimi,curious,The marks go this way. Toward the drumming.,035_Mimi_curious.mp3,2.65,26394034fe611e46f599
+36,Mimi,excited,"Bongo, what's that big round thing behind you?",036_Mimi_excited.mp3,2.88,b2c1ce5b7d3e3efa82fa
+37,Mimi,whisper,"Friends at home, keep an eye behind us, okay?",037_Mimi_whisper.mp3,3.1,798aee2375a01d62b046
+38,Mimi,curious,How strange. We asked everybody.,038_Mimi_curious.mp3,2.55,5cda408125be971b5b1a
+39,Mimi,curious,Who?,039_Mimi_curious.mp3,0.54,6fdf26581e5aff8d0ad9
+40,Mimi,surprised,"Well, you didn't answer, either!",040_Mimi_surprised.mp3,2.12,3a10d54f485429ecbeba
+41,Mimi,angry,You love to nap next to that rock.,041_Mimi_angry.mp3,2.28,2baedaa255cb4e44c95a
+42,Mimi,proud,Then I'm going to follow you.,042_Mimi_proud.mp3,1.68,1df53b597d789d97ce58
+43,Mimi,excited,Footprints! They must be from the rock thief.,043_Mimi_excited.mp3,2.66,51397862db76cc02a5ea
+44,Mimi,surprised,There are two of them!,044_Mimi_surprised.mp3,1.3,9e69127f44ebe9c6186f
+45,Mimi,whisper,We're following the thief's footprints.,045_Mimi_whisper.mp3,2.29,dd98e36d78da62ff4e7f
+46,Mimi,sorry,"I'm sorry I thought it was you, Roro.",046_Mimi_sorry.mp3,2.34,546633eb5d30eae56ef8
+47,Mimi,kind,Then you're not my helper anymore.,047_Mimi_kind.mp3,1.87,c89d90aafce99704f796
+48,Mimi,happy,"Because now, you're my partner.",048_Mimi_happy.mp3,2.07,06dcfbc58425a8ccae4d
+49,Mimi,laugh,"Not you, Tata!",049_Mimi_laugh.mp3,2.21,03b5120d1437fa8a6c7b
+50,Roro,excited,"I want to be a detective, too.",050_Roro_excited.mp3,2.02,0d7baa944e1f6a468f1a
+51,Roro,curious,What does a helper do?,051_Roro_curious.mp3,1.46,b8f08b624bb491c35407
+52,Roro,proud,Aha! I see!,052_Roro_proud.mp3,1.88,57c0e945e38d9de55119
+53,Roro,surprised,Whoa! Your eye is gigantic!,053_Roro_surprised.mp3,2.8,bdf4f79830ead1f2c6da
+54,Roro,proud,Aha! I see!,054_Roro_proud.mp3,1.88,57c0e945e38d9de55119
+55,Roro,shy,Nope. I'm just saying it.,055_Roro_shy.mp3,1.93,3fd396f6e5b564b6b015
+56,Roro,curious,Did anybody see you?,056_Roro_curious.mp3,1.27,b8618959732c8958013b
+57,Roro,whisper,Aha! I see!,057_Roro_whisper.mp3,2.11,16c2ea1faa13c7eeeb74
+58,Roro,excited,We got him!,058_Roro_excited.mp3,1.0,08345964a13e464c186f
+59,Roro,whisper,"Mimi, look. Something big and round.",059_Roro_whisper.mp3,3.22,90c35ae7b3f6fd4d9158
+60,Roro,surprised,It's warm. And it's soft.,060_Roro_surprised.mp3,2.41,c4562933bbd81284c20f
+61,Roro,surprised,Ollie!,061_Roro_surprised.mp3,0.74,6991eb6076f2d7a0cec4
+62,Roro,curious,Then who's looking?,062_Roro_curious.mp3,1.15,b6175e96f359ef37546d
+63,Roro,scared,I'm not scared. I'm just letting you go first.,063_Roro_scared.mp3,2.86,2d137ea5b44213edb235
+64,Roro,shy,Aha! I see!,064_Roro_shy.mp3,2.04,ee384e24aa349bf9dc90
+65,Roro,whisper,I don't see anything.,065_Roro_whisper.mp3,1.47,ac54dbb3b36b452e0c69
+66,Roro,curious,Not everybody. There's one more.,066_Roro_curious.mp3,2.26,a3c763bd78563afc3820
+67,Roro,whisper,You.,067_Roro_whisper.mp3,0.63,5ae41415c37b53a0c98b
+68,Roro,angry,"And you stood next to it for a long, long time.",068_Roro_angry.mp3,3.19,b74d40698bd5092300e8
+69,Roro,proud,"Then I'm going to follow you, too!",069_Roro_proud.mp3,2.13,6acbc33b9774c3e01e1f
+70,Roro,excited,"There are some over here, too. Fresh ones!",070_Roro_excited.mp3,2.42,5b6a5b8efb4c9821ae35
+71,Roro,scared,No! Now there are four!,071_Roro_scared.mp3,2.14,2ce9cf5c584277efaf5a
+72,Roro,shy,Aha. I see.,072_Roro_shy.mp3,2.08,28065f3f175378f4ba28
+73,Roro,sorry,"I'm sorry, too.",073_Roro_sorry.mp3,1.39,41bfa911afa8fe41db09
+74,Roro,shy,My arms don't even reach around that rock.,074_Roro_shy.mp3,2.72,df9cc2fd361d05ddbc1a
+75,Roro,sad,Oh. Why not?,075_Roro_sad.mp3,1.85,1039b85b842ead20829e
+76,Roro,excited,Your partner? Really?,076_Roro_excited.mp3,1.72,b3c9c3f4faf770f8811c
+77,Roro,laugh,"Not you, Tata!",077_Roro_laugh.mp3,2.23,a9ce20d89fe0cdf3c561
+78,Stella,shy,"Um, M, Mimi? About that rock...",078_Stella_shy.mp3,3.17,69d4311045011754db13
+79,Stella,shy,"Well, I saw it myself. The rock, it...",079_Stella_shy.mp3,3.85,a68ca9a6179c9ffb3286
+80,Mr. Geo,kind,I was under my leaf umbrella.,080_MrGeo_kind.mp3,1.72,c09a371624d49cc67332
+81,Mr. Geo,shy,Only my head. It was outside the umbrella.,081_MrGeo_shy.mp3,2.79,c54847167ae8b56586ec
+82,Mr. Geo,laugh,All I have is a long neck. I can't drag a rock.,082_MrGeo_laugh.mp3,4.22,bdb58070cf3e78bcf8d3
+83,Tata,excited,I did! I did it first!,083_Tata_excited.mp3,2.29,4a058f3196b5ddbbd5f9
+84,Tata,curious,What rock?,084_Tata_curious.mp3,0.86,5de5ee0b710d9712c596
+85,Tata,sad,But I wanted it to be me.,085_Tata_sad.mp3,2.09,d5215aafbd7afd97026b
+86,Tata,excited,It was me! I was first!,086_Tata_excited.mp3,2.36,d055de6b14f71a83cbb1
+87,Tata,scared,Why is the ground tilting?,087_Tata_scared.mp3,1.88,69f33e1ac6581cbee105
+88,Toby1x,laugh,He just wanted to answer first.,088_Toby1x_laugh.mp3,2.22,fea69f2dd89943205da4
+89,Toby1x,curious,What about Ollie? He's really strong.,089_Toby1x_curious.mp3,2.13,833b4d5e6f0a582f3145
+90,Ollie,sad,"Aw, you found me already?",090_Ollie_sad.mp3,2.27,76a9f2d5d79bcc60f135
+91,Ollie,laugh,I'm playing hide-and-seek with Kiki.,091_Ollie_laugh.mp3,2.96,2f2ac7c71ca848679f41
+92,Ollie,sad,"I don't know. I've been hiding so long, and nobody came.",092_Ollie_sad.mp3,4.95,1ec0342d1c19126f7719
+93,Ollie,surprised,"Oh, right!",093_Ollie_surprised.mp3,0.98,6723859795ba3e0f0042
+94,Kiki,excited,"That's because I'm hiding, too!",094_Kiki_excited.mp3,1.98,4863f57bca801329c70a
+95,Kiki,surprised,"Oh, right!",095_Kiki_surprised.mp3,1.04,566900035e19e334f41d
+96,Bongo,laugh,That's my drum! It's stuck on my back!,096_Bongo_laugh.mp3,3.24,b82269c88bfee3c306cb
+97,Bongo,excited,Listen to this. It's so much fun!,097_Bongo_excited.mp3,2.4,961cbbbb7d25c4c16bf8
+98,Bongo,curious,Huh? Did something just move?,098_Bongo_curious.mp3,1.88,7b3bfb3a252eb42aff76
