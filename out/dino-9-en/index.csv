@@ -1,0 +1,91 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Who Is Right Here?,001_Fufu_curious.mp3,1.18,92115318798ec2f58b31
+2,Fufu,kind,"Everybody, can we be quiet? Just for a little bit?",002_Fufu_kind.mp3,3.08,3ee9edce0b68c20c94c8
+3,Fufu,shy,"This time, I want to listen first.",003_Fufu_shy.mp3,2.41,14ef0d4bc78e8f201704
+4,Fufu,whisper,"You at home, stay very quiet, and listen with us.",004_Fufu_whisper.mp3,3.95,28458573fd7095a581cf
+5,Fufu,curious,Where are you?,005_Fufu_curious.mp3,0.96,798ef2006b9d92d14af7
+6,Fufu,excited,Then let's follow the sound!,006_Fufu_excited.mp3,1.63,898b841f016fd9e5442e
+7,Fufu,surprised,You said it all by yourself!,007_Fufu_surprised.mp3,1.75,d0255fa26a7804030e82
+8,Fufu,surprised,Puff!,008_Fufu_surprised.mp3,0.68,0bea375f644dddb1ca34
+9,Fufu,laugh,"Are you looking for the sound, too?",009_Fufu_laugh.mp3,2.35,5fb302dfc00dd6b5d3fe
+10,Fufu,curious,Then it's not this way.,010_Fufu_curious.mp3,1.36,c69657d82d3ff87db65d
+11,Fufu,laugh,"Kiki, come on out!",011_Fufu_laugh.mp3,2.22,d8f905f787b7982e6777
+12,Fufu,surprised,"Then this time, it's a real echo.",012_Fufu_surprised.mp3,2.27,1931f0a82aaa015b063a
+13,Fufu,curious,"It got softer in the field, and even softer in here.",013_Fufu_curious.mp3,3.59,cb42a8b9b7a774c26511
+14,Fufu,curious,"How do you know, Stella?",014_Fufu_curious.mp3,1.21,876e4e2039c7a80170d2
+15,Fufu,surprised,Then it isn't far away at all.,015_Fufu_surprised.mp3,1.79,d56d196bc4b860f0682f
+16,Fufu,curious,We're the ones who walked away.,016_Fufu_curious.mp3,1.72,c212eef79323c420fa41
+17,Fufu,kind,Not at all. That was just right.,017_Fufu_kind.mp3,2.42,cf9bf215b8bffed6982d
+18,Fufu,sorry,I'm sorry. I never stopped to listen.,018_Fufu_sorry.mp3,2.59,f99db09e22a50d9823eb
+19,Fufu,excited,Let's go see that rock!,019_Fufu_excited.mp3,1.56,b303eb3bd8f1fb149d66
+20,Fufu,whisper,"Hello. It's me, Fufu.",020_Fufu_whisper.mp3,2.4,03df1a7786c41bd1e1bf
+21,Fufu,whisper,May I listen?,021_Fufu_whisper.mp3,1.21,4af71039a3121c95cd23
+22,Fufu,whisper,Thump-thump. Thump-thump.,022_Fufu_whisper.mp3,2.06,f3a1a53f322d634a09e2
+23,Fufu,whisper,Then it's not a rock.,023_Fufu_whisper.mp3,1.44,7c3c2d6e99f8f6c52b72
+24,Fufu,kind,He looked for it all around the sea.,024_Fufu_kind.mp3,1.92,7215191a82437e270093
+25,Fufu,surprised,But it was on his back the whole time.,025_Fufu_surprised.mp3,2.26,0d6adb3bfa24765472af
+26,Fufu,excited,We have to go and tell him!,026_Fufu_excited.mp3,1.51,fe5cfda3e7f6989a95bb
+27,Tata,surprised,"It wasn't me! Really, this time!",027_Tata_surprised.mp3,2.84,690c2bf87dee2732cfa6
+28,Tata,surprised,Fufu wants us to be quiet?,028_Tata_surprised.mp3,2.15,87bf11686a86e9ba803c
+29,Tata,proud,I'll wait right here. I'll be the quietest ever!,029_Tata_proud.mp3,3.34,bb6d1fdd4b0793b80e7f
+30,Toby1x,curious,I think it came from over there.,030_Toby1x_curious.mp3,1.49,2e84234b39eb4e8904e2
+31,Toby1x,laugh,You're usually halfway there by now!,031_Toby1x_laugh.mp3,2.5,6052945cf3b2b2496d66
+32,Kiki,excited,"No, no. It was this way!",032_Kiki_excited.mp3,2.15,369ed8f18caa9edc1cec
+33,Kiki,surprised,It answered!,033_Kiki_surprised.mp3,1.07,5f0218cd1af128ae612b
+34,Bao Bao,curious,I think it was by the snacks.,034_BaoBao_curious.mp3,2.11,e75c1293d087ba8cc27d
+35,Bao Bao,neutral,"I got cold, so I came to the warm spot.",035_BaoBao_neutral.mp3,2.71,26cfbff4789290e0e451
+36,Bao Bao,surprised,The rock is glowing!,036_BaoBao_surprised.mp3,1.82,d3d1a19c57cd50fe04e1
+37,Bao Bao,whisper,"Um, the egg is cracking.",037_BaoBao_whisper.mp3,2.28,d785b80c9d72ed65f5ea
+38,Roro,curious,Everyone's talking at once. I can't hear a thing.,038_Roro_curious.mp3,3.15,2244ce1533461348733f
+39,Roro,whisper,Somebody really is here.,039_Roro_whisper.mp3,1.8,68be3317b4124ccca08c
+40,Roro,happy,I'll try a tiny roar. Maybe it will answer.,040_Roro_happy.mp3,3.13,5f742addb5894c2f8ec5
+41,Roro,happy,"Come on, come on!",041_Roro_happy.mp3,1.26,5bde3a594d6c491a59fb
+42,Roro,scared,I'm a little bit scared.,042_Roro_scared.mp3,1.75,db0dbc5f1eddf7f7554a
+43,Roro,proud,"Well, I really am.",043_Roro_proud.mp3,1.75,ad65f9b4b1f4dd397890
+44,Roro,surprised,Puff!,044_Roro_surprised.mp3,0.42,608dc2f432fe15113e81
+45,Roro,happy,Okay. One more try.,045_Roro_happy.mp3,1.62,d4dc9a4c7cb4c4cd89c9
+46,Roro,excited,Roro is right here!,046_Roro_excited.mp3,1.73,9b07bbb55070e2fe81de
+47,Roro,surprised,"Huh? The cave is named Roro, too?",047_Roro_surprised.mp3,2.71,be3b0c549b4f7928267a
+48,Roro,whisper,This one will be the tiniest.,048_Roro_whisper.mp3,2.06,658302ad0cceab89e337
+49,Roro,sad,Is it running away from us?,049_Roro_sad.mp3,1.69,c76c750af2e5f0bb20be
+50,Roro,curious,"Every way we go, we just get farther.",050_Roro_curious.mp3,2.63,2b5b9a16dc370b8b0699
+51,Roro,curious,Did you know all along?,051_Roro_curious.mp3,1.41,000df6c9eeb64ddb746d
+52,Roro,surprised,Your fan stayed open!,052_Roro_surprised.mp3,1.62,36b3d987e4f707ab80a9
+53,Roro,surprised,"And Bao Bao said it's warm, like bread!",053_Roro_surprised.mp3,2.88,9a037e4a92290352477f
+54,Roro,surprised,Bao Bao? How did you get here?,054_Roro_surprised.mp3,2.12,4ad76645ae4e2570a83f
+55,Roro,curious,Let me try! My ear should be right about here.,055_Roro_curious.mp3,3.14,bbe99568812e0e8bbc22
+56,Roro,whisper,It sounds like a heart.,056_Roro_whisper.mp3,1.71,337803b8bd2f4dca9000
+57,Roro,kind,I'm right here.,057_Roro_kind.mp3,0.99,7fb791a66d15bfbda6f6
+58,Roro,surprised,The round thing Grandpa forgot!,058_Roro_surprised.mp3,2.04,430cbf19c4d009489ff1
+59,Roro,sad,Grandpa can't see his own back.,059_Roro_sad.mp3,2.37,cb5e6d66bdaeae87c4a5
+60,Mr. Geo,whisper,Sorry. That was my pencil.,060_MrGeo_whisper.mp3,1.95,cb4b727ff2631b9394f9
+61,Mr. Geo,kind,"Just four of you. Fewer feet, better ears.",061_MrGeo_kind.mp3,3.54,37092d531bd2900229c0
+62,Mimi,curious,No answer.,062_Mimi_curious.mp3,0.9,8a940d98acda933bc4f7
+63,Mimi,proud,"If it gets louder, we're close. If it gets softer, we're far.",063_Mimi_proud.mp3,4.1,af00f0555a50e5af4cb8
+64,Mimi,whisper,Shh! There's something in that bush.,064_Mimi_whisper.mp3,2.4,916d7bf5f4584be38056
+65,Mimi,surprised,Puff!,065_Mimi_surprised.mp3,0.6,0e69f246529b9e10d408
+66,Mimi,curious,That was softer than before.,066_Mimi_curious.mp3,1.63,881d3d87dc237b9b4d97
+67,Mimi,excited,The echo cave!,067_Mimi_excited.mp3,1.28,d436c3cf9dc41110c1ee
+68,Mimi,curious,Kiki is back with Mr. Geo.,068_Mimi_curious.mp3,1.98,937223b645040c51b533
+69,Mimi,sad,I could hardly hear it.,069_Mimi_sad.mp3,1.52,3606ed924d9bb91a615e
+70,Mimi,sad,"Not yet. Everywhere we go, it gets softer.",070_Mimi_sad.mp3,3.63,ef24e0bf001758b1e7af
+71,Mimi,curious,The field is this way. The cave is that way.,071_Mimi_curious.mp3,2.85,4550eb73568110c8ffa0
+72,Mimi,whisper,"So, what's in the middle?",072_Mimi_whisper.mp3,1.7,d5b046225a5d894bf99c
+73,Mimi,excited,"Stella, you're amazing!",073_Mimi_excited.mp3,2.04,9670f209801ca5756011
+74,Mimi,surprised,That's why the babies nap around it every day!,074_Mimi_surprised.mp3,2.76,9db496491bb98df52d49
+75,Mimi,laugh,You got here before the detective!,075_Mimi_laugh.mp3,2.5,1d91651bac2888b7a27e
+76,Mimi,curious,But rocks don't have hearts.,076_Mimi_curious.mp3,1.71,7b01be1507b363a795f8
+77,Stella,shy,"May I come, too?",077_Stella_shy.mp3,1.4,0b546c94327e3d4a0a92
+78,Stella,shy,"Um, about that sound...",078_Stella_shy.mp3,2.41,9f5a7ed3b72dc6ef27d6
+79,Stella,shy,I think it might be...,079_Stella_shy.mp3,1.97,029b24e741dacde0c591
+80,Stella,neutral,It's not running away.,080_Stella_neutral.mp3,1.58,987fcf3b8dabb56c9f9e
+81,Stella,shy,"Um, never mind.",081_Stella_shy.mp3,1.62,98e1f288d12da6a9bf27
+82,Stella,excited,The rock. It's the big rock!,082_Stella_excited.mp3,2.58,d1334cb98f1b0c73335f
+83,Stella,excited,I saw it with my own eyes. That rock can move!,083_Stella_excited.mp3,3.77,d3a76ef8290acef35f14
+84,Stella,excited,And it's warm! It's warm all over!,084_Stella_excited.mp3,3.29,e9d7beec9a278e8e24a5
+85,Stella,shy,"Um, was I too loud?",085_Stella_shy.mp3,1.9,bca2956f78f0da6f79af
+86,Stella,neutral,I tried to tell you. A few times.,086_Stella_neutral.mp3,2.8,8183e4dd211ff8a41ba4
+87,Stella,excited,It's not a rock. It's an egg!,087_Stella_excited.mp3,2.45,e9ff86ad63ee78bac951
+88,Vivi,curious,May I ask something? Did you find it?,088_Vivi_curious.mp3,2.62,11e176dc927556016213
+89,Vivi,neutral,"I listened from the sky. It was softer up there, too.",089_Vivi_neutral.mp3,3.49,7f4f9e01e7f97dd31f8d
+90,Vivi,surprised,And it's right in the middle of Grandpa's back!,090_Vivi_surprised.mp3,2.88,2447fe08818eb18a8fed

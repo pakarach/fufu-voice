@@ -68,6 +68,8 @@ dino-7-en lines 96 generated 0 errors 0
 dino-7-th lines 96 generated 0 errors 0
 dino-8-en lines 91 generated 0 errors 0
 dino-8-th lines 91 generated 0 errors 0
+dino-9-en lines 90 generated 90 errors 0
+dino-9-th lines 90 generated 90 errors 0
 dino-hum lines 8 generated 0 errors 0
 dino-roar lines 11 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
@@ -283,4 +285,4 @@ winter-elf-th lines 74 generated 0 errors 0
 workout-kit-en lines 16 generated 0 errors 0
 workout-kit-th lines 16 generated 0 errors 0
 workout-moves-th lines 20 generated 0 errors 0
-workout-moves2-th lines 31 generated 28 errors 0
+workout-moves2-th lines 31 generated 0 errors 0
