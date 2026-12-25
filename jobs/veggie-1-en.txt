@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Scarecrow's New Face
+<happy> Today, we're learning fruit and vegetable names.
+<happy> It's called The Scarecrow's New Face.
+<excited> Ready? Let's go and play!
+<kind> The fruits and veggies are over there. Say a name, and he'll use it for his face!
+<happy> Those are chili peppers. Red, long, and very hot.
+<proud> Mr. Geo's rule! Check the color, check the shape, then say the name.
+<happy> Red, round, and leafy on top. That's a tomato.
+<happy> That's an orange. It's orange, and it's round.
+<kind> Colors can be the same. So we check the shape, too.
+<curious> Can you help us? Orange, long, with a pointy tip. What is it?
+<kind> Good color. Good shape. But that's not the name.
+<curious> Can you say its name? Yellow, long, and curvy. What is it?
+<happy> Upside down, it's still a banana. Just turn it around.
+<excited> Let's guess! Listen to the color and the shape, then say the name.
+<happy> Red, round, and leafy on top.
+<happy> Red, long, and very hot.
+<kind> Now it's your turn to answer!
+<curious> Orange, and round.
+<curious> Orange, long, with a pointy tip.
+<curious> Yellow, long, and curvy.
+<cheer> Well done! You know all five!
+<curious> I'm over here.
+<proud> Check the color, check the shape, then say the name. That works for teachers, too.
+<surprised> I'm not a banana!
+<laugh> Put me down, please. I'm not for eating!
+
+Fufu
+<surprised> This scarecrow has no face!
+<happy> Let's start with the eyes. Two eyes!
+<curious> Huh? Why are his eyes so long?
+<curious> Same color, but not the same thing!
+<cheer> He has eyes! He can see us!
+<excited> Chili pepper!
+<happy> It's a carrot!
+<happy> Glasses and a bow tie! He looks just like Mr. Geo.
+<laugh> He picked Mr. Geo!
+
+Toby1x
+<curious> He can't see. He can't even smile!
+<surprised> Hey! That's my head!
+<excited> Get the red ones!
+<surprised> His head is steaming!
+<curious> Red. And round.
+<excited> Tomatoes! Two, please!
+<laugh> Hi! That was my head, you know.
+<happy> Mr. Geo, I'm hungry!
+<curious> Yellow. And long.
+<excited> A banana!
+
+Kiki
+<excited> Now the nose! Kiki will choose!
+<excited> The orange one!
+<excited> A carrot! Grab the carrot!
+<laugh> He's sniffing Kiki! That tickles!
+<proud> Of course! Yesterday.
+<excited> Tomato!
+<happy> It's an orange!
+<cheer> It's a banana!
+
+Ollie
+<kind> It should be long and pointy.
+<laugh> A round nose! He looks like a clown!
+<curious> Orange is its name, and its color? I'm confused.
+<happy> It's a carrot!
+<happy> What a lovely long nose!
+<curious> Kiki, did you take a bath?
+
+Mimi
+<happy> Now a mouth, so he can smile.
+<surprised> His arm is going up to the sky!
+<happy> It's a banana!
+<surprised> Oh no! Why is he frowning?
+<cheer> He's smiling!
+<laugh> Bao Bao, don't eat his face!
+
+Bao Bao
+<proud> Yellow, long, and curvy. Bao Bao knows!
+<excited> The moon!
+<shy> Oh, right. You can't eat the moon.
+<excited> One banana, please!
+<happy> What a yummy face!
