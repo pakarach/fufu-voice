@@ -238,8 +238,8 @@ veggie-4-en lines 70 generated 0 errors 0
 veggie-4-th lines 70 generated 0 errors 0
 veggie-5-en lines 69 generated 0 errors 0
 veggie-5-th lines 69 generated 0 errors 0
-veggie-6-en lines 69 generated 66 errors 0
-veggie-6-th lines 69 generated 66 errors 0
+veggie-6-en lines 69 generated 0 errors 0
+veggie-6-th lines 69 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
@@ -258,3 +258,5 @@ winter-concert-en lines 88 generated 0 errors 0
 winter-concert-th lines 87 generated 0 errors 0
 winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
+workout-kit-en lines 16 generated 14 errors 0
+workout-kit-th lines 16 generated 14 errors 0
