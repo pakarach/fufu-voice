@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Wide-Awake Moon Lamp,001_MrGeo_happy.mp3,1.78,ea15d4cd14a6bd3af3cd
+2,Mr. Geo,happy,"Today, we're learning how to get ready for sleep.",002_MrGeo_happy.mp3,2.78,228a7db0683116b268e5
+3,Mr. Geo,happy,It's called The Wide-Awake Moon Lamp.,003_MrGeo_happy.mp3,2.37,7da75313c31c2fe2d96b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,It's nap time. But the moon lamp is still wide awake.,005_MrGeo_kind.mp3,3.92,457fc6dfad14738aee36
+6,Mr. Geo,kind,The room has to calm down first. Then the lamp can sleep.,006_MrGeo_kind.mp3,4.0,3a0e5bdcd13b37d98531
+7,Mr. Geo,neutral,"Mr. Geo's rule. Lights off, story time, and eyes closed.",007_MrGeo_neutral.mp3,5.01,c51d994c7c44cd49fc0f
+8,Mr. Geo,kind,One. Lights off. A darker room means it's time to sleep.,008_MrGeo_kind.mp3,4.47,c92a903558d534650a11
+9,Mr. Geo,kind,"Two. Story time. Just listen, nice and still.",009_MrGeo_kind.mp3,4.42,e34e04dfab0d9b9a5c14
+10,Mr. Geo,kind,"A little snail went home. Slowly, slowly.",010_MrGeo_kind.mp3,4.08,130df08eb67daad87b7f
+11,Mr. Geo,kind,Not far at all. Home was on its back!,011_MrGeo_kind.mp3,2.89,47e95504d956446cf7d7
+12,Mr. Geo,kind,"Three. Eyes closed, and breathe slowly.",012_MrGeo_kind.mp3,3.78,a93d682aa2a0cc1bc3e9
+13,Mr. Geo,whisper,Shh. The moon lamp is asleep.,013_MrGeo_whisper.mp3,2.53,99145d0de0d1302dc302
+14,Mr. Geo,curious,"Friends, can you help? Which step did Ollie skip?",014_MrGeo_curious.mp3,3.35,671ca543c246956ea6e4
+15,Mr. Geo,kind,A story helps a busy head slow down.,015_MrGeo_kind.mp3,2.69,d051f05a8c8ed1d8b700
+16,Mr. Geo,kind,"A little cloud floated by. And then, it yawned.",016_MrGeo_kind.mp3,3.93,f30629e0cbfd6b5ecb36
+17,Mr. Geo,whisper,"And now, eyes closed.",017_MrGeo_whisper.mp3,2.5,9896ddfad2e3fa5b4d20
+18,Mr. Geo,whisper,"See? All three steps, and the lamp fell asleep.",018_MrGeo_whisper.mp3,3.61,37c9d56a590d13bae2bf
+19,Mr. Geo,curious,"What do you think, friends? Before lights off, or after?",019_MrGeo_curious.mp3,3.36,d72bf96ea55d7240eb99
+20,Mr. Geo,kind,"But if you really need to go, you can always get up.",020_MrGeo_kind.mp3,3.13,79ffc05bc04a3625032e
+21,Mr. Geo,kind,"A little cat curled up, round and warm.",021_MrGeo_kind.mp3,3.07,ad16cc514cf791f23917
+22,Mr. Geo,happy,Let's practice. Look at the room. What comes next?,022_MrGeo_happy.mp3,3.3,15840b0d7ddcd0171b45
+23,Mr. Geo,excited,Now it's your turn.,023_MrGeo_excited.mp3,1.34,717a387d0b34223479de
+24,Mr. Geo,cheer,Great job! You got every one!,024_MrGeo_cheer.mp3,2.52,9f89d707d2350a20bd64
+25,Mr. Geo,happy,"Now, let's all go to bed together.",025_MrGeo_happy.mp3,2.05,a4cec255e679389915a9
+26,Mr. Geo,kind,"Lights off. Reach out, and press. Click.",026_MrGeo_kind.mp3,3.86,38398c7975d7653a27ad
+27,Mr. Geo,kind,Story time. Open your hands like a book.,027_MrGeo_kind.mp3,3.2,93532e780701aaf27408
+28,Mr. Geo,kind,Then eyes closed. Hands under your cheek.,028_MrGeo_kind.mp3,3.13,80906840999740eeaf31
+29,Mr. Geo,happy,Now you can take care of yourself all day long.,029_MrGeo_happy.mp3,2.87,c613f00fa6a32f66882b
+30,Mr. Geo,happy,"Wake up, brush your teeth, get dressed, wash your hands.",030_MrGeo_happy.mp3,3.75,733055769475757d8b19
+31,Mr. Geo,kind,"Take a bath, pack your bag, and go to bed.",031_MrGeo_kind.mp3,3.07,a97f502a5361150076e5
+32,Mr. Geo,kind,"Remember. Lights off, story time, and eyes closed.",032_MrGeo_kind.mp3,4.64,10b812c351ce99bdf234
+33,Mr. Geo,kind,"Once upon a time, there was a teacher with a very long neck.",033_MrGeo_kind.mp3,3.92,3181b8cb4eaa44a4ca99
+34,Mr. Geo,kind,"So long that his blanket never, ever covered it.",034_MrGeo_kind.mp3,3.5,69f8ceb2cf7a71914e8f
+35,Mr. Geo,surprised,Oh! Is everybody asleep?,035_MrGeo_surprised.mp3,1.87,fc988b2b6b62220aa920
+36,Mr. Geo,whisper,Is anybody still listening?,036_MrGeo_whisper.mp3,1.77,0486fa2527295e7eca69
+37,Mr. Geo,surprised,The moon lamp was listening the whole time!,037_MrGeo_surprised.mp3,2.64,d9276c7a8bd3d2040d49
+38,Mr. Geo,whisper,"Shh. Good night, everyone.",038_MrGeo_whisper.mp3,2.14,6c57dc76f824f93103eb
+39,Kiki,surprised,Wow! The moon lamp has such big eyes!,039_Kiki_surprised.mp3,3.58,80c6929f2e99f6e80f46
+40,Kiki,laugh,"Closed eyes, but still bouncing!",040_Kiki_laugh.mp3,3.05,83c3b3cf161db95d54b4
+41,Kiki,happy,Kiki will do it. Click!,041_Kiki_happy.mp3,1.73,c2eebf742b9820002e2d
+42,Kiki,curious,Was home far away?,042_Kiki_curious.mp3,1.43,4c94f9c5a37fee3faebe
+43,Kiki,sleepy,Kiki is going to sleep now.,043_Kiki_sleepy.mp3,2.05,aa2dc29dcb6a24d47fdd
+44,Kiki,whisper,Breathe in. Breathe out.,044_Kiki_whisper.mp3,2.45,28b05c5a448748344072
+45,Toby1x,excited,"This bed is so bouncy! Boing, boing, boing!",045_Toby1x_excited.mp3,2.95,5ebcb290203f602f42ca
+46,Toby1x,happy,"Toby's eyes are closed. Boing, boing!",046_Toby1x_happy.mp3,2.57,b912c991de0e0bfc2b9a
+47,Toby1x,shy,Toby wants to sleep. But his legs want to bounce.,047_Toby1x_shy.mp3,3.28,32a837d556dc27cf11c6
+48,Toby1x,surprised,The moon got dimmer. Its eyes look sleepy.,048_Toby1x_surprised.mp3,3.03,96b3562c90e8642cd84b
+49,Toby1x,sleepy,Toby's legs stopped bouncing.,049_Toby1x_sleepy.mp3,2.08,414038d4dad8e1998a32
+50,Toby1x,sleepy,"Boing, boing, in my dream.",050_Toby1x_sleepy.mp3,2.6,2941e88f2479424ea747
+51,Mimi,curious,The moon lamp is awake again. Look at those eyes.,051_Mimi_curious.mp3,3.44,de668fdfc9c121250d64
+52,Mimi,surprised,"Ollie, your eyes popped open again!",052_Mimi_surprised.mp3,2.34,ba5ac5f11403cf72321e
+53,Mimi,surprised,"And now the moon lamp's eyes are open, too!",053_Mimi_surprised.mp3,2.69,aa961221fe9e47b8a02f
+54,Mimi,excited,Story time! We skipped the story!,054_Mimi_excited.mp3,2.57,e969422c98a3a28521d6
+55,Mimi,sleepy,"Mimi, too.",055_Mimi_sleepy.mp3,1.22,151f0d8134da24a3fe62
+56,Mimi,happy,"Mr. Geo, tell us a story, please!",056_Mimi_happy.mp3,2.78,8a9c7e385aac151f0a07
+57,Ollie,proud,This is easy. Lights off. Click!,057_Ollie_proud.mp3,3.09,6e9e6abc64387842914b
+58,Ollie,happy,Then eyes closed. All done!,058_Ollie_happy.mp3,2.51,bd759ead008d3ff3cd02
+59,Ollie,curious,"Inside Ollie's head, everyone is still playing.",059_Ollie_curious.mp3,3.44,23b235fff1c7b693fc75
+60,Ollie,shy,Ollie tried to sleep too fast.,060_Ollie_shy.mp3,2.08,cec13b37b734c399864e
+61,Ollie,sleepy,"Now Ollie is yawning, too.",061_Ollie_sleepy.mp3,2.23,5be6dc533c61bb5847da
+62,Bao Bao,sleepy,"Lights off, done. Story, done. Eyes closed.",062_BaoBao_sleepy.mp3,6.41,22fda7eedd1c93c99061
+63,Bao Bao,surprised,The moon lamp woke up!,063_BaoBao_surprised.mp3,1.78,b74c2bffb5c132ad9a25
+64,Bao Bao,surprised,Awake again! And again!,064_BaoBao_surprised.mp3,2.56,e553a46e7493524faf77
+65,Bao Bao,excited,Before lights off!,065_BaoBao_excited.mp3,1.39,85fc2d63bccd97931f41
+66,Bao Bao,sleepy,Bao Bao is asleep.,066_BaoBao_sleepy.mp3,1.99,774ccfb432fce5f109e3
+67,Fufu,excited,Wait! Fufu wants some water!,067_Fufu_excited.mp3,2.08,4f995d84d825aee60e0a
+68,Fufu,excited,Wait! Fufu needs the bathroom!,068_Fufu_excited.mp3,2.22,3c77f498cd17b2cbf3dc
+69,Fufu,excited,"Wait! Fufu wants a teddy, too!",069_Fufu_excited.mp3,2.45,25a8ded1cd76073ca24c
+70,Fufu,happy,Then Fufu will do them all first.,070_Fufu_happy.mp3,2.35,e30c71f1451221bc9458
+71,Fufu,proud,"Water, done. Bathroom, done. And teddy is here.",071_Fufu_proud.mp3,3.99,25155c829a4b98ed0ae6
+72,Fufu,happy,"Now, lights off. Click!",072_Fufu_happy.mp3,1.8,287c4fef84ae6014477d
+73,Fufu,whisper,"If you're asleep, you can't talk.",073_Fufu_whisper.mp3,2.22,1a45fcc61c1f6cff6bc9

@@ -175,6 +175,8 @@ routine-5-en lines 72 generated 0 errors 0
 routine-5-th lines 72 generated 0 errors 0
 routine-6-en lines 69 generated 0 errors 0
 routine-6-th lines 69 generated 0 errors 0
+routine-7-en lines 73 generated 71 errors 0
+routine-7-th lines 73 generated 71 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
@@ -246,8 +248,8 @@ veggie-5-en lines 69 generated 0 errors 0
 veggie-5-th lines 69 generated 0 errors 0
 veggie-6-en lines 69 generated 0 errors 0
 veggie-6-th lines 69 generated 0 errors 0
-veggie-7-en lines 73 generated 71 errors 0
-veggie-7-th lines 73 generated 70 errors 0
+veggie-7-en lines 73 generated 0 errors 0
+veggie-7-th lines 73 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
