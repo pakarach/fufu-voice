@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> The Hungry Backpack
+<happy> Today, we're learning how to pack a school bag.
+<happy> It's called The Hungry Backpack.
+<excited> Ready? Let's go and play!
+<kind> Press the button, and things hop right into its mouth.
+<kind> It only eats what's in the pictures. Look at its tummy.
+<neutral> Mr. Geo's rule. Look, pack, and check.
+<kind> One. Look. What's in the pictures?
+<kind> Two. Pack. One thing at a time.
+<kind> Three. Check. Match them with the pictures.
+<curious> Friends, can you help us check? What's missing?
+<kind> One quick check, and nobody has to run back.
+<curious> Look at the pictures, friends. What is not in the pictures?
+<kind> What we need goes in first. Snacks can wait.
+<happy> Let's practice. Look at the pictures. What's missing?
+<excited> Now it's your turn.
+<cheer> Wonderful! You found every one!
+<excited> Now, stand up. Let's pretend to pack a bag together.
+<kind> Look. Hand over your eyes, and look all around.
+<kind> Pack. Pick it up, put it in. Pick it up, put it in.
+<happy> Then check. Point at each one.
+<kind> At home, ask a grown-up to help you draw the pictures.
+<kind> Remember. Look, pack, and check.
+<curious> I checked my things, too. Hmm, where are my glasses?
+<curious> Not on the left. Not on the right.
+<surprised> That's me. And I'm wearing glasses.
+<laugh> Oh! They're on my face.
+
+Kiki
+<surprised> Wow! The backpack has a face!
+<curious> A pillow? And a frying pan, too?
+<laugh> It burped everything back out!
+<happy> A water bottle, a lunch box, and a notebook.
+<excited> Water bottle, lunch box, notebook. All here!
+<happy> Your bag is ready for school!
+<laugh> He wore his glasses to look for his glasses!
+
+Ollie
+<curious> Its mouth is wide open. It must be hungry.
+<excited> Then Ollie will pack everything!
+<surprised> It's too full. The zipper won't close!
+<shy> Ollie thought it could eat anything.
+<happy> Water bottle. Yum!
+<happy> Lunch box. Yum!
+<proud> A pillow? Not in the pictures. Not today.
+<happy> Notebook. Yum!
+<cheer> The zipper closed, and it jumped onto the hook!
+<kind> Mr. Geo, look at the picture first.
+
+Mimi
+<curious> It's hungry again. And the pictures are different.
+<surprised> Wait. The zipper won't close.
+<excited> The umbrella! We forgot the umbrella!
+<curious> Your glasses?
+
+Toby1x
+<excited> Toby looked. Notebook, lunch box, umbrella.
+<happy> Notebook. Yum!
+<proud> Lunch box. Yum! All done. Off to school.
+<surprised> Huh? Why not?
+<shy> Too fast. Toby forgot to check.
+<happy> Umbrella. Yum!
+<cheer> Notebook, lunch box, umbrella. All here!
+<laugh> Toby loves running. But not running back!
+
+Fufu
+<happy> The pictures show crayons, a water bottle, and a lunch box.
+<surprised> Just a few? That's a whole parade!
+<surprised> Now the lunch box can't get in!
+<excited> The donuts! They're not in the pictures.
+<cheer> Crayons, water bottle, lunch box. All here!
+<laugh> The backpack is laughing so hard, its zipper popped open!
+
+Bao Bao
+<happy> Crayons. Yum!
+<happy> Water bottle. Yum!
+<whisper> And Bao Bao's donuts. Just a few.
+<excited> One more. One more. Just one more!
+<shy> Okay. Bao Bao will take them out.
+<happy> Lunch box. Yum!
+<curious> Then can the donuts go in Bao Bao's tummy?
