@@ -179,6 +179,8 @@ routine-6-en lines 69 generated 0 errors 0
 routine-6-th lines 69 generated 0 errors 0
 routine-7-en lines 73 generated 0 errors 0
 routine-7-th lines 73 generated 0 errors 0
+routine-8-en lines 65 generated 62 errors 0
+routine-8-th lines 65 generated 62 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
@@ -272,4 +274,4 @@ winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
 workout-kit-en lines 16 generated 0 errors 0
 workout-kit-th lines 16 generated 0 errors 0
-workout-moves-th lines 20 generated 20 errors 0
+workout-moves-th lines 20 generated 0 errors 0
