@@ -1,0 +1,97 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Voice in the Fog,001_Fufu_excited.mp3,1.61,8a49c46cf13188e3e79f
+2,Fufu,curious,"Roro, are you really going in there?",002_Fufu_curious.mp3,2.31,8efb9db654bf2f05ec14
+3,Fufu,curious,The fog is so thick. How will we ever find her?,003_Fufu_curious.mp3,3.42,f7021c3daf5a171d2e98
+4,Fufu,kind,Me too. It's not so scary together.,004_Fufu_kind.mp3,2.59,e93768c1fe04643438d2
+5,Fufu,surprised,Roro! Why are your eyes closed?,005_Fufu_surprised.mp3,2.44,ce34cbf1ab0ea935fe94
+6,Fufu,laugh,Maybe let's keep our eyes open.,006_Fufu_laugh.mp3,2.5,d67264f098132607e2b2
+7,Fufu,kind,"Roro, try a roar.",007_Fufu_kind.mp3,1.82,8c662a481ef9d7890845
+8,Fufu,laugh,Not yet!,008_Fufu_laugh.mp3,1.46,6748859a8640ca7c22a7
+9,Fufu,sad,But still nothing from Vivi.,009_Fufu_sad.mp3,1.99,a4a31d958f04b9b23cfa
+10,Fufu,surprised,That one is made of fog!,010_Fufu_surprised.mp3,1.71,b2aa2eb6807d616abecf
+11,Fufu,kind,And it's shaking.,011_Fufu_kind.mp3,1.32,3b750eeed2425c506661
+12,Fufu,excited,"Look! It's doing tap, tap, roar!",012_Fufu_excited.mp3,3.12,b906aaa9e49b91f5a2c2
+13,Fufu,curious,Do you want to play with us?,013_Fufu_curious.mp3,1.29,9cee49d539e95af6a6ae
+14,Fufu,curious,"Puff, have you seen Vivi?",014_Fufu_curious.mp3,1.7,2765d558617b79e06411
+15,Fufu,curious,Why did Puff stop?,015_Fufu_curious.mp3,1.37,af6dc9f7599550e59407
+16,Fufu,excited,"Tap, tap.",016_Fufu_excited.mp3,0.79,8bf1e30a3b7839003309
+17,Fufu,laugh,Puff already took the front row.,017_Fufu_laugh.mp3,2.57,28784b6f8f588b588f60
+18,Fufu,surprised,The fog is gone!,018_Fufu_surprised.mp3,1.32,0297b323de29b50862ab
+19,Fufu,curious,"So, which way is back?",019_Fufu_curious.mp3,1.57,c8c3ba36a507ef412998
+20,Fufu,excited,We're here!,020_Fufu_excited.mp3,0.96,5593099656f765301bc4
+21,Fufu,curious,Yeah. But who?,021_Fufu_curious.mp3,1.58,91a066ec86571942e6e8
+22,Roro,proud,Of course. I'm already gone.,022_Roro_proud.mp3,2.4,0c26bb2effe429f0258b
+23,Roro,scared,They said they need a minute.,023_Roro_scared.mp3,1.54,2a060cfde858a7908a34
+24,Roro,curious,We can't see. But we can still hear.,024_Roro_curious.mp3,2.64,6ef86c388266ee7090ce
+25,Roro,excited,I'll roar! Then everyone will know where I am.,025_Roro_excited.mp3,3.24,cfabc67c453fbbfc6a49
+26,Roro,proud,Who said anything about scared?,026_Roro_proud.mp3,2.12,d714388d024ecac28879
+27,Roro,proud,"When they're closed, there's no fog at all. Not scary one bit.",027_Roro_proud.mp3,4.8,95bb88404531112ff477
+28,Roro,surprised,Oh! It's so soft.,028_Roro_surprised.mp3,2.2,9108109cbdba0d53efce
+29,Roro,excited,"Tap, tap.",029_Roro_excited.mp3,0.65,8844e6938fe3a489b1bc
+30,Roro,curious,"Toby, who are you talking to?",030_Roro_curious.mp3,1.94,6b68fdd34d4f42bedb50
+31,Roro,scared,"Everybody, stay behind me.",031_Roro_scared.mp3,1.87,6539f4ef7f4a66a6f6bd
+32,Roro,sorry,Did I scare you?,032_Roro_sorry.mp3,1.12,e8eaf76bc73a8e8992f6
+33,Roro,whisper,"I was scared, too. Don't tell anybody.",033_Roro_whisper.mp3,2.93,ef8262281cecfe0da5b8
+34,Roro,happy,Puff likes it! Can I have a hug?,034_Roro_happy.mp3,2.38,d62c267340eef885d221
+35,Roro,surprised,Huh? My arms go right through.,035_Roro_surprised.mp3,2.35,ae52cad6b092b2880df7
+36,Roro,shy,That's okay. I'm used to it.,036_Roro_shy.mp3,1.83,9bd8f3bbf229967dd9d6
+37,Roro,excited,Puff knows where she is! Come on!,037_Roro_excited.mp3,2.28,a21cbcc7da8d1fa4b004
+38,Roro,kind,"Friends at home, help me out! Clap two times, then roar, nice and loud!",038_Roro_kind.mp3,5.89,667915dc2a327a21d17c
+39,Roro,excited,"Tap, tap.",039_Roro_excited.mp3,0.65,8844e6938fe3a489b1bc
+40,Roro,happy,We found you!,040_Roro_happy.mp3,1.3,c2a3aa5303bc44e01672
+41,Roro,kind,"No, no. It means, I'm right here.",041_Roro_kind.mp3,3.07,64ab46083ba95bdd232c
+42,Roro,shy,"I got something wrong, too.",042_Roro_shy.mp3,1.76,588763cd4c53ee67302d
+43,Roro,shy,"I said I wasn't scared of the fog. But I was really, really scared.",043_Roro_shy.mp3,5.02,446e0863a67fe39eefc8
+44,Roro,kind,Because you were in here.,044_Roro_kind.mp3,1.61,8540fbd9942c1d289042
+45,Roro,excited,We're here!,045_Roro_excited.mp3,0.92,9a0c8739a442ce8662d6
+46,Toby1x,curious,Your feet are still here.,046_Toby1x_curious.mp3,1.29,f5bbc2f588be8c5f1bbf
+47,Toby1x,excited,"I'm coming, too! I've got the best nose.",047_Toby1x_excited.mp3,2.56,522fb2d36ee72c2dc58a
+48,Toby1x,curious,That's funny. Fog doesn't smell like anything.,048_Toby1x_curious.mp3,2.58,d949f741da19d8e6f975
+49,Toby1x,excited,"Hey, you're right! Let me try!",049_Toby1x_excited.mp3,1.76,3006492ae38a192fc884
+50,Toby1x,laugh,Not yet!,050_Toby1x_laugh.mp3,1.27,0d18dd2a4abef6230e8d
+51,Toby1x,curious,"Roro, why are you so white?",051_Toby1x_curious.mp3,2.02,7396ef3512b1cbb4915f
+52,Toby1x,kind,Are you cold?,052_Toby1x_kind.mp3,0.78,52b0a19255cef4c9cdbf
+53,Toby1x,scared,I'm talking to Roro. Wait. Why are there two Roros?,053_Toby1x_scared.mp3,3.64,49f11f0ccea44531f93d
+54,Toby1x,surprised,It's tiny!,054_Toby1x_surprised.mp3,1.06,fb56319cc8ccad0c151a
+55,Toby1x,whisper,We can hear you.,055_Toby1x_whisper.mp3,1.26,f81ef4e6efb993321d0f
+56,Toby1x,curious,Do you have a name?,056_Toby1x_curious.mp3,0.96,762f0dd2615065e280c0
+57,Toby1x,excited,How about Puff?,057_Toby1x_excited.mp3,0.91,e87769d7a5d547451efc
+58,Toby1x,surprised,That looks exactly like Vivi!,058_Toby1x_surprised.mp3,1.98,55317c958bda84b35a4a
+59,Toby1x,whisper,She must be close.,059_Toby1x_whisper.mp3,1.32,6d609000fb9fad183e4d
+60,Toby1x,excited,"Tap, tap.",060_Toby1x_excited.mp3,0.61,6f6d43b5b4ca87f56af6
+61,Toby1x,curious,"If Vivi's not here, then who said that?",061_Toby1x_curious.mp3,2.2,5c0d3dd59b5c061d76f7
+62,Toby1x,happy,"Vivi, will you tell us some news?",062_Toby1x_happy.mp3,1.76,f8236863f9c7c6c54a6c
+63,Toby1x,surprised,All that fog was Puff?,063_Toby1x_surprised.mp3,1.58,14c13fea1be36c41197b
+64,Toby1x,excited,We're here!,064_Toby1x_excited.mp3,0.83,228059496209f0eba24f
+65,Lulu,kind,I'll stretch up and take a look.,065_Lulu_kind.mp3,1.97,cddf7ca6b179c4dc1025
+66,Lulu,surprised,It's all white. I can't see a thing.,066_Lulu_surprised.mp3,3.07,73928b517cfaf0ce36f7
+67,Tata,curious,"Lulu, is that a new hairdo?",067_Tata_curious.mp3,2.29,1de54d7a833881ce759a
+68,Tata,excited,We hear you! I answered first!,068_Tata_excited.mp3,2.59,b7f13d89862991de200d
+69,Tata,excited,"Vivi's back! So, what's the news?",069_Tata_excited.mp3,2.92,f0ec06abd493a6a475dc
+70,Tata,surprised,You? A question?,070_Tata_surprised.mp3,1.78,c64bf53a6a916a327c69
+71,Mr. Geo,kind,"I'll take Ollie and Kiki back down, in case Vivi flies home that way.",071_MrGeo_kind.mp3,3.86,c9651a75102ca9c3e275
+72,Stella,shy,"I'll be right here, listening.",072_Stella_shy.mp3,1.93,e0a27c374aabf6a4d3f3
+73,Bao Bao,curious,Are you there yet?,073_BaoBao_curious.mp3,1.12,57b7e1ddb95a575aec0f
+74,Bao Bao,curious,Are you here yet?,074_BaoBao_curious.mp3,1.08,e65a09b7e9b3db9a2a22
+75,Bao Bao,happy,I finally asked at the right time!,075_BaoBao_happy.mp3,2.57,aead76ba698dd41bdb23
+76,Vivi,sad,Vivi's not here.,076_Vivi_sad.mp3,1.63,74fe3dbe035c8c253ae8
+77,Vivi,shy,Nobody.,077_Vivi_shy.mp3,1.06,60e93018c18a27bc953e
+78,Vivi,sad,I heard you roaring the whole time.,078_Vivi_sad.mp3,2.66,bea5a50378fa84a1c90f
+79,Vivi,sad,I thought you were all mad at me.,079_Vivi_sad.mp3,2.07,4ed9e7445ae84c69e070
+80,Vivi,sad,But I got the news all wrong.,080_Vivi_sad.mp3,2.16,f35c462211b80bcee4db
+81,Vivi,surprised,Then why did you come in?,081_Vivi_surprised.mp3,1.48,149360b8b03092b08d74
+82,Vivi,surprised,You still want to hear it?,082_Vivi_surprised.mp3,1.29,9b120e6f6b33412a3864
+83,Vivi,excited,Breaking news! Breaking news! There's a monster in the fog!,083_Vivi_excited.mp3,3.94,5546e4643731b1d1de2c
+84,Vivi,surprised,Wait. I haven't even asked.,084_Vivi_surprised.mp3,2.08,7161791999f35531246f
+85,Vivi,curious,"Puff, are you all alone in here?",085_Vivi_curious.mp3,2.21,7a1dda6c67b41e552432
+86,Vivi,kind,Do you get lonely?,086_Vivi_kind.mp3,1.21,4a9a2ee4690f9edcfb3d
+87,Vivi,kind,Do you want to be friends?,087_Vivi_kind.mp3,1.43,6781ea97076c118de16f
+88,Vivi,excited,"Breaking news! Puff was lonely and went looking for friends. And now, Puff has some!",088_Vivi_excited.mp3,6.02,a15b406ded29bf433418
+89,Vivi,proud,"And this time, I asked first.",089_Vivi_proud.mp3,2.43,00523cc08ad4898480e8
+90,Vivi,excited,I'll fly up and look!,090_Vivi_excited.mp3,1.32,a8502050a02fb145f0b3
+91,Vivi,surprised,Wow! I can see all of Grandpa!,091_Vivi_surprised.mp3,2.84,b69f2db972b7fcd0eea5
+92,Vivi,curious,Huh? That rock. It's exactly in the middle.,092_Vivi_curious.mp3,3.7,2d7b6287e64091f5ea04
+93,Vivi,whisper,That's not news yet. I have to ask first.,093_Vivi_whisper.mp3,3.25,97eafffc06ebd9d60fc5
+94,Vivi,kind,No news. I have a question.,094_Vivi_kind.mp3,2.27,bbdba1bb97df104f30dd
+95,Vivi,curious,The big rock on the island. Why is it exactly in the middle of Grandpa's back?,095_Vivi_curious.mp3,5.77,df8d354a09c0b442c7be
+96,Vivi,curious,It's like someone put it there on purpose.,096_Vivi_curious.mp3,2.63,db7990d7c135e4dfc116

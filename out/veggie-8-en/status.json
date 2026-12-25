@@ -1,8 +1,8 @@
 {
  "project": "veggie-8-en",
  "lines": 50,
- "generated": 46,
- "cached": 4,
+ "generated": 0,
+ "cached": 50,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

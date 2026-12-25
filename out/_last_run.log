@@ -64,6 +64,8 @@ dino-5-en lines 98 generated 0 errors 0
 dino-5-th lines 98 generated 0 errors 0
 dino-6-en lines 90 generated 0 errors 0
 dino-6-th lines 90 generated 0 errors 0
+dino-7-en lines 96 generated 93 errors 0
+dino-7-th lines 96 generated 92 errors 0
 dino-hum lines 8 generated 0 errors 0
 dino-roar lines 11 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
@@ -256,8 +258,8 @@ veggie-6-en lines 69 generated 0 errors 0
 veggie-6-th lines 69 generated 0 errors 0
 veggie-7-en lines 73 generated 0 errors 0
 veggie-7-th lines 73 generated 0 errors 0
-veggie-8-en lines 50 generated 46 errors 0
-veggie-8-th lines 50 generated 44 errors 0
+veggie-8-en lines 50 generated 0 errors 0
+veggie-8-th lines 50 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
