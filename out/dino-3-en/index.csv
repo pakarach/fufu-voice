@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Bouncy Fruit Field,001_Fufu_excited.mp3,1.82,52fad45dc56fa3aeb472
+2,Fufu,whisper,How close?,002_Fufu_whisper.mp3,1.01,979d4ee0826819e3b02e
+3,Fufu,laugh,I've never seen Bao Bao run so fast.,003_Fufu_laugh.mp3,3.16,dd4b3b1ea57334282731
+4,Fufu,excited,Let's follow him. Maybe the hum went that way.,004_Fufu_excited.mp3,2.71,511ecd2038adfe452889
+5,Fufu,kind,"Bao Bao, why not just sit and wait?",005_Fufu_kind.mp3,2.36,7f54902ab38bf2c9ddfa
+6,Fufu,happy,"Friends at home, help us say go, nice and loud.",006_Fufu_happy.mp3,3.25,e58715cf82663067fbf9
+7,Fufu,surprised,Wow. He really is fast.,007_Fufu_surprised.mp3,2.4,3a7ae7c1c2e67b4d3aa0
+8,Fufu,whisper,They're all in a circle. So cute.,008_Fufu_whisper.mp3,2.71,8ad5e59b49b7bdef34ee
+9,Fufu,whisper,Wait. Where are Toby and Tata?,009_Fufu_whisper.mp3,2.55,f6f8b4a17115d7650d6f
+10,Fufu,whisper,"Let's do tap, tap, roar. The softest one in the world.",010_Fufu_whisper.mp3,4.91,0e764cddfff9b83e8206
+11,Fufu,whisper,"Tap, tap, roar.",011_Fufu_whisper.mp3,1.86,36b233f2dd80693f04a5
+12,Fufu,whisper,But there's nobody here except the little ones.,012_Fufu_whisper.mp3,2.72,0262b85239c593590411
+13,Fufu,surprised,You can bring rain?,013_Fufu_surprised.mp3,1.32,b372d0cb833771a7534b
+14,Fufu,excited,"Can I have a cloud, too?",014_Fufu_excited.mp3,1.4,7bb6b362f44dc93357c0
+15,Fufu,curious,"Lulu, how many clouds did you pull?",015_Fufu_curious.mp3,2.15,500fe443551c47ccd1ba
+16,Fufu,surprised,"Everybody, a big rain is coming!",016_Fufu_surprised.mp3,2.4,0d473d48a69cc42dc0a7
+17,Kiki,whisper,Like it's right behind us.,017_Kiki_whisper.mp3,1.87,5b45a20d31c81c9b38fd
+18,Kiki,excited,Then how about a real race?,018_Kiki_excited.mp3,1.93,653f8b142bf4edd77a3f
+19,Kiki,excited,Here comes Kiki!,019_Kiki_excited.mp3,1.39,5431f3014334f8c724cf
+20,Kiki,whisper,What is it?,020_Kiki_whisper.mp3,1.03,41dff868760c4512e910
+21,Kiki,whisper,Every single day?,021_Kiki_whisper.mp3,1.65,5d9717f9ea9be219c462
+22,Roro,scared,Something is coming this way.,022_Roro_scared.mp3,1.76,e06900e01497bf9baf17
+23,Roro,whisper,I'm not scared. I'm just keeping my eyes closed.,023_Roro_whisper.mp3,3.45,3769a830c46de612b2bd
+24,Roro,happy,That's a bouncy fruit. They grow in Tata's field.,024_Roro_happy.mp3,3.5,89c5d685360bea7db9e1
+25,Roro,whisper,They nap here every single day.,025_Roro_whisper.mp3,2.5,0efd64fa04d3074e5f83
+26,Roro,whisper,Yeah. They say it's nice and warm here.,026_Roro_whisper.mp3,2.94,28c62a66c17d66543ac3
+27,Roro,whisper,Uh-oh. One of them is waking up.,027_Roro_whisper.mp3,2.5,9c10e834d1340344f6e1
+28,Roro,whisper,"Friends at home, whisper it with us.",028_Roro_whisper.mp3,2.7,79fa22c32605b5f117a5
+29,Roro,whisper,"Tap, tap, roar.",029_Roro_whisper.mp3,1.75,39ffad409e463b821866
+30,Roro,whisper,Maybe one of them was dreaming.,030_Roro_whisper.mp3,1.98,b0fe84fff648ace7878b
+31,Bao Bao,surprised,A fruit! It came to me all by itself!,031_BaoBao_surprised.mp3,3.34,160ab665985fc113ae6e
+32,Bao Bao,excited,Wait! Don't go yet!,032_BaoBao_excited.mp3,1.61,765b8678acb040bd302c
+33,Bao Bao,excited,Wait for me!,033_BaoBao_excited.mp3,1.25,6d00480fa3733b9be48a
+34,Bao Bao,sad,My snack. It won't sit still.,034_BaoBao_sad.mp3,3.19,148d6817a6febf3409a6
+35,Bao Bao,happy,Okay. I'm really good at sitting.,035_BaoBao_happy.mp3,2.65,b9bf74b15507b268c2fa
+36,Bao Bao,whisper,Nobody move. My snack is almost here.,036_BaoBao_whisper.mp3,3.57,aa51f0326341d378bcd8
+37,Bao Bao,happy,"It came! I sat still, and it really came.",037_BaoBao_happy.mp3,4.08,d627bc47954b6e044908
+38,Bao Bao,happy,"Me, too. A fluffy one, please.",038_BaoBao_happy.mp3,2.91,6a8dd0fd111dd2236fc2
+39,Bao Bao,sad,There goes my snack again.,039_BaoBao_sad.mp3,2.23,a365506f9e00a418a4ee
+40,Mr. Geo,curious,What kind of fruit can bounce?,040_MrGeo_curious.mp3,1.78,86769316b0049551c5ad
+41,Mr. Geo,kind,I'll call the start. On your marks.,041_MrGeo_kind.mp3,2.51,b71c664e1700461f20e7
+42,Mr. Geo,surprised,"Tata, I haven't said go yet.",042_MrGeo_surprised.mp3,2.35,94c462e4d9068a1b255f
+43,Mr. Geo,excited,On your marks. Get set.,043_MrGeo_excited.mp3,2.14,65d73a7e9451386cd23a
+44,Mr. Geo,excited,Go!,044_MrGeo_excited.mp3,0.67,3095ea23a3eefb03085b
+45,Toby1x,excited,Higher! Higher!,045_Toby1x_excited.mp3,1.22,0cd489aa29f523fd1396
+46,Toby1x,laugh,Yours went flat!,046_Toby1x_laugh.mp3,1.87,56ed06eab85c6e3e0733
+47,Toby1x,curious,"What are you chasing, Bao Bao?",047_Toby1x_curious.mp3,1.34,16f31972b8667a980f33
+48,Toby1x,curious,"Wait, was that a race?",048_Toby1x_curious.mp3,1.32,7b2ca2f38a07da2aff4c
+49,Toby1x,excited,I love running more than anything!,049_Toby1x_excited.mp3,2.07,ecf907596b1a47cf5a36
+50,Toby1x,laugh,The wind feels so good!,050_Toby1x_laugh.mp3,2.41,1c7f9b835d71ceeafd86
+51,Toby1x,excited,Tata! There you are!,051_Toby1x_excited.mp3,1.62,8b81a2eaeefbf1203eaa
+52,Toby1x,happy,You sure did. You're so fast.,052_Toby1x_happy.mp3,2.3,d2c256c7137113a454ca
+53,Toby1x,curious,I don't know. But running next to you was fun.,053_Toby1x_curious.mp3,2.49,3b5087afdb6069a7d5db
+54,Toby1x,excited,The little ones are napping. Want to come see?,054_Toby1x_excited.mp3,2.14,c7cdca9294bcea8a1f4a
+55,Toby1x,laugh,"Tata, are you racing?",055_Toby1x_laugh.mp3,2.2,8635b0a5ac7fa24e5a64
+56,Toby1x,whisper,"Tap, tap, roar.",056_Toby1x_whisper.mp3,1.52,e8eba245c5187f9707e1
+57,Toby1x,whisper,That was the hum. It came from right here.,057_Toby1x_whisper.mp3,2.66,ab0fa361f7fcf4e5d17f
+58,Toby1x,happy,All that running made me so warm.,058_Toby1x_happy.mp3,2.08,f2228a4657800ef6704e
+59,Toby1x,excited,"Thanks, Tata!",059_Toby1x_excited.mp3,0.97,b56907a2fd1968fe76d4
+60,Toby1x,scared,Why is it getting so dark?,060_Toby1x_scared.mp3,1.64,83308e2c6006b697b5de
+61,Tata,excited,I can bounce higher! I'm number one!,061_Tata_excited.mp3,3.07,ffb62a2153abe35f2ca0
+62,Tata,proud,See? The highest of all.,062_Tata_proud.mp3,2.51,58bb66f5dbeae95128c1
+63,Tata,proud,I'll catch it! I'm the fastest!,063_Tata_proud.mp3,2.53,8d3220ba1657aee9455f
+64,Tata,shy,That one doesn't count.,064_Tata_shy.mp3,1.56,3c3f31c95a1aed83173b
+65,Tata,excited,I sat down faster! I win!,065_Tata_excited.mp3,2.57,1e74953a1fa6580f1d6a
+66,Tata,proud,Everything can be a race.,066_Tata_proud.mp3,1.87,a986f3e7868491debd49
+67,Tata,proud,First one to the big tree wins.,067_Tata_proud.mp3,2.28,467a185432bdfb33d0a7
+68,Tata,shy,My feet went by themselves.,068_Tata_shy.mp3,2.15,c635cb088258e9c1c823
+69,Tata,excited,You can't catch me!,069_Tata_excited.mp3,1.42,c8bda9e6782477a980fe
+70,Tata,cheer,I made it! I'm number one!,070_Tata_cheer.mp3,2.48,54d78ebd23447b9b3da2
+71,Tata,proud,"Everybody, did you see? I won!",071_Tata_proud.mp3,2.76,2da0db9945d19b70cd1a
+72,Tata,curious,Everybody?,072_Tata_curious.mp3,0.84,11c83eae99125ed06929
+73,Tata,sad,Didn't anybody see?,073_Tata_sad.mp3,1.65,e2c65c7a888550ce94ee
+74,Tata,happy,"Little fruit, you saw it, right?",074_Tata_happy.mp3,2.0,f399897c43c6f2f29b0d
+75,Tata,sad,"Oh. It left, too.",075_Tata_sad.mp3,2.13,370c662d3e5c5038f208
+76,Tata,shy,"Toby. I won, you know.",076_Tata_shy.mp3,2.66,9d253ccff5c8456e7616
+77,Tata,sad,Then why isn't it any fun?,077_Tata_sad.mp3,2.16,e30fead55e38ee435861
+78,Tata,excited,Okay! Race you there!,078_Tata_excited.mp3,1.75,73da815604185efb33a5
+79,Tata,shy,"Um, I mean, we could walk together.",079_Tata_shy.mp3,2.79,5f43ad557a003b4f37ca
+80,Tata,shy,No! My feet are doing it again.,080_Tata_shy.mp3,2.89,67cc3d92a25b8bdd6ddc
+81,Tata,whisper,Whoa. They're so tiny.,081_Tata_whisper.mp3,2.65,ae51b63995421625c091
+82,Tata,whisper,I know how to be quiet now.,082_Tata_whisper.mp3,2.14,7b902d42fa196645bbb0
+83,Tata,proud,I'm even warmer. The warmest of all!,083_Tata_proud.mp3,3.48,1c06a6c6ebf92904df94
+84,Tata,laugh,So cool! And I got mine first.,084_Tata_laugh.mp3,3.97,27196b1ff49c514b798e
+85,Tata,shy,"Um, Toby. Come and share my cloud.",085_Tata_shy.mp3,3.01,8cd4e5484ccd611d8c15
+86,Mimi,whisper,"Shh! Fufu, Kiki, stop right there.",086_Mimi_whisper.mp3,3.21,6b70cace34ba134fca86
+87,Mimi,whisper,The little ones are sleeping.,087_Mimi_whisper.mp3,1.79,d3bc9cb350c994acd768
+88,Mimi,whisper,"I was afraid to move. Now my legs are asleep, too.",088_Mimi_whisper.mp3,3.82,ba3906e615f0cb9ddfa3
+89,Mimi,whisper,"Quiet now, Tata.",089_Mimi_whisper.mp3,1.49,1f5902b1d933151063d1
+90,Mimi,whisper,It must be a very sweet dream.,090_Mimi_whisper.mp3,2.38,ccd6225673e941ed3b9a
+91,Lulu,kind,Would you like a little bit of rain?,091_Lulu_kind.mp3,1.75,b32a62791a2cc486f262
+92,Lulu,happy,My neck reaches right up to the clouds.,092_Lulu_happy.mp3,2.78,d20b30b1b94adff1d58b
+93,Lulu,kind,Of course! Here they come.,093_Lulu_kind.mp3,2.0,0258f0b7f2567560f637
+94,Lulu,shy,"One, two, um, quite a lot.",094_Lulu_shy.mp3,3.5,4bf9c7c2a734975a7566
+95,Lulu,scared,The clouds won't listen to me anymore.,095_Lulu_scared.mp3,2.5,88e2a9eeabecb278c70b

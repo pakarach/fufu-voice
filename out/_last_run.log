@@ -56,6 +56,8 @@ dino-1-en lines 87 generated 0 errors 0
 dino-1-th lines 87 generated 0 errors 0
 dino-2-job-en lines 88 generated 0 errors 0
 dino-2-job-th lines 88 generated 0 errors 0
+dino-3-en lines 95 generated 95 errors 0
+dino-3-th lines 95 generated 95 errors 0
 dino-hum lines 8 generated 0 errors 0
 dino-roar lines 11 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
@@ -258,5 +260,5 @@ winter-concert-en lines 88 generated 0 errors 0
 winter-concert-th lines 87 generated 0 errors 0
 winter-elf-en lines 74 generated 0 errors 0
 winter-elf-th lines 74 generated 0 errors 0
-workout-kit-en lines 16 generated 14 errors 0
-workout-kit-th lines 16 generated 14 errors 0
+workout-kit-en lines 16 generated 0 errors 0
+workout-kit-th lines 16 generated 0 errors 0
