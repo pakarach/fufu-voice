@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Garden Elevator,001_MrGeo_happy.mp3,1.48,22598c93cb94150671c7
+2,Mr. Geo,happy,"Today, we're learning where fruits and veggies grow.",002_MrGeo_happy.mp3,3.12,0e9d2c156d588bc8d9d0
+3,Mr. Geo,happy,It's called The Garden Elevator.,003_MrGeo_happy.mp3,2.11,5360a135cfb01656ebc3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,He wants to go home to bed. But he forgot which floor he lives on.,005_MrGeo_kind.mp3,4.1,c355ae6f57a33dca78b7
+6,Mr. Geo,happy,"This house has three floors. Under the ground, on the ground, and up in the tree.",006_MrGeo_happy.mp3,5.58,9db406ad943c524d4333
+7,Mr. Geo,proud,"Mr. Geo's rule! Under the ground, on the ground, or up in the tree. Go home to where you grow!",007_MrGeo_proud.mp3,7.32,3d84347c93d3df7f745d
+8,Mr. Geo,happy,The leaves stay up in the sun. But the carrot grows under the ground.,008_MrGeo_happy.mp3,4.06,9f5592d40abd4656db23
+9,Mr. Geo,happy,That's right. Apples grow up in the tree.,009_MrGeo_happy.mp3,2.84,4fa098f0c96e0c21fe87
+10,Mr. Geo,happy,That's a potato.,010_MrGeo_happy.mp3,1.32,7842f8a1ae9a9aa39d6c
+11,Mr. Geo,curious,Can you help us? Where does a potato grow?,011_MrGeo_curious.mp3,3.0,6ea97f8ca9f422f3db1a
+12,Mr. Geo,happy,That's a cabbage. Cabbages grow on the ground.,012_MrGeo_happy.mp3,3.16,95498ecd56f26cd70437
+13,Mr. Geo,kind,It's so big and heavy. The branch can't hold it.,013_MrGeo_kind.mp3,3.49,f28ef3d5288b9b2837da
+14,Mr. Geo,curious,Can you help us? Where does a pumpkin grow?,014_MrGeo_curious.mp3,2.8,70249770aed2efdbd9f2
+15,Mr. Geo,happy,"That's right. Pumpkins grow on long vines, on the ground.",015_MrGeo_happy.mp3,4.21,7409f655cabe77ab108a
+16,Mr. Geo,happy,Great thinking! Mangoes grow up in the tree.,016_MrGeo_happy.mp3,3.08,cfec0c4a4d362b6202b5
+17,Mr. Geo,excited,"They're awake! Let's play again. I say the name, you say the floor.",017_MrGeo_excited.mp3,4.56,974e6bb920545e5beeda
+18,Mr. Geo,happy,Where does an apple grow?,018_MrGeo_happy.mp3,1.44,55ea591fd7c75f31d6dd
+19,Mr. Geo,kind,Now it's your turn to answer!,019_MrGeo_kind.mp3,1.56,88178544400aef335556
+20,Mr. Geo,curious,Where does a carrot grow?,020_MrGeo_curious.mp3,1.49,4a37f8a4e9b6442ad5d9
+21,Mr. Geo,curious,Where does a pumpkin grow?,021_MrGeo_curious.mp3,1.49,955b0fb3eacbca994f9c
+22,Mr. Geo,curious,Where does a mango grow?,022_MrGeo_curious.mp3,1.54,fa37177216b39468dfbb
+23,Mr. Geo,cheer,Well done! Everyone got home!,023_MrGeo_cheer.mp3,2.63,aefd95bbb6269bcbaff0
+24,Mr. Geo,proud,I grow on every floor!,024_MrGeo_proud.mp3,1.87,b952ad8fb9025575dc8d
+25,Mr. Geo,kind,"Under the ground, on the ground, or up in the tree. Go home to where you grow!",025_MrGeo_kind.mp3,5.54,7a89abf5b98a1685f40d
+26,Mr. Geo,surprised,"I can't get out, either. I'm stuck!",026_MrGeo_surprised.mp3,2.36,39d747a19fc9f2ef78b1
+27,Ollie,surprised,Wow! A tree house with an elevator!,027_Ollie_surprised.mp3,3.12,4ab791e9354de7187986
+28,Ollie,surprised,He's hanging upside down!,028_Ollie_surprised.mp3,1.85,b40ac4581edd88121acb
+29,Ollie,curious,He has green leaves on his head.,029_Ollie_curious.mp3,2.04,cde076d9bcd0823361b3
+30,Ollie,cheer,His leaves popped up! That's his home!,030_Ollie_cheer.mp3,2.98,e578455e84938b49f8aa
+31,Ollie,curious,Here comes Apple. Which floor is home?,031_Ollie_curious.mp3,2.42,6990e3ac1284efb60701
+32,Ollie,laugh,Apple isn't shaking at all.,032_Ollie_laugh.mp3,2.78,9f022f857d95b5b90ec4
+33,Ollie,surprised,There's his bow tie! On the ground!,033_Ollie_surprised.mp3,2.41,d35c10e93a1bf535a481
+34,Kiki,curious,"Look at that yawn! Are you sleepy, Carrot?",034_Kiki_curious.mp3,2.93,9fbcf9e1635668152967
+35,Kiki,excited,Kiki knows! Up in the tree! What a nice view!,035_Kiki_excited.mp3,3.78,8268d1751d01fc63b3dc
+36,Kiki,surprised,"He's shaking, too. He's scared of heights!",036_Kiki_surprised.mp3,2.96,2ca1511b2be3fe1afa10
+37,Kiki,excited,"Carrot, go under the ground!",037_Kiki_excited.mp3,1.98,52f2e8fedb68c6f9b977
+38,Kiki,whisper,Shh. Carrot is asleep.,038_Kiki_whisper.mp3,2.22,420f710843ed1924020e
+39,Kiki,proud,"Apple has a stem on top, for hanging on a branch.",039_Kiki_proud.mp3,3.28,43957f6f9ab8791ab12b
+40,Kiki,excited,"This time, it really is up in the tree!",040_Kiki_excited.mp3,2.96,6c57befc9e9b950878dd
+41,Kiki,excited,Up in the tree!,041_Kiki_excited.mp3,1.19,f65d6438cd5d2b836429
+42,Kiki,happy,On the ground!,042_Kiki_happy.mp3,1.19,20e0e1bd5eaadfcb343b
+43,Kiki,surprised,And there's his head! Up in the tree!,043_Kiki_surprised.mp3,2.45,769f8a2c5a1200aafc7c
+44,Fufu,curious,What's that lump in the elevator?,044_Fufu_curious.mp3,1.84,5abbdfb612c842a68dda
+45,Fufu,surprised,The rock opened its eyes!,045_Fufu_surprised.mp3,1.77,52e49e4c0e7ce201ea13
+46,Fufu,curious,He has dirt all over him.,046_Fufu_curious.mp3,1.98,efc5fd8f69345253b648
+47,Fufu,happy,Under the ground! That's why he's so dirty.,047_Fufu_happy.mp3,2.84,352f5bba72781f71c1b5
+48,Fufu,happy,He uses the dirt like a blanket.,048_Fufu_happy.mp3,2.04,e5f133af5a160126adcd
+49,Fufu,surprised,"This one has so many leaves, all wrapped up in a ball.",049_Fufu_surprised.mp3,3.45,9bdfcc38e75cfcf6f581
+50,Fufu,laugh,"Bao Bao, those are leaves!",050_Fufu_laugh.mp3,2.84,7274e96aebb325a8557c
+51,Fufu,laugh,There's no room! It's full of Mr. Geo!,051_Fufu_laugh.mp3,3.74,085bbd5ce88d403586c7
+52,Bao Bao,happy,It's a rock. Bao Bao needs a chair.,052_BaoBao_happy.mp3,3.06,4f3d4cd3ad8e642e7ec8
+53,Bao Bao,sorry,Sorry! Bao Bao didn't sit on you!,053_BaoBao_sorry.mp3,3.02,6c87f9ac660da5a21f2b
+54,Bao Bao,excited,"Potato, go under the ground!",054_BaoBao_excited.mp3,2.34,203b18c06a6b3d6b770b
+55,Bao Bao,sleepy,That looks so cozy.,055_BaoBao_sleepy.mp3,2.4,c7914753c2d409d81b1b
+56,Bao Bao,curious,How many shirts is Cabbage wearing?,056_BaoBao_curious.mp3,2.36,f19a14371e25fb6da726
+57,Bao Bao,excited,"Cabbage, your home is on the ground!",057_BaoBao_excited.mp3,2.78,4344f1be1f59da737ec9
+58,Bao Bao,happy,Under the ground!,058_BaoBao_happy.mp3,1.37,67894436d7f97f439bbe
+59,Bao Bao,excited,Up in the tree!,059_BaoBao_excited.mp3,1.25,2702109ab0608724512e
+60,Bao Bao,curious,So where does Mr. Geo grow?,060_BaoBao_curious.mp3,2.3,333059f5a79eec1f959b
+61,Toby1x,surprised,That pumpkin is so big! It fills the whole elevator.,061_Toby1x_surprised.mp3,3.54,f227e912983210fc87ff
+62,Toby1x,scared,The branch is bending!,062_Toby1x_scared.mp3,1.4,1b602a7258fbe46b330f
+63,Toby1x,laugh,Then he's already home!,063_Toby1x_laugh.mp3,1.88,114e31a8d6b835c4afb6
+64,Toby1x,excited,A stem is for hanging. Up in the tree!,064_Toby1x_excited.mp3,2.48,f2b0d3c6e8c42daa47ce
+65,Toby1x,happy,Now everyone is home.,065_Toby1x_happy.mp3,1.32,6245d932f05322d9f71a
+66,Toby1x,surprised,There are his feet! Under the ground!,066_Toby1x_surprised.mp3,2.21,8f262190b9a72dc7350f
+67,Toby1x,happy,"Can Toby ride the elevator, too?",067_Toby1x_happy.mp3,1.71,b47b0f841d5085daf88b
+68,Mimi,curious,"It's round, like an apple. Up in the tree, maybe?",068_Mimi_curious.mp3,3.32,7669113bec37d479a566
+69,Mimi,surprised,All the way down to the ground!,069_Mimi_surprised.mp3,1.92,d6ad38092eb831085e23
+70,Mimi,happy,On the ground!,070_Mimi_happy.mp3,1.08,bb6617b815c0a82c753f
+71,Mimi,curious,"What about Mango? It's yellow, with a stem.",071_Mimi_curious.mp3,2.94,233b486059048d366090
+72,Mimi,cheer,The branch isn't bending!,072_Mimi_cheer.mp3,1.72,dc2e63c2689233efcd9d
+73,Mimi,curious,Where is Mr. Geo?,073_Mimi_curious.mp3,1.5,0cafd6287d5cead88515
