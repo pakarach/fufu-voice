@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ใจดี,ยังอยู่ตรงนี้,001_Fufu_kind.mp3,1.25,fd29fffdd41fc911087f
+2,Fufu,สงสัย,จำได้ไหม โฮกแปลว่าอะไร,002_Fufu_curious.mp3,2.0,7f84975a43385eb08622
+3,Fufu,ดีใจ,คิดถึงเมื่อไหร่ ก็โฮกมาเลย,003_Fufu_happy.mp3,2.04,b6128fb158febb0bc4ac
+4,Fufu,ใจดี,ฟูๆ จะแตะ แตะ ตอบ,004_Fufu_kind.mp3,2.09,30780dde32dee1417b61
+5,Fufu,ดีใจ,ก็ตรงที่ยืนอยู่นี่ไง,005_Fufu_happy.mp3,1.66,c6cebdb4811523c98fff
+6,Fufu,ตื่นเต้น,ได้เลย!,006_Fufu_excited.mp3,0.87,aee1cef04e2c7bda3d9a
+7,Fufu,ดีใจ,น้องฮุม ดูนะ แตะ แตะ,007_Fufu_happy.mp3,2.42,a30c57fef21d8b003b42
+8,Fufu,สงสัย,แล้วต่อไปล่ะ,008_Fufu_curious.mp3,0.89,d6dc9da99bda8deb0aa0
+9,Fufu,ดีใจ,เพื่อนๆ ที่บ้าน มาทำพร้อมน้องฮุมนะ,009_Fufu_happy.mp3,2.2,3bc4f0d413c53a2e8c45
+10,Fufu,เชียร์,แตะ แตะ โฮก!,010_Fufu_cheer.mp3,1.19,d32a6e27fcfaacd050a0
+11,Fufu,ดีใจ,บ๊ายบาย!,011_Fufu_happy.mp3,0.78,8f88f6189a493869902e
+12,Fufu,ใจดี,ตาฟูๆ ก็เปียกเหมือนกัน,012_Fufu_kind.mp3,1.83,4659503c3db1dc92813c
+13,Fufu,ใจดี,ไปเถอะ ปู่รออยู่นะ,013_Fufu_kind.mp3,1.86,df5d53521e7c69afe52b
+14,Fufu,ดีใจ,มองไม่เห็นกัน ก็ไม่เป็นไร,014_Fufu_happy.mp3,1.92,dd566c4002f41aab1dfb
+15,Fufu,ดีใจ,ไม่ว่าใครๆ ก็อยู่ใกล้กัน,015_Fufu_happy.mp3,2.0,2dc5cf2016fa923b5591
+16,Fufu,ดีใจ,โรโร่ อยู่ตรงนั้น,016_Fufu_happy.mp3,1.51,7f430ff05e6e2414e31f
+17,Fufu,สงสัย,ยังตามหาอยู่,017_Fufu_curious.mp3,1.37,78d38a8094aa6d719afc
+18,Fufu,กระซิบ,ชู่ว ฟังนะ,018_Fufu_whisper.mp3,1.49,226d21580f0f64eed71a
+19,Roro,เศร้า,แต่เดี๋ยวก็ไม่อยู่แล้ว,019_Roro_sad.mp3,1.59,82c39b861aecd7dc7049
+20,Roro,เศร้า,ถ้าโรโร่คิดถึง ทำยังไงล่ะ,020_Roro_sad.mp3,2.33,06f24979d4d63d82e7db
+21,Roro,สงสัย,แปลว่า โรโร่อยู่ตรงนี้,021_Roro_curious.mp3,1.91,72c3cbb6f7e1dd9d9685
+22,Roro,สงสัย,ไกลแค่ไหน ก็ได้ยินเหรอ,022_Roro_curious.mp3,1.82,68d1e59c92aae1b2c172
+23,Roro,ดีใจ,งั้น โรโร่จะโฮกทุกวันเลย!,023_Roro_happy.mp3,2.48,0d0c9d8bd7d61b4237bf
+24,Roro,เขิน,แขนโรโร่ กอดทุกคนไม่ถึงหรอก,024_Roro_shy.mp3,2.35,657ffc3f6c4a5cb253b0
+25,Roro,ตกใจ,ถึงทุกคนเลย!,025_Roro_surprised.mp3,1.19,263b5563833547ab6a86
+26,Roro,ใจดี,น้องฮุม ไปลาเพื่อนๆ นะ,026_Roro_kind.mp3,1.95,87ade98f7ddc494786f8
+27,Roro,กระซิบ,โฮกไง โฮกเลย,027_Roro_whisper.mp3,2.08,87c68a8044553b88618c
+28,Roro,หัวเราะ,โฮกเก่งที่สุดเลย!,028_Roro_laugh.mp3,2.4,8737e4796dab6d108fee
+29,Roro,เชียร์,แตะ แตะ โฮก!,029_Roro_cheer.mp3,1.34,7a77753f6a14ed4f200b
+30,Roro,ดีใจ,บ๊ายบาย!,030_Roro_happy.mp3,0.85,53a94080e1c2642ff43c
+31,Roro,ตื่นเต้น,ฟูฟู รอเดี๋ยว!,031_Roro_excited.mp3,1.52,56cdb6636c626c01b3ca
+32,Roro,เขิน,โรโร่ขอกอดอีกที,032_Roro_shy.mp3,1.79,67c6e186281d51a78401
+33,Roro,เศร้า,โรโร่ไม่ได้ร้องไห้นะ แค่ตาเปียกเอง,033_Roro_sad.mp3,3.6,a856b791e215575b4921
+34,Roro,ดีใจ,ไม่ว่าใครๆ ก็อยู่ใกล้กัน,034_Roro_happy.mp3,2.19,48f3d1167420c2a953f1
+35,Ollie,ภูมิใจ,หูออลลี่ใหญ่ขนาดนี้ ได้ยินแน่นอน,035_Ollie_proud.mp3,3.13,72158fd58ceab531c187
+36,Ollie,สงสัย,ไม่มีใครขยับเลยนะ,036_Ollie_curious.mp3,1.63,db21f1d26ba341073e4e
+37,Ollie,สงสัย,หาดก็มีขาเหรอ,037_Ollie_curious.mp3,1.46,ef5ba6186d974b3c9607
+38,Tata,หัวเราะ,ทุกวันเลยเหรอ,038_Tata_laugh.mp3,2.43,eaa9ddd9460c933836bb
+39,Tata,ดีใจ,บ๊ายบาย!,039_Tata_happy.mp3,1.0,68724b6893bc15fffcc4
+40,Tata,ใจดี,ทาทาจะโบกมือ เป็นคนสุดท้ายเลย,040_Tata_kind.mp3,2.72,fc91a75f46afcf68c8c1
+41,Bao Bao,ใจดี,กอดกันก่อนกลับดีไหม,041_BaoBao_kind.mp3,1.61,180e517200544b26ff4e
+42,Bao Bao,ภูมิใจ,เปาเปาบอกแล้ว ว่าหินอุ่น,042_BaoBao_proud.mp3,2.37,ecc968fc4463df05a23b
+43,Bao Bao,สงสัย,ทำไมหาดโยกได้ล่ะ,043_BaoBao_curious.mp3,1.68,eee0870103e70375cd19
+44,Bao Bao,ดีใจ,ทันมื้อเย็นพอดีเลย,044_BaoBao_happy.mp3,1.63,6097d39b117a2a094655
+45,Toby1x,ตื่นเต้น,ก็ต่อแขนกันสิ!,045_Toby1x_excited.mp3,1.23,fba1547521536edd890b
+46,Toby1x,ตื่นเต้น,ได้เลย!,046_Toby1x_excited.mp3,0.79,0738acddb9f1c68c03a7
+47,Toby1x,กระซิบ,น้องฮุมเดินแล้ว,047_Toby1x_whisper.mp3,1.49,03e3afc156b4cf0022fc
+48,Toby1x,เชียร์,แตะ แตะ โฮก!,048_Toby1x_cheer.mp3,1.14,bca33fadf1b69a9be961
+49,Toby1x,ดีใจ,บ๊ายบาย!,049_Toby1x_happy.mp3,0.71,62870447a46b7355e2f5
+50,Toby1x,ตกใจ,รอโทบี้ด้วย!,050_Toby1x_surprised.mp3,1.13,83c45338a3d277f84dfd
+51,Toby1x,เศร้า,หมอกมาแล้ว มองไม่เห็นเลย,051_Toby1x_sad.mp3,2.37,79b16d9758364c29f2dc
+52,Toby1x,ดีใจ,ร้องออกมาให้ ได้ยินไกลๆ,052_Toby1x_happy.mp3,1.98,a74a81dca7bdcb90d333
+53,Toby1x,ดีใจ,ไม่ว่าใครๆ ก็อยู่ใกล้กัน,053_Toby1x_happy.mp3,1.8,e07073b39a0898147b2d
+54,Toby1x,กระซิบ,หมอกลงแล้ว,054_Toby1x_whisper.mp3,1.29,2aad68e3e883c84c5bc4
+55,Kiki,สงสัย,แล้วใครจะกอดปู่ล่ะ,055_Kiki_curious.mp3,1.59,6b929e2bf8e311abfb2f
+56,Kiki,ตื่นเต้น,ได้เลย!,056_Kiki_excited.mp3,0.9,0d0b2be38fdee8ce86ce
+57,Kiki,ดีใจ,บ๊ายบาย!,057_Kiki_happy.mp3,0.91,0b339f6eff005ff1ac99
+58,Kiki,เขิน,กิกิรอคนอื่นไปก่อน,058_Kiki_shy.mp3,1.86,501825ae7b53136fed6d
+59,Kiki,ตื่นเต้น,เร็วอีก เร็วอีก!,059_Kiki_excited.mp3,1.3,f92295b72edae413283a
+60,Kiki,ดีใจ,มองไม่เห็นกัน ก็ไม่เป็นไร,060_Kiki_happy.mp3,2.07,d56df8cf5b0b4d443907
+61,Kiki,สงสัย,ครูจะเขียนว่า เกาะอยู่ตรงไหนเหรอ,061_Kiki_curious.mp3,2.29,65bb61d9c4b964fadb4b
+62,Mimi,สงสัย,ปู่ตัวใหญ่ขนาดนี้ กอดตรงไหนดี,062_Mimi_curious.mp3,2.44,40ff70a33f149494bd36
+63,Mimi,ภูมิใจ,คดีหินเดินได้ ปิดได้แล้ว,063_Mimi_proud.mp3,2.2,d4bde686338ac0de7794
+64,Mimi,ดีใจ,ร้องออกมาให้ ได้ยินไกลๆ,064_Mimi_happy.mp3,2.07,dca3b04bb4ada70a9bda
+65,Mimi,สงสัย,ปู่ก็งีบไม่ได้น่ะสิ,065_Mimi_curious.mp3,1.54,b8e2793b8450ccf98b72
+66,Bongo,หัวเราะ,ปู่จั๊กจี้!,066_Bongo_laugh.mp3,1.98,03dca52e10268d08d4d3
+67,Bongo,ดีใจ,บ๊ายบาย!,067_Bongo_happy.mp3,0.78,637382e351b6aa3a93de
+68,Bongo,ดีใจ,ใครอยู่ตรงไหน ตอบมาไวๆ,068_Bongo_happy.mp3,1.97,0f22f1ec4ddbc61f05b0
+69,Lulu,ใจดี,ถึงแล้วจ้ะ หาดบ้านของทุกคน,069_Lulu_kind.mp3,2.64,6e22815cd5afa61f4602
+70,Lulu,ดีใจ,ใครอยู่ตรงไหน ตอบมาไวๆ,070_Lulu_happy.mp3,2.41,123706c6ce9afbd8a7c2
+71,Vivi,สงสัย,วีวี่ขอถาม ข้อสุดท้ายนะ,071_Vivi_curious.mp3,2.15,a38264c9558250e3a9a7
+72,Vivi,ใจดี,กลับมาเล่นกันอีกได้ไหม,072_Vivi_kind.mp3,1.62,3ef82e974d0ab1d3361b
+73,Vivi,ตื่นเต้น,ข่าวดี! ข่าวดีที่สุดเลย,073_Vivi_excited.mp3,2.42,883bde01e5ae6151af12
+74,Vivi,ดีใจ,ไม่ว่าใครๆ ก็อยู่ใกล้กัน,074_Vivi_happy.mp3,2.09,e298c6de2320fbb92a09
+75,Stella,ใจดี,ก้าวแรกเลยจ้ะ,075_Stella_kind.mp3,1.1,18eca48ad3fc01d5e202
+76,Mr. Geo,ใจดี,ได้เวลาแล้วครับ บ๊ายบายกันนะ,076_MrGeo_kind.mp3,2.15,899583f894a570653a17
+77,Mr. Geo,ตื่นเต้น,งั้น ครูขอไถลก่อนเลยครับ!,077_MrGeo_excited.mp3,1.87,57823d073afd94ea438d
+78,Mr. Geo,หัวเราะ,คราวนี้ ครูตั้งใจไถลครับ!,078_MrGeo_laugh.mp3,3.08,4f5a7b1ee21e7df81aa7
+79,Mr. Geo,หัวเราะ,หาดอยู่เฉยๆ ครับ พวกเราโยกกันเอง,079_MrGeo_laugh.mp3,3.54,eb5f330c350de625c570
+80,Mr. Geo,สงสัย,ถ้าเขียน คนก็จะไปเต็มหลังปู่เลยครับ,080_MrGeo_curious.mp3,2.96,b11c242a88fd95a3db87
+81,Mr. Geo,ใจดี,งั้น ครูเขียนแค่นี้พอครับ,081_MrGeo_kind.mp3,1.87,7fddd679932e4c939a62
+82,Mr. Geo,ดีใจ,ใครอยากเจอ ต้องออกไปฟังเองครับ,082_MrGeo_happy.mp3,2.11,0de38ee68ed59c40eb97

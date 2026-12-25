@@ -56,8 +56,10 @@ dino-1-en lines 87 generated 0 errors 0
 dino-1-th lines 87 generated 0 errors 0
 dino-10-en lines 85 generated 0 errors 0
 dino-10-th lines 85 generated 0 errors 0
-dino-11-en lines 72 generated 72 errors 0
-dino-11-th lines 72 generated 72 errors 0
+dino-11-en lines 72 generated 0 errors 0
+dino-11-th lines 72 generated 0 errors 0
+dino-12-en lines 82 generated 67 errors 0
+dino-12-th lines 82 generated 67 errors 0
 dino-2-job-en lines 88 generated 0 errors 0
 dino-2-job-th lines 88 generated 0 errors 0
 dino-3-en lines 95 generated 0 errors 0
