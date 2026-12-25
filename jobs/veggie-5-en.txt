@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> The Fruit Barbershop
+<happy> Today, we're learning what to do before we eat fruits and veggies.
+<happy> It's called The Fruit Barbershop.
+<excited> Ready? Let's go and play!
+<happy> That isn't hair. That's the peel of a rambutan!
+<kind> We can't eat that peel. We eat what's inside.
+<proud> Mr. Geo's rule! Wash it first. If you can't eat the peel, take it off!
+<happy> Rambutan. Wash it, then peel it.
+<happy> This is a cucumber.
+<kind> Let's think. A cucumber's peel is thin and crunchy.
+<curious> What do you think? Just wash it? Or peel it, too?
+<happy> Cucumber. Just wash it.
+<happy> That's corn. Corn really does have silky hair!
+<curious> What do you think? Stop here? Or peel some more?
+<happy> Corn. Wash it, then peel it.
+<curious> Just wash it? Or peel it, too?
+<kind> When a peel is hard, ask a grown-up to help.
+<excited> More customers! Help us out. Just wash? Or peel, too?
+<happy> An apple. What do we do?
+<kind> Now it's your turn to answer!
+<curious> A banana. What do we do?
+<curious> A tomato. What do we do?
+<curious> An orange. What do we do?
+<cheer> Well done! Every customer is smiling!
+<surprised> Where is all this water coming from?
+<surprised> I don't have a peel!
+<kind> Wash it first. If you can't eat the peel, take it off.
+<shy> Then may I have a towel, please?
+
+Fufu
+<excited> The barbershop is open! Here comes our first customer!
+<laugh> Comb it down, and it pops right back up!
+<excited> First, we wash!
+<happy> We can't eat the peel, so take it off!
+<laugh> It took off its fluffy coat! Now it's all smooth!
+<excited> Just wash it! We can eat the peel!
+<happy> Just wash it! The peel is so thin!
+<surprised> And now, the peel!
+
+Bao Bao
+<surprised> Wow! What messy hair!
+<excited> Bao Bao will comb it!
+<curious> A hairy peel? Can we eat that?
+<happy> Splish, splash! All clean!
+<surprised> It's white and shiny inside! And so little!
+<surprised> The machine thinks he's a customer!
+
+Toby1x
+<excited> Toby's turn! Here comes a long, long customer!
+<excited> Now take off the peel! All of it!
+<curious> Oh! Don't we peel everything?
+<sorry> Sorry, cucumber. Here's your coat back.
+<laugh> Toby likes a cozy coat, too!
+<laugh> Wash it first!
+
+Kiki
+<happy> Don't forget. Wash it first!
+<surprised> Toby! The cucumber is shivering!
+<excited> Just wash it! We can eat the peel!
+<laugh> It's smiling! Nice and warm again!
+<whisper> Mr. Geo fell asleep in the chair.
+
+Ollie
+<kind> Hello, sir! Please have a seat.
+<happy> Let's wash first, sir.
+<excited> Then take it off!
+<surprised> There's another coat underneath!
+<surprised> He isn't a grandpa at all! He's a little yellow corn!
+<excited> A mangosteen! Its peel is so hard!
+<happy> It's white and puffy inside, like a cloud!
+<laugh> Those are Mr. Geo's glasses and bow tie!
+
+Mimi
+<laugh> What a long mustache he has!
+<curious> This peel is thick and scratchy. We can't eat that.
+<excited> Peel some more!
+<curious> A new customer! It's purple, with a little green hat!
+<excited> Wash it first, then peel it!
+<excited> Wash it, then peel it!
+<excited> Wash it, then peel it! Look at all the slices!
+<laugh> And for Mr. Geo, just wash!
