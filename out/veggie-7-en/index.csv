@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Veggie Detectives,001_MrGeo_happy.mp3,1.57,5ca242587a10d8f26964
+2,Mr. Geo,happy,"Today, we're learning to use clues to name fruits and veggies.",002_MrGeo_happy.mp3,3.71,8258aa781d999183ef8e
+3,Mr. Geo,happy,It's called The Veggie Detectives.,003_MrGeo_happy.mp3,2.05,e04a8834c84eb7474dc9
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,That was too fast. We don't have any clues yet!,005_MrGeo_kind.mp3,3.14,38e66e2dc8e680ac3794
+6,Mr. Geo,proud,"Mr. Geo's rule! Find three clues, then say the name!",006_MrGeo_proud.mp3,4.39,3be290d8fcc628e39495
+7,Mr. Geo,happy,Turn on the detective light!,007_MrGeo_happy.mp3,1.57,171b7b20ee3ca1117955
+8,Mr. Geo,happy,"That's three clues. Now, say the name!",008_MrGeo_happy.mp3,2.93,3751dbea8116450675a1
+9,Mr. Geo,happy,"A coconut. It grows in a tree, has a hard shell, and is white inside.",009_MrGeo_happy.mp3,5.05,5ad2195dfa8e298a6f86
+10,Mr. Geo,curious,Long. Purple. White inside. Who do you think it is?,010_MrGeo_curious.mp3,4.45,a09565a516c6b2e4bed0
+11,Mr. Geo,happy,"An eggplant. It is long, purple, and white inside.",011_MrGeo_happy.mp3,4.1,92b940f123477f06e2a5
+12,Mr. Geo,kind,Red is just one clue. Let's find two more!,012_MrGeo_kind.mp3,3.17,30b78bc90c68ac03ef7b
+13,Mr. Geo,curious,Red. Seeds on the outside. Sweet and sour. Who do you think it is?,013_MrGeo_curious.mp3,5.38,9f6bb092ef2b8ac01438
+14,Mr. Geo,happy,"A strawberry. It is red, with seeds outside, and it tastes sweet and sour.",014_MrGeo_happy.mp3,5.69,b25bd55eb463d9605d4b
+15,Mr. Geo,excited,"Old friends are hiding under the lid! Listen for three clues, then say the name.",015_MrGeo_excited.mp3,4.9,044b8810364392a84655
+16,Mr. Geo,happy,Big. Green with stripes. Red inside. Who is it?,016_MrGeo_happy.mp3,4.22,61dd20cbf034ac9af449
+17,Mr. Geo,kind,Now it's your turn to answer!,017_MrGeo_kind.mp3,1.56,88178544400aef335556
+18,Mr. Geo,curious,Orange. Long. Grows under the ground. Who is it?,018_MrGeo_curious.mp3,4.33,cd39f04ecda5bb406062
+19,Mr. Geo,curious,Green. Small. Super sour. Who is it?,019_MrGeo_curious.mp3,4.06,82b8aaeef242edb5422d
+20,Mr. Geo,curious,Red. Hairy all over. We have to peel it. Who is it?,020_MrGeo_curious.mp3,4.45,2f1cf6e94843d393644f
+21,Mr. Geo,cheer,Well done! You named every one of them!,021_MrGeo_cheer.mp3,3.06,eadd7106cfcb9babbf3e
+22,Mr. Geo,shy,"Don't mind me, class. I'm a green onion!",022_MrGeo_shy.mp3,2.99,b6059fd2fa464619f70b
+23,Mr. Geo,shy,And I thought I looked just like a green onion!,023_MrGeo_shy.mp3,2.74,0ff13d1103294302cf89
+24,Mr. Geo,proud,"Remember, find three clues, then say the name.",024_MrGeo_proud.mp3,3.49,d4fe1acdf2f8d52aed96
+25,Mr. Geo,happy,"That's all for fruits and veggies! So, what would you like to eat today?",025_MrGeo_happy.mp3,3.66,bfbc4b477ba5c03ccd8f
+26,Mimi,surprised,"Ollie! Who is that in our lunchroom, wearing a hat?",026_Mimi_surprised.mp3,3.42,89e56f6398ccef900b41
+27,Mimi,laugh,It's laughing at us! And now it has a new hat!,027_Mimi_laugh.mp3,3.89,cc2c921319684d2211c9
+28,Mimi,surprised,Wow! It shows us clues on the wall!,028_Mimi_surprised.mp3,2.8,00a0cd4edd3321b6a276
+29,Mimi,curious,Clue number two! It has a very hard shell!,029_Mimi_curious.mp3,3.28,6f5b377ab252dbc571dc
+30,Mimi,laugh,"Off goes the hat, and off goes the mustache!",030_Mimi_laugh.mp3,3.56,1bba0dfbeb18984c2644
+31,Mimi,excited,A watermelon!,031_Mimi_excited.mp3,1.27,5ed50fca7386b8e1972b
+32,Mimi,laugh,A lime! Just thinking about it is sour!,032_Mimi_laugh.mp3,3.79,a7af5918d38b1b2f6f79
+33,Mimi,surprised,There's one more! It has a great big hat!,033_Mimi_surprised.mp3,3.06,a3091aa2f6482e17fffd
+34,Mimi,laugh,Mr. Geo!,034_Mimi_laugh.mp3,1.92,fe6a120d8e295ea74689
+35,Ollie,proud,It's round and brown. Ollie knows! It's a ball!,035_Ollie_proud.mp3,4.29,fd7c622f1ebd469b3dc9
+36,Ollie,excited,Clue number one! It grows way up in a tall tree!,036_Ollie_excited.mp3,3.86,443b73897cb1cd834b24
+37,Ollie,surprised,"Clue number three! It's white inside, and there's water, too!",037_Ollie_surprised.mp3,4.44,5a598cda9c2534f8fa4c
+38,Ollie,excited,A coconut!,038_Ollie_excited.mp3,1.19,1d46d2112226450f6298
+39,Ollie,laugh,Good thing Ollie didn't kick it!,039_Ollie_laugh.mp3,2.73,cb31b0fe8b6efdb6ce3b
+40,Ollie,proud,Don't guess yet! Three clues first!,040_Ollie_proud.mp3,2.53,690247e585041aa0bb82
+41,Ollie,laugh,Mr. Geo!,041_Ollie_laugh.mp3,2.3,3284d9d4548535ee99aa
+42,Fufu,excited,Here comes another one! This one has a yellow coat!,042_Fufu_excited.mp3,3.0,4259a70f4063fc255cf0
+43,Fufu,laugh,Kiki! We don't even have one clue yet!,043_Fufu_laugh.mp3,3.48,251a87f41f9ac6eb930f
+44,Fufu,surprised,"Clue number two! Under the coat, it's purple!",044_Fufu_surprised.mp3,3.12,3f5582292a28f1f5150a
+45,Fufu,excited,An eggplant!,045_Fufu_excited.mp3,1.22,18774f39f6eb26df8da1
+46,Fufu,curious,"Hey, where did Mr. Geo go?",046_Fufu_curious.mp3,2.04,53b2c3d555068bc2f0df
+47,Fufu,excited,Clue number three! A pencil on its head!,047_Fufu_excited.mp3,2.65,d26d3f639955399f9720
+48,Fufu,laugh,Mr. Geo!,048_Fufu_laugh.mp3,2.06,6acdd7af25e92abbe3e6
+49,Kiki,excited,Long and yellow! It has to be a banana!,049_Kiki_excited.mp3,3.07,b3a185c1bbf11f3bca5e
+50,Kiki,happy,"Oh, right! Light first! Clue number one! It's long!",050_Kiki_happy.mp3,4.32,632eebef82c2c57cf9d6
+51,Kiki,surprised,Huh? So it isn't yellow?,051_Kiki_surprised.mp3,2.05,bdf9e6421874cd278fe8
+52,Kiki,curious,Clue number three! It's white and soft inside!,052_Kiki_curious.mp3,3.52,6a7fba599e72e53b7ec2
+53,Kiki,laugh,The yellow coat is gone! It's purple all over!,053_Kiki_laugh.mp3,4.42,d8b0ac37b6546f6beea8
+54,Kiki,laugh,Dressed up like a banana! It almost tricked Kiki!,054_Kiki_laugh.mp3,4.3,7091a147cc648231ab93
+55,Kiki,excited,Clue number one! A very long neck!,055_Kiki_excited.mp3,3.32,303dff7e836d0bbcc04b
+56,Kiki,laugh,Mr. Geo!,056_Kiki_laugh.mp3,2.12,2b54fc876f96f0bf3a34
+57,Kiki,laugh,A green onion with glasses?,057_Kiki_laugh.mp3,2.86,e44bb671c507cd38f657
+58,Toby1x,surprised,This one is a chef! Is it here to cook?,058_Toby1x_surprised.mp3,2.24,8225ff7ea913ad3d9747
+59,Toby1x,laugh,It changed its hat again! So it's not a tomato!,059_Toby1x_laugh.mp3,3.41,d062f9ea26b5867d7bc4
+60,Toby1x,surprised,Clue number two! It has tiny seeds all over the outside!,060_Toby1x_surprised.mp3,3.6,8843663b3dbdd43b2f27
+61,Toby1x,laugh,There were green leaves hiding under that hat!,061_Toby1x_laugh.mp3,2.72,7b61d45f5ec392d0000b
+62,Toby1x,excited,A carrot! So crunchy!,062_Toby1x_excited.mp3,2.2,b0cc05bddb0a85b898a5
+63,Toby1x,laugh,A rambutan! Its hair is still so messy!,063_Toby1x_laugh.mp3,3.65,2ed8d8583b350ebe18d7
+64,Toby1x,laugh,Clue number two! It called us class!,064_Toby1x_laugh.mp3,3.03,d8f5c1c02c35b9afeceb
+65,Toby1x,laugh,Mr. Geo!,065_Toby1x_laugh.mp3,1.9,f9752aa8994f2d856337
+66,Bao Bao,excited,It's red! It must be a tomato!,066_BaoBao_excited.mp3,2.96,f476dca35e0664960b69
+67,Bao Bao,happy,That's right! Lots of things are red!,067_BaoBao_happy.mp3,2.85,580d06915019e73085fa
+68,Bao Bao,happy,Clue number three! It tastes sweet and sour!,068_BaoBao_happy.mp3,3.79,878efdb714110ae62147
+69,Bao Bao,excited,A strawberry!,069_BaoBao_excited.mp3,1.46,ebcd17f122c8b897c0e8
+70,Bao Bao,laugh,"Nice costume! But it smells so good, Bao Bao is hungry!",070_BaoBao_laugh.mp3,6.55,d68305b900da8e888852
+71,Bao Bao,curious,What kind of veggie is that tall?,071_BaoBao_curious.mp3,2.19,c960868d3bd9418f73d5
+72,Bao Bao,laugh,Mr. Geo!,072_BaoBao_laugh.mp3,2.35,6bfb7dd0c7b13c5c46f2
+73,Bao Bao,happy,Now we know them all! Bao Bao wants to eat everything!,073_BaoBao_happy.mp3,4.44,017a31ca01a26f7d4fc6
