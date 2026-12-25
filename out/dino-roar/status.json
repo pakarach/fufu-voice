@@ -1,0 +1,20 @@
+{
+ "project": "dino-roar",
+ "lines": 11,
+ "generated": 11,
+ "cached": 0,
+ "errors": [],
+ "warnings": [
+  "บรรทัด 2: ไม่รู้จักอารมณ์ <loud roaring> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 3: ไม่รู้จักอารมณ์ <roaring like a monster> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 5: ไม่รู้จักอารมณ์ <growling> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 6: ไม่รู้จักอารมณ์ <roaring like a T-Rex> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 7: ไม่รู้จักอารมณ์ <growling> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 8: ไม่รู้จักอารมณ์ <screaming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 9: ไม่รู้จักอารมณ์ <loud roaring> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 12: ไม่รู้จักอารมณ์ <roaring like a monster> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 13: ไม่รู้จักอารมณ์ <growling> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",
+  "บรรทัด 14: ไม่รู้จักอารมณ์ <loud roaring> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)"
+ ],
+ "model": "s3-pro"
+}

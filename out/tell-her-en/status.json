@@ -1,8 +1,8 @@
 {
  "project": "tell-her-en",
  "lines": 123,
- "generated": 121,
- "cached": 2,
+ "generated": 0,
+ "cached": 123,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -54,6 +54,7 @@ cozy-trade-up-v2-en lines 125 generated 0 errors 0
 cozy-trade-up-v2-th lines 125 generated 0 errors 0
 dino-1-en lines 91 generated 0 errors 0
 dino-1-th lines 91 generated 0 errors 0
+dino-roar lines 11 generated 11 errors 0
 do-not-press-en lines 124 generated 0 errors 0
 do-not-press-th lines 124 generated 0 errors 0
 eighth-star-en lines 138 generated 0 errors 0
@@ -155,8 +156,8 @@ reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
 robot-geo-th lines 119 generated 0 errors 0
-routine-1-en lines 66 generated 64 errors 0
-routine-1-th lines 66 generated 64 errors 0
+routine-1-en lines 66 generated 0 errors 0
+routine-1-th lines 66 generated 0 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
@@ -191,8 +192,8 @@ stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
 swallowed-seed-en lines 133 generated 0 errors 0
 swallowed-seed-th lines 133 generated 0 errors 0
-tell-her-en lines 123 generated 121 errors 0
-tell-her-th lines 123 generated 121 errors 0
+tell-her-en lines 123 generated 0 errors 0
+tell-her-th lines 123 generated 0 errors 0
 test-snowy-th lines 15 generated 0 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
