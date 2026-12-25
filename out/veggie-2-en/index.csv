@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Half-Fruit Boats,001_MrGeo_happy.mp3,1.57,8c610ede900fe6e86ab8
+2,Mr. Geo,happy,"Today, we're learning the outside and the inside of fruit.",002_MrGeo_happy.mp3,3.85,73e5f95022ad8b52a2b2
+3,Mr. Geo,happy,It's called The Half-Fruit Boats.,003_MrGeo_happy.mp3,2.11,1fcdb970eae4e50278b3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,One half just spins around. We need the other half!,005_MrGeo_kind.mp3,3.63,27779ac0e3ff1923d840
+6,Mr. Geo,happy,"Call its name, and the other half will come.",006_MrGeo_happy.mp3,2.86,291f03c9fd56a58df914
+7,Mr. Geo,proud,"Mr. Geo's rule! Look outside, peek inside, then say the name.",007_MrGeo_proud.mp3,5.24,fba9dce669afa9aa12d9
+8,Mr. Geo,happy,"Green outside, red inside. That's a watermelon.",008_MrGeo_happy.mp3,3.6,826516276355698daa01
+9,Mr. Geo,kind,"You looked outside. Now, peek inside.",009_MrGeo_kind.mp3,3.34,0ae09cd95d99c8ec6b71
+10,Mr. Geo,curious,Can you guess? What color is it inside?,010_MrGeo_curious.mp3,2.62,f5a354bb4376e1fafb88
+11,Mr. Geo,happy,"Brown and fuzzy outside, green inside. That's a kiwi.",011_MrGeo_happy.mp3,4.07,0268964ec0da4d28c9c5
+12,Mr. Geo,kind,So close! But we didn't peek inside.,012_MrGeo_kind.mp3,3.07,f09b4d000b46cb891e34
+13,Mr. Geo,happy,"Pink outside, white inside, black dots. That's a dragon fruit.",013_MrGeo_happy.mp3,4.68,021d6e865ae8e466e2f8
+14,Mr. Geo,curious,Can you help us? Which one is the other half of the dragon fruit?,014_MrGeo_curious.mp3,3.67,4a6e75fe9c677a6a2d6c
+15,Mr. Geo,excited,"Let's guess! Look at the inside, then say the name.",015_MrGeo_excited.mp3,3.28,8d7fa90ee05c0ae0ff83
+16,Mr. Geo,happy,"Red inside, with black seeds.",016_MrGeo_happy.mp3,2.43,62d9ac9f1edcb5436234
+17,Mr. Geo,kind,Now it's your turn to answer!,017_MrGeo_kind.mp3,1.56,88178544400aef335556
+18,Mr. Geo,curious,"Green inside, with tiny black seeds.",018_MrGeo_curious.mp3,3.06,95c58da3d551b41303bb
+19,Mr. Geo,curious,"Orange inside, with little slices.",019_MrGeo_curious.mp3,2.56,dc68a6b4af9f753630bb
+20,Mr. Geo,curious,"White inside, with black dots.",020_MrGeo_curious.mp3,2.45,fd3638b775643c11d881
+21,Mr. Geo,cheer,"Well done! You peeked inside, and you knew them all!",021_MrGeo_cheer.mp3,3.59,8e4941acd3c28ffa48cb
+22,Mr. Geo,proud,My turn! This boat is free.,022_MrGeo_proud.mp3,2.74,600de3d272e4c3a0a239
+23,Mr. Geo,surprised,Round and round! I'm getting dizzy!,023_MrGeo_surprised.mp3,2.85,90bf2b7911bef81f0b50
+24,Mr. Geo,scared,"Please, call the other half!",024_MrGeo_scared.mp3,1.92,1cd03e6a07127cbd01c4
+25,Mr. Geo,proud,"Look outside, peek inside, then say the name. And always bring both halves.",025_MrGeo_proud.mp3,5.58,6fb3720db8c445dec8fe
+26,Mr. Geo,happy,"Oh, hello, Toby!",026_MrGeo_happy.mp3,1.2,2432e31d9984ca2cdcbc
+27,Mimi,surprised,"Look! Half a fruit, floating on the water!",027_Mimi_surprised.mp3,2.98,ef86db64018bed3286d6
+28,Mimi,laugh,Too small! It doesn't fit.,028_Mimi_laugh.mp3,2.79,ccae961e0c2707833e88
+29,Mimi,curious,"It's green outside, with stripes.",029_Mimi_curious.mp3,2.4,f9db3acf294d48e484cf
+30,Mimi,cheer,It fits!,030_Mimi_cheer.mp3,1.0,5dcd5673b1e032565681
+31,Mimi,kind,Don't forget to get off!,031_Mimi_kind.mp3,1.27,ae830c768969f32c21cb
+32,Mimi,excited,Watermelon!,032_Mimi_excited.mp3,1.25,a1529ca57d2a6fc8a185
+33,Mimi,happy,It's an orange!,033_Mimi_happy.mp3,1.19,84ca0ef614dc02821f07
+34,Mimi,curious,Spots on the back.,034_Mimi_curious.mp3,1.3,c4ded1183b909158f156
+35,Mimi,cheer,Watermelon!,035_Mimi_cheer.mp3,1.27,cf1fbfdf4ed5e036ca1e
+36,Bao Bao,excited,Bao Bao's boat is here!,036_BaoBao_excited.mp3,1.72,e539f2fd15d08498efc7
+37,Bao Bao,surprised,Why is it spinning?,037_BaoBao_surprised.mp3,1.55,9059c6e4ccb5e3e5ba86
+38,Bao Bao,curious,How many Mimis are there?,038_BaoBao_curious.mp3,1.88,befc693b1e7b18f1bad8
+39,Bao Bao,curious,It's red inside. And it has seeds.,039_BaoBao_curious.mp3,3.28,b2123c1461be7c4d7dc1
+40,Bao Bao,proud,A giant tomato!,040_BaoBao_proud.mp3,2.11,18e0680ffe4bc71816a2
+41,Bao Bao,excited,"Watermelon, come to Bao Bao!",041_BaoBao_excited.mp3,2.69,b7c464cd7d1dcb8a35f0
+42,Bao Bao,happy,No more spinning! See you over there!,042_BaoBao_happy.mp3,2.72,c3d6b7ce67e6ea70e489
+43,Toby1x,whisper,Be quiet. A dog is sleeping in the water.,043_Toby1x_whisper.mp3,2.81,25b8cf8f384717e6d422
+44,Toby1x,kind,"Hello there, Mr. Dog.",044_Toby1x_kind.mp3,1.29,bab5f164b58e965bcad2
+45,Toby1x,shy,Oh. It's not a dog.,045_Toby1x_shy.mp3,2.24,7606f71d0e38aebeb42c
+46,Toby1x,excited,"Kiwi, come and join us!",046_Toby1x_excited.mp3,1.49,a328e774871f20209910
+47,Toby1x,happy,"So soft! Let's go, Mr. Kiwi!",047_Toby1x_happy.mp3,2.66,d7a3c534904418124dba
+48,Ollie,curious,"It's round, brown, and fuzzy.",048_Ollie_curious.mp3,2.8,12ab3bb339574eb079af
+49,Ollie,whisper,He's not saying anything.,049_Ollie_whisper.mp3,1.77,436296cf6eea46686e2b
+50,Ollie,surprised,Green! With tiny black seeds.,050_Ollie_surprised.mp3,3.06,8d385d55995a604cdc44
+51,Ollie,cheer,A perfect fit!,051_Ollie_cheer.mp3,1.5,5634951977c9ce8b55c1
+52,Ollie,laugh,He still calls it Mister!,052_Ollie_laugh.mp3,2.65,428e43ef92e55f3c4ff2
+53,Ollie,happy,Our friends are all across.,053_Ollie_happy.mp3,1.85,cc93e99f8eef24c41464
+54,Ollie,curious,Glasses on the front.,054_Ollie_curious.mp3,1.46,342caaa7421920bbdd3d
+55,Ollie,cheer,Watermelon!,055_Ollie_cheer.mp3,1.34,8d86421df21ccc18a438
+56,Kiki,surprised,It's pink! And it has scales!,056_Kiki_surprised.mp3,2.66,4140de27c27a5da41f8b
+57,Kiki,excited,Kiki knows! It's a dragon egg!,057_Kiki_excited.mp3,2.62,8adb141562f24c0da0a4
+58,Kiki,proud,See? There is a dragon!,058_Kiki_proud.mp3,2.2,62a2749b8451f2de8535
+59,Kiki,curious,Two of them! They both have black dots.,059_Kiki_curious.mp3,3.15,729603ca3edcecb3616d
+60,Kiki,happy,"The green one is a kiwi. Go home, kiwi!",060_Kiki_happy.mp3,3.3,3e73669fd4c184585ca4
+61,Kiki,excited,Here comes Dragon Kiki! Roar!,061_Kiki_excited.mp3,3.16,16d0e0ea5088934938a8
+62,Fufu,scared,Is the mommy dragon coming?,062_Fufu_scared.mp3,1.69,8d91383ad24f98a241df
+63,Fufu,curious,"It's white inside, with lots of black dots.",063_Fufu_curious.mp3,3.06,655628d7e1c89319ad35
+64,Fufu,excited,"Dragon fruit, come here!",064_Fufu_excited.mp3,1.65,752fb274ac24d1f1b7b3
+65,Fufu,happy,The white one!,065_Fufu_happy.mp3,1.08,2e3438863c797e7a83f6
+66,Fufu,cheer,We have a dragon boat!,066_Fufu_cheer.mp3,1.66,e4e31ddb654440d4b3bc
+67,Fufu,laugh,What a tiny dragon!,067_Fufu_laugh.mp3,2.31,62e6b58dea4c3c826198
+68,Fufu,happy,It's a kiwi!,068_Fufu_happy.mp3,1.2,1953c4c4bfccb3573a7d
+69,Fufu,excited,It's a dragon fruit!,069_Fufu_excited.mp3,1.56,c93033b442badb42a0fc
+70,Fufu,surprised,"Mr. Geo, that's only one half!",070_Fufu_surprised.mp3,2.58,a5fe5b52713db8836ad7
+71,Fufu,laugh,That's Mr. Geo!,071_Fufu_laugh.mp3,2.08,45b0792fc9f2af41bb16
+72,Fufu,cheer,Watermelon!,072_Fufu_cheer.mp3,1.2,2084f229aa708c7f1ba8
+73,Fufu,laugh,"Mr. Geo, that's a tomato!",073_Fufu_laugh.mp3,2.92,876a14a2d4b9090886f6
