@@ -1,8 +1,8 @@
 {
  "project": "dino-hum",
  "lines": 8,
- "generated": 8,
- "cached": 0,
+ "generated": 0,
+ "cached": 8,
  "errors": [],
  "warnings": [
   "บรรทัด 2: ไม่รู้จักอารมณ์ <deep humming> — ใช้ค่ากลาง (เพิ่มได้ใน config/emotions.json)",

@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Fruit Barbershop,001_MrGeo_happy.mp3,1.49,62e8082c2e79711b07de
+2,Mr. Geo,happy,"Today, we're learning what to do before we eat fruits and veggies.",002_MrGeo_happy.mp3,3.73,dc2b0b52a30fe3ae6e13
+3,Mr. Geo,happy,It's called The Fruit Barbershop.,003_MrGeo_happy.mp3,2.0,843ea68d5a1993eacacf
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,That isn't hair. That's the peel of a rambutan!,005_MrGeo_happy.mp3,3.43,87abbcfe1b5910fbedb6
+6,Mr. Geo,kind,We can't eat that peel. We eat what's inside.,006_MrGeo_kind.mp3,3.21,6cc06a2dc1ad042c4475
+7,Mr. Geo,proud,"Mr. Geo's rule! Wash it first. If you can't eat the peel, take it off!",007_MrGeo_proud.mp3,5.61,b52feab3e1823e16cd97
+8,Mr. Geo,happy,"Rambutan. Wash it, then peel it.",008_MrGeo_happy.mp3,2.92,97975743381505e21432
+9,Mr. Geo,happy,This is a cucumber.,009_MrGeo_happy.mp3,1.49,ef2557f2ca344914c5f0
+10,Mr. Geo,kind,Let's think. A cucumber's peel is thin and crunchy.,010_MrGeo_kind.mp3,4.08,65767f3ca100f843c874
+11,Mr. Geo,curious,"What do you think? Just wash it? Or peel it, too?",011_MrGeo_curious.mp3,3.16,b6f5b37381481e8b2a26
+12,Mr. Geo,happy,Cucumber. Just wash it.,012_MrGeo_happy.mp3,1.8,701a3dded98f4eeba6c0
+13,Mr. Geo,happy,That's corn. Corn really does have silky hair!,013_MrGeo_happy.mp3,3.75,30311c190dbb653af61c
+14,Mr. Geo,curious,What do you think? Stop here? Or peel some more?,014_MrGeo_curious.mp3,2.89,44052dc29d1abe9d7461
+15,Mr. Geo,happy,"Corn. Wash it, then peel it.",015_MrGeo_happy.mp3,2.56,e4d46c181e3fbb702f20
+16,Mr. Geo,curious,"Just wash it? Or peel it, too?",016_MrGeo_curious.mp3,2.23,df646b93bee79d6063a8
+17,Mr. Geo,kind,"When a peel is hard, ask a grown-up to help.",017_MrGeo_kind.mp3,3.0,ab74af0714f92437f275
+18,Mr. Geo,excited,"More customers! Help us out. Just wash? Or peel, too?",018_MrGeo_excited.mp3,4.36,493fdce86a44cb4075cf
+19,Mr. Geo,happy,An apple. What do we do?,019_MrGeo_happy.mp3,2.06,64e70cab030987aade1b
+20,Mr. Geo,kind,Now it's your turn to answer!,020_MrGeo_kind.mp3,1.56,88178544400aef335556
+21,Mr. Geo,curious,A banana. What do we do?,021_MrGeo_curious.mp3,2.16,cfe2cfbccc24246db912
+22,Mr. Geo,curious,A tomato. What do we do?,022_MrGeo_curious.mp3,2.37,f74aba4d84e4345f182a
+23,Mr. Geo,curious,An orange. What do we do?,023_MrGeo_curious.mp3,2.36,712e0d6c98f2cca53d1f
+24,Mr. Geo,cheer,Well done! Every customer is smiling!,024_MrGeo_cheer.mp3,3.27,f49e9483c7ecd1523a3e
+25,Mr. Geo,surprised,Where is all this water coming from?,025_MrGeo_surprised.mp3,2.0,41fcc535396936d48c5f
+26,Mr. Geo,surprised,I don't have a peel!,026_MrGeo_surprised.mp3,1.26,14bac1ccf79aee555d40
+27,Mr. Geo,kind,"Wash it first. If you can't eat the peel, take it off.",027_MrGeo_kind.mp3,3.7,259aee99bacd58023261
+28,Mr. Geo,shy,"Then may I have a towel, please?",028_MrGeo_shy.mp3,2.28,f154c3895d02e5796980
+29,Fufu,excited,The barbershop is open! Here comes our first customer!,029_Fufu_excited.mp3,3.37,9f87e62282e6885c8a89
+30,Fufu,laugh,"Comb it down, and it pops right back up!",030_Fufu_laugh.mp3,3.15,94a6f13fb04e986a37bc
+31,Fufu,excited,"First, we wash!",031_Fufu_excited.mp3,1.51,29b2493780813384842f
+32,Fufu,happy,"We can't eat the peel, so take it off!",032_Fufu_happy.mp3,2.12,32020249aa629f6f0616
+33,Fufu,laugh,It took off its fluffy coat! Now it's all smooth!,033_Fufu_laugh.mp3,3.93,77dbb0b4c68f4b084630
+34,Fufu,excited,Just wash it! We can eat the peel!,034_Fufu_excited.mp3,2.38,f88c0a425154d0fc6137
+35,Fufu,happy,Just wash it! The peel is so thin!,035_Fufu_happy.mp3,2.7,c7cf33aef607f384737f
+36,Fufu,surprised,"And now, the peel!",036_Fufu_surprised.mp3,1.72,bf09a6e6eafe95779c2f
+37,Bao Bao,surprised,Wow! What messy hair!,037_BaoBao_surprised.mp3,2.6,71eae44b28da8a308327
+38,Bao Bao,excited,Bao Bao will comb it!,038_BaoBao_excited.mp3,1.49,d8a224dbbd59cce70d18
+39,Bao Bao,curious,A hairy peel? Can we eat that?,039_BaoBao_curious.mp3,2.95,6c936bea6dcb94b8e102
+40,Bao Bao,happy,"Splish, splash! All clean!",040_BaoBao_happy.mp3,2.43,6a048df085b6dab146de
+41,Bao Bao,surprised,It's white and shiny inside! And so little!,041_BaoBao_surprised.mp3,4.16,4a0833b294ebe0898a99
+42,Bao Bao,surprised,The machine thinks he's a customer!,042_BaoBao_surprised.mp3,2.3,85d174c1578609e4e8e5
+43,Toby1x,excited,"Toby's turn! Here comes a long, long customer!",043_Toby1x_excited.mp3,3.14,7d0ff0ed66e581c45a0c
+44,Toby1x,excited,Now take off the peel! All of it!,044_Toby1x_excited.mp3,1.95,9753f26c31f7bef133d0
+45,Toby1x,curious,Oh! Don't we peel everything?,045_Toby1x_curious.mp3,1.65,d0285a2c8aa9207ecf80
+46,Toby1x,sorry,"Sorry, cucumber. Here's your coat back.",046_Toby1x_sorry.mp3,2.49,c1582f90d9e026f5fb0d
+47,Toby1x,laugh,"Toby likes a cozy coat, too!",047_Toby1x_laugh.mp3,2.77,c3fef6e70f2928f9fc6f
+48,Toby1x,laugh,Wash it first!,048_Toby1x_laugh.mp3,1.59,e5a3fc7dcf3273b0f6a8
+49,Kiki,happy,Don't forget. Wash it first!,049_Kiki_happy.mp3,2.08,fa293b89fda1e0af944c
+50,Kiki,surprised,Toby! The cucumber is shivering!,050_Kiki_surprised.mp3,2.55,7f7e457b9fdf72403c9d
+51,Kiki,excited,Just wash it! We can eat the peel!,051_Kiki_excited.mp3,2.48,6bfb36424af5a28ab594
+52,Kiki,laugh,It's smiling! Nice and warm again!,052_Kiki_laugh.mp3,3.48,e3322acb3cea03ad95cd
+53,Kiki,whisper,Mr. Geo fell asleep in the chair.,053_Kiki_whisper.mp3,2.66,7280a009f1feac45d1ed
+54,Ollie,kind,"Hello, sir! Please have a seat.",054_Ollie_kind.mp3,2.17,776a950a11d863802572
+55,Ollie,happy,"Let's wash first, sir.",055_Ollie_happy.mp3,1.54,fa50ed61d7e04e608718
+56,Ollie,excited,Then take it off!,056_Ollie_excited.mp3,1.29,fdecbaaa99b24af64229
+57,Ollie,surprised,There's another coat underneath!,057_Ollie_surprised.mp3,1.99,b15b5688f9ab7c5808fb
+58,Ollie,surprised,He isn't a grandpa at all! He's a little yellow corn!,058_Ollie_surprised.mp3,3.89,6c66bb0f98c191ad39f7
+59,Ollie,excited,A mangosteen! Its peel is so hard!,059_Ollie_excited.mp3,3.49,c0b60b7baba4d4591d6a
+60,Ollie,happy,"It's white and puffy inside, like a cloud!",060_Ollie_happy.mp3,3.28,cefb0658f5dcdc9d8fe5
+61,Ollie,laugh,Those are Mr. Geo's glasses and bow tie!,061_Ollie_laugh.mp3,3.84,e8e98f1192da14a0ec06
+62,Mimi,laugh,What a long mustache he has!,062_Mimi_laugh.mp3,2.91,24c8b93b6221f2439028
+63,Mimi,curious,This peel is thick and scratchy. We can't eat that.,063_Mimi_curious.mp3,3.67,7742dfc5753fa912d17d
+64,Mimi,excited,Peel some more!,064_Mimi_excited.mp3,1.08,7f4bed170c9dbb6430e4
+65,Mimi,curious,"A new customer! It's purple, with a little green hat!",065_Mimi_curious.mp3,3.68,9474ee3d98505ee5b162
+66,Mimi,excited,"Wash it first, then peel it!",066_Mimi_excited.mp3,2.09,c6c06f42136a38122207
+67,Mimi,excited,"Wash it, then peel it!",067_Mimi_excited.mp3,1.85,1deec3e60b6460efdfe4
+68,Mimi,excited,"Wash it, then peel it! Look at all the slices!",068_Mimi_excited.mp3,3.66,9c13b4cd706fac57640c
+69,Mimi,laugh,"And for Mr. Geo, just wash!",069_Mimi_laugh.mp3,3.22,82b3cf3630fa2490e7f8
