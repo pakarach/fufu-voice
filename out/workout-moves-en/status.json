@@ -1,8 +1,8 @@
 {
  "project": "workout-moves-en",
  "lines": 20,
- "generated": 20,
- "cached": 0,
+ "generated": 0,
+ "cached": 20,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
