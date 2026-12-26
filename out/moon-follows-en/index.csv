@@ -1,0 +1,80 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,scared,The Moon Is Following Me,001_BaoBao_scared.mp3,2.11,dc4c7be965173741b61a
+2,Bao Bao,curious,It's nice and cool tonight.,002_BaoBao_curious.mp3,2.07,8b7c2d6b43122051bb74
+3,Bao Bao,surprised,Oh! What a big moon.,003_BaoBao_surprised.mp3,2.55,fa82af77b82e5d7ff6d1
+4,Bao Bao,curious,"I walk this way, and the moon comes this way.",004_BaoBao_curious.mp3,3.8,cf8b306806c27328d415
+5,Bao Bao,scared,"I walk that way, and the moon goes that way.",005_BaoBao_scared.mp3,3.46,654bd9747535578b3ae9
+6,Bao Bao,curious,"I stop, and the moon stops, too.",006_BaoBao_curious.mp3,2.87,091f36ce771fc4dceed0
+7,Bao Bao,scared,The moon is following me!,007_BaoBao_scared.mp3,1.88,e2dedb6e73b40d3abef2
+8,Bao Bao,whisper,Shh! The moon is following me.,008_BaoBao_whisper.mp3,2.8,24dc262b0e9799a25373
+9,Bao Bao,surprised,It's following both of us?,009_BaoBao_surprised.mp3,1.88,a22f9a2c2aacb5d83477
+10,Bao Bao,curious,What does it want?,010_BaoBao_curious.mp3,1.44,f54bac123248129a0255
+11,Bao Bao,scared,"One, two, three, run!",011_BaoBao_scared.mp3,3.14,ce4ef9201ec8ed30baac
+12,Bao Bao,scared,And it's not even tired!,012_BaoBao_scared.mp3,2.07,727f65a7eb858f8f3343
+13,Bao Bao,whisper,Tiptoe. Don't make a sound.,013_BaoBao_whisper.mp3,2.47,797e4052816bbb47fae1
+14,Bao Bao,scared,"Peekaboo! It's peeking, too!",014_BaoBao_scared.mp3,2.65,6500d8a1fd3e43ddf7d4
+15,Bao Bao,surprised,Look in the water! The moon fell in!,015_BaoBao_surprised.mp3,2.64,60d9bd9fa2593a8a51b4
+16,Bao Bao,scared,"Go away, Moon! Go home!",016_BaoBao_scared.mp3,2.42,7d145ffb3d7566d94013
+17,Bao Bao,happy,Finally. Nobody is following me.,017_BaoBao_happy.mp3,2.95,9040733fe4d4015ebded
+18,Bao Bao,scared,"Everybody, hold hands!",018_BaoBao_scared.mp3,1.84,56eac03f6d114bcdaa4e
+19,Bao Bao,sad,It was so much brighter before.,019_BaoBao_sad.mp3,2.51,afb9d0fdd3d8b995f19b
+20,Bao Bao,surprised,Somebody was lighting the way for us.,020_BaoBao_surprised.mp3,2.43,5d5ab38b71ca478bfeaf
+21,Bao Bao,sorry,It was only helping me find my way home.,021_BaoBao_sorry.mp3,2.92,594935991f9e24603d57
+22,Bao Bao,sad,And I told it to go away.,022_BaoBao_sad.mp3,2.26,8102a7d08b2628f2ceb5
+23,Bao Bao,sorry,"Dear Moon, I'm sorry.",023_BaoBao_sorry.mp3,2.5,326480020b8ecc3e65fc
+24,Bao Bao,kind,Will you come back and keep me company?,024_BaoBao_kind.mp3,2.17,7e18e2dfdf098b73feb6
+25,Bao Bao,happy,The moon is back!,025_BaoBao_happy.mp3,1.55,080b5ce105d744349eb6
+26,Bao Bao,laugh,Go ahead! You can follow me every night!,026_BaoBao_laugh.mp3,3.94,9e7a20f336442fff4b77
+27,Bao Bao,curious,"I wonder if it's following Fufu, too.",027_BaoBao_curious.mp3,2.69,1d23c556e470a504e301
+28,Bao Bao,laugh,It follows everybody!,028_BaoBao_laugh.mp3,2.77,9d224dea92c969ed6e94
+29,Ollie,curious,"Bao Bao, what are you hiding from?",029_Ollie_curious.mp3,2.14,2b93a6c2de9f03043236
+30,Ollie,curious,Huh? But it followed me all the way from home.,030_Ollie_curious.mp3,2.96,a05674dbf66869036240
+31,Ollie,curious,Maybe it lost something?,031_Ollie_curious.mp3,1.5,ed110823eef238ec4eac
+32,Ollie,scared,It's still there! It's still coming!,032_Ollie_scared.mp3,2.6,b525d6436556e2f3875f
+33,Ollie,laugh,The moon is really good at peekaboo.,033_Ollie_laugh.mp3,3.08,de1bc5f2ce97882cbcd6
+34,Ollie,scared,"Oh, no! Can the moon swim?",034_Ollie_scared.mp3,2.56,9601a6c765ac9ace7f0b
+35,Ollie,curious,A cloud came. The moon is gone.,035_Ollie_curious.mp3,2.67,d1a01cb571651535c8af
+36,Ollie,scared,But I can't see the path.,036_Ollie_scared.mp3,1.68,55e642f24c7cd2baaff0
+37,Ollie,shy,That's my foot.,037_Ollie_shy.mp3,1.28,e5eb43bba5052e8fa93e
+38,Ollie,sad,It didn't want anything at all.,038_Ollie_sad.mp3,2.13,5cef2fc9158675e332c6
+39,Ollie,whisper,It's so quiet.,039_Ollie_whisper.mp3,1.64,4768488e7f774a2456e1
+40,Ollie,kind,It's not upset. The cloud is in the way.,040_Ollie_kind.mp3,2.96,a43acf151529fc33e295
+41,Ollie,excited,Nobody blows like my trunk!,041_Ollie_excited.mp3,2.37,974b25737e561049c60a
+42,Ollie,happy,I can see the path! It's bright all the way home!,042_Ollie_happy.mp3,3.32,8bb12034f14b0b42ad31
+43,Ollie,happy,"If we walk together, we keep each other company.",043_Ollie_happy.mp3,2.72,31d0e6d0023b78d7efcd
+44,Ollie,laugh,It follows everybody!,044_Ollie_laugh.mp3,2.7,e9b407c0a36725399d9a
+45,Kiki,excited,Here we are! Why are you two hiding?,045_Kiki_excited.mp3,2.67,c447f455d92bbfa33416
+46,Kiki,excited,"It followed me, too! I'm famous!",046_Kiki_excited.mp3,2.89,b400f6a0253cc5bc19d3
+47,Kiki,proud,"Let's run away! If you lose it, you win!",047_Kiki_proud.mp3,3.42,1733d54cd6ebf6cfffd5
+48,Kiki,scared,It runs faster than me!,048_Kiki_scared.mp3,1.69,ea0b9350bf5955f2645b
+49,Kiki,whisper,"Hide behind the bush, and peek out slowly.",049_Kiki_whisper.mp3,3.1,c12ac9d2077e95687c9c
+50,Kiki,excited,"Let's trick it! Go left, then right, super fast!",050_Kiki_excited.mp3,4.01,79f19dc34ae1106c2c07
+51,Kiki,curious,"Wait. One in the sky, and one in the water.",051_Kiki_curious.mp3,3.36,ebee008f59b2954cea2b
+52,Kiki,proud,There are two! It called a friend!,052_Kiki_proud.mp3,2.56,2f941b58f6b00c1b0c99
+53,Kiki,cheer,Yay! We lost it!,053_Kiki_cheer.mp3,1.75,f95068c8150ef6b07181
+54,Kiki,scared,I stepped on something squishy.,054_Kiki_scared.mp3,2.13,e7725d673f53a3d9f021
+55,Kiki,kind,Then let's call it back.,055_Kiki_kind.mp3,1.49,fe10e480310910e97ec1
+56,Kiki,excited,Let's blow the cloud away! Whoosh!,056_Kiki_excited.mp3,2.77,4c9798e5d6586f7f3771
+57,Kiki,excited,"And look, it's smiling!",057_Kiki_excited.mp3,1.97,4011eadcc460e2f2a5c8
+58,Kiki,laugh,It follows everybody!,058_Kiki_laugh.mp3,2.41,1b3813733ecaffe98a51
+59,Mimi,curious,"The moon? It followed me, too.",059_Mimi_curious.mp3,2.56,62babf493f74b0bbdecf
+60,Mimi,curious,Maybe it's lost?,060_Mimi_curious.mp3,1.29,c605c0e7d005de201d09
+61,Mimi,curious,Should we sneak?,061_Mimi_curious.mp3,1.06,1eca85b356fe690bff9f
+62,Mimi,laugh,But it's no good at hide-and-seek.,062_Mimi_laugh.mp3,2.7,4a88109a118eebadff82
+63,Mimi,laugh,We just bumped into each other!,063_Mimi_laugh.mp3,2.37,da0c840a4cf81bc24cff
+64,Mimi,surprised,Oh! It's getting dark.,064_Mimi_surprised.mp3,1.65,32b28cb2aded59545b73
+65,Mimi,scared,"Me, neither. It's so dark.",065_Mimi_scared.mp3,2.8,64eb551d0fc611f49b9f
+66,Mimi,surprised,It was the moon!,066_Mimi_surprised.mp3,1.27,50d37da98811b035be4c
+67,Mimi,sad,It must be upset.,067_Mimi_sad.mp3,1.5,783b39c515b169e67d5c
+68,Mimi,excited,It's moving! The cloud is moving!,068_Mimi_excited.mp3,2.55,180658a3528c419a52c4
+69,Mimi,happy,It's following us again.,069_Mimi_happy.mp3,1.51,812ae5244abfcc4a01c2
+70,Mimi,laugh,It follows everybody!,070_Mimi_laugh.mp3,2.34,90847ec3a23caa54fb1a
+71,Fufu,excited,Everybody! The moon is following me!,071_Fufu_excited.mp3,2.43,09aea9acb18cc40aa224
+72,Fufu,excited,"Today I learned that even on a dark night, the moon keeps us company!",072_Fufu_excited.mp3,4.11,915b431ef2dde935d18d
+73,Fufu,happy,Let's open Fufu's sticker book!,073_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+74,Fufu,curious,"It's round and bright, and it shines at night. It's the...?",074_Fufu_curious.mp3,3.3,f6a3ce50feae7e1b8550
+75,Fufu,neutral,Moon.,075_Fufu_neutral.mp3,0.7,6991c7d742d4d02a0424
+76,Fufu,curious,We walk so softly that nobody hears us. We...?,076_Fufu_curious.mp3,3.64,a79fed938a7c8bc97c75
+77,Fufu,neutral,Sneak.,077_Fufu_neutral.mp3,0.69,f9ce5db175e1f7ae5c9e
+78,Fufu,curious,"I don't want to be alone. Come sit with me, and...?",078_Fufu_curious.mp3,3.01,aaaf613bae070a53208a
+79,Fufu,neutral,Keep me company.,079_Fufu_neutral.mp3,0.98,f61882f17015f3623900
