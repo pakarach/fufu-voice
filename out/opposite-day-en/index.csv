@@ -1,0 +1,92 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Opposite Day,001_Toby1x_excited.mp3,1.14,be71a61a4c4042a8e56a
+2,Toby1x,excited,Wow! I don't want to play at all!,002_Toby1x_excited.mp3,2.06,d23e34ac570386520868
+3,Toby1x,laugh,Nope!,003_Toby1x_laugh.mp3,1.15,39960c230c66ee8ce766
+4,Toby1x,cheer,Yay!,004_Toby1x_cheer.mp3,0.9,c85babd6323cbc74c1bf
+5,Toby1x,excited,I'm not jumping! I'm not jumping!,005_Toby1x_excited.mp3,2.04,d2131a76a35e24da477d
+6,Toby1x,proud,I know! I'm no good at this!,006_Toby1x_proud.mp3,2.06,83a586dba05f51b1612a
+7,Toby1x,excited,It's not pretty. It's the least pretty picture in the world!,007_Toby1x_excited.mp3,3.39,774b6e0a5f66031a32eb
+8,Toby1x,excited,I won't! I won't go right now!,008_Toby1x_excited.mp3,1.9,c7536d1bafe32b7da4cf
+9,Toby1x,excited,I'm not back!,009_Toby1x_excited.mp3,1.03,98113fa7475bdeb131ec
+10,Toby1x,happy,No! I don't like it at all!,010_Toby1x_happy.mp3,1.88,e2cf002642884f29d32a
+11,Toby1x,cheer,"I really, really don't! I don't want it!",011_Toby1x_cheer.mp3,2.57,b2c284a3f15442527a3a
+12,Toby1x,proud,Ha ha! I'm the meanest!,012_Toby1x_proud.mp3,2.14,f7a27d7ad85ee4961ac3
+13,Toby1x,excited,Wow! You want to talk to me that much?,013_Toby1x_excited.mp3,2.4,5cc25406650d4122dc0c
+14,Toby1x,excited,"I know, right? I'm not having fun, too!",014_Toby1x_excited.mp3,2.52,6dc9392dddc34d199224
+15,Toby1x,curious,Hey. Why is Mimi way over there?,015_Toby1x_curious.mp3,2.19,2f144d7d8fbe364cc20b
+16,Toby1x,curious,"Mr. Geo, crying means laughing, right?",016_Toby1x_curious.mp3,2.58,7af0b7282ee07f5ebf38
+17,Toby1x,surprised,But we're all playing the game.,017_Toby1x_surprised.mp3,1.71,b095092d9f4878c39523
+18,Toby1x,scared,What? The game was over?,018_Toby1x_scared.mp3,2.02,a13b7f0014b2ed4915a6
+19,Toby1x,sad,So Mimi thought I meant every word.,019_Toby1x_sad.mp3,2.15,5fb674050ea221811743
+20,Toby1x,sad,"Mr. Geo, can I borrow the bell?",020_Toby1x_sad.mp3,2.44,cfc0ecf110df86abdb30
+21,Toby1x,sorry,"Mimi, I'm sorry.",021_Toby1x_sorry.mp3,1.7,779ed46fc64e2d168e76
+22,Toby1x,sorry,"No more game. This time, I mean it.",022_Toby1x_sorry.mp3,2.87,2dc3d08233cf29abe032
+23,Toby1x,kind,Your picture is beautiful. I love it.,023_Toby1x_kind.mp3,2.63,fdf1815d59ccfa09284a
+24,Toby1x,happy,Really. I want to be your friend every day.,024_Toby1x_happy.mp3,2.44,67ec0744a0ea81ee0a75
+25,Toby1x,surprised,"Hey! Then you were saying opposites, too!",025_Toby1x_surprised.mp3,2.5,62f1678f965d63726a44
+26,Toby1x,surprised,Oh!,026_Toby1x_surprised.mp3,0.54,4b883dd15f5dbae048a9
+27,Toby1x,proud,The prettiest in the world. No opposites!,027_Toby1x_proud.mp3,2.6,2ea3842cd975e72ee462
+28,Toby1x,surprised,Mr. Geo!,028_Toby1x_surprised.mp3,1.13,8c90c37cd23015a615ce
+29,Mr. Geo,happy,"Good night, children!",029_MrGeo_happy.mp3,1.06,8be9ff24755732d2f24f
+30,Mr. Geo,excited,Today is Opposite Day! We say the opposite of what we mean.,030_MrGeo_excited.mp3,4.03,ca2accfc8ba82d0a1ea7
+31,Mr. Geo,happy,"When I ring this bell, the game is over.",031_MrGeo_happy.mp3,2.51,63f3774b72752741df38
+32,Mr. Geo,excited,"Ready? Everybody, be very quiet!",032_MrGeo_excited.mp3,3.13,1b6914654a73bfe0dd92
+33,Mr. Geo,happy,"Now, please don't jump.",033_MrGeo_happy.mp3,1.55,569bd36b508e6a808f28
+34,Mr. Geo,laugh,"Toby, that was terrible!",034_MrGeo_laugh.mp3,2.73,b276e22837447448fd50
+35,Mr. Geo,happy,"Toby, please don't go and get the paints from the closet.",035_MrGeo_happy.mp3,2.92,3fa85995da1c132af166
+36,Mr. Geo,happy,"All right, everybody. The game is over.",036_MrGeo_happy.mp3,2.69,4c829a848bfb3e146a1b
+37,Mr. Geo,kind,"No, Toby. Tears can't say opposites.",037_MrGeo_kind.mp3,3.15,66871b40f726572e03e1
+38,Mr. Geo,sorry,I rang the bell already. You were getting the paints.,038_MrGeo_sorry.mp3,2.88,9df4f0c6ef6f5e4a8ba7
+39,Mr. Geo,happy,"Children, there's no homework tomorrow.",039_MrGeo_happy.mp3,2.41,f97072249f5ed1804ad0
+40,Mr. Geo,laugh,"Good night, children!",040_MrGeo_laugh.mp3,2.23,32bc887b27a6cb7aa06a
+41,Fufu,surprised,Good night? But it's morning!,041_Fufu_surprised.mp3,2.07,4ad1a2c523b0ad0f9278
+42,Fufu,cheer,Yay!,042_Fufu_cheer.mp3,0.93,4fb06193de6808619b31
+43,Fufu,happy,Oh! That means you're full!,043_Fufu_happy.mp3,1.71,45bba3ffd454c6e7bc59
+44,Fufu,laugh,So you're really full! You're so good at this!,044_Fufu_laugh.mp3,3.66,489909d2f3af1997368d
+45,Fufu,happy,Phew. Now we can talk normally.,045_Fufu_happy.mp3,2.17,863d073bf36612d674e8
+46,Fufu,curious,Hm. Is that an opposite?,046_Fufu_curious.mp3,1.85,600f7a03e782a0dc1437
+47,Fufu,laugh,No opposites means opposites!,047_Fufu_laugh.mp3,2.89,0926a78c676fcbb14f8d
+48,Fufu,sad,"Toby, this isn't fun.",048_Fufu_sad.mp3,2.09,38cfcdd789d5ab78111d
+49,Fufu,kind,We forgot to tell you. I'm sorry.,049_Fufu_kind.mp3,2.41,108b18e100c46b6ed04d
+50,Fufu,surprised,Oh!,050_Fufu_surprised.mp3,0.55,4c0ef6336e81f9cd6745
+51,Fufu,shy,"Sorry, Bao Bao. I thought you were full.",051_Fufu_shy.mp3,2.65,386f199c02b3176e7dc3
+52,Fufu,curious,"Mr. Geo, is that real? Or an opposite?",052_Fufu_curious.mp3,2.94,b2a92fdd1944a184859d
+53,Fufu,surprised,Mr. Geo!,053_Fufu_surprised.mp3,1.28,b77b27464e245c9a39f5
+54,Fufu,excited,"Today I learned about opposites, and about saying what we mean!",054_Fufu_excited.mp3,3.63,753147f47e7974a29f02
+55,Fufu,happy,Let's open Fufu's sticker book!,055_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+56,Fufu,curious,Day and night. Up and down. They are...?,056_Fufu_curious.mp3,2.98,73814697bceac9d05018
+57,Fufu,neutral,Opposite.,057_Fufu_neutral.mp3,0.74,675b8bdf8e4db9932976
+58,Fufu,curious,It goes ding-a-ling when you shake it. It's a...?,058_Fufu_curious.mp3,2.78,1b3a177ac0c3486ff942
+59,Fufu,neutral,Bell.,059_Fufu_neutral.mp3,0.61,825890b6e1921fe4cdef
+60,Fufu,curious,"When we say sorry to a friend, we're not joking. We...?",060_Fufu_curious.mp3,3.59,cbb6ee4f249734b11073
+61,Fufu,neutral,Mean it.,061_Fufu_neutral.mp3,0.77,a4787d4b8dad688f4189
+62,Mimi,laugh,"That means you really want to play, right?",062_Mimi_laugh.mp3,2.73,4442f240361c2eed546a
+63,Mimi,cheer,Yay!,063_Mimi_cheer.mp3,0.97,75501e0a619fc2e8777a
+64,Mimi,proud,"Toby, look at my picture! It's not done yet.",064_Mimi_proud.mp3,3.29,e438ded6b0c4c2d6e962
+65,Mimi,laugh,Hee hee! No thank you!,065_Mimi_laugh.mp3,2.31,d1559dce92da47eec224
+66,Mimi,happy,All done! I made this for Toby. I worked so hard on it.,066_Mimi_happy.mp3,4.31,0603d6a131dda55b40af
+67,Mimi,excited,"Toby, this is for you! Do you like it?",067_Mimi_excited.mp3,2.73,c52d2e82d4df26d6252d
+68,Mimi,surprised,You don't like it?,068_Mimi_surprised.mp3,0.91,f16fedc4a6ea5583f2e2
+69,Mimi,sad,"Toby, that's mean.",069_Mimi_sad.mp3,1.9,45219da115514140f32d
+70,Mimi,angry,I don't want to talk to you anymore. Go away!,070_Mimi_angry.mp3,2.64,fa86b4336bf5f231798d
+71,Mimi,sad,Hmph.,071_Mimi_sad.mp3,0.35,9e26537a16eaef78eb8d
+72,Mimi,sad,Is that an opposite? Or is it real?,072_Mimi_sad.mp3,2.67,8def475013be71aa3bff
+73,Mimi,shy,Really?,073_Mimi_shy.mp3,0.65,4009afc2a8335418c6d1
+74,Mimi,happy,"I'm sorry, too. I told you to go away.",074_Mimi_happy.mp3,2.74,91ae8bc2443ad907932e
+75,Mimi,shy,I didn't really want you to go.,075_Mimi_shy.mp3,1.7,7108b4a09fad100c4e16
+76,Mimi,laugh,"Oh! I was! When I got mad, it came out backwards.",076_Mimi_laugh.mp3,4.57,5628714d1e1bfc30b849
+77,Mimi,surprised,Oh!,077_Mimi_surprised.mp3,0.45,c7a8d1ad1b779342c21c
+78,Mimi,happy,My picture is up on the board!,078_Mimi_happy.mp3,1.86,2895c26e014c3f7025ad
+79,Mimi,surprised,Mr. Geo!,079_Mimi_surprised.mp3,1.27,b173e272ca9b3ac842fa
+80,Bao Bao,shy,Yay.,080_BaoBao_shy.mp3,1.06,ab96698d970927b3ab11
+81,Bao Bao,shy,"Um, I'm hungry.",081_BaoBao_shy.mp3,2.09,a2a96931b08ce9a95c85
+82,Bao Bao,scared,No. I'm really hungry.,082_BaoBao_scared.mp3,2.71,ccbde90d0c2400ef416a
+83,Bao Bao,sad,"Oh, no.",083_BaoBao_sad.mp3,1.34,5244c0dc99adf399bca6
+84,Bao Bao,happy,Then I'm hungry.,084_BaoBao_happy.mp3,1.56,ec8afa889b5545fb21a5
+85,Bao Bao,sad,No more opposites.,085_BaoBao_sad.mp3,1.83,91604722d7797f253f3f
+86,Bao Bao,sad,Sigh.,086_BaoBao_sad.mp3,1.06,0eb5961e8b55ae0da95a
+87,Bao Bao,sad,She's crying.,087_BaoBao_sad.mp3,1.48,6899e15b803e6f3508fc
+88,Bao Bao,angry,Now give me that bell!,088_BaoBao_angry.mp3,1.71,65e4b30aa1b12894132d
+89,Bao Bao,excited,"I'm hungry! Really, truly hungry! I've been hungry all day!",089_BaoBao_excited.mp3,6.04,10eb56ed630d1b127fc2
+90,Bao Bao,happy,This is so yummy. And I mean it.,090_BaoBao_happy.mp3,3.38,8e23f7417805342c5960
+91,Bao Bao,surprised,Mr. Geo!,091_BaoBao_surprised.mp3,1.46,51568cf414e189e7d827

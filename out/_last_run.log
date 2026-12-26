@@ -181,6 +181,8 @@ one-missing-en lines 126 generated 0 errors 0
 one-missing-th lines 126 generated 0 errors 0
 oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
+opposite-day-en lines 91 generated 84 errors 0
+opposite-day-th lines 91 generated 83 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
@@ -278,8 +280,8 @@ veggie-8-en lines 50 generated 0 errors 0
 veggie-8-th lines 50 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
-wave-wait-en lines 93 generated 1 errors 0
-wave-wait-th lines 93 generated 1 errors 0
+wave-wait-en lines 93 generated 0 errors 0
+wave-wait-th lines 93 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
 whispering-en lines 108 generated 0 errors 0
