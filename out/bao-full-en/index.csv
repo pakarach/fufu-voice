@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Bao Bao Isn't Hungry,001_BaoBao_happy.mp3,1.58,1ba90e857ba117abc4c3
+2,Bao Bao,kind,"Thank you, but I'm not hungry.",002_BaoBao_kind.mp3,2.49,71f04dc4764ab8873601
+3,Bao Bao,kind,Yep. Not hungry at all.,003_BaoBao_kind.mp3,2.27,899fc3b8b511bfe8f29f
+4,Bao Bao,happy,"It's pretty, but no, thank you.",004_BaoBao_happy.mp3,2.55,e7b48ef642737eb28092
+5,Bao Bao,kind,"You keep it, Kiki.",005_BaoBao_kind.mp3,1.49,8642dae5945ff8fe0399
+6,Bao Bao,happy,Not at all.,006_BaoBao_happy.mp3,1.27,a43e756b447f55405393
+7,Bao Bao,happy,Not at all.,007_BaoBao_happy.mp3,1.27,a43e756b447f55405393
+8,Bao Bao,laugh,Who forgets that?,008_BaoBao_laugh.mp3,2.37,a673220774085005c32a
+9,Bao Bao,curious,Why is everybody looking at my tummy?,009_BaoBao_curious.mp3,2.37,6b1fb2fd16179610ff59
+10,Bao Bao,laugh,Of course I'm real! Look how soft I am!,010_BaoBao_laugh.mp3,4.16,7b7d42f20bb7111bfea5
+11,Bao Bao,surprised,Oh! You're worried about me?,011_BaoBao_surprised.mp3,2.19,cf10101a2ff446465dbb
+12,Bao Bao,kind,My mommy made rice soup this morning. I had two bowls.,012_BaoBao_kind.mp3,4.3,e9d26e23ee94785c5f5a
+13,Bao Bao,happy,So now I'm full.,013_BaoBao_happy.mp3,1.61,a2204a005598ac297715
+14,Bao Bao,happy,"Yes. I get full, too, you know.",014_BaoBao_happy.mp3,2.72,2cacfe66fb96dde4112d
+15,Bao Bao,kind,"I do. But when my tummy says it's full, I stop.",015_BaoBao_kind.mp3,4.17,55c90ee2732b46390451
+16,Bao Bao,happy,Sure! Listen to your own tummy.,016_BaoBao_happy.mp3,2.52,3896c1ad1dbe95a4d834
+17,Bao Bao,laugh,That means it's hungry!,017_BaoBao_laugh.mp3,2.56,aa272545b28ded1d4e14
+18,Bao Bao,laugh,You were so worried that you forgot to eat!,018_BaoBao_laugh.mp3,3.73,c4e56f4da6159f58d7aa
+19,Bao Bao,kind,Then you three can share this bun.,019_BaoBao_kind.mp3,2.02,c49000c0958e8357d623
+20,Bao Bao,curious,Wait. Let me listen to my tummy.,020_BaoBao_curious.mp3,2.34,c424f4c8a6c911ab2c77
+21,Bao Bao,excited,Grumble! I'm hungry!,021_BaoBao_excited.mp3,2.42,e90198975c9df41786ad
+22,Mimi,happy,"Bao Bao, I brought you a warm bun!",022_Mimi_happy.mp3,2.42,47e179f4ea36ce1fbb56
+23,Mimi,surprised,Not hungry?,023_Mimi_surprised.mp3,0.87,158fa82b9fc0ec8d209f
+24,Mimi,whisper,"Fufu, Bao Bao is always hungry.",024_Mimi_whisper.mp3,3.13,226dc661544d569dcc0c
+25,Mimi,whisper,"I'm worried, too.",025_Mimi_whisper.mp3,1.32,a8bd0846095a68c5a8a3
+26,Mimi,surprised,Not even a cookie!,026_Mimi_surprised.mp3,1.37,b147472ad6eb53adb0c4
+27,Mimi,curious,Do you feel hot?,027_Mimi_curious.mp3,1.08,2f1c75a7361c71964353
+28,Mimi,surprised,What? Not the real one?,028_Mimi_surprised.mp3,2.17,2fd42a77ea45abcf103f
+29,Mimi,kind,"Let me listen, please.",029_Mimi_kind.mp3,1.59,5f022a54fa45f1644bb4
+30,Mimi,curious,But you like to eat everything!,030_Mimi_curious.mp3,1.79,e2d57dcba9ddeee849a2
+31,Mimi,shy,"Mine, too.",031_Mimi_shy.mp3,1.15,fb04f75ec32cbba27050
+32,Mimi,happy,"My tummy says, just right.",032_Mimi_happy.mp3,2.06,e408f5ce5a3ebd1f2532
+33,Mimi,happy,"No, thank you! We're full!",033_Mimi_happy.mp3,1.87,3f3744b631b6f1845e7e
+34,Mimi,laugh,He's the real one!,034_Mimi_laugh.mp3,1.85,add778ca7d063dc14d81
+35,Fufu,surprised,You're not hungry? For a bun?,035_Fufu_surprised.mp3,2.06,71182e54e68b0f202157
+36,Fufu,whisper,Something must be wrong. I'm so worried.,036_Fufu_whisper.mp3,2.96,de47c00361a6e6f7e637
+37,Fufu,excited,"Bao Bao, look! A big cookie!",037_Fufu_excited.mp3,2.44,27d9178a871149e9081f
+38,Fufu,curious,Does your tummy hurt?,038_Fufu_curious.mp3,1.2,8f72f8fa103f908cc11e
+39,Fufu,whisper,"Quick meeting. Everybody, over here.",039_Fufu_whisper.mp3,2.37,73c015b1b7077f046e4f
+40,Fufu,whisper,Then let's go and listen to his tummy.,040_Fufu_whisper.mp3,2.33,a597226a644d304e2fa9
+41,Fufu,curious,It's so quiet. Not one growl.,041_Fufu_curious.mp3,2.95,550ccff2137af5cfb1b2
+42,Fufu,sad,Then why aren't you hungry? We're worried about you.,042_Fufu_sad.mp3,3.34,6fcf1d695c27460f852f
+43,Fufu,curious,Tummies can talk?,043_Fufu_curious.mp3,1.39,441903634eeee6f6f7a5
+44,Fufu,curious,"My tummy says, grumble.",044_Fufu_curious.mp3,2.16,05d5b0548e434e6de484
+45,Fufu,happy,It's so warm and yummy.,045_Fufu_happy.mp3,1.92,b764e2b758446e94f41c
+46,Fufu,happy,"No, thank you! We're full!",046_Fufu_happy.mp3,1.83,e824b3d8de037ce318d5
+47,Fufu,laugh,He's the real one!,047_Fufu_laugh.mp3,2.08,976665d8926530a24a91
+48,Fufu,excited,"Today I learned to listen to my tummy. Eat when you're hungry, and stop when you're full. Your tummy knows best.",048_Fufu_excited.mp3,6.78,80b1830a88d72b7bb6f4
+49,Fufu,happy,Let's open Fufu's sticker book!,049_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+50,Fufu,curious,You ate it all up. Your tummy is round and happy. You're...?,050_Fufu_curious.mp3,4.37,2401ffca3119082f615e
+51,Fufu,neutral,Full.,051_Fufu_neutral.mp3,0.57,f44ac73c83d9f5f2df2e
+52,Fufu,curious,You think your friend may be sick. You feel...?,052_Fufu_curious.mp3,2.8,91eca909971ba30951b3
+53,Fufu,neutral,Worried.,053_Fufu_neutral.mp3,0.75,11761a3581844e805b22
+54,Fufu,curious,Are you hungry or full? To find out...?,054_Fufu_curious.mp3,2.31,4a7687648a7ba563ed01
+55,Fufu,neutral,Listen to your tummy.,055_Fufu_neutral.mp3,1.19,1834478d39e21120ca96
+56,Kiki,excited,I'm here! I heard Bao Bao isn't hungry!,056_Kiki_excited.mp3,2.76,78b7aac2ad0e4355b044
+57,Kiki,proud,This calls for something special. My banana!,057_Kiki_proud.mp3,3.44,5740c1b5aa926535326f
+58,Kiki,surprised,Not even a banana? This is big!,058_Kiki_surprised.mp3,2.72,28ce7b8a65950a97eb6d
+59,Kiki,curious,Then did you forget how to eat?,059_Kiki_curious.mp3,2.06,ff9b42afc468c303dc28
+60,Kiki,whisper,I think that's not the real Bao Bao.,060_Kiki_whisper.mp3,2.5,49d669d1adcd5f0971d8
+61,Kiki,whisper,The real one has a very loud tummy.,061_Kiki_whisper.mp3,2.73,e62f7513c6fea33d2fd7
+62,Kiki,scared,See? He's not the real one!,062_Kiki_scared.mp3,2.14,95222dc19939d92dadab
+63,Kiki,surprised,Full? You're just full?,063_Kiki_surprised.mp3,2.01,936eef3f6171cfe75cd0
+64,Kiki,surprised,"My tummy says grumble, too!",064_Kiki_surprised.mp3,2.24,6846f96e2afc5ae9fa93
+65,Kiki,happy,My tummy is quiet now.,065_Kiki_happy.mp3,1.93,49c6dc23c37fe37cb059
+66,Kiki,happy,"No, thank you! We're full!",066_Kiki_happy.mp3,1.91,44dd3eb82f1bb685f034
+67,Kiki,curious,What does your tummy say?,067_Kiki_curious.mp3,1.49,babb9e2166a9db9c568d
+68,Kiki,laugh,He's the real one!,068_Kiki_laugh.mp3,2.08,5f6f59f468b441a9f679
+69,Mr. Geo,happy,"Kids, I made a cake for you!",069_MrGeo_happy.mp3,2.02,1016d9cb166465b764c3
+70,Mr. Geo,surprised,All of you are full?,070_MrGeo_surprised.mp3,1.33,ff18d858af53a0aca3bd
