@@ -9,60 +9,67 @@ no,character,emotion,text,file,seconds,hash
 8,Mr. Geo,happy,"Dicey is sad, because Dicey never gets to walk on the board.",008_MrGeo_happy.mp3,4.04,fd4208533a492a8e50e1
 9,Mr. Geo,curious,What's the opposite of sad? Can you tell us?,009_MrGeo_curious.mp3,2.7,4bc4bdedffcbc61a57f8
 10,Mr. Geo,happy,Sad is the opposite of happy.,010_MrGeo_happy.mp3,2.05,0a8a0d9b3bf47ba1a9ad
-11,Mr. Geo,excited,"For each right answer, Ollie goes forward one square!",011_MrGeo_excited.mp3,3.67,73dd9e925af7171e8f43
-12,Mr. Geo,curious,What's the opposite of big?,012_MrGeo_curious.mp3,1.72,f137d15d67f0fff0a4b6
-13,Mr. Geo,curious,What's the opposite of wet?,013_MrGeo_curious.mp3,1.61,fb9c1d443416b67bd025
-14,Mr. Geo,curious,What's the opposite of hot?,014_MrGeo_curious.mp3,1.62,d05271f38265ee29901f
-15,Mr. Geo,curious,What's the opposite of night?,015_MrGeo_curious.mp3,1.66,14a63bbf187ebec74f13
-16,Mr. Geo,curious,I'm standing at the start. What's the opposite of start?,016_MrGeo_curious.mp3,3.52,593c79f91354ce812b0d
-17,Mr. Geo,happy,Start is the opposite of finish.,017_MrGeo_happy.mp3,2.21,3ab0abcb780839926d6c
-18,Mr. Geo,proud,"All right! Everybody, go forward!",018_MrGeo_proud.mp3,2.69,84b466ac75e24af6953e
-19,Mr. Geo,proud,"Everybody, go backward!",019_MrGeo_proud.mp3,2.01,fa7cd309472560bbeb6e
-20,Mr. Geo,proud,"Everybody, hands up!",020_MrGeo_proud.mp3,1.65,a0e9baf483070b6d797c
-21,Mr. Geo,proud,"Everybody, make a sad face!",021_MrGeo_proud.mp3,2.06,59a2d57b15867e810f93
-22,Mr. Geo,excited,"Then try this. Everybody, no laughing!",022_MrGeo_excited.mp3,3.03,362016e51062e9693005
-23,Mr. Geo,happy,"Remember, forward and backward, sad and happy, start and finish. They are all opposites.",023_MrGeo_happy.mp3,6.76,0d5fa775b68d831ea96b
-24,Mr. Geo,proud,"I'm on my way! Forward! One, two, three!",024_MrGeo_proud.mp3,4.46,c78fcbc8856515f68ec2
-25,Mr. Geo,surprised,Whoa! All the way back again!,025_MrGeo_surprised.mp3,2.36,077e93929e972bfbf64e
-26,Mr. Geo,happy,"And that's the end of our opposites class. Great job, everyone! Bye-bye!",026_MrGeo_happy.mp3,4.58,6124ecbf036f83bb336c
-27,Kiki,excited,"Wow, a giant board game! And we get to be the pieces!",027_Kiki_excited.mp3,4.46,a959663a96361e337620
-28,Kiki,excited,"It's a three! Go forward! One, two, three!",028_Kiki_excited.mp3,3.9,a09b9545e28f7a281af3
-29,Kiki,curious,The opposite of backward is...,029_Kiki_curious.mp3,2.33,14968bc9f0636ef5ca01
-30,Kiki,excited,The arrow turned around! Toby is going forward again!,030_Kiki_excited.mp3,3.59,07f0339be57ef33438f3
-31,Kiki,curious,"We're all at the finish, but Mr. Geo is still at the start!",031_Kiki_curious.mp3,3.96,cc7e78e9605b540c7906
-32,Kiki,laugh,Ha ha ha!,032_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
-33,Toby1x,excited,"Roll, Dicey, roll!",033_Toby1x_excited.mp3,1.62,fb13b339696e4db6eee1
-34,Toby1x,surprised,Oh no! This square is pushing me backward!,034_Toby1x_surprised.mp3,2.64,10d7bca3066f899c5c39
-35,Toby1x,excited,Forward!,035_Toby1x_excited.mp3,0.86,42944920ae74981559b0
-36,Toby1x,excited,"Mr. Geo, let's do the opposite of what you say!",036_Toby1x_excited.mp3,2.85,d762e87a290cee4eff9e
-37,Toby1x,laugh,"Hands down, down, down!",037_Toby1x_laugh.mp3,2.59,daa59dcc13771ab13265
-38,Toby1x,laugh,Ha ha ha!,038_Toby1x_laugh.mp3,1.42,8f46c2844dbb2b32f375
-39,Toby1x,laugh,Ha ha ha!,039_Toby1x_laugh.mp3,1.42,8f46c2844dbb2b32f375
-40,Fufu,happy,"It's Bao Bao's turn! Roll, Dicey!",040_Fufu_happy.mp3,2.63,2efb738142054cbde0cd
-41,Fufu,curious,"What's wrong, Dicey?",041_Fufu_curious.mp3,1.13,705d64a6c11077de9fd6
-42,Fufu,excited,Happy!,042_Fufu_excited.mp3,0.84,2e9e3344b8f96eefe375
-43,Fufu,laugh,"Look at my silly face, Dicey! Bleh!",043_Fufu_laugh.mp3,3.23,0db5df8a6241838d8cb9
-44,Fufu,excited,"Dicey is smiling! Boing, boing, boing!",044_Fufu_excited.mp3,2.99,7e3916d07f4e78d7a80a
-45,Fufu,laugh,"Backward, backward, backward!",045_Fufu_laugh.mp3,2.66,ba853464298909cad5eb
-46,Fufu,laugh,Ha ha ha!,046_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
-47,Fufu,laugh,"I can't stop! You tricked us, Mr. Geo!",047_Fufu_laugh.mp3,3.9,ff482ce4af52a19b2643
-48,Fufu,laugh,Ha ha ha!,048_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
-49,Bao Bao,curious,Huh? Dicey won't roll. And that's a sad face.,049_BaoBao_curious.mp3,4.47,d07e222d3fb4c38d6860
-50,Bao Bao,happy,"Dicey, come and walk with me!",050_BaoBao_happy.mp3,2.11,b1771b689c9ff3890008
-51,Bao Bao,excited,"It's a two! Let's go together! One, two!",051_BaoBao_excited.mp3,4.02,f69b509a0d76a0fd9768
-52,Bao Bao,surprised,"Mr. Geo, that's the backward square!",052_BaoBao_surprised.mp3,3.3,a803bc969a1ead022bb4
-53,Bao Bao,laugh,Ha ha ha!,053_BaoBao_laugh.mp3,1.62,3b426b77f5aa85134572
-54,Ollie,excited,Just four more squares to the finish!,054_Ollie_excited.mp3,2.4,4ba38d113af7121bd12c
-55,Ollie,excited,Small! One square forward!,055_Ollie_excited.mp3,2.28,53a555cda32ec43877e0
-56,Ollie,excited,Cold! Another square forward!,056_Ollie_excited.mp3,2.29,0d11bdf880d70ad0968b
-57,Ollie,proud,Finish! I'm at the finish!,057_Ollie_proud.mp3,1.93,d0c1b7c467549a6028a4
-58,Ollie,laugh,Mr. Geo finished at the start!,058_Ollie_laugh.mp3,3.36,56cbc0df02b0f10dbd5a
-59,Ollie,laugh,Ha ha ha!,059_Ollie_laugh.mp3,1.71,482c99d7a89aa099c82b
-60,Mimi,curious,But there's a mystery card at every square!,060_Mimi_curious.mp3,2.67,63b7fa4e25e713597650
-61,Mimi,excited,Dry! One more square!,061_Mimi_excited.mp3,2.08,ca781e60980cf5965648
-62,Mimi,excited,Day! He made it!,062_Mimi_excited.mp3,1.73,a6ae0087b38e13fb7eb4
-63,Mimi,excited,Hooray! You did it!,063_Mimi_excited.mp3,1.86,8a2d61a8d213e892d4a7
-64,Mimi,laugh,"Forward, forward, forward!",064_Mimi_laugh.mp3,2.51,0a77fa55ad6dcaee85a1
-65,Mimi,laugh,We're so happy!,065_Mimi_laugh.mp3,1.99,8eda9881df70bdcedb44
-66,Mimi,laugh,Ha ha ha!,066_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
-67,Mimi,laugh,Ha ha ha!,067_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
+11,Mr. Geo,happy,Can you show Dicey your sad face?,011_MrGeo_happy.mp3,2.11,c5bbc63614b3f66359de
+12,Mr. Geo,excited,Now do the opposite. A happy face!,012_MrGeo_excited.mp3,2.64,2d45fba30716d2ba144e
+13,Mr. Geo,excited,"For each right answer, Ollie goes forward one square!",013_MrGeo_excited.mp3,3.67,73dd9e925af7171e8f43
+14,Mr. Geo,curious,What's the opposite of big?,014_MrGeo_curious.mp3,1.72,f137d15d67f0fff0a4b6
+15,Mr. Geo,curious,What's the opposite of wet?,015_MrGeo_curious.mp3,1.61,fb9c1d443416b67bd025
+16,Mr. Geo,curious,What's the opposite of hot?,016_MrGeo_curious.mp3,1.62,d05271f38265ee29901f
+17,Mr. Geo,curious,What's the opposite of night?,017_MrGeo_curious.mp3,1.66,14a63bbf187ebec74f13
+18,Mr. Geo,curious,I'm standing at the start. What's the opposite of start?,018_MrGeo_curious.mp3,3.52,593c79f91354ce812b0d
+19,Mr. Geo,happy,Start is the opposite of finish.,019_MrGeo_happy.mp3,2.21,3ab0abcb780839926d6c
+20,Mr. Geo,proud,"All right! Everybody, go forward!",020_MrGeo_proud.mp3,2.69,84b466ac75e24af6953e
+21,Mr. Geo,proud,"Everybody, go backward!",021_MrGeo_proud.mp3,2.01,fa7cd309472560bbeb6e
+22,Mr. Geo,proud,"Everybody, hands up!",022_MrGeo_proud.mp3,1.65,a0e9baf483070b6d797c
+23,Mr. Geo,proud,"Everybody, make a sad face!",023_MrGeo_proud.mp3,2.06,59a2d57b15867e810f93
+24,Mr. Geo,proud,"Everybody, talk loudly!",024_MrGeo_proud.mp3,2.05,ecef6bf601f48f27aeb7
+25,Mr. Geo,proud,"Everybody, walk slowly!",025_MrGeo_proud.mp3,1.94,adbe0334261d5004f510
+26,Mr. Geo,excited,"Then try this. Everybody, no laughing!",026_MrGeo_excited.mp3,3.03,362016e51062e9693005
+27,Mr. Geo,happy,"Remember, forward and backward, sad and happy, start and finish. They are all opposites.",027_MrGeo_happy.mp3,6.76,0d5fa775b68d831ea96b
+28,Mr. Geo,proud,"I'm on my way! Forward! One, two, three!",028_MrGeo_proud.mp3,4.46,c78fcbc8856515f68ec2
+29,Mr. Geo,surprised,Whoa! All the way back again!,029_MrGeo_surprised.mp3,2.36,077e93929e972bfbf64e
+30,Mr. Geo,happy,"And that's the end of our opposites class. Great job, everyone! Bye-bye!",030_MrGeo_happy.mp3,4.58,6124ecbf036f83bb336c
+31,Kiki,excited,"Wow, a giant board game! And we get to be the pieces!",031_Kiki_excited.mp3,4.46,a959663a96361e337620
+32,Kiki,excited,"It's a three! Go forward! One, two, three!",032_Kiki_excited.mp3,3.9,a09b9545e28f7a281af3
+33,Kiki,curious,The opposite of backward is...,033_Kiki_curious.mp3,2.33,14968bc9f0636ef5ca01
+34,Kiki,excited,The arrow turned around! Toby is going forward again!,034_Kiki_excited.mp3,3.59,07f0339be57ef33438f3
+35,Kiki,curious,"We're all at the finish, but Mr. Geo is still at the start!",035_Kiki_curious.mp3,3.96,cc7e78e9605b540c7906
+36,Kiki,laugh,Ha ha ha!,036_Kiki_laugh.mp3,1.41,46aaa2b2f6e4e42a9c3c
+37,Toby1x,excited,"Roll, Dicey, roll!",037_Toby1x_excited.mp3,1.62,fb13b339696e4db6eee1
+38,Toby1x,surprised,Oh no! This square is pushing me backward!,038_Toby1x_surprised.mp3,2.64,10d7bca3066f899c5c39
+39,Toby1x,excited,Forward!,039_Toby1x_excited.mp3,0.86,42944920ae74981559b0
+40,Toby1x,excited,"Mr. Geo, let's do the opposite of what you say!",040_Toby1x_excited.mp3,2.85,d762e87a290cee4eff9e
+41,Toby1x,laugh,"Hands down, down, down!",041_Toby1x_laugh.mp3,2.59,daa59dcc13771ab13265
+42,Toby1x,laugh,Ha ha ha!,042_Toby1x_laugh.mp3,1.42,8f46c2844dbb2b32f375
+43,Toby1x,laugh,Ha ha ha!,043_Toby1x_laugh.mp3,1.42,8f46c2844dbb2b32f375
+44,Fufu,happy,"It's Bao Bao's turn! Roll, Dicey!",044_Fufu_happy.mp3,2.63,2efb738142054cbde0cd
+45,Fufu,curious,"What's wrong, Dicey?",045_Fufu_curious.mp3,1.13,705d64a6c11077de9fd6
+46,Fufu,excited,Happy!,046_Fufu_excited.mp3,0.84,2e9e3344b8f96eefe375
+47,Fufu,laugh,"Look at my silly face, Dicey! Bleh!",047_Fufu_laugh.mp3,3.23,0db5df8a6241838d8cb9
+48,Fufu,excited,"Dicey is smiling! Boing, boing, boing!",048_Fufu_excited.mp3,2.99,7e3916d07f4e78d7a80a
+49,Fufu,happy,Your happy faces are the cutest!,049_Fufu_happy.mp3,2.34,2b4b1707b01b136c3d09
+50,Fufu,laugh,"Backward, backward, backward!",050_Fufu_laugh.mp3,2.66,ba853464298909cad5eb
+51,Fufu,laugh,"Fast, fast, fast!",051_Fufu_laugh.mp3,2.3,250194d639d08de8115d
+52,Fufu,laugh,Ha ha ha!,052_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
+53,Fufu,laugh,"I can't stop! You tricked us, Mr. Geo!",053_Fufu_laugh.mp3,3.9,ff482ce4af52a19b2643
+54,Fufu,laugh,Ha ha ha!,054_Fufu_laugh.mp3,1.43,71e0970195d2e2d67843
+55,Bao Bao,curious,Huh? Dicey won't roll. And that's a sad face.,055_BaoBao_curious.mp3,4.47,d07e222d3fb4c38d6860
+56,Bao Bao,happy,"Dicey, come and walk with me!",056_BaoBao_happy.mp3,2.11,b1771b689c9ff3890008
+57,Bao Bao,excited,"It's a two! Let's go together! One, two!",057_BaoBao_excited.mp3,4.02,f69b509a0d76a0fd9768
+58,Bao Bao,surprised,"Mr. Geo, that's the backward square!",058_BaoBao_surprised.mp3,3.3,a803bc969a1ead022bb4
+59,Bao Bao,laugh,Ha ha ha!,059_BaoBao_laugh.mp3,1.62,3b426b77f5aa85134572
+60,Ollie,excited,Just four more squares to the finish!,060_Ollie_excited.mp3,2.4,4ba38d113af7121bd12c
+61,Ollie,excited,Small! One square forward!,061_Ollie_excited.mp3,2.28,53a555cda32ec43877e0
+62,Ollie,excited,Cold! Another square forward!,062_Ollie_excited.mp3,2.29,0d11bdf880d70ad0968b
+63,Ollie,proud,Finish! I'm at the finish!,063_Ollie_proud.mp3,1.93,d0c1b7c467549a6028a4
+64,Ollie,laugh,Mr. Geo finished at the start!,064_Ollie_laugh.mp3,3.36,56cbc0df02b0f10dbd5a
+65,Ollie,laugh,Ha ha ha!,065_Ollie_laugh.mp3,1.71,482c99d7a89aa099c82b
+66,Mimi,curious,But there's a mystery card at every square!,066_Mimi_curious.mp3,2.67,63b7fa4e25e713597650
+67,Mimi,excited,Dry! One more square!,067_Mimi_excited.mp3,2.08,ca781e60980cf5965648
+68,Mimi,excited,Day! He made it!,068_Mimi_excited.mp3,1.73,a6ae0087b38e13fb7eb4
+69,Mimi,excited,Hooray! You did it!,069_Mimi_excited.mp3,1.86,8a2d61a8d213e892d4a7
+70,Mimi,laugh,"Forward, forward, forward!",070_Mimi_laugh.mp3,2.51,0a77fa55ad6dcaee85a1
+71,Mimi,laugh,We're so happy!,071_Mimi_laugh.mp3,1.99,8eda9881df70bdcedb44
+72,Mimi,whisper,"Shh! Quietly, quietly.",072_Mimi_whisper.mp3,2.67,6eb53168f43f9d2dcc49
+73,Mimi,laugh,Ha ha ha!,073_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
+74,Mimi,laugh,Ha ha ha!,074_Mimi_laugh.mp3,1.56,dee40dcd299aa67112ec
