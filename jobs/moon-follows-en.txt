@@ -1,0 +1,88 @@
+Bao Bao
+<scared> The Moon Is Following Me
+<curious> It's nice and cool tonight.
+<surprised> Oh! What a big moon.
+<curious> I walk this way, and the moon comes this way.
+<scared> I walk that way, and the moon goes that way.
+<curious> I stop, and the moon stops, too.
+<scared> The moon is following me!
+<whisper> Shh! The moon is following me.
+<surprised> It's following both of us?
+<curious> What does it want?
+<scared> One, two, three, run!
+<scared> And it's not even tired!
+<whisper> Tiptoe. Don't make a sound.
+<scared> Peekaboo! It's peeking, too!
+<surprised> Look in the water! The moon fell in!
+<scared> Go away, Moon! Go home!
+<happy> Finally. Nobody is following me.
+<scared> Everybody, hold hands!
+<sad> It was so much brighter before.
+<surprised> Somebody was lighting the way for us.
+<sorry> It was only helping me find my way home.
+<sad> And I told it to go away.
+<sorry> Dear Moon, I'm sorry.
+<kind> Will you come back and keep me company?
+<happy> The moon is back!
+<laugh> Go ahead! You can follow me every night!
+<curious> I wonder if it's following Fufu, too.
+<laugh> It follows everybody!
+
+Ollie
+<curious> Bao Bao, what are you hiding from?
+<curious> Huh? But it followed me all the way from home.
+<curious> Maybe it lost something?
+<scared> It's still there! It's still coming!
+<laugh> The moon is really good at peekaboo.
+<scared> Oh, no! Can the moon swim?
+<curious> A cloud came. The moon is gone.
+<scared> But I can't see the path.
+<shy> That's my foot.
+<sad> It didn't want anything at all.
+<whisper> It's so quiet.
+<kind> It's not upset. The cloud is in the way.
+<excited> Nobody blows like my trunk!
+<happy> I can see the path! It's bright all the way home!
+<happy> If we walk together, we keep each other company.
+<laugh> It follows everybody!
+
+Kiki
+<excited> Here we are! Why are you two hiding?
+<excited> It followed me, too! I'm famous!
+<proud> Let's run away! If you lose it, you win!
+<scared> It runs faster than me!
+<whisper> Hide behind the bush, and peek out slowly.
+<excited> Let's trick it! Go left, then right, super fast!
+<curious> Wait. One in the sky, and one in the water.
+<proud> There are two! It called a friend!
+<cheer> Yay! We lost it!
+<scared> I stepped on something squishy.
+<kind> Then let's call it back.
+<excited> Let's blow the cloud away! Whoosh!
+<excited> And look, it's smiling!
+<laugh> It follows everybody!
+
+Mimi
+<curious> The moon? It followed me, too.
+<curious> Maybe it's lost?
+<curious> Should we sneak?
+<laugh> But it's no good at hide-and-seek.
+<laugh> We just bumped into each other!
+<surprised> Oh! It's getting dark.
+<scared> Me, neither. It's so dark.
+<surprised> It was the moon!
+<sad> It must be upset.
+<excited> It's moving! The cloud is moving!
+<happy> It's following us again.
+<laugh> It follows everybody!
+
+Fufu
+<excited> Everybody! The moon is following me!
+<excited> Today I learned that even on a dark night, the moon keeps us company!
+<happy> Let's open Fufu's sticker book!
+<curious> It's round and bright, and it shines at night. It's the...?
+<neutral> Moon.
+<curious> We walk so softly that nobody hears us. We...?
+<neutral> Sneak.
+<curious> I don't want to be alone. Come sit with me, and...?
+<neutral> Keep me company.
