@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,รถบั๊มต่อเสียง,001_MrGeo_happy.mp3,1.34,5ed6fd4230d35ba825d9
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ต่อเสียงให้เป็นคำครับ,002_MrGeo_happy.mp3,2.95,eb13e8110b0b8f619aec
+3,Mr. Geo,ดีใจ,ตอน รถบั๊มต่อเสียง,003_MrGeo_happy.mp3,2.15,127243e8893ff0c85d7d
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,อย่าเพิ่งพูดชื่อครับ พูดเสียงทีละตัวก่อน,005_MrGeo_happy.mp3,2.94,e90a030536f89f13b6cf
+6,Mr. Geo,ดีใจ,เคอะ อะ เพอะ,006_MrGeo_happy.mp3,1.39,1d4dd6de2924fcdea84b
+7,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! พูดเสียงต่อกันเร็วขึ้น เร็วขึ้น จะกลายเป็นคำ,007_MrGeo_proud.mp3,5.5,29d80896fceca86b4761
+8,Mr. Geo,ตื่นเต้น,เคอะ อะ เพอะ เคอะ อะ เพอะ cup,008_MrGeo_excited.mp3,3.43,d73a2ca44ae4f7724eb7
+9,Mr. Geo,สงสัย,เพื่อนๆ ลองพูดต่อกันเร็วๆ ได้คำว่าอะไรครับ,009_MrGeo_curious.mp3,2.45,59184ff2dc6b9bb07e3f
+10,Mr. Geo,ตื่นเต้น,คราวนี้เพื่อนๆ อ่านเองนะครับ ฟังเสียงดีๆ,010_MrGeo_excited.mp3,2.96,99e448789c3c5289a2ea
+11,Mr. Geo,ดีใจ,ฟว แอะ นนน,011_MrGeo_happy.mp3,1.47,9c9a02eeaf719fb971d3
+12,Mr. Geo,ดีใจ,มมม แอะ เพอะ,012_MrGeo_happy.mp3,1.39,8b86427a6ae5e13c4da6
+13,Mr. Geo,ดีใจ,เบอะ เอาะ คซ,013_MrGeo_happy.mp3,1.34,02b24aaa1dd3fecd5084
+14,Mr. Geo,เชียร์,เก่งมาก! อ่านได้ตั้งสามคำแล้ว,014_MrGeo_cheer.mp3,2.48,488a3f36fd7da3c66edc
+15,Mr. Geo,ภูมิใจ,จำไว้นะครับ พูดเสียงต่อกันเร็วๆ จะกลายเป็นคำ,015_MrGeo_proud.mp3,3.95,a290ee507415c0fb8c01
+16,Mr. Geo,ภูมิใจ,ครูคำนวณมาแล้ว ไม่ชนใครแน่นอนครับ,016_MrGeo_proud.mp3,2.78,44b3762a7b39cd807b8a
+17,Mr. Geo,ดีใจ,คอครู กลายเป็นหนังสือไปแล้วครับ,017_MrGeo_happy.mp3,2.12,96079c9d86eaf3375606
+18,Mr. Geo,ใจดี,รู้เสียงของตัวอักษรแล้ว ต่อเสียงเป็นคำได้ ก็อ่านหนังสือได้แล้วครับ,018_MrGeo_kind.mp3,4.87,506ef65d382539afcfb0
+19,Toby1x,ตื่นเต้น,รถบั๊มมีตัวอักษรด้วย มีสามคันเลย,019_Toby1x_excited.mp3,2.65,29dee44c3ea9520236b8
+20,Toby1x,สงสัย,ได้สามเสียง แต่ยังไม่เป็นคำเลย,020_Toby1x_curious.mp3,2.15,7e1d1edab58108dde4cc
+21,Toby1x,ดีใจ,ฟว แอะ นนน ฟว แอะ นนน van,021_Toby1x_happy.mp3,2.13,d1a410955fc307f780de
+22,Toby1x,ดีใจ,เบอะ เอาะ คซ เบอะ เอาะ คซ box,022_Toby1x_happy.mp3,2.99,6408d1998f71b91e09f0
+23,Toby1x,ตกใจ,โครมเลย ชนเต็มๆ,023_Toby1x_surprised.mp3,1.85,4195ff91ac297320407b
+24,Toby1x,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,024_Toby1x_excited.mp3,2.48,9dd37a2572c4ae7fa986
+25,Toby1x,เชียร์,อ่านได้แล้ว!,025_Toby1x_cheer.mp3,0.86,90892d924ccc10d29054
+26,Mimi,สงสัย,ซี ยู พี อ่านว่าอะไรคะ,026_Mimi_curious.mp3,1.91,2bae137c0b103fcafaa3
+27,Mimi,ตกใจ,ชนกันปุ๊บ กลายเป็นถ้วยเลย,027_Mimi_surprised.mp3,2.15,5fce471f41d4c11081ca
+28,Mimi,ดีใจ,มมม แอะ เพอะ มมม แอะ เพอะ map,028_Mimi_happy.mp3,2.6,1ad685a3c51940d0cbf7
+29,Mimi,หัวเราะ,ตัวอักษรไปเรียงอยู่บนคอครูจีโอ้แล้ว,029_Mimi_laugh.mp3,3.43,4c862cecccbdd2c23aa8
+30,Mimi,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,030_Mimi_excited.mp3,3.52,ddc375e45a8e5c0f0d15
+31,Mimi,เชียร์,อ่านได้แล้ว!,031_Mimi_cheer.mp3,0.97,0d6db7897119e6b84ba7
+32,Kiki,ตื่นเต้น,ตากิกิบ้าง คันนี้อ่านว่าอะไรนะ,032_Kiki_excited.mp3,2.49,9499b38ab0effda26c19
+33,Kiki,ดีใจ,เฮอะ แอะ เทอะ,033_Kiki_happy.mp3,1.32,6655a03c6a2d9cfc83e1
+34,Kiki,ตื่นเต้น,เฮอะ แอะ เทอะ เฮอะ แอะ เทอะ hat,034_Kiki_excited.mp3,2.88,9f89363e7088daa20a92
+35,Kiki,ดีใจ,ได้ตาข่าย อ่านได้อีกคำแล้ว,035_Kiki_happy.mp3,2.43,940469eb066112b87182
+36,Kiki,ตื่นเต้น,เหลือรถว่างหนึ่งคัน ครูจีโอ้ขับสิคะ,036_Kiki_excited.mp3,2.87,305b059323e677528166
+37,Kiki,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,037_Kiki_excited.mp3,3.19,329588c8ad6a9b5f5737
+38,Kiki,เชียร์,อ่านได้แล้ว!,038_Kiki_cheer.mp3,1.12,1b2e46690dcad2587f7a
+39,Ollie,หัวเราะ,หมวกกระเด็นมาอยู่บนหัวออลลี่,039_Ollie_laugh.mp3,2.8,eae315fcead073f8173c
+40,Ollie,ดีใจ,ตาออลลี่ต่อเสียงบ้าง,040_Ollie_happy.mp3,1.73,b404237ed6a03d3d2d02
+41,Ollie,ดีใจ,นนน เอะ เทอะ,041_Ollie_happy.mp3,1.46,b5dbd61f4c14c8b58b67
+42,Ollie,ตื่นเต้น,นนน เอะ เทอะ นนน เอะ เทอะ net,042_Ollie_excited.mp3,3.12,877a5f9333fda3c7b7a9
+43,Ollie,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,043_Ollie_excited.mp3,4.49,7d4bcbdef08e7edfc470
+44,Ollie,เชียร์,อ่านได้แล้ว!,044_Ollie_cheer.mp3,1.04,d899f6563484ab6b8d00
+45,Bao Bao,ดีใจ,คำนี้ของโปรดเปาเปาเลย,045_BaoBao_happy.mp3,2.33,cc83d1682b3079e4005d
+46,Bao Bao,ดีใจ,เจอะ แอะ มมม,046_BaoBao_happy.mp3,1.63,9856994e40ddcee85321
+47,Bao Bao,ตื่นเต้น,เจอะ แอะ มมม เจอะ แอะ มมม jam,047_BaoBao_excited.mp3,3.66,f4cd6f6d0e9ec1faf0a1
+48,Bao Bao,ตกใจ,พระอาทิตย์มาเล่นรถบั๊มด้วย,048_BaoBao_surprised.mp3,2.07,98ffd26a2d1faca91877
+49,Bao Bao,สงสัย,อ่านว่าอะไรนะ ช่วยกันอ่านหน่อย,049_BaoBao_curious.mp3,2.17,9b5d8f45557970b0c86a
+50,Bao Bao,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,050_BaoBao_excited.mp3,4.13,4caca41f0585faf7828c
+51,Bao Bao,เชียร์,อ่านได้แล้ว!,051_BaoBao_cheer.mp3,1.1,34ee1605411aa99a1624
+52,Fufu,หัวเราะ,แยม! เปาเปาหิวอีกแล้ว,052_Fufu_laugh.mp3,2.95,f8846bcf74d8e907b770
+53,Fufu,ตื่นเต้น,ตาฟูๆ บ้าง ขอคำที่สว่างที่สุด,053_Fufu_excited.mp3,2.5,2bf4c5851f072d76ac98
+54,Fufu,ดีใจ,ซซซ อะ นนน,054_Fufu_happy.mp3,1.43,027c5f81174f726029b6
+55,Fufu,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,055_Fufu_excited.mp3,3.59,ddea9df8a79ef6fee02c
+56,Fufu,ตื่นเต้น,ซซซ อะ นนน ซซซ อะ นนน sun,056_Fufu_excited.mp3,3.59,ddea9df8a79ef6fee02c
+57,Fufu,เชียร์,อ่านได้แล้ว!,057_Fufu_cheer.mp3,1.1,1202d3247b62f94aacb3

@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Bumper Car Words,001_MrGeo_happy.mp3,1.65,16b7104b4630eb71fa32
+2,Mr. Geo,happy,"Today, we're putting sounds together to make words.",002_MrGeo_happy.mp3,2.85,16ae0c65c6bcf518d8e6
+3,Mr. Geo,happy,It's called The Bumper Car Words.,003_MrGeo_happy.mp3,2.2,cda8b0fabdc87434e918
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Don't say the names yet. Say the sounds, one by one.",005_MrGeo_happy.mp3,3.58,d319bbce62804f3299ce
+6,Mr. Geo,happy,"c, u, p.",006_MrGeo_happy.mp3,1.47,3e857261ed738709a68b
+7,Mr. Geo,proud,"Mr. Geo's rule! Say the sounds faster and faster, and they turn into a word!",007_MrGeo_proud.mp3,5.72,91afb45b76a793bba9fe
+8,Mr. Geo,excited,"c, u, p, c, u, p, cup!",008_MrGeo_excited.mp3,2.99,3bc2613274539e21b57f
+9,Mr. Geo,curious,Can you say it faster and faster? What is the word?,009_MrGeo_curious.mp3,3.16,532b4f7fa739022cd137
+10,Mr. Geo,excited,Now it's your turn to read! Listen to the sounds!,010_MrGeo_excited.mp3,3.12,f58b65021c274df326ca
+11,Mr. Geo,happy,"v, a, n.",011_MrGeo_happy.mp3,1.68,f3c46ac4ce6bd46b3fe7
+12,Mr. Geo,happy,"m, a, p.",012_MrGeo_happy.mp3,1.51,b34c86116cc6b9c1f07b
+13,Mr. Geo,happy,"b, o, x.",013_MrGeo_happy.mp3,1.69,fabc34c8aa13bfc13501
+14,Mr. Geo,cheer,Well done! You just read three words!,014_MrGeo_cheer.mp3,3.12,95fc5c11b663b0b9b3d1
+15,Mr. Geo,proud,"Remember, say the sounds faster and faster, and they turn into a word.",015_MrGeo_proud.mp3,4.69,72a459598964a3f08083
+16,Mr. Geo,proud,I did all the math. I will not bump into anyone!,016_MrGeo_proud.mp3,3.61,a82426408bd04ab3793a
+17,Mr. Geo,happy,My neck turned into a book!,017_MrGeo_happy.mp3,1.9,f450d24c31a80010644e
+18,Mr. Geo,kind,"You know the letter sounds, and you can put them together. That means you can read!",018_MrGeo_kind.mp3,4.61,6a02b7acb5a477f26ce8
+19,Toby1x,excited,Bumper cars with letters on them! There are three!,019_Toby1x_excited.mp3,2.92,c9a70cb9342d8e7ec3b3
+20,Toby1x,curious,That's three sounds. But it's not a word yet!,020_Toby1x_curious.mp3,2.78,80931a44cb6ca32b90e2
+21,Toby1x,happy,"v, a, n, v, a, n, van!",021_Toby1x_happy.mp3,2.92,3c4d22c6f1fd54509e98
+22,Toby1x,happy,"b, o, x, b, o, x, box!",022_Toby1x_happy.mp3,2.51,5154cb2cdb197a491085
+23,Toby1x,surprised,Crash! That was a big bump!,023_Toby1x_surprised.mp3,2.17,387429fa7d468d45e9d1
+24,Toby1x,excited,"s, u, n, s, u, n, sun!",024_Toby1x_excited.mp3,2.42,795f244211c16613f32c
+25,Toby1x,cheer,We can read!,025_Toby1x_cheer.mp3,1.05,8a7c7a85456f1abe2ade
+26,Mimi,curious,"C, U, P. What does it say?",026_Mimi_curious.mp3,2.87,9787da96f095e9057e8c
+27,Mimi,surprised,"They bumped together, and made a cup!",027_Mimi_surprised.mp3,2.36,90cd81bbd250fe62eaa0
+28,Mimi,happy,"m, a, p, m, a, p, map!",028_Mimi_happy.mp3,3.05,c361981394eb0816904b
+29,Mimi,laugh,The letters are all lined up on Mr. Geo's neck!,029_Mimi_laugh.mp3,3.64,9e2888d5dbec197c13ed
+30,Mimi,excited,"s, u, n, s, u, n, sun!",030_Mimi_excited.mp3,3.37,5f2928150ca9521800eb
+31,Mimi,cheer,We can read!,031_Mimi_cheer.mp3,1.11,70baf29199fe2de76225
+32,Kiki,excited,Kiki's turn! What do these cars say?,032_Kiki_excited.mp3,2.8,86c8d808d60784512b75
+33,Kiki,happy,"h, a, t.",033_Kiki_happy.mp3,1.48,966e82a5fe3c8db14a80
+34,Kiki,excited,"h, a, t, h, a, t, hat!",034_Kiki_excited.mp3,2.93,3f430c4c2046a4c6234a
+35,Kiki,happy,A net! That's one more word we can read!,035_Kiki_happy.mp3,3.01,741f8932fccbb6814c57
+36,Kiki,excited,"There's one empty car! Mr. Geo, you drive!",036_Kiki_excited.mp3,3.61,7f997d23664443239603
+37,Kiki,excited,"s, u, n, s, u, n, sun!",037_Kiki_excited.mp3,3.38,e836d8055e64b6176775
+38,Kiki,cheer,We can read!,038_Kiki_cheer.mp3,1.23,8020a054bd00cfa3ed4c
+39,Ollie,laugh,The hat landed right on Ollie's head!,039_Ollie_laugh.mp3,3.32,843d61654f46b1724885
+40,Ollie,happy,Now it's Ollie's turn!,040_Ollie_happy.mp3,1.59,8bd2c54d1c7eef1d8ebc
+41,Ollie,happy,"n, e, t.",041_Ollie_happy.mp3,1.87,098f3e7930dc20e14395
+42,Ollie,excited,"n, e, t, n, e, t, net!",042_Ollie_excited.mp3,3.65,2582f8da1d03cfa0118e
+43,Ollie,excited,"s, u, n, s, u, n, sun!",043_Ollie_excited.mp3,3.78,ded4a4f6f66364fda843
+44,Ollie,cheer,We can read!,044_Ollie_cheer.mp3,1.19,d7c738c18a7970e45d1e
+45,Bao Bao,happy,This word is something Bao Bao loves!,045_BaoBao_happy.mp3,2.69,0fc2fed264cb18ceeaa1
+46,Bao Bao,happy,"j, a, m.",046_BaoBao_happy.mp3,2.22,52307ee4da6af0514d59
+47,Bao Bao,excited,"j, a, m, j, a, m, jam!",047_BaoBao_excited.mp3,3.43,2f8f103978ae59def115
+48,Bao Bao,surprised,"The sun came to play bumper cars, too!",048_BaoBao_surprised.mp3,2.74,5b954f1ee0e600bd97bf
+49,Bao Bao,curious,What does it say? Let's read it together!,049_BaoBao_curious.mp3,2.65,ce477fae9522ed05ca57
+50,Bao Bao,excited,"s, u, n, s, u, n, sun!",050_BaoBao_excited.mp3,4.42,6ea835113da66bb6d919
+51,Bao Bao,cheer,We can read!,051_BaoBao_cheer.mp3,1.27,062c13acaaac541c3aa2
+52,Fufu,laugh,Jam! Bao Bao is hungry again!,052_Fufu_laugh.mp3,3.3,f5d346c1a63894a3afbe
+53,Fufu,excited,Fufu's turn! Let's make the brightest word of all!,053_Fufu_excited.mp3,3.31,53261552c537e450f0c9
+54,Fufu,happy,"s, u, n.",054_Fufu_happy.mp3,1.55,f0af92b00ae2db17124a
+55,Fufu,excited,"s, u, n, s, u, n, sun!",055_Fufu_excited.mp3,3.19,359698b6ea206e0caba5
+56,Fufu,excited,"s, u, n, s, u, n, sun!",056_Fufu_excited.mp3,3.19,359698b6ea206e0caba5
+57,Fufu,cheer,We can read!,057_Fufu_cheer.mp3,1.21,b478a0a4dfd85a8bf4ef
