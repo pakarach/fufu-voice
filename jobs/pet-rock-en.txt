@@ -1,0 +1,77 @@
+Fufu
+<excited> Fufu's Pet Rock
+<excited> Mimi, look! I found a rock!
+<proud> No, it's special! It's the roundest one in the forest.
+<excited> I'll take care of it. First, I have to give it a name.
+<happy> Its name is Roundy!
+<kind> Roundy is shy.
+<happy> Roundy, do you want a leaf?
+<excited> That's the cutest!
+<curious> Where did the leaf go?
+<happy> I'll get another one. Stay here, Roundy.
+<surprised> Huh? Roundy moved!
+<excited> Roundy can walk!
+<curious> Then let's turn around and peek.
+<kind> Roundy isn't a ghost. Roundy is my friend.
+<kind> It's okay, Roundy. I'm right here.
+<surprised> Roundy has a head!
+<laugh> I had a pet turtle all day!
+<sad> Do you want to go home, Roundy?
+<sad> But I want to keep Roundy.
+<sad> I would miss it a lot.
+<kind> Then I'll walk you home, Roundy.
+<happy> That's okay. We get to walk together longer.
+<kind> Bye-bye, Roundy.
+<happy> Roundy has a mommy, a daddy, and a big brother.
+<laugh> Ha ha ha ha!
+<excited> Today I learned about letting a friend go home. When you love a friend, you help them get back home.
+<happy> Let's open Fufu's sticker book!
+<curious> It's hard and round, and it has no legs. It's a...?
+<neutral> Rock.
+<curious> You found a new friend. What will you call it? You have to...?
+<neutral> Give it a name.
+<curious> Playtime is over. Mommy and Daddy are waiting. It's time to...?
+<neutral> Go home.
+
+Mimi
+<curious> It's just a rock.
+<laugh> Hello, Roundy.
+<kind> I'll put a bow on it, so it looks pretty.
+<laugh> But it was sitting the whole time!
+<curious> Maybe the wind took it.
+<curious> Toby, is this a trick?
+<laugh> Rocks can't walk.
+<surprised> It moved again!
+<kind> You're right. It didn't hurt anyone.
+<whisper> Everybody, stay very still.
+<surprised> It's not a rock! It's a turtle!
+<kind> Roundy keeps looking that way.
+<kind> That's why it kept moving. It was walking home.
+<kind> If somebody took you away, would you miss your home?
+<happy> We're here, Roundy.
+<laugh> Those aren't rocks. That's Roundy's family!
+<laugh> Ha ha ha ha!
+
+Toby1x
+<laugh> You want to give a rock a name?
+<curious> It's not answering.
+<laugh> Rocks can't eat leaves!
+<excited> Roundy, sit! Good job!
+<surprised> It was right here!
+<surprised> It was there, and now it's here!
+<surprised> No! I went to get leaves, too!
+<whisper> One, two, three, turn!
+<scared> A ghost rock!
+<whisper> Something is coming out.
+<excited> And legs! Four legs!
+<laugh> So that's where the leaf went!
+<curious> There's a stream over there.
+<kind> I want Roundy to stay, too.
+<curious> Turtles walk so slowly.
+<surprised> Look! There are three more rocks!
+<excited> Mr. Geo, does your rock have legs?
+<laugh> Ha ha ha ha!
+
+Mr. Geo
+<sleepy> Kids, has anyone seen my rock?
+<surprised> Legs?
