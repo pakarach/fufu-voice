@@ -1,0 +1,84 @@
+Kiki
+<proud> Teacher Kiki
+<proud> Being a teacher is easy! You just stand by the board and talk.
+<excited> Really? I get to be the teacher?
+<proud> All right, students. Teacher Kiki is ready to begin.
+<happy> Today, we're going to draw a cat.
+<happy> Yes, Little Geo?
+<proud> To tickle their friends.
+<curious> Because... because it's fun.
+<angry> Little Geo, you have to raise your hand first.
+<curious> Um, just raise it halfway, please.
+<surprised> One at a time, please! One at a time!
+<sad> I haven't taught anything yet.
+<angry> Everybody, sit down!
+<sad> I didn't want to yell. I'm just tired.
+<curious> How come Mr. Geo never yells like that?
+<curious> Little Geo, why aren't you drawing?
+<curious> What should I say?
+<kind> I know. I'll say what Mr. Geo always says to me.
+<kind> Take your time. I can be patient. I can wait.
+<kind> It doesn't have to be pretty. Just draw one line.
+<excited> See? You have one line. Is that the cat's tail?
+<excited> It's the best in the class! I'm giving you a star!
+<kind> Mr. Geo, being a teacher isn't easy at all.
+<happy> I did. The best part was when Little Geo smiled.
+<happy> Tomorrow, you can be the teacher again.
+<proud> Yes. Go home and get lots of rest.
+<laugh> Raise your hands first!
+
+Mr. Geo
+<curious> Is it? Then shall we trade places today?
+<happy> Yes. And I'll be a student.
+<excited> Call me Little Geo!
+<excited> Teacher Kiki!
+<curious> Why do cats have whiskers?
+<curious> And why do they tickle their friends?
+<curious> And why...
+<happy> My hand is up.
+<sleepy> Teacher Kiki, I'm sleepy.
+<excited> Teacher Kiki, when is snack time?
+<shy> It's nothing.
+<sad> No. This part isn't pretend.
+<shy> I'm not good at drawing. I didn't want anyone to see.
+<kind> Just one line.
+<happy> Yes! It's the tail!
+<shy> The more I drew, the more it looked like me.
+<kind> I've never gotten a star before. I'm always the one giving them out.
+<curious> But did you like it?
+<kind> That's my favorite part, too.
+<happy> I will. Do we have homework today?
+<laugh> That's the best homework ever!
+
+Toby1x
+<laugh> Mr. Geo is a student! He's the biggest kid in class!
+<excited> Teacher Kiki, I'm thirsty!
+<curious> I drew a cat. Why does it look like a potato?
+<scared> Teacher Kiki is so strict.
+<curious> Is he pretending to be naughty?
+<surprised> That cat has a very long neck.
+<excited> Then here's one from me, too!
+<excited> Teacher Kiki!
+
+Bao Bao
+<curious> So what do we call him?
+<surprised> Oh! It hit the ceiling!
+<sad> Teacher Kiki, I lost my pencil!
+<happy> Found it! It was behind my ear.
+<sad> But now I lost my eraser.
+<curious> Teacher Kiki, Little Geo isn't drawing. His paper is blank.
+<surprised> There's something Mr. Geo can't do?
+<happy> It's wearing glasses! It's so cute!
+<kind> That's true. Nobody ever gives you a star.
+<happy> And me!
+<excited> Teacher Kiki! Teacher Kiki!
+
+Fufu
+<excited> Today I learned to be patient. When we wait for a friend, that friend gets brave enough to try.
+<happy> Let's open Fufu's sticker book!
+<curious> Someone who learns with a teacher is a...?
+<neutral> Student.
+<curious> You want to talk in class. What do you do first?
+<neutral> Raise your hand.
+<curious> No yelling, no rushing. You can wait. That means you can...?
+<neutral> Be patient.
