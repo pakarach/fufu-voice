@@ -1,0 +1,90 @@
+Mimi
+<happy> Mimi Won't Get Messy
+<proud> Look! My dress is so clean and fresh!
+<surprised> Stop! There's mud right there!
+<scared> No! It will splash!
+<shy> No, thank you. I'll stay right here.
+<proud> Of course. I'm watching my feet.
+<scared> Eek! Missed me!
+<proud> Nothing can get me messy.
+<surprised> My tail? What's on my tail?
+<scared> A spot! I'm messy!
+<sad> But it will stay there forever.
+<sad> I'll be a spotty cat until I'm old.
+<sad> I'm going to sit over there. Alone.
+<scared> But there's mud everywhere.
+<curious> Ollie is so big. They can't do it alone.
+<scared> My clean dress, or Ollie?
+<excited> Ollie! I'm coming!
+<excited> Hold my hand! One, two, three, pull!
+<surprised> Splat!
+<curious> Why not?
+<surprised> It's on my face! My ears! My dress!
+<curious> Hmm. It really is soft.
+<curious> And it's cool. It tickles my feet.
+<excited> Splat! Let me jump again!
+<laugh> Dodge it, Toby! Be a ninja!
+<laugh> It's us!
+<curious> Mr. Geo, will the spots stay forever?
+<surprised> It's gone! That was so easy!
+<happy> My dress is clean again. It smells nice, too.
+<laugh> Let's go! First one there gets the first splat!
+
+Toby1x
+<excited> Mimi! The rain stopped! Let's play!
+<cheer> One, two, three, splat!
+<excited> Mimi, come and jump with us!
+<laugh> You're so quick! Like a ninja!
+<curious> Just one tiny little spot.
+<curious> Forever?
+<sad> Without Mimi, the mud isn't so soft.
+<scared> Pull! Hnngh! He won't come out!
+<surprised> Mimi is in the mud! With both feet!
+<surprised> Splat!
+<shy> Mimi, don't look at yourself yet.
+<whisper> She's smiling.
+<laugh> Ha ha! You got me!
+<laugh> It's us!
+<excited> So, do you want to jump again?
+
+Fufu
+<excited> It's a huge puddle! It's bigger than Ollie!
+<laugh> Ha ha! There's mud on my nose!
+<curious> Is it fun to just stand there?
+<excited> Dodge left! Dodge right! And spin!
+<curious> It's as small as an ant.
+<kind> Then let's play gently.
+<surprised> Ollie's feet are stuck in the mud!
+<excited> We need one more friend!
+<surprised> Splat!
+<shy> Um, you have a few more spots. A lot more.
+<cheer> Mimi jumps the highest!
+<laugh> It's us!
+<excited> Today I learned that it's okay to get messy, because it can wash off!
+<happy> Let's open Fufu's sticker book!
+<curious> It's wet, soft dirt after the rain. It's...?
+<neutral> Mud.
+<curious> There are spots on my face and my ears. I'm so...?
+<neutral> Messy.
+<curious> We use water and bubbles, and the spots are gone! They...?
+<neutral> Wash off.
+
+Ollie
+<happy> I'll jump first!
+<laugh> It's so soft! It's like stepping on cake!
+<whisper> Mimi, a drop is coming your way.
+<curious> Mimi, what about your tail?
+<kind> I think spotty cats are cute.
+<surprised> Oh, no! I can't move!
+<scared> I'm sinking a little bit more.
+<surprised> Splat!
+<happy> I'm out! Thank you, Mimi!
+<sorry> I'm sorry. It's because I got stuck.
+<laugh> It's us!
+<happy> That's right. It's stuck in my heart.
+
+Mr. Geo
+<curious> Well, I see four chocolate cakes.
+<happy> Come on. Let's get you washed.
+<kind> Mud can wash off.
+<kind> But how you helped Ollie will never wash off.
