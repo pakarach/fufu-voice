@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Mimi Won't Get Messy,,0,5579b1c1b1c133ac70b8
+2,Mimi,proud,Look! My dress is so clean and fresh!,,0,0a85f2aec0e20d08ad77
+3,Mimi,surprised,Stop! There's mud right there!,,0,9998db3f9a6beb6baf20
+4,Mimi,scared,No! It will splash!,,0,ef3bf086863d620f39cb
+5,Mimi,shy,"No, thank you. I'll stay right here.",,0,37c3757c64a0318c276d
+6,Mimi,proud,Of course. I'm watching my feet.,,0,0ac5ace8d3bc206025bc
+7,Mimi,scared,Eek! Missed me!,,0,09b22fe3177fb1df7f15
+8,Mimi,proud,Nothing can get me messy.,,0,0088991f9a08870659ea
+9,Mimi,surprised,My tail? What's on my tail?,,0,2f9054c78d2704bd357a
+10,Mimi,scared,A spot! I'm messy!,,0,f12870e63727e02cb43c
+11,Mimi,sad,But it will stay there forever.,,0,8f0aa696f151714d15eb
+12,Mimi,sad,I'll be a spotty cat until I'm old.,,0,bb0e10bcea9e556c32dc
+13,Mimi,sad,I'm going to sit over there. Alone.,,0,9a1d457c4cc53953151e
+14,Mimi,scared,But there's mud everywhere.,,0,e249dcc4817e5088a293
+15,Mimi,curious,Ollie is so big. They can't do it alone.,,0,aaf9fa6d7307fdb4f335
+16,Mimi,scared,"My clean dress, or Ollie?",,0,0e9e1d9a1f59f00d855c
+17,Mimi,excited,Ollie! I'm coming!,,0,57d36d4de1c722af62e3
+18,Mimi,excited,"Hold my hand! One, two, three, pull!",,0,1b5b08f773fcec6eb744
+19,Mimi,surprised,Splat!,,0,a2833de18227c45f10da
+20,Mimi,curious,Why not?,,0,28a5de8387ccd02a8fe2
+21,Mimi,surprised,It's on my face! My ears! My dress!,,0,c955005aa4f947bbf866
+22,Mimi,curious,Hmm. It really is soft.,,0,7e4fd11b639c8175cdd2
+23,Mimi,curious,And it's cool. It tickles my feet.,,0,663fa02c5dc83ecbc44b
+24,Mimi,excited,Splat! Let me jump again!,,0,21c607931291504e4726
+25,Mimi,laugh,"Dodge it, Toby! Be a ninja!",,0,4f7961e5631502917f08
+26,Mimi,laugh,It's us!,,0,522c6dbe98d63d2d4fc2
+27,Mimi,curious,"Mr. Geo, will the spots stay forever?",,0,4d4aec99824129b7b229
+28,Mimi,surprised,It's gone! That was so easy!,,0,4bf35565c62b17d57b11
+29,Mimi,happy,"My dress is clean again. It smells nice, too.",,0,7c116a89db60bd098bd8
+30,Mimi,laugh,Let's go! First one there gets the first splat!,,0,8a058290dfd0bc1f2be6
+31,Toby1x,excited,Mimi! The rain stopped! Let's play!,,0,99fb83c8d5323b770c4a
+32,Toby1x,cheer,"One, two, three, splat!",,0,0cbc7a21d63a68267ecf
+33,Toby1x,excited,"Mimi, come and jump with us!",,0,6ae694bfdae2ba286f93
+34,Toby1x,laugh,You're so quick! Like a ninja!,,0,efd0e0f5bcc52179bfeb
+35,Toby1x,curious,Just one tiny little spot.,,0,ddcabe78a88ff0f1c585
+36,Toby1x,curious,Forever?,,0,4cbb2e3fbc26e2e75637
+37,Toby1x,sad,"Without Mimi, the mud isn't so soft.",,0,321183effb77761d2acf
+38,Toby1x,scared,Pull! Hnngh! He won't come out!,,0,e409b18ea5e2cdc1b5d8
+39,Toby1x,surprised,Mimi is in the mud! With both feet!,,0,d20c0c2234da576c3b73
+40,Toby1x,surprised,Splat!,,0,15ed185b6d4768008808
+41,Toby1x,shy,"Mimi, don't look at yourself yet.",,0,485696e14e97d2782f86
+42,Toby1x,whisper,She's smiling.,,0,ed2d525f505e81ac13ab
+43,Toby1x,laugh,Ha ha! You got me!,,0,f83510f89a655c72e4b9
+44,Toby1x,laugh,It's us!,,0,68d2ba8b904c457c5a45
+45,Toby1x,excited,"So, do you want to jump again?",,0,106aff51fa9a35345ee0
+46,Fufu,excited,It's a huge puddle! It's bigger than Ollie!,,0,6e786ad79329c2827cef
+47,Fufu,laugh,Ha ha! There's mud on my nose!,,0,06345d54fb61caeb44e9
+48,Fufu,curious,Is it fun to just stand there?,,0,a71ffb1e0ed9deba9cc5
+49,Fufu,excited,Dodge left! Dodge right! And spin!,,0,1ae2f227cde919dcf783
+50,Fufu,curious,It's as small as an ant.,,0,6e9522885777337e7af1
+51,Fufu,kind,Then let's play gently.,,0,4b54bba89f8288dda551
+52,Fufu,surprised,Ollie's feet are stuck in the mud!,,0,c4a34ba4f3d075341dfe
+53,Fufu,excited,We need one more friend!,,0,a7a5a8d65a086f57969e
+54,Fufu,surprised,Splat!,,0,f4e4c85a4855e54d732c
+55,Fufu,shy,"Um, you have a few more spots. A lot more.",,0,34390dd1f3c38425cb38
+56,Fufu,cheer,Mimi jumps the highest!,,0,b6470f67bd6f520f28cf
+57,Fufu,laugh,It's us!,,0,f6291b99f71bb96418a8
+58,Fufu,excited,"Today I learned that it's okay to get messy, because it can wash off!",,0,96867f3c6920301ccba0
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"It's wet, soft dirt after the rain. It's...?",,0,0579682a08e2f8b5b31e
+61,Fufu,neutral,Mud.,,0,3c32d5b03ade859b7f74
+62,Fufu,curious,There are spots on my face and my ears. I'm so...?,,0,da0c26757acaf20e1d3d
+63,Fufu,neutral,Messy.,,0,ca504058211f6577633a
+64,Fufu,curious,"We use water and bubbles, and the spots are gone! They...?",,0,e41274f4921cce2d2f25
+65,Fufu,neutral,Wash off.,,0,c25019e193f421fa2315
+66,Ollie,happy,I'll jump first!,,0,b89fef40cfaf8241ebd0
+67,Ollie,laugh,It's so soft! It's like stepping on cake!,,0,f6ed04cdd2d7ec521da4
+68,Ollie,whisper,"Mimi, a drop is coming your way.",,0,759b089bfd80d884adab
+69,Ollie,curious,"Mimi, what about your tail?",,0,01a1f1ad13c3810422b5
+70,Ollie,kind,I think spotty cats are cute.,,0,5d32681be4352c07d0bb
+71,Ollie,surprised,"Oh, no! I can't move!",,0,5e4cea5de5b19bf62472
+72,Ollie,scared,I'm sinking a little bit more.,,0,0b69a1de75d7cea284b3
+73,Ollie,surprised,Splat!,,0,00c3c9e5a889bfff22ad
+74,Ollie,happy,"I'm out! Thank you, Mimi!",,0,b99846a5701f7fd335d1
+75,Ollie,sorry,I'm sorry. It's because I got stuck.,,0,eb84af3beec9b0f259f4
+76,Ollie,laugh,It's us!,,0,33f481574f99cb68a74c
+77,Ollie,happy,That's right. It's stuck in my heart.,,0,ef7512938e6bcca73de5
+78,Mr. Geo,curious,"Well, I see four chocolate cakes.",,0,0cab093964455aa3622e
+79,Mr. Geo,happy,Come on. Let's get you washed.,,0,1a7a4c21356198727e26
+80,Mr. Geo,kind,Mud can wash off.,,0,742cec089322ca372ad1
+81,Mr. Geo,kind,But how you helped Ollie will never wash off.,,0,263b53ea9ccbbbc1623a
