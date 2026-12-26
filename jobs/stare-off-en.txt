@@ -1,0 +1,83 @@
+Kiki
+<excited> The Staring Contest
+<curious> A staring contest? How do you play?
+<proud> Easy! I won't laugh. I'm the most serious one on the island.
+<laugh> Ha ha ha! Toby's nose is wiggling!
+<shy> That was just practice. Again!
+<whisper> Think sad things. No more bananas. No more bananas.
+<laugh> Ha ha ha! Toby made a funny face!
+<proud> This time I won't lose.
+<laugh> Fufu's ears can wiggle! Ha ha ha!
+<sad> Three times?
+<sad> I lost to everyone.
+<sad> No. I don't want to play. This game isn't fun.
+<sad> I'll just lose again.
+<curious> Even when I lose?
+<shy> Actually, I had lots of fun laughing, too.
+<happy> Losing can be fun, too.
+<laugh> Ha ha ha ha!
+<excited> Mr. Geo, will you have a staring contest with me?
+<curious> Mr. Geo?
+<surprised> He's asleep!
+<laugh> Ha ha ha! I lost to somebody asleep!
+<laugh> You did!
+
+Toby1x
+<excited> Kiki, let's have a staring contest!
+<proud> We look at each other. If you blink first, you lose!
+<curious> We just started!
+<proud> Okay, again!
+<curious> No more bananas?
+<surprised> I didn't do anything!
+<sad> Kiki went to sit over there.
+<neutral> Okay.
+<neutral> Mm.
+<sad> Why isn't it fun like before?
+<happy> Let's go tell Kiki!
+<kind> We stared and stared. It wasn't any fun at all.
+<excited> Then let's play again!
+<laugh> Ha ha ha ha!
+<whisper> He's not answering. He's already started!
+<surprised> He sleeps with his eyes open!
+<laugh> You did!
+
+Fufu
+<excited> And if you laugh first, you lose, too.
+<excited> My turn! Kiki, play with me.
+<kind> Want to play one more?
+<curious> Toby, should you and I play for now?
+<neutral> Mm.
+<surprised> I know! Before, we had Kiki's laugh!
+<kind> Kiki, come back and play with us.
+<happy> Yes! When you lose, we all get to laugh!
+<surprised> Look! Mr. Geo is right there.
+<surprised> He's so good! He's not moving one bit.
+<excited> Today I learned that losing can be fun. Playing and laughing together is better than winning alone.
+<happy> Let's open Fufu's sticker book!
+<curious> Two friends look at each other, and nobody can laugh. It's a...?
+<neutral> Staring contest.
+<curious> You close your eyes and open them fast. You...?
+<neutral> Blink.
+<curious> You didn't win, but you laughed with friends. So...?
+<neutral> Losing can be fun.
+
+Bao Bao
+<excited> I'll be the judge. Ready?
+<excited> One, two, three, stare!
+<surprised> All done! Kiki laughed first.
+<excited> One, two, three, stare!
+<excited> One, two, three, stare!
+<kind> Kiki lost again. That's three times.
+<neutral> One, two, three, stare.
+<curious> Nobody is laughing.
+<curious> It's so quiet. I'm getting sleepy.
+<happy> That's right. When Kiki laughs, I laugh, too.
+<kind> Your laugh is the best part of the game.
+<excited> One, two, three, stare!
+<laugh> You laughed together! You both lose!
+<whisper> Wow. He's not blinking at all.
+<laugh> You did!
+
+Mr. Geo
+<sleepy> Honk... shoo...
+<surprised> Yes? Who won?
