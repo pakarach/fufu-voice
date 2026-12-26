@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Pop-Up Book,001_MrGeo_happy.mp3,1.29,6014bd2c27af1d700fe2
+2,Mr. Geo,happy,"Today, we're learning the sounds of Q, R, S, and T.",002_MrGeo_happy.mp3,4.6,3db00a2b64c195448f81
+3,Mr. Geo,happy,It's called The Pop-Up Book.,003_MrGeo_happy.mp3,1.8,a7fd1fafb0e62c63482d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This book loves to hear letter sounds.,005_MrGeo_happy.mp3,2.34,57a3d87cad9730d8cdb8
+6,Mr. Geo,kind,This one is Q. And Q always stays close to U!,006_MrGeo_kind.mp3,4.25,1ef3e38594c69ea0390a
+7,Mr. Geo,happy,"q, q, q.",007_MrGeo_happy.mp3,1.5,d60984e5a13d9caf5e53
+8,Mr. Geo,kind,"This one is R. Curl your tongue back, and growl a little.",008_MrGeo_kind.mp3,4.38,95b7172384282e006093
+9,Mr. Geo,happy,"r, r, r.",009_MrGeo_happy.mp3,1.39,8f30bd474d51f84eca23
+10,Mr. Geo,proud,"Mr. Geo's rule! Touch your throat. Some sounds buzz, and some don't!",010_MrGeo_proud.mp3,5.51,b8758aac3916814757a5
+11,Mr. Geo,happy,R makes your throat buzz. Watch my neck!,011_MrGeo_happy.mp3,2.78,ba913f011df06bdc834b
+12,Mr. Geo,happy,rrrrrr.,012_MrGeo_happy.mp3,1.05,e95cfe684c6514a05938
+13,Mr. Geo,kind,"Put your teeth together, and let the air out.",013_MrGeo_kind.mp3,2.64,6a0f61a41647161c772c
+14,Mr. Geo,happy,"s, s, s.",014_MrGeo_happy.mp3,1.46,bd88959c33ab0bde59fc
+15,Mr. Geo,happy,That's right! S is only air. No buzz at all!,015_MrGeo_happy.mp3,4.07,04aa28a0f94495057cf0
+16,Mr. Geo,kind,Tap the tip of your tongue behind your top teeth.,016_MrGeo_kind.mp3,2.63,cac3037dc49988bb5380
+17,Mr. Geo,happy,"t, t, t.",017_MrGeo_happy.mp3,1.2,036873889e8e4b10eafd
+18,Mr. Geo,curious,Can you say the sound of T to the book?,018_MrGeo_curious.mp3,2.29,edae9e3a3466898ee11e
+19,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,019_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+20,Mr. Geo,curious,And how about this one?,020_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+21,Mr. Geo,curious,What sound does this one make?,021_MrGeo_curious.mp3,1.56,739cdc00193e79346a59
+22,Mr. Geo,curious,Last one! What sound is it?,022_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+23,Mr. Geo,cheer,Well done! You know all four sounds!,023_MrGeo_cheer.mp3,3.15,fcb024e93d28e9571507
+24,Mr. Geo,proud,"Remember, some sounds buzz, and some don't.",024_MrGeo_proud.mp3,3.45,540e22e4b0dccc7ed5ac
+25,Mr. Geo,happy,"q, r, s, t.",025_MrGeo_happy.mp3,2.24,6ee51a72d8558daef387
+26,Mr. Geo,excited,"Now I want to stand on the book, too!",026_MrGeo_excited.mp3,2.08,2b33342616abd9c2e3cd
+27,Mr. Geo,happy,Look at me! I'm a picture in the book!,027_MrGeo_happy.mp3,2.49,89719c001516280d2365
+28,Mr. Geo,surprised,Wait! Don't turn the page!,028_MrGeo_surprised.mp3,1.69,a0e33ba47adb47d47f0b
+29,Fufu,excited,This giant book is bigger than Fufu!,029_Fufu_excited.mp3,2.67,e29f67f73ad5e5b37a23
+30,Fufu,happy,"q, q, queen!",030_Fufu_happy.mp3,1.56,56f3b00d5a362feca7f0
+31,Fufu,laugh,The robot is dancing with the queen!,031_Fufu_laugh.mp3,2.88,154531e344e6e6fcce4b
+32,Fufu,excited,"Let's say a letter sound, so the book will open!",032_Fufu_excited.mp3,2.6,70a2bd503655e90e81a7
+33,Fufu,excited,"t, t, t.",033_Fufu_excited.mp3,0.86,92ff1822463c6f4f7a6c
+34,Fufu,laugh,"t, tiger!",034_Fufu_laugh.mp3,2.04,dcdf43f9df40cf39ae85
+35,Mimi,curious,It won't open. Is the book asleep?,035_Mimi_curious.mp3,2.6,3d338f25dc6197a20703
+36,Mimi,excited,A queen popped up! She's so pretty!,036_Mimi_excited.mp3,2.96,25104633c08a32ea8154
+37,Mimi,happy,"r, r, robot!",037_Mimi_happy.mp3,1.65,6e29bb75fb052910c2b7
+38,Mimi,laugh,His whole long neck is buzzing!,038_Mimi_laugh.mp3,3.01,faf4b0cfdd0c0093f6f5
+39,Mimi,happy,"t, t, tiger!",039_Mimi_happy.mp3,1.19,76ccd8810bf64676abd7
+40,Mimi,happy,"s, s, sun!",040_Mimi_happy.mp3,1.29,912404c89c75b777f66a
+41,Mimi,excited,"t, t, t.",041_Mimi_excited.mp3,0.64,ca6a90439059ee8ae1bc
+42,Mimi,laugh,"t, tiger!",042_Mimi_laugh.mp3,1.91,3ee89c798ec26b8b9289
+43,Ollie,curious,This one is S. It curves just like a snake!,043_Ollie_curious.mp3,3.59,730e18a1f2879b79922f
+44,Ollie,surprised,The sun came up! It is so bright!,044_Ollie_surprised.mp3,3.2,e935ef0963660be88f38
+45,Ollie,excited,"t, t, t.",045_Ollie_excited.mp3,0.85,23a9a924a9ce36deaf53
+46,Ollie,curious,Can we turn the page now?,046_Ollie_curious.mp3,1.44,cb610f90a90917a9db7e
+47,Ollie,laugh,"t, tiger!",047_Ollie_laugh.mp3,1.7,61697f33726404849763
+48,Kiki,happy,"s, s, sun!",048_Kiki_happy.mp3,1.49,fa7724d9b285e6a29416
+49,Kiki,curious,Kiki is touching her throat. There's no buzz!,049_Kiki_curious.mp3,3.09,4deeb3d779888d414fab
+50,Kiki,surprised,The book closed! And Mr. Geo is inside!,050_Kiki_surprised.mp3,3.36,58447a45d6326d36a1ab
+51,Kiki,excited,"t, t, t.",051_Kiki_excited.mp3,0.89,87795d4c6bab0a4984ae
+52,Kiki,laugh,"t, tiger!",052_Kiki_laugh.mp3,2.14,77d8940c52d8bd341a38
+53,Bao Bao,happy,The last one is T!,053_BaoBao_happy.mp3,1.88,6c736af228dba0ad0313
+54,Bao Bao,surprised,A tiger! What pretty stripes!,054_BaoBao_surprised.mp3,3.2,33383cf3978d196d6f87
+55,Bao Bao,excited,"t, t, t.",055_BaoBao_excited.mp3,1.22,618912a4be0cd624e38a
+56,Bao Bao,laugh,It opened! And Mr. Geo is as flat as paper!,056_BaoBao_laugh.mp3,5.14,a764e52f79b893dbf0ce
+57,Bao Bao,laugh,"t, tiger!",057_BaoBao_laugh.mp3,1.77,4477aa20fbe74a8a8926
+58,Toby1x,excited,"It sounds like a clock! Tick, tock!",058_Toby1x_excited.mp3,2.4,fc859c9e4b9a22a5bc07
+59,Toby1x,excited,"t, t, tiger!",059_Toby1x_excited.mp3,1.5,95057cd398791005c5d4
+60,Toby1x,laugh,The tiger is taking a nap on the page!,060_Toby1x_laugh.mp3,2.87,320e2dab0f9ad214450a
+61,Toby1x,happy,"r, r, robot!",061_Toby1x_happy.mp3,1.69,2c82df6ac3d847c54e91
+62,Toby1x,happy,"q, q, queen!",062_Toby1x_happy.mp3,1.42,f271c71a5f051822e78c
+63,Toby1x,excited,"t, t, t.",063_Toby1x_excited.mp3,0.77,042054cfe5ab0454d109
+64,Toby1x,laugh,"t, tiger!",064_Toby1x_laugh.mp3,1.7,d1d8765dd6daa67d6a94

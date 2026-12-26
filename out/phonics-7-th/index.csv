@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ขบวนพาเหรด เอ ถึง แซด,001_MrGeo_happy.mp3,1.97,0be90fe02290671b0cc2
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนเสียงของ เอ็กซ์ วาย แซด ครับ,002_MrGeo_happy.mp3,3.51,e8444e72db725e26e7af
+3,Mr. Geo,ดีใจ,ตอน ขบวนพาเหรด เอ ถึง แซด,003_MrGeo_happy.mp3,2.51,1861e8a070fb9fc6edae
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เอ็กซ์ วาย แซด ครับ พูดเสียงถูก ตู้จะมาต่อเอง,005_MrGeo_happy.mp3,3.46,a25485c5f57b7fe70dcb
+6,Mr. Geo,ใจดี,ตัวนี้ชื่อ เอ็กซ์ มีสองเสียงติดกันครับ,006_MrGeo_kind.mp3,2.8,0125e8a3c753f4bd2355
+7,Mr. Geo,ดีใจ,คซ คซ คซ,007_MrGeo_happy.mp3,1.46,a3942ad3dcc03b3e9647
+8,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! เสียงซ่อนอยู่ท้ายคำก็ได้,008_MrGeo_proud.mp3,3.56,fec6a5514010e0a0578b
+9,Mr. Geo,ดีใจ,box คซ,009_MrGeo_happy.mp3,1.12,efd9f0ed42b722b9211b
+10,Mr. Geo,ใจดี,ยิ้มกว้างๆ แล้วเปิดปากออกครับ,010_MrGeo_kind.mp3,2.3,2552e5bf7228231389eb
+11,Mr. Geo,ดีใจ,เยอะ เยอะ เยอะ,011_MrGeo_happy.mp3,1.26,54a2bba808d055f9d0bb
+12,Mr. Geo,ใจดี,ฟันชิดกัน แล้วทำคอสั่นๆ เหมือนผึ้งบินครับ,012_MrGeo_kind.mp3,3.41,770c1619f94e90dacc74
+13,Mr. Geo,ดีใจ,ซึซ ซึซ ซึซ,013_MrGeo_happy.mp3,1.61,cc6553d52adda031c865
+14,Mr. Geo,สงสัย,เพื่อนๆ ช่วยพูดเสียงของแซด เรียกตู้สุดท้ายหน่อย,014_MrGeo_curious.mp3,3.48,5470902e02df01bd1bbe
+15,Mr. Geo,ตื่นเต้น,มาทวนทุกตัว ตั้งแต่ เอ ถึง แซด พูดตามเลยครับ,015_MrGeo_excited.mp3,3.52,3577eff283e5e9872c92
+16,Mr. Geo,เชียร์,เก่งที่สุดเลย! รู้เสียงครบทั้งยี่สิบหกตัวแล้ว,016_MrGeo_cheer.mp3,3.44,8911a368dfb22bc72cae
+17,Mr. Geo,ตื่นเต้น,เฮอะ เฮอะ เฮอะ เฮอะ เฮอะ เฮอะ,017_MrGeo_excited.mp3,2.7,a5c896f1bef3d594e5b4
+18,Mr. Geo,ภูมิใจ,ตอนนี้รู้เสียงของตัวอักษรครบแล้ว พร้อมอ่านหนังสือแล้วครับ,018_MrGeo_proud.mp3,3.58,ef3760016a82ee6109eb
+19,Bao Bao,ตื่นเต้น,รถไฟขบวนพาเหรด ยังขาดอีกสามตู้,019_BaoBao_excited.mp3,3.07,4b9de938ff96d7365de5
+20,Bao Bao,ตื่นเต้น,ได้กล่องแล้ว มีโบว์ด้วย,020_BaoBao_excited.mp3,2.24,64663707cb96d470fc40
+21,Bao Bao,ดีใจ,เบอะ ball,021_BaoBao_happy.mp3,1.18,47a655c9ddd3f22c738e
+22,Bao Bao,ดีใจ,เฮอะ hat,022_BaoBao_happy.mp3,1.19,b5eeb325cd03713dcd8e
+23,Bao Bao,ดีใจ,นนน net,023_BaoBao_happy.mp3,1.12,e7f63e4ca12420bb1b4e
+24,Bao Bao,ดีใจ,เทอะ tiger,024_BaoBao_happy.mp3,1.22,2e4e06e6337ccf00e110
+25,Bao Bao,ดีใจ,ซึซ zebra,025_BaoBao_happy.mp3,1.22,5393a998f3acf171dfc3
+26,Bao Bao,สงสัย,รถไฟจะออกแล้ว ครูจีโอ้อยู่ไหนนะ,026_BaoBao_curious.mp3,2.92,a0240ee491788890f742
+27,Bao Bao,หัวเราะ,apple zebra,027_BaoBao_laugh.mp3,2.28,b4c0308448b80d9e71e0
+28,Fufu,สงสัย,ขาดตัวไหนบ้างนะ,028_Fufu_curious.mp3,1.18,7b792683cadd316b2f53
+29,Fufu,ดีใจ,คซ คซ box,029_Fufu_happy.mp3,1.41,67490b092030d6d8a2a9
+30,Fufu,สงสัย,แต่เสียงของเอ็กซ์ ไม่ได้อยู่หน้าคำนี่นา,030_Fufu_curious.mp3,2.65,0979c53f633c5d76f42c
+31,Fufu,ดีใจ,แอะ apple,031_Fufu_happy.mp3,0.7,a8b022756442de46f729
+32,Fufu,ดีใจ,เกอะ goat,032_Fufu_happy.mp3,0.93,a302a4f4828408a7b93e
+33,Fufu,ดีใจ,มมม map,033_Fufu_happy.mp3,1.11,0f86c46ca3abf0bf2114
+34,Fufu,ดีใจ,ซซซ sun,034_Fufu_happy.mp3,1.27,f64b240f3a6fe9e5d806
+35,Fufu,ดีใจ,เยอะ yo-yo,035_Fufu_happy.mp3,1.2,450c3e2e47cb7a541c3c
+36,Fufu,หัวเราะ,apple zebra,036_Fufu_laugh.mp3,1.82,8fd77d5dc448dd40cdc5
+37,Kiki,ดีใจ,ตัวนี้ชื่อ วาย,037_Kiki_happy.mp3,1.35,1c604f07816a32095ca8
+38,Kiki,ดีใจ,เยอะ เยอะ yo-yo,038_Kiki_happy.mp3,1.72,aeaaef9038a9715a5015
+39,Kiki,ดีใจ,ฟฟฟ fish,039_Kiki_happy.mp3,1.04,3e914b336de3aa5853df
+40,Kiki,ดีใจ,ลลล lion,040_Kiki_happy.mp3,1.49,600f267c46a25e22f85b
+41,Kiki,ดีใจ,รรร robot,041_Kiki_happy.mp3,1.0,726f696190b449b47f03
+42,Kiki,ดีใจ,คซ box,042_Kiki_happy.mp3,1.06,4817045020d4a73ef474
+43,Kiki,ตกใจ,อยู่บนหัวรถไฟ คอยาวเป็นปล่องไฟเลย,043_Kiki_surprised.mp3,3.38,36671ec922e10ca6e99a
+44,Kiki,หัวเราะ,apple zebra,044_Kiki_laugh.mp3,1.92,ce9d4475e7ade69ae00e
+45,Toby1x,ตื่นเต้น,โยโย่ยักษ์ ขึ้นลงไม่หยุดเลย,045_Toby1x_excited.mp3,2.17,5313576b376d852c3857
+46,Toby1x,หัวเราะ,มองตามจนเวียนหัวแล้ว,046_Toby1x_laugh.mp3,2.2,ae2b5267e632e8c3e8b4
+47,Toby1x,ดีใจ,เดอะ duck,047_Toby1x_happy.mp3,0.85,1648923090bbf63090fc
+48,Toby1x,ดีใจ,เจอะ jam,048_Toby1x_happy.mp3,0.96,2dd054b88606526670c0
+49,Toby1x,ดีใจ,เพอะ penguin,049_Toby1x_happy.mp3,1.0,d11a737fbcd986210aba
+50,Toby1x,ดีใจ,ฟว van,050_Toby1x_happy.mp3,0.91,02edfd5c36ec71392ab0
+51,Toby1x,หัวเราะ,เสียงของเอช เหมือนรถไฟพอดีเลย,051_Toby1x_laugh.mp3,2.81,c64b9b781b6a351be1e2
+52,Toby1x,หัวเราะ,apple zebra,052_Toby1x_laugh.mp3,1.69,9d091acf66eec7f52997
+53,Ollie,ดีใจ,ตัวสุดท้ายของทั้งหมด ชื่อ แซด,053_Ollie_happy.mp3,2.24,d99afd38043185e38287
+54,Ollie,ตื่นเต้น,ซึซ ซึซ zebra,054_Ollie_excited.mp3,2.11,7ac3ed68720aa1c4b1f2
+55,Ollie,ดีใจ,เอะ egg,055_Ollie_happy.mp3,0.6,7df478e4650e5f395c25
+56,Ollie,ดีใจ,เคอะ key,056_Ollie_happy.mp3,1.06,4bcfc9947a02b0f8e7dd
+57,Ollie,ดีใจ,เควอะ queen,057_Ollie_happy.mp3,1.22,bee3cc40874fe11e7bc9
+58,Ollie,ดีใจ,เวอะ watermelon,058_Ollie_happy.mp3,1.55,0051090585f80fb3170b
+59,Ollie,หัวเราะ,apple zebra,059_Ollie_laugh.mp3,2.19,1f80ec35b03f52825c01
+60,Mimi,ดีใจ,ม้าลาย ลายสวยทั้งตัวเลย,060_Mimi_happy.mp3,2.4,52fc6b5a36f64751a7ef
+61,Mimi,ตื่นเต้น,ครบแล้ว รถไฟออกได้เลย,061_Mimi_excited.mp3,2.11,bed3172296c899a2a3db
+62,Mimi,ดีใจ,เคอะ cup,062_Mimi_happy.mp3,0.91,d36c7c2035202ce40286
+63,Mimi,ดีใจ,อิ insect,063_Mimi_happy.mp3,1.07,7157f3c2d7a52a5271cd
+64,Mimi,ดีใจ,เอาะ octopus,064_Mimi_happy.mp3,1.28,cc29f3c5e04d7e920a44
+65,Mimi,ดีใจ,อะ umbrella,065_Mimi_happy.mp3,0.83,b66b800adb669a88aee3
+66,Mimi,หัวเราะ,apple zebra,066_Mimi_laugh.mp3,1.88,7a2120066759be210d9b

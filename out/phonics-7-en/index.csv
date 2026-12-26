@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The A to Z Parade,001_MrGeo_happy.mp3,1.64,3f141fe4f88d5792773b
+2,Mr. Geo,happy,"Today, we're learning the sounds of X, Y, and Z.",002_MrGeo_happy.mp3,3.6,fb94bc9b47f7489a6ba2
+3,Mr. Geo,happy,It's called The A to Z Parade.,003_MrGeo_happy.mp3,2.2,cc4c156cbf87cc3e7b7f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"X, Y, and Z! Say the right sound, and a new car will join the train!",005_MrGeo_happy.mp3,5.33,eecfd9ffffd9280a5ad2
+6,Mr. Geo,kind,"This one is X. It is two sounds, stuck together!",006_MrGeo_kind.mp3,3.73,7df7f133c92c4cb49e31
+7,Mr. Geo,happy,"x, x, x.",007_MrGeo_happy.mp3,1.61,1dc0e7f44de434bc1f2d
+8,Mr. Geo,proud,Mr. Geo's rule! A sound can hide at the end!,008_MrGeo_proud.mp3,3.78,31ed48c0bf9001a7c1a7
+9,Mr. Geo,happy,"box, x.",009_MrGeo_happy.mp3,1.37,ee7cd7af35f7edb94a27
+10,Mr. Geo,kind,"Smile nice and wide, then open your mouth.",010_MrGeo_kind.mp3,3.08,7484b95e91b47633926d
+11,Mr. Geo,happy,"y, y, y.",011_MrGeo_happy.mp3,1.1,22c3a4fe5ef3e352692c
+12,Mr. Geo,kind,"Teeth together, and buzz, just like a bee.",012_MrGeo_kind.mp3,3.53,c1a667b14c0cdd952230
+13,Mr. Geo,happy,"z, z, z.",013_MrGeo_happy.mp3,1.13,5aa2cc9eb5c91f2dcbfa
+14,Mr. Geo,curious,"Can you say the sound of Z, and call the last car?",014_MrGeo_curious.mp3,3.08,8f7998fa1db7bd1f2a2b
+15,Mr. Geo,excited,"Let's say them all, from A to Z! Say them with us!",015_MrGeo_excited.mp3,3.51,e8426eda63bfcda28ff7
+16,Mr. Geo,cheer,You did it! You know all twenty-six letter sounds!,016_MrGeo_cheer.mp3,3.61,e807da891ab47e8f16db
+17,Mr. Geo,excited,"h, h, h, h, h, h.",017_MrGeo_excited.mp3,2.35,9368167b0647cf680356
+18,Mr. Geo,proud,Now you know all your letter sounds. You're ready to read!,018_MrGeo_proud.mp3,3.6,a3d2f36f4a4953f12920
+19,Bao Bao,excited,The parade train still needs three more cars!,019_BaoBao_excited.mp3,3.08,dd003f3965cbe60ed22d
+20,Bao Bao,excited,We got a box! It even has a bow!,020_BaoBao_excited.mp3,2.91,8b798da8f0ecc5668016
+21,Bao Bao,happy,"b, ball!",021_BaoBao_happy.mp3,1.52,733f51a23f8f4292f1bf
+22,Bao Bao,happy,"h, hat!",022_BaoBao_happy.mp3,1.14,43a04d92f3f4bc5554bc
+23,Bao Bao,happy,"n, net!",023_BaoBao_happy.mp3,1.18,1eba1eec6bfed8a6e3f2
+24,Bao Bao,happy,"t, tiger!",024_BaoBao_happy.mp3,1.01,43a8657cfb9b70a6619c
+25,Bao Bao,happy,"z, zebra!",025_BaoBao_happy.mp3,1.06,b271f48a88ced7800112
+26,Bao Bao,curious,The train is leaving! Where is Mr. Geo?,026_BaoBao_curious.mp3,3.39,1317e9a9b01040bfd885
+27,Bao Bao,laugh,"apple, zebra!",027_BaoBao_laugh.mp3,2.58,1fdfeef3ba4a9b9220e9
+28,Fufu,curious,Which letters are missing?,028_Fufu_curious.mp3,1.39,69f25f563bc19029cad1
+29,Fufu,happy,"x, x, box!",029_Fufu_happy.mp3,1.84,8ac13133630e0e77f580
+30,Fufu,curious,But the sound of X isn't at the start!,030_Fufu_curious.mp3,2.28,14a579ce5198cff166c6
+31,Fufu,happy,"a, apple!",031_Fufu_happy.mp3,1.3,d517890dbdf2c8f1bc0e
+32,Fufu,happy,"g, goat!",032_Fufu_happy.mp3,1.18,2e5afb3b635b5eab5e1a
+33,Fufu,happy,"m, map!",033_Fufu_happy.mp3,1.06,a05f1d3452fb6ed6f46d
+34,Fufu,happy,"s, sun!",034_Fufu_happy.mp3,0.85,d4a58eec66706a7b02e7
+35,Fufu,happy,"y, yo-yo!",035_Fufu_happy.mp3,0.96,702f3a2e91242f559bcc
+36,Fufu,laugh,"apple, zebra!",036_Fufu_laugh.mp3,2.2,67d92d91cc7f07dcb805
+37,Kiki,happy,This one is Y!,037_Kiki_happy.mp3,1.52,ac617ff8ae91c0e3394b
+38,Kiki,happy,"y, y, yo-yo!",038_Kiki_happy.mp3,1.56,c1c8d73a03cf293bedb7
+39,Kiki,happy,"f, fish!",039_Kiki_happy.mp3,0.78,e97c3767e92894149d70
+40,Kiki,happy,"l, lion!",040_Kiki_happy.mp3,0.94,66d3c2a0333c22e100d0
+41,Kiki,happy,"r, robot!",041_Kiki_happy.mp3,1.1,f7cc9d70bf7f12a86416
+42,Kiki,happy,"x, box!",042_Kiki_happy.mp3,1.39,7773b7c5d0895ef77979
+43,Kiki,surprised,He's on the engine! His neck is the chimney!,043_Kiki_surprised.mp3,2.92,806bb2165e43d6676f47
+44,Kiki,laugh,"apple, zebra!",044_Kiki_laugh.mp3,2.29,48c0b47f2d8ace34ff3b
+45,Toby1x,excited,"A giant yo-yo! Up and down, up and down!",045_Toby1x_excited.mp3,3.64,a211f2ba61d3a53c4b52
+46,Toby1x,laugh,Toby is getting dizzy just watching!,046_Toby1x_laugh.mp3,2.84,39fcf743da6ded3d227a
+47,Toby1x,happy,"d, duck!",047_Toby1x_happy.mp3,0.96,0585e901a25420cdda9e
+48,Toby1x,happy,"j, jam!",048_Toby1x_happy.mp3,1.13,f0a3c4612dc75f333eb4
+49,Toby1x,happy,"p, penguin!",049_Toby1x_happy.mp3,1.15,691a6fa030ebca7468ed
+50,Toby1x,happy,"v, van!",050_Toby1x_happy.mp3,1.22,723f8226b2e6d3dcf2b0
+51,Toby1x,laugh,The sound of H! Just like a train!,051_Toby1x_laugh.mp3,3.19,46b61364c1adb50a7dfa
+52,Toby1x,laugh,"apple, zebra!",052_Toby1x_laugh.mp3,1.82,13c0e696ebab296dbf43
+53,Ollie,happy,The very last letter of all! It's Z!,053_Ollie_happy.mp3,3.13,39b1a2c5c825b06aed87
+54,Ollie,excited,"z, z, zebra!",054_Ollie_excited.mp3,1.78,444247b30ea9ea5184bb
+55,Ollie,happy,"e, egg!",055_Ollie_happy.mp3,1.26,cb4399ce690d37fb1c6a
+56,Ollie,happy,"k, key!",056_Ollie_happy.mp3,1.18,729ea78658bbeab103a5
+57,Ollie,happy,"q, queen!",057_Ollie_happy.mp3,0.96,3c5892c0cb82340e61c2
+58,Ollie,happy,"w, watermelon!",058_Ollie_happy.mp3,1.15,84fa652240f0d0f5fb31
+59,Ollie,laugh,"apple, zebra!",059_Ollie_laugh.mp3,2.29,f95958b2aa94b78c1175
+60,Mimi,happy,A zebra! Stripes from head to toe!,060_Mimi_happy.mp3,2.86,4e23358759f9faf0feb6
+61,Mimi,excited,That's everyone! The train can go!,061_Mimi_excited.mp3,2.47,0467f347625409ae5351
+62,Mimi,happy,"c, cup!",062_Mimi_happy.mp3,1.01,791923d4263e7c8c27d1
+63,Mimi,happy,"i, insect!",063_Mimi_happy.mp3,1.35,f49f3735fba2775c8c20
+64,Mimi,happy,"o, octopus!",064_Mimi_happy.mp3,1.27,87ce3ce5ba6aaa6cb16d
+65,Mimi,happy,"u, umbrella!",065_Mimi_happy.mp3,1.29,571452c3d1f1afcaa6da
+66,Mimi,laugh,"apple, zebra!",066_Mimi_laugh.mp3,2.09,272230f43df059893f3c

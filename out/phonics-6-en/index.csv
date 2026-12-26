@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Listening Cloud,001_MrGeo_happy.mp3,1.57,5bd6afe9b4c63eb3d5b9
+2,Mr. Geo,happy,"Today, we're learning the sounds of U, V, and W.",002_MrGeo_happy.mp3,3.78,94ff6b81d59bc068e579
+3,Mr. Geo,happy,It's called The Listening Cloud.,003_MrGeo_happy.mp3,2.09,7ead39209806107e5e5a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"This cloud listens for letter sounds, and drops things down!",005_MrGeo_happy.mp3,3.71,c973b5cca7bcafc77185
+6,Mr. Geo,kind,"Quick, use this one! Its name is U. Open your mouth a little, nice and easy.",006_MrGeo_kind.mp3,5.74,8d2f47a1cf4d644cf71f
+7,Mr. Geo,happy,"u, u, u.",007_MrGeo_happy.mp3,1.42,5002dd20ebed1a44662d
+8,Mr. Geo,kind,"Put your top teeth on your lip, and make it buzz.",008_MrGeo_kind.mp3,3.19,d2a88a58c396e0cbdd9f
+9,Mr. Geo,happy,"v, v, v.",009_MrGeo_happy.mp3,1.47,108a3e052769b08792af
+10,Mr. Geo,kind,Mimi's lips were round. That's the sound of a different letter!,010_MrGeo_kind.mp3,3.97,d68f5cfd2d76a3f5a23d
+11,Mr. Geo,proud,"Mr. Geo's rule! To say it right, watch the mouth!",011_MrGeo_proud.mp3,4.06,e4c433f4b30e98172de0
+12,Mr. Geo,kind,"Make your lips round, like blowing out a candle, then open.",012_MrGeo_kind.mp3,4.07,71cc2d72af3225e63e57
+13,Mr. Geo,happy,"w, w, w.",013_MrGeo_happy.mp3,1.23,6a608c86f9480f7a0e94
+14,Mr. Geo,curious,Make your lips round. Can you say it to the cloud?,014_MrGeo_curious.mp3,2.96,2c1794868419d1f4e83c
+15,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,015_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+16,Mr. Geo,curious,And how about this one?,016_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+17,Mr. Geo,curious,Last one! What sound is it?,017_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+18,Mr. Geo,cheer,Well done! You know all three sounds!,018_MrGeo_cheer.mp3,3.03,bb31096d7e3460e234a1
+19,Mr. Geo,proud,"Remember, to say it right, watch the mouth.",019_MrGeo_proud.mp3,3.09,4ce16618fbd218266771
+20,Mr. Geo,happy,"u, v, w.",020_MrGeo_happy.mp3,1.82,ce2beea784415636e0c0
+21,Mr. Geo,shy,"I'm a little hungry. One more watermelon, please!",021_MrGeo_shy.mp3,3.25,7a095dc208dcc6a01e26
+22,Mr. Geo,happy,"w, w, w, w, w, w, w, w.",022_MrGeo_happy.mp3,3.51,3bf5db2a269ac37a6b9c
+23,Mr. Geo,happy,It fits so well! This is my new hat!,023_MrGeo_happy.mp3,3.14,6b3ccd985e6e68917c78
+24,Toby1x,curious,Look! A little cloud is following us!,024_Toby1x_curious.mp3,2.34,58146c72c8f5d326ea29
+25,Toby1x,surprised,Uh-oh! It's raining! We're getting wet!,025_Toby1x_surprised.mp3,2.73,4365e5fa12c522e61a54
+26,Toby1x,happy,"u, u, umbrella!",026_Toby1x_happy.mp3,1.39,fec48c84da7c17a4749d
+27,Toby1x,scared,It's raining watermelons!,027_Toby1x_scared.mp3,1.8,6a8a39a3e42c6ec6d0d2
+28,Toby1x,laugh,"w, watermelon!",028_Toby1x_laugh.mp3,1.61,87d26d1370a68d6fa6ad
+29,Kiki,excited,"It has a face, and big puffy cheeks!",029_Kiki_excited.mp3,3.21,1c355b87c0d11898d043
+30,Kiki,happy,A big umbrella! No more rain on us!,030_Kiki_happy.mp3,3.21,af1cee4aa5e9bbfb0552
+31,Kiki,happy,"u, u, umbrella!",031_Kiki_happy.mp3,1.68,cb26055dd181fb6144a3
+32,Kiki,surprised,He said it eight times! Not just once!,032_Kiki_surprised.mp3,3.03,6194875b229fc71027b8
+33,Kiki,laugh,"w, watermelon!",033_Kiki_laugh.mp3,1.97,a68dc080a3aafc18b822
+34,Ollie,happy,This one is V!,034_Ollie_happy.mp3,1.35,56fe3ef1b691daf633f7
+35,Ollie,surprised,A watermelon? Why did we get a watermelon?,035_Ollie_surprised.mp3,3.23,fc453fdd96b3898e3f23
+36,Ollie,excited,A van! What a soft landing!,036_Ollie_excited.mp3,2.94,96eae24b6bafa454733b
+37,Ollie,happy,"w, w, watermelon!",037_Ollie_happy.mp3,1.18,513e7fab6c4386ddda1a
+38,Ollie,happy,"v, v, van!",038_Ollie_happy.mp3,1.42,e435418566063284ca25
+39,Ollie,laugh,"w, watermelon!",039_Ollie_laugh.mp3,2.04,2eb0506925eaef3f58bc
+40,Mimi,excited,Mimi wants to try!,040_Mimi_excited.mp3,1.42,4a7e749902f5fac8ee23
+41,Mimi,happy,"w, w.",041_Mimi_happy.mp3,0.98,d9db7c0e3bf864b2f520
+42,Mimi,proud,"Teeth on the lip, just like this!",042_Mimi_proud.mp3,2.17,3bbcf4de268edaf89f41
+43,Mimi,happy,"v, v, van!",043_Mimi_happy.mp3,1.54,750fd14147644a237175
+44,Mimi,laugh,There's a watermelon on Mr. Geo's head!,044_Mimi_laugh.mp3,3.46,45147df06573daa07e81
+45,Mimi,laugh,"w, watermelon!",045_Mimi_laugh.mp3,2.19,fbc3e2e5ec836949a9d2
+46,Bao Bao,curious,This one is W. What a long name!,046_BaoBao_curious.mp3,3.31,8274d10e725ca0282924
+47,Bao Bao,happy,What a big watermelon! Enough for the whole gang!,047_BaoBao_happy.mp3,3.93,1f57b4cb4e30e389713a
+48,Bao Bao,happy,"Now we can tell, just by looking!",048_BaoBao_happy.mp3,2.58,459e5541524ae5928b50
+49,Bao Bao,laugh,"w, watermelon!",049_BaoBao_laugh.mp3,2.08,8a1ed8276e8a7290ba7e
+50,Fufu,excited,"w, w, watermelon!",050_Fufu_excited.mp3,1.83,0666d868149c9a16f61c
+51,Fufu,proud,"Watch closely! For this one, teeth on the lip.",051_Fufu_proud.mp3,3.21,2adbbc227e11b7cca64f
+52,Fufu,happy,"v, v, v.",052_Fufu_happy.mp3,1.26,d69e02210c5588fd7360
+53,Fufu,proud,"And for this one, round lips.",053_Fufu_proud.mp3,2.13,07acf5db66b8a6c7e50d
+54,Fufu,happy,"w, w, w.",054_Fufu_happy.mp3,1.11,9f253eec0f3e2b8ff914
+55,Fufu,excited,Quick! We need the umbrella!,055_Fufu_excited.mp3,1.79,cbbf2d5169ae1f2aee68
+56,Fufu,excited,"u, umbrella!",056_Fufu_excited.mp3,1.34,64e949cb3bd8ca5e6670
+57,Fufu,laugh,"w, watermelon!",057_Fufu_laugh.mp3,1.87,5cbf343f639c899e27fc
