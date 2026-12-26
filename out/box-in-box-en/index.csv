@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,curious,A Box in a Box,,0,a8e956cc13fb3628424f
+2,Bao Bao,surprised,Oh! Who left this box at my shop?,,0,247c44f0b8a0fb8dbc9c
+3,Bao Bao,curious,"It says, for everybody. Open it together.",,0,0b22dbc0126c115a8dc2
+4,Bao Bao,happy,Should we guess first?,,0,960a65928f8804f70fe5
+5,Bao Bao,proud,I guess it's a giant bun.,,0,ba7b54c0ac0780284a2e
+6,Bao Bao,surprised,"Inside, there's a box.",,0,bda7f773f584700a7e4d
+7,Bao Bao,excited,Open it!,,0,9692f03ea34a0046ff1b
+8,Bao Bao,curious,"A normal bun is fine, too.",,0,f47481ecdb6b782ca96b
+9,Bao Bao,laugh,Ha ha! We all guessed wrong!,,0,ac94478a6086794a828b
+10,Bao Bao,whisper,I'm opening it.,,0,5311fba57597d055006b
+11,Bao Bao,surprised,There's nothing inside.,,0,c194097a7f9792aafd1e
+12,Bao Bao,curious,Wait. There's something written on the bottom.,,0,432f50a1c8cbfa1a989b
+13,Bao Bao,curious,"It says, look around you.",,0,92f8a8dff0056705f07a
+14,Bao Bao,happy,We've been laughing since the first box.,,0,d5622523ec8f57502303
+15,Bao Bao,proud,And I'll open a bun shop in this one!,,0,730823483bb9ebcf7720
+16,Bao Bao,surprised,Kiki! Did you bring them?,,0,b4eaea790d5c39cdb756
+17,Bao Bao,kind,These are the best boxes ever.,,0,fe87b4b4336d606b2a1e
+18,Bao Bao,cheer,Come on in!,,0,ec43b700402f6e120226
+19,Toby1x,excited,It's huge! It's bigger than me!,,0,770c48441cd00c6e1db6
+20,Toby1x,excited,"Everybody! That means us, too!",,0,7686097cb20c91586d7d
+21,Toby1x,excited,I guess it's a race car!,,0,b7922a6377f6e5b196fa
+22,Toby1x,cheer,"Open it! One, two, three!",,0,dba501113ea92bc33fbb
+23,Toby1x,surprised,A box in a box?,,0,2b80993c48a58b1d5c85
+24,Toby1x,curious,And a smaller race car.,,0,1517e134cb17c57e470d
+25,Toby1x,laugh,The box ate a box!,,0,0591429b680534404276
+26,Toby1x,curious,Maybe it's just one wheel now.,,0,8690072832df883bbd62
+27,Toby1x,excited,This is the smallest one!,,0,5726cb8af69d07f4b5f6
+28,Toby1x,sad,Nothing at all?,,0,38b0a919e01882621e26
+29,Toby1x,curious,There are only boxes around us.,,0,704f90c21f28ccdeedc1
+30,Toby1x,surprised,You're right! It was fun before we found anything!,,0,121a5efdb8353fff4564
+31,Toby1x,excited,My race car! Vroom!,,0,3d4f08eb7eba674ba519
+32,Toby1x,laugh,So we all guessed right!,,0,5e66c3c3550c3f52caee
+33,Toby1x,happy,"One bun, please! For my car!",,0,aadd24369b143395817d
+34,Toby1x,excited,"Kiki, what do you want your box to be?",,0,c58c3453a0d810203346
+35,Toby1x,cheer,Come on in!,,0,1c779f533042c32bbbd7
+36,Mimi,curious,Is there a name on it?,,0,8516c2671f977ddb4d1d
+37,Mimi,happy,I guess ten princess dresses!,,0,480d291045dcb4508ba8
+38,Mimi,curious,Then maybe it's just five dresses.,,0,6196876919f06c9c2049
+39,Mimi,surprised,Another box!,,0,c47f264a7be2568f250c
+40,Mimi,surprised,Another box! Even smaller!,,0,ce5ca27a2498a02fd13e
+41,Mimi,laugh,And my dress is just a button.,,0,b69038a17c5d6eac627d
+42,Mimi,whisper,It's so light. It makes no sound.,,0,31be0bc6419a09742fda
+43,Mimi,sad,Not even a button.,,0,d5df5b49a5de880a3a7c
+44,Mimi,curious,What does it say?,,0,0887cd8eb4a144f5072d
+45,Mimi,happy,"And Ollie, too.",,0,ec711cadb7d7daaab66a
+46,Mimi,excited,And my princess castle!,,0,856e9a4c11f73c2d45be
+47,Mimi,happy,Here comes the race car! Please park at the castle.,,0,081be352dd1a8d6c775b
+48,Mimi,kind,Only a little bit.,,0,c289eae3a86625ec0f99
+49,Mimi,cheer,Come on in!,,0,09e5b4619a88f274ba29
+50,Ollie,curious,What's inside?,,0,23fb7290a77ebca92c0c
+51,Ollie,happy,I guess it's another elephant.,,0,ced5fe1e59efed95c6be
+52,Ollie,happy,A small elephant is okay.,,0,4c499abed2eee98123e9
+53,Ollie,excited,Open it! Quick!,,0,962c44e0a08aa0fd8996
+54,Ollie,laugh,And my elephant is as small as an ant!,,0,132ceefa95257c843f52
+55,Ollie,scared,I'm so excited that my ears are flapping!,,0,7ba0d9c18db0bce93b32
+56,Ollie,sad,I thought I'd meet an elephant.,,0,08e5c4624512762e16f5
+57,Ollie,curious,"And Mimi, and Toby, and Bao Bao.",,0,26c3c2cefcd29e0f02fc
+58,Ollie,curious,So what can we do with all these boxes?,,0,d2b8b67ecafb398b2fc7
+59,Ollie,laugh,This box has a hole for my trunk! Now we're two elephants!,,0,68e641b3c34fe1c7d312
+60,Ollie,happy,And then it was so much fun!,,0,18018377276ef97098fe
+61,Ollie,cheer,Come on in!,,0,fd15eb258c0711dfe311
+62,Kiki,shy,"Um, do you like the boxes?",,0,054f0f3295c1e6bada0d
+63,Kiki,shy,I had no money for a present. I only had boxes.,,0,85c3ca816e83716b6cff
+64,Kiki,shy,"I was scared you'd be sad, so I hid and watched.",,0,8217d2caed320cd12345
+65,Kiki,happy,"Anything, if everybody is inside.",,0,b70c957eb72de13c9122
+66,Kiki,cheer,Come on in!,,0,e24fd4e3d95f90aa5ded
+67,Fufu,excited,Today I learned that opening it together is the best part!,,0,2a15caa31fc60ef28c39
+68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+69,Fufu,curious,"It has a lid, and we can put things in it. It's a...?",,0,b5ec044f93a212326017
+70,Fufu,neutral,Box.,070_Fufu_neutral.mp3,0.76,a995642d0c1232fa7738
+71,Fufu,curious,"The lid is closed, so we can't see what's...?",,0,7d26609036a95a68c836
+72,Fufu,neutral,Inside.,,0,37f3611fc408da37e491
+73,Fufu,curious,"We don't know yet, but we think of an answer. We...?",,0,2144026279496190f90a
+74,Fufu,neutral,Guess.,,0,dac9598aae9518cd4b48

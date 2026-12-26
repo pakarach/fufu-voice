@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,The Ice Cream Can't Wait,,0,b162c7b118d6d21f199e
+2,Ollie,excited,I got the last ice cream cone in the shop!,,0,afa260de627a083f3c2a
+3,Ollie,happy,I'm saving it for Kiki.,,0,0863c8e4dd8a86bfcb67
+4,Ollie,happy,She's swimming. She'll be here soon.,,0,0131dba1c6d01f3552e7
+5,Ollie,curious,A little bit soon.,,0,91949fd291a14c47e6aa
+6,Ollie,surprised,What? Is the ice cream crying?,,0,0503e982487dcd48bcba
+7,Ollie,scared,Don't melt yet! Kiki isn't here!,,0,51c0ff9c2008a5b98559
+8,Ollie,happy,"Are you nice and cool, ice cream?",,0,4bf07d092ce7e430d7c9
+9,Ollie,surprised,Too strong! The top is tipping!,,0,e841124bf2ab74d70717
+10,Ollie,proud,Whoo! Whoo! Whoo!,,0,6cd3def1c1c4e597f26a
+11,Ollie,scared,"Oh, no! Three scoops are now two and a half!",,0,df6d8baab9cd4a3e3821
+12,Ollie,curious,Only the drips.,,0,b87cbe66114a8a07177e
+13,Ollie,scared,Stop! There won't be any for Kiki!,,0,abc35f9f2311b2dfffaf
+14,Ollie,proud,No. This is for Kiki.,,0,23aa64f1df58b6414ffa
+15,Ollie,shy,I do. I really do.,,0,521d27f90eeda68f0249
+16,Ollie,kind,But Kiki has wanted one all week.,,0,5ffd60fa4ca561bc341f
+17,Ollie,sad,"Please, ice cream. Wait a little longer.",,0,a86da5cc5d924fd58884
+18,Ollie,sad,It can't wait anymore.,,0,c107baa1f1e48adb3b53
+19,Ollie,sad,Now it's just a cone and sweet milk.,,0,8514b23ac3420c418fd9
+20,Ollie,sad,"Kiki, I'm sorry.",,0,b0bbcde93f8db68e79d2
+21,Ollie,sad,"I saved an ice cream for you, but it all melted.",,0,d59c98d2ba48eaa70ff2
+22,Ollie,shy,Ice cream. It used to be ice cream.,,0,462a540f160817f9232e
+23,Ollie,surprised,A milkshake?,,0,3b3a5eee50a7d2cd09fe
+24,Ollie,shy,But it's yours.,,0,05cf9dd493e828282ee0
+25,Ollie,happy,Sluuurp!,,0,8e66c9dc2d0c93664010
+26,Ollie,shy,Oops! Sorry. It was so good.,,0,a1eda76e6f2577453707
+27,Ollie,happy,"Right away, before it cries!",,0,1de2db2282f4a55f5a6f
+28,Bao Bao,happy,Wow! Three scoops! Yummy!,,0,c93903f5f515eec1641a
+29,Bao Bao,curious,Where is Kiki?,,0,8148bc37bc01c39df4c6
+30,Bao Bao,curious,How soon is soon?,,0,c3ccc1ce6465f4493d53
+31,Bao Bao,surprised,"Ollie, it's dripping.",,0,0813b41e21385e5b6ebc
+32,Bao Bao,laugh,"No! It's hot, so it melts.",,0,eb5f50919ac77ead834c
+33,Bao Bao,excited,Quick! Put it in the shade!,,0,d7d4081bac4ce79a9d24
+34,Bao Bao,curious,It's still dripping.,,0,b6005c716133dff18c86
+35,Bao Bao,excited,"We're saving the ice cream! Fan it, Toby!",,0,f0bff4aebb4518da72c3
+36,Bao Bao,curious,"Ollie, blow with your trunk!",,0,4de2de7aaa802d2fa176
+37,Bao Bao,shy,I can lick it for you. Only the drips.,,0,de323491e4cea996bd44
+38,Bao Bao,happy,"Slurp! Yum! I mean, I helped.",,0,024f114c5b2177131a15
+39,Bao Bao,curious,Why don't you eat it before it's gone?,,0,6dbf736fb53798b1971f
+40,Bao Bao,kind,"You're so kind, Ollie.",,0,74b58cdc3e415163e884
+41,Bao Bao,sad,Only half a scoop left.,,0,f56bc93697f2366a6908
+42,Bao Bao,kind,He didn't eat one bite.,,0,51de1f654b4ba9f54550
+43,Bao Bao,excited,I have straws! Exactly four!,,0,27a35466089f4de6ea3c
+44,Bao Bao,happy,Sluuurp!,,0,433fd8dc37324bc00833
+45,Bao Bao,surprised,It's all gone! You're so strong!,,0,92d9a4b109234ed651a9
+46,Toby1x,curious,What are you doing?,,0,92c6f79760cd721cfcd9
+47,Toby1x,excited,"I'm fanning! Fan, fan, fan!",,0,c6754f153fb3aac1e21d
+48,Toby1x,scared,"Okay, soft wind. Whoo.",,0,0866a193f834602d27fd
+49,Toby1x,surprised,Your trunk wind is really warm!,,0,55d15113bd7a94caa76d
+50,Toby1x,excited,I'll help on the other side! Slurp!,,0,c79f668a60c6f109d6ac
+51,Toby1x,curious,Isn't Kiki here yet?,,0,1800b712a4d83c1a1127
+52,Toby1x,curious,But don't you want some?,,0,ec849d6f7ee70fa9231e
+53,Toby1x,sad,Only one scoop left.,,0,888070e76ecee621b0e1
+54,Toby1x,kind,I caught it in a cup!,,0,dd89497002cf2c8493b2
+55,Toby1x,shy,We had a tiny bit. But only to help!,,0,28489130ad4545bd7e11
+56,Toby1x,happy,Sluuurp!,,0,0af07428ad8538584658
+57,Toby1x,laugh,Ollie isn't using a straw! He's using his trunk!,,0,2e7004157401b06d98c8
+58,Kiki,excited,I'm here! I came in first!,,0,0ac39653f16a5a7ca241
+59,Kiki,surprised,Sorry for what?,,0,8fae0362bd65fe7a594f
+60,Kiki,surprised,You saved it for me?,,0,ededc432bf8e9cafd40d
+61,Kiki,happy,"Ollie, you're the best!",,0,d093414c650084afc827
+62,Kiki,curious,What's in that cup?,,0,08e315d06f8b8d033cac
+63,Kiki,excited,Let me taste it. Mmm!,,0,8cef783f20e9614cd1bb
+64,Kiki,surprised,It's so good! This is a milkshake!,,0,94b6b14894586b6af6ae
+65,Kiki,happy,Then let's share! All together!,,0,b593e760baaa62baffed
+66,Kiki,kind,"It's mine, so I want to share it.",,0,6439ab54fb57293235e5
+67,Kiki,happy,Sluuurp!,,0,0d2f164ce6f4e6b66b66
+68,Kiki,laugh,"Ha ha! Tomorrow, let's eat it right at the shop!",,0,edfc541beea710de425e
+69,Fufu,excited,Today I learned that ice cream tastes best when we share!,,0,a778fe4c9c1a829d0011
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"It's cold and sweet, and it sits on a cone. It's...?",,0,83df67f9284533208df8
+72,Fufu,neutral,Ice cream.,,0,508eeb450300cb140be7
+73,Fufu,curious,"When it's hot, ice cream goes drip, drip, drip. It will...?",,0,1c374b80870878088be4
+74,Fufu,neutral,Melt.,,0,b168672ae35dbe8d030c
+75,Fufu,curious,"One cup, four straws, and everybody gets some. We...?",,0,3f4b54e262ef05c6383d
+76,Fufu,neutral,Share.,,0,c94673fca173b7e3ff19
