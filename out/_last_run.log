@@ -251,8 +251,10 @@ one-umbrella-en lines 80 generated 0 errors 0
 one-umbrella-th lines 80 generated 0 errors 0
 oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
-opposite-1-en lines 76 generated 72 errors 0
-opposite-1-th lines 76 generated 75 errors 0
+opposite-1-en lines 76 generated 0 errors 0
+opposite-1-th lines 76 generated 0 errors 0
+opposite-2-en lines 71 generated 69 errors 0
+opposite-2-th lines 71 generated 70 errors 0
 opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
 pet-rock-en lines 70 generated 0 errors 0
