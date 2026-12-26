@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby Tells a Joke,,0,fb9c20f72757434fc0b6
+2,Toby1x,excited,Welcome to Toby's Funny Show!,,0,607327eeead984b4e62c
+3,Toby1x,proud,I worked on my jokes all night long.,,0,47903e4a87b09c90dd40
+4,Toby1x,excited,Joke number one! What kind of banana wears shoes?,,0,d0291ce40768fca1f135
+5,Toby1x,proud,A banana that's going for a walk!,,0,73b00c9e893bbd424105
+6,Toby1x,shy,And... that's it.,,0,528853cfbd15dfeebcb8
+7,Toby1x,sad,Nobody laughed.,,0,7b4ae6bcd37df77906f3
+8,Toby1x,excited,Joke number two! This one is really funny.,,0,21fa796978043d727696
+9,Toby1x,proud,Why doesn't a fish wear a hat?,,0,8250783cc368abd10d0d
+10,Toby1x,surprised,"Um, yes. That's right.",,0,83bb6fc3e60020fc671b
+11,Toby1x,sad,Aw! You're not supposed to get it right!,,0,52ec97c525153686c450
+12,Toby1x,scared,Let me go and get joke number three... whoa!,,0,21f1d9298042e145d1fa
+13,Toby1x,surprised,Everybody is laughing.,,0,374fee697ac96645b676
+14,Toby1x,shy,Um... okay.,,0,cfc5229531c559831460
+15,Toby1x,excited,Whoa! I tripped!,,0,f786c68cca89d23d0b5c
+16,Toby1x,excited,Whoa! I fell again!,,0,7c46feaf0e7b2436a142
+17,Toby1x,sad,Ow.,,0,4f5baca6b4bb80b060f5
+18,Toby1x,sad,They're all laughing. So why am I not laughing?,,0,708857ed5b2a0f1c33f6
+19,Toby1x,sad,"My bottom hurts. And my heart hurts a little, too.",,0,3f0ad104d9f9804c2677
+20,Toby1x,shy,No. I'm tough.,,0,a9bfc20887df8f14a0bb
+21,Toby1x,sad,"But if I don't fall down, nobody laughs.",,0,e69649fb66aedef5b18a
+22,Toby1x,sad,I just want to make everybody happy.,,0,b57621347347bf0043b8
+23,Toby1x,curious,But my jokes aren't funny.,,0,cddb7c59c3795c67027d
+24,Toby1x,curious,What kind of banana wears shoes?,,0,3d2c140ff85de69da715
+25,Toby1x,laugh,The shoes ran away from the banana!,,0,178abe8cebc35759c616
+26,Toby1x,laugh,Ha ha ha ha!,026_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
+27,Toby1x,laugh,"I'm laughing! I'm laughing so hard, my propeller is spinning!",,0,a43f67c45191ec885b90
+28,Toby1x,surprised,"You laughed, too?",,0,37013da7ce58a237d5ba
+29,Toby1x,excited,Really?,,0,c13f5b57e796374754e6
+30,Toby1x,excited,Then here's the last one! Why doesn't a fish wear a hat?,,0,5464909dea620d22bc63
+31,Toby1x,laugh,That's even better than mine!,,0,2e87db4e22def34db33b
+32,Kiki,cheer,"Yay! Go, Toby!",,0,7c294f9f1cf30a6e61de
+33,Kiki,curious,What kind?,,0,db73857391536eb76e13
+34,Kiki,curious,Oh. That's the end?,,0,b2ae3a73274448243b97
+35,Kiki,curious,Because its head is too slippery?,,0,92454e2afd0774231113
+36,Kiki,laugh,Ha ha ha! Toby fell on his bottom!,,0,79f472f02fd39bc7b8ef
+37,Kiki,laugh,Again! Trip again!,,0,18c3b1f90842cfd35954
+38,Kiki,laugh,Ha ha ha! That's the funniest thing ever!,,0,24fc1241c3c6ad97eb94
+39,Kiki,excited,More! More!,,0,4a3d6169d93b910d06dd
+40,Kiki,curious,But it's funny.,,0,4bb6f62a50e41a0621b2
+41,Kiki,sad,"Toby, are you hurt?",,0,78bed525d3927ceac034
+42,Kiki,sorry,"I'm sorry. I was laughing so hard, I didn't look at you.",,0,ad7b2d7a992f91edeff3
+43,Kiki,curious,Laughing at somebody and laughing together aren't the same.,,0,89a74695099a75f44f03
+44,Kiki,kind,I want us to laugh together.,,0,88ca0da0813989024d34
+45,Kiki,excited,"I'm the shoes! Clip, clop, clip, clop!",,0,48165f3fe78ff0e5050f
+46,Kiki,laugh,No way! The banana has stinky feet!,,0,0ff704c916282e9ce7dd
+47,Kiki,laugh,Ha ha ha ha!,047_Kiki_laugh.mp3,1.47,9f71da2da41a6edbb612
+48,Kiki,laugh,You're the slowest laugher in the world!,,0,4918eb86246c2fc10706
+49,Kiki,excited,Because the hat is on Toby's head!,,0,0a3ec194a9f0b7310c4b
+50,Ollie,happy,I'm ready to laugh.,,0,f3886eb8eab99f66709d
+51,Ollie,curious,And...?,,0,583124cc731911eb15fa
+52,Ollie,kind,"Ha, ha. That was... nice.",,0,a5b72261b34ff45fafc2
+53,Ollie,laugh,His propeller went round and round! Ha ha ha!,,0,ecb13d3e713a905b6a4a
+54,Ollie,laugh,"Ha ha! Toby, your face is so funny!",,0,a507088605b908484aa4
+55,Ollie,curious,"Kiki, wait a second.",,0,83f1b358f22d26d39912
+56,Ollie,curious,Toby isn't smiling.,,0,2675cfc632cd4053ae7f
+57,Ollie,sad,It's funny for us. It isn't funny for him.,,0,cbc446200359c2b47136
+58,Ollie,kind,You don't have to fall down for us.,,0,39ea0f2aff54c8822205
+59,Ollie,sorry,"I'm sorry, too. I was laughing at you.",,0,e02df2b336e3d4e7049c
+60,Ollie,happy,"Tell the banana one again. I'll play, too.",,0,54af2ea910087229fbdb
+61,Ollie,proud,This one! I'm the banana!,,0,59c859f57b74f10f7895
+62,Ollie,excited,"Come back here, shoes!",,0,79ada5c22dea5ee985b8
+63,Ollie,laugh,Ha ha ha ha!,063_Ollie_laugh.mp3,2.02,d3b127da0e7cc01fd100
+64,Ollie,excited,Because the hat is on Toby's head!,,0,4b07c17bc77965077b1f
+65,Mr. Geo,laugh,Ha ha ha! I've been watching from the back!,,0,be33eb87b4e4b3af8384
+66,Mr. Geo,kind,I've been laughing since joke number one. A banana going for a walk!,,0,55b7da29e93706f51d34
+67,Mr. Geo,happy,I just needed a little time. I only got it a moment ago.,,0,4f7bef4ba320cc317ecf
+68,Mr. Geo,excited,Because the hat is on Toby's head!,,0,99938f389c1f7ca09533
+69,Fufu,excited,"Today I learned to laugh together. If your friend isn't smiling, stop and ask if they're okay.",,0,1596cb1dd2bb49a3dce5
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"You tell it to a friend, and your friend laughs and laughs. It's a...?",,0,ff892beba9130debbc93
+72,Fufu,neutral,Joke.,072_Fufu_neutral.mp3,0.61,f52d08fa49b209b4c738
+73,Fufu,curious,"You're walking, and your foot hits a rock. You almost fall. You...?",,0,457b0de609718a086607
+74,Fufu,neutral,Trip.,,0,a4648b7112b8f222d2c3
+75,Fufu,curious,"You're laughing, your friend is laughing, and nobody is sad. That's how we...?",,0,e9d3eab921f639e03a34
+76,Fufu,neutral,Laugh together.,,0,b93e3d52de564b9e6d15

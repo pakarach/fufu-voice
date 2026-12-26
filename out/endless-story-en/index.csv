@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,whisper,The Never-Ending Story,,0,8acd81dcd3bf9b4f30a1
+2,Kiki,excited,Not yet! We need a story first!,,0,575701ddffa6f53245ae
+3,Kiki,proud,"Me! Once upon a time, there was a rabbit.",,0,4934169cf9c0b9946b1d
+4,Kiki,happy,Okay! In a skirt!,,0,f4fc7622e0b519d424c4
+5,Kiki,proud,The rabbit went on a trip to the moon.,,0,fe7e14ddbee6f3c800e0
+6,Kiki,excited,"It hopped! Boing, boing, boing!",,0,bcc585c6129d6db046cd
+7,Kiki,kind,Yes. And then it went to sleep. The end.,,0,4fc528fe356bbda14bf5
+8,Kiki,curious,"Um, a dragon!",,0,1cfabf47c4054d46f337
+9,Kiki,excited,A big one! It breathes fire!,,0,442381ce807a73545e34
+10,Kiki,happy,"Okay! It blew bubbles, and everybody went to sleep. The end.",,0,b7b857bc5951ea544878
+11,Kiki,surprised,What?,011_Kiki_surprised.mp3,0.76,e176d094ff30d2ebf1f9
+12,Kiki,curious,Yes! And the star fell down.,,0,3625556a5218733d6d77
+13,Kiki,sad,Why won't my story end?,,0,81630e96f13ab3dae876
+14,Kiki,scared,Wait! Where did the rocket come from?,,0,1f93bcde96cdfb2174d0
+15,Kiki,sad,Where did my rabbit go?,,0,6ea7bad6ed01841491cf
+16,Kiki,sad,I just want my rabbit to go to sleep.,,0,14ce8ebc286f3e1eefb3
+17,Kiki,sad,"I'm sleepy, too. But you keep asking questions.",,0,11ceb5ef0241ef5bd0bd
+18,Kiki,curious,Right.,,0,a8ff390a86ec1664c6f7
+19,Kiki,surprised,Oh! So that's why you kept asking.,,0,1ace4a25f1dc286b0d28
+20,Kiki,kind,"I don't want it to be over, either.",,0,1ba0313632b9d2ebe5ed
+21,Kiki,excited,"I know! The story can stop, but it doesn't have to be finished.",,0,d82a4edb0c48af01f746
+22,Kiki,proud,We put in a bookmark. Then we tell the rest next time!,,0,e81214dcbbf778e813d0
+23,Kiki,kind,The rabbit made a bed on the moon.,,0,24b64e0b954d4b10de20
+24,Kiki,whisper,And everybody closed their eyes together.,,0,5a4626f8952d7aaf3b08
+25,Kiki,whisper,"Good night, everybody.",,0,1cd5e6b44942dd8b6318
+26,Kiki,whisper,Pssst.,,0,4a2d4133052e1685728a
+27,Kiki,whisper,What did the rabbit dream about?,,0,4dd6344502e9aaa2319f
+28,Mimi,happy,"Tonight, we all get to sleep over!",,0,f86acfea943e4bf538f1
+29,Mimi,happy,A white rabbit in a skirt!,,0,3a867e6e1161d0e7240e
+30,Mimi,surprised,That's the end?,,0,a149a988d70a21524f12
+31,Mimi,kind,Can the dragon blow bubbles instead?,,0,324e69a111840e4a357f
+32,Mimi,scared,The star fell? Did it get hurt?,,0,aef3cc5f61bf6a896cf2
+33,Mimi,excited,And a cat put a bandage on it!,,0,b1c7e631eb0b2d30ab87
+34,Mimi,laugh,And the dragon ate the donuts!,,0,84b6abfc8d7e3b20a43f
+35,Mimi,surprised,"Oh, no. We forgot the rabbit.",,0,005b4690db48559205b2
+36,Mimi,curious,"Kiki, when the story ends, we turn off the light, right?",,0,7b14b6ef7c80a9ac4b32
+37,Mimi,whisper,I don't want tonight to be over.,,0,65aefd2f2c8332833fae
+38,Mimi,happy,Then there has to be a next time!,,0,8c89cbd1087f03821bd9
+39,Mimi,kind,"The star felt better, and it glowed softly.",,0,04c12ab78aeed2476487
+40,Mimi,whisper,Let's put the bookmark right here.,,0,52097cb3830c192fa894
+41,Mimi,whisper,"Good night, Kiki.",,0,62f8e6acbc6b9bdbcb61
+42,Mimi,laugh,Kiki! Go to sleep!,,0,b0f5e3c482643e180600
+43,Ollie,sleepy,I'm sleepy.,,0,f96f7e837ce12ff4a558
+44,Ollie,curious,How did it get there?,,0,1cbd8bf368f1cad4a7aa
+45,Ollie,scared,A dragon?,,0,294481432f58deeab386
+46,Ollie,scared,I'm not sleepy anymore.,,0,2e212204f6f9eef2da3b
+47,Ollie,happy,Yes! Bubbles are better!,,0,18597ffc27ae9da18da8
+48,Ollie,excited,My turn! An elephant caught the star!,,0,22574df242f88df41e48
+49,Ollie,excited,And the rocket was full of donuts!,,0,3b4cf798591fe9c59bc4
+50,Ollie,sad,I have to go home tomorrow.,,0,ad8cf5ffb0a27371f023
+51,Ollie,curious,How?,,0,eff7987812cf5f516d4d
+52,Ollie,kind,The dragon blew soft little bubbles.,,0,d32f7d0e9feefd9681eb
+53,Ollie,whisper,"Good night, Kiki.",,0,3bcca609386341571e91
+54,Ollie,whisper,What is it?,,0,b061ee90728aa7f6ae97
+55,Fufu,happy,Who's going to tell it?,,0,304f8418f74f07197f19
+56,Fufu,surprised,Did it make it?,,0,b3c36f0eaef0cd189d08
+57,Fufu,curious,But what was on the moon?,,0,f6adfe507c0da3a8d8bd
+58,Fufu,curious,But where did the bubbles go?,,0,3f2dce40f129537426e9
+59,Fufu,excited,Did they bump into a star?,,0,b5cc4a5b6f411c55daaa
+60,Fufu,excited,And a red panda came in a rocket!,,0,9229602c987b77b532b6
+61,Fufu,proud,It was parked behind the moon.,,0,8615dd01df2d46c1e67e
+62,Fufu,kind,The rabbit must be so sleepy.,,0,5a01dd16cd433f2ab846
+63,Fufu,sad,"Me, too.",,0,6b7bc49da8080029281b
+64,Fufu,curious,What should we do?,,0,ec19aa3b5029c9d99c8d
+65,Fufu,whisper,And the rocket took a rest.,,0,d6233eb558e1689ca8a0
+66,Fufu,whisper,"Good night, Kiki.",,0,1970a65dc3587f14bd65
+67,Fufu,excited,"Today, Fufu learned to say good night! Fun things can wait, and we can play again tomorrow!",,0,0ee990f3956871262d33
+68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+69,Fufu,curious,"Once upon a time! Somebody tells it, and everybody listens. It's a...?",,0,d17c4c68b4eca0b519f9
+70,Fufu,neutral,Story.,,0,b35039585efa60c30406
+71,Fufu,curious,It's the very last page of the book. It says...?,,0,b819fbf010c9bbfc78d2
+72,Fufu,neutral,The end.,,0,9344f3242b15a5a7af3b
+73,Fufu,curious,"Before we close our eyes, we say...?",,0,a7221a80a7b471918789
+74,Fufu,neutral,Good night.,,0,738cc71d97f12d9a3aa7

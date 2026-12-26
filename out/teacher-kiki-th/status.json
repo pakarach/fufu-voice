@@ -2,8 +2,10 @@
  "project": "teacher-kiki-th",
  "lines": 75,
  "generated": 0,
- "cached": 75,
- "errors": [],
+ "cached": 74,
+ "errors": [
+  "#75 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
+ ],
  "warnings": [],
  "model": "s3-pro"
 }
