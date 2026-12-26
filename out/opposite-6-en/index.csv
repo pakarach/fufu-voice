@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,A Bridge for Little Turtle,001_MrGeo_happy.mp3,1.76,7a4e5c2b57103c7dd7ee
+2,Mr. Geo,happy,"Today, we're learning opposites that every builder needs.",002_MrGeo_happy.mp3,3.65,9b577da4d14d394478bb
+3,Mr. Geo,happy,It's called A Bridge for Little Turtle.,003_MrGeo_happy.mp3,2.28,19a231ef8449c473dae1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,Builder Geo is here! And this is Craney. He'll lift things for us!,005_MrGeo_proud.mp3,4.76,e9a176800487162c66a0
+6,Mr. Geo,proud,"Mr. Geo's rule! If it's not right, try the opposite!",006_MrGeo_proud.mp3,4.11,d5d5aa5df48090814a9d
+7,Mr. Geo,happy,Short is the opposite of long.,007_MrGeo_happy.mp3,2.06,a29e27e2f8b4a1d11c01
+8,Mr. Geo,curious,What's the opposite of light? Can you tell us?,008_MrGeo_curious.mp3,2.59,4c888b4d268b783f79c5
+9,Mr. Geo,happy,Light is the opposite of heavy.,009_MrGeo_happy.mp3,1.93,7b1c49725884b8c093bd
+10,Mr. Geo,curious,Hard won't work. What's the opposite of hard?,010_MrGeo_curious.mp3,3.1,4bc345f7b4489f38f085
+11,Mr. Geo,happy,Hard is the opposite of soft.,011_MrGeo_happy.mp3,2.01,1eb94657e0e13f98c4b8
+12,Mr. Geo,happy,"Builder Geo is tired now. May I have a seat, please?",012_MrGeo_happy.mp3,3.54,007c7f77b0e1f8cc8462
+13,Mr. Geo,excited,Now it's your turn to help Craney!,013_MrGeo_excited.mp3,2.08,e49f0b357e791407bd7d
+14,Mr. Geo,curious,This pencil is long! What's the opposite?,014_MrGeo_curious.mp3,2.95,160826ef31500b374836
+15,Mr. Geo,curious,This rock is heavy! What's the opposite?,015_MrGeo_curious.mp3,2.87,c902a6071865eba1bb0a
+16,Mr. Geo,curious,This pillow is soft! What's the opposite?,016_MrGeo_curious.mp3,2.96,a1659204cca33031fa4e
+17,Mr. Geo,curious,Little Turtle is slow. Slow! What's the opposite?,017_MrGeo_curious.mp3,4.1,16942de888e302187680
+18,Mr. Geo,cheer,Well done! You're all real builders!,018_MrGeo_cheer.mp3,3.12,7aa4f6706f24763da0b8
+19,Mr. Geo,proud,"Remember, short and long, light and heavy, hard and soft. They are all opposites.",019_MrGeo_proud.mp3,6.99,86ac8f6efdb45ed806db
+20,Mr. Geo,happy,"Craney, lift me up, please! I'm very light!",020_MrGeo_happy.mp3,3.06,3fa89095600dc3858387
+21,Mr. Geo,shy,I am light! It's the pencils on my head that are heavy!,021_MrGeo_shy.mp3,3.58,df6fa74f18f1e27e0fbe
+22,Kiki,curious,"Little Turtle wants to eat the lettuce over there, but there's no bridge!",022_Kiki_curious.mp3,4.03,b99394e0875750ae1a37
+23,Kiki,surprised,Oh no! That one is too short! It fell in the water!,023_Kiki_surprised.mp3,3.99,5768e9bd4ad1167daeef
+24,Kiki,excited,Long!,024_Kiki_excited.mp3,0.9,c87ef362bb9c62428aeb
+25,Kiki,surprised,But it's so windy! The bridge is going to blow away!,025_Kiki_surprised.mp3,3.59,3a554bb7c444ce6b2ee3
+26,Kiki,curious,We need two opposites! Hard becomes...,026_Kiki_curious.mp3,3.24,39d5c3bbb394c408b3cd
+27,Kiki,curious,And heavy becomes...,027_Kiki_curious.mp3,1.56,699bdf143ad279e4bf0c
+28,Kiki,excited,A cloud cushion! It's soft and light!,028_Kiki_excited.mp3,3.17,bceb4977e3cfa9dcf68d
+29,Kiki,surprised,Craney's wheels are off the ground! Mr. Geo is so heavy!,029_Kiki_surprised.mp3,4.54,ca77669b01cadc3172cc
+30,Kiki,laugh,We don't believe you!,030_Kiki_laugh.mp3,2.22,bb23e76bb4d0b1f1b738
+31,Toby1x,excited,"Craney! We need some wood for a bridge, please!",031_Toby1x_excited.mp3,2.69,818d2b9e7c964208d075
+32,Toby1x,curious,Short won't work. The opposite of short is...,032_Toby1x_curious.mp3,2.83,5acf48237cba82b64674
+33,Toby1x,excited,Long!,033_Toby1x_excited.mp3,0.9,0d6a87f5db3cf80cfade
+34,Toby1x,happy,A long one! It reaches all the way across!,034_Toby1x_happy.mp3,2.79,35241ee0c4e75c6c9bc2
+35,Toby1x,laugh,Craney brought a rock! It's hard and heavy!,035_Toby1x_laugh.mp3,3.31,9bb910bcf8765ee5ee40
+36,Toby1x,happy,Soft.,036_Toby1x_happy.mp3,0.85,a313e7c81be8369f3c48
+37,Toby1x,excited,Light!,037_Toby1x_excited.mp3,0.67,56fdf6620ac891aa0346
+38,Toby1x,laugh,But you said you were light!,038_Toby1x_laugh.mp3,2.05,6f552674dcb66a239071
+39,Toby1x,laugh,We don't believe you!,039_Toby1x_laugh.mp3,1.83,aeba234fc73f11626ca9
+40,Fufu,excited,"Quick, let's hold it down! Craney, bring us something!",040_Fufu_excited.mp3,3.05,42cce9651e40a31b5f4d
+41,Fufu,laugh,There it goes! It can't hold anything down!,041_Fufu_laugh.mp3,3.58,2fd94e2962752312b3ef
+42,Fufu,excited,Heavy!,042_Fufu_excited.mp3,0.77,db182eb29ca2f2040047
+43,Fufu,surprised,"Wow! This rock is so heavy, Craney is shaking!",043_Fufu_surprised.mp3,3.99,a106afdcb05d8ebafde0
+44,Fufu,laugh,We don't believe you!,044_Fufu_laugh.mp3,2.07,4e5bb8c830227867cd2a
+45,Bao Bao,laugh,A balloon? But that's so light!,045_BaoBao_laugh.mp3,3.7,787fff8d1fada606e335
+46,Bao Bao,curious,Light won't work. Let's try the opposite!,046_BaoBao_curious.mp3,2.88,fa7dab07debe52e39866
+47,Bao Bao,excited,Heavy!,047_BaoBao_excited.mp3,0.89,5cd88f7b5a14f3fb5d95
+48,Bao Bao,happy,The bridge isn't moving now! It's nice and steady!,048_BaoBao_happy.mp3,3.68,654f729c377d5de8f1cb
+49,Bao Bao,excited,Light! As light as a balloon!,049_BaoBao_excited.mp3,2.67,c6d3d128c2d2e33a67e9
+50,Bao Bao,laugh,Fast! Little Turtle has wheels! Zoom!,050_BaoBao_laugh.mp3,4.82,23f2cf845dbe032ff09c
+51,Bao Bao,laugh,We don't believe you!,051_BaoBao_laugh.mp3,2.36,3056b52bce8348bdb1dd
+52,Mimi,happy,Little Turtle is crossing! Step by step!,052_Mimi_happy.mp3,3.19,c23cb2d3ed473644657b
+53,Mimi,happy,Craney! Please bring something for Little Turtle to land on!,053_Mimi_happy.mp3,3.45,02fbd24cb27ac8f9089f
+54,Mimi,excited,Soft!,054_Mimi_excited.mp3,0.92,a57ac12cf3bf1ea3d91a
+55,Mimi,happy,"A big, soft pillow! You can jump now!",055_Mimi_happy.mp3,3.14,a8bfe879beb4b7a16622
+56,Mimi,happy,"Yum, yum! Little Turtle loves the lettuce!",056_Mimi_happy.mp3,3.1,ca87be11d8956ddf4fac
+57,Mimi,laugh,We don't believe you!,057_Mimi_laugh.mp3,1.97,02eec2e3bc251e9647bc
+58,Ollie,scared,But it's so high! Little Turtle is scared to jump down!,058_Ollie_scared.mp3,4.03,4e8b11c4a8f45dcefa3d
+59,Ollie,surprised,Bricks? They're way too hard! That would hurt!,059_Ollie_surprised.mp3,3.45,7535efaffd0a388bb10e
+60,Ollie,excited,Soft!,060_Ollie_excited.mp3,0.93,5c44ba27dbe67c6c014c
+61,Ollie,cheer,"Poof! Safe and sound! Good job, Little Turtle!",061_Ollie_cheer.mp3,3.46,c66e8609e3559c2ae07a
+62,Ollie,laugh,Short! Look how tiny it is!,062_Ollie_laugh.mp3,3.45,5773b7c8bf5ee25946a0
+63,Ollie,excited,Hard! As hard as bricks!,063_Ollie_excited.mp3,2.3,379247146d6372e2f367
+64,Ollie,laugh,We don't believe you!,064_Ollie_laugh.mp3,2.2,a01c4c8ca8c015b96df8
