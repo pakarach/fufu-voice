@@ -1,0 +1,169 @@
+Mr. Geo
+<neutral> Aah. Aah. Aah.
+<neutral> Aah, Aah, apple.
+<happy> Apple!
+<neutral> Buh. Buh. Buh.
+<neutral> Buh, Buh, ball.
+<happy> Ball!
+<neutral> Kuh. Kuh. Kuh.
+<neutral> Kuh, Kuh, cup.
+<happy> Cup!
+<neutral> Duh. Duh. Duh.
+<neutral> Duh, Duh, duck.
+<happy> Duck!
+<neutral> Eh. Eh. Eh.
+<neutral> Eh, Eh, egg.
+<happy> Egg!
+<neutral> Ffff. Ffff. Ffff.
+<neutral> Ffff, Ffff, fish.
+<happy> Fish!
+<neutral> Guh. Guh. Guh.
+<neutral> Guh, Guh, goat.
+<happy> Goat!
+<neutral> Huh. Huh. Huh.
+<neutral> Huh, Huh, hat.
+<happy> Hat!
+<neutral> Ih. Ih. Ih.
+<neutral> Ih, Ih, insect.
+<happy> Insect!
+<neutral> Juh. Juh. Juh.
+<neutral> Juh, Juh, jam.
+<happy> Jam!
+<neutral> Kuh. Kuh. Kuh.
+<neutral> Kuh, Kuh, key.
+<happy> Key!
+<neutral> Llll. Llll. Llll.
+<neutral> Llll, Llll, lion.
+<happy> Lion!
+<neutral> Mmmm. Mmmm. Mmmm.
+<neutral> Mmmm, Mmmm, map.
+<happy> Map!
+<neutral> Nnnn. Nnnn. Nnnn.
+<neutral> Nnnn, Nnnn, net.
+<happy> Net!
+<neutral> Ah. Ah. Ah.
+<neutral> Ah, Ah, octopus.
+<happy> Octopus!
+<neutral> Puh. Puh. Puh.
+<neutral> Puh, Puh, penguin.
+<happy> Penguin!
+<neutral> Kwuh. Kwuh. Kwuh.
+<neutral> Kwuh, Kwuh, queen.
+<happy> Queen!
+<neutral> Rrrr. Rrrr. Rrrr.
+<neutral> Rrrr, Rrrr, robot.
+<happy> Robot!
+<neutral> Ssss. Ssss. Ssss.
+<neutral> Ssss, Ssss, sun.
+<happy> Sun!
+<neutral> Tuh. Tuh. Tuh.
+<neutral> Tuh, Tuh, tiger.
+<happy> Tiger!
+<neutral> Uh. Uh. Uh.
+<neutral> Uh, Uh, umbrella.
+<happy> Umbrella!
+<neutral> Vvvv. Vvvv. Vvvv.
+<neutral> Vvvv, Vvvv, van.
+<happy> Van!
+<neutral> Wuh. Wuh. Wuh.
+<neutral> Wuh, Wuh, watermelon.
+<happy> Watermelon!
+<neutral> Ks. Ks. Ks.
+<neutral> Ks, Ks, box.
+<happy> Box!
+<neutral> Yuh. Yuh. Yuh.
+<neutral> Yuh, Yuh, yo-yo.
+<happy> Yo-yo!
+<neutral> Zzzz. Zzzz. Zzzz.
+<neutral> Zzzz, Zzzz, zebra.
+<happy> Zebra!
+
+Fufu
+<neutral> Aah. Aah. Aah.
+<neutral> Aah, Aah, apple.
+<happy> Apple!
+<neutral> Ffff. Ffff. Ffff.
+<neutral> Ffff, Ffff, fish.
+<happy> Fish!
+<neutral> Puh. Puh. Puh.
+<neutral> Puh, Puh, penguin.
+<happy> Penguin!
+<neutral> Vvvv. Vvvv. Vvvv.
+<neutral> Vvvv, Vvvv, van.
+<happy> Van!
+<neutral> Yuh. Yuh. Yuh.
+<neutral> Yuh, Yuh, yo-yo.
+<happy> Yo-yo!
+
+Bao Bao
+<neutral> Buh. Buh. Buh.
+<neutral> Buh, Buh, ball.
+<happy> Ball!
+<neutral> Ih. Ih. Ih.
+<neutral> Ih, Ih, insect.
+<happy> Insect!
+<neutral> Nnnn. Nnnn. Nnnn.
+<neutral> Nnnn, Nnnn, net.
+<happy> Net!
+<neutral> Uh. Uh. Uh.
+<neutral> Uh, Uh, umbrella.
+<happy> Umbrella!
+
+Mimi
+<neutral> Kuh. Kuh. Kuh.
+<neutral> Kuh, Kuh, cup.
+<happy> Cup!
+<neutral> Huh. Huh. Huh.
+<neutral> Huh, Huh, hat.
+<happy> Hat!
+<neutral> Mmmm. Mmmm. Mmmm.
+<neutral> Mmmm, Mmmm, map.
+<happy> Map!
+<neutral> Kwuh. Kwuh. Kwuh.
+<neutral> Kwuh, Kwuh, queen.
+<happy> Queen!
+
+Toby1x
+<neutral> Duh. Duh. Duh.
+<neutral> Duh, Duh, duck.
+<happy> Duck!
+<neutral> Juh. Juh. Juh.
+<neutral> Juh, Juh, jam.
+<happy> Jam!
+<neutral> Rrrr. Rrrr. Rrrr.
+<neutral> Rrrr, Rrrr, robot.
+<happy> Robot!
+<neutral> Tuh. Tuh. Tuh.
+<neutral> Tuh, Tuh, tiger.
+<happy> Tiger!
+<neutral> Zzzz. Zzzz. Zzzz.
+<neutral> Zzzz, Zzzz, zebra.
+<happy> Zebra!
+
+Ollie
+<neutral> Eh. Eh. Eh.
+<neutral> Eh, Eh, egg.
+<happy> Egg!
+<neutral> Llll. Llll. Llll.
+<neutral> Llll, Llll, lion.
+<happy> Lion!
+<neutral> Ah. Ah. Ah.
+<neutral> Ah, Ah, octopus.
+<happy> Octopus!
+<neutral> Wuh. Wuh. Wuh.
+<neutral> Wuh, Wuh, watermelon.
+<happy> Watermelon!
+
+Kiki
+<neutral> Guh. Guh. Guh.
+<neutral> Guh, Guh, goat.
+<happy> Goat!
+<neutral> Kuh. Kuh. Kuh.
+<neutral> Kuh, Kuh, key.
+<happy> Key!
+<neutral> Ssss. Ssss. Ssss.
+<neutral> Ssss, Ssss, sun.
+<happy> Sun!
+<neutral> Ks. Ks. Ks.
+<neutral> Ks, Ks, box.
+<happy> Box!
