@@ -1,0 +1,79 @@
+Mimi
+<curious> Who Is Lost?
+<happy> Mr. Geo, look at the apples! They're so red!
+<curious> Mr. Geo?
+<surprised> Oh! Mr. Geo is gone!
+<proud> Mr. Geo must be lost.
+<kind> Don't worry. I will find him.
+<happy> Bao Bao, have you seen Mr. Geo?
+<curious> What did you say, Bao Bao?
+<laugh> Swallow your bun first!
+<proud> He's as tall as a tree, and he has a mustache.
+<kind> He must be so scared right now.
+<proud> I'm looking for Mr. Geo. He's lost.
+<curious> Behind me?
+<neutral> There's nobody. Just two yellow poles.
+<excited> Kiki, help me call him!
+<excited> Mr. Geo!
+<excited> I'm right here! Where are you?
+<scared> Kiki, what if I can't find him?
+<sad> A little. I think the lost one is me.
+<sad> I was looking at the apples. I wasn't looking at Mr. Geo.
+<curious> What should I do?
+<curious> Just stay right here?
+<neutral> I'll stay right here.
+<surprised> Oops! What did I bump into?
+<excited> Mr. Geo!
+<happy> I found you! You don't have to be scared now!
+<curious> Where were you?
+<surprised> So the yellow poles were your legs!
+<shy> And I forgot to look up.
+<happy> I'll hold on tight!
+
+Mr. Geo
+<surprised> Oh, no. Where did Mimi go?
+<curious> She was right here a minute ago.
+<scared> Mimi is so little. Is she scared?
+<happy> That's Mimi's voice!
+<curious> Mimi, where are you?
+<proud> I'm right here, too!
+<kind> I'll stay right here, too.
+<surprised> Oops! Who bumped into me?
+<excited> Mimi!
+<laugh> Thank you. I really was a little scared.
+<shy> Right behind you the whole time.
+<shy> I only looked far away. I forgot to look down.
+<kind> Next time, let's hold hands.
+
+Bao Bao
+<surprised> Mmm! Mmm-mmm!
+<excited> Mmm! Mmm-mmm-mmm!
+<excited> I swallowed it!
+<kind> When you're lost, stay put.
+<happy> Yes. Then the one looking for you can find you.
+<whisper> Just a little more. They're so close.
+<happy> Bao Bao tried to tell you!
+<curious> Huh? Where did Kiki go?
+
+Kiki
+<happy> Mimi, what are you doing?
+<surprised> He's lost?
+<curious> Then who's that behind you?
+<curious> Yellow poles with shoes on?
+<laugh> Mr. Geo!
+<laugh> Kiki is laughing so hard it hurts!
+<kind> Are you scared, Mimi?
+<kind> It's okay. I'm here with you.
+<whisper> Bao Bao, should we tell them?
+<laugh> Mmm-mmm-mmm means he's behind you!
+<laugh> Right behind you!
+
+Fufu
+<excited> Today, Fufu learned to stay put! When you are lost, don't walk away. Someone will find you!
+<happy> Let's open Fufu's sticker book!
+<curious> You look all around, but you can't find your grown-up. You are...?
+<neutral> Lost.
+<curious> When you are lost, don't walk away. You should...?
+<neutral> Stay put.
+<curious> It's not in front of you. Turn around and look! It's...?
+<neutral> Behind.
