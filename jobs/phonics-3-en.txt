@@ -1,0 +1,69 @@
+Mr. Geo
+<happy> The Door with Four Lights
+<happy> Today, we're learning the sounds of I, J, K, and L.
+<happy> It's called The Door with Four Lights.
+<excited> Ready? Let's go and play!
+<happy> This door listens for letter sounds. One sound, one light!
+<kind> That's because an eye sounds like the letter's name! We need its sound.
+<happy> i, i, i.
+<kind> This one is J. Push your lips out, and say it.
+<happy> j, j, j.
+<happy> k, k, k.
+<proud> Mr. Geo's rule! Two letters can share one sound!
+<happy> cup, key!
+<kind> Lift the tip of your tongue, and hold the sound.
+<happy> l, l, l.
+<curious> Can you say the sound of L to the door?
+<excited> Now it's your turn! What sound does this letter make?
+<curious> And how about this one?
+<curious> What sound does this one make?
+<curious> Last one! What sound is it?
+<cheer> Well done! You know all four sounds!
+<proud> Remember, two letters can share one sound.
+<happy> i, j, k, l.
+<excited> Now, let me take a little look inside!
+<happy> Don't worry! I'm up here!
+<shy> Does anyone have a smaller key?
+
+Toby1x
+<excited> What a big door! And it is shut tight!
+<surprised> Whoa! The door opened its eye!
+<excited> A little insect came out of the keyhole!
+<happy> j, j, jam!
+<laugh> His neck is so long, it goes over the door!
+<laugh> k, key!
+
+Mimi
+<curious> Something is moving inside. Who's in there?
+<proud> That's easy! This one is I!
+<happy> i, i, insect!
+<laugh> Strawberry jam! Now the door is all sticky!
+<excited> And the lion is sitting on his head!
+<laugh> k, key!
+
+Kiki
+<curious> This one is K. What sound does it make?
+<surprised> Hey! That sounds just like C!
+<excited> I hear it! They start the same way!
+<happy> k, k, key!
+<laugh> k, key!
+
+Ollie
+<excited> This key is as big as Ollie!
+<shy> But it is too big for the keyhole!
+<surprised> The door closed! And Mr. Geo is still inside!
+<laugh> k, key!
+
+Fufu
+<happy> Just one more light! This one is L!
+<excited> l, l, lion!
+<kind> It's okay! Look, he's smiling at us!
+<happy> j, j, jam!
+<happy> i, i, insect!
+<laugh> k, key!
+
+Bao Bao
+<scared> A lion! There was a lion in there!
+<happy> k, k, key!
+<happy> l, l, lion!
+<laugh> k, key!
