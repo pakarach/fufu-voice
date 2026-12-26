@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,หมวกวิเศษ,001_MrGeo_happy.mp3,0.99,23144a958483af528427
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนเสียงของ อี เอฟ จี เอช ครับ,002_MrGeo_happy.mp3,4.25,1bb21d9419b893b56e94
+3,Mr. Geo,ดีใจ,ตอน หมวกวิเศษ,003_MrGeo_happy.mp3,1.69,213d3f0b95c4359e9030
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ลองพูดเสียงของตัวอักษร แล้วหมวกจะเสกของให้ครับ,005_MrGeo_happy.mp3,3.5,d020ad0cb0102eb6d489
+6,Mr. Geo,ใจดี,ตัวนี้ชื่อ อี เปิดปากนิดเดียว แล้วพูดครับ,006_MrGeo_kind.mp3,3.78,dafde83959f09b0250aa
+7,Mr. Geo,ดีใจ,เอะ เอะ เอะ,007_MrGeo_happy.mp3,0.99,45f21355f1e3cc0036c2
+8,Mr. Geo,ใจดี,ตัวนี้ชื่อ เอฟ ฟันบนแตะปากล่าง แล้วเป่าลมครับ,008_MrGeo_kind.mp3,3.85,c741ac03b5babd0777d5
+9,Mr. Geo,ดีใจ,ฟฟฟ ฟฟฟ ฟฟฟ,009_MrGeo_happy.mp3,1.3,4da403a9603fe78d18f6
+10,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! บางเสียงลากยาวได้ บางเสียงต้องสั้นๆ,010_MrGeo_proud.mp3,5.18,1806860ff41eb71996dc
+11,Mr. Geo,ใจดี,เสียงของจี สั้นครับ ออกมาจากในคอ,011_MrGeo_kind.mp3,2.99,0313ea17177a80fdb13f
+12,Mr. Geo,ดีใจ,เกอะ เกอะ เกอะ,012_MrGeo_happy.mp3,1.14,cfdd73e7017680c9924c
+13,Mr. Geo,ใจดี,เสียงสั้น ลากไม่ได้ครับ พูดทีละครั้งพอ,013_MrGeo_kind.mp3,3.6,a55697ceeed9b9467151
+14,Mr. Geo,ใจดี,เอามือไว้หน้าปาก แล้วหายใจออกแรงๆ ครับ,014_MrGeo_kind.mp3,2.96,8b0e58985de273aaf1f8
+15,Mr. Geo,ดีใจ,เฮอะ เฮอะ เฮอะ,015_MrGeo_happy.mp3,1.16,a3b6b67b302a17d84ce7
+16,Mr. Geo,สงสัย,เพื่อนๆ ช่วยพูดเสียงของเอช ใส่หมวกหน่อย,016_MrGeo_curious.mp3,3.09,c704e0b2b70b0d2bc12e
+17,Mr. Geo,ตื่นเต้น,คราวนี้เพื่อนๆ ตอบเองนะครับ ตัวนี้เสียงอะไร,017_MrGeo_excited.mp3,2.89,65aa17b849af64580e3b
+18,Mr. Geo,สงสัย,แล้วตัวนี้ล่ะครับ,018_MrGeo_curious.mp3,0.97,8c0f4200d580468eb28f
+19,Mr. Geo,สงสัย,ตัวนี้ เสียงอะไรเอ่ย,019_MrGeo_curious.mp3,1.47,c603eec1cd7fa981f3c2
+20,Mr. Geo,สงสัย,ตัวสุดท้ายแล้ว เสียงอะไรครับ,020_MrGeo_curious.mp3,1.7,51ef6fb991578448d766
+21,Mr. Geo,เชียร์,เก่งมาก! จำเสียงได้ครบสี่ตัวเลย,021_MrGeo_cheer.mp3,2.94,2dd822d1ba55b416ab0b
+22,Mr. Geo,ภูมิใจ,จำไว้นะครับ บางเสียงยาว บางเสียงสั้น,022_MrGeo_proud.mp3,3.46,d26a8c7c266219479ecb
+23,Mr. Geo,ดีใจ,เอะ ฟฟฟ เกอะ เฮอะ,023_MrGeo_happy.mp3,1.35,01272f212479edcd8e7b
+24,Mr. Geo,ตื่นเต้น,ต่อไป ครูจะหายตัวเข้าไปในหมวกครับ,024_MrGeo_excited.mp3,2.66,bbb98c426dc981f94b64
+25,Mr. Geo,เขิน,งั้นครูจะตัวสั้น เหมือนเสียงของจีครับ,025_MrGeo_shy.mp3,2.99,52713e2285f44bc3451e
+26,Mr. Geo,ดีใจ,เกอะ,026_MrGeo_happy.mp3,0.36,92e16c7e80db288eaa62
+27,Kiki,ตื่นเต้น,หมวกใบใหญ่มาก ใหญ่กว่ากิกิอีก,027_Kiki_excited.mp3,2.92,9d94a337f34fddee3d5c
+28,Kiki,ตื่นเต้น,ไข่ฟองใหญ่ ยิ้มได้ด้วย,028_Kiki_excited.mp3,2.27,036dd49e51ae21346a45
+29,Kiki,ดีใจ,ฟฟฟ ฟฟฟ fish,029_Kiki_happy.mp3,1.58,c69482cc20a8c1f7bb0e
+30,Kiki,ตื่นเต้น,งั้นกิกิจะลากเสียงของเอฟ ให้ยาวสุดๆ,030_Kiki_excited.mp3,3.16,4188e06405778fc71bc9
+31,Kiki,ดีใจ,ฟฟฟ…,031_Kiki_happy.mp3,0.8,055ca5c1ccc0a1b33cdd
+32,Kiki,ตกใจ,ครูจีโอ้ กลายเป็นแพะไปแล้ว,032_Kiki_surprised.mp3,2.4,fddee939e7679d8f69cf
+33,Kiki,หัวเราะ,เกอะ goat,033_Kiki_laugh.mp3,1.7,54ba123e3d9449e4ee6b
+34,Ollie,สงสัย,ข้างในว่างเปล่า ไม่มีอะไรเลย,034_Ollie_curious.mp3,2.38,9adac5942fd7db6bfbb1
+35,Ollie,ดีใจ,เอะ เอะ egg,035_Ollie_happy.mp3,1.77,9697cc3f014019e9a4cb
+36,Ollie,ตกใจ,ปลาว่ายอยู่ในอากาศเลย,036_Ollie_surprised.mp3,1.77,b51e448fb1d0eece3a9f
+37,Ollie,หัวเราะ,ปลายาวขึ้น ยาวขึ้น ยาวเท่ารถไฟแล้ว,037_Ollie_laugh.mp3,4.29,4e8244d74878d0106172
+38,Ollie,หัวเราะ,แพะใส่แว่น มีดินสอบนหัวด้วย,038_Ollie_laugh.mp3,3.43,4bfc97d916d27f0dc0a1
+39,Ollie,หัวเราะ,เกอะ goat,039_Ollie_laugh.mp3,1.88,15af5a3c7b0b7e0cd3f8
+40,Mimi,สงสัย,ตัวนี้ชื่อ จี เสียงยาวหรือสั้นคะ,040_Mimi_curious.mp3,2.47,8ae4c4f7fd0da67528ce
+41,Mimi,ดีใจ,แพะน้อย น่ารักจังเลย,041_Mimi_happy.mp3,1.97,0f951ab2a83100cbc574
+42,Mimi,หัวเราะ,ลากไม่ได้ เสียงขาดเป็นท่อนๆ เลย,042_Mimi_laugh.mp3,3.21,c7227d169c82442f0871
+43,Mimi,ดีใจ,เอะ เอะ egg,043_Mimi_happy.mp3,1.25,29925194d0ef87475631
+44,Mimi,ดีใจ,ฟฟฟ ฟฟฟ fish,044_Mimi_happy.mp3,1.29,1ac4a5070b7f4e5da90e
+45,Mimi,หัวเราะ,ครูจีโอ้ตัวยาว เหมือนเสียงของเอฟ,045_Mimi_laugh.mp3,3.36,d5764d41162f2acd1aae
+46,Mimi,หัวเราะ,เกอะ goat,046_Mimi_laugh.mp3,1.56,f744bc8667e3b38b8470
+47,Toby1x,ตื่นเต้น,เกอะ เกอะ goat,047_Toby1x_excited.mp3,1.21,95908682557e77c15473
+48,Toby1x,ตกใจ,แพะกินดอกไม้บนโต๊ะ หมดเลย,048_Toby1x_surprised.mp3,2.12,28923040ae20b3f40c48
+49,Toby1x,ตื่นเต้น,ถ้าลากเสียงของจีให้ยาว จะเป็นยังไงนะ,049_Toby1x_excited.mp3,2.34,89c27937926bcd435161
+50,Toby1x,ดีใจ,เกอะ เกอะ เกอะ เกอะ เกอะ เกอะ,050_Toby1x_happy.mp3,1.56,c1f17b9fd52f84c30880
+51,Toby1x,ตกใจ,หายไปแล้ว อ้าว คอยังอยู่เลย,051_Toby1x_surprised.mp3,2.28,a4fb3673d0a8238c7add
+52,Toby1x,หัวเราะ,เกอะ goat,052_Toby1x_laugh.mp3,1.69,7134921519c0e6e24a24
+53,Bao Bao,ดีใจ,ตัวสุดท้าย ชื่อ เอช,053_BaoBao_happy.mp3,2.02,9568779fb24414293776
+54,Bao Bao,ตกใจ,มีลมอุ่นๆ โดนมือด้วย,054_BaoBao_surprised.mp3,2.09,809411fa164fa7a8ac81
+55,Bao Bao,หัวเราะ,หมวกใบเล็ก ออกมาจากหมวกใบใหญ่,055_BaoBao_laugh.mp3,3.49,1c2215899a94e19cc885
+56,Bao Bao,หัวเราะ,เกอะ goat,056_BaoBao_laugh.mp3,2.06,9555b61756039302f151
+57,Fufu,ตื่นเต้น,เฮอะ เฮอะ hat,057_Fufu_excited.mp3,1.22,b63176b575b32750fd7c
+58,Fufu,ดีใจ,เกอะ เกอะ goat,058_Fufu_happy.mp3,1.32,a107959c09b5b1b94ae0
+59,Fufu,ดีใจ,เฮอะ เฮอะ hat,059_Fufu_happy.mp3,1.28,c60ce455cbdc2e2c8689
+60,Fufu,หัวเราะ,เกอะ goat,060_Fufu_laugh.mp3,1.76,d48c3d32b478eefcb714

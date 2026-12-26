@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Door with Four Lights,001_MrGeo_happy.mp3,1.8,689d46122c5c9b8a048f
+2,Mr. Geo,happy,"Today, we're learning the sounds of I, J, K, and L.",002_MrGeo_happy.mp3,4.29,23c374d50dd9e588f17b
+3,Mr. Geo,happy,It's called The Door with Four Lights.,003_MrGeo_happy.mp3,2.29,69755db47e839f16d206
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"This door listens for letter sounds. One sound, one light!",005_MrGeo_happy.mp3,4.1,f68bdfcac3159898a073
+6,Mr. Geo,kind,That's because an eye sounds like the letter's name! We need its sound.,006_MrGeo_kind.mp3,4.04,4bdcdea6c21c0e155abb
+7,Mr. Geo,happy,"i, i, i.",007_MrGeo_happy.mp3,1.33,ac7e320f7a7a6f4e82ee
+8,Mr. Geo,kind,"This one is J. Push your lips out, and say it.",008_MrGeo_kind.mp3,3.35,e93e86d926d95d19fa0d
+9,Mr. Geo,happy,"j, j, j.",009_MrGeo_happy.mp3,1.4,37c9b5e54d92885d9fea
+10,Mr. Geo,happy,"k, k, k.",010_MrGeo_happy.mp3,1.25,2050a1a1dbf01a469621
+11,Mr. Geo,proud,Mr. Geo's rule! Two letters can share one sound!,011_MrGeo_proud.mp3,4.08,0857335a2d712430d74c
+12,Mr. Geo,happy,"cup, key!",012_MrGeo_happy.mp3,1.14,1a9dda20697564e81481
+13,Mr. Geo,kind,"Lift the tip of your tongue, and hold the sound.",013_MrGeo_kind.mp3,2.95,aa2024270abe2502446a
+14,Mr. Geo,happy,"l, l, l.",014_MrGeo_happy.mp3,1.34,6f1739dfbe80321125fe
+15,Mr. Geo,curious,Can you say the sound of L to the door?,015_MrGeo_curious.mp3,2.14,dadfc3565a34515a5ba0
+16,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,016_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+17,Mr. Geo,curious,And how about this one?,017_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+18,Mr. Geo,curious,What sound does this one make?,018_MrGeo_curious.mp3,1.56,739cdc00193e79346a59
+19,Mr. Geo,curious,Last one! What sound is it?,019_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+20,Mr. Geo,cheer,Well done! You know all four sounds!,020_MrGeo_cheer.mp3,3.15,fcb024e93d28e9571507
+21,Mr. Geo,proud,"Remember, two letters can share one sound.",021_MrGeo_proud.mp3,3.21,d8435fcc1cb404507804
+22,Mr. Geo,happy,"i, j, k, l.",022_MrGeo_happy.mp3,2.13,f3dfb2a7465afc105cd6
+23,Mr. Geo,excited,"Now, let me take a little look inside!",023_MrGeo_excited.mp3,2.41,467e5bede590bcaf21c9
+24,Mr. Geo,happy,Don't worry! I'm up here!,024_MrGeo_happy.mp3,1.76,c4ab39a614e767670274
+25,Mr. Geo,shy,Does anyone have a smaller key?,025_MrGeo_shy.mp3,1.85,289a3ca2c3b3368448d7
+26,Toby1x,excited,What a big door! And it is shut tight!,026_Toby1x_excited.mp3,2.88,7365a475110fb1e2f122
+27,Toby1x,surprised,Whoa! The door opened its eye!,027_Toby1x_surprised.mp3,2.2,36929f8824aad3ea7529
+28,Toby1x,excited,A little insect came out of the keyhole!,028_Toby1x_excited.mp3,2.12,cbbdac369a86254a9047
+29,Toby1x,happy,"j, j, jam!",029_Toby1x_happy.mp3,1.46,8cc93b0444f4a797aefc
+30,Toby1x,laugh,"His neck is so long, it goes over the door!",030_Toby1x_laugh.mp3,3.28,257e3180e2fdab42b856
+31,Toby1x,laugh,"k, key!",031_Toby1x_laugh.mp3,1.77,0ae61544cd8b02812c8a
+32,Mimi,curious,Something is moving inside. Who's in there?,032_Mimi_curious.mp3,2.85,8fa3356cc3f3e30c54f1
+33,Mimi,proud,That's easy! This one is I!,033_Mimi_proud.mp3,2.5,10673c7849f9aea88829
+34,Mimi,happy,"i, i, insect!",034_Mimi_happy.mp3,1.72,7d80c635e67bf76410fb
+35,Mimi,laugh,Strawberry jam! Now the door is all sticky!,035_Mimi_laugh.mp3,3.95,df810e58243daf4f3122
+36,Mimi,excited,And the lion is sitting on his head!,036_Mimi_excited.mp3,2.26,68401c393b65f0c7a4fa
+37,Mimi,laugh,"k, key!",037_Mimi_laugh.mp3,1.77,e225fb44fb4f0c63ef86
+38,Kiki,curious,This one is K. What sound does it make?,038_Kiki_curious.mp3,2.74,8370785725c2a85ce0f9
+39,Kiki,surprised,Hey! That sounds just like C!,039_Kiki_surprised.mp3,2.55,aa84d35f2bec1afed15f
+40,Kiki,excited,I hear it! They start the same way!,040_Kiki_excited.mp3,2.52,09ab038115ad8a9976d9
+41,Kiki,happy,"k, k, key!",041_Kiki_happy.mp3,1.56,3060aa727ce851c3c1ff
+42,Kiki,laugh,"k, key!",042_Kiki_laugh.mp3,1.93,13c946a3f73593de464c
+43,Ollie,excited,This key is as big as Ollie!,043_Ollie_excited.mp3,2.2,bf2a174768ffd5895967
+44,Ollie,shy,But it is too big for the keyhole!,044_Ollie_shy.mp3,2.45,b9b81e355eda91358410
+45,Ollie,surprised,The door closed! And Mr. Geo is still inside!,045_Ollie_surprised.mp3,3.81,5f2e3fbdca771498a90e
+46,Ollie,laugh,"k, key!",046_Ollie_laugh.mp3,2.14,cb9d43a7cd90a1990ebb
+47,Fufu,happy,Just one more light! This one is L!,047_Fufu_happy.mp3,2.69,ebc492713f6c46e0d7e5
+48,Fufu,excited,"l, l, lion!",048_Fufu_excited.mp3,1.73,cbcba27e1357cd338230
+49,Fufu,kind,"It's okay! Look, he's smiling at us!",049_Fufu_kind.mp3,2.95,bbfea3b5265f4a6acbba
+50,Fufu,happy,"j, j, jam!",050_Fufu_happy.mp3,1.32,b003940d670178e230a4
+51,Fufu,happy,"i, i, insect!",051_Fufu_happy.mp3,1.64,033ad4d0a1cba5f20f6e
+52,Fufu,laugh,"k, key!",052_Fufu_laugh.mp3,2.0,009038a0fdb7ae19d363
+53,Bao Bao,scared,A lion! There was a lion in there!,053_BaoBao_scared.mp3,2.78,6ea0b71ed7f1c7da4335
+54,Bao Bao,happy,"k, k, key!",054_BaoBao_happy.mp3,1.5,bff7ebced5d62959533f
+55,Bao Bao,happy,"l, l, lion!",055_BaoBao_happy.mp3,2.21,49fe48803f154ac28dc8
+56,Bao Bao,laugh,"k, key!",056_BaoBao_laugh.mp3,1.55,cc4e339111e370ff43c5

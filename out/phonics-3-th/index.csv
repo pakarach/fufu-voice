@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ประตูสี่ดวงไฟ,001_MrGeo_happy.mp3,1.65,45278bec1b051e9a1323
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนเสียงของ ไอ เจ เค แอล ครับ,002_MrGeo_happy.mp3,3.92,5937520c8f82a61c624a
+3,Mr. Geo,ดีใจ,ตอน ประตูสี่ดวงไฟ,003_MrGeo_happy.mp3,2.17,926fbb8fccc0b7a8c02f
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ประตูนี้ฟังเสียงของตัวอักษร พูดถูกหนึ่งเสียง ไฟติดหนึ่งดวงครับ,005_MrGeo_happy.mp3,4.93,65aef3ff15b1f3fefaf3
+6,Mr. Geo,ใจดี,ดวงตา ภาษาอังกฤษเรียกว่า ไอ ครับ มีมี่พูดชื่อ ต้องพูดเสียงนะ,006_MrGeo_kind.mp3,5.55,1c739c6074373549f0e2
+7,Mr. Geo,ดีใจ,อิ อิ อิ,007_MrGeo_happy.mp3,0.79,35fe1000e0c3d48c4621
+8,Mr. Geo,ใจดี,ตัวนี้ชื่อ เจ ยื่นปากออกมา แล้วพูดครับ,008_MrGeo_kind.mp3,3.39,42e8506805f76f6b7824
+9,Mr. Geo,ดีใจ,เจอะ เจอะ เจอะ,009_MrGeo_happy.mp3,1.04,647d241abbce1c3a1366
+10,Mr. Geo,ดีใจ,เคอะ เคอะ เคอะ,010_MrGeo_happy.mp3,1.2,672bcbd727e0fbfe146d
+11,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! คนละตัว แต่เสียงเดียวกันได้,011_MrGeo_proud.mp3,3.94,76b2df7f9d9be9e77334
+12,Mr. Geo,ดีใจ,cup key,012_MrGeo_happy.mp3,0.84,5c6fbf09b68835ab1c03
+13,Mr. Geo,ใจดี,ยกปลายลิ้นขึ้น แล้วลากเสียงยาวๆ ครับ,013_MrGeo_kind.mp3,3.41,f92814ccfdba3b2161fc
+14,Mr. Geo,ดีใจ,ลลล ลลล ลลล,014_MrGeo_happy.mp3,1.51,5f46b890f114c1fce02a
+15,Mr. Geo,สงสัย,เพื่อนๆ ช่วยพูดเสียงของแอล ใส่ประตูหน่อย,015_MrGeo_curious.mp3,3.07,5cbfcabf085ca2e46cc1
+16,Mr. Geo,ตื่นเต้น,คราวนี้เพื่อนๆ ตอบเองนะครับ ตัวนี้เสียงอะไร,016_MrGeo_excited.mp3,2.89,65aa17b849af64580e3b
+17,Mr. Geo,สงสัย,แล้วตัวนี้ล่ะครับ,017_MrGeo_curious.mp3,0.97,8c0f4200d580468eb28f
+18,Mr. Geo,สงสัย,ตัวนี้ เสียงอะไรเอ่ย,018_MrGeo_curious.mp3,1.47,c603eec1cd7fa981f3c2
+19,Mr. Geo,สงสัย,ตัวสุดท้ายแล้ว เสียงอะไรครับ,019_MrGeo_curious.mp3,1.7,51ef6fb991578448d766
+20,Mr. Geo,เชียร์,เก่งมาก! จำเสียงได้ครบสี่ตัวเลย,020_MrGeo_cheer.mp3,2.94,2dd822d1ba55b416ab0b
+21,Mr. Geo,ภูมิใจ,จำไว้นะครับ คนละตัว แต่เสียงเดียวกันได้,021_MrGeo_proud.mp3,3.38,050add2fef3e244f2823
+22,Mr. Geo,ดีใจ,อิ เจอะ เคอะ ลลล,022_MrGeo_happy.mp3,1.72,170ab1fd5d7ff51f096b
+23,Mr. Geo,ตื่นเต้น,ครูขอเข้าไปดูข้างในหน่อยครับ,023_MrGeo_excited.mp3,1.61,ee7c145f606f608a7375
+24,Mr. Geo,ดีใจ,ไม่เป็นไรครับ ครูอยู่ข้างบนนี้,024_MrGeo_happy.mp3,2.24,83b86d15160d9a4a505c
+25,Mr. Geo,เขิน,ใครมีกุญแจดอกเล็กๆ บ้างครับ,025_MrGeo_shy.mp3,1.86,cb649fd35d4de42c30ba
+26,Toby1x,ตื่นเต้น,ประตูบานใหญ่ ปิดสนิทเลย,026_Toby1x_excited.mp3,1.9,975b1c70abfd4479cf65
+27,Toby1x,ตกใจ,ประตูลืมตาขึ้นมาแล้ว,027_Toby1x_surprised.mp3,1.5,8f28aca80f526331f99c
+28,Toby1x,ตื่นเต้น,แมลงตัวน้อย เดินออกมาทางรูกุญแจ,028_Toby1x_excited.mp3,2.41,2cc1c33cdd0de59785a3
+29,Toby1x,ดีใจ,เจอะ เจอะ jam,029_Toby1x_happy.mp3,1.33,35e4a4fbcc25d8962b90
+30,Toby1x,หัวเราะ,คอครูยาว จนโผล่พ้นประตูเลย,030_Toby1x_laugh.mp3,2.89,7b464fcd828bcbfd6fb7
+31,Toby1x,หัวเราะ,เคอะ key,031_Toby1x_laugh.mp3,1.51,39cac822153100032660
+32,Mimi,สงสัย,ข้างในมีเสียงกุกกัก มีใครอยู่นะ,032_Mimi_curious.mp3,2.58,14354ed113bdc71f6085
+33,Mimi,ภูมิใจ,ง่ายมาก ตัวนี้ชื่อ ไอ!,033_Mimi_proud.mp3,2.28,96fcdc92c167f07ed620
+34,Mimi,ดีใจ,อิ อิ insect,034_Mimi_happy.mp3,1.28,4e9da60126fc9e912583
+35,Mimi,หัวเราะ,แยมสตรอว์เบอร์รี เลอะประตูหมดเลย,035_Mimi_laugh.mp3,3.21,ac2ea31f2c222f8a2a4a
+36,Mimi,ตื่นเต้น,สิงโตขึ้นไปนั่งบนหัวครูด้วย,036_Mimi_excited.mp3,2.16,3f4ec7428f4df2e73202
+37,Mimi,หัวเราะ,เคอะ key,037_Mimi_laugh.mp3,1.61,67846fb9495ec9b797f6
+38,Kiki,สงสัย,ตัวนี้ชื่อ เค เสียงเป็นยังไงคะ,038_Kiki_curious.mp3,2.42,caf6ab1a05d2ba74a6cb
+39,Kiki,ตกใจ,เหมือนเสียงของซีเลย,039_Kiki_surprised.mp3,1.64,449835b77259fd96157c
+40,Kiki,ตื่นเต้น,ได้ยินแล้ว ขึ้นต้นเหมือนกันจริงๆ,040_Kiki_excited.mp3,2.65,74a4cc425ab9c5cd1ec9
+41,Kiki,ดีใจ,เคอะ เคอะ key,041_Kiki_happy.mp3,1.37,c4c1db895fe359b08306
+42,Kiki,หัวเราะ,เคอะ key,042_Kiki_laugh.mp3,1.88,62132a163ff7f5a9d277
+43,Ollie,ตื่นเต้น,กุญแจดอกใหญ่เท่าออลลี่เลย,043_Ollie_excited.mp3,2.22,5472398affdd6a99a549
+44,Ollie,เขิน,แต่ใหญ่เกินไป ใส่รูไม่ได้,044_Ollie_shy.mp3,2.59,18c6fd350ac72a4aa71c
+45,Ollie,ตกใจ,ประตูปิดแล้ว ครูจีโอ้ยังอยู่ข้างใน,045_Ollie_surprised.mp3,2.81,dea43da8733f7af2939e
+46,Ollie,หัวเราะ,เคอะ key,046_Ollie_laugh.mp3,2.22,c04b2e0226609f9e11a8
+47,Fufu,ดีใจ,เหลือไฟอีกดวงเดียว ตัวนี้ชื่อ แอล,047_Fufu_happy.mp3,2.99,168210689bd70550a657
+48,Fufu,ตื่นเต้น,ลลล ลลล lion,048_Fufu_excited.mp3,1.68,3d3858cdae707f8c7d38
+49,Fufu,ใจดี,ไม่ดุหรอก สิงโตยิ้มให้ด้วย,049_Fufu_kind.mp3,2.31,70057b0e9538b6221a14
+50,Fufu,ดีใจ,เจอะ เจอะ jam,050_Fufu_happy.mp3,1.33,ca901cf7a7c2633bcd69
+51,Fufu,ดีใจ,อิ อิ insect,051_Fufu_happy.mp3,1.36,9d39a661710e9866400c
+52,Fufu,หัวเราะ,เคอะ key,052_Fufu_laugh.mp3,1.79,ca951848b59485d0a8c1
+53,Bao Bao,กลัว,สิงโต! ข้างในมีสิงโตด้วย,053_BaoBao_scared.mp3,2.73,34e14d848aaa8b5e5e7d
+54,Bao Bao,ดีใจ,เคอะ เคอะ key,054_BaoBao_happy.mp3,1.59,1685b29f965aab7e4b28
+55,Bao Bao,ดีใจ,ลลล ลลล lion,055_BaoBao_happy.mp3,1.71,ca27e0825ca4ee85561b
+56,Bao Bao,หัวเราะ,เคอะ key,056_BaoBao_laugh.mp3,2.48,84e6481d6ddeef103c29

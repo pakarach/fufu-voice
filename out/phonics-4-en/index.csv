@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Nose Submarine,001_MrGeo_happy.mp3,1.91,e71f3ed39885f2401fbe
+2,Mr. Geo,happy,"Today, we're learning the sounds of M, N, O, and P.",002_MrGeo_happy.mp3,4.21,d70daac4f4c4d3e09bd0
+3,Mr. Geo,happy,It's called The Big Nose Submarine.,003_MrGeo_happy.mp3,2.38,0fe3255ae5f27f11516d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It doesn't know the way. We have to say letter sounds to help!,005_MrGeo_happy.mp3,3.74,bf0ba38a2f429a677755
+6,Mr. Geo,kind,"This one is M. Close your lips, and hum through your nose.",006_MrGeo_kind.mp3,4.21,9dd6e3b0be6f742f34ac
+7,Mr. Geo,happy,"m, m, m.",007_MrGeo_happy.mp3,1.32,16f9c80748e07f73f815
+8,Mr. Geo,kind,"This one is N. Lift your tongue. It comes out of your nose, too.",008_MrGeo_kind.mp3,4.44,81004d97105e58b13942
+9,Mr. Geo,happy,"n, n, n.",009_MrGeo_happy.mp3,1.44,0808e9605f90ff0ebb24
+10,Mr. Geo,proud,Mr. Geo's rule! M and N come out of your nose!,010_MrGeo_proud.mp3,4.06,1d058191f2f0fdf584f4
+11,Mr. Geo,kind,"Open your mouth nice and round, like a ball.",011_MrGeo_kind.mp3,2.94,d85e59dcce4b63253554
+12,Mr. Geo,happy,"o, o, o.",012_MrGeo_happy.mp3,1.19,acd06e165f2037dbe402
+13,Mr. Geo,kind,"Close your lips, and let out a tiny puff of air.",013_MrGeo_kind.mp3,3.21,cea1346394a0cf52d616
+14,Mr. Geo,happy,"p, p, p.",014_MrGeo_happy.mp3,1.19,6536b8666fe84973e961
+15,Mr. Geo,curious,Can you say the sound of P to the submarine?,015_MrGeo_curious.mp3,2.56,402571379cb6bf7459b1
+16,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,016_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+17,Mr. Geo,curious,And how about this one?,017_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+18,Mr. Geo,curious,What sound does this one make?,018_MrGeo_curious.mp3,1.56,739cdc00193e79346a59
+19,Mr. Geo,curious,Last one! What sound is it?,019_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+20,Mr. Geo,cheer,Well done! You know all four sounds!,020_MrGeo_cheer.mp3,3.15,fcb024e93d28e9571507
+21,Mr. Geo,proud,"Remember, M and N come out of your nose.",021_MrGeo_proud.mp3,3.17,c3b4b966ec670c3b6462
+22,Mr. Geo,happy,"m, n, o, p.",022_MrGeo_happy.mp3,2.06,78bd7651a035607ff068
+23,Mr. Geo,happy,I can help with that!,023_MrGeo_happy.mp3,1.08,6155baa45544fc56a827
+24,Mr. Geo,proud,I can see home! But my nose just bumped a whale!,024_MrGeo_proud.mp3,3.6,20bad23ef34a09136383
+25,Bao Bao,excited,We're under the sea! And the submarine has a big nose!,025_BaoBao_excited.mp3,4.59,e1e5c8e8f63296639d41
+26,Bao Bao,happy,"m, m, map!",026_BaoBao_happy.mp3,1.33,9c1b6d83baa5eb9938e0
+27,Bao Bao,happy,We got a net! And it caught a starfish!,027_BaoBao_happy.mp3,3.19,7c6a82383658ab149af3
+28,Bao Bao,laugh,It went quiet! The sound is stuck!,028_BaoBao_laugh.mp3,3.86,d10e6ef128820efaedd6
+29,Bao Bao,laugh,mmmmmm.,029_BaoBao_laugh.mp3,2.01,a60a23373dbc9a1d2d11
+30,Kiki,curious,Where is it going to take us?,030_Kiki_curious.mp3,1.76,244feee8e10dfb1bc979
+31,Kiki,excited,We got a map! We have to go this way!,031_Kiki_excited.mp3,2.69,e87cf2b4b8046a015736
+32,Kiki,happy,"n, n, net!",032_Kiki_happy.mp3,1.5,8379d41e67fb6d8d3a5b
+33,Kiki,curious,But what if we pinch the nose?,033_Kiki_curious.mp3,2.01,ac50de4ab1d11669c8c1
+34,Kiki,laugh,Mr. Geo's neck is the periscope!,034_Kiki_laugh.mp3,3.27,bd90e933c01e00f187fe
+35,Kiki,laugh,mmmmmm.,035_Kiki_laugh.mp3,1.44,28dc558bb03f7be9c984
+36,Ollie,excited,This one is round! Its name is O!,036_Ollie_excited.mp3,3.05,204257a489a99358c7a0
+37,Ollie,happy,"o, o, octopus!",037_Ollie_happy.mp3,1.73,742850435345973e1eab
+38,Ollie,curious,But there's no periscope. How can we see the way?,038_Ollie_curious.mp3,3.16,b0f5f7d28a5cbf22b13c
+39,Ollie,laugh,mmmmmm.,039_Ollie_laugh.mp3,1.95,4083c44ffb081c5e1c24
+40,Mimi,surprised,An octopus! It has eight arms!,040_Mimi_surprised.mp3,3.02,b6b8ab79e57030b6573f
+41,Mimi,laugh,"It's waving at everyone, all at the same time!",041_Mimi_laugh.mp3,3.64,d68a04b3f62806b3635f
+42,Mimi,laugh,And the whale says the sound of M right back!,042_Mimi_laugh.mp3,3.52,4ffa21893c0d0258b354
+43,Mimi,laugh,mmmmmm.,043_Mimi_laugh.mp3,1.8,88050aa73a75928272e9
+44,Toby1x,happy,The last one is P!,044_Toby1x_happy.mp3,1.44,b45264456e1364897cc6
+45,Toby1x,excited,"p, p, penguin!",045_Toby1x_excited.mp3,1.18,4c2feb3a6be59ab9283c
+46,Toby1x,happy,"o, o, octopus!",046_Toby1x_happy.mp3,1.41,c56cb5314192fa663e0f
+47,Toby1x,happy,"p, p, penguin!",047_Toby1x_happy.mp3,1.25,80a857225ba203f3d3cb
+48,Toby1x,laugh,mmmmmm.,048_Toby1x_laugh.mp3,1.57,e47ba8e17d6192f232e5
+49,Fufu,excited,Look! Tiny bubbles!,049_Fufu_excited.mp3,1.97,6c6f72f6846fed1bf761
+50,Fufu,surprised,A penguin! It swims so well!,050_Fufu_surprised.mp3,2.83,0ce40bffcd8528a951bd
+51,Fufu,happy,"m, m, map!",051_Fufu_happy.mp3,0.57,a1ad85d804a28fc5aa7d
+52,Fufu,happy,"n, n, net!",052_Fufu_happy.mp3,1.0,5c4a44cddab660bb7a12
+53,Fufu,excited,The penguin is driving! Time to go home!,053_Fufu_excited.mp3,2.72,a45a462038c894ce7c7a
+54,Fufu,laugh,mmmmmm.,054_Fufu_laugh.mp3,1.71,1f8eac002c7bfb61cd39

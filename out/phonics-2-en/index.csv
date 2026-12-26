@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Magic Hat,001_MrGeo_happy.mp3,1.27,7e0489bd58a5e421f54e
+2,Mr. Geo,happy,"Today, we're learning the sounds of E, F, G, and H.",002_MrGeo_happy.mp3,4.45,2a10f2c56e67fc77315a
+3,Mr. Geo,happy,It's called The Magic Hat.,003_MrGeo_happy.mp3,1.79,afcc0b5ebebde6bb4f0c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Say a letter sound, and the hat will do some magic!",005_MrGeo_happy.mp3,3.12,8385e0003ea36cbc6e02
+6,Mr. Geo,kind,This one is named E. Open your mouth just a little.,006_MrGeo_kind.mp3,3.49,5cecda2d2021739bf8f5
+7,Mr. Geo,happy,"e, e, e.",007_MrGeo_happy.mp3,1.47,0dd71ef151a43e4e2413
+8,Mr. Geo,kind,"This one is F. Put your top teeth on your lip, and blow.",008_MrGeo_kind.mp3,4.15,8bce8ed45fc5a0dc6742
+9,Mr. Geo,happy,"f, f, f.",009_MrGeo_happy.mp3,1.36,0b72da0c064581ae5891
+10,Mr. Geo,proud,"Mr. Geo's rule! Some sounds are long, and some are short!",010_MrGeo_proud.mp3,4.62,abc804dcbc7b8c2e96d1
+11,Mr. Geo,kind,The sound of G is short. It comes from way back in your throat.,011_MrGeo_kind.mp3,4.25,775c8dbfea8883e5e570
+12,Mr. Geo,happy,"g, g, g.",012_MrGeo_happy.mp3,1.37,7f4007eab9b8960258ce
+13,Mr. Geo,kind,Short sounds can't stretch. One little pop is enough.,013_MrGeo_kind.mp3,3.81,b1e536644893a41526ad
+14,Mr. Geo,kind,"Hold your hand in front of your mouth, and breathe out.",014_MrGeo_kind.mp3,2.93,2ac359ada23f3e20a8c2
+15,Mr. Geo,happy,"h, h, h.",015_MrGeo_happy.mp3,1.18,f58e523ca4318fbfc817
+16,Mr. Geo,curious,Can you say the sound of H to the hat?,016_MrGeo_curious.mp3,2.33,aecb20ff99a4392c1f33
+17,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,017_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+18,Mr. Geo,curious,And how about this one?,018_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+19,Mr. Geo,curious,What sound does this one make?,019_MrGeo_curious.mp3,1.56,739cdc00193e79346a59
+20,Mr. Geo,curious,Last one! What sound is it?,020_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+21,Mr. Geo,cheer,Well done! You know all four sounds!,021_MrGeo_cheer.mp3,3.15,fcb024e93d28e9571507
+22,Mr. Geo,proud,"Remember, some sounds are long, and some are short.",022_MrGeo_proud.mp3,3.88,6a9b872cd1f29d1e7515
+23,Mr. Geo,happy,"e, f, g, h.",023_MrGeo_happy.mp3,2.22,7f7518950a3c2cc1eb8b
+24,Mr. Geo,excited,"And now, I will disappear into the hat!",024_MrGeo_excited.mp3,3.17,de443725e6ceb304dcc3
+25,Mr. Geo,shy,"Then I will be short, like the sound of G!",025_MrGeo_shy.mp3,3.17,4d7f076b70548b840378
+26,Mr. Geo,happy,g.,026_MrGeo_happy.mp3,0.65,90dd31ff5ea4cacb2f3d
+27,Kiki,excited,Look at that giant hat! It's bigger than Kiki!,027_Kiki_excited.mp3,3.68,eea41a73dca34c68f90d
+28,Kiki,excited,"A great big egg, and it can smile!",028_Kiki_excited.mp3,3.14,5f322fc176092092265f
+29,Kiki,happy,"f, f, fish!",029_Kiki_happy.mp3,1.73,fed3913b684f8334f970
+30,Kiki,excited,"Then Kiki will make F super, super long!",030_Kiki_excited.mp3,3.51,164ad97a50be7461764c
+31,Kiki,happy,ffffff.,031_Kiki_happy.mp3,1.03,e258c278e857d373c386
+32,Kiki,surprised,Mr. Geo turned into a goat!,032_Kiki_surprised.mp3,2.42,a429a26db75afcbc4990
+33,Kiki,laugh,"g, goat!",033_Kiki_laugh.mp3,2.05,a726a4fe52a0e9378cbd
+34,Ollie,curious,It's empty. There's nothing inside!,034_Ollie_curious.mp3,2.62,019bab223e4dc65758fb
+35,Ollie,happy,"e, e, egg!",035_Ollie_happy.mp3,0.9,d423b03aff433e7af8c1
+36,Ollie,surprised,The fish is swimming in the air!,036_Ollie_surprised.mp3,2.09,4b4e419684952adc86bc
+37,Ollie,laugh,"The fish got longer, and longer! It's as long as a train!",037_Ollie_laugh.mp3,5.61,7861a1f50f53160029a2
+38,Ollie,laugh,"A goat with glasses, and pencils on its head!",038_Ollie_laugh.mp3,4.09,24c5a09c108fff120afd
+39,Ollie,laugh,"g, goat!",039_Ollie_laugh.mp3,2.4,b4a012b522ecb4ccb2d6
+40,Mimi,curious,"This one is G. Is it long, or short?",040_Mimi_curious.mp3,3.13,4a002de773b7d5db8806
+41,Mimi,happy,Aww! What a cute little goat!,041_Mimi_happy.mp3,2.38,f68e7796894c95f8bfa4
+42,Mimi,laugh,It won't stretch! It keeps popping!,042_Mimi_laugh.mp3,3.37,4804bfa115e114ee9cc4
+43,Mimi,happy,"e, e, egg!",043_Mimi_happy.mp3,1.23,969c577a7f42031892e8
+44,Mimi,happy,"f, f, fish!",044_Mimi_happy.mp3,1.47,7eeba04ce702b83937e3
+45,Mimi,laugh,"Mr. Geo is long, just like the sound of F!",045_Mimi_laugh.mp3,4.08,d8509457c7a30abb669e
+46,Mimi,laugh,"g, goat!",046_Mimi_laugh.mp3,2.07,3e08e29074359afc1e1b
+47,Toby1x,excited,"g, g, goat!",047_Toby1x_excited.mp3,1.06,339c2b9ac932ef777201
+48,Toby1x,surprised,The goat ate all the flowers!,048_Toby1x_surprised.mp3,1.91,ce9a6be6cd9deb7c9412
+49,Toby1x,excited,What if Toby makes G super long?,049_Toby1x_excited.mp3,2.59,b67d1c91748665c62fd4
+50,Toby1x,happy,"g, g, g, g, g, g.",050_Toby1x_happy.mp3,1.58,f9c04e9c7a7dfc7b2a10
+51,Toby1x,surprised,"He's gone! Oh, wait. His neck is still here!",051_Toby1x_surprised.mp3,2.88,42ccd3d6bf600bf69ffd
+52,Toby1x,laugh,"g, goat!",052_Toby1x_laugh.mp3,1.63,987c422c11a152264a8a
+53,Bao Bao,happy,The last one is H!,053_BaoBao_happy.mp3,1.87,eca51566a5f925ee5ed7
+54,Bao Bao,surprised,Ooh! I can feel warm air on my hand!,054_BaoBao_surprised.mp3,3.51,22cca6f6569bc5cfd8f5
+55,Bao Bao,laugh,A little hat came out of the big hat!,055_BaoBao_laugh.mp3,3.3,d4be7897f8e0adf5245d
+56,Bao Bao,laugh,"g, goat!",056_BaoBao_laugh.mp3,2.45,df88c5fdab5fe305fa9b
+57,Fufu,excited,"h, h, hat!",057_Fufu_excited.mp3,1.57,bcad2962d00f6d3d6488
+58,Fufu,happy,"g, g, goat!",058_Fufu_happy.mp3,1.42,43abe0558fe9dde20bc3
+59,Fufu,happy,"h, h, hat!",059_Fufu_happy.mp3,1.36,60838a44c66656e42c67
+60,Fufu,laugh,"g, goat!",060_Fufu_laugh.mp3,2.02,03b44cdd9da78b7b06b7

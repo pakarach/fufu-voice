@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เรือดำน้ำจมูกโต,001_MrGeo_happy.mp3,1.7,de4389eef96d26dfff68
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนเสียงของ เอ็ม เอ็น โอ พี ครับ,002_MrGeo_happy.mp3,4.32,211ba9c5d6bbffbb7306
+3,Mr. Geo,ดีใจ,ตอน เรือดำน้ำจมูกโต,003_MrGeo_happy.mp3,2.47,d65fdb3a815171c12c8b
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เรือไม่รู้ทางครับ ต้องพูดเสียงของตัวอักษร ให้เรือฟัง,005_MrGeo_happy.mp3,4.01,adb1f4520efc513b2aec
+6,Mr. Geo,ใจดี,ตัวนี้ชื่อ เอ็ม ปิดปาก แล้วส่งเสียงออกทางจมูกครับ,006_MrGeo_kind.mp3,3.61,3ff05338b0234105d527
+7,Mr. Geo,ดีใจ,มมม มมม มมม,007_MrGeo_happy.mp3,1.49,956cb977e00c38226926
+8,Mr. Geo,ใจดี,ตัวนี้ชื่อ เอ็น ยกลิ้นแตะเพดานปาก เสียงก็ออกทางจมูกครับ,008_MrGeo_kind.mp3,4.88,cc572de107301ffdca0b
+9,Mr. Geo,ดีใจ,นนน นนน นนน,009_MrGeo_happy.mp3,1.88,6f94896b2ddd57090296
+10,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! เสียงเอ็ม กับเอ็น ออกทางจมูก,010_MrGeo_proud.mp3,4.26,47555f6cc2087abfd96d
+11,Mr. Geo,ใจดี,อ้าปากกลมๆ เหมือนลูกบอลเลยครับ,011_MrGeo_kind.mp3,2.01,023a35d36b369da47592
+12,Mr. Geo,ดีใจ,เอาะ เอาะ เอาะ,012_MrGeo_happy.mp3,1.08,45cb72f53306c8fe26cf
+13,Mr. Geo,ใจดี,ปิดปาก แล้วเป่าลมออกมาเบาๆ ครับ,013_MrGeo_kind.mp3,2.58,dccf372edc5f9f1b5213
+14,Mr. Geo,ดีใจ,เพอะ เพอะ เพอะ,014_MrGeo_happy.mp3,1.04,6820f3918d8aec77a15a
+15,Mr. Geo,สงสัย,เพื่อนๆ ช่วยพูดเสียงของพี ให้เรือฟังหน่อย,015_MrGeo_curious.mp3,3.3,b541a21506ff5651c627
+16,Mr. Geo,ตื่นเต้น,คราวนี้เพื่อนๆ ตอบเองนะครับ ตัวนี้เสียงอะไร,016_MrGeo_excited.mp3,2.89,65aa17b849af64580e3b
+17,Mr. Geo,สงสัย,แล้วตัวนี้ล่ะครับ,017_MrGeo_curious.mp3,0.97,8c0f4200d580468eb28f
+18,Mr. Geo,สงสัย,ตัวนี้ เสียงอะไรเอ่ย,018_MrGeo_curious.mp3,1.47,c603eec1cd7fa981f3c2
+19,Mr. Geo,สงสัย,ตัวสุดท้ายแล้ว เสียงอะไรครับ,019_MrGeo_curious.mp3,1.7,51ef6fb991578448d766
+20,Mr. Geo,เชียร์,เก่งมาก! จำเสียงได้ครบสี่ตัวเลย,020_MrGeo_cheer.mp3,2.94,2dd822d1ba55b416ab0b
+21,Mr. Geo,ภูมิใจ,จำไว้นะครับ เสียงเอ็ม กับเอ็น ออกทางจมูก,021_MrGeo_proud.mp3,3.7,5e57aaaf2675f5f5137b
+22,Mr. Geo,ดีใจ,มมม นนน เอาะ เพอะ,022_MrGeo_happy.mp3,1.73,27839e945d52def66316
+23,Mr. Geo,ดีใจ,ครูช่วยเองครับ,023_MrGeo_happy.mp3,1.03,1fc183b215a3ed037ac8
+24,Mr. Geo,ภูมิใจ,ครูเห็นบ้านแล้วครับ แต่จมูกครู ชนกับปลาวาฬ,024_MrGeo_proud.mp3,3.57,616a933ebdfb99cd94b8
+25,Bao Bao,ตื่นเต้น,อยู่ใต้ทะเลแล้ว เรือดำน้ำมีจมูกโตด้วย,025_BaoBao_excited.mp3,3.7,91dcad7d358e69a41924
+26,Bao Bao,ดีใจ,มมม มมม map,026_BaoBao_happy.mp3,1.79,f746faaca5fd233cdd3d
+27,Bao Bao,ดีใจ,ได้ตาข่าย มีดาวทะเลติดมาด้วย,027_BaoBao_happy.mp3,2.91,d8f0dd7c058088fb74eb
+28,Bao Bao,หัวเราะ,เงียบเลย เสียงออกไม่ได้จริงๆ,028_BaoBao_laugh.mp3,3.88,c3ca4e0e84f7cf6effb5
+29,Bao Bao,หัวเราะ,มมม…,029_BaoBao_laugh.mp3,1.86,eb0083719407caf62f8b
+30,Kiki,สงสัย,เรือจะพาไปไหนคะ,030_Kiki_curious.mp3,1.37,00cfa1b1b43ee2fa0ef8
+31,Kiki,ตื่นเต้น,ได้แผนที่แล้ว ต้องไปทางนี้,031_Kiki_excited.mp3,2.16,42ff60706498ed23e8b1
+32,Kiki,ดีใจ,นนน นนน net,032_Kiki_happy.mp3,1.64,b421f4da62ac9bdd96ab
+33,Kiki,สงสัย,แล้วถ้าบีบจมูกไว้ล่ะ,033_Kiki_curious.mp3,1.54,ac8463da8950fedc1488
+34,Kiki,หัวเราะ,คอครูจีโอ้ เป็นกล้องส่องทางไปแล้ว,034_Kiki_laugh.mp3,3.52,2ffaaa268a5a664194d9
+35,Kiki,หัวเราะ,มมม…,035_Kiki_laugh.mp3,1.62,6f42a96315d7139bb9bf
+36,Ollie,ตื่นเต้น,ตัวนี้กลมๆ ชื่อ โอ,036_Ollie_excited.mp3,2.07,e8d79ad06402177020af
+37,Ollie,ดีใจ,เอาะ เอาะ octopus,037_Ollie_happy.mp3,1.86,dfa1a5b57755f48121fb
+38,Ollie,สงสัย,แต่ไม่มีกล้องส่องข้างบน จะมองเห็นทางไหม,038_Ollie_curious.mp3,2.72,9e9084627fac07aef477
+39,Ollie,หัวเราะ,มมม…,039_Ollie_laugh.mp3,1.72,2bc838815ec72d5affc8
+40,Mimi,ตกใจ,หมึกยักษ์ มีแปดขาแน่ะ,040_Mimi_surprised.mp3,2.2,6151b5055379e5c0695c
+41,Mimi,หัวเราะ,จับมือกับทุกคน พร้อมกันเลย,041_Mimi_laugh.mp3,2.8,f28dd4cd6a626e4b9bd0
+42,Mimi,หัวเราะ,ปลาวาฬพูดเสียงของเอ็ม ตอบครูด้วย,042_Mimi_laugh.mp3,3.32,d00faf693fc2b3b43d0e
+43,Mimi,หัวเราะ,มมม…,043_Mimi_laugh.mp3,1.42,af110569441ddcccf219
+44,Toby1x,ดีใจ,ตัวสุดท้าย ชื่อ พี,044_Toby1x_happy.mp3,1.87,e677848daee04510f843
+45,Toby1x,ตื่นเต้น,เพอะ เพอะ penguin,045_Toby1x_excited.mp3,1.33,89c3928038d0a434395a
+46,Toby1x,ดีใจ,เอาะ เอาะ octopus,046_Toby1x_happy.mp3,1.5,ceaed8df9eeabe2f706e
+47,Toby1x,ดีใจ,เพอะ เพอะ penguin,047_Toby1x_happy.mp3,1.32,4bfbaf22554e243d6d6f
+48,Toby1x,หัวเราะ,มมม…,048_Toby1x_laugh.mp3,1.56,da52d4517f092707bdf5
+49,Fufu,ตื่นเต้น,มีฟองออกมาด้วย,049_Fufu_excited.mp3,1.33,59486ae4249964cec15c
+50,Fufu,ตกใจ,เพนกวินว่ายน้ำเก่งมาก,050_Fufu_surprised.mp3,1.63,480133cb4450d1e1191a
+51,Fufu,ดีใจ,มมม มมม map,051_Fufu_happy.mp3,1.34,8bce2193e1ab70ca1fc8
+52,Fufu,ดีใจ,นนน นนน net,052_Fufu_happy.mp3,1.18,bb0a4102a01a87388bbd
+53,Fufu,ตื่นเต้น,เพนกวินมาขับเรือ พวกเรากลับบ้านกันเถอะ,053_Fufu_excited.mp3,2.48,0858b605d2d43af07c41
+54,Fufu,หัวเราะ,มมม…,054_Fufu_laugh.mp3,1.58,2c64524663da78f68d69
