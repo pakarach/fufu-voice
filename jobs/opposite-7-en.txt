@@ -9,6 +9,8 @@ Mr. Geo
 <happy> Dicey is sad, because Dicey never gets to walk on the board.
 <curious> What's the opposite of sad? Can you tell us?
 <happy> Sad is the opposite of happy.
+<happy> Can you show Dicey your sad face?
+<excited> Now do the opposite. A happy face!
 <excited> For each right answer, Ollie goes forward one square!
 <curious> What's the opposite of big?
 <curious> What's the opposite of wet?
@@ -20,6 +22,8 @@ Mr. Geo
 <proud> Everybody, go backward!
 <proud> Everybody, hands up!
 <proud> Everybody, make a sad face!
+<proud> Everybody, talk loudly!
+<proud> Everybody, walk slowly!
 <excited> Then try this. Everybody, no laughing!
 <happy> Remember, forward and backward, sad and happy, start and finish. They are all opposites.
 <proud> I'm on my way! Forward! One, two, three!
@@ -49,7 +53,9 @@ Fufu
 <excited> Happy!
 <laugh> Look at my silly face, Dicey! Bleh!
 <excited> Dicey is smiling! Boing, boing, boing!
+<happy> Your happy faces are the cutest!
 <laugh> Backward, backward, backward!
+<laugh> Fast, fast, fast!
 <laugh> Ha ha ha!
 <laugh> I can't stop! You tricked us, Mr. Geo!
 <laugh> Ha ha ha!
@@ -76,5 +82,6 @@ Mimi
 <excited> Hooray! You did it!
 <laugh> Forward, forward, forward!
 <laugh> We're so happy!
+<whisper> Shh! Quietly, quietly.
 <laugh> Ha ha ha!
 <laugh> Ha ha ha!
