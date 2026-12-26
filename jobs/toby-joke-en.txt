@@ -1,0 +1,85 @@
+Toby1x
+<excited> Toby Tells a Joke
+<excited> Welcome to Toby's Funny Show!
+<proud> I worked on my jokes all night long.
+<excited> Joke number one! What kind of banana wears shoes?
+<proud> A banana that's going for a walk!
+<shy> And... that's it.
+<sad> Nobody laughed.
+<excited> Joke number two! This one is really funny.
+<proud> Why doesn't a fish wear a hat?
+<surprised> Um, yes. That's right.
+<sad> Aw! You're not supposed to get it right!
+<scared> Let me go and get joke number three... whoa!
+<surprised> Everybody is laughing.
+<shy> Um... okay.
+<excited> Whoa! I tripped!
+<excited> Whoa! I fell again!
+<sad> Ow.
+<sad> They're all laughing. So why am I not laughing?
+<sad> My bottom hurts. And my heart hurts a little, too.
+<shy> No. I'm tough.
+<sad> But if I don't fall down, nobody laughs.
+<sad> I just want to make everybody happy.
+<curious> But my jokes aren't funny.
+<curious> What kind of banana wears shoes?
+<laugh> The shoes ran away from the banana!
+<laugh> Ha ha ha ha!
+<laugh> I'm laughing! I'm laughing so hard, my propeller is spinning!
+<surprised> You laughed, too?
+<excited> Really?
+<excited> Then here's the last one! Why doesn't a fish wear a hat?
+<laugh> That's even better than mine!
+
+Kiki
+<cheer> Yay! Go, Toby!
+<curious> What kind?
+<curious> Oh. That's the end?
+<curious> Because its head is too slippery?
+<laugh> Ha ha ha! Toby fell on his bottom!
+<laugh> Again! Trip again!
+<laugh> Ha ha ha! That's the funniest thing ever!
+<excited> More! More!
+<curious> But it's funny.
+<sad> Toby, are you hurt?
+<sorry> I'm sorry. I was laughing so hard, I didn't look at you.
+<curious> Laughing at somebody and laughing together aren't the same.
+<kind> I want us to laugh together.
+<excited> I'm the shoes! Clip, clop, clip, clop!
+<laugh> No way! The banana has stinky feet!
+<laugh> Ha ha ha ha!
+<laugh> You're the slowest laugher in the world!
+<excited> Because the hat is on Toby's head!
+
+Ollie
+<happy> I'm ready to laugh.
+<curious> And...?
+<kind> Ha, ha. That was... nice.
+<laugh> His propeller went round and round! Ha ha ha!
+<laugh> Ha ha! Toby, your face is so funny!
+<curious> Kiki, wait a second.
+<curious> Toby isn't smiling.
+<sad> It's funny for us. It isn't funny for him.
+<kind> You don't have to fall down for us.
+<sorry> I'm sorry, too. I was laughing at you.
+<happy> Tell the banana one again. I'll play, too.
+<proud> This one! I'm the banana!
+<excited> Come back here, shoes!
+<laugh> Ha ha ha ha!
+<excited> Because the hat is on Toby's head!
+
+Mr. Geo
+<laugh> Ha ha ha! I've been watching from the back!
+<kind> I've been laughing since joke number one. A banana going for a walk!
+<happy> I just needed a little time. I only got it a moment ago.
+<excited> Because the hat is on Toby's head!
+
+Fufu
+<excited> Today I learned to laugh together. If your friend isn't smiling, stop and ask if they're okay.
+<happy> Let's open Fufu's sticker book!
+<curious> You tell it to a friend, and your friend laughs and laughs. It's a...?
+<neutral> Joke.
+<curious> You're walking, and your foot hits a rock. You almost fall. You...?
+<neutral> Trip.
+<curious> You're laughing, your friend is laughing, and nobody is sad. That's how we...?
+<neutral> Laugh together.
