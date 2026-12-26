@@ -1,0 +1,93 @@
+Bao Bao
+<proud> Bao Bao Brings the Mail
+<excited> Ring, ring! The mail is here!
+<proud> I have three letters today, and I'll deliver them all.
+<proud> Easy! The names are on the front. Huh?
+<scared> Oh, no! There's honey all over the names!
+<shy> I keep my snacks in the same bag.
+<curious> The blue one is for Ollie, because Ollie is blue.
+<happy> Yellow for Toby, and pink for Kiki.
+<shy> It's the only one left.
+<proud> All delivered! I'm the best!
+<curious> Bamboo? But it's yummy.
+<sorry> I mixed them all up. I'm sorry.
+<sad> I'm not a good mail carrier.
+<surprised> Ollie, you're crying.
+<surprised> For me? I got one, too!
+<curious> Don't forget to eat your bamboo. You've been running all day.
+<happy> Somebody noticed that I was tired.
+<surprised> Fufu wrote them!
+<shy> Um. Yes. In the end.
+<curious> Four? There were only three in the bag.
+<scared> Honey again!
+<proud> I know! Let's write one together!
+<excited> Ring, ring! A letter for Fufu! And I'm sure this time!
+<laugh> The honey is free!
+
+Kiki
+<excited> Wow! Bao Bao is the mail carrier!
+<curious> Why is there honey?
+<curious> Why am I pink?
+<laugh> Let me see! Turn around!
+<curious> Mine says, don't forget to eat your bamboo.
+<surprised> Yuck! I have to eat bamboo?
+<sad> Mmm. Bitter. So bitter.
+<kind> Open it. We're right here.
+<surprised> Wait. Who has a propeller?
+<curious> Hold on. If that one is Toby's.
+<proud> Then who is the trunk letter for?
+<curious> And the bamboo letter? Who loves bamboo?
+<excited> Bao Bao!
+<curious> Big, bumpy writing, and an inky tail mark.
+<surprised> Fufu wrote them!
+<curious> But where's mine? There isn't one for me.
+<excited> Dear Kiki, you make every day exciting.
+<shy> Fufu, I want to hug you.
+
+Ollie
+<happy> I've never gotten a letter.
+<cheer> Really? It's for me? Yay!
+<happy> I'm too scared to open mine.
+<shy> It's my very first letter. I want it to last.
+<happy> It says, have fun running, you with the propeller on your head.
+<curious> A propeller? I don't have a propeller.
+<sad> Oh. It wasn't for me after all.
+<sad> Here, Toby. You can have it back.
+<surprised> What? For me?
+<happy> Somebody really wrote to me.
+<laugh> It's just the honey.
+<excited> Bao Bao!
+<curious> A fluffy, stripy tail.
+<surprised> Fufu wrote them!
+<excited> But who wrote to Fufu?
+
+Toby1x
+<curious> How do you know who they're for?
+<excited> That's okay. Let's guess!
+<curious> Mine says, thank you, your trunk is so pretty.
+<surprised> I have a trunk?
+<excited> The letter said so. You have to!
+<curious> Why?
+<surprised> Me! That one is mine!
+<excited> Ollie! It's Ollie's trunk!
+<happy> Thank you. Your trunk is so pretty, and you're so kind.
+<excited> Bao Bao!
+<curious> But who wrote all these letters?
+<surprised> Fufu wrote them!
+<laugh> Bao Bao! It's stuck to your bottom!
+<happy> Write it with care. It doesn't have to be pretty.
+
+Fufu
+<shy> Um, did everybody get their letters?
+<shy> I wrote them with care. It took me three days.
+<curious> Did they get to the right friends?
+<surprised> Yes, there is! I wrote four!
+<surprised> For me? It's so sticky.
+<excited> Today I learned that a letter written with care can warm somebody's heart!
+<happy> Let's open Fufu's sticker book!
+<curious> We write it, put it in an envelope, and send it. It's a...?
+<neutral> Letter.
+<curious> We take the mail right to a friend's door. We...?
+<neutral> Deliver.
+<curious> We write slowly, thinking of our friend. We...?
+<neutral> Write with care.
