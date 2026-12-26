@@ -1,0 +1,76 @@
+Fufu
+<curious> The Upside-Down Map
+<excited> Wow! Fufu wants to lead the way!
+<proud> Easy! We start at the palm tree.
+<curious> Then five steps to the left.
+<excited> Right here! Dig!
+<surprised> Is it the treasure?
+<curious> Toby, did you bury a seashell?
+<proud> Then let's keep going. The map says go to the big rock.
+<proud> The map says this way. Trust Fufu!
+<excited> That must be the treasure!
+<happy> We're happy for you, Mr. Geo!
+<curious> Next, ten steps toward the sea.
+<curious> Huh? But on the map, the sea is at the top.
+<sad> No treasure. Just other people's things.
+<sad> Maybe Fufu is a bad leader.
+<surprised> Upside down? The whole time?
+<sad> Toby, why didn't you tell us?
+<proud> Let's try again. First, turn the map around.
+<excited> The palm tree. Five steps to the right. Here!
+<surprised> Huh? It's empty.
+<kind> But, Toby, we already have something to put in it.
+<surprised> Your button?
+<happy> If the map wasn't upside down, we'd never have found this treasure.
+<curious> Kiki, which way is up?
+<excited> Today, Fufu learned about treasure! It's okay to get lost. There are so many good things along the way!
+<happy> Let's open Fufu's sticker book!
+<curious> It's a piece of paper that shows you which way to go. It's a...?
+<neutral> Map.
+<curious> You take a shovel, and you make a hole in the sand. You...?
+<neutral> Dig.
+<curious> Special things in a box, waiting for somebody to find them. It's a...?
+<neutral> Treasure.
+
+Toby1x
+<proud> I buried a treasure! And this is the map!
+<happy> I'm not going to help. You find it!
+<laugh> Hee hee!
+<laugh> Nope! That's not it!
+<curious> Fufu, let me see the map.
+<laugh> You're holding it upside down!
+<sad> I thought it was funny. But Kiki got so tired. I'm sorry.
+<excited> Open it! Open it!
+<shy> I only had a box. I didn't have any treasure to put in it.
+<sad> I just wanted to play with you.
+<surprised> Wow! They fit just right!
+<happy> Should we bury it again, so somebody else can find it?
+
+Kiki
+<excited> And I want to dig!
+<happy> One, two, three, four, five!
+<excited> Dig, dig, dig! I found it!
+<curious> It's a seashell.
+<curious> But the big rock is over there.
+<happy> I'm digging again! I feel something hard!
+<surprised> It's a yellow button.
+<excited> We're looking for treasure! Is this your button, Mr. Geo?
+<scared> Fufu, the sea is behind us.
+<sad> I've already dug four holes.
+<curious> We found a red string, a little bottle, and a marble.
+<laugh> No wonder the sea was in the sky!
+<kind> It's okay! Digging is fun!
+<happy> Now the sea is where the sea is!
+<excited> Dig, dig, dig! It's a box!
+<surprised> You buried an empty box?
+<excited> That's right! The shell, the string, the bottle, and the marble!
+<happy> Every one of them has a story!
+<excited> Yes! And this time, I'll draw the map!
+<laugh> I don't know, either!
+
+Mr. Geo
+<happy> What are you doing, children?
+<surprised> Oh! That's the button I lost!
+<kind> I've been looking for it all week! Thank you so much!
+<happy> May I put something in, too?
+<kind> I found it. But I think it should stay with its new friends.
