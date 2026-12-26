@@ -1,0 +1,88 @@
+Kiki
+<sleepy> Sheep Number Ten
+<excited> I'm not sleepy at all!
+<curious> But how do I fall asleep?
+<happy> My eyes are closed. Closed tight!
+<excited> They're open! I'm still awake!
+<curious> Counting sheep?
+<sad> I can't. I've never seen a sheep.
+<excited> Could you be sheep for me?
+<cheer> Ready! I'll count!
+<happy> Sheep number one, Mimi!
+<happy> Sheep number two, Bao Bao!
+<happy> Sheep number three, Toby!
+<cheer> This is fun! I'm not sleepy at all!
+<excited> Again!
+<excited> Sheep number seven! Come on!
+<curious> Where's number eight?
+<surprised> Number eight is very slow.
+<curious> Sheep number nine! Toby!
+<surprised> No woof this time?
+<curious> Number nine fell asleep on the fence.
+<whisper> Number one is asleep. Number two is asleep.
+<sad> I'm the only one still awake.
+<sad> It's so quiet.
+<curious> So who will be sheep number ten?
+<surprised> Fufu! Why are you up?
+<shy> I couldn't sleep, and I made everybody tired.
+<curious> But who will tuck in the sheep?
+<whisper> A blanket for number one.
+<whisper> A pillow for number two.
+<whisper> Number three, come off the fence.
+<happy> He's talking in his sleep. How cute.
+<whisper> Sweet dreams, Fufu.
+<sleepy> All the sheep are asleep.
+<sleepy> Oh. Why are my eyes so heavy?
+<sleepy> Sheep number ten is me.
+<sleepy> Baa.
+
+Mimi
+<sleepy> Good night, everybody.
+<sleepy> Lie down and close your eyes.
+<surprised> Right now?
+<laugh> Sheep don't say woof, Toby.
+<proud> Baa! I jump like a fairy!
+<happy> Sheep number four. Baa.
+<sleepy> Baa. My legs are heavy.
+
+Bao Bao
+<sleepy> Good night.
+<sleepy> Try counting sheep.
+<kind> Think of sheep jumping over a fence, one by one.
+<happy> We can use pillows for wool.
+<happy> Baa! Baa!
+<happy> Baa! Can I roll over it?
+<happy> Sheep number five. Baa. Phew!
+<sleepy> Baa. I'll just walk.
+
+Toby1x
+<sleepy> Kiki, go to sleep.
+<curious> Never?
+<excited> I'm a sheep! Woof!
+<curious> Then what do they say?
+<proud> Baa-woof!
+<excited> Baa-woof! So high!
+<happy> Sheep number six. Baa-woof.
+<sleepy> Baa.
+<sleepy> Baa-woof.
+<sleepy> Woof.
+
+Fufu
+<whisper> Baa.
+<sleepy> I heard a sheep say woof.
+<kind> They wanted you to sleep well.
+<kind> You will.
+<sleepy> You're good at this. I'm sleepy.
+<excited> Today I learned that when we care for our friends, we sleep well, too!
+<happy> Let's open Fufu's sticker book!
+<curious> It's fluffy, it says baa, and it jumps over the fence. It's a...?
+<neutral> Sheep.
+<curious> It's bedtime, and your eyes need a rest. So...?
+<neutral> Close your eyes.
+<curious> It's time for bed. We hope our friends dream of nice things. We say...?
+<neutral> Sweet dreams.
+
+Mr. Geo
+<whisper> I came to see who's still awake.
+<surprised> Oh, my! Where did these sheep come from?
+<whisper> Sweet dreams, fluffy sheep.
