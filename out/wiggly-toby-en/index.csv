@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Wiggly Toby,001_Toby1x_excited.mp3,1.15,27a1edea21875cc1e88b
+2,Toby1x,excited,I'm very still!,002_Toby1x_excited.mp3,1.33,96955f7f54d69c014b01
+3,Toby1x,surprised,I'm not! It's rocking by itself!,003_Toby1x_surprised.mp3,2.07,f46fe256c5727001ce6b
+4,Toby1x,shy,My foot is wiggly.,004_Toby1x_shy.mp3,1.51,8b40ee95498a14c8a864
+5,Toby1x,sorry,I am. I won't be wiggly anymore.,005_Toby1x_sorry.mp3,2.65,30e8f0ce9782cd55cf77
+6,Toby1x,proud,A tree. Very still.,006_Toby1x_proud.mp3,2.08,ecac54441e93f4532367
+7,Toby1x,surprised,It's the wind!,007_Toby1x_surprised.mp3,1.28,dfb11fab3a1443d9270f
+8,Toby1x,proud,A rock. I'm a rock.,008_Toby1x_proud.mp3,1.92,ddb7a4e03fb3f77a8355
+9,Toby1x,sad,"Oh, why can't I stay still?",009_Toby1x_sad.mp3,2.14,c2e0101ea63ba0f98262
+10,Toby1x,scared,Stay still. Stay still. Stay still.,010_Toby1x_scared.mp3,2.07,e9e857e0a6dfb738e23c
+11,Toby1x,surprised,I can't hold it!,011_Toby1x_surprised.mp3,1.07,e6a16decc5b2797df313
+12,Toby1x,sad,I'm sorry. I stopped the story.,012_Toby1x_sad.mp3,2.17,0a389f665ef382dc6b96
+13,Toby1x,sad,Everybody can stay still. Everybody but me.,013_Toby1x_sad.mp3,3.37,ae486c98244f727838c2
+14,Toby1x,curious,"To the river. It walked very, very slowly.",014_Toby1x_curious.mp3,3.22,19bf502cf396c3d6a007
+15,Toby1x,surprised,I was! I was listening!,015_Toby1x_surprised.mp3,1.75,5113950ecac848b810e5
+16,Toby1x,happy,Everybody is wiggly!,016_Toby1x_happy.mp3,1.54,87c3733963d6a0919c24
+17,Toby1x,excited,Stretch! All the way up to the sky!,017_Toby1x_excited.mp3,2.72,0e32586f9750ab37ab13
+18,Toby1x,laugh,Now shake your whole body!,018_Toby1x_laugh.mp3,2.15,b3d268ef33d72f0d33d6
+19,Toby1x,surprised,Hey. I'm still now.,019_Toby1x_surprised.mp3,1.49,0999942b67db80f33a2b
+20,Toby1x,happy,"If I get wiggly again, can I ask for a break?",020_Toby1x_happy.mp3,2.35,df7800d2abd0104ecf64
+21,Toby1x,laugh,Take a break!,021_Toby1x_laugh.mp3,1.5,b61203205cbca73dba54
+22,Mr. Geo,happy,"Kids, it's story time. Please stand still and listen.",022_MrGeo_happy.mp3,3.8,349a1ad26f940a13bb3b
+23,Mr. Geo,kind,"Once upon a time, there was a turtle.",023_MrGeo_kind.mp3,2.45,9c76714b669d7d8c2881
+24,Mr. Geo,kind,"The turtle walked very, very slowly.",024_MrGeo_kind.mp3,3.12,da56e27a2a90fa03494b
+25,Mr. Geo,curious,"Toby, are you still listening?",025_MrGeo_curious.mp3,1.63,0b17db497387e8aec697
+26,Mr. Geo,kind,Let's go on. The turtle came to a river.,026_MrGeo_kind.mp3,2.92,8b252dbb9dd86590772a
+27,Mr. Geo,kind,"Toby, where did the turtle go?",027_MrGeo_kind.mp3,2.16,e8704447a36f24102c25
+28,Mr. Geo,surprised,You remember it all! That means you were listening.,028_MrGeo_surprised.mp3,3.29,491af15c754b3c50a55c
+29,Mr. Geo,whisper,I have a secret to tell you.,029_MrGeo_whisper.mp3,1.84,31ed09a8749bfa90035c
+30,Mr. Geo,shy,"When I sit at my desk, my feet are wiggly, too.",030_MrGeo_shy.mp3,3.13,94ab0ea9e26c18466f7c
+31,Mr. Geo,happy,"When your body wants to move, it's time to take a break.",031_MrGeo_happy.mp3,3.23,6f26532913f3056200f9
+32,Mr. Geo,excited,"Everybody, stretch!",032_MrGeo_excited.mp3,1.71,bb9713d06e9c582e1e34
+33,Mr. Geo,laugh,My neck can stretch the farthest!,033_MrGeo_laugh.mp3,2.92,d1a02c285484cd7c878c
+34,Mr. Geo,happy,Then I'll go on with the story.,034_MrGeo_happy.mp3,1.62,3b388fe1d0d3aeaacc47
+35,Mr. Geo,kind,Always. Just tell me.,035_MrGeo_kind.mp3,1.84,a0085ae273774362dbc9
+36,Mr. Geo,happy,And then the turtle crossed the river.,036_MrGeo_happy.mp3,2.4,0de0dbbc311661bf50ac
+37,Mr. Geo,surprised,Oh! I'm wiggly again!,037_MrGeo_surprised.mp3,1.87,3d3495f7d5c99c96d09c
+38,Mimi,happy,I'm ready!,038_Mimi_happy.mp3,0.84,ee8720c5153525472259
+39,Mimi,curious,"Toby, why are you tapping your foot?",039_Mimi_curious.mp3,2.3,172e16bc7d6a1fedbaf6
+40,Mimi,surprised,The tree is wiggly!,040_Mimi_surprised.mp3,1.57,6e157e027d135c86abc3
+41,Mimi,kind,Then be a rock. The wind can't move a rock.,041_Mimi_kind.mp3,3.06,3bc8a9c9d8d026fa9ce6
+42,Mimi,surprised,Toby is jumping everywhere!,042_Mimi_surprised.mp3,2.04,7326eba0d83fe0828dd3
+43,Mimi,surprised,"You're wiggly, too?",043_Mimi_surprised.mp3,1.4,7849da0225d13aa3f2d0
+44,Mimi,shy,I've been wanting to spin for so long.,044_Mimi_shy.mp3,2.58,2ef9a02058331275b6e5
+45,Mimi,excited,Spin around one time!,045_Mimi_excited.mp3,1.64,dbc0f27759bf9c7b7c56
+46,Mimi,curious,"Mr. Geo, why are you rocking?",046_Mimi_curious.mp3,2.36,3e1d8e2f34c67d4aac35
+47,Mimi,laugh,Take a break!,047_Mimi_laugh.mp3,1.56,ff99c9321a7a73366ba1
+48,Kiki,curious,"Toby, why are you rocking?",048_Kiki_curious.mp3,2.09,e02ad01a2bc652613212
+49,Kiki,excited,I'll help! Pretend you're a tree.,049_Kiki_excited.mp3,2.24,886f17453e25a4aa7916
+50,Kiki,laugh,The rock can wiggle its ears!,050_Kiki_laugh.mp3,2.79,afa82b3a6e640d74691e
+51,Kiki,surprised,Toby is shaking all over!,051_Kiki_surprised.mp3,2.26,924d18978155f478c362
+52,Kiki,whisper,What secret?,052_Kiki_whisper.mp3,1.25,113149577ac813cc37bd
+53,Kiki,shy,My tail curls and uncurls all the time.,053_Kiki_shy.mp3,3.3,9c1e8b829d9a6cad0a81
+54,Kiki,excited,"Shake your hands! Shake, shake, shake!",054_Kiki_excited.mp3,2.27,73fe693ac520ec3f9692
+55,Kiki,surprised,You really are!,055_Kiki_surprised.mp3,1.36,682c9ce81e54438209ff
+56,Kiki,laugh,Take a break!,056_Kiki_laugh.mp3,1.68,ae5efb9086f08784977e
+57,Fufu,excited,"Today I learned to take a break. When you can't stay still, get up and stretch. Then you can go on.",057_Fufu_excited.mp3,5.81,bb2a16b1b8c6881b823b
+58,Fufu,happy,Let's open Fufu's sticker book!,058_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+59,Fufu,curious,"You rock, you tap, you can't stay still. You're...?",059_Fufu_curious.mp3,3.82,fc9b62058f23f6bb69fd
+60,Fufu,neutral,Wiggly.,060_Fufu_neutral.mp3,0.74,a0cd247d868a715195d6
+61,Fufu,curious,Reach your arms up high. Get as long as you can. That's a...?,061_Fufu_curious.mp3,4.0,2e2ea453097ff625cef4
+62,Fufu,neutral,Stretch.,062_Fufu_neutral.mp3,0.93,f61abc2dd288f593f104
+63,Fufu,curious,"You're tired, or you can't stay still. It's time to...?",063_Fufu_curious.mp3,3.59,6600b02baf29ab74b2d3
+64,Fufu,neutral,Take a break.,064_Fufu_neutral.mp3,0.83,5b6e926c0d135ae6758b
