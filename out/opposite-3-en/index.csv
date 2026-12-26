@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Switcheroo Machine,001_MrGeo_happy.mp3,1.68,f8c2b31528ef565f16a0
+2,Mr. Geo,happy,"Today, we're learning opposites for the things around us.",002_MrGeo_happy.mp3,3.31,2a69a8d987a2e7f2738f
+3,Mr. Geo,happy,It's called The Switcheroo Machine.,003_MrGeo_happy.mp3,2.21,ad2bc6dfce9ece5b014c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,This is the Switcheroo! Whatever goes in comes out the opposite!,005_MrGeo_proud.mp3,4.43,207ea35c645a99bb5285
+6,Mr. Geo,proud,"Mr. Geo's rule! Look before it goes in, then guess the opposite!",006_MrGeo_proud.mp3,4.88,e3a0396131494e5a9069
+7,Mr. Geo,happy,Dirty is the opposite of clean.,007_MrGeo_happy.mp3,2.28,fa084f52ef23b5981b51
+8,Mr. Geo,kind,"That's okay. Send it in again, and it will be clean.",008_MrGeo_kind.mp3,3.29,cda07529ef2b5c157df3
+9,Mr. Geo,curious,What's the opposite of wet? Can you tell us?,009_MrGeo_curious.mp3,2.72,9681e7b53e3a5c196f7e
+10,Mr. Geo,happy,Wet is the opposite of dry.,010_MrGeo_happy.mp3,2.01,80dfcdb0c35a48d922d2
+11,Mr. Geo,curious,He's going in dry. How will he come out?,011_MrGeo_curious.mp3,2.62,9422d41b952b3659b77b
+12,Mr. Geo,curious,What's the opposite of hot?,012_MrGeo_curious.mp3,1.62,d05271f38265ee29901f
+13,Mr. Geo,happy,Hot is the opposite of cold.,013_MrGeo_happy.mp3,2.02,f469adf70d397f579601
+14,Mr. Geo,kind,Always look before you put it in.,014_MrGeo_kind.mp3,2.0,6980dad4f0ed5bc16ed5
+15,Mr. Geo,kind,One word at a time. Dirty becomes...,015_MrGeo_kind.mp3,3.36,60427694366a573277c0
+16,Mr. Geo,kind,And wet becomes...,016_MrGeo_kind.mp3,1.57,112d1e434e3a0a65c446
+17,Mr. Geo,excited,Now it's your turn to guess! Look before it goes in!,017_MrGeo_excited.mp3,3.25,56419703a925f1ef7d38
+18,Mr. Geo,curious,A wet umbrella! How will it come out?,018_MrGeo_curious.mp3,2.78,ba6d8cbb46216292be49
+19,Mr. Geo,curious,A dirty plate! How will it come out?,019_MrGeo_curious.mp3,2.73,d0664493e4a9ae3cb79a
+20,Mr. Geo,curious,Cold milk! How will it come out?,020_MrGeo_curious.mp3,2.28,2ce9061ac7c8d80102fe
+21,Mr. Geo,curious,A big ball! How will it come out?,021_MrGeo_curious.mp3,2.66,f94654dd0e2a9a6eb64c
+22,Mr. Geo,cheer,Well done! You got them all!,022_MrGeo_cheer.mp3,2.22,0d982ca5f68f1a10223d
+23,Mr. Geo,proud,"Remember, dirty and clean, wet and dry, hot and cold. They are all opposites.",023_MrGeo_proud.mp3,7.13,a9a154302287125b07ea
+24,Mr. Geo,happy,I'll just pop in and turn the machine off.,024_MrGeo_happy.mp3,2.08,e2d848b466ea45e52af5
+25,Mr. Geo,shy,I forgot my own rule.,025_MrGeo_shy.mp3,1.72,0f1199cd6da3daf69519
+26,Mimi,surprised,Wow! Mr. Geo's lab! What is that big machine?,026_Mimi_surprised.mp3,4.31,e0251dd464e1cbddb006
+27,Mimi,curious,Teddy is dirty. The opposite of dirty is...,027_Mimi_curious.mp3,3.42,39a3171bead671980f40
+28,Mimi,excited,Clean!,028_Mimi_excited.mp3,0.79,17eab96cabe20f74ef19
+29,Mimi,surprised,Here he comes! He's sparkling clean!,029_Mimi_surprised.mp3,2.73,c1f8b4b9437bc1575815
+30,Mimi,proud,This shirt is already clean. Let's make it even cleaner!,030_Mimi_proud.mp3,3.6,4f1b5563f4c1d500d153
+31,Mimi,surprised,Oh no! Why is it covered in mud?,031_Mimi_surprised.mp3,2.72,713b40258294bda516a8
+32,Mimi,excited,Dry! The umbrella is dry!,032_Mimi_excited.mp3,2.53,9150f4ec6b7e518ca265
+33,Mimi,happy,Hot! Hot milk for bedtime!,033_Mimi_happy.mp3,1.97,fcade089bab2a53f17a5
+34,Mimi,laugh,Dirty! Wet! Hot!,034_Mimi_laugh.mp3,2.7,3ecc78053fb3958dc07f
+35,Mimi,laugh,Go in again!,035_Mimi_laugh.mp3,1.69,9cdb7d7eaf4d280781a1
+36,Bao Bao,sad,Then please help Teddy. He fell in the mud. He's so dirty!,036_BaoBao_sad.mp3,5.45,52abf49998983f031a71
+37,Bao Bao,excited,Clean!,037_BaoBao_excited.mp3,0.99,4c4c136cc63a3bccad77
+38,Bao Bao,excited,"In you go, Teddy!",038_BaoBao_excited.mp3,1.29,4ac576ade6e470741517
+39,Bao Bao,scared,"Mimi, wait!",039_BaoBao_scared.mp3,1.44,1ae1d5888af20057609f
+40,Bao Bao,laugh,"You put in a clean one, so a dirty one came out!",040_BaoBao_laugh.mp3,4.44,803ecdbda778caac18df
+41,Bao Bao,surprised,Bao Bao's boots are dirty and wet!,041_BaoBao_surprised.mp3,2.58,9ef2eeb2ed466d723955
+42,Bao Bao,happy,Clean.,042_BaoBao_happy.mp3,0.84,0242e147434ac5ed450b
+43,Bao Bao,excited,They're clean and dry! Ready to wear!,043_BaoBao_excited.mp3,2.93,1b421ef988292594e132
+44,Bao Bao,laugh,Dirty! Wet! Hot!,044_BaoBao_laugh.mp3,3.39,3b407af2c37d64612c73
+45,Bao Bao,laugh,Go in again!,045_BaoBao_laugh.mp3,2.22,8849fc0a7ed7c58c72b8
+46,Toby1x,surprised,"Toby's towel is wet! Drip, drip, drip!",046_Toby1x_surprised.mp3,2.78,39a8c18ce7f63b93ee15
+47,Toby1x,excited,Dry!,047_Toby1x_excited.mp3,0.82,2d46d96302bde5d2a144
+48,Toby1x,happy,It's dry! And as fluffy as a cloud!,048_Toby1x_happy.mp3,2.95,7b135d00926844fb31a6
+49,Toby1x,excited,"This is fun! Toby wants to go in, too!",049_Toby1x_excited.mp3,2.57,48ee0a1d055964fe4ac8
+50,Toby1x,shy,Now Toby knows why we look before we go in.,050_Toby1x_shy.mp3,2.57,95d9b02b908cdd61add2
+51,Toby1x,excited,Clean! And no washing up!,051_Toby1x_excited.mp3,1.75,34e8f8c51924997763be
+52,Toby1x,laugh,Small! As small as a ping-pong ball!,052_Toby1x_laugh.mp3,3.24,2aa06b11b8313e5c0d0c
+53,Toby1x,laugh,Dirty! Wet! Hot!,053_Toby1x_laugh.mp3,2.91,3c6a738aa1b2a2406ef6
+54,Toby1x,laugh,Go in again!,054_Toby1x_laugh.mp3,1.64,d907ccd797116f141454
+55,Kiki,curious,"If it goes in wet, how will it come out?",055_Kiki_curious.mp3,2.7,1b222ce8e079c4340f9d
+56,Kiki,excited,Dry!,056_Kiki_excited.mp3,0.89,f386f4f58e856b29c301
+57,Kiki,surprised,Toby! But you are dry right now!,057_Kiki_surprised.mp3,2.57,801533711d5fe130cdd0
+58,Kiki,laugh,Wet! He's soaking wet!,058_Kiki_laugh.mp3,2.92,0fb9943804e9fee4caee
+59,Kiki,laugh,"Go in one more time, and you'll be dry!",059_Kiki_laugh.mp3,3.57,e0d6a721ed3add264978
+60,Kiki,curious,That's two words! How will they come out?,060_Kiki_curious.mp3,2.74,9f54ab44b5725306c849
+61,Kiki,excited,Dry!,061_Kiki_excited.mp3,0.89,f386f4f58e856b29c301
+62,Kiki,curious,"Right now he's clean, and dry, and cool.",062_Kiki_curious.mp3,3.32,e8dc0f085224484656d7
+63,Kiki,laugh,Go in again!,063_Kiki_laugh.mp3,1.84,97545de366047a7338e7
+64,Ollie,happy,"This soup smells yummy, but it's too hot to eat!",064_Ollie_happy.mp3,3.28,d41be5318243223e9e2f
+65,Ollie,excited,Cold!,065_Ollie_excited.mp3,0.87,16aa95604e68914fae2e
+66,Ollie,surprised,That's too cold! There's ice in it!,066_Ollie_surprised.mp3,2.58,8de60ca816fc37c28227
+67,Ollie,excited,"Ollie has ice cream, too! It's super cold!",067_Ollie_excited.mp3,3.39,531cf6a03255a709edba
+68,Ollie,sad,Hot. It all melted.,068_Ollie_sad.mp3,2.33,b54b527dc0743188e1a2
+69,Ollie,curious,So he'll come out...,069_Ollie_curious.mp3,1.35,f8805fea47f1243d6fed
+70,Ollie,laugh,Go in again!,070_Ollie_laugh.mp3,1.98,f19a0b827ed00a10eb55
+71,Fufu,happy,Send it in! Hot will turn into...,071_Fufu_happy.mp3,2.49,d5fb39c1ecc1c52a6125
+72,Fufu,excited,Cold!,072_Fufu_excited.mp3,0.8,e224998f219c7d909aef
+73,Fufu,laugh,Ice soup? Who wants to eat that?,073_Fufu_laugh.mp3,3.1,d9936b0dad1612d9710c
+74,Fufu,scared,"Ollie, don't! The ice cream is cold, so it will come out...",074_Fufu_scared.mp3,3.67,82826e3a994e44d39956
+75,Fufu,laugh,The first hot ice cream in the world!,075_Fufu_laugh.mp3,3.06,34a15722cfc8e901676b
+76,Fufu,scared,Mr. Geo! Look before you go in!,076_Fufu_scared.mp3,2.52,d9fe4df82894b6d3ae85
+77,Fufu,laugh,Go in again!,077_Fufu_laugh.mp3,1.78,8ebbbb2e8d8f22444ad5
