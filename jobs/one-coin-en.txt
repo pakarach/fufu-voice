@@ -1,0 +1,82 @@
+Mimi
+<curious> The Traveling Star Coin
+<sad> Nobody has bought a single bow today.
+<curious> Bao Bao, your buns smell so good. How much are they?
+<sad> I don't have any coins.
+<surprised> Hm? What's that sparkling on the ground?
+<excited> A star coin! I found a star coin!
+<curious> There's no name on it. It has a little chip on the edge.
+<kind> I'll borrow it for now. Then we'll find its owner.
+<happy> I'd like to buy one bun, please.
+<happy> It's warm and yummy.
+<surprised> You're buying my bow? Really?
+<surprised> Wait. This coin has a chip on the edge.
+<excited> It's the same coin! It came all the way back to me!
+<excited> Then let's go around again!
+<excited> One more bow!
+<laugh> Our quiet market got so busy!
+<surprised> A star coin?
+<sad> If we give it back, the market will be quiet again.
+<sad> I want to keep it. But it isn't mine.
+<kind> Mr. Geo, here's your coin. I found it this morning.
+<sorry> I'm sorry. We borrowed it to buy things from each other.
+<excited> Really? Pick any one you like!
+<happy> Then I'll give back, too. I'm buying buns for everybody!
+<curious> What do you sell?
+<excited> We'll take one!
+
+Bao Bao
+<sad> My bun shop is quiet, too.
+<happy> Just one star coin.
+<sad> Me neither. That's why I can't buy a bow.
+<curious> Whose is it?
+<excited> My first customer! Thank you! Here's your bun.
+<excited> Now I have a coin! So I can buy something, too!
+<happy> Kiki, I'd like to buy one flower.
+<kind> I'll put it in front of my shop to make it pretty.
+<curious> Just one coin, but everybody got something.
+<excited> How about another bun?
+<happy> All because of one little star coin.
+<whisper> Mimi, that coin is his.
+<happy> It went around in a circle, and it came back.
+<happy> And I'll buy a flower from Kiki, for Mr. Geo.
+<excited> We'll take one!
+
+Kiki
+<sad> Only bees come to my flower shop.
+<sad> Me neither. So nobody can buy anything.
+<excited> You got it! This one smells the best.
+<excited> Now the star coin is mine!
+<happy> Mimi, I'd like to buy one bow.
+<happy> Really! The yellow one looks so good on me.
+<curious> And the coin is still here. It isn't gone.
+<excited> One more flower, please!
+<curious> What are you looking for, Mr. Geo?
+<sad> Nobody will be able to buy anything.
+<sad> Let's close up. We don't have a coin anymore.
+<laugh> And I'll buy a bow! There goes the coin again!
+<excited> We'll take one!
+
+Mr. Geo
+<sad> Where did it go? Is it over here?
+<sad> I lost my star coin. It's the only one I have.
+<sad> It has a little chip on the edge. I dropped it this morning.
+<surprised> You found it! Thank you so much, Mimi!
+<curious> You spent it? Then how is it still here?
+<laugh> That's one hardworking coin!
+<kind> Wait. I only dropped it because I was coming here to shop.
+<happy> I'd like to buy one bow, please.
+<kind> I want to give back, because you were honest with me.
+<excited> And in the end, what will you buy from me?
+<proud> I sell stories. One star coin each.
+<happy> Once upon a time, there was a star coin that loved to travel.
+
+Fufu
+<excited> Today I learned to give back. When someone is kind to us, we're kind back, and the kindness goes round and round.
+<happy> Let's open Fufu's sticker book!
+<curious> It's round and flat, and we pay with it. It's a...?
+<neutral> Coin.
+<curious> You pay some money and take something home. That's what you do when you...?
+<neutral> Buy.
+<curious> A friend is kind to you, so you do something kind, too. That's how you...?
+<neutral> Give back.
