@@ -1,9 +1,13 @@
-after-you-en lines 86 generated 84 errors 0
-after-you-th lines 86 generated 82 errors 0
+/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+after-you-en lines 86 generated 0 errors 0
+after-you-th lines 86 generated 0 errors 0
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
 big-boom-v2-th lines 145 generated 0 errors 0
+big-secret-en lines 81 generated 79 errors 0
+big-secret-th lines 81 generated 80 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
@@ -180,7 +184,11 @@ new-year-market-fix-en lines 5 generated 0 errors 0
 new-year-market-fix-th lines 6 generated 0 errors 0
 new-year-market-th lines 110 generated 0 errors 0
 no-mustache-en lines 82 generated 0 errors 0
-no-mustache-th lines 82 generated 0 errors 0
+no-mustache-th lines 82 generated 0 errors/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+ 0
+nose-guest-en lines 89 generated 84 errors 0
+nose-guest-th lines 89 generated 85 errors 0
 ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0

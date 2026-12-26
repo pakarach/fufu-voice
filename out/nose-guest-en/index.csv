@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,whisper,The Guest on Mimi's Nose,001_Mimi_whisper.mp3,2.49,45650bdd27ba7b9cd2e1
+2,Mimi,surprised,Stop! Don't move!,002_Mimi_surprised.mp3,1.46,4bfa6c37f5e34559611b
+3,Mimi,whisper,Something is sitting on my nose.,003_Mimi_whisper.mp3,2.14,37e637616ee1c96f31f9
+4,Mimi,whisper,Don't laugh. You'll scare it.,004_Mimi_whisper.mp3,2.01,29868f4cd37cacd2ffaf
+5,Mimi,happy,It picked my nose. So it's my guest.,005_Mimi_happy.mp3,2.59,2fb9a1fd3ebed81e3e1f
+6,Mimi,proud,I'll keep still until it wakes up.,006_Mimi_proud.mp3,1.82,14038fcd9818295ce998
+7,Mimi,whisper,I don't know.,007_Mimi_whisper.mp3,1.0,63a2e95ba05c22d79d51
+8,Mimi,whisper,My nose is itchy now.,008_Mimi_whisper.mp3,1.75,bc09c12d1b6c58c4d19a
+9,Mimi,whisper,So itchy. The itchiest nose in the world.,009_Mimi_whisper.mp3,3.65,4f599d8f1bd2279ca6ef
+10,Mimi,scared,No! You'll touch my guest!,010_Mimi_scared.mp3,2.15,dc6250a3518e7b4f1419
+11,Mimi,happy,That feels nice. Thank you.,011_Mimi_happy.mp3,2.06,6c20d9fda9fbf94b2d3d
+12,Mimi,whisper,"Fufu, your tail is tickling my neck.",012_Mimi_whisper.mp3,3.05,b83fdb6445e5acc8e197
+13,Mimi,scared,"Please don't make me laugh, everybody.",013_Mimi_scared.mp3,1.95,48b21407df2a25dd99e5
+14,Mimi,sad,You guys!,014_Mimi_sad.mp3,1.18,86d1005b5a2ea8a3ef84
+15,Mimi,sad,Then it's not a guest. It's lost.,015_Mimi_sad.mp3,2.74,0846b89c90015ef05524
+16,Mimi,kind,Be patient. I can still keep still.,016_Mimi_kind.mp3,2.58,7706deedacb2a4dbf48c
+17,Mimi,kind,It's so tiny. It must be more scared than me.,017_Mimi_kind.mp3,3.46,6258d8a2b44a943b010b
+18,Mimi,happy,"Bao Bao, come close to me.",018_Mimi_happy.mp3,1.76,501005bbedabbd592a3d
+19,Mimi,whisper,"You can go home now, tiny guest.",019_Mimi_whisper.mp3,2.42,5e061c88e57f84e948ef
+20,Mimi,sad,My nose is empty. I miss it already.,020_Mimi_sad.mp3,3.03,0e54e908db365b0dd604
+21,Mimi,excited,"You're right! Scratch, scratch! That's the best!",021_Mimi_excited.mp3,3.36,837d11a6f8a201607b55
+22,Mimi,laugh,"Be patient, Bao Bao. I'll fan you.",022_Mimi_laugh.mp3,3.01,749e9aa5be8954c4e9ab
+23,Bao Bao,happy,Let's walk to the end of the forest today!,023_BaoBao_happy.mp3,2.49,09951699175658733b02
+24,Bao Bao,curious,Huh? Why is my head so itchy?,024_BaoBao_curious.mp3,3.13,5d1806d4597a823f8412
+25,Bao Bao,surprised,It's a tiny ladybug!,025_BaoBao_surprised.mp3,1.99,d05d20604ac1fb0ca162
+26,Bao Bao,curious,Is it sleeping?,026_BaoBao_curious.mp3,1.21,4915e13ecd850d8d8c02
+27,Bao Bao,kind,Let's stay with Mimi for now.,027_BaoBao_kind.mp3,1.86,8c1fc19b9f07f58bcf50
+28,Bao Bao,curious,"Ollie, your ears are moving.",028_BaoBao_curious.mp3,2.27,965f052a764e2cd8493c
+29,Bao Bao,curious,"Your feet are moving, too.",029_BaoBao_curious.mp3,1.79,bdd795ee212fa6d3a547
+30,Bao Bao,scared,"Hang in there, Mimi!",030_BaoBao_scared.mp3,1.35,cf74b0046dec62891a37
+31,Bao Bao,proud,I'll fan it gently with a leaf.,031_BaoBao_proud.mp3,2.13,10c31adebba3043383fc
+32,Bao Bao,whisper,Shh!,032_BaoBao_whisper.mp3,0.9,d2e754a1e6647a245d7e
+33,Bao Bao,whisper,Mimi has a guest.,033_BaoBao_whisper.mp3,1.72,b6a7302e55caa7e29628
+34,Bao Bao,whisper,"Me, too.",034_BaoBao_whisper.mp3,1.35,62f81e85d76fcc9290b2
+35,Bao Bao,laugh,Ha ha ha ha!,035_BaoBao_laugh.mp3,1.98,e14c5225f3e604857663
+36,Bao Bao,surprised,Wait. The ladybug is awake.,036_BaoBao_surprised.mp3,2.4,d7606b43323582b4623d
+37,Bao Bao,curious,Maybe it's looking for its home.,037_BaoBao_curious.mp3,1.92,c1f54bcb2d24a4754cc5
+38,Bao Bao,curious,My head is itchy again. It's been itchy all day.,038_BaoBao_curious.mp3,4.37,a76c4a5f7cb92c574643
+39,Bao Bao,scared,"Why? Do I have a guest, too?",039_BaoBao_scared.mp3,2.7,d2efeeaa1f6786d78d9e
+40,Bao Bao,surprised,So that's why I've been itchy all day!,040_BaoBao_surprised.mp3,2.8,15fa2cbde0e5ccc17797
+41,Bao Bao,whisper,I'm walking very slowly.,041_BaoBao_whisper.mp3,2.6,abb76ee52dad30627109
+42,Bao Bao,happy,The whole family is together!,042_BaoBao_happy.mp3,2.05,54b5568f05b5656f276d
+43,Bao Bao,scared,I can't. They're all asleep.,043_BaoBao_scared.mp3,2.47,fb499e029c175d71a59d
+44,Bao Bao,whisper,Now my nose is itchy.,044_BaoBao_whisper.mp3,1.87,1a088301f56bca26a983
+45,Ollie,excited,I'm ready! Let's go!,045_Ollie_excited.mp3,1.72,86231fe40b9709e3896c
+46,Ollie,curious,"What is it, Mimi?",046_Ollie_curious.mp3,0.99,34a15b25fec6cf2828c1
+47,Ollie,laugh,"Mimi, your eyes are all crossed!",047_Ollie_laugh.mp3,3.14,b40b289bf84e4219e72f
+48,Ollie,curious,How long will that take?,048_Ollie_curious.mp3,1.33,6ab6349bb20d614a9c27
+49,Ollie,sad,What about our walk?,049_Ollie_sad.mp3,1.41,2a21bdb0ff091bb9f01c
+50,Ollie,proud,"Okay. I can keep still, too.",050_Ollie_proud.mp3,2.16,bdee006832adf0ba2660
+51,Ollie,curious,They move by themselves!,051_Ollie_curious.mp3,1.75,f549f0f13287c5821bcc
+52,Ollie,laugh,My feet are dancing by themselves!,052_Ollie_laugh.mp3,3.25,ae0a1512929bee926dc2
+53,Ollie,excited,I'll scratch it for you!,053_Ollie_excited.mp3,1.41,eb75a848f9cf6c59ef75
+54,Ollie,whisper,Shh!,054_Ollie_whisper.mp3,0.75,a3373d5a5a29da3cb13b
+55,Ollie,whisper,On her nose.,055_Ollie_whisper.mp3,1.28,8be7644a69af71e14722
+56,Ollie,curious,Why do I want to laugh even more now?,056_Ollie_curious.mp3,2.47,c7f0bd749d7d18eb1d50
+57,Ollie,laugh,Ha ha ha ha!,057_Ollie_laugh.mp3,2.02,d3b127da0e7cc01fd100
+58,Ollie,curious,Is it looking for a snack?,058_Ollie_curious.mp3,1.68,6e3076227544631922db
+59,Ollie,excited,I'll look over there!,059_Ollie_excited.mp3,1.16,d55a36c54abf614edce3
+60,Ollie,curious,Not behind the bamboo.,060_Ollie_curious.mp3,1.61,9b3e7b456d7f425bc4ec
+61,Ollie,surprised,"Mimi isn't complaining, and she's so itchy!",061_Ollie_surprised.mp3,3.21,55efc73937880df98c96
+62,Ollie,surprised,"One, two, three, four! His family is right here!",062_Ollie_surprised.mp3,5.58,6e60e5aad1b52f11cbd1
+63,Ollie,whisper,Just a little more.,063_Ollie_whisper.mp3,1.44,842be8253ba1114ebfca
+64,Ollie,kind,But now you can scratch your nose!,064_Ollie_kind.mp3,2.22,3cb4478faba1dc203716
+65,Ollie,laugh,Now Bao Bao has to keep still!,065_Ollie_laugh.mp3,3.09,91c1492a1b2d652cde33
+66,Fufu,excited,Everybody! Let's play tag!,066_Fufu_excited.mp3,2.13,71db5483d112baff1962
+67,Fufu,whisper,Why are we whispering?,067_Fufu_whisper.mp3,1.5,6a098714d5457d93450f
+68,Fufu,curious,Where? Fufu doesn't see anybody.,068_Fufu_curious.mp3,2.26,72f0bc6d99d51faed8f2
+69,Fufu,surprised,Wow! Mimi's nose is a house!,069_Fufu_surprised.mp3,2.67,2c7f9fab31a76a75c171
+70,Fufu,kind,"Hello, tiny guest.",070_Fufu_kind.mp3,1.47,efafd73aaa848826284d
+71,Fufu,scared,Oops! Sorry!,071_Fufu_scared.mp3,1.29,3f934b4c2e85e7e7e54b
+72,Fufu,whisper,Fufu is holding it in.,072_Fufu_whisper.mp3,1.9,3190349fcb029a62d6cc
+73,Fufu,laugh,Ha ha ha ha!,073_Fufu_laugh.mp3,1.63,08bed47d7fbcbc685761
+74,Fufu,curious,It's walking in circles. It's looking for something.,074_Fufu_curious.mp3,3.2,6f829708c91852f63fdd
+75,Fufu,kind,Let's help it find its family.,075_Fufu_kind.mp3,1.72,8c75e0cbc9860d08e517
+76,Fufu,curious,Not under the leaves.,076_Fufu_curious.mp3,1.47,dc04dde141569fc95fe0
+77,Fufu,sad,We can't find them.,077_Fufu_sad.mp3,1.44,58056c6778b67db5aadf
+78,Fufu,surprised,Bao Bao! Keep still!,078_Fufu_surprised.mp3,1.68,e77945c22389e681c8bf
+79,Fufu,surprised,On your leaf! A whole family of ladybugs!,079_Fufu_surprised.mp3,3.23,4552f28d430634de59a2
+80,Fufu,excited,It's flying! It made it!,080_Fufu_excited.mp3,2.15,2f4b34287a3ce416bcc9
+81,Fufu,happy,Now we can play tag!,081_Fufu_happy.mp3,1.42,a91adf766ab8ea087d2b
+82,Fufu,excited,"Today, Fufu learned to be patient! Wait a little, and tiny friends won't be scared!",082_Fufu_excited.mp3,5.4,b9db99eb3d6433ad4710
+83,Fufu,happy,Let's open Fufu's sticker book!,083_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+84,Fufu,curious,"It's round and red, with black spots, and it sat on Mimi's nose. It's a...?",084_Fufu_curious.mp3,5.33,e5e146597ab1452a8657
+85,Fufu,neutral,Ladybug.,085_Fufu_neutral.mp3,0.85,fa13f8ff8293313ca785
+86,Fufu,curious,"When you don't move, not even a little, you...?",086_Fufu_curious.mp3,3.23,aeed572319d7225c2651
+87,Fufu,neutral,Keep still.,087_Fufu_neutral.mp3,0.8,01a4dbf97f481b349309
+88,Fufu,curious,"It's not time yet, and that's okay. We have to...?",088_Fufu_curious.mp3,3.12,8e5fc85ec9f0f7ee09cf
+89,Fufu,neutral,Be patient.,089_Fufu_neutral.mp3,0.94,3166e5f21d6572516f7a

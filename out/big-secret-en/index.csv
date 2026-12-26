@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,whisper,Kiki's Big Secret,001_Kiki_whisper.mp3,1.95,2e7b6a20eda8268aaced
+2,Kiki,excited,A secret? I love secrets!,002_Kiki_excited.mp3,2.63,181ec503a1f74d76351c
+3,Kiki,proud,I'm the best at keeping secrets.,003_Kiki_proud.mp3,2.33,3ecd1094d4b1699ac827
+4,Kiki,kind,"That was yesterday. Today, I can do it.",004_Kiki_kind.mp3,3.42,06064acde0a4311d90f7
+5,Kiki,surprised,Wow! It's so pretty!,005_Kiki_surprised.mp3,2.35,6eaed6a7bc722fc714c2
+6,Kiki,proud,"Look, a key. I locked my mouth. Click!",006_Kiki_proud.mp3,3.39,250cc2734c276fce70df
+7,Kiki,excited,There is no secret here!,007_Kiki_excited.mp3,1.79,0b83032af7fb2a409b8b
+8,Kiki,curious,Oops. I didn't say anything.,008_Kiki_curious.mp3,1.91,088b61d1516160682e79
+9,Kiki,scared,The secret is pushing on my mouth!,009_Kiki_scared.mp3,2.33,1d731cc404a25b2e3d15
+10,Kiki,scared,I did. But it has its own key!,010_Kiki_scared.mp3,2.69,32b3d0f7d17ef4aec307
+11,Kiki,excited,"Mimi, do you like flowers? Do you like water? Do you like boats?",011_Kiki_excited.mp3,4.64,a8bfe37277c2dcfd3bcc
+12,Kiki,sad,"It's such a big secret, and my mouth is so small.",012_Kiki_sad.mp3,3.87,a28508a4b9aa0f7c5cdf
+13,Kiki,whisper,"Hey, fish. Toby made a flower boat for Mimi.",013_Kiki_whisper.mp3,3.45,9494835375b00d5de4f7
+14,Kiki,happy,Ah! I feel so light now!,014_Kiki_happy.mp3,2.31,04b6e606f369fd530b86
+15,Kiki,scared,"No, Mr. Frog! Don't tell!",015_Kiki_scared.mp3,2.22,f3d25a0f15cc00f9ee4a
+16,Kiki,sad,"Toby, Mimi is crying.",016_Kiki_sad.mp3,2.57,6dee14ea31ac934667ea
+17,Kiki,scared,"My tummy feels all tight, too.",017_Kiki_scared.mp3,2.43,0e3fc2fc8c7f78735cad
+18,Kiki,curious,Can I tell her now?,018_Kiki_curious.mp3,1.29,1caae65664a11b0b7e51
+19,Kiki,kind,Let's ask Mr. Geo.,019_Kiki_kind.mp3,1.72,6ec9a59e24957c565abd
+20,Kiki,curious,"Mr. Geo, do we have to keep every secret?",020_Kiki_curious.mp3,3.3,5701ca7df3a86a4b6ef1
+21,Kiki,excited,So I can talk now? Can I? Can I?,021_Kiki_excited.mp3,2.56,7177fd83bef00cc6ab35
+22,Kiki,excited,"Toby made a flower boat for you, because you love looking at the stars!",022_Kiki_excited.mp3,4.46,179d2a84b3aa89f94ea0
+23,Kiki,kind,No way! We talked about you all day.,023_Kiki_kind.mp3,3.14,34b80a3e7e97e7388569
+24,Kiki,happy,It's finished! It can float!,024_Kiki_happy.mp3,2.17,a9be75dc48a07b57f9b7
+25,Kiki,proud,See? I kept a secret for half a day!,025_Kiki_proud.mp3,2.87,617c57c49e3571020b5a
+26,Kiki,curious,"The ducks, too? I didn't tell the ducks!",026_Kiki_curious.mp3,2.78,47172821d954bec2a928
+27,Toby1x,whisper,"Kiki, come here. I have a secret.",027_Toby1x_whisper.mp3,2.44,b7b08cb6f6e0bbf02e2d
+28,Toby1x,scared,Shh! Not so loud. Don't tell anybody.,028_Toby1x_scared.mp3,2.69,594bfb4d7c06a39b6f8c
+29,Toby1x,curious,"Yesterday, you told everyone.",029_Toby1x_curious.mp3,1.9,78de430617a64688300a
+30,Toby1x,whisper,Okay. Listen. It's behind that tall grass.,030_Toby1x_whisper.mp3,3.08,3ec70081223eebc7fbb5
+31,Toby1x,happy,It'll be done this evening. Don't tell Mimi yet.,031_Toby1x_happy.mp3,2.27,734dea0e95be4dabd253
+32,Toby1x,scared,Nothing! Nothing at all!,032_Toby1x_scared.mp3,1.5,2eef1d7690d0390cb260
+33,Toby1x,scared,Kiki!,033_Toby1x_scared.mp3,0.78,73be6a3f63910cd65415
+34,Toby1x,whisper,"Swallow it, Kiki.",034_Toby1x_whisper.mp3,1.35,e9eaf51aad88493a7122
+35,Toby1x,scared,"Stop, stop! Kiki, let's go over there.",035_Toby1x_scared.mp3,2.44,c4ccd625ebb725905966
+36,Toby1x,curious,"Kiki, you almost told her.",036_Toby1x_curious.mp3,1.76,bea90f21e71fd6090d6a
+37,Toby1x,proud,Then tell the fish. Fish don't talk.,037_Toby1x_proud.mp3,2.52,83309906b642c0dc0b76
+38,Toby1x,surprised,"Kiki, look! The fish told the frog!",038_Toby1x_surprised.mp3,2.42,55cbe3be50b78a1d13a6
+39,Toby1x,laugh,The frog said ribbit. Who can understand that?,039_Toby1x_laugh.mp3,3.29,2a4e806665d06ef8c4cc
+40,Toby1x,sad,Did my secret make Mimi sad?,040_Toby1x_sad.mp3,1.97,af5d68c2d6115e94203b
+41,Toby1x,curious,But it's not finished. It needs one more flower.,041_Toby1x_curious.mp3,2.73,8163fdf76007331ee1e7
+42,Toby1x,sad,Then I'll tell her now. It doesn't have to be finished.,042_Toby1x_sad.mp3,3.17,a238713158be0740e581
+43,Toby1x,laugh,"Yes, Kiki. Use the key!",043_Toby1x_laugh.mp3,2.53,e87e3b7e54d6e606c282
+44,Toby1x,kind,Yes. I'm sorry we made you sad.,044_Toby1x_kind.mp3,2.67,2076dff5fdbcb360b545
+45,Toby1x,happy,Come and see! It's behind the grass.,045_Toby1x_happy.mp3,1.85,2e05dbe8660ea7f445dc
+46,Toby1x,sad,But it still needs one more flower.,046_Toby1x_sad.mp3,2.21,dd89a4b09be0b5e7050f
+47,Toby1x,happy,"I trust you, Mimi. And I trust Kiki, too.",047_Toby1x_happy.mp3,2.57,df5a79d6acb88f9c0968
+48,Toby1x,laugh,But you told the fish!,048_Toby1x_laugh.mp3,2.02,82cc22fcc00b198729d7
+49,Mimi,happy,Kiki! Toby! What are you doing?,049_Mimi_happy.mp3,2.56,d10b5186e92cbc4b47ec
+50,Mimi,curious,A secret? What secret?,050_Mimi_curious.mp3,1.88,309eb6ef20277d2a9aff
+51,Mimi,curious,Then why are your cheeks so puffy?,051_Mimi_curious.mp3,1.93,ed2117d50b82cff73079
+52,Mimi,laugh,"You're so funny, Kiki.",052_Mimi_laugh.mp3,2.43,5f6ee12623c097bd2c52
+53,Mimi,sad,Oh. Just the two of you?,053_Mimi_sad.mp3,2.06,eb8fdbb5dbcc54ea6a47
+54,Mimi,sad,Toby and Kiki have been whispering all day.,054_Mimi_sad.mp3,3.05,7e599732c1463c94d46a
+55,Mimi,sad,"When I come over, they stop talking.",055_Mimi_sad.mp3,2.49,19063dcdddd55c23f8d6
+56,Mimi,sad,"It feels tight, right here.",056_Mimi_sad.mp3,2.3,4daf3070c9851924885f
+57,Mimi,sad,Maybe they don't want to play with me anymore.,057_Mimi_sad.mp3,2.29,10ecca8b6029401bd003
+58,Mimi,surprised,For me?,058_Mimi_surprised.mp3,0.71,4063eca0fff1e5bd97c7
+59,Mimi,happy,I thought nobody wanted to play with me.,059_Mimi_happy.mp3,2.11,fadce9a6e34281fe561d
+60,Mimi,excited,Wow! It's the prettiest boat ever!,060_Mimi_excited.mp3,2.92,2b0eab85665c48343365
+61,Mimi,kind,"I have one. Here, take my flower.",061_Mimi_kind.mp3,2.49,96d2ecdc48c899efafd6
+62,Mimi,happy,"Thank you, Toby.",062_Mimi_happy.mp3,1.06,031183d3f5ae1dba2541
+63,Mimi,kind,You can tell me anything next time.,063_Mimi_kind.mp3,2.0,9bd8d10a97e7f64b1286
+64,Mr. Geo,kind,"Mimi, why are you so quiet over here?",064_MrGeo_kind.mp3,2.59,7020d8cb017d1202c3b0
+65,Mr. Geo,curious,And how does that make you feel?,065_MrGeo_curious.mp3,1.56,3b69881921c18cf61f44
+66,Mr. Geo,kind,That's called feeling uncomfortable.,066_MrGeo_kind.mp3,2.19,f07c82b8e070beffaea6
+67,Mr. Geo,kind,Thank you for telling me.,067_MrGeo_kind.mp3,1.26,47725ba2dde114b16e43
+68,Mr. Geo,kind,"If something makes you uncomfortable, you can always tell a grown-up.",068_MrGeo_kind.mp3,3.56,79239dfcbad20108fdd2
+69,Mr. Geo,happy,That's a very good question.,069_MrGeo_happy.mp3,1.82,070b83983bae50234a0f
+70,Mr. Geo,kind,"If it's a happy surprise, and you'll tell it soon, you can keep it for a while.",070_MrGeo_kind.mp3,4.39,3afe3c5f3cb2490257d8
+71,Mr. Geo,neutral,"But if it makes somebody sad or scared, tell right away.",071_MrGeo_neutral.mp3,3.65,5040e10966181a11bd8f
+72,Mr. Geo,happy,It's even prettier in the dark.,072_MrGeo_happy.mp3,1.85,81a402fd86e54a254322
+73,Mr. Geo,laugh,The fish know. The frogs know. Even the ducks know!,073_MrGeo_laugh.mp3,4.8,7d85cf78557791fabf3b
+74,Fufu,excited,"Today, Fufu learned about trust! If something feels uncomfortable, tell someone you trust!",074_Fufu_excited.mp3,5.79,d04cced0c2709c713319
+75,Fufu,happy,Let's open Fufu's sticker book!,075_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+76,Fufu,curious,"It's small. You turn it, and the door opens. It's a...?",076_Fufu_curious.mp3,3.88,bd5fe4a1e952f5bfbf91
+77,Fufu,neutral,Key.,077_Fufu_neutral.mp3,0.51,ffd1a0fdc46cc4d97fef
+78,Fufu,curious,"When you feel tight inside, and something isn't right, you feel...?",078_Fufu_curious.mp3,3.94,b2b3a143776fcc1f1287
+79,Fufu,neutral,Uncomfortable.,079_Fufu_neutral.mp3,1.08,86aeb84e7e5739673d24
+80,Fufu,curious,"You can tell this friend anything, because you...?",080_Fufu_curious.mp3,2.63,904ef4c83bcd5e351caa
+81,Fufu,neutral,Trust.,081_Fufu_neutral.mp3,0.74,6a48a25341ae6bea3109

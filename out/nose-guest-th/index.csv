@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,กระซิบ,แขกบนจมูกมีมี่,001_Mimi_whisper.mp3,1.83,56b283f46ef19277f378
+2,Mimi,ตกใจ,หยุดก่อน อย่าขยับ,002_Mimi_surprised.mp3,1.32,2f3cd66fe16ea2a58d22
+3,Mimi,กระซิบ,มีอะไรเกาะจมูกมีมี่,003_Mimi_whisper.mp3,1.99,4c6d46ba963b23dc3167
+4,Mimi,กระซิบ,ห้ามหัวเราะ เดี๋ยวเขาตกใจ,004_Mimi_whisper.mp3,2.19,d1a7cd01a15fd2c42eaa
+5,Mimi,ดีใจ,เขาเลือกจมูกมีมี่ แปลว่าเขาเป็นแขก,005_Mimi_happy.mp3,2.71,3a214f57270ca772e302
+6,Mimi,ภูมิใจ,มีมี่จะอยู่นิ่งๆ จนกว่าเขาจะตื่น,006_Mimi_proud.mp3,2.58,f4d058a1c5c3fa294793
+7,Mimi,กระซิบ,ไม่รู้,007_Mimi_whisper.mp3,0.8,cb3b8d134070e322beac
+8,Mimi,กระซิบ,จมูกมีมี่คันแล้ว,008_Mimi_whisper.mp3,1.56,dd3ca6c664d05a8264e8
+9,Mimi,กระซิบ,คันมาก คันที่สุดในโลก,009_Mimi_whisper.mp3,2.36,788a0a7916cb05dbf029
+10,Mimi,กลัว,ไม่ได้ เดี๋ยวโดนแขก,010_Mimi_scared.mp3,1.64,d33952a7a7706d4a26f8
+11,Mimi,ดีใจ,เย็นสบายจัง ขอบใจนะ,011_Mimi_happy.mp3,2.14,d02c5e37092ec89bbb47
+12,Mimi,กระซิบ,ฟูฟู หางฟูๆ โดนคอมีมี่,012_Mimi_whisper.mp3,3.34,702a4fb1ace675a232b6
+13,Mimi,กลัว,อย่าให้มีมี่หัวเราะนะ ทุกคน,013_Mimi_scared.mp3,2.52,3a89b36248c641964d6e
+14,Mimi,เศร้า,ทุกคนเลย,014_Mimi_sad.mp3,1.12,5a7adb77f39b5fa8598f
+15,Mimi,เศร้า,งั้นเขาไม่ใช่แขก เขาหลงทาง,015_Mimi_sad.mp3,2.8,d29605f2685ccd74c27d
+16,Mimi,ใจดี,ใจเย็นๆ นะ มีมี่ยังอยู่นิ่งๆ ได้,016_Mimi_kind.mp3,2.91,7e7d672dcee4be0c6b85
+17,Mimi,ใจดี,เขาตัวนิดเดียว คงกลัวมากกว่ามีมี่,017_Mimi_kind.mp3,2.76,2d4be3b663f37b6d30f2
+18,Mimi,ดีใจ,เปาเปา เดินมาใกล้ๆ มีมี่,018_Mimi_happy.mp3,2.24,3ce4c730b965f4cd0058
+19,Mimi,กระซิบ,กลับบ้านได้แล้วนะ แขกตัวจิ๋ว,019_Mimi_whisper.mp3,2.5,3dce9fc2cb6f7e0318ac
+20,Mimi,เศร้า,จมูกมีมี่ว่างแล้ว คิดถึงเขาจัง,020_Mimi_sad.mp3,3.34,4d0d8c4322cbe6e705b5
+21,Mimi,ตื่นเต้น,จริงด้วย เกาๆๆ สบายที่สุดเลย!,021_Mimi_excited.mp3,2.83,09cdcbe7cf4687beda1b
+22,Mimi,หัวเราะ,ใจเย็นๆ นะ เปาเปา มีมี่พัดให้,022_Mimi_laugh.mp3,3.45,e99cc3ed726e248b7c27
+23,Bao Bao,ดีใจ,วันนี้ไปเดินเล่นถึงปลายป่ากันนะ,023_BaoBao_happy.mp3,2.2,8b9678fef1f26c8a1832
+24,Bao Bao,สงสัย,เอ๊ะ ทำไมหัวเปาเปาคันๆ,024_BaoBao_curious.mp3,2.73,c609dba63be4ce0472d0
+25,Bao Bao,ตกใจ,เต่าทองตัวจิ๋วเลย,025_BaoBao_surprised.mp3,1.78,441335be3692f1f4a6e9
+26,Bao Bao,สงสัย,เต่าทองหลับอยู่หรือเปล่า,026_BaoBao_curious.mp3,1.71,066995947dcf5a7fbfdf
+27,Bao Bao,ใจดี,รอเป็นเพื่อนมีมี่ก่อนนะ,027_BaoBao_kind.mp3,1.85,f6611fcecf306f2ca8b2
+28,Bao Bao,สงสัย,ออลลี่ หูขยับ,028_BaoBao_curious.mp3,1.62,9341c790a23a1d11c77c
+29,Bao Bao,สงสัย,ขาก็ขยับ,029_BaoBao_curious.mp3,0.97,b739f43b92f6980d2256
+30,Bao Bao,กลัว,อดทนไว้นะ มีมี่,030_BaoBao_scared.mp3,2.02,1b29c93351bc425b8599
+31,Bao Bao,ภูมิใจ,เปาเปาพัดให้เบาๆ ดีกว่า,031_BaoBao_proud.mp3,2.11,c81f1418b59c7173589c
+32,Bao Bao,กระซิบ,ชู่,032_BaoBao_whisper.mp3,0.85,2953c8f8218464658729
+33,Bao Bao,กระซิบ,มีมี่มีแขก,033_BaoBao_whisper.mp3,1.44,1665d8c4466409321139
+34,Bao Bao,กระซิบ,เปาเปาก็กลั้น,034_BaoBao_whisper.mp3,1.46,51007fa33a99066d9b30
+35,Bao Bao,หัวเราะ,ฮ่าๆๆๆ,035_BaoBao_laugh.mp3,2.13,7ded3eea1c6d15771435
+36,Bao Bao,ตกใจ,เดี๋ยวนะ เต่าทองตื่นแล้ว,036_BaoBao_surprised.mp3,2.31,2083fa5d15490c98ce1a
+37,Bao Bao,สงสัย,หรือว่าหาบ้าน,037_BaoBao_curious.mp3,1.37,0c36a8b0ac5072195edf
+38,Bao Bao,สงสัย,คันหัวอีกแล้ว วันนี้คันทั้งวันเลย,038_BaoBao_curious.mp3,3.2,2ba37e1a288e4d00d90b
+39,Bao Bao,กลัว,ทำไม เปาเปาก็มีแขกเหรอ,039_BaoBao_scared.mp3,2.64,4e14a37aa9b95c9c1f8a
+40,Bao Bao,ตกใจ,ที่คันทั้งวัน เพราะแบบนี้เอง,040_BaoBao_surprised.mp3,2.74,65f02024d0c1929b62ba
+41,Bao Bao,กระซิบ,เปาเปาเดินช้าๆ นะ,041_BaoBao_whisper.mp3,1.95,f668d8a38fd5db537fbf
+42,Bao Bao,ดีใจ,ครบทั้งบ้านแล้ว,042_BaoBao_happy.mp3,1.4,06accd6e082e1a5b68a9
+43,Bao Bao,กลัว,ไปไม่ได้ เต่าทองหลับหมดแล้ว,043_BaoBao_scared.mp3,2.8,c0e21a1334ad3e932d4e
+44,Bao Bao,กระซิบ,จมูกเปาเปาคันแล้ว,044_BaoBao_whisper.mp3,2.16,4bc03752dd250f97121e
+45,Ollie,ตื่นเต้น,ออลลี่พร้อมแล้ว ไปกันเลย!,045_Ollie_excited.mp3,2.04,149db78c7dc6fabd259f
+46,Ollie,สงสัย,มีอะไรเหรอ มีมี่,046_Ollie_curious.mp3,1.23,fd029f7a95c73e694c01
+47,Ollie,หัวเราะ,มีมี่มองจนตาเหล่แล้ว,047_Ollie_laugh.mp3,2.85,0475a4dc47f13217ab5b
+48,Ollie,สงสัย,นานไหม,048_Ollie_curious.mp3,0.71,d0fffc4583ed50c5c7ab
+49,Ollie,เศร้า,แล้วเดินเล่นล่ะ,049_Ollie_sad.mp3,1.26,84a63b51a1c309ebebe8
+50,Ollie,ภูมิใจ,ได้ ออลลี่ก็อยู่นิ่งๆ เก่ง,050_Ollie_proud.mp3,2.48,244d2dda8912f7252c85
+51,Ollie,สงสัย,หูขยับเอง ออลลี่ไม่ได้ทำ,051_Ollie_curious.mp3,2.45,f02a65eed702a6098e67
+52,Ollie,หัวเราะ,ขาก็เต้นเอง,052_Ollie_laugh.mp3,2.08,de202067815278dec431
+53,Ollie,ตื่นเต้น,ออลลี่ช่วยเกาให้!,053_Ollie_excited.mp3,1.56,4cc3fba6a6a25db9e0b2
+54,Ollie,กระซิบ,ชู่,054_Ollie_whisper.mp3,0.74,a1dc492e01dc6dc6f43c
+55,Ollie,กระซิบ,บนจมูก,055_Ollie_whisper.mp3,1.01,0828624da562da7cb5dd
+56,Ollie,สงสัย,ทำไมพอห้ามหัวเราะ ยิ่งอยากหัวเราะ,056_Ollie_curious.mp3,2.5,fc9ccda0c9ceae97a786
+57,Ollie,หัวเราะ,ฮ่าๆๆๆ,057_Ollie_laugh.mp3,2.06,9c1d9331d28514738d6b
+58,Ollie,สงสัย,หาขนมหรือเปล่า,058_Ollie_curious.mp3,1.2,8b445f25c6676afcdcea
+59,Ollie,ตื่นเต้น,ออลลี่หาตรงโน้นเอง!,059_Ollie_excited.mp3,1.46,b8cc0869a68d5dac7d63
+60,Ollie,สงสัย,หลังไผ่ก็ไม่มี,060_Ollie_curious.mp3,1.42,535652fe6cdf3aa5ca08
+61,Ollie,ตกใจ,มีมี่ไม่บ่นเลย ทั้งที่คันมาก,061_Ollie_surprised.mp3,2.83,657f4d9c36612fc93572
+62,Ollie,ตกใจ,หนึ่ง สอง สาม สี่ ครอบครัวเขาอยู่นี่เอง,062_Ollie_surprised.mp3,4.17,1dc8ffa220359f44335c
+63,Ollie,กระซิบ,อีกนิดเดียว,063_Ollie_whisper.mp3,1.13,4d09afb813ae2d2d2d81
+64,Ollie,ใจดี,แต่มีมี่เกาจมูกได้แล้วนะ,064_Ollie_kind.mp3,2.0,0e4549f5ffb4d0a18842
+65,Ollie,หัวเราะ,คราวนี้เปาเปาต้องอยู่นิ่งๆ,065_Ollie_laugh.mp3,3.05,44718dd7d3e1b280d048
+66,Fufu,ตื่นเต้น,ทุกคน มาเล่นวิ่งไล่จับกัน!,066_Fufu_excited.mp3,2.13,d2624492f0448ad194ae
+67,Fufu,กระซิบ,ทำไมต้องเบาๆ ล่ะ,067_Fufu_whisper.mp3,1.5,23011870d9bf0d0adaab
+68,Fufu,สงสัย,แขกอยู่ไหน ฟูๆ ไม่เห็นใครเลย,068_Fufu_curious.mp3,2.58,c7dc34622e356f620628
+69,Fufu,ตกใจ,โอ้โห จมูกมีมี่เป็นบ้านแล้ว,069_Fufu_surprised.mp3,2.53,3f128e554ba7889db04d
+70,Fufu,ใจดี,สวัสดี แขกตัวจิ๋ว,070_Fufu_kind.mp3,1.8,25c0da9e3911ffd1224d
+71,Fufu,กลัว,อุ๊ย ขอโทษนะ,071_Fufu_scared.mp3,1.36,62344f309cbc46c897a4
+72,Fufu,กระซิบ,ฟูๆ กลั้นอยู่,072_Fufu_whisper.mp3,1.91,37788c94f78147910778
+73,Fufu,หัวเราะ,ฮ่าๆๆๆ,073_Fufu_laugh.mp3,1.66,82b6e3cc186ef4997757
+74,Fufu,สงสัย,เขาเดินวนๆ บนจมูก เหมือนหาอะไรอยู่,074_Fufu_curious.mp3,2.64,d45a9f1c5701c66f7121
+75,Fufu,ใจดี,ช่วยเขาหาครอบครัวกันเถอะ,075_Fufu_kind.mp3,1.64,8e663d19c87cfcc5a92a
+76,Fufu,สงสัย,ใต้ใบไม้ไม่มี,076_Fufu_curious.mp3,1.22,44012c196f09296b1017
+77,Fufu,เศร้า,หาไม่เจอเลย,077_Fufu_sad.mp3,1.42,d3a22f5a2a22a504282f
+78,Fufu,ตกใจ,เปาเปา อยู่นิ่งๆ!,078_Fufu_surprised.mp3,1.41,d6e64b7c1de70342cf1b
+79,Fufu,ตกใจ,บนใบไม้ มีเต่าทองทั้งบ้านเลย,079_Fufu_surprised.mp3,2.63,bb44a4b5571a4112c278
+80,Fufu,ตื่นเต้น,บินแล้ว ถึงแล้ว!,080_Fufu_excited.mp3,1.76,9794f99f0a406b47d623
+81,Fufu,ดีใจ,ไปวิ่งไล่จับกันได้แล้ว,081_Fufu_happy.mp3,1.65,4721224fbc0dac27ef56
+82,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง ใจเย็นๆ รออีกนิด เพื่อนตัวเล็กจะได้ไม่ตกใจ,082_Fufu_excited.mp3,5.74,86f2aa9cd40188a678e9
+83,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,083_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+84,Fufu,สงสัย,ตัวกลมสีแดง มีจุดสีดำ เกาะบนจมูกมีมี่ เรียกว่า...?,084_Fufu_curious.mp3,4.4,3e9247f18dacda4a175f
+85,Fufu,ปกติ,เต่าทอง,085_Fufu_neutral.mp3,0.92,27177a27cbfcdac64e61
+86,Fufu,สงสัย,ไม่ขยับตัวเลย แม้แต่นิดเดียว เรียกว่า...?,086_Fufu_curious.mp3,3.15,7d2ac5812a43d9e838b8
+87,Fufu,ปกติ,อยู่นิ่งๆ,087_Fufu_neutral.mp3,0.99,59ff18d4311f45f42a3a
+88,Fufu,สงสัย,ยังไม่ได้ก็ไม่เป็นไร รออีกหน่อย พวกเราต้อง...?,088_Fufu_curious.mp3,3.05,432927eb26d7e61f3c23
+89,Fufu,ปกติ,ใจเย็นๆ,089_Fufu_neutral.mp3,1.0,24aacad473a6fcc3835b
