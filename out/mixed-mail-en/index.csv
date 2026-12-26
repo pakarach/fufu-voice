@@ -1,0 +1,85 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,proud,Bao Bao Brings the Mail,001_BaoBao_proud.mp3,1.92,d368096337ccba484e73
+2,Bao Bao,excited,"Ring, ring! The mail is here!",002_BaoBao_excited.mp3,2.3,8766c8450d556cffb133
+3,Bao Bao,proud,"I have three letters today, and I'll deliver them all.",003_BaoBao_proud.mp3,3.54,6b31b65d1794abb3633d
+4,Bao Bao,proud,Easy! The names are on the front. Huh?,004_BaoBao_proud.mp3,3.27,fbfdc1bba723673ecb1b
+5,Bao Bao,scared,"Oh, no! There's honey all over the names!",005_BaoBao_scared.mp3,3.43,b78758080ba4e9010397
+6,Bao Bao,shy,I keep my snacks in the same bag.,006_BaoBao_shy.mp3,2.6,f39352975550f602b371
+7,Bao Bao,curious,"The blue one is for Ollie, because Ollie is blue.",007_BaoBao_curious.mp3,3.17,5c9016958f9a6af93948
+8,Bao Bao,happy,"Yellow for Toby, and pink for Kiki.",008_BaoBao_happy.mp3,3.07,14b0caa492116c62dc01
+9,Bao Bao,shy,It's the only one left.,009_BaoBao_shy.mp3,1.93,359f6855c437b21bac0c
+10,Bao Bao,proud,All delivered! I'm the best!,010_BaoBao_proud.mp3,2.52,ed4dcd10ad817f6db7ce
+11,Bao Bao,curious,Bamboo? But it's yummy.,011_BaoBao_curious.mp3,2.48,2d72c152554ffd0d607c
+12,Bao Bao,sorry,I mixed them all up. I'm sorry.,012_BaoBao_sorry.mp3,2.85,368a2eccd5aed80d216d
+13,Bao Bao,sad,I'm not a good mail carrier.,013_BaoBao_sad.mp3,2.07,1e580a038acf197022d1
+14,Bao Bao,surprised,"Ollie, you're crying.",014_BaoBao_surprised.mp3,1.97,d7b138836f239c49c355
+15,Bao Bao,surprised,"For me? I got one, too!",015_BaoBao_surprised.mp3,2.48,7446b3e80b008edb6a73
+16,Bao Bao,curious,Don't forget to eat your bamboo. You've been running all day.,016_BaoBao_curious.mp3,3.79,308af324a7392d29e0ab
+17,Bao Bao,happy,Somebody noticed that I was tired.,017_BaoBao_happy.mp3,2.42,36b4bf9bf4530c368c3f
+18,Bao Bao,surprised,Fufu wrote them!,018_BaoBao_surprised.mp3,1.48,2ab6c4edb9aba504c999
+19,Bao Bao,shy,Um. Yes. In the end.,019_BaoBao_shy.mp3,2.93,f575bf89a73978caf7f9
+20,Bao Bao,curious,Four? There were only three in the bag.,020_BaoBao_curious.mp3,2.96,63deff1f7a1dfb4790ad
+21,Bao Bao,scared,Honey again!,021_BaoBao_scared.mp3,1.35,8429f862a6260baf3c1a
+22,Bao Bao,proud,I know! Let's write one together!,022_BaoBao_proud.mp3,2.74,2f0bd593b7544f85c6b1
+23,Bao Bao,excited,"Ring, ring! A letter for Fufu! And I'm sure this time!",023_BaoBao_excited.mp3,4.52,339d131a478f83afe489
+24,Bao Bao,laugh,The honey is free!,024_BaoBao_laugh.mp3,2.43,e06ca7ba5bccc37cefdc
+25,Kiki,excited,Wow! Bao Bao is the mail carrier!,025_Kiki_excited.mp3,2.93,eb94b5793b797ce0fb53
+26,Kiki,curious,Why is there honey?,026_Kiki_curious.mp3,1.34,6088fb2f0be1f266cd05
+27,Kiki,curious,Why am I pink?,027_Kiki_curious.mp3,1.3,00dd2237009cdda31b5a
+28,Kiki,laugh,Let me see! Turn around!,028_Kiki_laugh.mp3,2.5,6c7ce5a033a3a762b1e3
+29,Kiki,curious,"Mine says, don't forget to eat your bamboo.",029_Kiki_curious.mp3,2.88,e998b082ae81e056d29e
+30,Kiki,surprised,Yuck! I have to eat bamboo?,030_Kiki_surprised.mp3,2.59,1a6315f26a28e77f2c9f
+31,Kiki,sad,Mmm. Bitter. So bitter.,031_Kiki_sad.mp3,2.96,eebdd7892e417a7a6ecb
+32,Kiki,kind,Open it. We're right here.,032_Kiki_kind.mp3,1.8,9a923904895d8cbf7820
+33,Kiki,surprised,Wait. Who has a propeller?,033_Kiki_surprised.mp3,1.9,fbce60a5e3e3f0abebcf
+34,Kiki,curious,Hold on. If that one is Toby's.,034_Kiki_curious.mp3,2.66,e2925e58b73cdeaa6e42
+35,Kiki,proud,Then who is the trunk letter for?,035_Kiki_proud.mp3,2.05,7b5fddaaccbf967b5e87
+36,Kiki,curious,And the bamboo letter? Who loves bamboo?,036_Kiki_curious.mp3,3.02,a8fcb7120058151f7d84
+37,Kiki,excited,Bao Bao!,037_Kiki_excited.mp3,1.03,a22ea1cb89ee19bf4fd7
+38,Kiki,curious,"Big, bumpy writing, and an inky tail mark.",038_Kiki_curious.mp3,3.3,0b8255048e580c2b4043
+39,Kiki,surprised,Fufu wrote them!,039_Kiki_surprised.mp3,1.32,784254938e520506a05d
+40,Kiki,curious,But where's mine? There isn't one for me.,040_Kiki_curious.mp3,2.74,3edc523c8d1ca3143233
+41,Kiki,excited,"Dear Kiki, you make every day exciting.",041_Kiki_excited.mp3,3.23,8646435a2d986be6b7f5
+42,Kiki,shy,"Fufu, I want to hug you.",042_Kiki_shy.mp3,2.29,54f76da9d1c02e287edb
+43,Ollie,happy,I've never gotten a letter.,043_Ollie_happy.mp3,1.48,eff365c66d64cadb656e
+44,Ollie,cheer,Really? It's for me? Yay!,044_Ollie_cheer.mp3,2.96,15aeb847703700975a30
+45,Ollie,happy,I'm too scared to open mine.,045_Ollie_happy.mp3,1.87,c40b3adb5fb9bcfeb8ce
+46,Ollie,shy,It's my very first letter. I want it to last.,046_Ollie_shy.mp3,3.8,5911a441361a8c2d8434
+47,Ollie,happy,"It says, have fun running, you with the propeller on your head.",047_Ollie_happy.mp3,3.95,516860f219ee473e56a8
+48,Ollie,curious,A propeller? I don't have a propeller.,048_Ollie_curious.mp3,2.64,036c4cf0026d0955eb3f
+49,Ollie,sad,Oh. It wasn't for me after all.,049_Ollie_sad.mp3,2.48,ae727760984399f4b18e
+50,Ollie,sad,"Here, Toby. You can have it back.",050_Ollie_sad.mp3,2.69,ba2f2951a3e2648a9952
+51,Ollie,surprised,What? For me?,051_Ollie_surprised.mp3,1.57,2693b96d10c1178e0c93
+52,Ollie,happy,Somebody really wrote to me.,052_Ollie_happy.mp3,1.92,5d34eab7665dacf67149
+53,Ollie,laugh,It's just the honey.,053_Ollie_laugh.mp3,2.0,0ec67769ac9135726307
+54,Ollie,excited,Bao Bao!,054_Ollie_excited.mp3,1.13,c842ea61c18c82ce2e33
+55,Ollie,curious,"A fluffy, stripy tail.",055_Ollie_curious.mp3,2.28,108a08cf2ba03b39d88e
+56,Ollie,surprised,Fufu wrote them!,056_Ollie_surprised.mp3,1.44,de59fb19c574111c49de
+57,Ollie,excited,But who wrote to Fufu?,057_Ollie_excited.mp3,1.87,2163213d42cecb33e129
+58,Toby1x,curious,How do you know who they're for?,058_Toby1x_curious.mp3,1.37,59f34d0bdceb48c58021
+59,Toby1x,excited,That's okay. Let's guess!,059_Toby1x_excited.mp3,1.48,a1762ed4368062c74742
+60,Toby1x,curious,"Mine says, thank you, your trunk is so pretty.",060_Toby1x_curious.mp3,3.25,cad8510aa0f3ee36495e
+61,Toby1x,surprised,I have a trunk?,061_Toby1x_surprised.mp3,1.11,0ca500b83c2cac7449c5
+62,Toby1x,excited,The letter said so. You have to!,062_Toby1x_excited.mp3,2.21,99493680a82e6baf3ce2
+63,Toby1x,curious,Why?,063_Toby1x_curious.mp3,0.55,b90996b5da41a6e4992e
+64,Toby1x,surprised,Me! That one is mine!,064_Toby1x_surprised.mp3,1.64,94693ebddb87ab3349b7
+65,Toby1x,excited,Ollie! It's Ollie's trunk!,065_Toby1x_excited.mp3,1.87,70d9418ece086468ef42
+66,Toby1x,happy,"Thank you. Your trunk is so pretty, and you're so kind.",066_Toby1x_happy.mp3,3.64,1c90ed3b6272f1ce0e29
+67,Toby1x,excited,Bao Bao!,067_Toby1x_excited.mp3,0.92,04587c5fc3c5488624e7
+68,Toby1x,curious,But who wrote all these letters?,068_Toby1x_curious.mp3,1.7,615705e6b6483b40cd79
+69,Toby1x,surprised,Fufu wrote them!,069_Toby1x_surprised.mp3,1.19,5fdc2c9f7e16e0c67175
+70,Toby1x,laugh,Bao Bao! It's stuck to your bottom!,070_Toby1x_laugh.mp3,2.86,a71e58cd5d07ba06a12b
+71,Toby1x,happy,Write it with care. It doesn't have to be pretty.,071_Toby1x_happy.mp3,2.26,327572340c1d546915e0
+72,Fufu,shy,"Um, did everybody get their letters?",072_Fufu_shy.mp3,2.28,b010b614d56935e84fb8
+73,Fufu,shy,I wrote them with care. It took me three days.,073_Fufu_shy.mp3,3.43,7f075a97c69d85dc1d1a
+74,Fufu,curious,Did they get to the right friends?,074_Fufu_curious.mp3,1.55,85f195d7708bfb715754
+75,Fufu,surprised,"Yes, there is! I wrote four!",075_Fufu_surprised.mp3,2.26,c6b7ec2fe1042a88cc51
+76,Fufu,surprised,For me? It's so sticky.,076_Fufu_surprised.mp3,2.35,1b096ee64740fdb898e2
+77,Fufu,excited,Today I learned that a letter written with care can warm somebody's heart!,077_Fufu_excited.mp3,3.93,84e6a8bb998f306c9225
+78,Fufu,happy,Let's open Fufu's sticker book!,078_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+79,Fufu,curious,"We write it, put it in an envelope, and send it. It's a...?",079_Fufu_curious.mp3,3.46,d9c1f5526fde8036cd55
+80,Fufu,neutral,Letter.,080_Fufu_neutral.mp3,0.64,086e914c92cfc2484c96
+81,Fufu,curious,We take the mail right to a friend's door. We...?,081_Fufu_curious.mp3,2.87,e61f5299fc3ba7ef3550
+82,Fufu,neutral,Deliver.,082_Fufu_neutral.mp3,0.69,e9f2b26a805f14000a66
+83,Fufu,curious,"We write slowly, thinking of our friend. We...?",083_Fufu_curious.mp3,3.48,7b6f4fd2d27b16f7f4ab
+84,Fufu,neutral,Write with care.,084_Fufu_neutral.mp3,1.1,441060bfb3568072ee45
