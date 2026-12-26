@@ -1,0 +1,74 @@
+Ollie
+<shy> Ollie's Squeaky Shoes
+<happy> My new shoes! They're so yellow!
+<surprised> Oh! They squeak!
+<shy> I'll walk softly. My friends might laugh.
+<shy> Um, hello, Toby.
+<whisper> A bird?
+<shy> I think I'll stand very still.
+<whisper> Mimi, please don't tell anyone.
+<sad> That bird is my shoes.
+<sad> But Toby is so happy. I can't tell him.
+<sorry> Oh, no. Now it's even harder to tell him.
+<curious> It's all white. I can't see the bamboo.
+<curious> We need a sound that's not like any other.
+<scared> But then Toby will know there's no bird.
+<neutral> That's okay. Toby needs to come back.
+<proud> I'm going to walk as loud as I can!
+<excited> Toby, Kiki, you're here!
+<sad> There's no bird. It was my shoes.
+<sorry> I'm sorry I didn't tell you. I didn't want you to be sad.
+<happy> Thank you, Toby.
+<proud> I'll lead the way. Listen!
+<surprised> Huh? They stopped squeaking.
+<laugh> Now there are squeaky birds everywhere!
+
+Toby1x
+<excited> Kiki, did you hear that? A bird!
+<excited> A squeaky bird! Toby really wants to see it!
+<whisper> Shh, Ollie. You'll scare the bird.
+<excited> There it is again! It's so close!
+<proud> Maybe squeaky birds like to walk, not fly.
+<happy> Toby saved some bread for the bird!
+<excited> Kiki, let's look over there!
+<scared> Kiki, which way is back?
+<curious> Mimi! Ollie! Where are you?
+<surprised> The squeaky bird! It's calling Toby!
+<happy> It's getting louder! We're close!
+<surprised> Ollie, where's the squeaky bird?
+<curious> So the squeaky bird is Ollie?
+<excited> The biggest squeaky bird in the world!
+<kind> This bread is for the squeaky bird.
+<excited> That's okay! Toby will do it! Squeak!
+
+Kiki
+<curious> What bird goes squeak?
+<curious> It's coming from down low.
+<happy> Let's go! Whoever finds it first wins!
+<scared> Kiki can't see, either.
+<curious> It sounds like it's coming from everywhere.
+<excited> Follow that squeak!
+<laugh> And it brought us back!
+<laugh> Squeak, squeak!
+
+Mimi
+<happy> Ollie, what pretty new shoes!
+<curious> Tell them what?
+<laugh> Really? That's so cute!
+<surprised> Ollie, look! Here comes the fog.
+<scared> Toby and Kiki are in there!
+<excited> This way! This way!
+<scared> They can't tell where we are!
+<excited> Ollie, your shoes!
+<happy> The fog is gone. Let's walk home!
+<curious> Did the fog make them wet?
+
+Fufu
+<excited> Today, Fufu learned about a squeak! The thing you're shy about may help a friend!
+<happy> Let's open Fufu's sticker book!
+<curious> You wear them on your feet when you go outside. They are...?
+<neutral> Shoes.
+<curious> An old door makes this sound. New shoes do, too. They go...?
+<neutral> Squeak.
+<curious> It's all white, like a cloud walking on the ground. It's...?
+<neutral> Fog.
