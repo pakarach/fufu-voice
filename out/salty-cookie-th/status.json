@@ -1,15 +1,9 @@
 {
  "project": "salty-cookie-th",
  "lines": 81,
- "generated": 0,
+ "generated": 5,
  "cached": 76,
- "errors": [
-  "#74 Mimi: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#78 Mr. Geo: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#79 Mr. Geo: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#80 Mr. Geo: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#81 Mr. Geo: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
- ],
+ "errors": [],
  "warnings": [],
  "model": "s3-pro"
 }

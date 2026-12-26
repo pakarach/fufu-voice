@@ -1,72 +1,72 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,curious,A House for a Hermit Crab,,0,dcb496d00371bbfd34c2
-2,Fufu,excited,Look! That shell is walking!,,0,20bdde436a621d5024e8
-3,Fufu,happy,"Hello, little crab!",,0,c345a31e76e9b4015854
-4,Fufu,proud,Fufu will find it a new house!,,0,b61e7d916d821a10f297
-5,Fufu,proud,How about my goggles? They have two windows!,,0,46582c4361c12c80db23
-6,Fufu,laugh,The wind comes in everywhere!,,0,17afa1cde8070efdc94a
-7,Fufu,surprised,The crab disappeared inside!,,0,2e65bad460ccd11c6307
-8,Fufu,whisper,Fufu has one.,,0,5fda681a946c87d90bb1
-9,Fufu,sad,I found it this morning. It's my favorite.,,0,bbcf3f3cf2fc10c74219
-10,Fufu,sad,"If I do, I won't have it anymore.",,0,a6ae093ebba72de852eb
-11,Fufu,curious,"Little crab, is your bottom cold?",,0,9014d31d928e4789b18b
-12,Fufu,kind,Fufu already has a house. The crab doesn't.,,0,b02dee05adb8f4b9c55b
-13,Fufu,proud,Here you go! It's for you!,,0,62aabb969a3cd53ef130
-14,Fufu,whisper,Don't look! It's changing houses!,,0,e871858531a89cbedbc0
-15,Fufu,happy,And it's not walking funny anymore!,,0,7f82e1bf20a44647b1c7
-16,Fufu,surprised,It's the crab's old house!,,0,3fe65323620d5ec28607
-17,Fufu,happy,It's so tiny! It's so cute!,,0,d05873a0acb17022e72d
-18,Fufu,kind,I'll take good care of it.,,0,24c0f76e94b753dc84b6
-19,Fufu,laugh,I just got it!,,0,dba34a23b6e652cf354d
-20,Fufu,kind,"Here, little one. This house is free.",,0,3da4833518253b9d3031
-21,Fufu,proud,Fufu's houses are the best! They all have an ocean view!,,0,f87591ead76dcfb50cfb
-22,Fufu,excited,"Today, Fufu learned to swap! Something old for you can be something new for a friend!",,0,903328d58c5736fdae4f
+1,Fufu,curious,A House for a Hermit Crab,001_Fufu_curious.mp3,1.7,dcb496d00371bbfd34c2
+2,Fufu,excited,Look! That shell is walking!,002_Fufu_excited.mp3,2.24,20bdde436a621d5024e8
+3,Fufu,happy,"Hello, little crab!",003_Fufu_happy.mp3,1.28,c345a31e76e9b4015854
+4,Fufu,proud,Fufu will find it a new house!,004_Fufu_proud.mp3,2.11,b61e7d916d821a10f297
+5,Fufu,proud,How about my goggles? They have two windows!,005_Fufu_proud.mp3,2.83,46582c4361c12c80db23
+6,Fufu,laugh,The wind comes in everywhere!,006_Fufu_laugh.mp3,2.74,17afa1cde8070efdc94a
+7,Fufu,surprised,The crab disappeared inside!,007_Fufu_surprised.mp3,1.9,2e65bad460ccd11c6307
+8,Fufu,whisper,Fufu has one.,008_Fufu_whisper.mp3,1.42,5fda681a946c87d90bb1
+9,Fufu,sad,I found it this morning. It's my favorite.,009_Fufu_sad.mp3,3.08,bbcf3f3cf2fc10c74219
+10,Fufu,sad,"If I do, I won't have it anymore.",010_Fufu_sad.mp3,2.74,a6ae093ebba72de852eb
+11,Fufu,curious,"Little crab, is your bottom cold?",011_Fufu_curious.mp3,2.23,9014d31d928e4789b18b
+12,Fufu,kind,Fufu already has a house. The crab doesn't.,012_Fufu_kind.mp3,2.85,b02dee05adb8f4b9c55b
+13,Fufu,proud,Here you go! It's for you!,013_Fufu_proud.mp3,1.75,62aabb969a3cd53ef130
+14,Fufu,whisper,Don't look! It's changing houses!,014_Fufu_whisper.mp3,2.49,e871858531a89cbedbc0
+15,Fufu,happy,And it's not walking funny anymore!,015_Fufu_happy.mp3,1.98,7f82e1bf20a44647b1c7
+16,Fufu,surprised,It's the crab's old house!,016_Fufu_surprised.mp3,1.82,3fe65323620d5ec28607
+17,Fufu,happy,It's so tiny! It's so cute!,017_Fufu_happy.mp3,2.74,d05873a0acb17022e72d
+18,Fufu,kind,I'll take good care of it.,018_Fufu_kind.mp3,1.49,24c0f76e94b753dc84b6
+19,Fufu,laugh,I just got it!,019_Fufu_laugh.mp3,1.78,dba34a23b6e652cf354d
+20,Fufu,kind,"Here, little one. This house is free.",020_Fufu_kind.mp3,2.34,3da4833518253b9d3031
+21,Fufu,proud,Fufu's houses are the best! They all have an ocean view!,021_Fufu_proud.mp3,3.8,f87591ead76dcfb50cfb
+22,Fufu,excited,"Today, Fufu learned to swap! Something old for you can be something new for a friend!",022_Fufu_excited.mp3,5.36,903328d58c5736fdae4f
 23,Fufu,happy,Let's open Fufu's sticker book!,023_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-24,Fufu,curious,"It lives on the beach, and it carries a shell on its back. It's a...?",,0,14be9b191e7a5c1e937e
-25,Fufu,neutral,Hermit crab.,,0,7a5aaf9a9e13f6219adf
-26,Fufu,curious,"Your shirt is so small, and you can't move your arms. It's...?",,0,5a37ab3a7a052198cb71
-27,Fufu,neutral,Too tight.,,0,34069ca3a5a0004f7143
-28,Fufu,curious,"I give you mine, and you give me yours. We...?",,0,7647d48e658056530124
+24,Fufu,curious,"It lives on the beach, and it carries a shell on its back. It's a...?",024_Fufu_curious.mp3,4.02,14be9b191e7a5c1e937e
+25,Fufu,neutral,Hermit crab.,025_Fufu_neutral.mp3,0.9,7a5aaf9a9e13f6219adf
+26,Fufu,curious,"Your shirt is so small, and you can't move your arms. It's...?",026_Fufu_curious.mp3,3.85,5a37ab3a7a052198cb71
+27,Fufu,neutral,Too tight.,027_Fufu_neutral.mp3,0.83,34069ca3a5a0004f7143
+28,Fufu,curious,"I give you mine, and you give me yours. We...?",028_Fufu_curious.mp3,3.3,7647d48e658056530124
 29,Fufu,neutral,Swap.,029_Fufu_neutral.mp3,0.62,a6b2b6c726e61ea01b05
-30,Mimi,surprised,"It has legs! It has eyes, too!",,0,6759e3e319103e9ff1b1
-31,Mimi,curious,Why is it walking funny?,,0,731a1a05a0977a9f12a5
-32,Mimi,sad,"Oh, no. It must be so tight.",,0,acd0daf25978360c4060
-33,Mimi,proud,Try my crown! It's as pretty as a castle!,,0,ed5c07d1f7b81dd5cdd7
-34,Mimi,sad,The crab is shaking its head.,,0,24c67f0205b773b73f10
-35,Mimi,curious,"Little crab, do you like it?",,0,48e1bf3908683aa2346d
-36,Mimi,kind,We have to ask the one who lives there.,,0,a47eecb952abb3ab5b11
-37,Mimi,curious,What kind of shell does it need?,,0,a1f447c07413a868993e
-38,Mimi,sad,This one is broken.,,0,32c4f1c0cab3b01967eb
-39,Mimi,surprised,It's so pretty! It has a swirl!,,0,d695024856a03f646a0c
-40,Mimi,kind,We can keep looking for another one.,,0,76db6b35675e024b0077
-41,Mimi,whisper,It's knocking on it.,,0,ede7bd80539e84180dc7
-42,Mimi,surprised,It fits just right!,,0,269be7e09c57814953a2
-43,Mimi,happy,You swapped! Now you both have something new!,,0,8febc75ebf8b13e74862
-44,Mimi,surprised,It's even tinier!,,0,283ea9915e6b43e44f6f
-45,Mimi,excited,Fufu! The one in your hand!,,0,e9c6ab16fe3d800e1d86
-46,Mimi,laugh,Fufu sells houses now!,,0,f96cff94d6abaa95d425
-47,Mr. Geo,happy,That's a hermit crab. It carries its house on its back.,,0,a885a04b56a7ba898a73
-48,Mr. Geo,kind,"The crab grew, but the shell didn't.",,0,0c7868f8d325d46870ef
-49,Mr. Geo,kind,"If it's too big, the crab can't carry it.",,0,0a965c1e1f4e0bcc59e0
-50,Mr. Geo,kind,"Empty inside, strong, and just a little bigger than before.",,0,71b73bdf151e81dedbbc
-51,Mr. Geo,kind,"You don't have to. Take your time and think, Fufu.",,0,da94299c1a9f2b61bff6
-52,Mr. Geo,happy,All done. You can look now.,,0,335f24c71e723585b91c
-53,Mr. Geo,happy,The crab wants to swap.,,0,3c8ba70c6508485e3fb8
-54,Mr. Geo,curious,"Its house is too tight, too.",,0,793f7190feb39a3f195a
-55,Mr. Geo,laugh,Do you have a house that fits me?,,0,0f5937108f5e138f26c4
-56,Kiki,curious,Its bottom is sticking out! The house is too small!,,0,811299bc8a772338bc42
-57,Kiki,excited,I'll help! Let's find the biggest one!,,0,352fd884c5998c781f8d
-58,Kiki,curious,It went in. But there's no roof.,,0,debb6c545c3018f1516c
-59,Kiki,proud,Here! My big bucket!,,0,3d0e609cc4b4bf4e2c84
-60,Kiki,laugh,"Knock, knock! It echoes in there!",,0,752676e828e6b8a8eb87
-61,Kiki,sad,So the biggest house isn't the best house?,,0,30439923dff826403407
-62,Kiki,excited,Let's search the whole beach!,,0,e2d25d0d346705c55c5b
-63,Kiki,sad,This one has a hole.,,0,64253f92dbb7e793a18f
-64,Kiki,curious,Are you going to give it to the crab?,,0,c3ac73d534bf4448b4c5
-65,Kiki,whisper,It's looking inside.,,0,25e65a9af7b85698dd4c
-66,Kiki,whisper,"Everybody, close your eyes.",,0,7347933c8e5f1819a6ca
-67,Kiki,curious,"Hey, it's pushing something to Fufu.",,0,cbb16641089495644b87
-68,Kiki,surprised,Here comes another crab!,,0,8daa62f7e6a170a7aff8
-69,Kiki,curious,It needs a house that's just a little bigger.,,0,bf2f45c76f3d64b1ba55
-70,Kiki,laugh,"And next, an even tinier one will come!",,0,233321805dbf0b7f9c83
-71,Kiki,laugh,"You need a shell as big as a mountain, Mr. Geo!",,0,021dfc2231a80168e2c5
+30,Mimi,surprised,"It has legs! It has eyes, too!",030_Mimi_surprised.mp3,2.81,6759e3e319103e9ff1b1
+31,Mimi,curious,Why is it walking funny?,031_Mimi_curious.mp3,1.57,731a1a05a0977a9f12a5
+32,Mimi,sad,"Oh, no. It must be so tight.",032_Mimi_sad.mp3,2.78,acd0daf25978360c4060
+33,Mimi,proud,Try my crown! It's as pretty as a castle!,033_Mimi_proud.mp3,3.15,ed5c07d1f7b81dd5cdd7
+34,Mimi,sad,The crab is shaking its head.,034_Mimi_sad.mp3,1.9,24c67f0205b773b73f10
+35,Mimi,curious,"Little crab, do you like it?",035_Mimi_curious.mp3,1.75,48e1bf3908683aa2346d
+36,Mimi,kind,We have to ask the one who lives there.,036_Mimi_kind.mp3,2.06,a47eecb952abb3ab5b11
+37,Mimi,curious,What kind of shell does it need?,037_Mimi_curious.mp3,1.55,a1f447c07413a868993e
+38,Mimi,sad,This one is broken.,038_Mimi_sad.mp3,1.47,32c4f1c0cab3b01967eb
+39,Mimi,surprised,It's so pretty! It has a swirl!,039_Mimi_surprised.mp3,2.87,d695024856a03f646a0c
+40,Mimi,kind,We can keep looking for another one.,040_Mimi_kind.mp3,1.75,76db6b35675e024b0077
+41,Mimi,whisper,It's knocking on it.,041_Mimi_whisper.mp3,1.49,ede7bd80539e84180dc7
+42,Mimi,surprised,It fits just right!,042_Mimi_surprised.mp3,1.64,269be7e09c57814953a2
+43,Mimi,happy,You swapped! Now you both have something new!,043_Mimi_happy.mp3,2.81,8febc75ebf8b13e74862
+44,Mimi,surprised,It's even tinier!,044_Mimi_surprised.mp3,1.56,283ea9915e6b43e44f6f
+45,Mimi,excited,Fufu! The one in your hand!,045_Mimi_excited.mp3,2.15,e9c6ab16fe3d800e1d86
+46,Mimi,laugh,Fufu sells houses now!,046_Mimi_laugh.mp3,2.56,f96cff94d6abaa95d425
+47,Mr. Geo,happy,That's a hermit crab. It carries its house on its back.,047_MrGeo_happy.mp3,3.53,a885a04b56a7ba898a73
+48,Mr. Geo,kind,"The crab grew, but the shell didn't.",048_MrGeo_kind.mp3,2.69,0c7868f8d325d46870ef
+49,Mr. Geo,kind,"If it's too big, the crab can't carry it.",049_MrGeo_kind.mp3,2.74,0a965c1e1f4e0bcc59e0
+50,Mr. Geo,kind,"Empty inside, strong, and just a little bigger than before.",050_MrGeo_kind.mp3,4.38,71b73bdf151e81dedbbc
+51,Mr. Geo,kind,"You don't have to. Take your time and think, Fufu.",051_MrGeo_kind.mp3,3.35,da94299c1a9f2b61bff6
+52,Mr. Geo,happy,All done. You can look now.,052_MrGeo_happy.mp3,1.84,335f24c71e723585b91c
+53,Mr. Geo,happy,The crab wants to swap.,053_MrGeo_happy.mp3,1.61,3c8ba70c6508485e3fb8
+54,Mr. Geo,curious,"Its house is too tight, too.",054_MrGeo_curious.mp3,1.98,793f7190feb39a3f195a
+55,Mr. Geo,laugh,Do you have a house that fits me?,055_MrGeo_laugh.mp3,2.57,0f5937108f5e138f26c4
+56,Kiki,curious,Its bottom is sticking out! The house is too small!,056_Kiki_curious.mp3,3.61,811299bc8a772338bc42
+57,Kiki,excited,I'll help! Let's find the biggest one!,057_Kiki_excited.mp3,2.56,352fd884c5998c781f8d
+58,Kiki,curious,It went in. But there's no roof.,058_Kiki_curious.mp3,2.47,debb6c545c3018f1516c
+59,Kiki,proud,Here! My big bucket!,059_Kiki_proud.mp3,2.04,3d0e609cc4b4bf4e2c84
+60,Kiki,laugh,"Knock, knock! It echoes in there!",060_Kiki_laugh.mp3,3.01,752676e828e6b8a8eb87
+61,Kiki,sad,So the biggest house isn't the best house?,061_Kiki_sad.mp3,2.92,30439923dff826403407
+62,Kiki,excited,Let's search the whole beach!,062_Kiki_excited.mp3,1.97,e2d25d0d346705c55c5b
+63,Kiki,sad,This one has a hole.,063_Kiki_sad.mp3,1.57,64253f92dbb7e793a18f
+64,Kiki,curious,Are you going to give it to the crab?,064_Kiki_curious.mp3,1.79,c3ac73d534bf4448b4c5
+65,Kiki,whisper,It's looking inside.,065_Kiki_whisper.mp3,1.59,25e65a9af7b85698dd4c
+66,Kiki,whisper,"Everybody, close your eyes.",066_Kiki_whisper.mp3,2.05,7347933c8e5f1819a6ca
+67,Kiki,curious,"Hey, it's pushing something to Fufu.",067_Kiki_curious.mp3,2.51,cbb16641089495644b87
+68,Kiki,surprised,Here comes another crab!,068_Kiki_surprised.mp3,1.62,8daa62f7e6a170a7aff8
+69,Kiki,curious,It needs a house that's just a little bigger.,069_Kiki_curious.mp3,2.69,bf2f45c76f3d64b1ba55
+70,Kiki,laugh,"And next, an even tinier one will come!",070_Kiki_laugh.mp3,3.68,233321805dbf0b7f9c83
+71,Kiki,laugh,"You need a shell as big as a mountain, Mr. Geo!",071_Kiki_laugh.mp3,4.06,021dfc2231a80168e2c5

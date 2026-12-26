@@ -1,76 +1,76 @@
 no,character,emotion,text,file,seconds,hash
-1,Bao Bao,whisper,The Talking Sock,,0,1574c44863fd90e6f702
-2,Bao Bao,surprised,The rock?,,0,e59246f36e971a80a490
-3,Bao Bao,kind,Um. Okay.,,0,27f2691148e766eed53a
-4,Bao Bao,whisper,I'm sure.,,0,d80ffb33ac4855cdf1f5
-5,Bao Bao,sad,The rock is tired.,,0,35356c7badf567c84378
-6,Bao Bao,whisper,Um. Sorry.,,0,ae52c0e2d1c217818e5c
-7,Bao Bao,sad,I don't want to be a rock.,,0,fc6b5963b2e60418353d
-8,Bao Bao,sad,"But if I say so, I might spoil the fun.",,0,b55a2439833329bcd5e3
-9,Bao Bao,curious,Huh? Whose sock is this?,,0,c1b3c4a34a469ecd6068
-10,Bao Bao,happy,"When I put it on my hand, it has a mouth!",,0,a0ee92e67803369d81a8
-11,Bao Bao,whisper,Hello! My name is Socky.,,0,00f0d4c3b0ea44932ebb
-12,Bao Bao,curious,"You can talk, Socky?",,0,4a3377d006745396d06c
-13,Bao Bao,proud,Of course I can! I talk better than you do!,,0,e0b59fbd972a73b03e7f
-14,Bao Bao,happy,It's Socky. He's a puppet.,,0,a6cba43e6ced9b744064
-15,Bao Bao,proud,"Hello, Toby! Cool hat!",,0,da929fb2ad3fd2d36451
-16,Bao Bao,proud,Yes! But Bao Bao doesn't want to be a rock.,,0,65619eddbb599dbe1fb2
-17,Bao Bao,scared,"Oh, no! Socky, why did you say that?",,0,59adedd781c35b9121d3
-18,Bao Bao,proud,It's true! And his bottom hurts!,,0,f99dc5b1fe7e843b039f
-19,Bao Bao,sad,I didn't want Kiki to be sad.,,0,e510d0c78f2265a656d2
-20,Bao Bao,happy,Socky says it's okay.,,0,2928244737157fc5bd72
-21,Bao Bao,kind,Sure.,,0,145e8b2d7100636eac26
-22,Bao Bao,surprised,"You, too, Kiki?",,0,59aea8955a0ff345d4e9
-23,Bao Bao,whisper,"Um, Socky, help me out.",,0,ea0dd9427b7fc83d2ef5
-24,Bao Bao,scared,I want...,,0,aa0d43d3897d28e6dd5f
-25,Bao Bao,proud,I want to be the dragon!,,0,c0abf12c25cd7d93f9e4
-26,Bao Bao,excited,Roar! Here comes the dragon!,,0,633c70c7cd7b51db606f
-27,Bao Bao,happy,The dragon wants to be friends with the princess.,,0,d5165cfc4181ecfd9d0f
-28,Bao Bao,proud,Socky says okay. But he wants a soft spot!,,0,10d55a683eb242b24fb1
-29,Kiki,excited,Let's put on a play today! I'm the king!,,0,d9a168e2cd0796b3e66d
-30,Kiki,proud,"Bao Bao, you're the rock.",,0,c2facda4a9549ba1a1cb
-31,Kiki,happy,Yes! You just sit there. You don't say anything.,,0,3ee4cad1f226272470fd
-32,Kiki,excited,Great! Let's start!,,0,df062af5c1af1d81c0b6
-33,Kiki,proud,I am King Kiki! Who dares to sit on my rock?,,0,c8a84cf971a05a2e1a4d
-34,Kiki,curious,"Rocks can't talk, Bao Bao.",,0,071df1487c3e7e4e471a
-35,Kiki,happy,Okay! We'll do it again later!,,0,0ee639033e1be92398a4
-36,Kiki,surprised,Who's talking?,,0,31e1a6d617a9f5278a04
-37,Kiki,curious,"Socky, do you want to be in our play?",,0,1af29322f02306bee36b
+1,Bao Bao,whisper,The Talking Sock,001_BaoBao_whisper.mp3,1.63,1574c44863fd90e6f702
+2,Bao Bao,surprised,The rock?,002_BaoBao_surprised.mp3,0.98,e59246f36e971a80a490
+3,Bao Bao,kind,Um. Okay.,003_BaoBao_kind.mp3,1.65,27f2691148e766eed53a
+4,Bao Bao,whisper,I'm sure.,004_BaoBao_whisper.mp3,1.12,d80ffb33ac4855cdf1f5
+5,Bao Bao,sad,The rock is tired.,005_BaoBao_sad.mp3,1.9,35356c7badf567c84378
+6,Bao Bao,whisper,Um. Sorry.,006_BaoBao_whisper.mp3,1.3,ae52c0e2d1c217818e5c
+7,Bao Bao,sad,I don't want to be a rock.,007_BaoBao_sad.mp3,1.99,fc6b5963b2e60418353d
+8,Bao Bao,sad,"But if I say so, I might spoil the fun.",008_BaoBao_sad.mp3,3.56,b55a2439833329bcd5e3
+9,Bao Bao,curious,Huh? Whose sock is this?,009_BaoBao_curious.mp3,2.33,c1b3c4a34a469ecd6068
+10,Bao Bao,happy,"When I put it on my hand, it has a mouth!",010_BaoBao_happy.mp3,2.92,a0ee92e67803369d81a8
+11,Bao Bao,whisper,Hello! My name is Socky.,011_BaoBao_whisper.mp3,2.59,00f0d4c3b0ea44932ebb
+12,Bao Bao,curious,"You can talk, Socky?",012_BaoBao_curious.mp3,1.69,4a3377d006745396d06c
+13,Bao Bao,proud,Of course I can! I talk better than you do!,013_BaoBao_proud.mp3,3.51,e0b59fbd972a73b03e7f
+14,Bao Bao,happy,It's Socky. He's a puppet.,014_BaoBao_happy.mp3,2.31,a6cba43e6ced9b744064
+15,Bao Bao,proud,"Hello, Toby! Cool hat!",015_BaoBao_proud.mp3,2.6,da929fb2ad3fd2d36451
+16,Bao Bao,proud,Yes! But Bao Bao doesn't want to be a rock.,016_BaoBao_proud.mp3,3.38,65619eddbb599dbe1fb2
+17,Bao Bao,scared,"Oh, no! Socky, why did you say that?",017_BaoBao_scared.mp3,3.8,59adedd781c35b9121d3
+18,Bao Bao,proud,It's true! And his bottom hurts!,018_BaoBao_proud.mp3,2.93,f99dc5b1fe7e843b039f
+19,Bao Bao,sad,I didn't want Kiki to be sad.,019_BaoBao_sad.mp3,2.49,e510d0c78f2265a656d2
+20,Bao Bao,happy,Socky says it's okay.,020_BaoBao_happy.mp3,1.59,2928244737157fc5bd72
+21,Bao Bao,kind,Sure.,021_BaoBao_kind.mp3,0.75,145e8b2d7100636eac26
+22,Bao Bao,surprised,"You, too, Kiki?",022_BaoBao_surprised.mp3,1.59,59aea8955a0ff345d4e9
+23,Bao Bao,whisper,"Um, Socky, help me out.",023_BaoBao_whisper.mp3,2.4,ea0dd9427b7fc83d2ef5
+24,Bao Bao,scared,I want...,024_BaoBao_scared.mp3,1.16,aa0d43d3897d28e6dd5f
+25,Bao Bao,proud,I want to be the dragon!,025_BaoBao_proud.mp3,1.91,c0abf12c25cd7d93f9e4
+26,Bao Bao,excited,Roar! Here comes the dragon!,026_BaoBao_excited.mp3,3.0,633c70c7cd7b51db606f
+27,Bao Bao,happy,The dragon wants to be friends with the princess.,027_BaoBao_happy.mp3,3.06,d5165cfc4181ecfd9d0f
+28,Bao Bao,proud,Socky says okay. But he wants a soft spot!,028_BaoBao_proud.mp3,3.52,10d55a683eb242b24fb1
+29,Kiki,excited,Let's put on a play today! I'm the king!,029_Kiki_excited.mp3,3.02,d9a168e2cd0796b3e66d
+30,Kiki,proud,"Bao Bao, you're the rock.",030_Kiki_proud.mp3,1.97,c2facda4a9549ba1a1cb
+31,Kiki,happy,Yes! You just sit there. You don't say anything.,031_Kiki_happy.mp3,3.72,3ee4cad1f226272470fd
+32,Kiki,excited,Great! Let's start!,032_Kiki_excited.mp3,1.5,df062af5c1af1d81c0b6
+33,Kiki,proud,I am King Kiki! Who dares to sit on my rock?,033_Kiki_proud.mp3,4.13,c8a84cf971a05a2e1a4d
+34,Kiki,curious,"Rocks can't talk, Bao Bao.",034_Kiki_curious.mp3,1.99,071df1487c3e7e4e471a
+35,Kiki,happy,Okay! We'll do it again later!,035_Kiki_happy.mp3,2.04,0ee639033e1be92398a4
+36,Kiki,surprised,Who's talking?,036_Kiki_surprised.mp3,1.08,31e1a6d617a9f5278a04
+37,Kiki,curious,"Socky, do you want to be in our play?",037_Kiki_curious.mp3,2.35,1af29322f02306bee36b
 38,Kiki,surprised,What?,038_Kiki_surprised.mp3,0.76,e176d094ff30d2ebf1f9
-39,Kiki,sad,I didn't know. I thought you liked it.,,0,25b5f815917e5f271275
-40,Kiki,kind,I'm sorry. I didn't really ask you.,,0,7b65cfc9a332d3a1c684
-41,Kiki,surprised,Doesn't anybody like their part?,,0,29a461b09fcdcb90f8f7
-42,Kiki,whisper,"Then let me borrow him, too. It's lonely being the king.",,0,9666572fc5b1781fc2be
-43,Kiki,happy,Then let's pick new parts. We'll ask everybody first.,,0,0dccdba8af3d6fbff705
-44,Kiki,kind,You don't need Socky. We're listening.,,0,8a6acdbfcd9b9da5ec80
-45,Kiki,excited,Wow! Bao Bao the Dragon!,,0,cc306e99ff74bcec6a48
-46,Kiki,laugh,The roundest dragon in the world!,,0,103ae12e47fba2475920
-47,Kiki,laugh,Socky can be the rock. He's quiet now!,,0,2a77d6f30b28c30c4a93
-48,Toby1x,proud,I'm the knight.,,0,0f219ddd512c0739e75b
-49,Toby1x,curious,Are you okay with that?,,0,e52ef1f46f2f4a9c4d52
-50,Toby1x,proud,I am Sir Toby! What a soft rock!,,0,72eff3689c9017fa368a
-51,Toby1x,kind,"Let's take a break, Kiki.",,0,7129da6978618e1634ea
-52,Toby1x,excited,"Hello, Socky!",,0,1158818b77511dbb22c1
-53,Toby1x,surprised,"Is that true, Bao Bao?",,0,b1635531c1eef4934f54
-54,Toby1x,curious,Can I borrow Socky for a minute?,,0,de0aecfe1de7a11da2d0
-55,Toby1x,whisper,"I have something to say, too. Being a knight is very hot.",,0,1783fd6b707b14484870
-56,Toby1x,laugh,We were all keeping it to ourselves!,,0,7311cf761658b4c21e59
-57,Toby1x,happy,It's more fun when we're honest!,,0,f50d2e601b22d8af39e7
-58,Toby1x,curious,Then who's going to be the rock?,,0,c917f1ece0dd45641271
-59,Mimi,happy,I'm the princess.,,0,e2f3b330bdf260b1cfcc
-60,Mimi,curious,Are you sure?,,0,cdbdd2496f57d9f54562
-61,Mimi,laugh,This rock has ears!,,0,f95a84309826af4f5b69
-62,Mimi,laugh,Socky is so cute!,,0,0df5f7de7241cbc474e2
-63,Mimi,sad,Why didn't you tell us?,,0,d733817e782e6a85bd44
-64,Mimi,laugh,My turn! The princess wants to fight a dragon!,,0,5bf30c9c841c05cabaa8
-65,Mimi,curious,"Bao Bao, what do you want to be?",,0,1913e09cb8ef6f4ecb65
-66,Mimi,proud,Princess Mimi is ready to fight!,,0,b60b50fa10a6458e8eb4
-67,Mimi,happy,"Dragon, do you give up?",,0,e4535b5aabd329b6fef6
-68,Fufu,excited,"Today, Fufu learned to be honest! If you don't like something, tell your friends nicely, so they know!",,0,4f1f2f5c0f628c1b3ba3
+39,Kiki,sad,I didn't know. I thought you liked it.,039_Kiki_sad.mp3,2.83,25b5f815917e5f271275
+40,Kiki,kind,I'm sorry. I didn't really ask you.,040_Kiki_kind.mp3,2.44,7b65cfc9a332d3a1c684
+41,Kiki,surprised,Doesn't anybody like their part?,041_Kiki_surprised.mp3,2.02,29a461b09fcdcb90f8f7
+42,Kiki,whisper,"Then let me borrow him, too. It's lonely being the king.",042_Kiki_whisper.mp3,3.89,9666572fc5b1781fc2be
+43,Kiki,happy,Then let's pick new parts. We'll ask everybody first.,043_Kiki_happy.mp3,3.51,0dccdba8af3d6fbff705
+44,Kiki,kind,You don't need Socky. We're listening.,044_Kiki_kind.mp3,2.38,8a6acdbfcd9b9da5ec80
+45,Kiki,excited,Wow! Bao Bao the Dragon!,045_Kiki_excited.mp3,2.42,cc306e99ff74bcec6a48
+46,Kiki,laugh,The roundest dragon in the world!,046_Kiki_laugh.mp3,2.84,103ae12e47fba2475920
+47,Kiki,laugh,Socky can be the rock. He's quiet now!,047_Kiki_laugh.mp3,3.53,2a77d6f30b28c30c4a93
+48,Toby1x,proud,I'm the knight.,048_Toby1x_proud.mp3,1.01,0f219ddd512c0739e75b
+49,Toby1x,curious,Are you okay with that?,049_Toby1x_curious.mp3,1.01,e52ef1f46f2f4a9c4d52
+50,Toby1x,proud,I am Sir Toby! What a soft rock!,050_Toby1x_proud.mp3,2.91,72eff3689c9017fa368a
+51,Toby1x,kind,"Let's take a break, Kiki.",051_Toby1x_kind.mp3,1.28,7129da6978618e1634ea
+52,Toby1x,excited,"Hello, Socky!",052_Toby1x_excited.mp3,1.14,1158818b77511dbb22c1
+53,Toby1x,surprised,"Is that true, Bao Bao?",053_Toby1x_surprised.mp3,1.34,b1635531c1eef4934f54
+54,Toby1x,curious,Can I borrow Socky for a minute?,054_Toby1x_curious.mp3,1.46,de0aecfe1de7a11da2d0
+55,Toby1x,whisper,"I have something to say, too. Being a knight is very hot.",055_Toby1x_whisper.mp3,3.86,1783fd6b707b14484870
+56,Toby1x,laugh,We were all keeping it to ourselves!,056_Toby1x_laugh.mp3,2.53,7311cf761658b4c21e59
+57,Toby1x,happy,It's more fun when we're honest!,057_Toby1x_happy.mp3,1.62,f50d2e601b22d8af39e7
+58,Toby1x,curious,Then who's going to be the rock?,058_Toby1x_curious.mp3,1.47,c917f1ece0dd45641271
+59,Mimi,happy,I'm the princess.,059_Mimi_happy.mp3,1.39,e2f3b330bdf260b1cfcc
+60,Mimi,curious,Are you sure?,060_Mimi_curious.mp3,0.85,cdbdd2496f57d9f54562
+61,Mimi,laugh,This rock has ears!,061_Mimi_laugh.mp3,2.59,f95a84309826af4f5b69
+62,Mimi,laugh,Socky is so cute!,062_Mimi_laugh.mp3,2.45,0df5f7de7241cbc474e2
+63,Mimi,sad,Why didn't you tell us?,063_Mimi_sad.mp3,1.54,d733817e782e6a85bd44
+64,Mimi,laugh,My turn! The princess wants to fight a dragon!,064_Mimi_laugh.mp3,3.93,5bf30c9c841c05cabaa8
+65,Mimi,curious,"Bao Bao, what do you want to be?",065_Mimi_curious.mp3,1.94,1913e09cb8ef6f4ecb65
+66,Mimi,proud,Princess Mimi is ready to fight!,066_Mimi_proud.mp3,2.35,b60b50fa10a6458e8eb4
+67,Mimi,happy,"Dragon, do you give up?",067_Mimi_happy.mp3,1.66,e4535b5aabd329b6fef6
+68,Fufu,excited,"Today, Fufu learned to be honest! If you don't like something, tell your friends nicely, so they know!",068_Fufu_excited.mp3,5.96,4f1f2f5c0f628c1b3ba3
 69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-70,Fufu,curious,"You put it on before your shoe, and it keeps your foot warm. It's a...?",,0,a0f2340c274d7116905c
-71,Fufu,neutral,Sock.,,0,5eda3b45b8d82a2bcef2
-72,Fufu,curious,"You put it on your hand, and you make it talk. It's a...?",,0,af8630dbb9545c764048
-73,Fufu,neutral,Puppet.,,0,92bd1f2177e5a20b2713
-74,Fufu,curious,"You say how you really feel, in a kind way. You...?",,0,00c98b3c24a05f6ac408
+70,Fufu,curious,"You put it on before your shoe, and it keeps your foot warm. It's a...?",070_Fufu_curious.mp3,3.82,a0f2340c274d7116905c
+71,Fufu,neutral,Sock.,071_Fufu_neutral.mp3,0.65,5eda3b45b8d82a2bcef2
+72,Fufu,curious,"You put it on your hand, and you make it talk. It's a...?",072_Fufu_curious.mp3,3.27,af8630dbb9545c764048
+73,Fufu,neutral,Puppet.,073_Fufu_neutral.mp3,0.62,92bd1f2177e5a20b2713
+74,Fufu,curious,"You say how you really feel, in a kind way. You...?",074_Fufu_curious.mp3,3.6,00c98b3c24a05f6ac408
 75,Fufu,neutral,Be honest.,075_Fufu_neutral.mp3,0.86,26011a5ad509d8005208

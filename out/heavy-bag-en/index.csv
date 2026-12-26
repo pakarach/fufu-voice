@@ -1,77 +1,77 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,proud,The Just-in-Case Bag,,0,c583dee87ad013273bd1
-2,Fufu,happy,Wait. I need to pack my bag.,,0,b99eadcca2cd4d2da694
-3,Fufu,proud,Just in case! I have to be ready for anything.,,0,885cecb779d7a4c00daf
-4,Fufu,happy,"An umbrella, in case it rains.",,0,f4f04f921a958aa072e2
-5,Fufu,happy,"A fan, in case it's sunny.",,0,293459045b52b850ba61
-6,Fufu,proud,"A pillow, in case I'm sleepy. A pan, in case I'm hungry.",,0,f04c392d66fd0058a5d2
-7,Fufu,proud,"And a rock, in case there are no rocks.",,0,1a7c7f1e1151037fd0df
-8,Fufu,excited,Just in case! All done! Let's go!,,0,6167e80b7722f0970705
-9,Fufu,surprised,Hnngh! Huh? The bag won't move.,,0,b3222843b00466361122
-10,Fufu,proud,It's not heavy. I'm just resting.,,0,baa7503aff8e83d5b6e3
-11,Fufu,excited,Hnngh! Here I go! One step!,,0,f2db0fb363f00e8297eb
-12,Fufu,proud,"No, thanks. I can do it myself.",,0,a24594a122fcd39e96d6
-13,Fufu,excited,Two steps! We're almost at the park!,,0,180f6876af48ad6dc88b
-14,Fufu,shy,You all go first. I'll catch up.,,0,d89e56824af537dbc310
-15,Fufu,proud,I'm sure. I have everything in my bag.,,0,0a4e50c3930720783995
-16,Fufu,happy,I'm tired. That's okay. I have a pillow.,,0,162974d3675fc3a925ea
-17,Fufu,happy,I'm hot. That's okay. I have a fan.,,0,1e875782aa18f10b71fa
-18,Fufu,curious,"I'm bored. That's okay. I have, um.",,0,1f5653fd8686d4076996
-19,Fufu,sad,There are no friends in my bag.,,0,5b9505785270818ef891
-20,Fufu,shy,"Rock, do you want to play?",,0,4d341b44316c06380694
-21,Fufu,sad,The rock isn't talking.,,0,a0e985d670d4f1774de7
-22,Fufu,sad,"I have everything, but I can't go anywhere.",,0,b705ca5771f5e4af3fd4
-23,Fufu,surprised,Why aren't you at the park?,,0,07739d3335b46a73a310
-24,Fufu,shy,You know what? This bag is really heavy.,,0,ead355e300470bb7d745
-25,Fufu,shy,"If I forget something, what will I do?",,0,1a8369b91f7dad102538
-26,Fufu,happy,"You're right. With friends, I'm ready for anything.",,0,5c01188778c6f0eb9ae5
-27,Fufu,curious,But what about this bag?,,0,694df9942926a0d631e4
-28,Fufu,excited,"One, two, three, up!",,0,ace988f62d5bf786a813
-29,Fufu,surprised,Oh! It's so light!,,0,3a981c8fcb60cf960381
-30,Fufu,shy,"Can the rock come, too?",,0,3c82c260a9652aaf02aa
-31,Fufu,kind,In case it wants to meet its friends at the park.,,0,1c4b7fa8f0aa81b685bd
-32,Fufu,proud,I do! Just in case!,,0,7915c91852ba8d3e0088
-33,Fufu,excited,Today I learned that a heavy bag feels light when we carry it together!,,0,877f4972ebe1b1ed4cfc
+1,Fufu,proud,The Just-in-Case Bag,001_Fufu_proud.mp3,1.71,c583dee87ad013273bd1
+2,Fufu,happy,Wait. I need to pack my bag.,002_Fufu_happy.mp3,1.86,b99eadcca2cd4d2da694
+3,Fufu,proud,Just in case! I have to be ready for anything.,003_Fufu_proud.mp3,3.1,885cecb779d7a4c00daf
+4,Fufu,happy,"An umbrella, in case it rains.",004_Fufu_happy.mp3,2.01,f4f04f921a958aa072e2
+5,Fufu,happy,"A fan, in case it's sunny.",005_Fufu_happy.mp3,1.88,293459045b52b850ba61
+6,Fufu,proud,"A pillow, in case I'm sleepy. A pan, in case I'm hungry.",006_Fufu_proud.mp3,3.79,f04c392d66fd0058a5d2
+7,Fufu,proud,"And a rock, in case there are no rocks.",007_Fufu_proud.mp3,2.37,1a7c7f1e1151037fd0df
+8,Fufu,excited,Just in case! All done! Let's go!,008_Fufu_excited.mp3,2.78,6167e80b7722f0970705
+9,Fufu,surprised,Hnngh! Huh? The bag won't move.,009_Fufu_surprised.mp3,2.49,b3222843b00466361122
+10,Fufu,proud,It's not heavy. I'm just resting.,010_Fufu_proud.mp3,2.23,baa7503aff8e83d5b6e3
+11,Fufu,excited,Hnngh! Here I go! One step!,011_Fufu_excited.mp3,2.64,f2db0fb363f00e8297eb
+12,Fufu,proud,"No, thanks. I can do it myself.",012_Fufu_proud.mp3,1.93,a24594a122fcd39e96d6
+13,Fufu,excited,Two steps! We're almost at the park!,013_Fufu_excited.mp3,2.35,180f6876af48ad6dc88b
+14,Fufu,shy,You all go first. I'll catch up.,014_Fufu_shy.mp3,2.05,d89e56824af537dbc310
+15,Fufu,proud,I'm sure. I have everything in my bag.,015_Fufu_proud.mp3,2.6,0a4e50c3930720783995
+16,Fufu,happy,I'm tired. That's okay. I have a pillow.,016_Fufu_happy.mp3,2.92,162974d3675fc3a925ea
+17,Fufu,happy,I'm hot. That's okay. I have a fan.,017_Fufu_happy.mp3,2.56,1e875782aa18f10b71fa
+18,Fufu,curious,"I'm bored. That's okay. I have, um.",018_Fufu_curious.mp3,3.28,1f5653fd8686d4076996
+19,Fufu,sad,There are no friends in my bag.,019_Fufu_sad.mp3,2.04,5b9505785270818ef891
+20,Fufu,shy,"Rock, do you want to play?",020_Fufu_shy.mp3,2.02,4d341b44316c06380694
+21,Fufu,sad,The rock isn't talking.,021_Fufu_sad.mp3,1.62,a0e985d670d4f1774de7
+22,Fufu,sad,"I have everything, but I can't go anywhere.",022_Fufu_sad.mp3,3.59,b705ca5771f5e4af3fd4
+23,Fufu,surprised,Why aren't you at the park?,023_Fufu_surprised.mp3,1.37,07739d3335b46a73a310
+24,Fufu,shy,You know what? This bag is really heavy.,024_Fufu_shy.mp3,2.96,ead355e300470bb7d745
+25,Fufu,shy,"If I forget something, what will I do?",025_Fufu_shy.mp3,2.86,1a8369b91f7dad102538
+26,Fufu,happy,"You're right. With friends, I'm ready for anything.",026_Fufu_happy.mp3,3.16,5c01188778c6f0eb9ae5
+27,Fufu,curious,But what about this bag?,027_Fufu_curious.mp3,1.44,694df9942926a0d631e4
+28,Fufu,excited,"One, two, three, up!",028_Fufu_excited.mp3,2.11,ace988f62d5bf786a813
+29,Fufu,surprised,Oh! It's so light!,029_Fufu_surprised.mp3,1.68,3a981c8fcb60cf960381
+30,Fufu,shy,"Can the rock come, too?",030_Fufu_shy.mp3,1.54,3c82c260a9652aaf02aa
+31,Fufu,kind,In case it wants to meet its friends at the park.,031_Fufu_kind.mp3,2.19,1c4b7fa8f0aa81b685bd
+32,Fufu,proud,I do! Just in case!,032_Fufu_proud.mp3,1.8,7915c91852ba8d3e0088
+33,Fufu,excited,Today I learned that a heavy bag feels light when we carry it together!,033_Fufu_excited.mp3,3.94,877f4972ebe1b1ed4cfc
 34,Fufu,happy,Let's open Fufu's sticker book!,034_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-35,Fufu,curious,"It's sunny, but we take an umbrella. Why? It's...?",,0,47bc765797b346680d36
-36,Fufu,neutral,Just in case.,,0,42da913e929d86513deb
-37,Fufu,curious,The bag is so full that we can't lift it. It's too...?,,0,4e7a9fc6b9668612c5a1
+35,Fufu,curious,"It's sunny, but we take an umbrella. Why? It's...?",035_Fufu_curious.mp3,3.52,47bc765797b346680d36
+36,Fufu,neutral,Just in case.,036_Fufu_neutral.mp3,0.97,42da913e929d86513deb
+37,Fufu,curious,The bag is so full that we can't lift it. It's too...?,037_Fufu_curious.mp3,3.45,4e7a9fc6b9668612c5a1
 38,Fufu,neutral,Heavy.,038_Fufu_neutral.mp3,0.7,3e7f7e074780d796e2b8
-39,Fufu,curious,"One hand each, and up it goes! We...?",,0,cf49169cd3b983fa7cc5
-40,Fufu,neutral,Carry it together.,,0,89326e935eb6f6c0df3c
-41,Toby1x,excited,Fufu! Let's go to the park! Just for a little while!,,0,7fe62a2e4a579d2c9c58
-42,Toby1x,curious,But it's sunny today.,,0,6c078b9f389d8041f838
-43,Toby1x,laugh,The park is full of rocks!,,0,cab431411eb54040a1a4
-44,Toby1x,curious,But we didn't walk yet.,,0,4191e53ae2e04faa66a1
-45,Toby1x,whisper,And his cheeks are puffy.,,0,96f1bdee09284a1a80c7
-46,Toby1x,sad,The other kids are playing already.,,0,e75df32985413e9d8b3b
-47,Toby1x,excited,Fufu! We're back!,,0,0886128fde0d1c541b4f
-48,Toby1x,happy,"I saved you a swing, just in case.",,0,7c3fa488b28278f2c892
-49,Toby1x,proud,I can fan you with my paws.,,0,cc90a0c00b03c4a410f7
-50,Toby1x,happy,Then let's carry it together. One hand each.,,0,e790d47a3360e1442015
-51,Toby1x,excited,"One, two, three, up!",,0,228d824ab3216c5a6974
-52,Toby1x,curious,"Fufu, what about the rock?",,0,a0c2bb4d64e8c790f91c
+39,Fufu,curious,"One hand each, and up it goes! We...?",039_Fufu_curious.mp3,2.98,cf49169cd3b983fa7cc5
+40,Fufu,neutral,Carry it together.,040_Fufu_neutral.mp3,1.21,89326e935eb6f6c0df3c
+41,Toby1x,excited,Fufu! Let's go to the park! Just for a little while!,041_Toby1x_excited.mp3,3.09,7fe62a2e4a579d2c9c58
+42,Toby1x,curious,But it's sunny today.,042_Toby1x_curious.mp3,1.16,6c078b9f389d8041f838
+43,Toby1x,laugh,The park is full of rocks!,043_Toby1x_laugh.mp3,2.42,cab431411eb54040a1a4
+44,Toby1x,curious,But we didn't walk yet.,044_Toby1x_curious.mp3,1.39,4191e53ae2e04faa66a1
+45,Toby1x,whisper,And his cheeks are puffy.,045_Toby1x_whisper.mp3,1.63,96f1bdee09284a1a80c7
+46,Toby1x,sad,The other kids are playing already.,046_Toby1x_sad.mp3,1.95,e75df32985413e9d8b3b
+47,Toby1x,excited,Fufu! We're back!,047_Toby1x_excited.mp3,1.41,0886128fde0d1c541b4f
+48,Toby1x,happy,"I saved you a swing, just in case.",048_Toby1x_happy.mp3,1.9,7c3fa488b28278f2c892
+49,Toby1x,proud,I can fan you with my paws.,049_Toby1x_proud.mp3,1.69,cc90a0c00b03c4a410f7
+50,Toby1x,happy,Then let's carry it together. One hand each.,050_Toby1x_happy.mp3,2.48,e790d47a3360e1442015
+51,Toby1x,excited,"One, two, three, up!",051_Toby1x_excited.mp3,1.9,228d824ab3216c5a6974
+52,Toby1x,curious,"Fufu, what about the rock?",052_Toby1x_curious.mp3,1.58,a0c2bb4d64e8c790f91c
 53,Toby1x,laugh,Let's go!,053_Toby1x_laugh.mp3,1.33,76e589ee2d355d0648e7
-54,Kiki,curious,The park is right there. Do you need a bag?,,0,c51ac6e217467f3723fa
-55,Kiki,laugh,You have an answer for everything.,,0,6eadae81402754f1619b
-56,Kiki,curious,Is it too heavy?,,0,b619744f47b0f5207b14
-57,Kiki,whisper,His face is even redder than before.,,0,d0424819bbd0f6649f75
-58,Kiki,curious,"Fufu, the park is way over there.",,0,0f9442279afdfb501da4
-59,Kiki,kind,"We played a little, but it wasn't fun.",,0,5e5cba03eac809239baa
-60,Kiki,laugh,I knew that from step one.,,0,3d5b71877c356c8bf1f2
-61,Kiki,happy,"If you're sleepy, lean on me. I'm softer than a pillow.",,0,043031150edf82c34872
-62,Kiki,excited,Leave the rest at home! Just the umbrella and the pillow!,,0,1dc9a0c6ff32cfd2646d
-63,Kiki,excited,"One, two, three, up!",,0,fb05f63f8b94838dc4a0
-64,Kiki,curious,Just in case of what?,,0,53cf2d9d051877f5c715
+54,Kiki,curious,The park is right there. Do you need a bag?,054_Kiki_curious.mp3,2.49,c51ac6e217467f3723fa
+55,Kiki,laugh,You have an answer for everything.,055_Kiki_laugh.mp3,2.81,6eadae81402754f1619b
+56,Kiki,curious,Is it too heavy?,056_Kiki_curious.mp3,1.07,b619744f47b0f5207b14
+57,Kiki,whisper,His face is even redder than before.,057_Kiki_whisper.mp3,2.64,d0424819bbd0f6649f75
+58,Kiki,curious,"Fufu, the park is way over there.",058_Kiki_curious.mp3,2.65,0f9442279afdfb501da4
+59,Kiki,kind,"We played a little, but it wasn't fun.",059_Kiki_kind.mp3,2.48,5e5cba03eac809239baa
+60,Kiki,laugh,I knew that from step one.,060_Kiki_laugh.mp3,2.65,3d5b71877c356c8bf1f2
+61,Kiki,happy,"If you're sleepy, lean on me. I'm softer than a pillow.",061_Kiki_happy.mp3,3.75,043031150edf82c34872
+62,Kiki,excited,Leave the rest at home! Just the umbrella and the pillow!,062_Kiki_excited.mp3,3.48,1dc9a0c6ff32cfd2646d
+63,Kiki,excited,"One, two, three, up!",063_Kiki_excited.mp3,2.44,fb05f63f8b94838dc4a0
+64,Kiki,curious,Just in case of what?,064_Kiki_curious.mp3,1.46,53cf2d9d051877f5c715
 65,Kiki,laugh,Let's go!,065_Kiki_laugh.mp3,1.69,b06864c3ea1fa5ccd196
-66,Ollie,surprised,A pan?,,0,d8ad2b3a22f219588348
-67,Ollie,kind,Can I help you carry it?,,0,e6b1534c6bf2d529e4c6
-68,Ollie,curious,Are you sure?,,0,5acd935e70e491031f3e
-69,Ollie,kind,We were missing you.,,0,99967df308ecc8f38c1e
-70,Ollie,curious,"What are you worried about, Fufu?",,0,50d8ce063413576bde08
-71,Ollie,kind,Then you have us.,,0,81ad4876ac8e3e611076
-72,Ollie,proud,"If it rains, my ears can cover two.",,0,a0fb1831c8a43675325a
-73,Ollie,excited,"One, two, three, up!",,0,ff7f0542961e80931068
-74,Ollie,laugh,So light that I might float away!,,0,5b047b5f1449fdcf34e0
+66,Ollie,surprised,A pan?,066_Ollie_surprised.mp3,0.98,d8ad2b3a22f219588348
+67,Ollie,kind,Can I help you carry it?,067_Ollie_kind.mp3,1.22,e6b1534c6bf2d529e4c6
+68,Ollie,curious,Are you sure?,068_Ollie_curious.mp3,0.94,5acd935e70e491031f3e
+69,Ollie,kind,We were missing you.,069_Ollie_kind.mp3,1.23,99967df308ecc8f38c1e
+70,Ollie,curious,"What are you worried about, Fufu?",070_Ollie_curious.mp3,1.75,50d8ce063413576bde08
+71,Ollie,kind,Then you have us.,071_Ollie_kind.mp3,1.18,81ad4876ac8e3e611076
+72,Ollie,proud,"If it rains, my ears can cover two.",072_Ollie_proud.mp3,2.89,a0fb1831c8a43675325a
+73,Ollie,excited,"One, two, three, up!",073_Ollie_excited.mp3,2.34,ff7f0542961e80931068
+74,Ollie,laugh,So light that I might float away!,074_Ollie_laugh.mp3,3.16,5b047b5f1449fdcf34e0
 75,Ollie,laugh,Let's go!,075_Ollie_laugh.mp3,1.99,e4875713be2d1ade1315
-76,Mr. Geo,curious,"Children, it's going to rain. Does anybody have an umbrella?",,0,bfcaaff65e1e5401b6cf
+76,Mr. Geo,curious,"Children, it's going to rain. Does anybody have an umbrella?",076_MrGeo_curious.mp3,3.31,bfcaaff65e1e5401b6cf

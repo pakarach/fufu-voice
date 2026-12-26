@@ -73,4 +73,4 @@ no,character,emotion,text,file,seconds,hash
 72,Fufu,curious,You want to talk in class. What do you do first?,072_Fufu_curious.mp3,2.78,bb079d9d1995b1aae07e
 73,Fufu,neutral,Raise your hand.,073_Fufu_neutral.mp3,0.93,3dc94e8cc4848c87e0df
 74,Fufu,curious,"No yelling, no rushing. You can wait. That means you can...?",074_Fufu_curious.mp3,4.07,8768fa2606d0b4527671
-75,Fufu,neutral,I can wait.,,0,de0e13fcf1f2dc27a2a0
+75,Fufu,neutral,I can wait.,075_Fufu_neutral.mp3,0.69,de0e13fcf1f2dc27a2a0

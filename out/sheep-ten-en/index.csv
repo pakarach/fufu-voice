@@ -1,78 +1,78 @@
 no,character,emotion,text,file,seconds,hash
-1,Kiki,sleepy,Sheep Number Ten,,0,1e50fc34879ee505ade2
-2,Kiki,excited,I'm not sleepy at all!,,0,6aa4d58cca92bb8e5183
-3,Kiki,curious,But how do I fall asleep?,,0,384fd222e90b5f0bb198
-4,Kiki,happy,My eyes are closed. Closed tight!,,0,67e6d883094185dc27d7
-5,Kiki,excited,They're open! I'm still awake!,,0,bcaba18ea10ea5a0e223
-6,Kiki,curious,Counting sheep?,,0,3de30cd8f6f0c3143a0f
-7,Kiki,sad,I can't. I've never seen a sheep.,,0,e7365152ca7b87d334c2
-8,Kiki,excited,Could you be sheep for me?,,0,5d6008142c82b6f226ee
-9,Kiki,cheer,Ready! I'll count!,,0,daffb628c8f15e79d622
-10,Kiki,happy,"Sheep number one, Mimi!",,0,a704dd908d662de56049
-11,Kiki,happy,"Sheep number two, Bao Bao!",,0,a79ce46e76b966200e88
-12,Kiki,happy,"Sheep number three, Toby!",,0,e69a5a577a05f561b4ee
-13,Kiki,cheer,This is fun! I'm not sleepy at all!,,0,4a10aef2c037a6a07965
-14,Kiki,excited,Again!,,0,b5f05261b93141c8cfef
-15,Kiki,excited,Sheep number seven! Come on!,,0,5f3eea0a914b19580572
-16,Kiki,curious,Where's number eight?,,0,52f5f9e7fb332b3a94ab
-17,Kiki,surprised,Number eight is very slow.,,0,bd9fb693199ac4523093
-18,Kiki,curious,Sheep number nine! Toby!,,0,cea6b0401ed6abd11fa2
-19,Kiki,surprised,No woof this time?,,0,71c0ed1809cad9b89f5c
-20,Kiki,curious,Number nine fell asleep on the fence.,,0,26d58a8d442d0390f4bc
-21,Kiki,whisper,Number one is asleep. Number two is asleep.,,0,82321e2c134f34e65b14
-22,Kiki,sad,I'm the only one still awake.,,0,c08186120fe2b7496a37
-23,Kiki,sad,It's so quiet.,,0,de254364427f31596ee7
-24,Kiki,curious,So who will be sheep number ten?,,0,bc8f1eb655ae213c5192
-25,Kiki,surprised,Fufu! Why are you up?,,0,25e4dd491cd7e3cbb6ac
-26,Kiki,shy,"I couldn't sleep, and I made everybody tired.",,0,26e20bdeaac0ff682013
-27,Kiki,curious,But who will tuck in the sheep?,,0,f24968eb0fb7da257125
-28,Kiki,whisper,A blanket for number one.,,0,704b3db2e12866b236e5
-29,Kiki,whisper,A pillow for number two.,,0,a85c592e45ff7808ef4a
-30,Kiki,whisper,"Number three, come off the fence.",,0,1e53aca391ee2dabbca3
-31,Kiki,happy,He's talking in his sleep. How cute.,,0,54e6bd863318c95f4601
-32,Kiki,whisper,"Sweet dreams, Fufu.",,0,e735d502d39b6f31112f
-33,Kiki,sleepy,All the sheep are asleep.,,0,5f1a8e3e84cb1ea881e4
-34,Kiki,sleepy,Oh. Why are my eyes so heavy?,,0,33d111edcf895db6c8d3
-35,Kiki,sleepy,Sheep number ten is me.,,0,fe40dcf503fd3e294bc3
-36,Kiki,sleepy,Baa.,,0,20d81663936178a72a41
-37,Mimi,sleepy,"Good night, everybody.",,0,a8d96cb1fc2cd1b8fe0b
-38,Mimi,sleepy,Lie down and close your eyes.,,0,736eef8ef0a1b5a0f8c9
-39,Mimi,surprised,Right now?,,0,184f96a7e33feb1611b4
-40,Mimi,laugh,"Sheep don't say woof, Toby.",,0,95331805c8eee7c98ce8
-41,Mimi,proud,Baa! I jump like a fairy!,,0,dfd360c8682796465ddb
-42,Mimi,happy,Sheep number four. Baa.,,0,21440ed77dab8089c4c5
-43,Mimi,sleepy,Baa. My legs are heavy.,,0,00d28571bf27637993fa
-44,Bao Bao,sleepy,Good night.,,0,6c8694bed45e55d7f72e
-45,Bao Bao,sleepy,Try counting sheep.,,0,dfe4a94da1133e22ca1e
-46,Bao Bao,kind,"Think of sheep jumping over a fence, one by one.",,0,06bdab69515e3ed39fe1
-47,Bao Bao,happy,We can use pillows for wool.,,0,474cb8e71a3006253310
-48,Bao Bao,happy,Baa! Baa!,,0,b8716a34e6c2a1c692ad
-49,Bao Bao,happy,Baa! Can I roll over it?,,0,6cdaba51318fa9022eec
-50,Bao Bao,happy,Sheep number five. Baa. Phew!,,0,ce33c785b62cfe652988
-51,Bao Bao,sleepy,Baa. I'll just walk.,,0,8a9ca7589868f2f51f0d
-52,Toby1x,sleepy,"Kiki, go to sleep.",,0,63c7925a3ae5ac1ae900
-53,Toby1x,curious,Never?,,0,0fdd52b3179a5122ed58
-54,Toby1x,excited,I'm a sheep! Woof!,,0,4ea025dc71e0bd9c20ad
-55,Toby1x,curious,Then what do they say?,,0,4eec72041825623a9016
-56,Toby1x,proud,Baa-woof!,,0,82cf78876d789b576c64
-57,Toby1x,excited,Baa-woof! So high!,,0,3bd0ebc012feddfb2590
-58,Toby1x,happy,Sheep number six. Baa-woof.,,0,3fe41bbc3a3c0ba434f8
-59,Toby1x,sleepy,Baa.,,0,4d9d4a9db9cab1a1f007
-60,Toby1x,sleepy,Baa-woof.,,0,b81e7b618ecc16f42871
-61,Toby1x,sleepy,Woof.,,0,b2301853f1d73bd1579f
-62,Fufu,whisper,Baa.,,0,9bc8f93a20f998261a14
-63,Fufu,sleepy,I heard a sheep say woof.,,0,355d1c717ccd06852f32
-64,Fufu,kind,They wanted you to sleep well.,,0,cba453972f20a881fd61
-65,Fufu,kind,You will.,,0,5f82b7ee7b6468083921
-66,Fufu,sleepy,You're good at this. I'm sleepy.,,0,69414790cbc22f9fbe96
-67,Fufu,excited,"Today I learned that when we care for our friends, we sleep well, too!",,0,ef0906c3691397d71457
+1,Kiki,sleepy,Sheep Number Ten,001_Kiki_sleepy.mp3,1.77,1e50fc34879ee505ade2
+2,Kiki,excited,I'm not sleepy at all!,002_Kiki_excited.mp3,1.59,6aa4d58cca92bb8e5183
+3,Kiki,curious,But how do I fall asleep?,003_Kiki_curious.mp3,1.68,384fd222e90b5f0bb198
+4,Kiki,happy,My eyes are closed. Closed tight!,004_Kiki_happy.mp3,2.66,67e6d883094185dc27d7
+5,Kiki,excited,They're open! I'm still awake!,005_Kiki_excited.mp3,2.33,bcaba18ea10ea5a0e223
+6,Kiki,curious,Counting sheep?,006_Kiki_curious.mp3,1.06,3de30cd8f6f0c3143a0f
+7,Kiki,sad,I can't. I've never seen a sheep.,007_Kiki_sad.mp3,2.69,e7365152ca7b87d334c2
+8,Kiki,excited,Could you be sheep for me?,008_Kiki_excited.mp3,1.61,5d6008142c82b6f226ee
+9,Kiki,cheer,Ready! I'll count!,009_Kiki_cheer.mp3,1.68,daffb628c8f15e79d622
+10,Kiki,happy,"Sheep number one, Mimi!",010_Kiki_happy.mp3,2.06,a704dd908d662de56049
+11,Kiki,happy,"Sheep number two, Bao Bao!",011_Kiki_happy.mp3,2.35,a79ce46e76b966200e88
+12,Kiki,happy,"Sheep number three, Toby!",012_Kiki_happy.mp3,2.13,e69a5a577a05f561b4ee
+13,Kiki,cheer,This is fun! I'm not sleepy at all!,013_Kiki_cheer.mp3,2.91,4a10aef2c037a6a07965
+14,Kiki,excited,Again!,014_Kiki_excited.mp3,0.96,b5f05261b93141c8cfef
+15,Kiki,excited,Sheep number seven! Come on!,015_Kiki_excited.mp3,2.34,5f3eea0a914b19580572
+16,Kiki,curious,Where's number eight?,016_Kiki_curious.mp3,1.3,52f5f9e7fb332b3a94ab
+17,Kiki,surprised,Number eight is very slow.,017_Kiki_surprised.mp3,2.29,bd9fb693199ac4523093
+18,Kiki,curious,Sheep number nine! Toby!,018_Kiki_curious.mp3,2.14,cea6b0401ed6abd11fa2
+19,Kiki,surprised,No woof this time?,019_Kiki_surprised.mp3,1.37,71c0ed1809cad9b89f5c
+20,Kiki,curious,Number nine fell asleep on the fence.,020_Kiki_curious.mp3,2.45,26d58a8d442d0390f4bc
+21,Kiki,whisper,Number one is asleep. Number two is asleep.,021_Kiki_whisper.mp3,3.65,82321e2c134f34e65b14
+22,Kiki,sad,I'm the only one still awake.,022_Kiki_sad.mp3,2.17,c08186120fe2b7496a37
+23,Kiki,sad,It's so quiet.,023_Kiki_sad.mp3,1.69,de254364427f31596ee7
+24,Kiki,curious,So who will be sheep number ten?,024_Kiki_curious.mp3,2.19,bc8f1eb655ae213c5192
+25,Kiki,surprised,Fufu! Why are you up?,025_Kiki_surprised.mp3,1.9,25e4dd491cd7e3cbb6ac
+26,Kiki,shy,"I couldn't sleep, and I made everybody tired.",026_Kiki_shy.mp3,3.39,26e20bdeaac0ff682013
+27,Kiki,curious,But who will tuck in the sheep?,027_Kiki_curious.mp3,1.77,f24968eb0fb7da257125
+28,Kiki,whisper,A blanket for number one.,028_Kiki_whisper.mp3,1.87,704b3db2e12866b236e5
+29,Kiki,whisper,A pillow for number two.,029_Kiki_whisper.mp3,1.82,a85c592e45ff7808ef4a
+30,Kiki,whisper,"Number three, come off the fence.",030_Kiki_whisper.mp3,2.33,1e53aca391ee2dabbca3
+31,Kiki,happy,He's talking in his sleep. How cute.,031_Kiki_happy.mp3,2.8,54e6bd863318c95f4601
+32,Kiki,whisper,"Sweet dreams, Fufu.",032_Kiki_whisper.mp3,1.73,e735d502d39b6f31112f
+33,Kiki,sleepy,All the sheep are asleep.,033_Kiki_sleepy.mp3,1.84,5f1a8e3e84cb1ea881e4
+34,Kiki,sleepy,Oh. Why are my eyes so heavy?,034_Kiki_sleepy.mp3,2.89,33d111edcf895db6c8d3
+35,Kiki,sleepy,Sheep number ten is me.,035_Kiki_sleepy.mp3,2.28,fe40dcf503fd3e294bc3
+36,Kiki,sleepy,Baa.,036_Kiki_sleepy.mp3,0.99,20d81663936178a72a41
+37,Mimi,sleepy,"Good night, everybody.",037_Mimi_sleepy.mp3,1.28,a8d96cb1fc2cd1b8fe0b
+38,Mimi,sleepy,Lie down and close your eyes.,038_Mimi_sleepy.mp3,2.66,736eef8ef0a1b5a0f8c9
+39,Mimi,surprised,Right now?,039_Mimi_surprised.mp3,0.85,184f96a7e33feb1611b4
+40,Mimi,laugh,"Sheep don't say woof, Toby.",040_Mimi_laugh.mp3,2.63,95331805c8eee7c98ce8
+41,Mimi,proud,Baa! I jump like a fairy!,041_Mimi_proud.mp3,2.43,dfd360c8682796465ddb
+42,Mimi,happy,Sheep number four. Baa.,042_Mimi_happy.mp3,2.22,21440ed77dab8089c4c5
+43,Mimi,sleepy,Baa. My legs are heavy.,043_Mimi_sleepy.mp3,2.57,00d28571bf27637993fa
+44,Bao Bao,sleepy,Good night.,044_BaoBao_sleepy.mp3,1.04,6c8694bed45e55d7f72e
+45,Bao Bao,sleepy,Try counting sheep.,045_BaoBao_sleepy.mp3,1.82,dfe4a94da1133e22ca1e
+46,Bao Bao,kind,"Think of sheep jumping over a fence, one by one.",046_BaoBao_kind.mp3,3.94,06bdab69515e3ed39fe1
+47,Bao Bao,happy,We can use pillows for wool.,047_BaoBao_happy.mp3,1.98,474cb8e71a3006253310
+48,Bao Bao,happy,Baa! Baa!,048_BaoBao_happy.mp3,1.72,b8716a34e6c2a1c692ad
+49,Bao Bao,happy,Baa! Can I roll over it?,049_BaoBao_happy.mp3,2.35,6cdaba51318fa9022eec
+50,Bao Bao,happy,Sheep number five. Baa. Phew!,050_BaoBao_happy.mp3,3.57,ce33c785b62cfe652988
+51,Bao Bao,sleepy,Baa. I'll just walk.,051_BaoBao_sleepy.mp3,2.69,8a9ca7589868f2f51f0d
+52,Toby1x,sleepy,"Kiki, go to sleep.",052_Toby1x_sleepy.mp3,1.88,63c7925a3ae5ac1ae900
+53,Toby1x,curious,Never?,053_Toby1x_curious.mp3,0.74,0fdd52b3179a5122ed58
+54,Toby1x,excited,I'm a sheep! Woof!,054_Toby1x_excited.mp3,1.34,4ea025dc71e0bd9c20ad
+55,Toby1x,curious,Then what do they say?,055_Toby1x_curious.mp3,1.05,4eec72041825623a9016
+56,Toby1x,proud,Baa-woof!,056_Toby1x_proud.mp3,0.82,82cf78876d789b576c64
+57,Toby1x,excited,Baa-woof! So high!,057_Toby1x_excited.mp3,1.93,3bd0ebc012feddfb2590
+58,Toby1x,happy,Sheep number six. Baa-woof.,058_Toby1x_happy.mp3,2.07,3fe41bbc3a3c0ba434f8
+59,Toby1x,sleepy,Baa.,059_Toby1x_sleepy.mp3,1.0,4d9d4a9db9cab1a1f007
+60,Toby1x,sleepy,Baa-woof.,060_Toby1x_sleepy.mp3,1.28,b81e7b618ecc16f42871
+61,Toby1x,sleepy,Woof.,061_Toby1x_sleepy.mp3,0.85,b2301853f1d73bd1579f
+62,Fufu,whisper,Baa.,062_Fufu_whisper.mp3,0.75,9bc8f93a20f998261a14
+63,Fufu,sleepy,I heard a sheep say woof.,063_Fufu_sleepy.mp3,1.97,355d1c717ccd06852f32
+64,Fufu,kind,They wanted you to sleep well.,064_Fufu_kind.mp3,1.62,cba453972f20a881fd61
+65,Fufu,kind,You will.,065_Fufu_kind.mp3,0.85,5f82b7ee7b6468083921
+66,Fufu,sleepy,You're good at this. I'm sleepy.,066_Fufu_sleepy.mp3,2.79,69414790cbc22f9fbe96
+67,Fufu,excited,"Today I learned that when we care for our friends, we sleep well, too!",067_Fufu_excited.mp3,3.86,ef0906c3691397d71457
 68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-69,Fufu,curious,"It's fluffy, it says baa, and it jumps over the fence. It's a...?",,0,399c5c4b5b3bb5ff14a3
-70,Fufu,neutral,Sheep.,,0,c4353604262965e21061
-71,Fufu,curious,"It's bedtime, and your eyes need a rest. So...?",,0,7e5b9d306a60aa5c3cea
-72,Fufu,neutral,Close your eyes.,,0,130b72300561108f382b
-73,Fufu,curious,It's time for bed. We hope our friends dream of nice things. We say...?,,0,e805629016b5c7856e04
-74,Fufu,neutral,Sweet dreams.,,0,b25fbdaa83570c59605b
-75,Mr. Geo,whisper,I came to see who's still awake.,,0,ccb853247eb0a9aa7c74
-76,Mr. Geo,surprised,"Oh, my! Where did these sheep come from?",,0,a94dcbd2e22d4fcf8bb5
-77,Mr. Geo,whisper,"Sweet dreams, fluffy sheep.",,0,ef95a35f363207772b72
+69,Fufu,curious,"It's fluffy, it says baa, and it jumps over the fence. It's a...?",069_Fufu_curious.mp3,4.57,399c5c4b5b3bb5ff14a3
+70,Fufu,neutral,Sheep.,070_Fufu_neutral.mp3,0.62,c4353604262965e21061
+71,Fufu,curious,"It's bedtime, and your eyes need a rest. So...?",071_Fufu_curious.mp3,3.09,7e5b9d306a60aa5c3cea
+72,Fufu,neutral,Close your eyes.,072_Fufu_neutral.mp3,1.0,130b72300561108f382b
+73,Fufu,curious,It's time for bed. We hope our friends dream of nice things. We say...?,073_Fufu_curious.mp3,4.42,e805629016b5c7856e04
+74,Fufu,neutral,Sweet dreams.,074_Fufu_neutral.mp3,1.08,b25fbdaa83570c59605b
+75,Mr. Geo,whisper,I came to see who's still awake.,075_MrGeo_whisper.mp3,1.99,ccb853247eb0a9aa7c74
+76,Mr. Geo,surprised,"Oh, my! Where did these sheep come from?",076_MrGeo_surprised.mp3,3.0,a94dcbd2e22d4fcf8bb5
+77,Mr. Geo,whisper,"Sweet dreams, fluffy sheep.",077_MrGeo_whisper.mp3,2.05,ef95a35f363207772b72

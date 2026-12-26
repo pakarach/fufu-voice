@@ -1,79 +1,79 @@
 no,character,emotion,text,file,seconds,hash
-1,Toby1x,scared,Toby's Wobbly Tooth,,0,4293f144e8ffe8f37dff
-2,Toby1x,scared,"No, thanks. I'm full.",,0,05a355d48f4836ce7f84
-3,Toby1x,whisper,Can I tell you something quietly?,,0,599c6989cfa424d61901
-4,Toby1x,scared,My tooth is moving.,,0,ab85c8e8edb0eb6b1d44
-5,Toby1x,scared,Shh! Don't scare it!,,0,61454e1f7a1355e2fafe
-6,Toby1x,scared,Just a little bit.,,0,cf1d91069d2aa02f24c4
-7,Toby1x,scared,I'm never going to eat again.,,0,ce08816f6bc0077549d9
-8,Toby1x,sad,Not even snacks.,,0,8e530efe07620decdf77
-9,Toby1x,whisper,Only softly.,,0,f6276da05ecdc1857d8a
-10,Toby1x,scared,No laughing at all!,,0,92cb2b1f0f9702edad1d
-11,Toby1x,scared,"Bao Bao, don't say that word.",,0,0a27d3f0c0346e7040df
-12,Toby1x,sad,I'm scared it'll hurt. And what if it never grows back?,,0,def95e205e851a5aed6d
-13,Toby1x,surprised,Congratulations?,,0,913d0e5c6b6fd1686fd9
-14,Toby1x,curious,There's a new tooth waiting under there?,,0,ec29f3298d33841a135d
-15,Toby1x,curious,But my tummy feels all jumpy.,,0,2d793c42fa5967c450fe
-16,Toby1x,happy,Nervous. I'm nervous!,,0,6f59c25539d15a1a5086
-17,Toby1x,happy,"Hey, tooth. Tell me when you're ready.",,0,303561b60cb933c99088
-18,Toby1x,laugh,Ha ha! Don't make me laugh!,,0,427abbc87ae0098f5c5a
+1,Toby1x,scared,Toby's Wobbly Tooth,001_Toby1x_scared.mp3,1.65,4293f144e8ffe8f37dff
+2,Toby1x,scared,"No, thanks. I'm full.",002_Toby1x_scared.mp3,1.52,05a355d48f4836ce7f84
+3,Toby1x,whisper,Can I tell you something quietly?,003_Toby1x_whisper.mp3,1.83,599c6989cfa424d61901
+4,Toby1x,scared,My tooth is moving.,004_Toby1x_scared.mp3,1.39,ab85c8e8edb0eb6b1d44
+5,Toby1x,scared,Shh! Don't scare it!,005_Toby1x_scared.mp3,1.55,61454e1f7a1355e2fafe
+6,Toby1x,scared,Just a little bit.,006_Toby1x_scared.mp3,1.16,cf1d91069d2aa02f24c4
+7,Toby1x,scared,I'm never going to eat again.,007_Toby1x_scared.mp3,1.72,ce08816f6bc0077549d9
+8,Toby1x,sad,Not even snacks.,008_Toby1x_sad.mp3,1.5,8e530efe07620decdf77
+9,Toby1x,whisper,Only softly.,009_Toby1x_whisper.mp3,1.2,f6276da05ecdc1857d8a
+10,Toby1x,scared,No laughing at all!,010_Toby1x_scared.mp3,1.42,92cb2b1f0f9702edad1d
+11,Toby1x,scared,"Bao Bao, don't say that word.",011_Toby1x_scared.mp3,1.75,0a27d3f0c0346e7040df
+12,Toby1x,sad,I'm scared it'll hurt. And what if it never grows back?,012_Toby1x_sad.mp3,3.44,def95e205e851a5aed6d
+13,Toby1x,surprised,Congratulations?,013_Toby1x_surprised.mp3,1.26,913d0e5c6b6fd1686fd9
+14,Toby1x,curious,There's a new tooth waiting under there?,014_Toby1x_curious.mp3,1.79,ec29f3298d33841a135d
+15,Toby1x,curious,But my tummy feels all jumpy.,015_Toby1x_curious.mp3,1.77,2d793c42fa5967c450fe
+16,Toby1x,happy,Nervous. I'm nervous!,016_Toby1x_happy.mp3,1.78,6f59c25539d15a1a5086
+17,Toby1x,happy,"Hey, tooth. Tell me when you're ready.",017_Toby1x_happy.mp3,1.79,303561b60cb933c99088
+18,Toby1x,laugh,Ha ha! Don't make me laugh!,018_Toby1x_laugh.mp3,2.26,427abbc87ae0098f5c5a
 19,Toby1x,laugh,Ha ha ha ha!,019_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
 20,Toby1x,surprised,Huh?,020_Toby1x_surprised.mp3,0.46,28c98431a185a2fc6528
-21,Toby1x,surprised,It came out! My tooth came out!,,0,772d0785d0f80980e4b6
-22,Toby1x,happy,Not at all! It just tickled a little.,,0,b9ab8e6c87c84a9a9f47
-23,Toby1x,scared,It's gone! I didn't get to say goodbye!,,0,6e3b7b0f5b4e11fe6668
-24,Toby1x,kind,"Thank you, little tooth. You chewed for me for a long time.",,0,097f32d414e7460b2301
-25,Toby1x,curious,The wind goes right through! Wheee!,,0,a361268071ae6b2105ae
-26,Toby1x,excited,I could never whistle before!,,0,8078b1500876b29c43c9
-27,Toby1x,excited,"I'm so hungry! A little piece of apple, please!",,0,fdcb522383eae53be4d0
-28,Ollie,happy,The apples here are so crunchy!,,0,899b379934e85bfa1193
-29,Ollie,curious,"Toby, don't you want one?",,0,5b9ef44317ba4c7a995a
-30,Ollie,whisper,Sure.,,0,d516d7ee55672ef6750f
-31,Ollie,curious,Let me see. Open wide.,,0,ee3cd7f3953717b20186
-32,Ollie,surprised,Not even snacks?,,0,bdce8985f41a4922bbde
-33,Ollie,curious,Can you laugh?,,0,689fe1b55644df424b6b
-34,Ollie,kind,"Toby, what are you scared of?",,0,bbf4b608ff64a1d79a84
-35,Ollie,sad,"I want a wobbly tooth, too.",,0,f2834c6912543679b2b6
-36,Ollie,happy,Mine want to stay a little longer.,,0,effb99c7503a8b05bab1
-37,Ollie,laugh,"The tooth says, wait! I want to wobble some more!",,0,153b25616465719f3697
-38,Ollie,curious,What's wrong?,,0,ed92a173a1df9c4f1b77
-39,Ollie,curious,So where is the tooth?,,0,d3fb159970222d7ecdf4
-40,Ollie,curious,Is it in the basket?,,0,da793c1e59c73a530f54
-41,Ollie,curious,"Toby, show us your smile!",,0,bb04beeca99770223740
-42,Ollie,surprised,Toby can whistle now!,,0,1e7b7c8a0276c92be141
-43,Ollie,surprised,"Huh? Mr. Geo, my tooth is...",,0,dbc78078ce5d2247e934
-44,Ollie,laugh,No! There's a piece of apple stuck in it!,,0,751b6ad5c56cfc666e83
-45,Bao Bao,happy,I want a red one.,,0,cb4ae550d362afc3eb25
-46,Bao Bao,curious,But you just said you were hungry.,,0,d1685090842b862ef7ed
-47,Bao Bao,surprised,A wobbly tooth!,,0,8efa2d40172fc1dd25d1
-48,Bao Bao,surprised,It really is wobbly! It's like a swing!,,0,fc27f71adcfa0b19e7fe
-49,Bao Bao,curious,Can you talk?,,0,4e7abd138805808e4c8d
-50,Bao Bao,curious,What if you sneeze?,,0,27019cc9fb6aaf3031d2
-51,Bao Bao,whisper,"His tooth is wobbly, Mr. Geo.",,0,5501c7079a05625d4966
-52,Bao Bao,surprised,So it's not gone. They're taking turns!,,0,04c22de4de220a006057
-53,Bao Bao,sad,I tried wobbling all of mine. They won't move.,,0,2bce69f0b76e5c68da8f
-54,Bao Bao,curious,Do we have to pull it?,,0,4e2d60014d617b58594c
-55,Bao Bao,laugh,Toby is laughing!,,0,3b7de4d032ff92b8d78d
-56,Bao Bao,scared,"Does it hurt, Toby?",,0,f7ec579809927ae4acca
-57,Bao Bao,curious,Is it under the table?,,0,b5671b9ba7d9b858b28c
-58,Bao Bao,surprised,Here it is! It's so tiny!,,0,668748cd7b374b0cd517
-59,Bao Bao,laugh,There's a gap in the middle! It's like a door!,,0,de1c56ad32b6e763b22f
-60,Bao Bao,happy,"The tooth is gone, and you got a song!",,0,5f45191e5fdf2dfe6011
-61,Bao Bao,excited,Wobbly?,,0,0c24a69316fcbd8060e5
-62,Mr. Geo,happy,"Hello, children. Toby, why are you covering your mouth?",,0,607c97b669231a7a6fb8
-63,Mr. Geo,surprised,"Oh, my! Congratulations!",,0,ed9573e071a35ccbeab0
-64,Mr. Geo,kind,A baby tooth comes out because a new one is on its way.,,0,870024446f7ccaec8a07
-65,Mr. Geo,happy,Yes. It's bigger and stronger.,,0,7915b30105698f1ed659
-66,Mr. Geo,kind,That's called being nervous. A little scared and a little happy.,,0,93fcb9791bcf42f62f7b
-67,Mr. Geo,kind,Everybody's teeth have their own time.,,0,26129fd0a5bc088cd2fa
-68,Mr. Geo,kind,No. Just wait until it's ready.,,0,780be8ab46317a071220
-69,Mr. Geo,happy,Look on top of the red apple.,,0,8990b591db5684670b03
-70,Mr. Geo,happy,"So, are you hungry now?",,0,c86b0a69464ecb800266
-71,Fufu,excited,"Today, Fufu learned about feeling nervous! It's okay to be a little scared, because something good is coming!",,0,4b24c04a1228a91f54f9
+21,Toby1x,surprised,It came out! My tooth came out!,021_Toby1x_surprised.mp3,2.3,772d0785d0f80980e4b6
+22,Toby1x,happy,Not at all! It just tickled a little.,022_Toby1x_happy.mp3,1.91,b9ab8e6c87c84a9a9f47
+23,Toby1x,scared,It's gone! I didn't get to say goodbye!,023_Toby1x_scared.mp3,2.55,6e3b7b0f5b4e11fe6668
+24,Toby1x,kind,"Thank you, little tooth. You chewed for me for a long time.",024_Toby1x_kind.mp3,3.44,097f32d414e7460b2301
+25,Toby1x,curious,The wind goes right through! Wheee!,025_Toby1x_curious.mp3,2.78,a361268071ae6b2105ae
+26,Toby1x,excited,I could never whistle before!,026_Toby1x_excited.mp3,1.63,8078b1500876b29c43c9
+27,Toby1x,excited,"I'm so hungry! A little piece of apple, please!",027_Toby1x_excited.mp3,3.08,fdcb522383eae53be4d0
+28,Ollie,happy,The apples here are so crunchy!,028_Ollie_happy.mp3,2.56,899b379934e85bfa1193
+29,Ollie,curious,"Toby, don't you want one?",029_Ollie_curious.mp3,1.66,5b9ef44317ba4c7a995a
+30,Ollie,whisper,Sure.,030_Ollie_whisper.mp3,0.72,d516d7ee55672ef6750f
+31,Ollie,curious,Let me see. Open wide.,031_Ollie_curious.mp3,1.91,ee3cd7f3953717b20186
+32,Ollie,surprised,Not even snacks?,032_Ollie_surprised.mp3,1.47,bdce8985f41a4922bbde
+33,Ollie,curious,Can you laugh?,033_Ollie_curious.mp3,1.03,689fe1b55644df424b6b
+34,Ollie,kind,"Toby, what are you scared of?",034_Ollie_kind.mp3,2.2,bbf4b608ff64a1d79a84
+35,Ollie,sad,"I want a wobbly tooth, too.",035_Ollie_sad.mp3,2.19,f2834c6912543679b2b6
+36,Ollie,happy,Mine want to stay a little longer.,036_Ollie_happy.mp3,1.84,effb99c7503a8b05bab1
+37,Ollie,laugh,"The tooth says, wait! I want to wobble some more!",037_Ollie_laugh.mp3,4.14,153b25616465719f3697
+38,Ollie,curious,What's wrong?,038_Ollie_curious.mp3,0.76,ed92a173a1df9c4f1b77
+39,Ollie,curious,So where is the tooth?,039_Ollie_curious.mp3,1.44,d3fb159970222d7ecdf4
+40,Ollie,curious,Is it in the basket?,040_Ollie_curious.mp3,1.2,da793c1e59c73a530f54
+41,Ollie,curious,"Toby, show us your smile!",041_Ollie_curious.mp3,1.97,bb04beeca99770223740
+42,Ollie,surprised,Toby can whistle now!,042_Ollie_surprised.mp3,1.76,1e7b7c8a0276c92be141
+43,Ollie,surprised,"Huh? Mr. Geo, my tooth is...",043_Ollie_surprised.mp3,3.02,dbc78078ce5d2247e934
+44,Ollie,laugh,No! There's a piece of apple stuck in it!,044_Ollie_laugh.mp3,3.63,751b6ad5c56cfc666e83
+45,Bao Bao,happy,I want a red one.,045_BaoBao_happy.mp3,1.37,cb4ae550d362afc3eb25
+46,Bao Bao,curious,But you just said you were hungry.,046_BaoBao_curious.mp3,1.86,d1685090842b862ef7ed
+47,Bao Bao,surprised,A wobbly tooth!,047_BaoBao_surprised.mp3,1.7,8efa2d40172fc1dd25d1
+48,Bao Bao,surprised,It really is wobbly! It's like a swing!,048_BaoBao_surprised.mp3,3.39,fc27f71adcfa0b19e7fe
+49,Bao Bao,curious,Can you talk?,049_BaoBao_curious.mp3,1.05,4e7abd138805808e4c8d
+50,Bao Bao,curious,What if you sneeze?,050_BaoBao_curious.mp3,1.54,27019cc9fb6aaf3031d2
+51,Bao Bao,whisper,"His tooth is wobbly, Mr. Geo.",051_BaoBao_whisper.mp3,2.96,5501c7079a05625d4966
+52,Bao Bao,surprised,So it's not gone. They're taking turns!,052_BaoBao_surprised.mp3,3.34,04c22de4de220a006057
+53,Bao Bao,sad,I tried wobbling all of mine. They won't move.,053_BaoBao_sad.mp3,4.32,2bce69f0b76e5c68da8f
+54,Bao Bao,curious,Do we have to pull it?,054_BaoBao_curious.mp3,1.46,4e2d60014d617b58594c
+55,Bao Bao,laugh,Toby is laughing!,055_BaoBao_laugh.mp3,2.51,3b7de4d032ff92b8d78d
+56,Bao Bao,scared,"Does it hurt, Toby?",056_BaoBao_scared.mp3,1.47,f7ec579809927ae4acca
+57,Bao Bao,curious,Is it under the table?,057_BaoBao_curious.mp3,1.35,b5671b9ba7d9b858b28c
+58,Bao Bao,surprised,Here it is! It's so tiny!,058_BaoBao_surprised.mp3,2.74,668748cd7b374b0cd517
+59,Bao Bao,laugh,There's a gap in the middle! It's like a door!,059_BaoBao_laugh.mp3,3.9,de1c56ad32b6e763b22f
+60,Bao Bao,happy,"The tooth is gone, and you got a song!",060_BaoBao_happy.mp3,2.92,5f45191e5fdf2dfe6011
+61,Bao Bao,excited,Wobbly?,061_BaoBao_excited.mp3,1.04,0c24a69316fcbd8060e5
+62,Mr. Geo,happy,"Hello, children. Toby, why are you covering your mouth?",062_MrGeo_happy.mp3,3.63,607c97b669231a7a6fb8
+63,Mr. Geo,surprised,"Oh, my! Congratulations!",063_MrGeo_surprised.mp3,2.29,ed9573e071a35ccbeab0
+64,Mr. Geo,kind,A baby tooth comes out because a new one is on its way.,064_MrGeo_kind.mp3,3.09,870024446f7ccaec8a07
+65,Mr. Geo,happy,Yes. It's bigger and stronger.,065_MrGeo_happy.mp3,2.72,7915b30105698f1ed659
+66,Mr. Geo,kind,That's called being nervous. A little scared and a little happy.,066_MrGeo_kind.mp3,3.75,93fcb9791bcf42f62f7b
+67,Mr. Geo,kind,Everybody's teeth have their own time.,067_MrGeo_kind.mp3,2.12,26129fd0a5bc088cd2fa
+68,Mr. Geo,kind,No. Just wait until it's ready.,068_MrGeo_kind.mp3,2.3,780be8ab46317a071220
+69,Mr. Geo,happy,Look on top of the red apple.,069_MrGeo_happy.mp3,1.77,8990b591db5684670b03
+70,Mr. Geo,happy,"So, are you hungry now?",070_MrGeo_happy.mp3,1.52,c86b0a69464ecb800266
+71,Fufu,excited,"Today, Fufu learned about feeling nervous! It's okay to be a little scared, because something good is coming!",071_Fufu_excited.mp3,6.35,4b24c04a1228a91f54f9
 72,Fufu,happy,Let's open Fufu's sticker book!,072_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-73,Fufu,curious,"When you push it with your tongue, it moves. It's a...?",,0,942f4634daf4e64c16a2
-74,Fufu,neutral,Wobbly tooth.,,0,a16642e4804d49ca6ccd
-75,Fufu,curious,The tooth is ready now. It's going to...?,,0,ab9593965e37d01082d3
-76,Fufu,neutral,Come out.,,0,4acac9d751b9d84ecfe1
-77,Fufu,curious,"A little scared, a little happy, and your tummy is jumpy. You feel...?",,0,87338e78ad1737b713b6
-78,Fufu,neutral,Nervous.,,0,00fed2fb30dc50bd48ac
+73,Fufu,curious,"When you push it with your tongue, it moves. It's a...?",073_Fufu_curious.mp3,3.37,942f4634daf4e64c16a2
+74,Fufu,neutral,Wobbly tooth.,074_Fufu_neutral.mp3,1.0,a16642e4804d49ca6ccd
+75,Fufu,curious,The tooth is ready now. It's going to...?,075_Fufu_curious.mp3,2.37,ab9593965e37d01082d3
+76,Fufu,neutral,Come out.,076_Fufu_neutral.mp3,0.74,4acac9d751b9d84ecfe1
+77,Fufu,curious,"A little scared, a little happy, and your tummy is jumpy. You feel...?",077_Fufu_curious.mp3,4.73,87338e78ad1737b713b6
+78,Fufu,neutral,Nervous.,078_Fufu_neutral.mp3,0.89,00fed2fb30dc50bd48ac
