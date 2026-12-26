@@ -1,0 +1,79 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,ภูมิใจ,ฝาขวดดื้อ,001_Toby1x_proud.mp3,1.16,075ac33a174e46b74b35
+2,Toby1x,ภูมิใจ,เอามานี่ โทบี้แข็งแรงที่สุด,002_Toby1x_proud.mp3,2.01,6cbec6ff49476254df0c
+3,Toby1x,ตื่นเต้น,อึ๊บ อึ๊บ อึ๊บ!,003_Toby1x_excited.mp3,1.04,148dd6fed6bd4e9bb30b
+4,Toby1x,ภูมิใจ,เปล่า โทบี้แค่อุ่นเครื่อง,004_Toby1x_proud.mp3,1.69,6a7f0fe068f1896d7179
+5,Toby1x,กลัว,ฝานี้ดื้อมาก,005_Toby1x_scared.mp3,1.28,500c44726c094c583536
+6,Toby1x,สงสัย,ไม่ขยับใช่ไหม,006_Toby1x_curious.mp3,0.87,3a1cff6e8cb89d3114b7
+7,Toby1x,สงสัย,ขนมปังเริ่มเย็นแล้วนะ,007_Toby1x_curious.mp3,1.4,014efc69dece020d7bd2
+8,Toby1x,ภูมิใจ,เหลือเปาเปาแล้ว ลองอีกทีไหม,008_Toby1x_proud.mp3,1.8,53c5ff45df2ffd495a0b
+9,Toby1x,ตกใจ,แข็งแรงกว่าโทบี้อีกเหรอ,009_Toby1x_surprised.mp3,1.55,f289c2e3fcf4daa355d7
+10,Toby1x,สงสัย,ไม่ขยับสักนิด,010_Toby1x_curious.mp3,0.98,5c59468d16ac31623e8f
+11,Toby1x,เศร้า,โทบี้ไม่แข็งแรงแล้ว,011_Toby1x_sad.mp3,1.7,21f2079aa3dd48d32e88
+12,Toby1x,เศร้า,โทบี้ออกแรงตั้งเยอะ แต่เปิดไม่ได้,012_Toby1x_sad.mp3,2.71,29ba616dc8643265465e
+13,Toby1x,ตกใจ,งั้นที่โทบี้ออกแรง ก็ช่วยเหมือนกันเหรอ,013_Toby1x_surprised.mp3,2.24,78efe5e4ecbdfd33a05f
+14,Toby1x,ดีใจ,ทีละนิด แต่ครบทุกคน,014_Toby1x_happy.mp3,1.83,44b7ac5eaae3a7b7e86f
+15,Toby1x,ตกใจ,ว้าว หวานหอมมาก,015_Toby1x_surprised.mp3,1.78,4569b5570750efd4a562
+16,Toby1x,ภูมิใจ,แยมหมดแล้ว มีอีกขวดไหม,016_Toby1x_proud.mp3,1.65,2ae4bd45f9fb828f1157
+17,Toby1x,หัวเราะ,โทบี้เริ่มก่อนนะ เข้าแถวเลย,017_Toby1x_laugh.mp3,2.49,3efdc09f764f94ca9633
+18,Toby1x,ตื่นเต้น,อึ๊บ!,018_Toby1x_excited.mp3,0.29,3eac10a53800b1bc946c
+19,Fufu,ดีใจ,ขนมปังปิ้งเสร็จแล้ว กรอบเลย,019_Fufu_happy.mp3,2.43,e1d06b25d8cc397d3762
+20,Fufu,ตื่นเต้น,โทบี้ออกแรงแล้ว!,020_Fufu_excited.mp3,1.43,ee51250eedaee0988427
+21,Fufu,ภูมิใจ,ตาฟูๆ บ้าง ฟูๆ มีเทคนิค,021_Fufu_proud.mp3,2.23,eefea1de265f57e1ca35
+22,Fufu,กระซิบ,พูดกับมันดีๆ ฝาจ๋า เปิดหน่อยนะ,022_Fufu_whisper.mp3,3.31,ab7184c17e1e65b8a434
+23,Fufu,ตื่นเต้น,งั้นออกแรงด้วย อึ๊บ!,023_Fufu_excited.mp3,1.5,202e00095107f8ddffc9
+24,Fufu,เศร้า,ไม่ขยับเลย,024_Fufu_sad.mp3,1.36,b26f7ba771003ebe889b
+25,Fufu,หัวเราะ,ออลลี่หมุนตัวเอง ขวดไม่หมุน,025_Fufu_laugh.mp3,2.86,ffe10772f5babc274a2c
+26,Fufu,ตกใจ,โอ้โห ใช้มือเดียวเอง,026_Fufu_surprised.mp3,2.15,f22654d439160d7214bc
+27,Fufu,ตื่นเต้น,แม่ทัพเปาเปา ช่วยยกโซฟาหน่อย!,027_Fufu_excited.mp3,2.45,5434f64f436a1966323f
+28,Fufu,สงสัย,เอ๊ะ แรงหายไปไหน,028_Fufu_curious.mp3,1.56,0a4fff2b69ba5f7301ae
+29,Fufu,สงสัย,ลองปิดแล้วดูกันใหม่ไหม,029_Fufu_curious.mp3,1.37,07f9a4c5c615e3036b4f
+30,Fufu,ตกใจ,ดูเส้นตรงนี้สิ,030_Fufu_surprised.mp3,1.22,846ba70b259f60367eaf
+31,Fufu,ตื่นเต้น,ตาฟูฟู ขยับอีกนิด,031_Fufu_excited.mp3,1.51,5cb05f170bd1cd159888
+32,Fufu,ดีใจ,พวกเราเปิดด้วยกัน ทีละนิด,032_Fufu_happy.mp3,1.83,56f8ad9c0134f426bf00
+33,Fufu,ดีใจ,อร่อยกว่าทุกวันเลย,033_Fufu_happy.mp3,1.49,27b573082f4a0fcc3526
+34,Fufu,หัวเราะ,ฝาใหญ่กว่าเดิมด้วย,034_Fufu_laugh.mp3,2.09,04e3a658c552f266214a
+35,Fufu,ตื่นเต้น,อึ๊บ!,035_Fufu_excited.mp3,0.31,86eaa28a3bc56a4a86ad
+36,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง ทีละนิด ช่วยกันคนละนิด เรื่องยากก็เปิดออก,036_Fufu_excited.mp3,5.19,05efa5e711329245545a
+37,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,037_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+38,Fufu,สงสัย,อยู่บนปากขวด หมุนออกก่อนถึงจะได้กินแยม เรียกว่า...?,038_Fufu_curious.mp3,3.84,0e409f379b472f640bcf
+39,Fufu,ปกติ,ฝาขวด,039_Fufu_neutral.mp3,0.77,344e464234dbc200c825
+40,Fufu,สงสัย,อึ๊บ! ใช้กล้ามเยอะๆ เรียกว่า...?,040_Fufu_curious.mp3,2.27,e3b444dd673aa5345596
+41,Fufu,ปกติ,ออกแรง,041_Fufu_neutral.mp3,0.84,6073ff83d92d92e9a979
+42,Fufu,สงสัย,ไม่ต้องรีบ ทำไปเรื่อยๆ ครั้งละหน่อย เรียกว่า...?,042_Fufu_curious.mp3,3.31,e1ff3d3fc31d2a0a71e8
+43,Fufu,ปกติ,ทีละนิด,043_Fufu_neutral.mp3,0.74,87964a0dd823a6db01c4
+44,Bao Bao,ดีใจ,แยมส้มของแม่เปาเปาอยู่นี่,044_BaoBao_happy.mp3,2.27,81bc5be0a42bfc6579e8
+45,Bao Bao,สงสัย,อึ๊บ เอ๊ะ ฝาขวดเปิดไม่ออก,045_BaoBao_curious.mp3,2.78,5b3bd6d2c52421f358b7
+46,Bao Bao,สงสัย,ขยับไหม,046_BaoBao_curious.mp3,0.83,342ac8bc80f6a1717ff0
+47,Bao Bao,สงสัย,เทคนิคอะไรเหรอ,047_BaoBao_curious.mp3,1.15,4180580b07cccf1642dd
+48,Bao Bao,ตื่นเต้น,สู้ๆ ออลลี่,048_BaoBao_excited.mp3,1.21,2851a51551171bdc442c
+49,Bao Bao,เศร้า,เปาเปาอยากกินแยมแล้ว,049_BaoBao_sad.mp3,2.36,5020a10c67563aac9bb6
+50,Bao Bao,เขิน,เปาเปามือนิดเดียวเอง,050_BaoBao_shy.mp3,2.02,7272a213c466aa1cff48
+51,Bao Bao,สงสัย,อึ๊บ,051_BaoBao_curious.mp3,0.32,9346e534ef48de35de8c
+52,Bao Bao,ตกใจ,ป๊อก เปิดแล้ว!,052_BaoBao_surprised.mp3,1.3,1471f633b5420f38ee10
+53,Bao Bao,เขิน,จริงเหรอ เปาเปาเหรอ,053_BaoBao_shy.mp3,2.24,9e9638ea03a6e7ada597
+54,Bao Bao,กลัว,โซฟาเลยเหรอ,054_BaoBao_scared.mp3,1.39,a23061ffa210dfed4380
+55,Bao Bao,กลัว,เอ่อ ลองดูก็ได้,055_BaoBao_scared.mp3,1.98,52b7aa3fefbbb2c922b2
+56,Bao Bao,กลัว,อึ๊บ อึ๊บ เปาเปาไม่ไหวแล้ว,056_BaoBao_scared.mp3,2.99,2a77f608d4a8edb43b75
+57,Bao Bao,สงสัย,โทบี้ เป็นอะไรเหรอ,057_BaoBao_curious.mp3,1.66,72b724ff418c51e82fd9
+58,Bao Bao,ใจดี,แต่เปาเปาไม่ได้ออกแรงเลยนะ,058_BaoBao_kind.mp3,2.19,041783866f8706d3823e
+59,Bao Bao,ตกใจ,ขยับแล้ว! นิดเดียวเอง,059_BaoBao_surprised.mp3,2.13,fc25eadb9c04493afd88
+60,Bao Bao,ตกใจ,พอถึงตาเปาเปา มันก็ป๊อก!,060_BaoBao_surprised.mp3,2.51,dd83cd772e6f036a7799
+61,Bao Bao,ใจดี,ใช่ ถ้าโทบี้ไม่เริ่ม เปาเปาก็เปิดไม่ได้,061_BaoBao_kind.mp3,3.94,0051c19094281d57e8a8
+62,Bao Bao,ดีใจ,เปาเปาทาให้ทุกคนเลย,062_BaoBao_happy.mp3,1.84,5255808cd792f1ccc8f5
+63,Bao Bao,ดีใจ,เพราะทุกคนช่วยกันเปิดไง,063_BaoBao_happy.mp3,1.9,5bbca01a6266a128cbb4
+64,Bao Bao,ดีใจ,มีสิ ขวดนี้ใหญ่กว่าเดิม,064_BaoBao_happy.mp3,2.43,acbc2d513b3cce8b223e
+65,Bao Bao,ตื่นเต้น,อึ๊บ!,065_BaoBao_excited.mp3,0.31,7db04fd26242c6e37c16
+66,Ollie,ตื่นเต้น,ออลลี่จะทาหนาๆ เลย!,066_Ollie_excited.mp3,1.99,aacfd1489b67c3149596
+67,Ollie,หัวเราะ,หน้าโทบี้แดงเหมือนมะเขือเทศ,067_Ollie_laugh.mp3,2.99,1c894eaa5abbca025050
+68,Ollie,สงสัย,มันไม่ได้ยินมั้ง,068_Ollie_curious.mp3,1.22,bd6c7813dd127548239b
+69,Ollie,ตื่นเต้น,หลบหน่อย ออลลี่ใช้งวงช่วย!,069_Ollie_excited.mp3,2.23,52a64f33ba3ece02812d
+70,Ollie,กลัว,งวงลื่นปรื๊ดเลย,070_Ollie_scared.mp3,1.65,8933879b38423af4b342
+71,Ollie,ตกใจ,เปาเปาแข็งแรงที่สุดในโลก!,071_Ollie_surprised.mp3,2.07,7e32a005897dc1323db1
+72,Ollie,ตื่นเต้น,ยกออลลี่ด้วย!,072_Ollie_excited.mp3,1.25,ae3b1f5f65ddfdac9c2b
+73,Ollie,สงสัย,แล้วมันเปิดได้ยังไง,073_Ollie_curious.mp3,1.27,b18fd032e1298120d9c3
+74,Ollie,สงสัย,ตาโทบี้ อึ๊บ,074_Ollie_curious.mp3,1.39,df27100e56552fc9122d
+75,Ollie,ตกใจ,ตาออลลี่ ก็ขยับอีกนิด,075_Ollie_surprised.mp3,1.86,0c1da2135101ff7fc23c
+76,Ollie,ตื่นเต้น,กินได้หรือยัง ออลลี่หิวแล้ว!,076_Ollie_excited.mp3,2.22,b849f9714cf4e119c76c
+77,Ollie,สงสัย,เพราะรอนานหรือเปล่า,077_Ollie_curious.mp3,1.35,aeec83a85d466cc69d93
+78,Ollie,ตื่นเต้น,อึ๊บ!,078_Ollie_excited.mp3,0.28,ab81f00d5199d2ed8783

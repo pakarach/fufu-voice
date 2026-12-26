@@ -1,0 +1,79 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,proud,The Stubborn Lid,001_Toby1x_proud.mp3,1.26,5e898c0e71b3f35151a2
+2,Toby1x,proud,Give it to me. I'm the strongest.,002_Toby1x_proud.mp3,2.08,3a0257f9c793501bf27c
+3,Toby1x,excited,Hmph! Hmph! Hmph!,003_Toby1x_excited.mp3,1.55,bb688a1e894da1119f6f
+4,Toby1x,proud,No. I'm just warming up.,004_Toby1x_proud.mp3,1.63,6851d8de2365b21f27b2
+5,Toby1x,scared,This lid is so stubborn!,005_Toby1x_scared.mp3,1.71,2f99bc8211437a99bb30
+6,Toby1x,curious,"It didn't move, right?",006_Toby1x_curious.mp3,1.13,c20e928690010a08ec7c
+7,Toby1x,curious,The toast is getting cold.,007_Toby1x_curious.mp3,1.27,739464d1a324b57db1a5
+8,Toby1x,proud,Only Bao Bao is left. Want to try again?,008_Toby1x_proud.mp3,2.45,0135f14cbbd73ec198e9
+9,Toby1x,surprised,Stronger than me?,009_Toby1x_surprised.mp3,1.27,ab75dd8a124e05645df8
+10,Toby1x,curious,It didn't move at all.,010_Toby1x_curious.mp3,1.18,006f3d92e5f4f1395660
+11,Toby1x,sad,I'm not strong anymore.,011_Toby1x_sad.mp3,1.66,9c59469976d3d2d02e5f
+12,Toby1x,sad,"I pushed so hard, and I couldn't open it.",012_Toby1x_sad.mp3,2.85,0c849b336b71af0bab0e
+13,Toby1x,surprised,"So when I pushed, that helped, too?",013_Toby1x_surprised.mp3,1.87,097adfb1764e923cb9a2
+14,Toby1x,happy,"Little by little, with everybody!",014_Toby1x_happy.mp3,1.88,c4b707f1883b288383cc
+15,Toby1x,surprised,Wow! It's so sweet!,015_Toby1x_surprised.mp3,1.9,0853271bb6938f7ce6f1
+16,Toby1x,proud,The jam is all gone. Is there another jar?,016_Toby1x_proud.mp3,2.42,52e0f11181fd88d30da1
+17,Toby1x,laugh,I'll start! Everybody get ready!,017_Toby1x_laugh.mp3,2.55,bf844db6472587dc52f4
+18,Toby1x,excited,Hmph!,018_Toby1x_excited.mp3,0.33,fb5e58f805d1b35957e8
+19,Fufu,happy,The toast is ready! It's nice and crunchy!,019_Fufu_happy.mp3,2.79,6b9d279140ae2c606db8
+20,Fufu,excited,Toby is going for it!,020_Fufu_excited.mp3,1.68,8e548fe93c90b8038d12
+21,Fufu,proud,Fufu's turn! I know a trick.,021_Fufu_proud.mp3,2.16,f2706a8d1f6a9ec0952b
+22,Fufu,whisper,"You ask it nicely. Please open up, little lid.",022_Fufu_whisper.mp3,3.51,cc4b5ef388ba9a75ab0c
+23,Fufu,excited,"Then I'll push hard, too! Hmph!",023_Fufu_excited.mp3,2.06,0128dbf48cd9bfc93894
+24,Fufu,sad,Not even a little.,024_Fufu_sad.mp3,1.41,7985f933607a9256ad0f
+25,Fufu,laugh,You're the one turning! Not the jar!,025_Fufu_laugh.mp3,2.96,3ec92fc7aa3eda1cc8c8
+26,Fufu,surprised,Wow! With just one paw!,026_Fufu_surprised.mp3,2.29,5359e7030a437b5ad2a3
+27,Fufu,excited,Super Bao Bao! Please lift the sofa!,027_Fufu_excited.mp3,2.62,6059de3a742f63b56125
+28,Fufu,curious,Huh? Where did your muscles go?,028_Fufu_curious.mp3,2.04,776934c867df5b82b91c
+29,Fufu,curious,Let's close it and try again.,029_Fufu_curious.mp3,1.56,4d39c58ceda1e6fd9f32
+30,Fufu,surprised,Look at this line!,030_Fufu_surprised.mp3,1.37,d852247216d975787187
+31,Fufu,excited,Fufu's turn. A little bit more!,031_Fufu_excited.mp3,2.42,f5ddeccb83c4227d0e93
+32,Fufu,happy,We opened it together. Little by little.,032_Fufu_happy.mp3,2.55,8ce29d2bf51fb8f02c07
+33,Fufu,happy,It's yummier than ever!,033_Fufu_happy.mp3,1.7,87867a8d709eb4a833e6
+34,Fufu,laugh,"The lid is bigger, too!",034_Fufu_laugh.mp3,2.4,373dd2bb8ca0d3148e56
+35,Fufu,excited,Hmph!,035_Fufu_excited.mp3,0.56,12570ca1841823743dba
+36,Fufu,excited,"Today, Fufu learned, little by little! When everybody helps a little, hard things open right up!",036_Fufu_excited.mp3,6.17,9d30fc2e2d0ecc7f8e7c
+37,Fufu,happy,Let's open Fufu's sticker book!,037_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+38,Fufu,curious,It sits on top of the jar. You turn it to get the jam. It's a...?,038_Fufu_curious.mp3,4.08,30660f5842a402ad6a1a
+39,Fufu,neutral,Lid.,039_Fufu_neutral.mp3,0.6,0f74304a9a07cdf5edac
+40,Fufu,curious,"Hmph! When you use all your muscles, you...?",040_Fufu_curious.mp3,2.86,ddcc3fcd79660b347e78
+41,Fufu,neutral,Push hard.,041_Fufu_neutral.mp3,0.82,eca6a60c4bc597b9c739
+42,Fufu,curious,"No need to hurry. A bit today, and a bit more tomorrow. That's...?",042_Fufu_curious.mp3,3.82,d9b0f5f1535076b1188f
+43,Fufu,neutral,Little by little.,043_Fufu_neutral.mp3,1.12,855f779dc07a49753dd5
+44,Bao Bao,happy,Here's my mommy's orange jam.,044_BaoBao_happy.mp3,2.19,322591347fd76c8cc02a
+45,Bao Bao,curious,Hmph! Huh? The lid won't open.,045_BaoBao_curious.mp3,3.0,cd75c7f44d388baa15e3
+46,Bao Bao,curious,Did it move?,046_BaoBao_curious.mp3,1.04,3bceca3475b6dd7690ef
+47,Bao Bao,curious,What trick?,047_BaoBao_curious.mp3,0.93,0fdf309a95756d35c3da
+48,Bao Bao,excited,"You can do it, Ollie!",048_BaoBao_excited.mp3,1.7,b204d08ecdb3565c25b8
+49,Bao Bao,sad,I really want some jam.,049_BaoBao_sad.mp3,2.16,5d5d324fcf904ae811ff
+50,Bao Bao,shy,But my paws are so small.,050_BaoBao_shy.mp3,2.36,f0468470891578e1ac94
+51,Bao Bao,curious,Hmph.,051_BaoBao_curious.mp3,0.47,90a170e14fe54dd3836b
+52,Bao Bao,surprised,Pop! It's open!,052_BaoBao_surprised.mp3,1.7,ec4e332a13431505e897
+53,Bao Bao,shy,Really? Me?,053_BaoBao_shy.mp3,1.77,b0e9fde3e0b326fda1fd
+54,Bao Bao,scared,The whole sofa?,054_BaoBao_scared.mp3,1.51,2fc228d1fa7f5ac8f9bc
+55,Bao Bao,scared,"Um, I can try.",055_BaoBao_scared.mp3,2.22,7103315b30e219ecc67c
+56,Bao Bao,scared,Hmph! Hmph! I can't do it!,056_BaoBao_scared.mp3,3.14,f4db5594d49cd7de2ca4
+57,Bao Bao,curious,"Toby, what's wrong?",057_BaoBao_curious.mp3,1.97,f5998c7fe095f0ab0f3a
+58,Bao Bao,kind,But I didn't push hard at all.,058_BaoBao_kind.mp3,2.22,52eb87f7eea6e524f5ba
+59,Bao Bao,surprised,It moved! Just a tiny bit!,059_BaoBao_surprised.mp3,2.64,cf256af658bd6fba0be7
+60,Bao Bao,surprised,"And when it's my turn, it goes pop!",060_BaoBao_surprised.mp3,2.78,23f2646984f243e86a5d
+61,Bao Bao,kind,"Yes! If you didn't start, I couldn't finish.",061_BaoBao_kind.mp3,3.79,341878d388e43af1ab17
+62,Bao Bao,happy,I'll spread some for everybody.,062_BaoBao_happy.mp3,1.76,a339638e509307942813
+63,Bao Bao,happy,It's because we all opened it together!,063_BaoBao_happy.mp3,2.53,821258423fba972372cd
+64,Bao Bao,happy,Yes! And this one is even bigger.,064_BaoBao_happy.mp3,2.93,4d8ba509162dd41d350e
+65,Bao Bao,excited,Hmph!,065_BaoBao_excited.mp3,0.72,ce61e01425e9d8be609b
+66,Ollie,excited,I'm going to put on lots and lots!,066_Ollie_excited.mp3,2.45,7e9396b78f13818aa135
+67,Ollie,laugh,Your face is red like a tomato!,067_Ollie_laugh.mp3,3.27,68f803be8e85b0dc079d
+68,Ollie,curious,Maybe it can't hear you.,068_Ollie_curious.mp3,1.48,95f18e928419ffabfb9c
+69,Ollie,excited,Move over! I'll use my trunk!,069_Ollie_excited.mp3,2.17,ba46c5b08140ec384d44
+70,Ollie,scared,My trunk is so slippery!,070_Ollie_scared.mp3,2.04,4189c7313f4b1b5ae6fb
+71,Ollie,surprised,Bao Bao is the strongest in the world!,071_Ollie_surprised.mp3,2.63,dcec70f8b5096d354a77
+72,Ollie,excited,"Lift me, too!",072_Ollie_excited.mp3,1.22,afead1b2b23cd31a75e0
+73,Ollie,curious,Then how did it open?,073_Ollie_curious.mp3,1.41,dd5ad1f6d1037f8b58cb
+74,Ollie,curious,Toby's turn. Hmph!,074_Ollie_curious.mp3,1.7,6ce30bb37d354c534810
+75,Ollie,surprised,My turn. And a little bit more!,075_Ollie_surprised.mp3,2.86,b6ac08f2c7d9970cf69a
+76,Ollie,excited,Can we eat now? I'm hungry!,076_Ollie_excited.mp3,2.28,dc76c4ae7518525eda09
+77,Ollie,curious,Is it because we waited so long?,077_Ollie_curious.mp3,1.83,c1cc069a679ca08660b0
+78,Ollie,excited,Hmph!,078_Ollie_excited.mp3,0.64,11951c4386e0ad60eb05

@@ -1,8 +1,8 @@
 {
  "project": "treasure-map-th",
  "lines": 78,
- "generated": 77,
- "cached": 1,
+ "generated": 0,
+ "cached": 78,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

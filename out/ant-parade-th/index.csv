@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,กระซิบ,คุกกี้เดินได้,001_BaoBao_whisper.mp3,1.66,7d29b1d7296156d418e7
+2,Bao Bao,ดีใจ,ปูเสื่อเสร็จแล้ว คุกกี้ก็พร้อม,002_BaoBao_happy.mp3,2.5,6d10de9525660bc1d0d8
+3,Bao Bao,ตกใจ,เอ๊ะ คุกกี้ขยับ,003_BaoBao_surprised.mp3,1.49,11a0d5032402962adbe1
+4,Bao Bao,กระซิบ,ขยับจริงๆ ดูสิ,004_BaoBao_whisper.mp3,2.21,9215e0906402257f5dc7
+5,Bao Bao,กลัว,คุกกี้หนีพวกเราเหรอ,005_BaoBao_scared.mp3,1.55,0401d8e9dd29b3029998
+6,Bao Bao,ตกใจ,มด มดแบกคุกกี้!,006_BaoBao_surprised.mp3,2.13,7caf1cc0a75851ec5c6d
+7,Bao Bao,สงสัย,มดจะเอาคุกกี้ไปไหนนะ,007_BaoBao_curious.mp3,1.79,ca396d5f126d3c7918d5
+8,Bao Bao,กลัว,ฟูฟู หยุด อย่าเหยียบ!,008_BaoBao_scared.mp3,2.23,a6efb72f7706cc81efaf
+9,Bao Bao,สงสัย,ตามไปดูกันไหม เดินเบาๆ นะ,009_BaoBao_curious.mp3,2.28,0436ef5eb5eaf01bd5a6
+10,Bao Bao,สงสัย,แต่คุกกี้ใหญ่กว่ารูนะ,010_BaoBao_curious.mp3,1.76,2d9a8bf4bc8ba047c323
+11,Bao Bao,ใจดี,เปาเปาช่วยนะ หักเป็นชิ้นเล็กๆ,011_BaoBao_kind.mp3,2.67,b12a933cff9545e2f3dc
+12,Bao Bao,สงสัย,หรือว่ามดกลัวหิวตอนกลางคืน,012_BaoBao_curious.mp3,2.33,eae8109e2edf6dd5ce61
+13,Bao Bao,ตกใจ,มดรู้ว่าฝนจะตก!,013_BaoBao_surprised.mp3,1.55,5e6fe8d4545eb600c991
+14,Bao Bao,ตื่นเต้น,เก็บคุกกี้ก่อน เร็ว!,014_BaoBao_excited.mp3,1.61,2f8c5fd1e570c27ffe6e
+15,Bao Bao,ภูมิใจ,เดินเป็นแถวเหมือนมดเลย,015_BaoBao_proud.mp3,1.97,1bce6a9a4fb0b585c9fe
+16,Bao Bao,ดีใจ,ขอบใจนะ มด ที่บอกพวกเรา,016_BaoBao_happy.mp3,2.2,63fcec5da091ac879185
+17,Bao Bao,ตื่นเต้น,เปาเปามีใบไม้ใหญ่!,017_BaoBao_excited.mp3,1.82,8b65b31ee730fd08fc84
+18,Bao Bao,ใจดี,นี่หลังคาของมดนะ,018_BaoBao_kind.mp3,1.69,9f64e8b5f274874a8171
+19,Bao Bao,ตกใจ,ออกมาแล้ว แห้งทุกตัวเลย,019_BaoBao_surprised.mp3,2.28,eb2522798cb8adfe97b2
+20,Bao Bao,ดีใจ,ดอกไม้! เขาเอามาให้พวกเรา,020_BaoBao_happy.mp3,2.49,86c75f7386c00c49212e
+21,Bao Bao,ตกใจ,คุกกี้เดินไปอีกแล้ว!,021_BaoBao_surprised.mp3,1.63,b4319486392357903f29
+22,Mr. Geo,ดีใจ,ลมเย็นดีจังเลยนะครับ,022_MrGeo_happy.mp3,1.43,7a5ed4a8b76de8179210
+23,Mr. Geo,สงสัย,คุกกี้มีขาด้วยเหรอครับ,023_MrGeo_curious.mp3,1.51,2853ebd54cf49d392b51
+24,Mr. Geo,ใจดี,มดแบกของหนักกว่าตัวเองได้ตั้งหลายเท่าครับ,024_MrGeo_kind.mp3,2.85,426ad06014495835a411
+25,Mr. Geo,หัวเราะ,ครูตัวหนักนะครับ กิกิ,025_MrGeo_laugh.mp3,2.59,ba0d5fc69f44f1f88dff
+26,Mr. Geo,ดีใจ,ครูไปด้วยครับ ค่อยๆ ก้าว,026_MrGeo_happy.mp3,2.02,b4f7ca641b356321fcf3
+27,Mr. Geo,สงสัย,นั่นสิครับ แบกของกินเข้าบ้านกันหมด,027_MrGeo_curious.mp3,2.66,827e47c52a4ab036e872
+28,Mr. Geo,ใจดี,ลองมองรอบๆ ดูสิครับ มีอะไรเปลี่ยนไปไหม,028_MrGeo_kind.mp3,3.08,e656df411999fd3a2b2d
+29,Mr. Geo,ดีใจ,เก่งมากครับ มดเลยเตรียมตัวก่อน,029_MrGeo_happy.mp3,2.42,126a6972e189aef8d2ed
+30,Mr. Geo,ดีใจ,ร่มครูใหญ่พอดี เข้ามาเลยครับ,030_MrGeo_happy.mp3,1.95,462f1e04cc2a4c31adb1
+31,Mr. Geo,ใจดี,ครูถือร่มตามไปให้ครับ,031_MrGeo_kind.mp3,1.63,1cbee45bbb798db458c8
+32,Mr. Geo,ดีใจ,เพื่อนตัวเล็ก ใจใหญ่จังเลยครับ,032_MrGeo_happy.mp3,1.93,e26a2e23df833f51024b
+33,Kiki,ตื่นเต้น,กิกิขอชิ้นใหญ่ที่สุด!,033_Kiki_excited.mp3,1.78,83c024e9ffae97b7b2d5
+34,Kiki,สงสัย,คุกกี้ขยับไม่ได้หรอก,034_Kiki_curious.mp3,1.55,78739885cf895e3f76ff
+35,Kiki,ตกใจ,คุกกี้เดินได้!,035_Kiki_surprised.mp3,1.43,bc1fc70b17fd677ed5e6
+36,Kiki,กลัว,กิกิยังไม่ได้กัดเลยนะ,036_Kiki_scared.mp3,1.76,7a82208854c770862867
+37,Kiki,กระซิบ,ก้มดูข้างล่างสิ มีขาเล็กๆ เต็มเลย,037_Kiki_whisper.mp3,3.32,360e0891551bbf8a567a
+38,Kiki,สงสัย,ตัวนิดเดียว แบกได้ยังไง,038_Kiki_curious.mp3,2.06,ae921eee0f65b7736457
+39,Kiki,ภูมิใจ,กิกิก็แบกได้ กิกิแบกครู!,039_Kiki_proud.mp3,2.84,f539b9b878054cb76830
+40,Kiki,กลัว,ฮึบ ไม่ขยับเลย,040_Kiki_scared.mp3,1.65,55ffe48bb3bed25b2cc6
+41,Kiki,ดีใจ,มดเดินลอดขาฟูๆ ไปแล้ว,041_Kiki_happy.mp3,2.31,e0da5f47ee89f7c2977e
+42,Kiki,ตกใจ,เขาเอาเข้าไปในรูนี้,042_Kiki_surprised.mp3,1.63,c3a3371ca01723f13837
+43,Kiki,สงสัย,หมุนทางขวา ก็ไม่เข้า,043_Kiki_curious.mp3,2.09,df1892aff59866dca8fe
+44,Kiki,ดีใจ,เข้าแล้ว ทีละชิ้นเลย,044_Kiki_happy.mp3,1.99,130b55d40948468c4a0b
+45,Kiki,สงสัย,มดจะจัดงานวันเกิดเหรอ,045_Kiki_curious.mp3,1.79,9c0384c8ac103c159e19
+46,Kiki,ตกใจ,ฟ้ามืดลงด้วย,046_Kiki_surprised.mp3,1.34,497fa4384ad72a4945bf
+47,Kiki,กลัว,แล้วพวกเราล่ะ ยังไม่ได้เตรียมตัวเลย!,047_Kiki_scared.mp3,2.58,3ae28b92f15990f7b77a
+48,Kiki,ตื่นเต้น,กิกิแบกเสื่อเอง!,048_Kiki_excited.mp3,1.58,ba4685d16a9230c473b5
+49,Kiki,ตกใจ,ฝนตกแล้ว ทันพอดีเลย!,049_Kiki_surprised.mp3,2.11,213897cc24e56788c8b0
+50,Kiki,กลัว,รูเปิดอยู่เลย,050_Kiki_scared.mp3,1.4,13212a3d2283b4148c74
+51,Kiki,ดีใจ,ฝนหยุดแล้ว มีรุ้งด้วย,051_Kiki_happy.mp3,2.16,bcbc0dfcca65c1df5c80
+52,Kiki,ตกใจ,เขาแบกอะไรมาด้วย,052_Kiki_surprised.mp3,1.49,8eeb59b3b299b889c4ce
+53,Kiki,ภูมิใจ,คราวหน้ากิกิจะดูมดก่อนออกจากบ้าน,053_Kiki_proud.mp3,2.84,ed67c27866b0bcf3efb6
+54,Kiki,หัวเราะ,คราวนี้ชิ้นใหญ่ที่สุดของกิกิเลย,054_Kiki_laugh.mp3,3.28,6df043472a4d590f0674
+55,Fufu,ดีใจ,สวัสดีทุกคน ฟูๆ มาแล้ว,055_Fufu_happy.mp3,2.29,bc590f994ee82576b8a6
+56,Fufu,กลัว,หยุดแล้ว ขาฟูๆ ค้างอยู่,056_Fufu_scared.mp3,2.31,11dcad572dd531ce5671
+57,Fufu,ตกใจ,ขอโทษนะ มดตัวจิ๋ว,057_Fufu_surprised.mp3,1.72,79c157912fab84f149e9
+58,Fufu,สงสัย,เขาหมุนไปทางซ้าย ไม่เข้า,058_Fufu_curious.mp3,1.98,cdbe6138ed0d3dd70c21
+59,Fufu,สงสัย,ทำไมเขารีบจัง ไม่กินเลย,059_Fufu_curious.mp3,1.95,2f4c4c8bcedd31e3868f
+60,Fufu,ตกใจ,ลมแรงขึ้น,060_Fufu_surprised.mp3,1.05,c67c1ff3b48d5680b962
+61,Fufu,ตื่นเต้น,ฟูๆ แบกตะกร้าเอง!,061_Fufu_excited.mp3,1.77,bce1e47b52ead6b3723d
+62,Fufu,กลัว,แล้วบ้านมดล่ะ น้ำจะเข้าไหม,062_Fufu_scared.mp3,2.29,1646875040e47aaebf2c
+63,Fufu,สงสัย,มดเป็นยังไงบ้างนะ,063_Fufu_curious.mp3,1.27,073abec99350289825b7
+64,Fufu,สงสัย,เอ๊ะ แล้วคุกกี้ล่ะ เหลือไหม,064_Fufu_curious.mp3,1.99,f4866bfe8c934ffef7e9
+65,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง เตรียมตัว มองฟ้ามองลมก่อน จะได้ไม่เปียกฝน,065_Fufu_excited.mp3,5.25,b58e2049cc66a901da96
+66,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,066_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+67,Fufu,สงสัย,ตัวจิ๋ว เดินเป็นแถว ชอบของหวาน เรียกว่า...?,067_Fufu_curious.mp3,3.5,f1430bb3ea5ba14152e8
+68,Fufu,ปกติ,มด,068_Fufu_neutral.mp3,0.39,797cc18c07f1db923e38
+69,Fufu,สงสัย,ยกของไว้บนหลัง แล้วเดินไป เรียกว่า...?,069_Fufu_curious.mp3,2.93,32e8f320be80c6c61193
+70,Fufu,ปกติ,แบก,070_Fufu_neutral.mp3,0.64,9c7afaa30b9557ed2497
+71,Fufu,สงสัย,ฝนยังไม่ตก แต่หยิบร่มไว้ก่อน เรียกว่า...?,071_Fufu_curious.mp3,2.84,34f75ad6d850e00889d3
+72,Fufu,ปกติ,เตรียมตัว,072_Fufu_neutral.mp3,0.8,3b3ca01b89a1f2400f63

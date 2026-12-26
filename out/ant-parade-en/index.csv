@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,whisper,The Walking Cookie,001_BaoBao_whisper.mp3,1.69,08f506f644d1b87fbc48
+2,Bao Bao,happy,"The mat is ready, and the cookies are, too!",002_BaoBao_happy.mp3,3.15,2b43b7269de706f94254
+3,Bao Bao,surprised,Huh? The cookie moved.,003_BaoBao_surprised.mp3,2.17,918144747407c533768b
+4,Bao Bao,whisper,It did! Look!,004_BaoBao_whisper.mp3,1.69,e67ad91e18c58bed6059
+5,Bao Bao,scared,Is it running away from us?,005_BaoBao_scared.mp3,1.76,7a47754afc5bebffd1d4
+6,Bao Bao,surprised,Ants! The ants are carrying it!,006_BaoBao_surprised.mp3,2.72,27226017883319fcbaf7
+7,Bao Bao,curious,Where are they taking it?,007_BaoBao_curious.mp3,1.47,70ebca74b71bb78ae9a5
+8,Bao Bao,scared,"Fufu, stop! Don't step on them!",008_BaoBao_scared.mp3,2.84,8e0b2ac5da808e6ab144
+9,Bao Bao,curious,Shall we follow them? Walk softly.,009_BaoBao_curious.mp3,2.89,621410514ebbe4c52f41
+10,Bao Bao,curious,But the cookie is bigger than the hole.,010_BaoBao_curious.mp3,2.4,321250440ca9eafdf07e
+11,Bao Bao,kind,I'll help. I'll break it into little pieces.,011_BaoBao_kind.mp3,3.07,5ce0d89cb9111bc700d7
+12,Bao Bao,curious,Maybe they're afraid of getting hungry at night.,012_BaoBao_curious.mp3,2.55,f6741e4e212aa7d1a7d4
+13,Bao Bao,surprised,The ants know it's going to rain!,013_BaoBao_surprised.mp3,2.35,1a707f636c7fa7c76570
+14,Bao Bao,excited,Save the cookies! Hurry!,014_BaoBao_excited.mp3,2.11,1295b862681dcbb445b3
+15,Bao Bao,proud,"Let's walk in a line, just like the ants!",015_BaoBao_proud.mp3,2.99,6c5919f7e43feb42df7f
+16,Bao Bao,happy,"Thank you, ants, for telling us.",016_BaoBao_happy.mp3,2.12,6083da45a553cdc53ee7
+17,Bao Bao,excited,I have a big leaf!,017_BaoBao_excited.mp3,1.83,f40e7cac0d65d5768785
+18,Bao Bao,kind,"Here's a roof for you, ants.",018_BaoBao_kind.mp3,1.85,4bd0ab4001fb5dfbed6e
+19,Bao Bao,surprised,They're coming out! They're all dry!,019_BaoBao_surprised.mp3,2.53,0a11ebfde6a3edc4a216
+20,Bao Bao,happy,A flower! They brought it for us!,020_BaoBao_happy.mp3,2.81,f27bbdcb84836265eac1
+21,Bao Bao,surprised,The cookie is walking away again!,021_BaoBao_surprised.mp3,2.41,8866217ac908b274be34
+22,Mr. Geo,happy,What a nice cool breeze.,022_MrGeo_happy.mp3,2.06,29ad0736fbbb7124d9a0
+23,Mr. Geo,curious,Does a cookie have legs?,023_MrGeo_curious.mp3,1.58,065e679195f879df7b2a
+24,Mr. Geo,kind,Ants can carry things much heavier than they are.,024_MrGeo_kind.mp3,2.84,db5bc90951135d8ff587
+25,Mr. Geo,laugh,"I'm quite heavy, Kiki.",025_MrGeo_laugh.mp3,2.63,45add53b96c2bebb0949
+26,Mr. Geo,happy,"I'll come, too. Slow steps.",026_MrGeo_happy.mp3,2.16,eea4df1607acf57353d2
+27,Mr. Geo,curious,Good question. They're all taking food home.,027_MrGeo_curious.mp3,2.67,4bc1b64bee9a81ecf655
+28,Mr. Geo,kind,Look around. Has anything changed?,028_MrGeo_kind.mp3,2.36,a474fe0b365dc5a6a18d
+29,Mr. Geo,happy,Very good. So the ants are getting ready.,029_MrGeo_happy.mp3,2.79,51f2056aef74321e2e52
+30,Mr. Geo,happy,My umbrella is big enough. Come in!,030_MrGeo_happy.mp3,2.29,80512b8dfd187da2591d
+31,Mr. Geo,kind,I'll hold the umbrella for you.,031_MrGeo_kind.mp3,1.51,77b8c35e663217dc7c66
+32,Mr. Geo,happy,"Such tiny friends, with such big hearts.",032_MrGeo_happy.mp3,3.25,f09e2defc0231c375583
+33,Kiki,excited,I want the biggest one!,033_Kiki_excited.mp3,1.75,1978fba0c3e9d4629487
+34,Kiki,curious,Cookies can't move.,034_Kiki_curious.mp3,1.46,52f7b9cde1415c95910f
+35,Kiki,surprised,The cookie is walking!,035_Kiki_surprised.mp3,1.7,6c28b2351681dffe695c
+36,Kiki,scared,I didn't even bite it yet!,036_Kiki_scared.mp3,1.87,26f1f46028b6e69896f7
+37,Kiki,whisper,Look under it. So many tiny legs!,037_Kiki_whisper.mp3,3.51,5c24ea62dc1f533ec0ab
+38,Kiki,curious,They're so tiny. How can they carry it?,038_Kiki_curious.mp3,2.62,29935595ca414e05e69e
+39,Kiki,proud,"I can carry things, too! I'll carry you, Mr. Geo!",039_Kiki_proud.mp3,3.71,8f684e17c4ff92db5737
+40,Kiki,scared,Hmph! You won't budge!,040_Kiki_scared.mp3,1.83,2d0ac2598ef6b42bdfb9
+41,Kiki,happy,The ants are walking right under your foot!,041_Kiki_happy.mp3,2.58,4fd52bd6956665f981c3
+42,Kiki,surprised,They're taking it into this hole!,042_Kiki_surprised.mp3,1.9,57446ed29543ff1a0945
+43,Kiki,curious,They turned it right. It still doesn't fit.,043_Kiki_curious.mp3,3.03,d8407e5f8edc4efb846f
+44,Kiki,happy,Now it fits! One piece after another!,044_Kiki_happy.mp3,3.07,f0e658899b498741ffd8
+45,Kiki,curious,Are they having a birthday party?,045_Kiki_curious.mp3,1.79,6bf051a735b474ffbe46
+46,Kiki,surprised,And the sky is getting dark!,046_Kiki_surprised.mp3,1.9,d9effa8defed425101b8
+47,Kiki,scared,What about us? We're not ready at all!,047_Kiki_scared.mp3,2.57,eec27299cb01f6f1265e
+48,Kiki,excited,I'll carry the mat!,048_Kiki_excited.mp3,1.27,e9f565b426cf61b16cd3
+49,Kiki,surprised,It's raining! We made it just in time!,049_Kiki_surprised.mp3,3.07,18766dfa6a5d87265f3d
+50,Kiki,scared,The hole is wide open!,050_Kiki_scared.mp3,1.93,9ae67afbc2f9aa4b4f16
+51,Kiki,happy,The rain stopped! There's a rainbow!,051_Kiki_happy.mp3,2.63,58bfbc0bf3373600c918
+52,Kiki,surprised,They're carrying something!,052_Kiki_surprised.mp3,1.61,acc382199d644218d86a
+53,Kiki,proud,"Next time, I'll check the ants before I go out.",053_Kiki_proud.mp3,3.09,fd4f4de20a4db3949b9e
+54,Kiki,laugh,"And this time, it's my big one!",054_Kiki_laugh.mp3,3.29,a0e7e706314b29d58532
+55,Fufu,happy,"Hello, everybody! Fufu is here!",055_Fufu_happy.mp3,2.4,0b5ccaa521d78d422c3c
+56,Fufu,scared,I stopped! My foot is stuck in the air!,056_Fufu_scared.mp3,2.5,4b88bb668a5ac941ef5a
+57,Fufu,surprised,"Sorry, tiny ants.",057_Fufu_surprised.mp3,1.41,103325efac23b6eee4f8
+58,Fufu,curious,They turned it left. It doesn't fit.,058_Fufu_curious.mp3,2.45,cb89be8e577ef816587f
+59,Fufu,curious,Why are they in such a hurry? They're not even eating.,059_Fufu_curious.mp3,2.85,df4c3b2d06eafa6b487e
+60,Fufu,surprised,The wind is stronger.,060_Fufu_surprised.mp3,1.51,99b576cb62895562ff44
+61,Fufu,excited,I'll carry the basket!,061_Fufu_excited.mp3,1.22,ff6012055a5f9d6ad3e6
+62,Fufu,scared,What about the ants' house? Will the water get in?,062_Fufu_scared.mp3,2.79,8b57c373f008c583d2e2
+63,Fufu,curious,I wonder how the ants are.,063_Fufu_curious.mp3,1.56,e29ef0b36ae4b955b189
+64,Fufu,curious,"Hey, are there any cookies left?",064_Fufu_curious.mp3,1.82,f629024e3e2605f69007
+65,Fufu,excited,"Today, Fufu learned to get ready! Look at the sky and feel the wind, and you won't get wet!",065_Fufu_excited.mp3,6.02,099162aef9442d93937e
+66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+67,Fufu,curious,"It's tiny. It walks in a line, and it loves sweets. It's an...?",067_Fufu_curious.mp3,4.72,45bdb29352159f3f49d6
+68,Fufu,neutral,Ant.,068_Fufu_neutral.mp3,0.54,0ca359d6e94e2601e17a
+69,Fufu,curious,"You pick something up, and you walk with it. You...?",069_Fufu_curious.mp3,2.98,af96b7e33787e14599c1
+70,Fufu,neutral,Carry.,070_Fufu_neutral.mp3,0.67,eaf4c7863d92fd238353
+71,Fufu,curious,"It's not raining yet, but you take your umbrella. You...?",071_Fufu_curious.mp3,3.17,f415012427a608ddfbb5
+72,Fufu,neutral,Get ready.,072_Fufu_neutral.mp3,0.78,a71d5f59595b4b48edce
