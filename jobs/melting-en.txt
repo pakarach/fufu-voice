@@ -1,0 +1,85 @@
+Ollie
+<happy> The Ice Cream Can't Wait
+<excited> I got the last ice cream cone in the shop!
+<happy> I'm saving it for Kiki.
+<happy> She's swimming. She'll be here soon.
+<curious> A little bit soon.
+<surprised> What? Is the ice cream crying?
+<scared> Don't melt yet! Kiki isn't here!
+<happy> Are you nice and cool, ice cream?
+<surprised> Too strong! The top is tipping!
+<proud> Whoo! Whoo! Whoo!
+<scared> Oh, no! Three scoops are now two and a half!
+<curious> Only the drips.
+<scared> Stop! There won't be any for Kiki!
+<proud> No. This is for Kiki.
+<shy> I do. I really do.
+<kind> But Kiki has wanted one all week.
+<sad> Please, ice cream. Wait a little longer.
+<sad> It can't wait anymore.
+<sad> Now it's just a cone and sweet milk.
+<sad> Kiki, I'm sorry.
+<sad> I saved an ice cream for you, but it all melted.
+<shy> Ice cream. It used to be ice cream.
+<surprised> A milkshake?
+<shy> But it's yours.
+<happy> Sluuurp!
+<shy> Oops! Sorry. It was so good.
+<happy> Right away, before it cries!
+
+Bao Bao
+<happy> Wow! Three scoops! Yummy!
+<curious> Where is Kiki?
+<curious> How soon is soon?
+<surprised> Ollie, it's dripping.
+<laugh> No! It's hot, so it melts.
+<excited> Quick! Put it in the shade!
+<curious> It's still dripping.
+<excited> We're saving the ice cream! Fan it, Toby!
+<curious> Ollie, blow with your trunk!
+<shy> I can lick it for you. Only the drips.
+<happy> Slurp! Yum! I mean, I helped.
+<curious> Why don't you eat it before it's gone?
+<kind> You're so kind, Ollie.
+<sad> Only half a scoop left.
+<kind> He didn't eat one bite.
+<excited> I have straws! Exactly four!
+<happy> Sluuurp!
+<surprised> It's all gone! You're so strong!
+
+Toby1x
+<curious> What are you doing?
+<excited> I'm fanning! Fan, fan, fan!
+<scared> Okay, soft wind. Whoo.
+<surprised> Your trunk wind is really warm!
+<excited> I'll help on the other side! Slurp!
+<curious> Isn't Kiki here yet?
+<curious> But don't you want some?
+<sad> Only one scoop left.
+<kind> I caught it in a cup!
+<shy> We had a tiny bit. But only to help!
+<happy> Sluuurp!
+<laugh> Ollie isn't using a straw! He's using his trunk!
+
+Kiki
+<excited> I'm here! I came in first!
+<surprised> Sorry for what?
+<surprised> You saved it for me?
+<happy> Ollie, you're the best!
+<curious> What's in that cup?
+<excited> Let me taste it. Mmm!
+<surprised> It's so good! This is a milkshake!
+<happy> Then let's share! All together!
+<kind> It's mine, so I want to share it.
+<happy> Sluuurp!
+<laugh> Ha ha! Tomorrow, let's eat it right at the shop!
+
+Fufu
+<excited> Today I learned that ice cream tastes best when we share!
+<happy> Let's open Fufu's sticker book!
+<curious> It's cold and sweet, and it sits on a cone. It's...?
+<neutral> Ice cream.
+<curious> When it's hot, ice cream goes drip, drip, drip. It will...?
+<neutral> Melt.
+<curious> One cup, four straws, and everybody gets some. We...?
+<neutral> Share.
