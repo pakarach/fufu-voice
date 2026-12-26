@@ -1,0 +1,129 @@
+Ollie
+<curious> What Does Ollie Sell?
+<happy> Ollie's shop is open, too.
+<shy> Um. Nothing yet. My shop is empty.
+<sad> I thought about it all night. I couldn't think of anything.
+<shy> Nothing. Nothing here.
+<shy> I don't have anything. Sorry, Toby.
+<kind> Sure. Take your time.
+<curious> And then what?
+<surprised> Oh, wow. And then what?
+<curious> Five times! And then what?
+<laugh> Ha ha! Left was right, and right was left!
+<curious> But I didn't sell you anything.
+<sad> I've got nothing, Fufu.
+<kind> Sure. I'm not busy at all.
+<kind> Mm-hm. And then what?
+<curious> And then what?
+<surprised> You sang to the thunder?
+<happy> You were very, very brave.
+<curious> The best? But there's nothing in it.
+<kind> Hi, Bao Bao. Do you have a story, too?
+<happy> Okay. Let's just stand here together.
+<happy> Mm. It's nice.
+<laugh> But you didn't say anything!
+<scared> Nothing. Really!
+<sad> See? I haven't sold one single thing.
+<sad> I think I'll close my shop.
+<kind> Oh, Mimi. And then what?
+<kind> Twenty! And then what?
+<sad> Your fingers hurt, too. You must be so tired.
+<curious> What does it have?
+<surprised> Listening? Does that count?
+<happy> It's beautiful. Thank you, Mimi.
+<shy> This morning, I was afraid nobody would come.
+<laugh> And then everybody came!
+<kind> Yes, Mr. Geo. Do you have a story?
+<sleepy> And then... what?
+
+Mimi
+<excited> Mimi's Bow Shop is open!
+<curious> Ooh! What do you sell?
+<surprised> What? Even your sign is empty!
+<proud> Look at mine. You need pretty things to get customers!
+<cheer> Pretty bows! Pretty bows here!
+<curious> Huh? Why didn't he stop at my shop?
+<proud> Maybe I need more bows. I'll stack them higher!
+<proud> Bows! Buy one, get two free! Or three!
+<happy> Here comes Bao Bao! Over here! Over here!
+<sad> Oh.
+<surprised> Why are so many customers at Ollie's shop?
+<angry> Ollie! What do you really sell here?
+<curious> Let me look under the table.
+<surprised> Empty! There really is nothing!
+<sad> At least people came to see you all day.
+<sad> My shop had no customers. Not even one.
+<sad> I got up when it was still dark. I tied twenty bows.
+<sad> I tied until my fingers hurt. And nobody even looked.
+<sad> Yes. I'm tired.
+<curious> Huh. That's funny. I told you, and now I feel lighter.
+<excited> Oh, I know what Ollie's shop has!
+<happy> Somebody who listens!
+<cheer> Yes, it does!
+<proud> Come on. I'll make your sign.
+<proud> All done! Ollie's Big Ears Shop!
+<excited> And then what?
+<happy> These bows are for everybody. One each!
+<excited> You want to hear? It's a long story!
+<happy> And then what?
+
+Toby1x
+<excited> Vroom vroom! What does this shop sell?
+<happy> That's okay. Can I just rest my feet here?
+<sad> You know, this morning, my feet went the wrong way.
+<curious> I tried to go straight, but I kept turning left.
+<surprised> So I went around the fountain. Five times!
+<laugh> Then I looked down. My shoes were on the wrong feet!
+<laugh> I'm not tired anymore! Thanks, Ollie!
+<excited> I've got a new story!
+<surprised> Don't close it!
+<happy> I stopped being tired, too.
+<cheer> Yes, it does!
+<shy> Um. No. Nobody did.
+<excited> And then what?
+<happy> And then what?
+<sleepy> And then what?
+
+Fufu
+<whisper> Ollie, what do you sell here?
+<shy> Oh, good. Then can I tell you something?
+<whisper> Last night, the thunder was so loud. I was scared.
+<shy> I hid under my pillow, but I could still hear it.
+<curious> So I... I sang to the thunder.
+<excited> Yes, I sang so loud, and the thunder went away!
+<surprised> Wait. I was really brave, wasn't I?
+<cheer> This is the best shop ever! I'm going to tell everybody!
+<excited> I just thought of another one!
+<surprised> Don't close it!
+<excited> That's just how I felt!
+<cheer> Yes, it does!
+<curious> Wait. Did anybody listen to Ollie today?
+<excited> And then what?
+<happy> And then what?
+<excited> Today I learned about listening to a friend!
+<happy> Let's open Fufu's sticker book!
+<curious> You open a box, and there is nothing inside. The box is...?
+<neutral> Empty.
+<curious> Someone who comes to buy things at a shop is a...?
+<neutral> Customer.
+<curious> When a friend has something to tell us, we...?
+<neutral> Listen.
+
+Bao Bao
+<shy> Um, I'm going to Ollie's shop.
+<shy> Not really. I just want to stand here.
+<happy> It's nice and quiet.
+<kind> Thank you. That was a great talk.
+<surprised> Don't close it!
+<happy> I didn't even talk, and I felt better.
+<cheer> Yes, it does!
+<excited> And then what?
+<happy> So pretty! Tell us, Mimi. How do you make them?
+<happy> And then what?
+
+Mr. Geo
+<happy> Is the Big Ears Shop still open?
+<excited> It all began when I was just a little pencil.
+<happy> And then I met an eraser. Eraser number one.
+<happy> Then number two. And then number three.
+<surprised> Oh! They're all asleep.
