@@ -104,8 +104,8 @@ eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
 empty-shop-en lines 118 generated 0 errors 0
 empty-shop-th lines 118 generated 0 errors 0
-empty-tea-en lines 72 generated 70 errors 0
-empty-tea-th lines 72 generated 69 errors 0
+empty-tea-en lines 72 generated 0 errors 0
+empty-tea-th lines 72 generated 0 errors 0
 endless-story-en lines 74 generated 0 errors 0
 endless-story-th lines 74 generated 0 errors 0
 fire-truck-en lines 96 generated 0 errors 0
@@ -167,6 +167,8 @@ kiki-santa-v2-en lines 101 generated 0 errors 0
 kiki-santa-v2-th lines 101 generated 0 errors 0
 kiki-why-en lines 116 generated 0 errors 0
 kiki-why-th lines 116 generated 0 errors 0
+kitchen-band-en lines 69 generated 67 errors 0
+kitchen-band-th lines 69 generated 67 errors 0
 last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
 let-me-help-en lines 119 generated 0 errors 0
@@ -303,12 +305,12 @@ snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
 so-bored-en lines 81 generated 0 errors 0
 so-bored-th lines 81 generated 0 errors 0
-sorry-chair-en lines 73 generated 69 errors 0
-sorry-chair-th lines 73 generated 70 errors 0
+sorry-chair-en lines 73 generated 0 errors 0
+sorry-chair-th lines 73 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
-stare-off-en lines 74 generated 68 errors 0
-stare-off-th lines 74 generated 68 errors 0
+stare-off-en lines 74 generated 0 errors 0
+stare-off-th lines 74 generated 0 errors 0
 stubborn-lid-en lines 78 generated 0 errors 0
 stubborn-lid-th lines 78 generated 0 errors 0
 swallowed-seed-en lines 133 generated 0 errors 0

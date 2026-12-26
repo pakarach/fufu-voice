@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,"Drip, Drop, What's That?",001_Ollie_curious.mp3,2.01,3e26a475dc10aacdc513
+2,Ollie,happy,"It's raining. A nice time to look at my picture book, nice and quiet.",002_Ollie_happy.mp3,5.09,cd273c1382d51717ba38
+3,Ollie,curious,Drip. Huh? What was that?,003_Ollie_curious.mp3,2.23,5a4b82b9e54d9ec0752c
+4,Ollie,happy,Thanks. Now it's quiet again.,004_Ollie_happy.mp3,2.51,e2159836f9f1f451ab0a
+5,Ollie,surprised,It's even louder!,005_Ollie_surprised.mp3,1.33,1a1994bed584a62bfc5e
+6,Ollie,sad,I can't look at my pictures. I'm so annoyed.,006_Ollie_sad.mp3,3.39,cdf2554c864367564ad2
+7,Ollie,happy,"It's quiet. Good job, Toby!",007_Ollie_happy.mp3,2.62,f1f51c81e268af1582fa
+8,Ollie,surprised,Oh no! Now there are two sounds.,008_Ollie_surprised.mp3,2.81,4dceefe1f8ae7747142b
+9,Ollie,sad,Three sounds! I'm the most annoyed in the whole world.,009_Ollie_sad.mp3,4.51,a56d5f863edf7115d323
+10,Ollie,sad,I'll cover my ears.,010_Ollie_sad.mp3,1.62,1cf39efc8bc2bff27510
+11,Ollie,kind,It's not your fault. It's just the rain.,011_Ollie_kind.mp3,2.73,bbc4de0094a1c94bfaa2
+12,Ollie,neutral,"No, it isn't. It's just drips.",012_Ollie_neutral.mp3,2.31,fe7b5cfb2502081c57a4
+13,Ollie,sad,Stop! I just want a little quiet.,013_Ollie_sad.mp3,3.39,d395025522c60a98cfa5
+14,Ollie,surprised,What? My foot?,014_Ollie_surprised.mp3,1.66,8a3b66a79d5b6600fd10
+15,Ollie,shy,It's dancing all by itself. I didn't tell it to.,015_Ollie_shy.mp3,3.79,b45aa5e33811aaf4b415
+16,Ollie,shy,"Well, it does sound kind of nice.",016_Ollie_shy.mp3,2.59,b19b91e2c4eae2965f09
+17,Ollie,curious,A kitchen band?,017_Ollie_curious.mp3,1.23,339ff2a7b5075b8dbda2
+18,Ollie,happy,I'll play first. I'll be quiet later.,018_Ollie_happy.mp3,2.41,d2135987661390c47f68
+19,Ollie,excited,"Toot, toot!",019_Ollie_excited.mp3,0.89,87bc4cd746efb2c8d743
+20,Ollie,happy,It's quiet. Now I can look at my pictures.,020_Ollie_happy.mp3,3.36,e9cb9b3209aa31bb22a5
+21,Ollie,neutral,Hmm.,021_Ollie_neutral.mp3,0.68,d7f71146508f4bd678ea
+22,Ollie,sad,It's too quiet.,022_Ollie_sad.mp3,1.5,8d959353e4c45c22b6d4
+23,Ollie,excited,"Rain, can we have one more song?",023_Ollie_excited.mp3,2.29,179e5c08706635a735c2
+24,Fufu,happy,My house is very quiet. Make yourself at home.,024_Fufu_happy.mp3,3.01,a46eddfabe24f92a70e6
+25,Fufu,surprised,The roof is leaking! There's a drip!,025_Fufu_surprised.mp3,2.31,5df9fb29469963f9fc3d
+26,Fufu,proud,There. Now the floor stays dry.,026_Fufu_proud.mp3,2.31,9221cbd43a3c28b2f255
+27,Fufu,laugh,The pot can sing!,027_Fufu_laugh.mp3,2.09,992528348e92c73d1004
+28,Fufu,surprised,But here's another drip!,028_Fufu_surprised.mp3,1.47,51a32341314a288f99d1
+29,Fufu,surprised,"Bao Bao, look out! It's dripping there, too!",029_Fufu_surprised.mp3,2.76,aaef6ea3fbf5a75b10c6
+30,Fufu,kind,I'm sorry my house isn't quiet.,030_Fufu_kind.mp3,2.04,5ef71928aa8ea572ffc5
+31,Fufu,excited,"Drip, drop, dong! It's like a song!",031_Fufu_excited.mp3,2.64,f6e21f4a1b26ebf13d06
+32,Fufu,whisper,"Everybody, sit quietly.",032_Fufu_whisper.mp3,2.02,ebd2df4a22947f72375a
+33,Fufu,whisper,"It's not me, either.",033_Fufu_whisper.mp3,1.62,8ef681af3c425fe1304c
+34,Fufu,excited,Then let's start a band!,034_Fufu_excited.mp3,1.49,7d064662910e752966d8
+35,Fufu,excited,"Ready? One, two, three!",035_Fufu_excited.mp3,2.69,bded5c9d41904db9e0bd
+36,Fufu,laugh,Your trunk is a trumpet!,036_Fufu_laugh.mp3,2.3,cdaaa3f684fac8e6ed1e
+37,Fufu,surprised,The rain stopped.,037_Fufu_surprised.mp3,1.21,b24b0709226c3f778f2f
+38,Fufu,excited,"Today I learned about making a band. If a sound makes you annoyed, listen closely. It might turn into a song.",038_Fufu_excited.mp3,6.69,312d3725244eab742ece
+39,Fufu,happy,Let's open Fufu's sticker book!,039_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+40,Fufu,curious,"Plip, plop! Water falls from the roof, bit by bit. It's a...?",040_Fufu_curious.mp3,4.26,729efac02abe828bc3ab
+41,Fufu,neutral,Drip.,041_Fufu_neutral.mp3,0.57,174b32bfcfbf82e94a98
+42,Fufu,curious,"The noise won't stop, and you can't do a thing. You feel...?",042_Fufu_curious.mp3,4.0,99b711fa96afbf31a97a
+43,Fufu,neutral,Annoyed.,043_Fufu_neutral.mp3,0.86,8f3768a65b4f4fa63869
+44,Fufu,curious,Friends play music together. They are a...?,044_Fufu_curious.mp3,2.64,d58f49d6e468f9c97530
+45,Fufu,neutral,Band.,045_Fufu_neutral.mp3,0.63,7059a6676b23e02c0504
+46,Toby1x,curious,"I hear it, too. Drip!",046_Toby1x_curious.mp3,1.73,86956b9824bf10bec1b0
+47,Toby1x,excited,"Quick, catch the drip in a pot!",047_Toby1x_excited.mp3,1.84,63a6f7363e0155783f67
+48,Toby1x,kind,You're annoyed? I'll help.,048_Toby1x_kind.mp3,1.71,f80b7602516478726bc0
+49,Toby1x,proud,I'll put a cloth in the pot to make it soft.,049_Toby1x_proud.mp3,2.07,276ca6b658f59375135c
+50,Toby1x,excited,Get the pan!,050_Toby1x_excited.mp3,0.92,6679a82ec8304e2a6c91
+51,Toby1x,laugh,Your ears are too big to cover!,051_Toby1x_laugh.mp3,2.63,ea240f2c5dfa3f9bc828
+52,Toby1x,curious,"Drip, drop, dong.",052_Toby1x_curious.mp3,1.48,31000e294a740210cc8b
+53,Toby1x,excited,"I'll tap the box! Bum, bum!",053_Toby1x_excited.mp3,2.15,9bda3c11fe461603758e
+54,Toby1x,sad,Sorry. We can stop.,054_Toby1x_sad.mp3,1.75,ec66f6b20bc3ca1926ad
+55,Toby1x,whisper,It's not me.,055_Toby1x_whisper.mp3,1.2,0a72d23e4fc4a291cfa4
+56,Toby1x,laugh,Your foot likes this song!,056_Toby1x_laugh.mp3,2.26,c14453e2dec2a8680d1c
+57,Toby1x,excited,"Bum, bum!",057_Toby1x_excited.mp3,1.04,dc52c0e0dfb01004fb6a
+58,Toby1x,laugh,Our band is the best!,058_Toby1x_laugh.mp3,2.14,568c9f33b598b64cf21c
+59,Toby1x,laugh,Ha ha! Ollie misses the drip!,059_Toby1x_laugh.mp3,2.56,8534e48fd1bcd62aead1
+60,Bao Bao,curious,I'm here! I could hear it from outside.,060_BaoBao_curious.mp3,2.92,2623ac8475c15f5a4a23
+61,Bao Bao,proud,I have a cup. It fits just right.,061_BaoBao_proud.mp3,2.99,7a7125134016b3d157fd
+62,Bao Bao,curious,Shh. Listen closely.,062_BaoBao_curious.mp3,2.07,ad5daf946fe44d5bd977
+63,Bao Bao,excited,Do you hear that? They take turns!,063_BaoBao_excited.mp3,2.63,280f66859de1beca7e0e
+64,Bao Bao,happy,"I'll tap the spoons! Cling, cling!",064_BaoBao_happy.mp3,2.65,e7f6f578aaa70c0f058b
+65,Bao Bao,whisper,"Huh? I still hear something. Tap, tap, tap.",065_BaoBao_whisper.mp3,4.43,f19e5fe6265a2e9affb4
+66,Bao Bao,surprised,It's Ollie's foot! Ollie's foot is dancing!,066_BaoBao_surprised.mp3,3.89,1952a304e81d559d3aea
+67,Bao Bao,kind,"But if you want quiet, just tell us.",067_BaoBao_kind.mp3,2.8,03b185d45a6c14fbd72b
+68,Bao Bao,excited,"Cling, cling!",068_BaoBao_excited.mp3,1.18,91449c366131c9decc79
+69,Bao Bao,curious,Huh? Where did the drip go?,069_BaoBao_curious.mp3,2.3,ad3e3febcf138fd3d854
