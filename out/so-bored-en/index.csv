@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,sad,The Most Bored Monkey in the World,001_Kiki_sad.mp3,2.78,908f9380ed0735557069
+2,Kiki,sad,"Bored, bored, bored. The most bored in the world.",002_Kiki_sad.mp3,4.42,3a3b5364469b193627b1
+3,Kiki,sad,Nothing fun ever happens in this forest.,003_Kiki_sad.mp3,3.0,1ea4e707cfe07a9046b0
+4,Kiki,sad,We did that yesterday.,004_Kiki_sad.mp3,1.8,0fbba5570bcc049cd1ba
+5,Kiki,sad,We did that the day before.,005_Kiki_sad.mp3,2.0,bd3faadee30eb699af37
+6,Kiki,sad,That's boring on both legs.,006_Kiki_sad.mp3,2.21,5d9a6cd136c508865d9f
+7,Kiki,sad,Your face is funny every day.,007_Kiki_sad.mp3,2.4,df63d58a39fada8c66d8
+8,Kiki,sad,Flowers don't move. Boring.,008_Kiki_sad.mp3,2.69,fb0085f97724195d0df1
+9,Kiki,proud,I'll sit right here until something fun comes.,009_Kiki_proud.mp3,2.85,05d8a8efc52f82a481f6
+10,Kiki,sad,Where? I don't see anything.,010_Kiki_sad.mp3,2.23,86cbce5034bd8a8d993a
+11,Kiki,sad,You're just trying to cheer me up.,011_Kiki_sad.mp3,1.94,532433fde28e25643493
+12,Kiki,curious,What is it now?,012_Kiki_curious.mp3,1.18,fbd6310bb1601f7aa212
+13,Kiki,sad,They're just sitting there.,013_Kiki_sad.mp3,1.55,eeacc42028d739965ec4
+14,Kiki,angry,That's enough! Nobody is telling the truth!,014_Kiki_angry.mp3,2.78,7b69e4bbadebebcdb367
+15,Kiki,sad,Fun things happen to everybody but me.,015_Kiki_sad.mp3,2.76,6f99dd989be013ad53ec
+16,Kiki,surprised,Huh? A feather! A rainbow feather!,016_Kiki_surprised.mp3,3.06,ecf700e832a658352e77
+17,Kiki,curious,So the rainbow bird was real?,017_Kiki_curious.mp3,2.12,a50b0e5ec2504071966e
+18,Kiki,sorry,"Then the mushrooms really danced, too.",018_Kiki_sorry.mp3,2.7,9ccb1977d274d3b151b6
+19,Kiki,sad,I missed it all. I was too busy being bored.,019_Kiki_sad.mp3,3.56,d2549d62f82b309814a2
+20,Kiki,curious,How do I do that?,020_Kiki_curious.mp3,1.27,f2eedad1b33ccc6d93e6
+21,Kiki,whisper,Okay. I won't say a word.,021_Kiki_whisper.mp3,2.13,58402c8f0aa314db2e28
+22,Kiki,whisper,Shh. Do you hear that? The bamboo is whispering.,022_Kiki_whisper.mp3,3.94,201af52b53234f660397
+23,Kiki,surprised,"A tiny snail, carrying a drop of water!",023_Kiki_surprised.mp3,3.51,753f1e52c2f20883a676
+24,Kiki,excited,And look here! Teeny-tiny footprints!,024_Kiki_excited.mp3,3.06,af989a85e24d510b4a56
+25,Kiki,whisper,Let's follow them. Quietly.,025_Kiki_whisper.mp3,2.36,92b1a56a84a7c50a11de
+26,Kiki,whisper,Don't turn your heads. Look from the side.,026_Kiki_whisper.mp3,2.8,7b4bcae06808157f1f1c
+27,Kiki,whisper,They really are dancing.,027_Kiki_whisper.mp3,1.94,5a48d0279f954b38eb4a
+28,Kiki,excited,I see it! I see it!,028_Kiki_excited.mp3,1.71,6c29e9fa50d4b6a56827
+29,Kiki,laugh,That's okay. It's all in my head now.,029_Kiki_laugh.mp3,3.31,941e1585abb9c8b632f0
+30,Kiki,excited,Bored? I don't have time to be bored!,030_Kiki_excited.mp3,2.8,24601e3a8ff9d7602108
+31,Kiki,proud,There's so much more to notice!,031_Kiki_proud.mp3,2.09,79da9ac6d6163a270413
+32,Kiki,happy,Let it find somebody else who's bored.,032_Kiki_happy.mp3,2.29,ded58ffa6e9eea582274
+33,Kiki,excited,Fufu! Your head!,033_Kiki_excited.mp3,1.82,8748ef8000a8807f48e6
+34,Toby1x,excited,"Kiki, want to play tag?",034_Toby1x_excited.mp3,1.36,1283bcbde95c7d22cbfe
+35,Toby1x,curious,Then let's roll a ball.,035_Toby1x_curious.mp3,1.1,728eae7a156846c44731
+36,Toby1x,curious,How about standing on one leg?,036_Toby1x_curious.mp3,1.5,d2384384431e4c757376
+37,Toby1x,excited,I'll make a funny face! Blaaah!,037_Toby1x_excited.mp3,2.21,5072199a12eca509efbd
+38,Toby1x,shy,"Um, thank you?",038_Toby1x_shy.mp3,1.43,9de9247a02f0baabd198
+39,Toby1x,surprised,Kiki! Behind you! A rainbow bird!,039_Toby1x_surprised.mp3,2.35,83fd0606d54f6ba86591
+40,Toby1x,sad,It just flew away.,040_Toby1x_sad.mp3,1.37,601187cb4b3fb0ace4d4
+41,Toby1x,curious,"No, really! It was right there!",041_Toby1x_curious.mp3,1.82,e1506d1901b400ea4f1d
+42,Toby1x,excited,It had a tail this long!,042_Toby1x_excited.mp3,1.92,09fb0817dc63c5fcc5e4
+43,Toby1x,whisper,What do we do? She keeps missing everything.,043_Toby1x_whisper.mp3,3.03,842a006840259f6c64e4
+44,Toby1x,proud,I told you!,044_Toby1x_proud.mp3,0.98,5970fc1ae3741b922844
+45,Toby1x,whisper,"Kiki, not talking? That's scary.",045_Toby1x_whisper.mp3,2.72,6530c653ccde5adc51c3
+46,Toby1x,excited,"I'm here every day, and I never saw it!",046_Toby1x_excited.mp3,2.4,b6cd2252d6f3dc7aa7df
+47,Toby1x,whisper,They stop at the mushrooms.,047_Toby1x_whisper.mp3,1.83,b3346d81fd6e5b9e112c
+48,Toby1x,laugh,They stopped. You were too loud!,048_Toby1x_laugh.mp3,2.66,24dbfc280cd6cae6cbff
+49,Toby1x,excited,Fufu! Your head!,049_Toby1x_excited.mp3,1.51,3b204a9cadb832082642
+50,Mimi,kind,"Kiki, let's pick some flowers.",050_Mimi_kind.mp3,2.17,7b26d7889f8803d40384
+51,Mimi,curious,But this one has five colors.,051_Mimi_curious.mp3,1.98,96eaf9c3b9ae952b1a6d
+52,Mimi,surprised,"Oh, my! Kiki, turn around, quick!",052_Mimi_surprised.mp3,2.7,76de076eba1a193d2faf
+53,Mimi,excited,The mushrooms were dancing! In a circle!,053_Mimi_excited.mp3,3.15,30d761b439ef8fd625b9
+54,Mimi,shy,They stopped when you turned.,054_Mimi_shy.mp3,1.7,ab1ff5693655ffeaaf24
+55,Mimi,whisper,"She's waiting for it, but she isn't looking.",055_Mimi_whisper.mp3,2.88,60d52fa5692e81f12834
+56,Mimi,kind,"Be still, and look at the little things.",056_Mimi_kind.mp3,2.58,abb30d29d151f3c48a9d
+57,Mimi,happy,It looks like a crown.,057_Mimi_happy.mp3,1.52,760375b6753a1ade0ad7
+58,Mimi,curious,They're smaller than my nail.,058_Mimi_curious.mp3,1.73,28041cdea096a3931c86
+59,Mimi,whisper,They're moving.,059_Mimi_whisper.mp3,1.05,d3203a2b1fff7b138f67
+60,Mimi,curious,"Kiki, your feather is blowing away.",060_Mimi_curious.mp3,2.3,6282d8c97e81e26ffe32
+61,Mimi,excited,Fufu! Your head!,061_Mimi_excited.mp3,1.79,9c22d9d75f6317ef962f
+62,Bao Bao,curious,Maybe they're shy.,062_BaoBao_curious.mp3,1.39,ae268acbf7f9a666b37c
+63,Bao Bao,excited,Everybody! The leaves made a big heart!,063_BaoBao_excited.mp3,3.3,deb75901ab0a1fa51a4b
+64,Bao Bao,curious,It's true. But the wind took it.,064_BaoBao_curious.mp3,2.88,1fdf57c58d8df433391c
+65,Bao Bao,curious,"There's something on your head, Kiki.",065_BaoBao_curious.mp3,2.19,a057f105c40827858006
+66,Bao Bao,kind,It's not over. Try to notice things.,066_BaoBao_kind.mp3,3.28,4490535ddcfc4652ac1a
+67,Bao Bao,whisper,"I'll be quiet, too.",067_BaoBao_whisper.mp3,1.5,23ee87c74426d7eff413
+68,Bao Bao,whisper,"It is. Shhh, shhh.",068_BaoBao_whisper.mp3,2.27,db9cd24143804f049e04
+69,Bao Bao,curious,Whose are they?,069_BaoBao_curious.mp3,0.99,3bfeaa6f2a9cfc8be999
+70,Bao Bao,whisper,They're dancing to the bamboo song.,070_BaoBao_whisper.mp3,2.51,0321400684cf219d0e8f
+71,Bao Bao,happy,Are you still bored?,071_BaoBao_happy.mp3,1.28,72408d5bcb69869444b1
+72,Bao Bao,excited,Fufu! Your head!,072_BaoBao_excited.mp3,2.14,2a2b5a4b6f1677fb56d5
+73,Fufu,sad,Haah. I'm so bored.,073_Fufu_sad.mp3,2.28,d008c89e8be5b772aff7
+74,Fufu,excited,"Today I learned that if we stop and notice, fun is all around us!",074_Fufu_excited.mp3,3.97,289f274f854a7cf2c2db
+75,Fufu,happy,Let's open Fufu's sticker book!,075_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+76,Fufu,curious,"There's nothing to do, and nothing is fun. I'm so...?",076_Fufu_curious.mp3,3.77,68d87c445da78d0f46d6
+77,Fufu,neutral,Bored.,077_Fufu_neutral.mp3,0.74,e66488bf0b89bceeab5e
+78,Fufu,curious,"It's light and soft, and it comes from a bird. It's a...?",078_Fufu_curious.mp3,3.97,ae4425d4c4200fd7895f
+79,Fufu,neutral,Feather.,079_Fufu_neutral.mp3,0.57,63685b54c5df32dab9fd
+80,Fufu,curious,We look closely and see little things we missed before. We...?,080_Fufu_curious.mp3,4.16,bb989e573be21481d73f
+81,Fufu,neutral,Notice.,081_Fufu_neutral.mp3,0.75,437a095851c4c92a68b6

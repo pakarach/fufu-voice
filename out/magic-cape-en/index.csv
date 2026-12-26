@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,proud,Fufu's Magic Cape,001_Fufu_proud.mp3,1.62,aac6242107b180db0240
+2,Fufu,excited,Ta-da! This is my magic cape!,002_Fufu_excited.mp3,2.47,bbd0572de1c3b1e8d9aa
+3,Fufu,proud,"It's magic. When I wear it, nobody can see me.",003_Fufu_proud.mp3,3.41,5f820d4f2165106ffbd8
+4,Fufu,excited,"Watch! One, two, three, poof!",004_Fufu_excited.mp3,3.01,7afb2eb022bb4dc634c3
+5,Fufu,laugh,Hee hee! It works!,005_Fufu_laugh.mp3,2.21,95df7f8b8149589c3734
+6,Fufu,whisper,I'm going to take a cookie.,006_Fufu_whisper.mp3,1.7,0497bfb806fcf70d7d35
+7,Fufu,laugh,"Crunch, crunch! Nobody knows it's me.",007_Fufu_laugh.mp3,3.29,67be75229f065248b9c2
+8,Fufu,excited,Now I'll tickle Toby!,008_Fufu_excited.mp3,1.57,37de3a128619285064f3
+9,Fufu,proud,It's so much fun to be invisible!,009_Fufu_proud.mp3,2.34,ba9492516d29b921a956
+10,Fufu,surprised,Wait. Cake?,010_Fufu_surprised.mp3,1.2,ca46a0de27068f3b2b8e
+11,Fufu,shy,"Um, I want some, too.",011_Fufu_shy.mp3,2.04,6a08e934b237ab46f135
+12,Fufu,sad,Nobody counted me.,012_Fufu_sad.mp3,1.55,7acdbdb6b40ec0ff90a2
+13,Fufu,curious,I'll go sit right in the middle.,013_Fufu_curious.mp3,1.52,7a474a371dc8e7760424
+14,Fufu,sad,"I want to tell it, too.",014_Fufu_sad.mp3,1.52,3d4408190c5567928f0a
+15,Fufu,shy,"Toby, look at me.",015_Fufu_shy.mp3,1.66,4e07480bba2af5236edc
+16,Fufu,excited,Blaaah! Nobody laughs at my funny face.,016_Fufu_excited.mp3,2.88,ddbae64f3ce67722e403
+17,Fufu,sad,"Mimi, I'm right here.",017_Fufu_sad.mp3,1.99,2c47a8e895e99aaf011e
+18,Fufu,scared,What if I really disappeared?,018_Fufu_scared.mp3,1.98,4029081c77ab070e3f13
+19,Fufu,sad,"Magic cape, can you bring me back?",019_Fufu_sad.mp3,2.7,1cd1111ae00ef1d845f3
+20,Fufu,surprised,You can? You really can?,020_Fufu_surprised.mp3,2.05,4bc18315f62c5ef64b99
+21,Fufu,surprised,You saved it for me?,021_Fufu_surprised.mp3,1.48,1a3bc6eeacce77ba42ea
+22,Fufu,happy,"You were pretending, but you still counted me.",022_Fufu_happy.mp3,2.58,cc134ece7dde7ba59945
+23,Fufu,shy,I'm the one who asked for it.,023_Fufu_shy.mp3,1.94,d083e230e35d5aed6a19
+24,Fufu,curious,"Next time, if I say stop, we all stop, okay?",024_Fufu_curious.mp3,3.34,76fbd146e87319ce8bd4
+25,Fufu,excited,I know a new way to use this cape!,025_Fufu_excited.mp3,2.04,190cc13c4efb5ec43a7f
+26,Fufu,happy,We can all get under it. All four of us.,026_Fufu_happy.mp3,2.57,a07c5aaa1a658de5f11d
+27,Fufu,laugh,Right here!,027_Fufu_laugh.mp3,1.57,1f54c663f6fe465a7d85
+28,Fufu,excited,Today I learned that being seen by friends is the best magic of all!,028_Fufu_excited.mp3,3.86,24c2b5ea88cd1b2bc08e
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,"Tie it at your neck, and it flies behind you. It's a...?",030_Fufu_curious.mp3,3.2,a6313ad5cc74072b39bd
+31,Fufu,neutral,Cape.,031_Fufu_neutral.mp3,0.51,8d2550287de433d92961
+32,Fufu,curious,"We can see him, but we play that we can't. We...?",032_Fufu_curious.mp3,3.71,14fe8912217a68495d36
+33,Fufu,neutral,Pretend.,033_Fufu_neutral.mp3,0.78,10fcae3cd3636223ea6e
+34,Fufu,curious,"My friends are looking for me! I call out, I'm...?",034_Fufu_curious.mp3,2.94,3d38df4e632872644931
+35,Fufu,neutral,Right here.,035_Fufu_neutral.mp3,0.75,2b5d0154a12bae65f646
+36,Mimi,curious,Isn't that your blanket?,036_Mimi_curious.mp3,1.41,ae234353713449935d38
+37,Mimi,whisper,"Toby, he's still there.",037_Mimi_whisper.mp3,1.84,cd471965ae2d3bc0f0ed
+38,Mimi,excited,"Oh, my! Where did Fufu go?",038_Mimi_excited.mp3,2.36,348035a44733f8890936
+39,Mimi,excited,There it goes! Who took it?,039_Mimi_excited.mp3,1.98,b734f1d5e8ae15fc8576
+40,Mimi,laugh,It must be a ghost cookie.,040_Mimi_laugh.mp3,2.43,56eb31003544db896e98
+41,Mimi,happy,Fufu isn't here. Should we have some cake?,041_Mimi_happy.mp3,2.6,f72b8b0377b14eeeaea7
+42,Mimi,excited,"Strawberry cake, with lots of cream!",042_Mimi_excited.mp3,2.71,e4ca68108cccd927ab8c
+43,Mimi,curious,"Did you hear something, Toby?",043_Mimi_curious.mp3,1.41,7777142936c59f43c6d3
+44,Mimi,happy,Bao Bao! Come and sit.,044_Mimi_happy.mp3,1.76,7e7da8e2904a5c965251
+45,Mimi,laugh,Toby fell in the pond yesterday. It was so funny!,045_Mimi_laugh.mp3,4.15,7db3bb60d05f932ac4c2
+46,Mimi,curious,How strange. It's so quiet in here.,046_Mimi_curious.mp3,2.83,d7165be605f3360ed1a1
+47,Mimi,scared,Is Fufu crying?,047_Mimi_scared.mp3,1.54,7e6e3dc19c70a011dae4
+48,Mimi,sorry,"Take it off, quick! Fufu, I can see you!",048_Mimi_sorry.mp3,3.7,459ce3f2e1eb0c4ca96c
+49,Mimi,kind,From your ears to your tail.,049_Mimi_kind.mp3,1.9,176219713f0f85e5d644
+50,Mimi,sorry,I'm sorry. We pretended too long.,050_Mimi_sorry.mp3,2.52,39b20aa96921e6b0122b
+51,Mimi,happy,It's so warm. We're all right here.,051_Mimi_happy.mp3,2.8,1a277c0e27b11e839a95
+52,Mimi,laugh,Right here!,052_Mimi_laugh.mp3,1.54,0243df9cb4202612901f
+53,Toby1x,surprised,Wow! Really?,053_Toby1x_surprised.mp3,1.14,81a2d136940585d348ed
+54,Toby1x,scared,Does it hurt when you disappear?,054_Toby1x_scared.mp3,1.64,63764f74868f8c130f88
+55,Toby1x,whisper,Let's pretend we can't see him.,055_Toby1x_whisper.mp3,1.9,efe3fcae8de3f5d0490a
+56,Toby1x,excited,He's gone! Even his tail is gone!,056_Toby1x_excited.mp3,2.47,30198f0391db958e4a80
+57,Toby1x,surprised,Look! A flying cookie!,057_Toby1x_surprised.mp3,1.79,9d997e74a1952036c2f6
+58,Toby1x,laugh,It even bumped my cheek!,058_Toby1x_laugh.mp3,2.07,aaa8aedc18e3386467ba
+59,Toby1x,curious,"Where is that crunching from, Mimi?",059_Toby1x_curious.mp3,1.71,834d7d7c89b1cab3f62e
+60,Toby1x,laugh,Ha ha! The wind is tickling me!,060_Toby1x_laugh.mp3,2.7,31e5ff97ede9262be7ba
+61,Toby1x,cheer,Cake! Yay!,061_Toby1x_cheer.mp3,1.46,6b4280966ad0ee51cc83
+62,Toby1x,happy,"Just two pieces. One for me, one for Mimi.",062_Toby1x_happy.mp3,2.71,e008bb4d9f35e1fc1431
+63,Toby1x,proud,Nope. Just the wind.,063_Toby1x_proud.mp3,1.37,6351d5b2c3c530e4dad2
+64,Toby1x,whisper,He's invisible. Pretend you can't see him.,064_Toby1x_whisper.mp3,2.81,3f4d3c13fef9c436ddd0
+65,Toby1x,proud,I don't see anybody.,065_Toby1x_proud.mp3,1.16,25bc54a6a7639e73aeb5
+66,Toby1x,scared,I thought he was having fun!,066_Toby1x_scared.mp3,1.52,905f62b3a3aea9168fa1
+67,Toby1x,sorry,"I can see you, too. I always could.",067_Toby1x_sorry.mp3,2.71,db63ef4b3b2c8c29744f
+68,Toby1x,kind,And three slices of cake. The big one is yours.,068_Toby1x_kind.mp3,2.86,6e07190327c1b1a66ee3
+69,Toby1x,happy,I promise.,069_Toby1x_happy.mp3,0.96,6c5d1f1dc1ce16732535
+70,Toby1x,shy,Mine.,070_Toby1x_shy.mp3,0.83,a4e11bd006b2d1c61bf0
+71,Toby1x,whisper,Now nobody can see us.,071_Toby1x_whisper.mp3,1.71,7a365a019900580bd955
+72,Toby1x,laugh,Right here!,072_Toby1x_laugh.mp3,1.33,ebf3502c207e1f8a5ea6
+73,Bao Bao,happy,Hello! I brought some buns.,073_BaoBao_happy.mp3,2.47,e022a28adef63372bbb7
+74,Bao Bao,curious,Where's Fufu?,074_BaoBao_curious.mp3,1.23,78cae19b212f0ea5956b
+75,Bao Bao,happy,Oh! Then there are three buns. One each.,075_BaoBao_happy.mp3,3.38,aa37772e2b35355a4d46
+76,Bao Bao,laugh,Ha ha! Tell me about it!,076_BaoBao_laugh.mp3,3.01,e57dd10265b99912d8b6
+77,Bao Bao,surprised,Oh? I hear sniffles under the cape.,077_BaoBao_surprised.mp3,2.99,77b00fea8488880bc952
+78,Bao Bao,kind,There were four buns. I saved one for you.,078_BaoBao_kind.mp3,3.2,17564ef36771d26c0d70
+79,Bao Bao,curious,How?,079_BaoBao_curious.mp3,0.8,9a94bc53989c99b29762
+80,Bao Bao,laugh,Whose feet are so cold?,080_BaoBao_laugh.mp3,2.84,322eced19d06745aa21c
+81,Bao Bao,laugh,Right here!,081_BaoBao_laugh.mp3,1.91,d11b8285d5ee44fc5955
+82,Mr. Geo,curious,"Now, where did all the children go?",082_MrGeo_curious.mp3,2.16,46275e73a090b6f81133

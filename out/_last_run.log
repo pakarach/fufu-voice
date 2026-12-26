@@ -155,6 +155,8 @@ little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
 lost-voice-th lines 86 generated 0 errors 0
+magic-cape-en lines 82 generated 81 errors 0
+magic-cape-th lines 82 generated 81 errors 0
 manners-1-en lines 70 generated 0 errors 0
 manners-1-th lines 70 generated 0 errors 0
 manners-2-en lines 81 generated 0 errors 0
@@ -181,14 +183,16 @@ mimi-cloud-en lines 101 generated 0 errors 0
 mimi-cloud-th lines 101 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
 mimi-fix-th lines 4 generated 0 errors 0
-mimi-leaving-en lines 134 generated 0 errors 0
+mimi-leaving-en lines 134 generated/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+ 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
 monster-door-en lines 87 generated 0 errors 0
 monster-door-th lines 87 generated 0 errors 0
-moon-follows-en lines 79 generated 78 errors 0
-moon-follows-th lines 79 generated 78 errors 0
+moon-follows-en lines 79 generated 0 errors 0
+moon-follows-th lines 79 generated 0 errors 0
 mountain-echo-en lines 92 generated 0 errors 0
 mountain-echo-th lines 92 generated 0 errors 0
 new-year-market-en lines 110 generated 0 errors 0
@@ -265,6 +269,8 @@ snow-day-loop-en lines 100 generated 0 errors 0
 snow-day-loop-th lines 100 generated 0 errors 0
 snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
+so-bored-en lines 81 generated 80 errors 0
+so-bored-th lines 81 generated 80 errors 0
 stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
 stubborn-lid-en lines 78 generated 0 errors 0
