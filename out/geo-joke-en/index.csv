@@ -1,0 +1,84 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Mr. Geo Tells a Joke,001_MrGeo_happy.mp3,1.79,e4e17f30095518bff391
+2,Mr. Geo,excited,"Today, I have a joke for you!",002_MrGeo_excited.mp3,2.23,0e74a40dec2bb5d3192c
+3,Mr. Geo,proud,What is five plus five?,003_MrGeo_proud.mp3,2.0,4e72e0111636f1535c87
+4,Mr. Geo,laugh,Correct! Ha ha ha! Ten!,004_MrGeo_laugh.mp3,3.2,908af273bd1da695195f
+5,Mr. Geo,happy,That's it.,005_MrGeo_happy.mp3,0.75,8db61bcf1ab46305cf52
+6,Mr. Geo,curious,It wasn't funny?,006_MrGeo_curious.mp3,0.98,c59d5c88d114d3241ea0
+7,Mr. Geo,proud,Then I have another one. It's two times funnier.,007_MrGeo_proud.mp3,2.95,137bc79d6b6f9ee36722
+8,Mr. Geo,excited,Why did the chicken cross the road?,008_MrGeo_excited.mp3,2.06,dc18f526377e1fbab69f
+9,Mr. Geo,proud,"Because it looked left and right, and it was safe.",009_MrGeo_proud.mp3,3.3,bc502dd7c31b09474306
+10,Mr. Geo,happy,Home. And right on time.,010_MrGeo_happy.mp3,2.08,ec675abaae4f747a2271
+11,Mr. Geo,sad,"My jokes aren't funny, are they?",011_MrGeo_sad.mp3,1.93,58a48cbf58b49dd268c1
+12,Mr. Geo,shy,I practiced in the mirror for seven days.,012_MrGeo_shy.mp3,2.84,2f531ed08ffa8e6d7378
+13,Mr. Geo,sad,I'm good at numbers and words. But I failed at funny.,013_MrGeo_sad.mp3,4.1,050ce4961b2c0de5422e
+14,Mr. Geo,shy,Because I love the sound of you laughing.,014_MrGeo_shy.mp3,2.45,91ac85b2237f1b57251d
+15,Mr. Geo,surprised,So I'm the student?,015_MrGeo_surprised.mp3,1.49,8225d5bb36fa8616ecfe
+16,Mr. Geo,curious,"Blah, sir.",016_MrGeo_curious.mp3,1.04,b368abc626e896d57788
+17,Mr. Geo,curious,Toot. Did I do it right?,017_MrGeo_curious.mp3,1.44,3658aff32db1997979a5
+18,Mr. Geo,happy,Let me try again. A penguin with a long neck.,018_MrGeo_happy.mp3,3.35,343004749c4a0f14ddef
+19,Mr. Geo,proud,Let me write that down. Almost funny.,019_MrGeo_proud.mp3,2.64,858fd94fa3624bf60783
+20,Mr. Geo,sad,I think I'll sit down for a while.,020_MrGeo_sad.mp3,1.87,6a110124cc8517bd9ae0
+21,Mr. Geo,surprised,Oh! Why is this chair so soft?,021_MrGeo_surprised.mp3,2.66,1e8b006f3b3aab6780af
+22,Mr. Geo,scared,Cake! I'm so sorry!,022_MrGeo_scared.mp3,2.21,628f34ae75ead8872fda
+23,Mr. Geo,surprised,A tail? Where? Where is it?,023_MrGeo_surprised.mp3,2.48,ad61be273f492fdf6530
+24,Mr. Geo,scared,Now my glasses fell off! I can't see!,024_MrGeo_scared.mp3,2.92,61b43cf90de299d4363e
+25,Mr. Geo,surprised,You're laughing. You're really laughing!,025_MrGeo_surprised.mp3,2.66,120f127c8c7e60f9ccee
+26,Mr. Geo,curious,But I didn't tell a joke.,026_MrGeo_curious.mp3,1.57,54495eb0c99a36db6846
+27,Mr. Geo,laugh,Ha ha! Now I'm laughing at myself.,027_MrGeo_laugh.mp3,3.41,a6c4438fea879604f414
+28,Mr. Geo,sorry,"But I owe you a cake, Ollie.",028_MrGeo_sorry.mp3,1.78,e8ea93a38baaaa566a80
+29,Mr. Geo,proud,Then let me try again. One last joke.,029_MrGeo_proud.mp3,2.88,c629543b5c65982cfc12
+30,Mr. Geo,curious,"What is tall, has a long neck, and sits on cake?",030_MrGeo_curious.mp3,3.71,f575eabdf4ff46662c68
+31,Mr. Geo,laugh,Correct! Ha ha ha!,031_MrGeo_laugh.mp3,2.21,a8d39c75dcd48fcda2ca
+32,Mimi,curious,"Mr. Geo, telling a joke?",032_Mimi_curious.mp3,2.09,bc501cf47c51d200cb0d
+33,Mimi,whisper,"Ollie, which part was the funny part?",033_Mimi_whisper.mp3,2.59,b7eab8fecaf01de431aa
+34,Mimi,kind,"Um, it was very correct.",034_Mimi_kind.mp3,2.07,ca8661b28fa63564eb0e
+35,Mimi,whisper,It's so silent.,035_Mimi_whisper.mp3,1.48,35490f8c92b9a61aafc1
+36,Mimi,whisper,So silent that I can hear Ollie's tummy.,036_Mimi_whisper.mp3,3.23,4cfb47a066c942bd3f61
+37,Mimi,curious,Why do you want to tell jokes?,037_Mimi_curious.mp3,1.73,c91853dcf03bd1be2ea9
+38,Mimi,shy,You look like you have a toothache.,038_Mimi_shy.mp3,2.06,a2787250e978eac46d22
+39,Mimi,excited,Lesson three! Walk like a penguin!,039_Mimi_excited.mp3,2.65,f25371b8a73a1aa6176c
+40,Mimi,kind,Should we tell him he doesn't have to be funny?,040_Mimi_kind.mp3,2.28,5466fd76fcd55be71493
+41,Mimi,laugh,You're chasing your own tail!,041_Mimi_laugh.mp3,2.37,eba563127f33951dcd09
+42,Mimi,laugh,Ha ha ha ha!,042_Mimi_laugh.mp3,1.5,38273be132b05c81df1e
+43,Mimi,kind,You were just being you. That's the best kind of funny.,043_Mimi_kind.mp3,3.3,401f3ad30ad76d4acbe4
+44,Mimi,laugh,It's the funniest cake in the world.,044_Mimi_laugh.mp3,2.92,d548978f4a795f0b3657
+45,Mimi,excited,Mr. Geo!,045_Mimi_excited.mp3,1.32,2d5edd2f56e236b20c03
+46,Mimi,laugh,That one was really funny!,046_Mimi_laugh.mp3,2.45,8f84e7ef0db00a0a3f98
+47,Toby1x,excited,I'm ready to laugh!,047_Toby1x_excited.mp3,1.28,321eef1808ca52dac7f7
+48,Toby1x,curious,Is that it?,048_Toby1x_curious.mp3,0.63,783eb6d84aec6642d933
+49,Toby1x,whisper,Maybe it's inside the ten.,049_Toby1x_whisper.mp3,1.64,5b2a8c0f3cdeb70e8d8d
+50,Toby1x,excited,Why? Why?,050_Toby1x_excited.mp3,1.27,349687e7e9d39647ad28
+51,Toby1x,curious,Then where did it go?,051_Toby1x_curious.mp3,1.12,4eeae548c5bd34195b51
+52,Toby1x,whisper,I can hear a cricket.,052_Toby1x_whisper.mp3,1.32,c8c670fe062e40f193fe
+53,Toby1x,proud,Then I'll be the teacher! The funny teacher!,053_Toby1x_proud.mp3,2.47,7dc69d9847b543e52e8c
+54,Toby1x,excited,Lesson one! Make this face! Blaaah!,054_Toby1x_excited.mp3,2.91,28aa3d2b3c8f85b9c25d
+55,Toby1x,laugh,"You have to stick your tongue out, like this!",055_Toby1x_laugh.mp3,2.37,c6ec7e6eb992d6dea64e
+56,Toby1x,sad,Yes. But you're too polite.,056_Toby1x_sad.mp3,2.26,421a6edcf0d7e756c08f
+57,Toby1x,whisper,What do we do? He's sad.,057_Toby1x_whisper.mp3,2.14,db8c487517644dc5137f
+58,Toby1x,laugh,Ha ha! The cream looks like a tail!,058_Toby1x_laugh.mp3,2.74,64f10fdee013dcb7b08b
+59,Toby1x,laugh,Ha ha ha ha!,059_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
+60,Toby1x,laugh,My tummy hurts! I can't stop!,060_Toby1x_laugh.mp3,2.53,c420d8cb374780cbabc3
+61,Toby1x,excited,Go ahead!,061_Toby1x_excited.mp3,0.71,45a890826cf56fa0dc1c
+62,Toby1x,excited,Mr. Geo!,062_Toby1x_excited.mp3,1.3,a14c1f7341632e6737a7
+63,Ollie,curious,Ten?,063_Ollie_curious.mp3,0.63,4ba9e6bee0e54a8d98fe
+64,Ollie,whisper,I'm still looking for it.,064_Ollie_whisper.mp3,1.75,3c3eb37ba77db9539dd8
+65,Ollie,shy,What a good chicken.,065_Ollie_shy.mp3,1.65,ac8d543568d568d97d87
+66,Ollie,kind,"No, no! I'm laughing on the inside.",066_Ollie_kind.mp3,2.72,9a4c2237b89356a7fa8a
+67,Ollie,proud,Lesson two! Make a funny sound! Toot!,067_Ollie_proud.mp3,3.6,75677e980bc806d12d68
+68,Ollie,curious,Almost! That was almost funny!,068_Ollie_curious.mp3,2.62,c337a78dcae3ab72b118
+69,Ollie,scared,Mr. Geo! That's my cake!,069_Ollie_scared.mp3,2.51,3fc65b1af4cb09674f9f
+70,Ollie,laugh,You look just like Toby!,070_Ollie_laugh.mp3,2.58,54f492eb5692240c1538
+71,Ollie,laugh,They're on your horns!,071_Ollie_laugh.mp3,2.23,561596285c30b4094bda
+72,Ollie,laugh,Ha ha ha ha!,072_Ollie_laugh.mp3,2.02,d3b127da0e7cc01fd100
+73,Ollie,happy,I like the chicken joke. It's nice and safe.,073_Ollie_happy.mp3,2.8,8156681b9f5a59e4f6f2
+74,Ollie,kind,That's okay. It was worth it.,074_Ollie_kind.mp3,2.08,3501b297520c0084c318
+75,Ollie,excited,Mr. Geo!,075_Ollie_excited.mp3,1.49,1a17a13ea43824a1e9c0
+76,Fufu,excited,"Today I learned that if it doesn't work, we can try again and laugh together!",076_Fufu_excited.mp3,4.22,a9ecedbe7b264777d134
+77,Fufu,happy,Let's open Fufu's sticker book!,077_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+78,Fufu,curious,It's a very short story that makes us laugh. It's a...?,078_Fufu_curious.mp3,3.32,92208faf15f21d5d6990
+79,Fufu,neutral,Joke.,079_Fufu_neutral.mp3,0.61,f52d08fa49b209b4c738
+80,Fufu,curious,"There's no sound at all, only a cricket. The room is...?",080_Fufu_curious.mp3,3.85,181331840221ed3077af
+81,Fufu,neutral,Silent.,081_Fufu_neutral.mp3,0.84,7ebe9f8cda413c9b2b3c
+82,Fufu,curious,It didn't work the first time. That's okay. We...?,082_Fufu_curious.mp3,3.13,77c12df819cfdd3f7857
+83,Fufu,neutral,Try again.,083_Fufu_neutral.mp3,0.79,5b11311e187e39a34959

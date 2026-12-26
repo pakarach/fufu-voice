@@ -119,6 +119,8 @@ fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 fun-train-en lines 80 generated 0 errors 0
 fun-train-th lines 80 generated 0 errors 0
+geo-joke-en lines 83 generated 79 errors 0
+geo-joke-th lines 83 generated 82 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
 glass-glove-en lines 122 generated 0 errors 0
@@ -187,8 +189,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
-mixed-mail-en lines 84 generated 82 errors 0
-mixed-mail-th lines 84 generated 82 errors 0
+mixed-mail-en lines 84 generated 0 errors 0
+mixed-mail-th lines 84 generated 0 errors 0
 monster-door-en lines 87 generated 0 errors 0
 monster-door-th lines 87 generated 0 errors 0
 moon-follows-en lines 79 generated 0 errors 0
@@ -237,6 +239,8 @@ routine-7-en lines 73 generated 0 errors 0
 routine-7-th lines 73 generated 0 errors 0
 routine-8-en lines 65 generated 0 errors 0
 routine-8-th lines 65 generated 0 errors 0
+runaway-balloon-en lines 76 generated 74 errors 0
+runaway-balloon-th lines 76 generated 75 errors 0
 santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
