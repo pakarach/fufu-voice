@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Song That Got Stuck,001_Fufu_curious.mp3,1.63,c67ef9504c3ff62cb4f9
+2,Fufu,happy,"La la la, la la la, la la laa!",002_Fufu_happy.mp3,3.03,399f940bf3f7661534e4
+3,Fufu,curious,I don't know. It's been in my head all morning.,003_Fufu_curious.mp3,2.66,8d5822a1a20800467eed
+4,Fufu,neutral,I'm going to stop now.,004_Fufu_neutral.mp3,1.2,b0285fbd49a811f28e90
+5,Fufu,surprised,"La la la, la la la... Oh! I can't stop!",005_Fufu_surprised.mp3,3.3,a5fbd28ad689e7b53d8a
+6,Fufu,curious,How do I get it out?,006_Fufu_curious.mp3,1.29,3031ef1e13fecec294e3
+7,Fufu,surprised,"Now you have it, too!",007_Fufu_surprised.mp3,1.44,780fcdf3d2d1787aea72
+8,Fufu,whisper,Okay. We'll be quiet.,008_Fufu_whisper.mp3,1.88,820d85f46f8f45bfd21f
+9,Fufu,neutral,Maybe I can just hum it softly.,009_Fufu_neutral.mp3,2.0,2311bb914ff6687c214a
+10,Fufu,scared,Now three of us have it!,010_Fufu_scared.mp3,1.62,670e4c6be7621a93d3a4
+11,Fufu,scared,"Don't come close, Mr. Geo! You'll catch the song!",011_Fufu_scared.mp3,3.08,4f84382badeabeba3ecb
+12,Fufu,happy,"La la la, la la la, la la laa!",012_Fufu_happy.mp3,3.03,399f940bf3f7661534e4
+13,Fufu,curious,Why won't this song ever end?,013_Fufu_curious.mp3,2.27,6bd7df96158befae034b
+14,Fufu,excited,Then let's make one!,014_Fufu_excited.mp3,1.43,d562cd3991ac8287ba9c
+15,Fufu,curious,It's tired. It wants to rest.,015_Fufu_curious.mp3,2.48,c280a72db6549bf211cf
+16,Fufu,kind,"La la la, la la laa, sleep tight.",016_Fufu_kind.mp3,3.09,ab4f091ef3a957da00c4
+17,Fufu,happy,The song really ended.,017_Fufu_happy.mp3,1.71,a36c4dbb2c972c94b401
+18,Fufu,curious,Where did that song come from?,018_Fufu_curious.mp3,1.66,27d232d6fdb075d56a0f
+19,Fufu,surprised,So I caught it from you!,019_Fufu_surprised.mp3,1.66,93d9914c4eb98276cf3b
+20,Fufu,excited,"Today, Fufu learned about a stuck song! Sing it to the end, and it can rest!",020_Fufu_excited.mp3,5.12,9f3fe2c7c4f1172091b4
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,"You hear it once, and it plays in your head all day. It's a...?",022_Fufu_curious.mp3,3.79,0825f09b06b5dba77150
+23,Fufu,neutral,Stuck song.,023_Fufu_neutral.mp3,1.08,305f308dc856338fffa8
+24,Fufu,curious,"Your mouth is closed, but music still comes out. You...?",024_Fufu_curious.mp3,3.66,4162d7f2a86c4a5ea3db
+25,Fufu,neutral,Hum.,025_Fufu_neutral.mp3,0.69,f80869177ddedd775bd2
+26,Fufu,curious,It's the last part of a song. Then the song is done. It's the...?,026_Fufu_curious.mp3,3.99,00c545c7e5f8c67e4d3e
+27,Fufu,neutral,Ending.,027_Fufu_neutral.mp3,0.69,7a82aeaafe3732dd0b22
+28,Bao Bao,curious,"Fufu, what song is that?",028_BaoBao_curious.mp3,2.34,ecb5265be8f65d6c2d72
+29,Bao Bao,laugh,You have a stuck song!,029_BaoBao_laugh.mp3,2.64,a9705e418f6a2e0f308a
+30,Bao Bao,kind,Let Bao Bao look in your ear.,030_BaoBao_kind.mp3,1.92,f0dd3ebcb23f7cacba90
+31,Bao Bao,neutral,I don't see any song in here.,031_BaoBao_neutral.mp3,2.07,00c93d1b392521b9a1c9
+32,Bao Bao,happy,"La la la, la la la!",032_BaoBao_happy.mp3,2.15,d61899eb596eb0e2a6a9
+33,Bao Bao,scared,"Oh, no! It won't leave my head!",033_BaoBao_scared.mp3,2.73,6dd763cf811d6498f9bc
+34,Bao Bao,whisper,"Hmm hmm hmm, hmm hmm hmm!",034_BaoBao_whisper.mp3,3.39,e84153b0c10bd75eedb1
+35,Bao Bao,sorry,Sorry. It just slipped out.,035_BaoBao_sorry.mp3,2.65,9e7ee063822dc0f4993d
+36,Bao Bao,happy,I'm thinking about buns... La la la!,036_BaoBao_happy.mp3,2.91,5faee99b34294eaef7f2
+37,Bao Bao,curious,"Mr. Geo, your foot is moving.",037_BaoBao_curious.mp3,2.76,c5753f8f0dbeb8e079dd
+38,Bao Bao,curious,"After la la laa, it goes back to the start.",038_BaoBao_curious.mp3,3.25,1b617dd7f25c3115ebaa
+39,Bao Bao,scared,Too loud! Bao Bao jumped!,039_BaoBao_scared.mp3,2.56,01e9c41d35348e8e2581
+40,Bao Bao,proud,"La la la, la la laa, yum!",040_BaoBao_proud.mp3,3.21,604917dc8f13210b1808
+41,Bao Bao,surprised,It's quiet.,041_BaoBao_surprised.mp3,1.29,6224dfa4ebb15b060548
+42,Bao Bao,sad,But now I miss it.,042_BaoBao_sad.mp3,1.54,f6eb2e8c44bfb4e7dcdf
+43,Kiki,sleepy,Kiki is taking a nap. Please be quiet.,043_Kiki_sleepy.mp3,3.35,f0adbeb891ddace18b43
+44,Kiki,sleepy,Hmm hmm hmm... Huh?,044_Kiki_sleepy.mp3,1.84,44455864f45c7073948c
+45,Kiki,surprised,The song got into Kiki's dream!,045_Kiki_surprised.mp3,2.27,5d26906dbad209cab453
+46,Kiki,excited,Why is it so fun? La la la!,046_Kiki_excited.mp3,2.83,9a0bdd789504ecafa21f
+47,Kiki,curious,Let's think about something else.,047_Kiki_curious.mp3,1.71,54587e77dcd9c54509ed
+48,Kiki,laugh,Even the buns are singing!,048_Kiki_laugh.mp3,2.51,9b9b5b8d3869d200abb1
+49,Kiki,excited,"Want to bet, Mr. Geo?",049_Kiki_excited.mp3,1.82,e16bb60a15b808c1dc49
+50,Kiki,laugh,You have it worse than all of us!,050_Kiki_laugh.mp3,2.79,ec44fe59531f0fada009
+51,Kiki,excited,Oh! It has no ending!,051_Kiki_excited.mp3,2.34,4428e7853404165eab30
+52,Kiki,proud,"La la la, la la laa, boom!",052_Kiki_proud.mp3,2.78,2626691f6b7fc6f1dfe8
+53,Kiki,laugh,That just makes me hungry!,053_Kiki_laugh.mp3,2.34,56484b0d843a84e08654
+54,Kiki,curious,"Kiki's head is quiet, too.",054_Kiki_curious.mp3,1.97,aa0285f3eef7a4cbf8b4
+55,Kiki,surprised,"Wait! Is that your song, Mr. Geo?",055_Kiki_surprised.mp3,2.69,c82d587e05d27219ed92
+56,Kiki,laugh,We won't tell! Then the song would stop!,056_Kiki_laugh.mp3,3.42,a10d6ba0afc238567e0f
+57,Mr. Geo,happy,Hello! What are you all doing?,057_MrGeo_happy.mp3,1.75,621ffd634cc3b4c5fb10
+58,Mr. Geo,proud,I'm a grown-up. I won't catch it.,058_MrGeo_proud.mp3,2.23,0234c41c8f84bc6ff9bc
+59,Mr. Geo,neutral,I feel nothing.,059_MrGeo_neutral.mp3,1.21,e8d8df853d1a94027a1c
+60,Mr. Geo,surprised,Oh! My foot is doing it by itself!,060_MrGeo_surprised.mp3,2.65,eedfc25f361d2db15dce
+61,Mr. Geo,excited,"La la la, la la la, la la laa!",061_MrGeo_excited.mp3,3.2,72eb0da0b8c174b71307
+62,Mr. Geo,kind,Listen. How does the song want to end?,062_MrGeo_kind.mp3,2.71,64e75be448bbb86878ad
+63,Mr. Geo,happy,I'm going to go water the plants.,063_MrGeo_happy.mp3,1.58,08029cd48cb8ed532602
+64,Mr. Geo,happy,"La la la, la la la, la la laa!",064_MrGeo_happy.mp3,2.96,d9483a6563ff37326241
+65,Mr. Geo,shy,I sing it every morning when I water the plants.,065_MrGeo_shy.mp3,2.8,1e867df73357509280a2
+66,Mr. Geo,curious,How did that ending go again?,066_MrGeo_curious.mp3,1.49,3f18f548085999bcc596

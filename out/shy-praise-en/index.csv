@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,shy,Bao Bao and the Nice Words,001_BaoBao_shy.mp3,2.5,8c92a08f5fff02fdb8e8
+2,Bao Bao,shy,"No, no. It's not good at all.",002_BaoBao_shy.mp3,3.23,a556051434af14c82518
+3,Bao Bao,shy,I'm not good. I just colored and colored.,003_BaoBao_shy.mp3,4.08,95a0a9ab6556a023230d
+4,Bao Bao,scared,"No, it doesn't. Not at all!",004_BaoBao_scared.mp3,2.65,f6fd217af4146133c591
+5,Bao Bao,curious,"Mimi, what's wrong?",005_BaoBao_curious.mp3,1.73,514cec24fdddd10855e8
+6,Bao Bao,surprised,I didn't mean it that way!,006_BaoBao_surprised.mp3,1.75,6b377b175e74724d8866
+7,Bao Bao,shy,I feel shy. My whole face gets hot.,007_BaoBao_shy.mp3,3.6,33952cf511a3a9f9cba2
+8,Bao Bao,sad,And what if my next picture isn't as good?,008_BaoBao_sad.mp3,2.95,1215de0bb45a734e37a4
+9,Bao Bao,curious,How do I take it?,009_BaoBao_curious.mp3,1.26,460bd79a81d225ae9004
+10,Bao Bao,scared,That's harder than drawing!,010_BaoBao_scared.mp3,1.98,6b215deb99b5220e0af4
+11,Bao Bao,shy,N... no...,011_BaoBao_shy.mp3,1.35,9c014ab30be0206b85e1
+12,Bao Bao,neutral,Th... thank... you.,012_BaoBao_neutral.mp3,1.77,e5ecb3d5ee054ffd2d88
+13,Bao Bao,surprised,It's so warm. Like a fresh bun!,013_BaoBao_surprised.mp3,3.25,d5cf9c797cf91c5c5b7e
+14,Bao Bao,happy,Can I pick up the hearts on the floor?,014_BaoBao_happy.mp3,1.9,c43da710ce31b4f8ffb1
+15,Bao Bao,curious,This one is from Kiki. This one is from Mimi.,015_BaoBao_curious.mp3,3.61,b1b4243cc69f4d14e46a
+16,Bao Bao,shy,I forgot to draw myself.,016_BaoBao_shy.mp3,2.29,aa23bc26075a24b5e4a0
+17,Bao Bao,shy,How did you know?,017_BaoBao_shy.mp3,1.46,10728738fbeb6bcaeae1
+18,Bao Bao,laugh,Perfect! My tummy is very round!,018_BaoBao_laugh.mp3,4.33,272e6c13ba77689cb226
+19,Bao Bao,happy,It's beautiful! You're all so good!,019_BaoBao_happy.mp3,3.82,b0cce3e2b573434c5cac
+20,Kiki,surprised,"Wow! Bao Bao, your picture is beautiful!",020_Kiki_surprised.mp3,3.57,d63a3c29969388161d60
+21,Kiki,curious,Huh? My nice words bounced right off!,021_Kiki_curious.mp3,2.65,1e8039ebcb1918ba8714
+22,Kiki,curious,That bear looks so real.,022_Kiki_curious.mp3,1.93,8e018f315fe98818c3dd
+23,Kiki,laugh,There it goes! We can't pick them all up!,023_Kiki_laugh.mp3,3.25,e7c87b3455a788c70536
+24,Kiki,happy,"Mr. Geo, your mustache looks great today!",024_Kiki_happy.mp3,3.31,2e0e61bcce8ebb0c6c3a
+25,Kiki,laugh,There are hearts all over the room!,025_Kiki_laugh.mp3,2.93,886cee68ef3889c3e7a9
+26,Kiki,proud,They're nice words nobody wanted.,026_Kiki_proud.mp3,2.45,dbd61abc17e4b288a53c
+27,Kiki,curious,Then why won't you take them?,027_Kiki_curious.mp3,1.68,8d9b22b97296e1ee03c0
+28,Kiki,happy,Then say thank you. That's all!,028_Kiki_happy.mp3,2.16,b4949cedd9496dcd4842
+29,Kiki,excited,Don't bounce it! Don't bounce it!,029_Kiki_excited.mp3,1.93,735ce256240f3e052151
+30,Kiki,laugh,You're asking for it yourself!,030_Kiki_laugh.mp3,2.41,a6d014e5e4661e36e0ba
+31,Kiki,excited,"Mr. Geo took it, too!",031_Kiki_excited.mp3,2.08,34724d9567c218a1de83
+32,Kiki,curious,"Bao Bao, you're the one missing from the picture!",032_Kiki_curious.mp3,2.93,f584714bca1d08bb1314
+33,Kiki,excited,Kiki will draw the ears!,033_Kiki_excited.mp3,1.86,cb6791696bf28e01ef2c
+34,Kiki,proud,All done! Now everybody is here.,034_Kiki_proud.mp3,2.59,1aec55892d326d478e60
+35,Mimi,happy,"What pretty colors! You're so good, Bao Bao!",035_Mimi_happy.mp3,3.43,98e17714b91553471327
+36,Mimi,surprised,"Mine bounced off, too!",036_Mimi_surprised.mp3,1.58,a93f58c7c77297223115
+37,Mimi,curious,Everybody is in the picture. Huh? Who's missing?,037_Mimi_curious.mp3,3.49,e36168bcbd401d5e2ad2
+38,Mimi,laugh,"It bounced off him, too!",038_Mimi_laugh.mp3,2.4,2b84cbe3f1fa2ead998c
+39,Mimi,sad,My nice words are on the floor.,039_Mimi_sad.mp3,2.04,62ddfa092226372299c0
+40,Mimi,sad,"I really meant it, you know.",040_Mimi_sad.mp3,1.58,66449b8842353f914290
+41,Mimi,sad,"When you said it's not true, it felt like I was lying.",041_Mimi_sad.mp3,3.74,8f72fe943a2af42a78ac
+42,Mimi,kind,Can't you be shy and still take it?,042_Mimi_kind.mp3,2.02,2d5750616fd7e4bda31a
+43,Mimi,happy,"Hold out your hands, and just take it.",043_Mimi_happy.mp3,2.06,7799c5026b886ab251bf
+44,Mimi,kind,"Let's try. Bao Bao, your picture is beautiful.",044_Mimi_kind.mp3,3.7,3733d5c707146e7a59db
+45,Mimi,excited,You took it!,045_Mimi_excited.mp3,1.04,7a7ac584d8271c140474
+46,Mimi,happy,"You're so kind, Mr. Geo.",046_Mimi_happy.mp3,1.99,d54c10588d6eeedec574
+47,Mimi,happy,Of course! They're all yours.,047_Mimi_happy.mp3,2.16,928cb178cfc94ab2b9f1
+48,Mimi,kind,"You didn't forget. You were shy, weren't you?",048_Mimi_kind.mp3,2.84,cac4eb6d93ddb1001544
+49,Mimi,happy,I'll draw the red cheeks.,049_Mimi_happy.mp3,1.42,c00eed2c6b7493ea7bae
+50,Mimi,laugh,"No, no... Oops! Thank you!",050_Mimi_laugh.mp3,3.17,a791dd75270b28e70cd8
+51,Mr. Geo,happy,What are you all doing?,051_MrGeo_happy.mp3,1.14,10aa64f373d7bfce78ae
+52,Mr. Geo,shy,"Oh, no, no. I didn't even comb it.",052_MrGeo_shy.mp3,2.53,a957f16b20317f7e47c6
+53,Mr. Geo,curious,Where did all these hearts come from?,053_MrGeo_curious.mp3,1.88,74f258c097a21ae032a1
+54,Mr. Geo,shy,"I get shy, too.",054_MrGeo_shy.mp3,1.4,41d4a6c6154baed003ee
+55,Mr. Geo,curious,"Yes, how? I'd like to know, too.",055_MrGeo_curious.mp3,2.31,20b6597dad5694c34635
+56,Mr. Geo,proud,My turn! Say something nice to me!,056_MrGeo_proud.mp3,2.45,87e70bbe103adb97b1a0
+57,Mr. Geo,shy,No... Thank you.,057_MrGeo_shy.mp3,1.58,94ac7483dc45c040d494
+58,Mr. Geo,happy,Then why don't we draw you in?,058_MrGeo_happy.mp3,1.62,3e525e72e83ee8197054
+59,Mr. Geo,shy,I can only draw circles.,059_MrGeo_shy.mp3,1.85,0ff5822bdf0096233791
+60,Fufu,excited,"Today, Fufu learned about nice words! It's okay to be shy. Take them, and say thank you!",060_Fufu_excited.mp3,5.87,9b144175385761b5b9c3
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,You're so good! I like your hat! They make a friend smile. They are...?,062_Fufu_curious.mp3,4.91,b4d7040e94a4829b6c3a
+63,Fufu,neutral,Nice words.,063_Fufu_neutral.mp3,0.99,99e12272ff0b4862498f
+64,Fufu,curious,"Your cheeks are red, and you want to hide your face. You feel...?",064_Fufu_curious.mp3,3.8,3e67c68a49eac9a3e6e1
+65,Fufu,neutral,Shy.,065_Fufu_neutral.mp3,0.91,10b86f748065c08ca774
+66,Fufu,curious,"A friend gives you nice words. Don't bounce them! Hold out your hands, and...?",066_Fufu_curious.mp3,4.57,a8dc702bcafb0c08e752
+67,Fufu,neutral,Take it.,067_Fufu_neutral.mp3,0.65,8462e7c0daf5fbd47b3e

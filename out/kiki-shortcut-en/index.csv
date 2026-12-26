@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Kiki's Shortcut,001_Kiki_proud.mp3,1.44,f32649ff88ac4bc82c46
+2,Kiki,proud,Wait! Kiki knows a shortcut!,002_Kiki_proud.mp3,2.12,45216263b36caf979ca3
+3,Kiki,proud,A shorter way. We'll get there faster!,003_Kiki_proud.mp3,2.51,f34423927eb5a8dcdace
+4,Kiki,shy,No. But it looks right.,004_Kiki_shy.mp3,2.31,3ab870f4e662db89f718
+5,Kiki,happy,Follow me! We're almost there!,005_Kiki_happy.mp3,2.09,3021df5bd606847370be
+6,Kiki,proud,Just step over it! Easy!,006_Kiki_proud.mp3,2.05,869c04bd3d5d0b916459
+7,Kiki,neutral,Almost. Just one more turn.,007_Kiki_neutral.mp3,2.45,1a1dda95264193c87886
+8,Kiki,scared,"Hurry, or Mr. Geo will win!",008_Kiki_scared.mp3,2.48,965d379c07a6118aefa9
+9,Kiki,shy,"Um, we're very, very close.",009_Kiki_shy.mp3,2.85,531ec197f7c985b8b87e
+10,Kiki,sad,I'm sorry.,010_Kiki_sad.mp3,1.2,61fe30308fe76ba31d48
+11,Kiki,sad,"The truth is, I don't know the way.",011_Kiki_sad.mp3,2.79,0a7d4a7c2e02a6c5b6fa
+12,Kiki,sad,I just wanted us to get there first.,012_Kiki_sad.mp3,2.42,c03066354fe5043d3ab1
+13,Kiki,shy,I was afraid you'd stop following me.,013_Kiki_shy.mp3,2.34,68dd3e8c1d6c44efc036
+14,Kiki,curious,Really? You're not mad?,014_Kiki_curious.mp3,1.78,e1d6e84f2da855be8d17
+15,Kiki,happy,Kiki will read the signs!,015_Kiki_happy.mp3,1.9,50d0dfcbbaa6911c28be
+16,Kiki,surprised,"You were first, and you were lonely?",016_Kiki_surprised.mp3,2.42,1ef8a677fcd58c7e644d
+17,Kiki,curious,"So my way was good, too?",017_Kiki_curious.mp3,1.84,c85786315336dc946a7b
+18,Kiki,proud,Kiki's fun way!,018_Kiki_proud.mp3,1.54,4b0b6d3cbf6e0416beea
+19,Kiki,laugh,The real shortcut is around the tree!,019_Kiki_laugh.mp3,3.19,d4257ffe2222b05802ab
+20,Kiki,excited,Follow me!,020_Kiki_excited.mp3,0.98,f3966bbe568e031429b2
+21,Mr. Geo,happy,Let's have a picnic under the big tree!,021_MrGeo_happy.mp3,2.13,ab2ec7387ebd621311ad
+22,Mr. Geo,neutral,The sign says this way.,022_MrGeo_neutral.mp3,1.58,7a81705a37182bdc51dc
+23,Mr. Geo,kind,Then I'll follow the sign. See you there!,023_MrGeo_kind.mp3,2.3,b31a6d6fcb711b1b78e8
+24,Mr. Geo,sleepy,You're here! I waited so long.,024_MrGeo_sleepy.mp3,3.3,1fee3f365210f17ade75
+25,Mr. Geo,sad,I got here first. But I was lonely.,025_MrGeo_sad.mp3,3.23,62e26f45f49463e34651
+26,Mr. Geo,curious,What did you see along the way?,026_MrGeo_curious.mp3,1.48,303cfe00db6fd945ffcd
+27,Mr. Geo,surprised,"Oh, wow! I only saw the road.",027_MrGeo_surprised.mp3,2.41,191ceef11e18bd47d6b2
+28,Mr. Geo,kind,It's not a shortcut. It's a fun way.,028_MrGeo_kind.mp3,2.64,6625a18b5129aff15c1d
+29,Mr. Geo,shy,"I went the long way, too.",029_MrGeo_shy.mp3,1.71,26c0fb24baf79efe2dea
+30,Mr. Geo,happy,Let's go home Kiki's way!,030_MrGeo_happy.mp3,1.93,73deae877014ce810449
+31,Toby1x,excited,Let's go! Toby is hungry!,031_Toby1x_excited.mp3,2.0,12a27e498d5ac8ddfbfb
+32,Toby1x,excited,Whoever gets there first wins!,032_Toby1x_excited.mp3,1.84,3356e9a65963febdad14
+33,Toby1x,happy,Hup! I did it!,033_Toby1x_happy.mp3,1.05,00c65efc7529a3e1dd06
+34,Toby1x,curious,"Kiki, are we there yet?",034_Toby1x_curious.mp3,1.33,6cd3c7a7a042651b1f9a
+35,Toby1x,excited,A butterfly is on Toby's ear!,035_Toby1x_excited.mp3,2.15,faac7e15407de262500f
+36,Toby1x,curious,Are we there yet?,036_Toby1x_curious.mp3,0.99,01e0d56e3a77f81874ce
+37,Toby1x,laugh,We walked in a circle!,037_Toby1x_laugh.mp3,1.93,13d4f614084cd1c0290c
+38,Toby1x,happy,Toby liked the log! Hup!,038_Toby1x_happy.mp3,1.84,e6f2bc30de5892635245
+39,Toby1x,laugh,Not mad. Just very hungry.,039_Toby1x_laugh.mp3,2.55,d04ca7fcf40f3e320daa
+40,Toby1x,excited,"You won, Mr. Geo!",040_Toby1x_excited.mp3,1.75,b75167fde9974afe6aff
+41,Toby1x,excited,A butterfly sat on Toby's ear!,041_Toby1x_excited.mp3,2.17,60c8404674ba4679b53a
+42,Toby1x,laugh,The big tree was next to the sign!,042_Toby1x_laugh.mp3,2.56,d2780270a186a27e75f5
+43,Toby1x,happy,Can we eat now?,043_Toby1x_happy.mp3,0.89,5642408782b3ab99b9df
+44,Ollie,curious,What's a shortcut?,044_Ollie_curious.mp3,1.19,46bbc16227f8ade00858
+45,Ollie,surprised,There's a log in the way.,045_Ollie_surprised.mp3,1.59,0d97b13ec736a29cb7a4
+46,Ollie,shy,"My legs are short. Hold my hand, please.",046_Ollie_shy.mp3,3.31,e212726c4fcf3ddf280d
+47,Ollie,proud,I did it!,047_Ollie_proud.mp3,1.03,96947d99d7b23d060296
+48,Ollie,happy,It smells so nice!,048_Ollie_happy.mp3,2.04,76a76159b32996c0ab5b
+49,Ollie,curious,Huh? I know this sign.,049_Ollie_curious.mp3,2.05,ab7492f2111b2f9f763a
+50,Ollie,kind,I'm still following you. It's fun!,050_Ollie_kind.mp3,2.47,f4233d7e4c324af512c4
+51,Ollie,proud,I got over a log!,051_Ollie_proud.mp3,1.58,28f17387dad7b34b55fa
+52,Ollie,surprised,The first sign is right there!,052_Ollie_surprised.mp3,2.06,c159e5ca46c752736d5a
+53,Ollie,laugh,"Let's eat first, Kiki!",053_Ollie_laugh.mp3,2.52,e0d3f85816b823a7ff80
+54,Fufu,curious,Have you been that way before?,054_Fufu_curious.mp3,1.44,0af6c41545d0648e30a7
+55,Fufu,kind,"Here, hold Fufu's hand.",055_Fufu_kind.mp3,1.79,632b33aab528e03c356f
+56,Fufu,excited,Wow! A flower tunnel!,056_Fufu_excited.mp3,2.16,c5c0bebb2f6f458aa494
+57,Fufu,surprised,This is the first sign!,057_Fufu_surprised.mp3,1.51,c3e1d701075fcb704df6
+58,Fufu,curious,Why didn't you tell us?,058_Fufu_curious.mp3,1.43,1d680c543ba9f3911022
+59,Fufu,happy,Fufu liked the flower tunnel.,059_Fufu_happy.mp3,1.83,9c0f290c795080acc568
+60,Fufu,kind,Let's follow the sign this time.,060_Fufu_kind.mp3,1.73,478018f6191d43a991c2
+61,Fufu,happy,And there was a flower tunnel!,061_Fufu_happy.mp3,1.83,63ae36d8e0703686fb02
+62,Fufu,curious,Huh? Look behind the tree.,062_Fufu_curious.mp3,1.76,083e6c59708ddc5a4783
+63,Fufu,excited,"Today, Fufu learned about things along the way! We were slow, but we saw so much!",063_Fufu_excited.mp3,5.84,3805379c737ae8e19c5c
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,It's a shorter way. You get there faster. It's a...?,065_Fufu_curious.mp3,2.93,e9cdea9ede4588f50641
+66,Fufu,neutral,Shortcut.,066_Fufu_neutral.mp3,0.83,fe64a19a807bba37ab66
+67,Fufu,curious,It stands by the road. It has an arrow. It tells you where to go. It's a...?,067_Fufu_curious.mp3,4.8,30c549e52fe7d1e7fb96
+68,Fufu,neutral,Sign.,068_Fufu_neutral.mp3,0.71,f6ab96552769abeeef1f
+69,Fufu,curious,"You're not there yet, but you see flowers and butterflies. You see them...?",069_Fufu_curious.mp3,4.42,d55a9209ebc8634a5106
+70,Fufu,neutral,Along the way.,070_Fufu_neutral.mp3,0.98,2f141c51a4423d17f186

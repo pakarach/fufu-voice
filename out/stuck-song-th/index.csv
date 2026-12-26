@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,สงสัย,เพลงติดหู,001_Fufu_curious.mp3,1.18,b6ee07439a9df1aca8d8
+2,Fufu,ดีใจ,ลั่นลา ลั่นลา ลั่นล้า,002_Fufu_happy.mp3,2.24,ed16bbc2b0b2cb31a3f5
+3,Fufu,สงสัย,ไม่รู้เหมือนกัน มันอยู่ในหัวตั้งแต่เช้า,003_Fufu_curious.mp3,2.49,9e1b8a127a71ceb4c473
+4,Fufu,ปกติ,ฟูๆ จะหยุดแล้วนะ,004_Fufu_neutral.mp3,1.46,38f1401c3ea957245d82
+5,Fufu,ตกใจ,ลั่นลา ลั่นลา... อ้าว หยุดไม่ได้,005_Fufu_surprised.mp3,3.1,eaf2cc130ba6be2f4337
+6,Fufu,สงสัย,ต้องแกะออกยังไง,006_Fufu_curious.mp3,1.23,3046e30817dbeee15502
+7,Fufu,ตกใจ,เปาเปาติดแล้ว!,007_Fufu_surprised.mp3,1.29,a0ecec9e2cac735b773b
+8,Fufu,กระซิบ,ได้เลย เงียบๆ,008_Fufu_whisper.mp3,1.73,6afd2764866ec51055d1
+9,Fufu,ปกติ,ฮัมเพลงเบาๆ คงไม่เป็นไร,009_Fufu_neutral.mp3,1.8,8f1a99cf19c2d25dc8c3
+10,Fufu,กลัว,ติดกันสามคนแล้ว,010_Fufu_scared.mp3,1.4,146ca6775e55c3115e9b
+11,Fufu,กลัว,ครูอย่าเข้ามา เดี๋ยวติดเพลง!,011_Fufu_scared.mp3,2.11,1234214e69a13d72c92f
+12,Fufu,ดีใจ,ลั่นลา ลั่นลา ลั่นล้า,012_Fufu_happy.mp3,2.24,ed16bbc2b0b2cb31a3f5
+13,Fufu,สงสัย,ทำไมเพลงนี้ไม่ยอมจบสักที,013_Fufu_curious.mp3,1.95,00ad17d8a4e2a3094d43
+14,Fufu,ตื่นเต้น,งั้นมาแต่งท่อนจบให้มันกัน,014_Fufu_excited.mp3,1.73,4ddc2aa661be94f578df
+15,Fufu,สงสัย,มันเหนื่อยแล้ว มันอยากพัก,015_Fufu_curious.mp3,1.99,3978616c19aa3b5969dd
+16,Fufu,ใจดี,ลั่นลา ลั่นล้า ฝันดีนะ,016_Fufu_kind.mp3,2.29,2d7dea547bb35f11f6b6
+17,Fufu,ดีใจ,เพลงจบแล้วจริงๆ,017_Fufu_happy.mp3,1.5,63a31940f34869dcf6a2
+18,Fufu,สงสัย,แล้วเพลงนี้มาจากไหนนะ,018_Fufu_curious.mp3,1.5,19709ef9c9dad033b6ae
+19,Fufu,ตกใจ,ฟูๆ ติดมาจากครูนี่เอง!,019_Fufu_surprised.mp3,2.09,4a21062a8ec0815f6f72
+20,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง เพลงติดหู ร้องให้ถึงท่อนจบ แล้วเพลงก็ได้พัก,020_Fufu_excited.mp3,5.26,4f9c1a1928b320ae5521
+21,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,021_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+22,Fufu,สงสัย,ได้ยินแล้วร้องอยู่ในหัว หยุดไม่ได้เลย เรียกว่า...?,022_Fufu_curious.mp3,3.48,d6e6099d7ec070db96fd
+23,Fufu,ปกติ,เพลงติดหู,023_Fufu_neutral.mp3,1.1,4f21a87d93d05bd04145
+24,Fufu,สงสัย,ปิดปากไว้ แต่ยังมีเสียงเพลงออกมา แบบนี้เรียกว่า...?,024_Fufu_curious.mp3,3.84,43258c82e7a64d8e7e7e
+25,Fufu,ปกติ,ฮัมเพลง,025_Fufu_neutral.mp3,0.86,84f1ccc7a1c1e6f1790c
+26,Fufu,สงสัย,ตอนสุดท้ายของเพลง ร้องแล้วเพลงก็จบ เรียกว่า...?,026_Fufu_curious.mp3,3.51,d253e8260126864924d8
+27,Fufu,ปกติ,ท่อนจบ,027_Fufu_neutral.mp3,0.62,0a4be8e58f349863f71a
+28,Bao Bao,สงสัย,ฟูๆ ร้องเพลงอะไรอยู่,028_BaoBao_curious.mp3,2.33,7c11cc97dc18aa2eb771
+29,Bao Bao,หัวเราะ,เพลงติดหูไง,029_BaoBao_laugh.mp3,2.29,b10bdb4dae47e0dceb9c
+30,Bao Bao,ใจดี,เปาเปาช่วยดูหูให้,030_BaoBao_kind.mp3,2.0,df5e6d7e8dec6495048f
+31,Bao Bao,ปกติ,ไม่เห็นมีเพลงอยู่ในนี้เลย,031_BaoBao_neutral.mp3,1.91,022e93c0f594289acd37
+32,Bao Bao,ดีใจ,ลั่นลา ลั่นลา,032_BaoBao_happy.mp3,1.73,ca779977013a6b7d0af3
+33,Bao Bao,กลัว,แย่แล้ว ออกจากหัวไม่ได้,033_BaoBao_scared.mp3,2.37,a9daca035068df87c062
+34,Bao Bao,กระซิบ,อือฮือ อือฮือ,034_BaoBao_whisper.mp3,2.26,8c28357ed759fe46c919
+35,Bao Bao,ขอโทษ,ขอโทษนะ มันหลุดออกไปเอง,035_BaoBao_sorry.mp3,2.81,e1e086e9e0e366372dc6
+36,Bao Bao,ดีใจ,คิดถึงซาลาเปา... ลั่นลา,036_BaoBao_happy.mp3,2.64,ac9f9640d4d8b4102e4d
+37,Bao Bao,สงสัย,ครู เท้าครูขยับอยู่นะ,037_BaoBao_curious.mp3,2.35,0da3e0b9b45736516be7
+38,Bao Bao,สงสัย,พอถึงลั่นล้า ก็วนกลับไปใหม่,038_BaoBao_curious.mp3,2.67,859d95b6bf0ef23da44b
+39,Bao Bao,กลัว,ดังไป เปาเปาตกใจ,039_BaoBao_scared.mp3,2.29,b91fa513d77630f24986
+40,Bao Bao,ภูมิใจ,ลั่นลา ลั่นล้า หม่ำ,040_BaoBao_proud.mp3,2.33,32ac90f6be83555a9638
+41,Bao Bao,ตกใจ,เงียบแล้ว,041_BaoBao_surprised.mp3,0.94,ead03b528e3ce7ca5875
+42,Bao Bao,เศร้า,เอ๊ะ แต่เปาเปาคิดถึงมันแล้ว,042_BaoBao_sad.mp3,2.96,2b28718a9ffd210aa7c4
+43,Kiki,ง่วง,กิกิจะนอนกลางวัน เงียบหน่อยนะ,043_Kiki_sleepy.mp3,2.76,199a0714d35fa4555a00
+44,Kiki,ง่วง,ใครฮัมเพลง อือฮือ... เอ๊ะ,044_Kiki_sleepy.mp3,2.57,31e1dd7870546123847c
+45,Kiki,ตกใจ,เพลงเข้ามาในฝันกิกิด้วย!,045_Kiki_surprised.mp3,2.01,56e6a29cb19e6d1fa489
+46,Kiki,ตื่นเต้น,ทำไมมันสนุกอย่างนี้ ลั่นลา!,046_Kiki_excited.mp3,2.6,6f3879b459e2f51d9b74
+47,Kiki,สงสัย,ลองคิดถึงอย่างอื่นสิ,047_Kiki_curious.mp3,1.47,fd678cc9e7c20b8d1d1a
+48,Kiki,หัวเราะ,ซาลาเปาก็ร้องเพลงด้วย!,048_Kiki_laugh.mp3,2.62,0afd82cc402477852110
+49,Kiki,ตื่นเต้น,ลองดูไหมครู,049_Kiki_excited.mp3,1.21,f8ef7b2cd6f82b664b42
+50,Kiki,หัวเราะ,ครูติดหนักกว่าทุกคนเลย!,050_Kiki_laugh.mp3,2.65,3133196bf80af1ccad52
+51,Kiki,ตื่นเต้น,อ๋อ มันไม่มีท่อนจบไง!,051_Kiki_excited.mp3,2.26,3da3f09056d99d5ac337
+52,Kiki,ภูมิใจ,ลั่นลา ลั่นล้า ตู้ม!,052_Kiki_proud.mp3,2.16,5089d42215a19b825918
+53,Kiki,หัวเราะ,หิวเลย ยังไม่จบ,053_Kiki_laugh.mp3,2.44,62f8c01d210b6a860454
+54,Kiki,สงสัย,ในหัวกิกิก็เงียบ,054_Kiki_curious.mp3,1.61,73b35f84f0b1bca5db25
+55,Kiki,ตกใจ,เดี๋ยว! นั่นเพลงของครูเหรอ,055_Kiki_surprised.mp3,2.05,302075addc2552ee1500
+56,Kiki,หัวเราะ,ไม่บอก! เดี๋ยวเพลงหายไป,056_Kiki_laugh.mp3,2.74,fc25b3a68c0c2256eccf
+57,Mr. Geo,ดีใจ,สวัสดีครับ ทำอะไรกันอยู่,057_MrGeo_happy.mp3,1.84,b9fd78b711d14741c28c
+58,Mr. Geo,ภูมิใจ,ครูโตแล้ว ครูไม่ติดหรอกครับ,058_MrGeo_proud.mp3,2.11,d78b751987aa5adced24
+59,Mr. Geo,ปกติ,เฉยๆ ครับ,059_MrGeo_neutral.mp3,0.85,531e9d1d47321f1b36c9
+60,Mr. Geo,ตกใจ,อุ๊ย เท้าครูไปเอง,060_MrGeo_surprised.mp3,1.82,1e1eba30f9486f0693d1
+61,Mr. Geo,ตื่นเต้น,ลั่นลา ลั่นลา ลั่นล้า!,061_MrGeo_excited.mp3,2.19,f7aa8eb47e7ed6b0467c
+62,Mr. Geo,ใจดี,ลองฟังว่าเพลงอยากจบยังไงครับ,062_MrGeo_kind.mp3,2.04,0b772ccb8636a394d8a3
+63,Mr. Geo,ดีใจ,ครูไปรดน้ำต้นไม้ต่อนะครับ,063_MrGeo_happy.mp3,1.66,70fbd6bc947fcc416e8e
+64,Mr. Geo,ดีใจ,ลั่นลา ลั่นลา ลั่นล้า,064_MrGeo_happy.mp3,2.29,d4eb7fee4af85e4fba3c
+65,Mr. Geo,เขิน,ครูร้องทุกเช้าตอนรดน้ำครับ,065_MrGeo_shy.mp3,2.14,7da1e5214c3ff207154c
+66,Mr. Geo,สงสัย,แล้วท่อนจบเมื่อกี้ ร้องยังไงนะครับ,066_MrGeo_curious.mp3,2.09,2bab8bce44b427e073f0

@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,curious,What Is This Line For?,001_Toby1x_curious.mp3,1.3,70be4aff7c2dcb7ec1ba
+2,Toby1x,curious,Mimi is standing so still. What is she waiting for?,002_Toby1x_curious.mp3,3.49,6ef9d247903f42b345eb
+3,Toby1x,happy,"It must be something good. Toby will wait, too!",003_Toby1x_happy.mp3,2.64,c8fee3beca5f65d2cf29
+4,Toby1x,proud,"I don't know. But Mimi's been here a long time, so it must be good!",004_Toby1x_proud.mp3,3.41,ac8449001fe3057637b3
+5,Toby1x,excited,Ice cream? Toby wants two!,005_Toby1x_excited.mp3,2.12,1e9e9a8abf28964a86e3
+6,Toby1x,curious,Maybe the shop isn't open yet.,006_Toby1x_curious.mp3,1.46,6317516d8c008b4baad1
+7,Toby1x,surprised,Huh? Has anyone seen any ice cream?,007_Toby1x_surprised.mp3,2.08,fb663875469bac5479c8
+8,Toby1x,shy,Toby just followed Mimi.,008_Toby1x_shy.mp3,1.68,d6f8f8731983cc54b97b
+9,Toby1x,shy,Will I look silly if I ask?,009_Toby1x_shy.mp3,1.76,acf05bd608a9e9ffaf35
+10,Toby1x,proud,Then Toby will ask!,010_Toby1x_proud.mp3,1.35,e0e4dff43ea9d4d9d613
+11,Toby1x,curious,"Mimi, what is this line for?",011_Toby1x_curious.mp3,1.75,b24a16c6adfbf856791f
+12,Toby1x,surprised,You're not in line?,012_Toby1x_surprised.mp3,1.18,59087ff990e6e5cec7d7
+13,Toby1x,surprised,Wow! It looks like a diamond necklace!,013_Toby1x_surprised.mp3,2.51,88b40ce1cdabe410ac53
+14,Toby1x,shy,But Toby is still hungry.,014_Toby1x_shy.mp3,1.77,862967f75b5a6478cf17
+15,Toby1x,excited,Toby wants two!,015_Toby1x_excited.mp3,1.39,16d173e7b8d0ef090a3d
+16,Bao Bao,sad,Nobody has come for my buns today.,016_BaoBao_sad.mp3,2.95,b5702380faf6e3016697
+17,Bao Bao,curious,What a long line! What are they selling?,017_BaoBao_curious.mp3,3.01,585964e8a3a9abc287f7
+18,Bao Bao,sad,There's nobody in line at Bao Bao's shop.,018_BaoBao_sad.mp3,2.83,af94e13e8181df6532a9
+19,Bao Bao,excited,"I'll go and get in line, too!",019_BaoBao_excited.mp3,1.77,5f63db0e6e9efa394ffa
+20,Bao Bao,curious,"Mr. Geo, what is this line for?",020_BaoBao_curious.mp3,2.99,868b9c0f8be934286060
+21,Bao Bao,shy,Bao Bao can only see your back.,021_BaoBao_shy.mp3,2.41,9d8c8af3f3e07c74c77d
+22,Bao Bao,laugh,And I followed Mr. Geo.,022_BaoBao_laugh.mp3,3.02,e3d353e1ee44af41047f
+23,Bao Bao,happy,I'm glad I got in line!,023_BaoBao_happy.mp3,1.86,5e1946d2cad90160b24f
+24,Bao Bao,sad,"I have buns, but nobody came to buy them.",024_BaoBao_sad.mp3,3.63,58b36c21fc696a211d3e
+25,Bao Bao,excited,A line for Bao Bao's shop!,025_BaoBao_excited.mp3,2.23,495fec26aaafa61a1cda
+26,Bao Bao,happy,Come on in! They're all nice and hot!,026_BaoBao_happy.mp3,3.01,b8ca2ed94eb3f6159dd4
+27,Mimi,whisper,Wow. So pretty. I must not move.,027_Mimi_whisper.mp3,3.7,3e413f59587ff8758422
+28,Mimi,surprised,Line? What line?,028_Mimi_surprised.mp3,1.64,fb666aad9ae6f18f1aba
+29,Mimi,surprised,Eek! Why is everyone standing behind me?,029_Mimi_surprised.mp3,2.63,8e4f2db2fdd2353c1766
+30,Mimi,happy,I'm watching a spider make a web.,030_Mimi_happy.mp3,1.94,1fac856a58aa255029c1
+31,Mimi,whisper,"Look. A spider web, with little drops of water.",031_Mimi_whisper.mp3,3.82,ba0f8343eb13ae73f032
+32,Mimi,proud,I've been watching since the very first thread.,032_Mimi_proud.mp3,2.62,11908fb633f0ef5dfe27
+33,Mimi,excited,"Everyone, turn around!",033_Mimi_excited.mp3,1.48,dbc9779819e54ef7e555
+34,Kiki,curious,"Toby, what is this line for?",034_Kiki_curious.mp3,2.26,f4e3935fb3a1126b4212
+35,Kiki,excited,Is it ice cream?,035_Kiki_excited.mp3,1.2,c0e4e09709c328235fda
+36,Kiki,happy,"Kiki will get in line, too. No cutting!",036_Kiki_happy.mp3,2.81,844d3f95e5e37c8dcbb7
+37,Kiki,proud,"It's the ice cream line, Mr. Geo!",037_Kiki_proud.mp3,2.66,564cbe4f0b5fc5bbfa10
+38,Kiki,curious,Why isn't the line moving?,038_Kiki_curious.mp3,1.73,b7474324b0d3d9aa3fc3
+39,Kiki,curious,Kiki didn't say that. Kiki only asked!,039_Kiki_curious.mp3,3.01,348f313c685a2b3e849d
+40,Kiki,curious,Then what are we all waiting for?,040_Kiki_curious.mp3,1.8,8a2f29d122b0660c4b3b
+41,Kiki,excited,"Just ask! Toby, you're the closest.",041_Kiki_excited.mp3,2.93,c132da24d602e9bcc959
+42,Kiki,curious,The spider makes it all by itself?,042_Kiki_curious.mp3,2.43,3b1a1b55a94d8b83b95c
+43,Kiki,laugh,There really was something good!,043_Kiki_laugh.mp3,2.64,cce3e4ce95f5e2b3dca8
+44,Kiki,surprised,Oh! Now Bao Bao is at the front!,044_Kiki_surprised.mp3,2.4,be3ad361c2ad1936bc59
+45,Kiki,curious,"Huh? The spider got in line, too!",045_Kiki_curious.mp3,2.52,d266c7e4aec3faab504a
+46,Mr. Geo,curious,What's this line for?,046_MrGeo_curious.mp3,1.26,6c3b79be8ff2ba63a5b4
+47,Mr. Geo,happy,I love ice cream!,047_MrGeo_happy.mp3,1.65,e39876c07604bdb4d235
+48,Mr. Geo,shy,"May I get in line, too?",048_MrGeo_shy.mp3,1.49,a90c7766bc9747ce3012
+49,Mr. Geo,neutral,Good things take time.,049_MrGeo_neutral.mp3,1.5,33729db7a56ac1b78f02
+50,Mr. Geo,happy,You can stand behind me.,050_MrGeo_happy.mp3,1.34,f2588ca7b3b7055c3b6f
+51,Mr. Geo,proud,Ice cream. Kiki said so.,051_MrGeo_proud.mp3,2.2,cc14375c8a912ec8558c
+52,Mr. Geo,shy,I haven't.,052_MrGeo_shy.mp3,1.06,1f938f0486c307919207
+53,Mr. Geo,laugh,And I just followed Kiki.,053_MrGeo_laugh.mp3,2.52,9572b3cf955eecbe08c3
+54,Mr. Geo,kind,Asking when you don't know is very smart.,054_MrGeo_kind.mp3,2.59,dd7164eb30b55e998ee5
+55,Mr. Geo,happy,It's even prettier than ice cream.,055_MrGeo_happy.mp3,2.16,95cc34d0ad34e6985f77
+56,Mr. Geo,laugh,Now this is the line for buns!,056_MrGeo_laugh.mp3,3.15,6fe55c1b6b81c7b5c55a
+57,Mr. Geo,happy,Now I'm in the right line.,057_MrGeo_happy.mp3,1.59,8acbfb466ddd864a2587
+58,Fufu,excited,"Today, Fufu learned to ask! If you don't know, just ask. You don't have to follow!",058_Fufu_excited.mp3,5.4,2b8e802c934be89a3c5d
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"We stand one by one, and the first one is in front. It's a...?",060_Fufu_curious.mp3,3.68,16c5572ca4c11c539cb3
+61,Fufu,neutral,Line.,061_Fufu_neutral.mp3,0.69,970a65bd3c8184f4dc10
+62,Fufu,curious,You don't know? Don't guess. Just...?,062_Fufu_curious.mp3,2.5,96a8baa44fb760b1241d
+63,Fufu,neutral,Ask.,063_Fufu_neutral.mp3,0.63,91e9978e0444508e3a24
+64,Fufu,curious,"It's thin and pretty, and a spider makes it. It's a...?",064_Fufu_curious.mp3,3.51,d7a5e0d89347f0092f92
+65,Fufu,neutral,Spider web.,065_Fufu_neutral.mp3,0.98,9148b3513f887e9e3009
