@@ -1,0 +1,119 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,What Does Ollie Sell?,001_Ollie_curious.mp3,1.41,55c5c3b9ed75dfe9dfeb
+2,Ollie,happy,"Ollie's shop is open, too.",002_Ollie_happy.mp3,1.75,6696a9805df773de7f97
+3,Ollie,shy,Um. Nothing yet. My shop is empty.,003_Ollie_shy.mp3,3.59,901d26b724c76adffc29
+4,Ollie,sad,I thought about it all night. I couldn't think of anything.,004_Ollie_sad.mp3,3.81,c6cd5f5601538eef8048
+5,Ollie,shy,Nothing. Nothing here.,005_Ollie_shy.mp3,1.64,7dbe240c5a9ff321421f
+6,Ollie,shy,"I don't have anything. Sorry, Toby.",006_Ollie_shy.mp3,2.81,d547897395727c8b05ea
+7,Ollie,kind,Sure. Take your time.,007_Ollie_kind.mp3,1.57,1498e3ccb1a6799b141b
+8,Ollie,curious,And then what?,008_Ollie_curious.mp3,0.91,0985aef456b71d7b6a51
+9,Ollie,surprised,"Oh, wow. And then what?",009_Ollie_surprised.mp3,2.04,441c5d477acf941df9e1
+10,Ollie,curious,Five times! And then what?,010_Ollie_curious.mp3,2.36,4d27bd519ab089c0b818
+11,Ollie,laugh,"Ha ha! Left was right, and right was left!",011_Ollie_laugh.mp3,4.07,ede5b36a753ec1414889
+12,Ollie,curious,But I didn't sell you anything.,012_Ollie_curious.mp3,1.73,d5d91e7f03d73ae240d3
+13,Ollie,sad,"I've got nothing, Fufu.",013_Ollie_sad.mp3,1.88,d2f3c2de9b48dcaab52f
+14,Ollie,kind,Sure. I'm not busy at all.,014_Ollie_kind.mp3,1.91,c9b67cf20b8a7903d5e2
+15,Ollie,kind,Mm-hm. And then what?,015_Ollie_kind.mp3,1.61,65d397bd80c5d9230cfa
+16,Ollie,curious,And then what?,016_Ollie_curious.mp3,0.91,0985aef456b71d7b6a51
+17,Ollie,surprised,You sang to the thunder?,017_Ollie_surprised.mp3,1.9,107911ecb154cbdbf9ef
+18,Ollie,happy,"You were very, very brave.",018_Ollie_happy.mp3,2.4,c7b8fa8b306c0ce34087
+19,Ollie,curious,The best? But there's nothing in it.,019_Ollie_curious.mp3,2.45,dee505499e08cbe554fa
+20,Ollie,kind,"Hi, Bao Bao. Do you have a story, too?",020_Ollie_kind.mp3,2.69,7d64ed0ddb0e907d6c82
+21,Ollie,happy,Okay. Let's just stand here together.,021_Ollie_happy.mp3,2.62,f146fe277842ae663459
+22,Ollie,happy,Mm. It's nice.,022_Ollie_happy.mp3,1.59,25e0d2676bb24f89d427
+23,Ollie,laugh,But you didn't say anything!,023_Ollie_laugh.mp3,2.5,1ef97ec53ad15bcad5c1
+24,Ollie,scared,Nothing. Really!,024_Ollie_scared.mp3,1.3,76ad365a9fcdd42078a2
+25,Ollie,sad,See? I haven't sold one single thing.,025_Ollie_sad.mp3,3.53,f7d74a49003c24054683
+26,Ollie,sad,I think I'll close my shop.,026_Ollie_sad.mp3,1.82,92cf3355bdcd1cf1abe0
+27,Ollie,kind,"Oh, Mimi. And then what?",027_Ollie_kind.mp3,2.23,d2f25e09df0e949ea480
+28,Ollie,kind,Twenty! And then what?,028_Ollie_kind.mp3,1.92,1a7884fc70c749c00520
+29,Ollie,sad,"Your fingers hurt, too. You must be so tired.",029_Ollie_sad.mp3,4.32,1cc86ef3faa522dae843
+30,Ollie,curious,What does it have?,030_Ollie_curious.mp3,1.03,a3fb5b0d753536f8d699
+31,Ollie,surprised,Listening? Does that count?,031_Ollie_surprised.mp3,1.97,6b31149ae3e963eb9d0c
+32,Ollie,happy,"It's beautiful. Thank you, Mimi.",032_Ollie_happy.mp3,2.71,629fba26bfe9a1c4ec48
+33,Ollie,shy,"This morning, I was afraid nobody would come.",033_Ollie_shy.mp3,3.15,40ef1314ba12e3a8b297
+34,Ollie,laugh,And then everybody came!,034_Ollie_laugh.mp3,2.74,dbc3066543095f3909a1
+35,Ollie,kind,"Yes, Mr. Geo. Do you have a story?",035_Ollie_kind.mp3,2.71,8ea6c591560abfab22e4
+36,Ollie,sleepy,And then... what?,036_Ollie_sleepy.mp3,1.93,56c0e75024bc713efb90
+37,Mimi,excited,Mimi's Bow Shop is open!,037_Mimi_excited.mp3,2.07,d4d6d99d38046ec88ba4
+38,Mimi,curious,Ooh! What do you sell?,038_Mimi_curious.mp3,1.66,f360d27d71d58ded1009
+39,Mimi,surprised,What? Even your sign is empty!,039_Mimi_surprised.mp3,2.57,e363a3e5027cd0124980
+40,Mimi,proud,Look at mine. You need pretty things to get customers!,040_Mimi_proud.mp3,3.48,d2caf66a0ec6e10641eb
+41,Mimi,cheer,Pretty bows! Pretty bows here!,041_Mimi_cheer.mp3,2.3,675c99d1c3d552f22cc9
+42,Mimi,curious,Huh? Why didn't he stop at my shop?,042_Mimi_curious.mp3,2.42,1f27488d4e26010e1055
+43,Mimi,proud,Maybe I need more bows. I'll stack them higher!,043_Mimi_proud.mp3,3.12,b61bb4fed8ed6dffc337
+44,Mimi,proud,"Bows! Buy one, get two free! Or three!",044_Mimi_proud.mp3,3.51,f420c22548c8e32a1914
+45,Mimi,happy,Here comes Bao Bao! Over here! Over here!,045_Mimi_happy.mp3,2.91,b15e658330ce0f3dc77c
+46,Mimi,sad,Oh.,046_Mimi_sad.mp3,0.89,ab8c1bb8954e707e9ff8
+47,Mimi,surprised,Why are so many customers at Ollie's shop?,047_Mimi_surprised.mp3,2.65,3b0bfdc31999b2025769
+48,Mimi,angry,Ollie! What do you really sell here?,048_Mimi_angry.mp3,2.21,165dec86f64c214d8f72
+49,Mimi,curious,Let me look under the table.,049_Mimi_curious.mp3,1.42,2244b5bf09494418c293
+50,Mimi,surprised,Empty! There really is nothing!,050_Mimi_surprised.mp3,2.52,4f89f8e13dc452fa1326
+51,Mimi,sad,At least people came to see you all day.,051_Mimi_sad.mp3,2.3,c9056789fd3c310b10b5
+52,Mimi,sad,My shop had no customers. Not even one.,052_Mimi_sad.mp3,3.48,e02512a911f6b0fad75d
+53,Mimi,sad,I got up when it was still dark. I tied twenty bows.,053_Mimi_sad.mp3,4.03,8565fdc5938dc5ab16f6
+54,Mimi,sad,I tied until my fingers hurt. And nobody even looked.,054_Mimi_sad.mp3,4.15,48caa360ed77aacedb82
+55,Mimi,sad,Yes. I'm tired.,055_Mimi_sad.mp3,1.99,4dad66336ab8cfcb751b
+56,Mimi,curious,"Huh. That's funny. I told you, and now I feel lighter.",056_Mimi_curious.mp3,3.9,c15568cbc98b9082da4d
+57,Mimi,excited,"Oh, I know what Ollie's shop has!",057_Mimi_excited.mp3,2.29,b3b1377e0f1dac1ae058
+58,Mimi,happy,Somebody who listens!,058_Mimi_happy.mp3,1.66,49c067e5b6e800821d38
+59,Mimi,cheer,"Yes, it does!",059_Mimi_cheer.mp3,1.34,4b87cb1f126fd67d65f3
+60,Mimi,proud,Come on. I'll make your sign.,060_Mimi_proud.mp3,1.62,5e43dc5e21e5a74b101c
+61,Mimi,proud,All done! Ollie's Big Ears Shop!,061_Mimi_proud.mp3,2.77,20c2e1196d59ce00a03a
+62,Mimi,excited,And then what?,062_Mimi_excited.mp3,0.82,7fe6a96f974faba87051
+63,Mimi,happy,These bows are for everybody. One each!,063_Mimi_happy.mp3,2.77,cf0ad7fcd3ab31a3365b
+64,Mimi,excited,You want to hear? It's a long story!,064_Mimi_excited.mp3,2.55,1dd5a0c37522675e9f9b
+65,Mimi,happy,And then what?,065_Mimi_happy.mp3,0.93,c7fccabcdff1b6ed0596
+66,Toby1x,excited,Vroom vroom! What does this shop sell?,066_Toby1x_excited.mp3,2.28,df4987401c8e40cf9576
+67,Toby1x,happy,That's okay. Can I just rest my feet here?,067_Toby1x_happy.mp3,2.23,bb9b7c5fc3290b1376ec
+68,Toby1x,sad,"You know, this morning, my feet went the wrong way.",068_Toby1x_sad.mp3,3.16,162a9a5286ae17533f9e
+69,Toby1x,curious,"I tried to go straight, but I kept turning left.",069_Toby1x_curious.mp3,2.43,9d2867f2e7063ff89111
+70,Toby1x,surprised,So I went around the fountain. Five times!,070_Toby1x_surprised.mp3,2.62,b3cbf5395d07e9e080e1
+71,Toby1x,laugh,Then I looked down. My shoes were on the wrong feet!,071_Toby1x_laugh.mp3,3.54,ee9d1ebca065e6dec920
+72,Toby1x,laugh,"I'm not tired anymore! Thanks, Ollie!",072_Toby1x_laugh.mp3,2.72,daa33386cf4b6d3b01f1
+73,Toby1x,excited,I've got a new story!,073_Toby1x_excited.mp3,1.33,b99fd0d22b8a1689cae9
+74,Toby1x,surprised,Don't close it!,074_Toby1x_surprised.mp3,0.91,1012353acbfc34684328
+75,Toby1x,happy,"I stopped being tired, too.",075_Toby1x_happy.mp3,1.63,5cd8d59b2f23aa235c08
+76,Toby1x,cheer,"Yes, it does!",076_Toby1x_cheer.mp3,1.14,ea91fe98880dd85addcb
+77,Toby1x,shy,Um. No. Nobody did.,077_Toby1x_shy.mp3,2.34,10b68bfa8cb9bd0df9d8
+78,Toby1x,excited,And then what?,078_Toby1x_excited.mp3,0.91,3570a6130db387cc3e6f
+79,Toby1x,happy,And then what?,079_Toby1x_happy.mp3,0.74,cf62c516319b58d63851
+80,Toby1x,sleepy,And then what?,080_Toby1x_sleepy.mp3,0.97,f36e20077813c181494d
+81,Fufu,whisper,"Ollie, what do you sell here?",081_Fufu_whisper.mp3,2.22,41bd48ec902e0ac847a3
+82,Fufu,shy,"Oh, good. Then can I tell you something?",082_Fufu_shy.mp3,2.62,e5ff863287594faf7155
+83,Fufu,whisper,"Last night, the thunder was so loud. I was scared.",083_Fufu_whisper.mp3,4.23,5e278736b0259c91b10a
+84,Fufu,shy,"I hid under my pillow, but I could still hear it.",084_Fufu_shy.mp3,3.28,3a80365480c538b5fb6c
+85,Fufu,curious,So I... I sang to the thunder.,085_Fufu_curious.mp3,2.91,e89d4e5cc033d5790639
+86,Fufu,excited,"Yes, I sang so loud, and the thunder went away!",086_Fufu_excited.mp3,3.56,7d9da31f2ee019ad5043
+87,Fufu,surprised,"Wait. I was really brave, wasn't I?",087_Fufu_surprised.mp3,2.6,ef174caa5d346f6d957e
+88,Fufu,cheer,This is the best shop ever! I'm going to tell everybody!,088_Fufu_cheer.mp3,3.66,f73fe209938f0c10be5e
+89,Fufu,excited,I just thought of another one!,089_Fufu_excited.mp3,1.52,c275f92af4ed019afb7e
+90,Fufu,surprised,Don't close it!,090_Fufu_surprised.mp3,1.05,6a5022ee31724ef9f7e8
+91,Fufu,excited,That's just how I felt!,091_Fufu_excited.mp3,1.68,07d29966ea615c30b2fc
+92,Fufu,cheer,"Yes, it does!",092_Fufu_cheer.mp3,1.27,f15a345e225f58ee0049
+93,Fufu,curious,Wait. Did anybody listen to Ollie today?,093_Fufu_curious.mp3,2.38,293388a74a2d619af2d2
+94,Fufu,excited,And then what?,094_Fufu_excited.mp3,0.99,04c8976b93befbe6fb59
+95,Fufu,happy,And then what?,095_Fufu_happy.mp3,0.96,f7915ac5af1de42739c5
+96,Fufu,excited,Today I learned about listening to a friend!,096_Fufu_excited.mp3,2.36,47ea18fb0e64cabe99fb
+97,Fufu,happy,Let's open Fufu's sticker book!,097_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+98,Fufu,curious,"You open a box, and there is nothing inside. The box is...?",098_Fufu_curious.mp3,4.08,ead228d795bd4ec9b32e
+99,Fufu,neutral,Empty.,099_Fufu_neutral.mp3,0.64,42eb8ecf6757770449d2
+100,Fufu,curious,Someone who comes to buy things at a shop is a...?,100_Fufu_curious.mp3,2.77,ff0039a4b99141391ba5
+101,Fufu,neutral,Customer.,101_Fufu_neutral.mp3,0.69,249f473aff9daf254ad7
+102,Fufu,curious,"When a friend has something to tell us, we...?",102_Fufu_curious.mp3,2.47,76d61172a4b1855d3be1
+103,Fufu,neutral,Listen.,103_Fufu_neutral.mp3,0.67,2ecba62ba404993ba286
+104,Bao Bao,shy,"Um, I'm going to Ollie's shop.",104_BaoBao_shy.mp3,2.62,aedc58a7231d5e23dadf
+105,Bao Bao,shy,Not really. I just want to stand here.,105_BaoBao_shy.mp3,3.14,5428ecaa0efca01e2c7f
+106,Bao Bao,happy,It's nice and quiet.,106_BaoBao_happy.mp3,1.88,3ef322a4f7a480f1b68a
+107,Bao Bao,kind,Thank you. That was a great talk.,107_BaoBao_kind.mp3,2.66,6242c6d0c061e7190ecc
+108,Bao Bao,surprised,Don't close it!,108_BaoBao_surprised.mp3,1.13,4ad2bd1eb13b2f3a032a
+109,Bao Bao,happy,"I didn't even talk, and I felt better.",109_BaoBao_happy.mp3,2.69,91c2fe86cfeb892109c7
+110,Bao Bao,cheer,"Yes, it does!",110_BaoBao_cheer.mp3,1.51,43d596a16754e2b3e95d
+111,Bao Bao,excited,And then what?,111_BaoBao_excited.mp3,1.15,c21b4955c7af110b586c
+112,Bao Bao,happy,"So pretty! Tell us, Mimi. How do you make them?",112_BaoBao_happy.mp3,4.36,7f235b85ea1b45500e3e
+113,Bao Bao,happy,And then what?,113_BaoBao_happy.mp3,1.12,1d91f1eab004ecaa28fc
+114,Mr. Geo,happy,Is the Big Ears Shop still open?,114_MrGeo_happy.mp3,1.91,4fd4d1b3776341ba6430
+115,Mr. Geo,excited,It all began when I was just a little pencil.,115_MrGeo_excited.mp3,2.96,fe5cec890b0dfae55322
+116,Mr. Geo,happy,And then I met an eraser. Eraser number one.,116_MrGeo_happy.mp3,4.02,e3846e6fb9391b39b056
+117,Mr. Geo,happy,Then number two. And then number three.,117_MrGeo_happy.mp3,2.88,8d6c1f87e85fc3c86c5f
+118,Mr. Geo,surprised,Oh! They're all asleep.,118_MrGeo_surprised.mp3,1.72,f43d8869daa2ceb394a1
