@@ -1,0 +1,79 @@
+Bao Bao
+<happy> Bao Bao Isn't Hungry
+<kind> Thank you, but I'm not hungry.
+<kind> Yep. Not hungry at all.
+<happy> It's pretty, but no, thank you.
+<kind> You keep it, Kiki.
+<happy> Not at all.
+<happy> Not at all.
+<laugh> Who forgets that?
+<curious> Why is everybody looking at my tummy?
+<laugh> Of course I'm real! Look how soft I am!
+<surprised> Oh! You're worried about me?
+<kind> My mommy made rice soup this morning. I had two bowls.
+<happy> So now I'm full.
+<happy> Yes. I get full, too, you know.
+<kind> I do. But when my tummy says it's full, I stop.
+<happy> Sure! Listen to your own tummy.
+<laugh> That means it's hungry!
+<laugh> You were so worried that you forgot to eat!
+<kind> Then you three can share this bun.
+<curious> Wait. Let me listen to my tummy.
+<excited> Grumble! I'm hungry!
+
+Mimi
+<happy> Bao Bao, I brought you a warm bun!
+<surprised> Not hungry?
+<whisper> Fufu, Bao Bao is always hungry.
+<whisper> I'm worried, too.
+<surprised> Not even a cookie!
+<curious> Do you feel hot?
+<surprised> What? Not the real one?
+<kind> Let me listen, please.
+<curious> But you like to eat everything!
+<shy> Mine, too.
+<happy> My tummy says, just right.
+<happy> No, thank you! We're full!
+<laugh> He's the real one!
+
+Fufu
+<surprised> You're not hungry? For a bun?
+<whisper> Something must be wrong. I'm so worried.
+<excited> Bao Bao, look! A big cookie!
+<curious> Does your tummy hurt?
+<whisper> Quick meeting. Everybody, over here.
+<whisper> Then let's go and listen to his tummy.
+<curious> It's so quiet. Not one growl.
+<sad> Then why aren't you hungry? We're worried about you.
+<curious> Tummies can talk?
+<curious> My tummy says, grumble.
+<happy> It's so warm and yummy.
+<happy> No, thank you! We're full!
+<laugh> He's the real one!
+<excited> Today I learned to listen to my tummy. Eat when you're hungry, and stop when you're full. Your tummy knows best.
+<happy> Let's open Fufu's sticker book!
+<curious> You ate it all up. Your tummy is round and happy. You're...?
+<neutral> Full.
+<curious> You think your friend may be sick. You feel...?
+<neutral> Worried.
+<curious> Are you hungry or full? To find out...?
+<neutral> Listen to your tummy.
+
+Kiki
+<excited> I'm here! I heard Bao Bao isn't hungry!
+<proud> This calls for something special. My banana!
+<surprised> Not even a banana? This is big!
+<curious> Then did you forget how to eat?
+<whisper> I think that's not the real Bao Bao.
+<whisper> The real one has a very loud tummy.
+<scared> See? He's not the real one!
+<surprised> Full? You're just full?
+<surprised> My tummy says grumble, too!
+<happy> My tummy is quiet now.
+<happy> No, thank you! We're full!
+<curious> What does your tummy say?
+<laugh> He's the real one!
+
+Mr. Geo
+<happy> Kids, I made a cake for you!
+<surprised> All of you are full?
