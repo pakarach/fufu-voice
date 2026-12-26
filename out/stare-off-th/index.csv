@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,ตื่นเต้น,ใครกะพริบก่อนแพ้,001_Kiki_excited.mp3,1.47,b7db4bddda75a4e60fb1
+2,Kiki,สงสัย,จ้องตา เล่นยังไงเหรอ,002_Kiki_curious.mp3,1.84,a110b472065ca9b2b23f
+3,Kiki,ภูมิใจ,ง่ายมาก กิกิไม่ขำหรอก กิกิจริงจังที่สุดในเกาะ,003_Kiki_proud.mp3,4.01,0a6f6a1b754587052d00
+4,Kiki,หัวเราะ,ฮ่าๆๆ จมูกโทบี้ดุ๊กดิ๊ก!,004_Kiki_laugh.mp3,3.03,9023dae972f5819a2580
+5,Kiki,เขิน,อันนั้นซ้อม เอาใหม่!,005_Kiki_shy.mp3,1.57,9ab2dfd112f7adf741e6
+6,Kiki,กระซิบ,คิดถึงเรื่องเศร้าๆ กล้วยหมด กล้วยหมด,006_Kiki_whisper.mp3,3.49,c645af87feb1569b00d1
+7,Kiki,หัวเราะ,ฮ่าๆๆ โทบี้ทำหน้าตลก!,007_Kiki_laugh.mp3,2.84,45e8d245d3297e435b59
+8,Kiki,ภูมิใจ,คราวนี้กิกิไม่แพ้แน่,008_Kiki_proud.mp3,2.06,f2c52db099323b6c8d57
+9,Kiki,หัวเราะ,หูฟูๆ กระดิกได้! ฮ่าๆๆ,009_Kiki_laugh.mp3,3.12,6a37e5f6d6ff96983c3e
+10,Kiki,เศร้า,สามครั้งเลยเหรอ,010_Kiki_sad.mp3,1.5,604c44988b823fac4e71
+11,Kiki,เศร้า,กิกิแพ้ทุกคนเลย,011_Kiki_sad.mp3,2.01,beee1ad4536bbd27cd0e
+12,Kiki,เศร้า,ไม่เล่นแล้ว เกมนี้ไม่เห็นสนุกเลย,012_Kiki_sad.mp3,2.79,b2b59ef2feec7f034aac
+13,Kiki,เศร้า,เดี๋ยวกิกิก็แพ้อีก,013_Kiki_sad.mp3,1.94,06ab056755a46fc640b0
+14,Kiki,สงสัย,ถึงกิกิจะแพ้น่ะเหรอ,014_Kiki_curious.mp3,1.73,ddb31a538b80351aaace
+15,Kiki,เขิน,จริงๆ แล้ว ตอนขำ กิกิก็สนุกมากเลย,015_Kiki_shy.mp3,3.66,a7ad6e2ba9aff50e4d3d
+16,Kiki,ดีใจ,แพ้ก็สนุกได้เนอะ,016_Kiki_happy.mp3,1.47,a1b9c9acbe579e30c0c7
+17,Kiki,หัวเราะ,ฮ่าๆๆๆ!,017_Kiki_laugh.mp3,1.7,fc61548fd0258b894dd4
+18,Kiki,ตื่นเต้น,ครูคะ มาจ้องตากับกิกิไหมคะ,018_Kiki_excited.mp3,2.62,61c7fc70f7155a1bf968
+19,Kiki,สงสัย,ครูจีโอ้คะ,019_Kiki_curious.mp3,1.15,72041194fa6bb32a9240
+20,Kiki,ตกใจ,ครูหลับอยู่!,020_Kiki_surprised.mp3,1.23,2aabe0f9550d2e0a6b94
+21,Kiki,หัวเราะ,ฮ่าๆๆ กิกิแพ้คนหลับ!,021_Kiki_laugh.mp3,2.88,e2f5fbd1d944b2f29619
+22,Kiki,หัวเราะ,ครูชนะ!,022_Kiki_laugh.mp3,1.47,2031d012e55a6a2fd1b0
+23,Toby1x,ตื่นเต้น,กิกิ มาเล่นจ้องตากัน!,023_Toby1x_excited.mp3,1.62,02e428c6dba8e8c5b5e1
+24,Toby1x,ภูมิใจ,มองตากัน ใครกะพริบตาก่อน แพ้!,024_Toby1x_proud.mp3,2.51,1039e89e62e371116cb9
+25,Toby1x,สงสัย,ยังไม่ทันเริ่มเลยนะ,025_Toby1x_curious.mp3,1.32,f465cf764963300f5c68
+26,Toby1x,ภูมิใจ,ได้เลย เอาใหม่,026_Toby1x_proud.mp3,1.18,335a417ec0ced65543d7
+27,Toby1x,สงสัย,กล้วยหมดเหรอ,027_Toby1x_curious.mp3,0.78,6c8c460f24fba9f45055
+28,Toby1x,ตกใจ,โทบี้ยังไม่ได้ทำอะไรเลย,028_Toby1x_surprised.mp3,1.66,061c5c0b0f73268bc6f7
+29,Toby1x,เศร้า,กิกิไปนั่งตรงโน้นแล้ว,029_Toby1x_sad.mp3,1.63,c9edd6a6b82493793bca
+30,Toby1x,ปกติ,ก็ได้,030_Toby1x_neutral.mp3,0.5,aa02720b98755cb247f9
+31,Toby1x,ปกติ,อืม,031_Toby1x_neutral.mp3,0.56,1630b8ba12702814fc5d
+32,Toby1x,เศร้า,ทำไมเกมนี้ไม่สนุกเหมือนเมื่อกี้ล่ะ,032_Toby1x_sad.mp3,2.12,3c552d6bc075b979324c
+33,Toby1x,ดีใจ,ไปบอกกิกิกัน!,033_Toby1x_happy.mp3,1.16,716b15cebe91efc14539
+34,Toby1x,ใจดี,พวกเราจ้องกันเงียบๆ ไม่สนุกเลยสักนิด,034_Toby1x_kind.mp3,2.45,40cbc8fdd064559bc3cc
+35,Toby1x,ตื่นเต้น,งั้นเล่นอีกตา!,035_Toby1x_excited.mp3,0.94,89af5a8fd9633ef05a72
+36,Toby1x,หัวเราะ,ฮ่าๆๆๆ!,036_Toby1x_laugh.mp3,1.86,99285ff83be38935c911
+37,Toby1x,กระซิบ,ครูไม่ตอบ ครูเริ่มแล้ว!,037_Toby1x_whisper.mp3,2.07,cde7562f1ced8cc1baa9
+38,Toby1x,ตกใจ,ครูหลับทั้งที่ลืมตา!,038_Toby1x_surprised.mp3,1.49,0796d3a60613b9db8d08
+39,Toby1x,หัวเราะ,ครูชนะ!,039_Toby1x_laugh.mp3,1.47,cae75f5fb30c669e7946
+40,Fufu,ตื่นเต้น,ใครขำก่อน ก็แพ้ด้วยนะ,040_Fufu_excited.mp3,1.85,a2c0ac68275f02cbee0d
+41,Fufu,ตื่นเต้น,ตาฟูๆ บ้าง! กิกิ มาแข่งกัน,041_Fufu_excited.mp3,2.35,2494e7ac5a33e61156f7
+42,Fufu,ใจดี,เล่นอีกตาไหม กิกิ,042_Fufu_kind.mp3,1.59,992bd308fdd9d43d35af
+43,Fufu,สงสัย,งั้นฟูๆ เล่นกับโทบี้ก่อนไหม,043_Fufu_curious.mp3,1.85,1699b757967c1cdf3e13
+44,Fufu,ปกติ,อืม,044_Fufu_neutral.mp3,0.63,b104bdec4db178d233bd
+45,Fufu,ตกใจ,ฟูๆ รู้แล้ว! เมื่อกี้มีเสียงกิกิขำ,045_Fufu_surprised.mp3,3.12,d0acef3a2c7101630c2a
+46,Fufu,ใจดี,กิกิ กลับมาเล่นกันเถอะ,046_Fufu_kind.mp3,1.66,71e8732a4e83cca7232f
+47,Fufu,ดีใจ,ใช่! ตอนกิกิแพ้ ทุกคนได้ขำกันหมดเลย,047_Fufu_happy.mp3,3.43,57a3b426a13d9fdecf8d
+48,Fufu,ตกใจ,ดูสิ ครูจีโอ้นั่งอยู่ตรงนั้น,048_Fufu_surprised.mp3,2.15,11502bbde7ff0d4d04c5
+49,Fufu,ตกใจ,ครูเก่งมาก ไม่ขยับเลยสักนิด,049_Fufu_surprised.mp3,2.22,c30b509b33586ee99f48
+50,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง แพ้ก็สนุก เล่นด้วยกัน ขำด้วยกัน สนุกกว่าชนะคนเดียวนะ,050_Fufu_excited.mp3,6.13,f7cfdc11f0e7f9240ad1
+51,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,051_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+52,Fufu,สงสัย,เล่นมองตากัน ห้ามขำ เรียกว่าเล่น...?,052_Fufu_curious.mp3,2.92,0f9e07bb2512488fe5be
+53,Fufu,ปกติ,จ้องตา,053_Fufu_neutral.mp3,0.83,d7980765be77aac37f2f
+54,Fufu,สงสัย,ปิดตาแล้วเปิดตาเร็วๆ แบบนี้คือ...?,054_Fufu_curious.mp3,2.28,2b7d894a7f8225a55f05
+55,Fufu,ปกติ,กะพริบตา,055_Fufu_neutral.mp3,0.96,f701fa806e3f33e6a8a3
+56,Fufu,สงสัย,ไม่ชนะ แต่ได้ขำกับเพื่อน แบบนี้...?,056_Fufu_curious.mp3,3.19,27dac40d68dc2e97133f
+57,Fufu,ปกติ,แพ้ก็สนุก,057_Fufu_neutral.mp3,0.86,fbadee9d206f5ee52032
+58,Bao Bao,ตื่นเต้น,เปาเปาเป็นกรรมการเอง พร้อมนะ,058_BaoBao_excited.mp3,2.37,d4dc39e310efd69752c5
+59,Bao Bao,ตื่นเต้น,หนึ่ง สอง สาม จ้อง!,059_BaoBao_excited.mp3,2.37,117c967b02799153b974
+60,Bao Bao,ตกใจ,จบแล้ว! กิกิขำก่อน,060_BaoBao_surprised.mp3,2.52,f2ec47f2ce08aacf1fe1
+61,Bao Bao,ตื่นเต้น,หนึ่ง สอง สาม จ้อง!,061_BaoBao_excited.mp3,2.37,117c967b02799153b974
+62,Bao Bao,ตื่นเต้น,หนึ่ง สอง สาม จ้อง!,062_BaoBao_excited.mp3,2.37,117c967b02799153b974
+63,Bao Bao,ใจดี,กิกิแพ้อีกแล้ว สามครั้งแล้วนะ,063_BaoBao_kind.mp3,3.07,b4cf7cfd13bad49f753d
+64,Bao Bao,ปกติ,หนึ่ง สอง สาม จ้อง,064_BaoBao_neutral.mp3,2.94,a612a22e82fed3158591
+65,Bao Bao,สงสัย,ยังไม่มีใครขำเลย,065_BaoBao_curious.mp3,1.86,1dfda268734bd926f5bc
+66,Bao Bao,สงสัย,เงียบจังเลย เปาเปาง่วงแล้ว,066_BaoBao_curious.mp3,2.62,d5f164916ca083315b35
+67,Bao Bao,ดีใจ,จริงด้วย พอกิกิขำ เปาเปาก็ขำตาม,067_BaoBao_happy.mp3,3.85,2f3a54f22992e4a7e163
+68,Bao Bao,ใจดี,เสียงขำของกิกิ สนุกที่สุดในเกมเลยนะ,068_BaoBao_kind.mp3,3.49,529f1633db226a3dd08d
+69,Bao Bao,ตื่นเต้น,หนึ่ง สอง สาม จ้อง!,069_BaoBao_excited.mp3,2.37,117c967b02799153b974
+70,Bao Bao,หัวเราะ,ขำพร้อมกันเลย แพ้ทั้งคู่!,070_BaoBao_laugh.mp3,3.31,925757e28eece4b75c31
+71,Bao Bao,กระซิบ,โอ้โห ครูไม่กะพริบตาเลย,071_BaoBao_whisper.mp3,3.27,b0ce738b64e4ec554b62
+72,Bao Bao,หัวเราะ,ครูชนะ!,072_BaoBao_laugh.mp3,1.92,f0630f45c7ed003f27dd
+73,Mr. Geo,ง่วง,คร่อก ฟี้,073_MrGeo_sleepy.mp3,2.3,4a930b75e9e61935f3e0
+74,Mr. Geo,ตกใจ,ครับ ใครชนะครับ,074_MrGeo_surprised.mp3,1.47,4f3225f35490ca462c09

@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,ภูมิใจ,งานน้ำชาไม่มีน้ำชา,001_Mimi_proud.mp3,1.78,f65e9f954c50e3479071
+2,Mimi,ภูมิใจ,ยินดีต้อนรับสู่งานน้ำชาของมีมี่,002_Mimi_proud.mp3,2.63,3c038d7527a6ce6fd2f3
+3,Mimi,ดีใจ,รินให้ทุกคนนะ,003_Mimi_happy.mp3,1.2,6b83601eaa8215071254
+4,Mimi,เขิน,มีสิ แค่มองไม่เห็น,004_Mimi_shy.mp3,2.07,a7551440461e5950cf0c
+5,Mimi,เศร้า,ห้ามคว่ำสิ โทบี้,005_Mimi_sad.mp3,1.88,05ff463abbe4350e267d
+6,Mimi,ตกใจ,รสข้าวโพดเหรอ,006_Mimi_surprised.mp3,1.14,42990e1ff28175815f33
+7,Mimi,ดีใจ,จริงเหรอ,007_Mimi_happy.mp3,0.8,c66064a7cea1c4cbe0ff
+8,Mimi,หัวเราะ,ฮ่าๆ มีมี่รินเพิ่มให้นะ,008_Mimi_laugh.mp3,2.71,aacb9526e8e4ae310842
+9,Mimi,ตื่นเต้น,ผ้าเช็ดอยู่ไหน,009_Mimi_excited.mp3,1.05,0bdc34f3da8ae50a2115
+10,Mimi,หัวเราะ,ฮ่าๆๆ,010_Mimi_laugh.mp3,1.33,ea65f5bae4b37227dae9
+11,Mimi,เขิน,จริงๆ แล้ว น้ำชามีมี่หมด,011_Mimi_shy.mp3,2.24,f1b5bb52cec4852c73d4
+12,Mimi,เศร้า,ชวนทุกคนแล้วถึงเพิ่งรู้,012_Mimi_sad.mp3,1.93,f186fafa67b2e462c3bf
+13,Mimi,ขอโทษ,กลัวว่าถ้าไม่มีชา จะไม่มีใครมา,013_Mimi_sorry.mp3,2.69,dd4977fe611c5efe6f9e
+14,Mimi,ดีใจ,งั้นมีมี่ยังเป็นเจ้าภาพได้ใช่ไหม,014_Mimi_happy.mp3,2.01,a1fb71a166da4da379c5
+15,Mimi,ตื่นเต้น,งั้นรับชาเพิ่มไหม,015_Mimi_excited.mp3,1.33,e4e985a7bb68a57bb587
+16,Mimi,ตื่นเต้น,ขอบคุณค่ะครู,016_Mimi_excited.mp3,1.25,71c25643ed7d7c42df27
+17,Mimi,หัวเราะ,อร่อยค่ะ แต่ครูต้องหลับตาก่อน,017_Mimi_laugh.mp3,3.09,3b692ee83ad71b026e59
+18,Toby1x,ตื่นเต้น,ว้าว โทบี้หิวน้ำพอดีเลย!,018_Toby1x_excited.mp3,2.16,a0afb75c5aa6c2c17d8f
+19,Toby1x,สงสัย,เอ๊ะ ถ้วยโทบี้ไม่มีอะไรเลย,019_Toby1x_curious.mp3,1.87,5eb46167864ea4e64b6d
+20,Toby1x,สงสัย,โทบี้คว่ำถ้วยแล้ว ไม่มีจริงๆ,020_Toby1x_curious.mp3,2.28,2426d6b3667645a75657
+21,Toby1x,ขอโทษ,โทบี้พูดอะไรผิดหรือเปล่า,021_Toby1x_sorry.mp3,1.77,0c1b05c2500e33df6065
+22,Toby1x,สงสัย,ทำไมทุกคนมีรส แต่ของโทบี้ไม่มี,022_Toby1x_curious.mp3,2.35,a7d01b76b45d219003cc
+23,Toby1x,สงสัย,ของที่ชอบที่สุด,023_Toby1x_curious.mp3,1.08,fc58f248be373debb823
+24,Toby1x,ตกใจ,โอ๊ะ! ชารสลูกบอล,024_Toby1x_surprised.mp3,1.54,c3f6e9b0c57083072c80
+25,Toby1x,ภูมิใจ,รสเด้งๆ,025_Toby1x_proud.mp3,0.96,e2f2b9d60eb47b3f1271
+26,Toby1x,ตื่นเต้น,ขอเยอะๆ เลย เอาเต็มถ้วย!,026_Toby1x_excited.mp3,1.8,eb989598ec663b4a7eff
+27,Toby1x,ตกใจ,อุ๊ย โทบี้ทำหก!,027_Toby1x_surprised.mp3,1.43,1f68bd56ea87703b8a85
+28,Toby1x,กลัว,ตรงนี้ ไหลไปทางฟูๆ แล้ว!,028_Toby1x_scared.mp3,1.99,699ac017e4e5cc3bfaa8
+29,Toby1x,หัวเราะ,แต่โทบี้เช็ดจนเหนื่อยเลย,029_Toby1x_laugh.mp3,2.48,82302296dda06540ca7c
+30,Toby1x,ดีใจ,โทบี้มาเพราะหิวน้ำ,030_Toby1x_happy.mp3,1.48,417c445bb4363a899b84
+31,Toby1x,ใจดี,แต่อยู่ต่อเพราะสนุก,031_Toby1x_kind.mp3,1.23,5a72ac6b8fb635fee761
+32,Toby1x,ตื่นเต้น,รสเด้งๆ เหมือนเดิม!,032_Toby1x_excited.mp3,1.41,543648787d7e2bb3ea80
+33,Toby1x,ตกใจ,ชาจริงเหรอครับ!,033_Toby1x_surprised.mp3,0.94,12adea4214a5c21d529b
+34,Toby1x,สงสัย,มันไม่เด้งเลย,034_Toby1x_curious.mp3,1.11,0ce95938d8db8ec28330
+35,Toby1x,หัวเราะ,ครูเก่งที่สุดเลย!,035_Toby1x_laugh.mp3,1.98,dab89d82d9ba6880a24b
+36,Bao Bao,ดีใจ,กาน้ำชาสวยจังเลย,036_BaoBao_happy.mp3,1.94,12a2a9e8e3136d5814a4
+37,Bao Bao,กระซิบ,ของเปาเปาก็ไม่มี,037_BaoBao_whisper.mp3,1.99,33c6a0e22dde616bca04
+38,Bao Bao,ดีใจ,เปาเปาขอชิมก่อน,038_BaoBao_happy.mp3,1.63,cd8720b1b2d6989b77fb
+39,Bao Bao,ตื่นเต้น,อื้ม! รสข้าวโพด,039_BaoBao_excited.mp3,1.9,44bdc3fa658a009ecb09
+40,Bao Bao,ใจดี,หลับตา แล้วคิดถึงของที่ชอบที่สุด,040_BaoBao_kind.mp3,3.32,017a5485637316df21ee
+41,Bao Bao,กลัว,หกตรงไหน,041_BaoBao_scared.mp3,1.2,c3252d4e2c0aaae1513b
+42,Bao Bao,ตกใจ,เท้าเปาเปาเปียกแล้ว,042_BaoBao_surprised.mp3,1.78,1e6319d4a65da7215bb3
+43,Bao Bao,หัวเราะ,เปาเปาก็ยกเท้าค้างไว้ตั้งนาน,043_BaoBao_laugh.mp3,3.51,365bb85c2caa64276c42
+44,Bao Bao,ตกใจ,เปาเปามาเพราะมีมี่ชวนนะ,044_BaoBao_surprised.mp3,2.15,dcd52fd11cd037c1c222
+45,Bao Bao,ภูมิใจ,เจ้าภาพที่เก่งที่สุดเลย,045_BaoBao_proud.mp3,1.97,a19374697c7a6b389d6f
+46,Bao Bao,ดีใจ,ขอรสหมอนนุ่มๆ,046_BaoBao_happy.mp3,1.72,88925201ce8206eb5a9b
+47,Bao Bao,สงสัย,อื้ม รสชา,047_BaoBao_curious.mp3,1.79,d099d98d419a893c4728
+48,Fufu,สงสัย,เสียงเบาจังเลย,048_Fufu_curious.mp3,1.32,c94220e5f93cd79795bf
+49,Fufu,ใจดี,โทบี้ ดูหน้ามีมี่สิ,049_Fufu_kind.mp3,2.06,14f0c540f548773111ed
+50,Fufu,ภูมิใจ,ของฟูๆ รสใบไม้แดง หอมมาก,050_Fufu_proud.mp3,2.89,7e03389cc7116e1fa940
+51,Fufu,หัวเราะ,ลูกบอลมีรสด้วยเหรอ,051_Fufu_laugh.mp3,2.16,ca2d70f07bab8a8befba
+52,Fufu,ตื่นเต้น,ยกเท้าเร็ว!,052_Fufu_excited.mp3,1.07,777f29d37dfabaee0078
+53,Fufu,สงสัย,เดี๋ยวนะ ไม่มีน้ำสักหยด,053_Fufu_curious.mp3,1.9,7eb37b100e7dc6e2ad1c
+54,Fufu,สงสัย,อ้าว หมดเหรอ,054_Fufu_curious.mp3,1.2,56c56dcf25d3ae705347
+55,Fufu,ใจดี,ฟูๆ อยากมานั่งคุยกัน,055_Fufu_kind.mp3,2.12,4b0960eeda621c1b6e24
+56,Fufu,หัวเราะ,โทบี้!,056_Fufu_laugh.mp3,1.42,108bdf8c12fa556cd269
+57,Fufu,ตื่นเต้น,ขอรสดวงดาว!,057_Fufu_excited.mp3,1.46,45f92aa8b5bd55315f01
+58,Fufu,ปกติ,ใช่ รสชา,058_Fufu_neutral.mp3,1.28,24ba30633d39bf086062
+59,Fufu,หัวเราะ,ยกเท้าเร็ว! รอบนี้ของจริง,059_Fufu_laugh.mp3,3.19,f924bc0fb0fcf86f9d89
+60,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง เจ้าภาพ ไม่ต้องมีครบทุกอย่าง แค่อยากให้เพื่อนมาก็พอ,060_Fufu_excited.mp3,5.74,733cdc34cbe353dbca42
+61,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,061_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+62,Fufu,สงสัย,มีพวย มีหูจับ เอาไว้รินชา เรียกว่า...?,062_Fufu_curious.mp3,3.43,44c6b73f678879f35f96
+63,Fufu,ปกติ,กาน้ำชา,063_Fufu_neutral.mp3,1.0,599e85f0691d19ecc89e
+64,Fufu,สงสัย,ถ้วยเอียง น้ำไหลออกมาหมดเลย เรียกว่า...?,064_Fufu_curious.mp3,3.17,0a9e50583ddbf79cd34e
+65,Fufu,ปกติ,หก,065_Fufu_neutral.mp3,0.47,4173d9c48e73ed409ca3
+66,Fufu,สงสัย,คนที่ชวนเพื่อนมางาน แล้วคอยดูแลทุกคน เรียกว่า...?,066_Fufu_curious.mp3,3.41,3c1d6213756cd486aef4
+67,Fufu,ปกติ,เจ้าภาพ,067_Fufu_neutral.mp3,0.72,218aeb8daf79cbf4759a
+68,Mr. Geo,ดีใจ,สวัสดีครับ ครูเอาน้ำชามาฝาก,068_MrGeo_happy.mp3,2.52,54d14d8b2bd245f2c644
+69,Mr. Geo,ภูมิใจ,จริงครับ อุ่นๆ เลย,069_MrGeo_proud.mp3,1.75,9b1a83a0f6bdef61dcb5
+70,Mr. Geo,สงสัย,ชาของครูไม่อร่อยเหรอครับ,070_MrGeo_curious.mp3,1.57,e5a1bfea6447b3e8a54d
+71,Mr. Geo,ตกใจ,โอ้โห รสยอดไม้เลยครับ,071_MrGeo_surprised.mp3,2.24,659a6d14d14a880c8609
+72,Mr. Geo,เขิน,อุ๊ย ครูทำหกครับ,072_MrGeo_shy.mp3,1.76,04e9499280644bcd9bc1

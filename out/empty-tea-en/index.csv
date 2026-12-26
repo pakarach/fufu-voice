@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,proud,The Tea Party with No Tea,001_Mimi_proud.mp3,2.07,cc438f86c75061ac8f2a
+2,Mimi,proud,Welcome to Mimi's tea party!,002_Mimi_proud.mp3,2.05,d4faeb9acb04c8d0df3f
+3,Mimi,happy,I'll pour some for everyone.,003_Mimi_happy.mp3,1.58,f81c09f52f12e4b871c6
+4,Mimi,shy,There is tea. You just can't see it.,004_Mimi_shy.mp3,2.71,011068a4b5c388ddf107
+5,Mimi,sad,"Don't do that, Toby.",005_Mimi_sad.mp3,1.51,cc5e0cb190821140536e
+6,Mimi,surprised,Like corn?,006_Mimi_surprised.mp3,1.05,6ca5795ab51cab3eb556
+7,Mimi,happy,Really?,007_Mimi_happy.mp3,0.69,8ab0043f4247d2e52301
+8,Mimi,laugh,Haha! Let me pour you some more.,008_Mimi_laugh.mp3,2.67,9a49e5f35b406bc57ddf
+9,Mimi,excited,Where's the towel?,009_Mimi_excited.mp3,1.15,0328765a42fb8a6a38a7
+10,Mimi,laugh,Hahaha!,010_Mimi_laugh.mp3,1.69,2fc1a5b450429a7db7b7
+11,Mimi,shy,"The truth is, I ran out of tea.",011_Mimi_shy.mp3,2.73,9bcf3a4211ec8bbe8cb7
+12,Mimi,sad,I found out after I asked everyone to come.,012_Mimi_sad.mp3,2.66,71ed1080271c2c121746
+13,Mimi,sorry,I thought nobody would come if there was no tea.,013_Mimi_sorry.mp3,2.59,b43d7792daeec9665ed6
+14,Mimi,happy,So can I still be the host?,014_Mimi_happy.mp3,1.59,1c9843225b88929448b4
+15,Mimi,excited,Then would you like more tea?,015_Mimi_excited.mp3,1.33,58b2058e96f8957c1d56
+16,Mimi,excited,"Thank you, Mr. Geo!",016_Mimi_excited.mp3,1.47,7627dcbdbe62b778859e
+17,Mimi,laugh,It's good! But you have to close your eyes first.,017_Mimi_laugh.mp3,3.66,84b02a6173af3fc66143
+18,Toby1x,excited,Wow! Toby is so thirsty!,018_Toby1x_excited.mp3,2.31,50d8966f1a18cdf442ac
+19,Toby1x,curious,Huh? There's nothing in Toby's cup.,019_Toby1x_curious.mp3,2.17,191cab17189fd8d3d409
+20,Toby1x,curious,Toby turned it upside down. It's really empty.,020_Toby1x_curious.mp3,2.91,85ea9efd17e0ac57e788
+21,Toby1x,sorry,Did Toby say something wrong?,021_Toby1x_sorry.mp3,1.62,d3bf9ad969a4aa510841
+22,Toby1x,curious,Why does everyone have a taste but Toby?,022_Toby1x_curious.mp3,2.12,45edd0b35ac3ac657b8b
+23,Toby1x,curious,My favorite thing...,023_Toby1x_curious.mp3,1.39,51ecc18eccd091b21339
+24,Toby1x,surprised,Oh! It tastes like a ball!,024_Toby1x_surprised.mp3,1.9,0d40c85a178ada71650a
+25,Toby1x,proud,Bouncy!,025_Toby1x_proud.mp3,0.84,c3af210dda3822b81aa8
+26,Toby1x,excited,"Lots, please! All the way to the top!",026_Toby1x_excited.mp3,2.09,340eefbf7fb86189ca7d
+27,Toby1x,surprised,"Oh, no! Toby spilled it!",027_Toby1x_surprised.mp3,2.24,f85eee1294383c6e2d97
+28,Toby1x,scared,Right here! It's going to Fufu!,028_Toby1x_scared.mp3,2.17,b39857eaa1d7e1d4b684
+29,Toby1x,laugh,But Toby is tired from all that wiping!,029_Toby1x_laugh.mp3,2.86,b6e591a22f9d37789ac4
+30,Toby1x,happy,Toby came because he was thirsty.,030_Toby1x_happy.mp3,1.79,568a9c018b134c9ea770
+31,Toby1x,kind,But Toby stayed because it's fun!,031_Toby1x_kind.mp3,1.92,d0fdb68c9f1b2719ceb8
+32,Toby1x,excited,Bouncy tea again!,032_Toby1x_excited.mp3,1.33,e3b662d9de7e6fa0c204
+33,Toby1x,surprised,Real tea?,033_Toby1x_surprised.mp3,0.98,4670e5bd7001c0dd2aa6
+34,Toby1x,curious,It's not bouncy at all.,034_Toby1x_curious.mp3,1.37,42a49bbbadd24f664201
+35,Toby1x,laugh,"You're the best, Mr. Geo!",035_Toby1x_laugh.mp3,2.42,6214b7608610cc5d11d1
+36,Bao Bao,happy,What a pretty teapot!,036_BaoBao_happy.mp3,1.93,3215bdded6fd921255a0
+37,Bao Bao,whisper,"Bao Bao's cup is empty, too.",037_BaoBao_whisper.mp3,2.28,693f9f3d624935891109
+38,Bao Bao,happy,Bao Bao will try some first.,038_BaoBao_happy.mp3,1.9,7bacec1f13bcc0dc9581
+39,Bao Bao,excited,Mmm! It tastes like corn!,039_BaoBao_excited.mp3,2.51,08d098bb55782c96b4b7
+40,Bao Bao,kind,Close your eyes. Think of your favorite thing.,040_BaoBao_kind.mp3,3.44,8e29f96173b6010d1e7f
+41,Bao Bao,scared,Where?,041_BaoBao_scared.mp3,0.97,eb2ea73710a41b08e474
+42,Bao Bao,surprised,Bao Bao's feet are wet!,042_BaoBao_surprised.mp3,1.91,8704d0e35defbe49926a
+43,Bao Bao,laugh,And Bao Bao kept his feet up so long!,043_BaoBao_laugh.mp3,3.9,b719b2e2cbf41aea94bd
+44,Bao Bao,surprised,Bao Bao came because you asked him to!,044_BaoBao_surprised.mp3,2.49,88aba2cc317494e7bb19
+45,Bao Bao,proud,You're the best host ever!,045_BaoBao_proud.mp3,2.19,1dafd10c3d4f31998b57
+46,Bao Bao,happy,Soft pillow tea for me.,046_BaoBao_happy.mp3,2.0,c1aae175be6923c50067
+47,Bao Bao,curious,Mmm. It tastes like tea.,047_BaoBao_curious.mp3,2.43,c3912b2f2d47417c9568
+48,Fufu,curious,That's a very quiet teapot.,048_Fufu_curious.mp3,2.04,2ad2f9307c8a537bab85
+49,Fufu,kind,"Toby, look at Mimi's face.",049_Fufu_kind.mp3,2.15,c588b953d30041eda140
+50,Fufu,proud,Fufu's tea tastes like red leaves. It smells so good!,050_Fufu_proud.mp3,4.16,98b9b1d2a1667ce82f92
+51,Fufu,laugh,What does a ball taste like?,051_Fufu_laugh.mp3,2.44,a1de93b6cf2bcc293c5a
+52,Fufu,excited,Lift your feet!,052_Fufu_excited.mp3,1.08,93245c2e8a48f288e6a8
+53,Fufu,curious,Wait. There's not one drop of water.,053_Fufu_curious.mp3,2.76,3693942b9e602232f541
+54,Fufu,curious,"Oh, you did?",054_Fufu_curious.mp3,0.86,05087b2e1439ea64857a
+55,Fufu,kind,Fufu came to sit and talk with you.,055_Fufu_kind.mp3,1.95,2d5fc93e0667091149bb
+56,Fufu,laugh,Toby!,056_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
+57,Fufu,excited,"Star tea, please!",057_Fufu_excited.mp3,1.37,f4649b6d3fe36a862878
+58,Fufu,neutral,Yes. Like tea.,058_Fufu_neutral.mp3,1.48,622670587aba50ef8568
+59,Fufu,laugh,Lift your feet! It's real this time!,059_Fufu_laugh.mp3,2.91,e80d8a62ea874ee7d98d
+60,Fufu,excited,"Today, Fufu learned to be a good host! You don't need everything. You just need your friends!",060_Fufu_excited.mp3,5.87,211c88cda328de2afab4
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"It has a handle, and you pour tea from it. It's a...?",062_Fufu_curious.mp3,3.22,140f74758b66d5e20f61
+63,Fufu,neutral,Teapot.,063_Fufu_neutral.mp3,0.78,2637209b6acabffa36f6
+64,Fufu,curious,"The cup tips over, and the water comes out. Oh, no! You...?",064_Fufu_curious.mp3,3.97,5ee69d82513c75eaf002
+65,Fufu,neutral,Spill.,065_Fufu_neutral.mp3,0.74,c0cb4fea241eee9e1ce5
+66,Fufu,curious,"You ask your friends to a party, and you take care of them. You are the...?",066_Fufu_curious.mp3,4.1,e1e77be2ba611f6c2949
+67,Fufu,neutral,Host.,067_Fufu_neutral.mp3,0.63,46de6aed609529409555
+68,Mr. Geo,happy,Hello! I brought you some tea.,068_MrGeo_happy.mp3,1.91,6a4f82a77168f528b28a
+69,Mr. Geo,proud,Real tea. It's nice and warm.,069_MrGeo_proud.mp3,2.51,37ff9c64a209d2367263
+70,Mr. Geo,curious,Is my tea not good?,070_MrGeo_curious.mp3,1.35,e94d33f003390e437450
+71,Mr. Geo,surprised,"Oh, wow! It tastes like treetops!",071_MrGeo_surprised.mp3,2.92,5dbd4a8a754f1b6d388f
+72,Mr. Geo,shy,Oops! I spilled it.,072_MrGeo_shy.mp3,1.87,91c459152201eaa5c57d

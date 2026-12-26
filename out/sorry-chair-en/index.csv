@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,sorry,"Sorry, Chair!",001_Ollie_sorry.mp3,1.29,c529d303691296697553
+2,Ollie,sorry,"Oops! Sorry, chair.",002_Ollie_sorry.mp3,1.76,fb8e0180f2e0fddd7008
+3,Ollie,shy,The chair. I bumped into it.,003_Ollie_shy.mp3,2.79,24a6ce92859de9a2a762
+4,Ollie,sorry,Sorry for saying sorry.,004_Ollie_sorry.mp3,1.85,59f21dd55489587d1848
+5,Ollie,sorry,"Sorry, table.",005_Ollie_sorry.mp3,1.3,012a53962fdd9c3807f2
+6,Ollie,sorry,Sorry I made you count.,006_Ollie_sorry.mp3,1.76,12baee4086185d3f8a78
+7,Ollie,shy,Just in case the wind was mad.,007_Ollie_shy.mp3,2.17,d2ef944a4b1d6dd1a844
+8,Ollie,surprised,Ouch!,008_Ollie_surprised.mp3,0.72,326ea4b6251cda6d2632
+9,Ollie,sorry,"Sorry, Toby.",009_Ollie_sorry.mp3,1.29,e2f89f53f06e15d5ae72
+10,Ollie,sorry,My foot is big. It was in the way.,010_Ollie_sorry.mp3,2.92,5366df1fd356216b2921
+11,Ollie,shy,Just a little. I'm sor...,011_Ollie_shy.mp3,2.28,a8b1d26ac418d724bb50
+12,Ollie,curious,It's not?,012_Ollie_curious.mp3,0.84,a343e508f1dbda80d518
+13,Ollie,sad,I'm big. I bump into things a lot.,013_Ollie_sad.mp3,3.13,cf9a94779c6bd7bd1cc8
+14,Ollie,sad,"If I don't say sorry fast, maybe nobody will play with me.",014_Ollie_sad.mp3,4.3,e748a07c92f5aac75cc0
+15,Ollie,curious,"Do you say sorry to chairs, too?",015_Ollie_curious.mp3,2.24,03549771a5502d53ffd7
+16,Ollie,curious,But what if my mouth wants to say it?,016_Ollie_curious.mp3,2.09,31dea4fbe93ff77959c3
+17,Ollie,curious,Thank you for waiting.,017_Ollie_curious.mp3,1.05,19dfe1f8e518cb876e0c
+18,Ollie,happy,It feels warmer.,018_Ollie_happy.mp3,1.36,5bc045653581d17a3698
+19,Ollie,shy,Sor...,019_Ollie_shy.mp3,0.76,ecc952755985753863b7
+20,Ollie,proud,Thank you for waiting!,020_Ollie_proud.mp3,1.21,800c2f3da77428c16038
+21,Ollie,happy,"Thank you, chair, for letting me sit.",021_Ollie_happy.mp3,2.08,63a2d5ee86f0933862fc
+22,Toby1x,curious,"Ollie, who are you talking to?",022_Toby1x_curious.mp3,1.57,f974ddd75026a08610b8
+23,Toby1x,laugh,He said it again!,023_Toby1x_laugh.mp3,1.88,ab8d0eb5aec20c0c4513
+24,Toby1x,proud,Toby will count!,024_Toby1x_proud.mp3,1.1,42ae1e216b4f2078def6
+25,Toby1x,excited,Four!,025_Toby1x_excited.mp3,0.67,a0882c9196d056309844
+26,Toby1x,laugh,Five!,026_Toby1x_laugh.mp3,1.2,7baef62f233fc4f62863
+27,Toby1x,excited,Let's play marching parade!,027_Toby1x_excited.mp3,1.61,682e637be886d6fce1f1
+28,Toby1x,happy,"Left, right, left, right!",028_Toby1x_happy.mp3,1.97,9a39b2e13885ff004fca
+29,Toby1x,excited,Six! Huh? Wait a minute.,029_Toby1x_excited.mp3,2.21,36a1bf846ae52bdad327
+30,Toby1x,surprised,Toby stepped on Ollie's foot.,030_Toby1x_surprised.mp3,1.7,f77ee616bceed12b02ef
+31,Toby1x,sad,"No, it wasn't. Your foot was just standing there.",031_Toby1x_sad.mp3,3.25,11fbbdd0bb02229d3b26
+32,Toby1x,sorry,Toby should say sorry. Does it hurt?,032_Toby1x_sorry.mp3,2.56,ceba51b8c14203b786e6
+33,Toby1x,kind,It's not your fault.,033_Toby1x_kind.mp3,1.14,46e8516c8e9e92501d90
+34,Toby1x,sorry,"Ollie's, Mr. Geo. I stepped on it.",034_Toby1x_sorry.mp3,2.74,e6a8db6eb515fdaedffc
+35,Toby1x,surprised,Toby wants to play with you every day!,035_Toby1x_surprised.mp3,2.23,0cf452a16cf396c51c89
+36,Toby1x,laugh,The lamp?,036_Toby1x_laugh.mp3,1.41,d65be5097b35b92ae1e5
+37,Toby1x,proud,"When you hurt a friend, like Toby did.",037_Toby1x_proud.mp3,2.13,8dc3bbbbdab6ee7696c6
+38,Toby1x,excited,Banana!,038_Toby1x_excited.mp3,0.9,3d51ee0d5a7d5b4eef57
+39,Toby1x,excited,Let's try! One more parade!,039_Toby1x_excited.mp3,2.02,193e92fe676d0396080e
+40,Toby1x,scared,Uh-oh!,040_Toby1x_scared.mp3,0.61,b2e723874e93d03970fa
+41,Toby1x,excited,One! Toby is counting from one again!,041_Toby1x_excited.mp3,2.62,68ad766f42e88ec4ac77
+42,Toby1x,laugh,"Mr. Geo, try banana!",042_Toby1x_laugh.mp3,2.36,d3f660b55e7287af99e9
+43,Mimi,laugh,"Chairs don't get mad, Ollie.",043_Mimi_laugh.mp3,2.47,ba949dae7464775b8ccc
+44,Mimi,curious,How many times is that today?,044_Mimi_curious.mp3,1.65,b6194c1545577ecb3773
+45,Mimi,curious,"The wind blew, and you said sorry for that, too?",045_Mimi_curious.mp3,3.2,324da5c47c3d37aaaa1c
+46,Mimi,happy,"Ollie, you go first!",046_Mimi_happy.mp3,1.5,b9e43dd8537013353247
+47,Mimi,curious,Who stepped on who?,047_Mimi_curious.mp3,1.3,de433fa32f190b2f0f9f
+48,Mimi,surprised,But Ollie is the one who said sorry!,048_Mimi_surprised.mp3,2.21,b6a7a192614a3edb4b41
+49,Mimi,excited,Stop! You don't have to say it!,049_Mimi_excited.mp3,2.22,fbd208c06928859ac233
+50,Mimi,curious,"Ollie, why do you always say sorry?",050_Mimi_curious.mp3,2.62,479f58419343c29663b9
+51,Mimi,kind,"Me, too! Bump or no bump!",051_Mimi_kind.mp3,2.28,4030779535e9c037f0bc
+52,Mimi,curious,So when do you really say sorry?,052_Mimi_curious.mp3,2.02,9f947d63bcc5fffdc346
+53,Mimi,excited,Try a different word!,053_Mimi_excited.mp3,1.29,0316e5b3f58f52c3b666
+54,Mimi,laugh,"Not banana, Toby.",054_Mimi_laugh.mp3,2.29,f2ac79511cb3cf3fd28e
+55,Mimi,kind,"When a friend waits for you, say thank you for waiting.",055_Mimi_kind.mp3,2.96,137cf0f1ace7c8e0da78
+56,Mimi,happy,"Ollie walks slowly, so we walk slowly, too.",056_Mimi_happy.mp3,2.99,cc4532b49ed3e6095ebf
+57,Mimi,laugh,I think the chair is smiling!,057_Mimi_laugh.mp3,2.43,f77af1fe2048ec6ce6c7
+58,Mr. Geo,curious,Whose foot is hurt?,058_MrGeo_curious.mp3,1.18,6f9262aceb81e2f17317
+59,Mr. Geo,shy,"I know how you feel, Ollie.",059_MrGeo_shy.mp3,1.64,b11d460259c5588f2251
+60,Mr. Geo,shy,I say sorry to the lamp every morning.,060_MrGeo_shy.mp3,2.55,485350a985a8ea5f3db0
+61,Mr. Geo,laugh,My neck is long. We bump all the time.,061_MrGeo_laugh.mp3,3.8,a1d006513426d54a416d
+62,Mr. Geo,kind,"That's right. And you ask if it hurts, like Toby did.",062_MrGeo_kind.mp3,3.57,ac500d6aa81bac60040c
+63,Mr. Geo,happy,How did that feel?,063_MrGeo_happy.mp3,1.07,e5009cc9b6fc6a69d0c5
+64,Mr. Geo,proud,"Very good! Well, I have to go now.",064_MrGeo_proud.mp3,2.95,18925bceac4872ce25ec
+65,Mr. Geo,surprised,"Ouch! Sorry, lamp!",065_MrGeo_surprised.mp3,1.73,0faa19942200e70c3c45
+66,Fufu,excited,"Today, Fufu learned to say thank you! Friends wait because they like you!",066_Fufu_excited.mp3,4.53,6bdfaa04984de2c4280e
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,"It has four legs, but it can't walk. You sit on it. It's a...?",068_Fufu_curious.mp3,4.31,62085488c1ae377fb935
+69,Fufu,neutral,Chair.,069_Fufu_neutral.mp3,0.62,19431ada1cbbc40ba5cf
+70,Fufu,curious,"Your friend is sad, but your friend did nothing wrong. You say, it's...?",070_Fufu_curious.mp3,4.5,1cda332558556ec0f5f3
+71,Fufu,neutral,Not your fault.,071_Fufu_neutral.mp3,1.01,cc648ef0a916e6287ad8
+72,Fufu,curious,A friend waits for you and helps you. You say...?,072_Fufu_curious.mp3,2.87,fb9b6ceafab293927f4d
+73,Fufu,neutral,Thank you.,073_Fufu_neutral.mp3,0.78,0cad4e9967476a6e940a

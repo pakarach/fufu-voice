@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,The Staring Contest,001_Kiki_excited.mp3,1.75,2dcbe7781404377d4c71
+2,Kiki,curious,A staring contest? How do you play?,002_Kiki_curious.mp3,2.66,3a6172bb50e68caa0afc
+3,Kiki,proud,Easy! I won't laugh. I'm the most serious one on the island.,003_Kiki_proud.mp3,4.24,58665713b7c7b95fd4ac
+4,Kiki,laugh,Ha ha ha! Toby's nose is wiggling!,004_Kiki_laugh.mp3,3.42,74c432c77fd0f1e69bbf
+5,Kiki,shy,That was just practice. Again!,005_Kiki_shy.mp3,2.21,47bc5f2a7c644133fbeb
+6,Kiki,whisper,Think sad things. No more bananas. No more bananas.,006_Kiki_whisper.mp3,4.58,315dda3be1086e73d0fd
+7,Kiki,laugh,Ha ha ha! Toby made a funny face!,007_Kiki_laugh.mp3,3.31,16ada28e5d1a08ad57d7
+8,Kiki,proud,This time I won't lose.,008_Kiki_proud.mp3,2.11,9e1751c644e7ef4f3a83
+9,Kiki,laugh,Fufu's ears can wiggle! Ha ha ha!,009_Kiki_laugh.mp3,3.13,f559c3105a70577fe5d9
+10,Kiki,sad,Three times?,010_Kiki_sad.mp3,1.32,878d099d0d2127189a5a
+11,Kiki,sad,I lost to everyone.,011_Kiki_sad.mp3,1.99,e6923fc5be4cd217e4bc
+12,Kiki,sad,No. I don't want to play. This game isn't fun.,012_Kiki_sad.mp3,3.85,6ee3ee559fc0e4446438
+13,Kiki,sad,I'll just lose again.,013_Kiki_sad.mp3,1.64,a4dc3aef66720946c170
+14,Kiki,curious,Even when I lose?,014_Kiki_curious.mp3,1.39,b502136317d6683a6cc8
+15,Kiki,shy,"Actually, I had lots of fun laughing, too.",015_Kiki_shy.mp3,3.16,2c94c09b5516c94ebe6c
+16,Kiki,happy,"Losing can be fun, too.",016_Kiki_happy.mp3,1.7,e455a19fadfc02b56e44
+17,Kiki,laugh,Ha ha ha ha!,017_Kiki_laugh.mp3,1.47,9f71da2da41a6edbb612
+18,Kiki,excited,"Mr. Geo, will you have a staring contest with me?",018_Kiki_excited.mp3,3.34,6a4cd8a4cc6db76e5f84
+19,Kiki,curious,Mr. Geo?,019_Kiki_curious.mp3,1.18,71847e34fc15529dbeee
+20,Kiki,surprised,He's asleep!,020_Kiki_surprised.mp3,1.1,13b61be3062bab0bd8a3
+21,Kiki,laugh,Ha ha ha! I lost to somebody asleep!,021_Kiki_laugh.mp3,3.56,976f48aaae598d3a3a51
+22,Kiki,laugh,You did!,022_Kiki_laugh.mp3,1.66,ebbc7988c0e72347af4b
+23,Toby1x,excited,"Kiki, let's have a staring contest!",023_Toby1x_excited.mp3,2.15,cc8860719e0b99ff0b65
+24,Toby1x,proud,"We look at each other. If you blink first, you lose!",024_Toby1x_proud.mp3,3.17,6b558e6509440988aa7f
+25,Toby1x,curious,We just started!,025_Toby1x_curious.mp3,1.08,d79462e6deb4fc8743d8
+26,Toby1x,proud,"Okay, again!",026_Toby1x_proud.mp3,1.04,4ca8942d5a7c8e151082
+27,Toby1x,curious,No more bananas?,027_Toby1x_curious.mp3,1.2,a878adce89a775770d3f
+28,Toby1x,surprised,I didn't do anything!,028_Toby1x_surprised.mp3,1.28,f476c8ed83a2b4bdc975
+29,Toby1x,sad,Kiki went to sit over there.,029_Toby1x_sad.mp3,1.7,554285c1f2f4abf2051d
+30,Toby1x,neutral,Okay.,030_Toby1x_neutral.mp3,0.5,ef41a35b26dd44e45224
+31,Toby1x,neutral,Mm.,031_Toby1x_neutral.mp3,0.68,2bc8c3111381c5ca469f
+32,Toby1x,sad,Why isn't it fun like before?,032_Toby1x_sad.mp3,1.94,38af87b9de2aba340e7e
+33,Toby1x,happy,Let's go tell Kiki!,033_Toby1x_happy.mp3,1.27,8c8cff114298a61654e4
+34,Toby1x,kind,We stared and stared. It wasn't any fun at all.,034_Toby1x_kind.mp3,3.39,eca85e82a7fbd73e1aa8
+35,Toby1x,excited,Then let's play again!,035_Toby1x_excited.mp3,1.23,64671f96c3bd7ab14a40
+36,Toby1x,laugh,Ha ha ha ha!,036_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
+37,Toby1x,whisper,He's not answering. He's already started!,037_Toby1x_whisper.mp3,2.63,cf27cdf1685abc770449
+38,Toby1x,surprised,He sleeps with his eyes open!,038_Toby1x_surprised.mp3,1.82,b6589c505437ce6ad56c
+39,Toby1x,laugh,You did!,039_Toby1x_laugh.mp3,1.55,e44b457fa0f6e082abfa
+40,Fufu,excited,"And if you laugh first, you lose, too.",040_Fufu_excited.mp3,2.4,48a6c0dcd862b8dddf9b
+41,Fufu,excited,"My turn! Kiki, play with me.",041_Fufu_excited.mp3,2.47,e97d5ee5d9835f2f200e
+42,Fufu,kind,Want to play one more?,042_Fufu_kind.mp3,1.14,af4d4cedddc9625201cc
+43,Fufu,curious,"Toby, should you and I play for now?",043_Fufu_curious.mp3,2.01,10e60d85daacd7ac7fd3
+44,Fufu,neutral,Mm.,044_Fufu_neutral.mp3,0.69,aec210b02c7d31be6de9
+45,Fufu,surprised,"I know! Before, we had Kiki's laugh!",045_Fufu_surprised.mp3,2.98,bb5359c6da487df78818
+46,Fufu,kind,"Kiki, come back and play with us.",046_Fufu_kind.mp3,2.13,585bdca122ed097202ff
+47,Fufu,happy,"Yes! When you lose, we all get to laugh!",047_Fufu_happy.mp3,2.86,f97a73b2030ae9bcb2d3
+48,Fufu,surprised,Look! Mr. Geo is right there.,048_Fufu_surprised.mp3,2.35,20ba645f4893d20c2fce
+49,Fufu,surprised,He's so good! He's not moving one bit.,049_Fufu_surprised.mp3,3.05,94193cf35e7191c558c7
+50,Fufu,excited,Today I learned that losing can be fun. Playing and laughing together is better than winning alone.,050_Fufu_excited.mp3,5.6,36504cf576e9263dc3d3
+51,Fufu,happy,Let's open Fufu's sticker book!,051_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+52,Fufu,curious,"Two friends look at each other, and nobody can laugh. It's a...?",052_Fufu_curious.mp3,3.75,7530cee3314461e99d0b
+53,Fufu,neutral,Staring contest.,053_Fufu_neutral.mp3,1.33,bbe38bcaa261bc2cee50
+54,Fufu,curious,You close your eyes and open them fast. You...?,054_Fufu_curious.mp3,2.7,2c1cea831d2c22d5ad2a
+55,Fufu,neutral,Blink.,055_Fufu_neutral.mp3,0.6,821958271e55abc0900f
+56,Fufu,curious,"You didn't win, but you laughed with friends. So...?",056_Fufu_curious.mp3,3.1,6b69f3b25ed293ec37e9
+57,Fufu,neutral,Losing can be fun.,057_Fufu_neutral.mp3,1.4,38d8ffb41dd80e21c5c7
+58,Bao Bao,excited,I'll be the judge. Ready?,058_BaoBao_excited.mp3,1.76,708a30568b1da3c49efb
+59,Bao Bao,excited,"One, two, three, stare!",059_BaoBao_excited.mp3,2.93,95d8f8c1bf4bcddd7ef9
+60,Bao Bao,surprised,All done! Kiki laughed first.,060_BaoBao_surprised.mp3,2.63,9a21638b5355739e43c3
+61,Bao Bao,excited,"One, two, three, stare!",061_BaoBao_excited.mp3,2.93,95d8f8c1bf4bcddd7ef9
+62,Bao Bao,excited,"One, two, three, stare!",062_BaoBao_excited.mp3,2.93,95d8f8c1bf4bcddd7ef9
+63,Bao Bao,kind,Kiki lost again. That's three times.,063_BaoBao_kind.mp3,3.48,fba94c2367055f724002
+64,Bao Bao,neutral,"One, two, three, stare.",064_BaoBao_neutral.mp3,3.2,4ea0d526d661f665390d
+65,Bao Bao,curious,Nobody is laughing.,065_BaoBao_curious.mp3,1.65,0173b8c08d02e1f7ff77
+66,Bao Bao,curious,It's so quiet. I'm getting sleepy.,066_BaoBao_curious.mp3,3.45,261e0c41afce309a8d7b
+67,Bao Bao,happy,"That's right. When Kiki laughs, I laugh, too.",067_BaoBao_happy.mp3,3.84,368c30390d93771ff878
+68,Bao Bao,kind,Your laugh is the best part of the game.,068_BaoBao_kind.mp3,2.8,3253034b1b844438ce5f
+69,Bao Bao,excited,"One, two, three, stare!",069_BaoBao_excited.mp3,2.93,95d8f8c1bf4bcddd7ef9
+70,Bao Bao,laugh,You laughed together! You both lose!,070_BaoBao_laugh.mp3,3.89,39412ea9eca1f9fbe6cf
+71,Bao Bao,whisper,Wow. He's not blinking at all.,071_BaoBao_whisper.mp3,2.94,f47cb0991241d24096b1
+72,Bao Bao,laugh,You did!,072_BaoBao_laugh.mp3,1.88,1c93b79a6706894c78b0
+73,Mr. Geo,sleepy,Honk... shoo...,073_MrGeo_sleepy.mp3,2.07,05fce1e794ce44fcb45a
+74,Mr. Geo,surprised,Yes? Who won?,074_MrGeo_surprised.mp3,1.48,88a83a0915867467e003
