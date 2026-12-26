@@ -86,8 +86,8 @@ do-not-press-en lines 124 generated 0 errors 0
 do-not-press-th lines 124 generated 0 errors 0
 eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
-empty-shop-en lines 118 generated 116 errors 0
-empty-shop-th lines 118 generated 116 errors 0
+empty-shop-en lines 118 generated 0 errors 0
+empty-shop-th lines 118 generated 0 errors 0
 fire-truck-en lines 96 generated 0 errors 0
 fire-truck-th lines 96 generated 0 errors 0
 fire-truck-title-en lines 1 generated 0 errors 0
@@ -278,6 +278,8 @@ veggie-8-en lines 50 generated 0 errors 0
 veggie-8-th lines 50 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
+wave-wait-en lines 93 generated 92 errors 0
+wave-wait-th lines 93 generated 91 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
 whispering-en lines 108 generated 0 errors 0

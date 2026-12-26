@@ -1,8 +1,8 @@
 {
  "project": "empty-shop-en",
  "lines": 118,
- "generated": 116,
- "cached": 2,
+ "generated": 0,
+ "cached": 118,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

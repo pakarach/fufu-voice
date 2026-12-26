@@ -1,0 +1,94 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,excited,"Wait for Me, Wave!",001_BaoBao_excited.mp3,1.63,6a0600a18274595c2194
+2,Bao Bao,happy,The star goes on top. There! My sandcastle is done.,002_BaoBao_happy.mp3,4.72,44b3370673cecea11b52
+3,Bao Bao,scared,Please don't touch it. It might break.,003_BaoBao_scared.mp3,2.5,5e0dcc6cafccbbf509d2
+4,Bao Bao,kind,I'm going to keep it just like this. Forever and ever.,004_BaoBao_kind.mp3,4.45,a7c74f36533f8b005415
+5,Bao Bao,surprised,Uh-oh. Here comes a wave!,005_BaoBao_surprised.mp3,2.09,b661f5ca7b647a0aaffa
+6,Bao Bao,scared,"Wave, please wait! Don't come any closer!",006_BaoBao_scared.mp3,3.48,82d8943afb37aba5f3ee
+7,Bao Bao,surprised,The wave listened to me.,007_BaoBao_surprised.mp3,1.79,c6e51cb5be0cb41f613d
+8,Bao Bao,kind,"Wave, please stop there. Thank you.",008_BaoBao_kind.mp3,2.92,73cc87bf0926f40ad9ad
+9,Bao Bao,proud,See? The wave and I are friends now.,009_BaoBao_proud.mp3,2.78,13ad3c5004fc9edbc4f3
+10,Bao Bao,curious,Maybe it wants a better look at my castle.,010_BaoBao_curious.mp3,2.51,4942e9b521a75162e242
+11,Bao Bao,happy,"Wave, you can see it from there!",011_BaoBao_happy.mp3,2.2,ade050d89cd4073f29ea
+12,Bao Bao,scared,Stop. Stop there. That's close enough.,012_BaoBao_scared.mp3,3.07,3a3df5968c1db4f22835
+13,Bao Bao,sad,The wave isn't listening anymore.,013_BaoBao_sad.mp3,2.28,50b5e988892f3d4457ae
+14,Bao Bao,scared,Fufu! Are you okay?,014_BaoBao_scared.mp3,2.0,b0a790b3f2afc772b0dd
+15,Bao Bao,curious,"Take the bucket and go home, okay, Wave?",015_BaoBao_curious.mp3,2.64,fe1ae056a2efc4aa7efd
+16,Bao Bao,happy,"Bye-bye, Wave.",016_BaoBao_happy.mp3,1.36,bf4c5925c813887bb18b
+17,Bao Bao,sad,It doesn't want the bucket. It wants my castle.,017_BaoBao_sad.mp3,3.92,b42f1cd9d39253d71fa7
+18,Bao Bao,sad,"To the wave, Mr. Geo. It won't stop coming.",018_BaoBao_sad.mp3,4.38,6345638763ec69014eb0
+19,Bao Bao,curious,Can you tell the sea to stop?,019_BaoBao_curious.mp3,2.02,53b4b1859b75fcfeaf4c
+20,Bao Bao,sad,But what about my castle?,020_BaoBao_sad.mp3,1.82,c1429ce442d00d1f5820
+21,Bao Bao,sad,"Kiki, your pictures are all gone. Aren't you sad?",021_BaoBao_sad.mp3,4.57,cd5c3c93c7d9cdf3fe39
+22,Bao Bao,surprised,You drew me?,022_BaoBao_surprised.mp3,1.41,3545b40287bf3ad9888c
+23,Bao Bao,sad,"Castle, I really, really like you.",023_BaoBao_sad.mp3,3.96,fe29d3533a811e908719
+24,Bao Bao,kind,Bye-bye.,024_BaoBao_kind.mp3,0.72,b3c58aff28c24d5cef4c
+25,Bao Bao,sad,"My star is gone, too.",025_BaoBao_sad.mp3,2.11,e6586e1100f81a574e78
+26,Bao Bao,kind,"I remember, too. All of it.",026_BaoBao_kind.mp3,2.69,6a2f82f8d36aef1a9fc8
+27,Bao Bao,surprised,My star! The wave brought it back!,027_BaoBao_surprised.mp3,3.02,ef70e4c3e5e4fad27474
+28,Bao Bao,curious,It's perfect for a castle.,028_BaoBao_curious.mp3,2.16,22578f029cc893aff3bd
+29,Bao Bao,happy,I'm going to start again.,029_BaoBao_happy.mp3,1.52,5bfe6beaddd4181254e1
+30,Bao Bao,shy,"Fufu, will you help me with the towers?",030_BaoBao_shy.mp3,3.23,53a7d8f682302b9647c6
+31,Bao Bao,laugh,"Yes! If it breaks, we just start again!",031_BaoBao_laugh.mp3,4.18,7c827b8edde41dc3f54b
+32,Bao Bao,happy,It's even better than the first one.,032_BaoBao_happy.mp3,2.4,142032893faa07606184
+33,Bao Bao,proud,Let it come! I'm ready.,033_BaoBao_proud.mp3,2.28,af95515a1c2a2d2c7854
+34,Bao Bao,cheer,"Come on, Wave!",034_BaoBao_cheer.mp3,1.33,8c783a543f0a8c537abe
+35,Bao Bao,surprised,"Wave, come back!",035_BaoBao_surprised.mp3,1.64,f471c8097fc9ff11c843
+36,Bao Bao,laugh,Wait for us!,036_BaoBao_laugh.mp3,1.92,280953bdba81ff591cac
+37,Fufu,excited,"Wow, it's so pretty! Can I help? I can add a tower!",037_Fufu_excited.mp3,3.99,14369492a6b79e0ef95b
+38,Fufu,sad,Oh. Okay. I'll just look.,038_Fufu_sad.mp3,2.71,a4ef02db5bed5d256376
+39,Fufu,surprised,It stopped! It went back!,039_Fufu_surprised.mp3,1.93,dd263c697f968ecfd542
+40,Fufu,excited,You can talk to the sea! That's amazing!,040_Fufu_excited.mp3,2.84,f9aad597385e4d69838a
+41,Fufu,curious,"Kiki, what's gone?",041_Fufu_curious.mp3,1.44,5a218633983295726a72
+42,Fufu,curious,"Hey, Bao Bao. Why is it closer than before?",042_Fufu_curious.mp3,2.63,f6073b2e859163b902c3
+43,Fufu,surprised,Here it comes again! Even closer!,043_Fufu_surprised.mp3,2.44,f98172e2a7ad5d101db8
+44,Fufu,proud,Don't worry! Guard Fufu is here!,044_Fufu_proud.mp3,2.5,c2c5a9db645789a1d3c9
+45,Fufu,proud,Halt! No waves allowed.,045_Fufu_proud.mp3,2.06,45fbe5ed9001a6e5d0e3
+46,Fufu,proud,"I'm not moving. I am very, very strong.",046_Fufu_proud.mp3,3.36,2f78b0a89bfadd0bd9cc
+47,Fufu,laugh,Eek! That tickles! My feet!,047_Fufu_laugh.mp3,3.25,bd705a3f9d3f1682c308
+48,Fufu,shy,Guard Fufu has a wet bottom.,048_Fufu_shy.mp3,2.34,df2c08b4983dc6880646
+49,Fufu,curious,"Then let's give it a present. Here, Wave! A bucket!",049_Fufu_curious.mp3,3.19,e5c06572b12aac05522d
+50,Fufu,excited,It took it! It worked!,050_Fufu_excited.mp3,1.71,d00943858b232998197a
+51,Fufu,surprised,Oh. It brought the bucket back.,051_Fufu_surprised.mp3,2.0,e16048d001a2d69a02c7
+52,Fufu,curious,High tide? How high?,052_Fufu_curious.mp3,1.88,99f124e7667b26bb001a
+53,Fufu,scared,Bao Bao! This one is really big!,053_Fufu_scared.mp3,2.65,7138f46d94522cc1f36a
+54,Fufu,sad,It's gone.,054_Fufu_sad.mp3,1.12,27b89d3858262a5a1814
+55,Fufu,kind,I remember it. It had three towers.,055_Fufu_kind.mp3,2.6,c09381b2715ead760e9a
+56,Fufu,surprised,"Bao Bao, look! By your feet!",056_Fufu_surprised.mp3,2.04,c5fc54c152c361cd8bf9
+57,Fufu,surprised,I can touch it now?,057_Fufu_surprised.mp3,1.29,86a82c115cd4fa3040c4
+58,Fufu,cheer,All done! Everybody's castle!,058_Fufu_cheer.mp3,2.43,234bc8f1d3bd1841f8d1
+59,Fufu,proud,And I made the round lumpy one.,059_Fufu_proud.mp3,2.22,0d4949639d9bd9e453bf
+60,Fufu,curious,But what if the wave comes?,060_Fufu_curious.mp3,1.66,b5c7995759bcf8c8e571
+61,Fufu,cheer,"Come on, Wave!",061_Fufu_cheer.mp3,1.11,cf8656bd4432c55d12c5
+62,Fufu,curious,Huh? Why isn't it coming?,062_Fufu_curious.mp3,1.88,5719ffd1a2d1c10ebb98
+63,Fufu,laugh,Wait for us!,063_Fufu_laugh.mp3,1.79,3f48afa9b11d1a9cd661
+64,Fufu,excited,"Today I learned about high tide, low tide, and starting again!",064_Fufu_excited.mp3,3.88,ae67c38adc29b9a2e2a1
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,The sea rolls up and runs onto the sand. It's a...?,066_Fufu_curious.mp3,3.28,a7ee09b0bf32c0fe105f
+67,Fufu,neutral,Wave.,067_Fufu_neutral.mp3,0.69,5224e9f66e9010c76fc6
+68,Fufu,curious,The sea comes up closer and closer to us. That is...?,068_Fufu_curious.mp3,3.77,bd256d644499e15e1c03
+69,Fufu,neutral,High tide.,069_Fufu_neutral.mp3,0.86,f49e2f127861d897fe18
+70,Fufu,curious,"The castle fell down, but that's okay. We can...?",070_Fufu_curious.mp3,3.09,5db19410ed69bf32c07d
+71,Fufu,neutral,Start again.,071_Fufu_neutral.mp3,0.91,b2c521d00b6e7b900db3
+72,Kiki,laugh,Ha ha! It's gone again!,072_Kiki_laugh.mp3,2.38,78b15b6a638ffde60113
+73,Kiki,happy,My picture in the sand. The wave wiped it away.,073_Kiki_happy.mp3,3.52,edd2e9dc9b46d009f7fc
+74,Kiki,excited,"I'll draw a new one. This time, a fish!",074_Kiki_excited.mp3,3.06,31dacd2f3b0fc7b990bb
+75,Kiki,laugh,"My fish is gone, too! It swam back to the sea!",075_Kiki_laugh.mp3,4.13,3c438154879502b0f216
+76,Kiki,cheer,Yay! Gone again! That was number eight!,076_Kiki_cheer.mp3,2.89,0c69c6b3393d41a8b09f
+77,Kiki,curious,I was sad about the first one. The first one was you.,077_Kiki_curious.mp3,3.6,9b97aad4980774f11d9a
+78,Kiki,kind,"I still remember it. Round ears, and a little leaf.",078_Kiki_kind.mp3,3.78,6e4c687f225c2167b54e
+79,Kiki,happy,"When the wave wipes it, the sand is all smooth. Perfect for drawing!",079_Kiki_happy.mp3,4.9,eb212e2a0ac0dea86564
+80,Kiki,kind,"You can cry, Bao Bao. It's okay.",080_Kiki_kind.mp3,2.49,9e1761fe68d1e237b141
+81,Kiki,happy,And a round little door.,081_Kiki_happy.mp3,1.71,427054bd49457c1fe9c5
+82,Kiki,excited,And look at the sand. It's so smooth!,082_Kiki_excited.mp3,3.09,be53f57faa6887d0a504
+83,Kiki,proud,I made that wobbly tower.,083_Kiki_proud.mp3,2.09,b247567e390d7020c9da
+84,Kiki,cheer,"Come on, Wave!",084_Kiki_cheer.mp3,1.21,50da076fac8c4df0aa11
+85,Kiki,surprised,"It's going far, far away.",085_Kiki_surprised.mp3,2.34,3fc1a7ed0c408fd06c26
+86,Kiki,laugh,Wait for us!,086_Kiki_laugh.mp3,1.73,804339f105d148d20d37
+87,Mr. Geo,happy,"Hello, children. Who are you talking to?",087_MrGeo_happy.mp3,2.55,7b2d01ca3bb9b8976d56
+88,Mr. Geo,kind,Ah. That's because it's high tide.,088_MrGeo_kind.mp3,2.38,0296050502c0a71b8f44
+89,Mr. Geo,kind,"Every day, the sea comes up to visit us. Then it goes back.",089_MrGeo_kind.mp3,4.11,02074074c471dc115ab7
+90,Mr. Geo,shy,I tried once. I got very wet shoes.,090_MrGeo_shy.mp3,3.24,2cc7da1b8c048ae3d13a
+91,Mr. Geo,happy,And a star on the very top.,091_MrGeo_happy.mp3,2.02,4e522adb43fac375ec05
+92,Mr. Geo,proud,The tallest one is mine.,092_MrGeo_proud.mp3,1.79,013fb437c944f85eb555
+93,Mr. Geo,happy,Now it's low tide.,093_MrGeo_happy.mp3,1.41,be84684650b89433fef5
