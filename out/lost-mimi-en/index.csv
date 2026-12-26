@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,Where Did Everybody Go?,001_Mimi_curious.mp3,1.37,7038f33037b0955b303f
+2,Mimi,proud,I never get lost. I'm very good at finding my way.,002_Mimi_proud.mp3,3.3,d44bf07f4798a4ecef79
+3,Mimi,happy,I'll catch up. I just want to look at the bows.,003_Mimi_happy.mp3,2.56,5d0e4dc66b05a83a7be7
+4,Mimi,happy,"Pink, blue, and purple. They're all so pretty!",004_Mimi_happy.mp3,3.52,06d2d5a196e100fd6027
+5,Mimi,curious,"Kiki, which one do you like?",005_Mimi_curious.mp3,1.75,2fa902bbef4450e3522d
+6,Mimi,surprised,Kiki?,006_Mimi_surprised.mp3,0.75,746875850a67f41b97d6
+7,Mimi,surprised,Where did everybody go?,007_Mimi_surprised.mp3,1.39,1560e59e7db29072b00f
+8,Mimi,scared,Oh no! Everybody is lost!,008_Mimi_scared.mp3,2.6,792e84355a84a1f493f4
+9,Mimi,proud,I'm the only one who isn't lost.,009_Mimi_proud.mp3,2.23,5f275fcf37b32433f0e0
+10,Mimi,curious,What did Mr. Geo say to do?,010_Mimi_curious.mp3,1.95,ae4ef1b5da70944ee481
+11,Mimi,happy,The meeting spot! The star flag!,011_Mimi_happy.mp3,2.4,6183f3911824c651a08a
+12,Mimi,proud,"I'll wait here, in case somebody lost comes by.",012_Mimi_proud.mp3,2.74,7ff4a12d53887a8e7217
+13,Mimi,neutral,Wait here. Don't walk away.,013_Mimi_neutral.mp3,1.68,bcb7e03bb61142bdbf19
+14,Mimi,sad,It's taking so long.,014_Mimi_sad.mp3,2.0,1e54316ded17835b4ab9
+15,Mimi,sad,"Actually, I'm a little scared.",015_Mimi_sad.mp3,2.16,c5acd4cafd0bb5626f65
+16,Mimi,kind,"It's okay, Mimi. Waiting here is the right thing to do.",016_Mimi_kind.mp3,3.49,197e00bfaca5d80932ea
+17,Mimi,excited,Ollie! Over here!,017_Mimi_excited.mp3,1.54,d64b4bf73c67ec42cfd4
+18,Mimi,curious,You looked for me? But you're the one who's lost.,018_Mimi_curious.mp3,3.05,6394adc62d18380fdfe0
+19,Mimi,curious,Then where are Kiki and Bao Bao?,019_Mimi_curious.mp3,1.98,0a78089a6e276d4a6b42
+20,Mimi,kind,Don't be scared. Come and wait with me.,020_Mimi_kind.mp3,2.4,527ee1fe3489c1086feb
+21,Mimi,excited,Bao Bao! The meeting spot is here!,021_Mimi_excited.mp3,2.42,d6f2342c89528f520159
+22,Mimi,happy,"All lost friends, wait right here, please.",022_Mimi_happy.mp3,2.69,f3045c2d32e42e61b828
+23,Mimi,laugh,Yes! She's right here!,023_Mimi_laugh.mp3,2.45,78e4872a4eebf5cc7b3d
+24,Mimi,shy,"It was me. I kept looking at the bows, and I didn't follow you.",024_Mimi_shy.mp3,4.32,f5fcd2c9d5f72c3dfe09
+25,Mimi,happy,"I was scared, but I waited.",025_Mimi_happy.mp3,2.05,35d1ae95d56846f17611
+26,Mimi,laugh,Mr. Geo is lost!,026_Mimi_laugh.mp3,2.57,59ca96896bed1b963c3c
+27,Mimi,happy,"Mr. Geo, over here! The meeting spot is here!",027_Mimi_happy.mp3,3.34,79769ebf7be8594e8dcc
+28,Mimi,kind,"It's okay, Mr. Geo. Come and wait with us.",028_Mimi_kind.mp3,2.98,5443928806053607f214
+29,Mimi,laugh,"Oh, right!",029_Mimi_laugh.mp3,1.72,e72970f0ad754439f0c6
+30,Mr. Geo,happy,"Kids, if anybody gets lost, come to this star flag.",030_MrGeo_happy.mp3,3.59,693e2ce82a9f1d1c70eb
+31,Mr. Geo,kind,This is our meeting spot. Come here and wait.,031_MrGeo_kind.mp3,2.58,4d5d597984f919edbcbc
+32,Mr. Geo,scared,"Kids! Kids, where are you?",032_MrGeo_scared.mp3,2.15,f40aaa2fdbf1876c12f4
+33,Mr. Geo,shy,I was looking at the apples a little too long.,033_MrGeo_shy.mp3,2.51,759459c20ec63427f713
+34,Mr. Geo,curious,But we're all here. Who are we waiting for?,034_MrGeo_curious.mp3,2.42,fd670504039daf0e0bdb
+35,Kiki,happy,Okay! The star flag. That's easy!,035_Kiki_happy.mp3,3.08,238ed16ba1efee4f918d
+36,Kiki,scared,Has anybody seen Mimi? A white cat with a crown?,036_Kiki_scared.mp3,3.25,08c207cd99028a2569c9
+37,Kiki,surprised,Mimi! I ran all over the market!,037_Kiki_surprised.mp3,2.78,bae6883cf5e3d131fea9
+38,Kiki,curious,Who's lost? I came to find Mimi.,038_Kiki_curious.mp3,2.52,7eab0eb5bbbb068f242d
+39,Kiki,happy,Yes! You didn't run around like I did.,039_Kiki_happy.mp3,2.73,19e0605f7299784de8cd
+40,Kiki,curious,"Mimi, Ollie, Bao Bao, Kiki.",040_Kiki_curious.mp3,2.88,b1afd9f269ac730b2454
+41,Kiki,surprised,What about Mr. Geo?,041_Kiki_surprised.mp3,1.76,785eee9f7b6661671887
+42,Kiki,laugh,Mr. Geo is lost!,042_Kiki_laugh.mp3,2.66,e13663842b77b3d3a948
+43,Kiki,laugh,"Oh, right!",043_Kiki_laugh.mp3,1.8,ddb92c4dffad08fc34eb
+44,Bao Bao,excited,Let's go see the snack stand!,044_BaoBao_excited.mp3,1.88,2e5908431012aef90543
+45,Bao Bao,scared,Mimi! Ollie! Where did you go?,045_BaoBao_scared.mp3,3.12,0384bd97ec76898b1a6d
+46,Bao Bao,happy,What a relief! I was looking for both of you.,046_BaoBao_happy.mp3,3.36,48aee3fef0e4437e20c0
+47,Bao Bao,surprised,"What? I'm lost, too?",047_BaoBao_surprised.mp3,2.35,12845fb83e664a80384c
+48,Bao Bao,laugh,Here comes lost friend number three!,048_BaoBao_laugh.mp3,3.56,b07ccba076150c226f20
+49,Bao Bao,kind,"But you did so well, Mimi.",049_BaoBao_kind.mp3,2.33,dd51d87e69f4e8d86fc0
+50,Bao Bao,curious,"Hey, is everybody here?",050_BaoBao_curious.mp3,1.76,d1da3ba37c659573ad92
+51,Bao Bao,laugh,Mr. Geo is lost!,051_BaoBao_laugh.mp3,2.91,780ee76a7ce68a013d39
+52,Bao Bao,laugh,"Oh, right!",052_BaoBao_laugh.mp3,2.02,a08068c878b15cc74181
+53,Ollie,happy,"I'm coming, too.",053_Ollie_happy.mp3,1.15,b059b40f8f1c9ef03080
+54,Ollie,scared,"Mimi! Mimi, where are you?",054_Ollie_scared.mp3,2.09,548a7029064716df55b8
+55,Ollie,happy,I found you! I looked for you for so long!,055_Ollie_happy.mp3,3.39,b7dcdc917f55db78389a
+56,Ollie,curious,Huh? Am I lost?,056_Ollie_curious.mp3,1.7,112e20496ca11af3b36a
+57,Ollie,surprised,They were right with me! I really am lost!,057_Ollie_surprised.mp3,3.44,5ebd18abdcdfaef0fe21
+58,Ollie,laugh,"You're lost, too!",058_Ollie_laugh.mp3,2.31,98f8e5f5ee087e2bac50
+59,Ollie,curious,Then who was really lost?,059_Ollie_curious.mp3,1.95,d2e983719fd60407ed2b
+60,Ollie,happy,You waited at the meeting spot. That's how we all found each other.,060_Ollie_happy.mp3,3.6,14944a7a7d8ba6f27563
+61,Ollie,laugh,Mr. Geo is lost!,061_Ollie_laugh.mp3,3.01,d5be024e720e679917ae
+62,Ollie,laugh,"Oh, right!",062_Ollie_laugh.mp3,1.9,cfee76fbb60870c5e420
+63,Fufu,excited,"Today I learned about a meeting spot. If you get lost, don't run around. Go to the spot, and wait there.",063_Fufu_excited.mp3,5.82,039581bf9cd73b4d712d
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"You look around, and you can't find anybody. You're...?",065_Fufu_curious.mp3,3.1,1681d30dfc40c28d276d
+66,Fufu,neutral,Lost.,066_Fufu_neutral.mp3,0.78,c06ca88c48444aab08e9
+67,Fufu,curious,Don't walk away. Stay until your friends come. You...?,067_Fufu_curious.mp3,3.56,e31900963e2c4d977865
+68,Fufu,neutral,Wait here.,068_Fufu_neutral.mp3,0.75,04f49aaddc05c60d3f6b
+69,Fufu,curious,"If we get lost, we all come to the same place. It's our...?",069_Fufu_curious.mp3,3.73,ed6a6da31600bf7b816d
+70,Fufu,neutral,Meeting spot.,070_Fufu_neutral.mp3,0.97,2d8c42e8945cc7cc97da
