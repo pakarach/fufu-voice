@@ -1,0 +1,85 @@
+Fufu
+<proud> The Just-in-Case Bag
+<happy> Wait. I need to pack my bag.
+<proud> Just in case! I have to be ready for anything.
+<happy> An umbrella, in case it rains.
+<happy> A fan, in case it's sunny.
+<proud> A pillow, in case I'm sleepy. A pan, in case I'm hungry.
+<proud> And a rock, in case there are no rocks.
+<excited> Just in case! All done! Let's go!
+<surprised> Hnngh! Huh? The bag won't move.
+<proud> It's not heavy. I'm just resting.
+<excited> Hnngh! Here I go! One step!
+<proud> No, thanks. I can do it myself.
+<excited> Two steps! We're almost at the park!
+<shy> You all go first. I'll catch up.
+<proud> I'm sure. I have everything in my bag.
+<happy> I'm tired. That's okay. I have a pillow.
+<happy> I'm hot. That's okay. I have a fan.
+<curious> I'm bored. That's okay. I have, um.
+<sad> There are no friends in my bag.
+<shy> Rock, do you want to play?
+<sad> The rock isn't talking.
+<sad> I have everything, but I can't go anywhere.
+<surprised> Why aren't you at the park?
+<shy> You know what? This bag is really heavy.
+<shy> If I forget something, what will I do?
+<happy> You're right. With friends, I'm ready for anything.
+<curious> But what about this bag?
+<excited> One, two, three, up!
+<surprised> Oh! It's so light!
+<shy> Can the rock come, too?
+<kind> In case it wants to meet its friends at the park.
+<proud> I do! Just in case!
+<excited> Today I learned that a heavy bag feels light when we carry it together!
+<happy> Let's open Fufu's sticker book!
+<curious> It's sunny, but we take an umbrella. Why? It's...?
+<neutral> Just in case.
+<curious> The bag is so full that we can't lift it. It's too...?
+<neutral> Heavy.
+<curious> One hand each, and up it goes! We...?
+<neutral> Carry it together.
+
+Toby1x
+<excited> Fufu! Let's go to the park! Just for a little while!
+<curious> But it's sunny today.
+<laugh> The park is full of rocks!
+<curious> But we didn't walk yet.
+<whisper> And his cheeks are puffy.
+<sad> The other kids are playing already.
+<excited> Fufu! We're back!
+<happy> I saved you a swing, just in case.
+<proud> I can fan you with my paws.
+<happy> Then let's carry it together. One hand each.
+<excited> One, two, three, up!
+<curious> Fufu, what about the rock?
+<laugh> Let's go!
+
+Kiki
+<curious> The park is right there. Do you need a bag?
+<laugh> You have an answer for everything.
+<curious> Is it too heavy?
+<whisper> His face is even redder than before.
+<curious> Fufu, the park is way over there.
+<kind> We played a little, but it wasn't fun.
+<laugh> I knew that from step one.
+<happy> If you're sleepy, lean on me. I'm softer than a pillow.
+<excited> Leave the rest at home! Just the umbrella and the pillow!
+<excited> One, two, three, up!
+<curious> Just in case of what?
+<laugh> Let's go!
+
+Ollie
+<surprised> A pan?
+<kind> Can I help you carry it?
+<curious> Are you sure?
+<kind> We were missing you.
+<curious> What are you worried about, Fufu?
+<kind> Then you have us.
+<proud> If it rains, my ears can cover two.
+<excited> One, two, three, up!
+<laugh> So light that I might float away!
+<laugh> Let's go!
+
+Mr. Geo
+<curious> Children, it's going to rain. Does anybody have an umbrella?
