@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,kind,"Bye-Bye, Balloon",001_Ollie_kind.mp3,1.2,09e724172d8e339222e0
+2,Ollie,excited,Look at my balloon! It's red!,002_Ollie_excited.mp3,2.48,51560b707b09bd7c949f
+3,Ollie,proud,I named it Little Red.,003_Ollie_proud.mp3,1.7,ef08a2707a06e94ddb4f
+4,Ollie,happy,"Look, it's nodding at you!",004_Ollie_happy.mp3,1.93,ee48afd517666d489788
+5,Ollie,proud,"No, no. Little Red is my friend.",005_Ollie_proud.mp3,2.79,300798475353ab4be84f
+6,Ollie,proud,No need. I'm holding on very tight.,006_Ollie_proud.mp3,3.12,73fa0f930bcd60241c02
+7,Ollie,excited,"Hi, Mr. Geo!",007_Ollie_excited.mp3,1.36,e309582c1e5a1e2c9de4
+8,Ollie,scared,"Oh, no! Little Red!",008_Ollie_scared.mp3,1.86,1d6f9f612fdeaffcb37e
+9,Ollie,scared,"Little Red, come down! I'm right here!",009_Ollie_scared.mp3,2.69,e5e457911a350ecfcedb
+10,Ollie,proud,I have a trunk! It's nice and long!,010_Ollie_proud.mp3,2.93,ae00b5b40a60750fe5df
+11,Ollie,sad,My trunk is just a little too short.,011_Ollie_sad.mp3,2.83,1f3180a1b1672a30b71f
+12,Ollie,excited,You touched the string!,012_Ollie_excited.mp3,1.63,06b5b279fbe068495a1b
+13,Ollie,scared,"No! Little Red, come back!",013_Ollie_scared.mp3,2.31,2754d984a20fefad3e30
+14,Ollie,sad,It's gone.,014_Ollie_sad.mp3,1.16,d9d487a1e5491883f0b5
+15,Ollie,sad,But a new one won't be Little Red.,015_Ollie_sad.mp3,2.06,6698c213da2142b22021
+16,Ollie,sad,I didn't even get to say bye-bye.,016_Ollie_sad.mp3,2.22,a45d43a6add12c94008d
+17,Ollie,curious,Will Little Red hear me?,017_Ollie_curious.mp3,1.5,78a964396055b82a3317
+18,Ollie,curious,What if it gets hungry?,018_Ollie_curious.mp3,1.41,ffebd54f57ba273243c8
+19,Ollie,happy,"Then Little Red can see me, too!",019_Ollie_happy.mp3,2.07,bf7c72eb183fa3cf98b0
+20,Ollie,laugh,Then I'm going to wave!,020_Ollie_laugh.mp3,2.47,c438240f49f3d1efc504
+21,Ollie,kind,"Bye-bye, Little Red! Have a fun trip!",021_Ollie_kind.mp3,2.49,0e28d42a57f0778221d0
+22,Ollie,kind,Thank you for being my friend.,022_Ollie_kind.mp3,1.68,deb6e654bcc066b558d0
+23,Ollie,kind,I'm still a little sad. But I feel lighter.,023_Ollie_kind.mp3,3.1,46f7f52e8d95c4ba9110
+24,Ollie,surprised,Where did it come from?,024_Ollie_surprised.mp3,1.42,5e1c89f264a3fe51fdd7
+25,Ollie,kind,No. It's on a trip.,025_Ollie_kind.mp3,1.76,1dedf02b256a2ba871b8
+26,Ollie,happy,Please tell Little Red I miss it!,026_Ollie_happy.mp3,2.04,77c6e117dad37518f2f8
+27,Ollie,excited,Me! Me!,027_Ollie_excited.mp3,1.15,6793ad6398b0fe911b0c
+28,Mimi,happy,It's so round and pretty!,028_Mimi_happy.mp3,2.04,9dfda0b13c0acd17cfc0
+29,Mimi,curious,"Ollie, do you want to tie the string to your wrist?",029_Mimi_curious.mp3,2.67,3e751acff8c1308e90a2
+30,Mimi,scared,It's floating away!,030_Mimi_scared.mp3,1.48,3c859a0c4a9ef012b061
+31,Mimi,curious,Did you reach it?,031_Mimi_curious.mp3,0.85,38369205b04685ff97b6
+32,Mimi,excited,Almost! Almost!,032_Mimi_excited.mp3,1.84,d9bc3ae1cdcb020e7c4e
+33,Mimi,scared,Here comes the wind!,033_Mimi_scared.mp3,1.42,cbe48aaf396e04b4d7da
+34,Mimi,sad,It's just a tiny dot now.,034_Mimi_sad.mp3,2.04,f7d7e93efc740ae0dd96
+35,Mimi,kind,Then let's be sad together for a while.,035_Mimi_kind.mp3,2.15,671cf3fc68d26ad402c4
+36,Mimi,curious,Can you say it now?,036_Mimi_curious.mp3,1.1,351594dc897d99e26bec
+37,Mimi,happy,I think it's playing with the clouds.,037_Mimi_happy.mp3,1.91,d59adb1587b6b2befaf8
+38,Mimi,laugh,Balloons eat wind! It's already full!,038_Mimi_laugh.mp3,3.34,55dd4b64c0ee61f2f06e
+39,Mimi,kind,Let's all wave together.,039_Mimi_kind.mp3,1.42,10fd6bcb3f48d62dd364
+40,Mimi,happy,Bye-bye!,040_Mimi_happy.mp3,0.72,a67f0190158b047574be
+41,Mimi,curious,How do you feel now?,041_Mimi_curious.mp3,1.16,cc35bfdb0ef1fb11f58c
+42,Mimi,surprised,A blue balloon!,042_Mimi_surprised.mp3,1.39,060e07fb05f23fd41964
+43,Mimi,happy,"Go on, Little Blue! Follow Little Red!",043_Mimi_happy.mp3,2.4,76b070c9f99e170150b7
+44,Mimi,laugh,"You can wave your hand now, Ollie! Nothing will fly away!",044_Mimi_laugh.mp3,4.06,886669db441243b3c1c8
+45,Fufu,happy,"Hello, Little Red!",045_Fufu_happy.mp3,1.23,7ee02392daf77534ec20
+46,Fufu,laugh,Maybe that's just the wind.,046_Fufu_laugh.mp3,2.2,439a98c860783d5ec9ee
+47,Fufu,surprised,Ollie! The hand you're waving!,047_Fufu_surprised.mp3,1.99,6f860089c824ef07641f
+48,Fufu,excited,Wait! It's stuck under the roof!,048_Fufu_excited.mp3,2.02,bffe0ca4bee7216e67dc
+49,Fufu,proud,Fufu will jump for it! Hup!,049_Fufu_proud.mp3,1.99,5fd2d23e9c721e867c98
+50,Fufu,sad,I only touched the air.,050_Fufu_sad.mp3,1.69,079f46442dd219654868
+51,Fufu,curious,"Mr. Geo, you have the longest neck!",051_Fufu_curious.mp3,2.92,b0b489fe668da6bf58e7
+52,Fufu,sad,It's getting smaller and smaller.,052_Fufu_sad.mp3,2.33,2adf85f6544b3720bab3
+53,Fufu,kind,"Don't be sad, Ollie. We can get a new one.",053_Fufu_kind.mp3,2.66,127945b13b7139add343
+54,Fufu,surprised,"Oh. I'm sorry, Ollie.",054_Fufu_surprised.mp3,1.86,8b1801c10e567280a67a
+55,Fufu,curious,I wonder where Little Red is now.,055_Fufu_curious.mp3,1.91,c99a241e0d0acc1f326b
+56,Fufu,happy,I think it's racing the birds.,056_Fufu_happy.mp3,1.86,c0607361f1326f9db1a0
+57,Fufu,excited,Of course! You're big and easy to see!,057_Fufu_excited.mp3,2.74,b4869685e22ba802deab
+58,Fufu,happy,Bye-bye!,058_Fufu_happy.mp3,0.77,b8087fff2e0671fc4f2f
+59,Fufu,surprised,Huh? Something else is floating by!,059_Fufu_surprised.mp3,2.22,22020e5061b8602d0f5a
+60,Fufu,curious,"Ollie, do you want to catch it?",060_Fufu_curious.mp3,1.49,78c648eae87bc1d83324
+61,Fufu,laugh,There's going to be a balloon party in the sky!,061_Fufu_laugh.mp3,3.19,06f25eab1572ffc3970a
+62,Fufu,excited,"Today, Fufu learned to say bye-bye! It's okay to feel sad, and then we can wave!",062_Fufu_excited.mp3,5.36,6f81ca2eac615b966294
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"It's round, and it has a string. If you let go, it goes up. It's a...?",064_Fufu_curious.mp3,5.04,6efb083fa595fd0f9c83
+65,Fufu,neutral,Balloon.,065_Fufu_neutral.mp3,0.83,2123c5fb108302bb6147
+66,Fufu,curious,"When something goes up in the air, soft and light, it...?",066_Fufu_curious.mp3,2.98,0bd158b939bb28e59cfb
+67,Fufu,neutral,Float.,067_Fufu_neutral.mp3,0.67,fafd87bb1bd3f1e3031c
+68,Fufu,curious,"When it's time to go, we wave and say...?",068_Fufu_curious.mp3,2.34,f91c1285e49549792168
+69,Fufu,neutral,Bye-bye.,069_Fufu_neutral.mp3,0.69,9c84a52f5f1e048e1ace
+70,Mr. Geo,kind,"Hello, children. Are you here for some fruit?",070_MrGeo_kind.mp3,2.57,444c47138a05170dec36
+71,Mr. Geo,happy,"Let me try. Stay still, Little Red.",071_MrGeo_happy.mp3,2.37,22460e39241386bd395d
+72,Mr. Geo,kind,It's okay to be sad. There's no hurry.,072_MrGeo_kind.mp3,2.52,c3dcd0f60bb10dd7372b
+73,Mr. Geo,kind,"You will hear it. And that's a good thing, too.",073_MrGeo_kind.mp3,2.72,59bb5bdc3daa243334d9
+74,Mr. Geo,happy,I think it can see our whole island from up there.,074_MrGeo_happy.mp3,2.66,7a24ca8e615580d5a127
+75,Mr. Geo,happy,Bye-bye!,075_MrGeo_happy.mp3,0.78,4a94d0ee2b2252fa6ec3
+76,Mr. Geo,curious,"Maybe somebody else just said bye-bye, too.",076_MrGeo_curious.mp3,2.24,53480b06742d570b6a50
+77,Mr. Geo,happy,"So, who wants some watermelon?",077_MrGeo_happy.mp3,1.99,a80a3be2ef5c69f53efe

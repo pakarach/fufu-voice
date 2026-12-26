@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Upside-Down Map,,0,a61a7fa7f33a2ee0d89b
+2,Fufu,excited,Wow! Fufu wants to lead the way!,,0,dcc3a268f561d9b2196f
+3,Fufu,proud,Easy! We start at the palm tree.,,0,411b697cabcaafaf4178
+4,Fufu,curious,Then five steps to the left.,,0,ed30db031c4ebe5e5afa
+5,Fufu,excited,Right here! Dig!,,0,16ba3d896530cada645a
+6,Fufu,surprised,Is it the treasure?,,0,62c8fa802bde6f809360
+7,Fufu,curious,"Toby, did you bury a seashell?",,0,2f4331aad95f9aa6687d
+8,Fufu,proud,Then let's keep going. The map says go to the big rock.,,0,30f0e472020cbbd9e02a
+9,Fufu,proud,The map says this way. Trust Fufu!,,0,16a1212139d7e27ca338
+10,Fufu,excited,That must be the treasure!,,0,c296baa29362ab85a746
+11,Fufu,happy,"We're happy for you, Mr. Geo!",,0,8d83735b06a5ff73de4f
+12,Fufu,curious,"Next, ten steps toward the sea.",,0,da89b102d3bf5e954307
+13,Fufu,curious,"Huh? But on the map, the sea is at the top.",,0,b290340e8f206e867819
+14,Fufu,sad,No treasure. Just other people's things.,,0,c6460b967ae0315c1203
+15,Fufu,sad,Maybe Fufu is a bad leader.,,0,faa74f398b741a9bc161
+16,Fufu,surprised,Upside down? The whole time?,,0,14a8d429954c6c20fe0f
+17,Fufu,sad,"Toby, why didn't you tell us?",,0,7b34bc535ec1acf57bd4
+18,Fufu,proud,"Let's try again. First, turn the map around.",,0,b94c7975adf006f82ba8
+19,Fufu,excited,The palm tree. Five steps to the right. Here!,,0,85cb7bbb1413b7c18d22
+20,Fufu,surprised,Huh? It's empty.,,0,75a213d0f09e8efefdcd
+21,Fufu,kind,"But, Toby, we already have something to put in it.",,0,6aeb5761cdac36c327c2
+22,Fufu,surprised,Your button?,,0,b9d24c52e73612727834
+23,Fufu,happy,"If the map wasn't upside down, we'd never have found this treasure.",,0,5360d06d986636e1a82d
+24,Fufu,curious,"Kiki, which way is up?",,0,ee142c63a0f6c5c460cc
+25,Fufu,excited,"Today, Fufu learned about treasure! It's okay to get lost. There are so many good things along the way!",,0,7d363f7da563b3e66569
+26,Fufu,happy,Let's open Fufu's sticker book!,026_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+27,Fufu,curious,It's a piece of paper that shows you which way to go. It's a...?,,0,004ca900b20df0d5d9cf
+28,Fufu,neutral,Map.,028_Fufu_neutral.mp3,0.54,8680fb96a22c125f7fde
+29,Fufu,curious,"You take a shovel, and you make a hole in the sand. You...?",,0,e870a9c9de07c1545580
+30,Fufu,neutral,Dig.,030_Fufu_neutral.mp3,0.64,93a825c79bd05c53b05f
+31,Fufu,curious,"Special things in a box, waiting for somebody to find them. It's a...?",,0,49156407149cb1849b6c
+32,Fufu,neutral,Treasure.,032_Fufu_neutral.mp3,0.74,958a153b3e259471435f
+33,Toby1x,proud,I buried a treasure! And this is the map!,,0,a9397386ca7dee5d742b
+34,Toby1x,happy,I'm not going to help. You find it!,,0,f4b50dbdf4a329c62124
+35,Toby1x,laugh,Hee hee!,,0,48270529295ebcee6e60
+36,Toby1x,laugh,Nope! That's not it!,,0,85133758cd5cad53a610
+37,Toby1x,curious,"Fufu, let me see the map.",,0,a020ff9891a17bd0eeb4
+38,Toby1x,laugh,You're holding it upside down!,,0,001c8316fb5ed0158b32
+39,Toby1x,sad,I thought it was funny. But Kiki got so tired. I'm sorry.,,0,8f503d10c85076238813
+40,Toby1x,excited,Open it! Open it!,,0,a303f4ead614d21895d1
+41,Toby1x,shy,I only had a box. I didn't have any treasure to put in it.,,0,287aff86054c0b9d9ef5
+42,Toby1x,sad,I just wanted to play with you.,,0,fd44d7684a96b845dff6
+43,Toby1x,surprised,Wow! They fit just right!,,0,1b931e880348c6356a55
+44,Toby1x,happy,"Should we bury it again, so somebody else can find it?",,0,186a15d920cc10476b13
+45,Kiki,excited,And I want to dig!,,0,c374b7ca179d3b63dc82
+46,Kiki,happy,"One, two, three, four, five!",046_Kiki_happy.mp3,3.36,d20b6330791e4c4e8cd8
+47,Kiki,excited,"Dig, dig, dig! I found it!",,0,9231c25631116bf7c27f
+48,Kiki,curious,It's a seashell.,,0,ef983f893fe45bdebf11
+49,Kiki,curious,But the big rock is over there.,,0,56bcbc209d2b6bd36786
+50,Kiki,happy,I'm digging again! I feel something hard!,,0,65b98b8bbef016e0f827
+51,Kiki,surprised,It's a yellow button.,,0,02acafa970d9f808e3ae
+52,Kiki,excited,"We're looking for treasure! Is this your button, Mr. Geo?",,0,9071f3d6a3dabdeac8ac
+53,Kiki,scared,"Fufu, the sea is behind us.",,0,c85927c413725669ea0f
+54,Kiki,sad,I've already dug four holes.,,0,716b39fbac799d5aa3ee
+55,Kiki,curious,"We found a red string, a little bottle, and a marble.",,0,db35924d5bced48aa72e
+56,Kiki,laugh,No wonder the sea was in the sky!,,0,1f6bbdaaec7c4d8f6a2a
+57,Kiki,kind,It's okay! Digging is fun!,,0,b0cc8bc8109682532371
+58,Kiki,happy,Now the sea is where the sea is!,,0,a617ac93ad8ec30f2152
+59,Kiki,excited,"Dig, dig, dig! It's a box!",,0,37fabdb544868b4111fc
+60,Kiki,surprised,You buried an empty box?,,0,437ff79b6ac4810ba326
+61,Kiki,excited,"That's right! The shell, the string, the bottle, and the marble!",,0,6b0e87872e2596ad6eac
+62,Kiki,happy,Every one of them has a story!,,0,dc73eb1760186bddf813
+63,Kiki,excited,"Yes! And this time, I'll draw the map!",,0,c7efa2a21ea2a2b2ea85
+64,Kiki,laugh,"I don't know, either!",,0,a72c057ea58abd676e5f
+65,Mr. Geo,happy,"What are you doing, children?",,0,902f59939d56504dc050
+66,Mr. Geo,surprised,Oh! That's the button I lost!,,0,e5292a1b7ae5e7d2be72
+67,Mr. Geo,kind,I've been looking for it all week! Thank you so much!,,0,a9fec80be62dd7f9bb2d
+68,Mr. Geo,happy,"May I put something in, too?",,0,e64f9d89e3429a8e7748
+69,Mr. Geo,kind,I found it. But I think it should stay with its new friends.,,0,f1e8814ddd196d6a579c

@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,The Traveling Star Coin,001_Mimi_curious.mp3,1.7,6a186227ac4be5b193e3
+2,Mimi,sad,Nobody has bought a single bow today.,002_Mimi_sad.mp3,2.49,2d113ca63c8a9a574ba0
+3,Mimi,curious,"Bao Bao, your buns smell so good. How much are they?",003_Mimi_curious.mp3,3.87,91d7ea5484b56a5842b4
+4,Mimi,sad,I don't have any coins.,004_Mimi_sad.mp3,1.69,343332b94267d010d5cf
+5,Mimi,surprised,Hm? What's that sparkling on the ground?,005_Mimi_surprised.mp3,2.48,c1464af32cb9c93c788e
+6,Mimi,excited,A star coin! I found a star coin!,006_Mimi_excited.mp3,2.83,70d91cdb950f31f64947
+7,Mimi,curious,There's no name on it. It has a little chip on the edge.,007_Mimi_curious.mp3,3.19,6cb35567f3a7fe8b473e
+8,Mimi,kind,I'll borrow it for now. Then we'll find its owner.,008_Mimi_kind.mp3,2.81,0da9a31c891b0f87e9f0
+9,Mimi,happy,"I'd like to buy one bun, please.",009_Mimi_happy.mp3,1.93,c0fcce323a4a0ed7ad74
+10,Mimi,happy,It's warm and yummy.,010_Mimi_happy.mp3,1.8,0cd941afbd860d5139b9
+11,Mimi,surprised,You're buying my bow? Really?,011_Mimi_surprised.mp3,2.14,d4238ff0155f79f6142b
+12,Mimi,surprised,Wait. This coin has a chip on the edge.,012_Mimi_surprised.mp3,2.79,25bb53baccb692a75a2c
+13,Mimi,excited,It's the same coin! It came all the way back to me!,013_Mimi_excited.mp3,3.38,d05e4f4f8ae0a747d9fc
+14,Mimi,excited,Then let's go around again!,014_Mimi_excited.mp3,1.63,92513bd28bc667e4488f
+15,Mimi,excited,One more bow!,015_Mimi_excited.mp3,1.29,82a699ad4c4e8f0e7e66
+16,Mimi,laugh,Our quiet market got so busy!,016_Mimi_laugh.mp3,3.03,2189cd27b44ac27d7df9
+17,Mimi,surprised,A star coin?,017_Mimi_surprised.mp3,1.21,54eb918a6556376bcf3d
+18,Mimi,sad,"If we give it back, the market will be quiet again.",018_Mimi_sad.mp3,3.16,043a8b1ffee9d22d5bdc
+19,Mimi,sad,I want to keep it. But it isn't mine.,019_Mimi_sad.mp3,3.05,6e8f8fa9312aa402b80d
+20,Mimi,kind,"Mr. Geo, here's your coin. I found it this morning.",020_Mimi_kind.mp3,3.32,d3990e45890764178285
+21,Mimi,sorry,I'm sorry. We borrowed it to buy things from each other.,021_Mimi_sorry.mp3,3.36,f10554fa56f4d0b576e4
+22,Mimi,excited,Really? Pick any one you like!,022_Mimi_excited.mp3,2.28,d41a264f42ea9e1f1119
+23,Mimi,happy,"Then I'll give back, too. I'm buying buns for everybody!",023_Mimi_happy.mp3,3.6,bc9c5457c40228e769e3
+24,Mimi,curious,What do you sell?,024_Mimi_curious.mp3,0.98,7a6eac52db70e2030992
+25,Mimi,excited,We'll take one!,025_Mimi_excited.mp3,1.01,047a4234ae91b58d736a
+26,Bao Bao,sad,"My bun shop is quiet, too.",026_BaoBao_sad.mp3,2.59,d598418807ba9abe8ff4
+27,Bao Bao,happy,Just one star coin.,027_BaoBao_happy.mp3,2.01,809f26221de139cdb255
+28,Bao Bao,sad,Me neither. That's why I can't buy a bow.,028_BaoBao_sad.mp3,3.39,6a5c3e7605b57d95f0c7
+29,Bao Bao,curious,Whose is it?,029_BaoBao_curious.mp3,0.97,f724a224274f76600b71
+30,Bao Bao,excited,My first customer! Thank you! Here's your bun.,030_BaoBao_excited.mp3,3.99,6fa7f135a84a95111dec
+31,Bao Bao,excited,"Now I have a coin! So I can buy something, too!",031_BaoBao_excited.mp3,3.5,10713e4b5aa8c313f3fa
+32,Bao Bao,happy,"Kiki, I'd like to buy one flower.",032_BaoBao_happy.mp3,2.8,4e6d80881780c6b07846
+33,Bao Bao,kind,I'll put it in front of my shop to make it pretty.,033_BaoBao_kind.mp3,2.5,18a35e75f0446da3c0ad
+34,Bao Bao,curious,"Just one coin, but everybody got something.",034_BaoBao_curious.mp3,3.38,baa409a6480c64dd9345
+35,Bao Bao,excited,How about another bun?,035_BaoBao_excited.mp3,1.42,8da831411d50fdf2b862
+36,Bao Bao,happy,All because of one little star coin.,036_BaoBao_happy.mp3,2.6,5d2c38246a679193c612
+37,Bao Bao,whisper,"Mimi, that coin is his.",037_BaoBao_whisper.mp3,2.56,2d0c82d98fc3c38cabd7
+38,Bao Bao,happy,"It went around in a circle, and it came back.",038_BaoBao_happy.mp3,2.98,dabd4d2c5a8515e88179
+39,Bao Bao,happy,"And I'll buy a flower from Kiki, for Mr. Geo.",039_BaoBao_happy.mp3,3.41,6cf39f9a1217b7362832
+40,Bao Bao,excited,We'll take one!,040_BaoBao_excited.mp3,1.16,fc458d443f24f14853e6
+41,Kiki,sad,Only bees come to my flower shop.,041_Kiki_sad.mp3,2.63,ce8865a51aca290eee7c
+42,Kiki,sad,Me neither. So nobody can buy anything.,042_Kiki_sad.mp3,3.1,15fded4c85f091bfaa38
+43,Kiki,excited,You got it! This one smells the best.,043_Kiki_excited.mp3,2.79,418369ac370dd12ed9e1
+44,Kiki,excited,Now the star coin is mine!,044_Kiki_excited.mp3,2.37,933a29209a223ad30544
+45,Kiki,happy,"Mimi, I'd like to buy one bow.",045_Kiki_happy.mp3,2.29,9b63a7e8fa12639a1beb
+46,Kiki,happy,Really! The yellow one looks so good on me.,046_Kiki_happy.mp3,3.12,554faed95f754aaf51a0
+47,Kiki,curious,And the coin is still here. It isn't gone.,047_Kiki_curious.mp3,2.91,2515afd4868c9b5aec66
+48,Kiki,excited,"One more flower, please!",048_Kiki_excited.mp3,1.8,20126538eba323709cc2
+49,Kiki,curious,"What are you looking for, Mr. Geo?",049_Kiki_curious.mp3,2.09,c15f35eb9c5eb4c754e5
+50,Kiki,sad,Nobody will be able to buy anything.,050_Kiki_sad.mp3,2.65,0a883f27ff3403ba1af4
+51,Kiki,sad,Let's close up. We don't have a coin anymore.,051_Kiki_sad.mp3,3.2,fec018403bfca1d4f9e1
+52,Kiki,laugh,And I'll buy a bow! There goes the coin again!,052_Kiki_laugh.mp3,3.93,1c0f9e129b782369702c
+53,Kiki,excited,We'll take one!,053_Kiki_excited.mp3,1.13,c3db9766de5b28b5ae62
+54,Mr. Geo,sad,Where did it go? Is it over here?,054_MrGeo_sad.mp3,2.63,7e775663a8894d0ca236
+55,Mr. Geo,sad,I lost my star coin. It's the only one I have.,055_MrGeo_sad.mp3,3.94,2c8ccc634d8223c1ee1d
+56,Mr. Geo,sad,It has a little chip on the edge. I dropped it this morning.,056_MrGeo_sad.mp3,3.7,afbef70fd3a8e9502803
+57,Mr. Geo,surprised,"You found it! Thank you so much, Mimi!",057_MrGeo_surprised.mp3,2.88,b6e56ce53c3a7566149b
+58,Mr. Geo,curious,You spent it? Then how is it still here?,058_MrGeo_curious.mp3,2.81,60c004bebdd936a90034
+59,Mr. Geo,laugh,That's one hardworking coin!,059_MrGeo_laugh.mp3,3.0,e359ebbf26ba7bd804f1
+60,Mr. Geo,kind,Wait. I only dropped it because I was coming here to shop.,060_MrGeo_kind.mp3,3.39,bc315c54c419d561adc0
+61,Mr. Geo,happy,"I'd like to buy one bow, please.",061_MrGeo_happy.mp3,1.83,0bf55b4723228dd27986
+62,Mr. Geo,kind,"I want to give back, because you were honest with me.",062_MrGeo_kind.mp3,2.83,155729740b5ccff4e281
+63,Mr. Geo,excited,"And in the end, what will you buy from me?",063_MrGeo_excited.mp3,2.47,cdb92f5a249fa8458336
+64,Mr. Geo,proud,I sell stories. One star coin each.,064_MrGeo_proud.mp3,2.91,302632604af8ff1a3d83
+65,Mr. Geo,happy,"Once upon a time, there was a star coin that loved to travel.",065_MrGeo_happy.mp3,4.18,b5d139585448c0517bf1
+66,Fufu,excited,"Today I learned to give back. When someone is kind to us, we're kind back, and the kindness goes round and round.",066_Fufu_excited.mp3,6.84,234717977ca107b50f52
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,"It's round and flat, and we pay with it. It's a...?",068_Fufu_curious.mp3,3.19,2a58d03453397fea5a0a
+69,Fufu,neutral,Coin.,069_Fufu_neutral.mp3,0.68,b48479419e170c149961
+70,Fufu,curious,You pay some money and take something home. That's what you do when you...?,070_Fufu_curious.mp3,3.49,98252dde5509d7b885a0
+71,Fufu,neutral,Buy.,071_Fufu_neutral.mp3,0.67,54e677868c6974cc3e80
+72,Fufu,curious,"A friend is kind to you, so you do something kind, too. That's how you...?",072_Fufu_curious.mp3,4.2,6294d0927885b1ab5e26
+73,Fufu,neutral,Give back.,073_Fufu_neutral.mp3,0.86,02f948d6a69ee20eb710

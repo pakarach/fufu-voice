@@ -1,0 +1,79 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,scared,What Is Ollie Hiding?,001_Ollie_scared.mp3,1.69,92d835aff45643b066c2
+2,Ollie,scared,Nothing. Nothing at all.,002_Ollie_scared.mp3,1.92,8a996a3df3786259f6d2
+3,Ollie,scared,That's just my tail.,003_Ollie_scared.mp3,1.51,2355aa6e0795cfcea8f2
+4,Ollie,shy,Um... it's a pillow. A pillow with ears.,004_Ollie_shy.mp3,3.8,3cff63355f066085a9c2
+5,Ollie,scared,No! I mean... my pillow is shy.,005_Ollie_scared.mp3,2.99,7fc70465a99352e11994
+6,Ollie,curious,You don't hug anything at all?,006_Ollie_curious.mp3,1.98,f858c93f07408b3c5394
+7,Ollie,sad,Oh.,007_Ollie_sad.mp3,0.89,527670f20c78641fe108
+8,Ollie,happy,Good night.,008_Ollie_happy.mp3,0.62,82e60494502c381d7450
+9,Ollie,whisper,"I'm sorry I called you a pillow, Teddy.",009_Ollie_whisper.mp3,2.5,695e0778fb3549b116e1
+10,Ollie,whisper,You're not just for little kids. You're my friend.,010_Ollie_whisper.mp3,3.63,0f1117ea72e3bec96d60
+11,Ollie,scared,Snore... zzz.,011_Ollie_scared.mp3,2.48,0e6da6cb49a6c912cfe9
+12,Ollie,whisper,Ducky?,012_Ollie_whisper.mp3,0.71,c13cb24ff34921ef2b6c
+13,Ollie,sad,Toby is crying. He's scared.,013_Ollie_sad.mp3,3.15,bfb0f08f0ab711d7804e
+14,Ollie,scared,"If I give him my teddy, everyone will know.",014_Ollie_scared.mp3,3.2,cafb98b8f37cd9324a31
+15,Ollie,scared,They might laugh at me.,015_Ollie_scared.mp3,1.4,c8f7336e1bf91f38679c
+16,Ollie,kind,But you're really good at hugging people who are scared.,016_Ollie_kind.mp3,2.96,00ad452aeae93c703e36
+17,Ollie,kind,"Here, Toby. You can borrow my teddy.",017_Ollie_kind.mp3,2.29,8fa6606f477f633bd2b6
+18,Ollie,shy,It isn't a pillow. It's my stuffed animal.,018_Ollie_shy.mp3,3.38,8443243c6193403f5150
+19,Ollie,shy,I've hugged him every night since I was tiny.,019_Ollie_shy.mp3,2.99,17ee113f931525f66dcf
+20,Ollie,kind,"I hugged him so much, he got a little hole.",020_Ollie_kind.mp3,2.93,b2a167ee414f1570aadd
+21,Ollie,surprised,Everybody has one!,021_Ollie_surprised.mp3,1.52,082b9cee6c895fb83d0e
+22,Ollie,happy,There's nothing to be shy about.,022_Ollie_happy.mp3,1.9,4a63faa51505cd2bb8f4
+23,Ollie,laugh,"You have one, too!",023_Ollie_laugh.mp3,2.14,a5080e51b41605d5bea3
+24,Ollie,excited,He looks just like me!,024_Ollie_excited.mp3,1.83,98cfcc3516c2c2d5b61e
+25,Fufu,excited,We're all sleeping over tonight!,025_Fufu_excited.mp3,1.85,8690f0db7d3ef48b5494
+26,Fufu,curious,"Ollie, what did you bring?",026_Fufu_curious.mp3,1.51,1b05259f6fdc88fa7eb1
+27,Fufu,happy,Can we see it?,027_Fufu_happy.mp3,1.0,c8d67ecbb6f99e11c79f
+28,Fufu,shy,Me neither. Not even one.,028_Fufu_shy.mp3,2.33,8ee373d29865bb289d61
+29,Fufu,happy,Good night.,029_Fufu_happy.mp3,0.65,e76f0d413ce449639cf3
+30,Fufu,whisper,Who's Bunny?,030_Fufu_whisper.mp3,1.07,baf51c3ed93f2ac67df3
+31,Fufu,whisper,"Phew. Nobody saw you, Fishy.",031_Fufu_whisper.mp3,2.44,ad6b6049479d0e920d9e
+32,Fufu,scared,Snore... zzz.,032_Fufu_scared.mp3,2.3,d75a46ccd7152382d23e
+33,Fufu,surprised,I turned on the light! What's going on?,033_Fufu_surprised.mp3,2.35,5225a4a5f3b9b3f629e0
+34,Fufu,laugh,And this is my Fishy!,034_Fufu_laugh.mp3,2.38,abac7c4fce45e724c76a
+35,Fufu,laugh,Because we each thought we were the only one!,035_Fufu_laugh.mp3,3.25,c3ad19b889d288507f39
+36,Fufu,laugh,"You have one, too!",036_Fufu_laugh.mp3,2.06,e810b4f8f21be6f48b61
+37,Fufu,excited,Today I learned there's nothing to be shy about. Your friends might love the very same things.,037_Fufu_excited.mp3,5.22,dc626c19e9b9c3869e6d
+38,Fufu,happy,Let's open Fufu's sticker book!,038_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+39,Fufu,curious,"It's soft, and you can hug it. It can be a bear or a bunny. It's a...?",039_Fufu_curious.mp3,4.89,1d0f88373bf510fdfe2c
+40,Fufu,neutral,Stuffed animal.,040_Fufu_neutral.mp3,1.07,6aaeadaeea6d4ab106af
+41,Fufu,curious,"When you sleep, you put your head on a...?",041_Fufu_curious.mp3,2.2,a33a65d737e8d61d3ea6
+42,Fufu,neutral,Pillow.,042_Fufu_neutral.mp3,0.62,6e8d5627587e49a9739a
+43,Fufu,curious,You can tell your friends what you love. There's...?,043_Fufu_curious.mp3,2.73,a2149241a1a3f20427de
+44,Fufu,neutral,Nothing to be shy about.,044_Fufu_neutral.mp3,1.34,c70c38f6d86282d0201a
+45,Toby1x,excited,I'm not going to sleep at all! I'm a big kid!,045_Toby1x_excited.mp3,2.49,a18937c2c3caf4d55769
+46,Toby1x,curious,Then what's that behind your back?,046_Toby1x_curious.mp3,1.48,2b6eb95c1d75eba5fac9
+47,Toby1x,laugh,A pillow with ears! That's so funny!,047_Toby1x_laugh.mp3,3.22,165725704f054d434ccf
+48,Toby1x,proud,Big kids can sleep in the dark. We don't hug anything.,048_Toby1x_proud.mp3,3.16,e95d4ba0d3bea2cf4c16
+49,Toby1x,proud,Nope. Stuffed animals are for little kids.,049_Toby1x_proud.mp3,2.52,081cc4446d3dd6b335ef
+50,Toby1x,happy,Then lights off! Good night!,050_Toby1x_happy.mp3,1.55,619646f5bee6f96ca1a2
+51,Toby1x,scared,What was that? Who's there?,051_Toby1x_scared.mp3,1.5,b098af3ad3db28ede660
+52,Toby1x,scared,I'm not scared. Not even a little bit.,052_Toby1x_scared.mp3,2.33,6adec8de8a10e9c5a05a
+53,Toby1x,scared,Why is it so dark?,053_Toby1x_scared.mp3,1.36,20619f063a4d04acc8af
+54,Toby1x,sad,I left my ducky at home.,054_Toby1x_sad.mp3,1.73,c4081e509819fdc75b76
+55,Toby1x,surprised,The pillow with ears!,055_Toby1x_surprised.mp3,1.49,738b3bd420b1936a7e78
+56,Toby1x,sad,He's so soft. He has a patch on his tummy.,056_Toby1x_sad.mp3,3.28,8d5ef18767f4cc263104
+57,Toby1x,happy,I'm not scared anymore.,057_Toby1x_happy.mp3,1.37,1f7696644eb12cc33d3c
+58,Toby1x,sorry,"I was wrong. Big kids can hug stuffed animals, too.",058_Toby1x_sorry.mp3,3.45,d3a5ceb0c943f411249d
+59,Toby1x,shy,I have a ducky. I hug him every single night.,059_Toby1x_shy.mp3,2.91,a68bac01a6869054a07f
+60,Toby1x,happy,Nothing at all!,060_Toby1x_happy.mp3,0.96,2250095e1b3331a265fe
+61,Toby1x,laugh,"You have one, too!",061_Toby1x_laugh.mp3,1.8,76e3c23d7109dcca45f1
+62,Toby1x,sleepy,"Good night, Teddy. Good night, everybody.",062_Toby1x_sleepy.mp3,2.44,f2c33e3446e1368c1848
+63,Mimi,happy,I brought my pink pillow.,063_Mimi_happy.mp3,1.56,964febcd21be08bdd256
+64,Mimi,curious,Your tail has ears?,064_Mimi_curious.mp3,1.7,f2f4c9592b90138e268c
+65,Mimi,shy,"Right. I don't have a stuffed animal, either.",065_Mimi_shy.mp3,3.05,c4f7bb2392a2d498db7d
+66,Mimi,happy,Good night.,066_Mimi_happy.mp3,0.7,5f47292b8dceeb5b15c7
+67,Mimi,whisper,Hm? Who's whispering?,067_Mimi_whisper.mp3,1.98,44f019b015e98e3b9c01
+68,Mimi,whisper,"Ollie is snoring. You can come out now, Bunny.",068_Mimi_whisper.mp3,3.35,6b23fe97b1dcadefbf0e
+69,Mimi,scared,Meow. I'm talking in my sleep.,069_Mimi_scared.mp3,2.45,ab5ba6687c1faae50ce4
+70,Mimi,whisper,Who's Fishy?,070_Mimi_whisper.mp3,1.14,b4afc001e35c83c02c58
+71,Mimi,shy,"Actually, I have one, too. This is Bunny.",071_Mimi_shy.mp3,3.17,8ed9f8626598ed58454b
+72,Mimi,laugh,So why were we all hiding them?,072_Mimi_laugh.mp3,2.5,a167dd5563cfccece4ec
+73,Mimi,curious,"Mr. Geo, what's that behind your back?",073_Mimi_curious.mp3,2.57,eb89a069b573198a7140
+74,Mimi,laugh,"You have one, too!",074_Mimi_laugh.mp3,1.94,f9e4c6b167ce847f251e
+75,Mr. Geo,sleepy,Children? Are you still awake?,075_MrGeo_sleepy.mp3,2.71,63886fc9eb2e096f07bc
+76,Mr. Geo,scared,Nothing. It's a pillow. A pillow with a trunk.,076_MrGeo_scared.mp3,3.63,f9d3d55d7390ab34c2b2
+77,Mr. Geo,shy,This is Little Elephant. He's been with me for fifty years.,077_MrGeo_shy.mp3,4.26,815f3b9b07548825ddc0
+78,Mr. Geo,kind,He does. That's why I liked you from the very first day.,078_MrGeo_kind.mp3,3.54,b7221bb9b4702c959d4a

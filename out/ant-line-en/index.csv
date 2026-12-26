@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,The Tiny Ants and the Big Basket,001_Kiki_curious.mp3,2.66,bbdd87e02b278aeb0e08
+2,Kiki,proud,Right here! I'll carry it all by myself.,002_Kiki_proud.mp3,2.98,a7b370129ee0bf6bbef3
+3,Kiki,proud,Not at all! I'm the strongest! Hup!,003_Kiki_proud.mp3,2.96,ad6af8b172cc59dbbf8a
+4,Kiki,surprised,Hup...,004_Kiki_surprised.mp3,0.49,6927574f0d934206cdab
+5,Kiki,shy,I'm just warming up.,005_Kiki_shy.mp3,1.48,ccdec25234cfe8a581ea
+6,Kiki,proud,No! I can do it by myself.,006_Kiki_proud.mp3,2.36,dac3d664f6a55c8ecd93
+7,Kiki,curious,Those aren't cookie legs! Those are ants!,007_Kiki_curious.mp3,2.92,a075bc1be3fa12c0d1b0
+8,Kiki,proud,I bet ants have huge muscles.,008_Kiki_proud.mp3,2.52,a1fa8acb3c2926080b3b
+9,Kiki,curious,"Excuse me, Ants. How did you get so strong?",009_Kiki_curious.mp3,3.3,4c7457781d7ac3b853a4
+10,Kiki,excited,Then I'll watch them and do what they do!,010_Kiki_excited.mp3,2.53,7ce6d8a9034c9e2f9554
+11,Kiki,excited,"Ants have feelers! Beep, beep!",011_Kiki_excited.mp3,2.34,0df8a9297c64a81e5b93
+12,Kiki,proud,I'm ready! I'm an ant now! I can lift it!,012_Kiki_proud.mp3,3.31,24eb164434cbe14e9039
+13,Kiki,surprised,Hup! Hup! Why is it still heavy?,013_Kiki_surprised.mp3,2.55,f3b4d83fea3fed30b4ac
+14,Kiki,angry,No! The ants do it by themselves!,014_Kiki_angry.mp3,2.72,af6ec60780422fb74f83
+15,Kiki,sad,I'm so tired.,015_Kiki_sad.mp3,1.91,beed61049415b2bdd921
+16,Kiki,sad,"I said I could do it. If I ask for help, that means I'm not good enough.",016_Kiki_sad.mp3,4.69,ab42b2401734f4ed3650
+17,Kiki,curious,"Ants, how come you can do it by yourselves?",017_Kiki_curious.mp3,2.7,2db9fb5817627c8e8795
+18,Kiki,surprised,Wait. The cookie stopped.,018_Kiki_surprised.mp3,1.79,ef5a15754b1eb5e7b055
+19,Kiki,curious,"That ant got tired, so it's resting.",019_Kiki_curious.mp3,2.49,acc89cd3223a67f22576
+20,Kiki,surprised,And another ant came to take its place!,020_Kiki_surprised.mp3,2.45,dbabe2b76162e72e65b2
+21,Kiki,surprised,It isn't just one ant! There are six ants under that cookie!,021_Kiki_surprised.mp3,4.46,48903a2c40fcfea11b59
+22,Kiki,curious,They don't have huge muscles. They have friends.,022_Kiki_curious.mp3,3.15,bd0c2130858b2baf6b50
+23,Kiki,sad,But I sent my friends away.,023_Kiki_sad.mp3,1.87,686d4559ba39bf5dcb24
+24,Kiki,shy,Fufu? Bao Bao?,024_Kiki_shy.mp3,1.98,f3ddba5fbc06813206bf
+25,Kiki,shy,The basket is too heavy. I can't lift it.,025_Kiki_shy.mp3,3.27,f7df3f80ac5242485fe5
+26,Kiki,sorry,I'm sorry I yelled at you.,026_Kiki_sorry.mp3,1.8,c0bc132d36d08e261337
+27,Kiki,kind,Can we lift it together?,027_Kiki_kind.mp3,1.46,b616d997eef0ec0ff50c
+28,Kiki,surprised,Really? You don't think I'm weak?,028_Kiki_surprised.mp3,2.29,5a70e64105b1fd45350c
+29,Kiki,excited,Then let's count together.,029_Kiki_excited.mp3,1.7,54814156f4a71e228008
+30,Kiki,excited,"One, two, three, hup!",030_Kiki_excited.mp3,2.27,217e42ef31ecf4483cb5
+31,Kiki,excited,It's up! The basket is up!,031_Kiki_excited.mp3,2.14,d7918df8fe3b2427881f
+32,Kiki,happy,We made it! Let's open the basket!,032_Kiki_happy.mp3,2.45,bb154acd244612f75093
+33,Kiki,shy,I put it in. I was worried nobody would be full.,033_Kiki_shy.mp3,3.51,5f6f0d25ad0aa8fe1530
+34,Kiki,happy,"Thank you for teaching me, Ants.",034_Kiki_happy.mp3,1.9,39192ebb654df2271864
+35,Kiki,laugh,"Wait, Ants! Do you want me to help?",035_Kiki_laugh.mp3,2.99,747a799638b1fdfbafac
+36,Fufu,excited,It's picnic day! Where's the basket?,036_Fufu_excited.mp3,2.34,888b35caf15363bbc1bf
+37,Fufu,curious,It isn't moving.,037_Fufu_curious.mp3,1.28,e26929536150c44f46a3
+38,Fufu,surprised,The cookie has legs!,038_Fufu_surprised.mp3,1.62,70813a6c123b977c0d96
+39,Fufu,curious,Where are they taking it?,039_Fufu_curious.mp3,1.29,f6d4aa874c3d4522a521
+40,Fufu,excited,Let's all be ants!,040_Fufu_excited.mp3,1.36,071c7506912e4b0d547b
+41,Fufu,excited,"Ants walk in a line! Tip, tip, tip!",041_Fufu_excited.mp3,2.34,cdb44ec64f93be72aaba
+42,Fufu,kind,Can I help?,042_Fufu_kind.mp3,0.77,363d6e929b25169239d5
+43,Fufu,sad,Then we'll go and wait over there.,043_Fufu_sad.mp3,1.9,7d06fd68dca59a9a5ca2
+44,Fufu,curious,"What is it, Kiki?",044_Fufu_curious.mp3,1.06,dcbe3ac83fefccd39a00
+45,Fufu,excited,I could hardly sit still! I wanted to help so much!,045_Fufu_excited.mp3,3.51,6f0c0fa2ccfd635bd784
+46,Fufu,excited,"One, two, three, hup!",046_Fufu_excited.mp3,2.26,820ca03c7790f2dd3ff9
+47,Fufu,laugh,It's as light as a feather!,047_Fufu_laugh.mp3,2.2,a440429087a61458bfe2
+48,Fufu,laugh,No wonder it was so heavy!,048_Fufu_laugh.mp3,2.34,d713ac5d92d074b1e4a6
+49,Fufu,surprised,Look! The whole nest is coming!,049_Fufu_surprised.mp3,2.23,86614144ca5a648bd650
+50,Fufu,excited,Today I learned to lift together. It's okay to ask for help. It doesn't mean you're not strong.,050_Fufu_excited.mp3,5.44,39168e1fbb8a62e40c58
+51,Fufu,happy,Let's open Fufu's sticker book!,051_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+52,Fufu,curious,"It's tiny, it walks in a line, and it loves sweets. It's an...?",052_Fufu_curious.mp3,4.68,61050796b437a99b6d6c
+53,Fufu,neutral,Ant.,053_Fufu_neutral.mp3,0.54,0ca359d6e94e2601e17a
+54,Fufu,curious,"You can't pick it up. Hup, hup! It's too...?",054_Fufu_curious.mp3,2.77,c03d4d3a2dd034aed614
+55,Fufu,neutral,Heavy.,055_Fufu_neutral.mp3,0.7,3e7f7e074780d796e2b8
+56,Fufu,curious,"It's too heavy for one, so let's...?",056_Fufu_curious.mp3,2.17,e99360483d04b1f27108
+57,Fufu,neutral,Lift together.,057_Fufu_neutral.mp3,0.97,44b4d6d842ee64136ae9
+58,Bao Bao,curious,It's a really big basket. Is it heavy?,058_BaoBao_curious.mp3,3.28,550a02667a731ca339e5
+59,Bao Bao,kind,Do you want me to help?,059_BaoBao_kind.mp3,1.15,49e9a8f8818846c4dbb7
+60,Bao Bao,surprised,Hey! That cookie is walking!,060_BaoBao_surprised.mp3,2.69,1bedad83e9d2d8e42275
+61,Bao Bao,surprised,"They're so tiny, and that cookie is so big!",061_BaoBao_surprised.mp3,4.04,d8198458d52c9d384bfb
+62,Bao Bao,laugh,They're not answering. They're busy.,062_BaoBao_laugh.mp3,3.14,27483839cbd2d3f1eb90
+63,Bao Bao,happy,Ants stay down low.,063_BaoBao_happy.mp3,1.66,09f68c0d2a00b4a02149
+64,Bao Bao,sad,Oh. Okay.,064_BaoBao_sad.mp3,1.79,ac4d1b0111d16117ef9a
+65,Bao Bao,excited,Of course! I was waiting for you to ask!,065_BaoBao_excited.mp3,3.1,0e67b18fe85fe6fddf6a
+66,Bao Bao,kind,"The ants help each other, and they're amazing.",066_BaoBao_kind.mp3,3.2,dbd191620cfda4ffe10d
+67,Bao Bao,excited,"One, two, three, hup!",067_BaoBao_excited.mp3,2.48,e32c5919dfa54aac0506
+68,Bao Bao,happy,"In a line! Tip, tip, tip!",068_BaoBao_happy.mp3,2.16,9ab236ca8c510199826f
+69,Bao Bao,curious,Huh? Why is there a giant watermelon in here?,069_BaoBao_curious.mp3,3.64,db96a166c0f0ee5e60da
+70,Bao Bao,happy,"Let's give some to the ants, too.",070_BaoBao_happy.mp3,2.01,301041591913760a4f45
+71,Bao Bao,surprised,They're carrying off the whole watermelon!,071_BaoBao_surprised.mp3,2.52,d77d93430b6f5eb7639c

@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,proud,Mr. Geo Goes Fishing,001_MrGeo_proud.mp3,2.01,1a741fe831796d4415dd
+2,Mr. Geo,proud,"Today, I'm going to catch the biggest fish in the pond.",002_MrGeo_proud.mp3,3.58,c7a4d1ec5269decdfc53
+3,Mr. Geo,proud,Very good. This is my trusty fishing rod.,003_MrGeo_proud.mp3,3.37,770cbea440b36d1b9cbc
+4,Mr. Geo,shy,Um. None yet.,004_MrGeo_shy.mp3,1.75,fc05ef111ef6ee76bebd
+5,Mr. Geo,happy,"But today, I just know I will.",005_MrGeo_happy.mp3,2.45,cfd85f76ff6cdfa3a397
+6,Mr. Geo,excited,There's a tug! It must be a big one!,006_MrGeo_excited.mp3,2.49,befe6dcc7224a794b098
+7,Mr. Geo,curious,"I went fishing, and I caught a bow. How strange.",007_MrGeo_curious.mp3,3.35,d397cf7bd8fde0468162
+8,Mr. Geo,proud,"Let me try again. This time, it'll be a fish.",008_MrGeo_proud.mp3,3.24,d8cb64201545fabca27e
+9,Mr. Geo,excited,Another tug! This one is heavier!,009_MrGeo_excited.mp3,2.44,ab4d927593d28639377b
+10,Mr. Geo,curious,Maybe my rod only likes lost things.,010_MrGeo_curious.mp3,2.57,afc86a330a1423e51241
+11,Mr. Geo,excited,Another tug! This is it!,011_MrGeo_excited.mp3,2.07,6b53e122d574432fdbb4
+12,Mr. Geo,excited,One more time!,012_MrGeo_excited.mp3,1.2,23ef5da909405500c00c
+13,Mr. Geo,excited,Once more!,013_MrGeo_excited.mp3,1.01,adaf586ead1c1eb8c2a7
+14,Mr. Geo,sad,I didn't catch a single fish.,014_MrGeo_sad.mp3,2.04,01f7a795435bf55980dd
+15,Mr. Geo,sad,Maybe I'm not good at fishing after all.,015_MrGeo_sad.mp3,2.26,4fa799d8aaa6f32f0eb6
+16,Mr. Geo,shy,I just wanted to see one fish. Just one.,016_MrGeo_shy.mp3,3.41,d995c9f613182f174ee8
+17,Mr. Geo,surprised,So every tug was the fish?,017_MrGeo_surprised.mp3,2.23,49baf7f23389c8684228
+18,Mr. Geo,curious,Let me take a closer look.,018_MrGeo_curious.mp3,1.44,9908faba49962c0165c9
+19,Mr. Geo,sad,"Children, the water is full of our things.",019_MrGeo_sad.mp3,3.43,ec056cbc42f2b8ec488b
+20,Mr. Geo,sorry,"I wanted a fish so much, I never asked what the fish wanted.",020_MrGeo_sorry.mp3,4.08,6c6c54941af3976a0eac
+21,Mr. Geo,happy,Wonderful! My rod is ready.,021_MrGeo_happy.mp3,2.24,4c979c130f3cf528d8bf
+22,Mr. Geo,excited,Got one! A can!,022_MrGeo_excited.mp3,1.71,fd8f5d8bad9d9a1904ec
+23,Mr. Geo,laugh,I've never caught this much in my life!,023_MrGeo_laugh.mp3,3.1,01d1bb91b0ba8f79b504
+24,Mr. Geo,surprised,"One, two, three... Oh my! The whole pond is here!",024_MrGeo_surprised.mp3,4.88,a38431e2c6909b54b141
+25,Mr. Geo,happy,I got to see the fish. And I didn't have to catch one.,025_MrGeo_happy.mp3,3.25,32a72407d6c1e5a5798b
+26,Mr. Geo,proud,No. I'd rather be a lost-things fisherman.,026_MrGeo_proud.mp3,3.21,72dc946a7a1679fae8dd
+27,Mr. Geo,surprised,Oh! My glasses! When did those fall off?,027_MrGeo_surprised.mp3,2.98,2bf2733f5e10f406f53d
+28,Fufu,excited,Are you good at fishing?,028_Fufu_excited.mp3,1.27,44971b69a2a11496124c
+29,Fufu,laugh,None?,029_Fufu_laugh.mp3,1.33,41fca8df1fe7f47f5a39
+30,Fufu,curious,Huh? It's a flat red fish.,030_Fufu_curious.mp3,2.28,24a002bdb1d8bc20e7b3
+31,Fufu,curious,A round fish with a handle?,031_Fufu_curious.mp3,1.84,3d3afd0b295be6357ddc
+32,Fufu,surprised,That's my sand bucket!,032_Fufu_surprised.mp3,1.41,a47d3014620074fd3826
+33,Fufu,happy,I dropped it in the water. I thought it was gone for good.,033_Fufu_happy.mp3,3.32,1b2255e7c1bda1e91649
+34,Fufu,curious,Where are all the fish?,034_Fufu_curious.mp3,1.37,0391b3a4116840cf3503
+35,Fufu,surprised,It's Bao Bao's spoon.,035_Fufu_surprised.mp3,1.63,2dd004d015e59e500b55
+36,Fufu,laugh,An empty snack bag.,036_Fufu_laugh.mp3,2.23,eff8d189ea9a1465c815
+37,Fufu,whisper,"Mr. Geo, look at the float.",037_Fufu_whisper.mp3,2.4,a74222e3b7eadf032204
+38,Fufu,curious,It isn't biting. It's pushing something.,038_Fufu_curious.mp3,2.55,21ed48c43b8e2ac8e98c
+39,Fufu,curious,The fish hung all those things on your hook.,039_Fufu_curious.mp3,2.36,6998fa2ffd44c94c801b
+40,Fufu,sad,But that's the fish's house.,040_Fufu_sad.mp3,1.91,914b5a2eb4efaf22a245
+41,Fufu,sorry,And it's all our stuff.,041_Fufu_sorry.mp3,1.72,4ad6bcf1df6463e26ed1
+42,Fufu,excited,Then let's clean up together!,042_Fufu_excited.mp3,1.65,83427d8f4865313a55f9
+43,Fufu,excited,A stick! And a ball!,043_Fufu_excited.mp3,1.99,c4761127aecf103ad019
+44,Fufu,happy,The water is so clear! I can see the bottom!,044_Fufu_happy.mp3,3.3,f4f958c735d7a9a2dc97
+45,Fufu,excited,They're jumping! It looks like a dance!,045_Fufu_excited.mp3,2.63,44e083827d5b3682335d
+46,Fufu,laugh,"There's another tug, Mr. Geo!",046_Fufu_laugh.mp3,2.59,90fb5a14c8570582a86d
+47,Fufu,excited,"Today I learned to clean up together. When the pond is clean, the fish come out to play.",047_Fufu_excited.mp3,4.98,e33683717f8b49dfb0c0
+48,Fufu,happy,Let's open Fufu's sticker book!,048_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+49,Fufu,curious,It's a long stick with a string that goes in the water. It's a...?,049_Fufu_curious.mp3,3.85,d229b8a18e7efe5fd41e
+50,Fufu,neutral,Fishing rod.,050_Fufu_neutral.mp3,0.87,fafe9efae01733ce13cb
+51,Fufu,curious,"You look and look, but you can't find them. They are...?",051_Fufu_curious.mp3,3.9,65461fa36f22a47d18d6
+52,Fufu,neutral,Lost things.,052_Fufu_neutral.mp3,1.2,b976ac9580f3f9a2a101
+53,Fufu,curious,There's stuff all over the place. So everybody comes to...?,053_Fufu_curious.mp3,3.37,bafb584810e372b52949
+54,Fufu,neutral,Clean up together.,054_Fufu_neutral.mp3,1.07,e4b0c00fcdcc7701be3c
+55,Mimi,curious,How many fish have you caught?,055_Mimi_curious.mp3,1.43,655c95d393b0d86628ac
+56,Mimi,surprised,That's not a fish! That's my bow!,056_Mimi_surprised.mp3,2.52,e270aa823a8fff69fb61
+57,Mimi,excited,"I lost it last month! Thank you, Mr. Geo!",057_Mimi_excited.mp3,3.28,c0d6fc71dcb453029228
+58,Mimi,laugh,You only catch lost things!,058_Mimi_laugh.mp3,2.55,192274d1bf06f29f8df4
+59,Mimi,curious,I don't see any fish at all.,059_Mimi_curious.mp3,1.65,5ff1658d676fb621df6b
+60,Mimi,surprised,It's Toby's paper hat.,060_Mimi_surprised.mp3,1.82,55ef00c07a076323b35c
+61,Mimi,kind,You're the best lost-things catcher in the world.,061_Mimi_kind.mp3,2.94,884572fca3fd388ebac8
+62,Mimi,whisper,There's a tiny fish!,062_Mimi_whisper.mp3,1.57,ece3f188c1276dc82de3
+63,Mimi,surprised,It's pushing a bag onto your hook!,063_Mimi_surprised.mp3,2.14,cfdfa58dd42aa04e6e59
+64,Mimi,curious,But why? Is it giving us presents?,064_Mimi_curious.mp3,2.5,199036f99ccb64680141
+65,Mimi,sorry,They're not presents. The fish is cleaning its house.,065_Mimi_sorry.mp3,3.61,0dd147d053b15e893a4e
+66,Mimi,excited,I'll hold the basket!,066_Mimi_excited.mp3,1.28,e090e0a212342343a4c9
+67,Mimi,excited,Somebody's sock!,067_Mimi_excited.mp3,1.4,5b8e914ac56ff1829a37
+68,Mimi,whisper,Shh. Look. Here come the fish.,068_Mimi_whisper.mp3,2.67,d6fecb4824c08d587bfb
+69,Mimi,curious,Are you going to go fishing again?,069_Mimi_curious.mp3,1.61,6a530949ee071be0134f
