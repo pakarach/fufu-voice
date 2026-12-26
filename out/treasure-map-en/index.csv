@@ -1,0 +1,79 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Treasure Map,001_Fufu_excited.mp3,1.29,5630ad948ce5481dac8b
+2,Fufu,curious,"What are you looking for, Toby?",002_Fufu_curious.mp3,1.46,4f865485c3c56f2bc01c
+3,Fufu,excited,Wow! It's a treasure map!,003_Fufu_excited.mp3,2.07,8201890730eb62225aac
+4,Fufu,happy,"Maybe there's gold, and jewels, and a crown!",004_Fufu_happy.mp3,3.05,06fa9fd2f9d7f2fb0088
+5,Fufu,proud,It must have been a pirate.,005_Fufu_proud.mp3,1.65,9d870480f5595c12aa62
+6,Fufu,curious,Pirate steps! They must be huge.,006_Fufu_curious.mp3,2.69,baf1824d81bfa8892175
+7,Fufu,curious,What kind of pirate rolls over?,007_Fufu_curious.mp3,1.93,8fa145d3d01ab3995a2a
+8,Fufu,excited,This is it! Dig!,008_Fufu_excited.mp3,1.62,330c88ab423fbd78e040
+9,Fufu,surprised,You dig so fast! There's sand all over my head!,009_Fufu_surprised.mp3,3.37,54c8fbbe7ee391b9f2ac
+10,Fufu,surprised,We were digging for a starfish?,010_Fufu_surprised.mp3,2.12,3d6768acda10626af1f2
+11,Fufu,sad,Maybe there's no treasure at all.,011_Fufu_sad.mp3,1.97,b5d8f1aa428dd4440f8b
+12,Fufu,curious,A paw print. A dog's paw print!,012_Fufu_curious.mp3,2.74,4fd4708d34d9b2a9ec4c
+13,Fufu,surprised,Toby is the pirate!,013_Fufu_surprised.mp3,1.54,9e04ca7d41150eba87ac
+14,Fufu,excited,"Think, Toby! Roll over, hop, and turn around.",014_Fufu_excited.mp3,3.22,dea845706f30b3816390
+15,Fufu,curious,Is it locked?,015_Fufu_curious.mp3,0.9,13d4cd3f6ad17db4c6bd
+16,Fufu,whisper,Pirate Toby's treasure.,016_Fufu_whisper.mp3,1.83,bbba23a7fda760a32755
+17,Fufu,surprised,The treasure is the ball you were looking for!,017_Fufu_surprised.mp3,2.49,0ead7af053dda834d064
+18,Fufu,happy,"Dear Toby, don't forget to play with your friends.",018_Fufu_happy.mp3,2.71,bb0dcd1d0472d72b6f80
+19,Fufu,laugh,Don't bury it!,019_Fufu_laugh.mp3,1.92,50003976861fb44be3fa
+20,Fufu,excited,Today I learned that the things we love are more fun when we share them!,020_Fufu_excited.mp3,3.89,11c780c65f123e1e8351
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,It's a paper that shows us which way to go. It's a...?,022_Fufu_curious.mp3,3.05,97e83c8f8246279c6231
+23,Fufu,neutral,Map.,023_Fufu_neutral.mp3,0.54,8680fb96a22c125f7fde
+24,Fufu,curious,We scoop out the sand and make a deep hole. We...?,024_Fufu_curious.mp3,3.36,81269631975db9d1ae6c
+25,Fufu,neutral,Dig.,025_Fufu_neutral.mp3,0.64,93a825c79bd05c53b05f
+26,Fufu,curious,"It's in the chest, and it's very, very special. It's...?",026_Fufu_curious.mp3,3.77,5048a3756bcc7dbc2728
+27,Fufu,neutral,Treasure.,027_Fufu_neutral.mp3,0.74,958a153b3e259471435f
+28,Toby1x,sad,Where did it go? I can't find it anywhere.,028_Toby1x_sad.mp3,2.72,2a7093d8975cdfd3cc10
+29,Toby1x,sad,My red ball. The one I love the most.,029_Toby1x_sad.mp3,2.95,22f769fa206c46f095d4
+30,Toby1x,curious,This drawing is terrible. Who made it?,030_Toby1x_curious.mp3,2.35,2bf3dcdafb968b6e4c16
+31,Toby1x,sad,"Okay, let's go. I'll look for my ball later.",031_Toby1x_sad.mp3,3.03,0112e2796e28ee10fc6d
+32,Toby1x,curious,"Bao Bao steps, or Toby steps?",032_Toby1x_curious.mp3,2.11,4960dd52059a53d6b8f9
+33,Toby1x,laugh,"You walk like a frog, Bao Bao!",033_Toby1x_laugh.mp3,2.55,816c75c3830b2df17007
+34,Toby1x,laugh,"This pirate likes to play, just like me!",034_Toby1x_laugh.mp3,2.95,2915991eb1777cf91416
+35,Toby1x,excited,I like this guy already!,035_Toby1x_excited.mp3,1.51,22e60917a80c350f19c6
+36,Toby1x,excited,Woof! That one was easy.,036_Toby1x_excited.mp3,1.84,8e5c5d29d2ce594f515d
+37,Toby1x,proud,Nobody digs like me.,037_Toby1x_proud.mp3,1.64,f3d5d93da17ecc887f3d
+38,Toby1x,curious,A shell. Some water. And more sand.,038_Toby1x_curious.mp3,3.03,8577cbfc366d2ef072d5
+39,Toby1x,sad,"No ball, and no treasure.",039_Toby1x_sad.mp3,2.37,86f2fce9e2ad6d1fbe16
+40,Toby1x,surprised,Huh? It's a perfect match.,040_Toby1x_surprised.mp3,2.15,9993f642873028b7e319
+41,Toby1x,scared,Me? I don't remember that!,041_Toby1x_scared.mp3,1.92,65fe4a63f94840321bbb
+42,Toby1x,curious,That's what I do before I hide something.,042_Toby1x_curious.mp3,1.77,c475a0c629f78a6f05a4
+43,Toby1x,excited,Now I remember! The map is upside down!,043_Toby1x_excited.mp3,2.78,5449a790dd121f281e08
+44,Toby1x,excited,"Right here, under the shade! Let me dig!",044_Toby1x_excited.mp3,2.38,c4da96531af714be8245
+45,Toby1x,proud,No. You just lick it open.,045_Toby1x_proud.mp3,1.83,22c1ef270611981bed75
+46,Toby1x,surprised,My red ball!,046_Toby1x_surprised.mp3,1.08,fdfb0f22e3e982af99e4
+47,Toby1x,shy,"I love it so much. I hid it, so I would never lose it.",047_Toby1x_shy.mp3,3.39,5601989ee194df0028e5
+48,Toby1x,happy,Old me was so smart.,048_Toby1x_happy.mp3,1.57,f1813567966492496ab2
+49,Toby1x,kind,No more hiding. Let's play together.,049_Toby1x_kind.mp3,2.19,4ccfda30dbf0769f4746
+50,Toby1x,curious,But where should I keep it when we're done?,050_Toby1x_curious.mp3,1.75,352f788c714c5ef7631e
+51,Mimi,excited,Everybody! I found a paper in a bottle!,051_Mimi_excited.mp3,2.72,a3ed024b8cbfcfc76577
+52,Mimi,curious,"I see a tree, a dotted line, and a big red X.",052_Mimi_curious.mp3,4.3,6bd30d210baa3ac01c6b
+53,Mimi,curious,Start at the palm tree. Walk ten steps.,053_Mimi_curious.mp3,2.81,abb0927b6b986f74872e
+54,Mimi,curious,"Now hop two times, and turn around once.",054_Mimi_curious.mp3,2.99,16b39d7bdf0ad296941d
+55,Mimi,happy,"Next, roll over.",055_Mimi_happy.mp3,1.42,1173f8971f562549611d
+56,Mimi,curious,"And now, bark one time.",056_Mimi_curious.mp3,1.97,6e38d94b06e627280519
+57,Mimi,curious,Did you find anything?,057_Mimi_curious.mp3,1.16,6e36bdd23fd3b9bdbcaf
+58,Mimi,laugh,That's not an X. It's a starfish!,058_Mimi_laugh.mp3,3.2,40113f197e31d08edc4f
+59,Mimi,curious,Wait. There's a tiny mark in the corner.,059_Mimi_curious.mp3,2.7,e4c3d23087b07fced2bb
+60,Mimi,curious,A dog? Do we know any dogs?,060_Mimi_curious.mp3,2.37,a407835388d0feb8ef4a
+61,Mimi,surprised,Toby is the pirate!,061_Mimi_surprised.mp3,1.58,d2eb3717a7d8daf7151c
+62,Mimi,surprised,Oh! It's the other way!,062_Mimi_surprised.mp3,1.65,b1eb8ad774ea1cc1e96b
+63,Mimi,curious,Open it.,063_Mimi_curious.mp3,0.58,118b40f5b97debc117c7
+64,Mimi,curious,There's a note. What does it say?,064_Mimi_curious.mp3,1.97,8587dfc09812f40e74e6
+65,Mimi,laugh,Don't bury it!,065_Mimi_laugh.mp3,1.77,f19c15467cf53c8d8d11
+66,Bao Bao,excited,Treasure? Are there snacks?,066_BaoBao_excited.mp3,2.23,aaaf7aa19057177b2408
+67,Bao Bao,happy,Or a golden bun!,067_BaoBao_happy.mp3,1.64,0748d68a35a55e50ef02
+68,Bao Bao,happy,"I'll count. One, two, three.",068_BaoBao_happy.mp3,3.71,1cdf40ed37a1351c91d3
+69,Bao Bao,scared,Hnngh! My legs are going to rip!,069_BaoBao_scared.mp3,2.83,c45266db6a4647e9c6b2
+70,Bao Bao,excited,Look! There's the red X!,070_BaoBao_excited.mp3,2.3,2cc7c64253db8cdfcd2d
+71,Bao Bao,surprised,Hey! The X is moving!,071_BaoBao_surprised.mp3,2.42,f8daec2f5e6897e1d40c
+72,Bao Bao,sad,I'm tired. And there are no snacks.,072_BaoBao_sad.mp3,3.36,d7e25adbffc4d7915062
+73,Bao Bao,curious,"Toby, show me your paw.",073_BaoBao_curious.mp3,1.85,d835115494afda0b66aa
+74,Bao Bao,surprised,Toby is the pirate!,074_BaoBao_surprised.mp3,1.85,991313ea620cd9e42822
+75,Bao Bao,excited,A box! There really is a box!,075_BaoBao_excited.mp3,2.98,c2ec8ee3bd7fdf11a268
+76,Bao Bao,laugh,You hid it so well that you lost it!,076_BaoBao_laugh.mp3,3.68,0d54371dc09ae447fa8b
+77,Bao Bao,happy,This is good treasure. Even if we can't eat it.,077_BaoBao_happy.mp3,3.39,c66d785bdac30d7e1914
+78,Bao Bao,laugh,Don't bury it!,078_BaoBao_laugh.mp3,2.14,f05299cf8eb8bf6c392b

@@ -1,8 +1,8 @@
 {
  "project": "doctor-fufu-th",
  "lines": 82,
- "generated": 81,
- "cached": 1,
+ "generated": 0,
+ "cached": 82,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

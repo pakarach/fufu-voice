@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,A Trophy for Ollie,001_Ollie_curious.mp3,1.71,851a53702d404218a040
+2,Ollie,happy,I wonder what mine will be.,002_Ollie_happy.mp3,1.51,9645ebd97b853b97c75e
+3,Ollie,excited,"Clap, clap, clap! Go, Toby!",003_Ollie_excited.mp3,2.38,a2fb08f49f0b7a216a1d
+4,Ollie,cheer,Nobody spins like Mimi!,004_Ollie_cheer.mp3,2.16,49d41f20c10fb4cf77fc
+5,Ollie,laugh,"You earned it, Fufu!",005_Ollie_laugh.mp3,2.48,a0d70a25c5e085295f8e
+6,Ollie,shy,Now there's only me.,006_Ollie_shy.mp3,1.58,f5cdb48914e584acf938
+7,Ollie,happy,I'm ready. Even my ears are ready.,007_Ollie_happy.mp3,2.49,8551ed34022e5aeb85ff
+8,Ollie,happy,A break? Good. I'll go practice.,008_Ollie_happy.mp3,2.69,0368956183385cff8f29
+9,Ollie,happy,"Clap, clap, clap. I have to practice.",009_Ollie_happy.mp3,2.5,8305a8f51be10e97fcff
+10,Ollie,curious,Somebody else might win something.,010_Ollie_curious.mp3,1.94,8f60c3b9759ef23a2026
+11,Ollie,surprised,Me?,011_Ollie_surprised.mp3,0.64,b77ae1e9aaa6dd1aeaa3
+12,Ollie,shy,But where is the trophy?,012_Ollie_shy.mp3,1.76,c90278d9b365c5b62c28
+13,Ollie,curious,Oh. That's okay.,013_Ollie_curious.mp3,1.47,439b301813d2c0ab565d
+14,Ollie,surprised,"Oh, wow. So this is what clapping feels like.",014_Ollie_surprised.mp3,3.64,a43335a00afc26cc5c14
+15,Ollie,happy,I'm warm all the way to my ears.,015_Ollie_happy.mp3,2.45,5436a07dde5e0515d99d
+16,Ollie,laugh,No. My trunk is just wet.,016_Ollie_laugh.mp3,3.34,ba5704277849ee21b4a4
+17,Ollie,kind,You don't have to. I already got one.,017_Ollie_kind.mp3,2.21,7966044399a83cd9a33c
+18,Ollie,happy,It's in my ears. I can still hear it.,018_Ollie_happy.mp3,2.65,8116b342ed371d53ae6f
+19,Ollie,excited,"But Kiki has nothing! Let's clap for Kiki, too!",019_Ollie_excited.mp3,3.94,683d87f7902f0ee25a13
+20,Kiki,excited,Welcome to the Fufu Gang Awards!,020_Kiki_excited.mp3,2.56,15fed4526f10f1e8e00a
+21,Kiki,proud,I made every trophy myself.,021_Kiki_proud.mp3,2.14,84204c727777a7128aae
+22,Kiki,happy,Yes! Everybody!,022_Kiki_happy.mp3,1.69,5e7ef5921b01454d6586
+23,Kiki,excited,The first award! The fastest runner is Toby!,023_Kiki_excited.mp3,3.97,39a4e6debcdf8a404816
+24,Kiki,excited,Next! The best dancer is Mimi!,024_Kiki_excited.mp3,3.02,e217116e45a6f07f65aa
+25,Kiki,excited,Next! The fluffiest tail is Fufu's!,025_Kiki_excited.mp3,3.38,39a1fe3448188c339c50
+26,Kiki,surprised,"Um, and the last award is.",026_Kiki_surprised.mp3,2.36,725a51b682ee4aed5717
+27,Kiki,scared,All gone. There are no more trophies!,027_Kiki_scared.mp3,2.84,9771a25d669bfbd4b407
+28,Kiki,scared,"No, no! It's time for a break!",028_Kiki_scared.mp3,2.56,5066c2d9de8bf6ce9c4c
+29,Kiki,sad,"Oh, no. I forgot to make one for Ollie.",029_Kiki_sad.mp3,3.1,72e9b2860d66c038b90c
+30,Kiki,scared,Shh! Don't tell him.,030_Kiki_scared.mp3,1.59,f63f2eccbfc8844c9e21
+31,Kiki,sad,"But that one says, fastest runner.",031_Kiki_sad.mp3,2.79,26a02efd6035abd8279c
+32,Kiki,sad,I can't think of anything. I'm a terrible friend.,032_Kiki_sad.mp3,3.8,7a8900af06830c8085bd
+33,Kiki,surprised,He's not practicing for his own award?,033_Kiki_surprised.mp3,2.34,3a177f3cc3b82191edd2
+34,Kiki,excited,That's it! Why didn't I see it?,034_Kiki_excited.mp3,2.45,eb55c6fd9fe421648a34
+35,Kiki,proud,"I know! Everybody, come here.",035_Kiki_proud.mp3,2.51,3f09e0e1a583a42ba44e
+36,Kiki,excited,"The last award, and the biggest of them all!",036_Kiki_excited.mp3,3.17,0a5214c8e273956a5fd3
+37,Kiki,happy,For being the happiest for his friends! It's Ollie!,037_Kiki_happy.mp3,3.5,44dfc1991747071b70b8
+38,Kiki,sorry,"I'm sorry, Ollie. I forgot to make yours.",038_Kiki_sorry.mp3,3.13,13e26e3aef5441971079
+39,Kiki,kind,You clapped for everybody. But nobody clapped for you.,039_Kiki_kind.mp3,3.74,96d617620cb86db34d16
+40,Kiki,excited,So now it's our turn!,040_Kiki_excited.mp3,1.85,aba2a0ca5dca82b18da0
+41,Kiki,excited,"Tomorrow, I'll make you a great big trophy!",041_Kiki_excited.mp3,3.2,2494305e4ed710a429c5
+42,Kiki,curious,You did? Where is it?,042_Kiki_curious.mp3,1.71,894ddd389e9114370ed8
+43,Kiki,shy,Huh? For me?,043_Kiki_shy.mp3,1.47,2e86f473a591790dbe11
+44,Fufu,excited,Does everybody get one?,044_Fufu_excited.mp3,1.49,50af89a6e38e0b7b4a56
+45,Fufu,surprised,Wow! Ollie claps so loud!,045_Fufu_surprised.mp3,2.64,29b4f2f8b5f3cb441a3d
+46,Fufu,surprised,Me? There's an award for that?,046_Fufu_surprised.mp3,2.2,52b32a003c1b4be1df4b
+47,Fufu,laugh,"My tail says thank you, too.",047_Fufu_laugh.mp3,2.53,fa8340be92a79bab227e
+48,Fufu,curious,"Kiki, is something wrong?",048_Fufu_curious.mp3,1.63,5508027a5e32c7b3964a
+49,Fufu,curious,What is Ollie the best at?,049_Fufu_curious.mp3,1.7,56414efef647a891bcb1
+50,Fufu,curious,Maybe hide-and-seek?,050_Fufu_curious.mp3,1.19,57b87842b1694f3621c5
+51,Fufu,surprised,Wait. Listen. What's that sound?,051_Fufu_surprised.mp3,2.19,0982a8db6309120ebdb3
+52,Fufu,happy,Ollie is the best at being happy for his friends!,052_Fufu_happy.mp3,2.89,35a19608df6d8269273e
+53,Fufu,curious,But there's no trophy left. What do we do?,053_Fufu_curious.mp3,2.69,b0885816b9a0bd1309be
+54,Fufu,excited,So now it's our turn!,054_Fufu_excited.mp3,1.51,ef15e882274d5bbce1f8
+55,Fufu,cheer,Hooray for Ollie!,055_Fufu_cheer.mp3,1.55,079fa732f2797d14c3d1
+56,Fufu,excited,Today I learned that being happy for a friend is a great big talent!,056_Fufu_excited.mp3,4.06,a67669d50af345b5e8bb
+57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+58,Fufu,curious,"It's gold with two handles, and the winner gets it. It's a...?",058_Fufu_curious.mp3,3.88,541dc543c4ff770d3a93
+59,Fufu,neutral,Trophy.,059_Fufu_neutral.mp3,0.77,a8f9b7750aed2371f607
+60,Fufu,curious,We like it! We put our hands together. We...?,060_Fufu_curious.mp3,3.21,d2a384c027dd0f35f141
+61,Fufu,neutral,Clap.,061_Fufu_neutral.mp3,0.56,a9b015e2d3e15b9695a0
+62,Fufu,curious,"My friend won, and I'm smiling, too. I tell him, I'm...?",062_Fufu_curious.mp3,3.8,7030b7f47a04eec688b2
+63,Fufu,neutral,Happy for you.,063_Fufu_neutral.mp3,1.0,1e93ab775a0f0dc65ffc
+64,Toby1x,excited,"Get ready to clap, Ollie!",064_Toby1x_excited.mp3,1.55,be04eb5b7f5f22a859a5
+65,Toby1x,cheer,Yay! I'll run up and get it.,065_Toby1x_cheer.mp3,1.64,68c7fe2606938ba6119a
+66,Toby1x,proud,Watch me run one more time!,066_Toby1x_proud.mp3,1.76,1e7a3cf6607503cee8e0
+67,Toby1x,kind,You can give him mine.,067_Toby1x_kind.mp3,1.12,e644802a8f49a91248ab
+68,Toby1x,curious,And Ollie is the slowest.,068_Toby1x_curious.mp3,1.88,691f04218161350f17cf
+69,Toby1x,laugh,"He hides behind a tree, and both ears stick out.",069_Toby1x_laugh.mp3,3.1,42cef0bbe4c7f90f4634
+70,Toby1x,laugh,"No! When he sings, the birds fly away.",070_Toby1x_laugh.mp3,3.36,0998d2492ac0551e2b03
+71,Toby1x,happy,"When I won, Ollie jumped up first.",071_Toby1x_happy.mp3,2.36,f9042c216cb3401bb4d5
+72,Toby1x,excited,So now it's our turn!,072_Toby1x_excited.mp3,1.36,3b6465d03326bac21cab
+73,Toby1x,cheer,Clap louder!,073_Toby1x_cheer.mp3,1.12,4600dd89470e6ed55bb9
+74,Mimi,happy,Thank you! I practice every day.,074_Mimi_happy.mp3,2.49,e846ab77a5a7ce8bc7c5
+75,Mimi,excited,"Here's one spin, just for you.",075_Mimi_excited.mp3,2.06,2981f5fc1e5cfeaa0d78
+76,Mimi,surprised,You forgot?,076_Mimi_surprised.mp3,1.05,b6d3f44909e3cbdd02a8
+77,Mimi,curious,Singing?,077_Mimi_curious.mp3,0.75,fc6537fe2fa3e0baeb41
+78,Mimi,surprised,He's practicing his clapping for other people.,078_Mimi_surprised.mp3,2.6,dac505ef01a94ce23f9a
+79,Mimi,happy,"When I won, he cheered the loudest.",079_Mimi_happy.mp3,2.6,d242a05250549cf6f403
+80,Mimi,excited,So now it's our turn!,080_Mimi_excited.mp3,1.58,d59e1c1d0ec4f023c358
+81,Mimi,happy,"Are you crying, Ollie?",081_Mimi_happy.mp3,1.4,c5f2b8975e01d7f01584

@@ -1,0 +1,79 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ตื่นเต้น,แผนที่สมบัติ,001_Fufu_excited.mp3,1.13,fb4f3bf5b6f55c06a633
+2,Fufu,สงสัย,โทบี้หาอะไรอยู่,002_Fufu_curious.mp3,1.32,92414e012422818c75ea
+3,Fufu,ตื่นเต้น,โอ้โห นี่มันแผนที่สมบัติ!,003_Fufu_excited.mp3,2.21,6f8f950e517f08173449
+4,Fufu,ดีใจ,อาจจะมีทอง มีเพชร มีมงกุฎ,004_Fufu_happy.mp3,2.31,8a5a08c149751d65dfc9
+5,Fufu,ภูมิใจ,ต้องเป็นโจรสลัดแน่ๆ,005_Fufu_proud.mp3,1.59,42c900c7be3e8b688038
+6,Fufu,สงสัย,ก้าวของโจรสลัดสิ ต้องใหญ่มาก,006_Fufu_curious.mp3,2.29,eb1d36b527c1bface935
+7,Fufu,สงสัย,โจรสลัดอะไร ให้นอนกลิ้ง,007_Fufu_curious.mp3,1.93,a14c8c30c7a99ce046d9
+8,Fufu,ตื่นเต้น,ตรงนี้แหละ ขุดเลย!,008_Fufu_excited.mp3,1.47,7b51db2ff0a486ab3ac7
+9,Fufu,ตกใจ,ขุดเร็วมาก ทรายเต็มหัวฟูๆ แล้ว,009_Fufu_surprised.mp3,2.81,f1201ca404c24930f96a
+10,Fufu,ตกใจ,พวกเราขุดตามดาวทะเลเหรอ,010_Fufu_surprised.mp3,1.86,bafa9e71f573691c9d10
+11,Fufu,เศร้า,สมบัติไม่มีจริงหรือเปล่านะ,011_Fufu_sad.mp3,2.09,3f32d57e1db44c2a373a
+12,Fufu,สงสัย,รอยเท้า รอยเท้าหมา!,012_Fufu_curious.mp3,1.97,c08fa6a948d93c6060bb
+13,Fufu,ตกใจ,โจรสลัดคือโทบี้!,013_Fufu_surprised.mp3,1.55,b8b76e8033a441216427
+14,Fufu,ตื่นเต้น,คิดสิโทบี้ นอนกลิ้ง กระโดด หมุน,014_Fufu_excited.mp3,2.98,59fd47754d5e512cee27
+15,Fufu,สงสัย,ล็อกหรือเปล่า,015_Fufu_curious.mp3,0.97,d4d650c054ac1cde5b67
+16,Fufu,กระซิบ,สมบัติของโจรสลัดโทบี้,016_Fufu_whisper.mp3,2.31,8beeef083d3ca084cc80
+17,Fufu,ตกใจ,สมบัติก็คือลูกบอลที่โทบี้หาอยู่!,017_Fufu_surprised.mp3,2.52,bbeab244a1c24f5539ae
+18,Fufu,ดีใจ,ถึงโทบี้ อย่าลืมเอามาเล่นกับเพื่อนนะ,018_Fufu_happy.mp3,2.36,e8a174b1ad34fa924190
+19,Fufu,หัวเราะ,อย่าฝังอีกนะ!,019_Fufu_laugh.mp3,1.95,86caa47e7cbf6ec491a3
+20,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้ว่า ของที่รัก เอามาเล่นด้วยกันสนุกกว่าซ่อนไว้!,020_Fufu_excited.mp3,4.51,be55680ea5b67fef080b
+21,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,021_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+22,Fufu,สงสัย,กระดาษที่บอกทาง ว่าต้องเดินไปทางไหน เรียกว่า...?,022_Fufu_curious.mp3,3.35,e06891c292fc59797264
+23,Fufu,ปกติ,แผนที่,023_Fufu_neutral.mp3,0.78,0d0b9601a3b1c592bff4
+24,Fufu,สงสัย,เอาพลั่วตักทรายออก ให้เป็นหลุมลึกๆ เรียกว่า...?,024_Fufu_curious.mp3,3.19,79dc548ccd07462cdf1f
+25,Fufu,ปกติ,ขุด,025_Fufu_neutral.mp3,0.38,ef1dfc81becbfabe78b6
+26,Fufu,สงสัย,ของมีค่า ที่รักที่สุดในหีบ เรียกว่า...?,026_Fufu_curious.mp3,3.05,d039dc5b963f8361f152
+27,Fufu,ปกติ,สมบัติ,027_Fufu_neutral.mp3,0.65,9e0472fbe493aed5242c
+28,Toby1x,เศร้า,หายไปไหนนะ โทบี้หาไม่เจอเลย,028_Toby1x_sad.mp3,2.73,8da8d2be6b82b6bb2215
+29,Toby1x,เศร้า,ลูกบอลสีแดงของโทบี้ ลูกที่รักที่สุด,029_Toby1x_sad.mp3,3.19,7eb5a533e721e6b3f5a3
+30,Toby1x,สงสัย,วาดไม่สวยเลย ใครวาดเนี่ย,030_Toby1x_curious.mp3,2.01,e23a024f3aabf3030ddd
+31,Toby1x,เศร้า,ไปกันเถอะ แล้วค่อยหาลูกบอลต่อ,031_Toby1x_sad.mp3,2.33,7df57c9859a6c30c3a04
+32,Toby1x,สงสัย,ก้าวเปาเปาหรือก้าวโทบี้ล่ะ,032_Toby1x_curious.mp3,1.7,bb6eefd4ce8dcae50ebb
+33,Toby1x,หัวเราะ,เปาเปาเดินเหมือนกบเลย,033_Toby1x_laugh.mp3,2.24,f18066fa470a7ba0e42d
+34,Toby1x,หัวเราะ,โจรสลัดชอบเล่นเหมือนโทบี้เลย,034_Toby1x_laugh.mp3,2.58,e1aab5bfbb5c74797342
+35,Toby1x,ตื่นเต้น,โทบี้ชอบคนนี้แล้ว!,035_Toby1x_excited.mp3,1.37,a36044609eaac13fbd65
+36,Toby1x,ตื่นเต้น,โฮ่ง! อันนี้ง่ายมาก,036_Toby1x_excited.mp3,1.4,cb17b504b57a6d2c79f0
+37,Toby1x,ภูมิใจ,เรื่องขุด โทบี้เก่งที่สุด,037_Toby1x_proud.mp3,1.88,32991ddc7412d7036d81
+38,Toby1x,สงสัย,เจอเปลือกหอย เจอน้ำ เจอทรายอีก,038_Toby1x_curious.mp3,2.49,71298f5dcce73a931b2d
+39,Toby1x,เศร้า,ลูกบอลก็ไม่เจอ สมบัติก็ไม่เจอ,039_Toby1x_sad.mp3,2.88,52c898cf6a0f31185502
+40,Toby1x,ตกใจ,เอ๊ะ เท่ากันพอดีเลย,040_Toby1x_surprised.mp3,1.56,e553b59778cd442c2780
+41,Toby1x,กลัว,โทบี้เหรอ โทบี้จำไม่ได้เลย,041_Toby1x_scared.mp3,2.43,7ddfc6d56d3d018a10c4
+42,Toby1x,สงสัย,นั่นท่าที่โทบี้ทำ ก่อนซ่อนของ,042_Toby1x_curious.mp3,2.15,29e41be682c2419ed242
+43,Toby1x,ตื่นเต้น,นึกออกแล้ว ถือแผนที่กลับหัวอยู่!,043_Toby1x_excited.mp3,2.56,9cf00ccf84f4260a72be
+44,Toby1x,ตื่นเต้น,ใต้ร่มไม้ตรงนี้ โทบี้ขุดเอง!,044_Toby1x_excited.mp3,2.21,1cae7fe53693c6ff8cfb
+45,Toby1x,ภูมิใจ,ไม่ล็อก แค่เลียเปิด,045_Toby1x_proud.mp3,1.48,2aa6cc63c55f41f70863
+46,Toby1x,ตกใจ,ลูกบอลสีแดงของโทบี้!,046_Toby1x_surprised.mp3,1.59,bc65ee650bca8caa6a21
+47,Toby1x,เขิน,โทบี้รักมันมาก กลัวหาย เลยซ่อนไว้,047_Toby1x_shy.mp3,3.05,84df176639b3d2d04eff
+48,Toby1x,ดีใจ,โทบี้คนก่อน ฉลาดจัง,048_Toby1x_happy.mp3,1.82,4bdc8623e2c60ac02755
+49,Toby1x,ใจดี,ไม่ซ่อนแล้ว มาเล่นด้วยกันเถอะ,049_Toby1x_kind.mp3,1.76,28b6be7fc4fce396cfa4
+50,Toby1x,สงสัย,เล่นเสร็จแล้ว เก็บไว้ไหนดีนะ,050_Toby1x_curious.mp3,1.61,efd7d3c7c282ac4af355
+51,Mimi,ตื่นเต้น,ทุกคน มีมี่เจอกระดาษในขวด!,051_Mimi_excited.mp3,2.43,b7104400cafd6b38bfce
+52,Mimi,สงสัย,มีรูปต้นไม้ มีเส้นประ แล้วก็กากบาทแดง,052_Mimi_curious.mp3,3.59,f499a3a771792fb46ab8
+53,Mimi,สงสัย,เริ่มจากต้นมะพร้าว เดินสิบก้าว,053_Mimi_curious.mp3,2.4,05cd6fa7175a66a9f062
+54,Mimi,สงสัย,แล้วกระโดดสองที หมุนหนึ่งรอบ,054_Mimi_curious.mp3,2.23,1e9522a80a45812c34f8
+55,Mimi,ดีใจ,ต่อไป นอนกลิ้ง,055_Mimi_happy.mp3,1.51,9bc0745d0079814ea4fc
+56,Mimi,สงสัย,แล้วเห่าหนึ่งที,056_Mimi_curious.mp3,1.2,79b2ea81d505746f3848
+57,Mimi,สงสัย,เจออะไรไหม,057_Mimi_curious.mp3,0.77,667abdf9bba69e07d5a6
+58,Mimi,หัวเราะ,นั่นมันดาวทะเลจ้ะ!,058_Mimi_laugh.mp3,2.19,01729f0824313fbf9fb4
+59,Mimi,สงสัย,เดี๋ยวนะ มุมแผนที่มีรอยอะไรเล็กๆ,059_Mimi_curious.mp3,2.57,c9fdb1a78f906dc437bb
+60,Mimi,สงสัย,หมาตัวไหนนะ แถวนี้มีหมาด้วยเหรอ,060_Mimi_curious.mp3,2.53,b6d6e6ac2a2c3afcd68e
+61,Mimi,ตกใจ,โจรสลัดคือโทบี้!,061_Mimi_surprised.mp3,1.56,d400c8f3f93d175beec7
+62,Mimi,ตกใจ,อ้าว ต้องไปทางโน้น!,062_Mimi_surprised.mp3,1.47,92ee7aa30dfedb0dc3df
+63,Mimi,สงสัย,เปิดเลยจ้ะ,063_Mimi_curious.mp3,0.72,984dbbec16ed91cfcbc7
+64,Mimi,สงสัย,มีกระดาษอีกใบ เขียนว่าอะไร,064_Mimi_curious.mp3,1.95,bb16ad8e13c07c103d97
+65,Mimi,หัวเราะ,อย่าฝังอีกนะ!,065_Mimi_laugh.mp3,1.76,4aad0828f715e95c1aaf
+66,Bao Bao,ตื่นเต้น,สมบัติเหรอ มีขนมไหม,066_BaoBao_excited.mp3,2.01,e8b335171367e54de658
+67,Bao Bao,ดีใจ,หรือซาลาเปาทองคำ,067_BaoBao_happy.mp3,1.79,a1a7ef3fe41630a0b945
+68,Bao Bao,ดีใจ,เปาเปานับเอง หนึ่ง สอง สาม,068_BaoBao_happy.mp3,3.66,8dba38f004f6964f85b9
+69,Bao Bao,กลัว,ฮึบ ขาเปาเปาจะฉีกแล้ว,069_BaoBao_scared.mp3,2.72,328a8ab19946ae873907
+70,Bao Bao,ตื่นเต้น,ดูสิ กากบาทแดงอยู่ตรงนั้น!,070_BaoBao_excited.mp3,2.33,21128f0bb34d44535a25
+71,Bao Bao,ตกใจ,เอ๊ะ กากบาทขยับได้!,071_BaoBao_surprised.mp3,2.01,39e06febb2644dab6f65
+72,Bao Bao,เศร้า,เหนื่อยแล้ว ไม่มีขนมด้วย,072_BaoBao_sad.mp3,2.92,966780b5aaa30a55e3bf
+73,Bao Bao,สงสัย,โทบี้ ขอดูเท้าหน่อย,073_BaoBao_curious.mp3,2.04,40c62ef2d2190b17bfd1
+74,Bao Bao,ตกใจ,โจรสลัดคือโทบี้!,074_BaoBao_surprised.mp3,1.73,97589fa11ad55de84de8
+75,Bao Bao,ตื่นเต้น,มีกล่อง มีกล่องจริงด้วย!,075_BaoBao_excited.mp3,2.2,fd8596ebaded0b3595fb
+76,Bao Bao,หัวเราะ,ซ่อนดีจน ตัวเองก็หาไม่เจอ,076_BaoBao_laugh.mp3,3.65,485b26ec48f132b2b00a
+77,Bao Bao,ดีใจ,สมบัติแบบนี้ก็ดีนะ ถึงกินไม่ได้,077_BaoBao_happy.mp3,3.29,a881a16bb209f95c6c57
+78,Bao Bao,หัวเราะ,อย่าฝังอีกนะ!,078_BaoBao_laugh.mp3,2.04,ec0947e902c0deb5ba71

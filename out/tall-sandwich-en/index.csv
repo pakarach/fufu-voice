@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,excited,The Everybody Sandwich,001_BaoBao_excited.mp3,2.05,6c2ff28fe4f530f878c8
+2,Bao Bao,happy,"Today, I'm going to make the best sandwich in the world.",002_BaoBao_happy.mp3,4.04,063a8c6c28afd7e38b45
+3,Bao Bao,proud,One slice of bread. One slice of cheese. Simple and yummy.,003_BaoBao_proud.mp3,5.03,305e7a5ab4e01a7968bf
+4,Bao Bao,kind,Sure! Everybody can add one thing.,004_BaoBao_kind.mp3,2.91,6447584e0fdeb065e39e
+5,Bao Bao,surprised,Banana and cheese?,005_BaoBao_surprised.mp3,1.77,7af62126591e88751788
+6,Bao Bao,curious,Can we eat flowers?,006_BaoBao_curious.mp3,1.59,b13924cd9a797c832187
+7,Bao Bao,curious,But my eyes don't have teeth.,007_BaoBao_curious.mp3,2.15,b9ffda7eb17182cac6d2
+8,Bao Bao,shy,"Um, that's a lot of ingredients.",008_BaoBao_shy.mp3,2.79,d70729ce75d8f65371cf
+9,Bao Bao,scared,Wait! It's starting to lean!,009_BaoBao_scared.mp3,2.43,723403b7ceb13560cf39
+10,Bao Bao,sad,All the way at the bottom. You can't even see it.,010_BaoBao_sad.mp3,3.58,7baa1644a9b830687244
+11,Bao Bao,scared,Okay. Aaam.,011_BaoBao_scared.mp3,1.87,888e59191e4d475abcc7
+12,Bao Bao,shy,"It tastes like, um, a lot.",012_BaoBao_shy.mp3,3.12,242c3f35d1f08b4746d2
+13,Bao Bao,sorry,"Stop, please. It's my fault.",013_BaoBao_sorry.mp3,3.05,2b217e68b2465cbdd0e7
+14,Bao Bao,sad,"I was too shy to say, that's enough.",014_BaoBao_sad.mp3,3.23,1fba1b850cb028676df0
+15,Bao Bao,shy,Just bread and cheese.,015_BaoBao_shy.mp3,1.95,708fd75ac98322d78671
+16,Bao Bao,kind,Yes. I like it plain.,016_BaoBao_kind.mp3,2.13,f6ae626d9558014f2bdf
+17,Bao Bao,kind,"But I wanted everybody to help, too.",017_BaoBao_kind.mp3,2.4,cc7894cf3d015d6c402e
+18,Bao Bao,happy,And my bread and cheese. Just right.,018_BaoBao_happy.mp3,2.99,438c9e4436420e6bfe31
+19,Bao Bao,kind,"Yes, it does. Give it here.",019_BaoBao_kind.mp3,2.2,9e43c68189cd08383896
+20,Bao Bao,happy,"We'll put it in the middle, and eat it with our eyes.",020_BaoBao_happy.mp3,3.16,ac2d478802406f72a43f
+21,Bao Bao,shy,Um. I ate it. By accident.,021_BaoBao_shy.mp3,3.81,a4c5d182e581a72f0d84
+22,Bao Bao,laugh,It was just right!,022_BaoBao_laugh.mp3,2.58,ce47e694963a22220477
+23,Kiki,excited,"Bao Bao, what are you making? I want to help!",023_Kiki_excited.mp3,2.85,51c6ed52f0b9710f88da
+24,Kiki,proud,A sandwich needs a banana!,024_Kiki_proud.mp3,1.99,8c8f599aadeea7a6ec39
+25,Kiki,excited,Not enough! One more banana!,025_Kiki_excited.mp3,2.45,de03f352fbade75d4fc5
+26,Kiki,curious,Where did Bao Bao's cheese go?,026_Kiki_curious.mp3,1.93,aacc8efceea62e7fc7a6
+27,Kiki,shy,And I'm so full right now.,027_Kiki_shy.mp3,2.41,dcb491092cc5ec8a48ef
+28,Kiki,curious,Well? Is it the best in the world?,028_Kiki_curious.mp3,2.35,ca886679e58fa862a405
+29,Kiki,angry,It must be Mimi's flower.,029_Kiki_angry.mp3,2.11,30fdd5bb0538dd4db9f0
+30,Kiki,sorry,"Me, too. I didn't even ask.",030_Kiki_sorry.mp3,2.62,ceb5b04f81f227afeecf
+31,Kiki,curious,Banana and bread. Let me try. Mmm!,031_Kiki_curious.mp3,3.48,32811c513da02a463c75
+32,Kiki,surprised,It's good! Banana and bread go together!,032_Kiki_surprised.mp3,3.29,ec99b9b015df45400902
+33,Kiki,curious,How about banana and jam?,033_Kiki_curious.mp3,1.91,6040e9037e318ee9390a
+34,Kiki,laugh,The ingredients were all good. They were just in the wrong place!,034_Kiki_laugh.mp3,4.59,144ee4f2107c67ae16f3
+35,Toby1x,excited,I'll add a bone cookie!,035_Toby1x_excited.mp3,1.37,5ad34f3217882d6d246f
+36,Toby1x,excited,Then one more cookie for me!,036_Toby1x_excited.mp3,1.68,6a830e85a527a2272f03
+37,Toby1x,surprised,It's taller than me!,037_Toby1x_surprised.mp3,1.42,03dc131a2d828f34d2cf
+38,Toby1x,shy,"Yes, yes. It's yours.",038_Toby1x_shy.mp3,1.66,b08113b4c88f6bf32c96
+39,Toby1x,scared,It's yucky!,039_Toby1x_scared.mp3,1.1,5f5aca150b99b5180182
+40,Toby1x,proud,"Well, my cookie is always yummy.",040_Toby1x_proud.mp3,2.3,4bf7660112783aec764d
+41,Toby1x,surprised,That's all?,041_Toby1x_surprised.mp3,0.86,c735ab723968bec995ea
+42,Toby1x,excited,They are! Crunchy and sweet!,042_Toby1x_excited.mp3,2.51,6662304bf4f930c454eb
+43,Toby1x,happy,It does taste better when I look at it.,043_Toby1x_happy.mp3,1.9,b61705dd3fc350739951
+44,Toby1x,curious,But where is the big cookie from the tower?,044_Toby1x_curious.mp3,2.17,97e607363e2ac4fcb122
+45,Toby1x,laugh,Bao Bao!,045_Toby1x_laugh.mp3,1.48,9b31152428d996be383d
+46,Mimi,happy,"I'll add a flower, to make it pretty.",046_Mimi_happy.mp3,2.04,d7951fe1497cc04ae550
+47,Mimi,kind,You eat it with your eyes.,047_Mimi_kind.mp3,1.63,38c98d74a0d0940f7533
+48,Mimi,excited,And one more flower for me!,048_Mimi_excited.mp3,1.85,fb5709705c5c4755f39a
+49,Mimi,scared,Nobody breathe. It might fall.,049_Mimi_scared.mp3,2.24,fbb721f5b7803788d502
+50,Mimi,curious,Who wants the first bite?,050_Mimi_curious.mp3,1.43,c6c7d37e3e6910723aff
+51,Mimi,surprised,But we only put in yummy things!,051_Mimi_surprised.mp3,2.21,5341826252e97b10bf06
+52,Mimi,angry,"No, it's Kiki's banana!",052_Mimi_angry.mp3,2.01,2f361c929965f8c00ff5
+53,Mimi,sorry,"No, no. I put in too much.",053_Mimi_sorry.mp3,2.4,cea18809a90c6e35265e
+54,Mimi,curious,And then what?,054_Mimi_curious.mp3,0.78,e7326b700eb79d49da15
+55,Mimi,sad,What about my flower? It doesn't go with anything.,055_Mimi_sad.mp3,3.46,4cc8378c1d3b273050fb
+56,Mimi,surprised,Oh! It's just right!,056_Mimi_surprised.mp3,1.97,62102fb71bbe7cab801e
+57,Fufu,excited,I'll add strawberry jam. Lots and lots of it!,057_Fufu_excited.mp3,3.17,902fe1afbe16fb9fb773
+58,Fufu,cheer,One more spoon of jam!,058_Fufu_cheer.mp3,1.66,91b74d6047d3117c07d5
+59,Fufu,whisper,I will not sneeze. I will not sneeze.,059_Fufu_whisper.mp3,2.91,08b3561a97ee83ff2174
+60,Fufu,shy,"Um, after you, Bao Bao.",060_Fufu_shy.mp3,1.93,a3442c894f15353b6cb4
+61,Fufu,curious,Let me try. Aaam.,061_Fufu_curious.mp3,2.04,1d1af63f00dd666f2a69
+62,Fufu,scared,"It's sweet, and salty, and crunchy, and flowery.",062_Fufu_scared.mp3,4.21,0c8c295a12dfbd4db5b6
+63,Fufu,sad,Or maybe it's my jam.,063_Fufu_sad.mp3,1.69,a5878714e9c7fc1c4783
+64,Fufu,curious,"What kind of sandwich did you want, Bao Bao?",064_Fufu_curious.mp3,1.98,53f37a0b67df8bc48cc3
+65,Fufu,excited,I've got it! Let's take the tower apart!,065_Fufu_excited.mp3,2.49,a3052a946bb8b62a41bb
+66,Fufu,proud,Then we match them up. Let's see who goes with who!,066_Fufu_proud.mp3,3.0,ec4080e95e68d0c879a4
+67,Fufu,happy,"Jam and a cookie are good, too.",067_Fufu_happy.mp3,1.9,b871f5ffbb2ad0ada181
+68,Fufu,excited,Wow! That's even better!,068_Fufu_excited.mp3,1.91,02f24f32d577d199e0b7
+69,Fufu,happy,They don't have to be one sandwich to be together.,069_Fufu_happy.mp3,2.51,08071e30237bb518db79
+70,Fufu,excited,Today I learned that more isn't always better. Just right is best!,070_Fufu_excited.mp3,4.37,be77d411b936c92ae5b6
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,Two slices of bread with something yummy in the middle. That's a...?,072_Fufu_curious.mp3,3.8,a9a2ed70a2f87420b569
+73,Fufu,neutral,Sandwich.,073_Fufu_neutral.mp3,0.86,c29eabc775fe545182a7
+74,Fufu,curious,We mix them together to make our food. Each one is an...?,074_Fufu_curious.mp3,3.38,b72d6a829aa856bb004b
+75,Fufu,neutral,Ingredient.,075_Fufu_neutral.mp3,0.97,14301a73b90b27d10b43
+76,Fufu,curious,"Not too much, and not too little. It's...?",076_Fufu_curious.mp3,2.85,f8b4444f9364206764d3
+77,Fufu,neutral,Just right.,077_Fufu_neutral.mp3,0.96,147c3ded8074117bdc09
