@@ -1,0 +1,85 @@
+Fufu
+<excited> The Treasure Map
+<curious> What are you looking for, Toby?
+<excited> Wow! It's a treasure map!
+<happy> Maybe there's gold, and jewels, and a crown!
+<proud> It must have been a pirate.
+<curious> Pirate steps! They must be huge.
+<curious> What kind of pirate rolls over?
+<excited> This is it! Dig!
+<surprised> You dig so fast! There's sand all over my head!
+<surprised> We were digging for a starfish?
+<sad> Maybe there's no treasure at all.
+<curious> A paw print. A dog's paw print!
+<surprised> Toby is the pirate!
+<excited> Think, Toby! Roll over, hop, and turn around.
+<curious> Is it locked?
+<whisper> Pirate Toby's treasure.
+<surprised> The treasure is the ball you were looking for!
+<happy> Dear Toby, don't forget to play with your friends.
+<laugh> Don't bury it!
+<excited> Today I learned that the things we love are more fun when we share them!
+<happy> Let's open Fufu's sticker book!
+<curious> It's a paper that shows us which way to go. It's a...?
+<neutral> Map.
+<curious> We scoop out the sand and make a deep hole. We...?
+<neutral> Dig.
+<curious> It's in the chest, and it's very, very special. It's...?
+<neutral> Treasure.
+
+Toby1x
+<sad> Where did it go? I can't find it anywhere.
+<sad> My red ball. The one I love the most.
+<curious> This drawing is terrible. Who made it?
+<sad> Okay, let's go. I'll look for my ball later.
+<curious> Bao Bao steps, or Toby steps?
+<laugh> You walk like a frog, Bao Bao!
+<laugh> This pirate likes to play, just like me!
+<excited> I like this guy already!
+<excited> Woof! That one was easy.
+<proud> Nobody digs like me.
+<curious> A shell. Some water. And more sand.
+<sad> No ball, and no treasure.
+<surprised> Huh? It's a perfect match.
+<scared> Me? I don't remember that!
+<curious> That's what I do before I hide something.
+<excited> Now I remember! The map is upside down!
+<excited> Right here, under the shade! Let me dig!
+<proud> No. You just lick it open.
+<surprised> My red ball!
+<shy> I love it so much. I hid it, so I would never lose it.
+<happy> Old me was so smart.
+<kind> No more hiding. Let's play together.
+<curious> But where should I keep it when we're done?
+
+Mimi
+<excited> Everybody! I found a paper in a bottle!
+<curious> I see a tree, a dotted line, and a big red X.
+<curious> Start at the palm tree. Walk ten steps.
+<curious> Now hop two times, and turn around once.
+<happy> Next, roll over.
+<curious> And now, bark one time.
+<curious> Did you find anything?
+<laugh> That's not an X. It's a starfish!
+<curious> Wait. There's a tiny mark in the corner.
+<curious> A dog? Do we know any dogs?
+<surprised> Toby is the pirate!
+<surprised> Oh! It's the other way!
+<curious> Open it.
+<curious> There's a note. What does it say?
+<laugh> Don't bury it!
+
+Bao Bao
+<excited> Treasure? Are there snacks?
+<happy> Or a golden bun!
+<happy> I'll count. One, two, three.
+<scared> Hnngh! My legs are going to rip!
+<excited> Look! There's the red X!
+<surprised> Hey! The X is moving!
+<sad> I'm tired. And there are no snacks.
+<curious> Toby, show me your paw.
+<surprised> Toby is the pirate!
+<excited> A box! There really is a box!
+<laugh> You hid it so well that you lost it!
+<happy> This is good treasure. Even if we can't eat it.
+<laugh> Don't bury it!
