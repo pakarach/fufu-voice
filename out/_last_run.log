@@ -137,6 +137,8 @@ let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
+lost-voice-en lines 86 generated 85 errors 0
+lost-voice-th lines 86 generated 85 errors 0
 manners-1-en lines 70 generated 0 errors 0
 manners-1-th lines 70 generated 0 errors 0
 manners-2-en lines 81 generated 0 errors 0
@@ -181,8 +183,8 @@ one-missing-en lines 126 generated 0 errors 0
 one-missing-th lines 126 generated 0 errors 0
 oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
-opposite-day-en lines 91 generated 84 errors 0
-opposite-day-th lines 91 generated 83 errors 0
+opposite-day-en lines 91 generated 0 errors 0
+opposite-day-th lines 91 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0

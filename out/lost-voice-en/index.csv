@@ -1,0 +1,87 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Mimi Lost Her Voice,001_Fufu_curious.mp3,1.65,476fa620ab5d236b6d84
+2,Fufu,shy,"Mimi, that was time number ten.",002_Fufu_shy.mp3,2.78,32bb1046bb84b9023651
+3,Fufu,kind,It's okay. We can be the audience.,003_Fufu_kind.mp3,2.2,a1e2049bfc95283ca920
+4,Fufu,curious,That's a funny way to end a song.,004_Fufu_curious.mp3,1.8,a48f208ebac415f66b84
+5,Fufu,scared,She lost her voice? Where did it go?,005_Fufu_scared.mp3,2.52,60f060686450b8c47fb1
+6,Fufu,excited,Look! She's making gestures! She wants to tell us something.,006_Fufu_excited.mp3,3.54,2adc3ad516cd06a8f6c2
+7,Fufu,excited,"Arms out. Up and down, up and down. A butterfly!",007_Fufu_excited.mp3,4.06,2ac69c314beb5fec95f0
+8,Fufu,laugh,She's shaking her head. All wrong!,008_Fufu_laugh.mp3,3.09,0df9064f2909f7369188
+9,Fufu,excited,A duck!,009_Fufu_excited.mp3,0.92,69f27d187563fffc85d4
+10,Fufu,curious,"She's pointing at me, and Kiki, and Ollie.",010_Fufu_curious.mp3,2.92,66565572f78e361dc3be
+11,Fufu,excited,"Quack, quack, quack!",011_Fufu_excited.mp3,1.23,876aa749d389b3771fe1
+12,Fufu,sad,She sat down.,012_Fufu_sad.mp3,1.21,1d4cd6157602b050d502
+13,Fufu,scared,"Oh, no. The audience will be here soon.",013_Fufu_scared.mp3,2.55,e201b35560a57fa38ac7
+14,Fufu,curious,"Me, Kiki, and Ollie. All of us.",014_Fufu_curious.mp3,2.6,327b444da6bdac24f6ad
+15,Fufu,surprised,All of us. Singing. Please.,015_Fufu_surprised.mp3,2.52,766c8b8b0a93db975934
+16,Fufu,excited,"Oh, you want us to sing for you!",016_Fufu_excited.mp3,1.99,158f41094508774f9080
+17,Fufu,curious,Hm? What does that one mean?,017_Fufu_curious.mp3,1.65,5391f9fee1d0a8edee1b
+18,Fufu,proud,"Hello, everybody! This is called Mimi's Song.",018_Fufu_proud.mp3,3.12,6db6fe56f6fb6ee5933e
+19,Fufu,cheer,"La, la, lah!",019_Fufu_cheer.mp3,1.43,6b1c838d64cbe6fc4abf
+20,Fufu,excited,Mimi's doing the butterfly!,020_Fufu_excited.mp3,1.88,7ce4b4ed33f43074c25f
+21,Fufu,scared,Here comes the highest note. Who's going to sing it?,021_Fufu_scared.mp3,2.91,dd1874ce2d4abc69d405
+22,Fufu,surprised,Your voice is back!,022_Fufu_surprised.mp3,1.41,2c1eec33f2389c3d83c2
+23,Fufu,laugh,Time number eleven?,023_Fufu_laugh.mp3,1.93,401cf9ee0493e448d4b2
+24,Fufu,cheer,"La, la, laaa!",024_Fufu_cheer.mp3,1.52,c4b5f98bc059b99c1a57
+25,Fufu,excited,"He's making gestures! Guess, guess!",025_Fufu_excited.mp3,2.48,c3237b570476e4f007a6
+26,Fufu,excited,"Today I learned about gestures, and about singing together!",026_Fufu_excited.mp3,3.34,0aa2c95d7d996db42c5d
+27,Fufu,happy,Let's open Fufu's sticker book!,027_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+28,Fufu,curious,"You open your mouth, but no sound comes out. Oh, no! I...?",028_Fufu_curious.mp3,4.38,3688e919db33de3b7d44
+29,Fufu,neutral,Lose my voice.,029_Fufu_neutral.mp3,1.21,a9d7822d0b5da25ea570
+30,Fufu,curious,"You use your hands to say something, not words. That's a...?",030_Fufu_curious.mp3,3.66,a8b736ded2229ad1a16f
+31,Fufu,neutral,Gesture.,031_Fufu_neutral.mp3,0.75,f15e597971fb902fbf0a
+32,Fufu,curious,Singing alone is fun. But it's more fun when we all...?,032_Fufu_curious.mp3,3.31,d833df4654bef6f5a5a1
+33,Fufu,neutral,Sing along.,033_Fufu_neutral.mp3,0.92,8adbae4b6c62ce5ef6f0
+34,Mimi,excited,"La, la, laaa! Tonight, I'm singing on the stage!",034_Mimi_excited.mp3,3.65,dd63b901831d51d04422
+35,Mimi,happy,"Everybody, listen one more time. La, la, laaa!",035_Mimi_happy.mp3,3.78,cb54450cd5e5ab827481
+36,Mimi,proud,"No, thank you. It sounds better when I sing alone.",036_Mimi_proud.mp3,2.93,c2b9a0bf499f3151a11c
+37,Mimi,surprised,Too loud! Nobody will hear me!,037_Mimi_surprised.mp3,2.42,ee0f89e6b9527b1142ee
+38,Mimi,excited,Now listen! Here comes the highest note of all!,038_Mimi_excited.mp3,2.99,b08a5965fecea0ab8a51
+39,Mimi,cheer,"La, la, la",039_Mimi_cheer.mp3,1.12,d98ca91c0e0ee7ad12d2
+40,Mimi,whisper,Laaa.,040_Mimi_whisper.mp3,0.82,fd6d3782a2b11e376bf4
+41,Mimi,whisper,"It's just a teeny, tiny voice.",041_Mimi_whisper.mp3,2.52,3e2587a498e9e730933e
+42,Mimi,happy,Singing together sounds even better than singing alone.,042_Mimi_happy.mp3,3.13,2b44127610cbf777919b
+43,Mimi,excited,"Let's sing it together, one more time!",043_Mimi_excited.mp3,2.41,3f1c45131bdf881291c5
+44,Mimi,cheer,"La, la, laaa!",044_Mimi_cheer.mp3,1.37,2c047404122221dcabb5
+45,Mimi,surprised,Ollie lost his voice!,045_Mimi_surprised.mp3,1.64,d1895d6f4894df15b2ea
+46,Kiki,excited,"Can I sing, too? La, la, loooo!",046_Kiki_excited.mp3,3.14,98b14ea6017c284e2f72
+47,Kiki,sad,Oh. Okay.,047_Kiki_sad.mp3,1.71,1c1010f7043f71c1b891
+48,Kiki,curious,Is it over?,048_Kiki_curious.mp3,0.89,f15b09fce4b9049489b7
+49,Kiki,curious,"Mimi, your mouth is open. Why is there no sound?",049_Kiki_curious.mp3,3.24,b773bff61ee214fcd1a9
+50,Kiki,proud,Don't worry! I'll find it!,050_Kiki_proud.mp3,1.65,0e075fa1bd9f213429f4
+51,Kiki,curious,Voice! Are you inside the microphone?,051_Kiki_curious.mp3,2.42,0758b37194433d8dd899
+52,Kiki,curious,Or are you in the speaker?,052_Kiki_curious.mp3,1.61,21cb1cd59584b2795de0
+53,Kiki,excited,"No, no. A chicken! Bawk, bawk, bawk!",053_Kiki_excited.mp3,3.21,a25c9d11de0fd24a85e3
+54,Kiki,excited,"Again, again! Her hand goes open, shut, open, shut.",054_Kiki_excited.mp3,4.53,c4babc48a200cd2a5412
+55,Kiki,excited,A crocodile!,055_Kiki_excited.mp3,1.35,cec4758b864a3743d864
+56,Kiki,surprised,"Oh, we're all ducks!",056_Kiki_surprised.mp3,1.77,6fa78d6d945ac43c7e03
+57,Kiki,excited,"Quack, quack, quack!",057_Kiki_excited.mp3,1.37,65d46780c0a63d663c74
+58,Kiki,sad,"I got them all wrong. Sorry, Mimi.",058_Kiki_sad.mp3,3.16,af552ce440ac772677e3
+59,Kiki,curious,"Open, shut, right by her mouth. Singing!",059_Kiki_curious.mp3,3.51,e49a68c773e644a02b32
+60,Kiki,surprised,Really? But you said it sounds better alone.,060_Kiki_surprised.mp3,3.02,adde122563126db78ed4
+61,Kiki,kind,I know that one. I don't even have to guess.,061_Kiki_kind.mp3,2.74,2defdfbba70148ed9862
+62,Kiki,kind,"It means, I'm sorry.",062_Kiki_kind.mp3,1.91,b91b69db5215264ec363
+63,Kiki,excited,Come on! We'll sing as loud as we can!,063_Kiki_excited.mp3,2.72,b01d1f2202ea44472e97
+64,Kiki,cheer,"La, la, loooo!",064_Kiki_cheer.mp3,1.7,83b9bee8f08b8c152c5b
+65,Kiki,laugh,"And the duck, too!",065_Kiki_laugh.mp3,2.07,e7ae1b021871167da487
+66,Kiki,shy,I can't sing that high.,066_Kiki_shy.mp3,1.79,f1ff77cac9736f97bc20
+67,Kiki,surprised,Your voice is back!,067_Kiki_surprised.mp3,1.42,141d2b55b5b51a2da69a
+68,Kiki,kind,Teeny tiny is still pretty.,068_Kiki_kind.mp3,2.02,3c8abedebb270b35edd1
+69,Kiki,cheer,"La, la, laaa!",069_Kiki_cheer.mp3,1.37,c7c9042b520b996aaab6
+70,Kiki,curious,"Huh? Ollie, why aren't you making any sound?",070_Kiki_curious.mp3,2.95,a3dbd0fe4aa79e978610
+71,Kiki,excited,A duck!,071_Kiki_excited.mp3,0.92,3630bd92da70f9758859
+72,Ollie,shy,Then can I play my trumpet for you?,072_Ollie_shy.mp3,2.53,d7643c509833ae206444
+73,Ollie,sad,"Um, sorry.",073_Ollie_sad.mp3,1.56,d0497d4c6a84f868b4bc
+74,Ollie,surprised,"Oh, no. Is her voice gone?",074_Ollie_surprised.mp3,2.38,d8e709523d0e305a4a98
+75,Ollie,kind,"Kiki, I don't think you can find it like that.",075_Ollie_kind.mp3,2.76,8b1318a22309bfd01886
+76,Ollie,kind,She sang too much. Now her throat needs a rest.,076_Ollie_kind.mp3,3.57,31351bc45ca331e88262
+77,Ollie,curious,Maybe an airplane?,077_Ollie_curious.mp3,1.3,bc6e2e0f5ec6774a4dc8
+78,Ollie,happy,A great big crab.,078_Ollie_happy.mp3,2.0,13d53fe009dac21786e8
+79,Ollie,scared,"Um, Mimi isn't smiling.",079_Ollie_scared.mp3,2.55,f6f46a4862dd7d67fc86
+80,Ollie,curious,I think we're guessing too fast.,080_Ollie_curious.mp3,2.01,e3d20a6023bd3bbbf6d2
+81,Ollie,kind,"Mimi, go slowly. This time, we'll watch until the end.",081_Ollie_kind.mp3,4.54,e97be0810d7fe5f42f9a
+82,Ollie,happy,Hands on her heart. That means please.,082_Ollie_happy.mp3,2.77,39303b84c39a0807812c
+83,Ollie,happy,"It's okay, Mimi.",083_Ollie_happy.mp3,1.36,0917c96fe2b360c55e2d
+84,Ollie,happy,And my trumpet!,084_Ollie_happy.mp3,1.26,92a7bf28cef4b4164c6d
+85,Ollie,shy,Neither can I.,085_Ollie_shy.mp3,1.2,d40ba2723c652351f563
+86,Ollie,surprised,Your voice is back!,086_Ollie_surprised.mp3,1.4,4edced9ca3ccf875a203

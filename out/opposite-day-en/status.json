@@ -1,8 +1,8 @@
 {
  "project": "opposite-day-en",
  "lines": 91,
- "generated": 84,
- "cached": 7,
+ "generated": 0,
+ "cached": 91,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
