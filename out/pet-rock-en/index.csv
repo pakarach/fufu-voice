@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Fufu's Pet Rock,001_Fufu_excited.mp3,1.43,913ad23347130df665c7
+2,Fufu,excited,"Mimi, look! I found a rock!",002_Fufu_excited.mp3,2.31,b5a749d8a044edd0217a
+3,Fufu,proud,"No, it's special! It's the roundest one in the forest.",003_Fufu_proud.mp3,3.68,188eb7e20b8b05fcc520
+4,Fufu,excited,"I'll take care of it. First, I have to give it a name.",004_Fufu_excited.mp3,2.91,e973a8077e15849d5fda
+5,Fufu,happy,Its name is Roundy!,005_Fufu_happy.mp3,1.59,5e33009484320167028b
+6,Fufu,kind,Roundy is shy.,006_Fufu_kind.mp3,1.37,f93532dc5af0e8cc355c
+7,Fufu,happy,"Roundy, do you want a leaf?",007_Fufu_happy.mp3,1.69,0b5f4b6d20c7d1ee640a
+8,Fufu,excited,That's the cutest!,008_Fufu_excited.mp3,1.57,f661e9f84799c435e484
+9,Fufu,curious,Where did the leaf go?,009_Fufu_curious.mp3,1.33,75991c47a97ca6f95a9d
+10,Fufu,happy,"I'll get another one. Stay here, Roundy.",010_Fufu_happy.mp3,2.21,5cb536db00dc64ef18b7
+11,Fufu,surprised,Huh? Roundy moved!,011_Fufu_surprised.mp3,1.73,898b739630605ab97b22
+12,Fufu,excited,Roundy can walk!,012_Fufu_excited.mp3,1.35,23581d114f25e2965d26
+13,Fufu,curious,Then let's turn around and peek.,013_Fufu_curious.mp3,1.62,e4fb176fb22700578df7
+14,Fufu,kind,Roundy isn't a ghost. Roundy is my friend.,014_Fufu_kind.mp3,3.09,ec27ad671fc87491e8fe
+15,Fufu,kind,"It's okay, Roundy. I'm right here.",015_Fufu_kind.mp3,2.33,480a612af5ee38ef1a25
+16,Fufu,surprised,Roundy has a head!,016_Fufu_surprised.mp3,1.42,78106172232d0981721d
+17,Fufu,laugh,I had a pet turtle all day!,017_Fufu_laugh.mp3,2.72,fb1101d262144910ca59
+18,Fufu,sad,"Do you want to go home, Roundy?",018_Fufu_sad.mp3,1.82,26c28a1e3c2fba928d69
+19,Fufu,sad,But I want to keep Roundy.,019_Fufu_sad.mp3,1.92,b2dafeabb39c407a90ba
+20,Fufu,sad,I would miss it a lot.,020_Fufu_sad.mp3,1.58,46a225b62375670e09a7
+21,Fufu,kind,"Then I'll walk you home, Roundy.",021_Fufu_kind.mp3,1.61,01421478e1f29918a1a2
+22,Fufu,happy,That's okay. We get to walk together longer.,022_Fufu_happy.mp3,2.48,35527ea546486346770c
+23,Fufu,kind,"Bye-bye, Roundy.",023_Fufu_kind.mp3,1.15,4b43a711b3841be69594
+24,Fufu,happy,"Roundy has a mommy, a daddy, and a big brother.",024_Fufu_happy.mp3,3.31,a8d8e46c320cd8006a58
+25,Fufu,laugh,Ha ha ha ha!,025_Fufu_laugh.mp3,1.63,08bed47d7fbcbc685761
+26,Fufu,excited,"Today I learned about letting a friend go home. When you love a friend, you help them get back home.",026_Fufu_excited.mp3,5.52,b5e3327d1b10ab9366f4
+27,Fufu,happy,Let's open Fufu's sticker book!,027_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+28,Fufu,curious,"It's hard and round, and it has no legs. It's a...?",028_Fufu_curious.mp3,3.57,aade3594fb214f4d0165
+29,Fufu,neutral,Rock.,029_Fufu_neutral.mp3,0.63,c693456be6d28579a10d
+30,Fufu,curious,You found a new friend. What will you call it? You have to...?,030_Fufu_curious.mp3,3.6,d81ef8f165532ae7a300
+31,Fufu,neutral,Give it a name.,031_Fufu_neutral.mp3,0.87,c9a3adabbb8ea916feeb
+32,Fufu,curious,Playtime is over. Mommy and Daddy are waiting. It's time to...?,032_Fufu_curious.mp3,3.7,f29603e16a3c25f2f92b
+33,Fufu,neutral,Go home.,033_Fufu_neutral.mp3,0.8,0e8269a9ac4d888cc6b2
+34,Mimi,curious,It's just a rock.,034_Mimi_curious.mp3,1.35,d2bce7bff9020abf05cb
+35,Mimi,laugh,"Hello, Roundy.",035_Mimi_laugh.mp3,1.78,9eabe8148c2d3f87f5cc
+36,Mimi,kind,"I'll put a bow on it, so it looks pretty.",036_Mimi_kind.mp3,2.11,efa93ba545a2ca3dbbd8
+37,Mimi,laugh,But it was sitting the whole time!,037_Mimi_laugh.mp3,2.57,c537fbbaa51997150b79
+38,Mimi,curious,Maybe the wind took it.,038_Mimi_curious.mp3,1.34,067adc99ec1f34ae0626
+39,Mimi,curious,"Toby, is this a trick?",039_Mimi_curious.mp3,1.84,bc477e6a087e66f745e2
+40,Mimi,laugh,Rocks can't walk.,040_Mimi_laugh.mp3,2.11,4dfc4f449c76042720a3
+41,Mimi,surprised,It moved again!,041_Mimi_surprised.mp3,1.25,88b0a4d6e04ae12cd709
+42,Mimi,kind,You're right. It didn't hurt anyone.,042_Mimi_kind.mp3,2.14,9baadd9a7946a58d966b
+43,Mimi,whisper,"Everybody, stay very still.",043_Mimi_whisper.mp3,2.36,fc7da6586ea323351c1f
+44,Mimi,surprised,It's not a rock! It's a turtle!,044_Mimi_surprised.mp3,2.49,8e757072797bada1122a
+45,Mimi,kind,Roundy keeps looking that way.,045_Mimi_kind.mp3,1.71,dcfc60f9ce2f481f1910
+46,Mimi,kind,That's why it kept moving. It was walking home.,046_Mimi_kind.mp3,2.83,56a4f470f91d4d97d8d5
+47,Mimi,kind,"If somebody took you away, would you miss your home?",047_Mimi_kind.mp3,3.03,5a5002f4435161641fb0
+48,Mimi,happy,"We're here, Roundy.",048_Mimi_happy.mp3,1.18,5f4c0172b70e83f3fce5
+49,Mimi,laugh,Those aren't rocks. That's Roundy's family!,049_Mimi_laugh.mp3,3.53,17589bc1f0fc0a755b74
+50,Mimi,laugh,Ha ha ha ha!,050_Mimi_laugh.mp3,1.5,38273be132b05c81df1e
+51,Toby1x,laugh,You want to give a rock a name?,051_Toby1x_laugh.mp3,2.27,528b93db6b2f55e62083
+52,Toby1x,curious,It's not answering.,052_Toby1x_curious.mp3,1.04,2e9b8279b935c4f5772c
+53,Toby1x,laugh,Rocks can't eat leaves!,053_Toby1x_laugh.mp3,2.15,bbf26b2dd3c3ca02a37f
+54,Toby1x,excited,"Roundy, sit! Good job!",054_Toby1x_excited.mp3,2.14,a8f893059457e776480c
+55,Toby1x,surprised,It was right here!,055_Toby1x_surprised.mp3,1.11,07f8bcd2cb153e5b204d
+56,Toby1x,surprised,"It was there, and now it's here!",056_Toby1x_surprised.mp3,1.91,3b6c277be87b0bd2792d
+57,Toby1x,surprised,"No! I went to get leaves, too!",057_Toby1x_surprised.mp3,2.07,b3f89030abeefb5be4c6
+58,Toby1x,whisper,"One, two, three, turn!",058_Toby1x_whisper.mp3,2.53,9822390e77db7b87e10d
+59,Toby1x,scared,A ghost rock!,059_Toby1x_scared.mp3,1.13,a7cbb51a922663c2b947
+60,Toby1x,whisper,Something is coming out.,060_Toby1x_whisper.mp3,1.62,0846a96b0f7ee8d5cc7f
+61,Toby1x,excited,And legs! Four legs!,061_Toby1x_excited.mp3,1.88,eb3f2ce83783dccbaafd
+62,Toby1x,laugh,So that's where the leaf went!,062_Toby1x_laugh.mp3,2.17,4a593bf6b7cfb8045992
+63,Toby1x,curious,There's a stream over there.,063_Toby1x_curious.mp3,1.27,fb71cd4b4e3e5e6549c9
+64,Toby1x,kind,"I want Roundy to stay, too.",064_Toby1x_kind.mp3,1.55,d5bfc79a37ef0e1691e1
+65,Toby1x,curious,Turtles walk so slowly.,065_Toby1x_curious.mp3,2.06,485c0125e481f6191a71
+66,Toby1x,surprised,Look! There are three more rocks!,066_Toby1x_surprised.mp3,1.95,0da2053d46dba655a288
+67,Toby1x,excited,"Mr. Geo, does your rock have legs?",067_Toby1x_excited.mp3,2.3,83ade6945f34b1b6ce99
+68,Toby1x,laugh,Ha ha ha ha!,068_Toby1x_laugh.mp3,1.52,8e758edde72936eed40a
+69,Mr. Geo,sleepy,"Kids, has anyone seen my rock?",069_MrGeo_sleepy.mp3,2.56,ab9e11a8476562a34e0c
+70,Mr. Geo,surprised,Legs?,070_MrGeo_surprised.mp3,0.83,388e2d7706cb9c4976d1
