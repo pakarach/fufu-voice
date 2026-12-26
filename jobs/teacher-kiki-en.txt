@@ -81,4 +81,4 @@ Fufu
 <curious> You want to talk in class. What do you do first?
 <neutral> Raise your hand.
 <curious> No yelling, no rushing. You can wait. That means you can...?
-<neutral> Be patient.
+<neutral> I can wait.
