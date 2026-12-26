@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Where Is Mr. Geo's Mustache?,001_Kiki_curious.mp3,2.27,d56ef97819334a95b574
+2,Kiki,excited,Fufu! Bao Bao! Come and see! I found a caterpillar!,002_Kiki_excited.mp3,3.94,9127b8b0528ed8a3d0c3
+3,Kiki,whisper,It's sleeping. I named it Fluffy.,003_Kiki_whisper.mp3,2.84,f0aecbafb64bb4c6becd
+4,Kiki,happy,"Fluffy, do you want a bite of leaf?",004_Kiki_happy.mp3,2.04,ca94bd64b069dc7cef6e
+5,Kiki,happy,Fluffy is the cutest thing in the whole world.,005_Kiki_happy.mp3,3.12,40ecf581e3fe8a9d11f2
+6,Kiki,whisper,I don't know. A stranger.,006_Kiki_whisper.mp3,2.01,6b3154ef09bdc4790b87
+7,Kiki,proud,"No, you're not. Mr. Geo has a mustache.",007_Kiki_proud.mp3,3.44,bfce320214f83ecf42ef
+8,Kiki,scared,He knows your name!,008_Kiki_scared.mp3,1.39,ce2ecb07af37cb1a20c2
+9,Kiki,proud,"If you're really Mr. Geo, answer our questions.",009_Kiki_proud.mp3,3.44,df259f9dc549343f97a8
+10,Kiki,curious,Does Mr. Geo sing well?,010_Kiki_curious.mp3,1.88,2df825d3323d59db2427
+11,Kiki,excited,Question two! What does Mr. Geo like to eat?,011_Kiki_excited.mp3,3.64,aa9904bc52f8988bb8b3
+12,Kiki,happy,"If I ask a hundred questions, he answers all hundred.",012_Kiki_happy.mp3,3.88,f54cb8e3c886f078b1ac
+13,Kiki,kind,Don't be sad. You can look at Fluffy.,013_Kiki_kind.mp3,2.42,62cf1529a4a880e92e1e
+14,Kiki,scared,No! This is Fluffy! My caterpillar!,014_Kiki_scared.mp3,3.17,d992705bec4e38710172
+15,Kiki,kind,"Don't be scared, Fluffy. I'm right here.",015_Kiki_kind.mp3,2.63,f3a45340a9621f383e0a
+16,Kiki,happy,So much. I'm going to take care of it every day.,016_Kiki_happy.mp3,3.42,81c6cd1eb326e3a48766
+17,Kiki,curious,"And pencils on his head, like Mr. Geo.",017_Kiki_curious.mp3,2.7,53d9ba97c3022a9436cc
+18,Kiki,surprised,Mr. Geo!,018_Kiki_surprised.mp3,1.32,9122c5f9772eb56e3bc7
+19,Kiki,excited,"Mr. Geo, wait! We recognize you now!",019_Kiki_excited.mp3,3.39,3d523173c2dd934c10c8
+20,Kiki,sorry,Fluffy really is your mustache. Here. You can have it back.,020_Kiki_sorry.mp3,4.23,074eb2ab6c849c798906
+21,Kiki,kind,"If Fluffy lives with you, I'll see it every day.",021_Kiki_kind.mp3,3.1,587384eda2a2b9091ef1
+22,Kiki,scared,Everybody! Hold on to Fluffy!,022_Kiki_scared.mp3,2.21,3599f2ee67617e6ddb57
+23,Kiki,curious,Is it under the leaf?,023_Kiki_curious.mp3,1.36,22e4108c4e3613e8c79b
+24,Kiki,laugh,There it is!,024_Kiki_laugh.mp3,1.68,2fbae380f2862d7bcb5a
+25,Fufu,surprised,Wow! It's so fluffy!,025_Fufu_surprised.mp3,2.3,5f10f356fe59034bc58f
+26,Fufu,curious,"It's brown, and it curls up at both ends. It looks familiar.",026_Fufu_curious.mp3,4.14,adcb2668c8cb7b7ab547
+27,Fufu,curious,"Me, too. He's so late today.",027_Fufu_curious.mp3,2.34,2a5505d5e7032d5831a3
+28,Fufu,whisper,"Kiki, Bao Bao. Who is that?",028_Fufu_whisper.mp3,2.65,e797dc6ec64f3969194b
+29,Fufu,laugh,Mustaches don't fly off!,029_Fufu_laugh.mp3,2.43,856eba5df704d1466f53
+30,Fufu,proud,Anybody can wear glasses.,030_Fufu_proud.mp3,1.7,ac1d844ed04cf97187fa
+31,Fufu,laugh,Wrong! He sings all the wrong notes!,031_Fufu_laugh.mp3,3.35,0abc108d693da6431b0b
+32,Fufu,excited,He tells the best stories.,032_Fufu_excited.mp3,1.91,621c4cff92a6890d0544
+33,Fufu,curious,"His neck is long, like Mr. Geo's.",033_Fufu_curious.mp3,2.78,6a56b287c13927f20ed4
+34,Fufu,surprised,Mr. Geo!,034_Fufu_surprised.mp3,1.28,b77b27464e245c9a39f5
+35,Fufu,kind,We'd recognize you even without a mustache.,035_Fufu_kind.mp3,2.64,458d41637f1ff31efcc9
+36,Fufu,happy,"Hello, children! I'm Mr. Fufu!",036_Fufu_happy.mp3,2.72,79c47d2b9b6012ced33a
+37,Fufu,excited,"Today I learned that we recognize friends by their kind hearts, not their mustaches!",037_Fufu_excited.mp3,4.79,173d4626ee8d144c38b5
+38,Fufu,happy,Let's open Fufu's sticker book!,038_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+39,Fufu,curious,"It's fluffy, and it sits right under Mr. Geo's nose. It's a...?",039_Fufu_curious.mp3,4.53,65d3f49a0c80e03a03ef
+40,Fufu,neutral,Mustache.,040_Fufu_neutral.mp3,0.97,2f446cceebac98e56f21
+41,Fufu,curious,Someone we have never met and don't know is a...?,041_Fufu_curious.mp3,2.85,f8575e6db41de3afff11
+42,Fufu,neutral,Stranger.,042_Fufu_neutral.mp3,0.83,3ee2b2e0cb74308a38c1
+43,Fufu,curious,"You look at your friend, and you know who it is. That means you...?",043_Fufu_curious.mp3,4.02,2eef353c3120860fd603
+44,Fufu,neutral,Recognize.,044_Fufu_neutral.mp3,1.0,7c15c225cac0b277bbca
+45,Bao Bao,curious,Why isn't it moving?,045_BaoBao_curious.mp3,1.56,bfe0f21d7f838974fd2c
+46,Bao Bao,kind,I made it a bed out of a leaf.,046_BaoBao_kind.mp3,2.01,5e6409b598d39045ebe2
+47,Bao Bao,surprised,It wiggled! It wiggled in the wind!,047_BaoBao_surprised.mp3,2.91,bcc106c9a7a6fb630b72
+48,Bao Bao,curious,I wish Mr. Geo could see it.,048_BaoBao_curious.mp3,2.36,fa4be1d237f0379c5996
+49,Bao Bao,shy,"Mr. Geo says, when you meet a stranger, stay together.",049_BaoBao_shy.mp3,5.12,3703064c5d79aa33f226
+50,Bao Bao,happy,But we like it. It always makes us smile.,050_BaoBao_happy.mp3,3.39,6375fa832bbbc96b4fd7
+51,Bao Bao,happy,"I like those, too. That one doesn't count.",051_BaoBao_happy.mp3,2.77,516a8d628e9163529273
+52,Bao Bao,kind,"When I cry, he bends way down and sits with me.",052_BaoBao_kind.mp3,3.97,15730efee595c11fdb88
+53,Bao Bao,sad,He's leaving.,053_BaoBao_sad.mp3,1.28,39239333a1b2a476a23f
+54,Bao Bao,curious,That stranger is kind. Just like Mr. Geo.,054_BaoBao_curious.mp3,3.73,0ada3da1a6c92c566211
+55,Bao Bao,curious,"And he bends down to talk to us, like Mr. Geo.",055_BaoBao_curious.mp3,3.63,72ca946cb8552670b3d5
+56,Bao Bao,surprised,Mr. Geo!,056_BaoBao_surprised.mp3,1.46,51568cf414e189e7d827
+57,Bao Bao,happy,Mr. Geo is back!,057_BaoBao_happy.mp3,1.82,087f5d97dccc0de275f8
+58,Bao Bao,curious,Where did the mustache go?,058_BaoBao_curious.mp3,1.76,afb4158248a1c47ef127
+59,Bao Bao,laugh,There it is!,059_BaoBao_laugh.mp3,2.0,4a966c30644c51d32904
+60,Mr. Geo,happy,"Hello, children! Sorry I'm late.",060_MrGeo_happy.mp3,2.13,d1588ae870c362b2032d
+61,Mr. Geo,surprised,It's me! Mr. Geo!,061_MrGeo_surprised.mp3,2.05,a440cd199d931898f892
+62,Mr. Geo,scared,My mustache? Where did my mustache go?,062_MrGeo_scared.mp3,2.87,63f63507f5e88fc2ffcd
+63,Mr. Geo,sad,It must have flown off when I sneezed this morning.,063_MrGeo_sad.mp3,2.71,413d3c33856f0a545dfa
+64,Mr. Geo,curious,But look. These are my glasses. This is my bow tie.,064_MrGeo_curious.mp3,3.9,455cc9513a723acf5357
+65,Mr. Geo,happy,"That's right! Very good, Bao Bao.",065_MrGeo_happy.mp3,2.66,06bcbc52b799fac167a5
+66,Mr. Geo,happy,Of course. Ask me anything.,066_MrGeo_happy.mp3,2.01,93e0da464f91ceb1fe76
+67,Mr. Geo,proud,Beautifully.,067_MrGeo_proud.mp3,0.94,5499334ddd4b4182d12b
+68,Mr. Geo,surprised,Oh. Really?,068_MrGeo_surprised.mp3,1.21,6b1d8907227d41b79244
+69,Mr. Geo,happy,Soft green leaves.,069_MrGeo_happy.mp3,1.72,7889bedc2cc102a0039d
+70,Mr. Geo,shy,Oh? And what else is he like?,070_MrGeo_shy.mp3,2.45,078471ed128d645b362f
+71,Mr. Geo,kind,I never knew you remembered all that.,071_MrGeo_kind.mp3,1.82,dc21ad7a1d4b8a210b67
+72,Mr. Geo,surprised,That's... that's my mustache!,072_MrGeo_surprised.mp3,2.21,45d90ee8c2bb09b0cf33
+73,Mr. Geo,sad,"You love it very much, don't you?",073_MrGeo_sad.mp3,2.09,3791b5a73d2ebfeac753
+74,Mr. Geo,kind,I made a mistake. It's a lovely caterpillar.,074_MrGeo_kind.mp3,3.3,b4d8066efdadb050df68
+75,Mr. Geo,kind,Take good care of it.,075_MrGeo_kind.mp3,1.22,66af2b7f717937bc7978
+76,Mr. Geo,sad,It's all right. My mustache will grow back someday.,076_MrGeo_sad.mp3,3.5,22a2244feb4d370459d3
+77,Mr. Geo,curious,But won't you be sad?,077_MrGeo_curious.mp3,1.26,4950d96fb0ad7f3d18a4
+78,Mr. Geo,happy,Then my mustache's name is Fluffy.,078_MrGeo_happy.mp3,2.5,97f8877a6489c2a3dbd5
+79,Mr. Geo,scared,"Ah, ah...",079_MrGeo_scared.mp3,1.1,5b4df78ee1c007a19050
+80,Mr. Geo,surprised,Achoo!,080_MrGeo_surprised.mp3,0.82,7ed7110b1cfab8e89119
+81,Mr. Geo,curious,Is it on top of my head?,081_MrGeo_curious.mp3,1.44,cc2b59cda61ae3dbee05
+82,Mr. Geo,laugh,There it is!,082_MrGeo_laugh.mp3,2.04,905ea918576186ce8cd9
