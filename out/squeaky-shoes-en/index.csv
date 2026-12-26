@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,shy,Ollie's Squeaky Shoes,001_Ollie_shy.mp3,1.88,b203b31327e3d9f5c623
+2,Ollie,happy,My new shoes! They're so yellow!,002_Ollie_happy.mp3,2.99,07d48d0d82079312b944
+3,Ollie,surprised,Oh! They squeak!,003_Ollie_surprised.mp3,1.64,99668c9a1f5fa136cdb3
+4,Ollie,shy,I'll walk softly. My friends might laugh.,004_Ollie_shy.mp3,3.29,085331ff6961214b4e94
+5,Ollie,shy,"Um, hello, Toby.",005_Ollie_shy.mp3,1.75,a3a8379e5a656d56fecc
+6,Ollie,whisper,A bird?,006_Ollie_whisper.mp3,0.9,9416800ddd6c98c9534c
+7,Ollie,shy,I think I'll stand very still.,007_Ollie_shy.mp3,2.31,635c93d323b2c8c39a74
+8,Ollie,whisper,"Mimi, please don't tell anyone.",008_Ollie_whisper.mp3,2.41,77c9f36a6d01b49814d3
+9,Ollie,sad,That bird is my shoes.,009_Ollie_sad.mp3,1.94,94b93c839aefa2e21a70
+10,Ollie,sad,But Toby is so happy. I can't tell him.,010_Ollie_sad.mp3,3.8,d285c5d11112f1fb6613
+11,Ollie,sorry,"Oh, no. Now it's even harder to tell him.",011_Ollie_sorry.mp3,3.08,c953275513108317a237
+12,Ollie,curious,It's all white. I can't see the bamboo.,012_Ollie_curious.mp3,2.64,93cb29bcc9742510caee
+13,Ollie,curious,We need a sound that's not like any other.,013_Ollie_curious.mp3,2.76,81bdc0ae98514cea32aa
+14,Ollie,scared,But then Toby will know there's no bird.,014_Ollie_scared.mp3,2.33,c765d2e4b435f6b55a91
+15,Ollie,neutral,That's okay. Toby needs to come back.,015_Ollie_neutral.mp3,2.49,7d0925029e27f49ffdda
+16,Ollie,proud,I'm going to walk as loud as I can!,016_Ollie_proud.mp3,2.52,ef931b887ee46164b238
+17,Ollie,excited,"Toby, Kiki, you're here!",017_Ollie_excited.mp3,2.43,eee256652df4f5c47508
+18,Ollie,sad,There's no bird. It was my shoes.,018_Ollie_sad.mp3,3.19,36b311c3dc2c9f56cfa5
+19,Ollie,sorry,I'm sorry I didn't tell you. I didn't want you to be sad.,019_Ollie_sorry.mp3,3.82,5b4fe3dd0df134f321d5
+20,Ollie,happy,"Thank you, Toby.",020_Ollie_happy.mp3,1.16,41afd837ac356c414a07
+21,Ollie,proud,I'll lead the way. Listen!,021_Ollie_proud.mp3,1.87,a50c99210b2ef413d1d1
+22,Ollie,surprised,Huh? They stopped squeaking.,022_Ollie_surprised.mp3,1.92,06c3d84ad77aa16b193d
+23,Ollie,laugh,Now there are squeaky birds everywhere!,023_Ollie_laugh.mp3,3.6,90dd841fab0c6a07eb38
+24,Toby1x,excited,"Kiki, did you hear that? A bird!",024_Toby1x_excited.mp3,2.06,412f1ab1af2f04e15c79
+25,Toby1x,excited,A squeaky bird! Toby really wants to see it!,025_Toby1x_excited.mp3,2.91,45521c4c28e592c7af3b
+26,Toby1x,whisper,"Shh, Ollie. You'll scare the bird.",026_Toby1x_whisper.mp3,2.17,bcde03d64c0778fca9d5
+27,Toby1x,excited,There it is again! It's so close!,027_Toby1x_excited.mp3,2.3,0d77dce27e1e655eda79
+28,Toby1x,proud,"Maybe squeaky birds like to walk, not fly.",028_Toby1x_proud.mp3,2.52,1f214683a3d6a32858a0
+29,Toby1x,happy,Toby saved some bread for the bird!,029_Toby1x_happy.mp3,1.97,39c29f8a25352660332b
+30,Toby1x,excited,"Kiki, let's look over there!",030_Toby1x_excited.mp3,1.42,bc99b32b2da2c0cc53d7
+31,Toby1x,scared,"Kiki, which way is back?",031_Toby1x_scared.mp3,1.71,5eb12ec2b2a76bc1941c
+32,Toby1x,curious,Mimi! Ollie! Where are you?,032_Toby1x_curious.mp3,1.93,8842afd2b17dfe07d938
+33,Toby1x,surprised,The squeaky bird! It's calling Toby!,033_Toby1x_surprised.mp3,2.4,cb29472c71df87f9e816
+34,Toby1x,happy,It's getting louder! We're close!,034_Toby1x_happy.mp3,2.02,ed1e33d16f63d70d6d7f
+35,Toby1x,surprised,"Ollie, where's the squeaky bird?",035_Toby1x_surprised.mp3,1.75,8496759cb4f8493ad18f
+36,Toby1x,curious,So the squeaky bird is Ollie?,036_Toby1x_curious.mp3,1.91,2a00b57f28051b24bfc8
+37,Toby1x,excited,The biggest squeaky bird in the world!,037_Toby1x_excited.mp3,2.27,071878839502774b319a
+38,Toby1x,kind,This bread is for the squeaky bird.,038_Toby1x_kind.mp3,1.95,4cd94fef76d4c05b921d
+39,Toby1x,excited,That's okay! Toby will do it! Squeak!,039_Toby1x_excited.mp3,2.27,0086333c950bb4919d94
+40,Kiki,curious,What bird goes squeak?,040_Kiki_curious.mp3,1.66,10dd474e85733909c3f5
+41,Kiki,curious,It's coming from down low.,041_Kiki_curious.mp3,1.73,e7a1012bae1a1fecb160
+42,Kiki,happy,Let's go! Whoever finds it first wins!,042_Kiki_happy.mp3,3.08,e8351a5120eb41e09dc0
+43,Kiki,scared,"Kiki can't see, either.",043_Kiki_scared.mp3,1.82,12596defef8c5301c571
+44,Kiki,curious,It sounds like it's coming from everywhere.,044_Kiki_curious.mp3,2.4,a2ad142349d8776bf261
+45,Kiki,excited,Follow that squeak!,045_Kiki_excited.mp3,1.4,3f305c73d27467d51682
+46,Kiki,laugh,And it brought us back!,046_Kiki_laugh.mp3,2.21,4bee57192a6a7b1eb5f5
+47,Kiki,laugh,"Squeak, squeak!",047_Kiki_laugh.mp3,1.7,9bbb32595a0275f2a7ba
+48,Mimi,happy,"Ollie, what pretty new shoes!",048_Mimi_happy.mp3,2.34,874ddd82a82106c7317f
+49,Mimi,curious,Tell them what?,049_Mimi_curious.mp3,0.82,be4c5483e2400cb0a8dc
+50,Mimi,laugh,Really? That's so cute!,050_Mimi_laugh.mp3,2.92,ea8689f2b4cfaee6866b
+51,Mimi,surprised,"Ollie, look! Here comes the fog.",051_Mimi_surprised.mp3,2.28,a0d6c0551a0f417fcd24
+52,Mimi,scared,Toby and Kiki are in there!,052_Mimi_scared.mp3,1.9,50181d12a7bb7226ecc3
+53,Mimi,excited,This way! This way!,053_Mimi_excited.mp3,1.34,cf594fe86367492bcd77
+54,Mimi,scared,They can't tell where we are!,054_Mimi_scared.mp3,1.76,2730eeaf55926b7871fa
+55,Mimi,excited,"Ollie, your shoes!",055_Mimi_excited.mp3,1.68,5dddfa0b4a76c5641f0e
+56,Mimi,happy,The fog is gone. Let's walk home!,056_Mimi_happy.mp3,2.42,b1c3236f4ebfcc50c10e
+57,Mimi,curious,Did the fog make them wet?,057_Mimi_curious.mp3,1.71,72b74959c032b570fd9b
+58,Fufu,excited,"Today, Fufu learned about a squeak! The thing you're shy about may help a friend!",058_Fufu_excited.mp3,4.78,dda28dee8fa8400f828b
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,You wear them on your feet when you go outside. They are...?,060_Fufu_curious.mp3,3.14,18141a3b1b84398c3b91
+61,Fufu,neutral,Shoes.,061_Fufu_neutral.mp3,0.82,dfed69b9fb2352ec30a9
+62,Fufu,curious,"An old door makes this sound. New shoes do, too. They go...?",062_Fufu_curious.mp3,4.06,692939e20b063ef8e2ff
+63,Fufu,neutral,Squeak.,063_Fufu_neutral.mp3,0.63,9076442c4596ac52db0a
+64,Fufu,curious,"It's all white, like a cloud walking on the ground. It's...?",064_Fufu_curious.mp3,4.09,dd1abf5cde98f7b8b6ad
+65,Fufu,neutral,Fog.,065_Fufu_neutral.mp3,0.68,0bb35030a7a2f7f9eac1
