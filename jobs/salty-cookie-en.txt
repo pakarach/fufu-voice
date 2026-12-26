@@ -1,0 +1,90 @@
+Bao Bao
+<curious> Is It Really Yummy?
+<excited> All done! Bao Bao's brand-new cookies!
+<proud> I got up before the sun to make them.
+<happy> Go ahead! Tell me if they're yummy.
+<curious> Well? How is it?
+<curious> What are you whispering about?
+<excited> Really? Then have another one!
+<curious> You're crying, Mimi! Are you okay?
+<excited> I'm so happy! I'm going to make some for the whole island!
+<happy> Same recipe! Ten spoons of the white stuff from this jar.
+<curious> I haven't tried one yet. Let me have a bite.
+<surprised> Huh?
+<sad> Why does it taste salty to me?
+<sad> But everybody said it was yummy.
+<scared> Is my tongue broken?
+<sad> If my tongue is broken, I can't bake anymore.
+<sad> I'm going to close my shop.
+<surprised> What? Then why did you all say they were yummy?
+<sad> I am a little sad.
+<sad> But not about the cookies. I'm sad that you didn't tell me.
+<kind> If you're honest with me, I can make them better.
+<curious> Sugar. From this jar.
+<surprised> The jars look the same! I used the wrong one!
+<excited> Batch number two! Tell me the truth this time.
+<happy> Thank you! Next time, I'll make them softer.
+<surprised> Oh! Mr. Geo, that's the first plate!
+<laugh> You're the most honest one of all!
+<laugh> What?
+
+Ollie
+<excited> They smell so good! Can I go first?
+<surprised> Mmph.
+<whisper> Fufu, it's so salty.
+<whisper> But he got up so early to make them.
+<scared> Yeah. So yummy, I can't even talk.
+<scared> Another one?
+<whisper> Mimi, don't eat it.
+<whisper> Oh no. The whole island is going to be salty.
+<whisper> You tell him, Fufu.
+<sad> We didn't want to make him sad.
+<sad> But now he's even sadder.
+<sorry> We were scared you'd be sad.
+<curious> Let me taste it.
+<surprised> So salty! This is salt!
+<happy> It's sweet, and it smells great. It's a little bit hard.
+<curious> Well? How is it?
+<laugh> What?
+
+Fufu
+<excited> Me, too!
+<surprised> Ulp.
+<whisper> It's like eating the whole ocean.
+<whisper> If we tell him, he'll be so sad.
+<scared> Nothing! It's yummy! So yummy!
+<scared> I'll save mine for later.
+<surprised> The whole island?
+<whisper> You tell him, Ollie.
+<surprised> Close your shop? No!
+<sorry> Bao Bao, your tongue isn't broken. The cookies really are salty.
+<curious> But why are they so salty? What did you put in?
+<excited> I think it's really, truly yummy! Honest!
+<curious> Well? How is it?
+<laugh> What?
+<excited> Today I learned to be honest. Tell the truth in a kind way, and your friend can get even better.
+<happy> Let's open Fufu's sticker book!
+<curious> It tastes like the sea, and it makes you thirsty. It's...?
+<neutral> Salty.
+<curious> It's white, and it makes cookies sweet. It's...?
+<neutral> Sugar.
+<curious> You tell your friend the truth in a kind way. That means you are...?
+<neutral> Honest.
+
+Mimi
+<happy> Something smells wonderful! Can I try one?
+<surprised> Oof!
+<scared> It's yummy. So yummy, it makes me cry.
+<whisper> Somebody has to tell him.
+<sorry> We have to tell him.
+<sorry> I'm sorry. I should have been honest with you.
+<excited> I'll tie a bow on the sugar jar, so you'll never mix them up again.
+<laugh> This time, I'm not crying!
+<curious> Well? How is it?
+<laugh> What?
+
+Mr. Geo
+<happy> Hello! May I have a cookie, please?
+<surprised> Oof!
+<neutral> To be honest... it's very salty.
+<curious> But I like salty. May I have one more?
