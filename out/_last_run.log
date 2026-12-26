@@ -137,8 +137,8 @@ let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
-lost-voice-en lines 86 generated 85 errors 0
-lost-voice-th lines 86 generated 85 errors 0
+lost-voice-en lines 86 generated 0 errors 0
+lost-voice-th lines 86 generated 0 errors 0
 manners-1-en lines 70 generated 0 errors 0
 manners-1-th lines 70 generated 0 errors 0
 manners-2-en lines 81 generated 0 errors 0
@@ -169,6 +169,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
+monster-door-en lines 87 generated 85 errors 0
+monster-door-th lines 87 generated 84 errors 0
 mountain-echo-en lines 92 generated 0 errors 0
 mountain-echo-th lines 92 generated 0 errors 0
 new-year-market-en lines 110 generated 0 errors 0
