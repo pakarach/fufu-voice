@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Who Yawned First?,001_Kiki_curious.mp3,1.35,801a4d53a4e13940ccc0
+2,Kiki,excited,So somebody yawned first!,002_Kiki_excited.mp3,2.01,b8d380fa32aaad016f69
+3,Kiki,proud,Detective Kiki will find out who!,003_Kiki_proud.mp3,2.56,64b3d743b32682432704
+4,Kiki,proud,Detectives never yawn.,004_Kiki_proud.mp3,1.94,dc3ef09cc91917cb727f
+5,Kiki,curious,"Toby, you first. Did you yawn just now?",005_Kiki_curious.mp3,2.93,764ec13ef95cfecf472d
+6,Kiki,curious,"Then what about Fufu? Open wide, please.",006_Kiki_curious.mp3,3.19,4b1213e11df643bc9e21
+7,Kiki,curious,It's deep. It's dark. And I see toast crumbs.,007_Kiki_curious.mp3,3.92,4804b9a08c317c299823
+8,Kiki,scared,Eek! You yawned right in my face!,008_Kiki_scared.mp3,2.52,b73e29ff1b5e2374d47d
+9,Kiki,scared,"No, I won't. My mouth is shut tight.",009_Kiki_scared.mp3,3.0,1fd839f28ef12650277b
+10,Kiki,sleepy,"Mmm, mmm, aaaah!",010_Kiki_sleepy.mp3,2.29,76daf88cc324902dabd7
+11,Kiki,shy,"That wasn't a yawn. That was a very long ""ah.",011_Kiki_shy.mp3,4.02,aeb2fbb585ed7d064d8a
+12,Kiki,excited,Let's go back. What happened before Toby yawned?,012_Kiki_excited.mp3,3.27,8f268f42c1205bb54b2c
+13,Kiki,surprised,Everybody was looking at Mr. Geo!,013_Kiki_surprised.mp3,2.53,e90140c997f522d5f33d
+14,Kiki,curious,But your book is upside down.,014_Kiki_curious.mp3,1.86,25728ff0f2ee4fa41171
+15,Kiki,whisper,"Very suspicious. Everybody, watch him.",015_Kiki_whisper.mp3,3.24,e2c282c62e389958012b
+16,Kiki,excited,Case closed! Mr. Geo yawned first!,016_Kiki_excited.mp3,3.35,851af15d11059fc8b1fe
+17,Kiki,curious,Wait. There's something soft in this box.,017_Kiki_curious.mp3,2.79,d55f9a8d8b46ee0ba94f
+18,Kiki,surprised,Pillows! It's full of pillows!,018_Kiki_surprised.mp3,2.64,b51f58b386da1c44ac71
+19,Kiki,sad,You're sleepy because you made these for us.,019_Kiki_sad.mp3,2.86,639465c5e4734f573361
+20,Kiki,sorry,I thought I was catching a bad guy.,020_Kiki_sorry.mp3,2.2,262d9bd530cc3c20710a
+21,Kiki,excited,Detective Kiki has a new case. Make Mr. Geo rest!,021_Kiki_excited.mp3,4.54,b27e62f517e1d22b3cc3
+22,Kiki,whisper,"Once upon a time, there was a snail.",022_Kiki_whisper.mp3,3.03,7920b94a4bd6e7323d08
+23,Kiki,whisper,Yes. And then it fell fast asleep.,023_Kiki_whisper.mp3,2.96,2717a7a92f3ed6b56e04
+24,Kiki,whisper,Case closed. Shh.,024_Kiki_whisper.mp3,2.01,d832a5132502b1cff8ba
+25,Kiki,whisper,"Toby, no. Don't you yawn.",025_Kiki_whisper.mp3,2.24,341721bbafddbe5b66da
+26,Kiki,sleepy,Aaaah.,026_Kiki_sleepy.mp3,1.03,4e4e969d874cfeab0440
+27,Mr. Geo,excited,Good morning! I have a wonderful story today.,027_MrGeo_excited.mp3,3.06,f9a8c187ce2b60159201
+28,Mr. Geo,happy,"Once upon a time, a snail went for a walk. A very, very slow walk.",028_MrGeo_happy.mp3,5.69,9c51c6b5f7c0a6f0216e
+29,Mr. Geo,kind,"Yawns are catching. You see one, and then you do one.",029_MrGeo_kind.mp3,3.8,5c9da16b0f3d56a1ec30
+30,Mr. Geo,surprised,Me? I didn't yawn.,030_MrGeo_surprised.mp3,1.83,a2a7bc8d672098a7499a
+31,Mr. Geo,proud,I slept very well last night.,031_MrGeo_proud.mp3,2.01,85a248b62a7136858be2
+32,Mr. Geo,shy,"Ah. Well, this snail walks on the ceiling.",032_MrGeo_shy.mp3,3.41,1546e7249d3c6b05e4d9
+33,Mr. Geo,shy,"Well, trash cans need friends, too.",033_MrGeo_shy.mp3,2.66,a67b35abe8aa9b3809ad
+34,Mr. Geo,scared,Is there something on my face?,034_MrGeo_scared.mp3,1.61,245084ba8e9846fc19f4
+35,Mr. Geo,sleepy,Aaaaaaah.,035_MrGeo_sleepy.mp3,2.12,2fe5f0f4aa6bde16927c
+36,Mr. Geo,sorry,You got me. I was hiding my yawns behind the book.,036_MrGeo_sorry.mp3,3.49,330561041663e6bf09e6
+37,Mr. Geo,shy,It's nothing. Teachers don't need to rest.,037_MrGeo_shy.mp3,2.76,ed70e99208d38c694c38
+38,Mr. Geo,kind,I made one for each of you. They're for nap time.,038_MrGeo_kind.mp3,2.74,6b3038c9952484920d0c
+39,Mr. Geo,shy,"I kept saying, just one more. And then it was morning.",039_MrGeo_shy.mp3,3.84,8f99666cfcaf8be9e704
+40,Mr. Geo,kind,"You did great, Detective.",040_MrGeo_kind.mp3,1.68,aa720d5d5163e32fc6dc
+41,Mr. Geo,surprised,Oh! I forgot to make one for me.,041_MrGeo_surprised.mp3,2.21,c12e7982c2fbfddc3843
+42,Mr. Geo,shy,But I haven't finished the story.,042_MrGeo_shy.mp3,1.84,7dc42b23325fe7ae509e
+43,Mr. Geo,sleepy,Did it find one?,043_MrGeo_sleepy.mp3,1.16,9cd313e78fb7bc5a1adf
+44,Toby1x,sleepy,Aaaah.,044_Toby1x_sleepy.mp3,1.03,c855707f29f1fd985cd4
+45,Toby1x,curious,Huh? Why is everybody yawning?,045_Toby1x_curious.mp3,2.15,42fda9a0d671236531d7
+46,Toby1x,shy,Yes. But I caught it from Bao Bao.,046_Toby1x_shy.mp3,2.45,d4198aecf833e9793069
+47,Toby1x,curious,Your cheeks are getting puffy.,047_Toby1x_curious.mp3,1.48,e505a79f672d99f13c51
+48,Toby1x,laugh,The detective yawned!,048_Toby1x_laugh.mp3,2.34,ca8e6c249be56dd97ed6
+49,Toby1x,curious,I was listening to the snail story.,049_Toby1x_curious.mp3,1.75,8e33188cba1937144f64
+50,Toby1x,whisper,I'm watching.,050_Toby1x_whisper.mp3,1.04,833f8df6faf1268a1ebe
+51,Toby1x,surprised,Did you sew all night long?,051_Toby1x_surprised.mp3,1.7,9945bec1e5f1aae5d23a
+52,Toby1x,kind,You can use my pillow.,052_Toby1x_kind.mp3,1.19,8a9beeca87483583c188
+53,Toby1x,whisper,It was looking for the biggest pillow in the world.,053_Toby1x_whisper.mp3,3.14,7b8311e35fc24588d1c0
+54,Toby1x,sleepy,Aaaah.,054_Toby1x_sleepy.mp3,1.03,c855707f29f1fd985cd4
+55,Bao Bao,curious,"Toby, did you yawn? I'm not going to, aaaah.",055_BaoBao_curious.mp3,4.56,7096c0ab2c47fbe711aa
+56,Bao Bao,curious,Aren't you going to yawn?,056_BaoBao_curious.mp3,1.49,4e9619a66b56acacd3e5
+57,Bao Bao,surprised,No way! I caught it from Toby!,057_BaoBao_surprised.mp3,3.06,5a2e3f0330537117d151
+58,Bao Bao,laugh,"Careful, Kiki. You'll catch it.",058_BaoBao_laugh.mp3,3.29,03c902a1b78411c8e3bf
+59,Bao Bao,laugh,The detective yawned!,059_BaoBao_laugh.mp3,2.67,db0a20fd4ccf0894968e
+60,Bao Bao,curious,I was looking at Mr. Geo.,060_BaoBao_curious.mp3,2.0,d3fda4a1e9ade14b866c
+61,Bao Bao,curious,"And why did you call Fufu ""Bao Bao"" today?",061_BaoBao_curious.mp3,2.96,f0c7f4566bbdaf6daeb7
+62,Bao Bao,happy,This one is as round as a bun! It must be mine!,062_BaoBao_happy.mp3,4.01,5b4eb88635fd6d09781e
+63,Bao Bao,kind,"Mine, too. It's super soft.",063_BaoBao_kind.mp3,2.92,c8a46ce12e6f3d1a7ec7
+64,Bao Bao,whisper,He's asleep.,064_BaoBao_whisper.mp3,1.23,59bc009c6a13f80d6a2c
+65,Fufu,surprised,"You, too, Bao Bao? I'm not sleepy at all, aaaah.",065_Fufu_surprised.mp3,3.73,3afbfbeef206aef86ad0
+66,Fufu,shy,Aah.,066_Fufu_shy.mp3,0.75,31d97258dae9c325e470
+67,Fufu,sleepy,Aaaah.,067_Fufu_sleepy.mp3,1.07,46d458e19ea75987eb6c
+68,Fufu,laugh,The detective yawned!,068_Fufu_laugh.mp3,2.17,e4c8854d00d30d32d6f7
+69,Fufu,curious,"I was looking at him, too.",069_Fufu_curious.mp3,1.52,665006cf10ab05b514f3
+70,Fufu,curious,"You said good morning to the trash can, too.",070_Fufu_curious.mp3,2.4,9b9446caa3ed6eec8cba
+71,Fufu,curious,But why are you so sleepy?,071_Fufu_curious.mp3,1.63,08d19e02729073cd16af
+72,Fufu,curious,"Where's your pillow, Mr. Geo?",072_Fufu_curious.mp3,1.68,78350fd0637656e76338
+73,Fufu,proud,We'll tell it to you.,073_Fufu_proud.mp3,1.23,24f897716299241ad0c3
+74,Fufu,whisper,"It went very, very slowly.",074_Fufu_whisper.mp3,2.5,066c402d2f99cdfddd65
+75,Fufu,excited,"Today I learned that people who take care of us need to rest, too!",075_Fufu_excited.mp3,3.45,bc9eb58481a638bf7894
+76,Fufu,happy,Let's open Fufu's sticker book!,076_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+77,Fufu,curious,"I'm so sleepy, my mouth opens wide. Aaaah. That's a...?",077_Fufu_curious.mp3,5.39,abae22ada0ed1b9163f2
+78,Fufu,neutral,Yawn.,078_Fufu_neutral.mp3,0.97,c69f037cf068842191eb
+79,Fufu,curious,Someone who looks for clues and finds the answer is a...?,079_Fufu_curious.mp3,3.22,aca047a3ef235c04abed
+80,Fufu,neutral,Detective.,080_Fufu_neutral.mp3,0.82,e9b9c5465dd3bfb61cbd
+81,Fufu,curious,"After a lot of hard work, we stop and...?",081_Fufu_curious.mp3,2.86,3d059e32165cd874e03b
+82,Fufu,neutral,Rest.,082_Fufu_neutral.mp3,0.71,bb20dcbf54f1417eeb73
