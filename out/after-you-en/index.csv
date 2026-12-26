@@ -1,0 +1,87 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,kind,After You!,001_Ollie_kind.mp3,0.85,b2d96a7bb1c580672fc2
+2,Ollie,happy,Look! I'm first today!,002_Ollie_happy.mp3,1.91,607debb7079407b91c09
+3,Ollie,curious,First? Is that me?,003_Ollie_curious.mp3,1.84,8690cdf1b64866b60b71
+4,Ollie,curious,"Mimi, you really want one, don't you?",004_Ollie_curious.mp3,2.48,809c7866711032519b90
+5,Ollie,proud,"Mimi, after you.",005_Ollie_proud.mp3,1.44,1898e4584aaec2b094fd
+6,Ollie,kind,I'm fine! My legs are strong.,006_Ollie_kind.mp3,2.47,a6cca9f5b1b52c0d5c76
+7,Ollie,surprised,Oh! I'm first again!,007_Ollie_surprised.mp3,1.71,27442ced3938d103f9fb
+8,Ollie,kind,Then Mimi first.,008_Ollie_kind.mp3,1.42,8892c51857b65b3d3c45
+9,Ollie,excited,Mimi first!,009_Ollie_excited.mp3,1.18,6ab7024bdf21a14261da
+10,Ollie,curious,There's that rumbling noise again.,010_Ollie_curious.mp3,1.92,ca89db472ff2d0b819d2
+11,Ollie,whisper,Maybe there's a bear in the shop.,011_Ollie_whisper.mp3,2.17,4c14c49ad831d4b855bd
+12,Ollie,sad,"Me, too.",012_Ollie_sad.mp3,1.03,057e43d8a4df8534cd68
+13,Ollie,curious,"Bao Bao, you've been standing here since morning.",013_Ollie_curious.mp3,2.86,667e773381186df5e92c
+14,Ollie,surprised,It's a tummy rumble! Not a bear!,014_Ollie_surprised.mp3,2.62,8d7dca57844efd46773d
+15,Ollie,excited,I've got an idea!,015_Ollie_excited.mp3,1.33,8f72eef7316f69886cbd
+16,Ollie,proud,"Today, I'll be the shopkeeper!",016_Ollie_proud.mp3,2.4,e9400917d29dc2a1ac38
+17,Ollie,happy,"Ding! First customer, please!",017_Ollie_happy.mp3,2.2,eef21adc42e1c214f315
+18,Ollie,proud,"Bao Bao, after you.",018_Ollie_proud.mp3,1.73,08ac3dc7d52d88367b2f
+19,Ollie,happy,Coming up! One hot bun!,019_Ollie_happy.mp3,2.31,042ba2d87f0862fe3dd5
+20,Ollie,laugh,"Mine, too!",020_Ollie_laugh.mp3,1.94,3897d85ce8539cf12527
+21,Ollie,happy,Yay! Let's eat!,021_Ollie_happy.mp3,1.57,75c6be3eea49f27f512c
+22,Bao Bao,excited,Hot buns! Fresh hot buns!,022_BaoBao_excited.mp3,3.08,66f69cbea1caf38dc625
+23,Bao Bao,kind,Please line up. One at a time.,023_BaoBao_kind.mp3,2.43,5e75d4203aa870cdbb2d
+24,Bao Bao,happy,"Ding! First customer, please!",024_BaoBao_happy.mp3,2.35,c59034a915ed8f42ad57
+25,Bao Bao,happy,"Ding! Next, please!",025_BaoBao_happy.mp3,1.93,49002451f697fb9ec911
+26,Bao Bao,happy,"Ding! Next, please!",026_BaoBao_happy.mp3,1.93,49002451f697fb9ec911
+27,Bao Bao,surprised,"The line went all the way around, and nobody bought a bun!",027_BaoBao_surprised.mp3,3.99,570d050ddd38ad3cdbb6
+28,Bao Bao,scared,"Um, how about buns first?",028_BaoBao_scared.mp3,2.62,a6464d9dc8fd6c70a273
+29,Bao Bao,scared,I didn't hear anything.,029_BaoBao_scared.mp3,1.73,9d283247e5846e23467d
+30,Bao Bao,kind,It's nothing. Please hurry and buy a bun.,030_BaoBao_kind.mp3,2.93,865218247063ddcdfb84
+31,Bao Bao,sad,The buns are cold now.,031_BaoBao_sad.mp3,2.14,c2d1d63a30498da6d8ea
+32,Bao Bao,kind,It's okay. I can warm them up again.,032_BaoBao_kind.mp3,2.65,27d274b7187109593d0b
+33,Bao Bao,happy,"Well, customers come first.",033_BaoBao_happy.mp3,2.37,7820055ff1b301b91954
+34,Bao Bao,whisper,Not yet. I let everybody go first.,034_BaoBao_whisper.mp3,3.46,b2b217595501abe215d5
+35,Bao Bao,sad,I was too shy to say it.,035_BaoBao_sad.mp3,2.16,e297625a59f2afb55c78
+36,Bao Bao,surprised,Then what do I do?,036_BaoBao_surprised.mp3,1.52,337119141d646a229eff
+37,Bao Bao,curious,"At the end of the line, right?",037_BaoBao_curious.mp3,1.52,67f96fd9b2777507f244
+38,Bao Bao,kind,"But, um, Fufu first.",038_BaoBao_kind.mp3,2.53,37a5bfc35cfbcd5d43ad
+39,Bao Bao,happy,"Thank you! One bun, please!",039_BaoBao_happy.mp3,2.44,6c446479f35eefe37ecd
+40,Bao Bao,excited,It's so yummy! I've never had one hot before!,040_BaoBao_excited.mp3,4.0,bee13512e8877bda9d5f
+41,Bao Bao,curious,It's not me this time.,041_BaoBao_curious.mp3,1.72,7c05c8aa1ee7b42be720
+42,Bao Bao,happy,Here's one for everybody. Let's eat together!,042_BaoBao_happy.mp3,2.95,d46ade7b25756589c148
+43,Fufu,excited,They smell so good! Fufu wants one!,043_Fufu_excited.mp3,3.03,9ccc0cde295272458dec
+44,Fufu,proud,Fufu is the best at lining up.,044_Fufu_proud.mp3,2.07,3aeb445c50c7eca9a9b0
+45,Fufu,surprised,"Grr, grr. It sounds like a frog.",045_Fufu_surprised.mp3,2.35,da129785c3a82bd99646
+46,Fufu,curious,That's not Fufu's tummy.,046_Fufu_curious.mp3,1.69,250ae550d66910bb3ac8
+47,Fufu,surprised,Now Fufu is first!,047_Fufu_surprised.mp3,1.76,a594755c88d2ccf5f021
+48,Fufu,curious,Wait. Ollie has been standing for a long time.,048_Fufu_curious.mp3,3.15,7d846b31048cbd4efd5f
+49,Fufu,kind,"No, no, no. After you, Ollie!",049_Fufu_kind.mp3,2.24,0b1d70f815c3d1a8ddc6
+50,Fufu,kind,"No, Ollie first.",050_Fufu_kind.mp3,1.49,a95eb96f12d9f3c098c2
+51,Fufu,excited,Ollie first!,051_Fufu_excited.mp3,1.07,3ca75b9e3838d12d3b7c
+52,Fufu,curious,Is it coming from under the table?,052_Fufu_curious.mp3,1.78,ead2c1cb1c24c54965c6
+53,Fufu,sad,"Oh, no. The steam is gone.",053_Fufu_sad.mp3,2.38,f92c4295296f434064b7
+54,Fufu,sad,"We were all so kind, and nobody got to eat.",054_Fufu_sad.mp3,3.48,57e084b82993656cfcdf
+55,Fufu,surprised,Grr! The noise is coming from your tummy!,055_Fufu_surprised.mp3,2.6,9f2113b5c224c69376da
+56,Fufu,happy,"You line up, of course!",056_Fufu_happy.mp3,1.47,954f0e1712635b04f329
+57,Fufu,laugh,No more! We'll go around and around again!,057_Fufu_laugh.mp3,3.42,eded2d995d80d6d79670
+58,Fufu,curious,"Huh? Grr, grr. There it is again.",058_Fufu_curious.mp3,2.44,01a3727ebc2335294214
+59,Fufu,laugh,Fufu's tummy is singing a song!,059_Fufu_laugh.mp3,2.8,ee3a6979a674875524f6
+60,Fufu,happy,Yay! Let's eat!,060_Fufu_happy.mp3,1.58,ea007bcd9fc38f864733
+61,Fufu,excited,"Today, Fufu learned to say, after you! Be kind to your friends, and be kind to your own tummy, too!",061_Fufu_excited.mp3,6.33,25d3add2939fad7dcb7d
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"When there are lots of people, we stand one behind another. We...?",063_Fufu_curious.mp3,3.97,636630e600266a4c738f
+64,Fufu,neutral,Line up.,064_Fufu_neutral.mp3,0.77,c6614dad258ebacce79f
+65,Fufu,curious,"When you're very hungry, your belly goes grr, grr. It's a...?",065_Fufu_curious.mp3,4.25,6a361a32422e31c61304
+66,Fufu,neutral,Tummy rumble.,066_Fufu_neutral.mp3,1.05,1eaa5ab686c5def72c25
+67,Fufu,curious,"When you want your friend to go first, you say...?",067_Fufu_curious.mp3,2.5,a4def66abd3bab399195
+68,Fufu,neutral,After you.,068_Fufu_neutral.mp3,0.79,3a623016f1d4b1fb0090
+69,Mimi,happy,"I want one, too!",069_Mimi_happy.mp3,1.22,e7cc7e5126c44e2d422d
+70,Mimi,whisper,"It smells so good, my whiskers are shaking.",070_Mimi_whisper.mp3,3.44,522686caf51a4d2ebf25
+71,Mimi,kind,It's okay. I can wait.,071_Mimi_kind.mp3,1.77,26a97f33948afc65387c
+72,Mimi,surprised,Thank you! You're so kind!,072_Mimi_surprised.mp3,2.09,2b9ab2700172e36e0e55
+73,Mimi,curious,Huh? What was that noise?,073_Mimi_curious.mp3,1.82,8b4aa403709a9d5693cb
+74,Mimi,kind,"Maybe it's your tummy, Fufu. Are you hungry?",074_Mimi_kind.mp3,2.92,11e3656f48310c170b34
+75,Mimi,proud,"Don't be shy. After you, Fufu!",075_Mimi_proud.mp3,2.43,7b2701a8d4c21f667ade
+76,Mimi,kind,"No, Fufu first.",076_Mimi_kind.mp3,1.63,350855f08ea642cb0851
+77,Mimi,excited,Fufu first!,077_Mimi_excited.mp3,1.21,a255788ce6d0f43f11ba
+78,Mimi,scared,It's even louder now.,078_Mimi_scared.mp3,1.49,f267117f8233ca73102e
+79,Mimi,curious,"Bao Bao, why is your face red?",079_Mimi_curious.mp3,2.12,8cc949ed2fc31472dba4
+80,Mimi,sad,I just wanted my friends to go first.,080_Mimi_sad.mp3,2.35,a3ae2616cc589d001ffc
+81,Mimi,curious,Did you eat anything yet?,081_Mimi_curious.mp3,1.37,00a52780c2a76afd0d31
+82,Mimi,kind,You can tell us when you're hungry. It's okay.,082_Mimi_kind.mp3,2.57,6320cb91f101b40aa859
+83,Mimi,happy,Nope! At the very front!,083_Mimi_happy.mp3,1.99,9d4f393950d8b745a276
+84,Mimi,laugh,And the buns will get cold again!,084_Mimi_laugh.mp3,2.66,1d100aa6c2181df4753c
+85,Mimi,laugh,It's my tummy!,085_Mimi_laugh.mp3,1.9,c276c8bb1248e609caf8
+86,Mimi,happy,Yay! Let's eat!,086_Mimi_happy.mp3,1.52,da1e95ff8735612455f0
