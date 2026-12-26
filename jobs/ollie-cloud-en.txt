@@ -1,0 +1,90 @@
+Ollie
+<curious> Ollie's Little Cloud
+<happy> Hello, little flower. My friends are coming to play today.
+<curious> Why is your head hanging down? Are you okay?
+<surprised> The water slide? Today?
+<neutral> I'm fine.
+<curious> Why is it over my head?
+<surprised> It's following me.
+<neutral> I'm fine.
+<surprised> A drop! It's raining on my nose!
+<neutral> Really, I'm fine.
+<sad> I'm all soaked.
+<sorry> I'm sorry. Now nobody gets to play because of me.
+<neutral> Go and play. I'm fine.
+<curious> Banana.
+<curious> Watermelon.
+<neutral> I'm fine.
+<sad> I was scared that if I said I'm sad, I'd spoil the fun.
+<sad> I'm sad. I wanted to go on the water slide, too.
+<sad> I waited for you all morning.
+<happy> Thank you. I feel better now.
+<kind> Fufu, you can tell me.
+<kind> You forgot to ask me. But you stood in the rain with me.
+<happy> A bad friend wouldn't do that.
+<surprised> The flower! It's looking up!
+<happy> So that's why. It was thirsty the whole time, but it didn't tell anyone.
+<excited> Whoosh!
+<laugh> Happy! And hungry, too!
+
+Fufu
+<excited> Ollie! We're here! That was so much fun!
+<sorry> I'm sorry. Are you mad?
+<curious> Try walking away from it.
+<curious> There's no rain over here.
+<surprised> Now it's raining harder!
+<proud> I'll blow it away! Foo! Foo!
+<kind> Then I'll stand in the rain with you.
+<surprised> Huh? It won't rain on me.
+<surprised> Here comes the rain!
+<kind> I want to know. I want to know more than I want to play.
+<sorry> I'm really sorry. Next time, I'll come and get you first.
+<neutral> I'll just sit and watch. I'm fine.
+<shy> No, it's not. I'm not sad.
+<sad> I feel like a bad friend. I forgot all about you.
+<happy> Really? That makes me so happy.
+<excited> It curves down just like a slide!
+<laugh> That's the truth!
+<excited> Today I learned to say how I feel. It's okay to be sad. Your friends want to know.
+<happy> Let's open Fufu's sticker book!
+<curious> The rain got you all over, and you're dripping. You are...?
+<neutral> Soaked.
+<curious> The flower is thirsty. So we need to...?
+<neutral> Water the plants.
+<curious> If you're sad, say you're sad. If you're happy, say you're happy. That's how you...?
+<neutral> Say how you feel.
+
+Kiki
+<excited> We went on the water slide! Whoosh!
+<curious> Huh? Where did that cloud come from?
+<excited> Come with us next time! Oh, but it closes tomorrow.
+<curious> What kind of cloud picks just one person?
+<laugh> It won't go! I think you tickled it.
+<curious> You danced, and he's still soaked.
+<surprised> Did you hear that? Thunder!
+<curious> Wait a minute. I'm wondering about something.
+<proud> Ollie, say "banana."
+<curious> No rain. Now say "watermelon."
+<curious> Still nothing. Now say "I'm fine."
+<excited> The cloud knows when you don't mean it!
+<excited> The cloud turned white! It's all fluffy!
+<surprised> Hey! There's another cloud!
+<laugh> Just like you, Ollie!
+<excited> Look! The two clouds are holding hands! They made a rainbow!
+<laugh> That's the truth!
+
+Mimi
+<shy> Oh no. We forgot to ask you.
+<laugh> It's so tiny! How cute!
+<surprised> It's only raining on Ollie!
+<kind> Are you cold? Do you want to go inside?
+<excited> I'll do a stop-the-rain dance!
+<sad> Maybe I did the wrong dance.
+<kind> Ollie, are you really fine?
+<surprised> Look! The rain is getting softer.
+<excited> Then let's go and play!
+<surprised> And it's over Fufu's head!
+<kind> From now on, let's say how we feel.
+<excited> The cloud watered it all day long!
+<happy> So how do you feel now, Ollie?
+<laugh> That's the truth!
