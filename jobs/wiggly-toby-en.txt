@@ -1,0 +1,73 @@
+Toby1x
+<excited> Wiggly Toby
+<excited> I'm very still!
+<surprised> I'm not! It's rocking by itself!
+<shy> My foot is wiggly.
+<sorry> I am. I won't be wiggly anymore.
+<proud> A tree. Very still.
+<surprised> It's the wind!
+<proud> A rock. I'm a rock.
+<sad> Oh, why can't I stay still?
+<scared> Stay still. Stay still. Stay still.
+<surprised> I can't hold it!
+<sad> I'm sorry. I stopped the story.
+<sad> Everybody can stay still. Everybody but me.
+<curious> To the river. It walked very, very slowly.
+<surprised> I was! I was listening!
+<happy> Everybody is wiggly!
+<excited> Stretch! All the way up to the sky!
+<laugh> Now shake your whole body!
+<surprised> Hey. I'm still now.
+<happy> If I get wiggly again, can I ask for a break?
+<laugh> Take a break!
+
+Mr. Geo
+<happy> Kids, it's story time. Please stand still and listen.
+<kind> Once upon a time, there was a turtle.
+<kind> The turtle walked very, very slowly.
+<curious> Toby, are you still listening?
+<kind> Let's go on. The turtle came to a river.
+<kind> Toby, where did the turtle go?
+<surprised> You remember it all! That means you were listening.
+<whisper> I have a secret to tell you.
+<shy> When I sit at my desk, my feet are wiggly, too.
+<happy> When your body wants to move, it's time to take a break.
+<excited> Everybody, stretch!
+<laugh> My neck can stretch the farthest!
+<happy> Then I'll go on with the story.
+<kind> Always. Just tell me.
+<happy> And then the turtle crossed the river.
+<surprised> Oh! I'm wiggly again!
+
+Mimi
+<happy> I'm ready!
+<curious> Toby, why are you tapping your foot?
+<surprised> The tree is wiggly!
+<kind> Then be a rock. The wind can't move a rock.
+<surprised> Toby is jumping everywhere!
+<surprised> You're wiggly, too?
+<shy> I've been wanting to spin for so long.
+<excited> Spin around one time!
+<curious> Mr. Geo, why are you rocking?
+<laugh> Take a break!
+
+Kiki
+<curious> Toby, why are you rocking?
+<excited> I'll help! Pretend you're a tree.
+<laugh> The rock can wiggle its ears!
+<surprised> Toby is shaking all over!
+<whisper> What secret?
+<shy> My tail curls and uncurls all the time.
+<excited> Shake your hands! Shake, shake, shake!
+<surprised> You really are!
+<laugh> Take a break!
+
+Fufu
+<excited> Today I learned to take a break. When you can't stay still, get up and stretch. Then you can go on.
+<happy> Let's open Fufu's sticker book!
+<curious> You rock, you tap, you can't stay still. You're...?
+<neutral> Wiggly.
+<curious> Reach your arms up high. Get as long as you can. That's a...?
+<neutral> Stretch.
+<curious> You're tired, or you can't stay still. It's time to...?
+<neutral> Take a break.
