@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,Kiki the Tickler,001_Kiki_excited.mp3,1.49,ebb568248be50e28747b
+2,Kiki,excited,Look! I found some fluffy grass!,002_Kiki_excited.mp3,2.55,610f59e1977f099685ae
+3,Kiki,laugh,"It's for this! Tickle, tickle!",003_Kiki_laugh.mp3,3.02,64b37d209ddb0e0b7a4c
+4,Kiki,proud,You laughed so much! Am I good at this?,004_Kiki_proud.mp3,2.93,f4dae87fe2e12308a785
+5,Kiki,excited,I'll make the whole park laugh!,005_Kiki_excited.mp3,1.94,6bd2447d02a89619aa60
+6,Kiki,whisper,Shh. I'm going to tickle Mimi.,006_Kiki_whisper.mp3,2.53,84cb83f5e782face368f
+7,Kiki,laugh,"Tickle, tickle!",007_Kiki_laugh.mp3,1.78,796276ee7a13e8bae780
+8,Kiki,proud,That's two! Ollie is next.,008_Kiki_proud.mp3,2.47,daa176fed83ba067df82
+9,Kiki,laugh,"Tickle, tickle, Ollie!",009_Kiki_laugh.mp3,2.21,1ae16c141c594ffbdc9a
+10,Kiki,laugh,"You're laughing, so you like it. Again!",010_Kiki_laugh.mp3,3.31,6f0c9c5404b48a5714ff
+11,Kiki,curious,But he's laughing.,011_Kiki_curious.mp3,1.32,c8467bc2ef1a590082dd
+12,Kiki,surprised,"Ollie, where are you going?",012_Kiki_surprised.mp3,1.69,4c30b8f2b7da2a105861
+13,Kiki,sad,Did I do something wrong? But he laughed.,013_Kiki_sad.mp3,3.06,2e4f2a504ee2fffcb8d7
+14,Kiki,shy,"Ollie, are you mad at me?",014_Kiki_shy.mp3,2.0,b5338edc51ed0218349e
+15,Kiki,surprised,But you laughed so loudly!,015_Kiki_surprised.mp3,2.02,25be1eb0f72896aded7c
+16,Kiki,sad,I didn't know.,016_Kiki_sad.mp3,1.28,0b3ba992966db42c02bf
+17,Kiki,sad,"And you said stop, so many times.",017_Kiki_sad.mp3,3.03,43b3044bbbdbe6bb5eb3
+18,Kiki,sad,"I'm sorry. Next time, I'll stop right away.",018_Kiki_sad.mp3,3.35,64f10bf3916f849921f7
+19,Kiki,curious,But how do I know who likes it and who doesn't?,019_Kiki_curious.mp3,2.7,07ca8b7f94851e716f89
+20,Kiki,curious,Ask first? Is it that easy?,020_Kiki_curious.mp3,2.5,8f8bd1af3a79187fef25
+21,Kiki,curious,"Okay. Fufu, may I tickle you?",021_Kiki_curious.mp3,2.67,52acee86607e30a9c38b
+22,Kiki,laugh,"Tickle, tickle!",022_Kiki_laugh.mp3,1.78,796276ee7a13e8bae780
+23,Kiki,proud,I stopped! I stopped right away!,023_Kiki_proud.mp3,2.51,3e996313750fc6c5b119
+24,Kiki,curious,"How about you, Mimi? May I tickle you?",024_Kiki_curious.mp3,2.49,56313b4ed20b3a5debe1
+25,Kiki,happy,Okay! No tickles.,025_Kiki_happy.mp3,1.71,fd561f86f1df2760db2c
+26,Kiki,kind,"Ollie, what do you like to play? You can tell me.",026_Kiki_kind.mp3,3.13,26e9f2847817393cd26d
+27,Kiki,excited,"High fives! I like those, too!",027_Kiki_excited.mp3,2.44,f2b5fd521ef6687b98a4
+28,Kiki,excited,"Mr. Geo, may I tickle your neck?",028_Kiki_excited.mp3,2.77,93780ac2fcdb2734487d
+29,Kiki,laugh,"Tickle, tickle!",029_Kiki_laugh.mp3,1.78,796276ee7a13e8bae780
+30,Kiki,laugh,Ha ha ha ha!,030_Kiki_laugh.mp3,1.47,9f71da2da41a6edbb612
+31,Kiki,happy,I stopped!,031_Kiki_happy.mp3,1.03,07ac4247d47574b93104
+32,Fufu,curious,What is it for?,032_Fufu_curious.mp3,1.07,19d98e099cafbce4df52
+33,Fufu,laugh,"Ha ha ha! That tickles! Okay, okay!",033_Fufu_laugh.mp3,3.74,6934a344f1f31190b059
+34,Fufu,happy,That was fun! I like it. Do it again!,034_Fufu_happy.mp3,2.78,124fc4c41b617dd7a866
+35,Fufu,surprised,"Kiki, Ollie said stop.",035_Fufu_surprised.mp3,1.98,78f111167a91b915be15
+36,Fufu,kind,Why don't we ask him?,036_Fufu_kind.mp3,1.26,f894fa2f2bb197d83104
+37,Fufu,happy,Just ask first!,037_Fufu_happy.mp3,1.26,36e4fe9f5f7739e8de92
+38,Fufu,excited,"Yes, please!",038_Fufu_excited.mp3,1.32,316ce5585c0757011a16
+39,Fufu,laugh,Ha ha ha! Stop!,039_Fufu_laugh.mp3,2.07,90744fc6ef6efbe1d0fd
+40,Fufu,surprised,He really doesn't laugh!,040_Fufu_surprised.mp3,1.7,8d738552be525e527e30
+41,Fufu,laugh,Ha ha ha ha!,041_Fufu_laugh.mp3,1.63,08bed47d7fbcbc685761
+42,Fufu,excited,"Today I learned to ask first. Before you tickle a friend, ask. And when your friend says stop, stop right away.",042_Fufu_excited.mp3,7.1,4e6f9f934825dcf347fc
+43,Fufu,happy,Let's open Fufu's sticker book!,043_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+44,Fufu,curious,"Fluffy grass touches your tummy, and you giggle. It's a...?",044_Fufu_curious.mp3,3.5,e95e7bce5716df5bfd51
+45,Fufu,neutral,Tickle.,045_Fufu_neutral.mp3,0.6,14f749c04842b3db5889
+46,Fufu,curious,You don't want any more. Put up your hand and say...?,046_Fufu_curious.mp3,2.72,b9c99db9705cd52b311b
+47,Fufu,neutral,Stop.,047_Fufu_neutral.mp3,0.63,34529b9209a115026251
+48,Fufu,curious,"You want a hug or a tickle. Does your friend want one, too? You...?",048_Fufu_curious.mp3,3.92,95999e6225acde25484e
+49,Fufu,neutral,Ask first.,049_Fufu_neutral.mp3,1.01,2b6bf68fddf0ceff02ba
+50,Mimi,happy,It's such a lovely day.,050_Mimi_happy.mp3,1.78,6aaa90e98cc778dbf469
+51,Mimi,laugh,"Hee hee hee! You surprised me, Kiki!",051_Mimi_laugh.mp3,3.08,85c74d274728fb0a5995
+52,Mimi,curious,Ollie is all alone under the tree.,052_Mimi_curious.mp3,2.27,2e5d3bf89e9ac73a856d
+53,Mimi,kind,Laughing doesn't always mean you like it.,053_Mimi_kind.mp3,2.05,c2c70315dfa31286969b
+54,Mimi,happy,"Good job, Kiki!",054_Mimi_happy.mp3,1.4,17ac8a2821a3ca7dd53d
+55,Mimi,kind,"Not today, thank you.",055_Mimi_kind.mp3,1.32,8d82a4a3361e3fbe10f8
+56,Mimi,laugh,The tickle just got there!,056_Mimi_laugh.mp3,2.21,aefee5e91966ccc578b1
+57,Ollie,curious,"What do you have there, Kiki?",057_Ollie_curious.mp3,1.47,3993299472e376aacd51
+58,Ollie,laugh,"Ha ha ha! Kiki, stop!",058_Ollie_laugh.mp3,3.07,3a61f1c74adc51ec4859
+59,Ollie,laugh,"Ha ha ha! Stop, stop!",059_Ollie_laugh.mp3,2.84,479f146181f79df6cfb1
+60,Ollie,sad,I don't want to play anymore.,060_Ollie_sad.mp3,1.84,00a93b589d7853b42b88
+61,Ollie,sad,I don't like being tickled at all.,061_Ollie_sad.mp3,2.33,d8c3d6e8bb470799ef15
+62,Ollie,sad,"When somebody tickles me, the laugh just comes out. I can't stop it.",062_Ollie_sad.mp3,5.39,1223f9430f2b7f11b5ef
+63,Ollie,sad,"I laugh on the outside, but it's no fun on the inside.",063_Ollie_sad.mp3,4.02,1c6c8e9347d168d67f4d
+64,Ollie,kind,It's okay. Thank you for listening.,064_Ollie_kind.mp3,2.38,c2a144f564589df915cd
+65,Ollie,happy,I like high fives!,065_Ollie_happy.mp3,1.57,a5ae465c4634a184498d
+66,Ollie,curious,Hmm. His neck is so long. Maybe we have to wait.,066_Ollie_curious.mp3,4.3,c1606dd1b69634063c8a
+67,Ollie,laugh,Ha ha ha ha!,067_Ollie_laugh.mp3,2.02,d3b127da0e7cc01fd100
+68,Mr. Geo,happy,"Kids, what are you playing?",068_MrGeo_happy.mp3,1.54,f66ba5602644ef241962
+69,Mr. Geo,proud,You may. But I never laugh.,069_MrGeo_proud.mp3,2.83,1d824899cea0c0ccaf57
+70,Mr. Geo,neutral,Nothing at all.,070_MrGeo_neutral.mp3,0.98,68ecf56978c7de1f6410
+71,Mr. Geo,laugh,Ha ha ha ha! That tickles!,071_MrGeo_laugh.mp3,2.8,479824cdbab1222b90e6
+72,Mr. Geo,laugh,"Stop, please!",072_MrGeo_laugh.mp3,2.12,5c283fb6259203a2ba07

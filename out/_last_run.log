@@ -177,8 +177,8 @@ let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
-lost-mimi-en lines 70 generated 69 errors 0
-lost-mimi-th lines 70 generated 69 errors 0
+lost-mimi-en lines 70 generated 0 errors 0
+lost-mimi-th lines 70 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
 lost-voice-th lines 86 generated 0 errors 0
 magic-cape-en lines 82 generated 0 errors 0
@@ -330,6 +330,8 @@ teacher-kiki-th lines 75 generated 0 errors 0
 tell-her-en lines 123 generated 0 errors 0
 tell-her-th lines 123 generated 0 errors 0
 test-snowy-th lines 15 generated 0 errors 0
+tickle-kiki-en lines 72 generated 65 errors 0
+tickle-kiki-th lines 72 generated 64 errors 0
 tidy-up-en lines 106 generated 0 errors 0
 tidy-up-th lines 106 generated 0 errors 0
 title-bigboom-en lines 1 generated 0 errors 0
