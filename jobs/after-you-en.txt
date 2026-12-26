@@ -1,0 +1,93 @@
+Ollie
+<kind> After You!
+<happy> Look! I'm first today!
+<curious> First? Is that me?
+<curious> Mimi, you really want one, don't you?
+<proud> Mimi, after you.
+<kind> I'm fine! My legs are strong.
+<surprised> Oh! I'm first again!
+<kind> Then Mimi first.
+<excited> Mimi first!
+<curious> There's that rumbling noise again.
+<whisper> Maybe there's a bear in the shop.
+<sad> Me, too.
+<curious> Bao Bao, you've been standing here since morning.
+<surprised> It's a tummy rumble! Not a bear!
+<excited> I've got an idea!
+<proud> Today, I'll be the shopkeeper!
+<happy> Ding! First customer, please!
+<proud> Bao Bao, after you.
+<happy> Coming up! One hot bun!
+<laugh> Mine, too!
+<happy> Yay! Let's eat!
+
+Bao Bao
+<excited> Hot buns! Fresh hot buns!
+<kind> Please line up. One at a time.
+<happy> Ding! First customer, please!
+<happy> Ding! Next, please!
+<happy> Ding! Next, please!
+<surprised> The line went all the way around, and nobody bought a bun!
+<scared> Um, how about buns first?
+<scared> I didn't hear anything.
+<kind> It's nothing. Please hurry and buy a bun.
+<sad> The buns are cold now.
+<kind> It's okay. I can warm them up again.
+<happy> Well, customers come first.
+<whisper> Not yet. I let everybody go first.
+<sad> I was too shy to say it.
+<surprised> Then what do I do?
+<curious> At the end of the line, right?
+<kind> But, um, Fufu first.
+<happy> Thank you! One bun, please!
+<excited> It's so yummy! I've never had one hot before!
+<curious> It's not me this time.
+<happy> Here's one for everybody. Let's eat together!
+
+Fufu
+<excited> They smell so good! Fufu wants one!
+<proud> Fufu is the best at lining up.
+<surprised> Grr, grr. It sounds like a frog.
+<curious> That's not Fufu's tummy.
+<surprised> Now Fufu is first!
+<curious> Wait. Ollie has been standing for a long time.
+<kind> No, no, no. After you, Ollie!
+<kind> No, Ollie first.
+<excited> Ollie first!
+<curious> Is it coming from under the table?
+<sad> Oh, no. The steam is gone.
+<sad> We were all so kind, and nobody got to eat.
+<surprised> Grr! The noise is coming from your tummy!
+<happy> You line up, of course!
+<laugh> No more! We'll go around and around again!
+<curious> Huh? Grr, grr. There it is again.
+<laugh> Fufu's tummy is singing a song!
+<happy> Yay! Let's eat!
+<excited> Today, Fufu learned to say, after you! Be kind to your friends, and be kind to your own tummy, too!
+<happy> Let's open Fufu's sticker book!
+<curious> When there are lots of people, we stand one behind another. We...?
+<neutral> Line up.
+<curious> When you're very hungry, your belly goes grr, grr. It's a...?
+<neutral> Tummy rumble.
+<curious> When you want your friend to go first, you say...?
+<neutral> After you.
+
+Mimi
+<happy> I want one, too!
+<whisper> It smells so good, my whiskers are shaking.
+<kind> It's okay. I can wait.
+<surprised> Thank you! You're so kind!
+<curious> Huh? What was that noise?
+<kind> Maybe it's your tummy, Fufu. Are you hungry?
+<proud> Don't be shy. After you, Fufu!
+<kind> No, Fufu first.
+<excited> Fufu first!
+<scared> It's even louder now.
+<curious> Bao Bao, why is your face red?
+<sad> I just wanted my friends to go first.
+<curious> Did you eat anything yet?
+<kind> You can tell us when you're hungry. It's okay.
+<happy> Nope! At the very front!
+<laugh> And the buns will get cold again!
+<laugh> It's my tummy!
+<happy> Yay! Let's eat!
