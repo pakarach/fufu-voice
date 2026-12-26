@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Where's the Rabbit?,001_MrGeo_happy.mp3,1.04,ad389601c5699be1ae98
+2,Mr. Geo,happy,"Today, we're learning opposites that tell us where things are.",002_MrGeo_happy.mp3,3.66,2c6d1fa4989aab977ffe
+3,Mr. Geo,happy,"It's called, Where's the Rabbit?",003_MrGeo_happy.mp3,2.21,890fbae2ef95c2990097
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"Today I'm a magician! And this is my helper, the rabbit!",005_MrGeo_proud.mp3,4.74,465ca8b3ced46e34a582
+6,Mr. Geo,excited,Abracadabra!,006_MrGeo_excited.mp3,1.56,2d43d1e97267c937fd37
+7,Mr. Geo,proud,Mr. Geo's rule! Can't find it? Look in the opposite place!,007_MrGeo_proud.mp3,4.38,d39ba23183359e0774e7
+8,Mr. Geo,happy,Inside is the opposite of outside.,008_MrGeo_happy.mp3,2.51,3cd68055adec5013a1a5
+9,Mr. Geo,excited,Abracadabra!,009_MrGeo_excited.mp3,1.56,2d43d1e97267c937fd37
+10,Mr. Geo,curious,What's the opposite of on top? Can you tell us?,010_MrGeo_curious.mp3,2.89,7a81b658d48c152925bf
+11,Mr. Geo,happy,On top is the opposite of under.,011_MrGeo_happy.mp3,2.26,7139192d51448338bd29
+12,Mr. Geo,excited,Abracadabra!,012_MrGeo_excited.mp3,1.56,2d43d1e97267c937fd37
+13,Mr. Geo,curious,What's the opposite of in front?,013_MrGeo_curious.mp3,1.79,f7230c0c8775fc587cf1
+14,Mr. Geo,happy,In front is the opposite of behind.,014_MrGeo_happy.mp3,2.34,da1535bbd7eb98737ff6
+15,Mr. Geo,excited,Abracadabra!,015_MrGeo_excited.mp3,1.56,2d43d1e97267c937fd37
+16,Mr. Geo,kind,One word at a time. On top becomes...,016_MrGeo_kind.mp3,3.74,de5e89aa65eaa92b84a6
+17,Mr. Geo,kind,And outside becomes...,017_MrGeo_kind.mp3,1.79,eadf460fd463c93fa70d
+18,Mr. Geo,excited,Now it's your turn! Point to where it is!,018_MrGeo_excited.mp3,2.66,3cd3eef727ddd17c52e1
+19,Mr. Geo,curious,It's not in front of the hat. Where is it?,019_MrGeo_curious.mp3,2.53,6339d67d66d4effcdead
+20,Mr. Geo,curious,It's not under the table. Where is it?,020_MrGeo_curious.mp3,2.31,1fc8a464c2f403644f83
+21,Mr. Geo,curious,It's not outside the hat. Where is it?,021_MrGeo_curious.mp3,2.77,5e34d9a3b5ca833c206a
+22,Mr. Geo,curious,"Is the rabbit big, or small?",022_MrGeo_curious.mp3,2.06,2b4f967dd092d3bfbae1
+23,Mr. Geo,cheer,Well done! You found it every time!,023_MrGeo_cheer.mp3,2.96,53def7969dec0455ee7a
+24,Mr. Geo,proud,"Remember, inside and outside, on top and under, in front and behind. They are all opposites.",024_MrGeo_proud.mp3,8.26,2e846874afdaeea91b65
+25,Mr. Geo,happy,That's right! I'm inside!,025_MrGeo_happy.mp3,2.23,7802d5b42ba958d40bd3
+26,Mr. Geo,shy,Then I'm inside and outside at the same time!,026_MrGeo_shy.mp3,3.01,1d5a6ecf4dd9e687a521
+27,Kiki,excited,"Wow! A magic tent, with a giant hat!",027_Kiki_excited.mp3,3.96,e7002e3b7a5c9e4e0aec
+28,Kiki,surprised,Huh? There's no rabbit inside!,028_Kiki_surprised.mp3,2.28,01167223e0eed512d580
+29,Kiki,curious,It's not inside. The opposite of inside is...,029_Kiki_curious.mp3,3.61,e1ab555d9fd363aa0334
+30,Kiki,excited,Outside!,030_Kiki_excited.mp3,1.12,0e0ae871c4501ac4b336
+31,Kiki,laugh,What a tricky rabbit!,031_Kiki_laugh.mp3,2.33,73b1a505e21e8cf9ead9
+32,Kiki,excited,"This one is hard! The rabbit is on top, and outside the box!",032_Kiki_excited.mp3,4.64,380dbac03a762ed07b20
+33,Kiki,happy,Under.,033_Kiki_happy.mp3,0.76,ab0d9b5b1360cfec11e1
+34,Kiki,excited,"It's under the table, and inside the box!",034_Kiki_excited.mp3,3.06,e5b658c3becd386cee36
+35,Kiki,laugh,That's the best trick in the world!,035_Kiki_laugh.mp3,2.86,6e341e5ad68d79fbea07
+36,Fufu,happy,The rabbit jumped inside the hat!,036_Fufu_happy.mp3,1.99,e0e14abeafd001ad8b7e
+37,Fufu,curious,Where did it go? Can you see it?,037_Fufu_curious.mp3,1.88,692c2456439c1b09898f
+38,Fufu,excited,Outside!,038_Fufu_excited.mp3,1.1,bb95d2e101a381ddf161
+39,Fufu,laugh,"There it is! It's outside, eating a carrot!",039_Fufu_laugh.mp3,3.57,1fa3056a3374d453a2fb
+40,Fufu,excited,Behind! Behind the giant hat!,040_Fufu_excited.mp3,2.22,22d5b944f878bcebdf58
+41,Fufu,laugh,Inside! I see its ears!,041_Fufu_laugh.mp3,2.84,190f5b9fc0576ed02484
+42,Fufu,surprised,Mr. Geo is gone! Is he inside the hat?,042_Fufu_surprised.mp3,3.01,557098c52aa4de3a0cd1
+43,Fufu,laugh,That's the best trick in the world!,043_Fufu_laugh.mp3,2.72,396b87939f17ec7b812d
+44,Ollie,excited,"This time, the rabbit is on top! On top of the table!",044_Ollie_excited.mp3,4.06,34944119d5101803eea3
+45,Ollie,surprised,"Ollie only blinked once, and it's gone!",045_Ollie_surprised.mp3,3.03,a3491787885281304fe1
+46,Ollie,excited,Under!,046_Ollie_excited.mp3,0.82,311419e04f5ca71091d4
+47,Ollie,proud,Ollie is good at this! Can Ollie be the magician?,047_Ollie_proud.mp3,3.41,f4d587912860c0c2379c
+48,Ollie,excited,Abracadabra!,048_Ollie_excited.mp3,1.68,ab1cf3e0f4e7dbef7b77
+49,Ollie,curious,It's gone again! We need two opposites!,049_Ollie_curious.mp3,3.08,d7b8815b132bfc136563
+50,Ollie,excited,Inside!,050_Ollie_excited.mp3,0.98,cba99a4b98fc91fbc61f
+51,Ollie,laugh,That's the best trick in the world!,051_Ollie_laugh.mp3,3.01,5356f042e39c55dd0873
+52,Mimi,happy,Keep looking! Don't blink!,052_Mimi_happy.mp3,1.86,f303c291a64bd7411d15
+53,Mimi,curious,It's not on top. We have to look in the opposite place.,053_Mimi_curious.mp3,3.28,71248000f6e96eb3bdf6
+54,Mimi,excited,Under!,054_Mimi_excited.mp3,0.72,0983dbbfde58b7970e8c
+55,Mimi,laugh,It's under the table! I can see its fluffy tail!,055_Mimi_laugh.mp3,3.89,0828e4a0eefb51fa81d3
+56,Mimi,laugh,Ollie! You made your own hat disappear!,056_Mimi_laugh.mp3,3.41,56865fdc89f0dbe4cbb5
+57,Mimi,excited,On top! It's sitting on the table!,057_Mimi_excited.mp3,2.56,75a6562c327cee08ae47
+58,Mimi,laugh,Small! But very tricky!,058_Mimi_laugh.mp3,2.84,0fd37ad44a8f082f1110
+59,Mimi,laugh,But your neck is outside!,059_Mimi_laugh.mp3,2.26,caaa01fbf05f573f41e9
+60,Mimi,laugh,That's the best trick in the world!,060_Mimi_laugh.mp3,2.71,8b37de5a84393dd88e58
+61,Toby1x,curious,What a big screen! The rabbit is in front of it.,061_Toby1x_curious.mp3,2.77,cfcd0417e697b5bdcc70
+62,Toby1x,proud,Toby knows! It's under the rug!,062_Toby1x_proud.mp3,2.01,3b1768649073555ce5a8
+63,Toby1x,excited,Behind!,063_Toby1x_excited.mp3,0.74,e47e7bfb81db5fe28601
+64,Toby1x,laugh,There! I can see its ears!,064_Toby1x_laugh.mp3,2.36,e774bbf3aa5d6bfcf2eb
+65,Toby1x,surprised,Look! The rabbit has the magic wand!,065_Toby1x_surprised.mp3,2.42,757bb7ba5f92d80405f0
+66,Toby1x,laugh,That's the best trick in the world!,066_Toby1x_laugh.mp3,2.35,6595d122a00bb94f4c9c
+67,Bao Bao,surprised,It's not in front anymore!,067_BaoBao_surprised.mp3,1.85,ef3c2039e5537c498cef
+68,Bao Bao,laugh,Toby! Look in the opposite place!,068_BaoBao_laugh.mp3,3.6,9bb7166c42e78b7a8c21
+69,Bao Bao,excited,Behind!,069_BaoBao_excited.mp3,0.94,97394260128bfd41a174
+70,Bao Bao,happy,"We've got you now, little rabbit!",070_BaoBao_happy.mp3,2.33,47d69b061aa8764b6bcf
+71,Bao Bao,laugh,It's going to do magic on Mr. Geo!,071_BaoBao_laugh.mp3,3.73,3d097897924c42fde759
+72,Bao Bao,laugh,That's the best trick in the world!,072_BaoBao_laugh.mp3,3.27,17e7eb33063abdf9ff78
