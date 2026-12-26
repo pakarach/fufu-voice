@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Sky Switch,001_MrGeo_happy.mp3,1.39,4fe61f8c1f22322b4575
+2,Mr. Geo,happy,"Today, we're learning opposites up in the sky.",002_MrGeo_happy.mp3,2.83,de23c168c40efb4cf805
+3,Mr. Geo,happy,It's called The Sky Switch.,003_MrGeo_happy.mp3,1.85,a1d48a83a22c53a6ddbc
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,proud,"It's the Sky Switch! Press it, and the sky turns opposite!",005_MrGeo_proud.mp3,4.36,0fb11307975ceef29b19
+6,Mr. Geo,proud,"Mr. Geo's rule! When one comes, the other one goes!",006_MrGeo_proud.mp3,4.46,7f880c5db9597c1f4a32
+7,Mr. Geo,happy,Day is the opposite of night.,007_MrGeo_happy.mp3,1.94,1ba929762d8febbaf31d
+8,Mr. Geo,kind,"They can't both come. When one comes, the other one goes.",008_MrGeo_kind.mp3,3.89,0146f626cef6de79c97a
+9,Mr. Geo,curious,What's the opposite of bright? Can you tell us?,009_MrGeo_curious.mp3,2.67,d82867ea5f2012fe7fd9
+10,Mr. Geo,happy,Bright is the opposite of dark.,010_MrGeo_happy.mp3,2.04,3e7125a60578ff018f87
+11,Mr. Geo,curious,It sleeps at night. So how do we wake it up?,011_MrGeo_curious.mp3,2.99,1106789cdaeca8098d73
+12,Mr. Geo,happy,Asleep is the opposite of awake.,012_MrGeo_happy.mp3,2.22,5964f540a9b8374b4937
+13,Mr. Geo,excited,"Now I'll ask, and you answer before we press the button!",013_MrGeo_excited.mp3,3.08,44d6d4370890e888fb73
+14,Mr. Geo,curious,Night! What's the opposite?,014_MrGeo_curious.mp3,2.11,625899fdda2580936d2b
+15,Mr. Geo,curious,Bright! What's the opposite?,015_MrGeo_curious.mp3,1.95,57b5e23050261b30591f
+16,Mr. Geo,curious,Asleep! What's the opposite?,016_MrGeo_curious.mp3,2.21,dd009bcf94d1dbc16558
+17,Mr. Geo,curious,The sun comes up. Up! What's the opposite?,017_MrGeo_curious.mp3,3.43,85b627a6d733d711bd89
+18,Mr. Geo,cheer,Well done! Even the sky is clapping for you!,018_MrGeo_cheer.mp3,3.35,d3e39a4d2c250167b3ac
+19,Mr. Geo,proud,"Remember, class. The opposite of day is...",019_MrGeo_proud.mp3,3.2,76a32b23f94adf36fa08
+20,Mr. Geo,excited,Night! And the opposite of bright is...,020_MrGeo_excited.mp3,2.91,0cc99625297c96b13588
+21,Mr. Geo,happy,That's right! And the opposite of awake is...,021_MrGeo_happy.mp3,3.1,bfbbe630c794da6c48a4
+22,Ollie,excited,What a pretty hill! What does this red button do?,022_Ollie_excited.mp3,3.51,a7f82604b165e4352160
+23,Ollie,curious,"If day goes away, what will come?",023_Ollie_curious.mp3,2.76,f1c74667d10d9c013315
+24,Ollie,excited,Night!,024_Ollie_excited.mp3,0.78,ab73da776ebc82afdbf1
+25,Ollie,excited,"Here we go! One, two, three!",025_Ollie_excited.mp3,3.44,331d144def1f3938c8cb
+26,Ollie,curious,Ollie wants to see the sun and the moon together!,026_Ollie_curious.mp3,2.92,f45c0d5df8b4467669f7
+27,Ollie,surprised,"Day, night, day, night! Ollie is getting dizzy!",027_Ollie_surprised.mp3,4.56,4002c2963c48c9ec94bb
+28,Ollie,shy,Oops. That was Ollie.,028_Ollie_shy.mp3,1.9,a7a039520fa79484670a
+29,Ollie,excited,Dark!,029_Ollie_excited.mp3,0.75,7eb819305e70ef3ea55e
+30,Fufu,curious,The sun is up in the sky now. It's daytime.,030_Fufu_curious.mp3,2.76,d4e09a165c739958ed16
+31,Fufu,excited,Night!,031_Fufu_excited.mp3,0.69,c93759155cdb1a56c474
+32,Fufu,surprised,"Wow! The sun went down, and the moon came up!",032_Fufu_surprised.mp3,3.07,d6614e3cf5244566cde2
+33,Fufu,scared,"Ollie, don't press it so fast!",033_Fufu_scared.mp3,2.15,1e06aea2fe3c43031acc
+34,Fufu,excited,Day! Here comes the sun!,034_Fufu_excited.mp3,2.04,6cd8541c2daf6cdeeec3
+35,Fufu,excited,Awake! The flower is awake!,035_Fufu_excited.mp3,2.29,2c52512c869fcff30832
+36,Fufu,laugh,"Well, it's night now! Quick, press the button!",036_Fufu_laugh.mp3,3.5,4fa849a27125c347b946
+37,Fufu,excited,Dark!,037_Fufu_excited.mp3,0.74,734e07ce20e796649dfd
+38,Mimi,curious,"Mimi wants to see fireflies, but it's too bright now.",038_Mimi_curious.mp3,3.48,1e871ceedd603041a49d
+39,Mimi,laugh,Toby! Fireflies like the opposite of bright!,039_Mimi_laugh.mp3,3.87,59ab773faac83f2ff15c
+40,Mimi,excited,Dark!,040_Mimi_excited.mp3,0.77,37667dbd65298b4a9946
+41,Mimi,happy,"Here come the fireflies! Twinkle, twinkle, everywhere!",041_Mimi_happy.mp3,3.95,d7f5d42d7198217e3f15
+42,Mimi,laugh,"It's on your foot, Toby!",042_Mimi_laugh.mp3,2.19,263d09e53c73b7a5ec1b
+43,Mimi,happy,Dark! Look at all the stars!,043_Mimi_happy.mp3,2.5,46dd4e8678ad3713872f
+44,Mimi,excited,Down! The sun is going down to bed!,044_Mimi_excited.mp3,2.59,7b4f0552875135f82aa3
+45,Mimi,excited,Dark!,045_Mimi_excited.mp3,0.77,37667dbd65298b4a9946
+46,Mimi,laugh,Asleep! Mr. Geo is showing us!,046_Mimi_laugh.mp3,3.53,4727e77e635d13d68415
+47,Toby1x,proud,Let's use a flashlight! Then it will be even brighter!,047_Toby1x_proud.mp3,2.83,62ab31a1eaeeb1f4de29
+48,Toby1x,excited,Dark!,048_Toby1x_excited.mp3,0.63,dc77152ab6db22309fbd
+49,Toby1x,whisper,It's dark now. Shh.,049_Toby1x_whisper.mp3,1.87,a554bb3620e5ec8f02d1
+50,Toby1x,scared,"But it's so dark, Toby can't find his shoe!",050_Toby1x_scared.mp3,2.94,7962b3b25eff270045b7
+51,Toby1x,laugh,He's asleep again! Who pressed the button?,051_Toby1x_laugh.mp3,2.88,a73eff5784b38f7da57d
+52,Toby1x,excited,Dark!,052_Toby1x_excited.mp3,0.63,dc77152ab6db22309fbd
+53,Kiki,curious,The giant sunflower is asleep! It's even snoring!,053_Kiki_curious.mp3,3.88,240b7a2aae3adcca2eee
+54,Kiki,curious,Should we shout? Wake up!,054_Kiki_curious.mp3,1.94,6b388731285373d4a504
+55,Kiki,excited,Make it day!,055_Kiki_excited.mp3,1.4,0b32f76efbe606340ea7
+56,Kiki,laugh,"Press it, asleep! Press it again, awake!",056_Kiki_laugh.mp3,4.01,867d823eea8a78843c6a
+57,Kiki,surprised,Oh! Mr. Geo fell asleep!,057_Kiki_surprised.mp3,2.22,32f9a4598b2cab079d1d
+58,Kiki,excited,Dark!,058_Kiki_excited.mp3,0.74,347c4246400fcdeeda0a
+59,Bao Bao,happy,Bao Bao wants it to wake up and play.,059_BaoBao_happy.mp3,2.45,af0d2710780086fb64bb
+60,Bao Bao,surprised,It didn't wake up! It's fast asleep!,060_BaoBao_surprised.mp3,3.15,29afa8607600e8b2f261
+61,Bao Bao,excited,Make it day!,061_BaoBao_excited.mp3,1.41,1b96af92922acf75a115
+62,Bao Bao,excited,It's awake! Look at that big smile!,062_BaoBao_excited.mp3,3.29,b703a32b20c9ed3edf6b
+63,Bao Bao,laugh,"Stop, stop! The poor flower is so confused!",063_BaoBao_laugh.mp3,5.32,aa0e1d48bfabac315a67
+64,Bao Bao,happy,Let's answer for him! The opposite of bright is...,064_BaoBao_happy.mp3,4.02,a906d275d292222deb9b
+65,Bao Bao,excited,Dark!,065_BaoBao_excited.mp3,0.77,b6f915fe577836f4f3b9
