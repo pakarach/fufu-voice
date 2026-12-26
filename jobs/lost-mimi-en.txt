@@ -1,0 +1,81 @@
+Mimi
+<curious> Where Did Everybody Go?
+<proud> I never get lost. I'm very good at finding my way.
+<happy> I'll catch up. I just want to look at the bows.
+<happy> Pink, blue, and purple. They're all so pretty!
+<curious> Kiki, which one do you like?
+<surprised> Kiki?
+<surprised> Where did everybody go?
+<scared> Oh no! Everybody is lost!
+<proud> I'm the only one who isn't lost.
+<curious> What did Mr. Geo say to do?
+<happy> The meeting spot! The star flag!
+<proud> I'll wait here, in case somebody lost comes by.
+<neutral> Wait here. Don't walk away.
+<sad> It's taking so long.
+<sad> Actually, I'm a little scared.
+<kind> It's okay, Mimi. Waiting here is the right thing to do.
+<excited> Ollie! Over here!
+<curious> You looked for me? But you're the one who's lost.
+<curious> Then where are Kiki and Bao Bao?
+<kind> Don't be scared. Come and wait with me.
+<excited> Bao Bao! The meeting spot is here!
+<happy> All lost friends, wait right here, please.
+<laugh> Yes! She's right here!
+<shy> It was me. I kept looking at the bows, and I didn't follow you.
+<happy> I was scared, but I waited.
+<laugh> Mr. Geo is lost!
+<happy> Mr. Geo, over here! The meeting spot is here!
+<kind> It's okay, Mr. Geo. Come and wait with us.
+<laugh> Oh, right!
+
+Mr. Geo
+<happy> Kids, if anybody gets lost, come to this star flag.
+<kind> This is our meeting spot. Come here and wait.
+<scared> Kids! Kids, where are you?
+<shy> I was looking at the apples a little too long.
+<curious> But we're all here. Who are we waiting for?
+
+Kiki
+<happy> Okay! The star flag. That's easy!
+<scared> Has anybody seen Mimi? A white cat with a crown?
+<surprised> Mimi! I ran all over the market!
+<curious> Who's lost? I came to find Mimi.
+<happy> Yes! You didn't run around like I did.
+<curious> Mimi, Ollie, Bao Bao, Kiki.
+<surprised> What about Mr. Geo?
+<laugh> Mr. Geo is lost!
+<laugh> Oh, right!
+
+Bao Bao
+<excited> Let's go see the snack stand!
+<scared> Mimi! Ollie! Where did you go?
+<happy> What a relief! I was looking for both of you.
+<surprised> What? I'm lost, too?
+<laugh> Here comes lost friend number three!
+<kind> But you did so well, Mimi.
+<curious> Hey, is everybody here?
+<laugh> Mr. Geo is lost!
+<laugh> Oh, right!
+
+Ollie
+<happy> I'm coming, too.
+<scared> Mimi! Mimi, where are you?
+<happy> I found you! I looked for you for so long!
+<curious> Huh? Am I lost?
+<surprised> They were right with me! I really am lost!
+<laugh> You're lost, too!
+<curious> Then who was really lost?
+<happy> You waited at the meeting spot. That's how we all found each other.
+<laugh> Mr. Geo is lost!
+<laugh> Oh, right!
+
+Fufu
+<excited> Today I learned about a meeting spot. If you get lost, don't run around. Go to the spot, and wait there.
+<happy> Let's open Fufu's sticker book!
+<curious> You look around, and you can't find anybody. You're...?
+<neutral> Lost.
+<curious> Don't walk away. Stay until your friends come. You...?
+<neutral> Wait here.
+<curious> If we get lost, we all come to the same place. It's our...?
+<neutral> Meeting spot.
