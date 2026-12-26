@@ -183,7 +183,9 @@ little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
 lost-mimi-en lines 70 generated 0 errors 0
 lost-mimi-th lines 70 generated 0 errors 0
-lost-voice-en lines 86 generated 0 errors 0
+lost-voice-en lines 86 generated 0 /home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+errors 0
 lost-voice-th lines 86 generated 0 errors 0
 magic-cape-en lines 82 generated 0 errors 0
 magic-cape-th lines 82 generated 0 errors 0
@@ -253,12 +255,13 @@ oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
 opposite-1-en lines 76 generated 0 errors 0
 opposite-1-th lines 76 generated 0 errors 0
-opposite-2-en lines 71 generated 69 errors 0
-opposite-2-th lines 71 generated 70 errors 0
+opposite-2-en lines 71 generated 0 errors 0
+opposite-2-th lines 71 generated 0 errors 0
 opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
 pet-rock-en lines 70 generated 0 errors 0
 pet-rock-th lines 70 generated 0 errors 0
+phonics-bank-en lines 156 generated 154 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
