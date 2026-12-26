@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Where Does This Train Go?,001_Toby1x_excited.mp3,1.33,8f98ae3271e9127c15fc
+2,Toby1x,excited,Choo choo! Here comes Toby's train!,002_Toby1x_excited.mp3,2.31,9f410a946a73e4690c6b
+3,Toby1x,curious,"Tickets, please. You need a ticket to ride.",003_Toby1x_curious.mp3,2.24,955775be3d18d875ec95
+4,Toby1x,laugh,You sure can! That's a yummy ticket.,004_Toby1x_laugh.mp3,2.89,715a049763d55ec5cf97
+5,Toby1x,proud,"This is the express train! It's super fast, and it never stops!",005_Toby1x_proud.mp3,3.96,c10685a938131144e141
+6,Toby1x,surprised,Um... forward!,006_Toby1x_surprised.mp3,1.37,ffaac99d9e991242f58f
+7,Toby1x,excited,Express train! Chugga chugga!,007_Toby1x_excited.mp3,1.98,ec8b836bf18d64ae27d6
+8,Toby1x,proud,I'm the driver. I get to choose!,008_Toby1x_proud.mp3,2.09,c88d13230bd95d01cfdf
+9,Toby1x,shy,I don't know yet. But we have to go fast!,009_Toby1x_shy.mp3,2.43,aa3f428888d568f0be5c
+10,Toby1x,curious,"A bamboo tree, maybe. It was tall.",010_Toby1x_curious.mp3,2.53,98e81bb62b4cfb60cd2e
+11,Toby1x,excited,No time to look! All aboard!,011_Toby1x_excited.mp3,2.0,4026125856fb5b01aec8
+12,Toby1x,excited,Coming through! Express train!,012_Toby1x_excited.mp3,1.91,47eb7c419a38021d0886
+13,Toby1x,scared,Chugga... chugga... huff... puff...,013_Toby1x_scared.mp3,2.42,f4efb1587aa541bebe61
+14,Toby1x,sleepy,The train broke down. My legs ran out of gas.,014_Toby1x_sleepy.mp3,3.78,bc86a59f53a6a153ac0f
+15,Toby1x,surprised,Mr. Geo! What are you doing here?,015_Toby1x_surprised.mp3,2.36,4e8a5cc3776184bb8055
+16,Toby1x,sad,I went right past you. Twice.,016_Toby1x_sad.mp3,2.4,a2c83cdc0dbb197247cb
+17,Toby1x,sorry,I'm sorry. I was only looking forward.,017_Toby1x_sorry.mp3,2.38,733652ba68ec575794e5
+18,Toby1x,surprised,Now I know where this train goes!,018_Toby1x_surprised.mp3,1.87,1e469b5ff7171f39b678
+19,Toby1x,proud,It goes to pick up friends!,019_Toby1x_proud.mp3,1.57,bcf864e971c57998b828
+20,Toby1x,happy,Toby's not-so-fast train is leaving!,020_Toby1x_happy.mp3,2.37,87896da74edd13ce7085
+21,Toby1x,excited,Stop the train! There's a friend by the track!,021_Toby1x_excited.mp3,2.49,6ab229ef868c79d49ee7
+22,Toby1x,kind,"Fufu, do you want a ride? We pick everyone up.",022_Toby1x_kind.mp3,2.7,0f63b3c37bcb69d9a14b
+23,Toby1x,laugh,Anywhere!,023_Toby1x_laugh.mp3,1.49,fcad2341447fb924ca69
+24,Kiki,excited,Can I get on? I'll be car number two!,024_Kiki_excited.mp3,2.65,5b36ce6a8f3e1e64fd72
+25,Kiki,proud,One leaf. That's my ticket.,025_Kiki_proud.mp3,2.16,f49b37a5981d6b06127b
+26,Kiki,curious,But where does it go?,026_Kiki_curious.mp3,1.44,05e0328950cf17f38b3d
+27,Kiki,excited,I want to go to the moon!,027_Kiki_excited.mp3,1.87,879a368e6b3559ec8c16
+28,Kiki,proud,The moon first. It's farther away.,028_Kiki_proud.mp3,2.57,e4bbb2e185dae377d9a1
+29,Kiki,curious,So where do you want to go?,029_Kiki_curious.mp3,1.5,820d7e3c869232feddd0
+30,Kiki,laugh,A bamboo tree with glasses?,030_Kiki_laugh.mp3,2.92,6471cfcafb5ed8949e90
+31,Kiki,curious,The train is slowing down.,031_Kiki_curious.mp3,1.75,ddba9533f822e21ff69b
+32,Kiki,curious,Where are we?,032_Kiki_curious.mp3,1.2,649546840905ea7dd53d
+33,Kiki,curious,What does your ticket say?,033_Kiki_curious.mp3,1.44,27edcfe2782bd3eb20e2
+34,Kiki,curious,To the moon?,034_Kiki_curious.mp3,1.0,b69b518168e825dde089
+35,Kiki,excited,I know! You have a long neck. You can be the smokestack!,035_Kiki_excited.mp3,4.02,b55b98419c44899d0300
+36,Kiki,laugh,Anywhere!,036_Kiki_laugh.mp3,1.71,e6c877d25e4759994abe
+37,Bao Bao,happy,I'll be the last car. The snack car.,037_BaoBao_happy.mp3,2.76,850ff212c1c65c7a143f
+38,Bao Bao,shy,Can I pay with a cookie?,038_BaoBao_shy.mp3,2.01,5a33942729f2c7240de8
+39,Bao Bao,excited,I want to go to Bun City.,039_BaoBao_excited.mp3,1.88,09f7545187dac64227b0
+40,Bao Bao,sad,But the buns will get cold.,040_BaoBao_sad.mp3,2.19,06f8e448bebfce306353
+41,Bao Bao,curious,"Who was that, waving by the track?",041_BaoBao_curious.mp3,2.28,0dee505bf134d77a1ce0
+42,Bao Bao,curious,"Toby, that bamboo tree can talk.",042_BaoBao_curious.mp3,3.03,aa2f60a73b11b9cc6e80
+43,Bao Bao,sad,"We ran out of cookies, too.",043_BaoBao_sad.mp3,2.22,a3705d2124a29fa893d5
+44,Bao Bao,surprised,There's a sign. Bamboo Station.,044_BaoBao_surprised.mp3,2.88,6571f46276c4a679ac89
+45,Bao Bao,surprised,The bamboo tree that waved was you!,045_BaoBao_surprised.mp3,2.91,f1bfb155d3a9b347585f
+46,Bao Bao,curious,Where is Anywhere?,046_BaoBao_curious.mp3,1.63,39508d30df81a6122fff
+47,Bao Bao,happy,I like this train.,047_BaoBao_happy.mp3,1.64,c7f7e132535ff7613b9c
+48,Bao Bao,excited,That's the loudest one ever!,048_BaoBao_excited.mp3,2.23,2469540d24ce72409d14
+49,Bao Bao,laugh,Anywhere!,049_BaoBao_laugh.mp3,1.94,32881d97ccf2d287fe89
+50,Bao Bao,happy,But can we stop at Bun City?,050_BaoBao_happy.mp3,1.88,7459fa5157dbe5ac52ee
+51,Mr. Geo,happy,Bamboo Station is ready.,051_MrGeo_happy.mp3,1.78,e0a68fe827989f00a708
+52,Mr. Geo,kind,And I have my ticket. The train will be here soon.,052_MrGeo_kind.mp3,3.07,86d2ee66033ee128484d
+53,Mr. Geo,excited,There it is! Over here!,053_MrGeo_excited.mp3,1.75,f3f5c2d327c12e75f774
+54,Mr. Geo,surprised,Oh. It didn't stop.,054_MrGeo_surprised.mp3,1.94,a1fb6f84b9832f5106e6
+55,Mr. Geo,kind,That's all right. There will be another one.,055_MrGeo_kind.mp3,2.34,0838a36fc519fbdb25ed
+56,Mr. Geo,excited,"This time, I'll stand a little closer, so they can see me.",056_MrGeo_excited.mp3,3.23,efe5a8c1826678d7ea0e
+57,Mr. Geo,happy,Hello! Please stop for me!,057_MrGeo_happy.mp3,1.92,bf30dcbce7bfe61e0121
+58,Mr. Geo,sad,It didn't stop again.,058_MrGeo_sad.mp3,1.57,79e1b937f6456e24b55c
+59,Mr. Geo,curious,Maybe I'm too big. Maybe there's no room for me.,059_MrGeo_curious.mp3,3.35,e7e72f50580b6836d324
+60,Mr. Geo,kind,I'll wait for just one more train.,060_MrGeo_kind.mp3,1.99,93fee3df0a6388587ed4
+61,Mr. Geo,happy,Hooray! The train is at the station!,061_MrGeo_happy.mp3,2.4,f3d8c7b1539fcbfb6968
+62,Mr. Geo,shy,I'm waiting for the train. I've been here since the first one.,062_MrGeo_shy.mp3,3.63,afe7d7adffd46bfa59a3
+63,Mr. Geo,kind,"Well, it's an express train. I understand.",063_MrGeo_kind.mp3,2.74,6f61b9b61007416c6d71
+64,Mr. Geo,kind,"Your legs are tired, aren't they? Take a rest.",064_MrGeo_kind.mp3,3.12,90ed7f955cc4fa6a6fb0
+65,Mr. Geo,shy,"I wrote it myself. It says ""Anywhere.",065_MrGeo_shy.mp3,3.46,067a689bf04183fb9ad3
+66,Mr. Geo,kind,"Any place at all, as long as you're all there.",066_MrGeo_kind.mp3,2.67,99def1179506675e89e4
+67,Mr. Geo,curious,But I'm so tall. Which car can I be?,067_MrGeo_curious.mp3,2.89,9b74a4f31758555176ee
+68,Mr. Geo,excited,Choo choo! Like this?,068_MrGeo_excited.mp3,1.84,cdb32208c03178bd5ce9
+69,Mr. Geo,happy,Choo choo!,069_MrGeo_happy.mp3,1.03,09f0058d321618c35822
+70,Mr. Geo,laugh,Anywhere!,070_MrGeo_laugh.mp3,1.87,2ad913e87affb29bf08a
+71,Fufu,sad,I walked all this way by myself. My feet hurt.,071_Fufu_sad.mp3,3.84,d7ee588aa315b292b0c9
+72,Fufu,excited,"Yes, please! Where does it go?",072_Fufu_excited.mp3,2.08,3e29c3d84a42b236dce3
+73,Fufu,excited,"Today I learned to stop and pick up a friend. It's okay to go slow, as long as we go together.",073_Fufu_excited.mp3,5.58,daf8dd9b0dd1634772f8
+74,Fufu,happy,Let's open Fufu's sticker book!,074_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+75,Fufu,curious,"It has lots of cars in a long line, and it goes choo choo. It's a...?",075_Fufu_curious.mp3,4.94,2d099c050031557e10d3
+76,Fufu,neutral,Train.,076_Fufu_neutral.mp3,0.68,c3154533ed990c555963
+77,Fufu,curious,The place where we wait for the train is the...?,077_Fufu_curious.mp3,2.56,676fed68c8c52e8bceba
+78,Fufu,neutral,Station.,078_Fufu_neutral.mp3,0.79,8fb2897c5feff664bde7
+79,Fufu,curious,"You see a friend waiting, so you stop and...?",079_Fufu_curious.mp3,2.48,07c594ef3adfcd9122cb
+80,Fufu,neutral,Pick someone up.,080_Fufu_neutral.mp3,0.89,208295284fe71bc5b36c

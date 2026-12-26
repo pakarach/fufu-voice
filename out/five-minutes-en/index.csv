@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,Mimi's Five Minutes,001_Mimi_curious.mp3,1.55,f01f39952e4de2e74913
+2,Mimi,excited,"I want to play, too! It's my turn!",002_Mimi_excited.mp3,2.41,ddc7db3c1716e36b069b
+3,Mimi,angry,You've been playing for a long time!,003_Mimi_angry.mp3,2.16,3737115a47787c78e078
+4,Mimi,happy,Five minutes for everybody?,004_Mimi_happy.mp3,1.42,958d2df3eedfd2f5d09e
+5,Mimi,happy,I can wait. It's only five minutes.,005_Mimi_happy.mp3,2.23,7a98ddbef67e6abdfcb7
+6,Mimi,curious,Is it done yet?,006_Mimi_curious.mp3,0.98,e70d100cf042e485c9bf
+7,Mimi,surprised,Only three?,007_Mimi_surprised.mp3,1.04,af2a8f5f81bcd7b3bd10
+8,Mimi,sad,I counted every flower in the playground.,008_Mimi_sad.mp3,2.59,5100dcc11faddb858361
+9,Mimi,sad,I'm so old now. My whiskers reach the ground.,009_Mimi_sad.mp3,3.82,5f62e6b44f3d756f4d3d
+10,Mimi,sleepy,Five minutes is as long as a year.,010_Mimi_sleepy.mp3,2.65,5481ad1c56d6d36d8bba
+11,Mimi,surprised,No time at all? It was forever!,011_Mimi_surprised.mp3,2.84,caf560094a2e6ed2ca4b
+12,Mimi,excited,"My turn! Boom, boom, crash!",012_Mimi_excited.mp3,2.67,e455369e6deb97cc8d8d
+13,Mimi,surprised,What? That was no time at all!,013_Mimi_surprised.mp3,2.34,fe49526d596e21577867
+14,Mimi,curious,The hourglass must be broken.,014_Mimi_curious.mp3,1.94,61807a75647919284f2f
+15,Mimi,proud,And it goes fast when I'm drumming.,015_Mimi_proud.mp3,2.06,07d21c2e59fc6ca055ed
+16,Mimi,surprised,"Then how many turns did you get, Kiki?",016_Mimi_surprised.mp3,2.08,de8ea8c7b27f7b4daeb5
+17,Mimi,sorry,I said I waited so long. But you waited longer than anybody.,017_Mimi_sorry.mp3,4.47,4fbd37d37c2d74293c7b
+18,Mimi,excited,"This turn is yours, Kiki. I'll watch the hourglass.",018_Mimi_excited.mp3,3.41,d997f86e837a2403c6ff
+19,Mimi,happy,Waiting is fun when I get to watch you play.,019_Mimi_happy.mp3,2.43,1f87ed5f8fbf30ef10dc
+20,Mimi,surprised,Oh! The sand ran out! When did that happen?,020_Mimi_surprised.mp3,3.15,f2613d9889cab696d567
+21,Mimi,curious,Or... should all three of us play together?,021_Mimi_curious.mp3,2.5,0388541d9e79d9a54f6a
+22,Mimi,laugh,This is so fun! Nobody has to wait!,022_Mimi_laugh.mp3,3.6,97eadeec2f9f087c025a
+23,Mimi,surprised,That was no time at all!,023_Mimi_surprised.mp3,1.57,4cdc098c0a8a414d67db
+24,Mimi,curious,"Mr. Geo, is it done yet?",024_Mimi_curious.mp3,2.01,0394742ed1c9f04277b1
+25,Fufu,excited,"Boom, boom, boom! I love this new drum!",025_Fufu_excited.mp3,2.92,519e1b7ae10a1a7f6880
+26,Fufu,surprised,But I just started!,026_Fufu_surprised.mp3,1.33,632a631af32d155a53e4
+27,Fufu,excited,Then I'll go first! Start!,027_Fufu_excited.mp3,2.02,82a1c1b423fdacf746b6
+28,Fufu,surprised,Already? That was no time at all!,028_Fufu_surprised.mp3,2.29,0d31a5447475940b9458
+29,Fufu,happy,I'll wait right here. Easy.,029_Fufu_happy.mp3,2.04,70d796073e403f9fb68e
+30,Fufu,curious,"Kiki, is it done yet?",030_Fufu_curious.mp3,1.46,0319973e705cd9f980fb
+31,Fufu,sad,Why is the sand so slow?,031_Fufu_sad.mp3,2.31,43301c2d5b9accfac2cc
+32,Fufu,sleepy,"I sat so long, my tail fell asleep.",032_Fufu_sleepy.mp3,3.14,ecb04431da6e3cf3668d
+33,Fufu,curious,"Little sand, can you please hurry?",033_Fufu_curious.mp3,2.05,69d220a4173708601e40
+34,Fufu,surprised,No way! It was a whole year!,034_Fufu_surprised.mp3,2.48,d7efa95f578f5c177f28
+35,Fufu,proud,Yeah. It goes slow when I'm waiting.,035_Fufu_proud.mp3,2.33,0d59c0834142d7b5a4c8
+36,Fufu,curious,Every single one?,036_Fufu_curious.mp3,1.29,2964c167ab0f2edcba1b
+37,Fufu,surprised,Zero?,037_Fufu_surprised.mp3,0.8,c1831d2ba7675aec73ed
+38,Fufu,sorry,"I'm sorry, Kiki. We forgot to count you.",038_Fufu_sorry.mp3,2.86,a92ff97afb857717cc72
+39,Fufu,excited,"Wow! Kiki, you're amazing!",039_Fufu_excited.mp3,2.64,34431c45013437d5bee6
+40,Fufu,excited,I can clap along!,040_Fufu_excited.mp3,1.27,5f9dfa033a5f0f034985
+41,Fufu,laugh,"This time, waiting was no time at all, too!",041_Fufu_laugh.mp3,3.49,33fe213be8708e684bc9
+42,Fufu,excited,Let's do it!,042_Fufu_excited.mp3,1.12,b73b1f23de2fbf8ea086
+43,Fufu,excited,"One, two, three!",043_Fufu_excited.mp3,2.02,3ed9a6ff1f91576e7f24
+44,Fufu,surprised,That was no time at all!,044_Fufu_surprised.mp3,1.62,adf4db7d6c7ee794f46e
+45,Fufu,excited,"Today I learned about taking turns. Have fun while you wait, and your turn comes in no time.",045_Fufu_excited.mp3,5.25,7bb6bd235c4665685be4
+46,Fufu,happy,Let's open Fufu's sticker book!,046_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+47,Fufu,curious,"Sand trickles down inside, and it tells us the time. It's an...?",047_Fufu_curious.mp3,3.9,c62ce093f400bb38d292
+48,Fufu,neutral,Hourglass.,048_Fufu_neutral.mp3,1.0,2ef2d20c3a019a05b377
+49,Fufu,curious,You're having so much fun that it's over fast. It took...?,049_Fufu_curious.mp3,3.42,7283e7a7c7e075d23724
+50,Fufu,neutral,No time at all.,050_Fufu_neutral.mp3,1.06,4f4c0175beaa35228c2b
+51,Fufu,curious,"Fufu plays, then Mimi plays, then Kiki plays. That means we...?",051_Fufu_curious.mp3,4.75,251147248e34191f1f25
+52,Fufu,neutral,Take turns.,052_Fufu_neutral.mp3,0.92,c95c2c709484fa8a4152
+53,Kiki,proud,"Stop, you two! I brought something to help.",053_Kiki_proud.mp3,2.98,65b36cb2b002c17631cf
+54,Kiki,happy,This is an hourglass.,054_Kiki_happy.mp3,1.75,fc0490a61150e1a942ad
+55,Kiki,proud,"When the sand runs out, that's five minutes. Then you switch.",055_Kiki_proud.mp3,3.94,afaf1bfd5cc9dd379569
+56,Kiki,proud,Exactly the same. I'll watch it for you.,056_Kiki_proud.mp3,2.8,ef0f7ba23fc4de838bec
+57,Kiki,neutral,Three grains of sand have dropped.,057_Kiki_neutral.mp3,2.13,bd11be824e640d455106
+58,Kiki,laugh,They look the same to me.,058_Kiki_laugh.mp3,2.16,5406a14dd54e0d395736
+59,Kiki,excited,Time's up!,059_Kiki_excited.mp3,0.91,d88d4c61ea9641814d69
+60,Kiki,neutral,It's not even half.,060_Kiki_neutral.mp3,1.3,5230deb47bf249d0b1a5
+61,Kiki,excited,Time's up!,061_Kiki_excited.mp3,0.91,d88d4c61ea9641814d69
+62,Kiki,angry,It is not broken. I watched every single grain.,062_Kiki_angry.mp3,3.78,3461cae63129febdb18b
+63,Kiki,sad,Every single one. Since the very first turn.,063_Kiki_sad.mp3,3.72,dc046e82dad316b0c306
+64,Kiki,sad,Zero.,064_Kiki_sad.mp3,0.92,02ccc1f8657fd943b835
+65,Kiki,shy,"Well, nobody asked me.",065_Kiki_shy.mp3,2.04,6c0803efa6229e205f23
+66,Kiki,kind,"It's okay. I do like the sand. I just want to drum, too.",066_Kiki_kind.mp3,4.03,32ff8505d50a5c7d65db
+67,Kiki,excited,"Really? Boom, boom, boom-ba-da-boom!",067_Kiki_excited.mp3,3.12,152c77369ee3680458dd
+68,Kiki,curious,So the hourglass isn't broken. We're the ones who feel fast or slow.,068_Kiki_curious.mp3,4.93,2f5d7bb3c9491a0d9509
+69,Kiki,happy,"From now on, let's take turns. We can take turns with the hourglass, too.",069_Kiki_happy.mp3,4.65,5db01036278263e062be
+70,Kiki,excited,Let's do it!,070_Kiki_excited.mp3,1.04,d2e4e3eb1ebade7acc51
+71,Kiki,surprised,That was no time at all!,071_Kiki_surprised.mp3,1.76,16c8a08247bdb665ce92
+72,Kiki,excited,"Do you want a turn, Mr. Geo? We take turns.",072_Kiki_excited.mp3,3.15,dc930cec1735283515de
+73,Mr. Geo,curious,"Children, it's getting late. Time to go home.",073_MrGeo_curious.mp3,2.73,6bae4067dae3ecb7ae56
+74,Mr. Geo,laugh,You've been playing all day long!,074_MrGeo_laugh.mp3,3.12,1d47a9dfbc008703bd70
+75,Mr. Geo,happy,All right. Just five minutes.,075_MrGeo_happy.mp3,2.2,bc43f739936b41791740
+76,Mr. Geo,surprised,I just started!,076_MrGeo_surprised.mp3,1.29,e09782570fc51f5f564a

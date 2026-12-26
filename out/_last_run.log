@@ -1,3 +1,5 @@
+/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
 after-you-en lines 86 generated 0 errors 0
 after-you-th lines 86 generated 0 errors 0
 big-boom-en lines 97 generated 0 errors 0
@@ -88,6 +90,8 @@ dino-theme-title2-en lines 2 generated 0 errors 0
 dino-theme-title2-th lines 2 generated 0 errors 0
 do-not-press-en lines 124 generated 0 errors 0
 do-not-press-th lines 124 generated 0 errors 0
+doctor-fufu-en lines 82 generated 81 errors 0
+doctor-fufu-th lines 82 generated 81 errors 0
 eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
 empty-shop-en lines 118 generated 0 errors 0
@@ -98,6 +102,8 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
+five-minutes-en lines 76 generated 73 errors 0
+five-minutes-th lines 76 generated 72 errors 0
 floor-lava-en lines 132 generated 0 errors 0
 floor-lava-th lines 132 generated 0 errors 0
 follow-shade-en lines 101 generated 0 errors 0
@@ -109,6 +115,8 @@ forgot-what-th lines 107 generated 0 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
+fun-train-en lines 80 generated 78 errors 0
+fun-train-th lines 80 generated 78 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
 glass-glove-en lines 122 generated 0 errors 0
@@ -121,6 +129,8 @@ hold-hands-ice-en lines 101 generated 0 errors 0
 hold-hands-ice-th lines 101 generated 0 errors 0
 hold-hands-ice-v2-en lines 122 generated 0 errors 0
 hold-hands-ice-v2-th lines 122 generated 0 errors 0
+honest-tail-en lines 81 generated 79 errors 0
+honest-tail-th lines 81 generated 78 errors 0
 igloo-en lines 88 generated 0 errors 0
 igloo-th lines 88 generated 0 errors 0
 igloo-title-en lines 1 generated 0 errors 0
@@ -185,12 +195,16 @@ no-mustache-en lines 82 generated 0 errors 0
 no-mustache-th lines 82 generated 0 errors 0
 nose-guest-en lines 89 generated 0 errors 0
 nose-guest-th lines 89 generated 0 errors 0
+ollie-cloud-en lines 83 generated 80 errors 0
+ollie-cloud-th lines 83 generated 79 errors 0
 ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
 one-missing-en lines 126 generated 0 errors 0
 one-missing-th lines 126 generated 0 errors 0
+one-umbrella-en lines 80 generated 79 errors 0
+one-umbrella-th lines 80 generated 79 errors 0
 oops-dance-en lines 117 generated 0 errors 0
 oops-dance-th lines 117 generated 0 errors 0
 opposite-day-en lines 91 generated 0 errors 0
@@ -219,6 +233,8 @@ santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
 say-banana-th lines 102 generated 0 errors 0
+sea-calling-en lines 76 generated 74 errors 0
+sea-calling-th lines 76 generated 74 errors 0
 seat-saved-en lines 122 generated 0 errors 0
 seat-saved-th lines 122 generated 0 errors 0
 secret-house-en lines 126 generated 0 errors 0
@@ -249,6 +265,8 @@ stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
 swallowed-seed-en lines 133 generated 0 errors 0
 swallowed-seed-th lines 133 generated 0 errors 0
+teacher-kiki-en lines 75 generated 73 errors 0
+teacher-kiki-th lines 75 generated 74 errors 0
 tell-her-en lines 123 generated 0 errors 0
 tell-her-th lines 123 generated 0 errors 0
 test-snowy-th lines 15 generated 0 errors 0
@@ -327,5 +345,5 @@ workout-tour-japan-en lines 59 generated 0 errors 0
 workout-tour-japan-th lines 59 generated 0 errors 0
 workout-tour-thailand-en lines 46 generated 0 errors 0
 workout-tour-thailand-th lines 46 generated 0 errors 0
-yawn-chain-en lines 82 generated 80 errors 0
-yawn-chain-th lines 82 generated 80 errors 0
+yawn-chain-en lines 82 generated 0 errors 0
+yawn-chain-th lines 82 generated 0 errors 0

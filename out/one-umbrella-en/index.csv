@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,curious,One Little Umbrella,001_Toby1x_curious.mp3,1.3,41fbb169d0cb7c0342c2
+2,Toby1x,proud,This is my brand-new umbrella!,002_Toby1x_proud.mp3,1.84,d361a4c31cf63fa4fa0e
+3,Toby1x,sad,But it never rains. I've been waiting for three days.,003_Toby1x_sad.mp3,3.58,5e4c7faf8d5cccc36ecc
+4,Toby1x,excited,Plip! A drop fell on my nose!,004_Toby1x_excited.mp3,2.01,27d333b338401de0321f
+5,Toby1x,cheer,It's raining! Yay! Umbrella up!,005_Toby1x_cheer.mp3,2.38,556485b710461a8d06b8
+6,Toby1x,kind,"Mimi, come under my umbrella.",006_Toby1x_kind.mp3,1.86,08eca7819ca9322de34c
+7,Toby1x,proud,My umbrella is the best in the world.,007_Toby1x_proud.mp3,2.3,ff3a82658eb172eb23a9
+8,Toby1x,surprised,"Ollie, you're so big. Will you fit?",008_Toby1x_surprised.mp3,2.22,9fa14a0b4b7a310cd251
+9,Toby1x,scared,My bottom is out in the rain!,009_Toby1x_scared.mp3,1.87,cd4dd6b185d596236717
+10,Toby1x,scared,We're full!,010_Toby1x_scared.mp3,0.99,49b97485ab008e752375
+11,Toby1x,proud,That's because my umbrella works so well.,011_Toby1x_proud.mp3,2.12,9fa418ac2c26389ace81
+12,Toby1x,curious,"I can still hear it. Shhh, shhh.",012_Toby1x_curious.mp3,2.14,c9d40e993d26bfd7ebfa
+13,Toby1x,shy,Mine. It won't roll up.,013_Toby1x_shy.mp3,2.19,8f185551158c9aba41ba
+14,Toby1x,excited,"All together now. Left, right, left!",014_Toby1x_excited.mp3,2.42,67b6431a8c2897be1367
+15,Toby1x,scared,"Stop, stop! The umbrella is tipping!",015_Toby1x_scared.mp3,2.14,c335e003690bd0dd80b6
+16,Toby1x,sad,I'm sorry. My umbrella is too small.,016_Toby1x_sad.mp3,2.52,b54bebda3c8ca5a50bca
+17,Toby1x,curious,Really? Nobody is mad at me?,017_Toby1x_curious.mp3,2.11,1c180a9cd305f4279aa8
+18,Toby1x,happy,"Let's tell a story, right here under the umbrella.",018_Toby1x_happy.mp3,2.42,919a182e061ebf6629b6
+19,Toby1x,excited,"Bao Bao, get out of the rain!",019_Toby1x_excited.mp3,1.66,f7451afb622146e3f61f
+20,Toby1x,sad,So there's no rain. I guess I'll close it.,020_Toby1x_sad.mp3,2.92,f0f15ef2333b8f1ab836
+21,Toby1x,curious,Why not? It isn't raining.,021_Toby1x_curious.mp3,1.69,d43aac1cbaf1e219f567
+22,Toby1x,happy,Really? You really want to stay under my umbrella?,022_Toby1x_happy.mp3,2.79,16509c3bb0f8c856442d
+23,Toby1x,excited,Of course! Squeeze in!,023_Toby1x_excited.mp3,1.69,ad8037cdb1f2147f6085
+24,Toby1x,cheer,It's really raining!,024_Toby1x_cheer.mp3,1.57,e9dfe7cb86b968aa5abb
+25,Mimi,kind,"The sky is so clear today, Toby.",025_Mimi_kind.mp3,2.43,1afcd706bdc01e7945ba
+26,Mimi,scared,Eek! My bow is getting wet!,026_Mimi_scared.mp3,2.27,71cd0788382193d82607
+27,Mimi,happy,Thank you! There's just room for two.,027_Mimi_happy.mp3,2.35,e5f5ec58ffcb297e1138
+28,Mimi,scared,"Ooh, what a squeeze!",028_Mimi_scared.mp3,1.84,00190ee5d161e6dd8834
+29,Mimi,curious,"Everybody, breathe in together.",029_Mimi_curious.mp3,1.92,fe76b0d3500d0e26dad8
+30,Mimi,scared,We're full!,030_Mimi_scared.mp3,1.0,defe61c3e18f38999998
+31,Mimi,scared,"Hurry, Fufu, or you'll catch a cold!",031_Mimi_scared.mp3,2.49,5e31686c08012ce20c0e
+32,Mimi,shy,Who's standing on my foot?,032_Mimi_shy.mp3,1.71,b58469b414d337eb7eab
+33,Mimi,scared,Whose left?,033_Mimi_scared.mp3,1.04,50374258e3a76f0758ed
+34,Mimi,laugh,Half a step.,034_Mimi_laugh.mp3,1.62,5ed1fdcd1c89d9550098
+35,Mimi,happy,"It is. Toby, your cheek is so soft.",035_Mimi_happy.mp3,3.49,2be3e3d2a52f32190605
+36,Mimi,curious,"But we can hear it! Shhh, shhh!",036_Mimi_curious.mp3,2.22,760ca1665da8f8088ff8
+37,Mimi,shy,"Um, Toby? Don't close it yet, okay?",037_Mimi_shy.mp3,2.89,63aaf9f6a4fc7056ab21
+38,Mimi,kind,I liked it when we were close together.,038_Mimi_kind.mp3,2.02,c549f14095893b23ec47
+39,Mimi,whisper,And it was full of friends.,039_Mimi_whisper.mp3,1.97,6728ccbb6ac2e55951d7
+40,Ollie,excited,Wait for me! Wait for me!,040_Ollie_excited.mp3,1.99,540066dab390c64e3395
+41,Ollie,shy,I'll make myself very small.,041_Ollie_shy.mp3,2.08,551caf7e7d1797a04ee0
+42,Ollie,happy,So is my trunk.,042_Ollie_happy.mp3,1.37,d57e44213a009a79d948
+43,Ollie,scared,We're full!,043_Ollie_scared.mp3,0.93,7789a7c9ed81d1caf36f
+44,Ollie,curious,It's been raining for so long.,044_Ollie_curious.mp3,2.28,0183d3739e7702471c93
+45,Ollie,sorry,That's me. Sorry.,045_Ollie_sorry.mp3,1.78,13afe61339974bae436f
+46,Ollie,curious,Should we walk to Fufu's house? It's right there.,046_Ollie_curious.mp3,2.73,fc65035ac3340f845552
+47,Ollie,scared,That's my foot!,047_Ollie_scared.mp3,1.22,e77535af84f11ee53682
+48,Ollie,curious,How far did we get?,048_Ollie_curious.mp3,1.21,c04b65cba12ca72cde6f
+49,Ollie,happy,But it's warm when we're close.,049_Ollie_happy.mp3,1.86,6eebe03278666330d6df
+50,Ollie,laugh,We were hiding from a watering can?,050_Ollie_laugh.mp3,3.07,448e662875fb13d4ca6a
+51,Ollie,shy,"Me, too. I never get to fit in small places.",051_Ollie_shy.mp3,3.75,e3e7debd59d9ba4d443e
+52,Ollie,laugh,Now we're a crab with ten legs!,052_Ollie_laugh.mp3,3.22,34e5f59242a1d20dfeb2
+53,Fufu,excited,"Here I come! Let me in, too!",053_Fufu_excited.mp3,2.22,f6069b09cb62677bf82d
+54,Fufu,curious,Huh? But it's not wet out here.,054_Fufu_curious.mp3,2.19,64748ee4f6130cdbe02b
+55,Fufu,curious,All the way over here?,055_Fufu_curious.mp3,1.32,05a42e633ff8f8013289
+56,Fufu,happy,Okay! Squeeze!,056_Fufu_happy.mp3,1.63,f0c709af4f133dacccb0
+57,Fufu,proud,Four of us! Like eggs in a nest.,057_Fufu_proud.mp3,2.41,8ba7cf74eb5357eb0904
+58,Fufu,scared,Whose tail is tickling my nose?,058_Fufu_scared.mp3,2.11,45c8023ecb6249be5ed2
+59,Fufu,laugh,Ha ha! We're a crab with eight legs!,059_Fufu_laugh.mp3,3.17,d24fb73b491d815d8f01
+60,Fufu,kind,It's not too small. There's just a lot of us.,060_Fufu_kind.mp3,2.85,9cb73db4890c8f51be26
+61,Fufu,whisper,"Once upon a time, it rained and never stopped.",061_Fufu_whisper.mp3,3.72,8ed9efc50353126a559d
+62,Fufu,surprised,A watering can!,062_Fufu_surprised.mp3,1.34,10a2c30b046ca7b8b6e3
+63,Fufu,laugh,No wonder it was dry out there!,063_Fufu_laugh.mp3,2.57,ffc8438380812d9e184e
+64,Fufu,happy,And I want to hear the rest of the story.,064_Fufu_happy.mp3,1.97,a9313b7f930fe63f7690
+65,Fufu,whisper,"Once upon a time, there was one little umbrella.",065_Fufu_whisper.mp3,3.6,17c43a65bf29b0735ada
+66,Fufu,excited,Today I learned that a tiny space feels cozy when it's full of friends!,066_Fufu_excited.mp3,3.95,75c86f1ae35f4e42bb37
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,It's raining! Open it over your head to stay dry. It's an...?,068_Fufu_curious.mp3,3.68,f87670a1855296325ad8
+69,Fufu,neutral,Umbrella.,069_Fufu_neutral.mp3,0.79,43691c1b1b758dcfdfed
+70,Fufu,curious,"There's only a little room, but we all want in. So we...?",070_Fufu_curious.mp3,3.51,a3de2525ad027e853803
+71,Fufu,neutral,Squeeze in.,071_Fufu_neutral.mp3,0.93,71252dde6b0eaf4d8ae8
+72,Fufu,curious,"Cheek to cheek, nice and warm. We are...?",072_Fufu_curious.mp3,2.88,cdfbf7ad753ff4805483
+73,Fufu,neutral,Close together.,073_Fufu_neutral.mp3,0.98,9fd35d9aa6ebcd56933a
+74,Bao Bao,happy,"La, la, la. Watering the flowers.",074_BaoBao_happy.mp3,3.06,9cf5c3a1818b59671fec
+75,Bao Bao,curious,Huh? Why are you all in a pile?,075_BaoBao_curious.mp3,2.62,9ba30de66bdeb9ae67f9
+76,Bao Bao,curious,What rain? It's a sunny day.,076_BaoBao_curious.mp3,2.45,e03b9da5724e2abd1287
+77,Bao Bao,surprised,Oh! That's my watering can.,077_BaoBao_surprised.mp3,2.31,ce540e3ac415e89664e9
+78,Bao Bao,sorry,I got you all wet. I'm sorry.,078_BaoBao_sorry.mp3,2.85,5d8a6bf6efa6def368c3
+79,Bao Bao,excited,"Me, too! Is there room?",079_BaoBao_excited.mp3,2.15,3a3e9714ff3ed3287fe7
+80,Bao Bao,surprised,"Plip. Hey, that wasn't me this time.",080_BaoBao_surprised.mp3,2.92,1961d6f8335a7516ab8d

@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,proud,Doctor Fufu Is Here,001_Fufu_proud.mp3,1.73,1b1799e672c7f0aae48a
+2,Fufu,excited,Doctor Fufu's clinic is open!,002_Fufu_excited.mp3,2.29,9e8ed43da263b9965bb5
+3,Fufu,proud,"I have four star bandages. Stick one on, and you're all better!",003_Fufu_proud.mp3,3.7,d596001719dfd67958d3
+4,Fufu,curious,Where? Let the doctor see.,004_Fufu_curious.mp3,1.72,ad013aeda23f2aaf9c93
+5,Fufu,kind,Hold still. There!,005_Fufu_kind.mp3,1.65,bea320e08c3d0333adfb
+6,Fufu,proud,"Next patient, please!",006_Fufu_proud.mp3,1.47,92edc94d84b40a080fb2
+7,Fufu,curious,A dizzy propeller. That's very rare.,007_Fufu_curious.mp3,2.76,9b92d5d71b6cf7dff91e
+8,Fufu,kind,I'll put it on your cheek. There!,008_Fufu_kind.mp3,1.94,5a3e67a049e1a36d852a
+9,Fufu,curious,What's the matter?,009_Fufu_curious.mp3,0.93,6fcbf20efd4a05496c2f
+10,Fufu,laugh,The doctor believes you. There!,010_Fufu_laugh.mp3,2.79,6017b4a8c0002c64ecaf
+11,Fufu,shy,"No, no. My nose just tickles.",011_Fufu_shy.mp3,2.42,08894506d9b0ded01155
+12,Fufu,proud,Doctors don't get sick. Doctors make other people better.,012_Fufu_proud.mp3,3.59,d47e50c266c3f11a24ae
+13,Fufu,happy,That's because I'm proud.,013_Fufu_happy.mp3,1.54,15a111ff19028bdd4f41
+14,Fufu,curious,I have one star left. Is anybody really hurt?,014_Fufu_curious.mp3,3.29,d6cff04b5b8e7930ec1a
+15,Fufu,scared,One at a time. The doctor is... a little dizzy.,015_Fufu_scared.mp3,3.87,3dd8de76bc52e17a4ece
+16,Fufu,sleepy,I'm okay. I'll just lean on the sofa a little.,016_Fufu_sleepy.mp3,3.12,967089555c7b258c5086
+17,Fufu,sad,I'm not pretending.,017_Fufu_sad.mp3,1.46,0532a7f877091f3a31c4
+18,Fufu,sad,I didn't want to scare you. So I didn't tell anyone.,018_Fufu_sad.mp3,3.31,78be45f4a4e6b39f4fe6
+19,Fufu,laugh,My face is full of stars!,019_Fufu_laugh.mp3,2.76,701934603eae6fa9adfc
+20,Fufu,shy,The truth is... they're just stickers.,020_Fufu_shy.mp3,2.88,d5d66530cf374be955c4
+21,Fufu,sad,But what about the clinic? Who will take care of everyone?,021_Fufu_sad.mp3,3.29,13838a19777940e66006
+22,Fufu,happy,"I'm so cozy. Thank you, doctors.",022_Fufu_happy.mp3,2.67,877f2210fe84d770eaef
+23,Fufu,sleepy,Doctor Fufu is closed for today.,023_Fufu_sleepy.mp3,2.65,7d6a5d7ca8a123fdd506
+24,Fufu,excited,I'm all better! I'm strong again!,024_Fufu_excited.mp3,2.41,182cda47c1caaceacee2
+25,Fufu,kind,You all made me better. You took care of me.,025_Fufu_kind.mp3,3.05,3d800a0a0e2dc3fcbb27
+26,Fufu,surprised,The last star bandage!,026_Fufu_surprised.mp3,1.88,73b19406addce7e09fe1
+27,Fufu,excited,"Next patient, please!",027_Fufu_excited.mp3,1.41,9cfe60a2cfe9942349c1
+28,Fufu,excited,"Today I learned to take care of each other. If you feel sick, tell a grown-up, and let someone take care of you, too.",028_Fufu_excited.mp3,6.45,94461c33436f9159496a
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,"When you get a little cut, you put this on it. It's a...?",030_Fufu_curious.mp3,3.13,082340c45eba691480fb
+31,Fufu,neutral,Bandage.,031_Fufu_neutral.mp3,0.82,d038bae0160a65ea1fa2
+32,Fufu,curious,"You feel sick, and your forehead is very hot. You have a...?",032_Fufu_curious.mp3,3.96,78eb37ecde228f823572
+33,Fufu,neutral,Fever.,033_Fufu_neutral.mp3,0.6,053f01d6322d40f09d00
+34,Fufu,curious,Your friends bring you water and a blanket. That's how we...?,034_Fufu_curious.mp3,3.27,0751c673e2d08308489c
+35,Fufu,neutral,Take care of each other.,035_Fufu_neutral.mp3,1.15,fcbb47556fb7785b3a73
+36,Bao Bao,happy,"Doctor, it hurts right here.",036_BaoBao_happy.mp3,2.77,45209181bb40e9da63d2
+37,Bao Bao,shy,"Um... my cheek, maybe?",037_BaoBao_shy.mp3,2.38,f9f12a73bd704e8ddab9
+38,Bao Bao,excited,I'm all better! And it's pretty!,038_BaoBao_excited.mp3,2.96,a74bf8990edaa786fa52
+39,Bao Bao,laugh,That's not a real sickness!,039_BaoBao_laugh.mp3,2.85,58b809ec56ade66bad68
+40,Bao Bao,curious,"Your cheeks look red, Doctor.",040_BaoBao_curious.mp3,2.14,aaeb92cc6f76b093e47a
+41,Bao Bao,excited,"My other cheek hurts, too!",041_BaoBao_excited.mp3,2.15,dfc7c78cca2f71256d52
+42,Bao Bao,curious,Are you pretending to be sick now?,042_BaoBao_curious.mp3,2.22,0669f48235d5402018f0
+43,Bao Bao,surprised,Feel his forehead! He's burning up! He has a fever!,043_BaoBao_surprised.mp3,4.15,852931e58eea62f7f3a1
+44,Bao Bao,kind,You took care of us all day long.,044_BaoBao_kind.mp3,2.6,d933df3248332eed3fa9
+45,Bao Bao,sorry,But none of us was really hurt.,045_BaoBao_sorry.mp3,2.29,760a18b5f2417db33b96
+46,Bao Bao,kind,"Mine, too. There!",046_BaoBao_kind.mp3,1.97,c607a0eefda45caf02c5
+47,Bao Bao,curious,But he's still hot.,047_BaoBao_curious.mp3,1.66,304d2c6fd501d65392b3
+48,Bao Bao,happy,I'll get you some water.,048_BaoBao_happy.mp3,1.35,600ba457a09bb6e02b3a
+49,Bao Bao,kind,"Today, you're the patient. We're the doctors.",049_BaoBao_kind.mp3,3.53,75664a0ecee83cc8a4d7
+50,Bao Bao,happy,Yay! The doctor is back!,050_BaoBao_happy.mp3,2.28,b293c9c67e463a27ae08
+51,Bao Bao,excited,"Next patient, please!",051_BaoBao_excited.mp3,1.61,ed911b475f974a241926
+52,Toby1x,excited,"My propeller hurts. It spins so much, it got dizzy.",052_Toby1x_excited.mp3,3.3,6b65f7691929b701db9d
+53,Toby1x,excited,I'm not dizzy anymore! You're a great doctor!,053_Toby1x_excited.mp3,2.85,4f0eedc7a9ee1cdbd180
+54,Toby1x,curious,"Doctor, did you just sneeze?",054_Toby1x_curious.mp3,1.61,939d427f58557ad748c0
+55,Toby1x,excited,Me! I got another boo-boo!,055_Toby1x_excited.mp3,1.94,87e474d0a7b128951dbf
+56,Toby1x,laugh,Dizzy! Just like my propeller!,056_Toby1x_laugh.mp3,2.56,3147dd57d39b5d2fa17d
+57,Toby1x,scared,What do we do? The doctor is sick! Who's going to be the doctor?,057_Toby1x_scared.mp3,3.58,daa0aec994399cd259be
+58,Toby1x,kind,You can have my star back. There!,058_Toby1x_kind.mp3,1.97,f0e4399d7b41ac1e60f0
+59,Toby1x,surprised,Huh? The stars don't work?,059_Toby1x_surprised.mp3,1.85,3ef96ce1b4d5e771cde5
+60,Toby1x,excited,I'll fan you! My propeller can help!,060_Toby1x_excited.mp3,2.04,7a6287452ac445371703
+61,Toby1x,whisper,Shh. The patient is asleep.,061_Toby1x_whisper.mp3,2.22,41cf7890bc219f988bc5
+62,Toby1x,happy,Did my star make you better?,062_Toby1x_happy.mp3,1.39,86717814aca701a1cc25
+63,Toby1x,excited,"Next patient, please!",063_Toby1x_excited.mp3,1.28,a1efd089d0d354abbab1
+64,Mimi,excited,"I want a star, too! I mean... I'm sick, too.",064_Mimi_excited.mp3,3.49,9fe73736b74f4cc875af
+65,Mimi,proud,I have a case of being too pretty.,065_Mimi_proud.mp3,2.21,ae5b72f2db8f8c4a4d6d
+66,Mimi,happy,"Thank you, Doctor.",066_Mimi_happy.mp3,1.1,05a5f37d4edbbe86e55e
+67,Mimi,excited,I'm too pretty again!,067_Mimi_excited.mp3,1.57,5afd1bfee4baa6c234e0
+68,Mimi,curious,"Why are you shivering, Doctor?",068_Mimi_curious.mp3,1.64,cf324c7ed154591aae4a
+69,Mimi,scared,It's a real fever. It's not a game.,069_Mimi_scared.mp3,2.81,9e89d9b692e07f89e973
+70,Mimi,sorry,We used up all your stars.,070_Mimi_sorry.mp3,2.06,b9e88ee34f4bae22fbea
+71,Mimi,kind,And mine. Now you're the pretty one.,071_Mimi_kind.mp3,2.45,77a267604a5d3d103dfd
+72,Mimi,proud,Then we have to tell a grown-up! I'll get Mr. Geo!,072_Mimi_proud.mp3,3.34,cf49a5a9c33f4accb8a9
+73,Mimi,kind,I'll cover you with a blanket.,073_Mimi_kind.mp3,1.41,5b5beace0f05c0b45b87
+74,Mimi,happy,We take care of each other. Everybody gets a turn.,074_Mimi_happy.mp3,3.02,ab2dbb665ec49eb4aef9
+75,Mimi,excited,I have something for the doctor.,075_Mimi_excited.mp3,1.61,9e2dc2e4d77683a7d144
+76,Mimi,excited,"Next patient, please!",076_Mimi_excited.mp3,1.47,40af8b4f3d0f1daf0338
+77,Mr. Geo,kind,Thank you for coming to get me right away.,077_MrGeo_kind.mp3,1.97,1081558716dc38246bdb
+78,Mr. Geo,neutral,Fufu has a cold. He needs lots of rest and lots of water.,078_MrGeo_neutral.mp3,4.24,12a1ca13bd76d1132a5a
+79,Mr. Geo,kind,I called your mommy. She'll be here soon.,079_MrGeo_kind.mp3,2.35,9e9120eddeffa846c763
+80,Mr. Geo,kind,Even a great doctor has to let other people take care of him.,080_MrGeo_kind.mp3,3.24,6d5807baeb7a4b307c33
+81,Mr. Geo,scared,Ah... ah... achoo!,081_MrGeo_scared.mp3,2.37,f79ff045de72e2c2a588
+82,Mr. Geo,laugh,"Could I have my star on my nose, please?",082_MrGeo_laugh.mp3,3.17,30feaa660bd215099b82

@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,Fufu's Tail Can't Fib,001_Ollie_curious.mp3,2.2,fc8d38b0a519ef4b9f76
+2,Ollie,happy,"Fufu, do you want the first turn on the swing?",002_Ollie_happy.mp3,2.65,cc774d72939d51e7ef9c
+3,Ollie,curious,Huh? But your tail is going wild.,003_Ollie_curious.mp3,2.65,f44f7d16fb27498c0709
+4,Ollie,laugh,Your tail says a whole lot.,004_Ollie_laugh.mp3,3.06,67899718d84e5d5f6e0a
+5,Ollie,surprised,It's not moving.,005_Ollie_surprised.mp3,1.21,539d35a042f31ff72919
+6,Ollie,excited,Wow! It's spinning like a fan!,006_Ollie_excited.mp3,2.66,8cb66a2024498c933a31
+7,Ollie,whisper,The tail isn't moving.,007_Ollie_whisper.mp3,1.69,730b71d9171f4e057dc0
+8,Ollie,curious,How? It's the fluffiest tail there is.,008_Ollie_curious.mp3,2.89,0500f6060fdf69540e39
+9,Ollie,happy,"Fufu, here comes some warm bread!",009_Ollie_happy.mp3,2.77,edab9e543f352b5c4c58
+10,Ollie,kind,"Fufu, does it feel good to hide it?",010_Ollie_kind.mp3,2.65,83749755dfb8a102838a
+11,Ollie,shy,"You know, my ears talk, too.",011_Ollie_shy.mp3,2.53,70a9cf59081012314d27
+12,Ollie,sad,"When I'm sad, they droop all by themselves.",012_Ollie_sad.mp3,3.38,09af3e419990634bea55
+13,Ollie,kind,"If my ears didn't tell you, you'd never know.",013_Ollie_kind.mp3,2.92,62ae0005ca9f9b76a26b
+14,Ollie,laugh,Your mouth. It tells everything.,014_Ollie_laugh.mp3,3.73,5096381dd3ac7d45288b
+15,Ollie,happy,But a tail can only tell half a feeling.,015_Ollie_happy.mp3,2.6,b8c1abd056cf9999869d
+16,Ollie,excited,Look! The tail is wagging!,016_Ollie_excited.mp3,2.16,f97eb66b40965e86dad8
+17,Ollie,shy,Why is everybody looking at me?,017_Ollie_shy.mp3,1.98,fee9f43ac7fd204c28ec
+18,Ollie,surprised,It's heavy. I can only see flowers.,018_Ollie_surprised.mp3,3.12,acbf9a06d81084202fb4
+19,Ollie,happy,Am I pretty?,019_Ollie_happy.mp3,0.97,a5234a6f0444486e7115
+20,Ollie,laugh,There goes the fan!,020_Ollie_laugh.mp3,2.28,f307c0eb449cca8d36d7
+21,Ollie,happy,"Fufu, do you want the first turn on the swing?",021_Ollie_happy.mp3,2.65,cc774d72939d51e7ef9c
+22,Ollie,laugh,"This time, your mouth and your tail agree!",022_Ollie_laugh.mp3,3.78,489f2c256ecd73cfd139
+23,Fufu,kind,"No, thanks. You go first.",023_Fufu_kind.mp3,1.75,0fd37657f6caa4340aec
+24,Fufu,surprised,My tail? I didn't tell it to do that!,024_Fufu_surprised.mp3,2.51,f6c71184aedbe24bdd65
+25,Fufu,shy,"Um, just a teeny bit.",025_Fufu_shy.mp3,2.07,76a7d93858d3aad22823
+26,Fufu,curious,Interview my tail?,026_Fufu_curious.mp3,1.41,5cb8ff92ea5bf41e1b95
+27,Fufu,scared,Stop! My bottom is going to take off!,027_Fufu_scared.mp3,2.65,d2772152d1f74ef3392e
+28,Fufu,shy,"Oh, wow. It's, um, very pretty, Mimi.",028_Fufu_shy.mp3,3.25,cedc5710a5bd9aee899c
+29,Fufu,scared,Nothing! It didn't say anything!,029_Fufu_scared.mp3,2.13,9cbd65b2bd41adebb02b
+30,Fufu,sad,"Mimi, I, um.",030_Fufu_sad.mp3,2.0,e76433d30e08f49855b2
+31,Fufu,sad,You mean old tail. Why didn't you wag?,031_Fufu_sad.mp3,3.32,32f04d46d3c79a685e94
+32,Fufu,proud,I'll hide my tail. Nobody will ever see it again.,032_Fufu_proud.mp3,2.99,1fc50225ce13b5751acf
+33,Fufu,excited,I'll walk backward!,033_Fufu_excited.mp3,1.33,6ea381a90bce97deac48
+34,Fufu,shy,I like walking this way.,034_Fufu_shy.mp3,1.49,745fb88c352cbd02ff63
+35,Fufu,proud,I'm not telling!,035_Fufu_proud.mp3,1.13,e5bd1a04d4c98e8f6bae
+36,Fufu,scared,"No, tail! Don't you dare!",036_Fufu_scared.mp3,2.16,f70945ce56741163ad7c
+37,Fufu,sad,No. And now my back hurts.,037_Fufu_sad.mp3,2.6,104fe1a2653bb62a6432
+38,Fufu,surprised,"That's right! And when I see that, I always hug you.",038_Fufu_surprised.mp3,3.41,f97c71a6d82c0b2ed1f8
+39,Fufu,curious,So my tail tells my feelings for me?,039_Fufu_curious.mp3,2.33,8a9372d7e44fffccc63a
+40,Fufu,excited,"The other half, I have to say myself!",040_Fufu_excited.mp3,2.47,f7140e3afd9232e5a4f7
+41,Fufu,shy,"Mimi, I want to be honest with you.",041_Fufu_shy.mp3,2.5,a61060d3e399243b8931
+42,Fufu,sorry,This hat is too big for me. It covers my eyes.,042_Fufu_sorry.mp3,3.61,37bf54aaee943f9715f5
+43,Fufu,kind,No! And I'm so happy you made it for me.,043_Fufu_kind.mp3,2.79,b6de665b50e553fa9117
+44,Fufu,laugh,"The ears say, I love it!",044_Fufu_laugh.mp3,2.66,0bc17a40ef92136a7e3d
+45,Fufu,shy,I'd like one little tiny bow.,045_Fufu_shy.mp3,2.3,3c78e0f7087c0c286d64
+46,Fufu,excited,On my tail! It earned it!,046_Fufu_excited.mp3,2.07,725c39203af1c1d5f4ee
+47,Fufu,excited,"Yes! Yes, I do!",047_Fufu_excited.mp3,1.75,26a83827d727a29bb5d5
+48,Fufu,excited,"Today I learned that I can tell my friends how I feel, and say it kindly!",048_Fufu_excited.mp3,4.06,9f9bdf6d1b38b8889574
+49,Fufu,happy,Let's open Fufu's sticker book!,049_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+50,Fufu,curious,"When I'm happy, my tail goes side to side. That's a...?",050_Fufu_curious.mp3,3.5,18b434fea5dc13879f1c
+51,Fufu,neutral,Wag.,051_Fufu_neutral.mp3,0.68,9187afae0366d2001cf4
+52,Fufu,curious,"Happy, sad, and scared live inside us. Each one is a...?",052_Fufu_curious.mp3,4.28,8a53fe86a415cd0a15c9
+53,Fufu,neutral,Feeling.,053_Fufu_neutral.mp3,0.65,eb6d99ec1a0708ad9531
+54,Fufu,curious,"We don't have to pretend. We can speak kindly, and...?",054_Fufu_curious.mp3,3.42,704f7a40945f1b9833dd
+55,Fufu,neutral,Be honest.,055_Fufu_neutral.mp3,0.86,26011a5ad509d8005208
+56,Kiki,excited,A wagging tail means happy! You do want to swing!,056_Kiki_excited.mp3,3.65,9d2b4713df012716d1eb
+57,Kiki,curious,A tail that talks! I need to interview it.,057_Kiki_curious.mp3,3.15,fc55b6bc9d2581c06e80
+58,Kiki,excited,"Mr. Tail, do you like bananas?",058_Kiki_excited.mp3,2.44,79332da8a75b6b76b351
+59,Kiki,excited,How about bones?,059_Kiki_excited.mp3,1.55,a3afe2323b0493a9ca0f
+60,Kiki,whisper,"Mr. Tail, is it pretty?",060_Kiki_whisper.mp3,2.11,33cd7df585244e5f138d
+61,Kiki,proud,"Fufu's tail can't fib. If he doesn't like it, it won't wag.",061_Kiki_proud.mp3,4.37,695b7e8dca51f2146a9e
+62,Kiki,curious,Why are you walking like a crab?,062_Kiki_curious.mp3,2.01,1160caca48aeafe9ef90
+63,Kiki,laugh,Is it wagging? I can't see it at all.,063_Kiki_laugh.mp3,3.37,9e3296deea8d94c5449a
+64,Kiki,laugh,I hear something thumping behind you.,064_Kiki_laugh.mp3,2.93,96d78f745c9506660bf0
+65,Kiki,curious,What about me? What tells my feelings?,065_Kiki_curious.mp3,2.74,271309d1064bd20589af
+66,Kiki,curious,But what do we do with this great big hat?,066_Kiki_curious.mp3,2.67,9e7f138502ebbaf9147f
+67,Kiki,surprised,Ollie's ears are flapping!,067_Kiki_surprised.mp3,1.93,b57815928f5ce934a930
+68,Kiki,excited,"Mr. Tail, do you like your bow?",068_Kiki_excited.mp3,2.3,3839b1ef841f2b9c3d8f
+69,Kiki,laugh,There goes the fan!,069_Kiki_laugh.mp3,2.07,7450893d0d68e305cdc6
+70,Mimi,excited,"Everybody, look! I made a hat for Fufu!",070_Mimi_excited.mp3,2.89,f09f3dbd53db2722af7b
+71,Mimi,proud,It has ten flowers and one giant bow.,071_Mimi_proud.mp3,3.14,e2c8d755c597cba71dfe
+72,Mimi,curious,The tail? What did the tail say?,072_Mimi_curious.mp3,2.4,d830efc0a3695aa10cda
+73,Mimi,sad,So you don't like my hat.,073_Mimi_sad.mp3,1.64,9876b9fc21afbd47ff40
+74,Mimi,sad,It's okay. I'll go sit over there.,074_Mimi_sad.mp3,2.38,4ac95e4c8d34e5f50f04
+75,Mimi,surprised,Oh! So it's not that it's ugly?,075_Mimi_surprised.mp3,2.35,6ee4ccd87313e0e9541f
+76,Mimi,happy,It is! It's wagging like crazy!,076_Mimi_happy.mp3,2.78,73160797ae2332cc24be
+77,Mimi,curious,Who has the biggest head here?,077_Mimi_curious.mp3,1.78,5b8d306aedd1a850f7ef
+78,Mimi,excited,It's a perfect fit!,078_Mimi_excited.mp3,1.52,b040d71ab570f0de7e4f
+79,Mimi,kind,"And you, Fufu? Tell me honestly. What would you like?",079_Mimi_kind.mp3,3.6,870c965888c3fef737bf
+80,Mimi,happy,You got it! Where should I tie it?,080_Mimi_happy.mp3,2.06,8e2aa5b428d3f5bf822a
+81,Mimi,laugh,There goes the fan!,081_Mimi_laugh.mp3,1.99,6f1971d381fcfc7225a2

@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Teacher Kiki,001_Kiki_proud.mp3,1.33,3735b185045fbb96a5d7
+2,Kiki,proud,Being a teacher is easy! You just stand by the board and talk.,002_Kiki_proud.mp3,4.08,d9d300eb5a7ac4bd775c
+3,Kiki,excited,Really? I get to be the teacher?,003_Kiki_excited.mp3,2.3,1fa3d6c88129aee75aa3
+4,Kiki,proud,"All right, students. Teacher Kiki is ready to begin.",004_Kiki_proud.mp3,3.65,42bcde83d0571f856122
+5,Kiki,happy,"Today, we're going to draw a cat.",005_Kiki_happy.mp3,2.4,4b60b867908c1deb3cc8
+6,Kiki,happy,"Yes, Little Geo?",006_Kiki_happy.mp3,1.28,3a9d09a81a5b35d9aba5
+7,Kiki,proud,To tickle their friends.,007_Kiki_proud.mp3,1.61,65d31216eb198ce12593
+8,Kiki,curious,Because... because it's fun.,008_Kiki_curious.mp3,2.26,e8ff2d04e0924b87dae7
+9,Kiki,angry,"Little Geo, you have to raise your hand first.",009_Kiki_angry.mp3,3.12,1e3ec148c46abc656976
+10,Kiki,curious,"Um, just raise it halfway, please.",010_Kiki_curious.mp3,2.28,d8b9f2e2973fa5993762
+11,Kiki,surprised,"One at a time, please! One at a time!",011_Kiki_surprised.mp3,2.78,76bd4e18baf16e900e59
+12,Kiki,sad,I haven't taught anything yet.,012_Kiki_sad.mp3,2.12,302939dd5692c0c0e560
+13,Kiki,angry,"Everybody, sit down!",013_Kiki_angry.mp3,1.76,c8ef2e66bb181d8c94e3
+14,Kiki,sad,I didn't want to yell. I'm just tired.,014_Kiki_sad.mp3,3.13,987ef018a25718ebf372
+15,Kiki,curious,How come Mr. Geo never yells like that?,015_Kiki_curious.mp3,2.62,23e0624ef2ca09df8d2b
+16,Kiki,curious,"Little Geo, why aren't you drawing?",016_Kiki_curious.mp3,2.33,56ea6a0532d479843f8f
+17,Kiki,curious,What should I say?,017_Kiki_curious.mp3,1.18,16bd05e6b2f3e0ba1692
+18,Kiki,kind,I know. I'll say what Mr. Geo always says to me.,018_Kiki_kind.mp3,3.37,74238811733a43d93cb8
+19,Kiki,kind,Take your time. I can be patient. I can wait.,019_Kiki_kind.mp3,3.42,98d82ebe649cb44b120f
+20,Kiki,kind,It doesn't have to be pretty. Just draw one line.,020_Kiki_kind.mp3,3.31,f196a0e5bea1c888e48d
+21,Kiki,excited,See? You have one line. Is that the cat's tail?,021_Kiki_excited.mp3,3.54,8e533447f331c759a4b4
+22,Kiki,excited,It's the best in the class! I'm giving you a star!,022_Kiki_excited.mp3,3.61,3ecdcb82a0ea280961f9
+23,Kiki,kind,"Mr. Geo, being a teacher isn't easy at all.",023_Kiki_kind.mp3,3.63,5cd4ed825db9b4a9cd71
+24,Kiki,happy,I did. The best part was when Little Geo smiled.,024_Kiki_happy.mp3,3.72,bcff58eb46e8f4c8bbf5
+25,Kiki,happy,"Tomorrow, you can be the teacher again.",025_Kiki_happy.mp3,2.62,cba68482ebfe0fcf1cf0
+26,Kiki,proud,Yes. Go home and get lots of rest.,026_Kiki_proud.mp3,2.83,9f80d9d6ec67d90a49f7
+27,Kiki,laugh,Raise your hands first!,027_Kiki_laugh.mp3,2.26,ff84741248ea9e618085
+28,Mr. Geo,curious,Is it? Then shall we trade places today?,028_MrGeo_curious.mp3,2.65,799eae6daf1087f2ea4c
+29,Mr. Geo,happy,Yes. And I'll be a student.,029_MrGeo_happy.mp3,2.09,8b2180f56eb1646ac9c3
+30,Mr. Geo,excited,Call me Little Geo!,030_MrGeo_excited.mp3,1.66,31fc1698ce1b46e85b50
+31,Mr. Geo,excited,Teacher Kiki!,031_MrGeo_excited.mp3,1.3,b0bdd69b51544ee985c8
+32,Mr. Geo,curious,Why do cats have whiskers?,032_MrGeo_curious.mp3,1.77,8af179a0ebd0225a81ba
+33,Mr. Geo,curious,And why do they tickle their friends?,033_MrGeo_curious.mp3,1.98,f8c644f6e16d11fcb081
+34,Mr. Geo,curious,And why...,034_MrGeo_curious.mp3,0.94,0b6641b78d5ed2bd0161
+35,Mr. Geo,happy,My hand is up.,035_MrGeo_happy.mp3,1.04,531ea4cf99ae9b018f7b
+36,Mr. Geo,sleepy,"Teacher Kiki, I'm sleepy.",036_MrGeo_sleepy.mp3,2.72,39c988d97de5278ce67c
+37,Mr. Geo,excited,"Teacher Kiki, when is snack time?",037_MrGeo_excited.mp3,2.26,7bea2dd8cb0a61a501c3
+38,Mr. Geo,shy,It's nothing.,038_MrGeo_shy.mp3,1.06,c127b600657a7eb7a3dd
+39,Mr. Geo,sad,No. This part isn't pretend.,039_MrGeo_sad.mp3,2.69,37c523f0f3e2563bcdd2
+40,Mr. Geo,shy,I'm not good at drawing. I didn't want anyone to see.,040_MrGeo_shy.mp3,3.15,7268dfc1ed18e9ec9702
+41,Mr. Geo,kind,Just one line.,041_MrGeo_kind.mp3,1.29,14151b30975dcfe67353
+42,Mr. Geo,happy,Yes! It's the tail!,042_MrGeo_happy.mp3,1.87,539f09fb1085236bc64d
+43,Mr. Geo,shy,"The more I drew, the more it looked like me.",043_MrGeo_shy.mp3,3.1,d8d5297eeec31ceddce9
+44,Mr. Geo,kind,I've never gotten a star before. I'm always the one giving them out.,044_MrGeo_kind.mp3,3.82,6f8280d3867a97eb8d5a
+45,Mr. Geo,curious,But did you like it?,045_MrGeo_curious.mp3,0.96,c5e3bf54bbf2c048d40a
+46,Mr. Geo,kind,"That's my favorite part, too.",046_MrGeo_kind.mp3,1.76,93bb8a433ba3553a70a9
+47,Mr. Geo,happy,I will. Do we have homework today?,047_MrGeo_happy.mp3,2.13,b3c755c08d97e9c15d6f
+48,Mr. Geo,laugh,That's the best homework ever!,048_MrGeo_laugh.mp3,2.79,93947c0664734ce0e910
+49,Toby1x,laugh,Mr. Geo is a student! He's the biggest kid in class!,049_Toby1x_laugh.mp3,4.18,688ac2092869fcd3ca0e
+50,Toby1x,excited,"Teacher Kiki, I'm thirsty!",050_Toby1x_excited.mp3,1.9,1bc45f51d274ef61d81c
+51,Toby1x,curious,I drew a cat. Why does it look like a potato?,051_Toby1x_curious.mp3,2.73,1a2a3c65a40c3867573c
+52,Toby1x,scared,Teacher Kiki is so strict.,052_Toby1x_scared.mp3,2.11,99507e27e1d89382df13
+53,Toby1x,curious,Is he pretending to be naughty?,053_Toby1x_curious.mp3,1.61,9819506555283a3e5085
+54,Toby1x,surprised,That cat has a very long neck.,054_Toby1x_surprised.mp3,2.06,78052431ff70b9d121eb
+55,Toby1x,excited,"Then here's one from me, too!",055_Toby1x_excited.mp3,1.52,a46407cdaf5cb2f1df5d
+56,Toby1x,excited,Teacher Kiki!,056_Toby1x_excited.mp3,1.14,b033b95899c2d2527cef
+57,Bao Bao,curious,So what do we call him?,057_BaoBao_curious.mp3,1.56,eb10e722cad2d3a47dd8
+58,Bao Bao,surprised,Oh! It hit the ceiling!,058_BaoBao_surprised.mp3,2.0,40889e29b53532b5d69d
+59,Bao Bao,sad,"Teacher Kiki, I lost my pencil!",059_BaoBao_sad.mp3,3.72,ebb2d93e05b6432c386c
+60,Bao Bao,happy,Found it! It was behind my ear.,060_BaoBao_happy.mp3,2.45,eebf5682173113f2bb24
+61,Bao Bao,sad,But now I lost my eraser.,061_BaoBao_sad.mp3,2.4,01904789d1d8569c819f
+62,Bao Bao,curious,"Teacher Kiki, Little Geo isn't drawing. His paper is blank.",062_BaoBao_curious.mp3,4.83,6d1dc02e6ef0607713f3
+63,Bao Bao,surprised,There's something Mr. Geo can't do?,063_BaoBao_surprised.mp3,2.72,8bf474856bc000d8e7a1
+64,Bao Bao,happy,It's wearing glasses! It's so cute!,064_BaoBao_happy.mp3,3.38,714bc40a41323a0ee84c
+65,Bao Bao,kind,That's true. Nobody ever gives you a star.,065_BaoBao_kind.mp3,3.52,69dcc23db8fee11d8b0b
+66,Bao Bao,happy,And me!,066_BaoBao_happy.mp3,0.93,185423cedacd4853c755
+67,Bao Bao,excited,Teacher Kiki! Teacher Kiki!,067_BaoBao_excited.mp3,2.35,9ccac890b14cb094f86d
+68,Fufu,excited,"Today I learned to be patient. When we wait for a friend, that friend gets brave enough to try.",068_Fufu_excited.mp3,5.82,c6534d89b8773afbfc4c
+69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+70,Fufu,curious,Someone who learns with a teacher is a...?,070_Fufu_curious.mp3,2.49,73166ae4048aceb980fa
+71,Fufu,neutral,Student.,071_Fufu_neutral.mp3,0.76,4c7847a94d07b5dd597a
+72,Fufu,curious,You want to talk in class. What do you do first?,072_Fufu_curious.mp3,2.78,bb079d9d1995b1aae07e
+73,Fufu,neutral,Raise your hand.,073_Fufu_neutral.mp3,0.93,3dc94e8cc4848c87e0df
+74,Fufu,curious,"No yelling, no rushing. You can wait. That means you can...?",074_Fufu_curious.mp3,4.07,8768fa2606d0b4527671
+75,Fufu,neutral,Be patient.,075_Fufu_neutral.mp3,0.94,3166e5f21d6572516f7a

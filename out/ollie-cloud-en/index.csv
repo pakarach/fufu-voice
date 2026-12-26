@@ -1,0 +1,84 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,Ollie's Little Cloud,001_Ollie_curious.mp3,1.62,188e446af871b4d543d0
+2,Ollie,happy,"Hello, little flower. My friends are coming to play today.",002_Ollie_happy.mp3,3.48,9fbd9952631ffc2961ad
+3,Ollie,curious,Why is your head hanging down? Are you okay?,003_Ollie_curious.mp3,2.85,41edb314fb5b45eacc17
+4,Ollie,surprised,The water slide? Today?,004_Ollie_surprised.mp3,2.12,c682a4ef26041bc4e10a
+5,Ollie,neutral,I'm fine.,005_Ollie_neutral.mp3,0.86,102b1b68cbdfa6fc19fd
+6,Ollie,curious,Why is it over my head?,006_Ollie_curious.mp3,1.58,a769cb09b6495cbb6d03
+7,Ollie,surprised,It's following me.,007_Ollie_surprised.mp3,1.32,3f05b2aef420b2d9b188
+8,Ollie,neutral,I'm fine.,008_Ollie_neutral.mp3,0.86,102b1b68cbdfa6fc19fd
+9,Ollie,surprised,A drop! It's raining on my nose!,009_Ollie_surprised.mp3,2.85,3a470139f8439771f4fe
+10,Ollie,neutral,"Really, I'm fine.",010_Ollie_neutral.mp3,1.37,5d2393adbcdccd6b8e78
+11,Ollie,sad,I'm all soaked.,011_Ollie_sad.mp3,1.47,91ee6e21e25462147948
+12,Ollie,sorry,I'm sorry. Now nobody gets to play because of me.,012_Ollie_sorry.mp3,3.96,88591002539de2b09ff1
+13,Ollie,neutral,Go and play. I'm fine.,013_Ollie_neutral.mp3,1.68,e2ba31ff1d8edfc90979
+14,Ollie,curious,Banana.,014_Ollie_curious.mp3,0.93,e4a27f3629283e0f4c9b
+15,Ollie,curious,Watermelon.,015_Ollie_curious.mp3,1.11,bc909f1f97eb5c6d7068
+16,Ollie,neutral,I'm fine.,016_Ollie_neutral.mp3,0.86,102b1b68cbdfa6fc19fd
+17,Ollie,sad,"I was scared that if I said I'm sad, I'd spoil the fun.",017_Ollie_sad.mp3,3.89,268138e74ae44b5d959e
+18,Ollie,sad,"I'm sad. I wanted to go on the water slide, too.",018_Ollie_sad.mp3,4.02,0f004fe7474bcde7cbf3
+19,Ollie,sad,I waited for you all morning.,019_Ollie_sad.mp3,2.22,5d36375c11155855cbaa
+20,Ollie,happy,Thank you. I feel better now.,020_Ollie_happy.mp3,2.21,c46ef67a872e92211652
+21,Ollie,kind,"Fufu, you can tell me.",021_Ollie_kind.mp3,1.94,01d3a716c0e2e018518e
+22,Ollie,kind,You forgot to ask me. But you stood in the rain with me.,022_Ollie_kind.mp3,3.73,31b6d56d62c9865be2e1
+23,Ollie,happy,A bad friend wouldn't do that.,023_Ollie_happy.mp3,2.05,a85b97d3f472e0084eab
+24,Ollie,surprised,The flower! It's looking up!,024_Ollie_surprised.mp3,2.22,6bb0879046a1577b04ba
+25,Ollie,happy,"So that's why. It was thirsty the whole time, but it didn't tell anyone.",025_Ollie_happy.mp3,5.15,d326db2f5b66b655defe
+26,Ollie,excited,Whoosh!,026_Ollie_excited.mp3,0.8,3d1726106c909e118074
+27,Ollie,laugh,"Happy! And hungry, too!",027_Ollie_laugh.mp3,3.03,2f733a723fefed3e78ab
+28,Fufu,excited,Ollie! We're here! That was so much fun!,028_Fufu_excited.mp3,3.2,87fb4469fb1045843ac7
+29,Fufu,sorry,I'm sorry. Are you mad?,029_Fufu_sorry.mp3,1.97,8922af9f5a7c1482c9a9
+30,Fufu,curious,Try walking away from it.,030_Fufu_curious.mp3,1.44,921c50ce64362a0660d7
+31,Fufu,curious,There's no rain over here.,031_Fufu_curious.mp3,1.52,cfe2f39ff3a81566027a
+32,Fufu,surprised,Now it's raining harder!,032_Fufu_surprised.mp3,1.52,1e2c64d60d2857953688
+33,Fufu,proud,I'll blow it away! Foo! Foo!,033_Fufu_proud.mp3,2.35,88909df58fce919f7faa
+34,Fufu,kind,Then I'll stand in the rain with you.,034_Fufu_kind.mp3,1.71,77ab974bd440446ac2ef
+35,Fufu,surprised,Huh? It won't rain on me.,035_Fufu_surprised.mp3,1.99,0fc27d15e5d793fd7ef4
+36,Fufu,surprised,Here comes the rain!,036_Fufu_surprised.mp3,1.33,482495707b5d0934a0dd
+37,Fufu,kind,I want to know. I want to know more than I want to play.,037_Fufu_kind.mp3,3.53,c02dd33a337b9bb57912
+38,Fufu,sorry,"I'm really sorry. Next time, I'll come and get you first.",038_Fufu_sorry.mp3,3.64,d03e6ba3af2fcc0c71f4
+39,Fufu,neutral,I'll just sit and watch. I'm fine.,039_Fufu_neutral.mp3,2.06,5968b81e4242c4033524
+40,Fufu,shy,"No, it's not. I'm not sad.",040_Fufu_shy.mp3,2.45,bd04746acf07a41888ed
+41,Fufu,sad,I feel like a bad friend. I forgot all about you.,041_Fufu_sad.mp3,3.54,c92247a2b536430df610
+42,Fufu,happy,Really? That makes me so happy.,042_Fufu_happy.mp3,2.44,5039369b0104fc85154d
+43,Fufu,excited,It curves down just like a slide!,043_Fufu_excited.mp3,2.24,cb70693429903dc3376a
+44,Fufu,laugh,That's the truth!,044_Fufu_laugh.mp3,1.68,9bf0c01b02d82c5e06c3
+45,Fufu,excited,Today I learned to say how I feel. It's okay to be sad. Your friends want to know.,045_Fufu_excited.mp3,5.0,bc180e254219277e77d2
+46,Fufu,happy,Let's open Fufu's sticker book!,046_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+47,Fufu,curious,"The rain got you all over, and you're dripping. You are...?",047_Fufu_curious.mp3,3.64,3e0fb1f1a1ac032bd47f
+48,Fufu,neutral,Soaked.,048_Fufu_neutral.mp3,0.8,a518a656944669448024
+49,Fufu,curious,The flower is thirsty. So we need to...?,049_Fufu_curious.mp3,3.02,8bc06d66f807a51a2db5
+50,Fufu,neutral,Water the plants.,050_Fufu_neutral.mp3,1.13,7cb7adb5891a8b86d98b
+51,Fufu,curious,"If you're sad, say you're sad. If you're happy, say you're happy. That's how you...?",051_Fufu_curious.mp3,5.04,cc12febb5d47815d40e1
+52,Fufu,neutral,Say how you feel.,052_Fufu_neutral.mp3,1.2,1269d7f58150eef94637
+53,Kiki,excited,We went on the water slide! Whoosh!,053_Kiki_excited.mp3,2.74,83dc817d01c82ea802d2
+54,Kiki,curious,Huh? Where did that cloud come from?,054_Kiki_curious.mp3,2.45,9bdd38ea6c63cbb8aba2
+55,Kiki,excited,"Come with us next time! Oh, but it closes tomorrow.",055_Kiki_excited.mp3,3.65,4ec7914d207549d68a65
+56,Kiki,curious,What kind of cloud picks just one person?,056_Kiki_curious.mp3,2.8,14c263cf707db71b3646
+57,Kiki,laugh,It won't go! I think you tickled it.,057_Kiki_laugh.mp3,3.19,03c945126af6f9d333ac
+58,Kiki,curious,"You danced, and he's still soaked.",058_Kiki_curious.mp3,2.51,789c0a9e9f3c3d391380
+59,Kiki,surprised,Did you hear that? Thunder!,059_Kiki_surprised.mp3,2.07,03a857a9f1e911905828
+60,Kiki,curious,Wait a minute. I'm wondering about something.,060_Kiki_curious.mp3,2.79,e255a9dcbb30bb28d51b
+61,Kiki,proud,"Ollie, say ""banana.",061_Kiki_proud.mp3,1.97,703a0188e8af1983ef9d
+62,Kiki,curious,"No rain. Now say ""watermelon.",062_Kiki_curious.mp3,2.86,a05005d33a15f02606d2
+63,Kiki,curious,"Still nothing. Now say ""I'm fine.",063_Kiki_curious.mp3,3.02,6f3b559c14cb901b8952
+64,Kiki,excited,The cloud knows when you don't mean it!,064_Kiki_excited.mp3,2.23,33065d9205f233d49ef8
+65,Kiki,excited,The cloud turned white! It's all fluffy!,065_Kiki_excited.mp3,3.15,0b8bbb0af829fbcfc86e
+66,Kiki,surprised,Hey! There's another cloud!,066_Kiki_surprised.mp3,1.99,da629ce661e105a10adb
+67,Kiki,laugh,"Just like you, Ollie!",067_Kiki_laugh.mp3,2.22,dfff80dd90e5a62f04e9
+68,Kiki,excited,Look! The two clouds are holding hands! They made a rainbow!,068_Kiki_excited.mp3,4.24,c0a3afbe9274d8642f64
+69,Kiki,laugh,That's the truth!,069_Kiki_laugh.mp3,1.78,082c94634b0661152b5e
+70,Mimi,shy,Oh no. We forgot to ask you.,070_Mimi_shy.mp3,2.49,4ab0603f63a4b137ded3
+71,Mimi,laugh,It's so tiny! How cute!,071_Mimi_laugh.mp3,3.12,63026346e7cf03286812
+72,Mimi,surprised,It's only raining on Ollie!,072_Mimi_surprised.mp3,1.82,89f4e27389b7afc6fc38
+73,Mimi,kind,Are you cold? Do you want to go inside?,073_Mimi_kind.mp3,2.38,d85cbb03fd4b77e44d89
+74,Mimi,excited,I'll do a stop-the-rain dance!,074_Mimi_excited.mp3,2.02,1e7597a3f3180baaddbd
+75,Mimi,sad,Maybe I did the wrong dance.,075_Mimi_sad.mp3,1.9,760075f40a1bb85c43e8
+76,Mimi,kind,"Ollie, are you really fine?",076_Mimi_kind.mp3,1.94,641b27ec04aba152540c
+77,Mimi,surprised,Look! The rain is getting softer.,077_Mimi_surprised.mp3,2.37,e3b5970a3af618bfe269
+78,Mimi,excited,Then let's go and play!,078_Mimi_excited.mp3,1.4,7021a37fdc759e77c3db
+79,Mimi,surprised,And it's over Fufu's head!,079_Mimi_surprised.mp3,1.8,294db9ef7710e2b56576
+80,Mimi,kind,"From now on, let's say how we feel.",080_Mimi_kind.mp3,2.41,5f33b423471789970af3
+81,Mimi,excited,The cloud watered it all day long!,081_Mimi_excited.mp3,2.38,7243f2790f4ec7812eb6
+82,Mimi,happy,"So how do you feel now, Ollie?",082_Mimi_happy.mp3,1.65,8ceff6749b23330bbe24
+83,Mimi,laugh,That's the truth!,083_Mimi_laugh.mp3,1.59,d76bf7441505853cc9aa
