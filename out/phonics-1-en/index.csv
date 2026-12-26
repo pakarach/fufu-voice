@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Listening Machine,001_MrGeo_happy.mp3,1.48,1990b26a6093bff15c66
+2,Mr. Geo,happy,"Today, we're learning the sounds of A, B, C, and D.",002_MrGeo_happy.mp3,3.84,912b3fa68d08f1a47810
+3,Mr. Geo,happy,It's called The Listening Machine.,003_MrGeo_happy.mp3,2.17,929df3fc3cf30f018019
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It doesn't take coins. It takes letter sounds!,005_MrGeo_happy.mp3,3.27,9c25491d5e149d2c04b1
+6,Mr. Geo,proud,"Mr. Geo's rule! Every letter has a name, and a sound!",006_MrGeo_proud.mp3,4.62,8b6cb399863b26317d81
+7,Mr. Geo,kind,"This letter is named A. Open your mouth wide, and say this sound.",007_MrGeo_kind.mp3,4.82,dd8407dff874168eb3aa
+8,Mr. Geo,happy,"a, a, a.",008_MrGeo_happy.mp3,1.36,d0bb4271213522d006ec
+9,Mr. Geo,kind,Kiki said the letter's name. And that sounds just like a buzzing bee!,009_MrGeo_kind.mp3,4.44,99f27cabf52b2bc64277
+10,Mr. Geo,kind,"For the sound of B, close your lips, then pop them open.",010_MrGeo_kind.mp3,3.86,85a36b0043a3eaa4c9bb
+11,Mr. Geo,happy,"b, b, b.",011_MrGeo_happy.mp3,1.29,ca265ada09ea8e86df75
+12,Mr. Geo,kind,The blue sea sounds just like the letter C!,012_MrGeo_kind.mp3,3.01,876db2a11703b1392a8c
+13,Mr. Geo,kind,"The sound of C comes from the back of your mouth, like a tiny cough.",013_MrGeo_kind.mp3,4.01,62db1b378ca5b6039c89
+14,Mr. Geo,happy,"c, c, c.",014_MrGeo_happy.mp3,1.39,7f9cc1482d8a53464c36
+15,Mr. Geo,kind,"Tap your tongue behind your top teeth, and let it go.",015_MrGeo_kind.mp3,3.23,489c606b762cb7b1fa7f
+16,Mr. Geo,happy,"d, d, d.",016_MrGeo_happy.mp3,1.43,b3bfaa65a12b4f49aed5
+17,Mr. Geo,curious,Can you say the sound of D into the ear?,017_MrGeo_curious.mp3,2.44,1e27107a160ba0b03b99
+18,Mr. Geo,excited,Now it's your turn! What sound does this letter make?,018_MrGeo_excited.mp3,3.09,04a1fce1b98d2b03ea0e
+19,Mr. Geo,curious,And how about this one?,019_MrGeo_curious.mp3,1.16,0c0b841c45d443c7b160
+20,Mr. Geo,curious,What sound does this one make?,020_MrGeo_curious.mp3,1.56,739cdc00193e79346a59
+21,Mr. Geo,curious,Last one! What sound is it?,021_MrGeo_curious.mp3,2.16,c3738dd583119aefe502
+22,Mr. Geo,cheer,Well done! You know all four sounds!,022_MrGeo_cheer.mp3,3.15,fcb024e93d28e9571507
+23,Mr. Geo,proud,"Remember, every letter has a name, and a sound.",023_MrGeo_proud.mp3,3.87,fe3d12736131af1da49a
+24,Mr. Geo,happy,"a, b, c, d.",024_MrGeo_happy.mp3,1.76,ed47a480f248fc95eeb1
+25,Mr. Geo,shy,I'm not cold. Not cold at all!,025_MrGeo_shy.mp3,2.56,eaf54d380173713e83cf
+26,Mr. Geo,scared,"d, d, d, d, d, d, d.",026_MrGeo_scared.mp3,1.86,7fb3a27a02a6b17f4067
+27,Mr. Geo,happy,So warm! May I have one hundred more?,027_MrGeo_happy.mp3,3.2,af8f592fea515a3390a2
+28,Fufu,excited,Wow! What a big toy machine! It even has an ear!,028_Fufu_excited.mp3,3.97,98c08ee66000afba5196
+29,Fufu,excited,Fufu wants to say it right into the ear!,029_Fufu_excited.mp3,2.3,2236efa5f8183f6b384a
+30,Fufu,happy,"a, a, apple!",030_Fufu_happy.mp3,1.64,1284b3d8c42654def793
+31,Fufu,surprised,A bee? Why did a bee fly out?,031_Fufu_surprised.mp3,2.56,6478bcbaab69f43b4ab3
+32,Fufu,laugh,And the bee is napping on Mr. Geo's head!,032_Fufu_laugh.mp3,3.39,ced7ddc34f345ff418ab
+33,Fufu,happy,"b, b, ball!",033_Fufu_happy.mp3,1.23,c0dd3a384a0f53dd38cf
+34,Fufu,happy,"d, d, duck!",034_Fufu_happy.mp3,1.05,8902839418c5acf8b3ea
+35,Fufu,laugh,"d, duck!",035_Fufu_laugh.mp3,1.97,1fe909d3bf05ec607e1b
+36,Kiki,curious,Where do the coins go? There's no slot!,036_Kiki_curious.mp3,2.73,ebea22cddefaad893ac8
+37,Kiki,surprised,We got a great big apple!,037_Kiki_surprised.mp3,2.22,6eae59a9fb3c56f42783
+38,Kiki,excited,Kiki's turn! This one is B!,038_Kiki_excited.mp3,2.69,8e34ed792e88df8ae6b6
+39,Kiki,happy,"b, b, ball!",039_Kiki_happy.mp3,1.63,222c65fd22e1988d638c
+40,Kiki,laugh,"We got a ball! Boing, boing, boing!",040_Kiki_laugh.mp3,3.5,cf9f8758d4d8d0f15a3d
+41,Kiki,laugh,They are giving Mr. Geo a great big hug!,041_Kiki_laugh.mp3,3.89,e1ae975c65a323239b5a
+42,Kiki,laugh,"d, duck!",042_Kiki_laugh.mp3,1.99,815f6e8b44de1c9a5dd3
+43,Mimi,proud,Mimi knows this one! It's C!,043_Mimi_proud.mp3,2.31,ab64a0e6e9ef2af4c253
+44,Mimi,shy,"Oops! Mimi said its name, not its sound!",044_Mimi_shy.mp3,3.27,1ea1f95fb72e30ecacdc
+45,Mimi,laugh,All dry! But Mr. Geo is still soaking wet!,045_Mimi_laugh.mp3,4.56,84227c91871e1c4263e3
+46,Mimi,happy,"a, a, apple!",046_Mimi_happy.mp3,1.37,c2f12365df2d70725a15
+47,Mimi,happy,"c, c, cup!",047_Mimi_happy.mp3,0.93,3c3eaaa735a2d7ea6dbd
+48,Mimi,curious,"Mr. Geo, you're shivering! Are you still wet?",048_Mimi_curious.mp3,3.53,d0b7db287776213cca2f
+49,Mimi,laugh,"d, duck!",049_Mimi_laugh.mp3,1.91,f71428617fda743326b2
+50,Ollie,surprised,Whoa! It's the sea! There's even a crab!,050_Ollie_surprised.mp3,3.61,356280623d59aedb1f1d
+51,Ollie,happy,"c, c, cup!",051_Ollie_happy.mp3,1.07,4c21e4ffdb4f01c93d2e
+52,Ollie,excited,We got a big cup! And it scooped up all the sea!,052_Ollie_excited.mp3,3.73,9e18afd985ec38b9a429
+53,Ollie,scared,The machine heard him! So many ducks!,053_Ollie_scared.mp3,3.25,3ddc91550de67e052fd3
+54,Ollie,laugh,"d, duck!",054_Ollie_laugh.mp3,2.26,03e9c61992851c8758d0
+55,Bao Bao,whisper,The last letter is D. Shh! Don't tell the machine its name!,055_BaoBao_whisper.mp3,4.58,8c106c0998cf01de92be
+56,Bao Bao,happy,"Here comes a duck! Waddle, waddle!",056_BaoBao_happy.mp3,2.59,52820edad61db8462310
+57,Bao Bao,surprised,Toby said it five times. So we got five more ducks!,057_BaoBao_surprised.mp3,4.26,b07de4a089d9713c7ed2
+58,Bao Bao,laugh,"d, duck!",058_BaoBao_laugh.mp3,2.19,39570e829bf324a42ff0
+59,Toby1x,excited,Toby knows! We have to say the sound of D!,059_Toby1x_excited.mp3,2.7,2db4779b63dc2cc2e384
+60,Toby1x,excited,"d, d, duck!",060_Toby1x_excited.mp3,1.18,ca5c073c619a416abc9b
+61,Toby1x,excited,"d, d, d, d, d.",061_Toby1x_excited.mp3,1.21,a7dd76e4f5de56cbf2e5
+62,Toby1x,laugh,But it was so much fun!,062_Toby1x_laugh.mp3,2.16,b34d461340a9b4451ccb
+63,Toby1x,surprised,His teeth are chattering! That's the sound of D!,063_Toby1x_surprised.mp3,3.03,913f0e3e357be7725778
+64,Toby1x,laugh,"d, duck!",064_Toby1x_laugh.mp3,1.68,e6eb119dab433ea2fa2c
