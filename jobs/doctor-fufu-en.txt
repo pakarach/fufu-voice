@@ -1,0 +1,91 @@
+Fufu
+<proud> Doctor Fufu Is Here
+<excited> Doctor Fufu's clinic is open!
+<proud> I have four star bandages. Stick one on, and you're all better!
+<curious> Where? Let the doctor see.
+<kind> Hold still. There!
+<proud> Next patient, please!
+<curious> A dizzy propeller. That's very rare.
+<kind> I'll put it on your cheek. There!
+<curious> What's the matter?
+<laugh> The doctor believes you. There!
+<shy> No, no. My nose just tickles.
+<proud> Doctors don't get sick. Doctors make other people better.
+<happy> That's because I'm proud.
+<curious> I have one star left. Is anybody really hurt?
+<scared> One at a time. The doctor is... a little dizzy.
+<sleepy> I'm okay. I'll just lean on the sofa a little.
+<sad> I'm not pretending.
+<sad> I didn't want to scare you. So I didn't tell anyone.
+<laugh> My face is full of stars!
+<shy> The truth is... they're just stickers.
+<sad> But what about the clinic? Who will take care of everyone?
+<happy> I'm so cozy. Thank you, doctors.
+<sleepy> Doctor Fufu is closed for today.
+<excited> I'm all better! I'm strong again!
+<kind> You all made me better. You took care of me.
+<surprised> The last star bandage!
+<excited> Next patient, please!
+<excited> Today I learned to take care of each other. If you feel sick, tell a grown-up, and let someone take care of you, too.
+<happy> Let's open Fufu's sticker book!
+<curious> When you get a little cut, you put this on it. It's a...?
+<neutral> Bandage.
+<curious> You feel sick, and your forehead is very hot. You have a...?
+<neutral> Fever.
+<curious> Your friends bring you water and a blanket. That's how we...?
+<neutral> Take care of each other.
+
+Bao Bao
+<happy> Doctor, it hurts right here.
+<shy> Um... my cheek, maybe?
+<excited> I'm all better! And it's pretty!
+<laugh> That's not a real sickness!
+<curious> Your cheeks look red, Doctor.
+<excited> My other cheek hurts, too!
+<curious> Are you pretending to be sick now?
+<surprised> Feel his forehead! He's burning up! He has a fever!
+<kind> You took care of us all day long.
+<sorry> But none of us was really hurt.
+<kind> Mine, too. There!
+<curious> But he's still hot.
+<happy> I'll get you some water.
+<kind> Today, you're the patient. We're the doctors.
+<happy> Yay! The doctor is back!
+<excited> Next patient, please!
+
+Toby1x
+<excited> My propeller hurts. It spins so much, it got dizzy.
+<excited> I'm not dizzy anymore! You're a great doctor!
+<curious> Doctor, did you just sneeze?
+<excited> Me! I got another boo-boo!
+<laugh> Dizzy! Just like my propeller!
+<scared> What do we do? The doctor is sick! Who's going to be the doctor?
+<kind> You can have my star back. There!
+<surprised> Huh? The stars don't work?
+<excited> I'll fan you! My propeller can help!
+<whisper> Shh. The patient is asleep.
+<happy> Did my star make you better?
+<excited> Next patient, please!
+
+Mimi
+<excited> I want a star, too! I mean... I'm sick, too.
+<proud> I have a case of being too pretty.
+<happy> Thank you, Doctor.
+<excited> I'm too pretty again!
+<curious> Why are you shivering, Doctor?
+<scared> It's a real fever. It's not a game.
+<sorry> We used up all your stars.
+<kind> And mine. Now you're the pretty one.
+<proud> Then we have to tell a grown-up! I'll get Mr. Geo!
+<kind> I'll cover you with a blanket.
+<happy> We take care of each other. Everybody gets a turn.
+<excited> I have something for the doctor.
+<excited> Next patient, please!
+
+Mr. Geo
+<kind> Thank you for coming to get me right away.
+<neutral> Fufu has a cold. He needs lots of rest and lots of water.
+<kind> I called your mommy. She'll be here soon.
+<kind> Even a great doctor has to let other people take care of him.
+<scared> Ah... ah... achoo!
+<laugh> Could I have my star on my nose, please?
