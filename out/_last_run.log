@@ -324,8 +324,8 @@ phonics-7-th lines 66 generated 0 errors 0
 phonics-8-en lines 57 generated 0 errors 0
 phonics-8-th lines 57 generated 0 errors 0
 phonics-bank-en lines 156 generated 0 errors 0
-plain-days-en lines 77 generated 2 errors 0
-plain-days-th lines 77 generated 4 errors 0
+plain-days-en lines 77 generated 0 errors 0
+plain-days-th lines 77 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
@@ -498,6 +498,8 @@ workout-tour-cards-en lines 6 generated 0 errors 0
 workout-tour-cards-th lines 6 generated 0 errors 0
 workout-tour-japan-en lines 59 generated 0 errors 0
 workout-tour-japan-th lines 59 generated 0 errors 0
+workout-tour-korea-en lines 60 generated 60 errors 0
+workout-tour-korea-th lines 60 generated 60 errors 0
 workout-tour-thailand-en lines 46 generated 0 errors 0
 workout-tour-thailand-th lines 46 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
