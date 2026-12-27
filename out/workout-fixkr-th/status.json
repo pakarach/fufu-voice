@@ -1,8 +1,8 @@
 {
  "project": "workout-fixkr-th",
  "lines": 22,
- "generated": 22,
- "cached": 0,
+ "generated": 0,
+ "cached": 22,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
