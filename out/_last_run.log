@@ -7,6 +7,7 @@ ant-parade-th lines 72 generated 0 errors 0
 bao-full-en lines 70 generated 0 errors 0
 bao-full-th lines 70 generated 0 errors 0
 bedtime-book-1-th lines 240 generated 0 errors 0
+bedtime-book-2-th lines 191 generated 191 errors 0
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -349,8 +350,8 @@ snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
 so-bored-en lines 81 generated 0 errors 0
 so-bored-th lines 81 generated 0 errors 0
-sorry-chair-en lines 73 generated 2 errors 0
-sorry-chair-th lines 73 generated 2 errors 0
+sorry-chair-en lines 73 generated 0 errors 0
+sorry-chair-th lines 73 generated 0 errors 0
 squeaky-shoes-en lines 65 generated 0 errors 0
 squeaky-shoes-th lines 65 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
