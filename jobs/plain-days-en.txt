@@ -10,7 +10,7 @@ Bao Bao
 <kind> I'll stay and keep you company.
 <excited> Everybody, come and look!
 <happy> No. Today is an ordinary day.
-<excited> But look at all the leaves in the wind!
+<excited> But look, it's snowing!
 <curious> What was your favorite day last year?
 <curious> Did those days have a star on them?
 <kind> Ordinary days are not empty.
@@ -69,7 +69,7 @@ Toby1x
 <happy> Can we skip to my birthday?
 <excited> I'm going to wait for my birthday right here.
 <curious> Is it here yet?
-<excited> Got one! I got a leaf!
+<excited> I got one! My very own snowflake!
 <laugh> You look like you have a mustache!
 <curious> I forgot all about waiting for my birthday.
 <laugh> The day I sat on the cake!
