@@ -10,7 +10,7 @@ no,character,emotion,text,file,seconds,hash
 9,Bao Bao,ใจดี,เปาเปาขออยู่เป็นเพื่อนนะ,009_BaoBao_kind.mp3,1.85,84f9ae180f2db6c7bb3d
 10,Bao Bao,ตื่นเต้น,ทุกคน มาดูนี่เร็ว!,010_BaoBao_excited.mp3,1.9,6809cbc79f1ced901c7f
 11,Bao Bao,ดีใจ,ไม่ใช่ วันนี้วันธรรมดา,011_BaoBao_happy.mp3,2.47,fb6d3e062c1042d49f4b
-12,Bao Bao,ตื่นเต้น,แต่มีใบไม้ปลิวเต็มเลย!,012_BaoBao_excited.mp3,2.28,c87ea6de37ebfbf9ccfe
+12,Bao Bao,ตื่นเต้น,แต่ดูสิ หิมะตกแล้ว!,012_BaoBao_excited.mp3,2.27,61de8c5d904813d0ed29
 13,Bao Bao,สงสัย,ปีที่แล้ว ทุกคนชอบวันไหนที่สุด,013_BaoBao_curious.mp3,2.28,a11021e38c49de72a47c
 14,Bao Bao,สงสัย,วันพวกนั้น มีดาวติดไหม,014_BaoBao_curious.mp3,2.02,f704868955a6bae30768
 15,Bao Bao,ใจดี,วันธรรมดา มันไม่ได้ว่างเปล่านะ,015_BaoBao_kind.mp3,2.58,978e3eeb9a1fd7903136
@@ -29,7 +29,7 @@ no,character,emotion,text,file,seconds,hash
 28,Fufu,ภูมิใจ,ฟูๆ ก็รอวันไปถ้ำ,028_Fufu_proud.mp3,1.76,4ab7c3c180e5854c6d8f
 29,Fufu,สงสัย,ยังเลย อีกหลายช่องมาก,029_Fufu_curious.mp3,1.94,3f38ee88ce7395fec88f
 30,Fufu,สงสัย,วันนี้เป็นวันพิเศษเหรอ,030_Fufu_curious.mp3,1.52,9d9221d04a7611ddbb11
-31,Fufu,หัวเราะ,ใบนี้มาแปะจมูกฟูๆ ด้วย,031_Fufu_laugh.mp3,2.71,c2a1dba7f6f67d4bfff7
+31,Fufu,หัวเราะ,อันนี้มาแปะจมูกฟูๆ ด้วย,031_Fufu_laugh.mp3,2.56,31c330dea4d95241ae37
 32,Fufu,ดีใจ,เหนื่อยแล้ว แต่สนุกจัง,032_Fufu_happy.mp3,1.97,79b465d2846b296c29a1
 33,Fufu,สงสัย,อืม วันที่ฝนตก แล้วติดอยู่ในบ้านด้วยกัน,033_Fufu_curious.mp3,3.14,9f7261770509cddf1f84
 34,Fufu,ตกใจ,ไม่มีเลยสักวัน,034_Fufu_surprised.mp3,1.41,1ff60a577b8be7a09a77
@@ -51,7 +51,7 @@ no,character,emotion,text,file,seconds,hash
 50,Mimi,ตื่นเต้น,ดีเลยจ้ะ ข้ามไปวันร้องเพลงด้วย!,050_Mimi_excited.mp3,2.4,d47fd3a5fbf24cc0e8a0
 51,Mimi,ดีใจ,มีมี่ก็รอวันร้องเพลงจ้ะ,051_Mimi_happy.mp3,1.88,16aedca0d2a2a8b1ec74
 52,Mimi,เศร้า,รอนานจัง ไม่สนุกเลย,052_Mimi_sad.mp3,2.62,8d3b74b6feb7c40761c8
-53,Mimi,หัวเราะ,ใบนี้มาเกาะมงกุฎมีมี่เลยจ้ะ,053_Mimi_laugh.mp3,2.85,6982fab284ada3d86789
+53,Mimi,หัวเราะ,อันนี้มาเกาะมงกุฎมีมี่เลยจ้ะ,053_Mimi_laugh.mp3,2.83,9c0c6daab40fefc56094
 54,Mimi,ดีใจ,วันที่เมฆหน้าตาเหมือนกระต่ายจ้ะ,054_Mimi_happy.mp3,2.2,f8eec07fac63d6f2b1a7
 55,Mimi,ตกใจ,เป็นวันธรรมดาหมดเลยจ้ะ,055_Mimi_surprised.mp3,1.55,5293f416ea3fcbdb0ab9
 56,Mimi,ขอโทษ,ขอโทษนะจ๊ะ วันธรรมดา,056_Mimi_sorry.mp3,2.07,c0ccfa54d06ba6c790a6
@@ -63,7 +63,7 @@ no,character,emotion,text,file,seconds,hash
 62,Toby1x,ดีใจ,ข้ามไปวันเกิดโทบี้เลยได้ไหม,062_Toby1x_happy.mp3,1.66,aeea7494ca4fce1ccbf8
 63,Toby1x,ตื่นเต้น,โทบี้จะนั่งรอวันเกิดตรงนี้เลย,063_Toby1x_excited.mp3,2.07,b45c9db8f637e6432024
 64,Toby1x,สงสัย,ถึงหรือยัง,064_Toby1x_curious.mp3,0.77,2cb2491e5a9799406e32
-65,Toby1x,ตื่นเต้น,จับได้แล้ว โทบี้จับได้หนึ่งใบ!,065_Toby1x_excited.mp3,2.21,a49516d58d3dd2ec9880
+65,Toby1x,ตื่นเต้น,จับได้แล้ว เกล็ดหิมะของโทบี้!,065_Toby1x_excited.mp3,2.16,ba98e495a152c31400b0
 66,Toby1x,หัวเราะ,ฟูๆ เหมือนมีหนวดเลย!,066_Toby1x_laugh.mp3,2.58,0dfd3624195efdf4b5d7
 67,Toby1x,สงสัย,เมื่อกี้โทบี้ลืมรอวันเกิดไปเลย,067_Toby1x_curious.mp3,2.06,f74c501bdaa57085f81c
 68,Toby1x,หัวเราะ,วันที่โทบี้ล้มทับเค้ก!,068_Toby1x_laugh.mp3,2.29,3d451f6e30b2acf742d4

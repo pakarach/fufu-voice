@@ -10,7 +10,7 @@ no,character,emotion,text,file,seconds,hash
 9,Bao Bao,kind,I'll stay and keep you company.,009_BaoBao_kind.mp3,1.77,c2e68ca115f4f753af89
 10,Bao Bao,excited,"Everybody, come and look!",010_BaoBao_excited.mp3,1.78,6b380f53fcd9e3ddc921
 11,Bao Bao,happy,No. Today is an ordinary day.,011_BaoBao_happy.mp3,2.93,f1792220082537906eea
-12,Bao Bao,excited,But look at all the leaves in the wind!,012_BaoBao_excited.mp3,2.38,b134cb94c48732875ab8
+12,Bao Bao,excited,"But look, it's snowing!",012_BaoBao_excited.mp3,2.12,4dd4e97557486351114e
 13,Bao Bao,curious,What was your favorite day last year?,013_BaoBao_curious.mp3,2.06,b68644abba1040900752
 14,Bao Bao,curious,Did those days have a star on them?,014_BaoBao_curious.mp3,2.19,852e75d32a8a65cf268a
 15,Bao Bao,kind,Ordinary days are not empty.,015_BaoBao_kind.mp3,2.42,f6f3d61b092d196c875a
@@ -63,7 +63,7 @@ no,character,emotion,text,file,seconds,hash
 62,Toby1x,happy,Can we skip to my birthday?,062_Toby1x_happy.mp3,1.42,a7edb26c54df77987219
 63,Toby1x,excited,I'm going to wait for my birthday right here.,063_Toby1x_excited.mp3,2.12,6f5ecccbab29f8256712
 64,Toby1x,curious,Is it here yet?,064_Toby1x_curious.mp3,0.8,b922b99e88e323ed969c
-65,Toby1x,excited,Got one! I got a leaf!,065_Toby1x_excited.mp3,1.5,e21b86c1f37e7ff6648f
+65,Toby1x,excited,I got one! My very own snowflake!,065_Toby1x_excited.mp3,2.56,0f795d8afbe8b7bdd73c
 66,Toby1x,laugh,You look like you have a mustache!,066_Toby1x_laugh.mp3,2.43,b7fd83839230838c499f
 67,Toby1x,curious,I forgot all about waiting for my birthday.,067_Toby1x_curious.mp3,2.28,fb62f6ba0a304664bd38
 68,Toby1x,laugh,The day I sat on the cake!,068_Toby1x_laugh.mp3,2.21,603a57c8519da3ccc235
