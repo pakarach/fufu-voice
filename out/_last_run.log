@@ -146,8 +146,8 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
-first-sunrise-en lines 76 generated 75 errors 0
-first-sunrise-th lines 76 generated 75 errors 0
+first-sunrise-en lines 76 generated 0 errors 0
+first-sunrise-th lines 76 generated 0 errors 0
 five-minutes-en lines 76 generated 0 errors 0
 five-minutes-th lines 76 generated 0 errors 0
 floor-lava-en lines 132 generated 0 errors 0
@@ -173,8 +173,8 @@ geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
 glass-glove-en lines 122 generated 0 errors 0
 glass-glove-th lines 122 generated 0 errors 0
-grown-up-kiki-en lines 77 generated 72 errors 0
-grown-up-kiki-th lines 77 generated 72 errors 0
+grown-up-kiki-en lines 77 generated 0 errors 0
+grown-up-kiki-th lines 77 generated 0 errors 0
 heavy-bag-en lines 76 generated 0 errors 0
 heavy-bag-th lines 76 generated 0 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
@@ -219,8 +219,8 @@ lost-mimi-en lines 70 generated 0 errors 0
 lost-mimi-th lines 70 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
 lost-voice-th lines 86 generated 0 errors 0
-lucky-draw-en lines 76 generated 75 errors 0
-lucky-draw-th lines 76 generated 75 errors 0
+lucky-draw-en lines 76 generated 0 errors 0
+lucky-draw-th lines 76 generated 0 errors 0
 magic-cape-en lines 82 generated 0 errors 0
 magic-cape-th lines 82 generated 0 errors 0
 manners-1-en lines 70 generated 0 errors 0
@@ -324,6 +324,8 @@ phonics-7-th lines 66 generated 0 errors 0
 phonics-8-en lines 57 generated 0 errors 0
 phonics-8-th lines 57 generated 0 errors 0
 phonics-bank-en lines 156 generated 0 errors 0
+plain-days-en lines 77 generated 71 errors 0
+plain-days-th lines 77 generated 70 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0

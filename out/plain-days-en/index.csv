@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Bao Bao's New Calendar,001_BaoBao_happy.mp3,1.84,96f5a50c670ef0c43b12
+2,Bao Bao,excited,Here is our new calendar!,002_BaoBao_excited.mp3,1.93,deefaa43d3aaf0ea3d5d
+3,Bao Bao,happy,One box is one day.,003_BaoBao_happy.mp3,1.95,dc6b79e74678cc06aaa4
+4,Bao Bao,happy,This is the day I bake a cake with three layers.,004_BaoBao_happy.mp3,3.32,b195f4e50b673c114be5
+5,Bao Bao,curious,Wait. What about these boxes?,005_BaoBao_curious.mp3,2.48,a7b839bcf527a4783774
+6,Bao Bao,sad,Nothing at all?,006_BaoBao_sad.mp3,1.41,5133846e2cd4c7a9fff8
+7,Bao Bao,sad,But there are so many of them.,007_BaoBao_sad.mp3,2.27,7d91099e540344c15f93
+8,Bao Bao,sad,Poor ordinary days. Nobody picked you.,008_BaoBao_sad.mp3,3.88,84e1051a7cf918851fbb
+9,Bao Bao,kind,I'll stay and keep you company.,009_BaoBao_kind.mp3,1.77,c2e68ca115f4f753af89
+10,Bao Bao,excited,"Everybody, come and look!",010_BaoBao_excited.mp3,1.78,6b380f53fcd9e3ddc921
+11,Bao Bao,happy,No. Today is an ordinary day.,011_BaoBao_happy.mp3,2.93,f1792220082537906eea
+12,Bao Bao,excited,But look at all the leaves in the wind!,012_BaoBao_excited.mp3,2.38,b134cb94c48732875ab8
+13,Bao Bao,curious,What was your favorite day last year?,013_BaoBao_curious.mp3,2.06,b68644abba1040900752
+14,Bao Bao,curious,Did those days have a star on them?,014_BaoBao_curious.mp3,2.19,852e75d32a8a65cf268a
+15,Bao Bao,kind,Ordinary days are not empty.,015_BaoBao_kind.mp3,2.42,f6f3d61b092d196c875a
+16,Bao Bao,kind,They're just waiting for you to come and play.,016_BaoBao_kind.mp3,2.69,6e2ecc4ed81dfd6af939
+17,Bao Bao,excited,I have a good idea!,017_BaoBao_excited.mp3,1.47,30f2078e45eedbbd1058
+18,Bao Bao,happy,Let's draw a smile on every ordinary day.,018_BaoBao_happy.mp3,3.24,1a970065931668753add
+19,Bao Bao,proud,All done! Not one lonely box.,019_BaoBao_proud.mp3,3.13,88cfa32817e43da4b8e8
+20,Bao Bao,cheer,An ordinary day!,020_BaoBao_cheer.mp3,1.69,8e231704cbc162826cfc
+21,Bao Bao,happy,Because we get to play together again.,021_BaoBao_happy.mp3,2.31,c16503721a9650ec6bed
+22,Bao Bao,excited,How wonderful!,022_BaoBao_excited.mp3,1.57,f3276dedfe32f63024fc
+23,Bao Bao,cheer,Happy New Year!,023_BaoBao_cheer.mp3,1.62,2fc6ec197af2977ec7d2
+24,Fufu,excited,Wow! Look at all those boxes!,024_Fufu_excited.mp3,2.49,f0468441776e0a3e205a
+25,Fufu,proud,This is the day I go and explore a cave.,025_Fufu_proud.mp3,2.76,b257ae3a0ded0154f441
+26,Fufu,happy,"Oh, those are just ordinary days. Nothing happens.",026_Fufu_happy.mp3,3.16,ada0738a40fe8516f737
+27,Fufu,excited,Let's skip all the ordinary days!,027_Fufu_excited.mp3,2.07,4c6b7b3ae19244962b14
+28,Fufu,proud,And I'll wait for my cave day.,028_Fufu_proud.mp3,1.94,e331414195ccc1f1ef30
+29,Fufu,curious,Not yet. There are so many boxes to go.,029_Fufu_curious.mp3,2.73,da7b8f4ce163550f630e
+30,Fufu,curious,Is today a special day?,030_Fufu_curious.mp3,1.48,8602a7b49f255b6e0c45
+31,Fufu,laugh,And this one is stuck on my nose!,031_Fufu_laugh.mp3,2.59,35d16a3a05ae376675b7
+32,Fufu,happy,"I'm so tired, but that was so much fun.",032_Fufu_happy.mp3,3.34,e0d92673e85a29b8ca62
+33,Fufu,curious,"Hmm. The rainy day, when we were all stuck inside.",033_Fufu_curious.mp3,3.43,4289964e144bea9844ba
+34,Fufu,surprised,No. Not even one.,034_Fufu_surprised.mp3,1.9,e9f9b6d1a273b28b8642
+35,Fufu,sorry,And we almost skipped it.,035_Fufu_sorry.mp3,1.86,02a50958624505bd2760
+36,Fufu,laugh,This one is smiling with a mustache!,036_Fufu_laugh.mp3,2.96,da695e073082c05db769
+37,Fufu,cheer,An ordinary day!,037_Fufu_cheer.mp3,1.5,75b8ace28321da3e7b1d
+38,Fufu,excited,"See you tomorrow, ordinary day!",038_Fufu_excited.mp3,1.98,061a6171d7288caae7cd
+39,Fufu,cheer,Happy New Year!,039_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+40,Fufu,excited,Today I learned about ordinary days. Every one of them can be fun!,040_Fufu_excited.mp3,4.16,a697b36f6bfeaa5fb914
+41,Fufu,happy,Let's open Fufu's sticker book!,041_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+42,Fufu,curious,"It has lots of little boxes, and it tells you what day it is. It's a...?",042_Fufu_curious.mp3,4.72,adb5d3e7e24926d0f6e3
+43,Fufu,neutral,Calendar.,043_Fufu_neutral.mp3,0.78,13452d6c39f94dfe99ac
+44,Fufu,curious,"It's not like the others, so we put a star on it. It's...?",044_Fufu_curious.mp3,3.44,b2adbc2c35223643ebf6
+45,Fufu,neutral,Special.,045_Fufu_neutral.mp3,0.78,d6d32ecd76a80bb141b6
+46,Fufu,curious,"It's not a birthday, and it's not a holiday, but it can still be fun. It's an...?",046_Fufu_curious.mp3,4.97,482c5f2ccf2a63db0d3f
+47,Fufu,neutral,Ordinary day.,047_Fufu_neutral.mp3,1.14,2292f41cb3818be3879a
+48,Mimi,happy,Let's put a star on every special day!,048_Mimi_happy.mp3,2.59,274b74f9cfde4da7ebcb
+49,Mimi,happy,This is the day I sing on the big stage.,049_Mimi_happy.mp3,2.69,077e1412f45c26f7568b
+50,Mimi,excited,"Yes! Let's skip to my singing day, too!",050_Mimi_excited.mp3,2.87,4d03294290c21761c6ec
+51,Mimi,happy,"I'll wait for my singing day, too.",051_Mimi_happy.mp3,1.79,f25dc5e2bd14f2b14965
+52,Mimi,sad,This is such a long wait. It's no fun.,052_Mimi_sad.mp3,3.23,a27be9967395b540d165
+53,Mimi,laugh,This one landed on my crown!,053_Mimi_laugh.mp3,2.58,b9d226421ca7f52ad728
+54,Mimi,happy,The day we saw a cloud like a bunny.,054_Mimi_happy.mp3,2.23,c76997101f15ab0dd3c4
+55,Mimi,surprised,They were all ordinary days!,055_Mimi_surprised.mp3,2.06,0b641eacdf267c5de967
+56,Mimi,sorry,"I'm sorry, ordinary days.",056_Mimi_sorry.mp3,1.9,34b4465fb8d06d77c05b
+57,Mimi,happy,This one has a sweet smile.,057_Mimi_happy.mp3,1.92,7fde926c96e6aba7d07c
+58,Mimi,cheer,An ordinary day!,058_Mimi_cheer.mp3,1.56,fe5c5a3c86ca9d18a04f
+59,Mimi,cheer,Happy New Year!,059_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+60,Toby1x,excited,Me first! My birthday!,060_Toby1x_excited.mp3,1.8,13da00fd3471a1007777
+61,Toby1x,excited,So many special days!,061_Toby1x_excited.mp3,1.78,7174617bd48d8ab07734
+62,Toby1x,happy,Can we skip to my birthday?,062_Toby1x_happy.mp3,1.42,a7edb26c54df77987219
+63,Toby1x,excited,I'm going to wait for my birthday right here.,063_Toby1x_excited.mp3,2.12,6f5ecccbab29f8256712
+64,Toby1x,curious,Is it here yet?,064_Toby1x_curious.mp3,0.8,b922b99e88e323ed969c
+65,Toby1x,excited,Got one! I got a leaf!,065_Toby1x_excited.mp3,1.5,e21b86c1f37e7ff6648f
+66,Toby1x,laugh,You look like you have a mustache!,066_Toby1x_laugh.mp3,2.43,b7fd83839230838c499f
+67,Toby1x,curious,I forgot all about waiting for my birthday.,067_Toby1x_curious.mp3,2.28,fb62f6ba0a304664bd38
+68,Toby1x,laugh,The day I sat on the cake!,068_Toby1x_laugh.mp3,2.21,603a57c8519da3ccc235
+69,Toby1x,surprised,"And today is ordinary, too. But it's so much fun!",069_Toby1x_surprised.mp3,3.41,2b39ddf13173992ab15d
+70,Toby1x,excited,"I want to draw, too! A great big smile!",070_Toby1x_excited.mp3,3.0,39b6661839369ef390cd
+71,Toby1x,cheer,An ordinary day!,071_Toby1x_cheer.mp3,1.48,8294f5881af64f4b1d45
+72,Toby1x,cheer,Happy New Year!,072_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+73,Mr. Geo,happy,Happy New Year! What a lovely calendar!,073_MrGeo_happy.mp3,2.85,dcbc3a99ac7b2d234f9f
+74,Mr. Geo,curious,And what day is tomorrow?,074_MrGeo_curious.mp3,1.44,50687840cda4a9ab70ce
+75,Mr. Geo,laugh,My! Are you that happy about it?,075_MrGeo_laugh.mp3,3.24,ff9dd462960387d61a98
+76,Mr. Geo,kind,There are lots of ordinary days this year.,076_MrGeo_kind.mp3,2.42,c26a9fc6b23e3a0ecae4
+77,Mr. Geo,cheer,Happy New Year!,077_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
