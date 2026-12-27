@@ -284,8 +284,8 @@ phonics-6-en lines 57 generated 0 errors 0
 phonics-6-th lines 57 generated 0 errors 0
 phonics-7-en lines 66 generated 0 errors 0
 phonics-7-th lines 66 generated 0 errors 0
-phonics-8-en lines 57 generated 55 errors 0
-phonics-8-th lines 57 generated 55 errors 0
+phonics-8-en lines 57 generated 0 errors 0
+phonics-8-th lines 57 generated 0 errors 0
 phonics-bank-en lines 156 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
@@ -349,8 +349,8 @@ snowball-chain-en lines 110 generated 0 errors 0
 snowball-chain-th lines 110 generated 0 errors 0
 so-bored-en lines 81 generated 0 errors 0
 so-bored-th lines 81 generated 0 errors 0
-sorry-chair-en lines 73 generated 0 errors 0
-sorry-chair-th lines 73 generated 0 errors 0
+sorry-chair-en lines 73 generated 2 errors 0
+sorry-chair-th lines 73 generated 2 errors 0
 squeaky-shoes-en lines 65 generated 0 errors 0
 squeaky-shoes-th lines 65 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
