@@ -1,8 +1,8 @@
 {
  "project": "bedtime-jp-2-en",
  "lines": 218,
- "generated": 212,
- "cached": 6,
+ "generated": 0,
+ "cached": 218,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
