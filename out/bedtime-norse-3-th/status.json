@@ -1,8 +1,8 @@
 {
  "project": "bedtime-norse-3-th",
  "lines": 180,
- "generated": 175,
- "cached": 5,
+ "generated": 0,
+ "cached": 180,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
