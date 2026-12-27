@@ -1,0 +1,128 @@
+Fufu
+<excited> The Fluffy Town New Year Fair
+<excited> The New Year fair is open!
+<curious> Bao Bao, how much corn did you put in?
+<surprised> The whole bag?
+<whisper> Pop. Pop. Pop.
+<cheer> It's raining popcorn!
+<laugh> It only went up this much!
+<scared> Ollie's going to sneeze!
+<laugh> Toby, you're as long as a noodle!
+<proud> I'm going to be the biggest in the world!
+<surprised> I am not tiny!
+<excited> Yay!
+<excited> The games are closed? Then we'll be the games!
+<kind> Kiki, it's your turn!
+<laugh> Tall! Short! Tall! Short!
+<excited> Friends at home, push it with us!
+<excited> One, two, three, push!
+<scared> He's going to sneeze again!
+<excited> Wow, fireworks!
+<cheer> Happy New Year!
+<excited> Today I learned to say, it's your turn! If a friend hasn't played yet, let them in!
+<happy> Let's open Fufu's sticker book!
+<curious> Press it down, boop! It leaves a little star. It's a...?
+<neutral> Stamp.
+<curious> The corn gets hot and goes pop! Now it's...?
+<neutral> Popcorn.
+<curious> Your friend has waited a long time. You say, it's...?
+<neutral> Your turn.
+
+Toby1x
+<excited> Wow, look at all the lights.
+<excited> Ooh, I want to push the button!
+<laugh> There's a star on my nose!
+<whisper> Shh. Listen.
+<cheer> It's raining popcorn!
+<laugh> Snow you can eat!
+<proud> Me! Watch this!
+<excited> Hi-yah!
+<shy> That was just for practice.
+<laugh> Ollie has the strongest nose in town!
+<excited> Me first, me first!
+<happy> It's so breezy up here!
+<excited> Yay!
+<excited> Let's go push the button!
+<proud> No way! Not until you get to play!
+<proud> I'm the bell! Push my nose!
+<laugh> Ding!
+<excited> Now I'll do the stamping! Boop, boop, boop!
+<excited> One, two, three, push!
+<scared> He's going to sneeze again!
+<excited> Wow, fireworks!
+<cheer> Happy New Year!
+
+Kiki
+<proud> Over here! I'm in charge of the stamps!
+<happy> Play one game, get one stamp.
+<excited> Get three stamps, and you can push the fireworks button!
+<laugh> Boop! Here's a free one on your nose.
+<shy> Later. I have to do the stamps first.
+<happy> Boop! That's one stamp.
+<whisper> It smells so good. Maybe later.
+<happy> Boop! Stamp number two.
+<laugh> Boop! That's three stamps.
+<shy> Mine? I don't have any stamps yet.
+<sad> I was busy stamping for everyone.
+<sad> It's okay. You all go ahead.
+<laugh> This one can jump!
+<excited> Hup!
+<laugh> Oh, stop! My tummy hurts from laughing!
+<surprised> I've got all three!
+<laugh> That was even better than the real games!
+<excited> One, two, three, push!
+<curious> Huh? Why is it so quiet?
+<excited> Wow, fireworks!
+<laugh> That one looks like a banana!
+<happy> This year, I'm going to play with all of you.
+<cheer> Happy New Year!
+
+Mimi
+<curious> Kiki, aren't you going to play?
+<excited> Let me try, too. Hup!
+<laugh> It didn't even move!
+<excited> This is the stretchy box! Who's brave enough?
+<laugh> You're as flat as a pancake!
+<laugh> You mean the smallest in the world!
+<excited> Yay!
+<curious> Wait. Where's your card, Kiki?
+<happy> And here's the stretchy box!
+<excited> One, two, three, push!
+<excited> Wow, fireworks!
+<happy> And that one is a heart!
+<cheer> Happy New Year!
+
+Bao Bao
+<excited> Hot popcorn, coming right up!
+<proud> The whole bag!
+<laugh> Oops. Just a tiny bit too much.
+<surprised> You didn't get to play at all?
+<excited> I'm the popcorn machine! Pop, pop, pop!
+<excited> One, two, three, push!
+<excited> Wow, fireworks!
+<cheer> Happy New Year!
+
+Ollie
+<scared> Um, it's shaking.
+<cheer> It's raining popcorn!
+<laugh> A tiny bit? I can't see my feet!
+<shy> I don't think I can. Ah, ah, ah.
+<surprised> Achoo!
+<surprised> But I didn't even hit it.
+<happy> Now let me try.
+<laugh> All I can see is shoes!
+<excited> Yay!
+<laugh> Tall! Short! Tall! Short!
+<excited> One, two, three, push!
+<scared> Ah, ah, ah.
+<surprised> Achoo!
+<excited> Wow, fireworks!
+<cheer> Happy New Year!
+
+Mr. Geo
+<happy> Who's the strongest? Hit it and ring the bell!
+<surprised> The bell! It rang!
+<sad> Oh, dear. And all the games are closed now.
+<happy> Are you ready for the big button?
+<happy> Happy New Year, everyone!
+<cheer> Happy New Year!
