@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,"New Year, New Everything?",001_Ollie_curious.mp3,1.99,6264a103fe0aa6578d1d
+2,Ollie,happy,I brought our pinwheel.,002_Ollie_happy.mp3,1.35,c8d7c49688b72fdffcb3
+3,Ollie,happy,"It goes click, click, click when it spins.",003_Ollie_happy.mp3,2.73,a4d39e423895673331e3
+4,Ollie,shy,That's the part I like best.,004_Ollie_shy.mp3,1.8,1fbf4cf373003b4b35b4
+5,Ollie,curious,"This pinwheel, too?",005_Ollie_curious.mp3,1.39,25b3635d5888f46ecdc1
+6,Ollie,sad,Oh. I see.,006_Ollie_sad.mp3,1.57,13ed64a26c15962ec070
+7,Ollie,whisper,And what about old friends?,007_Ollie_whisper.mp3,2.07,29c88b9ec7f06082a531
+8,Ollie,sad,"Little pinwheel, it's time for you to go in the box.",008_Ollie_sad.mp3,3.93,5463f51242a2b214f34b
+9,Ollie,sad,An old sock. An old ball. An old pinwheel.,009_Ollie_sad.mp3,4.4,d073c92383fed4cc349a
+10,Ollie,sad,And I'm an old friend.,010_Ollie_sad.mp3,1.66,4aae28dece88076ad3b1
+11,Ollie,sad,"So I guess I belong in here, too.",011_Ollie_sad.mp3,2.2,5900255728c5039c4ea1
+12,Ollie,sad,"It's only me, Ollie.",012_Ollie_sad.mp3,1.98,81ffc7ab8415e4330198
+13,Ollie,sad,"Well, I'm an old friend.",013_Ollie_sad.mp3,2.19,2047e3061bbd5d90a853
+14,Ollie,sad,"A new friend is coming, so I put myself away.",014_Ollie_sad.mp3,3.64,27f1a60527f988de2985
+15,Ollie,curious,"But you said, if it's old, in it goes.",015_Ollie_curious.mp3,3.06,b37ffd732adf3cd4bd47
+16,Ollie,kind,"Kiki, do you know why I love that patch?",016_Ollie_kind.mp3,2.85,04ca204c2a297782a7cf
+17,Ollie,kind,"Because you sat and fixed it, all afternoon.",017_Ollie_kind.mp3,3.27,0e7eea0f8858db0e05a6
+18,Ollie,happy,An old friend remembers all the good parts.,018_Ollie_happy.mp3,2.74,67c007ad2ba0fe6ffb36
+19,Ollie,happy,"Hello, new friend. You can sit next to me.",019_Ollie_happy.mp3,2.65,e237da87c01bf33dbc9a
+20,Ollie,laugh,No!,020_Ollie_laugh.mp3,1.59,e77bcd2ade7b62d37b19
+21,Ollie,cheer,Happy New Year!,021_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+22,Fufu,excited,Tomorrow is New Year's Day! Let's decorate!,022_Fufu_excited.mp3,3.25,e5d9d0043d988cb2d0d4
+23,Fufu,happy,It's our pinwheel from last year!,023_Fufu_happy.mp3,1.95,9b57d781766a9635c28e
+24,Fufu,curious,"Look, it has a patch.",024_Fufu_curious.mp3,1.59,61383846cb378092bd57
+25,Fufu,surprised,Wow! It's so bright!,025_Fufu_surprised.mp3,1.99,a58fec613a51d08b58e5
+26,Fufu,curious,What's this big box for?,026_Fufu_curious.mp3,1.57,a85b2048e9d8cc1e965e
+27,Fufu,happy,"My ball is old, too. It's all flat.",027_Fufu_happy.mp3,2.74,ed2ca8e372453d8dc458
+28,Fufu,excited,Let's go find a nice seat for our new friend!,028_Fufu_excited.mp3,2.47,6e2d245f3ed60cb54281
+29,Fufu,curious,But the new pinwheel won't spin.,029_Fufu_curious.mp3,1.94,03382650a741bddc587e
+30,Fufu,surprised,Wait. Where's Ollie?,030_Fufu_surprised.mp3,1.44,5c211d1c22bf03649da1
+31,Fufu,surprised,Ollie! What are you doing in there?,031_Fufu_surprised.mp3,2.05,d0ba3b0ca29bf7355c5f
+32,Fufu,sad,"No, Ollie! Not you!",032_Fufu_sad.mp3,2.2,8756fe26898310aff743
+33,Fufu,excited,Let's put both pinwheels up together!,033_Fufu_excited.mp3,2.28,7429a13e8395f2a895f8
+34,Fufu,surprised,Wow! It's a teeny-tiny tree!,034_Fufu_surprised.mp3,2.73,7d991bbece6a4af9d0ee
+35,Fufu,laugh,No!,035_Fufu_laugh.mp3,1.55,cac868408d5c7b4f2115
+36,Fufu,cheer,Happy New Year!,036_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+37,Fufu,excited,"Today I learned about old friends. The years are new, but we're still together!",037_Fufu_excited.mp3,4.71,0031d8ac540eea2e41c3
+38,Fufu,happy,Let's open Fufu's sticker book!,038_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+39,Fufu,curious,"It tore, and somebody fixed it. The little piece you see there is a...?",039_Fufu_curious.mp3,4.09,50d6657c67a6f3565d29
+40,Fufu,neutral,Patch.,040_Fufu_neutral.mp3,0.68,e504a9b81fabef263249
+41,Fufu,curious,"You just opened it, and nobody has ever used it. It's...?",041_Fufu_curious.mp3,3.53,a9d0d5d21c67ab197839
+42,Fufu,neutral,Brand new.,042_Fufu_neutral.mp3,0.84,a70a2a2aac8fe5d9ada3
+43,Fufu,curious,"You've played together for a long, long time. This is your...?",043_Fufu_curious.mp3,3.78,0ed7c75f94244cb64b5b
+44,Fufu,neutral,Old friend.,044_Fufu_neutral.mp3,0.97,8a402704abf2d8109e7c
+45,Kiki,excited,Make way! Here comes the New Year!,045_Kiki_excited.mp3,2.7,6842a81eff1998e3f352
+46,Kiki,proud,"For the New Year, everything must be brand new!",046_Kiki_proud.mp3,3.28,f20b6b2aea0472cf9093
+47,Kiki,excited,Look! A new pinwheel! It's so shiny!,047_Kiki_excited.mp3,3.61,531a12bcdfd077f6139a
+48,Kiki,proud,"It's the old-things box. If it's old, in it goes!",048_Kiki_proud.mp3,3.97,b23d075ea225a8fc9329
+49,Kiki,shy,"Um, that one is the oldest of all.",049_Kiki_shy.mp3,2.77,ec2a2bac3e48e9a70404
+50,Kiki,cheer,Very old! In the box!,050_Kiki_cheer.mp3,2.41,22a2c06e4c6b0a2ab711
+51,Kiki,excited,In it goes!,051_Kiki_excited.mp3,1.07,b9eacaec1d07cb346181
+52,Kiki,proud,"New year, new songs!",052_Kiki_proud.mp3,2.06,ab45158a15628bd734c9
+53,Kiki,laugh,Those go in first!,053_Kiki_laugh.mp3,2.11,a2e05cca3d887489ecad
+54,Kiki,excited,"Oh, guess what? A new friend is coming today!",054_Kiki_excited.mp3,3.16,70a8d55e45dd1861e71e
+55,Kiki,excited,I'll go get more new things!,055_Kiki_excited.mp3,1.92,43d7dbb1420f2b430e46
+56,Kiki,proud,Now everything is brand new. It's perfect!,056_Kiki_proud.mp3,3.31,a7e248c0d7f138fd1b82
+57,Kiki,angry,"Spin! Come on, spin!",057_Kiki_angry.mp3,2.24,f5df74ccbd308d8ee061
+58,Kiki,scared,Can old things talk?,058_Kiki_scared.mp3,1.77,03c2e3c39e39061ee48b
+59,Kiki,scared,I didn't mean friends!,059_Kiki_scared.mp3,1.63,0b03121f0cc63c27fef9
+60,Kiki,sad,I just didn't want to see that pinwheel.,060_Kiki_sad.mp3,2.4,0800e4381101337574fe
+61,Kiki,sorry,"Last year, I was the one who tore it.",061_Kiki_sorry.mp3,2.84,3d9e8c6d28b203220e09
+62,Kiki,sad,"Every time I see that patch, I remember.",062_Kiki_sad.mp3,3.22,afdbb9d48418371513f6
+63,Kiki,sad,"So this year, I wanted to be a brand-new Kiki.",063_Kiki_sad.mp3,3.61,498f16137a8f4230e5f1
+64,Kiki,shy,You still remember that?,064_Kiki_shy.mp3,1.63,277465b83c38bd5cc40b
+65,Kiki,sorry,"I'm sorry, Ollie. Please come out.",065_Kiki_sorry.mp3,2.63,a24790935647b7d34025
+66,Kiki,kind,I want this old friend every single year.,066_Kiki_kind.mp3,2.88,013c02e789984f47c194
+67,Kiki,laugh,"Click, click! That's the best sound ever!",067_Kiki_laugh.mp3,3.36,793f423304087dbf73d6
+68,Kiki,laugh,No!,068_Kiki_laugh.mp3,1.48,98d0f46d7fd979da7d4f
+69,Kiki,excited,"Happy New Year, my dear old friends!",069_Kiki_excited.mp3,2.51,396df04767d86f703a33
+70,Kiki,cheer,Happy New Year!,070_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+71,Toby1x,excited,I'm here! And I brought something old!,071_Toby1x_excited.mp3,2.19,51c2994d770425c5cd19
+72,Toby1x,proud,My old sock! The hole lets my toes breathe.,072_Toby1x_proud.mp3,2.76,1a65c215daf42ab4efce
+73,Toby1x,curious,"What about old songs, Kiki?",073_Toby1x_curious.mp3,1.57,41f7dfee86bfb0d7765f
+74,Toby1x,curious,And my old jokes?,074_Toby1x_curious.mp3,1.16,51a0ef24eca6143f46d3
+75,Toby1x,cheer,A new friend! Yay!,075_Toby1x_cheer.mp3,1.8,093ff1ff100fde9bf045
+76,Toby1x,excited,The new friend's seat is ready!,076_Toby1x_excited.mp3,1.72,6bf9ce04b4be662d6ea0
+77,Toby1x,curious,It's all so new. But why is it so quiet?,077_Toby1x_curious.mp3,3.03,9ec6f1b2f02b479a6f85
+78,Toby1x,scared,The box! The box just sighed!,078_Toby1x_scared.mp3,2.12,5e8a34b006455875bb5f
+79,Toby1x,curious,"Why not, Kiki?",079_Toby1x_curious.mp3,1.0,2a75aaf2a2c5f1354cdd
+80,Toby1x,surprised,"The old one spins, and now the new one does, too!",080_Toby1x_surprised.mp3,2.95,08b2e881c1694a48ede7
+81,Toby1x,happy,Then can I have my sock back? My toes miss it.,081_Toby1x_happy.mp3,2.53,f2397656d145bbd9ac3e
+82,Toby1x,laugh,No!,082_Toby1x_laugh.mp3,1.46,d2e4d414cf3165b5ecb3
+83,Toby1x,cheer,Happy New Year!,083_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+84,Mr. Geo,happy,Happy New Year! Your new friend is here!,084_MrGeo_happy.mp3,2.78,f2f248183ccf79496446
+85,Mr. Geo,kind,"Stay together long enough, and it will be an old friend, too.",085_MrGeo_kind.mp3,3.53,61692b44397567797754
+86,Mr. Geo,curious,I'm the oldest one here. Should I get in the box?,086_MrGeo_curious.mp3,2.83,d552289c4ac5d47a0974
+87,Mr. Geo,cheer,Happy New Year!,087_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
