@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Kiki Is All Grown Up,001_Kiki_proud.mp3,1.9,7918c10d4007f06b56f7
+2,Kiki,proud,"Good morning, everyone.",002_Kiki_proud.mp3,1.48,1e258ad7c67a63d62eb3
+3,Kiki,proud,It's a new year. I'm one year older.,003_Kiki_proud.mp3,2.84,95b299f1ac1015094166
+4,Kiki,proud,"So now, I'm a grown-up.",004_Kiki_proud.mp3,2.12,68ccf5f062442e8d5168
+5,Kiki,proud,No. Grown-ups don't play. Grown-ups work.,005_Kiki_proud.mp3,3.45,469816f108ecad6050c9
+6,Kiki,shy,"Um, busy work.",006_Kiki_shy.mp3,1.51,5c69aabe04216c9be7af
+7,Kiki,proud,This leaf goes here.,007_Kiki_proud.mp3,1.52,b0c2a714753b26fc5a26
+8,Kiki,proud,And this one goes here. Phew! So much work.,008_Kiki_proud.mp3,3.87,b9eab218b5ae9b43bbd0
+9,Kiki,whisper,"Don't look, Kiki. Grown-ups don't look.",009_Kiki_whisper.mp3,2.55,2c11dac34bf6b5683488
+10,Kiki,proud,Grown-ups don't eat cookies. Grown-ups drink tea.,010_Kiki_proud.mp3,3.66,5a235750574d97cbbb88
+11,Kiki,surprised,Yuck! It's so bitter!,011_Kiki_surprised.mp3,2.29,c3999c1b83dda2b7949d
+12,Kiki,sad,Because grown-ups like bitter things.,012_Kiki_sad.mp3,2.4,6c324f0f82d20ef6d0d7
+13,Kiki,scared,"Stop it, hands! Don't touch that bubble!",013_Kiki_scared.mp3,2.71,987bcc800c057bfd10ef
+14,Kiki,sad,Being a grown-up is so tiring.,014_Kiki_sad.mp3,2.63,80a1a0858f785e3b3bef
+15,Kiki,excited,Mr. Geo is here! A real grown-up!,015_Kiki_excited.mp3,3.19,b8006187813aef2c3579
+16,Kiki,scared,Stop! You can't play!,016_Kiki_scared.mp3,1.98,fa5e10baecf3cc470d57
+17,Kiki,proud,You're a grown-up. Grown-ups have to work.,017_Kiki_proud.mp3,2.93,f58a0b73b308e60a6ee1
+18,Kiki,sad,"You did, Mr. Geo.",018_Kiki_sad.mp3,2.01,367041b59e2e1728eca4
+19,Kiki,sad,I asked you to play with me one day.,019_Kiki_sad.mp3,2.41,ae7b1c15c080d56d9c9d
+20,Kiki,sad,"You said, I'm a grown-up, and I'm too busy to play.",020_Kiki_sad.mp3,3.93,638f0e597748bfb34153
+21,Kiki,sad,"So I thought, when you grow up, you have to stop playing.",021_Kiki_sad.mp3,3.89,50010b71ec4e45ff88d9
+22,Kiki,surprised,"You wanted to play, too?",022_Kiki_surprised.mp3,1.61,5c74e632e1af92b4aa00
+23,Kiki,curious,Do they have to drink bitter tea?,023_Kiki_curious.mp3,2.0,0dedab1dcadba5dd3502
+24,Kiki,laugh,"Ha ha! You don't like bitter, either!",024_Kiki_laugh.mp3,2.94,3b417dee66fe4e4ee154
+25,Kiki,curious,You're asking me to play?,025_Kiki_curious.mp3,1.63,6224ff90500c8f0fe778
+26,Kiki,excited,Tie off! Now I'm ready!,026_Kiki_excited.mp3,1.94,1b433c951768e7973d41
+27,Kiki,whisper,"Mr. Geo, let's count together.",027_Kiki_whisper.mp3,2.74,a40dcc35274b93b9cc44
+28,Kiki,excited,"One, two, three, pop!",028_Kiki_excited.mp3,2.37,780e55282d2a45ed3117
+29,Kiki,laugh,You have bubbles all over your face!,029_Kiki_laugh.mp3,3.1,1ba9e95a386ac6cb4ee5
+30,Kiki,happy,I want to be a grown-up just like you.,030_Kiki_happy.mp3,2.62,cd44ced2613e377bcac5
+31,Kiki,excited,The kind that still plays!,031_Kiki_excited.mp3,1.97,c3c5d129c8cdf6e2ae67
+32,Kiki,cheer,Happy New Year!,032_Kiki_cheer.mp3,1.41,bbfc1ed0dba9997f51d8
+33,Mimi,happy,Happy New Year! Let's blow some bubbles!,033_Mimi_happy.mp3,2.71,5eaa5a3435a676f26e2b
+34,Mimi,surprised,Kiki! Why are you wearing a tie?,034_Mimi_surprised.mp3,2.48,98753bc9264f8424d32a
+35,Mimi,curious,What kind of work?,035_Mimi_curious.mp3,1.04,24d1c9e079556ce21cc9
+36,Mimi,happy,"Kiki, do you want a cookie break?",036_Mimi_happy.mp3,1.91,5c12eb027d3ba74a4ec4
+37,Mimi,whisper,"Ollie, Kiki isn't having any fun.",037_Mimi_whisper.mp3,2.8,566849169d37b2f21923
+38,Mimi,sad,"Oh, Kiki.",038_Mimi_sad.mp3,1.4,52803702902d3d3e3293
+39,Mimi,excited,I'll blow a giant bubble!,039_Mimi_excited.mp3,1.82,42459335ffb92cb22d32
+40,Mimi,cheer,Happy New Year!,040_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+41,Ollie,excited,I'm going to catch them all!,041_Ollie_excited.mp3,1.79,9f90d04858f1115b8a63
+42,Ollie,curious,Oh? Who's that coming?,042_Ollie_curious.mp3,1.71,997dda74a03a1d443910
+43,Ollie,curious,Do grown-ups blow bubbles?,043_Ollie_curious.mp3,1.76,75be253749ff31728fa1
+44,Ollie,excited,I got one! It was so big!,044_Ollie_excited.mp3,2.72,301689d876fa9df47ff0
+45,Ollie,curious,"If it's bitter, why are you drinking it?",045_Ollie_curious.mp3,2.49,5d0664db8aead9fa877b
+46,Ollie,whisper,Look. Her hands are moving all by themselves.,046_Ollie_whisper.mp3,3.38,489aab5792ec2248c6e6
+47,Ollie,laugh,"You're so good at this, Mr. Geo!",047_Ollie_laugh.mp3,3.25,d475281ae39549303d27
+48,Ollie,curious,"Grown-ups get shy, too?",048_Ollie_curious.mp3,1.71,5f1c2236416de5e0e8fa
+49,Ollie,surprised,Wow! It's bigger than me!,049_Ollie_surprised.mp3,2.31,195c906dd77a91e14b39
+50,Ollie,happy,One year older means one year better at playing!,050_Ollie_happy.mp3,3.07,29dbadc95f0c15a16d34
+51,Ollie,cheer,Happy New Year!,051_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+52,Mr. Geo,happy,"Happy New Year, children!",052_MrGeo_happy.mp3,1.58,169c418e91e09ea23c35
+53,Mr. Geo,surprised,"Oh, my! Bubbles!",053_MrGeo_surprised.mp3,1.88,7489fcdd9b45bb514362
+54,Mr. Geo,excited,"Let me play! I'll get this one, and that one!",054_MrGeo_excited.mp3,3.14,41dbca7dcf4d2010476f
+55,Mr. Geo,curious,Oh? Why not?,055_MrGeo_curious.mp3,1.35,c662f3399e41c0f9787b
+56,Mr. Geo,curious,"Who told you that, Kiki?",056_MrGeo_curious.mp3,1.42,e00766249693d77f1bc1
+57,Mr. Geo,surprised,I did?,057_MrGeo_surprised.mp3,0.72,f0611e468d1f999f431f
+58,Mr. Geo,sad,You're right. I really did say that.,058_MrGeo_sad.mp3,2.89,071118c8ea1e569a2e11
+59,Mr. Geo,sorry,"I'm sorry, Kiki. I was wrong.",059_MrGeo_sorry.mp3,2.66,013cacf0d0b170df9ecc
+60,Mr. Geo,shy,I wanted to play so much that day.,060_MrGeo_shy.mp3,2.38,15b02e4e954318c9c6ba
+61,Mr. Geo,shy,Every single day. I was too shy to say so.,061_MrGeo_shy.mp3,3.93,4dde09217c88f22bb3ea
+62,Mr. Geo,happy,"Oh, very often.",062_MrGeo_happy.mp3,1.44,76d6d02c28db5eeacb6a
+63,Mr. Geo,kind,"Grown-ups can work, and they can play, too.",063_MrGeo_kind.mp3,2.7,77540b2411af19f154b3
+64,Mr. Geo,whisper,Here's a secret. I put in three spoons of honey.,064_MrGeo_whisper.mp3,3.59,2890dcd72b8ee9f54869
+65,Mr. Geo,shy,"Kiki, may I ask you to play today?",065_MrGeo_shy.mp3,2.73,8496fe8b37a7e419b454
+66,Mr. Geo,kind,"Yes. This year, I'll ask you to play every day.",066_MrGeo_kind.mp3,3.66,aa47e8404b1ad07098bf
+67,Mr. Geo,excited,"One, two, three, pop!",067_MrGeo_excited.mp3,2.72,f7c13d58da0f7a7a49aa
+68,Mr. Geo,laugh,Now I have a white mustache!,068_MrGeo_laugh.mp3,2.94,4a3d56ea09962360d78d
+69,Mr. Geo,cheer,Happy New Year!,069_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
+70,Fufu,excited,"Today I learned that grown-ups want to play, too. Let's ask them to play!",070_Fufu_excited.mp3,4.21,22d7a588a3a3f2d3d3ee
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,Mommies and daddies are not children anymore. Each one is a...?,072_Fufu_curious.mp3,3.74,1a48418afda21aa5154e
+73,Fufu,neutral,Grown-up.,073_Fufu_neutral.mp3,0.76,249d3df90ff7d420f168
+74,Fufu,curious,You taste it and make a funny face. It isn't sweet at all. It's...?,074_Fufu_curious.mp3,4.22,041a4c1dca729931381b
+75,Fufu,neutral,Bitter.,075_Fufu_neutral.mp3,0.67,01fc27a04837d36116bb
+76,Fufu,curious,"You go to a friend and say, come and play with me! You...?",076_Fufu_curious.mp3,3.43,eaabea8c806a2534a42b
+77,Fufu,neutral,Ask to play.,077_Fufu_neutral.mp3,0.96,c36bebb7c3f6bfb81572

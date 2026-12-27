@@ -146,6 +146,8 @@ fire-truck-title-en lines 1 generated 0 errors 0
 fire-truck-title-th lines 1 generated 0 errors 0
 first-firework-en lines 110 generated 0 errors 0
 first-firework-th lines 110 generated 0 errors 0
+first-sunrise-en lines 76 generated 75 errors 0
+first-sunrise-th lines 76 generated 75 errors 0
 five-minutes-en lines 76 generated 0 errors 0
 five-minutes-th lines 76 generated 0 errors 0
 floor-lava-en lines 132 generated 0 errors 0
@@ -171,6 +173,8 @@ geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
 glass-glove-en lines 122 generated 0 errors 0
 glass-glove-th lines 122 generated 0 errors 0
+grown-up-kiki-en lines 77 generated 72 errors 0
+grown-up-kiki-th lines 77 generated 72 errors 0
 heavy-bag-en lines 76 generated 0 errors 0
 heavy-bag-th lines 76 generated 0 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
@@ -215,6 +219,8 @@ lost-mimi-en lines 70 generated 0 errors 0
 lost-mimi-th lines 70 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
 lost-voice-th lines 86 generated 0 errors 0
+lucky-draw-en lines 76 generated 75 errors 0
+lucky-draw-th lines 76 generated 75 errors 0
 magic-cape-en lines 82 generated 0 errors 0
 magic-cape-th lines 82 generated 0 errors 0
 manners-1-en lines 70 generated 0 errors 0
@@ -297,8 +303,8 @@ opposite-7-en lines 74 generated 0 errors 0
 opposite-7-th lines 74 generated 0 errors 0
 opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
-perfect-promise-en lines 82 generated 75 errors 0
-perfect-promise-th lines 82 generated 75 errors 0
+perfect-promise-en lines 82 generated 0 errors 0
+perfect-promise-th lines 82 generated 0 errors 0
 pet-rock-en lines 70 generated 0 errors 0
 pet-rock-th lines 70 generated 0 errors 0
 phonics-1-en lines 64 generated 0 errors 0

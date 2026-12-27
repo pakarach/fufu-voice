@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Mimi's Music Box,001_Mimi_happy.mp3,1.57,6da3b6263991b31457e4
+2,Mimi,proud,"I made mine, every single piece.",002_Mimi_proud.mp3,2.51,0d8e0279833427068ef8
+3,Mimi,happy,Just a little one. It's a music box!,003_Mimi_happy.mp3,2.63,260c0700bcf3690e3e47
+4,Mimi,shy,It's so pretty. I listened to it every night.,004_Mimi_shy.mp3,3.67,b7862c0556f954005480
+5,Mimi,sad,I have to give it away? It's so hard to let go.,005_Mimi_sad.mp3,3.88,4663fcd1668f6db4d03d
+6,Mimi,whisper,Please let me get pink. Please let me get my own.,006_Mimi_whisper.mp3,3.16,97fbb98972d315c535a2
+7,Mimi,sad,Green.,007_Mimi_sad.mp3,0.91,751c1c892a58935843d4
+8,Mimi,shy,"I'm happy for you, Bao Bao.",008_Mimi_shy.mp3,1.76,d5a760108f97ae9a5711
+9,Mimi,scared,"Turn it gently, please. Gently.",009_Mimi_scared.mp3,2.5,fdbef75f2206cb1db7fa
+10,Mimi,scared,Don't put it near the edge.,010_Mimi_scared.mp3,1.54,16656cf9d74f3a7b8799
+11,Mimi,scared,"And don't breathe on it, please.",011_Mimi_scared.mp3,1.82,ccefd2795ad12f61af77
+12,Mimi,shy,I did. But my hands won't let go.,012_Mimi_shy.mp3,2.8,2862f27fd664661bc815
+13,Mimi,curious,You're right. It's so light.,013_Mimi_curious.mp3,2.07,772e063950fbc569738f
+14,Mimi,sad,Oh. It's just a piece of paper.,014_Mimi_sad.mp3,2.51,1dd890e06601bd2f39b9
+15,Mimi,sorry,Oh. Thank you.,015_Mimi_sorry.mp3,1.49,4946c8bcb9b40d965fc4
+16,Mimi,surprised,Really? You're giving it back?,016_Mimi_surprised.mp3,1.92,573ec6e556581fc3182c
+17,Mimi,curious,"A ticket to where, Bao Bao?",017_Mimi_curious.mp3,1.57,b8eea85683b6260766da
+18,Mimi,surprised,You would close the shop for me?,018_Mimi_surprised.mp3,1.86,3e058e14db59f687796f
+19,Mimi,sorry,I'm sorry. I didn't look carefully.,019_Mimi_sorry.mp3,2.37,52bec1aa22c026af86b5
+20,Mimi,happy,I'm keeping this ticket. No trading back.,020_Mimi_happy.mp3,2.55,580ac7dec6488542da48
+21,Mimi,kind,And the music box is yours.,021_Mimi_kind.mp3,1.98,7fa976fc2f6f563aa8a8
+22,Mimi,laugh,Just a little. A teeny-tiny little.,022_Mimi_laugh.mp3,3.36,a95921969518bd8d6765
+23,Mimi,excited,I want to use my ticket today!,023_Mimi_excited.mp3,1.86,d4269d9a13d4c292314b
+24,Mimi,happy,Let's open the music box and dance.,024_Mimi_happy.mp3,2.34,2f893c8b22bacc8f3f3c
+25,Mimi,happy,It sounds even better with two.,025_Mimi_happy.mp3,1.94,ced8a81218546873eb4d
+26,Mimi,cheer,All year long!,026_Mimi_cheer.mp3,1.35,b4126f093fb6b3a68ebf
+27,Bao Bao,happy,Happy New Year! It's time for the lucky draw!,027_BaoBao_happy.mp3,3.31,a0cac815150dfc7b942f
+28,Bao Bao,happy,Let's close it now. It's time to draw.,028_BaoBao_happy.mp3,2.72,c26e349917abdbeeb0a4
+29,Bao Bao,excited,The color of your ball is the color of your present!,029_BaoBao_excited.mp3,3.35,d81d02fb1d63e3aa8931
+30,Bao Bao,excited,Then I get pink!,030_BaoBao_excited.mp3,1.29,fecf676c0ce55cbcabfd
+31,Bao Bao,excited,It's beautiful! I love it so much!,031_BaoBao_excited.mp3,3.78,3a247ee7b1c15a7c4311
+32,Bao Bao,happy,Okay. Gently.,032_BaoBao_happy.mp3,1.8,e99136f4d2a0928ef1ec
+33,Bao Bao,shy,"Um, that one is from me.",033_BaoBao_shy.mp3,2.49,05ef7424cde5575c1c7c
+34,Bao Bao,sad,I don't know how to make pretty things.,034_BaoBao_sad.mp3,2.44,9003d34c02036b5a0a8b
+35,Bao Bao,sad,"Here, Mimi. You can have your music box back.",035_BaoBao_sad.mp3,3.5,cf5e98735f5ef673673b
+36,Bao Bao,shy,"It's a ticket to play with me, all day long.",036_BaoBao_shy.mp3,3.65,eb34765ce82ad2aee438
+37,Bao Bao,shy,"I'll close the shop, and I won't bake at all.",037_BaoBao_shy.mp3,3.21,7afa03d1457b76affaf4
+38,Bao Bao,kind,I've wanted to play with you for so long.,038_BaoBao_kind.mp3,3.16,e536d50c010bf7cc8965
+39,Bao Bao,curious,Isn't it hard to let go?,039_BaoBao_curious.mp3,1.87,cd4c05565687ff371360
+40,Bao Bao,cheer,The shop is closed!,040_BaoBao_cheer.mp3,1.7,66441ded5e3a4575828e
+41,Bao Bao,surprised,Oh! So you still get to hear it!,041_BaoBao_surprised.mp3,2.56,c00a51b24eedf39b7c8b
+42,Bao Bao,proud,I have more! I made a whole long line of them!,042_BaoBao_proud.mp3,3.95,947a6f2782da136b03f9
+43,Bao Bao,kind,"You get a ticket, too, Mr. Geo. Come and play!",043_BaoBao_kind.mp3,3.6,65c5168ec993614d1822
+44,Bao Bao,cheer,All year long!,044_BaoBao_cheer.mp3,1.55,a88c532b8267a93e2043
+45,Kiki,excited,I brought my present!,045_Kiki_excited.mp3,1.47,f328cac8decbe0ce54f2
+46,Kiki,curious,Can we have a little peek?,046_Kiki_curious.mp3,1.44,905e7f7f060cda8ce2a2
+47,Kiki,excited,Me first! I got blue!,047_Kiki_excited.mp3,2.08,2e7afcf4586eb043ddac
+48,Kiki,surprised,A pillow! It's so soft!,048_Kiki_surprised.mp3,2.72,c6f863c157f87aa0aa7d
+49,Kiki,laugh,"That's mine! Open it, quick!",049_Kiki_laugh.mp3,2.89,092a38b45de73ba4d104
+50,Kiki,curious,"Mimi, didn't you give it to Bao Bao?",050_Kiki_curious.mp3,2.21,4ee2994ed34c58d32f79
+51,Kiki,curious,Wait. There's a picture on this paper.,051_Kiki_curious.mp3,2.37,867ce3425c4eb3f6be3c
+52,Kiki,surprised,And it has little holes on the side. It's a ticket!,052_Kiki_surprised.mp3,3.3,ee16188cb4cbc1bbaf09
+53,Kiki,shy,"I want a ticket, too.",053_Kiki_shy.mp3,1.5,b1cf38e71994edbc5fb5
+54,Kiki,cheer,So many tickets! Yay!,054_Kiki_cheer.mp3,2.52,316c221c6d36a7f2c990
+55,Kiki,cheer,All year long!,055_Kiki_cheer.mp3,1.35,d775d047cba8546cb574
+56,Ollie,happy,I wrapped mine all by myself.,056_Ollie_happy.mp3,2.17,7665793598b5fa4ac8bd
+57,Ollie,surprised,Wow! It goes round and round!,057_Ollie_surprised.mp3,2.76,20e8ce1eb96aabe38944
+58,Ollie,happy,That one is from me!,058_Ollie_happy.mp3,1.43,7591eca73a4adaef7c2e
+59,Ollie,excited,I got yellow.,059_Ollie_excited.mp3,1.21,a9575609002be5aea77d
+60,Ollie,laugh,Bananas! A whole box of them!,060_Ollie_laugh.mp3,3.53,0c3d1a600cc8f86ffb3d
+61,Ollie,curious,"Mimi, you haven't opened yours yet.",061_Ollie_curious.mp3,2.17,ae96967f60146f41111e
+62,Ollie,curious,"It's Mimi and Bao Bao, holding hands.",062_Ollie_curious.mp3,2.85,a0c5c7791c4966761df5
+63,Ollie,surprised,Bao Bao never closes the shop!,063_Ollie_surprised.mp3,2.17,0177676001592f49be88
+64,Ollie,shy,"Me, too.",064_Ollie_shy.mp3,1.01,7111ad15c3063cd0e517
+65,Ollie,cheer,All year long!,065_Ollie_cheer.mp3,1.43,538cc11d30597160f5e9
+66,Mr. Geo,happy,"Happy New Year! Oh, is the shop closed?",066_MrGeo_happy.mp3,2.91,9b02a37d3b63511e25e1
+67,Mr. Geo,sad,"No bun for me today, then.",067_MrGeo_sad.mp3,1.88,88d5ba7c230ca7d74787
+68,Mr. Geo,curious,And how long is this ticket good for?,068_MrGeo_curious.mp3,1.87,7c839ead1e155642bae6
+69,Fufu,excited,Today I learned about a special ticket. The best present is time to play together!,069_Fufu_excited.mp3,4.68,276c83cd02b5c5cd00e6
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"Close your eyes, pick a ball, and see what you get. It's a...?",071_Fufu_curious.mp3,3.7,aa014afc4181a130d182
+72,Fufu,neutral,Lucky draw.,072_Fufu_neutral.mp3,0.99,b653c733e0b46a49f134
+73,Fufu,curious,"You love it so much, you don't want to give it away. It's...?",073_Fufu_curious.mp3,3.5,c645221efc54967075a3
+74,Fufu,neutral,Hard to let go.,074_Fufu_neutral.mp3,1.12,f0123c7a6fe61e289082
+75,Fufu,curious,"It's a little piece of paper. Show it, and you can go in and play. It's a...?",075_Fufu_curious.mp3,4.31,7223977313d48d67860f
+76,Fufu,neutral,Ticket.,076_Fufu_neutral.mp3,0.63,5bce78ab72c6b71a41cc
