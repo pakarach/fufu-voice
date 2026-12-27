@@ -265,8 +265,8 @@ mountain-echo-en lines 92 generated 0 errors 0
 mountain-echo-th lines 92 generated 0 errors 0
 mud-day-en lines 81 generated 0 errors 0
 mud-day-th lines 81 generated 0 errors 0
-new-year-fair-en lines 115 generated 105 errors 0
-new-year-fair-th lines 115 generated 103 errors 0
+new-year-fair-en lines 115 generated 0 errors 0
+new-year-fair-th lines 115 generated 0 errors 0
 new-year-market-en lines 110 generated 0 errors 0
 new-year-market-fix-en lines 5 generated 0 errors 0
 new-year-market-fix-th lines 6 generated 0 errors 0
@@ -490,6 +490,8 @@ workout-fix1-th lines 23 generated 0 errors 0
 workout-fix2-th lines 28 generated 0 errors 0
 workout-fix3-th lines 3 generated 0 errors 0
 workout-fixgb-th lines 22 generated 0 errors 0
+workout-fixgb2-en lines 1 generated 1 errors 0
+workout-fixgb2-th lines 1 generated 1 errors 0
 workout-fixjp-th lines 17 generated 0 errors 0
 workout-fixkr-en lines 6 generated 0 errors 0
 workout-fixkr-th lines 22 generated 0 errors 0
