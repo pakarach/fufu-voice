@@ -134,6 +134,8 @@ doctor-fufu-en lines 82 generated 0 errors 0
 doctor-fufu-th lines 82 generated 0 errors 0
 eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
+eighth-star-v2-en lines 2 generated 2 errors 0
+eighth-star-v2-th lines 2 generated 2 errors 0
 empty-shop-en lines 118 generated 0 errors 0
 empty-shop-th lines 118 generated 0 errors 0
 empty-tea-en lines 72 generated 0 errors 0
@@ -490,8 +492,8 @@ workout-fix1-th lines 23 generated 0 errors 0
 workout-fix2-th lines 28 generated 0 errors 0
 workout-fix3-th lines 3 generated 0 errors 0
 workout-fixgb-th lines 22 generated 0 errors 0
-workout-fixgb2-en lines 1 generated 1 errors 0
-workout-fixgb2-th lines 1 generated 1 errors 0
+workout-fixgb2-en lines 1 generated 0 errors 0
+workout-fixgb2-th lines 1 generated 0 errors 0
 workout-fixjp-th lines 17 generated 0 errors 0
 workout-fixkr-en lines 6 generated 0 errors 0
 workout-fixkr-th lines 22 generated 0 errors 0
