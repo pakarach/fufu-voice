@@ -1,7 +1,7 @@
 after-you-en lines 86 generated 0 errors 0
 after-you-th lines 86 generated 0 errors 0
-all-new-en lines 87 generated 81 errors 0
-all-new-th lines 87 generated 81 errors 0
+all-new-en lines 87 generated 0 errors 0
+all-new-th lines 87 generated 0 errors 0
 ant-line-en lines 71 generated 0 errors 0
 ant-line-th lines 71 generated 0 errors 0
 ant-parade-en lines 72 generated 0 errors 0
@@ -26,6 +26,8 @@ bedtime-jp-3-en lines 213 generated 0 errors 0
 bedtime-jp-3-th lines 213 generated 0 errors 0
 bedtime-jp-4-en lines 209 generated 0 errors 0
 bedtime-jp-4-th lines 209 generated 0 errors 0
+bedtime-newyear-1-en lines 346 generated 344 errors 0
+bedtime-newyear-1-th lines 346 generated 344 errors 0
 bedtime-norse-1-en lines 201 generated 0 errors 0
 bedtime-norse-1-th lines 201 generated 0 errors 0
 bedtime-norse-2-en lines 182 generated 0 errors 0
