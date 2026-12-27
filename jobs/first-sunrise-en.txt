@@ -1,0 +1,83 @@
+Fufu
+<excited> The First Sunrise
+<excited> Is everybody ready? It's the first day of the year!
+<proud> I'll show you the first sunrise of the year.
+<proud> An explorer always knows. Right over there!
+<whisper> Shh. It's almost here.
+<whisper> Not yet.
+<curious> Still no. That's strange.
+<happy> He must be dreaming about buns.
+<excited> Then let's wake it up!
+<excited> Good morning, sun! Time to get up!
+<sad> Why won't it come?
+<scared> What if the sun forgot about us this year?
+<curious> They're long and dark, and they have two ears.
+<surprised> That's my own shadow!
+<curious> The shadow is in front. So the light must be...
+<sad> I was looking the wrong way the whole time.
+<sorry> I'm sorry. I took everyone the wrong way.
+<sad> What kind of explorer can't find the sun?
+<surprised> So the round, orange thing was the sun?
+<sorry> I thought you were dreaming. I didn't really listen.
+<happy> Yes, tell me about it, from the beginning.
+<cheer> So beautiful! It's the Bao Bao sun!
+<kind> That's okay. I'll tell you about it.
+<proud> First, I looked the wrong way.
+<excited> Then let's come back tomorrow!
+<laugh> Happy New Year, sun!
+<excited> Today I learned that if I miss it, a friend can tell me about it, and that's so much fun!
+<happy> Let's open Fufu's sticker book!
+<curious> In the morning, the big round light comes up slowly. It's the...?
+<neutral> Sunrise.
+<curious> It's behind you, but you're looking in front. You're looking the...?
+<neutral> Wrong way.
+<curious> Your friend saw something fun. You can say, please...?
+<neutral> Tell me about it.
+
+Toby1x
+<excited> Ready! I got up before the rooster!
+<curious> Where will it come up?
+<excited> Over there! I won't even blink!
+<whisper> Is it here yet?
+<whisper> How about now?
+<curious> What did Bao Bao say?
+<curious> Maybe the sun is sleeping late.
+<excited> Cock-a-doodle-doo!
+<laugh> Now he's dreaming about fried eggs!
+<surprised> Fufu, who is standing in front of us?
+<surprised> It waves when I wave!
+<scared> Behind us?
+<surprised> Whoa! The whole sun is already up!
+<sad> We missed the part when it peeks out.
+<surprised> When?
+<laugh> The sun has round ears!
+<excited> Again! Do it again!
+<laugh> You slept late, Mr. Geo! It's already up!
+<excited> And then Bao Bao was the sun!
+<proud> I'll watch the front, and Fufu can watch the back.
+<laugh> Happy New Year, sun!
+
+Bao Bao
+<sleepy> I'm still asleep.
+<sleepy> I'll just sit down right here.
+<surprised> Oh, my. It's so round.
+<happy> It's orange, just like an egg yolk.
+<kind> It's so warm. It's all bright back there.
+<shy> Um, I saw it.
+<happy> From the very start. I was facing this way.
+<laugh> Yes! Not a bun!
+<kind> That's okay. Let me tell you about it.
+<happy> First, the sea was dark and quiet.
+<whisper> Then there was a golden line, as thin as a thread.
+<excited> Then, very slowly, the sun came up, like this!
+<proud> Half the sun was up, and it smiled at me.
+<excited> And then, ta-da! The whole sun!
+<sleepy> And I'm going back to sleep.
+
+Mr. Geo
+<scared> Children! Am I in time for the sunrise?
+<sad> Oh, no. I really wanted to see it with you.
+<laugh> Ha ha! What a good beginning!
+<happy> That's even better than I imagined.
+<kind> You know, it will come up again tomorrow.
+<laugh> Happy New Year, sun!
