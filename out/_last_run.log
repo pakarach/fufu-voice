@@ -26,8 +26,8 @@ bedtime-jp-3-en lines 213 generated 0 errors 0
 bedtime-jp-3-th lines 213 generated 0 errors 0
 bedtime-jp-4-en lines 209 generated 0 errors 0
 bedtime-jp-4-th lines 209 generated 0 errors 0
-bedtime-newyear-1-en lines 346 generated 344 errors 0
-bedtime-newyear-1-th lines 346 generated 344 errors 0
+bedtime-newyear-1-en lines 346 generated 0 errors 0
+bedtime-newyear-1-th lines 346 generated 0 errors 0
 bedtime-norse-1-en lines 201 generated 0 errors 0
 bedtime-norse-1-th lines 201 generated 0 errors 0
 bedtime-norse-2-en lines 182 generated 0 errors 0
@@ -297,6 +297,8 @@ opposite-7-en lines 74 generated 0 errors 0
 opposite-7-th lines 74 generated 0 errors 0
 opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
+perfect-promise-en lines 82 generated 75 errors 0
+perfect-promise-th lines 82 generated 75 errors 0
 pet-rock-en lines 70 generated 0 errors 0
 pet-rock-th lines 70 generated 0 errors 0
 phonics-1-en lines 64 generated 0 errors 0

@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,proud,Toby's Perfect Promise,001_Toby1x_proud.mp3,1.7,51f354fa3ff131de9312
+2,Toby1x,excited,Mine is the biggest of all!,002_Toby1x_excited.mp3,1.77,7c362f439b53351744d9
+3,Toby1x,proud,"This year, I will never make a mistake!",003_Toby1x_proud.mp3,2.12,2c55cb66cbcd015a3921
+4,Toby1x,proud,Not even a teeny-tiny one!,004_Toby1x_proud.mp3,1.85,aa94e4fb678a0094463f
+5,Toby1x,happy,"Coming! Oh, wait.",005_Toby1x_happy.mp3,1.34,41523bf896ee3546f791
+6,Toby1x,scared,What if I put a block on crooked? That's a mistake.,006_Toby1x_scared.mp3,3.2,da952d7d228cd3a6288b
+7,Toby1x,shy,I'll just watch.,007_Toby1x_shy.mp3,1.03,5a73f7b0f441866f92e7
+8,Toby1x,scared,"I might get a word wrong. No, thank you.",008_Toby1x_scared.mp3,2.4,e45014abdcd938d84aa5
+9,Toby1x,scared,"I might miss the ball. No, thank you.",009_Toby1x_scared.mp3,2.22,5febfb7b0d824107543e
+10,Toby1x,curious,I could trip if I walk.,010_Toby1x_curious.mp3,1.39,723076e2c1e5e1fa79cc
+11,Toby1x,curious,I could say something wrong if I talk.,011_Toby1x_curious.mp3,1.94,a2e6e929321d4e8b2e48
+12,Toby1x,proud,"I know! If I stand still, I can't be wrong!",012_Toby1x_proud.mp3,2.88,ceca76bfe1b2bf032bc0
+13,Toby1x,whisper,Stiff is the safest.,013_Toby1x_whisper.mp3,1.71,af17a74188dc00385e82
+14,Toby1x,scared,How? What if I stop it the wrong way?,014_Toby1x_scared.mp3,2.43,af776a145222aa580afd
+15,Toby1x,sad,I didn't do anything.,015_Toby1x_sad.mp3,1.56,9cb7c29cf0923b481571
+16,Toby1x,sad,I didn't make a mistake. So why do I feel so bad?,016_Toby1x_sad.mp3,3.38,e5d397330c93c0df3325
+17,Toby1x,sad,My promise is so hard.,017_Toby1x_sad.mp3,1.94,cc7224e09641940ed80a
+18,Toby1x,surprised,On the very first day?,018_Toby1x_surprised.mp3,1.55,a78abb65eecf5c8d6776
+19,Toby1x,surprised,Oh! Is that all?,019_Toby1x_surprised.mp3,1.2,746ea2ce99a8158fc6a9
+20,Toby1x,curious,Then can I fix my promise?,020_Toby1x_curious.mp3,1.42,62a18382569c6d4c9642
+21,Toby1x,excited,"New promise! If I make a mistake, I'll fix it!",021_Toby1x_excited.mp3,2.84,266b9d048951e21e934f
+22,Toby1x,sorry,"Fufu, I'm sorry I didn't help.",022_Toby1x_sorry.mp3,2.19,d0558255bcc60af92a2b
+23,Toby1x,happy,Let's fix your tower together.,023_Toby1x_happy.mp3,1.66,68ed164fc48628d3c282
+24,Toby1x,shy,It's a little bit crooked.,024_Toby1x_shy.mp3,1.47,f2d4dcc0b29312ae7238
+25,Toby1x,excited,"This one is crooked, too!",025_Toby1x_excited.mp3,1.48,546e9c9c4c021b526ca4
+26,Toby1x,laugh,It fell down again!,026_Toby1x_laugh.mp3,1.86,aca6caeac3450406884f
+27,Toby1x,cheer,That's okay! Let's do it again!,027_Toby1x_cheer.mp3,1.8,9ab93134617c31987d31
+28,Toby1x,laugh,They're on your face!,028_Toby1x_laugh.mp3,1.71,6419c873b83dc4504b27
+29,Toby1x,happy,"That's okay, Mr. Geo. You can fix it!",029_Toby1x_happy.mp3,2.23,b427126f8163620a4c13
+30,Toby1x,cheer,Happy New Year!,030_Toby1x_cheer.mp3,1.35,399c3ce2c06e48203545
+31,Mimi,excited,It's the New Year! Let's put up our promises!,031_Mimi_excited.mp3,3.07,60d24648b4a6200972e2
+32,Mimi,happy,"A promise to yourself, for the whole year.",032_Mimi_happy.mp3,2.85,a7dc73368075e30c6af9
+33,Mimi,proud,I promise to water my flower every day.,033_Mimi_proud.mp3,2.66,4b6e88fd5488a91e413e
+34,Mimi,curious,How about playing ball?,034_Mimi_curious.mp3,1.28,b78c912e3a6a9993c988
+35,Mimi,curious,Are you still breathing?,035_Mimi_curious.mp3,1.19,82bccbcbbce9f437dc02
+36,Mimi,excited,"Here comes the ball, Ollie!",036_Mimi_excited.mp3,1.61,dcfbf560742fcf1f7272
+37,Mimi,shy,"Um, I have something to tell you.",037_Mimi_shy.mp3,2.44,99e02def21a56be018a9
+38,Mimi,sorry,I already forgot to water my flower today.,038_Mimi_sorry.mp3,2.6,91eea7d0fcb22a80e097
+39,Mimi,happy,"I forgot, so I'll water it right now!",039_Mimi_happy.mp3,2.41,9767288b452aaf9fdeaf
+40,Mimi,kind,"That's all. If it goes wrong, you fix it.",040_Mimi_kind.mp3,2.73,4639932a41c368e4223d
+41,Mimi,cheer,"Good for you, Toby!",041_Mimi_cheer.mp3,1.4,955792760b87f912621a
+42,Mimi,scared,Careful! It's wobbling!,042_Mimi_scared.mp3,1.99,1fb9f9f4efc52094bfee
+43,Mimi,laugh,They're on your face!,043_Mimi_laugh.mp3,2.01,95c73fbea129ced861be
+44,Mimi,cheer,Happy New Year!,044_Mimi_cheer.mp3,1.23,3fa200d2588a25680644
+45,Fufu,curious,"What kind of promises, Mimi?",045_Fufu_curious.mp3,1.58,febb7038c216dac06476
+46,Fufu,proud,I promise to put my toys away.,046_Fufu_proud.mp3,1.98,7924eeecae7a636e64b2
+47,Fufu,surprised,Never? For a whole year?,047_Fufu_surprised.mp3,2.16,0ae9df1e8d7b7d49469d
+48,Fufu,happy,"Toby, come and build a tower with me!",048_Fufu_happy.mp3,2.27,305c5887c630d9b19d45
+49,Fufu,excited,Look! My tower is so tall!,049_Fufu_excited.mp3,2.53,46fd56961bda7b55c6c7
+50,Fufu,scared,"My tower! Toby, stop the ball!",050_Fufu_scared.mp3,2.87,e39c1a35ab2464946ac4
+51,Fufu,sad,It all fell down.,051_Fufu_sad.mp3,1.48,80e6ed277c5898de62ff
+52,Fufu,sad,No. You didn't do anything.,052_Fufu_sad.mp3,2.45,6968fc51e9294b8a23c1
+53,Fufu,shy,And my toys are still all over the floor.,053_Fufu_shy.mp3,2.69,7c35e1453fea6928396b
+54,Fufu,happy,"And I can start picking up right now, too.",054_Fufu_happy.mp3,2.35,49ddbfc6f050737e6c6b
+55,Fufu,happy,Okay! You put the first block down.,055_Fufu_happy.mp3,2.37,e9866c67e03c4dcc5736
+56,Fufu,laugh,A crooked tower is cool!,056_Fufu_laugh.mp3,2.44,3dbab4bd6b00e6ba8429
+57,Fufu,excited,Even taller this time!,057_Fufu_excited.mp3,1.65,a1647ad4def60b4decbb
+58,Fufu,laugh,They're on your face!,058_Fufu_laugh.mp3,1.92,928e97552eb0083524eb
+59,Fufu,cheer,Happy New Year!,059_Fufu_cheer.mp3,1.35,1167d0728ba8fcc1d5ce
+60,Fufu,excited,"Today I learned how to fix it. Mistakes are okay, because we can try again!",060_Fufu_excited.mp3,4.25,b4bd55b646600ba69c75
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"You say you will do it, and you really mean it. It's a...?",062_Fufu_curious.mp3,3.37,23dab0f72d5523422ab4
+63,Fufu,neutral,Promise.,063_Fufu_neutral.mp3,0.78,0574c82c59ca8a664b65
+64,Fufu,curious,"He doesn't bend at all, just like a piece of wood. He is...?",064_Fufu_curious.mp3,3.93,1f7d90b502ca0ffc268a
+65,Fufu,neutral,Stiff.,065_Fufu_neutral.mp3,0.74,4bd9050bcd45b68a2376
+66,Fufu,curious,It went wrong? Don't run away. Come back and...?,066_Fufu_curious.mp3,2.96,31c60ead2a05229a41b6
+67,Fufu,neutral,Fix it.,067_Fufu_neutral.mp3,0.69,56a920d5b70d6cdc9fcc
+68,Ollie,shy,I can't think of one yet.,068_Ollie_shy.mp3,1.78,81b6aead81ad52fa5881
+69,Ollie,happy,Then do you want to sing a song?,069_Ollie_happy.mp3,1.44,1f0ba885e65a78672523
+70,Ollie,surprised,"Toby, you're so stiff!",070_Ollie_surprised.mp3,2.23,e3e398c42431c22d2cfd
+71,Ollie,surprised,"Oh, no! It's rolling the other way!",071_Ollie_surprised.mp3,2.58,35d5050d2921f99b3355
+72,Ollie,curious,So what do we do now?,072_Ollie_curious.mp3,1.33,1c23a1fb641433b66979
+73,Ollie,kind,Sure! Just turn the paper over.,073_Ollie_kind.mp3,2.07,1799ed7b72235db8d5bf
+74,Ollie,happy,"It leans left, it leans right. It's dancing!",074_Ollie_happy.mp3,3.51,fc394630ffaeb7c8689b
+75,Ollie,laugh,They're on your face!,075_Ollie_laugh.mp3,2.4,808167ccadbf8ba4b108
+76,Ollie,excited,I've got mine! I promise to play with all of you.,076_Ollie_excited.mp3,3.27,a711afbf01ac36263ec6
+77,Ollie,cheer,Happy New Year!,077_Ollie_cheer.mp3,1.51,dc2376690cf923e8d007
+78,Mr. Geo,happy,"Children, I have a promise, too.",078_MrGeo_happy.mp3,2.4,49b97b62f67cee6eaea2
+79,Mr. Geo,proud,"This year, I will never lose my glasses again.",079_MrGeo_proud.mp3,3.6,8656409b97b2b2961d29
+80,Mr. Geo,curious,"Now, where did I put my glasses?",080_MrGeo_curious.mp3,2.07,a891f54edf079714e3ed
+81,Mr. Geo,laugh,"Oh, dear. The very first day!",081_MrGeo_laugh.mp3,3.82,13e7fbdcc200a8ae1119
+82,Mr. Geo,cheer,Happy New Year!,082_MrGeo_cheer.mp3,1.3,7e5d6747feba21c0e4d3
