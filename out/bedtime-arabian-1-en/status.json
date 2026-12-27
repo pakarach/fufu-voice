@@ -1,8 +1,8 @@
 {
  "project": "bedtime-arabian-1-en",
  "lines": 233,
- "generated": 232,
- "cached": 1,
+ "generated": 0,
+ "cached": 233,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
