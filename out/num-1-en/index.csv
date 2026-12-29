@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"One, Two, Three Chicks",,0,56e818f665aac470f281
+2,Mr. Geo,happy,"Today, we're learning to count. One, two, three.",,0,9db205710e758e161d8e
+3,Mr. Geo,happy,"It's called One, Two, Three Chicks.",,0,bb909e527d0b057e244f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Mama Hen has an egg. Let's help her count.,,0,98e472a8b733933182c1
+6,Mr. Geo,proud,"Mr. Geo's rule! One touch, one number.",,0,68e57c00fa68106706e0
+7,Mr. Geo,happy,One. One egg.,,0,78c68a25f28fabc68766
+8,Mr. Geo,curious,How many chicks are there?,,0,1ee9f7ee41eb1b63833c
+9,Mr. Geo,kind,"One! Hold up one finger, like this.",,0,7cf4c00a6e2812e1c489
+10,Mr. Geo,kind,"Touch each egg, and say one number.",,0,ea56b8fb21f9f9e0e830
+11,Mr. Geo,happy,Two. Two eggs.,,0,3e4a0b56f47d08a3166d
+12,Mr. Geo,curious,How many chicks are there?,,0,1ee9f7ee41eb1b63833c
+13,Mr. Geo,happy,"Count with me. One, two.",,0,659859e046fc2b0c5028
+14,Mr. Geo,kind,Two! Hold up two fingers.,,0,342b12da2639f3e523fe
+15,Mr. Geo,kind,"One touch, one number.",,0,deee0d09738f50d0c1ac
+16,Mr. Geo,curious,How many eggs are there? Can you help Toby?,,0,d925bb4031d906cff670
+17,Mr. Geo,happy,Count along with us. Touch each egg.,,0,2efa43600eae5a8f7fa8
+18,Mr. Geo,happy,Three. Three eggs.,,0,9e85bc927b5677b13f04
+19,Mr. Geo,curious,How many chicks are there?,,0,1ee9f7ee41eb1b63833c
+20,Mr. Geo,happy,"Count with me. One, two, three.",,0,b6f06bf49206f439292f
+21,Mr. Geo,kind,Three! Hold up three fingers.,,0,071eb4ed64208005d31c
+22,Mr. Geo,happy,Now it's your turn to count. Look at Mama Hen's face.,,0,081ec4aefb803787e981
+23,Mr. Geo,curious,How many beaks does she have?,,0,fb381d488c96982fbe37
+24,Mr. Geo,curious,How many eyes does she have?,,0,320e937388370305472a
+25,Mr. Geo,curious,How many red bumps are on her head?,,0,e0eb10c710b90375bb09
+26,Mr. Geo,cheer,Great job! You can count to three.,,0,5aa5484e3320cdb23b16
+27,Mr. Geo,kind,"Remember. One touch, one number.",,0,e1e844f5db33c4abf42d
+28,Mr. Geo,surprised,I'm not your mama! Look how long my neck is.,,0,a76ae625b68784e417f3
+29,Mr. Geo,shy,"Oh, all right. Cluck, cluck, cluck.",,0,e47c8f6d2e9936441ed6
+30,Fufu,excited,Wow! What a big mama hen!,,0,dd22b5eea452b4e4a53b
+31,Fufu,excited,Fufu will touch it. One!,,0,498ce1f65d52bfda7a0c
+32,Fufu,surprised,The egg is moving!,,0,84252891e7da3cee9e7a
+33,Fufu,happy,A baby chick came out! It's so round.,,0,a9e005fb0c9e2ec61ec5
+34,Fufu,excited,One chick!,,0,dd57f9c6fc21e7651206
+35,Fufu,happy,One!,035_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+36,Fufu,laugh,This one is wearing its shell like a hat!,,0,7fdba759253bd9c3503b
+37,Fufu,excited,Two chicks!,,0,2c5ac96311714a95285f
+38,Fufu,happy,One!,038_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+39,Fufu,excited,Three chicks!,,0,533b734a90786bee0f8c
+40,Mimi,happy,"Look, more eggs!",,0,4ee054b3b5ac0850bc9e
+41,Mimi,happy,Two!,041_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+42,Mimi,surprised,"They're hatching, one by one!",,0,35bd6549d7f7ce54ae72
+43,Mimi,excited,Two chicks!,,0,1899765edfca2d18d756
+44,Mimi,happy,Two!,044_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+45,Mimi,laugh,Here it comes! It's still sleepy.,,0,be91b958bed0abcb8100
+46,Mimi,excited,Three chicks!,,0,f3da2a407c6dc19049a3
+47,Toby1x,proud,Toby's turn! Toby is great at counting.,,0,3472f1f86e8bca2ee31e
+48,Toby1x,excited,"One, two, three!",,0,4f11ad71e3a531a87bc5
+49,Toby1x,laugh,"It giggled, so Toby touched it again!",,0,50dab5a05a6269122d0b
+50,Toby1x,happy,One! One egg.,,0,956368ecedad07ed17b8
+51,Toby1x,kind,"Hello, little one.",,0,c0b37277abdb7d71b280
+52,Kiki,surprised,"Toby, you touched the same egg three times!",,0,8532f2085037133315ba
+53,Kiki,laugh,"The egg was so ticklish, it popped open!",,0,fc1d1ad06288a5898460
+54,Kiki,excited,Two eyes!,,0,d7d9111034d08e9a3695
+55,Kiki,excited,Three bumps!,,0,025ea659c4740b6d51dd
+56,Kiki,laugh,Mama Hen is so happy!,,0,1a27ff909788c7eafd99
+57,Kiki,laugh,"The chicks say, Mama has such a long neck!",,0,219c72c54e3d9d876f6c
+58,Bao Bao,excited,"Wow, there are even more eggs now!",,0,055b6161ee6a19b14c0d
+59,Bao Bao,happy,Three!,059_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+60,Bao Bao,whisper,Bao Bao's egg is still so quiet.,,0,919803fde94811375f27
+61,Bao Bao,kind,"Knock, knock. Time to wake up.",,0,d56efe1cbcdba6906a7e
+62,Bao Bao,excited,Three chicks!,,0,6d03c2b33601a0022106
+63,Ollie,excited,One beak!,,0,e8e2c28f6d226887795d
+64,Ollie,excited,Three bumps!,,0,27524612fcb7a0a9412d
+65,Ollie,curious,Why are the chicks following Mr. Geo?,,0,6dc6f0cf81ad7bd20d1f
