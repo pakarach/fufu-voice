@@ -26,9 +26,9 @@ bedtime-book-1-en lines 247 generated 0 errors 0
 bedtime-book-1-th lines 247 generated 0 errors 0
 bedtime-book-2-en lines 224 generated 0 errors 0
 bedtime-book-2-th lines 224 generated 0 errors 0
-bedtime-jataka-1-th lines 239 generated 235 errors 0
-bedtime-jataka-2-th lines 225 generated 221 errors 0
-bedtime-jataka-3-th lines 230 generated 226 errors 0
+bedtime-jataka-1-th lines 239 generated 0 errors 0
+bedtime-jataka-2-th lines 225 generated 0 errors 0
+bedtime-jataka-3-th lines 230 generated 0 errors 0
 bedtime-jp-1-en lines 220 generated 0 errors 0
 bedtime-jp-1-th lines 220 generated 0 errors 0
 bedtime-jp-2-en lines 218 generated 0 errors 0
@@ -37,7 +37,7 @@ bedtime-jp-3-en lines 213 generated 0 errors 0
 bedtime-jp-3-th lines 213 generated 0 errors 0
 bedtime-jp-4-en lines 209 generated 0 errors 0
 bedtime-jp-4-th lines 209 generated 0 errors 0
-bedtime-lit-1-th lines 196 generated 194 errors 0
+bedtime-lit-1-th lines 196 generated 0 errors 0
 bedtime-newyear-1-en lines 346 generated 0 errors 0
 bedtime-newyear-1-th lines 346 generated 0 errors 0
 bedtime-norse-1-en lines 201 generated 0 errors 0
@@ -48,7 +48,7 @@ bedtime-norse-3-en lines 180 generated 0 errors 0
 bedtime-norse-3-th lines 180 generated 0 errors 0
 bedtime-sg-1-th lines 244 generated 0 errors 0
 bedtime-thai-1-th lines 210 generated 0 errors 0
-bedtime-thai-srithanon-th lines 246 generated 5 errors 0
+bedtime-thai-srithanon-th lines 246 generated 0 errors 0
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -496,8 +496,8 @@ veggie-7-en lines 73 generated 0 errors 0
 veggie-7-th lines 73 generated 0 errors 0
 veggie-8-en lines 50 generated 0 errors 0
 veggie-8-th lines 50 generated 0 errors 0
-vehicle-1-en lines 59 generated 58 errors 0
-vehicle-1-th lines 59 generated 58 errors 0
+vehicle-1-en lines 59 generated 0 errors 0
+vehicle-1-th lines 59 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 watch-me-en lines 82 generated 0 errors 0
