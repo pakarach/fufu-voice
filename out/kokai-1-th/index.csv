@@ -29,8 +29,8 @@ no,character,emotion,text,file,seconds,hash
 28,Mr. Geo,เชียร์,เก่งจังเลย! ตอบถูกหมดเลยครับ,028_MrGeo_cheer.mp3,2.34,a013df9ed591365d1f13
 29,Mr. Geo,ภูมิใจ,จำไว้นะครับ พูดชื่อดังๆ แม่ไก่ชอบมาก,029_MrGeo_proud.mp3,3.7,771e37c07ce7bfc154ec
 30,Mr. Geo,ดีใจ,กอ ไก่ … ขอ ไข่ … ขอ ขวด … คอ ควาย … คอ คน … คอ ระฆัง … งอ งู,030_MrGeo_happy.mp3,7.9,8c2c950f78ee46c9a02a
-31,Mr. Geo,ตื่นเต้น,ครูขอนั่งกกไข่ ช่วยแม่ไก่บ้างครับ,031_MrGeo_excited.mp3,2.24,c451a3a18954b4770229
-32,Mr. Geo,ดีใจ,ครูกลายเป็นลูกเจี๊ยบแล้วครับ,032_MrGeo_happy.mp3,1.58,4b0ff6a0adc64f5e0f9a
+31,Mr. Geo,ตื่นเต้น,แม่ไก่ครับ ครูขอเลี้ยงไข่บนหัวหนึ่งใบ,031_MrGeo_excited.mp3,3.1,ada52291a2a06e19a8a3
+32,Mr. Geo,ดีใจ,มีลูกเจี๊ยบอยู่บนหัวครูด้วยครับ,032_MrGeo_happy.mp3,1.86,00975226586e0320e1cb
 33,Fufu,ตื่นเต้น,แม่ไก่ตัวใหญ่จังเลย!,033_Fufu_excited.mp3,1.72,730ee16c7f03ffb0483f
 34,Fufu,ตื่นเต้น,กอ ไก่!,034_Fufu_excited.mp3,0.87,10c25cbf783480bba941
 35,Fufu,หัวเราะ,ไก่ขันแล้ว เอ้ก อี๊ เอ้ก เอ้ก,035_Fufu_laugh.mp3,3.32,e5b364a289aba4515c43
@@ -39,7 +39,7 @@ no,character,emotion,text,file,seconds,hash
 38,Fufu,ดีใจ,กอ ไก่!,038_Fufu_happy.mp3,0.86,333ce2a78e10555be4a1
 39,Fufu,ดีใจ,ขอ ไข่!,039_Fufu_happy.mp3,1.0,8ec8d632ac2e776f9696
 40,Fufu,ดีใจ,คอ ระฆัง!,040_Fufu_happy.mp3,1.1,1d212eda41a0b1b20bd9
-41,Fufu,หัวเราะ,ลูกเจี๊ยบคอยาวที่สุดในโลก,041_Fufu_laugh.mp3,2.59,cd04da0784fd8e8e1a10
+41,Fufu,หัวเราะ,บ้านลูกเจี๊ยบ สูงที่สุดในโลกเลย,041_Fufu_laugh.mp3,3.06,9e147051227646e76f83
 42,Fufu,หัวเราะ,เจี๊ยบ เจี๊ยบ เจี๊ยบ!,042_Fufu_laugh.mp3,1.85,74a200f01dcfd34789e8
 43,Mimi,สงสัย,แม่ไก่นั่งทำอะไรอยู่คะ,043_Mimi_curious.mp3,1.58,40a8fefa2e682a997af6
 44,Mimi,ตื่นเต้น,ขอ ไข่!,044_Mimi_excited.mp3,0.98,c795446a07c01e519b0f

@@ -1,0 +1,56 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Which Side Has More?,001_MrGeo_happy.mp3,1.42,293ee2b11ce987144c6e
+2,Mr. Geo,happy,"Today, we're learning more and less.",002_MrGeo_happy.mp3,2.48,3a9cec545bafe54a6d32
+3,Mr. Geo,happy,It's called Which Side Has More?,003_MrGeo_happy.mp3,2.04,1e020c9c32fd3720914f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Press the button, and apples drop onto the trays.",005_MrGeo_happy.mp3,3.02,1d35e6647978f585a0c4
+6,Mr. Geo,happy,The red pig. Count with me. One.,006_MrGeo_happy.mp3,3.27,dcc155bbc44b196193d0
+7,Mr. Geo,happy,"The blue pig. Count with me. One, two, three.",007_MrGeo_happy.mp3,4.95,80eda82fea50441c10d4
+8,Mr. Geo,curious,Which pig has more?,008_MrGeo_curious.mp3,1.41,6887d0a09b5d1b4b74a3
+9,Mr. Geo,happy,That's right. Three is more than one.,009_MrGeo_happy.mp3,2.83,05c2e666d237096b95b0
+10,Mr. Geo,proud,"Mr. Geo's rule! Count both sides, then say it.",010_MrGeo_proud.mp3,4.03,c030d2746f9d7719ff87
+11,Mr. Geo,curious,Which pig has more?,011_MrGeo_curious.mp3,1.41,6887d0a09b5d1b4b74a3
+12,Mr. Geo,curious,And which pig has less?,012_MrGeo_curious.mp3,1.59,c223f50f9dd294e04d7e
+13,Mr. Geo,happy,Well done. Two is less than four.,013_MrGeo_happy.mp3,2.72,10da06d339711c9d0164
+14,Mr. Geo,kind,Big doesn't mean more. We have to count first.,014_MrGeo_kind.mp3,3.39,03aa76bf6cbea51d04c1
+15,Mr. Geo,curious,Which pig has more? Can you help Toby?,015_MrGeo_curious.mp3,2.74,651c3c975323bea626fb
+16,Mr. Geo,happy,"The red pig. Count with me. One, two, three.",016_MrGeo_happy.mp3,4.74,a3cf80a08fb8128ab4d5
+17,Mr. Geo,happy,"The blue pig. Count with me. One, two, three.",017_MrGeo_happy.mp3,4.95,80eda82fea50441c10d4
+18,Mr. Geo,happy,"When they match, we say they're the same.",018_MrGeo_happy.mp3,2.31,8cbc022414a19177b469
+19,Mr. Geo,happy,Now it's your turn to answer.,019_MrGeo_happy.mp3,1.59,58980b8dd4c3a8ea58e1
+20,Mr. Geo,curious,Which pig has more?,020_MrGeo_curious.mp3,1.41,6887d0a09b5d1b4b74a3
+21,Mr. Geo,curious,Which pig has less?,021_MrGeo_curious.mp3,1.55,00d8cf2f89eb77450bde
+22,Mr. Geo,curious,And what do we call this?,022_MrGeo_curious.mp3,1.41,68096619a9c804edd3a7
+23,Mr. Geo,cheer,Great job! You got them all.,023_MrGeo_cheer.mp3,2.13,a1e07a8a8a6d93cc95b6
+24,Mr. Geo,kind,"Remember. Count both sides, then say it.",024_MrGeo_kind.mp3,3.38,f36ac5e0b628f2f6d153
+25,Mr. Geo,happy,"Let me count too. On this side, one teacher.",025_MrGeo_happy.mp3,3.54,03f77c607c7c5d84084f
+26,Mr. Geo,proud,"But if we count necks, mine is longer.",026_MrGeo_proud.mp3,2.72,64b61e3e230afc3c8302
+27,Fufu,excited,What a pretty apple farm! And two little pigs!,027_Fufu_excited.mp3,3.58,e95d28e84b4472769d8a
+28,Fufu,happy,Here we go!,028_Fufu_happy.mp3,0.98,1fef9268aa2a81e74909
+29,Fufu,excited,The blue pig!,029_Fufu_excited.mp3,1.39,af6937a7d1d0c3b8f75d
+30,Fufu,happy,Fufu will press gently this time.,030_Fufu_happy.mp3,2.13,85c2cf4f8270a33392cc
+31,Fufu,happy,The pigs are so happy. No more fighting!,031_Fufu_happy.mp3,2.98,48e9b9faf1c2c55589a8
+32,Bao Bao,curious,The red pig and the blue pig are waiting for apples.,032_BaoBao_curious.mp3,3.42,443781fef63719b618ae
+33,Bao Bao,excited,The blue pig!,033_BaoBao_excited.mp3,1.51,6e3bca6b6020ea3a2754
+34,Bao Bao,laugh,The blue pig is a very noisy eater!,034_BaoBao_laugh.mp3,3.99,b635afae9975f6a9075e
+35,Bao Bao,laugh,"The pigs have no necks at all, only cheeks!",035_BaoBao_laugh.mp3,4.36,1dcf1efaac191dd87652
+36,Mimi,happy,Mimi's turn to press.,036_Mimi_happy.mp3,1.42,4d1d9b5f7af75989bf3b
+37,Mimi,happy,"The red pig. One, two, three, four.",037_Mimi_happy.mp3,4.01,7caa104a060affae8cf9
+38,Mimi,excited,The red pig!,038_Mimi_excited.mp3,1.33,5071f6dd517691152fa3
+39,Mimi,surprised,Three and three! Nobody has more.,039_Mimi_surprised.mp3,2.6,8600b6a3a48aef87a654
+40,Ollie,surprised,"Wow, so many apples this time!",040_Ollie_surprised.mp3,2.49,10fe14919145003d5a3b
+41,Ollie,happy,"The blue pig. One, two.",041_Ollie_happy.mp3,3.03,fb45b21d8ba65791ad50
+42,Ollie,excited,The red pig!,042_Ollie_excited.mp3,1.4,df74be67802980ea716d
+43,Ollie,happy,The blue pig. Only two apples.,043_Ollie_happy.mp3,2.95,1b1fa4d4a1ad70602153
+44,Ollie,excited,The red pig! Five is more than two.,044_Ollie_excited.mp3,3.28,834bddbd2b02c086aecd
+45,Ollie,excited,The same!,045_Ollie_excited.mp3,0.99,b1b0e81213e2d1eff69d
+46,Toby1x,proud,Toby can tell with just one look.,046_Toby1x_proud.mp3,2.09,9eb1d2bb7ccc6356958e
+47,Toby1x,excited,The red pig has more! Look how big it is!,047_Toby1x_excited.mp3,2.92,377a0b1fdf1d247b54d1
+48,Toby1x,happy,The red pig. One.,048_Toby1x_happy.mp3,1.71,5f5196a98769d6552152
+49,Toby1x,happy,"The blue pig. One, two, three.",049_Toby1x_happy.mp3,3.01,536b8bb62242995dfa02
+50,Toby1x,excited,The blue pig! It has three!,050_Toby1x_excited.mp3,2.24,86cf89e3925c2425aba2
+51,Toby1x,curious,And two pigs on that side. The pigs have more.,051_Toby1x_curious.mp3,2.73,5c454b00b99063668a7e
+52,Kiki,curious,But the red pig has only one apple.,052_Kiki_curious.mp3,2.59,47f0494c54584188a169
+53,Kiki,laugh,The red pig can't even move that giant apple!,053_Kiki_laugh.mp3,3.79,0de344ee7c0b22f7bdfc
+54,Kiki,excited,The red pig! One is less than four.,054_Kiki_excited.mp3,3.1,30e222f53d3905e0478c
+55,Kiki,excited,The same!,055_Kiki_excited.mp3,0.99,8a8c76d109899e7ddc1d
