@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Near or Far?
+<happy> Today, we're learning how to pick the best way to travel.
+<happy> It's called Near or Far?
+<excited> Ready? Let's go and play!
+<happy> Tell it where you want to go. The sign shows how far it is.
+<proud> Mr. Geo's rule! First ask, near or far? Then pick your ride!
+<happy> One light. That means it's near.
+<curious> It's near. Should we take a bicycle, or an airplane?
+<happy> Two lights. It's a little farther.
+<curious> It's too far for a bicycle. What should we take?
+<curious> When we get on, what do we do first?
+<kind> Airplanes are for places very far away. If it's near, you can just walk!
+<curious> The ice cream shop is near. How should Toby go?
+<happy> It's over the mountains. Three lights!
+<happy> Good idea! A train can go far, and it's comfy, too.
+<curious> It's very far, across the sea. What should we take?
+<happy> Yes! For places very far away, an airplane gets there faster.
+<happy> Now it's your turn! Help us pick.
+<curious> The playground is near. A bicycle, or a train?
+<curious> A trip to another country. A bus, or an airplane?
+<curious> Off to Grandma's town. A bicycle, or a train?
+<curious> What if we go to the moon? What should we take?
+<proud> You picked them all right! Great job!
+<happy> Remember! Near, walk or ride a bicycle. Farther, take a bus or a train. Very far, take an airplane.
+<curious> I want to go home now. Is it far?
+<laugh> So near, I forgot! No ticket for me!
+<happy> That's the end of our vehicle class. Travel safely, everyone!
+
+Mimi
+<surprised> Wow! The ticket machine is smiling!
+<happy> Just a little ride, and we're there!
+<excited> Mimi wants to go to the zoo!
+<excited> Let's take the bus! Lots of friends can come!
+<excited> An airplane! It's very far!
+<laugh> Your house is right behind you!
+
+Fufu
+<excited> Fufu wants to go to the snack shop next door!
+<excited> A bicycle!
+<proud> Sit down, and buckle up!
+<happy> There goes the bus! Let's see the elephants!
+<excited> A bicycle! It's so near!
+<excited> A train! It's comfy, too!
+<excited> A rocket! That's the farthest of all!
+<happy> Thank you, cars, boats, planes, and Mr. Geo!
+
+Toby1x
+<excited> Toby wants to go to that ice cream shop over there!
+<excited> But Toby wants to take an airplane!
+<curious> Where did it go?
+<surprised> It went all the way to the South Pole!
+<excited> Just walk!
+<happy> Walking is fun, too! Toby saw some flowers.
+
+Bao Bao
+<happy> It's so near! Just one light.
+<surprised> The airplane flew right past the ice cream shop!
+<laugh> It's back! And there's a penguin on it!
+<happy> A few steps, and it's ice cream time!
+
+Kiki
+<excited> Kiki wants to visit Grandma. She lives in another town.
+<happy> Chugga, chugga! Off to Grandma's!
+<surprised> All four lights are on!
+<happy> It's flying over the sea!
+
+Ollie
+<curious> How about a train? The tracks go a long way.
+<excited> Ollie wants to see the snow, in another country!
+<excited> This time, we take the airplane!
+<curious> Is an airplane faster than a train?
