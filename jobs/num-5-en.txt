@@ -1,0 +1,64 @@
+Mr. Geo
+<happy> Which House Number?
+<happy> Today, we're learning to read numbers one to five.
+<happy> It's called Which House Number?
+<excited> Ready? Let's go and play!
+<happy> Read with me. One, two, three.
+<proud> Mr. Geo's rule! Count the dots, then find the number.
+<curious> One dot. Which house is it?
+<kind> Number one stands straight, like a ruler.
+<curious> Two dots. Which house is it?
+<kind> Number two has a curvy neck, like a duck.
+<curious> Three dots. Which house is it?
+<kind> Number three has two round tummies.
+<kind> Count the dots first, then find the number.
+<curious> Four dots. Which house? Can you help Toby?
+<kind> Number four looks like an upside-down chair.
+<curious> Five dots. Which house is it?
+<kind> Number five wears a hat on top.
+<happy> Now it's your turn to read the numbers.
+<curious> What number is this?
+<curious> And what number is this?
+<curious> What number is this?
+<cheer> Great job! You can read numbers.
+<kind> Remember. Count the dots, then find the number.
+<curious> Oh, there's a box for me too. One dot.
+<proud> I can fit. I'll just bend down a little.
+
+Fufu
+<excited> So many tiny houses!
+<curious> This box has a dot. One!
+<excited> House number one!
+<excited> Three!
+<excited> Two!
+<laugh> Mr. Geo's head popped out of the roof!
+
+Ollie
+<curious> Every house has a number. What are they?
+<surprised> The door opened! One bunny!
+<laugh> Two bunnies, waving together!
+<happy> Ollie's turn. One, two, three. Three dots!
+<excited> House number three!
+<curious> House number one. But the door is so small!
+
+Mimi
+<happy> Mimi's box. One, two. Two dots!
+<excited> House number two!
+<surprised> Three bunnies! What a squeeze!
+<laugh> Five bunnies! They filled up the doorway!
+
+Toby1x
+<proud> Toby doesn't need to count. This house!
+<surprised> The bunny is shaking its head. It's not for him!
+<happy> One, two, three, four.
+<excited> House number four!
+
+Kiki
+<curious> The box has four dots, but that's house number one.
+<happy> Four bunnies got their present!
+<excited> Five!
+<excited> Two!
+
+Bao Bao
+<happy> The last box. One, two, three, four, five.
+<excited> House number five!

@@ -1,0 +1,69 @@
+Mr. Geo
+<happy> The Hungry Bear Café
+<happy> Today, we're learning to give one to each.
+<happy> It's called The Hungry Bear Café.
+<excited> Ready? Let's go and play!
+<curious> How many bears are there?
+<proud> Mr. Geo's rule! One bear, one pancake.
+<happy> It's just right!
+<kind> Two! Hold up two fingers.
+<curious> How many bears are there?
+<curious> How many more do we need?
+<happy> Three bears, three pancakes. Just right!
+<kind> Three! Hold up three fingers.
+<kind> That's too many. One bear, one pancake.
+<curious> One bear. How many pancakes?
+<happy> So many bears this time! Help us count.
+<happy> One, two, three, four.
+<curious> How many bears are there?
+<curious> So how many pancakes do we need?
+<kind> Four! Hold up four fingers.
+<cheer> Great job! All the bears are full.
+<kind> Remember. One bear, one pancake.
+<happy> I'm hungry too. One pancake for me, please.
+<surprised> Oh! Where did my pancake go?
+
+Bao Bao
+<excited> It smells so good! A pancake train café!
+<happy> Bao Bao will send the pancakes. One!
+<happy> Two!
+<laugh> Gone in one bite! They were so hungry!
+<excited> Four bears!
+<excited> Four pancakes!
+<happy> Just right! Not too few, not too many.
+<curious> The bears are all looking at your pancake.
+
+Fufu
+<happy> Some bears are already waiting.
+<excited> Two bears!
+<happy> Two bears, two pancakes.
+<excited> Four bears!
+<excited> Four pancakes!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+
+Mimi
+<happy> Here come more bears!
+<excited> Three bears!
+<surprised> Wait! This bear didn't get one.
+<happy> Now every bear is smiling.
+<laugh> One bear has very full cheeks!
+
+Ollie
+<excited> Three bears!
+<happy> Ollie will send them. One!
+<happy> Two!
+<excited> One more!
+<happy> Three!
+
+Toby1x
+<proud> Toby is the fastest sender in the world!
+<excited> One, two, three, four!
+<happy> One pancake!
+
+Kiki
+<curious> But there's only one bear, Toby.
+<surprised> The bear is buried in pancakes!
+<laugh> The bear did a big burp!

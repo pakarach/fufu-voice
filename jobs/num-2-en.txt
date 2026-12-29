@@ -1,0 +1,71 @@
+Mr. Geo
+<happy> Four Fish, Five Fish
+<happy> Today, we're learning number four and number five.
+<happy> It's called Four Fish, Five Fish.
+<excited> Ready? Let's go and play!
+<happy> The fish are hiding behind the coral. Ring the bell to call them.
+<happy> That's three. After three comes four.
+<happy> Count with me. One, two, three, four.
+<curious> How many fish are there?
+<kind> Four! Hold up four fingers.
+<happy> Help Bao Bao count, everyone.
+<curious> What comes after four?
+<happy> Count with me. One, two, three, four, five.
+<curious> How many fish are there?
+<kind> Five! Open your hand. That's five fingers.
+<proud> Mr. Geo's rule! The last number you say is the answer.
+<curious> What was the last number?
+<happy> That's right. The last number is the answer.
+<happy> Now it's your turn to count.
+<curious> How many fish are there?
+<curious> Here comes one more. How many now?
+<curious> Here comes one more. How many now?
+<cheer> Great job! You can count to five.
+<kind> Remember. The last number you say is the answer.
+<proud> They're looking at me. They must love numbers.
+<surprised> One, two, three, four, five. They're all staring at me!
+
+Ollie
+<excited> Wow! What a giant fish tank!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Four!
+<excited> Four fish!
+<curious> Mr. Geo, what are the fish looking at?
+
+Mimi
+<curious> But Mimi can't see any fish.
+<laugh> Fish number four has such puffy cheeks!
+<excited> Four fish!
+<excited> Four fish!
+<excited> Five fish!
+
+Fufu
+<happy> The fish went back to hide again.
+<excited> Five!
+<surprised> Fish number five is so long!
+<excited> Five fish!
+<excited> Three fish!
+<excited> Five fish!
+
+Bao Bao
+<happy> Bao Bao will call them. Five fish this time!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Four!
+<excited> Five!
+<excited> Five fish!
+
+Kiki
+<proud> So easy! Kiki will count.
+<happy> One, two, three, four.
+<excited> One fish!
+<happy> One, two, three, four.
+<excited> Four! There are four fish.
+<laugh> They think your neck is seaweed!
+
+Toby1x
+<curious> So how many fish are there, Kiki?
+<laugh> The fish are laughing! Try again, Kiki.
