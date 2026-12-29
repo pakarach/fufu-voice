@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,What's That Sound?,001_MrGeo_happy.mp3,1.21,912160893bf13af4bfae
+2,Mr. Geo,happy,"Today, we're learning the sounds vehicles make.",002_MrGeo_happy.mp3,2.77,21d8f79ba814ae077600
+3,Mr. Geo,happy,It's called What's That Sound?,003_MrGeo_happy.mp3,1.99,cd655236a2aeb220e7ab
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Something is hiding in the tunnel. Guess it by its sound!,005_MrGeo_happy.mp3,3.3,a336c6eb8d88858b59f6
+6,Mr. Geo,proud,"Mr. Geo's rule! Close your mouth, open your ears, and then guess!",006_MrGeo_proud.mp3,5.09,931207fefa0f290b7094
+7,Mr. Geo,curious,"What goes ring, ring?",007_MrGeo_curious.mp3,1.85,822aaaa4db4099294ad9
+8,Mr. Geo,happy,"A bicycle rings its bell to say, watch out, please!",008_MrGeo_happy.mp3,3.09,317bb2ae1780b293ac99
+9,Mr. Geo,curious,"What goes chugga, chugga, choo, choo?",009_MrGeo_curious.mp3,2.8,491ff5c8f6609a9cec38
+10,Mr. Geo,kind,"When you hear a train, stay away from the tracks.",010_MrGeo_kind.mp3,3.13,ff954bea2e63c1dea282
+11,Mr. Geo,curious,Listen again. Where is it coming from?,011_MrGeo_curious.mp3,2.67,f7a45ab834afdef23035
+12,Mr. Geo,laugh,A hungry tummy is not a vehicle!,012_MrGeo_laugh.mp3,3.22,cb00012138225706b9f3
+13,Mr. Geo,curious,"Vroom, vroom, on two wheels. What is it?",013_MrGeo_curious.mp3,3.29,7ed75349de1765a26e35
+14,Mr. Geo,kind,Some sounds don't come from in front of you. Listen carefully.,014_MrGeo_kind.mp3,3.75,cad0728f059079aa6623
+15,Mr. Geo,curious,"What can fly, and goes chop, chop?",015_MrGeo_curious.mp3,2.73,fdbcf1630ad871283f31
+16,Mr. Geo,happy,"The blades beat the air. That's why it goes chop, chop.",016_MrGeo_happy.mp3,3.64,c4c892c9664405af9620
+17,Mr. Geo,happy,"That's right! It can go straight up, and straight down.",017_MrGeo_happy.mp3,3.77,d0a2bf1079af33a6f9d2
+18,Mr. Geo,happy,"Now it's your turn! Close your mouth, and open your ears.",018_MrGeo_happy.mp3,3.73,c3cdcc3613a4aca968b0
+19,Mr. Geo,curious,"Chugga, chugga, choo, choo! What is it?",019_MrGeo_curious.mp3,2.64,707e9d969853b1b15883
+20,Mr. Geo,curious,"Ring, ring, ring! What is it?",020_MrGeo_curious.mp3,2.08,34de4b0cb88bea66f434
+21,Mr. Geo,curious,"Wee-oo, wee-oo! What is it?",021_MrGeo_curious.mp3,2.11,20f318c6adc3983b9900
+22,Mr. Geo,curious,"Last one! Chop, chop, chop! What is it?",022_MrGeo_curious.mp3,2.42,0f9ccb485982558623fb
+23,Mr. Geo,proud,What great ears! Great job!,023_MrGeo_proud.mp3,2.62,868c8d83160ef6817215
+24,Mr. Geo,happy,"Remember! Close your mouth, open your ears, and the sound tells you what's coming.",024_MrGeo_happy.mp3,5.27,fc7ae9d6f518a22542a2
+25,Mr. Geo,shy,"This time, it's my tummy.",025_MrGeo_shy.mp3,1.99,21d679eb34b71f77bcf1
+26,Fufu,surprised,Wow! A tunnel with a face! It's so dark inside.,026_Fufu_surprised.mp3,4.06,307eef2e979a1e40d6b9
+27,Fufu,curious,"Ring, ring! It sounds like a little bell.",027_Fufu_curious.mp3,2.65,319db09bb158a323a05b
+28,Fufu,happy,You got it! Here comes the bicycle!,028_Fufu_happy.mp3,2.22,e4c4ef84387a97433f71
+29,Fufu,excited,"Chugga, chugga, choo, choo!",029_Fufu_excited.mp3,2.02,ecac97569084e3ef94f9
+30,Fufu,excited,A train!,030_Fufu_excited.mp3,1.11,11e2e6350c176389ae08
+31,Fufu,excited,It's the bicycle!,031_Fufu_excited.mp3,1.39,485b6d65b89c867b996e
+32,Fufu,excited,A helicopter! It's way up there!,032_Fufu_excited.mp3,2.57,5d1af7b8be0f433dfc73
+33,Fufu,curious,"Huh? Grumble, grumble. There it is again!",033_Fufu_curious.mp3,2.96,4d586c15487ad8dcee26
+34,Fufu,laugh,Let's go and eat!,034_Fufu_laugh.mp3,1.79,6b9d82f9a7c6d368bf27
+35,Mimi,whisper,Shh! Here comes a sound.,035_Mimi_whisper.mp3,1.94,f2ddd96bf51b5958b4c2
+36,Mimi,excited,A bicycle!,036_Mimi_excited.mp3,1.15,e49613543741aaf82f0d
+37,Mimi,whisper,There's a new sound. Listen!,037_Mimi_whisper.mp3,2.14,980fb108ef4916b9959d
+38,Mimi,happy,It's so long! Look at all the cars!,038_Mimi_happy.mp3,2.98,05f604de5aa87972a11b
+39,Mimi,happy,"We stand back, and wave!",039_Mimi_happy.mp3,2.08,ae425f913f62e242ff20
+40,Mimi,excited,Here comes the train!,040_Mimi_excited.mp3,1.35,29e6e8f4c9cb80f096e4
+41,Mimi,excited,A fire truck! Let's make way!,041_Mimi_excited.mp3,2.45,c2c737932c5b33bd4826
+42,Mimi,curious,But Toby isn't here.,042_Mimi_curious.mp3,1.41,bea9d86ed907e8d4ff0a
+43,Toby1x,excited,Now it's Toby's turn to guess!,043_Toby1x_excited.mp3,1.7,8d53d1281bf4afe9f6c9
+44,Toby1x,excited,Toby knows! It's a motorcycle!,044_Toby1x_excited.mp3,2.34,4e0ca0f5a0eb17a2adc6
+45,Toby1x,curious,The sound is still going. It's so close!,045_Toby1x_curious.mp3,2.74,1b7edc742aeeff7a9ac9
+46,Toby1x,shy,Toby is hungry.,046_Toby1x_shy.mp3,1.54,26470d9200e17229dce6
+47,Toby1x,excited,A real motorcycle!,047_Toby1x_excited.mp3,1.68,5f0b8a183d6396e73ccc
+48,Bao Bao,curious,"Grumble, grumble. What's that?",048_BaoBao_curious.mp3,2.62,73c83e8ba85ddb9080c5
+49,Bao Bao,curious,But nothing is coming out.,049_BaoBao_curious.mp3,1.93,fb1d07139061e976eda1
+50,Bao Bao,laugh,It's coming from Toby's tummy!,050_BaoBao_laugh.mp3,3.06,c9cd7ab013dcd6b80806
+51,Bao Bao,excited,"Listen! This one is real. Vroom, vroom!",051_BaoBao_excited.mp3,3.74,cef73235cc03b6bd7091
+52,Bao Bao,happy,It's so fast!,052_BaoBao_happy.mp3,1.59,e4aeee72e405fc4d1b60
+53,Kiki,curious,"Chop, chop, chop! That's loud!",053_Kiki_curious.mp3,2.34,2215933807bfd0e57318
+54,Kiki,excited,It's coming from up above!,054_Kiki_excited.mp3,1.79,82def453cc31092a210c
+55,Kiki,happy,The blades spin so fast! It's so windy!,055_Kiki_happy.mp3,3.7,aa0d684821ed527cc6ab
+56,Kiki,excited,"It can stay still in the air, too!",056_Kiki_excited.mp3,2.29,97d9d6aec35000110926
+57,Ollie,curious,Ollie looked in the tunnel. There's nothing in there.,057_Ollie_curious.mp3,3.02,72a000fcbf9fb3a28cf2
+58,Ollie,excited,A helicopter!,058_Ollie_excited.mp3,1.29,bf8f345f17a2cea30147
+59,Ollie,laugh,Ollie's hat almost flew away!,059_Ollie_laugh.mp3,3.0,7652fc76a3c06f9f06a9

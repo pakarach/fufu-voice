@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Who Do We Call?,001_MrGeo_happy.mp3,0.97,e0fe4043108776f326ac
+2,Mr. Geo,happy,"Today, we're learning about rescue vehicles.",002_MrGeo_happy.mp3,2.56,382641e95f0813607e12
+3,Mr. Geo,happy,It's called Who Do We Call?,003_MrGeo_happy.mp3,1.68,9bc894656b550c9943e3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Say a vehicle's name to the phone, and it comes out to help!",005_MrGeo_happy.mp3,3.16,f32b2192808eeb8694ea
+6,Mr. Geo,kind,Someone is hurt. We need an ambulance.,006_MrGeo_kind.mp3,2.43,8154b00c93f7c37c39cc
+7,Mr. Geo,proud,"Mr. Geo's rule! First, look at what happened. Then call!",007_MrGeo_proud.mp3,4.96,1fd63b9835ec98d9013f
+8,Mr. Geo,happy,An ambulance has a plus sign. It takes hurt people to the doctor.,008_MrGeo_happy.mp3,3.99,80304c20162984d53337
+9,Mr. Geo,curious,"When you hear wee-oo, wee-oo, what do we do?",009_MrGeo_curious.mp3,2.87,df2e59082bb60c53e24a
+10,Mr. Geo,curious,"If someone is hurt, who do we call?",010_MrGeo_curious.mp3,2.17,75809d930dc9a7a50b30
+11,Mr. Geo,kind,"If you see a fire, step back, and tell a grown-up right away.",011_MrGeo_kind.mp3,4.14,b52f014833344360557d
+12,Mr. Geo,happy,"The fire truck sprays lots of water, and the fire goes out.",012_MrGeo_happy.mp3,3.66,16e4e09e9cc6595d6066
+13,Mr. Geo,happy,The long ladder helps people who are up high.,013_MrGeo_happy.mp3,2.49,7e19cb7d824499b6f05b
+14,Mr. Geo,curious,Bunny is hurt. Who should we call?,014_MrGeo_curious.mp3,2.44,1ac1e92ebb925daf0bab
+15,Mr. Geo,happy,"When someone is lost, we call the police car.",015_MrGeo_happy.mp3,2.73,f1a27be911beb9ebb48e
+16,Mr. Geo,happy,Police officers help lost people get home.,016_MrGeo_happy.mp3,2.62,3a526b3712ed754eb51f
+17,Mr. Geo,curious,"If someone is lost, who do we call?",017_MrGeo_curious.mp3,2.3,bf18fbb54e6be5de2eda
+18,Mr. Geo,happy,"Now it's your turn! Look carefully, and call the right one.",018_MrGeo_happy.mp3,3.75,e4d87b1983e67ec5d1a9
+19,Mr. Geo,curious,The trash can is on fire! Who do we call?,019_MrGeo_curious.mp3,2.85,b36273164cf740e46ea3
+20,Mr. Geo,curious,"Teddy is hurt again. Ouch, his arm! Who do we call?",020_MrGeo_curious.mp3,4.22,326ab467cf1e57e0f335
+21,Mr. Geo,curious,Bunny is lost. She can't find her home. Who do we call?,021_MrGeo_curious.mp3,4.08,9eaa371c1b601d4e72ef
+22,Mr. Geo,curious,The last one is tricky! Kitty is stuck up in a tree. Who has a ladder?,022_MrGeo_curious.mp3,5.12,71a83a7bf61703fca776
+23,Mr. Geo,proud,You got them all right! Great job!,023_MrGeo_proud.mp3,2.5,ff828604d1feeb25e459
+24,Mr. Geo,happy,"Remember! Hurt, call the ambulance. Fire, call the fire truck. Lost, call the police car.",024_MrGeo_happy.mp3,7.28,5649221c6ae434cbe75a
+25,Mr. Geo,kind,"In real life, tell a grown-up first. And never call just for fun.",025_MrGeo_kind.mp3,4.73,9d01f15068686038bf7b
+26,Mr. Geo,scared,Oh no! My glasses are lost! Should we call the police car?,026_MrGeo_scared.mp3,4.04,2a5df70e418ca7a031ac
+27,Mr. Geo,laugh,Oh! I forgot my own rule!,027_MrGeo_laugh.mp3,3.28,537265e35272743a1cb2
+28,Mimi,surprised,Wow! A giant phone with a face!,028_Mimi_surprised.mp3,2.8,31e33266cbb1bff82eac
+29,Mimi,happy,"Wee-oo, wee-oo! Here it comes!",029_Mimi_happy.mp3,2.34,b3809ecef8e3d996f45a
+30,Mimi,happy,"We make way, so it can help people fast!",030_Mimi_happy.mp3,2.7,18aef16ad7cfe864160b
+31,Mimi,excited,Call the ambulance!,031_Mimi_excited.mp3,1.33,ac8f53658a46f1ff13ea
+32,Mimi,excited,The ambulance! Off to the doctor!,032_Mimi_excited.mp3,2.4,5560c80c1eec64230b59
+33,Mimi,excited,The fire truck! It has a long ladder!,033_Mimi_excited.mp3,3.02,3d5913fb361557e084b5
+34,Mimi,laugh,"They're on your face, Mr. Geo!",034_Mimi_laugh.mp3,2.74,171cebf747709f83dbd9
+35,Fufu,scared,"Oh no! Teddy fell down, and his knee hurts!",035_Fufu_scared.mp3,3.48,ea604de7c689ab715827
+36,Fufu,excited,"Ambulance, please come and help!",036_Fufu_excited.mp3,2.01,15c326baad923197fe4d
+37,Fufu,happy,Teddy has a bandage now. He's smiling again!,037_Fufu_happy.mp3,2.98,c02e5579f51c0981fb57
+38,Fufu,excited,The fire truck! Spray the water!,038_Fufu_excited.mp3,2.22,a4642b06c4ed99a524db
+39,Fufu,excited,The police car! Take Bunny home!,039_Fufu_excited.mp3,2.47,8013584e1e3ca169c0ed
+40,Fufu,happy,"Kitty is down, safe and sound!",040_Fufu_happy.mp3,2.26,49f98971067c8e301db2
+41,Fufu,laugh,You didn't look first!,041_Fufu_laugh.mp3,2.06,13d7e69bd00e5394b3c9
+42,Bao Bao,surprised,Huh? There's smoke coming from the oven!,042_BaoBao_surprised.mp3,2.83,b155a56bf84f26e115ed
+43,Bao Bao,excited,"A big red truck, with a ladder!",043_BaoBao_excited.mp3,2.79,372cc964ae29464ab936
+44,Bao Bao,surprised,Look! Bunny bumped her head!,044_BaoBao_surprised.mp3,2.52,07c4a5bdb9e4f762f6c6
+45,Bao Bao,laugh,Bunny isn't on fire! Now she's all wet!,045_BaoBao_laugh.mp3,4.39,a61e817acc5e4cb0387b
+46,Bao Bao,happy,"This time, it's the right one!",046_BaoBao_happy.mp3,2.21,5d0091a81ea92ca76630
+47,Toby1x,scared,The bread is burning! There's a fire!,047_Toby1x_scared.mp3,2.17,e2f36b14e0670a55b935
+48,Toby1x,excited,"Fire truck, come quickly!",048_Toby1x_excited.mp3,1.55,0c51ddb2798967d8b095
+49,Toby1x,happy,The fire is out! Fire trucks are so cool!,049_Toby1x_happy.mp3,2.87,b5bbcc7e68a1a24e4cc1
+50,Toby1x,excited,Call the fire truck again! Toby loves it!,050_Toby1x_excited.mp3,2.64,75da2d8b9529936841f4
+51,Toby1x,sorry,"Sorry, Bunny. Toby didn't look first.",051_Toby1x_sorry.mp3,2.45,a508a2be5629dd06d93b
+52,Toby1x,excited,We should call the ambulance!,052_Toby1x_excited.mp3,1.39,26f215c55cd9cb3edd0b
+53,Kiki,curious,"A little duck is crying, all alone.",053_Kiki_curious.mp3,2.85,1c1c65143c3c705c72b0
+54,Kiki,excited,"Police car, please help the little duck!",054_Kiki_excited.mp3,2.7,445704509e4feaf945a5
+55,Kiki,excited,Mommy Duck is here! They found each other!,055_Kiki_excited.mp3,2.8,ef16948d899c0adcc839
+56,Kiki,excited,Call the police car!,056_Kiki_excited.mp3,1.41,b345f49ed5ff3c471bdd
+57,Ollie,curious,"He's not hurt, and there's no fire. But he can't find his mom.",057_Ollie_curious.mp3,4.3,24da6b47ff266a728677
+58,Ollie,happy,It has red and blue lights on the roof.,058_Ollie_happy.mp3,2.52,b9e123508c4476762dc6
+59,Ollie,happy,Look at that big hug! So sweet!,059_Ollie_happy.mp3,3.15,66270e6a351bdcca6ee1

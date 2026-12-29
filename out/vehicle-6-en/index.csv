@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Near or Far?,001_MrGeo_happy.mp3,1.22,8db3581bc2c01eaa656e
+2,Mr. Geo,happy,"Today, we're learning how to pick the best way to travel.",002_MrGeo_happy.mp3,3.03,46fd3d10d2a96e47c648
+3,Mr. Geo,happy,It's called Near or Far?,003_MrGeo_happy.mp3,1.75,44b84895f7d6e956388f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Tell it where you want to go. The sign shows how far it is.,005_MrGeo_happy.mp3,3.15,8247f08b0b990d374bc4
+6,Mr. Geo,proud,"Mr. Geo's rule! First ask, near or far? Then pick your ride!",006_MrGeo_proud.mp3,5.86,c89dddd0644878296cf2
+7,Mr. Geo,happy,One light. That means it's near.,007_MrGeo_happy.mp3,2.24,e95cf8e1187a6664442b
+8,Mr. Geo,curious,"It's near. Should we take a bicycle, or an airplane?",008_MrGeo_curious.mp3,3.3,d184f77d8677253c07b9
+9,Mr. Geo,happy,Two lights. It's a little farther.,009_MrGeo_happy.mp3,2.02,8b6d917b38d12b3d4336
+10,Mr. Geo,curious,It's too far for a bicycle. What should we take?,010_MrGeo_curious.mp3,3.02,32c58b1359a4e12d7f55
+11,Mr. Geo,curious,"When we get on, what do we do first?",011_MrGeo_curious.mp3,2.13,ed2415b116145f5b7c11
+12,Mr. Geo,kind,"Airplanes are for places very far away. If it's near, you can just walk!",012_MrGeo_kind.mp3,5.01,033834c25c7841052465
+13,Mr. Geo,curious,The ice cream shop is near. How should Toby go?,013_MrGeo_curious.mp3,2.98,a81f836f4c07c07cca89
+14,Mr. Geo,happy,It's over the mountains. Three lights!,014_MrGeo_happy.mp3,2.41,253a45f2eb1fa03c6ab1
+15,Mr. Geo,happy,"Good idea! A train can go far, and it's comfy, too.",015_MrGeo_happy.mp3,3.78,7a9b81f05d584dae9bb0
+16,Mr. Geo,curious,"It's very far, across the sea. What should we take?",016_MrGeo_curious.mp3,3.59,9f0f11157f75081e095f
+17,Mr. Geo,happy,"Yes! For places very far away, an airplane gets there faster.",017_MrGeo_happy.mp3,4.76,cae853aad4e7147a5817
+18,Mr. Geo,happy,Now it's your turn! Help us pick.,018_MrGeo_happy.mp3,2.14,e2188abd616630914f61
+19,Mr. Geo,curious,"The playground is near. A bicycle, or a train?",019_MrGeo_curious.mp3,3.45,7eec19d25388a4ab4cde
+20,Mr. Geo,curious,"A trip to another country. A bus, or an airplane?",020_MrGeo_curious.mp3,3.58,91197751fc0a005fc1b2
+21,Mr. Geo,curious,"Off to Grandma's town. A bicycle, or a train?",021_MrGeo_curious.mp3,3.38,f9349b8b115414e6417f
+22,Mr. Geo,curious,What if we go to the moon? What should we take?,022_MrGeo_curious.mp3,2.62,119857e24d1c2055f8b6
+23,Mr. Geo,proud,You picked them all right! Great job!,023_MrGeo_proud.mp3,2.52,d3ceafb51a5dcd59f4a6
+24,Mr. Geo,happy,"Remember! Near, walk or ride a bicycle. Farther, take a bus or a train. Very far, take an airplane.",024_MrGeo_happy.mp3,8.58,5d6c0e5dbf93180eeb94
+25,Mr. Geo,curious,I want to go home now. Is it far?,025_MrGeo_curious.mp3,2.43,dbc51ef6b953010e4ed5
+26,Mr. Geo,laugh,"So near, I forgot! No ticket for me!",026_MrGeo_laugh.mp3,3.97,92ae455de2c5dfb092c3
+27,Mr. Geo,happy,"That's the end of our vehicle class. Travel safely, everyone!",027_MrGeo_happy.mp3,3.39,f68a31300c673a167ea3
+28,Mimi,surprised,Wow! The ticket machine is smiling!,028_Mimi_surprised.mp3,2.73,dbb2efc0bdf1eb6645a0
+29,Mimi,happy,"Just a little ride, and we're there!",029_Mimi_happy.mp3,1.83,53467a95302bb25d2415
+30,Mimi,excited,Mimi wants to go to the zoo!,030_Mimi_excited.mp3,1.83,3f807837513869447882
+31,Mimi,excited,Let's take the bus! Lots of friends can come!,031_Mimi_excited.mp3,2.95,ffa1100cb14a12301beb
+32,Mimi,excited,An airplane! It's very far!,032_Mimi_excited.mp3,2.71,0d9eaecbce6ae5cf8b51
+33,Mimi,laugh,Your house is right behind you!,033_Mimi_laugh.mp3,2.59,3bfafb4c418b88183677
+34,Fufu,excited,Fufu wants to go to the snack shop next door!,034_Fufu_excited.mp3,2.6,c64a55398e4d4f3fc586
+35,Fufu,excited,A bicycle!,035_Fufu_excited.mp3,1.21,7b821be36a843f142bbc
+36,Fufu,proud,"Sit down, and buckle up!",036_Fufu_proud.mp3,1.82,8722502011b09951c6e1
+37,Fufu,happy,There goes the bus! Let's see the elephants!,037_Fufu_happy.mp3,2.59,6bdf42f5a4b3c6951d44
+38,Fufu,excited,A bicycle! It's so near!,038_Fufu_excited.mp3,2.38,ea57c43c30560247ed62
+39,Fufu,excited,"A train! It's comfy, too!",039_Fufu_excited.mp3,2.37,a4f0185245365dfcec1a
+40,Fufu,excited,A rocket! That's the farthest of all!,040_Fufu_excited.mp3,2.59,27f18329eb3808187e5d
+41,Fufu,happy,"Thank you, cars, boats, planes, and Mr. Geo!",041_Fufu_happy.mp3,3.22,a3a7ceff98b9163fa49d
+42,Toby1x,excited,Toby wants to go to that ice cream shop over there!,042_Toby1x_excited.mp3,2.3,009a796c83f1c992ad0e
+43,Toby1x,excited,But Toby wants to take an airplane!,043_Toby1x_excited.mp3,2.09,074539f57a0f6c1acc3b
+44,Toby1x,curious,Where did it go?,044_Toby1x_curious.mp3,1.0,6ddd6da68649bdcc705b
+45,Toby1x,surprised,It went all the way to the South Pole!,045_Toby1x_surprised.mp3,2.12,c50c9f2736b51e683411
+46,Toby1x,excited,Just walk!,046_Toby1x_excited.mp3,0.93,196f9171a0eb3e687c91
+47,Toby1x,happy,"Walking is fun, too! Toby saw some flowers.",047_Toby1x_happy.mp3,2.87,1764acee50ddef6178ca
+48,Bao Bao,happy,It's so near! Just one light.,048_BaoBao_happy.mp3,2.94,895b08fd86917903a1e3
+49,Bao Bao,surprised,The airplane flew right past the ice cream shop!,049_BaoBao_surprised.mp3,3.2,d9857a8083bebf8db796
+50,Bao Bao,laugh,It's back! And there's a penguin on it!,050_BaoBao_laugh.mp3,3.77,058d8cd202bbbacb5d87
+51,Bao Bao,happy,"A few steps, and it's ice cream time!",051_BaoBao_happy.mp3,2.91,5090514c15a4de965137
+52,Kiki,excited,Kiki wants to visit Grandma. She lives in another town.,052_Kiki_excited.mp3,3.57,f4b4904d8e8248465ce0
+53,Kiki,happy,"Chugga, chugga! Off to Grandma's!",053_Kiki_happy.mp3,2.37,320d87080356c58b38b6
+54,Kiki,surprised,All four lights are on!,054_Kiki_surprised.mp3,1.62,60f6c06c551c1c5e276f
+55,Kiki,happy,It's flying over the sea!,055_Kiki_happy.mp3,1.88,115b1c901c151a3f9f52
+56,Ollie,curious,How about a train? The tracks go a long way.,056_Ollie_curious.mp3,3.3,342f8b2a7c1fa7dd5f86
+57,Ollie,excited,"Ollie wants to see the snow, in another country!",057_Ollie_excited.mp3,3.29,8e487a63a1afb2c27694
+58,Ollie,excited,"This time, we take the airplane!",058_Ollie_excited.mp3,2.51,2168b0ea61128965ac2c
+59,Ollie,curious,Is an airplane faster than a train?,059_Ollie_curious.mp3,2.31,f4530b6209c09c5c6170

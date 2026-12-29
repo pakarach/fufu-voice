@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Digger Team,001_MrGeo_happy.mp3,1.33,2dfd99da92983587d0a4
+2,Mr. Geo,happy,"Today, we're learning about building machines.",002_MrGeo_happy.mp3,2.64,b7e80540d67014595dcd
+3,Mr. Geo,happy,It's called The Digger Team.,003_MrGeo_happy.mp3,1.8,bac7d8a302828eec5f3a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,The ducks want a pond. Let's call the digger team!,005_MrGeo_kind.mp3,3.27,b69d0fa16299b930ea6f
+6,Mr. Geo,proud,"Mr. Geo's rule! Look at the tool, and you'll know the job!",006_MrGeo_proud.mp3,4.32,98b8ad76a664c5b749f2
+7,Mr. Geo,happy,This is a digger. There's a scoop at the end of its arm.,007_MrGeo_happy.mp3,3.23,673605bac4d5d503748b
+8,Mr. Geo,curious,It has a scoop. What's its job?,008_MrGeo_curious.mp3,2.44,c7162760719b51403b34
+9,Mr. Geo,kind,"When machines are working, we stay far back.",009_MrGeo_kind.mp3,3.07,5a98cd19ea793e957f2a
+10,Mr. Geo,happy,"A digger has a scoop, for digging.",010_MrGeo_happy.mp3,2.36,7be8cb813e900083cddb
+11,Mr. Geo,kind,Look at its tool. A roller has a big drum. There's no place to put things.,011_MrGeo_kind.mp3,5.18,ecd2d37aa33aa1f75e23
+12,Mr. Geo,curious,A dump truck has a big box. What's its job?,012_MrGeo_curious.mp3,3.27,42aad500728f0f6abac9
+13,Mr. Geo,happy,We can plant trees in it! Trees love good dirt.,013_MrGeo_happy.mp3,3.32,385a8afa88c6372d99c5
+14,Mr. Geo,happy,"A dump truck has a box, for carrying.",014_MrGeo_happy.mp3,2.55,944ea0b9baf63c1fa6fb
+15,Mr. Geo,curious,Which machine can make it smooth?,015_MrGeo_curious.mp3,1.84,74a43c09f67f5106d478
+16,Mr. Geo,happy,"A roller has a drum, for making things flat.",016_MrGeo_happy.mp3,2.92,901b209c729c5e17bf49
+17,Mr. Geo,proud,Each one is good at something different. That's why they're a team!,017_MrGeo_proud.mp3,3.71,df1fa3053994f4d03c9a
+18,Mr. Geo,happy,"Now it's your turn! Look at the job, and name the machine.",018_MrGeo_happy.mp3,3.67,ffd5acd1655a7af2adee
+19,Mr. Geo,curious,We need a hole to plant a tree. Which machine?,019_MrGeo_curious.mp3,2.88,a488ca8a20b4f8318d7c
+20,Mr. Geo,curious,The road is bumpy. Which machine?,020_MrGeo_curious.mp3,2.55,4737045d65ea29389046
+21,Mr. Geo,curious,A big pile of rocks has to go. Which machine?,021_MrGeo_curious.mp3,3.34,7882ce66fa8e2b831105
+22,Mr. Geo,curious,"Last one! Dig, carry, and flatten. Which machine goes first?",022_MrGeo_curious.mp3,5.14,1c01f10f5c4abc30bb0a
+23,Mr. Geo,proud,You know every job! Great work!,023_MrGeo_proud.mp3,2.64,d7c82cf1f10264fc4ca5
+24,Mr. Geo,happy,Remember! A scoop digs. A box carries. A drum makes it flat.,024_MrGeo_happy.mp3,5.76,2c318ecc15cbecc13d87
+25,Mr. Geo,curious,"With this long neck, what kind of machine am I?",025_MrGeo_curious.mp3,2.99,99b57e453a79fbafe84b
+26,Mr. Geo,laugh,"Geo the crane, ready to work!",026_MrGeo_laugh.mp3,3.12,29710d8d02bdfdbfb7f6
+27,Fufu,curious,Why is the duck family looking at the ground?,027_Fufu_curious.mp3,2.42,992847a66b6aebb3ca7c
+28,Fufu,excited,Digging!,028_Fufu_excited.mp3,0.94,af4f41e269d852c1043e
+29,Fufu,happy,Now there's a big hole!,029_Fufu_happy.mp3,1.77,a714617490dffe3ca661
+30,Fufu,excited,The digger! Scoop it up!,030_Fufu_excited.mp3,1.62,56eab7b2d09c7c144da6
+31,Fufu,excited,The dump truck! Take it all away!,031_Fufu_excited.mp3,2.45,2648ad1266fa930b7066
+32,Fufu,laugh,You're a crane! You can lift a duck!,032_Fufu_laugh.mp3,3.22,e3d281b79c7b7d4130c6
+33,Mimi,excited,Here's the first one! It has a long arm!,033_Mimi_excited.mp3,3.1,c0eb3bcd8f376bb779ae
+34,Mimi,happy,Scoop and drop. Scoop and drop.,034_Mimi_happy.mp3,2.59,b7974ef967f1aa022603
+35,Mimi,happy,We can watch from here. It's safe!,035_Mimi_happy.mp3,2.19,5244860843bc826b8ea4
+36,Mimi,excited,The roller! Roll it flat!,036_Mimi_excited.mp3,2.17,d8c3c20148d63f459fb1
+37,Mimi,excited,The digger goes first!,037_Mimi_excited.mp3,1.57,64268a8d9d4f5151bacc
+38,Mimi,surprised,Mr. Geo! There's a duck on your head!,038_Mimi_surprised.mp3,2.73,c109d3675bc6fbafb0d5
+39,Toby1x,surprised,Wow! That pile of dirt is like a mountain!,039_Toby1x_surprised.mp3,2.67,431ef026eadc13a6748b
+40,Toby1x,excited,"Roller, come and move the dirt!",040_Toby1x_excited.mp3,1.69,37c687420043f9330aa4
+41,Toby1x,curious,Why can't the roller carry dirt?,041_Toby1x_curious.mp3,1.84,a9a0962c2e01f457a6ab
+42,Toby1x,excited,Carrying dirt!,042_Toby1x_excited.mp3,1.18,0d77f7741accb96be4ac
+43,Toby1x,excited,"Up goes the box, and out goes the dirt!",043_Toby1x_excited.mp3,2.34,21f53011ea3da6fff8a6
+44,Toby1x,curious,What do we do with all that dirt?,044_Toby1x_curious.mp3,1.59,d0476d2ce17ca0738599
+45,Bao Bao,curious,We have to move it out of the way.,045_BaoBao_curious.mp3,1.83,f485b3d90587c97e60e9
+46,Bao Bao,laugh,The dirt didn't go anywhere. It just got a little flatter!,046_BaoBao_laugh.mp3,4.65,f77a11c75051beb7d7b1
+47,Bao Bao,excited,This one has a big box on its back!,047_BaoBao_excited.mp3,2.57,379be8892844b40ee3e3
+48,Bao Bao,happy,All the dirt is on the truck now!,048_BaoBao_happy.mp3,2.13,09fdd447b1dc4d9e473a
+49,Bao Bao,surprised,The dirt came down like a slide!,049_BaoBao_surprised.mp3,2.37,8eab46057feeec92e26a
+50,Ollie,curious,The path is so bumpy! The little ducks keep tripping.,050_Ollie_curious.mp3,3.87,7dea575b37571763ef1c
+51,Ollie,happy,Roll and roll. It's so smooth now!,051_Ollie_happy.mp3,3.31,b8d956781a385b05f3af
+52,Ollie,excited,The little ducks are walking in a line!,052_Ollie_excited.mp3,2.51,4321d19e4cfb080a8875
+53,Ollie,happy,"Three machines worked together, and the job got done fast!",053_Ollie_happy.mp3,3.96,803eb7cde80a71e23711
+54,Kiki,curious,We need to make it smooth.,054_Kiki_curious.mp3,1.68,8d568194a4856b943361
+55,Kiki,excited,The roller! It has a heavy drum!,055_Kiki_excited.mp3,2.87,b652441693564c03867f
+56,Kiki,excited,Now we can fill the pond with water!,056_Kiki_excited.mp3,2.24,d33351326374fbdc13c6
+57,Kiki,happy,They're all in the water! Look at them swim!,057_Kiki_happy.mp3,3.0,0c41e8966aff62c2b407

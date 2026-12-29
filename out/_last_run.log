@@ -498,6 +498,16 @@ veggie-8-en lines 50 generated 0 errors 0
 veggie-8-th lines 50 generated 0 errors 0
 vehicle-1-en lines 59 generated 0 errors 0
 vehicle-1-th lines 59 generated 0 errors 0
+vehicle-2-en lines 59 generated 58 errors 0
+vehicle-2-th lines 59 generated 58 errors 0
+vehicle-3-en lines 57 generated 56 errors 0
+vehicle-3-th lines 57 generated 56 errors 0
+vehicle-4-en lines 59 generated 58 errors 0
+vehicle-4-th lines 59 generated 58 errors 0
+vehicle-5-en lines 57 generated 56 errors 0
+vehicle-5-th lines 57 generated 56 errors 0
+vehicle-6-en lines 59 generated 58 errors 0
+vehicle-6-th lines 59 generated 58 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 watch-me-en lines 82 generated 0 errors 0
