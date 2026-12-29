@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Which Way to Go?
+<happy> Today, we're learning about cars, boats, and planes.
+<happy> It's called Which Way to Go?
+<excited> Ready? Let's go and play!
+<happy> The bottom one is road. The middle one is water. The top one is sky.
+<happy> Cars, boats, and planes are all called vehicles.
+<happy> Tell each vehicle the right way, and off it goes!
+<happy> Which way does a car go? Road, water, or sky?
+<proud> Mr. Geo's rule! Wheels roll on the road!
+<happy> This is a boat. Its curvy bottom floats on water.
+<curious> So, which way does a boat go?
+<happy> A car has wheels, so it takes the road. A boat floats, so it takes the water.
+<kind> A bus has wheels. Wheels are for rolling, not for floating.
+<curious> The bus has wheels. Which way does it go?
+<kind> Look at the sides of the airplane.
+<proud> Mr. Geo's big rule! If it has wings, it takes the sky!
+<happy> An airplane uses its wheels to take off, and to land.
+<curious> So, which way does an airplane go?
+<happy> Now it's your turn! Tell them which way to go.
+<curious> A bicycle has two wheels. Which way does it go?
+<curious> A sailboat can float. Which way does it go?
+<curious> This one has wheels, and wings, too! Which way does it go?
+<proud> All correct! Great job!
+<happy> Remember! Wheels take the road. Boats take the water. Wings take the sky.
+<curious> What about me? Which way do I go?
+<laugh> Oh, right! I forgot I had legs!
+
+Mimi
+<excited> Wow! There are three big lights!
+<curious> The car has round wheels.
+<happy> Vroom, vroom! There goes the car!
+<excited> A boat goes on the water!
+<excited> The water! The wind is pushing it along!
+<curious> You have no wheels, no wings, and you don't float.
+
+Fufu
+<excited> Here comes a red car!
+<excited> Car, take the road!
+<surprised> This one has no wheels at all!
+<happy> The boat is really floating!
+<excited> The road! Off goes the bicycle!
+<excited> Wings take the sky! Up it goes!
+<laugh> But you have legs! You can walk!
+
+Toby1x
+<excited> Here comes a great big bus!
+<curious> It's so hot today. I think the bus wants to swim.
+<excited> Bus, take the water!
+<curious> Why isn't the bus floating?
+<sorry> Sorry, bus. Please come back!
+<excited> The bus takes the road!
+<proud> When you see wheels, take the road!
+
+Bao Bao
+<happy> A bus can carry lots of people.
+<surprised> Oh no! The bus is half under water!
+<laugh> A duck took the bus, too!
+<happy> Look at it go! The duck likes it, too!
+
+Ollie
+<surprised> Wow, a big airplane!
+<laugh> Its wings take up the whole road!
+<excited> Wings! Two big wings!
+<excited> Up, up, and away!
+
+Kiki
+<curious> Kiki sees three little wheels.
+<excited> Wheels! So it takes the road!
+<curious> It has wheels. So why is it wrong?
+<excited> An airplane takes the sky!
+<happy> Bye-bye, airplane!
