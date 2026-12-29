@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> One, Two, Three Chicks
+<happy> Today, we're learning to count. One, two, three.
+<happy> It's called One, Two, Three Chicks.
+<excited> Ready? Let's go and play!
+<happy> Mama Hen has an egg. Let's help her count.
+<proud> Mr. Geo's rule! One touch, one number.
+<happy> One. One egg.
+<curious> How many chicks are there?
+<kind> One! Hold up one finger, like this.
+<kind> Touch each egg, and say one number.
+<happy> Two. Two eggs.
+<curious> How many chicks are there?
+<happy> Count with me. One, two.
+<kind> Two! Hold up two fingers.
+<kind> One touch, one number.
+<curious> How many eggs are there? Can you help Toby?
+<happy> Count along with us. Touch each egg.
+<happy> Three. Three eggs.
+<curious> How many chicks are there?
+<happy> Count with me. One, two, three.
+<kind> Three! Hold up three fingers.
+<happy> Now it's your turn to count. Look at Mama Hen's face.
+<curious> How many beaks does she have?
+<curious> How many eyes does she have?
+<curious> How many red bumps are on her head?
+<cheer> Great job! You can count to three.
+<kind> Remember. One touch, one number.
+<surprised> I'm not your mama! Look how long my neck is.
+<shy> Oh, all right. Cluck, cluck, cluck.
+
+Fufu
+<excited> Wow! What a big mama hen!
+<excited> Fufu will touch it. One!
+<surprised> The egg is moving!
+<happy> A baby chick came out! It's so round.
+<excited> One chick!
+<happy> One!
+<laugh> This one is wearing its shell like a hat!
+<excited> Two chicks!
+<happy> One!
+<excited> Three chicks!
+
+Mimi
+<happy> Look, more eggs!
+<happy> Two!
+<surprised> They're hatching, one by one!
+<excited> Two chicks!
+<happy> Two!
+<laugh> Here it comes! It's still sleepy.
+<excited> Three chicks!
+
+Toby1x
+<proud> Toby's turn! Toby is great at counting.
+<excited> One, two, three!
+<laugh> It giggled, so Toby touched it again!
+<happy> One! One egg.
+<kind> Hello, little one.
+
+Kiki
+<surprised> Toby, you touched the same egg three times!
+<laugh> The egg was so ticklish, it popped open!
+<excited> Two eyes!
+<excited> Three bumps!
+<laugh> Mama Hen is so happy!
+<laugh> The chicks say, Mama has such a long neck!
+
+Bao Bao
+<excited> Wow, there are even more eggs now!
+<happy> Three!
+<whisper> Bao Bao's egg is still so quiet.
+<kind> Knock, knock. Time to wake up.
+<excited> Three chicks!
+
+Ollie
+<excited> One beak!
+<excited> Three bumps!
+<curious> Why are the chicks following Mr. Geo?
