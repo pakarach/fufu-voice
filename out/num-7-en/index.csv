@@ -1,0 +1,54 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Connect the Stars,001_MrGeo_happy.mp3,1.42,af12569c2e6e3a3d8fef
+2,Mr. Geo,happy,"Today, we're putting numbers in order, one to five.",002_MrGeo_happy.mp3,3.2,7f8a979f76ee2ea16d4c
+3,Mr. Geo,happy,It's called Connect the Stars.,003_MrGeo_happy.mp3,2.11,2943c28452456e9f3049
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Say the numbers in order, and they make a picture.",005_MrGeo_happy.mp3,2.57,4b29d0ea7a2b0166a246
+6,Mr. Geo,proud,"Mr. Geo's rule! Start at one, and go one by one.",006_MrGeo_proud.mp3,4.52,5cccafa5f79bb977fef7
+7,Mr. Geo,curious,How many stars made the tent?,007_MrGeo_curious.mp3,1.69,abb3883f097075e7f51c
+8,Mr. Geo,kind,Three! Hold up three fingers.,008_MrGeo_kind.mp3,2.31,071eb4ed64208005d31c
+9,Mr. Geo,curious,Which number do we start with?,009_MrGeo_curious.mp3,1.55,f218d3411bb2f121c746
+10,Mr. Geo,curious,What comes after three?,010_MrGeo_curious.mp3,1.44,50f6e08ea9614332e15d
+11,Mr. Geo,kind,Four! Hold up four fingers.,011_MrGeo_kind.mp3,2.43,2a2ea090f1e64dd908e4
+12,Mr. Geo,kind,"Start at one, and go one by one.",012_MrGeo_kind.mp3,2.81,8a17a3b6ac680ad9ec14
+13,Mr. Geo,happy,The last picture has five stars. Help us call them.,013_MrGeo_happy.mp3,3.43,1f52dbe493bf0f5edba4
+14,Mr. Geo,curious,Which number is first?,014_MrGeo_curious.mp3,1.39,f9bdd883d738cc082de1
+15,Mr. Geo,curious,What comes after one?,015_MrGeo_curious.mp3,1.4,bb7ca261a6df2a05b9d0
+16,Mr. Geo,happy,"All together now. Three, four, five.",016_MrGeo_happy.mp3,3.43,7273b75c06066f40b184
+17,Mr. Geo,kind,Five! Open your hand. That's five fingers.,017_MrGeo_kind.mp3,3.67,59b741728ee765830aba
+18,Mr. Geo,happy,"Let's count one more time. One, two, three, four, five.",018_MrGeo_happy.mp3,6.15,69940bc9016896742874
+19,Mr. Geo,cheer,Great job! You can count from one to five.,019_MrGeo_cheer.mp3,3.13,a42f754aee12714d37ae
+20,Mr. Geo,shy,Oh my! Even the stars know me.,020_MrGeo_shy.mp3,2.89,e6b7d2d367856368aa41
+21,Mr. Geo,kind,"You all count so well. Good night, everyone.",021_MrGeo_kind.mp3,3.27,a6d3c2d92bbfd9234455
+22,Mimi,happy,The stars are so pretty tonight.,022_Mimi_happy.mp3,2.42,52c56b2c0e19b91d5f54
+23,Mimi,surprised,It's a tent! And the light is on!,023_Mimi_surprised.mp3,2.47,c4eb6f84313f8c6b9422
+24,Mimi,excited,Three stars!,024_Mimi_excited.mp3,1.33,c497fdd4b4ae1dfe5e3c
+25,Mimi,excited,Two!,025_Mimi_excited.mp3,0.67,6ec1722293e0b3bd7829
+26,Mimi,surprised,It's a house!,026_Mimi_surprised.mp3,1.1,7c4476070fe19b4cda2a
+27,Mimi,happy,The window lit up. It looks like Fufu's house!,027_Mimi_happy.mp3,3.27,8563de39867afa91c22c
+28,Fufu,curious,Some of the stars have numbers!,028_Fufu_curious.mp3,1.91,bf3d9b7c5f97aef69af2
+29,Fufu,happy,One!,029_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+30,Fufu,happy,Two!,030_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+31,Fufu,happy,Three!,031_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+32,Fufu,excited,Three stars!,032_Fufu_excited.mp3,1.34,7162181f242b560e4c47
+33,Fufu,excited,One!,033_Fufu_excited.mp3,0.75,f45035e2c2ed23a866d8
+34,Fufu,surprised,It's a house!,034_Fufu_surprised.mp3,1.08,cf3fc1a83cf4f6672a60
+35,Bao Bao,happy,The next one has four stars. What will it be?,035_BaoBao_happy.mp3,3.37,22a89e1d5be06f2d8db6
+36,Bao Bao,happy,One!,036_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+37,Bao Bao,happy,Two!,037_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+38,Bao Bao,happy,Three!,038_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+39,Ollie,excited,Four!,039_Ollie_excited.mp3,0.83,ac24a27d123180979d46
+40,Ollie,laugh,It's a kite! Its tail is wagging!,040_Ollie_laugh.mp3,3.49,b9dfd89c41999a1e0806
+41,Ollie,curious,"There are five more stars, way up high!",041_Ollie_curious.mp3,2.85,40f2a5ee7d0a76f35dd3
+42,Ollie,excited,"One, two, three, four, five!",042_Ollie_excited.mp3,3.96,dc87f337efd322094645
+43,Kiki,proud,Kiki's turn! Any number will do.,043_Kiki_proud.mp3,2.62,95f92b2807701ae09984
+44,Kiki,excited,"Three, one, four, two!",044_Kiki_excited.mp3,2.57,d15311849b2370b7bd1d
+45,Kiki,happy,One!,045_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+46,Kiki,happy,Two!,046_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+47,Kiki,happy,Three!,047_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+48,Kiki,happy,Four!,048_Kiki_happy.mp3,0.76,5736c498df255ec29462
+49,Toby1x,laugh,"It's all tangled up, like spaghetti!",049_Toby1x_laugh.mp3,2.51,45390fd5cfe492d9e638
+50,Toby1x,curious,"Try again, Kiki. Start at one.",050_Toby1x_curious.mp3,2.08,cedbf9420a4e49fcacbf
+51,Toby1x,excited,It's a big fish! It winked at us!,051_Toby1x_excited.mp3,2.37,e3e7ee69611981553ce4
+52,Toby1x,excited,"One, two, three, four, five!",052_Toby1x_excited.mp3,2.12,ab934ae8b607da5c66b0
+53,Toby1x,laugh,It's Mr. Geo! His neck reaches the moon!,053_Toby1x_laugh.mp3,3.52,6357034372d3faa97ac5

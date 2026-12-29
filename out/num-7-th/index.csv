@@ -1,0 +1,54 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ลากเส้นต่อดาว,001_MrGeo_happy.mp3,1.43,59c156f40503a5a60cbd
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เรียงเลขหนึ่งถึงห้า ครับ,002_MrGeo_happy.mp3,3.22,e4ea14ec7a6e946607d9
+3,Mr. Geo,ดีใจ,ตอน ลากเส้นต่อดาว,003_MrGeo_happy.mp3,2.16,8a73030ff2eeda234694
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เรียกเลขให้ถูก ดาวจะต่อกันเป็นรูปครับ,005_MrGeo_happy.mp3,2.87,3383871648fc23417c33
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! เริ่มที่หนึ่ง ไปทีละเลข,006_MrGeo_proud.mp3,3.64,d240f4e2eca6f943a687
+7,Mr. Geo,สงสัย,เต็นท์นี้ ใช้ดาวกี่ดวงเอ่ย,007_MrGeo_curious.mp3,1.93,b5abd97c1dbd50a7a6ac
+8,Mr. Geo,ใจดี,สามครับ ชูสามนิ้วเลย,008_MrGeo_kind.mp3,2.26,6fb4d9b7af852c3ce713
+9,Mr. Geo,สงสัย,เริ่มที่เลขอะไรเอ่ย,009_MrGeo_curious.mp3,1.32,ae655f80e5d5e8cde4fd
+10,Mr. Geo,สงสัย,ต่อจากสาม คืออะไรเอ่ย,010_MrGeo_curious.mp3,1.72,7eacafaa5b8dd73a8537
+11,Mr. Geo,ใจดี,สี่ครับ ชูสี่นิ้วเลย,011_MrGeo_kind.mp3,2.15,6d13fb031bf1411e6f0e
+12,Mr. Geo,ใจดี,เริ่มที่หนึ่ง ไปทีละเลขครับ,012_MrGeo_kind.mp3,1.9,28d40570a7e8020e845b
+13,Mr. Geo,ดีใจ,รูปสุดท้าย มีห้าดวง เพื่อนๆ ช่วยเรียกนะ,013_MrGeo_happy.mp3,3.2,bf13c64ce8fdfb35659c
+14,Mr. Geo,สงสัย,ดวงแรก เลขอะไรเอ่ย,014_MrGeo_curious.mp3,1.68,59e9240e2ee328e7dab0
+15,Mr. Geo,สงสัย,ต่อจากหนึ่ง คืออะไรเอ่ย,015_MrGeo_curious.mp3,1.69,b268d8b24ff34d294b88
+16,Mr. Geo,ดีใจ,ไปต่อพร้อมกันเลย สาม สี่ ห้า,016_MrGeo_happy.mp3,3.58,ec1ee8b06eaefdb091fb
+17,Mr. Geo,ใจดี,ห้าครับ กางมือออกมา ครบห้านิ้วพอดี,017_MrGeo_kind.mp3,3.51,2411b58a79f379a1a93c
+18,Mr. Geo,ดีใจ,นับดาวพร้อมกันอีกทีนะ หนึ่ง สอง สาม สี่ ห้า,018_MrGeo_happy.mp3,5.8,f23b119f1be49682009f
+19,Mr. Geo,เชียร์,เก่งมาก! นับหนึ่งถึงห้าได้แล้ว,019_MrGeo_cheer.mp3,2.56,b7637a912cdf94763fa3
+20,Mr. Geo,เขิน,ดาวก็รู้จักครูด้วยเหรอครับ,020_MrGeo_shy.mp3,1.7,52d5be40ef2216c9adb4
+21,Mr. Geo,ใจดี,นับเลขเก่งกันทุกคนเลย ฝันดีนะครับ,021_MrGeo_kind.mp3,2.86,ea53ce927a7ddc997fbd
+22,Mimi,ดีใจ,คืนนี้ดาวสวยจังเลยค่ะ,022_Mimi_happy.mp3,1.75,fd6c74d961436e3230cc
+23,Mimi,ตกใจ,เป็นรูปเต็นท์ค่ะ มีไฟเปิดอยู่ด้วย!,023_Mimi_surprised.mp3,2.58,b1102dbcb5a92449d9c5
+24,Mimi,ตื่นเต้น,สามดวง!,024_Mimi_excited.mp3,1.01,edc31a1bbe63e47055b6
+25,Mimi,ตื่นเต้น,สอง!,025_Mimi_excited.mp3,0.74,d0b3da2ac5191cee2c6f
+26,Mimi,ตกใจ,เป็นรูปบ้าน!,026_Mimi_surprised.mp3,1.1,f4fa485f55e435aca352
+27,Mimi,ดีใจ,หน้าต่างเปิดไฟ เหมือนบ้านฟูๆ เลย,027_Mimi_happy.mp3,2.55,7290e43e7da18c05610f
+28,Fufu,สงสัย,ดาวบางดวงมีเลขด้วยนะ,028_Fufu_curious.mp3,1.66,84049907cc85db7239dc
+29,Fufu,ดีใจ,หนึ่ง!,029_Fufu_happy.mp3,0.67,5b7ad111da73b6f6e338
+30,Fufu,ดีใจ,สอง!,030_Fufu_happy.mp3,0.71,f2c046822a1906bae5e2
+31,Fufu,ดีใจ,สาม!,031_Fufu_happy.mp3,0.75,36703593d1cf84a81279
+32,Fufu,ตื่นเต้น,สามดวง!,032_Fufu_excited.mp3,1.11,63fe030a0567e5d4c32e
+33,Fufu,ตื่นเต้น,หนึ่ง!,033_Fufu_excited.mp3,0.64,873322ef30e41a739a1f
+34,Fufu,ตกใจ,เป็นรูปบ้าน!,034_Fufu_surprised.mp3,1.07,e89ff306e104c25c4832
+35,Bao Bao,ดีใจ,รูปต่อไปมีสี่ดวง จะเป็นรูปอะไรนะ,035_BaoBao_happy.mp3,2.85,cfede5b1cf86f78983dd
+36,Bao Bao,ดีใจ,หนึ่ง!,036_BaoBao_happy.mp3,0.76,490692ea108adbc10ecd
+37,Bao Bao,ดีใจ,สอง!,037_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+38,Bao Bao,ดีใจ,สาม!,038_BaoBao_happy.mp3,0.76,bc86aa1cedf79a8f4cae
+39,Ollie,ตื่นเต้น,สี่!,039_Ollie_excited.mp3,0.76,5023c44810b4f6d427a8
+40,Ollie,หัวเราะ,เป็นรูปว่าว หางสะบัดไปมาเลย,040_Ollie_laugh.mp3,3.3,4e72597cb3bef2a45aea
+41,Ollie,สงสัย,มีดาวอีกห้าดวง เรียงกันสูงมากเลย,041_Ollie_curious.mp3,3.29,01098906cd5305294002
+42,Ollie,ตื่นเต้น,หนึ่ง สอง สาม สี่ ห้า!,042_Ollie_excited.mp3,2.59,7a98a8320dd504f101fb
+43,Kiki,ภูมิใจ,กิกิขอต่อบ้าง เอาเลขไหนก่อนก็ได้,043_Kiki_proud.mp3,2.73,03ad9301786d7a8bc5f0
+44,Kiki,ตื่นเต้น,สาม หนึ่ง สี่ สอง!,044_Kiki_excited.mp3,2.89,d62d9065aa8afdd14c13
+45,Kiki,ดีใจ,หนึ่ง!,045_Kiki_happy.mp3,0.7,371056715f094f915ecc
+46,Kiki,ดีใจ,สอง!,046_Kiki_happy.mp3,0.72,743e9b5a1c7786d6115e
+47,Kiki,ดีใจ,สาม!,047_Kiki_happy.mp3,0.8,b8426b7c6c25a025e705
+48,Kiki,ดีใจ,สี่!,048_Kiki_happy.mp3,0.79,9c7a1ebcc984dfe51bcc
+49,Toby1x,หัวเราะ,เส้นพันกันยุ่ง เหมือนเส้นสปาเกตตี!,049_Toby1x_laugh.mp3,2.99,2ea1f855d059dac0952e
+50,Toby1x,สงสัย,ลองใหม่นะ กิกิ เริ่มที่หนึ่ง,050_Toby1x_curious.mp3,2.16,291ff05067b22248eb29
+51,Toby1x,ตื่นเต้น,เป็นปลาตัวใหญ่ กระพริบตาให้ด้วย!,051_Toby1x_excited.mp3,2.34,2f6b285de38dc7ca964c
+52,Toby1x,ตื่นเต้น,หนึ่ง สอง สาม สี่ ห้า!,052_Toby1x_excited.mp3,2.53,e2f24d87fa9261f5bb0f
+53,Toby1x,หัวเราะ,เป็นรูปครูจีโอ้ คอยาวถึงพระจันทร์เลย!,053_Toby1x_laugh.mp3,3.41,f5c7fe446197025731e3

@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Toby's Birthday Cake,001_MrGeo_happy.mp3,1.55,a0820197f50a44bac8bc
+2,Mr. Geo,happy,"Today, we're learning to count, and then stop.",002_MrGeo_happy.mp3,3.06,e0dfae08c1afbe48aebe
+3,Mr. Geo,happy,It's called Toby's Birthday Cake.,003_MrGeo_happy.mp3,2.12,aa195644b9c3f8421e79
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Press the button once, and one candle pops up.",005_MrGeo_happy.mp3,2.8,f8df59e55de38573a423
+6,Mr. Geo,proud,"Mr. Geo's rule! When you get there, stop!",006_MrGeo_proud.mp3,3.22,95b79802832ca09bb454
+7,Mr. Geo,curious,How many candles are there?,007_MrGeo_curious.mp3,1.39,06579d641a6c919c97be
+8,Mr. Geo,kind,Two! Hold up two fingers.,008_MrGeo_kind.mp3,2.21,342b12da2639f3e523fe
+9,Mr. Geo,happy,Count with us. Stop when you get to three.,009_MrGeo_happy.mp3,2.5,582db4d4225f39edf1e0
+10,Mr. Geo,curious,We're at three. What do we do now?,010_MrGeo_curious.mp3,2.2,bce6f3f62fd138b52f78
+11,Mr. Geo,happy,Stop. Exactly three candles.,011_MrGeo_happy.mp3,2.84,42c748479aeba22f3da3
+12,Mr. Geo,kind,Three! Hold up three fingers.,012_MrGeo_kind.mp3,2.31,071eb4ed64208005d31c
+13,Mr. Geo,kind,"When you get there, stop. Let's try again.",013_MrGeo_kind.mp3,2.94,e31084e1fd3b70b6fe57
+14,Mr. Geo,curious,"Keep going, or stop?",014_MrGeo_curious.mp3,1.48,47d93478d1bb44c7a09b
+15,Mr. Geo,happy,Well done. Exactly four candles.,015_MrGeo_happy.mp3,3.06,71acde8f023a67af35c1
+16,Mr. Geo,kind,Four! Hold up four fingers.,016_MrGeo_kind.mp3,2.43,2a2ea090f1e64dd908e4
+17,Mr. Geo,curious,Five years old. How many candles do we need?,017_MrGeo_curious.mp3,2.87,68460d308c1165b15203
+18,Mr. Geo,happy,"Help Toby count, everyone.",018_MrGeo_happy.mp3,1.64,e7230fe1ca4aa5ae176d
+19,Mr. Geo,curious,How many candles are there?,019_MrGeo_curious.mp3,1.39,06579d641a6c919c97be
+20,Mr. Geo,cheer,"Happy birthday, Toby!",020_MrGeo_cheer.mp3,1.71,8b38bd7e5227edbca839
+21,Mr. Geo,kind,"Remember. Count, and then stop.",021_MrGeo_kind.mp3,3.1,3211023546a83edb52ec
+22,Mr. Geo,happy,"Watch. One, two, three, four, five.",022_MrGeo_happy.mp3,4.73,926e9413d90e1e3f9541
+23,Mr. Geo,shy,"Um, let's just say I'm five.",023_MrGeo_shy.mp3,2.58,6c73ddeb9edaef60caf5
+24,Mimi,excited,What a big cake!,024_Mimi_excited.mp3,1.59,07a12b737e299c0d42f3
+25,Mimi,excited,Two candles!,025_Mimi_excited.mp3,1.27,4582fa81f796901fdb25
+26,Mimi,happy,Let's blow them out. Whoosh!,026_Mimi_happy.mp3,2.12,6932463178a59a32f300
+27,Fufu,curious,But there are no candles yet.,027_Fufu_curious.mp3,1.59,ff33cbe72e85a1b052ac
+28,Fufu,happy,Let's try two candles. One!,028_Fufu_happy.mp3,2.36,f250e21870780520456a
+29,Fufu,happy,Two!,029_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+30,Fufu,excited,Two candles!,030_Fufu_excited.mp3,1.29,867666eb7dbe6dc39aaa
+31,Fufu,excited,Five candles!,031_Fufu_excited.mp3,1.28,c7ce1ce0b10848514a8a
+32,Fufu,excited,"Five candles, and stop!",032_Fufu_excited.mp3,1.64,5755843de5e2da55447c
+33,Ollie,happy,Ollie wants three candles this time.,033_Ollie_happy.mp3,2.28,bfda0e1d028089aff3cb
+34,Ollie,happy,One!,034_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+35,Ollie,happy,Two!,035_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+36,Ollie,happy,Three!,036_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+37,Ollie,excited,Stop!,037_Ollie_excited.mp3,0.84,b345bc0507604820c52c
+38,Kiki,laugh,Ollie blew with his trunk! They're all out!,038_Kiki_laugh.mp3,3.52,5c6c44eb96d5a4bca6fb
+39,Kiki,surprised,"Bao Bao, you went past four!",039_Kiki_surprised.mp3,2.33,08cc11f27392784826a4
+40,Kiki,excited,Stop!,040_Kiki_excited.mp3,0.8,c808735958e3ac994e86
+41,Kiki,curious,"How old are you, Mr. Geo?",041_Kiki_curious.mp3,1.83,cb78e1083594f31ec4cc
+42,Bao Bao,happy,Bao Bao wants four candles.,042_BaoBao_happy.mp3,2.14,a737da7d819fbea3797c
+43,Bao Bao,excited,"One, two, three, four, five!",043_BaoBao_excited.mp3,3.64,d350591afdbb172c8ae5
+44,Bao Bao,shy,Oops. The button is so squishy.,044_BaoBao_shy.mp3,3.36,92743a70436c0bd3dd8f
+45,Bao Bao,happy,One!,045_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+46,Bao Bao,happy,Two!,046_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+47,Bao Bao,happy,Three!,047_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+48,Bao Bao,happy,Four!,048_BaoBao_happy.mp3,0.78,b4726963238d127379ee
+49,Bao Bao,excited,Stop!,049_BaoBao_excited.mp3,0.96,f0529a2ff98708c5c14e
+50,Toby1x,excited,It's Toby's birthday! Toby is five!,050_Toby1x_excited.mp3,2.69,e7778b4b125543b9491c
+51,Toby1x,excited,Five candles!,051_Toby1x_excited.mp3,1.3,b32dac078091862982f2
+52,Toby1x,happy,One!,052_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+53,Toby1x,happy,Two!,053_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+54,Toby1x,happy,Three!,054_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+55,Toby1x,happy,Four!,055_Toby1x_happy.mp3,0.63,61993e53723df17b680f
+56,Toby1x,happy,Five!,056_Toby1x_happy.mp3,0.65,3f92b1f31b6b6cd5ef7d
+57,Toby1x,excited,"Five candles, and stop!",057_Toby1x_excited.mp3,1.54,ee692d0ccfaf55e8431f
+58,Toby1x,happy,Make a wish. Now blow. Whoosh!,058_Toby1x_happy.mp3,2.47,1bf90a907d073e5dca8d
+59,Toby1x,surprised,They won't stop! The cake is full of candles!,059_Toby1x_surprised.mp3,2.79,377c61de462fa9cd9559

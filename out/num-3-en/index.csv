@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Hungry Bear Café,001_MrGeo_happy.mp3,1.88,dddfa70b43a7867cbbc3
+2,Mr. Geo,happy,"Today, we're learning to give one to each.",002_MrGeo_happy.mp3,2.38,3617a18abf76574d4534
+3,Mr. Geo,happy,It's called The Hungry Bear Café.,003_MrGeo_happy.mp3,2.38,db54b802db6c7f396d16
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,curious,How many bears are there?,005_MrGeo_curious.mp3,1.4,5ef932dfcdf0cceecfd4
+6,Mr. Geo,proud,"Mr. Geo's rule! One bear, one pancake.",006_MrGeo_proud.mp3,4.04,74412fc3aa9f46b8435c
+7,Mr. Geo,happy,It's just right!,007_MrGeo_happy.mp3,1.55,6473ece0226795be96a2
+8,Mr. Geo,kind,Two! Hold up two fingers.,008_MrGeo_kind.mp3,2.21,342b12da2639f3e523fe
+9,Mr. Geo,curious,How many bears are there?,009_MrGeo_curious.mp3,1.4,5ef932dfcdf0cceecfd4
+10,Mr. Geo,curious,How many more do we need?,010_MrGeo_curious.mp3,1.47,5569bf2dd0ca8ee6b742
+11,Mr. Geo,happy,"Three bears, three pancakes. Just right!",011_MrGeo_happy.mp3,3.46,bfc4938c3c86fb24a562
+12,Mr. Geo,kind,Three! Hold up three fingers.,012_MrGeo_kind.mp3,2.31,071eb4ed64208005d31c
+13,Mr. Geo,kind,"That's too many. One bear, one pancake.",013_MrGeo_kind.mp3,3.7,59340516f13246979931
+14,Mr. Geo,curious,One bear. How many pancakes?,014_MrGeo_curious.mp3,2.27,67ce0899c82a13b5b866
+15,Mr. Geo,happy,So many bears this time! Help us count.,015_MrGeo_happy.mp3,3.08,c8307c486a289416a37f
+16,Mr. Geo,happy,"One, two, three, four.",016_MrGeo_happy.mp3,2.56,83ef9dcfc45233021efb
+17,Mr. Geo,curious,How many bears are there?,017_MrGeo_curious.mp3,1.4,5ef932dfcdf0cceecfd4
+18,Mr. Geo,curious,So how many pancakes do we need?,018_MrGeo_curious.mp3,1.78,cd92c2299f4da0136e9d
+19,Mr. Geo,kind,Four! Hold up four fingers.,019_MrGeo_kind.mp3,2.43,2a2ea090f1e64dd908e4
+20,Mr. Geo,cheer,Great job! All the bears are full.,020_MrGeo_cheer.mp3,2.8,9c82160523c9d9298345
+21,Mr. Geo,kind,"Remember. One bear, one pancake.",021_MrGeo_kind.mp3,3.3,41c6406decbe19ae6ba5
+22,Mr. Geo,happy,"I'm hungry too. One pancake for me, please.",022_MrGeo_happy.mp3,2.99,93def96ba6730f5b14f0
+23,Mr. Geo,surprised,Oh! Where did my pancake go?,023_MrGeo_surprised.mp3,2.11,e965ce4f36a54f587179
+24,Bao Bao,excited,It smells so good! A pancake train café!,024_BaoBao_excited.mp3,4.54,c19c5ad9533f952552a0
+25,Bao Bao,happy,Bao Bao will send the pancakes. One!,025_BaoBao_happy.mp3,2.87,7cc500b4c12ba9b70116
+26,Bao Bao,happy,Two!,026_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+27,Bao Bao,laugh,Gone in one bite! They were so hungry!,027_BaoBao_laugh.mp3,4.65,80419b0b4129f130d031
+28,Bao Bao,excited,Four bears!,028_BaoBao_excited.mp3,1.44,5bf9dd8326a94e0e8abb
+29,Bao Bao,excited,Four pancakes!,029_BaoBao_excited.mp3,1.59,7e7c06ce1228ce8f1720
+30,Bao Bao,happy,"Just right! Not too few, not too many.",030_BaoBao_happy.mp3,3.6,a7892e9c95e9d8f58803
+31,Bao Bao,curious,The bears are all looking at your pancake.,031_BaoBao_curious.mp3,2.71,dc9ce390e5ffa7533a1c
+32,Fufu,happy,Some bears are already waiting.,032_Fufu_happy.mp3,1.88,2cc63d1aff23e544c874
+33,Fufu,excited,Two bears!,033_Fufu_excited.mp3,1.23,ceb5f082ba0e46a02188
+34,Fufu,happy,"Two bears, two pancakes.",034_Fufu_happy.mp3,2.07,7b9da20d59b1adecdb15
+35,Fufu,excited,Four bears!,035_Fufu_excited.mp3,1.26,93e1309afed00d9755fc
+36,Fufu,excited,Four pancakes!,036_Fufu_excited.mp3,1.43,5a775620724ca1401a5e
+37,Fufu,happy,One!,037_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+38,Fufu,happy,Two!,038_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+39,Fufu,happy,Three!,039_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+40,Fufu,happy,Four!,040_Fufu_happy.mp3,0.71,8c2910f94a0889d7ddc3
+41,Mimi,happy,Here come more bears!,041_Mimi_happy.mp3,1.46,d19ef510ce5e879e3d54
+42,Mimi,excited,Three bears!,042_Mimi_excited.mp3,1.19,42eb0eccd3a3660957ec
+43,Mimi,surprised,Wait! This bear didn't get one.,043_Mimi_surprised.mp3,2.22,b19ba6fe9e36c659d0b4
+44,Mimi,happy,Now every bear is smiling.,044_Mimi_happy.mp3,1.83,15431ec83e4aafe2ba22
+45,Mimi,laugh,One bear has very full cheeks!,045_Mimi_laugh.mp3,2.93,bd8f7c2b902e6770401d
+46,Ollie,excited,Three bears!,046_Ollie_excited.mp3,1.4,080dc517433cf8bbf574
+47,Ollie,happy,Ollie will send them. One!,047_Ollie_happy.mp3,1.98,985e944984f4d6a7bdf9
+48,Ollie,happy,Two!,048_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+49,Ollie,excited,One more!,049_Ollie_excited.mp3,0.98,cb6f72e0c142f549b5a2
+50,Ollie,happy,Three!,050_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+51,Toby1x,proud,Toby is the fastest sender in the world!,051_Toby1x_proud.mp3,2.53,beed0ee60726a63bc7f9
+52,Toby1x,excited,"One, two, three, four!",052_Toby1x_excited.mp3,2.07,3a866e6109447737adda
+53,Toby1x,happy,One pancake!,053_Toby1x_happy.mp3,1.22,8b0ce876bd3d425086f4
+54,Kiki,curious,"But there's only one bear, Toby.",054_Kiki_curious.mp3,2.11,eb3ff442751a40aaa4dd
+55,Kiki,surprised,The bear is buried in pancakes!,055_Kiki_surprised.mp3,2.37,11a5690d5a60090b2825
+56,Kiki,laugh,The bear did a big burp!,056_Kiki_laugh.mp3,2.51,49c6c3ee06f5432d9471

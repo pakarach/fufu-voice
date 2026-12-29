@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Four Fish, Five Fish",001_MrGeo_happy.mp3,1.82,b3523aa9ae1e511ce8e3
+2,Mr. Geo,happy,"Today, we're learning number four and number five.",002_MrGeo_happy.mp3,2.88,a763b4247141f9740f89
+3,Mr. Geo,happy,"It's called Four Fish, Five Fish.",003_MrGeo_happy.mp3,2.24,3408e87daff8f8726e45
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The fish are hiding behind the coral. Ring the bell to call them.,005_MrGeo_happy.mp3,3.58,0dc4301e1c5cd2030d9e
+6,Mr. Geo,happy,That's three. After three comes four.,006_MrGeo_happy.mp3,2.86,0a4810c61b17af6e3757
+7,Mr. Geo,happy,"Count with me. One, two, three, four.",007_MrGeo_happy.mp3,4.25,770ebda089b3d99c35b2
+8,Mr. Geo,curious,How many fish are there?,008_MrGeo_curious.mp3,1.32,d31aa4eb5af9941e9266
+9,Mr. Geo,kind,Four! Hold up four fingers.,009_MrGeo_kind.mp3,2.43,2a2ea090f1e64dd908e4
+10,Mr. Geo,happy,"Help Bao Bao count, everyone.",010_MrGeo_happy.mp3,1.79,f419a4ff406cbb2c1fcc
+11,Mr. Geo,curious,What comes after four?,011_MrGeo_curious.mp3,1.4,22cd465956681a35519c
+12,Mr. Geo,happy,"Count with me. One, two, three, four, five.",012_MrGeo_happy.mp3,5.03,8a4381667cac56914e63
+13,Mr. Geo,curious,How many fish are there?,013_MrGeo_curious.mp3,1.32,d31aa4eb5af9941e9266
+14,Mr. Geo,kind,Five! Open your hand. That's five fingers.,014_MrGeo_kind.mp3,3.67,59b741728ee765830aba
+15,Mr. Geo,proud,Mr. Geo's rule! The last number you say is the answer.,015_MrGeo_proud.mp3,4.35,37cb93ba37493ee9e8d4
+16,Mr. Geo,curious,What was the last number?,016_MrGeo_curious.mp3,1.29,7fc76cb5a91e83f00538
+17,Mr. Geo,happy,That's right. The last number is the answer.,017_MrGeo_happy.mp3,2.81,8ef3fdb608e36579ccd5
+18,Mr. Geo,happy,Now it's your turn to count.,018_MrGeo_happy.mp3,1.41,92c98d02334b7d8662aa
+19,Mr. Geo,curious,How many fish are there?,019_MrGeo_curious.mp3,1.32,d31aa4eb5af9941e9266
+20,Mr. Geo,curious,Here comes one more. How many now?,020_MrGeo_curious.mp3,2.41,04b1fbb43c0dd20daa35
+21,Mr. Geo,curious,Here comes one more. How many now?,021_MrGeo_curious.mp3,2.41,04b1fbb43c0dd20daa35
+22,Mr. Geo,cheer,Great job! You can count to five.,022_MrGeo_cheer.mp3,2.64,7195a5c000e259daf70a
+23,Mr. Geo,kind,Remember. The last number you say is the answer.,023_MrGeo_kind.mp3,3.51,5371f4bbbcb244bbbc27
+24,Mr. Geo,proud,They're looking at me. They must love numbers.,024_MrGeo_proud.mp3,3.09,eff1f288315f83f3d809
+25,Mr. Geo,surprised,"One, two, three, four, five. They're all staring at me!",025_MrGeo_surprised.mp3,6.19,30848c00116fc302198a
+26,Ollie,excited,Wow! What a giant fish tank!,026_Ollie_excited.mp3,2.95,63ffa5027abbaecae34f
+27,Ollie,happy,One!,027_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+28,Ollie,happy,Two!,028_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+29,Ollie,happy,Three!,029_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+30,Ollie,excited,Four!,030_Ollie_excited.mp3,0.83,ac24a27d123180979d46
+31,Ollie,excited,Four fish!,031_Ollie_excited.mp3,1.27,c289cfd4b8280a07007c
+32,Ollie,curious,"Mr. Geo, what are the fish looking at?",032_Ollie_curious.mp3,2.79,fd85dd0f2a59f5e9a3b9
+33,Mimi,curious,But Mimi can't see any fish.,033_Mimi_curious.mp3,2.04,720e7f037806437eb6fa
+34,Mimi,laugh,Fish number four has such puffy cheeks!,034_Mimi_laugh.mp3,3.74,3d6372e058c4368bd16e
+35,Mimi,excited,Four fish!,035_Mimi_excited.mp3,1.11,318ec63f0fb44731c107
+36,Mimi,excited,Four fish!,036_Mimi_excited.mp3,1.11,318ec63f0fb44731c107
+37,Mimi,excited,Five fish!,037_Mimi_excited.mp3,1.08,584b97ade080f3e42833
+38,Fufu,happy,The fish went back to hide again.,038_Fufu_happy.mp3,1.91,eee0d9eddd3edb08155b
+39,Fufu,excited,Five!,039_Fufu_excited.mp3,0.67,f0f5d0ce06ae661d4792
+40,Fufu,surprised,Fish number five is so long!,040_Fufu_surprised.mp3,2.34,80b03c31cda527758c00
+41,Fufu,excited,Five fish!,041_Fufu_excited.mp3,1.08,a1eac9327a3e6e6eed71
+42,Fufu,excited,Three fish!,042_Fufu_excited.mp3,1.19,327effa5b27b0460306d
+43,Fufu,excited,Five fish!,043_Fufu_excited.mp3,1.08,a1eac9327a3e6e6eed71
+44,Bao Bao,happy,Bao Bao will call them. Five fish this time!,044_BaoBao_happy.mp3,3.24,f0f2e9098fec4c3a2a8f
+45,Bao Bao,happy,One!,045_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+46,Bao Bao,happy,Two!,046_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+47,Bao Bao,happy,Three!,047_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+48,Bao Bao,happy,Four!,048_BaoBao_happy.mp3,0.78,b4726963238d127379ee
+49,Bao Bao,excited,Five!,049_BaoBao_excited.mp3,0.89,dec224f3ef4e517210ac
+50,Bao Bao,excited,Five fish!,050_BaoBao_excited.mp3,1.3,012650b7bcabee13fd78
+51,Kiki,proud,So easy! Kiki will count.,051_Kiki_proud.mp3,2.56,4355820625b8ed824ab8
+52,Kiki,happy,"One, two, three, four.",052_Kiki_happy.mp3,2.55,af7b1937a7ced0321616
+53,Kiki,excited,One fish!,053_Kiki_excited.mp3,1.12,8f3f7a108154f5082428
+54,Kiki,happy,"One, two, three, four.",054_Kiki_happy.mp3,2.55,af7b1937a7ced0321616
+55,Kiki,excited,Four! There are four fish.,055_Kiki_excited.mp3,2.35,e5ccccc67c89a4e7183c
+56,Kiki,laugh,They think your neck is seaweed!,056_Kiki_laugh.mp3,2.64,3750bc196f261edae258
+57,Toby1x,curious,"So how many fish are there, Kiki?",057_Toby1x_curious.mp3,1.57,5f900419656cdce46723
+58,Toby1x,laugh,"The fish are laughing! Try again, Kiki.",058_Toby1x_laugh.mp3,3.0,939137eee7e1598992f7

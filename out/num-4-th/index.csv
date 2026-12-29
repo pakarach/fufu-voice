@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เค้กวันเกิดของโทบี้,001_MrGeo_happy.mp3,1.61,74ed0f002091d63c162c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน นับให้ครบแล้วหยุด ครับ,002_MrGeo_happy.mp3,2.99,4a411d23a830cba6551b
+3,Mr. Geo,ดีใจ,ตอน เค้กวันเกิดของโทบี้,003_MrGeo_happy.mp3,2.09,edcf0effc55c017f6409
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,กดปุ่มหนึ่งที เทียนขึ้นมาหนึ่งเล่มครับ,005_MrGeo_happy.mp3,2.56,e01e9417d92116b34123
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ครบแล้ว ต้องหยุด,006_MrGeo_proud.mp3,2.86,70b5840ed1beb38eccbd
+7,Mr. Geo,สงสัย,มีเทียนกี่เล่มเอ่ย,007_MrGeo_curious.mp3,1.41,0edf3d44074dfa03b9d5
+8,Mr. Geo,ใจดี,สองครับ ชูสองนิ้วเลย,008_MrGeo_kind.mp3,2.21,c624b3782bbb84021f02
+9,Mr. Geo,ดีใจ,นับไปด้วยกันนะครับ พอถึงสามแล้วหยุด,009_MrGeo_happy.mp3,2.45,9432473edfacf86e8f7d
+10,Mr. Geo,สงสัย,ถึงสามแล้ว ต้องทำยังไงเอ่ย,010_MrGeo_curious.mp3,2.06,7892d5f1267c1083c149
+11,Mr. Geo,ดีใจ,หยุดครับ สามเล่มพอดี,011_MrGeo_happy.mp3,1.84,81909c86bae7310aa661
+12,Mr. Geo,ใจดี,สามครับ ชูสามนิ้วเลย,012_MrGeo_kind.mp3,2.26,6fb4d9b7af852c3ce713
+13,Mr. Geo,ใจดี,ครบแล้ว ต้องหยุดครับ ลองใหม่นะ,013_MrGeo_kind.mp3,2.72,1855f3a4b49efa21a0e5
+14,Mr. Geo,สงสัย,กดต่อ หรือหยุดเอ่ย,014_MrGeo_curious.mp3,1.64,2f4f48ab6ba55e9bba70
+15,Mr. Geo,ดีใจ,เก่งมากครับ สี่เล่มพอดี,015_MrGeo_happy.mp3,2.2,ce0f0a10e5208deed32b
+16,Mr. Geo,ใจดี,สี่ครับ ชูสี่นิ้วเลย,016_MrGeo_kind.mp3,2.15,6d13fb031bf1411e6f0e
+17,Mr. Geo,สงสัย,ห้าขวบ ต้องใช้เทียนกี่เล่มเอ่ย,017_MrGeo_curious.mp3,2.19,c2cbf55184bdbd120ad0
+18,Mr. Geo,ดีใจ,เพื่อนๆ ช่วยโทบี้นับนะครับ,018_MrGeo_happy.mp3,1.84,df003d68c6f5200ee684
+19,Mr. Geo,สงสัย,มีเทียนกี่เล่มเอ่ย,019_MrGeo_curious.mp3,1.41,0edf3d44074dfa03b9d5
+20,Mr. Geo,เชียร์,สุขสันต์วันเกิดครับ โทบี้,020_MrGeo_cheer.mp3,1.9,081302f1364ad088072f
+21,Mr. Geo,ใจดี,จำไว้นะครับ นับให้ครบ แล้วหยุด,021_MrGeo_kind.mp3,2.77,e9a578f1fe1bb489a75d
+22,Mr. Geo,ดีใจ,ครูกดให้ดูนะ หนึ่ง สอง สาม สี่ ห้า,022_MrGeo_happy.mp3,4.45,05336638b8e1f3ce1e7e
+23,Mr. Geo,เขิน,เอ่อ ครูขอหยุดที่ห้าก็แล้วกันนะครับ,023_MrGeo_shy.mp3,2.53,14af7ff196b25951c733
+24,Mimi,ตื่นเต้น,เค้กก้อนใหญ่จังเลยค่ะ!,024_Mimi_excited.mp3,1.66,9565953756e79ce50ce6
+25,Mimi,ตื่นเต้น,สองเล่ม!,025_Mimi_excited.mp3,0.93,f6b61704df1d9d9dcf47
+26,Mimi,ดีใจ,เป่าเลยนะคะ ฟู่,026_Mimi_happy.mp3,1.66,baf606e832b83690e943
+27,Fufu,สงสัย,แต่ยังไม่มีเทียนเลยนะ,027_Fufu_curious.mp3,1.37,528a18a37adff7b97150
+28,Fufu,ดีใจ,ลองสองเล่มก่อนนะ หนึ่ง!,028_Fufu_happy.mp3,1.99,7b827d2f86d0640e027c
+29,Fufu,ดีใจ,สอง!,029_Fufu_happy.mp3,0.71,f2c046822a1906bae5e2
+30,Fufu,ตื่นเต้น,สองเล่ม!,030_Fufu_excited.mp3,0.93,ff5e6df506679056bb81
+31,Fufu,ตื่นเต้น,ห้าเล่ม!,031_Fufu_excited.mp3,0.9,25e1ebf2364588b383cb
+32,Fufu,ตื่นเต้น,ห้าเล่ม แล้วหยุด!,032_Fufu_excited.mp3,1.33,de81cd77604e55cf9de9
+33,Ollie,ดีใจ,คราวนี้ออลลี่ขอสามเล่ม,033_Ollie_happy.mp3,1.93,b79ba738b58598fb5e6d
+34,Ollie,ดีใจ,หนึ่ง!,034_Ollie_happy.mp3,0.69,e4f81f3f06e619d55e87
+35,Ollie,ดีใจ,สอง!,035_Ollie_happy.mp3,0.74,6e889437877b321aa6b1
+36,Ollie,ดีใจ,สาม!,036_Ollie_happy.mp3,0.78,3a83d675bc3f3933f2fb
+37,Ollie,ตื่นเต้น,หยุด!,037_Ollie_excited.mp3,0.46,62c6367bfc1ac0441c47
+38,Kiki,หัวเราะ,ออลลี่เป่าด้วยงวง เทียนดับหมดเลย,038_Kiki_laugh.mp3,3.48,783b0f9c0ae174a4cf18
+39,Kiki,ตกใจ,เปาเปา เลยสี่ไปแล้ว!,039_Kiki_surprised.mp3,2.0,010b1c82605fe2a8ad17
+40,Kiki,ตื่นเต้น,หยุด!,040_Kiki_excited.mp3,0.45,0c5135d94369fa9ccbda
+41,Kiki,สงสัย,ครูจีโอ้ล่ะคะ อายุเท่าไรแล้ว,041_Kiki_curious.mp3,2.43,e56769a284541d0f9f89
+42,Bao Bao,ดีใจ,เปาเปาอยากได้สี่เล่ม,042_BaoBao_happy.mp3,1.78,dc9fd84ddeafaf9b1e66
+43,Bao Bao,ตื่นเต้น,หนึ่ง สอง สาม สี่ ห้า!,043_BaoBao_excited.mp3,3.13,6b4a9fbe18191c3be7ad
+44,Bao Bao,เขิน,กดเพลินไปหน่อย ปุ่มมันนุ่มดี,044_BaoBao_shy.mp3,3.19,ff2b70b3410c93787178
+45,Bao Bao,ดีใจ,หนึ่ง!,045_BaoBao_happy.mp3,0.76,490692ea108adbc10ecd
+46,Bao Bao,ดีใจ,สอง!,046_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+47,Bao Bao,ดีใจ,สาม!,047_BaoBao_happy.mp3,0.76,bc86aa1cedf79a8f4cae
+48,Bao Bao,ดีใจ,สี่!,048_BaoBao_happy.mp3,0.84,5e8ed02dfc2813f49e47
+49,Bao Bao,ตื่นเต้น,หยุด!,049_BaoBao_excited.mp3,0.45,1487c40c17e507b32b1d
+50,Toby1x,ตื่นเต้น,วันนี้วันเกิดโทบี้ โทบี้ห้าขวบแล้ว,050_Toby1x_excited.mp3,2.53,3729c4d3eed704936763
+51,Toby1x,ตื่นเต้น,ห้าเล่ม!,051_Toby1x_excited.mp3,0.76,c2ac4d2aaa5c1e10a746
+52,Toby1x,ดีใจ,หนึ่ง!,052_Toby1x_happy.mp3,0.61,217bd2dfa1ed2a4bafef
+53,Toby1x,ดีใจ,สอง!,053_Toby1x_happy.mp3,0.67,86fb8b7ad73b46a71cd7
+54,Toby1x,ดีใจ,สาม!,054_Toby1x_happy.mp3,0.68,e8ca30288d24013b66e9
+55,Toby1x,ดีใจ,สี่!,055_Toby1x_happy.mp3,0.69,99cd98877a2393a80661
+56,Toby1x,ดีใจ,ห้า!,056_Toby1x_happy.mp3,0.53,33770b57c3763197d1a4
+57,Toby1x,ตื่นเต้น,ห้าเล่ม แล้วหยุด!,057_Toby1x_excited.mp3,1.18,12d330921c498a98888e
+58,Toby1x,ดีใจ,อธิษฐานก่อนนะ แล้วเป่าเลย ฟู่,058_Toby1x_happy.mp3,2.59,72c86cccd1008be15723
+59,Toby1x,ตกใจ,เทียนขึ้นไม่หยุดเลย เต็มเค้กแล้ว!,059_Toby1x_surprised.mp3,2.36,2c4b1e99d489b8f6b42f

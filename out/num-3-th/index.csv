@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ร้านหมีหิว,001_MrGeo_happy.mp3,1.18,295a7c52e5f3dbd45b87
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน นับให้พอดีกัน ครับ,002_MrGeo_happy.mp3,3.0,d86e38264f8467d8e12f
+3,Mr. Geo,ดีใจ,ตอน ร้านหมีหิว,003_MrGeo_happy.mp3,1.98,49381affce03d70ed69f
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,สงสัย,มีหมีกี่ตัวเอ่ย,005_MrGeo_curious.mp3,1.37,bcbc121b0bad91d1bf7b
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! หมีหนึ่งตัว แพนเค้กหนึ่งจาน,006_MrGeo_proud.mp3,4.61,9f9e65865653ce8e8dc3
+7,Mr. Geo,ดีใจ,พอดีกันเลยครับ,007_MrGeo_happy.mp3,1.0,97ca8c3a1d88b25ea618
+8,Mr. Geo,ใจดี,สองครับ ชูสองนิ้วเลย,008_MrGeo_kind.mp3,2.21,c624b3782bbb84021f02
+9,Mr. Geo,สงสัย,มีหมีกี่ตัวเอ่ย,009_MrGeo_curious.mp3,1.37,bcbc121b0bad91d1bf7b
+10,Mr. Geo,สงสัย,ต้องส่งอีกกี่จานเอ่ย,010_MrGeo_curious.mp3,1.5,ac584aa8e6eed7b9f1d2
+11,Mr. Geo,ดีใจ,หมีสามตัว แพนเค้กสามจาน พอดีเลย,011_MrGeo_happy.mp3,3.22,368c1779ed79d9a329f1
+12,Mr. Geo,ใจดี,สามครับ ชูสามนิ้วเลย,012_MrGeo_kind.mp3,2.26,6fb4d9b7af852c3ce713
+13,Mr. Geo,ใจดี,เยอะเกินไปครับ หมีหนึ่งตัว แพนเค้กหนึ่งจาน,013_MrGeo_kind.mp3,4.25,af3c29bb231b8562cbc0
+14,Mr. Geo,สงสัย,หมีหนึ่งตัว ต้องส่งกี่จานเอ่ย,014_MrGeo_curious.mp3,2.37,c3387509dcab9192e3ca
+15,Mr. Geo,ดีใจ,คราวนี้มีหมีเยอะเลย เพื่อนๆ ช่วยนับนะ,015_MrGeo_happy.mp3,2.8,da5e5aa32898cfd7748e
+16,Mr. Geo,ดีใจ,หนึ่ง สอง สาม สี่,016_MrGeo_happy.mp3,2.26,672c09694ee90b7cb925
+17,Mr. Geo,สงสัย,มีหมีกี่ตัวเอ่ย,017_MrGeo_curious.mp3,1.37,bcbc121b0bad91d1bf7b
+18,Mr. Geo,สงสัย,แล้วต้องส่งแพนเค้กกี่จานเอ่ย,018_MrGeo_curious.mp3,1.91,0901fba3f1e8e9c9c692
+19,Mr. Geo,ใจดี,สี่ครับ ชูสี่นิ้วเลย,019_MrGeo_kind.mp3,2.15,6d13fb031bf1411e6f0e
+20,Mr. Geo,เชียร์,เก่งมาก! หมีอิ่มกันทุกตัวเลย,020_MrGeo_cheer.mp3,2.65,813676dedd4599c9e8d6
+21,Mr. Geo,ใจดี,จำไว้นะครับ หมีหนึ่งตัว แพนเค้กหนึ่งจาน,021_MrGeo_kind.mp3,3.94,b47e58acf362b2f2486d
+22,Mr. Geo,ดีใจ,ครูหิวแล้ว ครูขอหนึ่งจานด้วยครับ,022_MrGeo_happy.mp3,2.48,501b5c2d5cb7d93074ce
+23,Mr. Geo,ตกใจ,อ้าว จานของครูหายไปไหนแล้ว,023_MrGeo_surprised.mp3,2.13,22c2ef85b677c977156f
+24,Bao Bao,ตื่นเต้น,หอมจัง! ร้านแพนเค้กสายพาน,024_BaoBao_excited.mp3,2.95,bc7ae206fb02c1a4d699
+25,Bao Bao,ดีใจ,เปาเปากดส่งแพนเค้กนะ หนึ่ง!,025_BaoBao_happy.mp3,2.64,9927d779b2464e87b386
+26,Bao Bao,ดีใจ,สอง!,026_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+27,Bao Bao,หัวเราะ,กินคำเดียวหมดเลย หมีหิวจริงๆ,027_BaoBao_laugh.mp3,4.07,2424eade6c714db6a52b
+28,Bao Bao,ตื่นเต้น,สี่ตัว!,028_BaoBao_excited.mp3,1.22,fc154761878ec1231470
+29,Bao Bao,ตื่นเต้น,สี่จาน!,029_BaoBao_excited.mp3,1.23,ec68667a92c3a29909df
+30,Bao Bao,ดีใจ,พอดีเป๊ะ ไม่ขาด ไม่เกิน,030_BaoBao_happy.mp3,2.65,a9d171f87aa78b189f88
+31,Bao Bao,สงสัย,ครูนั่งข้างหมี หมีมองจานครูใหญ่เลย,031_BaoBao_curious.mp3,3.58,ef7221e24779b3c217a2
+32,Fufu,ดีใจ,มีคุณหมีมานั่งรอแล้วด้วย,032_Fufu_happy.mp3,1.7,b3aa40ab45a413fed344
+33,Fufu,ตื่นเต้น,สองตัว!,033_Fufu_excited.mp3,1.03,3f2b647bbd21a97dbd97
+34,Fufu,ดีใจ,หมีสองตัว แพนเค้กสองจาน,034_Fufu_happy.mp3,2.55,148cbca2b4cfffb0f00c
+35,Fufu,ตื่นเต้น,สี่ตัว!,035_Fufu_excited.mp3,1.11,8d74272c7069dc3c41b5
+36,Fufu,ตื่นเต้น,สี่จาน!,036_Fufu_excited.mp3,1.1,49f295ea036f475acf70
+37,Fufu,ดีใจ,หนึ่ง!,037_Fufu_happy.mp3,0.67,5b7ad111da73b6f6e338
+38,Fufu,ดีใจ,สอง!,038_Fufu_happy.mp3,0.71,f2c046822a1906bae5e2
+39,Fufu,ดีใจ,สาม!,039_Fufu_happy.mp3,0.75,36703593d1cf84a81279
+40,Fufu,ดีใจ,สี่!,040_Fufu_happy.mp3,0.72,c7f5afeb8ebedd1c53c5
+41,Mimi,ดีใจ,มีคุณหมีมาเพิ่มแล้วค่ะ,041_Mimi_happy.mp3,1.56,b0d5ec7d37c6033c6e24
+42,Mimi,ตื่นเต้น,สามตัว!,042_Mimi_excited.mp3,1.03,cc00742c2657cd306360
+43,Mimi,ตกใจ,เดี๋ยวก่อนค่ะ ตัวนี้ยังไม่ได้กินเลย,043_Mimi_surprised.mp3,2.33,2bc5e3cbc0837f0d2614
+44,Mimi,ดีใจ,คุณหมียิ้มครบทุกตัวแล้วค่ะ,044_Mimi_happy.mp3,1.87,ea8fa258c54bfa089e8a
+45,Mimi,หัวเราะ,แก้มคุณหมีป่องอยู่ตัวหนึ่งค่ะ,045_Mimi_laugh.mp3,2.69,a6a0e95e0b26fc48d79b
+46,Ollie,ตื่นเต้น,สามตัว!,046_Ollie_excited.mp3,1.14,6547650e8c6ee88fc9de
+47,Ollie,ดีใจ,ออลลี่ส่งเองนะ หนึ่ง!,047_Ollie_happy.mp3,2.01,f0f14dcf4e2169b90111
+48,Ollie,ดีใจ,สอง!,048_Ollie_happy.mp3,0.74,6e889437877b321aa6b1
+49,Ollie,ตื่นเต้น,อีกหนึ่งจาน!,049_Ollie_excited.mp3,1.19,7a43df2da2ac846d85be
+50,Ollie,ดีใจ,สาม!,050_Ollie_happy.mp3,0.78,3a83d675bc3f3933f2fb
+51,Toby1x,ภูมิใจ,โทบี้ส่งเร็วที่สุดในโลกเลย,051_Toby1x_proud.mp3,2.05,deb820780b2eed30053a
+52,Toby1x,ตื่นเต้น,หนึ่ง สอง สาม สี่!,052_Toby1x_excited.mp3,1.99,d80384a13ada6153caf8
+53,Toby1x,ดีใจ,หนึ่งจาน!,053_Toby1x_happy.mp3,1.06,fa13471a2e70f3e95bf3
+54,Kiki,สงสัย,แต่มีหมีแค่ตัวเดียวเองนะ โทบี้,054_Kiki_curious.mp3,2.55,384e155c54b298432824
+55,Kiki,ตกใจ,แพนเค้กกองเต็มหน้าหมีเลย!,055_Kiki_surprised.mp3,2.21,3dce68689ae80a73f3b9
+56,Kiki,หัวเราะ,คุณหมีเรอออกมาเลย,056_Kiki_laugh.mp3,2.2,4219692e27aadb88cf30

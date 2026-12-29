@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,จรวดห้า สี่ สาม สอง หนึ่ง,001_MrGeo_happy.mp3,4.15,058ee2da3f6669c6e202
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน นับถอยหลัง ครับ,002_MrGeo_happy.mp3,2.49,383401576718b2ee744c
+3,Mr. Geo,ดีใจ,ตอน จรวดห้า สี่ สาม สอง หนึ่ง,003_MrGeo_happy.mp3,5.08,3ae60c540cd649442122
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,จรวดรอฟังนับถอยหลังอยู่ครับ,005_MrGeo_happy.mp3,1.86,1aebf582b69bd51a4a79
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ถอยหลังทีละหนึ่ง,006_MrGeo_proud.mp3,3.05,12f1e3410015010a5d8e
+7,Mr. Geo,ดีใจ,มีไฟสามดวง ดับทีละดวงนะ,007_MrGeo_happy.mp3,2.51,33d76bb56231c7fe338d
+8,Mr. Geo,ใจดี,จรวดกลับมาแล้ว เก่งมากครับ,008_MrGeo_kind.mp3,2.23,a68b246fa93965e842b8
+9,Mr. Geo,ใจดี,ถอยหลังทีละหนึ่งครับ ฟังครูนะ สาม สอง หนึ่ง,009_MrGeo_kind.mp3,5.33,44f83a19e2f3640e7ad5
+10,Mr. Geo,สงสัย,สาม แล้วต่อไปเลขอะไรเอ่ย,010_MrGeo_curious.mp3,2.31,0e7f688f967197aac7ef
+11,Mr. Geo,สงสัย,สอง แล้วต่อไปเลขอะไรเอ่ย,011_MrGeo_curious.mp3,2.23,3fe58d160236de8c1ee6
+12,Mr. Geo,ดีใจ,ห้าดวง เริ่มนับที่เลขห้าครับ,012_MrGeo_happy.mp3,2.27,9f4162136255b6a88b60
+13,Mr. Geo,ดีใจ,ช้าๆ นะ ห้า สี่ สาม สอง หนึ่ง,013_MrGeo_happy.mp3,5.87,05c307fc1071bbbdc1c7
+14,Mr. Geo,ดีใจ,คราวนี้เพื่อนๆ ช่วยนับนะครับ,014_MrGeo_happy.mp3,1.63,abd569c28f6acb8aebef
+15,Mr. Geo,สงสัย,ห้า แล้วต่อไปเลขอะไรเอ่ย,015_MrGeo_curious.mp3,2.05,7c810a57a0498b3d2234
+16,Mr. Geo,สงสัย,สี่ แล้วต่อไปเลขอะไรเอ่ย,016_MrGeo_curious.mp3,2.13,267e350cbfb45a3772b8
+17,Mr. Geo,ดีใจ,นับพร้อมกันเลย ห้า สี่ สาม สอง หนึ่ง,017_MrGeo_happy.mp3,5.21,8921baeeb7683bf8da56
+18,Mr. Geo,เชียร์,เก่งมาก! นับถอยหลังได้แล้ว,018_MrGeo_cheer.mp3,2.24,7f977adffa89ee41f380
+19,Mr. Geo,ใจดี,จำไว้นะครับ ถอยหลังทีละหนึ่ง,019_MrGeo_kind.mp3,2.63,46a2669c69ed5fcd14ef
+20,Mr. Geo,ดีใจ,ครูขอเป็นจรวดบ้าง ห้า สี่ สาม สอง หนึ่ง,020_MrGeo_happy.mp3,5.65,d03b65982e1464b89328
+21,Mr. Geo,ภูมิใจ,คอครูไปถึงก้อนเมฆตั้งนานแล้วครับ,021_MrGeo_proud.mp3,2.17,580ece2bc330af276f92
+22,Ollie,ตื่นเต้น,จรวดลำใหญ่จัง มีหน้าด้วย!,022_Ollie_excited.mp3,2.55,22f9eda54999266c0437
+23,Ollie,ดีใจ,สาม!,023_Ollie_happy.mp3,0.78,3a83d675bc3f3933f2fb
+24,Ollie,ดีใจ,สอง!,024_Ollie_happy.mp3,0.74,6e889437877b321aa6b1
+25,Ollie,ดีใจ,หนึ่ง!,025_Ollie_happy.mp3,0.69,e4f81f3f06e619d55e87
+26,Ollie,ตื่นเต้น,ไปเลย!,026_Ollie_excited.mp3,0.85,5fb736d5f11061eeef3d
+27,Ollie,ตื่นเต้น,สาม!,027_Ollie_excited.mp3,0.72,8a9d1451719dff0c9b07
+28,Ollie,ตื่นเต้น,ไปเลย!,028_Ollie_excited.mp3,0.85,5fb736d5f11061eeef3d
+29,Kiki,สงสัย,แต่จรวดยังไม่บินเลย ต้องทำยังไงนะ,029_Kiki_curious.mp3,2.7,fca58b6d04812e519a28
+30,Kiki,ตื่นเต้น,ไปเลย!,030_Kiki_excited.mp3,0.8,9a0acad3b2ebb5839a6e
+31,Kiki,หัวเราะ,จรวดบินไปจั๊กจี้ก้อนเมฆ!,031_Kiki_laugh.mp3,2.91,3703b0bd003936eb9b21
+32,Kiki,ตื่นเต้น,สี่!,032_Kiki_excited.mp3,0.71,0062882e7ac0c23387e7
+33,Kiki,ตื่นเต้น,ไปเลย!,033_Kiki_excited.mp3,0.8,9a0acad3b2ebb5839a6e
+34,Toby1x,ภูมิใจ,ตาโทบี้บ้าง ฟังนะจรวด,034_Toby1x_proud.mp3,1.83,72ee327514e6f24e19b4
+35,Toby1x,ตื่นเต้น,สาม หนึ่ง สอง!,035_Toby1x_excited.mp3,1.8,47b797adb8ce520ed8b6
+36,Toby1x,สงสัย,อ้าว จรวดงงเหรอ,036_Toby1x_curious.mp3,1.41,c86ce76c8e61813b2b59
+37,Toby1x,ตื่นเต้น,หนึ่ง!,037_Toby1x_excited.mp3,0.64,700784c4a99d40accb20
+38,Toby1x,ตื่นเต้น,ไปเลย!,038_Toby1x_excited.mp3,0.69,381821abd4abe37165d2
+39,Toby1x,สงสัย,ครูจีโอ้ ยังอยู่ที่เดิมเลย,039_Toby1x_curious.mp3,1.69,477a8e50ff66e715c31f
+40,Fufu,ตกใจ,จรวดไอแค่กๆ ควันออกจมูกเลย,040_Fufu_surprised.mp3,2.67,ff451708a697b52242a3
+41,Fufu,ตื่นเต้น,สอง!,041_Fufu_excited.mp3,0.69,5b7c87f603a8b94a30fc
+42,Fufu,ตื่นเต้น,ไปเลย!,042_Fufu_excited.mp3,0.79,34a535c8ce8d5711bc26
+43,Fufu,หัวเราะ,จรวดหมุนติ้วเลย คราวนี้หายงงแล้ว,043_Fufu_laugh.mp3,3.41,ef7a95330d5d9550e649
+44,Mimi,ดีใจ,คราวนี้มีไฟห้าดวงแล้วค่ะ,044_Mimi_happy.mp3,1.98,5e3fc2d74ce8b2ffd807
+45,Mimi,ตื่นเต้น,ไปเลย!,045_Mimi_excited.mp3,0.76,28857f6307738c8efcd4
+46,Mimi,ตกใจ,บินสูงมาก จนมองเห็นนิดเดียวเลยค่ะ,046_Mimi_surprised.mp3,2.94,f469a8e71e7c0c40dcbc
+47,Bao Bao,ดีใจ,เปาเปาพร้อมแล้ว จรวดก็พร้อมแล้ว,047_BaoBao_happy.mp3,2.73,f8eb85764b8bfcd52c01
+48,Bao Bao,ดีใจ,ห้า!,048_BaoBao_happy.mp3,0.67,ac9c65c39ff9c305c35b
+49,Bao Bao,ดีใจ,สี่!,049_BaoBao_happy.mp3,0.84,5e8ed02dfc2813f49e47
+50,Bao Bao,ดีใจ,สาม!,050_BaoBao_happy.mp3,0.76,bc86aa1cedf79a8f4cae
+51,Bao Bao,ดีใจ,สอง!,051_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+52,Bao Bao,ดีใจ,หนึ่ง!,052_BaoBao_happy.mp3,0.76,490692ea108adbc10ecd
+53,Bao Bao,ตื่นเต้น,ไปเลย!,053_BaoBao_excited.mp3,0.82,99e2e30ea680e81fc980
+54,Bao Bao,ดีใจ,กลับมาแล้ว มีดาวติดจมูกมาด้วย,054_BaoBao_happy.mp3,2.81,509a3094e6d2dec9c5b2

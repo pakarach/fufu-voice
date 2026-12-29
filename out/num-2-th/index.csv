@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ปลาสี่ตัว ห้าตัว,001_MrGeo_happy.mp3,1.86,d04ded0c5643827a1f7c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เลขสี่ กับเลขห้า ครับ,002_MrGeo_happy.mp3,3.39,c3764984ca39b75fe15f
+3,Mr. Geo,ดีใจ,ตอน ปลาสี่ตัว ห้าตัว,003_MrGeo_happy.mp3,2.33,70d685ae4d56de5fdc0d
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ปลาแอบอยู่หลังปะการังครับ กดกระดิ่งเรียกได้,005_MrGeo_happy.mp3,3.15,e7fb08445d0cfe03c212
+6,Mr. Geo,ดีใจ,สามตัวแล้ว ต่อจากสาม คือสี่ครับ,006_MrGeo_happy.mp3,2.94,07d546627c0e04a19223
+7,Mr. Geo,ดีใจ,นับพร้อมกันนะ หนึ่ง สอง สาม สี่,007_MrGeo_happy.mp3,4.32,027181c784708d2d81b0
+8,Mr. Geo,สงสัย,มีปลากี่ตัวเอ่ย,008_MrGeo_curious.mp3,1.32,493e482991240b1a424e
+9,Mr. Geo,ใจดี,สี่ครับ ชูสี่นิ้วเลย,009_MrGeo_kind.mp3,2.15,6d13fb031bf1411e6f0e
+10,Mr. Geo,ดีใจ,เพื่อนๆ ช่วยเปาเปานับด้วยนะครับ,010_MrGeo_happy.mp3,2.12,1654e8bc6a6068dc7583
+11,Mr. Geo,สงสัย,ต่อจากสี่ คืออะไรเอ่ย,011_MrGeo_curious.mp3,1.63,339e9897df299ea9ab1a
+12,Mr. Geo,ดีใจ,นับพร้อมกันนะ หนึ่ง สอง สาม สี่ ห้า,012_MrGeo_happy.mp3,5.08,42c793aca2cd2510d124
+13,Mr. Geo,สงสัย,มีปลากี่ตัวเอ่ย,013_MrGeo_curious.mp3,1.32,493e482991240b1a424e
+14,Mr. Geo,ใจดี,ห้าครับ กางมือออกมา ครบห้านิ้วพอดี,014_MrGeo_kind.mp3,3.51,2411b58a79f379a1a93c
+15,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! เลขสุดท้ายที่นับ คือคำตอบ,015_MrGeo_proud.mp3,3.82,2bb7bba73ea125e76c79
+16,Mr. Geo,สงสัย,เลขสุดท้าย คือเลขอะไรเอ่ย,016_MrGeo_curious.mp3,1.98,2e144496792c096b888d
+17,Mr. Geo,ดีใจ,ถูกต้องครับ เลขสุดท้ายคือคำตอบ,017_MrGeo_happy.mp3,2.35,1fb7a74d574e56046dfa
+18,Mr. Geo,ดีใจ,คราวนี้เพื่อนๆ นับเองนะครับ,018_MrGeo_happy.mp3,1.61,69f6fe0f070d55ffb8d3
+19,Mr. Geo,สงสัย,มีปลากี่ตัวเอ่ย,019_MrGeo_curious.mp3,1.32,493e482991240b1a424e
+20,Mr. Geo,สงสัย,มาอีกแล้ว คราวนี้กี่ตัวเอ่ย,020_MrGeo_curious.mp3,2.29,1553da2d21d4b64bd7a4
+21,Mr. Geo,สงสัย,มาอีกแล้ว คราวนี้กี่ตัวเอ่ย,021_MrGeo_curious.mp3,2.29,1553da2d21d4b64bd7a4
+22,Mr. Geo,เชียร์,เก่งมาก! นับถึงห้าได้แล้ว,022_MrGeo_cheer.mp3,2.28,b05f952a45e5a2ffe4c2
+23,Mr. Geo,ใจดี,จำไว้นะครับ เลขสุดท้ายที่นับ คือคำตอบ,023_MrGeo_kind.mp3,3.31,ae851d98e2bd6f609cc3
+24,Mr. Geo,ภูมิใจ,มองครูครับ ปลาคงอยากเรียนเลข,024_MrGeo_proud.mp3,2.53,50e41ecb86f453c4f066
+25,Mr. Geo,ตกใจ,หนึ่ง สอง สาม สี่ ห้า มาจ้องครูครบเลย,025_MrGeo_surprised.mp3,4.23,790995dce4cc8478c842
+26,Ollie,ตื่นเต้น,โอ้โห ตู้ปลาใหญ่จังเลย!,026_Ollie_excited.mp3,2.45,b135c91f8e9a4125dd76
+27,Ollie,ดีใจ,หนึ่ง!,027_Ollie_happy.mp3,0.69,e4f81f3f06e619d55e87
+28,Ollie,ดีใจ,สอง!,028_Ollie_happy.mp3,0.74,6e889437877b321aa6b1
+29,Ollie,ดีใจ,สาม!,029_Ollie_happy.mp3,0.78,3a83d675bc3f3933f2fb
+30,Ollie,ตื่นเต้น,สี่!,030_Ollie_excited.mp3,0.76,5023c44810b4f6d427a8
+31,Ollie,ตื่นเต้น,สี่ตัว!,031_Ollie_excited.mp3,1.11,012a57dcf06c229f293e
+32,Ollie,สงสัย,ครูจีโอ้ ปลามองอะไรอยู่นะ,032_Ollie_curious.mp3,2.36,bdb346ab134c9a314912
+33,Mimi,สงสัย,แต่ไม่เห็นมีปลาสักตัวเลยค่ะ,033_Mimi_curious.mp3,1.86,60314a5d29747c25d783
+34,Mimi,หัวเราะ,ตัวที่สี่แก้มป่องเลยค่ะ,034_Mimi_laugh.mp3,2.58,ae8c33f3f86f88e2a632
+35,Mimi,ตื่นเต้น,สี่ตัว!,035_Mimi_excited.mp3,1.13,95c32c7b5baed0b26071
+36,Mimi,ตื่นเต้น,สี่ตัว!,036_Mimi_excited.mp3,1.13,95c32c7b5baed0b26071
+37,Mimi,ตื่นเต้น,ห้าตัว!,037_Mimi_excited.mp3,1.03,5cde9b628ee5aefced33
+38,Fufu,ดีใจ,ปลาว่ายกลับไปซ่อนอีกแล้ว,038_Fufu_happy.mp3,1.71,fa6b2c821c8753663c66
+39,Fufu,ตื่นเต้น,ห้า!,039_Fufu_excited.mp3,0.58,6bdd2724788c76d35791
+40,Fufu,ตกใจ,ตัวที่ห้าตัวยาวมากเลย,040_Fufu_surprised.mp3,2.08,46c1e32fe553ea7394d6
+41,Fufu,ตื่นเต้น,ห้าตัว!,041_Fufu_excited.mp3,1.03,2574a8d43d4ec86e2837
+42,Fufu,ตื่นเต้น,สามตัว!,042_Fufu_excited.mp3,1.1,12c238852b8513d297a7
+43,Fufu,ตื่นเต้น,ห้าตัว!,043_Fufu_excited.mp3,1.03,2574a8d43d4ec86e2837
+44,Bao Bao,ดีใจ,เปาเปาเรียกเอง คราวนี้ขอห้าตัวเลย,044_BaoBao_happy.mp3,3.37,aa51c42e364d26176332
+45,Bao Bao,ดีใจ,หนึ่ง!,045_BaoBao_happy.mp3,0.76,490692ea108adbc10ecd
+46,Bao Bao,ดีใจ,สอง!,046_BaoBao_happy.mp3,0.75,c12aebab78efb69f5b0c
+47,Bao Bao,ดีใจ,สาม!,047_BaoBao_happy.mp3,0.76,bc86aa1cedf79a8f4cae
+48,Bao Bao,ดีใจ,สี่!,048_BaoBao_happy.mp3,0.84,5e8ed02dfc2813f49e47
+49,Bao Bao,ตื่นเต้น,ห้า!,049_BaoBao_excited.mp3,0.64,9f0964957d1e0b8d25e1
+50,Bao Bao,ตื่นเต้น,ห้าตัว!,050_BaoBao_excited.mp3,1.15,cd6b2ec4d4e01708570b
+51,Kiki,ภูมิใจ,ง่ายมาก กิกินับเองนะ,051_Kiki_proud.mp3,2.11,31a930e7239ee4458b38
+52,Kiki,ดีใจ,หนึ่ง สอง สาม สี่,052_Kiki_happy.mp3,2.66,2d4bd5b489456fc2a417
+53,Kiki,ตื่นเต้น,หนึ่งตัว!,053_Kiki_excited.mp3,0.92,eccd4d033a584ca25ead
+54,Kiki,ดีใจ,หนึ่ง สอง สาม สี่,054_Kiki_happy.mp3,2.66,2d4bd5b489456fc2a417
+55,Kiki,ตื่นเต้น,สี่! มีปลาสี่ตัว,055_Kiki_excited.mp3,2.11,5d03d1d15c36a3af7bd4
+56,Kiki,หัวเราะ,ปลานึกว่าคอครูเป็นสาหร่ายต่างหาก,056_Kiki_laugh.mp3,3.28,b76fcc9fab5d6e29da2f
+57,Toby1x,สงสัย,แล้วมีปลากี่ตัวล่ะ กิกิ,057_Toby1x_curious.mp3,1.55,d47246fc57d407a3b3ef
+58,Toby1x,หัวเราะ,ปลาหัวเราะใหญ่เลย กิกิลองนับใหม่นะ,058_Toby1x_laugh.mp3,3.29,f935f6bf4ab0581bb5e6

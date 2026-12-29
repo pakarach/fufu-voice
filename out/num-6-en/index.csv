@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Five, Four, Three, Two, One, Rocket!",001_MrGeo_happy.mp3,5.26,f8baedaef0d7eb627ec4
+2,Mr. Geo,happy,"Today, we're learning to count down.",002_MrGeo_happy.mp3,2.26,97fa8662ac1561325662
+3,Mr. Geo,happy,"It's called Five, Four, Three, Two, One, Rocket!",003_MrGeo_happy.mp3,3.63,489ae4ab8c4a89c26f92
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's waiting for a countdown.,005_MrGeo_happy.mp3,1.78,1a5faad914d6ac76b56b
+6,Mr. Geo,proud,Mr. Geo's rule! Go down one at a time.,006_MrGeo_proud.mp3,3.5,9e22d546894bd07d3784
+7,Mr. Geo,happy,There are three lights. They go out one by one.,007_MrGeo_happy.mp3,3.22,9bf87f85205bde743d70
+8,Mr. Geo,kind,The rocket is back. Well done!,008_MrGeo_kind.mp3,2.51,e09ebef37352fe5faea9
+9,Mr. Geo,kind,"Go down one at a time. Listen. Three, two, one.",009_MrGeo_kind.mp3,5.76,84ab8b8ab6e850ad6ae1
+10,Mr. Geo,curious,Three. What comes next?,010_MrGeo_curious.mp3,2.14,1cd21595de22b8a08ead
+11,Mr. Geo,curious,Two. What comes next?,011_MrGeo_curious.mp3,2.05,59a7fda48d6456223400
+12,Mr. Geo,happy,Five lights. We start at five.,012_MrGeo_happy.mp3,2.26,2b2c7d4e3b87234e3630
+13,Mr. Geo,happy,"Nice and slow. Five, four, three, two, one.",013_MrGeo_happy.mp3,6.37,441c8326e62fc8a62b20
+14,Mr. Geo,happy,Now you help us count down.,014_MrGeo_happy.mp3,1.64,50a49dd40174d9830c20
+15,Mr. Geo,curious,Five. What comes next?,015_MrGeo_curious.mp3,2.07,7bfc7888da5de2418924
+16,Mr. Geo,curious,Four. What comes next?,016_MrGeo_curious.mp3,2.11,e20629ed4c48283b93b1
+17,Mr. Geo,happy,"All together now. Five, four, three, two, one.",017_MrGeo_happy.mp3,5.18,52899010adb948345dbe
+18,Mr. Geo,cheer,Great job! You can count down.,018_MrGeo_cheer.mp3,2.23,53e9c4de9d564ba43bd5
+19,Mr. Geo,kind,Remember. Go down one at a time.,019_MrGeo_kind.mp3,2.95,3ca6de3185c1f6326b12
+20,Mr. Geo,happy,"My turn to be a rocket. Five, four, three, two, one.",020_MrGeo_happy.mp3,5.99,799c7083745cc9c98edd
+21,Mr. Geo,proud,My neck reached the clouds a long time ago.,021_MrGeo_proud.mp3,2.85,b99a5f8d60e0c6e64f95
+22,Ollie,excited,What a big rocket! It has a face!,022_Ollie_excited.mp3,3.13,053c5f8eb624ef587a3c
+23,Ollie,happy,Three!,023_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+24,Ollie,happy,Two!,024_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+25,Ollie,happy,One!,025_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+26,Ollie,excited,Blast off!,026_Ollie_excited.mp3,1.29,09178dc480591f570d87
+27,Ollie,excited,Three!,027_Ollie_excited.mp3,0.76,f39635d65762900c950e
+28,Ollie,excited,Blast off!,028_Ollie_excited.mp3,1.29,09178dc480591f570d87
+29,Kiki,curious,But it isn't flying. What do we do?,029_Kiki_curious.mp3,2.62,b1ae0d30d3e5f8e69a53
+30,Kiki,excited,Blast off!,030_Kiki_excited.mp3,1.08,9a529128887b9cd4b440
+31,Kiki,laugh,The rocket tickled a cloud!,031_Kiki_laugh.mp3,2.59,3a8c86b9966f63cc4150
+32,Kiki,excited,Four!,032_Kiki_excited.mp3,0.76,62bc74969073d6b794c0
+33,Kiki,excited,Blast off!,033_Kiki_excited.mp3,1.08,9a529128887b9cd4b440
+34,Toby1x,proud,"Toby's turn. Listen, rocket!",034_Toby1x_proud.mp3,1.82,6cf67bf4289d0d4ed8aa
+35,Toby1x,excited,"Three, one, two!",035_Toby1x_excited.mp3,1.9,5ea9d749f3b240c2fe00
+36,Toby1x,curious,Oh! Is the rocket confused?,036_Toby1x_curious.mp3,1.8,7dae1adc76e95e4daf5e
+37,Toby1x,excited,One!,037_Toby1x_excited.mp3,0.68,5b8945f34db0442cd7c6
+38,Toby1x,excited,Blast off!,038_Toby1x_excited.mp3,0.97,7c6e9b870b552571e3b0
+39,Toby1x,curious,"Mr. Geo, you're still here.",039_Toby1x_curious.mp3,1.73,9c11b2e5d5f2d1acc437
+40,Fufu,surprised,The rocket coughed! There's smoke coming out!,040_Fufu_surprised.mp3,2.72,781a91b2d805bb1e1000
+41,Fufu,excited,Two!,041_Fufu_excited.mp3,0.67,92f65f6bb8d99194c6b9
+42,Fufu,excited,Blast off!,042_Fufu_excited.mp3,1.0,1923c8485a5ef31db1e6
+43,Fufu,laugh,It's spinning! It's not confused now!,043_Fufu_laugh.mp3,3.22,44b5efb94df1d9da5b13
+44,Mimi,happy,Now there are five lights!,044_Mimi_happy.mp3,1.66,aef1c5ad4f42214c90a3
+45,Mimi,excited,Blast off!,045_Mimi_excited.mp3,1.0,88141edfe1b5096ce3f6
+46,Mimi,surprised,It's so high! It looks tiny!,046_Mimi_surprised.mp3,2.78,0e3099b629a64ccd8287
+47,Bao Bao,happy,Bao Bao is ready. The rocket is ready too.,047_BaoBao_happy.mp3,3.34,02e78becbc10f444e4f9
+48,Bao Bao,happy,Five!,048_BaoBao_happy.mp3,0.71,12ef374b9e2fd8abeaa6
+49,Bao Bao,happy,Four!,049_BaoBao_happy.mp3,0.78,b4726963238d127379ee
+50,Bao Bao,happy,Three!,050_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+51,Bao Bao,happy,Two!,051_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+52,Bao Bao,happy,One!,052_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+53,Bao Bao,excited,Blast off!,053_BaoBao_excited.mp3,1.36,0bd901e2f51aaa947c85
+54,Bao Bao,happy,"It's back, with a star on its nose!",054_BaoBao_happy.mp3,2.93,c33a088604b2b4ae6a52
