@@ -44,6 +44,7 @@ bedtime-norse-3-en lines 180 generated 0 errors 0
 bedtime-norse-3-th lines 180 generated 0 errors 0
 bedtime-sg-1-th lines 244 generated 0 errors 0
 bedtime-thai-1-th lines 210 generated 0 errors 0
+bedtime-thai-srithanon-th lines 246 generated 244 errors 0
 big-boom-en lines 97 generated 0 errors 0
 big-boom-th lines 98 generated 0 errors 0
 big-boom-v2-en lines 145 generated 0 errors 0
@@ -217,10 +218,10 @@ kiki-why-en lines 116 generated 0 errors 0
 kiki-why-th lines 116 generated 0 errors 0
 kitchen-band-en lines 69 generated 0 errors 0
 kitchen-band-th lines 69 generated 0 errors 0
-kokai-1-th lines 64 generated 3 errors 0
+kokai-1-th lines 64 generated 0 errors 0
 kokai-2-th lines 61 generated 0 errors 0
 kokai-3-th lines 61 generated 0 errors 0
-kokai-4-th lines 61 generated 1 errors 0
+kokai-4-th lines 61 generated 0 errors 0
 kokai-5-th lines 55 generated 0 errors 0
 kokai-6-th lines 55 generated 0 errors 0
 kokai-7-th lines 55 generated 0 errors 0
@@ -307,8 +308,8 @@ num-6-en lines 54 generated 0 errors 0
 num-6-th lines 54 generated 0 errors 0
 num-7-en lines 53 generated 0 errors 0
 num-7-th lines 53 generated 0 errors 0
-num-8-en lines 55 generated 51 errors 0
-num-8-th lines 55 generated 51 errors 0
+num-8-en lines 55 generated 0 errors 0
+num-8-th lines 55 generated 0 errors 0
 ollie-cloud-en lines 83 generated 0 errors 0
 ollie-cloud-th lines 83 generated 0 errors 0
 ollie-countdown-v2-en lines 252 generated 0 errors 0
