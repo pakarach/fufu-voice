@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,curious,Where Is Bao Bao's Heart?,001_BaoBao_curious.mp3,1.88,42f35529b4a6df43055c
+2,Bao Bao,happy,"Fufu, you're next.",002_BaoBao_happy.mp3,1.82,7100d9e571fa060f5939
+3,Bao Bao,whisper,Fufu must be nervous.,003_BaoBao_whisper.mp3,2.21,b1db07cda4673010a538
+4,Bao Bao,kind,"Ollie, let Fufu rest. You can check me instead.",004_BaoBao_kind.mp3,4.08,2d554dcc7163c41f47f1
+5,Bao Bao,surprised,Not even a little one?,005_BaoBao_surprised.mp3,1.59,70ffd137afcfe6c9928b
+6,Bao Bao,shy,"Well, I really was.",006_BaoBao_shy.mp3,2.3,f78298c28bf7dd43a6f0
+7,Bao Bao,scared,I don't know. I had it this morning.,007_BaoBao_scared.mp3,2.98,2135ae57cab3f8edad15
+8,Bao Bao,surprised,"Um, no. Nothing at all.",008_BaoBao_surprised.mp3,2.51,bd5b9a8f7419384afb95
+9,Bao Bao,whisper,I can't say. It's a surprise for Fufu.,009_BaoBao_whisper.mp3,3.43,6e346e53a2b17a5a8f75
+10,Bao Bao,sad,"If I don't have a heart, can I still love anybody?",010_BaoBao_sad.mp3,4.01,7b9ffa003f593a03ae4a
+11,Bao Bao,sad,How? Even Ollie can't hear it.,011_BaoBao_sad.mp3,3.22,8c6402f2799ed095e9df
+12,Bao Bao,shy,I just... didn't want anybody to be sad.,012_BaoBao_shy.mp3,3.49,70ea2866be25f56fce49
+13,Bao Bao,kind,"Fufu, you're so good at giving comfort.",013_BaoBao_kind.mp3,3.63,212d9cc2266146b91a33
+14,Bao Bao,shy,"Actually, I knew you were scared.",014_BaoBao_shy.mp3,2.72,57330426803ff5e67457
+15,Bao Bao,kind,So I secretly made you this.,015_BaoBao_kind.mp3,2.15,fa511dab76e950be4c39
+16,Bao Bao,excited,I have a heart!,016_BaoBao_excited.mp3,1.41,a74ae37f67e7bcb75933
+17,Bao Bao,laugh,So my heart really was in the tin.,017_BaoBao_laugh.mp3,3.41,bc7a9a39eb2ac424b3a7
+18,Bao Bao,happy,"Go ahead. The more I share my heart, the bigger it gets.",018_BaoBao_happy.mp3,4.33,0a2b2fa9909f2e4646b6
+19,Bao Bao,kind,"Here, let me.",019_BaoBao_kind.mp3,1.36,bcb10d83512160012329
+20,Bao Bao,surprised,Boom... boom... It's like a great big drum!,020_BaoBao_surprised.mp3,4.37,15cd8bdbe4a23f62248d
+21,Bao Bao,cheer,"Bum-bum, bum-bum, boom!",021_BaoBao_cheer.mp3,2.34,4f4f9b08950272d50571
+22,Ollie,happy,Today I'm the doctor. Who wants to go first?,022_Ollie_happy.mp3,2.98,e298703381f004d807a3
+23,Ollie,proud,This is a stethoscope. It hears the sounds inside you.,023_Ollie_proud.mp3,4.36,4351ff377522baee738f
+24,Ollie,happy,Of course. Take a big breath.,024_Ollie_happy.mp3,2.72,b335fd7ca7968a4fcfb5
+25,Ollie,surprised,"Bum-bum, bum-bum. I can hear it!",025_Ollie_surprised.mp3,2.73,f873ce0ed1dd9c92853d
+26,Ollie,happy,Your heartbeat sounds just like a song.,026_Ollie_happy.mp3,2.69,3ac902bd57b01f47ef31
+27,Ollie,curious,"Bum-bum-bum-bum! Wow, that's fast!",027_Ollie_curious.mp3,3.06,57651b4431a5f1d98e68
+28,Ollie,curious,"Fufu, were you just running?",028_Ollie_curious.mp3,1.95,59ce61fb8a36eb29a1f9
+29,Ollie,happy,All right. Stand right here.,029_Ollie_happy.mp3,2.14,c02873ae3deef6296c10
+30,Ollie,curious,Huh?,030_Ollie_curious.mp3,0.5,1226ed11d23a87e66db7
+31,Ollie,surprised,There's no bum-bum at all.,031_Ollie_surprised.mp3,1.78,7f75ff8062f0dbcd9b7d
+32,Ollie,curious,"No, it was working just now.",032_Ollie_curious.mp3,2.05,59c29898b6df7c3b5d1f
+33,Ollie,curious,"All I hear is... crinkle, crinkle.",033_Ollie_curious.mp3,2.71,2612c6fa5672a91961a3
+34,Ollie,curious,Stay calm. Let me try his tummy.,034_Ollie_curious.mp3,2.45,78b2d1e68fd1d53214b1
+35,Ollie,surprised,"Rumble, rumble. That's just hungry.",035_Ollie_surprised.mp3,2.92,49b04238d5ded3cbfec5
+36,Ollie,curious,So quiet. He's only thinking about buns.,036_Ollie_curious.mp3,3.61,6a5309c513c83007f2bd
+37,Ollie,curious,Is there something in your apron?,037_Ollie_curious.mp3,1.69,60ae8a6755fb07cd584c
+38,Ollie,sad,Then I don't know where your heart could be.,038_Ollie_sad.mp3,2.19,34a1462b229a6f2a56e3
+39,Ollie,happy,"When it rained, you let me have your umbrella.",039_Ollie_happy.mp3,2.66,cf3503a15ef2d7ff35ce
+40,Ollie,surprised,"Hey, listen. Fufu's heart has slowed down.",040_Ollie_surprised.mp3,2.98,da3429bfdf571820d2dd
+41,Ollie,excited,Hold on. Let me listen one more time.,041_Ollie_excited.mp3,2.33,c5aedcd963f438915bc2
+42,Ollie,curious,Bum-bum. Bum-bum.,042_Ollie_curious.mp3,1.65,3f33efdfc8d2aeaaa16d
+43,Ollie,excited,There it is! The loudest one in the room!,043_Ollie_excited.mp3,2.92,0e2f99c5249224ac1c07
+44,Ollie,laugh,The cookie tin was in the way.,044_Ollie_laugh.mp3,2.62,14aa3782c20713c00ca3
+45,Ollie,happy,"Bum-bum, bum-bum. Strong and healthy.",045_Ollie_happy.mp3,3.2,e9b2a8d3432b23ce064c
+46,Ollie,surprised,You're right. I've never heard my own.,046_Ollie_surprised.mp3,2.72,e37f283a7d2ae19cb1d6
+47,Ollie,shy,Be gentle. I'm ticklish.,047_Ollie_shy.mp3,2.29,85511735d2f6db78bf68
+48,Ollie,cheer,"Bum-bum, bum-bum, boom!",048_Ollie_cheer.mp3,2.27,54c1d078e2c6a46e9728
+49,Mimi,excited,Me first! I'm as healthy as can be!,049_Mimi_excited.mp3,2.52,a237a0138bb69a1c3817
+50,Mimi,curious,There are sounds inside me?,050_Mimi_curious.mp3,1.72,977090a32a817687cfb2
+51,Mimi,happy,That's because my heart loves to dance.,051_Mimi_happy.mp3,2.4,2739e532305bd6ed6389
+52,Mimi,laugh,Yesterday?,052_Mimi_laugh.mp3,1.48,6e299893a3210bc380af
+53,Mimi,curious,Is the stethoscope broken?,053_Mimi_curious.mp3,1.59,53faa1612da6cf1bde0a
+54,Mimi,scared,Bao Bao's heart is gone!,054_Mimi_scared.mp3,1.8,565208a0b65a39318855
+55,Mimi,curious,How about his head?,055_Mimi_curious.mp3,1.21,d213b577882e55afed27
+56,Mimi,curious,Did you drop your heart somewhere?,056_Mimi_curious.mp3,1.65,047e6f46df8a6be68d35
+57,Mimi,kind,"When I felt lonely, you shared your snack.",057_Mimi_kind.mp3,2.57,adc6a36f2ee0bf7b4029
+58,Mimi,happy,I think that's where your heartbeat is.,058_Mimi_happy.mp3,1.88,738de5cdf7849ecf004b
+59,Mimi,curious,Oh! So you were scared of the doctor?,059_Mimi_curious.mp3,2.28,4e55f4da77059bb6b608
+60,Mimi,surprised,So that's what was in your apron!,060_Mimi_surprised.mp3,2.12,0d450bb28ba430db4337
+61,Mimi,happy,"And the crinkle, crinkle was cookies!",061_Mimi_happy.mp3,2.49,45a365131e5c0775881f
+62,Mimi,laugh,"Then if we eat the cookies, we eat your heart!",062_Mimi_laugh.mp3,3.52,46b1d0edfee9f58bc35a
+63,Mimi,excited,What a good beat. Let's dance to it!,063_Mimi_excited.mp3,2.63,63a1d4dbe052d726c0c3
+64,Mimi,cheer,"Bum-bum, bum-bum, boom!",064_Mimi_cheer.mp3,2.0,14fa98d6bcb0b0bbc404
+65,Fufu,shy,"I can go last. Really, I don't mind.",065_Fufu_shy.mp3,2.5,71f6381b5d4db156a8d3
+66,Fufu,scared,Already? I'm not ready yet.,066_Fufu_scared.mp3,2.22,85bb5cb5b3263171ced7
+67,Fufu,shy,Yes. I ran here... yesterday.,067_Fufu_shy.mp3,3.17,2ae6fb6693ffbc8e894d
+68,Fufu,surprised,"Bao Bao, please don't cry.",068_Fufu_surprised.mp3,1.93,e4b9d63096780932c0d7
+69,Fufu,kind,You have a heart. I just know it.,069_Fufu_kind.mp3,2.24,c4b67b52853a20175586
+70,Fufu,kind,"When I fell down, you came and sat with me.",070_Fufu_kind.mp3,2.55,b6c3cb5f1a7eddf4f154
+71,Fufu,proud,You can't do all that without a heart.,071_Fufu_proud.mp3,2.09,b49e462f913b2b4cf785
+72,Fufu,surprised,It has. I forgot to be scared!,072_Fufu_surprised.mp3,2.37,334232f189cb3c179923
+73,Fufu,shy,A little. But now I'm more worried about Bao Bao.,073_Fufu_shy.mp3,3.19,2210406b966f52a52a9e
+74,Fufu,surprised,A cookie tin!,074_Fufu_surprised.mp3,1.23,f9c6d575e7e4e7ea68c4
+75,Fufu,happy,"Look, they're shaped like hearts!",075_Fufu_happy.mp3,2.04,af68a5c05c9ae9c04783
+76,Fufu,proud,"I'm ready now, Doctor. You can check me.",076_Fufu_proud.mp3,2.33,9245770af54671f78377
+77,Fufu,curious,But who listens to the doctor's heart?,077_Fufu_curious.mp3,2.07,f3091c7a4d254a28a602
+78,Fufu,excited,"I want to hear it, too!",078_Fufu_excited.mp3,1.33,480af80bc93079bb5fc1
+79,Fufu,cheer,"Bum-bum, bum-bum, boom!",079_Fufu_cheer.mp3,2.06,c0905f70cbb73db5b9bd
+80,Fufu,happy,"Today I learned about giving comfort. When I cared for my friend, my own heart felt better, too!",080_Fufu_happy.mp3,5.41,b7aa044ab2ce1be86207
+81,Fufu,happy,Let's open Fufu's sticker book!,081_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+82,Fufu,curious,"A doctor wears it, and it hears the sounds inside you. It's a...?",082_Fufu_curious.mp3,4.24,487146277b98de3445e4
+83,Fufu,neutral,Stethoscope.,083_Fufu_neutral.mp3,0.85,fac1ff1de138599a101d
+84,Fufu,curious,"Bum-bum, bum-bum. Everybody has one inside. It's your...?",084_Fufu_curious.mp3,4.02,bcaaac3f773814b40008
+85,Fufu,neutral,Heartbeat.,085_Fufu_neutral.mp3,0.77,4af8665bf885dc514d27
+86,Fufu,curious,"Your friend is sad. You sit close, and you say kind things. You give...?",086_Fufu_curious.mp3,5.0,4e868a74b4ff252a3aed
+87,Fufu,neutral,Comfort.,087_Fufu_neutral.mp3,0.74,57e7b662c37da8fede08
