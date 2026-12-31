@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,whisper,Shh! Mr. Geo Is Asleep,001_Mimi_whisper.mp3,2.69,a11483de1f6766c01a62
+2,Mimi,whisper,Shh! He's asleep.,002_Mimi_whisper.mp3,1.68,7ef24899850f65401b33
+3,Mimi,whisper,"We have to tiptoe, like this.",003_Mimi_whisper.mp3,2.33,de1471c7508cfc1f1064
+4,Mimi,whisper,Good idea. But not a sound!,004_Mimi_whisper.mp3,2.59,316712c950ee916e6293
+5,Mimi,kind,Thank you for always clapping the loudest for me.,005_Mimi_kind.mp3,2.59,48d0a9203fa90dbf0752
+6,Mimi,curious,Where did this feather come from?,006_Mimi_curious.mp3,1.68,269fe02ea6a9d17681a3
+7,Mimi,curious,Wait. Can you talk when you're asleep?,007_Mimi_curious.mp3,2.27,73c86c3a2cedf40e663d
+8,Mimi,proud,I know how to find out. Watch.,008_Mimi_proud.mp3,1.97,e3a27a7f0e2d49b9502e
+9,Mimi,happy,"If you're asleep, raise your hand!",009_Mimi_happy.mp3,2.06,15c93654b391fde4383a
+10,Mimi,laugh,Toby! Sleeping people can't raise their hands!,010_Mimi_laugh.mp3,3.74,41a98df50cc7812de0df
+11,Mimi,surprised,A whole jar of paper stars!,011_Mimi_surprised.mp3,2.49,c115facabd386b0f8f2d
+12,Mimi,kind,Go back to sleep. I'll tuck you in.,012_Mimi_kind.mp3,2.15,5734a2767d286f049806
+13,Mimi,whisper,"If you're asleep, raise your hand.",013_Mimi_whisper.mp3,2.31,c11397db3b4e1eb995c3
+14,Toby1x,excited,Mr. Geo! I'm here!,014_Toby1x_excited.mp3,1.65,6ae70b4ce99bbfb4aa98
+15,Toby1x,whisper,I'll be the quietest dog in the world.,015_Toby1x_whisper.mp3,2.36,775cd92d5c29a6e1689b
+16,Toby1x,whisper,"Tiptoe, tiptoe, tiptoe...",016_Toby1x_whisper.mp3,2.35,4b1f0aeee195a0b847ad
+17,Toby1x,scared,Oops.,017_Toby1x_scared.mp3,0.57,a272aa29b16c101b796d
+18,Toby1x,whisper,I'll help. I can carry a lot!,018_Toby1x_whisper.mp3,2.33,a2182d78b04c1d06b7d1
+19,Toby1x,scared,"No, no, no. Don't fall.",019_Toby1x_scared.mp3,1.47,c7b2853bed4e6d7877fa
+20,Toby1x,curious,"If he's asleep, he can't hear us, right?",020_Toby1x_curious.mp3,2.11,b98a94ca7a8567b9ab74
+21,Toby1x,shy,Then I'll tell him a secret.,021_Toby1x_shy.mp3,1.83,c453b62af21380e5a678
+22,Toby1x,whisper,"Mr. Geo, I drew the smiley face on the globe.",022_Toby1x_whisper.mp3,3.53,a94b120719687ad05532
+23,Toby1x,kind,And thank you for tying my shoes every day.,023_Toby1x_kind.mp3,2.23,7e91a829b80de48e697d
+24,Toby1x,scared,It's going to land on his nose!,024_Toby1x_scared.mp3,1.76,e21fe5cecdbe6cf9a3ad
+25,Toby1x,happy,Phew! He said he's still asleep.,025_Toby1x_happy.mp3,1.92,2eab01a9f27533a68798
+26,Toby1x,excited,See? He really is asleep!,026_Toby1x_excited.mp3,1.85,8b6486ed4924846e809a
+27,Toby1x,scared,So... you heard about the globe?,027_Toby1x_scared.mp3,2.17,70d4170700b35bb7a075
+28,Toby1x,excited,"Then today, we will!",028_Toby1x_excited.mp3,1.5,84422c296137853e1a55
+29,Toby1x,whisper,No hand. He's really asleep!,029_Toby1x_whisper.mp3,2.47,f7f04b4dadf17de84476
+30,Toby1x,sleepy,I'm not sleepy at all. Not at all...,030_Toby1x_sleepy.mp3,3.43,e94925d06f73172c57e4
+31,Bao Bao,whisper,Fast asleep.,031_BaoBao_whisper.mp3,1.35,5d284167a983138808c3
+32,Bao Bao,whisper,He's still asleep. Phew.,032_BaoBao_whisper.mp3,2.45,44dcddeec391038863f3
+33,Bao Bao,whisper,I'll get the books.,033_BaoBao_whisper.mp3,1.29,90f3e75c8dd25bccbc86
+34,Bao Bao,scared,"Toby, they're tipping over.",034_BaoBao_scared.mp3,2.16,7728331dda673616e397
+35,Bao Bao,curious,Nope. He's really good at sleeping.,035_BaoBao_curious.mp3,2.72,45b36cb252d03e5d68a4
+36,Bao Bao,surprised,That was you?,036_BaoBao_surprised.mp3,1.25,7047c548f574864a7459
+37,Bao Bao,whisper,"Me, too. I once ate a snack during class.",037_BaoBao_whisper.mp3,4.08,9e46203f5d5ff2b0e53d
+38,Bao Bao,happy,He must be dreaming about buns.,038_BaoBao_happy.mp3,2.35,14873db3f9d0d08d6a9a
+39,Bao Bao,happy,That's good. That was close.,039_BaoBao_happy.mp3,2.73,9535253fa7827e032ed5
+40,Bao Bao,curious,But why were you so sleepy?,040_BaoBao_curious.mp3,1.93,bbd672899f1fb39dab97
+41,Bao Bao,kind,You take care of us. Who takes care of you?,041_BaoBao_kind.mp3,3.48,560e2fb8adb7cdbcc530
+42,Bao Bao,whisper,Dream about buns.,042_BaoBao_whisper.mp3,1.78,3a997f14f1f18d8d671a
+43,Bao Bao,sleepy,"I'm getting sleepy, too.",043_BaoBao_sleepy.mp3,2.16,d297e2fdac08fa888f6a
+44,Fufu,curious,He never sleeps in class.,044_Fufu_curious.mp3,1.7,cd58c9a3a732b53077f4
+45,Fufu,whisper,Nobody move.,045_Fufu_whisper.mp3,1.25,fc1deac0acf8e375a8c3
+46,Fufu,whisper,Let's clean the room. He'll be so happy when he wakes up.,046_Fufu_whisper.mp3,3.53,12f83ece9f9c8e411de7
+47,Fufu,scared,Is he awake? Is he awake?,047_Fufu_scared.mp3,1.87,20c0b55bc886358e8030
+48,Fufu,happy,Right. Not a word.,048_Fufu_happy.mp3,1.5,761d8fce91b902cc7a06
+49,Fufu,whisper,"One time, I said I understood, but I didn't.",049_Fufu_whisper.mp3,3.75,79bdf01a92c45f9bccee
+50,Fufu,surprised,"Hey, why is he smiling in his sleep?",050_Fufu_surprised.mp3,2.5,c4dd82b814135c978a1e
+51,Fufu,scared,He's awake!,051_Fufu_scared.mp3,0.94,deb0051fd05c86187e3e
+52,Fufu,curious,Good point.,052_Fufu_curious.mp3,0.82,cda75dbbee726f9a7ea7
+53,Fufu,surprised,He raised his hand!,053_Fufu_surprised.mp3,1.4,695da1ce813a68c9fdce
+54,Fufu,laugh,You were pretending!,054_Fufu_laugh.mp3,2.01,9248f23f3c56511d4bcb
+55,Fufu,kind,There are so many. That's why you didn't sleep.,055_Fufu_kind.mp3,2.91,1a6348cfe9435f9268eb
+56,Fufu,kind,Close your eyes. For real this time.,056_Fufu_kind.mp3,2.13,3d2dfde6be1c13cf6539
+57,Fufu,whisper,"Is he really asleep, or pretending?",057_Fufu_whisper.mp3,2.49,652c7f09a7f394093acf
+58,Fufu,happy,"Today I learned about tucking someone in. The one who takes care of everybody needs some care, too!",058_Fufu_happy.mp3,5.46,2e1ed65799f54eb710fa
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"You walk on your toes, without a sound. You...?",060_Fufu_curious.mp3,3.56,a07cf3c12d0525881c79
+61,Fufu,neutral,Tiptoe.,061_Fufu_neutral.mp3,0.82,b75dfb4dd3bfdb2352c9
+62,Fufu,curious,"Your eyes are closed, but you're wide awake. You...?",062_Fufu_curious.mp3,3.35,ad2c356c1d5d458e2716
+63,Fufu,neutral,Pretend to sleep.,063_Fufu_neutral.mp3,1.01,4407eabbd674d38515b4
+64,Fufu,curious,You put a warm blanket over someone who's going to sleep. You...?,064_Fufu_curious.mp3,3.75,3515d2facb670aa5216d
+65,Fufu,neutral,Tuck in.,065_Fufu_neutral.mp3,0.72,f4aac242647c18cfbc67
+66,Mr. Geo,whisper,I'm awake. But I want to see what they're up to.,066_MrGeo_whisper.mp3,2.93,f6fb4510e442d4fb89eb
+67,Mr. Geo,whisper,I think I'll pretend to sleep.,067_MrGeo_whisper.mp3,1.79,a4ca0f6320202776a9c0
+68,Mr. Geo,surprised,Ah... ah... achoo!,068_MrGeo_surprised.mp3,1.88,1c0215153b1d1e7c5bea
+69,Mr. Geo,sleepy,"No, I'm not. I'm still asleep.",069_MrGeo_sleepy.mp3,3.05,af2b59ffb870c9928068
+70,Mr. Geo,shy,Oh dear. You got me.,070_MrGeo_shy.mp3,1.9,8dfe1fe3ae16ea0050b8
+71,Mr. Geo,laugh,I did. I like a globe that smiles.,071_MrGeo_laugh.mp3,3.97,d676469d14b5aa4e7229
+72,Mr. Geo,kind,"Thank you for telling me, all of you.",072_MrGeo_kind.mp3,2.12,176c223c96923a5067da
+73,Mr. Geo,shy,"I stayed up last night, folding stars.",073_MrGeo_shy.mp3,2.79,1f0fb5cf482233cc9ccd
+74,Mr. Geo,kind,One star for every kind thing you've done.,074_MrGeo_kind.mp3,2.88,796d325f9d1869807ba2
+75,Mr. Geo,surprised,Well... I never thought about that.,075_MrGeo_surprised.mp3,2.14,e599aaa01f6f134655f8
+76,Mr. Geo,happy,Nobody has tucked me in for a very long time.,076_MrGeo_happy.mp3,3.1,16777eadf0863c258c34
+77,Mr. Geo,sleepy,"Thank you, everyone.",077_MrGeo_sleepy.mp3,1.41,07fa5a91864a11e0dcfb

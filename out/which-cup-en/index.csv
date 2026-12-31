@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Which Cup Is It Under?,001_Fufu_curious.mp3,1.25,8dc250093d5414fa5b5f
+2,Fufu,proud,"This one, for sure!",002_Fufu_proud.mp3,1.49,541d846bb54332ef3785
+3,Fufu,proud,I've got the quickest eyes in this whole meadow.,003_Fufu_proud.mp3,2.47,0763bdbe8fae7b018e0b
+4,Fufu,proud,"Much quicker! Play again, and I'll win again!",004_Fufu_proud.mp3,3.16,cb913b9a6bbfac7d46ab
+5,Fufu,excited,This one!,005_Fufu_excited.mp3,0.93,9c5fe7f3e2e0d6871e4e
+6,Fufu,proud,"The cup game. I've never lost, not even once.",006_Fufu_proud.mp3,3.72,449585cddb38e56f79f5
+7,Fufu,happy,It's fine. Anyone can do it.,007_Fufu_happy.mp3,1.78,335a57127de7ce70646b
+8,Fufu,proud,Easy. This one.,008_Fufu_proud.mp3,1.56,67d39018871557de2f0a
+9,Fufu,surprised,Huh? I wasn't ready. Do it again.,009_Fufu_surprised.mp3,2.4,e7a9f33d5225b886c1f7
+10,Fufu,curious,This... this one.,010_Fufu_curious.mp3,1.64,18bca879a3bbc4a00fcc
+11,Fufu,sad,But why? My eyes were quick just now.,011_Fufu_sad.mp3,2.88,d874a10ea5398dba1cc7
+12,Fufu,surprised,A hint?,012_Fufu_surprised.mp3,0.79,2346852cae750edf032d
+13,Fufu,sad,Every single time?,013_Fufu_sad.mp3,1.52,1f4481c199d6d50cabf0
+14,Fufu,sad,Then I never really won at all.,014_Fufu_sad.mp3,2.22,5b6fcd85f08b0a0b22d3
+15,Fufu,surprised,Ollie...,015_Fufu_surprised.mp3,0.77,24f582b9452796315de0
+16,Fufu,sorry,I was so upset that day. I forgot I left you behind.,016_Fufu_sorry.mp3,3.95,2c1f036a1f6da068d1a6
+17,Fufu,sorry,I'm sorry.,017_Fufu_sorry.mp3,1.1,2fe5f5adab797225c4d4
+18,Fufu,proud,Let's play again. And no going easy on me!,018_Fufu_proud.mp3,2.87,43db6c1b4d942f9de008
+19,Fufu,proud,"If I lose, I'll just say, ""One more time!",019_Fufu_proud.mp3,3.02,428140a71153bde28487
+20,Fufu,happy,Promise. But hide that trunk first!,020_Fufu_happy.mp3,2.43,7aa7805662086fee8dda
+21,Fufu,curious,Hmm. The middle one.,021_Fufu_curious.mp3,1.7,3492ebeb23fb8b640912
+22,Fufu,curious,I'm going to say...,022_Fufu_curious.mp3,1.35,8190daafc58bc0a32721
+23,Fufu,excited,One more time!,023_Fufu_excited.mp3,1.19,aff96d32d68c2badec55
+24,Fufu,laugh,One more time!,024_Fufu_laugh.mp3,1.84,105f55cf128d14918aba
+25,Fufu,curious,"This time, I watched the cups. Not the trunk.",025_Fufu_curious.mp3,2.83,6f41971be30a75d838e6
+26,Fufu,whisper,The one on the left.,026_Fufu_whisper.mp3,1.51,f00938aa7d7e79b85051
+27,Fufu,surprised,Really? No hints?,027_Fufu_surprised.mp3,1.63,d88a50f16713ed9fa825
+28,Fufu,cheer,Yay! One real win feels better than all the others!,028_Fufu_cheer.mp3,3.64,abed7fd0e28de7d85c40
+29,Fufu,happy,All right. But I'm not going easy on you!,029_Fufu_happy.mp3,2.47,61f8fc6555dcc528a100
+30,Fufu,surprised,Oops! My tail just does that!,030_Fufu_surprised.mp3,2.01,1f5c34319a47f375f3e1
+31,Fufu,happy,"Today I learned to say, ""One more time!"" It's okay to lose when we get to play together again!",031_Fufu_happy.mp3,5.18,ff4f88d16c5332b94f5d
+32,Fufu,happy,Let's open Fufu's sticker book!,032_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+33,Fufu,curious,"Your friend can't guess it, so you help a little. You...?",033_Fufu_curious.mp3,3.57,dae8aeeedd5719d77512
+34,Fufu,neutral,Give a hint.,034_Fufu_neutral.mp3,0.8,c6b53ce1df90bd662360
+35,Fufu,curious,"You don't play your hardest, so your friend can win. You...?",035_Fufu_curious.mp3,3.65,a245e52ff4f5f420dc07
+36,Fufu,neutral,Go easy.,036_Fufu_neutral.mp3,0.97,105679ad024aa8205d52
+37,Fufu,curious,"You lost, but that's okay. You smile and say...?",037_Fufu_curious.mp3,3.37,9560499a91303052a96d
+38,Fufu,neutral,One more time.,038_Fufu_neutral.mp3,0.99,255b5ce1300045164531
+39,Ollie,happy,The ball goes under this cup. Watch closely.,039_Ollie_happy.mp3,3.17,427394efb2a47bea3935
+40,Ollie,excited,"Round and round and round, and stop!",040_Ollie_excited.mp3,3.22,1e3a7194dabaa4941ea4
+41,Ollie,curious,Which cup is it under?,041_Ollie_curious.mp3,1.35,e799958f41a4d07fb15a
+42,Ollie,happy,"That's right! Well done, Fufu.",042_Ollie_happy.mp3,2.55,f466576f60f0688eff57
+43,Ollie,happy,"All right. Round and round and round, and stop!",043_Ollie_happy.mp3,4.25,710ba465eeb85f584466
+44,Ollie,happy,Right again.,044_Ollie_happy.mp3,0.99,238938e0a21bee1d2829
+45,Ollie,scared,"Um, maybe I should do it.",045_Ollie_scared.mp3,2.13,8a149f9f038a73fba580
+46,Ollie,shy,"Um, okay. Round, round, stop.",046_Ollie_shy.mp3,3.79,a20ba5e38b0cad82853e
+47,Ollie,scared,My trunk just does that.,047_Ollie_scared.mp3,1.88,7c056552c5571cc53854
+48,Ollie,sorry,Yes. I was going easy on you.,048_Ollie_sorry.mp3,2.8,ef59220791fd604f7c08
+49,Ollie,sad,Every time.,049_Ollie_sad.mp3,1.28,f19db241ac5876c7a959
+50,Ollie,sad,"The other day, Fufu lost a game.",050_Ollie_sad.mp3,2.94,7d4c9bf52ea12fa503c0
+51,Ollie,sad,And he just went home.,051_Ollie_sad.mp3,1.56,ad0f441aecec0079d888
+52,Ollie,sad,I played by myself all afternoon.,052_Ollie_sad.mp3,2.73,99c838e0b7f278f0aefa
+53,Ollie,shy,Yes. I don't need to win. I just want to play together.,053_Ollie_shy.mp3,4.32,47756a9a475ca92fb154
+54,Ollie,sorry,"I'm sorry, too. I should have told you.",054_Ollie_sorry.mp3,2.92,d2ff3ce4fe7c2e695072
+55,Ollie,curious,What if you lose?,055_Ollie_curious.mp3,1.25,9dfef5e63eb0d3eca6e2
+56,Ollie,happy,Promise?,056_Ollie_happy.mp3,0.78,c4f4d5d3846e0efdb284
+57,Ollie,excited,"Round and round and round and round, and stop!",057_Ollie_excited.mp3,3.68,70580ae73fbd019627d7
+58,Ollie,shy,It's empty.,058_Ollie_shy.mp3,1.15,bcbaa65c6bf8e50df3d7
+59,Ollie,cheer,One more time! I love those words!,059_Ollie_cheer.mp3,3.0,c580fb6c56b7cdb18da9
+60,Ollie,excited,"Last round. Round and round, and stop!",060_Ollie_excited.mp3,3.79,988b243cfaacb9dacbe6
+61,Ollie,surprised,Fufu...,061_Ollie_surprised.mp3,1.03,949ba3275cf9c48fb6c1
+62,Ollie,excited,You're right!,062_Ollie_excited.mp3,1.03,63426ece4fa45c42ee73
+63,Ollie,proud,No hints. You really won.,063_Ollie_proud.mp3,2.42,a7beba568771fda3ac30
+64,Ollie,happy,Now it's my turn to guess.,064_Ollie_happy.mp3,1.71,89d47d017dda88407f42
+65,Toby1x,excited,That's five wins in a row!,065_Toby1x_excited.mp3,1.93,acc28e26d96907e426f5
+66,Toby1x,curious,Quicker than a butterfly?,066_Toby1x_curious.mp3,1.3,9fa8df051fdb7e916f64
+67,Toby1x,excited,Fufu the champion! Fufu the champion!,067_Toby1x_excited.mp3,2.92,70e9526f4b73eb869a12
+68,Toby1x,curious,Maybe your eyes are sleepy.,068_Toby1x_curious.mp3,1.54,d56ef0c156af321755d2
+69,Toby1x,surprised,Ollie's trunk is pointing at that cup!,069_Toby1x_surprised.mp3,1.91,e79d76b40ee9f3378d57
+70,Toby1x,sad,Fufu went all the way over there.,070_Toby1x_sad.mp3,2.02,c7f775f3878043967d1d
+71,Toby1x,kind,Were you scared he'd go home again?,071_Toby1x_kind.mp3,1.72,00449f3f85a54bb73521
+72,Toby1x,laugh,I'll hold it for you!,072_Toby1x_laugh.mp3,1.76,69acaecdd0cacac06cd9
+73,Toby1x,scared,He lost. Is he going home?,073_Toby1x_scared.mp3,2.01,a228bf586d57ad0beb58
+74,Toby1x,laugh,You can lose and still laugh!,074_Toby1x_laugh.mp3,2.33,1a66589c06247011dd7a
+75,Toby1x,laugh,"Fufu, your tail is pointing!",075_Toby1x_laugh.mp3,2.55,463bac5afb3d89e41196
+76,Kiki,excited,What are you playing? Can I play?,076_Kiki_excited.mp3,2.04,02b7bcb19956cb14e967
+77,Kiki,excited,Then let me move the cups!,077_Kiki_excited.mp3,1.76,bfd9dcf42b5a756714e0
+78,Kiki,excited,"Round, round, whoosh, and stop!",078_Kiki_excited.mp3,2.85,ac6082903d60e89afb73
+79,Kiki,curious,"So, which one is it?",079_Kiki_curious.mp3,1.4,5e980e79310dbc6fb4d4
+80,Kiki,laugh,Empty!,080_Kiki_laugh.mp3,1.43,c621f5747380046a46c1
+81,Kiki,excited,"Round, round, stop!",081_Kiki_excited.mp3,1.84,bc2f5159b7d63cef62f1
+82,Kiki,laugh,Wrong again!,082_Kiki_laugh.mp3,1.68,6c58bdee4cb32fa268b3
+83,Kiki,curious,"Wait. Ollie, you do it, and I'll guess.",083_Kiki_curious.mp3,2.83,937749a0390a11e7fb3f
+84,Kiki,surprised,Hey... look at your trunk.,084_Kiki_surprised.mp3,1.94,c5f19d1cd0707272703c
+85,Kiki,excited,Let's look under it. There it is!,085_Kiki_excited.mp3,2.15,62e0f4febcfc6f1ed200
+86,Kiki,curious,"Ollie, did you give a hint to Fufu every time?",086_Kiki_curious.mp3,3.2,50e82bba63cc71810e4f
+87,Kiki,curious,"Ollie, why didn't you play for real?",087_Kiki_curious.mp3,2.37,9052a184bd088c2e7dc5
+88,Kiki,laugh,Wrong again!,088_Kiki_laugh.mp3,1.68,6c58bdee4cb32fa268b3
+89,Kiki,laugh,"Fufu, your tail is pointing!",089_Kiki_laugh.mp3,3.01,17b67af274468d41f39e

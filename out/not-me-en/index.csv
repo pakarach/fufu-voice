@@ -1,0 +1,84 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,surprised,It Wasn't Me!,001_Toby1x_surprised.mp3,1.05,8c4fb9c291a23eb99249
+2,Toby1x,scared,It wasn't me!,002_Toby1x_scared.mp3,1.01,45480843ce5627fba338
+3,Toby1x,shy,Oh. Really? That's good.,003_Toby1x_shy.mp3,2.15,6da7cde8b385eecff130
+4,Toby1x,scared,"It really, really wasn't me!",004_Toby1x_scared.mp3,2.06,f915957452aa00f8010f
+5,Toby1x,scared,Please don't start with those floury paw prints.,005_Toby1x_scared.mp3,2.51,9b69fc0fcbd88f054d91
+6,Toby1x,shy,Oops. I said that out loud.,006_Toby1x_shy.mp3,1.85,df781c7da603603e807c
+7,Toby1x,scared,Everybody has paws! It could be anybody!,007_Toby1x_scared.mp3,2.6,e71dc669b2e888c24c5b
+8,Toby1x,scared,Snow! It snowed on my nose!,008_Toby1x_scared.mp3,2.38,0aed18c81dbdd02fd054
+9,Toby1x,sad,I just wish the pie was whole again.,009_Toby1x_sad.mp3,2.13,6f81eb599fc8b316b17c
+10,Toby1x,scared,"If mine matches, will you be mad at me?",010_Toby1x_scared.mp3,2.47,cfb3502aea9690bd2c51
+11,Toby1x,scared,Chomp.,011_Toby1x_scared.mp3,0.57,1f44cd37775175cdddd5
+12,Toby1x,surprised,It wasn't me?,012_Toby1x_surprised.mp3,1.06,d3baed78d03305b45ec7
+13,Toby1x,excited,Yay! It wasn't me! It wasn't me!,013_Toby1x_excited.mp3,2.3,86be0bf606607a36fd17
+14,Toby1x,sad,"Well... it's over there, behind the counter.",014_Toby1x_sad.mp3,2.84,68bc6c48bbe37a7a3265
+15,Toby1x,sorry,"My tail hit the flour bag, and it fell over.",015_Toby1x_sorry.mp3,2.58,3589efa3bc487217508c
+16,Toby1x,sorry,"I tried to sweep it up, but it went everywhere.",016_Toby1x_sorry.mp3,2.43,a685deb8f5cffa0fa536
+17,Toby1x,sad,I was scared you wouldn't let me come back.,017_Toby1x_sad.mp3,2.08,2b9fcb98e9b63ab9f9e7
+18,Toby1x,happy,Really?,018_Toby1x_happy.mp3,0.68,a515c187dd1d5802f934
+19,Toby1x,proud,"Now that I said it, I feel so much lighter.",019_Toby1x_proud.mp3,2.45,51ab69ec3bea59a13e1e
+20,Toby1x,surprised,"A big, smooth curve...",020_Toby1x_surprised.mp3,2.15,e75fd89ddf46433a82eb
+21,Toby1x,laugh,"Your ""just a little"" is almost half a pie!",021_Toby1x_laugh.mp3,3.43,b16da16073ab6d165867
+22,Toby1x,kind,That's okay. Don't you feel lighter now?,022_Toby1x_kind.mp3,2.12,76efe9e8362d06a829f3
+23,Toby1x,happy,"I'll sweep. My tail can help, too!",023_Toby1x_happy.mp3,1.94,6a6bcd32dd5dc89a7c43
+24,Toby1x,proud,It was me!,024_Toby1x_proud.mp3,1.06,e2bccd97bf07caddaaa9
+25,Bao Bao,happy,Come in! I baked a great big pie.,025_BaoBao_happy.mp3,3.06,43189f9939f3910002a9
+26,Bao Bao,proud,"Here it is. My pie! One, two, three...",026_BaoBao_proud.mp3,5.34,7376a81afc74a2494cf3
+27,Bao Bao,sad,My pie! Who ate it before us?,027_BaoBao_sad.mp3,3.67,d2cfb8d52bb102f668ab
+28,Bao Bao,curious,"Little paws, with little round toes.",028_BaoBao_curious.mp3,3.3,541923762face2b4b96f
+29,Bao Bao,kind,"Toby, are you okay? You're shaking.",029_BaoBao_kind.mp3,3.51,69cc15e97db720ccb72d
+30,Bao Bao,kind,"Toby, it's your turn.",030_BaoBao_kind.mp3,1.86,603489f9bec8bd65c47b
+31,Bao Bao,kind,Take a bite first. Then we'll see.,031_BaoBao_kind.mp3,2.49,dd3422a5001d37145fc9
+32,Bao Bao,kind,"Toby, it's only flour. We can sweep it up.",032_BaoBao_kind.mp3,3.74,dab6e948b760ffbe4e60
+33,Bao Bao,kind,"But without you, my shop would be so quiet.",033_BaoBao_kind.mp3,4.06,38af9bd1590a497c348b
+34,Bao Bao,happy,Thank you for owning up. That was brave.,034_BaoBao_happy.mp3,2.89,f6c731a24b3aa151080c
+35,Bao Bao,laugh,Just me. I'll do it for fun.,035_BaoBao_laugh.mp3,3.17,6d7d3db380a811f6dda7
+36,Bao Bao,happy,Chomp.,036_BaoBao_happy.mp3,0.76,dd87b02e69b8853b1fe0
+37,Bao Bao,scared,It wasn't me!,037_BaoBao_scared.mp3,1.41,215063774547424e05d6
+38,Bao Bao,curious,"Hold on. This morning, I closed my eyes for a taste.",038_BaoBao_curious.mp3,4.56,2e984f55ebeba5ef56e3
+39,Bao Bao,shy,I thought I only had just a little.,039_BaoBao_shy.mp3,2.59,08cc212c28ae408d77c9
+40,Bao Bao,sorry,"I ate it, and I forgot. Sorry, everybody.",040_BaoBao_sorry.mp3,4.22,a042c13abc2ef553ccff
+41,Bao Bao,laugh,I do. But my tummy's still heavy.,041_BaoBao_laugh.mp3,4.2,24ef96fea5b03d9e68b3
+42,Bao Bao,happy,"And now, it's time for pie!",042_BaoBao_happy.mp3,2.64,ab09411f23543ce9f19b
+43,Bao Bao,laugh,That was a quick answer!,043_BaoBao_laugh.mp3,2.43,2bbb4c40fc1e20a2a220
+44,Bao Bao,laugh,"This time, it really was Toby!",044_BaoBao_laugh.mp3,3.57,fb40220e5bbdb88b2371
+45,Fufu,excited,It smells so good! I could smell it outside!,045_Fufu_excited.mp3,3.42,e4f0ed3fca328bb1c313
+46,Fufu,surprised,There's a piece missing!,046_Fufu_surprised.mp3,1.36,e7dd9d82f4eb29512aaa
+47,Fufu,proud,Stay calm. I will look for clues.,047_Fufu_proud.mp3,2.31,3144210543b5d8c8da27
+48,Fufu,curious,Floury paw prints? Where?,048_Fufu_curious.mp3,2.0,d178a22e9195818b2b61
+49,Fufu,curious,"Toby, why is your nose white?",049_Fufu_curious.mp3,2.15,213f3b4c4381232e640c
+50,Fufu,excited,I've got an idea. We can use bread!,050_Fufu_excited.mp3,2.44,a8a08ecb65725d8727e9
+51,Fufu,proud,"Everybody takes one bite, and we compare the marks.",051_Fufu_proud.mp3,2.85,ee7f7aadc093e55c2322
+52,Fufu,happy,"Me, too! Chomp!",052_Fufu_happy.mp3,1.61,bafa77ad074eddfdb3af
+53,Fufu,curious,Kiki's bite is tiny. That's not it.,053_Fufu_curious.mp3,2.53,4792cd3d20f20b5891af
+54,Fufu,surprised,"Toby's has a bump, from his missing tooth!",054_Fufu_surprised.mp3,2.69,073d940137a974b17a85
+55,Fufu,curious,Wait. Then what were you so scared of?,055_Fufu_curious.mp3,2.56,e863a92f3558b8faf43c
+56,Fufu,curious,Who hasn't bitten the bread yet?,056_Fufu_curious.mp3,1.72,1610f91a0822b0eb62ec
+57,Fufu,surprised,It's exactly like the one on the pie!,057_Fufu_surprised.mp3,2.23,da3fc0e0afbf6fadd5cd
+58,Fufu,excited,Let's sweep up the flour together!,058_Fufu_excited.mp3,1.94,7903dd68aeeb8ce165db
+59,Fufu,happy,"Yum! Even with a bite missing, it's so good!",059_Fufu_happy.mp3,3.45,0471dad0a3ee34c9b3f5
+60,Fufu,laugh,"This time, it really was Toby!",060_Fufu_laugh.mp3,3.07,f9d06b79aa43f4240ea9
+61,Fufu,happy,"Today I learned about owning up. When we say what happened, we feel so much lighter!",061_Fufu_happy.mp3,4.95,d1902ba62944e9221817
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,Chomp! Your teeth leave a curvy shape in the bread. It's a...?,063_Fufu_curious.mp3,3.99,8fddd5fe429453dae52e
+64,Fufu,neutral,Bite mark.,064_Fufu_neutral.mp3,0.87,a5f7837370f2ae84bac6
+65,Fufu,curious,"Not a lot, please. One tiny bite. That's...?",065_Fufu_curious.mp3,3.28,e165fb766f2577e0d124
+66,Fufu,neutral,Just a little.,066_Fufu_neutral.mp3,0.84,ffa2db97e228a63f40b1
+67,Fufu,curious,"Toby spilled the flour, and he said, ""It was me."" That means he can...?",067_Fufu_curious.mp3,4.15,e7d05ed8b896dd550434
+68,Fufu,neutral,Own up.,068_Fufu_neutral.mp3,0.65,32b4091e5d24cb724639
+69,Kiki,surprised,"Oh! Toby, you got here first?",069_Kiki_surprised.mp3,2.41,0d5644fba0adeef46c30
+70,Kiki,curious,Nobody asked you anything.,070_Kiki_curious.mp3,1.97,d67f5fd55a83de6f2679
+71,Kiki,surprised,That's a bite mark! A huge one!,071_Kiki_surprised.mp3,2.67,f29a88ab957afadad044
+72,Kiki,curious,Where do we start?,072_Kiki_curious.mp3,1.32,51cf0a11ebb52646dd75
+73,Kiki,excited,Found them! They go that way!,073_Kiki_excited.mp3,2.11,d4b67d9653f971160d90
+74,Kiki,laugh,Only on your nose?,074_Kiki_laugh.mp3,2.09,7c902a641fa9a832e435
+75,Kiki,excited,Me first! Chomp!,075_Kiki_excited.mp3,1.69,daa4b0a4d1059a281ed5
+76,Kiki,curious,Fufu's has two pointy teeth. That's not it.,076_Kiki_curious.mp3,3.13,704aba9d723565a09bd6
+77,Kiki,excited,But the pie bite is smooth. It wasn't Toby!,077_Kiki_excited.mp3,3.34,6984564648696613bc40
+78,Kiki,surprised,Wow! There's flour all over the floor!,078_Kiki_surprised.mp3,3.03,fefd56b49c690e62c5d8
+79,Kiki,curious,So whose bite is on the pie?,079_Kiki_curious.mp3,1.99,f0eb56b3eba6e8700c3b
+80,Kiki,laugh,Ha ha! You sound just like Toby!,080_Kiki_laugh.mp3,3.28,8b10d47cdd1888538c60
+81,Kiki,excited,All done! It's cleaner than before!,081_Kiki_excited.mp3,2.57,84da55ec788452280769
+82,Kiki,curious,"Hey, who ate the last bite?",082_Kiki_curious.mp3,1.98,d89ca7e08fce79592b51
+83,Kiki,laugh,"This time, it really was Toby!",083_Kiki_laugh.mp3,3.22,aea9cfa6155996e7ea48
