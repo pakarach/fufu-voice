@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,happy,Fufu's Egg,001_Fufu_happy.mp3,1.16,b1d624743f5df8aed6c3
+2,Fufu,surprised,Huh? There's something round in the straw.,002_Fufu_surprised.mp3,2.45,935c848fb1f5fba70090
+3,Fufu,excited,It's an egg. I found an egg!,003_Fufu_excited.mp3,2.23,405f69533bf17b845726
+4,Fufu,sad,All alone like this? It must be so cold.,004_Fufu_sad.mp3,3.6,af72a4d7b81b19de6a6e
+5,Fufu,proud,Then I'll hatch it myself!,005_Fufu_proud.mp3,1.48,2a939480dcac088a09e7
+6,Fufu,kind,"Little egg, I promise. I won't go anywhere.",006_Fufu_kind.mp3,3.15,8de5bc297e28427a2a5a
+7,Fufu,surprised,Bao Bao! No thinking about food!,007_Fufu_surprised.mp3,2.21,39943f423db7ca33ceeb
+8,Fufu,excited,"Mr. Geo, look! I'm hatching an egg!",008_Fufu_excited.mp3,2.78,609710669a089a64589d
+9,Fufu,happy,I'm going to hug it until the chick comes out.,009_Fufu_happy.mp3,2.36,974dd2922c474bfe80bf
+10,Fufu,excited,It's the chick. It's calling from inside!,010_Fufu_excited.mp3,2.64,02b0145838c7595e6adf
+11,Fufu,sad,I can't go. I made a promise.,011_Fufu_sad.mp3,2.49,89cdc03f21cd84cbcb61
+12,Fufu,curious,Maybe I could go for just a minute?,012_Fufu_curious.mp3,1.93,72397990d156372d516f
+13,Fufu,kind,"No, I'll stay. The egg would get cold.",013_Fufu_kind.mp3,2.48,52f5c5a532beb405a83a
+14,Fufu,sad,"Mr. Geo, I'm so little. Am I warm enough?",014_Fufu_sad.mp3,3.75,aa7ef32a19a6c5093151
+15,Fufu,curious,Aren't you going to eat your lunch?,015_Fufu_curious.mp3,1.44,5682b4c137dc1bd278db
+16,Fufu,surprised,It cracked. The egg cracked!,016_Fufu_surprised.mp3,2.3,14f7b5757cd7c33ed9c0
+17,Fufu,whisper,Come on out. Don't be scared.,017_Fufu_whisper.mp3,2.21,132a39ef9977c8755f6a
+18,Fufu,curious,"Little chick, you're so white.",018_Fufu_curious.mp3,2.31,3432c5d998fc66f82c33
+19,Fufu,curious,And it's kind of bouncy.,019_Fufu_curious.mp3,1.5,ce383b1e660300b70ca7
+20,Fufu,surprised,A boiled egg?,020_Fufu_surprised.mp3,1.3,c4ad1218774f5c5f1aee
+21,Fufu,sad,I hugged a boiled egg all this time.,021_Fufu_sad.mp3,2.86,a9e49137719531cf8479
+22,Fufu,curious,Then that rumbling sound was...,022_Fufu_curious.mp3,1.91,909ce2d4f02d3d652c1f
+23,Fufu,sad,"I sat here all day, and there's not one chick.",023_Fufu_sad.mp3,3.67,5358b3ec25a0fa063db9
+24,Fufu,surprised,Chicks! When did they get here?,024_Fufu_surprised.mp3,2.09,d8a920e0d0a2d6a180c3
+25,Fufu,happy,I was warm enough!,025_Fufu_happy.mp3,1.15,78e717dbd725530737cc
+26,Fufu,kind,"Mr. Geo, here's your egg back.",026_Fufu_kind.mp3,2.15,378629095a433779d054
+27,Fufu,proud,"I was hatching it all day, you know!",027_Fufu_proud.mp3,2.07,6b3c28643602451bed03
+28,Fufu,whisper,Shh. Now I can't get up again.,028_Fufu_whisper.mp3,2.49,40a1702d5703c212d321
+29,Fufu,whisper,"Sweet dreams, little chicks.",029_Fufu_whisper.mp3,1.94,9898487a90edaa8d63f4
+30,Fufu,happy,Today I learned about being warm. Just staying close can warm somebody up!,030_Fufu_happy.mp3,4.3,9a97e82df66c854fe2ef
+31,Fufu,happy,Let's open Fufu's sticker book!,031_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+32,Fufu,curious,The mommy hen keeps her egg cozy until the chick comes out. The egg will...?,032_Fufu_curious.mp3,4.51,2a97df877830b08044a5
+33,Fufu,neutral,Hatch.,033_Fufu_neutral.mp3,0.68,5c6d4d646a7b7a0fdcbb
+34,Fufu,curious,"You can eat it. It's bouncy, and there's no chick inside. It's a...?",034_Fufu_curious.mp3,3.95,b056bf0e85cd223ed75d
+35,Fufu,neutral,Boiled egg.,035_Fufu_neutral.mp3,1.04,f1f2dd202b2150c149e9
+36,Fufu,curious,"When somebody hugs you and stays close, you're not cold. You feel...?",036_Fufu_curious.mp3,4.28,a97b1bab278e6a688266
+37,Fufu,neutral,Warm.,037_Fufu_neutral.mp3,0.77,43a7192bb393208f2121
+38,Mr. Geo,happy,Here we are at the farm! I'll just go wash my hands.,038_MrGeo_happy.mp3,3.17,25496c5ddf442b7417d9
+39,Mr. Geo,happy,"All clean! Now, time for my lunch.",039_MrGeo_happy.mp3,2.8,d404d0d3a89c6926f14e
+40,Mr. Geo,surprised,Huh? Where did it go?,040_MrGeo_surprised.mp3,1.82,9bf7ac5a95133706f3ad
+41,Mr. Geo,shy,"Oh, nothing! I'm just looking at the roof.",041_MrGeo_shy.mp3,2.66,4a9b88287cef1a1c394e
+42,Mr. Geo,surprised,"Oh! Fufu, that egg... well...",042_MrGeo_surprised.mp3,3.28,86d06a7c0d433a3249b9
+43,Mr. Geo,kind,That is one very lucky egg.,043_MrGeo_kind.mp3,2.38,6d9da88dbcbd91816393
+44,Mr. Geo,shy,"Um, maybe it's a very big chick.",044_MrGeo_shy.mp3,2.8,7ce2da8d96c846fec2cd
+45,Mr. Geo,kind,I'll keep you company.,045_MrGeo_kind.mp3,1.13,a9e6205d2953901a50cc
+46,Mr. Geo,kind,You stayed the whole time. That is very warm.,046_MrGeo_kind.mp3,3.41,0b52113305b4d41b8663
+47,Mr. Geo,shy,"Oh, I'm not hungry at all.",047_MrGeo_shy.mp3,2.04,e2b672c5d805564181d6
+48,Mr. Geo,sorry,"Fufu, I'm sorry. That was my lunch.",048_MrGeo_sorry.mp3,3.27,ab24f9d6a79dfb055a86
+49,Mr. Geo,sorry,You were trying so hard. I couldn't say it.,049_MrGeo_sorry.mp3,3.27,a00269544083a079ed08
+50,Mr. Geo,sad,But I should have told you right away.,050_MrGeo_sad.mp3,1.95,3c97f3c4b91b13cfab33
+51,Mr. Geo,kind,"They came to sleep here, because you are so warm.",051_MrGeo_kind.mp3,3.03,0c04c96d5e73e90909cb
+52,Mr. Geo,happy,"Thank you! Oh my, it's still warm!",052_MrGeo_happy.mp3,3.12,8add8ffe1a745b7bb243
+53,Mr. Geo,whisper,"Sweet dreams, little chicks.",053_MrGeo_whisper.mp3,2.02,3e86873f471f59112849
+54,Toby1x,excited,"This farm is so big, I could run all day!",054_Toby1x_excited.mp3,2.89,c010f93276b70944614e
+55,Toby1x,laugh,I just bumped it a little. It's fine!,055_Toby1x_laugh.mp3,2.5,68ab478ed9506aad3fd6
+56,Toby1x,curious,Did a mommy hen forget it?,056_Toby1x_curious.mp3,1.43,3876cc7a882fc5901ddd
+57,Toby1x,surprised,"You're fluffy, but you're not a chicken!",057_Toby1x_surprised.mp3,2.12,fac836f0c5bcfb67c043
+58,Toby1x,excited,"Let me listen. Knock, knock. Anybody home?",058_Toby1x_excited.mp3,2.55,781dcecd2f74f20e2156
+59,Toby1x,whisper,It's quiet. I think it's sleeping.,059_Toby1x_whisper.mp3,2.55,34b05344ab04e156f9ef
+60,Toby1x,curious,"Mr. Geo, what are you looking for?",060_Toby1x_curious.mp3,1.94,5e523493e40dab3d9fc0
+61,Toby1x,surprised,"What was that? It went rumble, rumble!",061_Toby1x_surprised.mp3,2.3,f1070d3b8838433e96c9
+62,Toby1x,excited,Hooray! Now let's go play tag.,062_Toby1x_excited.mp3,2.14,36ea540e134b10d411a7
+63,Toby1x,excited,"The chick is calling again, and it's so loud!",063_Toby1x_excited.mp3,2.67,d506c8a075f6753662cc
+64,Toby1x,happy,"I'll knock for you. Knock, knock.",064_Toby1x_happy.mp3,1.73,f3a06073f427b0dcef12
+65,Toby1x,excited,Here it comes. The chick is coming!,065_Toby1x_excited.mp3,2.02,0ce5ba820d65412f2156
+66,Toby1x,curious,And it has no eyes.,066_Toby1x_curious.mp3,1.49,9db6146e54f0bb170a72
+67,Toby1x,surprised,A boiled egg?,067_Toby1x_surprised.mp3,1.32,7b2ec44a259a566bd6dc
+68,Toby1x,surprised,What? You knew the whole time?,068_Toby1x_surprised.mp3,2.05,0f8b76e0994cde2c5540
+69,Toby1x,shy,I bumped the box. That's how the egg rolled out.,069_Toby1x_shy.mp3,2.72,4b70dc1df8c439705268
+70,Toby1x,laugh,"Your tummy was so loud, the whole farm heard it!",070_Toby1x_laugh.mp3,3.35,c78e220a187111359cbf
+71,Toby1x,excited,"Fufu, now we can go play!",071_Toby1x_excited.mp3,1.77,bd862379784847077d3e
+72,Toby1x,whisper,Let's play the quietest game in the world.,072_Toby1x_whisper.mp3,2.74,b1d03326d8e41d3fc0f2
+73,Toby1x,whisper,"Sweet dreams, little chicks.",073_Toby1x_whisper.mp3,1.83,f78a9fff1468c4fd766d
+74,Bao Bao,surprised,"Toby, watch out for Mr. Geo's box!",074_BaoBao_surprised.mp3,2.95,20d58b41e6729784104f
+75,Bao Bao,kind,"An egg has to stay warm, so the chick can come out.",075_BaoBao_kind.mp3,3.5,c914d1b6dfb89c410f0f
+76,Bao Bao,curious,Let me smell it.,076_BaoBao_curious.mp3,1.1,7fe3fe1723e156793796
+77,Bao Bao,happy,Mmm. It smells just like lunch.,077_BaoBao_happy.mp3,2.84,9a73dd2e0ab8717c7453
+78,Bao Bao,shy,I only thought about it a little.,078_BaoBao_shy.mp3,2.19,8b24b931554c9d6a8db9
+79,Bao Bao,curious,He only looks up. He never looks down.,079_BaoBao_curious.mp3,3.28,d1dc7eb9000c3dca85b7
+80,Bao Bao,curious,Do chicks go rumble?,080_BaoBao_curious.mp3,1.66,38538b30f0794d95a55f
+81,Bao Bao,kind,Then we'll be right back.,081_BaoBao_kind.mp3,1.57,e6d04da713c13ba36af7
+82,Bao Bao,excited,It must be coming out soon!,082_BaoBao_excited.mp3,2.08,2ddbf727c181ae0dfb3b
+83,Bao Bao,curious,"It has no legs, either.",083_BaoBao_curious.mp3,1.91,75ce3c8ba257018a0dc7
+84,Bao Bao,surprised,Wait. This is a boiled egg!,084_BaoBao_surprised.mp3,2.57,cd732e375557a0580328
+85,Bao Bao,laugh,It was Mr. Geo's tummy!,085_BaoBao_laugh.mp3,3.13,06c898eccf7079e71b6e
+86,Bao Bao,whisper,"Fufu, don't move.",086_BaoBao_whisper.mp3,2.0,04e97620d920b48e5e1c
+87,Bao Bao,whisper,Look right beside you.,087_BaoBao_whisper.mp3,1.77,a067e395c32f747b2f3d
+88,Bao Bao,laugh,Then we'll play right here.,088_BaoBao_laugh.mp3,2.72,6530d66b9ced36176d33
+89,Bao Bao,whisper,"Sweet dreams, little chicks.",089_BaoBao_whisper.mp3,2.22,f4753085c7933d00f862
