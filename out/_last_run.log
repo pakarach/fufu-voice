@@ -58,8 +58,8 @@ big-secret-th lines 81 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
-book-notes-en lines 92 generated 91 errors 0
-book-notes-th lines 92 generated 91 errors 0
+book-notes-en lines 92 generated 0 errors 0
+book-notes-th lines 92 generated 0 errors 0
 box-in-box-en lines 74 generated 0 errors 0
 box-in-box-th lines 74 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
@@ -437,6 +437,8 @@ squeaky-shoes-en lines 65 generated 0 errors 0
 squeaky-shoes-th lines 65 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
 stage-play-th lines 115 generated 0 errors 0
+star-miss-en lines 88 generated 86 errors 0
+star-miss-th lines 88 generated 86 errors 0
 stare-off-en lines 74 generated 0 errors 0
 stare-off-th lines 74 generated 0 errors 0
 stubborn-lid-en lines 78 generated 0 errors 0
