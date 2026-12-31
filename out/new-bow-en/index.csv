@@ -1,0 +1,89 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,What's New About Mimi?,001_Mimi_curious.mp3,1.39,2e059a551bddbc968e68
+2,Mimi,excited,"Does it flutter? Oh, it really does!",002_Mimi_excited.mp3,2.78,0d331914fd4f8eaa5b0f
+3,Mimi,happy,I have something new today. Everyone will see it right away!,003_Mimi_happy.mp3,3.53,372a72db56cb969e092d
+4,Mimi,happy,"Hello, everybody!",004_Mimi_happy.mp3,1.21,25a5c21e65b3b4636989
+5,Mimi,proud,So... do I look any different today?,005_Mimi_proud.mp3,2.4,c2933470b66317dddaf0
+6,Mimi,surprised,I wash my face every day!,006_Mimi_surprised.mp3,2.07,55755657ed4c9cb2c826
+7,Mimi,laugh,Stop counting! That tickles!,007_Mimi_laugh.mp3,2.85,6e5b995899bc22030197
+8,Mimi,shy,I'm only standing on my toes.,008_Mimi_shy.mp3,2.02,8e39a5d29b4978db2e09
+9,Mimi,sad,It's the same old crown.,009_Mimi_sad.mp3,1.9,429d434169f78af4bcc0
+10,Mimi,happy,I'll help you a little. It's purple.,010_Mimi_happy.mp3,2.12,7f041f9d77cbc7a7e776
+11,Mimi,surprised,"No, it is not!",011_Mimi_surprised.mp3,1.22,d9053f0af4ab4d451a25
+12,Mimi,proud,And it flutters. It goes like this.,012_Mimi_proud.mp3,2.31,b261ce6da048be0c7b3b
+13,Mimi,sad,Wait! It's not a butterfly!,013_Mimi_sad.mp3,2.37,fd928084ed4287ca8af4
+14,Mimi,sad,"Not now, Ollie. I'm waiting for everyone to look.",014_Mimi_sad.mp3,3.28,eaf869ad630059e992e7
+15,Mimi,excited,"Everybody, look at me. Look really hard!",015_Mimi_excited.mp3,2.67,ca5eac534c39043e12df
+16,Mimi,sad,The same?,016_Mimi_sad.mp3,0.9,713c12b0f4566a0f0600
+17,Mimi,sad,I got up so early to tie it.,017_Mimi_sad.mp3,2.4,fba1f68aff19558980e8
+18,Mimi,sad,Nobody sees me at all.,018_Mimi_sad.mp3,1.75,cecb7c3fcc8b9cd5c5c6
+19,Mimi,sad,I think I'll go home.,019_Mimi_sad.mp3,1.36,aadb6eda69226681c022
+20,Mimi,surprised,You see it?,020_Mimi_surprised.mp3,0.7,60a31c103bab96a494d2
+21,Mimi,surprised,Oh! My bow is behind me!,021_Mimi_surprised.mp3,2.11,21cc13bca4cd51998185
+22,Mimi,laugh,I can't even see it myself!,022_Mimi_laugh.mp3,2.47,101b1a5c8a1e10d070f5
+23,Mimi,happy,Like this?,023_Mimi_happy.mp3,0.84,8eea751d3964bfd1ad88
+24,Mimi,kind,And I should've just told you.,024_Mimi_kind.mp3,1.72,8e06155e62764a1fac56
+25,Mimi,curious,"Hold on. Ollie, what did you want to tell me?",025_Mimi_curious.mp3,2.92,53bcac66f4ab3e192f66
+26,Mimi,surprised,When did you see it?,026_Mimi_surprised.mp3,1.19,91dbc71875251c2c523f
+27,Mimi,surprised,The flower on your cap? Was it there all along?,027_Mimi_surprised.mp3,3.22,fdc67a6c802530bc0925
+28,Mimi,sad,I was so busy waiting to be seen...,028_Mimi_sad.mp3,2.45,3160a3c1c3ed32c48f7a
+29,Mimi,sorry,"...that I never looked at you. I'm sorry, Ollie.",029_Mimi_sorry.mp3,3.16,91f05a900e424e9b6904
+30,Mimi,kind,Thank you. It's the prettiest flower ever.,030_Mimi_kind.mp3,3.01,edcacade0d06aa32a5b3
+31,Mimi,surprised,"Yes, there is! Your star sticker!",031_Mimi_surprised.mp3,2.67,373d61de922363af2901
+32,Mimi,happy,"From now on, I'll keep an eye on everyone.",032_Mimi_happy.mp3,2.69,c7686c822c0e688d3c7a
+33,Mimi,laugh,Of course. Four friends!,033_Mimi_laugh.mp3,2.83,24dc4075a002defcea0a
+34,Mimi,cheer,Everybody spin! Yay!,034_Mimi_cheer.mp3,2.48,83f4f0a0cc115763094c
+35,Toby1x,sad,Where did my star sticker go?,035_Toby1x_sad.mp3,1.97,0b659994dce10f5c95a6
+36,Toby1x,sad,I did. I looked everywhere I can see.,036_Toby1x_sad.mp3,2.84,52de33cffa7934bbb18b
+37,Toby1x,excited,I know! I know!,037_Toby1x_excited.mp3,1.32,45086a4442f29d2c1835
+38,Toby1x,excited,You washed your face!,038_Toby1x_excited.mp3,1.39,c63e3cfccd4f2d159e82
+39,Toby1x,excited,Purple! My jacket is purple!,039_Toby1x_excited.mp3,2.21,e87611864575200de011
+40,Toby1x,excited,Let's find the butterfly!,040_Toby1x_excited.mp3,1.58,47f3462796d09796d4c5
+41,Toby1x,happy,The same old Mimi. As cute as always.,041_Toby1x_happy.mp3,2.55,aed2b96714f7f8b6e8c7
+42,Toby1x,excited,A bow! A great big purple bow!,042_Toby1x_excited.mp3,2.88,4a0ed4e4cfb6bfe2d58c
+43,Toby1x,excited,It really does flutter!,043_Toby1x_excited.mp3,1.63,cdaf9fa81e35abf43944
+44,Toby1x,sad,There's nothing behind me.,044_Toby1x_sad.mp3,1.68,a81f775dacf4f8c7a5f5
+45,Toby1x,surprised,What? It was on my own back?,045_Toby1x_surprised.mp3,2.16,2bc74ddbb05dd2e62cf2
+46,Toby1x,excited,Good thing I have friends to look for me!,046_Toby1x_excited.mp3,1.85,bde54a59b60ef5b7cfa3
+47,Toby1x,cheer,Everybody spin! Yay!,047_Toby1x_cheer.mp3,2.21,43367ef87f2413f044f4
+48,Fufu,curious,Did you look in your pocket?,048_Fufu_curious.mp3,1.23,a081aa4724f91e3898d5
+49,Fufu,happy,"Hi, Mimi!",049_Fufu_happy.mp3,0.82,5c67e26dd4cd74a4a29c
+50,Fufu,proud,I've got it. You grew taller.,050_Fufu_proud.mp3,2.11,98d01469da523a693ab5
+51,Fufu,curious,So the new thing is... Toby's jacket?,051_Fufu_curious.mp3,2.87,25b234621d2f8a512ebc
+52,Fufu,curious,Where's the butterfly? I don't see one.,052_Fufu_curious.mp3,2.31,e67030ce9c51f62dba64
+53,Fufu,curious,I am looking. My eyes are getting dry.,053_Fufu_curious.mp3,2.69,f94957e2a418db24e956
+54,Fufu,surprised,Wait! Stop right there!,054_Fufu_surprised.mp3,1.54,66fd6f1a242e57e514fa
+55,Fufu,laugh,You were facing us the whole time!,055_Fufu_laugh.mp3,2.94,be453620a89cccc58fd8
+56,Fufu,sorry,"Sorry, Mimi. I should've looked all around.",056_Fufu_sorry.mp3,2.74,10477b3a23b956376459
+57,Fufu,excited,Now let's all turn around!,057_Fufu_excited.mp3,1.69,6f779edef4b0dc4eaba5
+58,Fufu,proud,"Behind me is a stripy, fluffy tail!",058_Fufu_proud.mp3,2.57,87935d3d6b9481828fa8
+59,Fufu,cheer,Everybody spin! Yay!,059_Fufu_cheer.mp3,2.17,a17170a068c0a5a247bf
+60,Fufu,happy,"Today I learned about seeing each other. If we want friends to see us, we look at them, too!",060_Fufu_happy.mp3,5.19,fce721df3eb6403fee36
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"The wind blows, and the ribbon waves softly. We say it...?",062_Fufu_curious.mp3,3.88,8530cd543d618763928c
+63,Fufu,neutral,Flutters.,063_Fufu_neutral.mp3,0.79,ec4f6bf196eb65e7ae53
+64,Fufu,curious,You can't see it until you turn around. It's right...?,064_Fufu_curious.mp3,2.81,17f5295a0e086536c99e
+65,Fufu,neutral,Behind you.,065_Fufu_neutral.mp3,0.85,dce68153e62aa78f1923
+66,Fufu,curious,"Your friend looks at you, and you look at your friend. You...?",066_Fufu_curious.mp3,3.64,c34fd0b1e5fae3568f94
+67,Fufu,neutral,See each other.,067_Fufu_neutral.mp3,0.99,de7bdb661eb73f7223c9
+68,Kiki,curious,Different? Let me see.,068_Kiki_curious.mp3,1.91,d041eb47a7a9ea5d0ae0
+69,Kiki,curious,"Longer whiskers? One, two, three...",069_Kiki_curious.mp3,3.81,84166964f3f8a49f9e13
+70,Kiki,excited,The crown! It's a new crown!,070_Kiki_excited.mp3,2.47,24f7219d9a61429c06ff
+71,Kiki,curious,Purple and fluttery. A butterfly!,071_Kiki_curious.mp3,3.03,2d0b3cf33cbf0a2b8b97
+72,Kiki,curious,I see Mimi. Just Mimi.,072_Kiki_curious.mp3,2.23,3af3345590f362280a83
+73,Kiki,surprised,"Mimi, behind you!",073_Kiki_surprised.mp3,1.62,865707a27b54a2bc1f1e
+74,Kiki,happy,Turn around again. We want to see!,074_Kiki_happy.mp3,2.3,ea58f811403c9a77d288
+75,Kiki,curious,So not one of us saw it?,075_Kiki_curious.mp3,1.76,0b0cf4318b5e866975f0
+76,Kiki,proud,Behind me is a curly tail!,076_Kiki_proud.mp3,2.23,894e636e1289c4e69656
+77,Kiki,laugh,"You looked everywhere, except where you can't see!",077_Kiki_laugh.mp3,3.95,22df1e1f2e109b3481a4
+78,Kiki,cheer,Everybody spin! Yay!,078_Kiki_cheer.mp3,2.41,651a36ace9224ca93316
+79,Ollie,shy,"I think, on your ba...",079_Ollie_shy.mp3,1.56,e663e68f509e7901a307
+80,Ollie,shy,"Um, I can see it. It's on your ba...",080_Ollie_shy.mp3,3.02,529460850a16c5dec9b3
+81,Ollie,kind,"Mimi, there's something I want to tell you.",081_Ollie_kind.mp3,2.52,f3a025e8b54c5f877787
+82,Ollie,shy,Oh. Okay.,082_Ollie_shy.mp3,1.5,56a9ea417f5ea2572f33
+83,Ollie,shy,I wanted to say... I love your bow.,083_Ollie_shy.mp3,2.85,5a9bb585dad0b2c41b0e
+84,Ollie,happy,This morning. I was walking right behind you.,084_Ollie_happy.mp3,2.92,aaabc7d60cfb7ebe135a
+85,Ollie,shy,So I picked you a flower. It's the same color.,085_Ollie_shy.mp3,3.63,c5a7aaaa0dd1b0e45510
+86,Ollie,happy,The whole time.,086_Ollie_happy.mp3,1.34,8b6d22d48c6a4a8c7d69
+87,Ollie,kind,That's okay. We see each other now.,087_Ollie_kind.mp3,2.47,d4245b6260ae2ecab05a
+88,Ollie,curious,What about me? Is there anything behind me?,088_Ollie_curious.mp3,2.65,b27f0ac2e1f3883194fc
