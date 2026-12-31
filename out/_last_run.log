@@ -296,8 +296,8 @@ new-year-market-en lines 110 generated 0 errors 0
 new-year-market-fix-en lines 5 generated 0 errors 0
 new-year-market-fix-th lines 6 generated 0 errors 0
 new-year-market-th lines 110 generated 0 errors 0
-no-heart-en lines 87 generated 86 errors 0
-no-heart-th lines 87 generated 86 errors 0
+no-heart-en lines 87 generated 0 errors 0
+no-heart-th lines 87 generated 0 errors 0
 no-mustache-en lines 82 generated 0 errors 0
 no-mustache-th lines 82 generated 0 errors 0
 nose-guest-en lines 89 generated 0 errors 0
@@ -575,3 +575,4 @@ workout-tour-thailand-en lines 46 generated 0 errors 0
 workout-tour-thailand-th lines 46 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
 yawn-chain-th lines 82 generated 0 errors 0
+search: voices 201 tested 0

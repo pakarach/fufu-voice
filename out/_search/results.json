@@ -1,4 +1,7180 @@
 {
- "log": [],
- "items": []
+ "log": [
+  {
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "title": "คุณลุง",
+    "language": "th"
+   },
+   "status": 200
+  },
+  {
+   "q": {
+    "title": "ผู้ใหญ่ใจดี",
+    "language": "th"
+   },
+   "status": 200
+  }
+ ],
+ "items": [
+  {
+   "id": "acc8237220d8470985ec9be6c4c480a9",
+   "title": "Hatsune Miku (Text To Speech)",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "energetic",
+    "cheerful",
+    "bright",
+    "friendly",
+    "anime",
+    "Virtual Idol"
+   ],
+   "languages": [
+    "es",
+    "en"
+   ],
+   "task_count": 1086210,
+   "like_count": 7796,
+   "desc": "A vibrant and cheerful young male voice with an energetic, melodic tone. Its high energy and friendly delivery make it well-suited for upbeat characters or digital personalities.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "e69b78469f5646cfa217b4a4243552d4",
+   "title": "Isagi ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "enthusiastic",
+    "anime",
+    "Japanese"
+   ],
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "task_count": 668736,
+   "like_count": 460,
+   "desc": "A passionate striker ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c85fb11f91f84312a4bd16756f298ae2",
+   "title": "GOJO ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "confident",
+    "dramatic",
+    "anime",
+    "gaming",
+    "Arrogant"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 436361,
+   "like_count": 1411,
+   "desc": "Yaiomo ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6c8645b95abb44e0b9095ae3b241e4cc",
+   "title": "Goku",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "confident",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 337308,
+   "like_count": 907,
+   "desc": "An energetic and confident male voice with a youthful, heroic tone ideal for anime or video game characters. The delivery is dynamic and enthusiastic, perfectly capturing the spirit of a motivated war",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "22817a451cd04d1187465a85d7232b7c",
+   "title": "Gojo gojo",
+   "tags": [
+    "male",
+    "middle-aged",
+    "anime",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "serious",
+    "authoritative",
+    "cinematic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 332505,
+   "like_count": 836,
+   "desc": " Cursed Technique Amplification: Blue and Cursed Technique Reversal: Red to create imaginary mass imaginary technique \"hollow purple\"",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "5ecfe7af665448bc9adc53047b7ed3cd",
+   "title": "Gojo Satoru English Dub",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "social-media",
+    "authoritative",
+    "confident",
+    "energetic",
+    "anime",
+    "Commanding"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 211682,
+   "like_count": 432,
+   "desc": "Follow RoyDMedia on Tiktok",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "d34183dcf4a041f5a82aa3dd19644329",
+   "title": "Naruto",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "raspy",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 204966,
+   "like_count": 496,
+   "desc": "A high-energy, youthful male voice with a distinctive raspy quality and an enthusiastic, determined tone. It is well-suited for anime-style character performances and high-intensity storytelling.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "265ee53e0b6d4a2ab028ca1ff1dd94d0",
+   "title": "Subaru ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "dramatic",
+    "energetic",
+    "expressive",
+    "anime",
+    "cinematic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 204313,
+   "like_count": 546,
+   "desc": "A young male voice with a highly emotional, intense, and dramatic delivery. He sounds desperate and strained, making it ideal for high-stakes character acting or cinematic scenes.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "89e9fdb88a924bb68fb95ce4b746f888",
+   "title": "Mortal Combat ",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "deep",
+    "raspy",
+    "energetic",
+    "dramatic",
+    "gaming",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 189910,
+   "like_count": 340,
+   "desc": "A deep, raspy male voice with an energetic and dramatic flair, ideal for intense character roles. This voice has a cinematic quality suitable for gaming and anime.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "d1a1a920956c40c0bac4ef6a92c92a20",
+   "title": "Tokai Teio",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "high",
+    "energetic",
+    "enthusiastic",
+    "animated",
+    "playful",
+    "anime"
+   ],
+   "languages": [
+    "ja",
+    "zh",
+    "en"
+   ],
+   "task_count": 176172,
+   "like_count": 532,
+   "desc": "hachimi",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "7a1fb7ae8aa04fe1a5f9f63bd247d43b",
+   "title": "Satoru Gojo",
+   "tags": [
+    "male",
+    "middle-aged",
+    "gojo",
+    "Jujutsu Kaisen",
+    "character-voice",
+    "entertainment",
+    "smooth",
+    "confident",
+    "playful",
+    "anime",
+    "energetic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 154893,
+   "like_count": 279,
+   "desc": "Gojo ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "3e980ea8a3b54d02a1fd8af08e46d66a",
+   "title": "Ksia2 ",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "character",
+    "gaming",
+    "anime",
+    "dramatic",
+    "confident",
+    "crisp",
+    "angry"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 148265,
+   "like_count": 151,
+   "desc": "A vibrant male voice, perfect for conveying high energy, excitement, and dramatic character portrayals.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "a6e0107fbef440cdb955646fb58cfe5a",
+   "title": "Natsuki subaru ",
+   "tags": [
+    "male",
+    "young",
+    "Subaru",
+    "Rezero",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "anime",
+    "gaming",
+    "expressive"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 132685,
+   "like_count": 224,
+   "desc": "Subaru is a confident guy in a parallel universe. ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "08bb07f501544610aeb0d225c81a54fa",
+   "title": "Goku",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "confident",
+    "anime",
+    "Goku"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 122222,
+   "like_count": 289,
+   "desc": "Hey, it’s me Goku!",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "56ca2909d9de418ebd3940fb8b475221",
+   "title": "Yuji",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "narration",
+    "deep",
+    "raspy",
+    "serious",
+    "dramatic",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 117271,
+   "like_count": 437,
+   "desc": "A serious young male voice with a deep and slightly raspy quality, conveying intense determination and a brooding atmosphere. This voice is well-suited for dramatic characters, storytelling, or cinema",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "9246d9ab481b48089f7dc7ac03e325bc",
+   "title": "ICHIGO",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "confident",
+    "animated",
+    "Heroic",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 114235,
+   "like_count": 247,
+   "desc": "An energetic and determined young male voice, ideal for heroic character roles. The delivery is clear, expressive, and confident, making it a great fit for anime or gaming content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "83c19893c4974594839bd2d101b1fd66",
+   "title": "Pretty girl",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "social-media",
+    "conversational",
+    "clear",
+    "expressive",
+    "anime",
+    "Youthful"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 96874,
+   "like_count": 860,
+   "desc": "A young female voice with a clear, youthful tone and a casual, conversational delivery. The voice is expressive and well-suited for character roles or social media content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "633aed63573a4fe7ba4c2ba8c410a0e2",
+   "title": "Yuta",
+   "tags": [
+    "female",
+    "middle-aged",
+    "friendly",
+    "anime",
+    "character-voice",
+    "low",
+    "serious",
+    "authoritative",
+    "dramatic",
+    "smooth",
+    "Villainous"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 94714,
+   "like_count": 434,
+   "desc": "A serious and authoritative middle-aged male voice with a low, smooth tone. The delivery is measured and intense, making it ideal for dramatic characters or serious narration.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "5a8e46f1b94c4351aebb8a66b113cec5",
+   "title": "DIO",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "dynamic",
+    "authoritative",
+    "expressive",
+    "animated",
+    "character",
+    "husky",
+    "energetic",
+    "confident",
+    "dramatic",
+    "anime",
+    "playful"
+   ],
+   "languages": [
+    "zh",
+    "en",
+    "ja"
+   ],
+   "task_count": 90864,
+   "like_count": 372,
+   "desc": "Road Roller Da!",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "5a989a2c6f284d87b83b9c2fcf0deeb1",
+   "title": "Luffy",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "confident",
+    "expressive",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 90452,
+   "like_count": 177,
+   "desc": "This is an energetic and youthful male voice with a defiant, passionate tone typical of an action-oriented character. It features a bright and dynamic range, making it well-suited for high-energy perf",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "f5edd417735d4c58b22c5369114acc51",
+   "title": "zkush edit ",
+   "tags": [
+    "female",
+    "middle-aged",
+    "deep",
+    "high",
+    "character-voice",
+    "entertainment",
+    "cheerful",
+    "animated",
+    "expressive",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 87760,
+   "like_count": 129,
+   "desc": "Zkush scream editing for watermark ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "864f0f865c95471cba4a82f8e99e43f2",
+   "title": "Bocchi ",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "medium",
+    "smooth",
+    "animated",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 86371,
+   "like_count": 184,
+   "desc": "Bocchi from BOCCHI THE ROCK!",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "56e72b73664c4f2da594b5344ab1b71b",
+   "title": "Ken kaneki",
+   "tags": [
+    "neutral",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "dark",
+    "dramatic",
+    "expressive",
+    "mysterious",
+    "authoritative",
+    "storytelling",
+    "character",
+    "measured",
+    "male",
+    "middle-aged",
+    "young",
+    "anime"
+   ],
+   "languages": [
+    "en",
+    "ja"
+   ],
+   "task_count": 84872,
+   "like_count": 334,
+   "desc": "若く中性的な声で、物語やドラマチックな役に最適です。",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "1df12c4bb692423283fde2bdc7f84093",
+   "title": "Cute anime girl",
+   "tags": [
+    "young",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "medium",
+    "bright",
+    "soft",
+    "clear",
+    "expressive",
+    "animated",
+    "playful",
+    "anime",
+    "friendly",
+    "female",
+    "neutral"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 79426,
+   "like_count": 358,
+   "desc": "A cute, young, and conversational voice, perfect for engaging content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "f4594f5451c048fe85841c94e879a940",
+   "title": "scream",
+   "tags": [
+    "female",
+    "old",
+    "expressive",
+    "angry",
+    "fast",
+    "energetic",
+    "dark",
+    "character-voice",
+    "high",
+    "dramatic",
+    "anime",
+    "gaming",
+    "Screaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 79314,
+   "like_count": 181,
+   "desc": "metal screams",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "706938d2f5d54b1aa01c182cc23e6c1a",
+   "title": "Deku",
+   "tags": [
+    "female",
+    "middle-aged",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "clear",
+    "storytelling",
+    "cinematic",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 76523,
+   "like_count": 283,
+   "desc": "A young male voice with an energetic and enthusiastic tone, ideal for storytelling or character-driven narration. The delivery is clear, confident, and engaging, making it suitable for dynamic content",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b1d5b2071ce3450b8f497cca90b78061",
+   "title": "TOJI",
+   "tags": [
+    "male",
+    "middle-aged",
+    "deep",
+    "anime",
+    "narration",
+    "calm",
+    "professional",
+    "serious",
+    "authoritative",
+    "clear",
+    "Anime Style"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 76287,
+   "like_count": 250,
+   "desc": "A calm and professional male voice with a serious, authoritative tone and clear articulation. It projects a sense of maturity and reliability, making it well-suited for narration or character roles.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "78fd23c95bc1465ea6bb421530f49afa",
+   "title": "Kasane Teto",
+   "tags": [
+    "female",
+    "young",
+    "entertainment",
+    "character-voice",
+    "bright",
+    "energetic",
+    "expressive",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 70357,
+   "like_count": 126,
+   "desc": "A youthful and energetic female voice with a bright, expressive tone suitable for singing and character performances. It has a cheerful and animated quality often found in anime-style content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "9ede0b9395994e4fa2c33fa2f9ece284",
+   "title": "Deku",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "anime",
+    "gaming",
+    "dramatic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 65610,
+   "like_count": 195,
+   "desc": "Symbol of hope and a Student at U.A High!",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "81bae5c77dd0412faefcef8e3d640dbe",
+   "title": "Hatsune Miku",
+   "tags": [
+    "neutral",
+    "young",
+    "Miku",
+    "Hatsune",
+    "Vocaloid",
+    "character-voice",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "anime",
+    "Japanese Accent"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 65069,
+   "like_count": 274,
+   "desc": "A youthful and high-pitched female voice with a distinctive Japanese accent. It has a bright, energetic, and playful quality, making it ideal for anime-style characters or entertainment content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c5c189e05ea44de3938508f7398ee02d",
+   "title": "Bakugo",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "gaming",
+    "anime",
+    "confident",
+    "angry",
+    "energetic",
+    "Aggressive"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 64530,
+   "like_count": 177,
+   "desc": "A young male voice with an arrogant and confrontational tone, perfectly suited for aggressive character roles in competitive or dramatic settings.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "7a18a1851d2649108c48ec9f2c80eb2c",
+   "title": "Dramatic Character Male",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "narration",
+    "entertainment",
+    "deep",
+    "low",
+    "dark",
+    "measured",
+    "dynamic",
+    "professional",
+    "serious",
+    "confident",
+    "authoritative",
+    "dramatic",
+    "expressive",
+    "advertisement",
+    "conversational",
+    "educational",
+    "social-media",
+    "middle-aged",
+    "young",
+    "female",
+    "neutral",
+    "bright",
+    "angry",
+    "storytelling",
+    "animated",
+    "announcer",
+    "breathy",
+    "cheerful",
+    "cinematic",
+    "character",
+    "coach",
+    "energetic",
+    "crisp",
+    "calm",
+    "warm",
+    "clear",
+    "anime",
+    "slow",
+    "smooth",
+    "soft",
+    "teacher",
+    "radio",
+    "raspy",
+    "relaxed",
+    "sad",
+    "narrative",
+    "neutral-tone",
+    "playful",
+    "medium",
+    "high",
+    "mysterious",
+    "monotone",
+    "intimate",
+    "gentle",
+    "host",
+    "gaming",
+    "fast",
+    "friendly",
+    "documentary",
+    "empathetic",
+    "sexy",
+    "enthusiastic",
+    "podcast",
+    "husky"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 63648,
+   "like_count": 1048,
+   "desc": "A deep and commanding male voice, perfect for dramatic narration, character roles, or intense storytelling.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "4814eb73bbc742079b8de74bf1fca14f",
+   "title": "Goku",
+   "tags": [
+    "male",
+    "middle-aged",
+    "hey i am goku",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "confident",
+    "dramatic",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 63568,
+   "like_count": 157,
+   "desc": "hey its me goku",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ef685bb74ebf4df1ba272c1fea7b8fab",
+   "title": "Goku",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "cheerful",
+    "confident",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 62187,
+   "like_count": 91,
+   "desc": "A high-energy, youthful male voice with an enthusiastic and cheerful tone, characteristic of an iconic anime hero.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b870ad2fc0a441299376e079f4edf5ea",
+   "title": "Megumi ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "anime",
+    "storytelling",
+    "deep",
+    "low",
+    "soft"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 60956,
+   "like_count": 224,
+   "desc": "Low, calm male voice. Emotionally reserved. Slightly tired tone. Speaks in a flat, monotone way with subtle sarcasm. Not expressive. Not cheerful. Minimal energy.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "0d59b5f2005f4be2aee26d795580968c",
+   "title": "Naoya",
+   "tags": [
+    "male",
+    "middle-aged",
+    "social-media",
+    "soft",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "smooth",
+    "confident",
+    "playful",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 59140,
+   "like_count": 150,
+   "desc": "ZENINN\r\nNaoya english",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b70e5f4d550647eb9927359d133c8e3a",
+   "title": "Sangonomiya Kokomi",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "soft",
+    "calm",
+    "anime",
+    "gaming",
+    "Strategic",
+    "Fantasy"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 58389,
+   "like_count": 705,
+   "desc": "A soft and calm young female voice with an authoritative yet gentle tone. Her delivery is measured and intelligent, well-suited for fantasy characters or strategic roles.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "35f5411e79074f72bc114e30ca1c9593",
+   "title": "Rudeus Greyrat",
+   "tags": [
+    "female",
+    "middle-aged",
+    "calm",
+    "friendly",
+    "anime",
+    "character",
+    "character-voice",
+    "narration",
+    "smooth",
+    "measured",
+    "professional",
+    "Intellectual"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 57272,
+   "like_count": 69,
+   "desc": "A smooth and articulate male voice with a calm, intellectual tone and a measured pace. It features a slightly mysterious and sophisticated quality suitable for character roles or narrative storytellin",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "20d5ae5e1eb342a990a7e88a8a90fa4f",
+   "title": "vegeta",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "deep",
+    "energetic",
+    "confident",
+    "dramatic",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 56722,
+   "like_count": 135,
+   "desc": "hey kakarot",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "59de2c5351de497b9cb0ec1537a8f2a9",
+   "title": "scream",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "dynamic",
+    "energetic",
+    "dramatic",
+    "angry",
+    "expressive",
+    "husky",
+    "medium",
+    "authoritative",
+    "clear",
+    "animated",
+    "character",
+    "confident",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 54186,
+   "like_count": 100,
+   "desc": "This middle-aged male voice is highly dynamic and expressive, perfect for conveying anger, excitement, and dramatic tension.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "4a5f8004dee74b6aba659e477790e2eb",
+   "title": "Ryomen sukuna",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "dark",
+    "dramatic",
+    "authoritative",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 50232,
+   "like_count": 54,
+   "desc": "I am the king of curses kneel before me",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ad3dd0a3b43a45e8b519c27e75d7f04d",
+   "title": "luffy",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "energetic",
+    "raspy",
+    "expressive",
+    "anime",
+    "gaming",
+    "Heroic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 50159,
+   "like_count": 104,
+   "desc": "A high-energy, youthful male voice with a determined and heroic tone, characteristic of an anime protagonist. It features a slightly raspy quality and expressive delivery, making it ideal for characte",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ef263229a46a4d41a231cd99adc44ef3",
+   "title": "Bachira",
+   "tags": [
+    "male",
+    "conversational",
+    "character-voice",
+    "entertainment",
+    "medium",
+    "energetic",
+    "dynamic",
+    "friendly",
+    "expressive",
+    "animated",
+    "storytelling",
+    "character",
+    "playful",
+    "clear",
+    "middle-aged",
+    "social-media",
+    "anime",
+    "old"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 50062,
+   "like_count": 134,
+   "desc": "Blue lock For edits Bachira vision",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "5c8dc6a69c0b4edfb32634db6384bf34",
+   "title": "Warm Storyteller",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "entertainment",
+    "educational",
+    "warm",
+    "clear",
+    "calm",
+    "measured",
+    "storytelling",
+    "narrative",
+    "professional",
+    "friendly",
+    "expressive",
+    "advertisement",
+    "character-voice",
+    "conversational",
+    "social-media",
+    "angry",
+    "animated",
+    "announcer",
+    "anime",
+    "authoritative",
+    "breathy",
+    "bright",
+    "character",
+    "crisp",
+    "cheerful",
+    "confident",
+    "coach",
+    "dynamic",
+    "dark",
+    "deep",
+    "cinematic",
+    "dramatic",
+    "empathetic",
+    "energetic",
+    "fast",
+    "gentle",
+    "host",
+    "gaming",
+    "enthusiastic",
+    "high",
+    "husky",
+    "intimate",
+    "low",
+    "medium",
+    "monotone",
+    "mysterious",
+    "neutral-tone",
+    "playful",
+    "podcast",
+    "radio",
+    "raspy",
+    "sad",
+    "relaxed",
+    "sexy",
+    "slow",
+    "serious",
+    "smooth",
+    "soft",
+    "documentary",
+    "teacher"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 48583,
+   "like_count": 401,
+   "desc": "A clear and warm male voice perfect for narrating engaging stories and informative content with a measured and friendly tone.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6370f5a58cea4ef29dd7869b2ed1e170",
+   "title": "Kagamine rin 2.0",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "high",
+    "entertainment",
+    "bright",
+    "energetic",
+    "expressive",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "ja",
+    "en",
+    "es"
+   ],
+   "task_count": 47967,
+   "like_count": 443,
+   "desc": "Holaaa soy kagamine rin ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "e317991d7db24700a1d4b5b1581e6f49",
+   "title": "Lelouch ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "authoritative",
+    "dramatic",
+    "energetic",
+    "anime",
+    "Villainous"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 46292,
+   "like_count": 74,
+   "desc": "Lelouch Vi Britannia Commands you, Subscribe... To The Soundtracks ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c2536221a1c141ceae2d11fe15503858",
+   "title": "Shinobu",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "high",
+    "soft",
+    "gentle",
+    "anime",
+    "mysterious"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 45751,
+   "like_count": 301,
+   "desc": "Insect Hashira ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "e2aca309f2cd450c9b7b0857b1f420cc",
+   "title": "Sukuna ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "calm",
+    "deep",
+    "smooth",
+    "confident",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 44024,
+   "like_count": 129,
+   "desc": "A smooth and collected young male voice with a calm, confident tone, well-suited for anime characters or engaging narration.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "8aa3034182ba4d33b1efe7f3d2e01662",
+   "title": "Dynamic Russian Narrator",
+   "tags": [
+    "sexy",
+    "deep",
+    "high",
+    "warm",
+    "smooth",
+    "breathy",
+    "dark",
+    "soft",
+    "low",
+    "medium",
+    "bright",
+    "raspy",
+    "husky",
+    "serious",
+    "cheerful",
+    "friendly",
+    "professional",
+    "dynamic",
+    "measured",
+    "slow",
+    "fast",
+    "relaxed",
+    "calm",
+    "energetic",
+    "enthusiastic",
+    "confident",
+    "gentle",
+    "authoritative",
+    "empathetic",
+    "playful",
+    "crisp",
+    "angry",
+    "mysterious",
+    "sad",
+    "dramatic",
+    "intimate",
+    "expressive",
+    "neutral-tone",
+    "animated",
+    "monotone",
+    "narrative",
+    "storytelling",
+    "character",
+    "host",
+    "announcer",
+    "anime",
+    "radio",
+    "cinematic",
+    "gaming",
+    "coach",
+    "teacher",
+    "documentary",
+    "podcast",
+    "entertainment",
+    "advertisement",
+    "educational",
+    "social-media",
+    "character-voice",
+    "narration",
+    "conversational",
+    "middle-aged",
+    "old",
+    "young",
+    "neutral",
+    "female",
+    "male"
+   ],
+   "languages": [
+    "ru",
+    "en"
+   ],
+   "task_count": 43924,
+   "like_count": 729,
+   "desc": "This fast-paced Russian voice delivers clear and informative content, ideal for various educational or documentary purposes.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "0a20936e80a647058a2f275e9e3d605f",
+   "title": "MISA MISA",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "bright",
+    "soft",
+    "high",
+    "energetic",
+    "entertainment",
+    "expressive",
+    "dramatic",
+    "cheerful",
+    "animated",
+    "anime",
+    "storytelling",
+    "clear",
+    "medium",
+    "Vibrant"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 43321,
+   "like_count": 315,
+   "desc": "A youthful and expressive female voice with a wide emotional range, transitioning from energetic and cheerful to dramatic and pleading. It features a clear, medium-pitched tone suitable for anime-styl",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "8cffe29b0d134d7180f1bf571121e552",
+   "title": "Goku Black ",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "deep",
+    "raspy",
+    "authoritative",
+    "dramatic",
+    "anime",
+    "Villain"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 43190,
+   "like_count": 102,
+   "desc": "A deep, authoritative male voice with a menacing and arrogant tone, perfect for a powerful villain. It features a raspy, cinematic quality that conveys divine superiority and dramatic intensity.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6be0f2ba5c4c4d01a7deb2dcf07c1ba4",
+   "title": "Toji",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "social-media",
+    "friendly",
+    "clear",
+    "playful",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 41309,
+   "like_count": 64,
+   "desc": "Who is megumi",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ab81a26cbb84406b90f8b6e42a119b36",
+   "title": "DanTDM",
+   "tags": [
+    "male",
+    "young",
+    "entertainment",
+    "social-media",
+    "narration",
+    "enthusiastic",
+    "friendly",
+    "expressive",
+    "animated",
+    "clear",
+    "smooth",
+    "storytelling",
+    "dynamic",
+    "crisp",
+    "confident",
+    "angry",
+    "anime",
+    "announcer",
+    "authoritative",
+    "breathy",
+    "coach",
+    "cheerful",
+    "calm",
+    "bright",
+    "character",
+    "cinematic",
+    "empathetic",
+    "documentary",
+    "dark",
+    "deep",
+    "dramatic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 40251,
+   "like_count": 82,
+   "desc": "A Popular and OG Minecraft YouTuber.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "eb4eae3ed55449fc82164ca8b47c944d",
+   "title": "Rukia",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "soft",
+    "bright",
+    "warm",
+    "medium",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "anime",
+    "high",
+    "angry"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 39998,
+   "like_count": 115,
+   "desc": "Bleach",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "538c5253ab3f47eb93df3ce246cc9fca",
+   "title": "Pomni",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "medium",
+    "expressive",
+    "character",
+    "breathy",
+    "husky",
+    "energetic",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 39320,
+   "like_count": 172,
+   "desc": "A youthful and expressive male voice featuring a slightly raspy, breathy quality. This versatile voice is ideal for dynamic character roles in gaming and animation, capable of conveying deep emotion a",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6d03aa3a23d64e8097a14d6883e1be1e",
+   "title": "Eren yeager",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "energetic",
+    "dramatic",
+    "angry",
+    "raspy",
+    "anime",
+    "Gritty"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 38586,
+   "like_count": 172,
+   "desc": "Eren type shi",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6ab4c6b0f37f4243a99046478647be94",
+   "title": "Jade",
+   "tags": [
+    "female",
+    "middle-aged",
+    "conversational",
+    "narration",
+    "character-voice",
+    "social-media",
+    "educational",
+    "advertisement",
+    "entertainment",
+    "deep",
+    "low",
+    "medium",
+    "high",
+    "soft",
+    "bright",
+    "warm",
+    "dark",
+    "raspy",
+    "smooth",
+    "breathy",
+    "husky",
+    "energetic",
+    "calm",
+    "relaxed",
+    "fast",
+    "slow",
+    "measured",
+    "dynamic",
+    "sexy",
+    "friendly",
+    "professional",
+    "serious",
+    "cheerful",
+    "enthusiastic",
+    "confident",
+    "authoritative",
+    "gentle",
+    "empathetic",
+    "playful",
+    "dramatic",
+    "intimate",
+    "mysterious",
+    "sad",
+    "angry",
+    "clear",
+    "crisp",
+    "neutral-tone",
+    "expressive",
+    "monotone",
+    "animated",
+    "storytelling",
+    "narrative",
+    "character",
+    "anime",
+    "announcer",
+    "host",
+    "teacher",
+    "coach",
+    "radio",
+    "podcast",
+    "gaming",
+    "cinematic",
+    "documentary",
+    "Persuasive"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 38002,
+   "like_count": 545,
+   "desc": "Jade from Honkai: Star Rail",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ae90570e089f410ca8a8ed3672f235ea",
+   "title": "Johnny Joestar",
+   "tags": [
+    "male",
+    "young",
+    "medium",
+    "high",
+    "low",
+    "character-voice",
+    "energetic",
+    "dramatic",
+    "animated",
+    "gaming",
+    "anime",
+    "Aggressive"
+   ],
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "task_count": 37423,
+   "like_count": 108,
+   "desc": "JJBA voice test (might sound wierd)",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c658e20af0364df6b73bdcef998b6a8b",
+   "title": "naruto",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "raspy",
+    "animated",
+    "expressive",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 37057,
+   "like_count": 10,
+   "desc": "This is a youthful and energetic male voice with a distinctive raspy quality, perfect for high-energy character roles. It sounds enthusiastic and animated, capturing the spirit of an adventurous anime",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "263d56d0e9884473aa2921cc36f51736",
+   "title": "atomic watermark",
+   "tags": [
+    "male",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "raspy",
+    "husky",
+    "energetic",
+    "dynamic",
+    "confident",
+    "expressive",
+    "animated",
+    "character",
+    "young",
+    "narration",
+    "professional",
+    "anime",
+    "old"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 36105,
+   "like_count": 29,
+   "desc": "water mark",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "9d9c98c6f0b0473d90e43cc30c1205d5",
+   "title": "Geto",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "dark",
+    "smooth",
+    "authoritative",
+    "mysterious",
+    "anime",
+    "dramatic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 35839,
+   "like_count": 169,
+   "desc": "A smooth and authoritative male voice with a dark, mysterious quality, characterized by a calm yet menacing delivery. It features a measured pace and clear articulation, ideal for sophisticated villai",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "dd2d6f3c27d346f48370989aa0a353ad",
+   "title": "Han",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "medium",
+    "soft",
+    "bright",
+    "warm",
+    "raspy",
+    "expressive",
+    "angry",
+    "dramatic",
+    "gaming",
+    "anime",
+    "Confrontational",
+    "Smug"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 33917,
+   "like_count": 124,
+   "desc": "A young male voice with a smug, aggressive tone and a slight rasp, perfect for confrontational or antagonistic character roles.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "cbbac17ad4b44abd8f8d2f92bba92e4a",
+   "title": "Miku nakano",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "soft",
+    "breathy",
+    "gentle",
+    "calm",
+    "anime",
+    "Shy"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 33408,
+   "like_count": 91,
+   "desc": "A soft, gentle youthful female voice with a shy and breathy tone, ideal for anime-style character performances.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b37c0fc6b43d4615ae579e73da53ed67",
+   "title": "PAIN",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "dramatic",
+    "serious",
+    "authoritative",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 33309,
+   "like_count": 72,
+   "desc": "retention is everything and when it comes to editing gaming videos there's just no room for Mercy I introduced the iPad kids with their attention spans shrinking by the second these little drug addict",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "1737d229dbea4d70bf3e9d7513d01f0e",
+   "title": "Naruto",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "gaming",
+    "energetic",
+    "raspy",
+    "dynamic",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 32652,
+   "like_count": 107,
+   "desc": "A young male voice with an energetic and slightly raspy tone, characteristic of an anime protagonist. The voice is highly dynamic and expressive, conveying frustration and determination.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "8cde9e68e90b4daaa761a2ade96e8cc6",
+   "title": "Yuji",
+   "tags": [
+    "male",
+    "young",
+    "social-media",
+    "high",
+    "character-voice",
+    "deep",
+    "breathy",
+    "dramatic",
+    "anime",
+    "Intense",
+    "Villainous"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 32632,
+   "like_count": 134,
+   "desc": "High",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "2e6946735a054002a001609bf6e47906",
+   "title": "Yuji",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "raspy",
+    "husky",
+    "dramatic",
+    "anime",
+    "gaming",
+    "cinematic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 32229,
+   "like_count": 89,
+   "desc": "Main Character in JJK",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c5d7f599272a4d7e96470a4a51ab7adb",
+   "title": "Itadori yuji ",
+   "tags": [
+    "male",
+    "young",
+    "entertainment",
+    "character-voice",
+    "energetic",
+    "enthusiastic",
+    "confident",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 32091,
+   "like_count": 62,
+   "desc": "Megumi, you really thought you had me, huh? You pulled out the Divine Dogs, shadows, all that flashy stuff… but in the end? I still took the W!”\r\n\r\n“Your shikigami were good, I’ll give you that, but I",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "1a53d51b2e654efbbf0f0f674af617a9",
+   "title": "Katsuki Bakugo",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "energetic",
+    "angry",
+    "anime",
+    "gaming",
+    "dynamic",
+    "expressive"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 31979,
+   "like_count": 99,
+   "desc": "I dunno what to say so here's me just talking",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "94d3a78f493e4a8b9076fc83cf9eb646",
+   "title": "Mikey - (Maizen)",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "bright",
+    "energetic",
+    "playful",
+    "expressive",
+    "animated",
+    "clear",
+    "friendly",
+    "cheerful",
+    "calm",
+    "character",
+    "breathy",
+    "authoritative",
+    "warm",
+    "teacher",
+    "storytelling",
+    "slow",
+    "angry",
+    "anime",
+    "announcer",
+    "cinematic",
+    "coach",
+    "confident",
+    "crisp",
+    "dark",
+    "deep",
+    "dramatic",
+    "dynamic",
+    "empathetic",
+    "enthusiastic",
+    "gaming",
+    "fast",
+    "monotone",
+    "gentle",
+    "documentary",
+    "host",
+    "intimate",
+    "husky",
+    "low",
+    "medium",
+    "raspy",
+    "measured",
+    "narrative",
+    "mysterious",
+    "sad",
+    "soft",
+    "smooth",
+    "sexy",
+    "relaxed",
+    "professional",
+    "neutral-tone",
+    "podcast",
+    "radio",
+    "serious"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 31864,
+   "like_count": 222,
+   "desc": "The voice for Mikey from Maizen channel",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "45945b824ac44365bac5e2f6fbf86ee4",
+   "title": "Sukuna",
+   "tags": [
+    "male",
+    "middle-aged",
+    "deep",
+    "low",
+    "medium",
+    "high",
+    "soft",
+    "bright",
+    "warm",
+    "dark",
+    "raspy",
+    "smooth",
+    "breathy",
+    "husky",
+    "energetic",
+    "calm",
+    "relaxed",
+    "fast",
+    "slow",
+    "measured",
+    "dynamic",
+    "sexy",
+    "friendly",
+    "professional",
+    "serious",
+    "cheerful",
+    "enthusiastic",
+    "confident",
+    "authoritative",
+    "gentle",
+    "empathetic",
+    "playful",
+    "dramatic",
+    "intimate",
+    "mysterious",
+    "sad",
+    "angry",
+    "clear",
+    "crisp",
+    "neutral-tone",
+    "expressive",
+    "monotone",
+    "animated",
+    "storytelling",
+    "narrative",
+    "character",
+    "announcer",
+    "host",
+    "teacher",
+    "coach",
+    "anime",
+    "gaming",
+    "cinematic",
+    "documentary",
+    "radio",
+    "podcast",
+    "advertisement",
+    "entertainment",
+    "conversational",
+    "narration",
+    "character-voice",
+    "social-media",
+    "educational",
+    "Villain"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 31617,
+   "like_count": 242,
+   "desc": "A commanding middle-aged male voice with a sinister and dramatic flair. The voice is deep and raspy with a measured pace, perfectly suited for villainous characters or cinematic narration.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "6b81a9cac48045db8f1037ebdfef624f",
+   "title": "Loli",
+   "tags": [
+    "neutral",
+    "young",
+    "soft",
+    "anime",
+    "social-media",
+    "character-voice",
+    "bright",
+    "cheerful",
+    "high",
+    "playful",
+    "Squeaky"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 31108,
+   "like_count": 77,
+   "desc": "A youthful female voice with an exceptionally high-pitched, sweet, and playful quality. It sounds energetic and animated, making it ideal for cute character roles or engaging social media content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "468763cde0224acd84f8a7b0e92314e1",
+   "title": "Kaiser",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "medium",
+    "warm",
+    "smooth",
+    "energetic",
+    "dynamic",
+    "confident",
+    "expressive",
+    "storytelling",
+    "dramatic",
+    "clear",
+    "advertisement",
+    "conversational",
+    "educational",
+    "social-media",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 30804,
+   "like_count": 96,
+   "desc": "Michael Kaiser is a key character in the anime/manga Blue Lock, a German U-20 forward and ace striker for Bastard München. A member of the New Generation World XI, he's prodigiously talented but arrog",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "fef2a33d77584832badf637d5e6b00c5",
+   "title": "Miku",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "social-media",
+    "high",
+    "bright",
+    "energetic",
+    "cheerful",
+    "anime"
+   ],
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "task_count": 30405,
+   "like_count": 172,
+   "desc": "A high-pitched and bright female voice with an energetic, youthful tone. It has an animated and cheerful quality, perfect for anime-inspired characters or lively social media content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "8bf2bd7f30a14835ad7ec90447281ed2",
+   "title": "Toji",
+   "tags": [
+    "male",
+    "middle-aged",
+    "deep",
+    "anime",
+    "character-voice",
+    "entertainment",
+    "calm",
+    "confident",
+    "serious",
+    "smooth"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 30284,
+   "like_count": 110,
+   "desc": "A calm and confident young male voice with a serious, focused tone, ideal for character-driven narratives and gaming content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "ba0b46292c6243afb5c722b5e81fb752",
+   "title": "Anime",
+   "tags": [
+    "female",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "soft",
+    "expressive",
+    "playful",
+    "dramatic",
+    "mysterious",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 30142,
+   "like_count": 237,
+   "desc": "A youthful female voice with a playful, mysterious, and slightly dramatic tone, well-suited for character roles and expressive storytelling.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "f7198efdcb49483e9f08dee20eec9159",
+   "title": "Izuku Midoriya ",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "anime",
+    "confident",
+    "Heroic"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 30007,
+   "like_count": 146,
+   "desc": "Symbol of Hope! My hero academia ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "06f40a792582411ba76fdd74d1bed303",
+   "title": "L death note ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "narration",
+    "calm",
+    "serious",
+    "measured",
+    "medium",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 29999,
+   "like_count": 109,
+   "desc": "A calm and serious young male voice with an articulate, measured delivery. The tone is youthful yet intellectual, making it well-suited for character roles or narrative storytelling.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "4667172edbf24b81a4e759b85178339c",
+   "title": "Kakashi",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "calm",
+    "authoritative",
+    "serious",
+    "anime",
+    "Mentor"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 29295,
+   "like_count": 145,
+   "desc": "A calm and authoritative male voice with a middle-aged quality, sounding like a wise mentor or teacher. The tone is serious yet empathetic, featuring a measured pace characteristic of an anime mentor ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "663fa23ebab1439c8ea0c1350c1ba41b",
+   "title": "Reze",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "soft",
+    "breathy",
+    "calm",
+    "intimate",
+    "mysterious",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28886,
+   "like_count": 208,
+   "desc": "A young female voice with a soft, breathy, and intimate tone, well-suited for calm narration or character dialogue. It possesses a gentle, mysterious quality that feels both soothing and expressive.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b2c2681ca05f47688a9142b5c286aea6",
+   "title": "Miku",
+   "tags": [
+    "female",
+    "young",
+    "high",
+    "character-voice",
+    "bright",
+    "entertainment",
+    "soft",
+    "social-media",
+    "educational",
+    "energetic",
+    "enthusiastic",
+    "anime",
+    "playful"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28833,
+   "like_count": 162,
+   "desc": "Cute and high\r\n",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "21b6cd867cb1447a9df79f9f5bd56156",
+   "title": "Shinobu",
+   "tags": [
+    "female",
+    "young",
+    "Confused",
+    "Happy",
+    "Scared",
+    "Worried",
+    "Weird",
+    "character-voice",
+    "entertainment",
+    "soft",
+    "smooth",
+    "mysterious",
+    "anime",
+    "gentle"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28582,
+   "like_count": 269,
+   "desc": "Yeah",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "a059289ddcf5454e92a6ee6e12cb0e4c",
+   "title": "Isagi Yoichi",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "authoritative",
+    "anime",
+    "Motivational"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28388,
+   "like_count": 51,
+   "desc": "Be a man and admit that you lost.\r\n\r\nYou're awfully full of yourself for someone who just happened to be born fast. Stupid nigga",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "651539914d6445d5adf9b203962fc71a",
+   "title": "Misa",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "angry",
+    "dramatic",
+    "expressive",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28175,
+   "like_count": 329,
+   "desc": "Hey Light! I love you more than anything else, you know that right? Oh I can't wait to catch Kira with you! ",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "b3684b18eeae462b852c3898683f1005",
+   "title": "Yuri (DDLC)",
+   "tags": [
+    "female",
+    "middle-aged",
+    "en",
+    "character-voice",
+    "entertainment",
+    "bright",
+    "animated",
+    "playful",
+    "anime",
+    "Mad Scientist"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 28075,
+   "like_count": 99,
+   "desc": "Yuri (ユリ) is a main character of Doki Doki Literature Club!. She is a member of the Literature Club, and a character whom the player can write poems for.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c92f5a47b6a441e8b5d478b5c3e66840",
+   "title": "GOJO",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "relaxed",
+    "confident",
+    "calm",
+    "low",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 27971,
+   "like_count": 67,
+   "desc": "WTV HIS LAST NAME ISSSSS",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "5e81a3b1051c4f6486b254b08dff2439",
+   "title": "Asta",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "expressive",
+    "anime",
+    "Shonen"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 27853,
+   "like_count": 51,
+   "desc": "This is a young male voice with a highly energetic and dramatic tone, typical of an anime protagonist. The delivery is intense, expressive, and filled with conviction, making it ideal for character-dr",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "0ccb5efc527e47d3aa8f125370dfeaee",
+   "title": "Present mic",
+   "tags": [
+    "male",
+    "anime",
+    "character-voice",
+    "middle-aged"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 27806,
+   "like_count": 132,
+   "desc": "",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c337617240b341abae1a295c00b882d0",
+   "title": "Zkush",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "high",
+    "dramatic",
+    "anime",
+    "gaming",
+    "Shouting",
+    "Aggressive"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 27684,
+   "like_count": 28,
+   "desc": "A high-energy, youthful male voice performing a sharp, dramatic anime-style shout. The tone is aggressive and highly animated, making it ideal for action-oriented character roles in gaming and animati",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "36f300a157ee45a8a600008abbc4035d",
+   "title": "Adachi Rei",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "energetic",
+    "enthusiastic",
+    "anime",
+    "Singing"
+   ],
+   "languages": [
+    "ja",
+    "en"
+   ],
+   "task_count": 27681,
+   "like_count": 106,
+   "desc": "A vocaloid/utau!",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "542fc7aab61e4561bae5ebd536d717c0",
+   "title": "Conversational Narrator",
+   "tags": [
+    "male",
+    "middle-aged",
+    "conversational",
+    "narration",
+    "educational",
+    "medium",
+    "warm",
+    "smooth",
+    "calm",
+    "measured",
+    "friendly",
+    "professional",
+    "confident",
+    "authoritative",
+    "clear",
+    "crisp",
+    "storytelling",
+    "angry",
+    "animated",
+    "anime",
+    "announcer",
+    "breathy",
+    "dark",
+    "cheerful",
+    "bright",
+    "cinematic",
+    "character",
+    "coach",
+    "deep",
+    "neutral-tone",
+    "monotone",
+    "enthusiastic",
+    "expressive",
+    "gaming",
+    "energetic",
+    "dynamic",
+    "documentary",
+    "podcast",
+    "narrative",
+    "sexy",
+    "low",
+    "mysterious",
+    "playful",
+    "radio",
+    "raspy",
+    "host",
+    "gentle",
+    "empathetic",
+    "dramatic",
+    "serious",
+    "sad",
+    "husky",
+    "soft",
+    "teacher",
+    "intimate",
+    "fast",
+    "slow",
+    "high",
+    "relaxed"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 27616,
+   "like_count": 396,
+   "desc": "This male voice offers a clear, engaging, and professional tone, perfect for informative content and discussions.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "dfc39e3d4527422598a1857a40312ae3",
+   "title": "Vegeta",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "social-media",
+    "deep",
+    "raspy",
+    "confident",
+    "authoritative",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 26691,
+   "like_count": 53,
+   "desc": "Vegeta From Dragon ball Z",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "aaf2e6c3410d40d0b3d4bd9c242e5486",
+   "title": "Twilight Sparkle (The Show Stoppers)",
+   "tags": [
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "bright",
+    "animated",
+    "playful",
+    "expressive",
+    "friendly",
+    "energetic",
+    "clear",
+    "cheerful",
+    "storytelling",
+    "dynamic",
+    "gentle",
+    "female",
+    "neutral",
+    "anime",
+    "announcer",
+    "angry",
+    "authoritative",
+    "breathy",
+    "calm",
+    "deep",
+    "character",
+    "cinematic",
+    "coach",
+    "confident",
+    "dark",
+    "crisp",
+    "warm",
+    "smooth",
+    "soft",
+    "serious",
+    "sad",
+    "sexy",
+    "relaxed",
+    "professional",
+    "raspy",
+    "neutral-tone",
+    "mysterious",
+    "monotone",
+    "medium",
+    "narrative",
+    "measured",
+    "intimate",
+    "low",
+    "host",
+    "high",
+    "enthusiastic",
+    "gaming",
+    "empathetic",
+    "dramatic",
+    "documentary",
+    "fast",
+    "podcast",
+    "husky",
+    "slow",
+    "radio",
+    "teacher",
+    "old",
+    "middle-aged",
+    "advertisement",
+    "conversational",
+    "educational",
+    "narration"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 26095,
+   "like_count": 332,
+   "desc": "From MLP FiM Season 1 Episode 18",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "f77a554c56df4c9caf578cb43e6bac43",
+   "title": "Hatsune Miku",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "bright",
+    "energetic",
+    "playful",
+    "animated",
+    "expressive",
+    "crisp",
+    "clear",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "en",
+    "la",
+    "tl",
+    "ja"
+   ],
+   "task_count": 25895,
+   "like_count": 149,
+   "desc": "HM (Hatsune Miku/初音ミク) is a mascot for a TTS/SYNTH-V software. Voice samples obtained from 101soundboards.com\r\n(Using Japanese is recommended over English due to lack of English samples)",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "07206045c1d549b1808be6e480993841",
+   "title": "Gangle ",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "bright",
+    "medium",
+    "social-media",
+    "high",
+    "soft",
+    "sad",
+    "animated",
+    "gentle",
+    "fast",
+    "anime",
+    "energetic",
+    "dramatic",
+    "enthusiastic",
+    "expressive",
+    "Dubbing"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 25719,
+   "like_count": 109,
+   "desc": "a high-pitched, timid, and soft-spoken tone that often sounds fragile, weary, or sad",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "0df563c4fa3f4a6893b414d01a983c5a",
+   "title": "Isagi",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "dramatic",
+    "energetic",
+    "anime",
+    "gaming",
+    "Protagonist",
+    "Intense"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 25475,
+   "like_count": 54,
+   "desc": "This is a young male voice with an intense and determined tone, characteristic of an anime protagonist. It features a breathy yet focused delivery suitable for dramatic monologues or action-oriented c",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "a72da0ea93864e718cce0cbaad258c55",
+   "title": "Eren",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "narration",
+    "deep",
+    "raspy",
+    "calm",
+    "serious",
+    "authoritative",
+    "dramatic",
+    "cinematic",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 25237,
+   "like_count": 71,
+   "desc": "A deep and authoritative middle-aged male voice with a calm, measured pace and a slightly raspy quality. It is ideal for dramatic character roles and cinematic storytelling.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "e4ffba2adbd7417b8fd2621f61b5d8ad",
+   "title": "Hello",
+   "tags": [
+    "male",
+    "young",
+    "entertainment",
+    "narration",
+    "character-voice",
+    "conversational",
+    "advertisement",
+    "deep",
+    "soft",
+    "calm",
+    "relaxed",
+    "friendly",
+    "cheerful",
+    "empathetic",
+    "playful",
+    "intimate",
+    "sad",
+    "angry",
+    "dark",
+    "serious",
+    "confident",
+    "enthusiastic",
+    "dramatic",
+    "mysterious",
+    "gentle",
+    "smooth",
+    "energetic",
+    "slow",
+    "fast",
+    "authoritative",
+    "expressive",
+    "storytelling",
+    "narrative",
+    "high",
+    "medium",
+    "low",
+    "bright",
+    "warm",
+    "raspy",
+    "breathy",
+    "husky",
+    "measured",
+    "dynamic",
+    "professional",
+    "clear",
+    "crisp",
+    "monotone",
+    "animated",
+    "character",
+    "announcer",
+    "host",
+    "teacher",
+    "coach",
+    "anime",
+    "gaming",
+    "cinematic",
+    "documentary",
+    "radio",
+    "podcast",
+    "social-media"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 25180,
+   "like_count": 341,
+   "desc": "A clear, youthful male voice with a conversational and slightly playful tone. It features a medium pitch and expressive delivery, making it ideal for informal storytelling or dialogue.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "d5ead235367c40e6a3aae827ae4b7c8b",
+   "title": "Gogeta",
+   "tags": [
+    "male",
+    "middle-aged",
+    "anime",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "confident",
+    "animated",
+    "cinematic",
+    "gaming"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 25019,
+   "like_count": 53,
+   "desc": "The ultimate fusion.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "c5d8a284092847df9e3c7308aeedc5f2",
+   "title": "Energetic Anime girl",
+   "tags": [
+    "female",
+    "young",
+    "social-media",
+    "advertisement",
+    "character-voice",
+    "high",
+    "bright",
+    "energetic",
+    "animated",
+    "expressive",
+    "cheerful",
+    "enthusiastic",
+    "clear",
+    "crisp",
+    "dynamic",
+    "friendly",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "en"
+   ],
+   "task_count": 24988,
+   "like_count": 108,
+   "desc": "An energetic and assertive young female voice, perfect for engaging content.",
+   "q": {
+    "tag": "anime",
+    "language": "en"
+   }
+  },
+  {
+   "id": "af35ee43234e49c39fcb736494207cfc",
+   "title": "แม่ดา",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "animated",
+    "angry",
+    "clear",
+    "character",
+    "gaming",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1626,
+   "like_count": 6,
+   "desc": "เสียงเด็กที่แสดงอารมณ์เกรี้ยวกราดและไม่พอใจ เหมาะสำหรับการพากย์ตัวละครที่แสดงความรู้สึกรุนแรง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f317fddbc2df437a97ae4d59ede13d24",
+   "title": "น้องจ๊ะ คนสวย (จ๊ะทิงจา)",
+   "tags": [
+    "educational",
+    "entertainment",
+    "character-voice",
+    "conversational",
+    "narration",
+    "social-media",
+    "advertisement",
+    "high",
+    "bright",
+    "clear",
+    "energetic",
+    "cheerful",
+    "playful",
+    "expressive",
+    "animated",
+    "character",
+    "storytelling",
+    "soft",
+    "warm",
+    "deep",
+    "medium",
+    "dark",
+    "low",
+    "measured",
+    "relaxed",
+    "fast",
+    "friendly",
+    "dynamic",
+    "professional",
+    "serious",
+    "confident",
+    "enthusiastic",
+    "authoritative",
+    "gentle",
+    "empathetic",
+    "dramatic",
+    "intimate",
+    "mysterious",
+    "sad",
+    "angry",
+    "husky",
+    "raspy",
+    "smooth",
+    "breathy",
+    "calm",
+    "sexy",
+    "crisp",
+    "neutral-tone",
+    "monotone",
+    "announcer",
+    "host",
+    "anime",
+    "gaming",
+    "radio",
+    "podcast",
+    "documentary",
+    "cinematic",
+    "coach",
+    "teacher",
+    "narrative"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 388,
+   "like_count": 2,
+   "desc": "เสียงเด็กน้อยที่เต็มไปด้วยความซุกซนและช่างสงสัย เหมาะสำหรับเนื้อหาที่ต้องการความสดใสมีชีวิตชีวา",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "b549022c57c84cb2b3ed0f36e11eddc5",
+   "title": "Betilla the Nymph",
+   "tags": [
+    "female",
+    "young",
+    "narration",
+    "character-voice",
+    "medium",
+    "soft",
+    "energetic",
+    "animated",
+    "dramatic",
+    "expressive",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "en",
+    "th",
+    "cy",
+    "nl"
+   ],
+   "task_count": 336,
+   "like_count": 4,
+   "desc": "From Rayman Legends",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "32051abb87a843768d25cb774d03d1c6",
+   "title": "ต่อยหอย",
+   "tags": [
+    "conversational",
+    "narration",
+    "entertainment",
+    "character-voice",
+    "social-media",
+    "advertisement",
+    "educational",
+    "energetic",
+    "cheerful",
+    "expressive",
+    "friendly",
+    "animated",
+    "storytelling",
+    "host",
+    "bright",
+    "clear",
+    "dynamic",
+    "medium",
+    "dark",
+    "warm",
+    "high",
+    "soft",
+    "deep",
+    "narrative",
+    "mysterious",
+    "gentle",
+    "authoritative",
+    "sad",
+    "intimate",
+    "serious",
+    "measured",
+    "fast",
+    "enthusiastic",
+    "professional",
+    "sexy",
+    "relaxed",
+    "crisp",
+    "playful",
+    "angry",
+    "cinematic",
+    "radio",
+    "coach",
+    "teacher",
+    "character",
+    "monotone",
+    "neutral-tone",
+    "empathetic",
+    "dramatic",
+    "confident",
+    "calm",
+    "husky",
+    "breathy",
+    "smooth",
+    "raspy",
+    "announcer",
+    "anime",
+    "documentary",
+    "gaming",
+    "podcast",
+    "neutral"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 322,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่เต็มไปด้วยพลังและความสดใส เหมาะสำหรับงานบรรยายที่ต้องการความน่าสนใจและการสื่อสารที่กระตือรือร้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3b5a0392305445109fdb29ea1ad14357",
+   "title": "เสียงหวานคลาสสิก Sky Super wings",
+   "tags": [
+    "neutral",
+    "educational",
+    "narration",
+    "conversational",
+    "social-media",
+    "character-voice",
+    "advertisement",
+    "medium",
+    "bright",
+    "warm",
+    "smooth",
+    "clear",
+    "friendly",
+    "expressive",
+    "calm",
+    "storytelling",
+    "narrative",
+    "deep",
+    "dark",
+    "soft",
+    "low",
+    "high",
+    "raspy",
+    "breathy",
+    "husky",
+    "energetic",
+    "dynamic",
+    "relaxed",
+    "sexy",
+    "fast",
+    "serious",
+    "measured",
+    "professional",
+    "authoritative",
+    "confident",
+    "enthusiastic",
+    "intimate",
+    "cheerful",
+    "gentle",
+    "playful",
+    "sad",
+    "angry",
+    "crisp",
+    "neutral-tone",
+    "mysterious",
+    "dramatic",
+    "animated",
+    "monotone",
+    "radio",
+    "podcast",
+    "documentary",
+    "gaming",
+    "cinematic",
+    "coach",
+    "teacher",
+    "announcer",
+    "character",
+    "host",
+    "anime",
+    "female",
+    "middle-aged"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 286,
+   "like_count": 5,
+   "desc": "น้ำเสียงผู้หญิงไพเราะ อบอุ่น และน่าฟัง เหมาะสำหรับการเล่าเรื่องเกี่ยวกับดนตรีคลาสสิกและข้อเท็จจริงทางประวัติศาสตร์",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "a982ce14ba1c46ce8c75904e34926454",
+   "title": "Tanga Ibuki Thai ver",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "educational",
+    "entertainment",
+    "high",
+    "energetic",
+    "playful",
+    "animated",
+    "cheerful",
+    "bright",
+    "expressive",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 254,
+   "like_count": 0,
+   "desc": "เสียงเด็กพากย์การ์ตูนที่มีพลัง มีความสดใสและขี้เล่น เหมาะสำหรับเนื้อหาที่สนุกสนานและการเรียนรู้ของเด็ก",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "a5315b1132244a90bc8bd82074686f00",
+   "title": "พี่อ้อม ประถมาภรณ์ รัตนภักดี",
+   "tags": [
+    "conversational",
+    "advertisement",
+    "energetic",
+    "bright",
+    "friendly",
+    "clear",
+    "expressive",
+    "storytelling",
+    "smooth",
+    "confident",
+    "character-voice",
+    "educational",
+    "entertainment",
+    "social-media",
+    "narration",
+    "warm",
+    "dark",
+    "soft",
+    "high",
+    "deep",
+    "medium",
+    "husky",
+    "breathy",
+    "fast",
+    "calm",
+    "relaxed",
+    "measured",
+    "dynamic",
+    "slow",
+    "sexy",
+    "professional",
+    "serious",
+    "enthusiastic",
+    "cheerful",
+    "gentle",
+    "authoritative",
+    "empathetic",
+    "playful",
+    "mysterious",
+    "dramatic",
+    "intimate",
+    "sad",
+    "angry",
+    "neutral-tone",
+    "crisp",
+    "monotone",
+    "animated",
+    "narrative",
+    "announcer",
+    "host",
+    "character",
+    "anime",
+    "coach",
+    "teacher",
+    "gaming",
+    "cinematic",
+    "radio",
+    "documentary",
+    "podcast"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 207,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงไทยวัยรุ่นที่มีความสดใส มั่นใจ และเป็นกันเอง เหมาะสำหรับการโฆษณาและการเล่าเรื่อง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "0b77d57a4eca4c479d641eac696598a1",
+   "title": "เสียงใสวัยรุ่น",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "medium",
+    "bright",
+    "clear",
+    "expressive",
+    "animated",
+    "dynamic",
+    "dramatic",
+    "playful",
+    "cheerful",
+    "friendly",
+    "storytelling",
+    "female",
+    "conversational",
+    "anime",
+    "high"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 162,
+   "like_count": 4,
+   "desc": "เสียงวัยรุ่นใสๆ ที่สามารถถ่ายทอดอารมณ์ได้อย่างหลากหลาย ตั้งแต่อารมณ์เศร้าไปจนถึงความสุขและสนุกสนาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "bdf060f24efd423c843e0cf44c80883b",
+   "title": "พี่จ้า จ๊ะทิงจา",
+   "tags": [
+    "narration",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "cheerful",
+    "animated",
+    "storytelling",
+    "character",
+    "friendly",
+    "playful",
+    "dynamic",
+    "professional",
+    "measured",
+    "monotone",
+    "crisp",
+    "neutral-tone",
+    "sad",
+    "angry",
+    "clear",
+    "mysterious",
+    "radio",
+    "educational",
+    "advertisement",
+    "social-media",
+    "conversational",
+    "relaxed",
+    "slow",
+    "fast",
+    "serious",
+    "enthusiastic",
+    "confident",
+    "authoritative",
+    "empathetic",
+    "gentle",
+    "intimate",
+    "dramatic",
+    "expressive",
+    "narrative",
+    "announcer",
+    "anime",
+    "gaming",
+    "documentary",
+    "cinematic",
+    "teacher",
+    "coach",
+    "host",
+    "podcast",
+    "husky",
+    "calm",
+    "breathy",
+    "smooth",
+    "raspy",
+    "warm",
+    "dark",
+    "bright",
+    "soft",
+    "high",
+    "medium",
+    "deep"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 156,
+   "like_count": 0,
+   "desc": "เสียงพากย์ที่มีพลังและร่าเริง เหมาะสำหรับตัวละครเด็กหรือการเล่าเรื่องที่สนุกสนาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "304c643f92c9482ba17e93c6056e2baf",
+   "title": "Takanashi Hoshino Thai ver",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "bright",
+    "energetic",
+    "expressive",
+    "playful",
+    "clear",
+    "crisp",
+    "animated",
+    "storytelling",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 154,
+   "like_count": 3,
+   "desc": "เสียงผู้หญิงโทนสว่างและกระตือรือร้น เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือเนื้อหาความบันเทิง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "5078816231504b8e8d6c7c3b3874d2b4",
+   "title": "แอน ทองประสม",
+   "tags": [
+    "conversational",
+    "narration",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "advertisement",
+    "educational",
+    "medium",
+    "bright",
+    "clear",
+    "crisp",
+    "friendly",
+    "energetic",
+    "expressive",
+    "warm",
+    "dynamic",
+    "cheerful",
+    "enthusiastic",
+    "soft",
+    "deep",
+    "high",
+    "dark",
+    "confident",
+    "empathetic",
+    "professional",
+    "serious",
+    "measured",
+    "relaxed",
+    "fast",
+    "calm",
+    "husky",
+    "raspy",
+    "breathy",
+    "smooth",
+    "playful",
+    "angry",
+    "mysterious",
+    "intimate",
+    "sad",
+    "dramatic",
+    "gentle",
+    "authoritative",
+    "narrative",
+    "animated",
+    "monotone",
+    "coach",
+    "neutral-tone",
+    "announcer",
+    "character",
+    "storytelling",
+    "host",
+    "anime",
+    "teacher",
+    "documentary",
+    "gaming",
+    "cinematic",
+    "radio",
+    "podcast"
+   ],
+   "languages": [
+    "en",
+    "th"
+   ],
+   "task_count": 148,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงไทยที่มีน้ำเสียงชัดเจนและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและบทสนทนาที่น่าสนใจ.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "9acfbda90f1145c5a97efc0c47774daa",
+   "title": "เสียงเล่าเรื่องชาย",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "medium",
+    "clear",
+    "expressive",
+    "storytelling",
+    "character",
+    "friendly",
+    "confident",
+    "animated",
+    "angry",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 136,
+   "like_count": 5,
+   "desc": "เสียงผู้ชายชัดเจนและน่าฟัง เหมาะสำหรับเล่าเรื่องและบทบาทตัวละคร",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "8a6baee256d14c80992e5cfe3937a106",
+   "title": "เสียงบรรยายเกมส์คมชัด",
+   "tags": [
+    "male",
+    "middle-aged",
+    "entertainment",
+    "narration",
+    "medium",
+    "fast",
+    "energetic",
+    "confident",
+    "professional",
+    "clear",
+    "crisp",
+    "expressive",
+    "storytelling",
+    "dynamic",
+    "anime",
+    "character-voice",
+    "authoritative",
+    "enthusiastic",
+    "host"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 118,
+   "like_count": 1,
+   "desc": "เสียงชายวัยกลางคนที่มีน้ำเสียงคมชัดและพูดเร็ว เหมาะสำหรับการบรรยายที่ต้องการความกระชับและน่าตื่นเต้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "291992e08fa741bf97c015121ca4e460",
+   "title": "เสียงผู้ประกาศชาย",
+   "tags": [
+    "male",
+    "middle-aged",
+    "entertainment",
+    "advertisement",
+    "medium",
+    "energetic",
+    "clear",
+    "crisp",
+    "professional",
+    "confident",
+    "dynamic",
+    "expressive",
+    "storytelling",
+    "announcer",
+    "friendly",
+    "anime",
+    "social-media",
+    "cheerful",
+    "host"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 115,
+   "like_count": 0,
+   "desc": "เสียงชายที่ชัดเจนและมีพลัง เหมาะสำหรับการประกาศกิจกรรมหรือนำเสนอเนื้อหาที่น่าตื่นเต้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "8818cca368bd46d79f145b9cd8d051ac",
+   "title": "Guide: Thai Dub",
+   "tags": [
+    "male",
+    "young",
+    "narration",
+    "educational",
+    "character-voice",
+    "warm",
+    "confident",
+    "authoritative",
+    "serious",
+    "expressive",
+    "clear",
+    "bright",
+    "calm",
+    "playful",
+    "angry",
+    "anime",
+    "cinematic",
+    "gentle",
+    "friendly",
+    "cheerful",
+    "old",
+    "deep",
+    "measured",
+    "storytelling",
+    "professional"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 98,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายสูงวัยที่เต็มไปด้วยพลังและความตั้งใจ เหมาะสำหรับการเล่าเรื่องที่ต้องการความน่าเชื่อถือและความลึกซึ้ง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "ea7084890d6c4b489c2631b1985996ec",
+   "title": "witch",
+   "tags": [
+    "female",
+    "old",
+    "character-voice",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "playful",
+    "animated",
+    "expressive",
+    "character",
+    "anime",
+    "dramatic",
+    "dynamic",
+    "angry",
+    "young"
+   ],
+   "languages": [
+    "zh",
+    "vi",
+    "th"
+   ],
+   "task_count": 82,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงโทนสูงที่เปี่ยมไปด้วยพลังและการแสดงออก เหมาะสำหรับตัวละครอนิเมะหรือเนื้อหาที่มีความขี้เล่น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "0cee69b98cda42538ddf30aba86d67c8",
+   "title": "k-angel ",
+   "tags": [
+    "young",
+    "gaming",
+    "cheerful",
+    "energetic",
+    "bright",
+    "high",
+    "anime",
+    "soft",
+    "character",
+    "warm",
+    "neutral",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "animated",
+    "clear",
+    "expressive",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 72,
+   "like_count": 7,
+   "desc": "เสียงพูดสดใสและร่าเริง เหมาะสำหรับเนื้อหาที่ต้องการความมีชีวิตชีวา.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "bf097353dd554e99b1132c472780f2aa",
+   "title": "เสียงชายผู้รอบรู้",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "educational",
+    "clear",
+    "confident",
+    "expressive",
+    "sexy",
+    "calm",
+    "soft",
+    "low",
+    "gentle",
+    "dramatic",
+    "sad",
+    "mysterious",
+    "character",
+    "angry",
+    "anime",
+    "relaxed",
+    "breathy",
+    "deep",
+    "storytelling",
+    "professional",
+    "measured",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 72,
+   "like_count": 4,
+   "desc": "เสียงผู้ชายกลางวัยที่ชัดเจนและมีพลัง เหมาะสำหรับงานเล่าเรื่องและนำเสนอข้อมูลอย่างมืออาชีพ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f5f8a4ac08b7480cb3a2c979b559a9eb",
+   "title": "ฟ้าใส:เลขาส่วนตัว",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "anime",
+    "calm",
+    "high"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 69,
+   "like_count": 0,
+   "desc": "This is Fahsai the Thai assistant. She likes blue and she is cute. ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "e3c970b4223a4d62b701568dadcdaa73",
+   "title": "เสียงสาวพลังสดใส",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "animated",
+    "playful",
+    "cheerful",
+    "character",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 68,
+   "like_count": 1,
+   "desc": "เสียงผู้หญิงที่สดใสและมีพลัง เต็มไปด้วยความกระตือรือร้น เหมาะสำหรับบทบาทตัวละครอนิเมะหรือเกม",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "903bcc2a33e641468ca6e6719fd719d6",
+   "title": "Daitaku helios",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "social-media",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "cheerful",
+    "playful",
+    "animated",
+    "expressive",
+    "clear",
+    "storytelling",
+    "anime",
+    "gaming",
+    "young"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 64,
+   "like_count": 5,
+   "desc": "เสียงเด็กสาวที่สดใส ร่าเริง และเต็มไปด้วยพลังงาน เหมาะสำหรับเนื้อหาที่ต้องการความมีชีวิตชีวา",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "81d2434ab9304dcb9bb701045ba5c5a9",
+   "title": "น้องอุทัย",
+   "tags": [
+    "narration",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "playful",
+    "bright",
+    "animated",
+    "storytelling",
+    "expressive",
+    "friendly",
+    "gentle",
+    "dramatic",
+    "cheerful",
+    "authoritative",
+    "confident",
+    "serious",
+    "professional",
+    "dynamic",
+    "measured",
+    "slow",
+    "relaxed",
+    "fast",
+    "husky",
+    "calm",
+    "breathy",
+    "smooth",
+    "raspy",
+    "warm",
+    "dark",
+    "high",
+    "medium",
+    "deep",
+    "soft",
+    "character",
+    "narrative",
+    "coach",
+    "teacher",
+    "anime",
+    "radio",
+    "podcast",
+    "documentary",
+    "gaming"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 64,
+   "like_count": 0,
+   "desc": "เสียงภาษาไทยแนววัยรุ่นที่เปี่ยมไปด้วยพลังและความร่าเริง เหมาะสำหรับการเล่าเรื่องแนวผจญภัย",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "e7e321cdf5dd4e87be6a03be45e2e36c",
+   "title": "Hoshino",
+   "tags": [
+    "neutral",
+    "young",
+    "anime",
+    "character-voice",
+    "entertainment",
+    "high",
+    "energetic",
+    "animated",
+    "expressive",
+    "Thai"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 62,
+   "like_count": 0,
+   "desc": "Nothing ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f6008cbe1f80474b8c772cd180fb7ff8",
+   "title": "เสียงไทยเลขที่ 1",
+   "tags": [
+    "male",
+    "young",
+    "narration",
+    "educational",
+    "calm",
+    "measured",
+    "confident",
+    "authoritative",
+    "warm",
+    "smooth",
+    "professional",
+    "storytelling",
+    "narrative",
+    "medium",
+    "serious",
+    "dramatic",
+    "sad",
+    "playful",
+    "character",
+    "anime",
+    "angry",
+    "gentle",
+    "cheerful",
+    "friendly",
+    "soft",
+    "bright",
+    "breathy",
+    "old",
+    "deep"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 62,
+   "like_count": 0,
+   "desc": "เสียงชายสูงวัยสุขุมนุ่มลึก เต็มเปี่ยมด้วยความมุ่งมั่นและพลัง ปกป้องความถูกต้องและมอบความสงบ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4a828ba98e5c42d0877d0b87b7d2f863",
+   "title": "เสียงเกมเมอร์ใจดี",
+   "tags": [
+    "male",
+    "young",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "medium",
+    "warm",
+    "smooth",
+    "friendly",
+    "cheerful",
+    "enthusiastic",
+    "confident",
+    "clear",
+    "expressive",
+    "gaming",
+    "anime",
+    "animated",
+    "character-voice",
+    "narration",
+    "advertisement",
+    "educational",
+    "angry",
+    "announcer",
+    "authoritative",
+    "breathy",
+    "cinematic",
+    "bright",
+    "character",
+    "calm",
+    "coach",
+    "crisp",
+    "dark",
+    "deep",
+    "documentary",
+    "dramatic",
+    "dynamic",
+    "energetic",
+    "gentle"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 60,
+   "like_count": 0,
+   "desc": "เสียงพูดคุยสนุกสนาน สไตล์เกมเมอร์ อบอุ่นเป็นกันเอง เหมาะกับการเล่าเรื่องและพอดแคสต์",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "848508f880cf4c35a75fb51fd592c705",
+   "title": "น้องขวานฟ้า",
+   "tags": [
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "energetic",
+    "bright",
+    "expressive",
+    "animated",
+    "playful",
+    "dramatic",
+    "storytelling",
+    "character",
+    "crisp",
+    "advertisement",
+    "educational",
+    "deep",
+    "soft",
+    "medium",
+    "breathy",
+    "raspy",
+    "dark",
+    "smooth",
+    "warm",
+    "husky",
+    "fast",
+    "relaxed",
+    "calm",
+    "dynamic",
+    "measured",
+    "slow",
+    "friendly",
+    "professional",
+    "serious",
+    "enthusiastic",
+    "cheerful",
+    "authoritative",
+    "confident",
+    "gentle",
+    "empathetic",
+    "clear",
+    "neutral-tone",
+    "angry",
+    "mysterious",
+    "sad",
+    "intimate",
+    "monotone",
+    "host",
+    "narrative",
+    "announcer",
+    "coach",
+    "anime",
+    "cinematic",
+    "gaming",
+    "documentary",
+    "podcast",
+    "radio"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 52,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงโทนสูงที่เต็มไปด้วยพลังและการแสดงออก เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือเนื้อหาที่ต้องการความสนุกสนาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4aacac9ea6194aaf8afc67c5ba092ab8",
+   "title": "Goll",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "soft",
+    "high",
+    "energetic",
+    "dramatic",
+    "anime",
+    "Spanish",
+    "Thai"
+   ],
+   "languages": [
+    "th",
+    "es"
+   ],
+   "task_count": 48,
+   "like_count": 0,
+   "desc": "Ns",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f3ecec8620404c6fa277f07a3cd35faf",
+   "title": "อ้อม ประถมาภรณ์ รัตนภักดี",
+   "tags": [
+    "narration",
+    "advertisement",
+    "social-media",
+    "entertainment",
+    "educational",
+    "character-voice",
+    "conversational",
+    "smooth",
+    "confident",
+    "professional",
+    "clear",
+    "expressive",
+    "storytelling",
+    "dynamic",
+    "friendly",
+    "breathy",
+    "fast",
+    "energetic",
+    "relaxed",
+    "husky",
+    "warm",
+    "dark",
+    "raspy",
+    "bright",
+    "soft",
+    "high",
+    "medium",
+    "deep",
+    "calm",
+    "slow",
+    "serious",
+    "measured",
+    "authoritative",
+    "enthusiastic",
+    "cheerful",
+    "empathetic",
+    "dramatic",
+    "playful",
+    "gentle",
+    "mysterious",
+    "angry",
+    "intimate",
+    "crisp",
+    "sad",
+    "neutral-tone",
+    "monotone",
+    "animated",
+    "narrative",
+    "character",
+    "host",
+    "announcer",
+    "teacher",
+    "coach",
+    "anime",
+    "cinematic",
+    "gaming",
+    "documentary",
+    "radio",
+    "podcast"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 46,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงไทยที่มีความมั่นใจและมีความเป็นมืออาชีพ เหมาะสำหรับใช้ในการเล่าเรื่องหรือโฆษณาต่างๆ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "20568fe1f4054c4caf63750fa66e78f2",
+   "title": "อนิเมะสาวน้อยสดใส",
+   "tags": [
+    "neutral",
+    "young",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "cheerful",
+    "energetic",
+    "playful",
+    "animated",
+    "bright",
+    "friendly",
+    "enthusiastic",
+    "high",
+    "expressive",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 46,
+   "like_count": 0,
+   "desc": "เสียงพากย์ที่มีความร่าเริงและเต็มไปด้วยพลัง เหมาะสำหรับคอนเทนต์อนิเมะและการสื่อสารที่เน้นความสนุกสนาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "7b8b93c84e0c49c3a9805b101fc0aa1e",
+   "title": "เสียงนักแสดงหญิง",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "advertisement",
+    "social-media",
+    "educational",
+    "conversational",
+    "narration",
+    "dramatic",
+    "energetic",
+    "confident",
+    "authoritative",
+    "clear",
+    "deep",
+    "low",
+    "medium",
+    "high",
+    "warm",
+    "dark",
+    "bright",
+    "smooth",
+    "soft",
+    "husky",
+    "breathy",
+    "raspy",
+    "calm",
+    "slow",
+    "measured",
+    "fast",
+    "relaxed",
+    "dynamic",
+    "professional",
+    "enthusiastic",
+    "sexy",
+    "friendly",
+    "gentle",
+    "cheerful",
+    "serious",
+    "intimate",
+    "playful",
+    "empathetic",
+    "angry",
+    "sad",
+    "expressive",
+    "monotone",
+    "neutral-tone",
+    "mysterious",
+    "crisp",
+    "narrative",
+    "storytelling",
+    "radio",
+    "coach",
+    "cinematic",
+    "gaming",
+    "anime",
+    "teacher",
+    "host",
+    "documentary",
+    "announcer",
+    "animated",
+    "character",
+    "podcast"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 45,
+   "like_count": 1,
+   "desc": "เสียงผู้หญิงที่เต็มไปด้วยพลังและอารมณ์ เหมาะสำหรับบทบาทที่ต้องการความหนักแน่นและเฉียบขาดในการแสดง.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "51aafe9937f44d0c98db515264c8217a",
+   "title": "เสียงหญิงสาวขี้เล่นและอ่อนโยน",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "conversational",
+    "clear",
+    "bright",
+    "friendly",
+    "gentle",
+    "expressive",
+    "playful",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 42,
+   "like_count": 3,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่มีความร่าเริง สดใส และแฝงไปด้วยความอ่อนโยน เหมาะสำหรับงานพากย์ตัวละครอนิเมะและสื่อบันเทิง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "ae8d020683dc4d67894f90a87c5499bd",
+   "title": "วัยรุ่นสาวขี้เล่นแนวอนิเมะ",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "animated",
+    "character",
+    "anime",
+    "playful"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 41,
+   "like_count": 0,
+   "desc": "เสียงหญิงสาววัยรุ่นที่มีความกระตือรือร้นและเต็มไปด้วยอารมณ์ เหมาะสำหรับการพากย์ตัวละครที่สดใสและมีเอกลักษณ์",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "7ebb4b7b864a4833bdb79894f5e32880",
+   "title": "เสียงผู้หญิงร่าเริง",
+   "tags": [
+    "female",
+    "young",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "bright",
+    "cheerful",
+    "energetic",
+    "expressive",
+    "friendly",
+    "high",
+    "playful",
+    "smooth",
+    "animated",
+    "clear",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 36,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่ร่าเริงและสดใส เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและมีชีวิตชีวา",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "ab894b3d930b496eb47106b948e72dbd",
+   "title": "เสียงซัคคิวบัสตัวน้อย",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "playful",
+    "dramatic",
+    "expressive",
+    "animated",
+    "character",
+    "anime",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 36,
+   "like_count": 1,
+   "desc": "เสียงพากย์ที่มีความร่าเริงและมีการแสดงอารมณ์ที่หลากหลาย เหมาะสำหรับการสร้างสรรค์ผลงานแอนิเมชันหรือวิดีโอเกม",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "5497df3c29704a50b0d9db27bc179963",
+   "title": "Yuna",
+   "tags": [
+    "neutral",
+    "young",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 35,
+   "like_count": 0,
+   "desc": "Kido filipino",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f693e0d49dda4156a60ba25b1841155a",
+   "title": "เสียงใสวัยเยาว์",
+   "tags": [
+    "neutral",
+    "young",
+    "conversational",
+    "educational",
+    "social-media",
+    "medium",
+    "bright",
+    "clear",
+    "friendly",
+    "cheerful",
+    "energetic",
+    "expressive",
+    "animated",
+    "storytelling",
+    "female",
+    "male",
+    "middle-aged",
+    "old",
+    "advertisement",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "angry",
+    "anime",
+    "announcer",
+    "authoritative"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 34,
+   "like_count": 0,
+   "desc": "เสียงใสของวัยเยาว์ที่สดใสและน่าฟัง เหมาะสำหรับเนื้อหาที่ต้องการความร่าเริงและเป็นกันเอง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "6bf72cd81e3842fab9090af9ca41bf75",
+   "title": "Aomine",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "medium",
+    "dynamic",
+    "expressive",
+    "confident",
+    "authoritative",
+    "dramatic",
+    "clear",
+    "crisp",
+    "storytelling",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 32,
+   "like_count": 1,
+   "desc": "เสียงชายวัยกลางคนที่มีความมั่นใจและอำนาจ เหมาะสำหรับงานพากย์เสียงตัวละคร หรือการบรรยายที่ต้องการความหนักแน่น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "dc067f4eeffb4554bf275beed8bcd9e9",
+   "title": "นาจา (นาจาศิษย์เจ้าแม่กวนอิม)",
+   "tags": [
+    "character-voice",
+    "educational",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "playful",
+    "expressive",
+    "animated",
+    "storytelling",
+    "character",
+    "anime",
+    "clear",
+    "advertisement",
+    "social-media",
+    "narration",
+    "conversational",
+    "soft",
+    "dark",
+    "warm",
+    "deep",
+    "medium",
+    "breathy",
+    "smooth",
+    "husky",
+    "fast",
+    "calm",
+    "relaxed",
+    "measured",
+    "dynamic",
+    "friendly",
+    "slow",
+    "serious",
+    "professional",
+    "cheerful",
+    "enthusiastic",
+    "confident",
+    "dramatic",
+    "authoritative",
+    "empathetic",
+    "gentle",
+    "mysterious",
+    "intimate",
+    "sad",
+    "angry",
+    "neutral-tone",
+    "crisp",
+    "monotone",
+    "narrative",
+    "host",
+    "announcer",
+    "teacher",
+    "coach",
+    "cinematic",
+    "gaming",
+    "radio",
+    "documentary",
+    "podcast"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 32,
+   "like_count": 0,
+   "desc": "เสียงเด็กสาวที่มีความร่าเริงและถ่ายทอดอารมณ์ได้หลากหลาย เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือสื่อเพื่อการศึกษา",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "90d8941706944b6bad9626a03fe102ef",
+   "title": "เสียงโดเรม่อน",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "energetic",
+    "playful",
+    "cheerful",
+    "expressive",
+    "animated",
+    "character",
+    "anime",
+    "clear",
+    "bright"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 31,
+   "like_count": 0,
+   "desc": "เสียงเด็กที่สดใสและร่าเริง เหมาะสำหรับเนื้อหาการ์ตูนและเรื่องเล่าสำหรับเด็ก",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "2254b4fc0c164b8b879c7259463adb9e",
+   "title": "เสียงผู้บรรยายวิเคราะห์",
+   "tags": [
+    "male",
+    "middle-aged",
+    "clear",
+    "crisp",
+    "storytelling",
+    "animated",
+    "anime",
+    "calm",
+    "confident",
+    "narration",
+    "educational",
+    "professional",
+    "authoritative",
+    "measured",
+    "neutral-tone"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 30,
+   "like_count": 1,
+   "desc": "เสียงผู้ชายที่ชัดเจนและน่าเชื่อถือ เหมาะสำหรับการวิเคราะห์ข้อมูลเชิงลึกและการนำเสนออย่างมืออาชีพ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "ae5a5dec4b144b42a3045500dec176c5",
+   "title": "เสียงใสเป็นกันเอง",
+   "tags": [
+    "female",
+    "middle-aged",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "medium",
+    "clear",
+    "expressive",
+    "friendly",
+    "cheerful",
+    "relaxed",
+    "animated",
+    "storytelling",
+    "angry",
+    "anime",
+    "announcer",
+    "bright",
+    "calm",
+    "character"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 30,
+   "like_count": 0,
+   "desc": "เสียงพูดชัดเจน สดใส เป็นกันเอง พร้อมน้ำเสียงที่ผ่อนคลายและเป็นธรรมชาติ เหมาะสำหรับเนื้อหาที่ต้องการความรู้สึกสบายๆ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "89bbba3983cf4ebdbbd838c88e159222",
+   "title": "เสียงชายไทยเล่าเรื่อง",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "educational",
+    "medium",
+    "energetic",
+    "clear",
+    "expressive",
+    "storytelling",
+    "animated",
+    "confident",
+    "friendly",
+    "female",
+    "neutral",
+    "old",
+    "young",
+    "advertisement",
+    "social-media",
+    "character-voice",
+    "entertainment",
+    "conversational",
+    "angry",
+    "anime",
+    "announcer",
+    "authoritative",
+    "breathy",
+    "bright",
+    "calm",
+    "character",
+    "cheerful",
+    "cinematic",
+    "coach",
+    "crisp",
+    "deep",
+    "dark",
+    "documentary",
+    "dramatic",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 28,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายไทยช่วงวัยกลางคนที่มีความสดใสและพลังในการเล่าเรื่อง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "0798c5fcdc2b45fa8b2f1808b55a6b69",
+   "title": "ปันจิ",
+   "tags": [
+    "neutral",
+    "young",
+    "entertainment",
+    "social-media",
+    "character-voice",
+    "high",
+    "bright",
+    "energetic",
+    "cheerful",
+    "playful",
+    "animated",
+    "storytelling",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 28,
+   "like_count": 0,
+   "desc": "เสียงร้องของเด็กที่สดใสและร่าเริง เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนาน.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "b95f0663bb6646b9bcec6d703a371318",
+   "title": "Crazyblox: Thai Dub",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "measured",
+    "serious",
+    "storytelling",
+    "dark",
+    "soft",
+    "slow",
+    "mysterious",
+    "angry",
+    "character",
+    "anime",
+    "sexy",
+    "clear",
+    "relaxed",
+    "breathy",
+    "low",
+    "entertainment",
+    "deep",
+    "smooth",
+    "warm",
+    "calm",
+    "professional"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 28,
+   "like_count": 0,
+   "desc": "สวัสดีคับ ผมเครซี่บล็อกซ์",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "43db04b4f0de4da1b5d02176c2515667",
+   "title": "Martin",
+   "tags": [
+    "female",
+    "young",
+    "Character",
+    "Energetic",
+    "Professional",
+    "character-voice",
+    "entertainment",
+    "raspy",
+    "enthusiastic",
+    "anime",
+    "dramatic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 26,
+   "like_count": 0,
+   "desc": "Esta voz pertenece a la serie de unikitty",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "5b2633eb3d2d4b7087cc54d59e29c9a5",
+   "title": "นักพากย์ชายสายอนิเมะ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "energetic",
+    "confident",
+    "playful",
+    "dramatic",
+    "expressive",
+    "animated",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 26,
+   "like_count": 3,
+   "desc": "เสียงผู้ชายวัยกลางคนที่มีความมั่นใจและขี้เล่น เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือเนื้อหาที่ต้องการพลังงาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "40896dce65034e9892330077f5a779a7",
+   "title": "พากย์เสียงชายของWorkponit",
+   "tags": [
+    "advertisement",
+    "narration",
+    "entertainment",
+    "educational",
+    "conversational",
+    "character-voice",
+    "social-media",
+    "deep",
+    "smooth",
+    "confident",
+    "authoritative",
+    "professional",
+    "clear",
+    "crisp",
+    "announcer",
+    "sad",
+    "mysterious",
+    "monotone",
+    "animated",
+    "friendly",
+    "relaxed",
+    "measured",
+    "dynamic",
+    "raspy",
+    "husky",
+    "soft",
+    "dark",
+    "bright",
+    "warm",
+    "fast",
+    "energetic",
+    "enthusiastic",
+    "cheerful",
+    "gentle",
+    "empathetic",
+    "dramatic",
+    "intimate",
+    "playful",
+    "angry",
+    "neutral-tone",
+    "storytelling",
+    "character",
+    "narrative",
+    "anime",
+    "teacher",
+    "documentary",
+    "coach",
+    "cinematic",
+    "gaming",
+    "radio",
+    "podcast",
+    "host"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 26,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายที่มีความมั่นใจและเป็นทางการ เหมาะสำหรับการโฆษณาและการเล่าเรื่องที่ต้องการความน่าเชื่อถือ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "121d029209564ebfa741cc6a01bb9cde",
+   "title": "Kuy",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dramatic",
+    "expressive",
+    "confident",
+    "animated",
+    "bright",
+    "clear",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 26,
+   "like_count": 0,
+   "desc": "เสียงหญิงสาวที่มีความมั่นใจและเปี่ยมด้วยพลังในการแสดงออก เหมาะสำหรับการเล่าเรื่องแนวละครหรืออนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "57792709d5224d439effdcfa81d6d055",
+   "title": "เสียงคุณลุงใจดี",
+   "tags": [
+    "female",
+    "middle-aged",
+    "conversational",
+    "narration",
+    "social-media",
+    "medium",
+    "warm",
+    "friendly",
+    "relaxed",
+    "clear",
+    "calm",
+    "measured",
+    "expressive",
+    "storytelling",
+    "host",
+    "angry",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 24,
+   "like_count": 0,
+   "desc": "เสียงชายอบอุ่น เป็นกันเอง เหมาะสำหรับการพูดคุยทั่วไปหรือการเล่าเรื่องที่ผ่อนคลาย",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4f3a3a8509694ac2af65415fe5d57b95",
+   "title": "เสียงวัยรุ่นสดใส",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "conversational",
+    "entertainment",
+    "high",
+    "bright",
+    "clear",
+    "energetic",
+    "expressive",
+    "animated",
+    "playful",
+    "dynamic",
+    "storytelling",
+    "character",
+    "gaming",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 24,
+   "like_count": 0,
+   "desc": "เสียงพูดสดใสและชัดเจนของวัยรุ่น เหมาะสำหรับการเล่าเรื่องและการสร้างตัวละครที่มีชีวิตชีวา\r\n",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "9f6b8f960005495cbe270ee036eebf1b",
+   "title": "Pure vanilla cookie",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "dynamic",
+    "clear",
+    "storytelling",
+    "character",
+    "animated",
+    "sexy",
+    "soft",
+    "smooth",
+    "anime",
+    "authoritative",
+    "dramatic",
+    "expressive",
+    "crisp"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 24,
+   "like_count": 2,
+   "desc": "เสียงผู้หญิงวัยกลางคนที่มีพลังและน้ำเสียงเด็ดขาด เหมาะสำหรับการสร้างตัวละครและเรื่องราวแฟนตาซี.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3110695f56624a22a0920491f7837196",
+   "title": "เสียงสาวน้อยร่าเริง",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "bright",
+    "energetic",
+    "dynamic",
+    "cheerful",
+    "expressive",
+    "animated",
+    "playful",
+    "clear",
+    "crisp",
+    "character",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 22,
+   "like_count": 0,
+   "desc": "เสียงสดใสและมีชีวิตชีวา เหมาะสำหรับบทบาทตัวละครอนิเมะและสื่อบันเทิง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "d301d73f86f74324b83ba9c514b5fda9",
+   "title": "ชายหนุ่มผู้กล้าหาญ",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "energetic",
+    "clear",
+    "friendly",
+    "expressive",
+    "animated",
+    "storytelling",
+    "character",
+    "gaming",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 22,
+   "like_count": 2,
+   "desc": "เสียงเด็กหนุ่มที่มีความกระตือรือร้นและน่าดึงดูด เหมาะสำหรับบทบาทในเกมและอนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "6ea261e2307e4639b79022c8d2fbae09",
+   "title": "คุณหยมรูปหล่อ (จ๊ะทิงจา)",
+   "tags": [
+    "conversational",
+    "narration",
+    "character-voice",
+    "social-media",
+    "educational",
+    "advertisement",
+    "entertainment",
+    "warm",
+    "friendly",
+    "cheerful",
+    "energetic",
+    "expressive",
+    "playful",
+    "smooth",
+    "clear",
+    "medium",
+    "high",
+    "deep",
+    "bright",
+    "soft",
+    "low",
+    "gentle",
+    "relaxed",
+    "calm",
+    "husky",
+    "serious",
+    "measured",
+    "intimate",
+    "mysterious",
+    "sexy",
+    "enthusiastic",
+    "dynamic",
+    "slow",
+    "fast",
+    "professional",
+    "breathy",
+    "raspy",
+    "authoritative",
+    "empathetic",
+    "confident",
+    "dramatic",
+    "angry",
+    "sad",
+    "storytelling",
+    "crisp",
+    "neutral-tone",
+    "announcer",
+    "animated",
+    "monotone",
+    "documentary",
+    "gaming",
+    "anime",
+    "narrative",
+    "coach",
+    "podcast",
+    "host",
+    "cinematic",
+    "character",
+    "teacher",
+    "radio"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 22,
+   "like_count": 0,
+   "desc": "เสียงพูดชายวัยเก๋าที่อบอุ่น เต็มไปด้วยความร่าเริงและเป็นกันเอง เหมาะสำหรับสื่อบันเทิงและการเล่าเรื่อง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "33d8864676ee4f199839fa24c627a052",
+   "title": "ผู้ใหญ่ใจดี",
+   "tags": [
+    "male",
+    "old",
+    "conversational",
+    "narration",
+    "educational",
+    "low",
+    "clear",
+    "measured",
+    "confident",
+    "authoritative",
+    "professional",
+    "expressive",
+    "host",
+    "storytelling",
+    "calm",
+    "serious"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 22,
+   "like_count": 0,
+   "desc": "เสียงชายผู้ใหญ่ ให้คำแนะนำอย่างจริงจังและชัดเจน เหมาะสำหรับการสนทนาและการบรรยาย",
+   "q": {
+    "title": "ผู้ใหญ่ใจดี",
+    "language": "th"
+   }
+  },
+  {
+   "id": "6270af3427a64ffea8756845e8f3b4de",
+   "title": "เสียงนักสู้ฮึกเหิม",
+   "tags": [
+    "female",
+    "middle-aged",
+    "entertainment",
+    "character-voice",
+    "energetic",
+    "enthusiastic",
+    "confident",
+    "expressive",
+    "animated",
+    "medium",
+    "clear",
+    "crisp",
+    "storytelling",
+    "character",
+    "anime",
+    "social-media",
+    "cheerful",
+    "bright",
+    "friendly",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 20,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยกลางคนที่มีพลังและกระตือรือร้น เหมาะสำหรับเกมและเนื้อหาที่ต้องการความฮึกเหิม",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "5bd28a71e1ae4220bd7d7d0534955ce2",
+   "title": "วิน",
+   "tags": [
+    "male",
+    "young",
+    "narration",
+    "educational",
+    "entertainment",
+    "medium",
+    "clear",
+    "calm",
+    "measured",
+    "smooth",
+    "neutral-tone",
+    "friendly",
+    "warm",
+    "angry",
+    "storytelling",
+    "anime",
+    "announcer",
+    "authoritative",
+    "animated",
+    "cheerful",
+    "bright",
+    "breathy",
+    "character-voice"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 18,
+   "like_count": 0,
+   "desc": "น้ำเสียงอบอุ่นและชัดเจน เหมาะสำหรับการเล่านิทานหรือเรื่องราวต่างๆ ชวนให้ติดตาม",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3c9329ae8c604633913ab082dd8ac31e",
+   "title": "เสียงเพลงอบอุ่น",
+   "tags": [
+    "neutral",
+    "young",
+    "entertainment",
+    "character-voice",
+    "soft",
+    "warm",
+    "gentle",
+    "expressive",
+    "calm",
+    "clear",
+    "intimate",
+    "storytelling",
+    "animated",
+    "medium",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 16,
+   "like_count": 0,
+   "desc": "เสียงร้องเพลงของผู้หญิงที่ไพเราะ อ่อนโยน และอบอุ่น เหมาะสำหรับเพลงซึ้งๆ.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3c83053c458443649607b6bf9fa478e6",
+   "title": "นักพากย์เสียงอนิเมะมืออาชีพ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "dramatic",
+    "energetic",
+    "mysterious",
+    "expressive",
+    "dynamic",
+    "character",
+    "storytelling",
+    "anime",
+    "cinematic",
+    "gaming"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 16,
+   "like_count": 2,
+   "desc": "เสียงพากย์ที่มีความหลากหลาย ตั้งแต่โทนเสียงที่สงบ สุขุม ไปจนถึงเสียงตัวละครที่มีพลังและลึกลับ เหมาะสำหรับงานอนิเมะและการบรรยายแนวแฟนตาซี",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "d28b593e77d846f98efed6c15314f594",
+   "title": "นารีพากย์เสียงดราม่า",
+   "tags": [
+    "female",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "warm",
+    "smooth",
+    "calm",
+    "measured",
+    "professional",
+    "gentle",
+    "empathetic",
+    "intimate",
+    "expressive",
+    "sexy",
+    "anime",
+    "character",
+    "playful",
+    "animated"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 14,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยกลางคนที่มีความลุ่มลึกและเต็มไปด้วยอารมณ์ เหมาะสำหรับการเล่าเรื่องที่ต้องการความจริงใจและพลังในการสื่อสาร",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "45217a81641b4f458297b44eccfdf63b",
+   "title": "เสียงหญิงสาวสดใส",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "high",
+    "bright",
+    "clear",
+    "expressive",
+    "animated",
+    "dramatic",
+    "energetic",
+    "storytelling",
+    "gaming",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 14,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงสาววัยรุ่นที่สดใสและมีชีวิตชีวา เหมาะสำหรับการเล่าเรื่องและการสร้างตัวละครที่หลากหลาย",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "d5d26550f22b4bd2a1a0cf7ebd38a3c0",
+   "title": "Reze",
+   "tags": [
+    "female",
+    "middle-aged",
+    "entertainment",
+    "character-voice",
+    "social-media",
+    "bright",
+    "energetic",
+    "cheerful",
+    "playful",
+    "expressive",
+    "animated",
+    "character",
+    "anime",
+    "friendly",
+    "high",
+    "young",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 14,
+   "like_count": 2,
+   "desc": "เสียงพากย์วัยรุ่นหญิงที่เต็มไปด้วยพลังงาน มีความขี้เล่นและจริงใจในเวลาเดียวกัน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "c5ef3cc938fb4ceeb6587d6e5386153d",
+   "title": "ยูนะ",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "energetic",
+    "cheerful",
+    "playful",
+    "expressive",
+    "animated",
+    "bright",
+    "dynamic",
+    "clear",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 14,
+   "like_count": 1,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่มีความร่าเริงและเต็มไปด้วยอารมณ์ เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือเนื้อหาที่มีความกระตือรือร้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3372128270dc41e6a652402550cb276b",
+   "title": "123",
+   "tags": [
+    "male",
+    "young",
+    "character-voice",
+    "energetic",
+    "playful",
+    "animated",
+    "rhythmic",
+    "anime",
+    "Meme"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 13,
+   "like_count": 0,
+   "desc": "A high-energy, youthful male voice with a rhythmic and repetitive delivery. It has an animated, playful tone suitable for character voices in anime or gaming-related content.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "7b2b3c25a85d49769943fd6cca3fc698",
+   "title": "เสียงโดเรม่อน",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "high",
+    "bright",
+    "cheerful",
+    "playful",
+    "energetic",
+    "animated",
+    "expressive",
+    "character",
+    "storytelling",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยรุ่นสดใสและขี้เล่น มีความกระตือรือร้นและพลังงานสูง เหมาะสำหรับพากย์ตัวละครเด็กหรืออนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "59ff29e8292f46b19113d4c91220aaae",
+   "title": "เสียงเล่าเรื่องอบอุ่น",
+   "tags": [
+    "male",
+    "young",
+    "narration",
+    "entertainment",
+    "educational",
+    "deep",
+    "warm",
+    "calm",
+    "relaxed",
+    "measured",
+    "storytelling",
+    "narrative",
+    "authoritative",
+    "smooth",
+    "anime",
+    "friendly"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงชายทุ้มลึก อบอุ่น และปลอบโยน เหมาะสำหรับการเล่าเรื่องแฟนตาซีและข้อความที่ต้องการความมั่นใจ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "41f3d5ac9d9f4afa8ae9ebc6773fa9bc",
+   "title": "Anpanman ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "cheerful",
+    "enthusiastic",
+    "anime",
+    "Heroic"
+   ],
+   "languages": [
+    "th",
+    "ja"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "Tamagotchi ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f5b195d462f647bb9c2ce829002405c8",
+   "title": "มันด่าผมก่อนเหมียว",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "energetic",
+    "expressive",
+    "dramatic",
+    "character",
+    "anime",
+    "dynamic",
+    "clear",
+    "animated",
+    "storytelling",
+    "playful",
+    "fast",
+    "crisp"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงโทนเด็กวัยรุ่นที่มีความมั่นใจและเน้นอารมณ์ เหมาะสำหรับการพากย์ตัวละครหรืออนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "b1570127315f42b599fa0bec62f961a6",
+   "title": "ชายหนุ่มเสียงพากย์อนิเมะ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "enthusiastic",
+    "dynamic",
+    "dramatic",
+    "expressive",
+    "anime",
+    "character"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายวัยกลางคนที่มีพลังสูง มีความกระตือรือร้นและเต็มไปด้วยอารมณ์ เหมาะสำหรับการพากย์เสียงตัวละครและการแสดงที่ต้องการความตื่นเต้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "6e87bccaecc2427c8d6e81d1f1cde6c5",
+   "title": "81781828291999999111",
+   "tags": [
+    "female",
+    "young",
+    "entertainment",
+    "character-voice",
+    "social-media",
+    "energetic",
+    "bright",
+    "animated",
+    "fast",
+    "expressive",
+    "cheerful",
+    "playful",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 12,
+   "like_count": 0,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่มีความสดใส พลังงานสูง และมีจังหวะการพูดที่รวดเร็วเหมาะกับการเล่าเรื่องแนวอนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "bc4df0896dc042fcb770a085d96ddea2",
+   "title": "คุณฟัง",
+   "tags": [
+    "male",
+    "young",
+    "conversational",
+    "narration",
+    "social-media",
+    "gentle",
+    "calm",
+    "smooth",
+    "friendly",
+    "narrative",
+    "relaxed",
+    "empathetic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 11,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายวัยรุ่นที่มีความเป็นกันเอง นุ่มนวล และดูเป็นธรรมชาติ เหมาะสำหรับการเล่าเรื่องแนวประสบการณ์ส่วนตัว",
+   "q": {
+    "title": "คุณลุง",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4883547c074342e18ece009f077d3717",
+   "title": "เสียงเด็กสดใส",
+   "tags": [
+    "neutral",
+    "young",
+    "social-media",
+    "entertainment",
+    "character-voice",
+    "high",
+    "bright",
+    "playful",
+    "energetic",
+    "friendly",
+    "animated",
+    "clear",
+    "expressive",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 10,
+   "like_count": 0,
+   "desc": "เสียงเด็กสดใส มีชีวิตชีวา และขี้เล่น เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและเป็นกันเอง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "07ae603341a34dfc886fc43ccd36c05a",
+   "title": "อ้อมนี่มา",
+   "tags": [
+    "male",
+    "old",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "deep",
+    "husky",
+    "energetic",
+    "dramatic",
+    "authoritative",
+    "expressive",
+    "clear",
+    "dynamic",
+    "storytelling",
+    "anime",
+    "animated"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 10,
+   "like_count": 0,
+   "desc": "เสียงชายสูงวัยที่ทรงพลังและน่าเกรงขาม เหมาะสำหรับการเล่าเรื่องราวที่ตึงเครียดหรือบทบาทตัวละคร.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "bec6b35fc82a49c8a0033fa5477bcf59",
+   "title": "ชายหนุ่มเสียงเข้มสไตล์อนิเมะ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "narration",
+    "deep",
+    "confident",
+    "dramatic",
+    "authoritative",
+    "clear",
+    "expressive",
+    "character",
+    "anime",
+    "warm",
+    "smooth",
+    "calm",
+    "friendly",
+    "storytelling",
+    "narrative"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 8,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายวัยกลางคนที่มีความมั่นใจและน่าค้นหา เหมาะสำหรับการพากย์เสียงตัวละครหรือการเล่าเรื่องที่ต้องการพลัง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "9a7d766edaf141e69bf9f9edbbe8b640",
+   "title": "เสียงใสวัยเยาว์สไตล์อนิเมะ",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "bright",
+    "cheerful",
+    "playful",
+    "expressive",
+    "anime",
+    "friendly",
+    "clear",
+    "energetic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 8,
+   "like_count": 0,
+   "desc": "เสียงที่ให้ความรู้สึกสดใสและมีความเป็นธรรมชาติ เหมาะสำหรับการพากย์ตัวละครหรือการเล่าเรื่องที่สนุกสนาน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "8a5052f07e8e4e83a98fc6b9d5f97da6",
+   "title": "Sorasaki Hina Thai ver",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "soft",
+    "gentle",
+    "anime",
+    "intimate",
+    "calm",
+    "smooth",
+    "character",
+    "expressive"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 8,
+   "like_count": 3,
+   "desc": "เสียงผู้หญิงวัยรุ่นที่มีความนุ่มนวลและอ่อนหวาน ให้ความรู้สึกเหมือนตัวละครในอนิเมะที่มีความขี้เล่นและจริงใจ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "d3daaefd1fc64a6ab0c8eefbe974eddf",
+   "title": "เสียงประกาศทางการ",
+   "tags": [
+    "male",
+    "old",
+    "narration",
+    "educational",
+    "advertisement",
+    "medium",
+    "clear",
+    "crisp",
+    "smooth",
+    "calm",
+    "measured",
+    "professional",
+    "confident",
+    "authoritative",
+    "neutral-tone",
+    "storytelling",
+    "bright",
+    "anime",
+    "angry",
+    "cheerful",
+    "dark",
+    "announcer",
+    "coach",
+    "animated"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 6,
+   "like_count": 0,
+   "desc": "เสียงประกาศที่ชัดเจนและเป็นทางการ เหมาะสำหรับการสื่อสารข้อมูลสำคัญและประกาศสาธารณะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "c4c7bc7323ed43d6aad3784d82130202",
+   "title": "เสียงร่าเริงสดใส",
+   "tags": [
+    "female",
+    "young",
+    "social-media",
+    "entertainment",
+    "character-voice",
+    "bright",
+    "cheerful",
+    "playful",
+    "energetic",
+    "animated",
+    "friendly",
+    "high",
+    "expressive",
+    "clear",
+    "storytelling",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 6,
+   "like_count": 0,
+   "desc": "พี่เต พี่เต\r\nนั่นคือเสียงเรียกจากเด็ก ๆ ที่เห็นไอดอลของ พวกเขาเดินผ่านมา ต่างคนต่างดีใจที่ได้เห็นพี่เต วรากร คนที่น้อง ๆ เขาชื่นชอบตัวเป็น ๆ สักครั้ง แค่นี้ พวกเด็ก ๆ เหล่านั้นก็ดีใจแบบสุด ๆ แล้ว ต้อง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "fa7fb851bd524d638613dddc324a64e5",
+   "title": "พยาบาล ลูกพลับ",
+   "tags": [
+    "character-voice",
+    "entertainment",
+    "conversational",
+    "narration",
+    "educational",
+    "advertisement",
+    "social-media",
+    "bright",
+    "energetic",
+    "cheerful",
+    "playful",
+    "clear",
+    "expressive",
+    "animated",
+    "storytelling",
+    "soft",
+    "deep",
+    "medium",
+    "dark",
+    "warm",
+    "high",
+    "professional",
+    "measured",
+    "husky",
+    "fast",
+    "dynamic",
+    "relaxed",
+    "friendly",
+    "serious",
+    "enthusiastic",
+    "angry",
+    "monotone",
+    "dramatic",
+    "mysterious",
+    "neutral-tone",
+    "authoritative",
+    "empathetic",
+    "gentle",
+    "confident",
+    "host",
+    "teacher",
+    "podcast",
+    "anime",
+    "radio",
+    "crisp",
+    "sad",
+    "narrative",
+    "character",
+    "announcer",
+    "gaming",
+    "cinematic",
+    "documentary",
+    "coach",
+    "intimate",
+    "breathy",
+    "smooth",
+    "raspy"
+   ],
+   "languages": [
+    "th",
+    "ja"
+   ],
+   "task_count": 6,
+   "like_count": 1,
+   "desc": "จากฟรุ๊ตตี้ เมืองผลไม้มหัศจรรย์01",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "16312ba75dcc4d0e86e6c6946641cd6c",
+   "title": "Guide: Thai Dub",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "social-media",
+    "conversational",
+    "warm",
+    "medium",
+    "soft",
+    "calm",
+    "cheerful",
+    "playful",
+    "dramatic",
+    "angry",
+    "sad",
+    "character",
+    "anime",
+    "serious",
+    "relaxed",
+    "friendly",
+    "gentle",
+    "old",
+    "entertainment",
+    "deep",
+    "authoritative",
+    "confident",
+    "energetic",
+    "storytelling",
+    "clear",
+    "smooth"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 6,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายชาวไทยซึ่งเป็นนักพากย์ไทยเมืองอาชืพ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "96b50a2c2987412ba683e043ffc01901",
+   "title": "เสียงชายผู้ทรงอำนาจ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "authoritative",
+    "serious",
+    "confident",
+    "measured",
+    "clear",
+    "crisp",
+    "smooth",
+    "expressive",
+    "narrative",
+    "professional",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงชายกลางคนที่มีพลังและน่าเชื่อถือ เหมาะสำหรับการประกาศหรือการบรรยายที่ต้องการความจริงจังและเด็ดขาด",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "d767aeb6135d4904a068f78c1b7d8756",
+   "title": "สาวน้อยเสียงหวานสวีตี้",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "bright",
+    "cheerful",
+    "energetic",
+    "playful",
+    "animated",
+    "expressive",
+    "character",
+    "anime",
+    "clear"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 3,
+   "desc": "เสียงเด็กสาวที่เต็มไปด้วยความสดใส ขี้เล่น และเปี่ยมไปด้วยอารมณ์ที่หลากหลาย",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "b82357dc706445089d83f1a9b9b333da",
+   "title": "เสียงหญิงวัยรุ่นสดใส",
+   "tags": [
+    "male",
+    "middle-aged",
+    "conversational",
+    "narration",
+    "educational",
+    "medium",
+    "bright",
+    "clear",
+    "crisp",
+    "calm",
+    "measured",
+    "expressive",
+    "neutral-tone",
+    "storytelling",
+    "deep",
+    "low",
+    "high",
+    "warm",
+    "soft",
+    "dark",
+    "slow",
+    "fast",
+    "relaxed",
+    "raspy",
+    "smooth",
+    "energetic",
+    "husky",
+    "breathy",
+    "dynamic",
+    "sexy",
+    "authoritative",
+    "professional",
+    "confident",
+    "serious",
+    "enthusiastic",
+    "cheerful",
+    "intimate",
+    "playful",
+    "mysterious",
+    "dramatic",
+    "gentle",
+    "friendly",
+    "empathetic",
+    "angry",
+    "sad",
+    "monotone",
+    "narrative",
+    "animated",
+    "cinematic",
+    "coach",
+    "gaming",
+    "anime",
+    "teacher",
+    "announcer",
+    "host",
+    "podcast",
+    "radio",
+    "documentary",
+    "character",
+    "female",
+    "young"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงหญิงวัยรุ่นสดใส มีโทนเสียงที่ชัดเจน เหมาะสำหรับการสร้างเสียงพูดต่อเนื่อง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "92326799527d4774b46faae3d4e7a375",
+   "title": "ชายหนุ่มเสียงมีพลังและตื่นเต้น",
+   "tags": [
+    "male",
+    "young",
+    "entertainment",
+    "character-voice",
+    "social-media",
+    "energetic",
+    "expressive",
+    "dynamic",
+    "animated",
+    "dramatic",
+    "clear",
+    "anime",
+    "gaming"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 0,
+   "desc": "เสียงชายหนุ่มที่มีพลังสูงและสื่อสารอารมณ์ได้อย่างชัดเจน เหมาะสำหรับการบรรยายที่ต้องการความตื่นเต้นหรือบทบาทในอนิเมะ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "25afa5dbf4af41879614fadb308a4aac",
+   "title": "หญิงสาวมาดกวน ชวนคุย",
+   "tags": [
+    "female",
+    "middle-aged",
+    "character-voice",
+    "entertainment",
+    "playful",
+    "expressive",
+    "animated",
+    "energetic",
+    "confident",
+    "friendly",
+    "dynamic",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 4,
+   "like_count": 3,
+   "desc": "เสียงผู้หญิงที่มีความมั่นใจและขี้เล่น เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือการเล่าเรื่องที่ต้องการอารมณ์ขัน",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "a28df5e43fae4e1e95ff87b30fbee38f",
+   "title": "เสียงเด็กชายร่าเริง",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "high",
+    "energetic",
+    "dynamic",
+    "expressive",
+    "animated",
+    "character",
+    "playful",
+    "clear",
+    "crisp",
+    "gaming",
+    "anime",
+    "storytelling"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "เสียงพากย์ตัวละครเด็กชายที่กระตือรือร้นและมีพลัง เหมาะสำหรับการแสดงบทบาทที่สดใสและตื่นเต้น",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "878b37327d16443da499d1e97113da49",
+   "title": "Ronix ",
+   "tags": [
+    "male",
+    "young",
+    "deep",
+    "high",
+    "character-voice",
+    "entertainment",
+    "energetic",
+    "gaming",
+    "enthusiastic",
+    "anime",
+    "expressive"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "deep, powerful robotic male voice saying “Roniiixxx” slowly. The voice is digitally processed, slightly metallic, with strong bass, vocoder/auto-tune effect, and a smooth electronic tone. The word is ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "6dbf7f65033c4ffd9977ea9056cdfaa6",
+   "title": "สุภาพบุรุษไทย",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "educational",
+    "calm",
+    "measured",
+    "professional",
+    "authoritative",
+    "clear",
+    "neutral-tone",
+    "storytelling",
+    "narrative",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายไทยวัยกลางคน ให้ความรู้สึกสงบและน่าเชื่อถือ เหมาะสำหรับการบรรยายเรื่องราวเชิงปรัชญา.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "e4b60fe363e244419997ad974ef476bf",
+   "title": "น้องเตย",
+   "tags": [
+    "energetic",
+    "playful",
+    "cheerful",
+    "expressive",
+    "animated",
+    "bright",
+    "dynamic",
+    "friendly",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "เสียงพากย์ที่ให้ความรู้สึกร่าเริง แจ่มใส และเต็มไปด้วยพลัง เหมาะสำหรับตัวละครเด็กในสื่อบันเทิง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "e4aa550ca5c949b8b918d6a966efb1e0",
+   "title": "manเสียงสดใสสไตล์แมคบัน",
+   "tags": [
+    "male",
+    "young",
+    "social-media",
+    "conversational",
+    "entertainment",
+    "narration",
+    "character-voice",
+    "educational",
+    "advertisement",
+    "bright",
+    "cheerful",
+    "friendly",
+    "energetic",
+    "animated",
+    "smooth",
+    "dark",
+    "podcast",
+    "radio",
+    "documentary",
+    "character",
+    "announcer",
+    "host",
+    "teacher",
+    "coach",
+    "anime",
+    "gaming",
+    "cinematic",
+    "narrative",
+    "storytelling",
+    "mysterious",
+    "sad",
+    "angry",
+    "clear",
+    "authoritative",
+    "confident",
+    "enthusiastic",
+    "slow",
+    "measured",
+    "raspy",
+    "dynamic",
+    "fast",
+    "warm",
+    "intimate",
+    "relaxed",
+    "calm",
+    "dramatic",
+    "serious",
+    "monotone",
+    "expressive",
+    "playful",
+    "professional",
+    "soft",
+    "high",
+    "medium",
+    "low",
+    "deep",
+    "breathy",
+    "husky",
+    "sexy",
+    "gentle",
+    "empathetic",
+    "crisp",
+    "neutral-tone",
+    "female"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "man",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "c5e8b3b1506f4b04a9c6bba8b8b24f78",
+   "title": "องครักษ์น้อยหน่า",
+   "tags": [
+    "narration",
+    "educational",
+    "entertainment",
+    "conversational",
+    "social-media",
+    "character-voice",
+    "advertisement",
+    "clear",
+    "expressive",
+    "storytelling",
+    "enthusiastic",
+    "friendly",
+    "warm",
+    "dynamic",
+    "animated",
+    "soft",
+    "dark",
+    "bright",
+    "deep",
+    "high",
+    "low",
+    "medium",
+    "measured",
+    "sexy",
+    "relaxed",
+    "fast",
+    "husky",
+    "calm",
+    "energetic",
+    "breathy",
+    "raspy",
+    "smooth",
+    "slow",
+    "serious",
+    "professional",
+    "cheerful",
+    "confident",
+    "empathetic",
+    "gentle",
+    "authoritative",
+    "intimate",
+    "dramatic",
+    "playful",
+    "angry",
+    "mysterious",
+    "sad",
+    "neutral-tone",
+    "crisp",
+    "announcer",
+    "monotone",
+    "character",
+    "narrative",
+    "documentary",
+    "podcast",
+    "anime",
+    "radio",
+    "coach",
+    "gaming",
+    "cinematic",
+    "host",
+    "teacher"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "องครักษ์ผู้เข้มแข็งและเสียสละ\r\nทั้งยัง ฉลาดเฉลียวและมักจะช่วย\r\nแก้ไขปัญหาให้ผู้อื่นเสมอ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4c048e4b6a994655ada5e469a0b17155",
+   "title": "เสียงวัยรุ่นสุดคึกคัก",
+   "tags": [
+    "neutral",
+    "young",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "energetic",
+    "playful",
+    "animated",
+    "expressive",
+    "anime",
+    "bright",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 2,
+   "like_count": 0,
+   "desc": "โทนเสียงสดใสและมีพลัง เหมาะสำหรับการพากย์ตัวละครอนิเมะหรือเนื้อหาที่มีความขี้เล่นและวุ่นวาย",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f98398c871864c4d8e1aea49f3043ab2",
+   "title": "Mongkol saetang ",
+   "tags": [
+    "male",
+    "middle-aged",
+    "character-voice",
+    "high",
+    "soft",
+    "playful",
+    "expressive",
+    "anime"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1,
+   "like_count": 0,
+   "desc": "A youthful female voice with a high, playful tone and a soft, expressive quality. It has an anime-inspired, character-like feel that is both gentle and energetic.",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f4358ece9fcb46c299469f6370253dc9",
+   "title": "Columbiana",
+   "tags": [
+    "female",
+    "young",
+    "character",
+    "anime",
+    "soft"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1,
+   "like_count": 0,
+   "desc": "",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "f362d3b67299409388fa7ecae5686ee0",
+   "title": "Sakyu basu",
+   "tags": [
+    "female",
+    "young",
+    "character-voice",
+    "entertainment",
+    "expressive",
+    "dramatic",
+    "anime",
+    "Thai"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 1,
+   "like_count": 0,
+   "desc": "A youthful and expressive female voice with a clear Thai accent, suitable for storytelling or dramatic character roles. The tone is dynamic and slightly mysterious, making it well-suited for anime or ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "eec08c7093bb405e917664e208b02ae9",
+   "title": "Jazz",
+   "tags": [
+    "male",
+    "middle-aged",
+    "gaming",
+    "character",
+    "anime",
+    "calm",
+    "professional"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "My g\r\n\r\n",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "dc7e9b192bbb4a328ff8efe6d510c575",
+   "title": "เสียงชายอบอุ่น",
+   "tags": [
+    "male",
+    "young",
+    "conversational",
+    "narration",
+    "educational",
+    "medium",
+    "warm",
+    "smooth",
+    "calm",
+    "friendly",
+    "professional",
+    "clear",
+    "neutral-tone",
+    "measured",
+    "character-voice",
+    "entertainment",
+    "social-media",
+    "angry",
+    "animated",
+    "anime",
+    "character"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายอบอุ่นและเป็นกันเอง เหมาะสำหรับการเล่าเรื่องและการสื่อสารทั่วไป",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "da2e2ad36caf4ec19d6d49ea59b90f2e",
+   "title": "เสียงหนุ่มขี้เล่น",
+   "tags": [
+    "male",
+    "conversational",
+    "social-media",
+    "entertainment",
+    "middle-aged",
+    "young",
+    "anime",
+    "medium",
+    "energetic",
+    "confident",
+    "friendly",
+    "playful",
+    "expressive",
+    "clear",
+    "dynamic"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "เสียงพูดของผู้ชายหนุ่มที่เต็มไปด้วยพลังและความมั่นใจ เหมาะสำหรับเนื้อหาที่ต้องการความสนุกสนานและไม่เป็นทางการ",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "8e62591539044e80a17594f168b58d75",
+   "title": "ท่านตาฤาษี",
+   "tags": [
+    "narration",
+    "conversational",
+    "social-media",
+    "character-voice",
+    "advertisement",
+    "entertainment",
+    "educational",
+    "deep",
+    "warm",
+    "calm",
+    "measured",
+    "expressive",
+    "friendly",
+    "narrative",
+    "high",
+    "low",
+    "bright",
+    "soft",
+    "medium",
+    "dark",
+    "relaxed",
+    "husky",
+    "raspy",
+    "energetic",
+    "smooth",
+    "breathy",
+    "fast",
+    "slow",
+    "dynamic",
+    "sexy",
+    "professional",
+    "serious",
+    "gentle",
+    "confident",
+    "cheerful",
+    "empathetic",
+    "authoritative",
+    "enthusiastic",
+    "playful",
+    "dramatic",
+    "intimate",
+    "mysterious",
+    "sad",
+    "angry",
+    "clear",
+    "crisp",
+    "neutral-tone",
+    "storytelling",
+    "monotone",
+    "animated",
+    "radio",
+    "podcast",
+    "gaming",
+    "cinematic",
+    "teacher",
+    "coach",
+    "character",
+    "documentary",
+    "anime",
+    "announcer",
+    "host"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายสูงวัยที่อบอุ่นและมีจังหวะการพูดที่น่าฟัง เหมาะสำหรับการเล่าเรื่องและการสนทนา",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "4b4b4adb029640c59dfc0a8776671e84",
+   "title": "مردخاي ",
+   "tags": [
+    "female",
+    "young",
+    "anime"
+   ],
+   "languages": [
+    "ko",
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "يكون صوت خشينا",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  },
+  {
+   "id": "3fc8eeaf981f4421ab59ba170bc9a001",
+   "title": "เสียงชายทรงพลัง",
+   "tags": [
+    "male",
+    "middle-aged",
+    "narration",
+    "character-voice",
+    "entertainment",
+    "deep",
+    "authoritative",
+    "serious",
+    "confident",
+    "dramatic",
+    "storytelling",
+    "clear",
+    "measured",
+    "energetic",
+    "professional",
+    "slow",
+    "anime",
+    "smooth"
+   ],
+   "languages": [
+    "th"
+   ],
+   "task_count": 0,
+   "like_count": 0,
+   "desc": "เสียงผู้ชายที่ดูน่าเกรงขามและทรงพลัง เหมาะสำหรับการเล่าเรื่องที่ยิ่งใหญ่และสถานการณ์ที่ต้องการความจริงจัง",
+   "q": {
+    "tag": "anime",
+    "language": "th"
+   }
+  }
+ ]
 }
