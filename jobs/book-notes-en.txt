@@ -1,0 +1,99 @@
+Mimi
+<curious> Who Wrote to Mimi?
+<proud> All done. That's book number nine!
+<happy> What about you, Kiki? What are you reading?
+<curious> Kiki, isn't your book upside down?
+<kind> Bao Bao, aren't you going to read?
+<excited> Then I'll read this big one next!
+<curious> What about it?
+<surprised> Huh? There's something tucked inside.
+<happy> It's a bookmark.
+<curious> It says, great job today. Come back tomorrow.
+<excited> Somebody wrote to me!
+<happy> This page has so many words. I'll just skip it.
+<curious> This page is hard. Take it slow.
+<surprised> How did they know I was going to skip it?
+<kind> Okay. I'll try reading slowly.
+<curious> The little boat sailed on, into the dark, dark night.
+<surprised> Look, there's a tiny duck hiding on the boat!
+<happy> If I read fast, I would have missed it.
+<excited> Star number three. Let me read it to you.
+<curious> If you can't read it, that's okay. Try again tomorrow.
+<sad> But I can read it.
+<sad> And I thought I had a secret friend.
+<surprised> It smells like Bao Bao's cookies.
+<curious> Why did you write to yourself?
+<kind> Why didn't you tell us?
+<proud> Of course! The first one was about...
+<surprised> It was about... um...
+<shy> I was in such a hurry, I never listened to the story.
+<kind> Bao Bao, will you read it to me?
+<kind> As slowly as you like. Read aloud, every single word.
+<whisper> Take your time.
+<happy> Fireflies all over the boat. How pretty!
+<happy> I remember every page, too.
+<happy> That one really is for you.
+<laugh> Let's read the next one together!
+
+Kiki
+<surprised> Wow, Mimi. You read so fast.
+<shy> Um, this one. It's really, really fun.
+<proud> I like to read the monkey way!
+<curious> A paper star, with words on it.
+<curious> Who was it? There's no name.
+<laugh> The wind can write?
+<surprised> Wait! Here's another star.
+<whisper> Maybe it's a book ghost.
+<curious> How do you know they're nice?
+<excited> You're right. It's wearing a sleepy hat!
+<curious> How can you see the duck from over there?
+<curious> Then these stars weren't for you.
+<curious> Hey, there are cookie crumbs on this star.
+<surprised> Bao Bao is the book ghost!
+<laugh> She can't remember any of them!
+<sorry> And I can't really read yet. I just look at the pictures.
+<shy> I didn't even know it was.
+<excited> I'll be the boat. Rock and roll, rock and roll!
+<cheer> Bao Bao read it!
+<happy> The end. And I remember the whole story!
+<excited> I made one, too. Read it!
+<proud> That's right. You're a great reader!
+<laugh> Let's read the next one together!
+
+Bao Bao
+<shy> Oh, I'm just looking at the covers.
+<surprised> Wait, that one...
+<shy> Oh, nothing. Never mind.
+<scared> Maybe... the wind did it.
+<shy> It's not a ghost. I'm sure it's somebody nice.
+<scared> I'm just guessing.
+<happy> That duck is my favorite.
+<surprised> I... have very good eyes.
+<sorry> I wrote them. I wrote them to myself.
+<sad> I read so slowly. I've been on this book for seven days.
+<sad> Some words are so hard, I want to stop.
+<shy> So I leave myself a star, and I keep going.
+<sad> Because you've read nine books already.
+<curious> Were they good? What were they about?
+<surprised> So when your book was upside down...
+<scared> You mean read aloud?
+<curious> The little... boat... looked for... a light.
+<scared> This word is hard. Fire... fire...
+<excited> Firefly! It says firefly.
+<proud> One page at a time, and here's the last page.
+<happy> The little boat wasn't afraid of the dark, because it had friends.
+<surprised> Huh? There's a bookmark in this new book, too.
+<curious> It says, read this one with me. Love, Mimi.
+<curious> It's a picture of a banana.
+<laugh> Let's read the next one together!
+
+Fufu
+<whisper> Can I listen, too?
+<happy> Today I learned about reading one page at a time. Slow is fun, too!
+<happy> Let's open Fufu's sticker book!
+<curious> You're not finished yet, and you want to remember your page. You use a...?
+<neutral> Bookmark.
+<curious> You read so your friends can hear you, too. You...?
+<neutral> Read aloud.
+<curious> It's a big, thick book, but there's no hurry. You read it...?
+<neutral> One page at a time.
