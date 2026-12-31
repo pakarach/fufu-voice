@@ -58,6 +58,8 @@ big-secret-th lines 81 generated 0 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
+book-notes-en lines 92 generated 91 errors 0
+book-notes-th lines 92 generated 91 errors 0
 box-in-box-en lines 74 generated 0 errors 0
 box-in-box-th lines 74 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
@@ -524,8 +526,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
-who-waiting-en lines 87 generated 84 errors 0
-who-waiting-th lines 87 generated 86 errors 0
+who-waiting-en lines 87 generated 0 errors 0
+who-waiting-th lines 87 generated 0 errors 0
 whose-birthday-en lines 123 generated 0 errors 0
 whose-birthday-th lines 123 generated 0 errors 0
 whose-smell-en lines 139 generated 0 errors 0

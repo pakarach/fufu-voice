@@ -1,0 +1,93 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,Who Wrote to Mimi?,001_Mimi_curious.mp3,1.18,f7585996628af0e42fd0
+2,Mimi,proud,All done. That's book number nine!,002_Mimi_proud.mp3,2.43,3f90321977f9bcbd5a42
+3,Mimi,happy,"What about you, Kiki? What are you reading?",003_Mimi_happy.mp3,2.4,a261e625244a69968cb5
+4,Mimi,curious,"Kiki, isn't your book upside down?",004_Mimi_curious.mp3,2.36,8f76fe1f9686ece79d25
+5,Mimi,kind,"Bao Bao, aren't you going to read?",005_Mimi_kind.mp3,1.94,fa247c226b50420c3d66
+6,Mimi,excited,Then I'll read this big one next!,006_Mimi_excited.mp3,2.07,af44abecceecd1bc37a3
+7,Mimi,curious,What about it?,007_Mimi_curious.mp3,0.77,e4cf2603f4b145827638
+8,Mimi,surprised,Huh? There's something tucked inside.,008_Mimi_surprised.mp3,2.38,2e8cbdff8c243b99d974
+9,Mimi,happy,It's a bookmark.,009_Mimi_happy.mp3,1.2,87e9ed67b8e00c598f83
+10,Mimi,curious,"It says, great job today. Come back tomorrow.",010_Mimi_curious.mp3,3.42,62f671dea6e07e96c742
+11,Mimi,excited,Somebody wrote to me!,011_Mimi_excited.mp3,1.41,78ddfbb53f2779e15874
+12,Mimi,happy,This page has so many words. I'll just skip it.,012_Mimi_happy.mp3,2.86,43499f8b0fde8dee5153
+13,Mimi,curious,This page is hard. Take it slow.,013_Mimi_curious.mp3,2.56,631b64636da5716fb13b
+14,Mimi,surprised,How did they know I was going to skip it?,014_Mimi_surprised.mp3,2.07,ea29d7dd1bffedc67fb4
+15,Mimi,kind,Okay. I'll try reading slowly.,015_Mimi_kind.mp3,2.14,bf6a8d9371dda4bb8442
+16,Mimi,curious,"The little boat sailed on, into the dark, dark night.",016_Mimi_curious.mp3,3.82,5e7d9006e3f0481b8609
+17,Mimi,surprised,"Look, there's a tiny duck hiding on the boat!",017_Mimi_surprised.mp3,2.94,1c732c4eaedd65029719
+18,Mimi,happy,"If I read fast, I would have missed it.",018_Mimi_happy.mp3,2.23,0d0d20bc0e8554e3ee2e
+19,Mimi,excited,Star number three. Let me read it to you.,019_Mimi_excited.mp3,2.55,dab92e1027b1fcc63426
+20,Mimi,curious,"If you can't read it, that's okay. Try again tomorrow.",020_Mimi_curious.mp3,3.19,845cff70a1bc8dcb46d2
+21,Mimi,sad,But I can read it.,021_Mimi_sad.mp3,1.35,4ee0f99604091452a2ce
+22,Mimi,sad,And I thought I had a secret friend.,022_Mimi_sad.mp3,2.23,30c22aeff712d1562938
+23,Mimi,surprised,It smells like Bao Bao's cookies.,023_Mimi_surprised.mp3,2.21,b89a49e0da5b04d9da3f
+24,Mimi,curious,Why did you write to yourself?,024_Mimi_curious.mp3,1.61,6c636fe49d8ac1342be4
+25,Mimi,kind,Why didn't you tell us?,025_Mimi_kind.mp3,1.57,551b3f1870e0bf8f1118
+26,Mimi,proud,Of course! The first one was about...,026_Mimi_proud.mp3,2.53,c298f41abe8ae3223145
+27,Mimi,surprised,It was about... um...,027_Mimi_surprised.mp3,1.62,9b9358817c8be36d5841
+28,Mimi,shy,"I was in such a hurry, I never listened to the story.",028_Mimi_shy.mp3,3.38,7eaab890ce3a497325bb
+29,Mimi,kind,"Bao Bao, will you read it to me?",029_Mimi_kind.mp3,1.91,bb3b2079b74e3ae59565
+30,Mimi,kind,"As slowly as you like. Read aloud, every single word.",030_Mimi_kind.mp3,4.14,c0317ab7e351e608d5da
+31,Mimi,whisper,Take your time.,031_Mimi_whisper.mp3,1.05,ea964855f382ee6467ce
+32,Mimi,happy,Fireflies all over the boat. How pretty!,032_Mimi_happy.mp3,3.17,585e9f4f43901a3305ed
+33,Mimi,happy,"I remember every page, too.",033_Mimi_happy.mp3,2.02,67c136d5c13e91c4ea42
+34,Mimi,happy,That one really is for you.,034_Mimi_happy.mp3,1.8,ee2972e172db62ebdbff
+35,Mimi,laugh,Let's read the next one together!,035_Mimi_laugh.mp3,2.33,ef783c19cef75a54aedc
+36,Kiki,surprised,"Wow, Mimi. You read so fast.",036_Kiki_surprised.mp3,2.87,b27b9fd61861aaf8911a
+37,Kiki,shy,"Um, this one. It's really, really fun.",037_Kiki_shy.mp3,3.92,ae0221c8b0c0082c5aa2
+38,Kiki,proud,I like to read the monkey way!,038_Kiki_proud.mp3,2.01,fa78452cd19be1ba9c8a
+39,Kiki,curious,"A paper star, with words on it.",039_Kiki_curious.mp3,2.7,0185190cbf641c9d693c
+40,Kiki,curious,Who was it? There's no name.,040_Kiki_curious.mp3,2.01,f9d2e664e56211d8a6f4
+41,Kiki,laugh,The wind can write?,041_Kiki_laugh.mp3,2.21,01dcdf6dd39cd79aabdc
+42,Kiki,surprised,Wait! Here's another star.,042_Kiki_surprised.mp3,1.84,a124ab7e06057363a0af
+43,Kiki,whisper,Maybe it's a book ghost.,043_Kiki_whisper.mp3,1.92,40a717e910bf326eb942
+44,Kiki,curious,How do you know they're nice?,044_Kiki_curious.mp3,1.52,b35e6b499383ab9ce93d
+45,Kiki,excited,You're right. It's wearing a sleepy hat!,045_Kiki_excited.mp3,2.84,3bd97f2e5fb38714b8c1
+46,Kiki,curious,How can you see the duck from over there?,046_Kiki_curious.mp3,2.15,f80e665746ab38b5b0b7
+47,Kiki,curious,Then these stars weren't for you.,047_Kiki_curious.mp3,2.04,fa85a5faae9f7168facf
+48,Kiki,curious,"Hey, there are cookie crumbs on this star.",048_Kiki_curious.mp3,2.6,0315737c2a54bf108492
+49,Kiki,surprised,Bao Bao is the book ghost!,049_Kiki_surprised.mp3,2.16,a62209a3c5820eb062c4
+50,Kiki,laugh,She can't remember any of them!,050_Kiki_laugh.mp3,2.71,70e1324c6d367e5e984c
+51,Kiki,sorry,And I can't really read yet. I just look at the pictures.,051_Kiki_sorry.mp3,3.64,a990545dd04b9386cbab
+52,Kiki,shy,I didn't even know it was.,052_Kiki_shy.mp3,1.76,3f1633dcb94003b8050c
+53,Kiki,excited,"I'll be the boat. Rock and roll, rock and roll!",053_Kiki_excited.mp3,3.19,3a6066f7bc48a1d38d4c
+54,Kiki,cheer,Bao Bao read it!,054_Kiki_cheer.mp3,1.39,d7583f457f21bae8ab6c
+55,Kiki,happy,The end. And I remember the whole story!,055_Kiki_happy.mp3,3.24,e7e2251e23a0fbdb4712
+56,Kiki,excited,"I made one, too. Read it!",056_Kiki_excited.mp3,1.94,612309664491a36ca6b1
+57,Kiki,proud,That's right. You're a great reader!,057_Kiki_proud.mp3,2.45,126f940b4391c8bc7b3f
+58,Kiki,laugh,Let's read the next one together!,058_Kiki_laugh.mp3,2.51,b7dcc1e0f552dd56a01a
+59,Bao Bao,shy,"Oh, I'm just looking at the covers.",059_BaoBao_shy.mp3,2.96,f72138804a5162ce8faf
+60,Bao Bao,surprised,"Wait, that one...",060_BaoBao_surprised.mp3,1.82,faf94653d643656ff4f2
+61,Bao Bao,shy,"Oh, nothing. Never mind.",061_BaoBao_shy.mp3,2.3,2bbe43b0b430c3d2fe22
+62,Bao Bao,scared,Maybe... the wind did it.,062_BaoBao_scared.mp3,2.42,f48fbb315d75d73eefdd
+63,Bao Bao,shy,It's not a ghost. I'm sure it's somebody nice.,063_BaoBao_shy.mp3,3.89,4d47c7cf00b074b7ca98
+64,Bao Bao,scared,I'm just guessing.,064_BaoBao_scared.mp3,1.36,b5d3b1b18d92a7de7315
+65,Bao Bao,happy,That duck is my favorite.,065_BaoBao_happy.mp3,2.13,3506de554ccf3a946c0a
+66,Bao Bao,surprised,I... have very good eyes.,066_BaoBao_surprised.mp3,2.57,7484cc78b12813cf6dfa
+67,Bao Bao,sorry,I wrote them. I wrote them to myself.,067_BaoBao_sorry.mp3,3.75,4e63b73380fc982a50bd
+68,Bao Bao,sad,I read so slowly. I've been on this book for seven days.,068_BaoBao_sad.mp3,5.57,ce2afe179e2829d028e3
+69,Bao Bao,sad,"Some words are so hard, I want to stop.",069_BaoBao_sad.mp3,3.79,3a0829d12a6aeb70ae71
+70,Bao Bao,shy,"So I leave myself a star, and I keep going.",070_BaoBao_shy.mp3,4.29,32b4a91d0f52fed0e615
+71,Bao Bao,sad,Because you've read nine books already.,071_BaoBao_sad.mp3,2.8,3bb711077da3c2b91636
+72,Bao Bao,curious,Were they good? What were they about?,072_BaoBao_curious.mp3,2.36,c6f54533759bc1740f57
+73,Bao Bao,surprised,So when your book was upside down...,073_BaoBao_surprised.mp3,2.58,8c1c8fbb66ebee138bbd
+74,Bao Bao,scared,You mean read aloud?,074_BaoBao_scared.mp3,2.21,2c7ad8bae2b7c52b1044
+75,Bao Bao,curious,The little... boat... looked for... a light.,075_BaoBao_curious.mp3,3.86,76d6f78ac59d99f3f4b4
+76,Bao Bao,scared,This word is hard. Fire... fire...,076_BaoBao_scared.mp3,4.37,8d91713f2c1cbf4948a2
+77,Bao Bao,excited,Firefly! It says firefly.,077_BaoBao_excited.mp3,2.89,2228432671103c064d67
+78,Bao Bao,proud,"One page at a time, and here's the last page.",078_BaoBao_proud.mp3,3.89,9db38b12b1d8cd6122bc
+79,Bao Bao,happy,"The little boat wasn't afraid of the dark, because it had friends.",079_BaoBao_happy.mp3,4.04,0438f8327602acb28b6a
+80,Bao Bao,surprised,"Huh? There's a bookmark in this new book, too.",080_BaoBao_surprised.mp3,3.08,30483cbd97f62f8a893b
+81,Bao Bao,curious,"It says, read this one with me. Love, Mimi.",081_BaoBao_curious.mp3,4.15,f1588896ce81bb9a8c32
+82,Bao Bao,curious,It's a picture of a banana.,082_BaoBao_curious.mp3,2.05,571e7baefa50ec7f1aa1
+83,Bao Bao,laugh,Let's read the next one together!,083_BaoBao_laugh.mp3,2.79,2038b14f2bd5f6949e53
+84,Fufu,whisper,"Can I listen, too?",084_Fufu_whisper.mp3,1.33,09308ec9e41d49b6fda2
+85,Fufu,happy,"Today I learned about reading one page at a time. Slow is fun, too!",085_Fufu_happy.mp3,4.31,34797f379f17779f3281
+86,Fufu,happy,Let's open Fufu's sticker book!,086_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+87,Fufu,curious,"You're not finished yet, and you want to remember your page. You use a...?",087_Fufu_curious.mp3,3.96,146b29bbef1b2cac4d6b
+88,Fufu,neutral,Bookmark.,088_Fufu_neutral.mp3,0.76,f52044c0b674f7c1e2b1
+89,Fufu,curious,"You read so your friends can hear you, too. You...?",089_Fufu_curious.mp3,2.94,7db8545c554fe7430dbc
+90,Fufu,neutral,Read aloud.,090_Fufu_neutral.mp3,0.91,19858f09a2fa2205a83c
+91,Fufu,curious,"It's a big, thick book, but there's no hurry. You read it...?",091_Fufu_curious.mp3,3.6,3d90b68c86f47cad66f4
+92,Fufu,neutral,One page at a time.,092_Fufu_neutral.mp3,1.47,a11fcaa804ec7c4dede4
