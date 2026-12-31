@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,curious,The Missing Puzzle Piece,001_BaoBao_curious.mp3,1.97,3e2f87a5d56d589a820a
+2,Bao Bao,neutral,Hold on. I've got jam on my paws.,002_BaoBao_neutral.mp3,2.72,0d698207926d3de09df4
+3,Bao Bao,curious,"Now, where does this one go?",003_BaoBao_curious.mp3,2.62,25ef7a8f2ae71d53c662
+4,Bao Bao,happy,I always scratch my head when I think.,004_BaoBao_happy.mp3,2.27,4c751792524c9b5de033
+5,Bao Bao,surprised,I was holding mine a second ago.,005_BaoBao_surprised.mp3,2.08,a9313c6301c32b957a41
+6,Bao Bao,shy,That's just my jam.,006_BaoBao_shy.mp3,1.97,8742b95adb94231b5cac
+7,Bao Bao,curious,I'll go look behind the board.,007_BaoBao_curious.mp3,1.55,2b506fbeb4c974670e22
+8,Bao Bao,neutral,There's nothing back here.,008_BaoBao_neutral.mp3,1.7,cfc06c5b6357e674c7b2
+9,Bao Bao,sad,Everyone's in the picture together. Everyone but me.,009_BaoBao_sad.mp3,4.49,0e8424feaa7ba121e37b
+10,Bao Bao,sad,It's okay. It's only a picture.,010_BaoBao_sad.mp3,2.78,dc378e7acd7c402b145a
+11,Bao Bao,curious,"But... this is your face, Kiki.",011_BaoBao_curious.mp3,2.81,edc621b88745df84801c
+12,Bao Bao,kind,"That's okay. I wanted to be last, too.",012_BaoBao_kind.mp3,2.93,426a8c43f52106797e6b
+13,Bao Bao,shy,Really?,013_BaoBao_shy.mp3,0.9,5943ddb404962ab26fa0
+14,Bao Bao,curious,Right here?,014_BaoBao_curious.mp3,0.94,c088fd193ca59ecf3c6a
+15,Bao Bao,surprised,Huh? What was that click?,015_BaoBao_surprised.mp3,2.07,40e6f7910890f2c2f210
+16,Bao Bao,curious,Can I move now?,016_BaoBao_curious.mp3,1.3,c8b6ca6735c1bb86ca0b
+17,Bao Bao,surprised,That's my face! How did it get there?,017_BaoBao_surprised.mp3,2.85,ea63d418f35b92a0fcba
+18,Bao Bao,laugh,"I looked everywhere, and I was wearing it!",018_BaoBao_laugh.mp3,3.95,65a6717a3a24e4b8f3d1
+19,Bao Bao,kind,We all put it in together.,019_BaoBao_kind.mp3,1.75,751f1586b6c1eeac6ad7
+20,Toby1x,excited,Only three more pieces!,020_Toby1x_excited.mp3,1.57,7bae1cd21e4268aa3279
+21,Toby1x,laugh,You've got a big smile in there!,021_Toby1x_laugh.mp3,2.33,13446b0f93938e08fa97
+22,Toby1x,laugh,"Well, you did eat three slices of jam toast.",022_Toby1x_laugh.mp3,3.39,d29810b2fac8b1cec48b
+23,Toby1x,excited,"Look, I made a cracker tower!",023_Toby1x_excited.mp3,2.0,aa138a2113a73390e21c
+24,Toby1x,proud,Detective Toby is on the case!,024_Toby1x_proud.mp3,2.23,b2f01bdce8ab2b70a50e
+25,Toby1x,curious,"Sniff, sniff. I smell something sweet.",025_Toby1x_curious.mp3,2.49,43fbe6a8c028ed333762
+26,Toby1x,excited,Found it. It's a perfect square!,026_Toby1x_excited.mp3,2.2,d110fb64e215a598c249
+27,Toby1x,happy,No wonder it smells so good.,027_Toby1x_happy.mp3,1.8,e795504728f5c8417e89
+28,Toby1x,curious,"There's me, and Mimi, and Ollie, and Mr. Geo.",028_Toby1x_curious.mp3,3.02,dae374bc25c07e4b2c06
+29,Toby1x,kind,"Are you sad, Bao Bao?",029_Toby1x_kind.mp3,1.28,4f77bdfb10a23e54972e
+30,Toby1x,sad,Kiki's back. But Bao Bao's still missing.,030_Toby1x_sad.mp3,3.22,e0f7df29d5c9171ca43e
+31,Toby1x,kind,Nobody is as calm as you are.,031_Toby1x_kind.mp3,1.94,4839848ca0d5ac37f7ac
+32,Toby1x,excited,Go stand in front of the empty spot!,032_Toby1x_excited.mp3,1.82,ee02c8e87432fe0b95c4
+33,Toby1x,excited,Just a tiny bit more!,033_Toby1x_excited.mp3,1.59,5511915413f01ec454bc
+34,Toby1x,excited,"Everybody smile! One, two, three!",034_Toby1x_excited.mp3,2.77,e60cb3433af2be945365
+35,Toby1x,surprised,There are two Bao Baos!,035_Toby1x_surprised.mp3,1.64,49c8ef5bf540e7b38f1a
+36,Toby1x,laugh,You put in the last piece with your head!,036_Toby1x_laugh.mp3,2.51,8aa6d201851b9b5ee3ce
+37,Toby1x,laugh,"Kiki, it's on your head!",037_Toby1x_laugh.mp3,2.27,76001ba663073d595571
+38,Fufu,happy,Our jigsaw puzzle is almost done!,038_Fufu_happy.mp3,2.31,ca7261420f3623aad732
+39,Fufu,excited,Me first! This piece is my face!,039_Fufu_excited.mp3,2.62,c8c7e5d73ef0544bb701
+40,Fufu,curious,"Your turn, Bao Bao.",040_Fufu_curious.mp3,1.14,f3bdd6ec4cc7ab360dae
+41,Fufu,happy,Okay! Just two more pieces.,041_Fufu_happy.mp3,2.21,00a1e62614e95eacd78b
+42,Fufu,surprised,Huh? They're both gone!,042_Fufu_surprised.mp3,1.73,6f24d3b945d5ff6a7ef7
+43,Fufu,curious,It's not under the table.,043_Fufu_curious.mp3,1.61,ac3b0000f717c24c27bc
+44,Fufu,laugh,"Toby, that's a cracker!",044_Fufu_laugh.mp3,2.45,7a24ba7a0fba3d330312
+45,Fufu,curious,Whose faces go in the two empty spots?,045_Fufu_curious.mp3,2.38,31fbcec98d9fd770c425
+46,Fufu,neutral,So that leaves Kiki and Bao Bao.,046_Fufu_neutral.mp3,2.15,8fcdc16449bfc2b52409
+47,Fufu,kind,That's right. We can't do without you.,047_Fufu_kind.mp3,2.19,42a80634aa913ccd6e29
+48,Fufu,excited,I've got an idea!,048_Fufu_excited.mp3,1.27,bf1a53c56bdffc14fcf9
+49,Fufu,happy,We have the real Bao Bao right here!,049_Fufu_happy.mp3,2.31,c99a4cdcced5f29e9513
+50,Fufu,happy,A little more.,050_Fufu_happy.mp3,1.11,6b389aefbbc50e94d3cb
+51,Fufu,happy,"I don't know, but now we're all here!",051_Fufu_happy.mp3,1.94,e0376333798ab7938d45
+52,Fufu,happy,"Yes, you can.",052_Fufu_happy.mp3,1.28,472b54651b5cedeca195
+53,Fufu,curious,And there's jam on the cheek.,053_Fufu_curious.mp3,1.62,1c986275eec04816c2b3
+54,Fufu,curious,"Hey, where's the top cracker?",054_Fufu_curious.mp3,1.76,1c1cf77a846e03364dfa
+55,Fufu,happy,"Today I learned that we can't do without each other. If even one of us is missing, the picture isn't finished!",055_Fufu_happy.mp3,6.19,297162bfcac6db35e647
+56,Fufu,happy,Let's open Fufu's sticker book!,056_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+57,Fufu,curious,You put lots of little pieces together to make one big picture. It's a...?,057_Fufu_curious.mp3,4.62,8d3bf47669498041d469
+58,Fufu,neutral,Jigsaw puzzle.,058_Fufu_neutral.mp3,1.1,6c2c9cba15c095fad758
+59,Fufu,curious,"You can't think of the answer, so you rub the side of your head. You...?",059_Fufu_curious.mp3,3.8,b56b305342d38a109912
+60,Fufu,neutral,Scratch your head.,060_Fufu_neutral.mp3,1.0,fb90c9cf7eaba4c5ab14
+61,Fufu,curious,"A friend matters so much that nothing is the same if they're gone. You say, I...?",061_Fufu_curious.mp3,5.32,8934cc838602830a4de2
+62,Fufu,neutral,Can't do without you.,062_Fufu_neutral.mp3,1.18,59d9fb31045396219fe9
+63,Kiki,proud,We've been working on it all morning.,063_Kiki_proud.mp3,2.27,3d2b756cdd6d44ebbdad
+64,Kiki,laugh,You're scratching your head again!,064_Kiki_laugh.mp3,2.41,441f76739dd07282d49a
+65,Kiki,whisper,I want to put in the very last piece. I'll just hide mine.,065_Kiki_whisper.mp3,4.1,4231dbb65a7d06f7c45e
+66,Kiki,shy,"Um... mine's gone, too.",066_Kiki_shy.mp3,2.04,7769d0651ce9a6455102
+67,Kiki,whisper,"Oh, no. It must be the piece I'm hiding.",067_Kiki_whisper.mp3,3.01,b3b2680cfbe23da6ac26
+68,Kiki,sorry,Bao Bao? I have to tell you something.,068_Kiki_sorry.mp3,2.79,fa02cbe1db857b48f35d
+69,Kiki,sorry,I hid it. I wanted to put in the last piece.,069_Kiki_sorry.mp3,3.42,61251a2c2a726602befe
+70,Kiki,sad,Here. You can have your face back.,070_Kiki_sad.mp3,2.56,ebc2176181cd6bead4cf
+71,Kiki,surprised,What? It is my face!,071_Kiki_surprised.mp3,2.2,ca845b8566b5fc026662
+72,Kiki,sorry,"I'm sorry, Bao Bao.",072_Kiki_sorry.mp3,1.64,829980be7039fb981d10
+73,Kiki,sad,"Without you, it isn't a picture of us.",073_Kiki_sad.mp3,2.95,8cf609d2c578ffd7fa6b
+74,Kiki,kind,And nobody else gives me the bigger half.,074_Kiki_kind.mp3,2.44,f7b16d674d8edefc6499
+75,Kiki,happy,Back up a little.,075_Kiki_happy.mp3,1.04,a4597ddbc0ebdc348640
+76,Kiki,surprised,Bao Bao! Look behind you!,076_Kiki_surprised.mp3,1.97,570180e900785a761e31
+77,Kiki,curious,Sticky jam... and scratching your head...,077_Kiki_curious.mp3,3.14,bfe43fe6af4a5da872ce
+78,Kiki,laugh,It was stuck to your head the whole time!,078_Kiki_laugh.mp3,3.28,bf7a611d619c9bea7e61
+79,Kiki,happy,Yeah. We needed everybody.,079_Kiki_happy.mp3,2.15,d9eb81747a5ba0f83fd0
+80,Kiki,curious,I haven't seen it.,080_Kiki_curious.mp3,1.26,fd0f198e920bf42b3145

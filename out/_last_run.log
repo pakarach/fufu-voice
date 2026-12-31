@@ -179,9 +179,7 @@ fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 fun-train-en lines 80 generated 0 errors 0
-fun-train-th lines 80 generated 0 errors 0/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
-  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
-
+fun-train-th lines 80 generated 0 errors 0
 geo-dayoff-en lines 73 generated 0 errors 0
 geo-dayoff-th lines 73 generated 0 errors 0
 geo-fishing-en lines 69 generated 0 errors 0
@@ -244,8 +242,8 @@ let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 little-lantern-en lines 98 generated 0 errors 0
 little-lantern-th lines 98 generated 0 errors 0
-long-speech-en lines 93 generated 87 errors 0
-long-speech-th lines 93 generated 87 errors 0
+long-speech-en lines 93 generated 0 errors 0
+long-speech-th lines 93 generated 0 errors 0
 lost-mimi-en lines 70 generated 0 errors 0
 lost-mimi-th lines 70 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
@@ -286,6 +284,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
+missing-piece-en lines 80 generated 78 errors 0
+missing-piece-th lines 80 generated 78 errors 0
 mixed-mail-en lines 84 generated 0 errors 0
 mixed-mail-th lines 84 generated 0 errors 0
 monster-door-en lines 87 generated 0 errors 0
