@@ -179,17 +179,15 @@ fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
 fun-train-en lines 80 generated 0 errors 0
-fun-train-th lines 80 generated 0 errors 0/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
-  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
-
+fun-train-th lines 80 generated 0 errors 0
 geo-dayoff-en lines 73 generated 0 errors 0
 geo-dayoff-th lines 73 generated 0 errors 0
 geo-fishing-en lines 69 generated 0 errors 0
 geo-fishing-th lines 69 generated 0 errors 0
 geo-joke-en lines 83 generated 0 errors 0
 geo-joke-th lines 83 generated 0 errors 0
-geo-nap-en lines 77 generated 76 errors 0
-geo-nap-th lines 77 generated 76 errors 0
+geo-nap-en lines 77 generated 0 errors 0
+geo-nap-th lines 77 generated 0 errors 0
 geo100-1-en lines 111 generated 0 errors 0
 geo100-1-th lines 111 generated 0 errors 0
 glass-glove-en lines 122 generated 0 errors 0
@@ -308,8 +306,8 @@ no-mustache-en lines 82 generated 0 errors 0
 no-mustache-th lines 82 generated 0 errors 0
 nose-guest-en lines 89 generated 0 errors 0
 nose-guest-th lines 89 generated 0 errors 0
-not-me-en lines 83 generated 82 errors 0
-not-me-th lines 83 generated 82 errors 0
+not-me-en lines 83 generated 0 errors 0
+not-me-th lines 83 generated 0 errors 0
 num-1-en lines 65 generated 0 errors 0
 num-1-th lines 65 generated 0 errors 0
 num-2-en lines 58 generated 0 errors 0
@@ -534,8 +532,8 @@ what-line-en lines 65 generated 0 errors 0
 what-line-th lines 65 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
 wheres-my-mitten-v2-th lines 106 generated 0 errors 0
-which-cup-en lines 89 generated 87 errors 0
-which-cup-th lines 89 generated 88 errors 0
+which-cup-en lines 89 generated 0 errors 0
+which-cup-th lines 89 generated 0 errors 0
 whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 who-grew-en lines 118 generated 0 errors 0
@@ -585,4 +583,4 @@ workout-tour-thailand-en lines 46 generated 0 errors 0
 workout-tour-thailand-th lines 46 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
 yawn-chain-th lines 82 generated 0 errors 0
-search: voices 0 tested 8
+search: voices 0 tested 0
