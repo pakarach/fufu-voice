@@ -1,0 +1,96 @@
+Fufu
+<happy> Fufu's Egg
+<surprised> Huh? There's something round in the straw.
+<excited> It's an egg. I found an egg!
+<sad> All alone like this? It must be so cold.
+<proud> Then I'll hatch it myself!
+<kind> Little egg, I promise. I won't go anywhere.
+<surprised> Bao Bao! No thinking about food!
+<excited> Mr. Geo, look! I'm hatching an egg!
+<happy> I'm going to hug it until the chick comes out.
+<excited> It's the chick. It's calling from inside!
+<sad> I can't go. I made a promise.
+<curious> Maybe I could go for just a minute?
+<kind> No, I'll stay. The egg would get cold.
+<sad> Mr. Geo, I'm so little. Am I warm enough?
+<curious> Aren't you going to eat your lunch?
+<surprised> It cracked. The egg cracked!
+<whisper> Come on out. Don't be scared.
+<curious> Little chick, you're so white.
+<curious> And it's kind of bouncy.
+<surprised> A boiled egg?
+<sad> I hugged a boiled egg all this time.
+<curious> Then that rumbling sound was...
+<sad> I sat here all day, and there's not one chick.
+<surprised> Chicks! When did they get here?
+<happy> I was warm enough!
+<kind> Mr. Geo, here's your egg back.
+<proud> I was hatching it all day, you know!
+<whisper> Shh. Now I can't get up again.
+<whisper> Sweet dreams, little chicks.
+<happy> Today I learned about being warm. Just staying close can warm somebody up!
+<happy> Let's open Fufu's sticker book!
+<curious> The mommy hen keeps her egg cozy until the chick comes out. The egg will...?
+<neutral> Hatch.
+<curious> You can eat it. It's bouncy, and there's no chick inside. It's a...?
+<neutral> Boiled egg.
+<curious> When somebody hugs you and stays close, you're not cold. You feel...?
+<neutral> Warm.
+
+Mr. Geo
+<happy> Here we are at the farm! I'll just go wash my hands.
+<happy> All clean! Now, time for my lunch.
+<surprised> Huh? Where did it go?
+<shy> Oh, nothing! I'm just looking at the roof.
+<surprised> Oh! Fufu, that egg... well...
+<kind> That is one very lucky egg.
+<shy> Um, maybe it's a very big chick.
+<kind> I'll keep you company.
+<kind> You stayed the whole time. That is very warm.
+<shy> Oh, I'm not hungry at all.
+<sorry> Fufu, I'm sorry. That was my lunch.
+<sorry> You were trying so hard. I couldn't say it.
+<sad> But I should have told you right away.
+<kind> They came to sleep here, because you are so warm.
+<happy> Thank you! Oh my, it's still warm!
+<whisper> Sweet dreams, little chicks.
+
+Toby1x
+<excited> This farm is so big, I could run all day!
+<laugh> I just bumped it a little. It's fine!
+<curious> Did a mommy hen forget it?
+<surprised> You're fluffy, but you're not a chicken!
+<excited> Let me listen. Knock, knock. Anybody home?
+<whisper> It's quiet. I think it's sleeping.
+<curious> Mr. Geo, what are you looking for?
+<surprised> What was that? It went rumble, rumble!
+<excited> Hooray! Now let's go play tag.
+<excited> The chick is calling again, and it's so loud!
+<happy> I'll knock for you. Knock, knock.
+<excited> Here it comes. The chick is coming!
+<curious> And it has no eyes.
+<surprised> A boiled egg?
+<surprised> What? You knew the whole time?
+<shy> I bumped the box. That's how the egg rolled out.
+<laugh> Your tummy was so loud, the whole farm heard it!
+<excited> Fufu, now we can go play!
+<whisper> Let's play the quietest game in the world.
+<whisper> Sweet dreams, little chicks.
+
+Bao Bao
+<surprised> Toby, watch out for Mr. Geo's box!
+<kind> An egg has to stay warm, so the chick can come out.
+<curious> Let me smell it.
+<happy> Mmm. It smells just like lunch.
+<shy> I only thought about it a little.
+<curious> He only looks up. He never looks down.
+<curious> Do chicks go rumble?
+<kind> Then we'll be right back.
+<excited> It must be coming out soon!
+<curious> It has no legs, either.
+<surprised> Wait. This is a boiled egg!
+<laugh> It was Mr. Geo's tummy!
+<whisper> Fufu, don't move.
+<whisper> Look right beside you.
+<laugh> Then we'll play right here.
+<whisper> Sweet dreams, little chicks.
