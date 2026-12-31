@@ -601,6 +601,22 @@
    },
    "exaggeration_bias": 0.0,
    "fish_id": "51aafe9937f44d0c98db515264c8217a"
+  },
+  {
+   "id": "mayor",
+   "name": "Mayor",
+   "aliases": [
+    "mayor",
+    "ท่านนายก"
+   ],
+   "note": "Mayor of Fluffy Town (bear, top hat), may recur. First episode: long-speech (ordinary days group 18, 31 Dec 2026). Own Fish voice 'เสียงเล่าเรื่องชาย' https://fish.audio/m/9acfbda90f1145c5a97efc0c47774daa/ (public, Thai-native, friendly expressive middle-aged man, F0 ~155 Hz vs Mr. Geo ~115-136 and Uncle Monkey ~192), lowered 1.5 semitones. Picked by Claude from tags and measured pitch, not by ear. Alternates: bf097353dd554e99b1132c472780f2aa (เสียงชายผู้รอบรู้), 291992e08fa741bf97c015121ca4e460 (เสียงผู้ประกาศชาย).",
+   "post": {
+    "pitch_semitones": -1.5,
+    "formant": 0.97,
+    "speed": 1.0
+   },
+   "exaggeration_bias": 0.0,
+   "fish_id": "9acfbda90f1145c5a97efc0c47774daa"
   }
  ]
 }
