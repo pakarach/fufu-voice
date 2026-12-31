@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,ดีใจ,ลุงลิงรอใครนะ,001_Ollie_happy.mp3,1.33,e73de23ef5c78b98f4aa
+2,Ollie,เขิน,ออลลี่ แค่มาดูเสาไฟน่ะ,002_Ollie_shy.mp3,2.49,8cc803447ae51f578294
+3,Ollie,เขิน,มันก็ ยืนอยู่เฉยๆ,003_Ollie_shy.mp3,2.37,b6f2db81b69c41aaf4cc
+4,Ollie,เศร้า,ไม่มีใครลงมาหาลุงเลย,004_Ollie_sad.mp3,2.23,25410b371030f92bbe00
+5,Ollie,สงสัย,ลุงจะไม่รู้เหรอ ว่าเป็นพวกเรา,005_Ollie_curious.mp3,2.04,e1c6742ea6385e0e8b64
+6,Ollie,เขิน,ออลลี่มาจาก เอ่อ เสาไฟตรงโน้น,006_Ollie_shy.mp3,3.01,419b4a49059884257435
+7,Ollie,ตกใจ,ลุงก็มาดูเสาไฟเหมือนกันเหรอ,007_Ollie_surprised.mp3,1.86,c6d69d698bcc31eea901
+8,Ollie,สงสัย,เอ๊ะ ในหมวกลุงมีอะไรเสียบอยู่,008_Ollie_curious.mp3,2.5,f9e699c3141d889797ed
+9,Ollie,ตกใจ,นี่มันตั๋วรถไฟนี่นา!,009_Ollie_surprised.mp3,1.59,7143efc68bd06445c11f
+10,Ollie,ขอโทษ,ที่จริง ออลลี่ไม่ได้มาดูเสาไฟหรอก,010_Ollie_sorry.mp3,2.91,32b9693c07c92f9c36de
+11,Ollie,เขิน,ออลลี่กลัวเสียงปู๊นของรถไฟ,011_Ollie_shy.mp3,2.44,56705937bef33b0d1c85
+12,Ollie,ใจดี,ตัวใหญ่ ก็กลัวได้เหมือนกัน,012_Ollie_kind.mp3,2.17,760925608ffed2d17f1f
+13,Ollie,สงสัย,ปู๊นแบบนี้ ไม่เห็นน่ากลัวเลย,013_Ollie_curious.mp3,2.21,f25a92185658e726d1a9
+14,Ollie,ดีใจ,หรือว่ารถไฟ แค่อยากทักทายพวกเรา,014_Ollie_happy.mp3,2.69,680c0837243593b39445
+15,Ollie,ใจดี,ลุงไม่ต้องคิดถึงทะเลนะ คิดแค่ก้าวเดียวพอ,015_Ollie_kind.mp3,3.59,4cb76881e5e84165c20e
+16,Ollie,เขิน,ยังกลัวอยู่นิดหนึ่ง แต่ไม่เป็นไร,016_Ollie_shy.mp3,2.62,b448011f552f444a7a9a
+17,Ollie,ใจดี,ออลลี่จะเดินไปข้างๆ ลุงเอง,017_Ollie_kind.mp3,1.98,c0512681df58b25ec612
+18,Ollie,กระซิบ,ก้าวเดียวพอนะลุง,018_Ollie_whisper.mp3,1.57,1fb03af628d0fbceeb54
+19,Ollie,ตื่นเต้น,ก้าวแรก ลุงก้าวแรกได้แล้ว!,019_Ollie_excited.mp3,2.4,61c7a88f6f6538a56458
+20,Ollie,เชียร์,พวกเราเอง!,020_Ollie_cheer.mp3,1.06,672941a729e4b5a0de3b
+21,Ollie,ภูมิใจ,มันทักทายจริงๆ ด้วย,021_Ollie_proud.mp3,1.65,ab6d3ab561cab6841f1a
+22,Ollie,เขิน,เอ่อ ออลลี่ขอดูเสาไฟก่อนนะ,022_Ollie_shy.mp3,2.52,c2c03f46c6d71bcf9e5b
+23,Toby1x,ตื่นเต้น,รถไฟมาแล้ว รถไฟสีฟ้าของโทบี้!,023_Toby1x_excited.mp3,2.57,1650bf40967fbe1591a9
+24,Toby1x,สงสัย,เอ๊ะ ออลลี่ไปไหนแล้ว,024_Toby1x_curious.mp3,1.35,5ccafa861befc8bdff05
+25,Toby1x,ตื่นเต้น,ใช่แล้ว! แล้วลุงมาทำอะไรเหรอ,025_Toby1x_excited.mp3,1.9,e47b99660f387c12c9d7
+26,Toby1x,เศร้า,โบกมืออยู่คนเดียว เหงาแย่เลย,026_Toby1x_sad.mp3,2.5,8e3edd9f7a4ba10a8f5d
+27,Toby1x,กระซิบ,โทบี้มีแผน พวกเราเป็นแขกให้ลุงเอง,027_Toby1x_whisper.mp3,3.0,15beaa8299e7e96833b4
+28,Toby1x,ภูมิใจ,ไม่รู้หรอก โทบี้แสดงเก่งจะตาย,028_Toby1x_proud.mp3,2.16,d63006563f91167a719a
+29,Toby1x,ภูมิใจ,สวัสดี มนุษย์ดวงจันทร์มาหาลุงแล้ว,029_Toby1x_proud.mp3,2.63,96ef1f80a729f7164496
+30,Toby1x,ดีใจ,ลุงไม่เหงาแล้วใช่ไหม,030_Toby1x_happy.mp3,1.19,64b51a403a5e65e36fe7
+31,Toby1x,ตกใจ,ลุงไม่ได้รอใคร ลุงจะขึ้นรถไฟเอง!,031_Toby1x_surprised.mp3,2.42,e89b6c7ff40cde80a456
+32,Toby1x,ตื่นเต้น,ง่ายนิดเดียว กระโดดขึ้นไปเลย!,032_Toby1x_excited.mp3,1.8,cfd1389010cf033219f7
+33,Toby1x,ตกใจ,หา! ออลลี่ตัวใหญ่ที่สุดเลยนะ,033_Toby1x_surprised.mp3,2.06,98edf3a7689aa3705056
+34,Toby1x,ขอโทษ,โทบี้ขอโทษนะ ที่บอกว่าง่าย,034_Toby1x_sorry.mp3,2.29,48dd4ad26d43ac890cc5
+35,Toby1x,ตื่นเต้น,งั้นมาซ้อมกัน โทบี้เป็นรถไฟเอง!,035_Toby1x_excited.mp3,2.28,12ea7b542350280cea5a
+36,Toby1x,ตื่นเต้น,ฉึกฉัก ฉึกฉัก ปู๊น ปู๊น!,036_Toby1x_excited.mp3,1.85,44344ffcf1f95e686adb
+37,Toby1x,ตื่นเต้น,ออลลี่ไม่หนีไปที่เสาไฟแล้ว!,037_Toby1x_excited.mp3,1.84,26056ef4229f42a726c4
+38,Toby1x,เชียร์,ลุงลิง สู้ๆ!,038_Toby1x_cheer.mp3,1.29,42fad5fcd2dbb7ac3fbb
+39,Toby1x,สงสัย,ข้างบนเป็นยังไงบ้างลุง,039_Toby1x_curious.mp3,1.27,e2b60b4c044a94ea149e
+40,Toby1x,เชียร์,พวกเราเอง!,040_Toby1x_cheer.mp3,0.86,f05b3b89f63b5d73caa9
+41,Toby1x,ตื่นเต้น,ขบวนหน้า ออลลี่ขึ้นบ้างไหม,041_Toby1x_excited.mp3,1.75,0bd4a37b26da3b3c0b6f
+42,Toby1x,หัวเราะ,งั้นพวกเราดูด้วย!,042_Toby1x_laugh.mp3,1.69,59cdfef573bff30a3c10
+43,Fufu,ดีใจ,บนชานชาลา ต้องอยู่หลังเส้นเหลืองนะ,043_Fufu_happy.mp3,2.31,d50f730c4ce751f3ccb7
+44,Fufu,สงสัย,เสาไฟเหรอ มันทำอะไรอยู่,044_Fufu_curious.mp3,2.15,cf0a3c64b2bb414be8ea
+45,Fufu,ตกใจ,ดูสิ นั่นลุงลิงขายลูกโป่งนี่นา,045_Fufu_surprised.mp3,2.51,895c5638abf8c7dbd4e9
+46,Fufu,สงสัย,ลุงรอใครอยู่เหรอ,046_Fufu_curious.mp3,1.29,143b5cae210423cc0002
+47,Fufu,เศร้า,ลุงลิงโบกมือให้รถไฟด้วย,047_Fufu_sad.mp3,2.35,0b08e52c3ebd9f3e842d
+48,Fufu,ตื่นเต้น,แกล้งทำเป็นเพิ่งลงจากรถไฟ!,048_Fufu_excited.mp3,1.85,4dea0c6fdd48ba11b1ee
+49,Fufu,ภูมิใจ,ส่วนนี่ ราชาแห่งขนมปังปิ้ง,049_Fufu_proud.mp3,2.63,d3d808976d7c6da319ae
+50,Fufu,สงสัย,อ้าว แล้วลุงรอใครล่ะ,050_Fufu_curious.mp3,1.59,8bc095b20d2753878fd3
+51,Fufu,ตกใจ,แต่รถไฟไปแล้ว สามขบวนแล้วด้วย,051_Fufu_surprised.mp3,2.26,76aa54073cb5c2f03541
+52,Fufu,ใจดี,ไม่ต้องกลัวนะลุง ไม่มีอะไรเลย,052_Fufu_kind.mp3,2.16,824eb15e75cb197587d0
+53,Fufu,ดีใจ,ตรงนี้คือชานชาลา ผู้โดยสารรอตรงนี้,053_Fufu_happy.mp3,2.83,08b3a8713a3a6f78b49e
+54,Fufu,สงสัย,งวงออลลี่ก็ทำเสียงปู๊นได้นี่นา,054_Fufu_curious.mp3,2.29,8d03ed282205fbe2cb03
+55,Fufu,ตื่นเต้น,ขบวนสุดท้ายมาแล้ว!,055_Fufu_excited.mp3,1.64,3077046b1fcf2bf8d188
+56,Fufu,เชียร์,ลุงลิง สู้ๆ!,056_Fufu_cheer.mp3,1.43,518be5151735c99dfc5e
+57,Fufu,เชียร์,พวกเราเอง!,057_Fufu_cheer.mp3,0.99,d8b75a765bb52fef62c5
+58,Fufu,ตกใจ,รถไฟตอบออลลี่ด้วย!,058_Fufu_surprised.mp3,1.61,977c4b50e10c9d252858
+59,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องก้าวแรก กลัวอยู่ก็ก้าวได้ ถ้ามีเพื่อนอยู่ข้างๆ!,059_Fufu_happy.mp3,5.14,821bf32d34bea4f6cc32
+60,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,060_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+61,Fufu,สงสัย,ยกมือขึ้น แล้วส่ายไปส่ายมา ตอนเจอเพื่อนหรือบอกลา เรียกว่า...?,061_Fufu_curious.mp3,4.31,d22cf4e50f7f9b99ce9d
+62,Fufu,ปกติ,โบกมือ,062_Fufu_neutral.mp3,0.83,69d128ae85b1291fbd92
+63,Fufu,สงสัย,ที่ยืนรอรถไฟ มีเส้นเหลืองให้ยืนข้างหลัง เรียกว่า...?,063_Fufu_curious.mp3,3.58,53cbfc56f26199872302
+64,Fufu,ปกติ,ชานชาลา,064_Fufu_neutral.mp3,0.99,e5c58ff78cc818cf0c1c
+65,Fufu,สงสัย,เวลาเริ่มทำอะไรที่ยังไม่เคยทำ ก้าวที่สำคัญที่สุดคือ...?,065_Fufu_curious.mp3,3.82,87b188c32c258a7df837
+66,Fufu,ปกติ,ก้าวแรก,066_Fufu_neutral.mp3,0.69,753196484467fb1540c4
+67,Uncle Monkey,ดีใจ,อ้าว เด็กๆ มาดูรถไฟกันเหรอจ๊ะ,067_UncleMonkey_happy.mp3,2.6,eb022c12daaf120ed1ca
+68,Uncle Monkey,เขิน,ลุงก็ มารอรถไฟจ้ะ,068_UncleMonkey_shy.mp3,2.12,ed5ce3ae85111ae816f1
+69,Uncle Monkey,เขิน,เอ่อ เดี๋ยวรอขบวนหน้าดีกว่าจ้ะ,069_UncleMonkey_shy.mp3,2.17,c70d26c153f86fea17b1
+70,Uncle Monkey,หัวเราะ,โอ้โห มาไกลจังเลยนะจ๊ะ,070_UncleMonkey_laugh.mp3,3.16,e4102983a84aafce2461
+71,Uncle Monkey,ดีใจ,ราชาขนมปังปิ้ง ยังอุ่นๆ อยู่เลยจ้ะ,071_UncleMonkey_happy.mp3,3.05,a0e49dace8e1fe1e1ac8
+72,Uncle Monkey,ใจดี,ยินดีต้อนรับทุกคนเลยจ้ะ,072_UncleMonkey_kind.mp3,1.73,ef438e27fa776bceeceb
+73,Uncle Monkey,สงสัย,เหงาเหรอ ลุงไม่ได้เหงานะจ๊ะ,073_UncleMonkey_curious.mp3,2.29,773a06e504e05fbd8031
+74,Uncle Monkey,เขิน,จ้ะ เสาไฟต้นนี้ สวยดีนะ,074_UncleMonkey_shy.mp3,2.55,a66f19d2c78887fed182
+75,Uncle Monkey,ขอโทษ,น้องสาวลุงอยู่ที่ทะเล ลุงอยากไปหา,075_UncleMonkey_sorry.mp3,3.21,b9ffe95840135d4ed2f5
+76,Uncle Monkey,เศร้า,แต่ลุงไม่เคยขึ้นรถไฟเลยสักครั้ง,076_UncleMonkey_sad.mp3,2.58,c24c551fce77d11a0081
+77,Uncle Monkey,เขิน,พอรถไฟมา ขาลุงก็ไม่ยอมก้าว,077_UncleMonkey_shy.mp3,3.09,9fff2bf5d6fd22b7cdfe
+78,Uncle Monkey,เศร้า,นั่นสินะ ลุงโตแล้ว ไม่ควรกลัวเลย,078_UncleMonkey_sad.mp3,3.41,1770d126ebd619af38c8
+79,Uncle Monkey,หัวเราะ,งั้นพวกเราก็ กลัวเป็นเพื่อนกันนะ,079_UncleMonkey_laugh.mp3,3.12,2966709348356223238e
+80,Uncle Monkey,หัวเราะ,โอ้โห ดังกว่ารถไฟอีกจ้ะ!,080_UncleMonkey_laugh.mp3,3.19,51477aeb30a4442eae0a
+81,Uncle Monkey,สงสัย,ก้าวเดียวเหรอ ก้าวเดียวลุงน่าจะไหวนะ,081_UncleMonkey_curious.mp3,2.7,668e2a744f224d0ca7b4
+82,Uncle Monkey,กลัว,ขาลุงเริ่มสั่นอีกแล้วจ้ะ,082_UncleMonkey_scared.mp3,1.92,19590fc40ba2bb1e80ff
+83,Uncle Monkey,กระซิบ,ถึงเส้นเหลืองแล้ว,083_UncleMonkey_whisper.mp3,1.46,340c9daba221739e7d09
+84,Uncle Monkey,ตื่นเต้น,ลุงขึ้นมาแล้ว ลุงนั่งบนรถไฟแล้ว!,084_UncleMonkey_excited.mp3,2.59,8e7303f02ba89389deff
+85,Uncle Monkey,ดีใจ,นุ่มจัง รู้งี้ขึ้นตั้งแต่ขบวนแรกแล้วจ้ะ,085_UncleMonkey_happy.mp3,3.07,03bb1eceef377155d7d4
+86,Uncle Monkey,สงสัย,ลุงโบกมือให้รถไฟทุกขบวน คราวนี้ใครจะโบกให้ลุงล่ะ,086_UncleMonkey_curious.mp3,4.04,9fa2c5a7fffce0159ba5
+87,Uncle Monkey,ดีใจ,เดี๋ยวลุงเก็บเปลือกหอยมาฝากนะจ๊ะ,087_UncleMonkey_happy.mp3,2.12,0d607d44636d2386f5fc

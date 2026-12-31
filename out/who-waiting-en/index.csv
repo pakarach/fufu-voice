@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Who Is Uncle Monkey Waiting For?,001_Ollie_happy.mp3,2.26,e0bc50003571dc7b60df
+2,Ollie,shy,"Um, I'm just looking at this lamp post.",002_Ollie_shy.mp3,2.81,7f9fb3c5d19c30562a93
+3,Ollie,shy,It's just standing there.,003_Ollie_shy.mp3,1.76,18f87a5ff5c5a295f12a
+4,Ollie,sad,Nobody got off to see him.,004_Ollie_sad.mp3,1.88,732e6b89a1ddf1618d0b
+5,Ollie,curious,Won't he know it's us?,005_Ollie_curious.mp3,1.42,aea3d7c025f423717b2e
+6,Ollie,shy,"I came from, um, that lamp post.",006_Ollie_shy.mp3,3.27,9eacb818947472f16abb
+7,Ollie,surprised,Are you looking at the lamp post too?,007_Ollie_surprised.mp3,2.07,4dc294024261db93fee2
+8,Ollie,curious,Hm? What's that in your hat?,008_Ollie_curious.mp3,1.92,c861a058352ac5a41d8c
+9,Ollie,surprised,It's a train ticket!,009_Ollie_surprised.mp3,1.46,b17ddb4b08c354edb402
+10,Ollie,sorry,I wasn't really looking at the lamp post.,010_Ollie_sorry.mp3,2.53,8b2555e1a61af489184f
+11,Ollie,shy,I'm scared of the train's big toot.,011_Ollie_shy.mp3,2.65,7366c616ad26cee2083d
+12,Ollie,kind,Big ones can be scared too.,012_Ollie_kind.mp3,1.91,193bfd211acf96f7c5cb
+13,Ollie,curious,That toot isn't scary at all.,013_Ollie_curious.mp3,2.11,0df000e17fc96e4f5f4b
+14,Ollie,happy,Maybe the train is only saying hello.,014_Ollie_happy.mp3,2.11,6f5bf99f90f8feb0cb66
+15,Ollie,kind,Don't think about the whole trip. Just think of one step.,015_Ollie_kind.mp3,3.64,38019a83ceafdee2bba1
+16,Ollie,shy,I'm still a little scared. But that's okay.,016_Ollie_shy.mp3,3.0,564c2af5dc413deeac4b
+17,Ollie,kind,I'll walk right beside you.,017_Ollie_kind.mp3,1.66,ef319d387feb4054c694
+18,Ollie,whisper,"Just one step, Uncle Monkey.",018_Ollie_whisper.mp3,2.33,8f8b517e7bb4177ce526
+19,Ollie,excited,Your first step. You took your first step!,019_Ollie_excited.mp3,3.17,67664c0ddb8443b1f0df
+20,Ollie,cheer,We will!,020_Ollie_cheer.mp3,1.06,71b67214dff9691d9f94
+21,Ollie,proud,It really was saying hello.,021_Ollie_proud.mp3,2.08,06a83ac2e107e93a40ff
+22,Ollie,shy,"Um, let me look at the lamp post first.",022_Ollie_shy.mp3,2.83,f6cb0f60abe0aaac3ab5
+23,Toby1x,excited,Here comes the train! The big blue one!,023_Toby1x_excited.mp3,2.49,e157a3c3351de2e2c405
+24,Toby1x,curious,Huh? Where did Ollie go?,024_Toby1x_curious.mp3,1.57,c28f015e8117ff27ef57
+25,Toby1x,excited,"Yes, we did! What are you doing here?",025_Toby1x_excited.mp3,2.38,dffc6306790433a01209
+26,Toby1x,sad,Waving all alone. That looks so lonely.,026_Toby1x_sad.mp3,2.92,7b2b0304f7417cce530d
+27,Toby1x,whisper,I've got a plan. We'll be his visitors!,027_Toby1x_whisper.mp3,2.85,c3b91ff5605867935bf7
+28,Toby1x,proud,No way. I'm a really good actor.,028_Toby1x_proud.mp3,2.26,44920a2082989efd41e1
+29,Toby1x,proud,Greetings! I have come from the moon.,029_Toby1x_proud.mp3,2.34,a519214c6f5b5d1677fc
+30,Toby1x,happy,"You're not lonely anymore, right?",030_Toby1x_happy.mp3,1.63,83d8ad17757156add554
+31,Toby1x,surprised,You're not waiting for anybody. You're the one going!,031_Toby1x_surprised.mp3,2.83,68223b44ed0bc4165729
+32,Toby1x,excited,That's easy! Just jump right on!,032_Toby1x_excited.mp3,2.0,86b85b13c776eb5eccfa
+33,Toby1x,surprised,What? But you're the biggest of us all!,033_Toby1x_surprised.mp3,2.37,12e4e69f82d17f2767c8
+34,Toby1x,sorry,I'm sorry I said it was easy.,034_Toby1x_sorry.mp3,1.7,325972759fc8b9c68aa6
+35,Toby1x,excited,Let's practice! I'll be the train!,035_Toby1x_excited.mp3,1.97,b4cf2687f9b2e052936a
+36,Toby1x,excited,"Chugga chugga, toot toot!",036_Toby1x_excited.mp3,1.47,c412aa148de1dd3268e8
+37,Toby1x,excited,Ollie didn't run to the lamp post!,037_Toby1x_excited.mp3,1.9,3ed5746135456ad8fae7
+38,Toby1x,cheer,"Go, Uncle Monkey!",038_Toby1x_cheer.mp3,1.4,b1fcf32aca8abdc39606
+39,Toby1x,curious,What's it like up there?,039_Toby1x_curious.mp3,1.12,789b32753f61494a8c65
+40,Toby1x,cheer,We will!,040_Toby1x_cheer.mp3,0.87,175153ba3d3ffd3e29f4
+41,Toby1x,excited,"Want to ride the next one, Ollie?",041_Toby1x_excited.mp3,1.42,33bc28397b40fa2053f8
+42,Toby1x,laugh,Then we'll look at it too!,042_Toby1x_laugh.mp3,1.98,66a4d14711c39e1e103e
+43,Fufu,happy,"On the platform, we stay behind the yellow line.",043_Fufu_happy.mp3,2.67,3f27656d016c2843b4cd
+44,Fufu,curious,The lamp post? What is it doing?,044_Fufu_curious.mp3,2.45,9407e180b74337b81be7
+45,Fufu,surprised,"Look! It's Uncle Monkey, the balloon man!",045_Fufu_surprised.mp3,2.81,3c0b9e6f2b962a326c69
+46,Fufu,curious,Who are you waiting for?,046_Fufu_curious.mp3,1.22,ed9639854cdd08d640e0
+47,Fufu,sad,He's giving the train a little wave.,047_Fufu_sad.mp3,2.17,bce81915f7c28f51694f
+48,Fufu,excited,We'll pretend we just got off the train!,048_Fufu_excited.mp3,2.14,593cd9c29315e177afe0
+49,Fufu,proud,And I am the King of Toast.,049_Fufu_proud.mp3,2.17,356139858108521c433c
+50,Fufu,curious,Then who are you waiting for?,050_Fufu_curious.mp3,1.49,b7accfe1a816509d6ec7
+51,Fufu,surprised,But the train just left. That's three trains now!,051_Fufu_surprised.mp3,3.12,5de61206904aae5300d9
+52,Fufu,kind,Don't be scared. It's nothing at all!,052_Fufu_kind.mp3,2.35,cc5982f656a66ea7880a
+53,Fufu,happy,This is the platform. Passengers wait right here.,053_Fufu_happy.mp3,3.03,71478ffe2d45d074e159
+54,Fufu,curious,"Your trunk can toot too, Ollie!",054_Fufu_curious.mp3,1.88,6c07b49fe7843cbcf496
+55,Fufu,excited,Here comes the last train!,055_Fufu_excited.mp3,1.69,113e4af269877e40a873
+56,Fufu,cheer,"Go, Uncle Monkey!",056_Fufu_cheer.mp3,1.46,9c8c33d619f4aaad1f72
+57,Fufu,cheer,We will!,057_Fufu_cheer.mp3,0.9,eeace31b910d86e1f7ea
+58,Fufu,surprised,"The train answered you, Ollie!",058_Fufu_surprised.mp3,1.8,d2b979804297a567c1cb
+59,Fufu,happy,"Today I learned about the first step. You can be scared and still take it, with a friend by your side!",059_Fufu_happy.mp3,5.44,f6e3e6354ebb590e789a
+60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+61,Fufu,curious,"Lift your hand and move it side to side, to say hello or goodbye. That's a...?",061_Fufu_curious.mp3,4.52,6145e3d9454c5f0a3b52
+62,Fufu,neutral,Wave.,062_Fufu_neutral.mp3,0.69,5224e9f66e9010c76fc6
+63,Fufu,curious,"It's where we wait for the train, behind the yellow line. It's the...?",063_Fufu_curious.mp3,3.46,f1394206ac608583088c
+64,Fufu,neutral,Platform.,064_Fufu_neutral.mp3,0.84,5a4e07c6b04606d6d715
+65,Fufu,curious,"When you try something new, the bravest step of all is the...?",065_Fufu_curious.mp3,3.57,c9ce5e12ceb14b81f87b
+66,Fufu,neutral,First step.,066_Fufu_neutral.mp3,0.77,ac62c1f331a1a542b106
+67,Uncle Monkey,happy,"Well, hello there! Did you come to see the trains?",067_UncleMonkey_happy.mp3,3.09,c55dc23b2b108e494297
+68,Uncle Monkey,shy,"Me? Oh, I'm waiting for a train.",068_UncleMonkey_shy.mp3,3.12,4b51135a5df4368f6398
+69,Uncle Monkey,shy,"Uh, I think I'll wait for the next one.",069_UncleMonkey_shy.mp3,2.57,26ac16b6e92f0da9d0de
+70,Uncle Monkey,laugh,Oh my! You came such a long way!,070_UncleMonkey_laugh.mp3,3.85,18ba5f96a663eee1f3ee
+71,Uncle Monkey,happy,"Your Majesty! Still nice and warm, I see.",071_UncleMonkey_happy.mp3,3.5,575edafb562a9ea44091
+72,Uncle Monkey,kind,"Welcome, welcome, every one of you!",072_UncleMonkey_kind.mp3,2.83,1177d63718f32d4d74f6
+73,Uncle Monkey,curious,Lonely? But I'm not lonely.,073_UncleMonkey_curious.mp3,2.34,698296d35a53e5cfd13c
+74,Uncle Monkey,shy,"Why, yes. It's a very nice lamp post.",074_UncleMonkey_shy.mp3,3.35,66b5633694a4843cc2be
+75,Uncle Monkey,sorry,My little sister lives by the sea. I want to visit her.,075_UncleMonkey_sorry.mp3,3.73,b116c09b837e9991efed
+76,Uncle Monkey,sad,But I've never been on a train. Not even once.,076_UncleMonkey_sad.mp3,3.73,c1654d9c9d0c1e551ec8
+77,Uncle Monkey,shy,"When the train comes, my legs just won't go.",077_UncleMonkey_shy.mp3,3.61,88e76b267d37fb7edb51
+78,Uncle Monkey,sad,You're right. I'm too big to be scared.,078_UncleMonkey_sad.mp3,3.43,d1f219ea24e05204e580
+79,Uncle Monkey,laugh,"Well then, we can be scared together!",079_UncleMonkey_laugh.mp3,3.54,bba4807a3deb195e3902
+80,Uncle Monkey,laugh,Goodness! That's louder than the train!,080_UncleMonkey_laugh.mp3,3.44,b54d675108eaadd0cb03
+81,Uncle Monkey,curious,Only one? I think I can do one.,081_UncleMonkey_curious.mp3,2.44,09268bf103471eef0b29
+82,Uncle Monkey,scared,"Oh dear, my legs are shaking again.",082_UncleMonkey_scared.mp3,2.87,9c2a723ca109d6f879c4
+83,Uncle Monkey,whisper,We're at the yellow line.,083_UncleMonkey_whisper.mp3,1.72,d6b24094d9f9af6c5c50
+84,Uncle Monkey,excited,I'm on. I'm really sitting on the train!,084_UncleMonkey_excited.mp3,2.93,5cb897e83dfa76972841
+85,Uncle Monkey,happy,So comfy! I should have taken the very first train.,085_UncleMonkey_happy.mp3,3.94,0856f78a80fa5ec71669
+86,Uncle Monkey,curious,I waved at every train today. Now who will wave at me?,086_UncleMonkey_curious.mp3,3.88,689e9ad05dee98c0fb8a
+87,Uncle Monkey,happy,I'll bring you back some seashells!,087_UncleMonkey_happy.mp3,1.98,cd0939656b41693b5e3b

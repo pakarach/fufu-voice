@@ -508,8 +508,8 @@ vehicle-5-en lines 57 generated 0 errors 0
 vehicle-5-th lines 57 generated 0 errors 0
 vehicle-6-en lines 59 generated 0 errors 0
 vehicle-6-th lines 59 generated 0 errors 0
-warm-egg-en lines 89 generated 88 errors 0
-warm-egg-th lines 89 generated 88 errors 0
+warm-egg-en lines 89 generated 0 errors 0
+warm-egg-th lines 89 generated 0 errors 0
 warm-soup-en lines 143 generated 0 errors 0
 warm-soup-th lines 143 generated 0 errors 0
 watch-me-en lines 82 generated 0 errors 0
@@ -524,6 +524,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
+who-waiting-en lines 87 generated 84 errors 0
+who-waiting-th lines 87 generated 86 errors 0
 whose-birthday-en lines 123 generated 0 errors 0
 whose-birthday-th lines 123 generated 0 errors 0
 whose-smell-en lines 139 generated 0 errors 0
