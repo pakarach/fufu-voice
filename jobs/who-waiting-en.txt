@@ -1,0 +1,94 @@
+Ollie
+<happy> Who Is Uncle Monkey Waiting For?
+<shy> Um, I'm just looking at this lamp post.
+<shy> It's just standing there.
+<sad> Nobody got off to see him.
+<curious> Won't he know it's us?
+<shy> I came from, um, that lamp post.
+<surprised> Are you looking at the lamp post too?
+<curious> Hm? What's that in your hat?
+<surprised> It's a train ticket!
+<sorry> I wasn't really looking at the lamp post.
+<shy> I'm scared of the train's big toot.
+<kind> Big ones can be scared too.
+<curious> That toot isn't scary at all.
+<happy> Maybe the train is only saying hello.
+<kind> Don't think about the whole trip. Just think of one step.
+<shy> I'm still a little scared. But that's okay.
+<kind> I'll walk right beside you.
+<whisper> Just one step, Uncle Monkey.
+<excited> Your first step. You took your first step!
+<cheer> We will!
+<proud> It really was saying hello.
+<shy> Um, let me look at the lamp post first.
+
+Toby1x
+<excited> Here comes the train! The big blue one!
+<curious> Huh? Where did Ollie go?
+<excited> Yes, we did! What are you doing here?
+<sad> Waving all alone. That looks so lonely.
+<whisper> I've got a plan. We'll be his visitors!
+<proud> No way. I'm a really good actor.
+<proud> Greetings! I have come from the moon.
+<happy> You're not lonely anymore, right?
+<surprised> You're not waiting for anybody. You're the one going!
+<excited> That's easy! Just jump right on!
+<surprised> What? But you're the biggest of us all!
+<sorry> I'm sorry I said it was easy.
+<excited> Let's practice! I'll be the train!
+<excited> Chugga chugga, toot toot!
+<excited> Ollie didn't run to the lamp post!
+<cheer> Go, Uncle Monkey!
+<curious> What's it like up there?
+<cheer> We will!
+<excited> Want to ride the next one, Ollie?
+<laugh> Then we'll look at it too!
+
+Fufu
+<happy> On the platform, we stay behind the yellow line.
+<curious> The lamp post? What is it doing?
+<surprised> Look! It's Uncle Monkey, the balloon man!
+<curious> Who are you waiting for?
+<sad> He's giving the train a little wave.
+<excited> We'll pretend we just got off the train!
+<proud> And I am the King of Toast.
+<curious> Then who are you waiting for?
+<surprised> But the train just left. That's three trains now!
+<kind> Don't be scared. It's nothing at all!
+<happy> This is the platform. Passengers wait right here.
+<curious> Your trunk can toot too, Ollie!
+<excited> Here comes the last train!
+<cheer> Go, Uncle Monkey!
+<cheer> We will!
+<surprised> The train answered you, Ollie!
+<happy> Today I learned about the first step. You can be scared and still take it, with a friend by your side!
+<happy> Let's open Fufu's sticker book!
+<curious> Lift your hand and move it side to side, to say hello or goodbye. That's a...?
+<neutral> Wave.
+<curious> It's where we wait for the train, behind the yellow line. It's the...?
+<neutral> Platform.
+<curious> When you try something new, the bravest step of all is the...?
+<neutral> First step.
+
+Uncle Monkey
+<happy> Well, hello there! Did you come to see the trains?
+<shy> Me? Oh, I'm waiting for a train.
+<shy> Uh, I think I'll wait for the next one.
+<laugh> Oh my! You came such a long way!
+<happy> Your Majesty! Still nice and warm, I see.
+<kind> Welcome, welcome, every one of you!
+<curious> Lonely? But I'm not lonely.
+<shy> Why, yes. It's a very nice lamp post.
+<sorry> My little sister lives by the sea. I want to visit her.
+<sad> But I've never been on a train. Not even once.
+<shy> When the train comes, my legs just won't go.
+<sad> You're right. I'm too big to be scared.
+<laugh> Well then, we can be scared together!
+<laugh> Goodness! That's louder than the train!
+<curious> Only one? I think I can do one.
+<scared> Oh dear, my legs are shaking again.
+<whisper> We're at the yellow line.
+<excited> I'm on. I'm really sitting on the train!
+<happy> So comfy! I should have taken the very first train.
+<curious> I waved at every train today. Now who will wave at me?
+<happy> I'll bring you back some seashells!
