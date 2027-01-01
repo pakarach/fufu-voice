@@ -1,0 +1,86 @@
+Bao Bao
+<sad> Bao Bao's Burnt Marshmallow
+<excited> Marshmallow! My soft little puff!
+<excited> I'm hungry. Right into the fire!
+<happy> Closer means faster!
+<surprised> Oh no, it's all black!
+<sad> It's burnt.
+<excited> This one won't burn.
+<proud> I'll be faster than the fire!
+<excited> In, out, in, out, in, out!
+<scared> Oh. Black again.
+<angry> Why doesn't the fire like me?
+<sad> Mimi's is golden. Kiki's is golden.
+<sad> Mine looks like a lump of coal.
+<shy> No, thank you. I want to roast my own.
+<curious> What are you doing with the stick?
+<curious> Why do you turn it?
+<curious> What song?
+<surprised> Ooh! Yours is golden all over!
+<shy> Will you teach me?
+<whisper> Scoot back a little.
+<happy> Round and round, no need to run.
+<whisper> Not yet.
+<laugh> No need to run, Kiki!
+<excited> Golden all over! I did it!
+<happy> This one's for Ollie.
+<kind> You taught me, so you get the first one.
+<curious> Hmm. What about the two black ones?
+<laugh> It looks like Toby covered in mud!
+<proud> This one's Hurry. That one's Hurrier.
+<happy> Slowly. He's in Ollie's tummy now!
+<proud> Come here. I'll teach you.
+<happy> Round and round.
+<laugh> No need to run!
+
+Ollie
+<happy> The fire's ready. Time to roast!
+<neutral> Easy now. One at a time.
+<kind> That's okay. We have more.
+<kind> The fire isn't mad at anybody.
+<neutral> Not yet. I'm in no hurry.
+<happy> I turn it slowly.
+<neutral> So every side gets warm.
+<whisper> And I hum a little song inside.
+<happy> Round and round, no need to run.
+<kind> Sure. First, scoot back a little.
+<happy> Then round and round.
+<cheer> Hooray! Good job, Bao Bao!
+<surprised> For me? But you haven't had any yet.
+<shy> Thank you. It's so warm.
+<laugh> And the golden one?
+
+Mimi
+<happy> I like mine just a little golden.
+<curious> Bao Bao, isn't that too close?
+<curious> Faster than fire? How?
+<curious> Wait. Ollie, yours still isn't done?
+<surprised> Look! It's turning golden!
+<sad> I guess we throw them away.
+<laugh> What should we name them?
+<curious> Is it done yet?
+
+Kiki
+<excited> I'm going to eat three!
+<surprised> Um, there's smoke.
+<laugh> It's like you're knocking on the fire's door!
+<kind> You can have mine.
+<surprised> That's still your first one!
+<whisper> Is it done yet?
+<whisper> How about now?
+<excited> Eat it! Eat it!
+<excited> Wait! I have an idea!
+<happy> Eyes, arms, and it's a charcoal buddy!
+<excited> I want to roast a slow one, too.
+<happy> No need to run.
+<laugh> No need to run!
+
+Fufu
+<happy> Today I learned to turn it slowly. Some things burn when I rush. If I take my time, they turn golden!
+<happy> Let's open Fufu's sticker book!
+<curious> It's white and squishy, and we roast it on a stick. It's a...?
+<neutral> Marshmallow.
+<curious> Too close to the fire! It's all black and smoky. It's...?
+<neutral> Burnt.
+<curious> We want it golden all over. So what do we do with the stick?
+<neutral> Turn it slowly.
