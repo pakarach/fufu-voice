@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,sad,Outside the Lines,001_Mimi_sad.mp3,1.55,5aa4d64be492122a0ac4
+2,Mimi,happy,Today I'm going to color the prettiest flower ever!,002_Mimi_happy.mp3,3.32,746f9ac981ea9147ed07
+3,Mimi,whisper,"Slowly, slowly along the edge. No mistakes.",003_Mimi_whisper.mp3,4.46,08a4584692c7cc6fef35
+4,Mimi,neutral,Shh. I'm almost done.,004_Mimi_neutral.mp3,1.66,65f5211d94a5aa80cd8b
+5,Mimi,surprised,Oh!,005_Mimi_surprised.mp3,0.45,c7a8d1ad1b779342c21c
+6,Mimi,sad,The paint went outside the line! It's a big splotch!,006_Mimi_sad.mp3,3.93,578735cab15bbe8a141b
+7,Mimi,sad,It's not your fault. But my picture is ruined.,007_Mimi_sad.mp3,3.51,9911bc3434aed96411fa
+8,Mimi,angry,"The more I rub, the bigger it gets!",008_Mimi_angry.mp3,2.69,a48b431cfd16ca59657b
+9,Mimi,sad,I'm not painting anymore. I'm throwing it away.,009_Mimi_sad.mp3,3.13,3c71dbf3563417d710d9
+10,Mimi,shy,Please don't. It's messy.,010_Mimi_shy.mp3,1.92,9dfdb589110196baa056
+11,Mimi,curious,What is it?,011_Mimi_curious.mp3,0.68,818197569da9ac5721d7
+12,Mimi,curious,Tilt a bit more... Huh? It looks like a wing.,012_Mimi_curious.mp3,3.66,09da937b7f5fa1761e76
+13,Mimi,surprised,A butterfly! It's a butterfly!,013_Mimi_surprised.mp3,2.6,b581e7e3075bee7d4b14
+14,Mimi,scared,But then I'd have to paint outside the line again.,014_Mimi_scared.mp3,2.64,14ab78ff7aa67dca0680
+15,Mimi,neutral,"On purpose. One, two, splat!",015_Mimi_neutral.mp3,3.42,00ee8548b110c2f28844
+16,Mimi,excited,That was fun! I've never done that before!,016_Mimi_excited.mp3,2.8,94a43bbc62168ce52cba
+17,Mimi,laugh,And spots all over the wings!,017_Mimi_laugh.mp3,2.78,307f197b40af67639cf2
+18,Mimi,happy,First it was just a flower. Now the flower has a friend.,018_Mimi_happy.mp3,3.54,496923052d769f53f2a2
+19,Mimi,curious,"Mr. Geo, can I still color inside the lines too?",019_Mimi_curious.mp3,3.45,c7d7ca26942548c4c604
+20,Mimi,laugh,"Toby, your train is outside the paper!",020_Mimi_laugh.mp3,3.44,72777179e68cd1f15889
+21,Mimi,happy,"Let me tilt my head. Oh! It looks like you, sneezing!",021_Mimi_happy.mp3,4.16,ac8e5f2d92a22d170cbb
+22,Mimi,excited,Don't wipe it off! Tilt your head first!,022_Mimi_excited.mp3,2.42,017a62a039a4e9af24ec
+23,Mimi,happy,See? Pretty in a new way!,023_Mimi_happy.mp3,1.97,74a9c4573c2595e9c7c7
+24,Mr. Geo,happy,What a lovely day for painting!,024_MrGeo_happy.mp3,2.06,92b3526cd5d5d43094b0
+25,Mr. Geo,curious,"Wait, please. May I have a look?",025_MrGeo_curious.mp3,2.12,068174bb5371581d656b
+26,Mr. Geo,curious,Hmm. I see something hiding in this splotch.,026_MrGeo_curious.mp3,3.08,c13998bebfd32354c8df
+27,Mr. Geo,happy,Try tilting your head.,027_MrGeo_happy.mp3,1.25,3250076678dc23aff70c
+28,Mr. Geo,happy,And what if it had another wing?,028_MrGeo_happy.mp3,1.83,3e9e9ddd28c78a1e0a35
+29,Mr. Geo,kind,"This time, go outside the line on purpose!",029_MrGeo_kind.mp3,3.06,1f03f991a84cf9623271
+30,Mr. Geo,happy,It's pretty in a new way.,030_MrGeo_happy.mp3,1.62,b6dc9777ff13c89e4b19
+31,Mr. Geo,kind,Of course! Inside is pretty. Outside is pretty in a new way.,031_MrGeo_kind.mp3,4.78,a22c971a4fac489f0d93
+32,Toby1x,excited,I'm painting a train!,032_Toby1x_excited.mp3,1.4,e2c01d9d8ae5d7e9a514
+33,Toby1x,curious,"Mimi, are you holding your breath?",033_Toby1x_curious.mp3,1.68,b8e835af2b94eab667a9
+34,Toby1x,curious,Can you wipe it off?,034_Toby1x_curious.mp3,0.96,75ac69c3f8ab61c44e13
+35,Toby1x,excited,I see it! It looks like a fish!,035_Toby1x_excited.mp3,1.93,d104a51ac6890c13641c
+36,Toby1x,excited,Give it feelers! Butterfly feelers!,036_Toby1x_excited.mp3,2.42,47357e8137443454ad69
+37,Toby1x,shy,My whole train is outside the lines.,037_Toby1x_shy.mp3,2.33,4905b5416ae6b66dd1da
+38,Toby1x,laugh,It's going to the seaside!,038_Toby1x_laugh.mp3,2.08,315d80e8ace3bca47696
+39,Toby1x,excited,Now it's a whole field of flowers!,039_Toby1x_excited.mp3,2.12,191d41a8b6a90435c010
+40,Ollie,happy,I'm painting a cloud.,040_Ollie_happy.mp3,1.43,108706af31fac6076cde
+41,Ollie,sleepy,Ah... ah... achoo!,041_Ollie_sleepy.mp3,3.19,53180c00821a154e6eaa
+42,Ollie,sorry,"I'm sorry, Mimi. That was my sneeze.",042_Ollie_sorry.mp3,2.96,7a754a3c07cccc599fc6
+43,Ollie,curious,I think it looks like a shoe.,043_Ollie_curious.mp3,1.63,573e5f11b4671e34aed7
+44,Ollie,kind,"I'll hold my trunk. No sneezing, I promise.",044_Ollie_kind.mp3,3.16,035a402bbcbc035d5fb1
+45,Ollie,surprised,Wow! A butterfly came to sit on your flower!,045_Ollie_surprised.mp3,3.31,2479226e85843856b080
+46,Ollie,curious,What about my cloud? What does it look like?,046_Ollie_curious.mp3,2.63,bee798f6bcb5adff71d2
+47,Ollie,laugh,"Achoo, the picture!",047_Ollie_laugh.mp3,2.36,40bbfaf18c77a8be6570
+48,Fufu,scared,"Mimi, I'm sorry! I stepped in the paint and walked on the paper!",048_Fufu_scared.mp3,4.04,65c40614e897431fd1ac
+49,Fufu,curious,Tilt my head? Like this?,049_Fufu_curious.mp3,1.82,4177bd2fc377e7f838d7
+50,Fufu,surprised,Wow! My paw prints look like flowers!,050_Fufu_surprised.mp3,2.93,0a743c42b1d113fe962a
+51,Fufu,excited,Then let me walk across it again!,051_Fufu_excited.mp3,2.02,fe8174d66d6cd5bb50f5
+52,Fufu,happy,"Today I learned that things can be pretty in a new way. If the paint goes outside the line, tilt your head and look again!",052_Fufu_happy.mp3,6.35,0ffc102495abcc43fdb7
+53,Fufu,happy,Let's open my sticker book!,053_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+54,Fufu,curious,Dip the brush and make the flower pink. We...?,054_Fufu_curious.mp3,3.02,c0ed3dfb48668039e6c4
+55,Fufu,neutral,Color it in.,055_Fufu_neutral.mp3,0.92,f169df4fb86e45c0b19f
+56,Fufu,curious,The paint runs past the edge. It goes...?,056_Fufu_curious.mp3,2.73,f1bbf63cb55d9d7cd4df
+57,Fufu,neutral,Outside the line.,057_Fufu_neutral.mp3,1.14,3f8c7b2f709d193aeb24
+58,Fufu,curious,"It isn't what we planned, but we love it. It's...?",058_Fufu_curious.mp3,3.13,a23ff35e95bb35d3c305
+59,Fufu,neutral,Pretty in a new way.,059_Fufu_neutral.mp3,1.4,252bcf3e1deca81acaba

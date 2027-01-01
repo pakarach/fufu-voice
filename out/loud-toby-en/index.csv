@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby's Big Voice,001_Toby1x_excited.mp3,1.58,af9021f3825d05c11e25
+2,Toby1x,excited,"Hello, Dr. Woolly!",002_Toby1x_excited.mp3,1.32,e69216af81c4422d62a7
+3,Toby1x,excited,Who's sleeping?,003_Toby1x_excited.mp3,1.06,5039b0eb99190be7ebc3
+4,Toby1x,surprised,But this is my normal voice!,004_Toby1x_surprised.mp3,1.55,c8706842b7b894ac2c82
+5,Toby1x,whisper,Oh. Then I'll use my soft voice.,005_Toby1x_whisper.mp3,2.43,6d4701d15b2cea0f20b8
+6,Toby1x,neutral,Is this soft?,006_Toby1x_neutral.mp3,0.9,19a37af64098148c2006
+7,Toby1x,curious,How about this?,007_Toby1x_curious.mp3,0.86,eee30643cb70870c0d10
+8,Toby1x,sad,I only come with a loud voice.,008_Toby1x_sad.mp3,1.95,670a1571ee2324cf9633
+9,Toby1x,whisper,Then I won't talk at all.,009_Toby1x_whisper.mp3,1.32,7d8f301ab21ff878c8be
+10,Toby1x,surprised,There's a knob on my tummy?,010_Toby1x_surprised.mp3,1.57,41b902bd7975bbf5c1f4
+11,Toby1x,whisper,Number one.,011_Toby1x_whisper.mp3,1.07,3d37856c4eb41a1412d0
+12,Toby1x,neutral,"Number two. Hello, Mimi.",012_Toby1x_neutral.mp3,1.7,626e3b502d4e401bd66b
+13,Toby1x,curious,And what about number four?,013_Toby1x_curious.mp3,1.28,f176a2aa2dec2dca4175
+14,Toby1x,whisper,"Somebody's sleeping here, so I need number one.",014_Toby1x_whisper.mp3,2.96,58c2b9757023358a6ab9
+15,Toby1x,laugh,Doesn't the captain have a knob when he sleeps?,015_Toby1x_laugh.mp3,2.98,d84efbe9631684d65e2b
+16,Toby1x,curious,"So, can I use number four?",016_Toby1x_curious.mp3,1.49,f57c24bdb91de50a33fd
+17,Toby1x,excited,Kiki! Catch the cart!,017_Toby1x_excited.mp3,1.52,ed69d3c2c2ebc78215d0
+18,Toby1x,sorry,"Sorry, Captain. I woke you up.",018_Toby1x_sorry.mp3,1.92,655a67df5551f3bb031f
+19,Toby1x,happy,Really? My loud voice is useful?,019_Toby1x_happy.mp3,2.29,6df5e86643bde286c396
+20,Toby1x,whisper,"Fufu, turn your knob to number two.",020_Toby1x_whisper.mp3,2.63,8ab93addf78b51f3322d
+21,Toby1x,laugh,On your tummy! I'll show you!,021_Toby1x_laugh.mp3,2.37,96c3a3023462404c7e21
+22,Dr. Woolly,whisper,Shh. A patient is sleeping.,022_DrWoolly_whisper.mp3,3.01,67296aa3ab1cb9cea08a
+23,Dr. Woolly,whisper,Captain Hippo just fell asleep. He was up all night.,023_DrWoolly_whisper.mp3,4.04,a1831295d86a05883744
+24,Dr. Woolly,kind,You don't have to lock it all away. Come and look at this.,024_DrWoolly_kind.mp3,3.52,ac59d54c2a0559002527
+25,Dr. Woolly,happy,"Everybody has a volume knob, right here on the tummy.",025_DrWoolly_happy.mp3,3.32,76245597125c5e267e4c
+26,Dr. Woolly,kind,Put your paw here. Number one: a whisper.,026_DrWoolly_kind.mp3,4.03,1614f86b2f9580ba6c8b
+27,Dr. Woolly,kind,Number two: talking with a friend.,027_DrWoolly_kind.mp3,2.73,cd4bb1c4505fca14f22a
+28,Dr. Woolly,happy,Number three: playground voice.,028_DrWoolly_happy.mp3,2.52,5f140e035452e4e582df
+29,Dr. Woolly,laugh,Number four is for when somebody far away has to hear you.,029_DrWoolly_laugh.mp3,4.38,651c48987d88bfadcb71
+30,Dr. Woolly,laugh,His knob is asleep too!,030_DrWoolly_laugh.mp3,2.66,9f190cee21a03f9f6466
+31,Dr. Woolly,surprised,Oh my! It's rolling down the hill!,031_DrWoolly_surprised.mp3,2.8,914044871dc81cd0a894
+32,Dr. Woolly,excited,Number four! Go!,032_DrWoolly_excited.mp3,1.84,b939d342eadae73bc3a0
+33,Mimi,whisper,"Toby, that's too loud.",033_Mimi_whisper.mp3,1.92,f2ddec168a1856a2a6da
+34,Mimi,whisper,Still loud.,034_Mimi_whisper.mp3,1.21,33961969f183c9870f30
+35,Mimi,sad,Toby's gone all quiet.,035_Mimi_sad.mp3,1.9,2bd931b13a8a9c7247e8
+36,Mimi,surprised,That really was soft!,036_Mimi_surprised.mp3,1.77,602208d132ab3b21b765
+37,Mimi,whisper,"Well done, Toby!",037_Mimi_whisper.mp3,1.37,1780094962620eca6d87
+38,Mimi,scared,Dr. Woolly! Look out the window! The captain's cart is rolling away!,038_Mimi_scared.mp3,4.53,5ff02c8c40745ff5f762
+39,Mimi,whisper,Kiki!,039_Mimi_whisper.mp3,0.76,924e29cff07ac36430a0
+40,Mimi,happy,Yes! You just need to know when to use which number.,040_Mimi_happy.mp3,3.42,83392d476e2b1e7f36ad
+41,Bao Bao,whisper,Your normal is as loud as a car horn.,041_BaoBao_whisper.mp3,3.14,58eb27b37b04ec0eca96
+42,Bao Bao,whisper,A tiny bit softer. But the cups are still shaking.,042_BaoBao_whisper.mp3,4.21,17f12c68b1fbd76eb222
+43,Bao Bao,curious,"Toby, do you want to tell us something?",043_BaoBao_curious.mp3,2.55,7ee63d742a6a20cdaaa3
+44,Bao Bao,happy,That's just right for my ears!,044_BaoBao_happy.mp3,2.36,46b566d4cf796cc2ed42
+45,Bao Bao,scared,Wow! The captain snores even louder than Toby!,045_BaoBao_scared.mp3,3.78,85ed91d432f261045720
+46,Bao Bao,scared,Kiki's out there! But she's so far away!,046_BaoBao_scared.mp3,3.28,c5521b6ac9c25fcd0882
+47,Bao Bao,sad,Your voice won't reach that far.,047_BaoBao_sad.mp3,2.3,cf9be02f241320bc5878
+48,Captain Hippo,sleepy,Snore... whew... snore... whew...,048_CaptainHippo_sleepy.mp3,5.89,8bcc7993d037f8fd12f2
+49,Captain Hippo,surprised,Huh? Who's calling me?,049_CaptainHippo_surprised.mp3,1.68,68d3a5e69a224836df24
+50,Captain Hippo,happy,I'd rather wake up with a cart than without one!,050_CaptainHippo_happy.mp3,2.79,9de021db5469280f59b0
+51,Captain Hippo,kind,I'd love to have a big voice like that on my boat.,051_CaptainHippo_kind.mp3,2.99,64aea273fb2cff332153
+52,Kiki,excited,Got it! I heard you loud and clear!,052_Kiki_excited.mp3,2.52,98ac3e418c2f1938e5aa
+53,Fufu,excited,"Dr. Woolly, I'm here!",053_Fufu_excited.mp3,1.63,a1b3a1c9aa22709bed25
+54,Fufu,curious,What knob? Where is it?,054_Fufu_curious.mp3,1.65,8673da3415250f497ba0
+55,Fufu,happy,"Today I learned to turn my voice up or down. Soft when someone is sleeping, and loud when someone is far away!",055_Fufu_happy.mp3,6.53,cdbb77112f912540efd4
+56,Fufu,happy,Let's open my sticker book!,056_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+57,Fufu,curious,"A friend is far away, and you have to shout. You use your...?",057_Fufu_curious.mp3,3.66,8a6ca07e5a249813f303
+58,Fufu,neutral,Loud voice.,058_Fufu_neutral.mp3,1.06,0b16f4d27eaf90edc7dd
+59,Fufu,curious,"Someone is sleeping, so you whisper. You use your...?",059_Fufu_curious.mp3,3.56,fbd511e83082780e3bae
+60,Fufu,neutral,Soft voice.,060_Fufu_neutral.mp3,1.13,713267f61c6347a7ef95
+61,Fufu,curious,"Your voice is too big, so you twist the knob on your tummy. You...?",061_Fufu_curious.mp3,4.33,cbb20551aeb20f528af2
+62,Fufu,neutral,Turn it down.,062_Fufu_neutral.mp3,1.03,fa64e04ae41ca155d044

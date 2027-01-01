@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,sad,Bao Bao Plays a Tree,001_BaoBao_sad.mp3,1.97,9b3bc750f039e3dc5945
+2,Bao Bao,excited,What about me? What am I?,002_BaoBao_excited.mp3,2.35,d41cd43bea31c7766e58
+3,Bao Bao,curious,What does the tree say?,003_BaoBao_curious.mp3,1.42,f05612b881a8c3f30cb3
+4,Bao Bao,sad,Just stand still? That's all?,004_BaoBao_sad.mp3,3.01,e1c3f51475c1ea56352b
+5,Bao Bao,whisper,"Swish, swish.",005_BaoBao_whisper.mp3,1.64,c5cb1a60f15cb18efc46
+6,Bao Bao,shy,I'm being the leaves.,006_BaoBao_shy.mp3,1.98,981381f33f80a220c0b0
+7,Bao Bao,sad,Okay. I'll be a quiet tree.,007_BaoBao_sad.mp3,3.16,585444c2b951c980fbdc
+8,Bao Bao,sad,"Nobody comes to see a tree, Mr. Geo.",008_BaoBao_sad.mp3,3.44,48842ad396a421e73aee
+9,Bao Bao,curious,Um... an empty field?,009_BaoBao_curious.mp3,2.35,076a222961533144a414
+10,Bao Bao,neutral,Then I'll try to be the best tree ever.,010_BaoBao_neutral.mp3,2.73,d7bdf2a836c89a7b0ffa
+11,Bao Bao,whisper,"Swish, swish, I have come to save you, swish.",011_BaoBao_whisper.mp3,4.24,7aa0f58a7a322a713d54
+12,Bao Bao,excited,Hup!,012_BaoBao_excited.mp3,0.5,b92bfc309917a7ac57fe
+13,Bao Bao,whisper,I'm fine. Trees are good at standing still.,013_BaoBao_whisper.mp3,3.65,03e5b1d6023cd57d5e59
+14,Bao Bao,happy,"Swish, swish!",014_BaoBao_happy.mp3,1.27,1fcf9826338e411238d3
+15,Bao Bao,kind,I used to think so too.,015_BaoBao_kind.mp3,1.7,2a2250f153d44d7fa874
+16,Bao Bao,shy,"The tree had no lines, so it could listen to everyone.",016_BaoBao_shy.mp3,4.46,ff350f8e314da6955c9d
+17,Bao Bao,laugh,Come stand with me! We'll be a forest of two!,017_BaoBao_laugh.mp3,4.44,27bd5929ccbc0ce8dedb
+18,Bao Bao,happy,"Swish, swish!",018_BaoBao_happy.mp3,1.27,1fcf9826338e411238d3
+19,Mimi,excited,Today we're putting on a play: The Princess in the Woods!,019_Mimi_excited.mp3,3.79,afe7bec7fddb742e492c
+20,Mimi,proud,"I'm the princess. Toby, you're the knight.",020_Mimi_proud.mp3,2.94,9ea9b9ed6fb4ee2078f2
+21,Mimi,happy,You're the tree!,021_Mimi_happy.mp3,1.3,672b09ecb486abb99cfe
+22,Mimi,curious,"Um, trees don't talk. They just stand still.",022_Mimi_curious.mp3,3.17,e9eebd777f16b0814a2b
+23,Mimi,happy,"Oh, brave knight!",023_Mimi_happy.mp3,1.55,455ac4ad4e0573b3e98e
+24,Mimi,kind,"That's cute. But quietly, please. They need to hear the princess.",024_Mimi_kind.mp3,4.33,71178447df30d777ddc0
+25,Mimi,happy,"I am the princess, walking all alone in the woods.",025_Mimi_happy.mp3,3.5,1f0c9f166f89d89ff409
+26,Mimi,whisper,"Toby, say it!",026_Mimi_whisper.mp3,1.5,efd9c6777249ce8b9e9e
+27,Mimi,scared,"Toby, watch out for the moon!",027_Mimi_scared.mp3,2.23,4014d541d2faa6261a7a
+28,Mimi,surprised,The tree caught the moon!,028_Mimi_surprised.mp3,1.69,4b414c5c3c9d56bf9866
+29,Mimi,happy,"Oh, magic tree! Thank you for giving us moonlight.",029_Mimi_happy.mp3,3.58,e0198953bd5010b48d1c
+30,Mimi,shy,"I'm sorry, Bao Bao. I made it sound like the tree didn't matter.",030_Mimi_shy.mp3,3.88,01896eaf867afb19d2f0
+31,Mimi,happy,We really can't do without the tree.,031_Mimi_happy.mp3,2.12,bcbbff01079dcc289f40
+32,Toby1x,excited,I have ten whole lines!,032_Toby1x_excited.mp3,1.84,c4d0fc3d706d6cacf200
+33,Toby1x,proud,"Princess, I have come to save you!",033_Toby1x_proud.mp3,2.3,f86e9af7e23ab58ccdc5
+34,Toby1x,surprised,The tree can talk!,034_Toby1x_surprised.mp3,1.3,f295d21cd2cd7445e3e4
+35,Toby1x,excited,Princess! I... um... I...,035_Toby1x_excited.mp3,2.38,20071218cecb8a70d48c
+36,Toby1x,scared,I forgot my line!,036_Toby1x_scared.mp3,1.28,79189160997b28fd59e7
+37,Toby1x,excited,I have come to save you!,037_Toby1x_excited.mp3,1.54,f17cf0c3685ba94e5fe4
+38,Toby1x,excited,"I'll ride my horse! Clip-clop, clip-clop!",038_Toby1x_excited.mp3,2.29,4bba91022f0fee2d2306
+39,Toby1x,whisper,"Bao Bao, is it heavy?",039_Toby1x_whisper.mp3,1.55,1bb28c58413f699017b8
+40,Toby1x,proud,"Dear tree, you are the hero of the woods!",040_Toby1x_proud.mp3,2.78,a29028672a7884e3dedb
+41,Toby1x,happy,"Without the tree, I'd still be standing there with no line!",041_Toby1x_happy.mp3,3.23,3436189a9251ab05cf9e
+42,Toby1x,excited,We can do it again! What do you want to be?,042_Toby1x_excited.mp3,2.02,6d902ce55721b4c72999
+43,Mr. Geo,curious,"Bao Bao, why are your branches drooping?",043_MrGeo_curious.mp3,2.67,f6d011a77f2296f0953f
+44,Mr. Geo,kind,What do you call a forest with no trees?,044_MrGeo_kind.mp3,2.45,5dd2bf36bb0cd14184b0
+45,Mr. Geo,laugh,Exactly! The Princess in the Empty Field!,045_MrGeo_laugh.mp3,3.95,0f319aaf9b4384edfd90
+46,Mr. Geo,excited,"Please have a seat, Granny. The show is starting!",046_MrGeo_excited.mp3,2.79,66912abcd34f83b2ee51
+47,Mr. Geo,scared,The moon is falling!,047_MrGeo_scared.mp3,1.57,c96499fef4c31c358b0d
+48,Mr. Geo,excited,The end!,048_MrGeo_excited.mp3,0.93,d7f42ebbbd32dd8fe272
+49,Granny Koala,happy,"I'm here for the play, dears. Has it started?",049_GrannyKoala_happy.mp3,2.69,3913732a779fb089f586
+50,Granny Koala,surprised,The tree whispers! How wonderful!,050_GrannyKoala_surprised.mp3,3.0,9be4608b4bab0f4a193a
+51,Granny Koala,excited,Oh my! The moon is resting in the tree! How beautiful!,051_GrannyKoala_excited.mp3,5.04,ef23684c13be9f31befa
+52,Granny Koala,laugh,Let's hear it for the tree!,052_GrannyKoala_laugh.mp3,2.59,cb400e82ef526c708164
+53,Granny Koala,kind,"The tree was my favorite. It stood so still, but it saw everybody.",053_GrannyKoala_kind.mp3,5.41,f5c4f6c7c0d262bf8501
+54,Fufu,excited,I'm late! Is the play over?,054_Fufu_excited.mp3,1.92,85990ad5e0c66a5cd0cc
+55,Fufu,excited,I want to be a tree!,055_Fufu_excited.mp3,1.51,907c3a4b41890481e67a
+56,Fufu,happy,"Swish, swish!",056_Fufu_happy.mp3,1.19,6e3b01b7b36b07583f42
+57,Fufu,happy,"Today I learned that we can't do without anyone. Big part or small part, everybody makes the show better!",057_Fufu_happy.mp3,6.38,20234d1352f7c9c4925e
+58,Fufu,happy,Let's open my sticker book!,058_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+59,Fufu,curious,Words you learn by heart and say in a play. It's a...?,059_Fufu_curious.mp3,3.21,a0497b7567cb0c967255
+60,Fufu,neutral,Line.,060_Fufu_neutral.mp3,0.69,970a65bd3c8184f4dc10
+61,Fufu,curious,"To play a tree, you don't move at all. You...?",061_Fufu_curious.mp3,2.78,cecdd377daeb68e7f33d
+62,Fufu,neutral,Stand still.,062_Fufu_neutral.mp3,0.94,82f4ebc1ad9be206226e
+63,Fufu,curious,"Without this friend, the play isn't complete. We...?",063_Fufu_curious.mp3,3.49,c1bf43a51336ac5aaef4
+64,Fufu,neutral,Can't do without them.,064_Fufu_neutral.mp3,1.21,88214b6a81d3770e87b4

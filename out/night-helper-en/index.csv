@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,whisper,Ollie on Night Watch,001_Ollie_whisper.mp3,2.0,91c679438446b24591b6
+2,Ollie,proud,Don't be scared! I'll keep watch tonight!,002_Ollie_proud.mp3,2.6,0b1c75eb7088e8c5d69a
+3,Ollie,whisper,Good night. I won't sleep a wink.,003_Ollie_whisper.mp3,2.59,9aad51121a4554a250d4
+4,Ollie,neutral,All quiet. Still quiet.,004_Ollie_neutral.mp3,2.57,290b10511290fb1d1656
+5,Ollie,sleepy,My eyes... are closing... by themselves...,005_Ollie_sleepy.mp3,3.92,d87017520a29815bfe72
+6,Ollie,surprised,"No, no! I have to keep watch!",006_Ollie_surprised.mp3,2.53,a7a221fee62c02872cc6
+7,Ollie,scared,"Crunch, crunch... What was that?",007_Ollie_scared.mp3,3.53,868843668bd3a339ee97
+8,Ollie,scared,A floating light! It's coming this way!,008_Ollie_scared.mp3,2.77,b5688fbb4f9017fc8c50
+9,Ollie,surprised,Dr. Woolly! You scared me!,009_Ollie_surprised.mp3,2.41,6dd575323e82c8176f28
+10,Ollie,proud,I'm keeping watch for my friends.,010_Ollie_proud.mp3,2.04,5c5b9e0905accb8c69e4
+11,Ollie,shy,Um... nobody.,011_Ollie_shy.mp3,1.73,07d4e0f561fc820539d0
+12,Ollie,sad,"Actually, I'm a little scared too.",012_Ollie_sad.mp3,2.66,aa8976c5054145f4ed5b
+13,Ollie,sad,"But if I fall asleep, who will look after them?",013_Ollie_sad.mp3,3.39,f3cabc126936381189fa
+14,Ollie,scared,"Hoo, hoo. What's that?",014_Ollie_scared.mp3,1.84,6d70e40d137cb0213cbd
+15,Ollie,curious,And that rumbling sound?,015_Ollie_curious.mp3,1.52,fa982577e17cdace4ecd
+16,Ollie,laugh,It is! He sounds like a train!,016_Ollie_laugh.mp3,3.49,fcacca6f84f924e5ebcd
+17,Ollie,happy,"When I know what it is, it isn't scary anymore.",017_Ollie_happy.mp3,3.01,75a5c7a7e0426d50ffe7
+18,Ollie,surprised,The moon is on watch! And the stars too!,018_Ollie_surprised.mp3,3.27,df2c67db37e1188a3573
+19,Ollie,happy,"The light is warm, like a hug.",019_Ollie_happy.mp3,2.6,6d26a7d2ca943764658b
+20,Ollie,surprised,Kiki! Why are you awake?,020_Ollie_surprised.mp3,2.17,a5d763a5c6efe94f92c4
+21,Ollie,laugh,But you were snoring a minute ago!,021_Ollie_laugh.mp3,2.86,79704b12518f5e4c5f2c
+22,Ollie,curious,But what if we hear something?,022_Ollie_curious.mp3,1.66,bce07a367836673bfd07
+23,Ollie,sleepy,I feel so safe.,023_Ollie_sleepy.mp3,1.97,ae61e0e626c3b9e8e995
+24,Ollie,laugh,That was Bao Bao snoring. Nothing to be scared of!,024_Ollie_laugh.mp3,3.99,7447329a71c22b54ba2f
+25,Ollie,shy,So a night watch can snore too?,025_Ollie_shy.mp3,2.69,44b7ad4ca0a611b388f8
+26,Bao Bao,sleepy,I'm sleepy. Let's go to bed.,026_BaoBao_sleepy.mp3,3.01,371506002b80cd27dbf0
+27,Bao Bao,happy,"If you're on watch, I'll sleep so well.",027_BaoBao_happy.mp3,3.07,53631e50242930add924
+28,Bao Bao,sleepy,Me too. I brought you a blanket.,028_BaoBao_sleepy.mp3,3.06,8d653cce149bde7e2a0f
+29,Bao Bao,shy,I was worrying in my sleep.,029_BaoBao_shy.mp3,2.42,b55ce469264ffd74c8da
+30,Bao Bao,happy,"Then we listen together, and guess what it is!",030_BaoBao_happy.mp3,2.98,9b2c7ed6e5eecd593d55
+31,Bao Bao,surprised,"But when I woke up, I heard two snores.",031_BaoBao_surprised.mp3,3.36,ee796578a2e48a234b44
+32,Kiki,scared,Wait! There's a strange sound in the woods.,032_Kiki_scared.mp3,3.05,6a3e4de9ecbc38fbb7f1
+33,Kiki,happy,"We're counting on you, Ollie. Good night!",033_Kiki_happy.mp3,2.35,d702ed65aa2b096c7348
+34,Kiki,sleepy,"Ollie, are you still up?",034_Kiki_sleepy.mp3,1.94,acd7199f648206dcd6c6
+35,Kiki,kind,I couldn't sleep. I was worried about our night watch.,035_Kiki_kind.mp3,3.38,feab5d01ffb1a758c14d
+36,Kiki,excited,Let's all sleep close together. Then nobody has to watch alone.,036_Kiki_excited.mp3,3.86,4f2ff4d43a34a92ec531
+37,Kiki,whisper,He's asleep already. That was fast!,037_Kiki_whisper.mp3,2.95,073649ae51931507e15d
+38,Kiki,laugh,"The other one was Ollie! Toot, toot!",038_Kiki_laugh.mp3,3.2,9ebddafc5422e5c7e74a
+39,Dr. Woolly,happy,It's only me! This is my lantern.,039_DrWoolly_happy.mp3,2.78,714bd01e1426fdcd021a
+40,Dr. Woolly,curious,It's late. Why aren't you asleep?,040_DrWoolly_curious.mp3,2.31,5d0490bad50407995174
+41,Dr. Woolly,curious,And who's watching over you?,041_DrWoolly_curious.mp3,1.65,3fdf9cc5ca62ac31ad56
+42,Dr. Woolly,kind,I walk around every night. I know all the sounds. Listen.,042_DrWoolly_kind.mp3,4.49,8ee8f0e64377b34d05a6
+43,Dr. Woolly,happy,"An owl, singing to her babies.",043_DrWoolly_happy.mp3,2.63,b9ac07233d5abf0f99df
+44,Dr. Woolly,laugh,"That's Bao Bao, snoring.",044_DrWoolly_laugh.mp3,2.91,e2b0c5f842057ce07cf3
+45,Dr. Woolly,kind,The night has lots of friends on watch. Look up.,045_DrWoolly_kind.mp3,3.93,5ab310d8cd0241cf5cd4
+46,Dr. Woolly,kind,"I'll hang my lantern right here, so you feel safe.",046_DrWoolly_kind.mp3,3.37,8cc7b7673e6ce5899f46
+47,Dr. Woolly,whisper,And I'll be walking nearby all night.,047_DrWoolly_whisper.mp3,2.81,8db5b244e50559faffd5
+48,Dr. Woolly,whisper,"Good night, little night watch.",048_DrWoolly_whisper.mp3,2.13,34a8a9510e760c31c172
+49,Fufu,excited,Good morning! There was such a loud rumble last night!,049_Fufu_excited.mp3,3.61,4240b33696890997b0a1
+50,Fufu,happy,"Snoring together, just like a band!",050_Fufu_happy.mp3,2.31,4c93b5acccf730123851
+51,Fufu,happy,"Today I learned about feeling safe. When the dark is scary, tell a friend and stay close together!",051_Fufu_happy.mp3,5.83,fa23ff47c552cb369f78
+52,Fufu,happy,Let's open my sticker book!,052_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+53,Fufu,curious,"Everybody is asleep, but one friend stays up to look after them. They...?",053_Fufu_curious.mp3,4.52,4d1f8150fc6326647a66
+54,Fufu,neutral,Keep watch.,054_Fufu_neutral.mp3,0.93,ae6ebb56d6da852ff6f0
+55,Fufu,curious,"We carry it in the dark, and it glows warm and orange. It's a...?",055_Fufu_curious.mp3,3.93,8d58a15ff0b5b2907ee0
+56,Fufu,neutral,Lantern.,056_Fufu_neutral.mp3,0.8,c8352198d2abef5f9c84
+57,Fufu,curious,"A friend is right beside you, and nothing is scary. You...?",057_Fufu_curious.mp3,3.89,549551d614a94dc8a76b
+58,Fufu,neutral,Feel safe.,058_Fufu_neutral.mp3,0.86,9546e90b5df3fb2c592e

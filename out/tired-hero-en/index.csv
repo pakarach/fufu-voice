@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,proud,Super Toby Runs Out of Power,001_Toby1x_proud.mp3,1.94,c560670c4bc2a811f7df
+2,Toby1x,excited,A hero is here! Super Toby!,002_Toby1x_excited.mp3,2.67,e10fdfcc6fa7ca0360ef
+3,Toby1x,proud,I can help with everything! And I never get tired!,003_Toby1x_proud.mp3,2.94,2d9ae7a681672bc527ce
+4,Toby1x,excited,Easy! Hup!,004_Toby1x_excited.mp3,1.04,51ecb84a427796047d00
+5,Toby1x,excited,You got it! Super Toby is super fast!,005_Toby1x_excited.mp3,2.95,00aff57a0c1c71a0e75d
+6,Toby1x,proud,"Yes, Captain! It'll only take a minute!",006_Toby1x_proud.mp3,2.2,e9948a83f29e8e5387cb
+7,Toby1x,proud,"No need, sir! A hero does it alone!",007_Toby1x_proud.mp3,2.72,1e6f6a104583eaef3621
+8,Toby1x,neutral,"Hup... hup... huff, puff...",008_Toby1x_neutral.mp3,2.37,7066562f08a47835f844
+9,Toby1x,shy,"No, no! That's the sound of hero power!",009_Toby1x_shy.mp3,2.57,69bb24056cd96cf508d8
+10,Toby1x,sleepy,Heroes... don't... get tired...,010_Toby1x_sleepy.mp3,2.93,bf49bad538d017040d2e
+11,Toby1x,sleepy,Oh. No wonder it's so heavy.,011_Toby1x_sleepy.mp3,2.31,75196813fb8990aeb04d
+12,Toby1x,sleepy,I'll just lean here... for one... minute...,012_Toby1x_sleepy.mp3,3.89,75092977d3d949d634d0
+13,Toby1x,sleepy,Super... Toby... to the rescue...,013_Toby1x_sleepy.mp3,3.59,65e23b345e1c35792d43
+14,Toby1x,surprised,What? I fell asleep?,014_Toby1x_surprised.mp3,1.8,f126f3cc8542e34af41c
+15,Toby1x,sad,I'm a terrible hero. Heroes aren't supposed to get tired.,015_Toby1x_sad.mp3,3.66,71e632f6ff3bbf36c439
+16,Toby1x,curious,Even boats need a rest?,016_Toby1x_curious.mp3,1.41,e9e5371c409f0edcb77f
+17,Toby1x,shy,Then... um... can I ask you all for a hand?,017_Toby1x_shy.mp3,2.78,c1e133b160626ec64cdc
+18,Toby1x,excited,Hup!,018_Toby1x_excited.mp3,0.41,155b09d48275ff8eaf67
+19,Toby1x,surprised,The boat is out! That was so light!,019_Toby1x_surprised.mp3,2.42,70d02801928fb3742453
+20,Toby1x,kind,Yes! Help me sit down and rest.,020_Toby1x_kind.mp3,2.13,6dfb71ff7f27d43bd330
+21,Toby1x,proud,A very important one!,021_Toby1x_proud.mp3,1.61,e963715b08bf9891d4f2
+22,Toby1x,happy,"First we rest. Then we can help again, together!",022_Toby1x_happy.mp3,2.72,82b951095501f8c65380
+23,Mimi,laugh,Nice mask! What can you do?,023_Mimi_laugh.mp3,2.95,8ff2ae059cd92270ec71
+24,Mimi,happy,Then could you carry this basket for me?,024_Mimi_happy.mp3,1.92,7161dacce7b95eec827f
+25,Mimi,surprised,"Wow, so fast!",025_Mimi_surprised.mp3,1.75,cd848f43b1a46ee9ed74
+26,Mimi,whisper,It sounds like a tired puppy to me.,026_Mimi_whisper.mp3,2.3,2aa6a2d8fcb2e9c50de9
+27,Mimi,surprised,"Toby, that's a rock, not the basket.",027_Mimi_surprised.mp3,2.79,868a80e2eaf64583925d
+28,Mimi,whisper,Shh. He's out of energy.,028_Mimi_whisper.mp3,2.14,15b2f89879c092f61266
+29,Mimi,sad,I asked him too. And I could carry it myself.,029_Mimi_sad.mp3,3.48,6c053a12d6c73ca4bf2f
+30,Mimi,excited,"Then today, let's be heroes for Toby!",030_Mimi_excited.mp3,2.93,60db5b4b415ac31b7f2f
+31,Mimi,whisper,I'll hum him a little tune.,031_Mimi_whisper.mp3,1.65,f5cc8fb634ebc1ab97e3
+32,Mimi,excited,Of course! We were waiting for you to say that!,032_Mimi_excited.mp3,2.92,2dbd9d4b8d09bdcfe31b
+33,Mimi,excited,Hup!,033_Mimi_excited.mp3,0.27,6af8f7d2334e408130f7
+34,Mimi,laugh,"Well, there are four heroes now!",034_Mimi_laugh.mp3,2.79,8d5b6ac8deed4c53ddb4
+35,Ollie,curious,"Toby, could you get me that lily pad over there?",035_Ollie_curious.mp3,2.47,242f8424d4f2930305f9
+36,Ollie,curious,"Toby, you're out of breath.",036_Ollie_curious.mp3,1.73,932d412137440c8e5cad
+37,Ollie,surprised,He fell asleep standing up!,037_Ollie_surprised.mp3,1.97,de3f9645e5fe1d608a2e
+38,Ollie,sad,Did I ask him to do too much?,038_Ollie_sad.mp3,2.12,c8536b08cb7523c60e81
+39,Ollie,excited,I'll fan him with my ears. Nice and cool!,039_Ollie_excited.mp3,3.25,924e42662dc8d17f186c
+40,Ollie,laugh,He's even helping people in his dreams!,040_Ollie_laugh.mp3,3.3,60cb7bab46a5f110350b
+41,Ollie,excited,I'm really strong!,041_Ollie_excited.mp3,1.71,a9df092f6a8dd29c748f
+42,Ollie,excited,Hup!,042_Ollie_excited.mp3,0.48,9df2fca8210f47d98836
+43,Ollie,happy,I brought buns! Hero power for five!,043_Ollie_happy.mp3,3.08,9e0537b5ccd57db374c8
+44,Captain Hippo,happy,"Oh, a hero? Could you help me pull my boat?",044_CaptainHippo_happy.mp3,3.13,52222e3f6b607fa7c4b1
+45,Captain Hippo,curious,Let me pull with you.,045_CaptainHippo_curious.mp3,1.16,df1458398840cc9b9b6a
+46,Captain Hippo,kind,Even real heroes need to sleep.,046_CaptainHippo_kind.mp3,2.3,b8a7e07a9d9904ab4bda
+47,Captain Hippo,happy,And I'll keep the sun off him.,047_CaptainHippo_happy.mp3,1.69,07efb9f53af91187d1b3
+48,Captain Hippo,kind,"You know, my boat sails far because it rests in the harbor every night.",048_CaptainHippo_kind.mp3,5.26,28ad6988a4a6718e436c
+49,Captain Hippo,happy,They do. And no boat can pull itself ashore.,049_CaptainHippo_happy.mp3,3.6,fe981e883ca20f6c7b91
+50,Captain Hippo,excited,"All together now! One, two!",050_CaptainHippo_excited.mp3,2.86,8451bb12b88e97d98547
+51,Captain Hippo,laugh,Then I'd like to be a resting hero too!,051_CaptainHippo_laugh.mp3,3.45,26f52bd8abd8dfbb40de
+52,Fufu,excited,Super Fufu is here! Does anybody need help?,052_Fufu_excited.mp3,2.7,4aeb169782cc51be1382
+53,Fufu,curious,Is resting a hero's job too?,053_Fufu_curious.mp3,2.05,2d7e47849dae2b072107
+54,Fufu,happy,"Today I learned to ask for a hand. Everybody gets tired, and friends are happy to help!",054_Fufu_happy.mp3,5.22,1dd69e9cfacb0fe46e63
+55,Fufu,happy,Let's open my sticker book!,055_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+56,Fufu,curious,Someone brave who loves to help. That's a...?,056_Fufu_curious.mp3,3.16,b393a472d28ba567089b
+57,Fufu,neutral,Hero.,057_Fufu_neutral.mp3,0.75,619eaf5421a47c1764c9
+58,Fufu,curious,"Heavy legs, sleepy eyes, can't go on. I'm...?",058_Fufu_curious.mp3,4.38,fa5de187fc16d1d493bd
+59,Fufu,neutral,Out of energy.,059_Fufu_neutral.mp3,1.16,71bfa03631d9c8a2e639
+60,Fufu,curious,"It's too heavy to pull alone, so we call our friends. We...?",060_Fufu_curious.mp3,3.71,ddccd99dcbb354b1f331
+61,Fufu,neutral,Ask for a hand.,061_Fufu_neutral.mp3,1.12,368ac6b7aef40d96e2ea

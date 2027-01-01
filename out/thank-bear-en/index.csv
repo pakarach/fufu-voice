@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,whisper,"Thank You, Auntie Bear",001_Fufu_whisper.mp3,1.49,37f0d56d407aa5a02290
+2,Fufu,sleepy,I woke up so early! The market is still quiet.,002_Fufu_sleepy.mp3,4.03,8337ed8351d2819aed5b
+3,Fufu,whisper,Shh. Look! It's Auntie Bear!,003_Fufu_whisper.mp3,2.41,b7f298d3bc452da5c4cb
+4,Fufu,surprised,She carries it all herself. I never knew.,004_Fufu_surprised.mp3,3.1,9cc065935d8ad9889219
+5,Fufu,curious,So this is what's behind the scenes?,005_Fufu_curious.mp3,2.11,69471f36b9471d228dc9
+6,Fufu,sad,She's so tired. But she always smiles at the shop.,006_Fufu_sad.mp3,3.89,ee5fcc56c92233d91cb7
+7,Fufu,whisper,Then let's help while she's napping. In secret!,007_Fufu_whisper.mp3,2.96,179b4a042f190e4edfbe
+8,Fufu,whisper,"Kiki sweeps, Bao Bao lines up oranges, and I wipe the table.",008_Fufu_whisper.mp3,4.5,a553bb7db6fd3be2cdfb
+9,Fufu,whisper,"It's so shiny, I can see my face!",009_Fufu_whisper.mp3,2.91,e65521937e00d64d1102
+10,Fufu,whisper,Freeze!,010_Fufu_whisper.mp3,0.89,62bb623ac5c2b169bcb5
+11,Fufu,curious,How about we leave a flower? We don't have to say who.,011_Fufu_curious.mp3,2.69,379fd04d1be20258d73b
+12,Fufu,whisper,She has no idea it was us!,012_Fufu_whisper.mp3,2.59,15aace588d576c2745cf
+13,Fufu,shy,"Auntie Bear, it was us. Thank you for waking up early every day.",013_Fufu_shy.mp3,4.67,1375a3cb2aa8b53dae9e
+14,Fufu,happy,"Today I learned about a quiet thank-you. Somebody works hard behind the scenes, so don't forget to thank them!",014_Fufu_happy.mp3,5.89,70be9ee189f4724a51d5
+15,Fufu,happy,Let's open my sticker book!,015_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+16,Fufu,curious,"The sun is just peeking out, and you're already up. You...?",016_Fufu_curious.mp3,3.6,ff89f224b2118e2d6f04
+17,Fufu,neutral,Wake up early.,017_Fufu_neutral.mp3,1.03,fb20599730d0ed6747e9
+18,Fufu,curious,"A place nobody sees, where somebody works hard. It's...?",018_Fufu_curious.mp3,3.75,fda58993b1eafdcd9897
+19,Fufu,neutral,Behind the scenes.,019_Fufu_neutral.mp3,1.19,4f370c76c51020276976
+20,Fufu,curious,We help in secret and leave a flower. It's a...?,020_Fufu_curious.mp3,3.09,e82ff75111bbe0fcf96b
+21,Fufu,neutral,Quiet thank-you.,021_Fufu_neutral.mp3,1.12,7d8404e6b83e380e8868
+22,Kiki,sleepy,"Fufu, what are we doing here so early?",022_Kiki_sleepy.mp3,3.1,2a8b6d0fb14081f8e48c
+23,Kiki,whisper,She's talking to the oranges!,023_Kiki_whisper.mp3,2.27,6125d51f44b134e7aca5
+24,Kiki,laugh,"Oranges can't walk, silly!",024_Kiki_laugh.mp3,2.85,8e6cc68631f8a6a9e215
+25,Kiki,excited,Let's go and help her!,025_Kiki_excited.mp3,1.44,df3a89b1ba1294336341
+26,Kiki,whisper,Secret mission: a quiet thank-you!,026_Kiki_whisper.mp3,3.08,64be6eef3237a1dc62b9
+27,Kiki,whisper,"Sweep, sweep. Go away, dust.",027_Kiki_whisper.mp3,2.86,06c745dc413f91d90b66
+28,Kiki,whisper,Phew. She's just dreaming.,028_Kiki_whisper.mp3,2.05,004c2a794978a673f531
+29,Kiki,whisper,Good! Now hide! She's moving!,029_Kiki_whisper.mp3,2.71,a436c39e246670636e1d
+30,Kiki,whisper,"Fufu, your tail!",030_Kiki_whisper.mp3,1.79,e623d4e7ccb3fbbca677
+31,Kiki,surprised,Three ice creams! And there are three of us!,031_Kiki_surprised.mp3,3.06,c939aa6d90f01e5b764d
+32,Bao Bao,surprised,She's here before everybody?,032_BaoBao_surprised.mp3,2.01,3cf779bad1d9c962a302
+33,Bao Bao,whisper,I thought the oranges lined up by themselves.,033_BaoBao_whisper.mp3,3.34,310f03f911af272e0648
+34,Bao Bao,curious,"But if we go now, she'll just say, I'm fine, dears.",034_BaoBao_curious.mp3,4.24,e1ad1681e495eb88e0ec
+35,Bao Bao,whisper,No loud noises!,035_BaoBao_whisper.mp3,1.71,2274b2723495486f6b07
+36,Bao Bao,whisper,"Big oranges on the bottom, small ones on top.",036_BaoBao_whisper.mp3,3.9,855615a92f33827b5959
+37,Bao Bao,scared,She's waking up!,037_BaoBao_scared.mp3,1.3,05726d0116dc06a1b817
+38,Bao Bao,curious,But how will she know that somebody said thank you?,038_BaoBao_curious.mp3,2.81,12108cbe86902ea2ece4
+39,Bao Bao,whisper,She thinks just like me!,039_BaoBao_whisper.mp3,2.15,d835675a9327374a73e7
+40,Bao Bao,shy,I think she knows.,040_BaoBao_shy.mp3,1.71,77a5903f50628cdab86b
+41,Bao Bao,kind,We see them now. You're the best behind the scenes!,041_BaoBao_kind.mp3,3.78,13c877999d0d8c645179
+42,Auntie Bear,sleepy,"Yawn. Good morning, fruit. Time to line up.",042_AuntieBear_sleepy.mp3,3.86,473d192ea5275e6c1c04
+43,Auntie Bear,neutral,This crate is a heavy one. Hup.,043_AuntieBear_neutral.mp3,2.28,5e83b795e3f2757c3b85
+44,Auntie Bear,sleepy,My back is a little sore. I'll rest for a minute.,044_AuntieBear_sleepy.mp3,3.56,ce6aa027f3a909859b40
+45,Auntie Bear,sleepy,Mmm... oranges... where are my oranges...,045_AuntieBear_sleepy.mp3,3.64,1743cdfd81fee399da50
+46,Auntie Bear,sleepy,Snore... whew...,046_AuntieBear_sleepy.mp3,1.98,2ddf6287ff2377f6877b
+47,Auntie Bear,surprised,Oh! Whose shop is this? It's so clean!,047_AuntieBear_surprised.mp3,3.46,cb0e9c87011d075f9293
+48,Auntie Bear,surprised,The oranges are all lined up! Did they walk?,048_AuntieBear_surprised.mp3,2.99,decdd8a2d0c2131763f1
+49,Auntie Bear,happy,And a flower! I wonder who was so kind.,049_AuntieBear_happy.mp3,3.06,0f09dbe5cd9baa86effc
+50,Auntie Bear,curious,"Was it you who helped me, Uncle Scoop?",050_AuntieBear_curious.mp3,2.06,75be0d3ec21914d9f4ea
+51,Auntie Bear,whisper,"Shh, Uncle Scoop. I see it too.",051_AuntieBear_whisper.mp3,2.67,9208f684bbba69fd876b
+52,Auntie Bear,kind,"Whoever you are, thank you so very much.",052_AuntieBear_kind.mp3,3.12,e229cb83fb9ba96173cc
+53,Auntie Bear,laugh,I wonder who will come and eat them.,053_AuntieBear_laugh.mp3,2.69,dc9f088e9fc2a5bb9552
+54,Auntie Bear,surprised,Oh my. Nobody ever saw my mornings before.,054_AuntieBear_surprised.mp3,3.35,59c3eca41686349fd393
+55,Auntie Bear,happy,I'm sure my oranges will be extra sweet today!,055_AuntieBear_happy.mp3,2.92,23b6d0d0ecb4ac6d0972
+56,Uncle Scoop,happy,"Good morning, Auntie Bear! Your shop looks lovely today!",056_UncleScoop_happy.mp3,3.53,c2ecb660401e5bee45a9
+57,Uncle Scoop,surprised,Not me. But I do see a fluffy tail behind that crate.,057_UncleScoop_surprised.mp3,3.97,175ba94524b34cc4683c
+58,Uncle Scoop,laugh,I'd like to give a quiet thank-you too. I'll just leave three ice creams right here.,058_UncleScoop_laugh.mp3,5.7,36bcf63fb5d600338f9e

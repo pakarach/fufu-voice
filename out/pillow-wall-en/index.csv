@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,angry,The Pillow Wall,001_Mimi_angry.mp3,1.33,1a825cb904df09b4bf3c
+2,Mimi,angry,Kiki! Your tail knocked down my tower again!,002_Mimi_angry.mp3,3.19,4a8e2e2b5e6fd493cc85
+3,Mimi,angry,Then let's split the room! Half and half!,003_Mimi_angry.mp3,2.44,4602f4b7839e870cf967
+4,Mimi,proud,This is my side. That's your side.,004_Mimi_proud.mp3,2.47,68a096b4a0c380e0bcc6
+5,Mimi,excited,I wouldn't dream of it!,005_Mimi_excited.mp3,1.49,7d8f088eb6957f06d8a5
+6,Mimi,happy,"On my side, my tower never falls.",006_Mimi_happy.mp3,2.86,38a2ec204097f4edebf2
+7,Mimi,proud,The crayons are on my side.,007_Mimi_proud.mp3,2.04,2161571068c45e8ca245
+8,Mimi,surprised,What? The cookies too?,008_Mimi_surprised.mp3,2.02,0a826f2cca7d0bfb3d84
+9,Mimi,whisper,That's fine. I'm not hungry.,009_Mimi_whisper.mp3,2.07,e37b3d8a68b19f24d3a2
+10,Mimi,excited,Come to my side! I have a pretty tower!,010_Mimi_excited.mp3,2.85,3196e3a56b039d1baf56
+11,Mimi,sad,My tower is done. But nobody's clapping.,011_Mimi_sad.mp3,3.38,4e47eff3f14c85799b58
+12,Mimi,whisper,"Ollie, tell Kiki she's great at jumping.",012_Mimi_whisper.mp3,3.09,333f1268431d0d9570cd
+13,Mimi,shy,"Kiki, I'm lonely too.",013_Mimi_shy.mp3,2.21,2cf0b603bbaa4e76c274
+14,Mimi,sorry,And I'm sorry I built it in your way.,014_Mimi_sorry.mp3,2.15,3383a8f98d5f919325ae
+15,Mimi,curious,But I still like having my own side.,015_Mimi_curious.mp3,2.02,2a3dfa88b80e62b0f079
+16,Mimi,excited,"A pillow door! Knock first, then cross!",016_Mimi_excited.mp3,3.22,efe4e58b75a45280ab99
+17,Mimi,happy,Come on over!,017_Mimi_happy.mp3,0.93,26fe369ea16c40c206cf
+18,Mimi,excited,And you can share my crayons!,018_Mimi_excited.mp3,1.84,81b7023e4b43927b00e9
+19,Mimi,happy,Knock first!,019_Mimi_happy.mp3,1.04,c6a0efc2751d2114e113
+20,Mimi,happy,Come on over! Any side you like!,020_Mimi_happy.mp3,2.22,edc7b2f0190d0f66c845
+21,Kiki,angry,"Well, your tower is right in my way!",021_Kiki_angry.mp3,2.79,6d9786c5068a7ff97398
+22,Kiki,proud,Fine! We'll make a dividing line with pillows!,022_Kiki_proud.mp3,2.93,9b7533601a2449162996
+23,Kiki,excited,We stay on our own sides! No crossing over!,023_Kiki_excited.mp3,3.15,f9b94c97f2ae495ad73c
+24,Kiki,happy,"On my side, I can jump all I want!",024_Kiki_happy.mp3,2.91,5e3fe16b87481c8893dc
+25,Kiki,curious,I want to draw. Oh. The crayons are over there.,025_Kiki_curious.mp3,3.22,148f02fd6efdd14590f5
+26,Kiki,proud,"Well, the cookies are on my side.",026_Kiki_proud.mp3,2.45,b11df008e3bc906b76c4
+27,Kiki,proud,"Ollie, pick a side!",027_Kiki_proud.mp3,1.61,f2103d71d4af31a53cd4
+28,Kiki,excited,Come to my side! I have cookies!,028_Kiki_excited.mp3,2.42,b2e13596d14db4fa73b8
+29,Kiki,sad,No crayons to draw with. And nobody to watch me jump.,029_Kiki_sad.mp3,4.26,ee0e0f9ded4d0552b640
+30,Kiki,whisper,"Ollie, go tell Mimi her tower is pretty.",030_Kiki_whisper.mp3,2.94,6b04dd2f9085ebeff827
+31,Kiki,whisper,Tell Mimi that... um... I'm lonely.,031_Kiki_whisper.mp3,2.93,fea8a7061279c7156779
+32,Kiki,sorry,I'm sorry my tail hit your tower.,032_Kiki_sorry.mp3,2.34,2107ac389174b32c3cf8
+33,Kiki,curious,"So, shall we put the pillows away?",033_Kiki_curious.mp3,1.95,44f34b6bf6260ef4e015
+34,Kiki,surprised,Me too! I can jump as much as I want.,034_Kiki_surprised.mp3,3.1,081395d32bac943827af
+35,Kiki,happy,"Knock, knock! May I come over?",035_Kiki_happy.mp3,2.08,16a9826aa97a3e4a2943
+36,Kiki,excited,I brought you cookies!,036_Kiki_excited.mp3,1.51,2a95bebc0bc041815643
+37,Kiki,happy,Knock first!,037_Kiki_happy.mp3,1.13,3fa40b269e00373a3a37
+38,Kiki,laugh,Now both sides have cookies!,038_Kiki_laugh.mp3,2.56,23d94a3326d528cf0626
+39,Ollie,curious,Why are there pillows across the room?,039_Ollie_curious.mp3,2.13,f027768dbb72629fbcd4
+40,Ollie,surprised,I have to pick?,040_Ollie_surprised.mp3,1.21,ad4a3c37897b457c6e14
+41,Ollie,sad,I'm too big. Can I sit in the middle?,041_Ollie_sad.mp3,2.81,cb2441b9f6d1b023cc81
+42,Ollie,surprised,"Oh! My head is on Mimi's side, and my bottom is on Kiki's!",042_Ollie_surprised.mp3,4.66,3c53a548a8fbc7fd7a3d
+43,Ollie,neutral,"Mimi, Kiki says your tower is pretty.",043_Ollie_neutral.mp3,2.84,e1d8be0d1a6ee2de9190
+44,Ollie,neutral,"Kiki, Mimi says you're great at jumping.",044_Ollie_neutral.mp3,2.79,8e3dd8839b54404ae329
+45,Ollie,curious,I think you two can hear each other just fine.,045_Ollie_curious.mp3,2.79,820d4486ba5cad7256d1
+46,Ollie,kind,The wall is only one pillow high.,046_Ollie_kind.mp3,2.34,5154cf7f8bb481654a4a
+47,Ollie,excited,I've got it! Make a door!,047_Ollie_excited.mp3,2.08,994b962b2743e9ffc78a
+48,Ollie,laugh,Now my head and my bottom can be on the same side!,048_Ollie_laugh.mp3,4.23,46d9fbb230283d096325
+49,Ollie,happy,I'll stay by the door. That way I see everybody!,049_Ollie_happy.mp3,3.01,8b57a2b36a5783ffaa09
+50,Fufu,curious,"Wow, a pillow wall! Can I come in?",050_Fufu_curious.mp3,2.52,39a6b68a8e4bfaeed3bf
+51,Fufu,happy,"Knock, knock, knock!",051_Fufu_happy.mp3,1.1,056973b99ce7b4fe0542
+52,Fufu,excited,I want the cookie side!,052_Fufu_excited.mp3,1.51,356f0933c8d6edf676ad
+53,Fufu,happy,"Today I learned to say, come on over! It's nice to have your own side, and even nicer to open the door!",053_Fufu_happy.mp3,5.89,dd698ac7d5779e93557b
+54,Fufu,happy,Let's open my sticker book!,054_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+55,Fufu,curious,A row of pillows splits the room in two. It's a...?,055_Fufu_curious.mp3,3.23,02609e4588047dced481
+56,Fufu,neutral,Dividing line.,056_Fufu_neutral.mp3,1.0,9d3f29d798f59f00b03b
+57,Fufu,curious,"One stays here, and one stays there. They stay on...?",057_Fufu_curious.mp3,3.63,4911e660a22903fb413a
+58,Fufu,neutral,Their own sides.,058_Fufu_neutral.mp3,1.2,689e113de5e838394703
+59,Fufu,curious,"A friend goes knock, knock! So we say...?",059_Fufu_curious.mp3,2.67,48fd5e350cfd81d29697
+60,Fufu,neutral,Come on over!,060_Fufu_neutral.mp3,0.93,868c276336a20370c718

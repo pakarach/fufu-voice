@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,กระซิบ,ขอบคุณป้าหมี,001_Fufu_whisper.mp3,1.33,5b13c172c8595fe8594a
+2,Fufu,ง่วง,ฟูๆ ตื่นเช้ามาก ตลาดยังเงียบอยู่เลย,002_Fufu_sleepy.mp3,4.36,69ed3558be9183dcaa56
+3,Fufu,กระซิบ,ชู่ว์ ดูนั่นสิ ป้าหมี!,003_Fufu_whisper.mp3,2.0,0b7f6f93e11837bc9854
+4,Fufu,ตกใจ,ป้าหมียกเองหมดเลย ไม่เคยรู้มาก่อน,004_Fufu_surprised.mp3,2.56,5ebd3a60cbafc37cd3ca
+5,Fufu,สงสัย,นี่เรียกว่าเบื้องหลังใช่ไหม,005_Fufu_curious.mp3,1.55,2a51962ac41c7312e5d7
+6,Fufu,เศร้า,ป้าหมีเหนื่อยจัง แต่เวลาขายของ ป้ายิ้มตลอดเลย,006_Fufu_sad.mp3,4.15,1eabd466112f22d55d50
+7,Fufu,กระซิบ,งั้นช่วยตอนป้าหลับ แบบไม่ให้รู้ตัว,007_Fufu_whisper.mp3,3.21,2c61344698a92caa60a3
+8,Fufu,กระซิบ,กิกิกวาดพื้น เปาเปาเรียงส้ม ฟูๆ เช็ดโต๊ะ,008_Fufu_whisper.mp3,4.44,927ddd4c20249f9e5847
+9,Fufu,กระซิบ,เช็ดจนเห็นหน้าฟูๆ เลย,009_Fufu_whisper.mp3,2.12,4e78d35d0b04381ad449
+10,Fufu,กระซิบ,อยู่นิ่งๆ!,010_Fufu_whisper.mp3,1.1,2fa545234de93ddd6457
+11,Fufu,สงสัย,ฟูๆ วางดอกไม้ไว้ดีไหม ไม่ต้องบอกว่าใคร,011_Fufu_curious.mp3,3.27,343c3ddb5c403f5df50a
+12,Fufu,กระซิบ,ป้าหมีไม่รู้ว่าเป็นฟูๆ ด้วยล่ะ!,012_Fufu_whisper.mp3,2.48,9011b9db35d59d672189
+13,Fufu,เขิน,ป้าหมีครับ ฟูๆ เองครับ ขอบคุณที่ตื่นเช้าทุกวันนะครับ,013_Fufu_shy.mp3,3.9,0e56454d04caa9058b3e
+14,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องขอบคุณเงียบๆ มีคนดูแลอยู่เบื้องหลัง อย่าลืมขอบคุณเขานะ!,014_Fufu_happy.mp3,5.5,f76e240df61da547cb7a
+15,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,015_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+16,Fufu,สงสัย,พระอาทิตย์เพิ่งโผล่ ก็ลุกจากที่นอนแล้ว เรียกว่า...?,016_Fufu_curious.mp3,3.12,df0226a96b03fd44424e
+17,Fufu,ปกติ,ตื่นเช้า,017_Fufu_neutral.mp3,0.86,fda93ce9881fb7a80164
+18,Fufu,สงสัย,ที่ที่คนดูไม่เห็น แต่มีคนทำงานหนักอยู่ เรียกว่า...?,018_Fufu_curious.mp3,3.64,5f21f13ace88992c4e82
+19,Fufu,ปกติ,เบื้องหลัง,019_Fufu_neutral.mp3,0.84,a62c8737189a3f0a8acf
+20,Fufu,สงสัย,ช่วยแล้วไม่บอกว่าใคร วางดอกไม้ไว้ให้ เรียกว่า...?,020_Fufu_curious.mp3,3.71,c735c3de7b8b910eeb80
+21,Fufu,ปกติ,ขอบคุณเงียบๆ,021_Fufu_neutral.mp3,1.15,eed620ebd126626e16cc
+22,Kiki,ง่วง,ฟูฟู มาทำอะไรแต่เช้าเนี่ย,022_Kiki_sleepy.mp3,3.34,423126385eecda5bf7ce
+23,Kiki,กระซิบ,ป้าหมีคุยกับส้มด้วย!,023_Kiki_whisper.mp3,1.93,ecf4d4c9efb4534ee1d5
+24,Kiki,หัวเราะ,ส้มเดินไม่ได้สักหน่อย!,024_Kiki_laugh.mp3,2.34,20872e63c007a55c0204
+25,Kiki,ตื่นเต้น,ไปช่วยป้าหมีกัน!,025_Kiki_excited.mp3,1.3,004b0a5fadb038b95f7d
+26,Kiki,กระซิบ,ภารกิจลับ ขอบคุณเงียบๆ!,026_Kiki_whisper.mp3,2.37,21fea57f2ebeb945a2d8
+27,Kiki,กระซิบ,กวาด กวาด ฝุ่นไปไกลๆ,027_Kiki_whisper.mp3,2.23,922f85333b315c5335f0
+28,Kiki,กระซิบ,เฮ้อ ป้าแค่ละเมอ,028_Kiki_whisper.mp3,1.8,7fb519edb74680196c8b
+29,Kiki,กระซิบ,ดีเลย ซ่อนเร็ว ป้าขยับแล้ว!,029_Kiki_whisper.mp3,3.08,57b002410ce64ab3f0a0
+30,Kiki,กระซิบ,ฟูฟู เก็บหาง!,030_Kiki_whisper.mp3,1.64,958024b29f55783aee38
+31,Kiki,ตกใจ,ไอติมสามถ้วย พอดีสามคนเลย!,031_Kiki_surprised.mp3,2.66,2623f43feac194bce12d
+32,Bao Bao,ตกใจ,ป้าหมีมาก่อนใครเลยเหรอ,032_BaoBao_surprised.mp3,1.78,ead1d617bdbdb51f9982
+33,Bao Bao,กระซิบ,เปาเปานึกว่าส้มมันเรียงกันเองทุกวัน,033_BaoBao_whisper.mp3,3.2,6f6db8310b55b4a51589
+34,Bao Bao,สงสัย,แต่ถ้าไปตอนนี้ ป้าต้องบอกว่า ไม่เป็นไรจ้ะ แน่เลย,034_BaoBao_curious.mp3,4.57,16b2d18eab75ef205d4b
+35,Bao Bao,กระซิบ,ห้ามเสียงดังนะ,035_BaoBao_whisper.mp3,1.42,151ff6c03fad9596f66b
+36,Bao Bao,กระซิบ,ส้มลูกใหญ่อยู่ข้างล่าง ลูกเล็กอยู่ข้างบน,036_BaoBao_whisper.mp3,3.81,e8c1b47eb23064b3032f
+37,Bao Bao,กลัว,ป้าหมีจะตื่นแล้ว!,037_BaoBao_scared.mp3,1.46,6a2f10ff98bf2de317a7
+38,Bao Bao,สงสัย,แล้วจะให้ป้ารู้ได้ยังไง ว่ามีคนขอบคุณ,038_BaoBao_curious.mp3,3.05,f0026072c72f3d61501d
+39,Bao Bao,กระซิบ,ป้าหมีก็คิดเหมือนเปาเปาเลย,039_BaoBao_whisper.mp3,2.33,b77c524324b7adac913f
+40,Bao Bao,เขิน,ป้าหมีรู้แล้วแน่เลย,040_BaoBao_shy.mp3,1.84,075ba8208a9a2ff2efeb
+41,Bao Bao,ใจดี,ตอนนี้เห็นแล้วครับ เบื้องหลังเก่งที่สุดเลย,041_BaoBao_kind.mp3,3.17,35bdf4a64df05fbd467f
+42,Auntie Bear,ง่วง,ฮ้าว เช้าแล้วนะผลไม้ ลุกขึ้นมาเรียงแถวกัน,042_AuntieBear_sleepy.mp3,4.16,01d486a70e4b7cd2434c
+43,Auntie Bear,ปกติ,ลังนี้หนักเหมือนกันนะ ฮึบ,043_AuntieBear_neutral.mp3,2.0,1c8eff72a6bdcedcb2e1
+44,Auntie Bear,ง่วง,ปวดหลังนิดหน่อย พักแป๊บหนึ่งดีกว่า,044_AuntieBear_sleepy.mp3,2.8,a897d13c70f9a1ac2431
+45,Auntie Bear,ง่วง,อืม ส้ม ส้มอยู่ไหน,045_AuntieBear_sleepy.mp3,2.67,a97dc85dc7e0074ed6ac
+46,Auntie Bear,ง่วง,คร่อก ฟี้,046_AuntieBear_sleepy.mp3,1.76,82eab7a64a47eeffbaed
+47,Auntie Bear,ตกใจ,เอ๊ะ ร้านใครเนี่ย สะอาดเชียว,047_AuntieBear_surprised.mp3,2.45,323dc7710b4d201cdd50
+48,Auntie Bear,ตกใจ,ส้มเรียงสวยเลย ส้มเดินเองได้เหรอ,048_AuntieBear_surprised.mp3,2.96,3b07ff5d6c4ec3c39f77
+49,Auntie Bear,ดีใจ,มีดอกไม้ด้วย ใครน้า ใจดีจัง,049_AuntieBear_happy.mp3,3.16,a83e1aa3e6eae9f7c13e
+50,Auntie Bear,สงสัย,ลุงหมูมาช่วยป้าหรือเปล่าจ๊ะ,050_AuntieBear_curious.mp3,1.83,5bb1e0173efac3964f0e
+51,Auntie Bear,กระซิบ,ชู่ว์ ลุงหมู ป้าก็เห็นเหมือนกัน,051_AuntieBear_whisper.mp3,2.95,e48d0cd177e8a05b9438
+52,Auntie Bear,ใจดี,ใครก็ไม่รู้ที่ช่วยป้า ป้าขอบใจมากๆ เลยนะ,052_AuntieBear_kind.mp3,3.56,51551c5a3570abc5dd48
+53,Auntie Bear,หัวเราะ,ไม่รู้ใครจะมากินนะเนี่ย,053_AuntieBear_laugh.mp3,2.42,f7d4d7a8cd7e64fa4feb
+54,Auntie Bear,ตกใจ,โถ ไม่เคยมีใครเห็นตอนเช้าของป้าเลย,054_AuntieBear_surprised.mp3,3.06,a0b36d2f222e183cae4d
+55,Auntie Bear,ดีใจ,วันนี้ส้มของป้าหวานกว่าทุกวันแน่ๆ,055_AuntieBear_happy.mp3,2.7,b2e17280d08347e38621
+56,Uncle Scoop,ดีใจ,อรุณสวัสดิ์ป้าหมี วันนี้ร้านสวยจังเลยนะ,056_UncleScoop_happy.mp3,2.78,ebe0caa9f72f75ba1305
+57,Uncle Scoop,ตกใจ,เปล่าเลย แต่ลุงเห็นหางฟูๆ อยู่หลังลังนะ,057_UncleScoop_surprised.mp3,3.19,e6ff45ae0afd96d2791b
+58,Uncle Scoop,หัวเราะ,ลุงอยากขอบคุณเงียบๆ บ้าง ขอตักไอติมวางไว้สามถ้วยนะ,058_UncleScoop_laugh.mp3,4.64,7b2e712c4a6860342a38
