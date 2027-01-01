@@ -1,0 +1,94 @@
+Ollie
+<scared> The Wet Paint Bench
+<happy> Wow! What a pretty bench.
+<sleepy> I'll sit for a while. Ahh. So comfy.
+<curious> Huh. My bottom feels cold.
+<surprised> And why is it sticky?
+<scared> Wet paint!
+<scared> My bottom has blue and white stripes!
+<scared> If anybody sees, they'll laugh at me.
+<scared> Mimi! Um, hi!
+<shy> It's exercise. Walking backward is good for you.
+<whisper> Over there? That bench?
+<whisper> If I tell her, she'll find out about my bottom.
+<shy> Um, Mimi?
+<whisper> Don't you tell, either.
+<shy> This.
+<sorry> I was embarrassed. I thought you'd laugh.
+<sorry> I'm sorry, Mimi.
+<scared> Toby, don't sit! Wet paint!
+<shy> Um, well...
+<scared> Okay. I'll turn around.
+<scared> Go ahead. You can laugh.
+<surprised> Cool?
+<scared> Don't!
+<laugh> Toby's a zebra, too!
+<laugh> Too late!
+<curious> Did you sit on the bench, too?
+<shy> I was so embarrassed at first.
+<happy> If I'd warned my friend right away, Mimi would still be clean.
+<happy> And draw my bottom on it, so everybody gets it.
+<curious> Can we wait a while?
+<happy> Just one more day, please?
+
+Mimi
+<happy> Ollie, let's go play on the swings!
+<curious> Why are you walking backward?
+<curious> Really? I'll try, too.
+<happy> This is fun. Let's go sit over there.
+<happy> Ahh. This is nice.
+<surprised> Eek! My skirt!
+<scared> My skirt's all stripes!
+<whisper> Ollie, don't tell anybody.
+<curious> Tell what?
+<surprised> You've got stripes, too!
+<curious> Then why didn't you warn me?
+<sad> So now I'm a mess, too.
+<scared> Ollie, he's going to sit down!
+<shy> What about mine?
+<scared> Don't!
+<laugh> You did it on purpose!
+<laugh> Too late!
+<laugh> It's stuck to your back!
+<kind> But you did warn Toby. That was brave.
+<happy> It'll say, wet paint, do not sit.
+<curious> Mr. Geo, does this paint wash off?
+
+Toby1x
+<happy> Hey, look at the new bench!
+<surprised> Whoa! I stopped just in time!
+<happy> Thank you, Ollie. That was close.
+<curious> But how did you know?
+<surprised> Whoa.
+<excited> That's so cool! You look like a zebra!
+<excited> Like candy! I want some, too!
+<excited> Let me sit down!
+<laugh> I've got stripes now!
+<laugh> Too late!
+<curious> Is it a yellow sign?
+<laugh> Mr. Geo's got stripes!
+<laugh> And then I sat down anyway!
+<laugh> That's the best sign ever!
+
+Mr. Geo
+<scared> Children! Don't sit on the bench!
+<surprised> Oh.
+<sorry> I painted the bench for you. Then I went to get a warning sign.
+<shy> But I forgot where I put it.
+<happy> Yes! Where did you see it?
+<surprised> My back?
+<shy> Only for a second. Just one second.
+<laugh> Then we're all on Team Zebra.
+<kind> And now?
+<happy> Come on. Let's put up that sign.
+<happy> It washes right off with water.
+
+Fufu
+<happy> Today I learned to warn a friend. Even if I feel a little shy, I speak up, so my friend stays clean!
+<happy> Let's open Fufu's sticker book!
+<curious> Somebody just painted it, and it sticks to your paw. It's...?
+<neutral> Wet paint.
+<curious> White, blue, white, blue, like a zebra! They're...?
+<neutral> Stripes.
+<curious> Be careful! Don't sit there! That's how you...?
+<neutral> Warn a friend.
