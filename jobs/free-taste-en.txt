@@ -1,0 +1,78 @@
+Bao Bao
+<excited> One Free Taste
+<excited> I'd like a taste, please!
+<happy> Mmm. So soft, and a little sweet.
+<excited> It's the best thing in the whole market!
+<whisper> I want another one. But it's one each.
+<curious> But what if I were somebody else?
+<excited> Hello. I'm Mr. Hat.
+<proud> It's my very first time here.
+<happy> Mmm! It's as good as the last one!
+<scared> Um, Mr. Hat has to go!
+<whisper> Shh. I'm in disguise.
+<excited> Hello. I'm Mr. Glasses.
+<excited> Mr. Glasses will take this one!
+<surprised> You didn't get any at all?
+<sad> Mr. Hat had one. Mr. Glasses had one.
+<sad> But they were all just me.
+<sorry> Fufu, Mr. Glasses is me.
+<surprised> You knew? Why didn't you say so?
+<sorry> I'm sorry. I wanted more, but I was afraid to say it.
+<curious> If I just ask, will I get one?
+<shy> Then I'm just going to ask.
+<neutral> May I help you make a new batch for Fufu?
+<happy> It smells so good. And I'm not sneaking a taste.
+<kind> The first one's for you, Fufu.
+<surprised> You'd share with me?
+<happy> Yes, please. Thank you, Fufu.
+
+Mimi
+<happy> Free taste! One bite for everybody!
+<happy> Here you go. One each.
+<whisper> Kiki, that's Bao Bao.
+<happy> Have a taste, Mr. Hat.
+<laugh> Hello, Mr. Glasses! Hello, Mr. Scarf!
+<whisper> There's only one left.
+<kind> I wanted to see if you'd tell us yourself.
+<kind> Next time, you can just ask.
+<happy> Sometimes yes, sometimes no. But you won't need the glasses.
+<happy> Stir, scoop, and wait.
+<laugh> Toby, you don't need a disguise!
+
+Kiki
+<excited> Mimi and Kiki's pumpkin cakes!
+<proud> Thank you! Next, please!
+<curious> Mr. Hat?
+<whisper> I know. Let's wait and see.
+<curious> The last one?
+<whisper> Mimi, we're running out.
+<surprised> That's it. That was the last one!
+<laugh> We could tell from the very first hat!
+<excited> You bet! Come on back!
+<happy> Who wants another taste? Just say so!
+
+Toby1x
+<happy> Bao Bao, why are you wearing a hat?
+<excited> That sounds fun! Me, too!
+<excited> And I'm Toby! I mean, Mr. Scarf!
+<excited> They're done! They're done!
+<excited> Mr. Scarf would like one more!
+<laugh> But this scarf's so warm!
+
+Fufu
+<happy> I'm here! May I have a taste?
+<sad> Oh. They're all gone?
+<sad> I've been looking forward to it all morning.
+<sad> No. But that's okay.
+<surprised> Really? I couldn't tell!
+<happy> Mmm! It was worth the wait!
+<kind> Bao Bao, do you want to split it?
+<happy> I'm just asking!
+<happy> Today I learned to just ask. If I want something, I tell my friends. No sneaking, and no disguise!
+<happy> Let's open Fufu's sticker book!
+<curious> Just one tiny bite, to find out what it's like. Have a...?
+<neutral> Taste.
+<curious> A hat and funny glasses, so nobody knows it's me. I'm in...?
+<neutral> Disguise.
+<curious> May I have one more, please? See? It's easy. You can...?
+<neutral> Just ask.
