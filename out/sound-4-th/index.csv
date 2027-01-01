@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เสียงในป่า,001_MrGeo_happy.mp3,1.21,95e0988bd138cff2d999
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เสียงสัตว์ ครับ,002_MrGeo_happy.mp3,2.62,8cd758131aad3833ca91
+3,Mr. Geo,ดีใจ,ตอน เสียงในป่า,003_MrGeo_happy.mp3,1.93,a3f2d1a53164ff32e7fd
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,สัตว์ป่าแอบอยู่ในพุ่มไม้ครับ ฟังดีๆ นะ,005_MrGeo_happy.mp3,2.89,aa83e4eafb3693f7f203
+6,Mr. Geo,สงสัย,ฟังนะครับ แปร๊น แปร๊น ใครร้องเอ่ย,006_MrGeo_curious.mp3,3.09,4d16712b3ee6dafb51bd
+7,Mr. Geo,ดีใจ,ช้างร้อง แปร๊น แปร๊น,007_MrGeo_happy.mp3,1.72,7c4d729f12c3613fd002
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ แปร๊น แปร๊น,008_MrGeo_kind.mp3,2.86,6f1901bd2ecc6992a0a1
+9,Mr. Geo,ดีใจ,บ๊ายบาย ช้าง,009_MrGeo_happy.mp3,1.29,d461785179780cf79508
+10,Mr. Geo,สงสัย,ฟังนะครับ เจี๊ยก เจี๊ยก ใครร้องเอ่ย,010_MrGeo_curious.mp3,3.13,4b66658bd3d8819fedf8
+11,Mr. Geo,ดีใจ,ลิงร้อง เจี๊ยก เจี๊ยก,011_MrGeo_happy.mp3,1.71,7d84637e1fa6d28fc448
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ เจี๊ยก เจี๊ยก,012_MrGeo_kind.mp3,2.85,e5fd14ef723c1fb15dfd
+13,Mr. Geo,ดีใจ,บ๊ายบาย ลิง,013_MrGeo_happy.mp3,1.16,7fe30a4409a9df005355
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ โฮก โฮก ใครร้องเอ่ย,015_MrGeo_curious.mp3,3.43,c5c762e6f8bc51b4de4d
+16,Mr. Geo,ดีใจ,เสือร้อง โฮก โฮก,016_MrGeo_happy.mp3,2.02,b4fa332c9406fa98448f
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ โฮก โฮก,017_MrGeo_kind.mp3,2.73,d36d0efab89946ac21c7
+18,Mr. Geo,ดีใจ,บ๊ายบาย เสือ,018_MrGeo_happy.mp3,1.18,24c617f85653f07ca1a4
+19,Mr. Geo,สงสัย,ฟังนะครับ ฟ่อ ฟ่อ ใครร้องเอ่ย,019_MrGeo_curious.mp3,3.08,20e930df2a1d7573a6be
+20,Mr. Geo,ดีใจ,งูร้อง ฟ่อ ฟ่อ,020_MrGeo_happy.mp3,1.82,d2110bf48f1e6a010fb8
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ฟ่อ ฟ่อ,021_MrGeo_kind.mp3,2.84,9bbff88915852cf7c55d
+22,Mr. Geo,ดีใจ,บ๊ายบาย งู,022_MrGeo_happy.mp3,1.2,1241cea11a99930949a4
+23,Mr. Geo,สงสัย,ใครร้อง เจี๊ยก เจี๊ยก เอ่ย,023_MrGeo_curious.mp3,1.88,04e9a820c0c054715fbb
+24,Mr. Geo,สงสัย,ใครร้อง ฟ่อ ฟ่อ เอ่ย,024_MrGeo_curious.mp3,1.66,f4520859c6613e9ba0db
+25,Mr. Geo,สงสัย,ใครร้อง แปร๊น แปร๊น เอ่ย,025_MrGeo_curious.mp3,1.78,271bb6c099931b375d1e
+26,Mr. Geo,สงสัย,ใครร้อง โฮก โฮก เอ่ย,026_MrGeo_curious.mp3,1.76,2fa97141f9733cfae328
+27,Mr. Geo,สงสัย,ตัวไหนคือ ช้าง เอ่ย,027_MrGeo_curious.mp3,1.57,d822efc7d443d4a6dfe5
+28,Mr. Geo,สงสัย,ตัวไหนคือ งู เอ่ย,028_MrGeo_curious.mp3,1.42,7d11c8d1454e81beb18b
+29,Mr. Geo,ตื่นเต้น,มาร้องพร้อมกันทุกตัวเลยครับ,029_MrGeo_excited.mp3,1.68,358b048fd223814d0e2b
+30,Mr. Geo,เชียร์,เก่งมาก! ร้องได้ทุกตัวเลย,030_MrGeo_cheer.mp3,2.38,8ae054b2e62a8515e3e2
+31,Mr. Geo,ภูมิใจ,ครูเป็นยีราฟ รู้ไหมครับ ร้องยังไง,031_MrGeo_proud.mp3,2.64,b283b7fac39d1d0863b3
+32,Mr. Geo,หัวเราะ,ถูกต้องครับ สวัสดีและบ๊ายบาย,032_MrGeo_laugh.mp3,3.39,c17e123ae7f5c23466a6
+33,Bao Bao,ตื่นเต้น,พุ่มไม้นี้ยิ้มให้เปาเปาด้วย,033_BaoBao_excited.mp3,2.22,6b1c46fe6084bbc85d03
+34,Bao Bao,สงสัย,มีเสียงอะไรนะ,034_BaoBao_curious.mp3,1.23,da1c4426685d6e9eb973
+35,Bao Bao,ตื่นเต้น,ช้าง!,035_BaoBao_excited.mp3,0.84,84e6d16e26a7d9434ff7
+36,Bao Bao,ตื่นเต้น,ลิง!,036_BaoBao_excited.mp3,0.82,4dc98ea5e92d974cb198
+37,Bao Bao,หัวเราะ,เจี๊ยก เจี๊ยก,037_BaoBao_laugh.mp3,2.09,cb1edb3771ea50024ab4
+38,Bao Bao,หัวเราะ,ลิงโบกมือให้ด้วย,038_BaoBao_laugh.mp3,2.48,27a56bd84285520c5763
+39,Toby1x,ตื่นเต้น,ช้าง!,039_Toby1x_excited.mp3,0.71,a321d33b7f6bf96fbf76
+40,Toby1x,หัวเราะ,แปร๊น แปร๊น,040_Toby1x_laugh.mp3,1.79,ddd460edad51f2c01d92
+41,Toby1x,หัวเราะ,งวงช้างยาวจังเลย,041_Toby1x_laugh.mp3,2.21,58247c1033abb4117a84
+42,Toby1x,สงสัย,ขยับด้วย มีใครอยู่ข้างใน,042_Toby1x_curious.mp3,1.58,f1fab01b28c175638b21
+43,Toby1x,ตื่นเต้น,ลิง!,043_Toby1x_excited.mp3,0.69,23561cbbf093c91fe23d
+44,Mimi,สงสัย,ใครแอบอยู่นะ,044_Mimi_curious.mp3,1.14,155e1f88bf43bd7fe269
+45,Mimi,ตื่นเต้น,เสือ!,045_Mimi_excited.mp3,0.82,9d046b6b8bfc0c9c2a85
+46,Mimi,ตื่นเต้น,งู!,046_Mimi_excited.mp3,0.87,e818967f5a2744054783
+47,Mimi,หัวเราะ,ฟ่อ ฟ่อ,047_Mimi_laugh.mp3,1.61,2eed6c21ce917c03ffb8
+48,Mimi,หัวเราะ,งูขดตัวกลมเหมือนขนม,048_Mimi_laugh.mp3,2.59,8f51ccd9129393397e37
+49,Fufu,ตื่นเต้น,เสือ!,049_Fufu_excited.mp3,0.84,f9a420ebe71e317eaee8
+50,Fufu,หัวเราะ,โฮก โฮก,050_Fufu_laugh.mp3,1.72,0dead9a244d914a25d17
+51,Fufu,หัวเราะ,เสือตัวนี้ใจดี ไม่ดุเลย,051_Fufu_laugh.mp3,2.87,ea61949f671db7149ff6
+52,Fufu,สงสัย,สั่นใหญ่เลย ใครเอ่ย,052_Fufu_curious.mp3,1.9,dc310e352f5b39f27fa5
+53,Fufu,ตื่นเต้น,งู!,053_Fufu_excited.mp3,0.85,c63bd01de29e01463444
+54,Kiki,ตื่นเต้น,ลิง!,054_Kiki_excited.mp3,0.69,e32a3ebd6bc3561f6abd
+55,Kiki,ตื่นเต้น,งู!,055_Kiki_excited.mp3,0.92,38c7fc009d85127bd6eb
+56,Kiki,ตื่นเต้น,ช้าง!,056_Kiki_excited.mp3,0.82,910e55986d8bbb04fee5
+57,Kiki,ตื่นเต้น,เสือ!,057_Kiki_excited.mp3,0.8,fad336852f4e12bfba97
+58,Kiki,ดีใจ,ตัวนี้ไง งู,058_Kiki_happy.mp3,1.58,ea4d27b27836d05a38a4
+59,Kiki,ดีใจ,ช้างร้อง แปร๊น แปร๊น,059_Kiki_happy.mp3,1.73,dade15d2ec5ff1e8c5c4
+60,Kiki,ดีใจ,ลิงร้อง เจี๊ยก เจี๊ยก,060_Kiki_happy.mp3,1.66,4600e4b546b6d73d09b1
+61,Kiki,ดีใจ,เสือร้อง โฮก โฮก,061_Kiki_happy.mp3,1.78,4f077b6ccb9f92fa13dd
+62,Kiki,ดีใจ,งูร้อง ฟ่อ ฟ่อ,062_Kiki_happy.mp3,1.91,19c9ea2e132c7b3f7f54
+63,Ollie,ตื่นเต้น,ลิง!,063_Ollie_excited.mp3,0.76,8281d92b15fdad42659d
+64,Ollie,ตื่นเต้น,งู!,064_Ollie_excited.mp3,0.78,52b6452ca05dcba50cde
+65,Ollie,ตื่นเต้น,ช้าง!,065_Ollie_excited.mp3,0.86,b962dc665954ae622600
+66,Ollie,ตื่นเต้น,เสือ!,066_Ollie_excited.mp3,0.82,b5f45b6942120da970cc
+67,Ollie,ดีใจ,ตัวนี้ไง ช้าง,067_Ollie_happy.mp3,1.56,c2066c0c97321378f67f
+68,Ollie,ดีใจ,ช้างร้อง แปร๊น แปร๊น,068_Ollie_happy.mp3,1.97,623bea57b9fab28406b1
+69,Ollie,ดีใจ,ลิงร้อง เจี๊ยก เจี๊ยก,069_Ollie_happy.mp3,1.61,9dca25454285f902a32c
+70,Ollie,ดีใจ,เสือร้อง โฮก โฮก,070_Ollie_happy.mp3,2.22,2e09b4fbf579a6553ee8
+71,Ollie,ดีใจ,งูร้อง ฟ่อ ฟ่อ,071_Ollie_happy.mp3,1.94,12b1e80479cd6df1e310
+72,Ollie,หัวเราะ,ครูร้องว่า สวัสดีครับ,072_Ollie_laugh.mp3,2.72,27bf4b3fd72000529f46

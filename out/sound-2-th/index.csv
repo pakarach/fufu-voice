@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ใครอยู่ในตะกร้า,001_MrGeo_happy.mp3,1.25,2aac35dbf2a4e1d46c9c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เสียงสัตว์ ครับ,002_MrGeo_happy.mp3,2.62,8cd758131aad3833ca91
+3,Mr. Geo,ดีใจ,ตอน ใครอยู่ในตะกร้า,003_MrGeo_happy.mp3,1.75,214f3c31f9072f8b80da
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,มีเพื่อนตัวน้อยอยู่ข้างในครับ ฟังเสียงนะ,005_MrGeo_happy.mp3,2.86,30927252250122c13e64
+6,Mr. Geo,สงสัย,ฟังนะครับ โฮ่ง โฮ่ง ใครร้องเอ่ย,006_MrGeo_curious.mp3,3.59,b27fb32914fea5d2c22f
+7,Mr. Geo,ดีใจ,หมาร้อง โฮ่ง โฮ่ง,007_MrGeo_happy.mp3,2.11,4e727a0e3948956d7f95
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ โฮ่ง โฮ่ง,008_MrGeo_kind.mp3,2.87,8f2f43b7c94f50bf1a3f
+9,Mr. Geo,ดีใจ,บ๊ายบาย หมา,009_MrGeo_happy.mp3,1.19,fa43d8900dd31da3dabb
+10,Mr. Geo,สงสัย,ฟังนะครับ เหมียว เหมียว ใครร้องเอ่ย,010_MrGeo_curious.mp3,3.45,0c36b36096244fd952e1
+11,Mr. Geo,ดีใจ,แมวร้อง เหมียว เหมียว,011_MrGeo_happy.mp3,1.99,81c162c2d22e857c6e05
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ เหมียว เหมียว,012_MrGeo_kind.mp3,2.95,779cad0570a69b15e322
+13,Mr. Geo,ดีใจ,บ๊ายบาย แมว,013_MrGeo_happy.mp3,1.26,bb25e33c3e86d702ff67
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ จิ๊บ จิ๊บ ใครร้องเอ่ย,015_MrGeo_curious.mp3,3.2,f1ce490d954b2648e551
+16,Mr. Geo,ดีใจ,นกร้อง จิ๊บ จิ๊บ,016_MrGeo_happy.mp3,1.36,ec9dec8458c6ba9b0ee1
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ จิ๊บ จิ๊บ,017_MrGeo_kind.mp3,2.53,b6ff6384abe3f57e8f7f
+18,Mr. Geo,ดีใจ,บ๊ายบาย นก,018_MrGeo_happy.mp3,1.13,61d1850288ff891f92c5
+19,Mr. Geo,สงสัย,ฟังนะครับ จี๊ด จี๊ด ใครร้องเอ่ย,019_MrGeo_curious.mp3,3.15,0feede07c47960147803
+20,Mr. Geo,ดีใจ,หนูตัวจิ๋วร้อง จี๊ด จี๊ด,020_MrGeo_happy.mp3,2.14,0647d0293c697adbed99
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ จี๊ด จี๊ด,021_MrGeo_kind.mp3,2.52,4c65679d7292c1d288d8
+22,Mr. Geo,ดีใจ,บ๊ายบาย หนูตัวจิ๋ว,022_MrGeo_happy.mp3,1.77,81ec74f35575823db62f
+23,Mr. Geo,สงสัย,ใครร้อง เหมียว เหมียว เอ่ย,023_MrGeo_curious.mp3,1.97,8131ef979055b36a4e7f
+24,Mr. Geo,สงสัย,ใครร้อง จี๊ด จี๊ด เอ่ย,024_MrGeo_curious.mp3,2.0,8e9c550c474fd2db2f7f
+25,Mr. Geo,สงสัย,ใครร้อง โฮ่ง โฮ่ง เอ่ย,025_MrGeo_curious.mp3,1.73,b11a011a043386393981
+26,Mr. Geo,สงสัย,ใครร้อง จิ๊บ จิ๊บ เอ่ย,026_MrGeo_curious.mp3,1.65,3e012eb561a4aac70642
+27,Mr. Geo,สงสัย,ตัวไหนคือ หมา เอ่ย,027_MrGeo_curious.mp3,1.68,c4abde6cd6b21da178a3
+28,Mr. Geo,สงสัย,ตัวไหนคือ หนูตัวจิ๋ว เอ่ย,028_MrGeo_curious.mp3,2.06,63a52975dafbd1c92aba
+29,Mr. Geo,ตื่นเต้น,มาร้องพร้อมกันทุกตัวเลยครับ,029_MrGeo_excited.mp3,1.68,358b048fd223814d0e2b
+30,Mr. Geo,เชียร์,เก่งมาก! ร้องได้ทุกตัวเลย,030_MrGeo_cheer.mp3,2.38,8ae054b2e62a8515e3e2
+31,Mr. Geo,สงสัย,ครูขอลงตะกร้าบ้างได้ไหมครับ,031_MrGeo_curious.mp3,1.73,8e09caef128df61a13f7
+32,Mr. Geo,หัวเราะ,จริงด้วยครับ บ๊ายบาย,032_MrGeo_laugh.mp3,2.55,9900decbd1ce4aa891f8
+33,Fufu,ตื่นเต้น,ตะกร้าใบโตอยู่หน้าบ้านฟูฟู,033_Fufu_excited.mp3,2.26,36f4caf93c53272f47f2
+34,Fufu,สงสัย,มีเสียงอะไรนะ,034_Fufu_curious.mp3,1.0,211dd94ba074a46e72a0
+35,Fufu,ตื่นเต้น,หมา!,035_Fufu_excited.mp3,0.85,edacb0a16806575f3af1
+36,Fufu,หัวเราะ,หางหมาส่ายดุ๊กดิ๊กเลย,036_Fufu_laugh.mp3,2.56,bafb261a30d77d5cff0e
+37,Fufu,ตื่นเต้น,แมว!,037_Fufu_excited.mp3,0.78,9131ae96e1ca2d204354
+38,Fufu,หัวเราะ,เหมียว เหมียว,038_Fufu_laugh.mp3,1.84,c1ca28d54ea9489d3f12
+39,Bao Bao,ตื่นเต้น,หมา!,039_BaoBao_excited.mp3,0.75,470a5962f641aa6f6cd6
+40,Bao Bao,หัวเราะ,โฮ่ง โฮ่ง,040_BaoBao_laugh.mp3,1.9,0342b8ae6a1d6b2e6740
+41,Bao Bao,สงสัย,ขยับด้วย มีใครอยู่ข้างใน,041_BaoBao_curious.mp3,2.21,0d69d90773feeafcdb5b
+42,Bao Bao,ตื่นเต้น,แมว!,042_BaoBao_excited.mp3,0.82,9b809458d51595bfdd80
+43,Bao Bao,ดีใจ,แมวเหมือนมีมี่เลย,043_BaoBao_happy.mp3,1.71,e2d11d6ab6189603b4b7
+44,Ollie,สงสัย,ใครแอบอยู่นะ,044_Ollie_curious.mp3,1.22,03960e963fb6bcdfe79c
+45,Ollie,ตื่นเต้น,นก!,045_Ollie_excited.mp3,0.63,870a2cb6bc84fa6e9f35
+46,Ollie,ตื่นเต้น,หนูตัวจิ๋ว!,046_Ollie_excited.mp3,1.39,23d99d19a8c00396a980
+47,Ollie,หัวเราะ,จี๊ด จี๊ด,047_Ollie_laugh.mp3,1.9,58c5ba3c562ec5fafba7
+48,Ollie,ตกใจ,หูใหญ่เหมือนออลลี่เลย,048_Ollie_surprised.mp3,1.83,6ff13ee7d25d8ef7fb07
+49,Kiki,ตื่นเต้น,นก!,049_Kiki_excited.mp3,0.62,3c1388a1d7c768227cf6
+50,Kiki,หัวเราะ,จิ๊บ จิ๊บ,050_Kiki_laugh.mp3,1.49,9041afd1705233de750f
+51,Kiki,ตื่นเต้น,นกบินได้ด้วย,051_Kiki_excited.mp3,1.39,4b755844baccdc5cdd56
+52,Kiki,สงสัย,สั่นใหญ่เลย ใครเอ่ย,052_Kiki_curious.mp3,2.02,9eb0813d63f5965cf6ae
+53,Kiki,ตื่นเต้น,หนูตัวจิ๋ว!,053_Kiki_excited.mp3,1.26,4cfb1facc36614037611
+54,Toby1x,ตื่นเต้น,แมว!,054_Toby1x_excited.mp3,0.79,4af9973dd9fed9eaaec3
+55,Toby1x,ตื่นเต้น,หนูตัวจิ๋ว!,055_Toby1x_excited.mp3,1.14,ea64291189a2f5ba2adc
+56,Toby1x,ตื่นเต้น,หมา!,056_Toby1x_excited.mp3,0.69,811a0c47f6bf169809d0
+57,Toby1x,ตื่นเต้น,นก!,057_Toby1x_excited.mp3,0.54,1c363c9f3ec8ddd8ed74
+58,Toby1x,ดีใจ,ตัวนี้ไง หนูตัวจิ๋ว,058_Toby1x_happy.mp3,1.76,9b2abc3ebde3ee511382
+59,Toby1x,ดีใจ,หมาร้อง โฮ่ง โฮ่ง,059_Toby1x_happy.mp3,1.7,00809695a8393791498b
+60,Toby1x,ดีใจ,แมวร้อง เหมียว เหมียว,060_Toby1x_happy.mp3,1.92,ab7e11a6acd66662d9a7
+61,Toby1x,ดีใจ,นกร้อง จิ๊บ จิ๊บ,061_Toby1x_happy.mp3,1.29,e42e9367f9283b2c81d4
+62,Toby1x,ดีใจ,หนูตัวจิ๋วร้อง จี๊ด จี๊ด,062_Toby1x_happy.mp3,1.79,0b9d13da7af2354a0d81
+63,Toby1x,หัวเราะ,คอครูโผล่ออกมาแน่ๆ,063_Toby1x_laugh.mp3,2.26,daf2bc6319ec71de20e9
+64,Mimi,ตื่นเต้น,แมว!,064_Mimi_excited.mp3,0.76,b7f14e17374e78091055
+65,Mimi,ตื่นเต้น,หนูตัวจิ๋ว!,065_Mimi_excited.mp3,1.23,37ab5764954bf1228e00
+66,Mimi,ตื่นเต้น,หมา!,066_Mimi_excited.mp3,0.64,1e06e195bfdb6e2b7a7b
+67,Mimi,ตื่นเต้น,นก!,067_Mimi_excited.mp3,0.58,47448e9ec7fccaeb0c6c
+68,Mimi,ดีใจ,ตัวนี้ไง หมา,068_Mimi_happy.mp3,1.48,0d88b5837e95156d919e
+69,Mimi,ดีใจ,หมาร้อง โฮ่ง โฮ่ง,069_Mimi_happy.mp3,2.01,85b736c25e0237c4eb75
+70,Mimi,ดีใจ,แมวร้อง เหมียว เหมียว,070_Mimi_happy.mp3,1.99,cd4b199aa6712cb726a1
+71,Mimi,ดีใจ,นกร้อง จิ๊บ จิ๊บ,071_Mimi_happy.mp3,1.4,746b91ff49f4d67161f0
+72,Mimi,ดีใจ,หนูตัวจิ๋วร้อง จี๊ด จี๊ด,072_Mimi_happy.mp3,2.12,1c8ff0febfa271a184f1

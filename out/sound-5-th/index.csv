@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,หมวกวิเศษกลางทุ่ง,001_MrGeo_happy.mp3,1.72,47904695dd1f6339eb6c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เสียงสัตว์ ครับ,002_MrGeo_happy.mp3,2.62,8cd758131aad3833ca91
+3,Mr. Geo,ดีใจ,ตอน หมวกวิเศษกลางทุ่ง,003_MrGeo_happy.mp3,2.5,2b526a49ec69acc0d82b
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,หมวกวิเศษครับ ฟังเสียงแล้วทายนะ,005_MrGeo_happy.mp3,2.62,dc6121f71c04c0c7c645
+6,Mr. Geo,สงสัย,ฟังนะครับ หึ่ง หึ่ง ใครร้องเอ่ย,006_MrGeo_curious.mp3,3.01,4174c916c8232603089a
+7,Mr. Geo,ดีใจ,ผึ้งร้อง หึ่ง หึ่ง,007_MrGeo_happy.mp3,1.93,95fd01effe7182337455
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ หึ่ง หึ่ง,008_MrGeo_kind.mp3,2.72,83a6008f3c43835fd1dd
+9,Mr. Geo,ดีใจ,บ๊ายบาย ผึ้ง,009_MrGeo_happy.mp3,1.21,1143dcb917049b115f7d
+10,Mr. Geo,สงสัย,ฟังนะครับ ฮี้ ฮี้ ใครร้องเอ่ย,010_MrGeo_curious.mp3,2.67,d38863d43d6093a95440
+11,Mr. Geo,ดีใจ,ม้าร้อง ฮี้ ฮี้,011_MrGeo_happy.mp3,1.79,4333578e486e1d408d64
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ฮี้ ฮี้,012_MrGeo_kind.mp3,2.38,0bc0813dc20dd1caab3d
+13,Mr. Geo,ดีใจ,บ๊ายบาย ม้า,013_MrGeo_happy.mp3,1.01,a1188c7d3bd2bc48951d
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ ฮูก ฮูก ใครร้องเอ่ย,015_MrGeo_curious.mp3,2.98,f03d20237c2239b72cc1
+16,Mr. Geo,ดีใจ,นกฮูกร้อง ฮูก ฮูก,016_MrGeo_happy.mp3,2.23,ebf0b451c819787b83cc
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ฮูก ฮูก,017_MrGeo_kind.mp3,2.55,e12dbf61d3b43ec9e323
+18,Mr. Geo,ดีใจ,บ๊ายบาย นกฮูก,018_MrGeo_happy.mp3,1.25,88526a30bce82d2efa69
+19,Mr. Geo,สงสัย,ฟังนะครับ เจี๊ยบ เจี๊ยบ ใครร้องเอ่ย,019_MrGeo_curious.mp3,2.95,94f8500fb71f127691e4
+20,Mr. Geo,ดีใจ,ลูกเจี๊ยบร้อง เจี๊ยบ เจี๊ยบ,020_MrGeo_happy.mp3,1.85,9bd954acb628e78485e0
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ เจี๊ยบ เจี๊ยบ,021_MrGeo_kind.mp3,2.81,87b6a7b076b5f57cbb3b
+22,Mr. Geo,ดีใจ,บ๊ายบาย ลูกเจี๊ยบ,022_MrGeo_happy.mp3,1.15,0f9d4f77aed86eba1d67
+23,Mr. Geo,สงสัย,ใครร้อง ฮี้ ฮี้ เอ่ย,023_MrGeo_curious.mp3,1.72,fd4169a04b351a3a6024
+24,Mr. Geo,สงสัย,ใครร้อง เจี๊ยบ เจี๊ยบ เอ่ย,024_MrGeo_curious.mp3,1.92,91a0e9c0e51b654fbb18
+25,Mr. Geo,สงสัย,ใครร้อง หึ่ง หึ่ง เอ่ย,025_MrGeo_curious.mp3,1.64,8ffec59be87361c8176a
+26,Mr. Geo,สงสัย,ใครร้อง ฮูก ฮูก เอ่ย,026_MrGeo_curious.mp3,1.7,2f235e610bf08d00673d
+27,Mr. Geo,สงสัย,ตัวไหนคือ ผึ้ง เอ่ย,027_MrGeo_curious.mp3,1.5,e22057233f6e60a5211c
+28,Mr. Geo,สงสัย,ตัวไหนคือ ลูกเจี๊ยบ เอ่ย,028_MrGeo_curious.mp3,1.72,4eefc378acbe18af1f27
+29,Mr. Geo,ตื่นเต้น,มาร้องพร้อมกันทุกตัวเลยครับ,029_MrGeo_excited.mp3,1.68,358b048fd223814d0e2b
+30,Mr. Geo,เชียร์,เก่งมาก! ร้องได้ทุกตัวเลย,030_MrGeo_cheer.mp3,2.38,8ae054b2e62a8515e3e2
+31,Mr. Geo,ดีใจ,ครูลองใส่หมวกดูนะครับ,031_MrGeo_happy.mp3,1.4,60288129a4e40d060880
+32,Mr. Geo,ตกใจ,หึ่ง หึ่ง ไม่ใส่แล้วครับ บ๊ายบาย,032_MrGeo_surprised.mp3,2.66,23dd993bbdc6b0b40b41
+33,Kiki,ตื่นเต้น,หมวกใบโต มีตาด้วย,033_Kiki_excited.mp3,2.42,3cc7249e064e58ebc7fe
+34,Kiki,สงสัย,มีเสียงอะไรนะ,034_Kiki_curious.mp3,1.22,625607e59c959b579ae0
+35,Kiki,ตื่นเต้น,ผึ้ง!,035_Kiki_excited.mp3,0.68,174048e05466060dbc6e
+36,Kiki,ตื่นเต้น,ม้า!,036_Kiki_excited.mp3,0.8,b9a11708c1d5b5581bc4
+37,Kiki,หัวเราะ,ฮี้ ฮี้,037_Kiki_laugh.mp3,1.39,02d3ee31c83773230ce4
+38,Kiki,หัวเราะ,ม้าวิ่งกุบกับ กุบกับ,038_Kiki_laugh.mp3,2.51,10595882674974c2ea91
+39,Fufu,ตื่นเต้น,ผึ้ง!,039_Fufu_excited.mp3,0.68,9c382216fababd48006e
+40,Fufu,หัวเราะ,หึ่ง หึ่ง,040_Fufu_laugh.mp3,1.66,5d3ab4222062b86d12b7
+41,Fufu,หัวเราะ,ผึ้งบินวนไปวนมา,041_Fufu_laugh.mp3,2.4,79b5ad8f8014b90ba4d1
+42,Fufu,สงสัย,ขยับด้วย มีใครอยู่ข้างใน,042_Fufu_curious.mp3,1.86,af9e7e37414f97fee595
+43,Fufu,ตื่นเต้น,ม้า!,043_Fufu_excited.mp3,0.77,5481a830b5b561949112
+44,Toby1x,สงสัย,ใครแอบอยู่นะ,044_Toby1x_curious.mp3,0.94,1d21ec264542a2f513bb
+45,Toby1x,ตื่นเต้น,นกฮูก!,045_Toby1x_excited.mp3,0.72,33a2c33c3779b53c7a87
+46,Toby1x,ตื่นเต้น,ลูกเจี๊ยบ!,046_Toby1x_excited.mp3,0.76,34ca878f1acc637302db
+47,Toby1x,หัวเราะ,เจี๊ยบ เจี๊ยบ,047_Toby1x_laugh.mp3,1.48,283243eee70ad0820951
+48,Toby1x,ดีใจ,ลูกเจี๊ยบตัวกลมปุ๊ก,048_Toby1x_happy.mp3,1.49,589656e93866ff812592
+49,Bao Bao,ตื่นเต้น,นกฮูก!,049_BaoBao_excited.mp3,1.03,5f021cb8d73f969a7420
+50,Bao Bao,หัวเราะ,ฮูก ฮูก,050_BaoBao_laugh.mp3,2.0,db894d83c400e070764c
+51,Bao Bao,หัวเราะ,นกฮูกตาโตจังเลย,051_BaoBao_laugh.mp3,2.87,f331a3314d1534194b88
+52,Bao Bao,สงสัย,สั่นใหญ่เลย ใครเอ่ย,052_BaoBao_curious.mp3,2.27,846c031828265507cb4e
+53,Bao Bao,ตื่นเต้น,ลูกเจี๊ยบ!,053_BaoBao_excited.mp3,0.96,bb3a0971cb0e018c834f
+54,Mimi,ตื่นเต้น,ม้า!,054_Mimi_excited.mp3,0.74,30a24bb8b0029f39e289
+55,Mimi,ตื่นเต้น,ลูกเจี๊ยบ!,055_Mimi_excited.mp3,0.82,142b9945fa3c53f301e1
+56,Mimi,ตื่นเต้น,ผึ้ง!,056_Mimi_excited.mp3,0.65,6856bf94cec5f8cbabef
+57,Mimi,ตื่นเต้น,นกฮูก!,057_Mimi_excited.mp3,0.85,1bedae132f806d109b92
+58,Mimi,ดีใจ,ตัวนี้ไง ลูกเจี๊ยบ,058_Mimi_happy.mp3,1.49,3e072b973cb90f42d7c5
+59,Mimi,ดีใจ,ผึ้งร้อง หึ่ง หึ่ง,059_Mimi_happy.mp3,1.85,e100ef5b4c3e92935072
+60,Mimi,ดีใจ,ม้าร้อง ฮี้ ฮี้,060_Mimi_happy.mp3,1.8,09ef64511970f93a1aab
+61,Mimi,ดีใจ,นกฮูกร้อง ฮูก ฮูก,061_Mimi_happy.mp3,2.26,93d092c802d1f866eb09
+62,Mimi,ดีใจ,ลูกเจี๊ยบร้อง เจี๊ยบ เจี๊ยบ,062_Mimi_happy.mp3,1.78,ce35d8b19f685ce8c419
+63,Mimi,หัวเราะ,ระวังนะคะ มีผึ้งอยู่ในหมวก,063_Mimi_laugh.mp3,2.78,a68875d8a9d11da72365
+64,Ollie,ตื่นเต้น,ม้า!,064_Ollie_excited.mp3,0.75,1036892731461f9e5b31
+65,Ollie,ตื่นเต้น,ลูกเจี๊ยบ!,065_Ollie_excited.mp3,0.92,b10425fb90e5819d0651
+66,Ollie,ตื่นเต้น,ผึ้ง!,066_Ollie_excited.mp3,0.69,0a7fdd13faec9fa99c6c
+67,Ollie,ตื่นเต้น,นกฮูก!,067_Ollie_excited.mp3,0.94,9d199c9e79f070af3e40
+68,Ollie,ดีใจ,ตัวนี้ไง ผึ้ง,068_Ollie_happy.mp3,1.46,cbea3e961255e2d7b9b4
+69,Ollie,ดีใจ,ผึ้งร้อง หึ่ง หึ่ง,069_Ollie_happy.mp3,2.0,96b205bb057e7e397470
+70,Ollie,ดีใจ,ม้าร้อง ฮี้ ฮี้,070_Ollie_happy.mp3,1.9,73863be0337732fed648
+71,Ollie,ดีใจ,นกฮูกร้อง ฮูก ฮูก,071_Ollie_happy.mp3,2.17,67c213463920f7409828
+72,Ollie,ดีใจ,ลูกเจี๊ยบร้อง เจี๊ยบ เจี๊ยบ,072_Ollie_happy.mp3,2.15,880222989099932cf11d

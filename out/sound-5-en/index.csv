@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Magic Hat,001_MrGeo_happy.mp3,1.27,7e0489bd58a5e421f54e
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called The Magic Hat.,003_MrGeo_happy.mp3,1.79,afcc0b5ebebde6bb4f0c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's a magic hat. Listen and guess!,005_MrGeo_happy.mp3,2.63,2ecba5bd7b31d3721111
+6,Mr. Geo,curious,"Listen! Buzz, buzz! Who says that?",006_MrGeo_curious.mp3,3.25,bdef2142ef6a251cd079
+7,Mr. Geo,happy,"The bee says, Buzz, buzz.",007_MrGeo_happy.mp3,2.44,b9fc1535350ed8c751c6
+8,Mr. Geo,kind,"Now you try! Buzz, buzz!",008_MrGeo_kind.mp3,2.51,1adbc125bc568d04b733
+9,Mr. Geo,happy,"Bye-bye, bee!",009_MrGeo_happy.mp3,0.98,172826d2eb0887a93321
+10,Mr. Geo,curious,"Listen! Neigh, neigh! Who says that?",010_MrGeo_curious.mp3,3.38,bafae6f154dd4d142403
+11,Mr. Geo,happy,"The horse says, Neigh, neigh.",011_MrGeo_happy.mp3,2.52,7fbc034fd2b1688faccf
+12,Mr. Geo,kind,"Now you try! Neigh, neigh!",012_MrGeo_kind.mp3,2.63,db6b2762f867889aca90
+13,Mr. Geo,happy,"Bye-bye, horse!",013_MrGeo_happy.mp3,1.04,58632d3e2a3b938f255d
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Hoo, hoo! Who says that?",015_MrGeo_curious.mp3,2.48,260c44b5c593af94eeac
+16,Mr. Geo,happy,"The owl says, Hoo, hoo.",016_MrGeo_happy.mp3,2.13,ad8c66a1e9009e44f51f
+17,Mr. Geo,kind,"Now you try! Hoo, hoo!",017_MrGeo_kind.mp3,2.2,0193bf6c94d93170297b
+18,Mr. Geo,happy,"Bye-bye, owl!",018_MrGeo_happy.mp3,1.05,cbf85f00182cc5c7fec1
+19,Mr. Geo,curious,"Listen! Peep, peep! Who says that?",019_MrGeo_curious.mp3,2.79,22a7b01acd35c849809e
+20,Mr. Geo,happy,"The chick says, Peep, peep.",020_MrGeo_happy.mp3,1.78,c18b4513546b03d9a4db
+21,Mr. Geo,kind,"Now you try! Peep, peep!",021_MrGeo_kind.mp3,2.15,2c4adec3878495761712
+22,Mr. Geo,happy,"Bye-bye, chick!",022_MrGeo_happy.mp3,1.01,aa79c6e75b58637d8a45
+23,Mr. Geo,curious,"Who says Neigh, neigh?",023_MrGeo_curious.mp3,1.65,9ddfc9c2e01b5992b4e3
+24,Mr. Geo,curious,"Who says Peep, peep?",024_MrGeo_curious.mp3,1.46,4d9224841d5d61939183
+25,Mr. Geo,curious,"Who says Buzz, buzz?",025_MrGeo_curious.mp3,1.59,78c341538e9f893c2e3c
+26,Mr. Geo,curious,"Who says Hoo, hoo?",026_MrGeo_curious.mp3,1.41,cd1f1976d46a27f133bb
+27,Mr. Geo,curious,Which one is the bee?,027_MrGeo_curious.mp3,1.35,3d0d3916f9c00a5b62a4
+28,Mr. Geo,curious,Which one is the chick?,028_MrGeo_curious.mp3,1.33,2073b353a6e9a3e1704e
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,happy,Let me try the hat on.,031_MrGeo_happy.mp3,1.22,f94617ec713f8ff3eed2
+32,Mr. Geo,surprised,"Buzz, buzz! No hat for me. Bye-bye!",032_MrGeo_surprised.mp3,2.98,059051192026c6fcee24
+33,Kiki,excited,A giant hat with eyes!,033_Kiki_excited.mp3,2.14,c444214761c31b65254a
+34,Kiki,curious,What was that sound?,034_Kiki_curious.mp3,1.39,89f3ff1ffe69b120c60d
+35,Kiki,excited,A bee!,035_Kiki_excited.mp3,0.98,747f797985eb660fefd8
+36,Kiki,excited,A horse!,036_Kiki_excited.mp3,1.05,8047c6a0cdd75735f6e7
+37,Kiki,laugh,"Neigh, neigh!",037_Kiki_laugh.mp3,1.98,520a5c9af7b7d0664651
+38,Kiki,laugh,"The horse goes clip-clop, clip-clop!",038_Kiki_laugh.mp3,3.19,b2e2c272a064ea1f4732
+39,Fufu,excited,A bee!,039_Fufu_excited.mp3,0.98,fa12b5c68b56ad83fc10
+40,Fufu,laugh,"Buzz, buzz!",040_Fufu_laugh.mp3,1.71,0542f28475a5df5f1920
+41,Fufu,laugh,The bee flies round and round!,041_Fufu_laugh.mp3,2.77,3801871f6926c1b1354e
+42,Fufu,curious,It moved! Who's in there?,042_Fufu_curious.mp3,1.91,89d2f98554d8a0746161
+43,Fufu,excited,A horse!,043_Fufu_excited.mp3,0.99,74b5fa45b51ffefe908a
+44,Toby1x,curious,Who's hiding in there?,044_Toby1x_curious.mp3,0.99,d3851eba579588a9a511
+45,Toby1x,excited,An owl!,045_Toby1x_excited.mp3,1.01,25c492de86c379a66176
+46,Toby1x,excited,A chick!,046_Toby1x_excited.mp3,0.8,7c10b31e7b5dedda4a68
+47,Toby1x,laugh,"Peep, peep!",047_Toby1x_laugh.mp3,1.41,968e526783f62991c019
+48,Toby1x,happy,The chick is round and fluffy!,048_Toby1x_happy.mp3,1.94,b4402e22d166bf87eaaa
+49,Bao Bao,excited,An owl!,049_BaoBao_excited.mp3,1.15,d98506f0ac81a9c79b1c
+50,Bao Bao,laugh,"Hoo, hoo!",050_BaoBao_laugh.mp3,1.91,c92fe79aec40eadf80d7
+51,Bao Bao,laugh,The owl has such big eyes!,051_BaoBao_laugh.mp3,3.63,fc1d9325b1d4828b9999
+52,Bao Bao,curious,It's shaking! Who can it be?,052_BaoBao_curious.mp3,2.51,4b9c321a3d3ffeb5e5d0
+53,Bao Bao,excited,A chick!,053_BaoBao_excited.mp3,0.97,42079291856e070af5c5
+54,Mimi,excited,The horse!,054_Mimi_excited.mp3,0.98,c7af8ea09b8085b6a6f6
+55,Mimi,excited,The chick!,055_Mimi_excited.mp3,0.94,0a0c8b6dd9752b9ac0f9
+56,Mimi,excited,The bee!,056_Mimi_excited.mp3,0.99,2d940523f21e334da04d
+57,Mimi,excited,The owl!,057_Mimi_excited.mp3,1.05,a4e26913c3859c56cf5f
+58,Mimi,happy,This one! The chick!,058_Mimi_happy.mp3,1.58,c31e4c7ff830d3adeec8
+59,Mimi,happy,"The bee says, Buzz, buzz.",059_Mimi_happy.mp3,1.94,6afe6ec31a66c3054574
+60,Mimi,happy,"The horse says, Neigh, neigh.",060_Mimi_happy.mp3,2.17,e63905c600f53faa5093
+61,Mimi,happy,"The owl says, Hoo, hoo.",061_Mimi_happy.mp3,2.06,a088bbb6f2e25cb03f3b
+62,Mimi,happy,"The chick says, Peep, peep.",062_Mimi_happy.mp3,1.71,40968efc3a142f0d5d09
+63,Mimi,laugh,Careful! There's a bee in the hat!,063_Mimi_laugh.mp3,3.07,d54d0177ade0a0d78dbb
+64,Ollie,excited,The horse!,064_Ollie_excited.mp3,1.01,f9ae992c03640905a56f
+65,Ollie,excited,The chick!,065_Ollie_excited.mp3,1.01,24839833729e1f0495b5
+66,Ollie,excited,The bee!,066_Ollie_excited.mp3,1.08,ae66841be14de10d17e5
+67,Ollie,excited,The owl!,067_Ollie_excited.mp3,1.11,ac24524c008e5fe8887b
+68,Ollie,happy,This one! The bee!,068_Ollie_happy.mp3,1.71,cd8c6007ffd135a996ef
+69,Ollie,happy,"The bee says, Buzz, buzz.",069_Ollie_happy.mp3,2.26,b081a55b4b766221f318
+70,Ollie,happy,"The horse says, Neigh, neigh.",070_Ollie_happy.mp3,2.43,8b0b1a1b800d948b4a54
+71,Ollie,happy,"The owl says, Hoo, hoo.",071_Ollie_happy.mp3,2.09,22093aec3253cfc714a8
+72,Ollie,happy,"The chick says, Peep, peep.",072_Ollie_happy.mp3,1.91,77be17e1fd6d251a215e

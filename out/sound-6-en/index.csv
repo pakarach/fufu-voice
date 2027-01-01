@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Animal Concert,001_MrGeo_happy.mp3,1.49,595dc1a090eb7516e45c
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called The Animal Concert.,003_MrGeo_happy.mp3,2.01,c210f160bf33592dd42f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals are here to sing. Guess who!,005_MrGeo_happy.mp3,2.86,7e9197d8980916ef354d
+6,Mr. Geo,curious,Listen! Roar! Who says that?,006_MrGeo_curious.mp3,2.87,0aa5120457d3c85093df
+7,Mr. Geo,happy,"The lion says, Roar.",007_MrGeo_happy.mp3,2.37,38186abb8cdb71e5a450
+8,Mr. Geo,kind,Now you try! Roar!,008_MrGeo_kind.mp3,2.34,f143374664a1ff86c43c
+9,Mr. Geo,happy,"Bye-bye, lion!",009_MrGeo_happy.mp3,1.1,1b5642267f4dadf4a453
+10,Mr. Geo,curious,"Listen! Woof, woof! Who says that?",010_MrGeo_curious.mp3,2.81,4ad42a4db5e49561aa93
+11,Mr. Geo,happy,"The dog says, Woof, woof.",011_MrGeo_happy.mp3,2.14,a11b88dfe9efe12196da
+12,Mr. Geo,kind,"Now you try! Woof, woof!",012_MrGeo_kind.mp3,1.93,1ebf2c2daa8d3a97d5e0
+13,Mr. Geo,happy,"Bye-bye, dog!",013_MrGeo_happy.mp3,0.98,b9de90762e056f768a79
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Moo, moo! Who says that?",015_MrGeo_curious.mp3,3.25,322d0f0dd362b9169d74
+16,Mr. Geo,happy,"The cow says, Moo, moo.",016_MrGeo_happy.mp3,2.55,f8327afb89d48ea80ce3
+17,Mr. Geo,kind,"Now you try! Moo, moo!",017_MrGeo_kind.mp3,2.71,0092f41270d2e4468b47
+18,Mr. Geo,happy,"Bye-bye, cow!",018_MrGeo_happy.mp3,1.06,57d4bea06b14c6061a0c
+19,Mr. Geo,curious,"Listen! Quack, quack! Who says that?",019_MrGeo_curious.mp3,2.85,e9966fbfef7f09106328
+20,Mr. Geo,happy,"The duck says, Quack, quack.",020_MrGeo_happy.mp3,2.19,aaa8c94feebe9ba8bf19
+21,Mr. Geo,kind,"Now you try! Quack, quack!",021_MrGeo_kind.mp3,2.02,86c2abd3919e7841aa96
+22,Mr. Geo,happy,"Bye-bye, duck!",022_MrGeo_happy.mp3,0.98,16ea6acabbda9a632c74
+23,Mr. Geo,curious,"Who says Woof, woof?",023_MrGeo_curious.mp3,1.61,dceea68af1f374053dbd
+24,Mr. Geo,curious,"Who says Quack, quack?",024_MrGeo_curious.mp3,1.61,69a460627b81a83a0c03
+25,Mr. Geo,curious,Who says Roar?,025_MrGeo_curious.mp3,1.28,5fcbd7ad5c6bd911ebcd
+26,Mr. Geo,curious,"Who says Moo, moo?",026_MrGeo_curious.mp3,1.7,18092d38955c4412ee21
+27,Mr. Geo,curious,Which one is the lion?,027_MrGeo_curious.mp3,1.4,d1357ca8364a7f48197f
+28,Mr. Geo,curious,Which one is the duck?,028_MrGeo_curious.mp3,1.36,b523378cb370edc4818a
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,happy,That's all the animal sounds. You were amazing!,031_MrGeo_happy.mp3,3.0,4b58242ea7a07da3e13a
+32,Mr. Geo,laugh,"Quack, quack! Bye-bye!",032_MrGeo_laugh.mp3,2.79,1f602b51bd71a7455650
+33,Mimi,excited,A gift box on the stage! Whose is it?,033_Mimi_excited.mp3,2.94,10ffb97bd489b9bf173a
+34,Mimi,curious,What was that sound?,034_Mimi_curious.mp3,1.21,d9352bb6f064307a04c5
+35,Mimi,excited,A lion!,035_Mimi_excited.mp3,1.04,3dafb593e7fa08d564be
+36,Mimi,excited,A dog!,036_Mimi_excited.mp3,0.98,bf936b025a602d106173
+37,Mimi,laugh,"Woof, woof!",037_Mimi_laugh.mp3,1.29,86bc8635e13c6ee13d15
+38,Mimi,laugh,"A dog, just like Toby!",038_Mimi_laugh.mp3,2.69,040d77812a430bba787b
+39,Toby1x,excited,A lion!,039_Toby1x_excited.mp3,1.08,bfff6c12c4316f8084ad
+40,Toby1x,laugh,Roar!,040_Toby1x_laugh.mp3,1.49,6896bbc7eb3f1d35bc36
+41,Toby1x,laugh,The lion's mane looks like a flower!,041_Toby1x_laugh.mp3,2.8,4ab737ed2275c8496e7f
+42,Toby1x,curious,It moved! Who's in there?,042_Toby1x_curious.mp3,1.77,8af8282e28b39cacfc03
+43,Toby1x,excited,A dog!,043_Toby1x_excited.mp3,0.94,07ee8bd1bd503c3e0692
+44,Fufu,curious,Who's hiding in there?,044_Fufu_curious.mp3,1.25,2693e725d10ff9be2abc
+45,Fufu,excited,A cow!,045_Fufu_excited.mp3,1.0,8e1f908cb482ab0b9e57
+46,Fufu,excited,A duck!,046_Fufu_excited.mp3,0.92,69f27d187563fffc85d4
+47,Fufu,laugh,"Quack, quack!",047_Fufu_laugh.mp3,1.54,63aec7ae3dc3773b23b5
+48,Fufu,laugh,The duck is a great dancer!,048_Fufu_laugh.mp3,2.51,90e3b567622cc334feb6
+49,Ollie,excited,A cow!,049_Ollie_excited.mp3,1.11,d436f5071ccd5d878a43
+50,Ollie,laugh,"Moo, moo!",050_Ollie_laugh.mp3,2.28,8ba2bf8ec7def4cc51a6
+51,Ollie,laugh,The cow is wearing a bell!,051_Ollie_laugh.mp3,2.86,bd271421d7b328c89592
+52,Ollie,curious,It's shaking! Who can it be?,052_Ollie_curious.mp3,2.29,9ae02b8904e65790891b
+53,Ollie,excited,A duck!,053_Ollie_excited.mp3,0.96,60540ffe4e66f6738d1a
+54,Kiki,excited,The dog!,054_Kiki_excited.mp3,0.99,b32bc46e77d08929cb7e
+55,Kiki,excited,The duck!,055_Kiki_excited.mp3,0.98,fed8d75a71c71c1520b1
+56,Kiki,excited,The lion!,056_Kiki_excited.mp3,1.18,c489c772eb0e2e76346f
+57,Kiki,excited,The cow!,057_Kiki_excited.mp3,1.03,328615224924ad8ddb14
+58,Kiki,happy,This one! The duck!,058_Kiki_happy.mp3,1.57,e7c613399c799b281ed7
+59,Kiki,happy,"The lion says, Roar.",059_Kiki_happy.mp3,2.17,022859f1b3f5a5b93dc1
+60,Kiki,happy,"The dog says, Woof, woof.",060_Kiki_happy.mp3,2.14,4bf3fb38901bf6f5a746
+61,Kiki,happy,"The cow says, Moo, moo.",061_Kiki_happy.mp3,2.34,72fa75349c37d0e0825f
+62,Kiki,happy,"The duck says, Quack, quack.",062_Kiki_happy.mp3,2.12,33e33ac952fb5790b4a0
+63,Bao Bao,excited,The dog!,063_BaoBao_excited.mp3,1.13,efdafda209c92b105cf2
+64,Bao Bao,excited,The duck!,064_BaoBao_excited.mp3,1.11,4c0d14887c6758e3483e
+65,Bao Bao,excited,The lion!,065_BaoBao_excited.mp3,1.3,69f76b7781a1368ff099
+66,Bao Bao,excited,The cow!,066_BaoBao_excited.mp3,1.12,715c2a6347b51776d5d8
+67,Bao Bao,happy,This one! The lion!,067_BaoBao_happy.mp3,2.07,2288821cd0acbb0ce8b8
+68,Bao Bao,happy,"The lion says, Roar.",068_BaoBao_happy.mp3,2.48,45cb9f86bfafd15d05c7
+69,Bao Bao,happy,"The dog says, Woof, woof.",069_BaoBao_happy.mp3,2.14,ef3270a136d2163d9d1f
+70,Bao Bao,happy,"The cow says, Moo, moo.",070_BaoBao_happy.mp3,2.8,0fc0cdf8953aeab5f2dd
+71,Bao Bao,happy,"The duck says, Quack, quack.",071_BaoBao_happy.mp3,2.19,12a4812c87794ba7c2b4
+72,Bao Bao,laugh,"Mr. Geo, do the duck one more time!",072_BaoBao_laugh.mp3,4.23,04f5724f8a55b94e2ebe

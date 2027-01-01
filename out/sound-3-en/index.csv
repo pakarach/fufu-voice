@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Friends at the Pond,001_MrGeo_happy.mp3,1.3,c853376f3e54ad854b22
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called Friends at the Pond.,003_MrGeo_happy.mp3,1.9,a017bf1660e0fa351fd1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's a magic egg. Lots of animals can pop out!,005_MrGeo_happy.mp3,3.36,22b3becef7338130d13a
+6,Mr. Geo,curious,"Listen! Quack, quack! Who says that?",006_MrGeo_curious.mp3,2.85,e9966fbfef7f09106328
+7,Mr. Geo,happy,"The duck says, Quack, quack.",007_MrGeo_happy.mp3,2.19,aaa8c94feebe9ba8bf19
+8,Mr. Geo,kind,"Now you try! Quack, quack!",008_MrGeo_kind.mp3,2.02,86c2abd3919e7841aa96
+9,Mr. Geo,happy,"Bye-bye, duck!",009_MrGeo_happy.mp3,0.98,16ea6acabbda9a632c74
+10,Mr. Geo,curious,"Listen! Ribbit, ribbit! Who says that?",010_MrGeo_curious.mp3,3.38,14ccee1b201e632e94db
+11,Mr. Geo,happy,"The frog says, Ribbit, ribbit.",011_MrGeo_happy.mp3,2.42,61b82b1c26f3db0c683b
+12,Mr. Geo,kind,"Now you try! Ribbit, ribbit!",012_MrGeo_kind.mp3,2.37,32c164afcd761996615f
+13,Mr. Geo,happy,"Bye-bye, frog!",013_MrGeo_happy.mp3,1.01,29a68c868f56008089c3
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Blub, blub! Who says that?",015_MrGeo_curious.mp3,2.89,98bded2921d0a114f5bc
+16,Mr. Geo,happy,"The fish says, Blub, blub.",016_MrGeo_happy.mp3,2.13,2bfce2589f074e40fe7e
+17,Mr. Geo,kind,"Now you try! Blub, blub!",017_MrGeo_kind.mp3,2.24,ded07fcbf3e93ab28eff
+18,Mr. Geo,happy,"Bye-bye, fish!",018_MrGeo_happy.mp3,1.08,1949be858851a0704039
+19,Mr. Geo,curious,"Listen! Maa, maa! Who says that?",019_MrGeo_curious.mp3,3.07,4f2c42bd16173e980f79
+20,Mr. Geo,happy,"The goat says, Maa, maa.",020_MrGeo_happy.mp3,2.48,f68de87204e071d2ea75
+21,Mr. Geo,kind,"Now you try! Maa, maa!",021_MrGeo_kind.mp3,2.63,368b2da5f2b55d4d666e
+22,Mr. Geo,happy,"Bye-bye, goat!",022_MrGeo_happy.mp3,0.96,7c2becf4aeacb5429f0a
+23,Mr. Geo,curious,"Who says Ribbit, ribbit?",023_MrGeo_curious.mp3,1.63,7ea663a4bc656fc830d4
+24,Mr. Geo,curious,"Who says Maa, maa?",024_MrGeo_curious.mp3,1.73,4609fa6fe4de9848f882
+25,Mr. Geo,curious,"Who says Quack, quack?",025_MrGeo_curious.mp3,1.61,69a460627b81a83a0c03
+26,Mr. Geo,curious,"Who says Blub, blub?",026_MrGeo_curious.mp3,1.72,6fc20cb31add303a66a4
+27,Mr. Geo,curious,Which one is the duck?,027_MrGeo_curious.mp3,1.36,b523378cb370edc4818a
+28,Mr. Geo,curious,Which one is the goat?,028_MrGeo_curious.mp3,1.39,1ad9926cc833ecbd4589
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,curious,Did I come out of an egg too?,031_MrGeo_curious.mp3,1.7,f96287faaa05e1d7c4ef
+32,Mr. Geo,laugh,"Ha ha! Quack, quack! Bye-bye!",032_MrGeo_laugh.mp3,3.28,862ddf839883b0bdd971
+33,Ollie,excited,A giant egg! Where did it come from?,033_Ollie_excited.mp3,3.23,f33a882010d2f66c46bd
+34,Ollie,curious,What was that sound?,034_Ollie_curious.mp3,1.28,c871af36ec281f82e92a
+35,Ollie,excited,A duck!,035_Ollie_excited.mp3,0.96,60540ffe4e66f6738d1a
+36,Ollie,excited,A frog!,036_Ollie_excited.mp3,1.1,148bb38bbca828518fa5
+37,Ollie,laugh,"Ribbit, ribbit!",037_Ollie_laugh.mp3,2.0,0190cbcf527f7fbaa21b
+38,Ollie,laugh,The frog jumps so high!,038_Ollie_laugh.mp3,2.98,ee657ce3012506580d14
+39,Mimi,excited,A duck!,039_Mimi_excited.mp3,0.87,b6d50f0857f23c3a9005
+40,Mimi,laugh,"Quack, quack!",040_Mimi_laugh.mp3,1.65,7a1b4f38e5601430e7c7
+41,Mimi,laugh,The duck waddles side to side!,041_Mimi_laugh.mp3,2.8,9d79e28fafdbe8473e2c
+42,Mimi,curious,It moved! Who's in there?,042_Mimi_curious.mp3,1.95,51b23fb3eeed99e78a76
+43,Mimi,excited,A frog!,043_Mimi_excited.mp3,0.97,0a21097f33d471d9c586
+44,Fufu,curious,Who's hiding in there?,044_Fufu_curious.mp3,1.25,2693e725d10ff9be2abc
+45,Fufu,excited,A fish!,045_Fufu_excited.mp3,0.96,45fce44b14683d8e1c02
+46,Fufu,excited,A goat!,046_Fufu_excited.mp3,0.91,634c7dd03b2a79e4b97d
+47,Fufu,laugh,"Maa, maa!",047_Fufu_laugh.mp3,1.94,ddee93434ef4cc3a39b3
+48,Fufu,laugh,The goat has horns!,048_Fufu_laugh.mp3,2.37,a4e50d26219476afbec5
+49,Toby1x,excited,A fish!,049_Toby1x_excited.mp3,0.85,3a6132f0299a727b2b07
+50,Toby1x,laugh,"Blub, blub!",050_Toby1x_laugh.mp3,1.63,2c83db9a19b9d4c88f33
+51,Toby1x,laugh,The fish blew bubbles at Toby!,051_Toby1x_laugh.mp3,2.5,6ff79c99c2d55f484550
+52,Toby1x,curious,It's shaking! Who can it be?,052_Toby1x_curious.mp3,1.93,f7ee47da6bda07237bbe
+53,Toby1x,excited,A goat!,053_Toby1x_excited.mp3,0.83,8a7f72585f58dcd6d83e
+54,Bao Bao,excited,The frog!,054_BaoBao_excited.mp3,1.14,d0e9ead7c9a867a2295e
+55,Bao Bao,excited,The goat!,055_BaoBao_excited.mp3,1.18,1d7be388dc0dd5bb8e1e
+56,Bao Bao,excited,The duck!,056_BaoBao_excited.mp3,1.11,4c0d14887c6758e3483e
+57,Bao Bao,excited,The fish!,057_BaoBao_excited.mp3,1.07,04f8178e09006a36ae3d
+58,Bao Bao,happy,This one! The goat!,058_BaoBao_happy.mp3,1.86,f7d361568ee1e92ba338
+59,Bao Bao,happy,"The duck says, Quack, quack.",059_BaoBao_happy.mp3,2.19,12a4812c87794ba7c2b4
+60,Bao Bao,happy,"The frog says, Ribbit, ribbit.",060_BaoBao_happy.mp3,2.38,19ec9f0792cd2aca75e7
+61,Bao Bao,happy,"The fish says, Blub, blub.",061_BaoBao_happy.mp3,2.24,b28ef65f85e6d2c4cc97
+62,Bao Bao,happy,"The goat says, Maa, maa.",062_BaoBao_happy.mp3,2.64,663100dc8350bff46626
+63,Kiki,excited,The frog!,063_Kiki_excited.mp3,1.16,c94f3c6671666c69bc3b
+64,Kiki,excited,The goat!,064_Kiki_excited.mp3,0.98,835df1ebd7be0cef4fd7
+65,Kiki,excited,The duck!,065_Kiki_excited.mp3,0.98,fed8d75a71c71c1520b1
+66,Kiki,excited,The fish!,066_Kiki_excited.mp3,1.03,63e4406491dd4c623c81
+67,Kiki,happy,This one! The duck!,067_Kiki_happy.mp3,1.57,e7c613399c799b281ed7
+68,Kiki,happy,"The duck says, Quack, quack.",068_Kiki_happy.mp3,2.12,33e33ac952fb5790b4a0
+69,Kiki,happy,"The frog says, Ribbit, ribbit.",069_Kiki_happy.mp3,2.33,ae33cc93297b00ff4a33
+70,Kiki,happy,"The fish says, Blub, blub.",070_Kiki_happy.mp3,2.23,4868505f436f3d46a972
+71,Kiki,happy,"The goat says, Maa, maa.",071_Kiki_happy.mp3,2.37,1779c2c188b481b1fb36
+72,Kiki,laugh,That would be a very long egg!,072_Kiki_laugh.mp3,2.81,6aaa76d5b508f53142a5

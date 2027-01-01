@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เพื่อนริมสระน้ำ,001_MrGeo_happy.mp3,1.34,3c7999b45489fb635628
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เสียงสัตว์ ครับ,002_MrGeo_happy.mp3,2.62,8cd758131aad3833ca91
+3,Mr. Geo,ดีใจ,ตอน เพื่อนริมสระน้ำ,003_MrGeo_happy.mp3,1.83,d3a4d075a39668f32c1c
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ไข่วิเศษครับ มีสัตว์ออกมาได้หลายตัวเลย,005_MrGeo_happy.mp3,3.14,ee7eea68a9931acd7a9c
+6,Mr. Geo,สงสัย,ฟังนะครับ ก้าบ ก้าบ ใครร้องเอ่ย,006_MrGeo_curious.mp3,3.45,fd077acbb659c6096e2a
+7,Mr. Geo,ดีใจ,เป็ดร้อง ก้าบ ก้าบ,007_MrGeo_happy.mp3,1.64,def1712c290d15a28fc5
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ก้าบ ก้าบ,008_MrGeo_kind.mp3,2.48,904ecf7b3e51a099ca59
+9,Mr. Geo,ดีใจ,บ๊ายบาย เป็ด,009_MrGeo_happy.mp3,1.03,e5455afe0338e6608718
+10,Mr. Geo,สงสัย,ฟังนะครับ อ๊บ อ๊บ ใครร้องเอ่ย,010_MrGeo_curious.mp3,2.79,6c1c1fbfa56ca289cba8
+11,Mr. Geo,ดีใจ,กบร้อง อ๊บ อ๊บ,011_MrGeo_happy.mp3,1.34,a5efb5b18bcd5fee52a7
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ อ๊บ อ๊บ,012_MrGeo_kind.mp3,2.55,0f668265553753d7b017
+13,Mr. Geo,ดีใจ,บ๊ายบาย กบ,013_MrGeo_happy.mp3,0.9,1131e5e4bea831f4bdf0
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ บุ๋ง บุ๋ง ใครร้องเอ่ย,015_MrGeo_curious.mp3,3.36,bf34525ac73e0da670ae
+16,Mr. Geo,ดีใจ,ปลาร้อง บุ๋ง บุ๋ง,016_MrGeo_happy.mp3,1.92,e13259640a910a738a8c
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ บุ๋ง บุ๋ง,017_MrGeo_kind.mp3,2.81,ad8ff51ad061444dac01
+18,Mr. Geo,ดีใจ,บ๊ายบาย ปลา,018_MrGeo_happy.mp3,1.29,9b484d64dbb56fb7470a
+19,Mr. Geo,สงสัย,ฟังนะครับ แบะ แบะ ใครร้องเอ่ย,019_MrGeo_curious.mp3,2.86,81168b3325bd4d9cb62e
+20,Mr. Geo,ดีใจ,แพะร้อง แบะ แบะ,020_MrGeo_happy.mp3,1.71,b9ffd2072618dc06a21f
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ แบะ แบะ,021_MrGeo_kind.mp3,2.6,f9c8d996b076a0e66b13
+22,Mr. Geo,ดีใจ,บ๊ายบาย แพะ,022_MrGeo_happy.mp3,0.99,5b352298d49a334dad13
+23,Mr. Geo,สงสัย,ใครร้อง อ๊บ อ๊บ เอ่ย,023_MrGeo_curious.mp3,1.63,8d0d28c1a0dd9b3a58c4
+24,Mr. Geo,สงสัย,ใครร้อง แบะ แบะ เอ่ย,024_MrGeo_curious.mp3,1.8,0b0329322d1777d56bb3
+25,Mr. Geo,สงสัย,ใครร้อง ก้าบ ก้าบ เอ่ย,025_MrGeo_curious.mp3,1.72,24c1b734337d8c0052d6
+26,Mr. Geo,สงสัย,ใครร้อง บุ๋ง บุ๋ง เอ่ย,026_MrGeo_curious.mp3,1.78,ea4bc9da105f9b0e67ec
+27,Mr. Geo,สงสัย,ตัวไหนคือ เป็ด เอ่ย,027_MrGeo_curious.mp3,1.58,d9590405933b096b70e6
+28,Mr. Geo,สงสัย,ตัวไหนคือ แพะ เอ่ย,028_MrGeo_curious.mp3,1.48,41bb7a146b619b4fca07
+29,Mr. Geo,ตื่นเต้น,มาร้องพร้อมกันทุกตัวเลยครับ,029_MrGeo_excited.mp3,1.68,358b048fd223814d0e2b
+30,Mr. Geo,เชียร์,เก่งมาก! ร้องได้ทุกตัวเลย,030_MrGeo_cheer.mp3,2.38,8ae054b2e62a8515e3e2
+31,Mr. Geo,สงสัย,แล้วครูล่ะ ออกมาจากไข่หรือเปล่า,031_MrGeo_curious.mp3,2.41,22dab6d186b4c03d035c
+32,Mr. Geo,หัวเราะ,ฮ่าๆ ก้าบ ก้าบ บ๊ายบาย,032_MrGeo_laugh.mp3,2.49,bcb30eeab83340cab647
+33,Ollie,ตื่นเต้น,ไข่ยักษ์! มาจากไหนนะ,033_Ollie_excited.mp3,1.99,2cb20f98726af570f80f
+34,Ollie,สงสัย,มีเสียงอะไรนะ,034_Ollie_curious.mp3,1.08,8c26d6d795d640836bdb
+35,Ollie,ตื่นเต้น,เป็ด!,035_Ollie_excited.mp3,0.39,ecf5ef3e8c2e7642db53
+36,Ollie,ตื่นเต้น,กบ!,036_Ollie_excited.mp3,0.45,28005018d2b9fb7e804d
+37,Ollie,หัวเราะ,อ๊บ อ๊บ,037_Ollie_laugh.mp3,1.65,94077280d2326475d9af
+38,Ollie,หัวเราะ,กบกระโดดสูงจังเลย,038_Ollie_laugh.mp3,2.57,5b90b22ef33db6db8c25
+39,Mimi,ตื่นเต้น,เป็ด!,039_Mimi_excited.mp3,0.38,85c7ada259794c103024
+40,Mimi,หัวเราะ,ก้าบ ก้าบ,040_Mimi_laugh.mp3,1.44,9d8256c9bee1a019e700
+41,Mimi,หัวเราะ,เป็ดเดินก้นส่ายไปมา,041_Mimi_laugh.mp3,2.59,3aa59e12a019618fcf1b
+42,Mimi,สงสัย,ขยับด้วย มีใครอยู่ข้างใน,042_Mimi_curious.mp3,1.87,46430cca12552b2ad70a
+43,Mimi,ตื่นเต้น,กบ!,043_Mimi_excited.mp3,0.38,59e5da089d0732c55370
+44,Fufu,สงสัย,ใครแอบอยู่นะ,044_Fufu_curious.mp3,1.12,893f65e6665febb17e66
+45,Fufu,ตื่นเต้น,ปลา!,045_Fufu_excited.mp3,0.78,66b041d0224788bd703a
+46,Fufu,ตื่นเต้น,แพะ!,046_Fufu_excited.mp3,0.54,1a097726a2cad6983745
+47,Fufu,หัวเราะ,แบะ แบะ,047_Fufu_laugh.mp3,1.63,61c7839586b06bc872e0
+48,Fufu,หัวเราะ,แพะมีเขาด้วย,048_Fufu_laugh.mp3,2.02,adae0d3d02075163915c
+49,Toby1x,ตื่นเต้น,ปลา!,049_Toby1x_excited.mp3,0.55,4b08ca237beb00b18c05
+50,Toby1x,หัวเราะ,บุ๋ง บุ๋ง,050_Toby1x_laugh.mp3,2.02,2f1b987fcd3ebf7f6579
+51,Toby1x,หัวเราะ,ปลาพ่นฟองน้ำใส่โทบี้,051_Toby1x_laugh.mp3,2.4,a679a1c23e14b24974b5
+52,Toby1x,สงสัย,สั่นใหญ่เลย ใครเอ่ย,052_Toby1x_curious.mp3,1.68,d2cec891c4b24eb30b24
+53,Toby1x,ตื่นเต้น,แพะ!,053_Toby1x_excited.mp3,0.45,2b7e8e53cc1be9376a85
+54,Bao Bao,ตื่นเต้น,กบ!,054_BaoBao_excited.mp3,0.46,0628e2b68fd81a1a5264
+55,Bao Bao,ตื่นเต้น,แพะ!,055_BaoBao_excited.mp3,0.43,6d97b637b03c640b9138
+56,Bao Bao,ตื่นเต้น,เป็ด!,056_BaoBao_excited.mp3,0.42,984db5e08ebf4fbf046b
+57,Bao Bao,ตื่นเต้น,ปลา!,057_BaoBao_excited.mp3,0.68,29bf77ae4b222105c7b2
+58,Bao Bao,ดีใจ,ตัวนี้ไง แพะ,058_BaoBao_happy.mp3,1.39,1c867fba85b8b82358a2
+59,Bao Bao,ดีใจ,เป็ดร้อง ก้าบ ก้าบ,059_BaoBao_happy.mp3,1.8,6374e0f675b591c100ee
+60,Bao Bao,ดีใจ,กบร้อง อ๊บ อ๊บ,060_BaoBao_happy.mp3,1.54,1de6041da1986b29d974
+61,Bao Bao,ดีใจ,ปลาร้อง บุ๋ง บุ๋ง,061_BaoBao_happy.mp3,1.99,a9caf1ead01de544e7b1
+62,Bao Bao,ดีใจ,แพะร้อง แบะ แบะ,062_BaoBao_happy.mp3,1.9,a25a87d5d068a8eb5007
+63,Kiki,ตื่นเต้น,กบ!,063_Kiki_excited.mp3,0.36,17300b27bb2eb0ff272b
+64,Kiki,ตื่นเต้น,แพะ!,064_Kiki_excited.mp3,0.6,20ae8efb5d0082c9d8e2
+65,Kiki,ตื่นเต้น,เป็ด!,065_Kiki_excited.mp3,0.39,ca7cf297241dfda992ec
+66,Kiki,ตื่นเต้น,ปลา!,066_Kiki_excited.mp3,0.7,d0bf6c8167f3ff86f3a9
+67,Kiki,ดีใจ,ตัวนี้ไง เป็ด,067_Kiki_happy.mp3,1.28,955a9711fcc3174dc3e6
+68,Kiki,ดีใจ,เป็ดร้อง ก้าบ ก้าบ,068_Kiki_happy.mp3,1.66,00b684cc7518bdbcee66
+69,Kiki,ดีใจ,กบร้อง อ๊บ อ๊บ,069_Kiki_happy.mp3,1.44,d73ff711663a37690588
+70,Kiki,ดีใจ,ปลาร้อง บุ๋ง บุ๋ง,070_Kiki_happy.mp3,1.8,9ab712679105813fbd2d
+71,Kiki,ดีใจ,แพะร้อง แบะ แบะ,071_Kiki_happy.mp3,1.7,e6be3da23e137c9f304e
+72,Kiki,หัวเราะ,ไข่ต้องยาวมากๆ เลยค่ะ,072_Kiki_laugh.mp3,2.67,95c797274d1100874601

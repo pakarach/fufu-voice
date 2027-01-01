@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Jungle Sounds,001_MrGeo_happy.mp3,1.29,c0f19791d229f175a38f
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called Jungle Sounds.,003_MrGeo_happy.mp3,1.85,f54bd8daac68826ea3d3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Jungle animals are hiding in the bush. Listen!,005_MrGeo_happy.mp3,2.92,87d95a8f54e848527bb6
+6,Mr. Geo,curious,"Listen! Toot, toot! Who says that?",006_MrGeo_curious.mp3,2.84,3765a10ed11fadae9da3
+7,Mr. Geo,happy,"The elephant says, Toot, toot.",007_MrGeo_happy.mp3,1.93,ad3dbe6898da006b8665
+8,Mr. Geo,kind,"Now you try! Toot, toot!",008_MrGeo_kind.mp3,2.05,a37d410c6f6c15f489bc
+9,Mr. Geo,happy,"Bye-bye, elephant!",009_MrGeo_happy.mp3,1.14,48af61fd4429edd64b04
+10,Mr. Geo,curious,"Listen! Ooh ooh, ah ah! Who says that?",010_MrGeo_curious.mp3,3.01,7bde9eb6f1de6649e3d9
+11,Mr. Geo,happy,"The monkey says, Ooh ooh, ah ah.",011_MrGeo_happy.mp3,2.49,277763938c718172f5bd
+12,Mr. Geo,kind,"Now you try! Ooh ooh, ah ah!",012_MrGeo_kind.mp3,2.6,3bba6460e145dd90bebd
+13,Mr. Geo,happy,"Bye-bye, monkey!",013_MrGeo_happy.mp3,1.1,6d6fefc055486472e4b3
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Roar, roar! Who says that?",015_MrGeo_curious.mp3,3.49,cfb798ec5f832aa1bd26
+16,Mr. Geo,happy,"The tiger says, Roar, roar.",016_MrGeo_happy.mp3,2.6,c84f38980d0c5436336a
+17,Mr. Geo,kind,"Now you try! Roar, roar!",017_MrGeo_kind.mp3,2.74,1ff8188acf03b8e914e8
+18,Mr. Geo,happy,"Bye-bye, tiger!",018_MrGeo_happy.mp3,1.11,bda710d0f8d0cf701988
+19,Mr. Geo,curious,"Listen! Hiss, hiss! Who says that?",019_MrGeo_curious.mp3,3.01,e496b9a226bbb34bdead
+20,Mr. Geo,happy,"The snake says, Hiss, hiss.",020_MrGeo_happy.mp3,2.28,7ff4ebd19607f06b01df
+21,Mr. Geo,kind,"Now you try! Hiss, hiss!",021_MrGeo_kind.mp3,2.28,34e1b0deca621409715c
+22,Mr. Geo,happy,"Bye-bye, snake!",022_MrGeo_happy.mp3,1.08,e7f653acc2d3a5fd6f32
+23,Mr. Geo,curious,"Who says Ooh ooh, ah ah?",023_MrGeo_curious.mp3,1.97,5be2a9908cf3db764d94
+24,Mr. Geo,curious,"Who says Hiss, hiss?",024_MrGeo_curious.mp3,1.46,2f8227aea12184affc13
+25,Mr. Geo,curious,"Who says Toot, toot?",025_MrGeo_curious.mp3,1.58,c29889bbd8c958f4c503
+26,Mr. Geo,curious,"Who says Roar, roar?",026_MrGeo_curious.mp3,1.87,18e9fb90f7986e45bff7
+27,Mr. Geo,curious,Which one is the elephant?,027_MrGeo_curious.mp3,1.39,2d4b3e1679c8f6c1a3b6
+28,Mr. Geo,curious,Which one is the snake?,028_MrGeo_curious.mp3,1.37,9e2eec034d1bc5e64f44
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,proud,I'm a giraffe. What sound do I make?,031_MrGeo_proud.mp3,2.53,895c2294f9f43967e563
+32,Mr. Geo,laugh,"That's right! Hello, and bye-bye!",032_MrGeo_laugh.mp3,3.44,868690b7e68aad8a3af0
+33,Bao Bao,excited,This bush is smiling at Bao Bao!,033_BaoBao_excited.mp3,2.65,67b2899ad66df42a0963
+34,Bao Bao,curious,What was that sound?,034_BaoBao_curious.mp3,1.44,fc94280c0dd254ee07ce
+35,Bao Bao,excited,An elephant!,035_BaoBao_excited.mp3,1.35,b38bdc778017ba4bc0f6
+36,Bao Bao,excited,A monkey!,036_BaoBao_excited.mp3,1.25,d0132b3b6552aa04ed0b
+37,Bao Bao,laugh,"Ooh ooh, ah ah!",037_BaoBao_laugh.mp3,2.36,b12d2d4bc3e7c34b20b0
+38,Bao Bao,laugh,The monkey is waving at us!,038_BaoBao_laugh.mp3,2.98,01dea02e99ce482a0143
+39,Toby1x,excited,An elephant!,039_Toby1x_excited.mp3,1.11,febb56dd57415af1778d
+40,Toby1x,laugh,"Toot, toot!",040_Toby1x_laugh.mp3,1.29,5046c0e5bfc3f9255368
+41,Toby1x,laugh,The elephant's trunk is so long!,041_Toby1x_laugh.mp3,2.88,6c7592a4ce4bb06b4794
+42,Toby1x,curious,It moved! Who's in there?,042_Toby1x_curious.mp3,1.77,8af8282e28b39cacfc03
+43,Toby1x,excited,A monkey!,043_Toby1x_excited.mp3,1.04,fa71b3ba2e57591972cd
+44,Mimi,curious,Who's hiding in there?,044_Mimi_curious.mp3,1.19,831bdf60530c22f788ba
+45,Mimi,excited,A tiger!,045_Mimi_excited.mp3,1.06,bb96183866abbe0edb7f
+46,Mimi,excited,A snake!,046_Mimi_excited.mp3,0.97,64465a611dde0bfde337
+47,Mimi,laugh,"Hiss, hiss!",047_Mimi_laugh.mp3,1.65,dc4ffa52b9f9f53ee506
+48,Mimi,laugh,The snake is curled up like a bun!,048_Mimi_laugh.mp3,2.85,db74872d05c6fbe32637
+49,Fufu,excited,A tiger!,049_Fufu_excited.mp3,1.07,746476837b231253ff86
+50,Fufu,laugh,"Roar, roar!",050_Fufu_laugh.mp3,2.07,7996ce81b8ea56a977e7
+51,Fufu,laugh,"This tiger is kind, not scary!",051_Fufu_laugh.mp3,3.13,7b7037d015a8f6087153
+52,Fufu,curious,It's shaking! Who can it be?,052_Fufu_curious.mp3,2.02,d042e46ef4b17c43faa9
+53,Fufu,excited,A snake!,053_Fufu_excited.mp3,0.96,747828735b26c588b115
+54,Kiki,excited,The monkey!,054_Kiki_excited.mp3,1.18,c68e760be5bb1018cc78
+55,Kiki,excited,The snake!,055_Kiki_excited.mp3,1.04,e08ceb1c234de68efd17
+56,Kiki,excited,The elephant!,056_Kiki_excited.mp3,1.37,45fb66e5d2b6d470d039
+57,Kiki,excited,The tiger!,057_Kiki_excited.mp3,1.08,a01b9e05475d40e88492
+58,Kiki,happy,This one! The snake!,058_Kiki_happy.mp3,1.75,b685a967cbf0b12b2721
+59,Kiki,happy,"The elephant says, Toot, toot.",059_Kiki_happy.mp3,2.2,8e578c0da0428d58e704
+60,Kiki,happy,"The monkey says, Ooh ooh, ah ah.",060_Kiki_happy.mp3,2.38,d598fd6b3ff59e64b999
+61,Kiki,happy,"The tiger says, Roar, roar.",061_Kiki_happy.mp3,2.57,3a3fbd82193caf7803b9
+62,Kiki,happy,"The snake says, Hiss, hiss.",062_Kiki_happy.mp3,2.19,de7e24e022f03f024224
+63,Ollie,excited,The monkey!,063_Ollie_excited.mp3,1.14,cbe1b939ff81278f4cfb
+64,Ollie,excited,The snake!,064_Ollie_excited.mp3,1.07,08f5a40f47bb9b3f25ce
+65,Ollie,excited,The elephant!,065_Ollie_excited.mp3,1.2,f8a0e5610467cfd45cc5
+66,Ollie,excited,The tiger!,066_Ollie_excited.mp3,1.1,d12849189faa4b59a595
+67,Ollie,happy,This one! The elephant!,067_Ollie_happy.mp3,1.99,5f51d1899a9d311a7375
+68,Ollie,happy,"The elephant says, Toot, toot.",068_Ollie_happy.mp3,2.09,3c0e748a0815398ecc08
+69,Ollie,happy,"The monkey says, Ooh ooh, ah ah.",069_Ollie_happy.mp3,2.45,9a572e80afc1af048808
+70,Ollie,happy,"The tiger says, Roar, roar.",070_Ollie_happy.mp3,2.7,438897f8c105eb06fc47
+71,Ollie,happy,"The snake says, Hiss, hiss.",071_Ollie_happy.mp3,2.31,8d00f96b0812942b70bb
+72,Ollie,laugh,"You say, hello children!",072_Ollie_laugh.mp3,2.89,7232689c44ae438ec1e2

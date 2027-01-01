@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Singing Farm,001_MrGeo_happy.mp3,1.42,94843cada2f0e8c7ba22
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called The Singing Farm.,003_MrGeo_happy.mp3,1.95,93844b7c8a1da6616e3a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals are hiding in the hay. Listen and guess!,005_MrGeo_happy.mp3,3.17,bf3d2055a83bc67ab3fa
+6,Mr. Geo,curious,Listen! Cock-a-doodle-doo! Who says that?,006_MrGeo_curious.mp3,3.3,c81dd54505fb111f3b6e
+7,Mr. Geo,happy,"The rooster says, Cock-a-doodle-doo.",007_MrGeo_happy.mp3,2.65,aefb314bdaa9c6c90a0d
+8,Mr. Geo,kind,Now you try! Cock-a-doodle-doo!,008_MrGeo_kind.mp3,2.65,430bbc12bf835073e657
+9,Mr. Geo,happy,"Bye-bye, rooster!",009_MrGeo_happy.mp3,1.13,afa7f97e3d9610da0d81
+10,Mr. Geo,curious,"Listen! Moo, moo! Who says that?",010_MrGeo_curious.mp3,3.25,322d0f0dd362b9169d74
+11,Mr. Geo,happy,"The cow says, Moo, moo.",011_MrGeo_happy.mp3,2.55,f8327afb89d48ea80ce3
+12,Mr. Geo,kind,"Now you try! Moo, moo!",012_MrGeo_kind.mp3,2.71,0092f41270d2e4468b47
+13,Mr. Geo,happy,"Bye-bye, cow!",013_MrGeo_happy.mp3,1.06,57d4bea06b14c6061a0c
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Oink, oink! Who says that?",015_MrGeo_curious.mp3,2.93,5b8858b6b9dc039e130e
+16,Mr. Geo,happy,"The pig says, Oink, oink.",016_MrGeo_happy.mp3,2.15,ce692216c7046031880a
+17,Mr. Geo,kind,"Now you try! Oink, oink!",017_MrGeo_kind.mp3,2.21,3531ba6232cc5525707a
+18,Mr. Geo,happy,"Bye-bye, pig!",018_MrGeo_happy.mp3,1.05,f0c6c19a8f14d752e517
+19,Mr. Geo,curious,"Listen! Baa, baa! Who says that?",019_MrGeo_curious.mp3,3.13,56d471934dc17ad7c4aa
+20,Mr. Geo,happy,"The sheep says, Baa, baa.",020_MrGeo_happy.mp3,2.5,25ca258b828a8b415dc3
+21,Mr. Geo,kind,"Now you try! Baa, baa!",021_MrGeo_kind.mp3,2.65,9ab38940bac68d269eca
+22,Mr. Geo,happy,"Bye-bye, sheep!",022_MrGeo_happy.mp3,0.98,6f26f37c2e38d20d19f7
+23,Mr. Geo,curious,"Who says Moo, moo?",023_MrGeo_curious.mp3,1.7,18092d38955c4412ee21
+24,Mr. Geo,curious,"Who says Baa, baa?",024_MrGeo_curious.mp3,1.62,5e554e31e28f3c0b5e66
+25,Mr. Geo,curious,Who says Cock-a-doodle-doo?,025_MrGeo_curious.mp3,1.83,a470e6d0d86b9fa7a71b
+26,Mr. Geo,curious,"Who says Oink, oink?",026_MrGeo_curious.mp3,1.61,3deea80f8b762a5a7bf4
+27,Mr. Geo,curious,Which one is the rooster?,027_MrGeo_curious.mp3,1.49,a91f19756c481045f179
+28,Mr. Geo,curious,Which one is the sheep?,028_MrGeo_curious.mp3,1.29,6dc6b366900cc2e0df94
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,proud,"I can do it too. Moo, moo!",031_MrGeo_proud.mp3,2.57,5265148ae9aa9663dfcb
+32,Mr. Geo,laugh,"Moo, moo! Bye-bye!",032_MrGeo_laugh.mp3,2.99,881c68d4fe5b14de6e4d
+33,Fufu,excited,"Wow, a farm!",033_Fufu_excited.mp3,1.57,73d3b2d78792cefe7323
+34,Fufu,curious,What was that sound?,034_Fufu_curious.mp3,1.22,6dbc5aafce8e3508fe25
+35,Fufu,excited,A rooster!,035_Fufu_excited.mp3,1.21,45c29f262f90297e14d5
+36,Fufu,excited,A cow!,036_Fufu_excited.mp3,1.0,8e1f908cb482ab0b9e57
+37,Fufu,laugh,"Moo, moo!",037_Fufu_laugh.mp3,1.88,c276c88ecf575f0f9430
+38,Fufu,laugh,A big cow with a big moo!,038_Fufu_laugh.mp3,2.99,688efc000efb36743bd9
+39,Fufu,laugh,Mr. Geo is a cow with a long neck!,039_Fufu_laugh.mp3,3.45,a0771f3dc36d3ab58dd2
+40,Mimi,excited,A rooster!,040_Mimi_excited.mp3,1.13,c8b9add78437f067da6f
+41,Mimi,laugh,Cock-a-doodle-doo!,041_Mimi_laugh.mp3,1.88,79e2bfc71a6b37c220dd
+42,Mimi,sleepy,The rooster wakes up so early. Yawn!,042_Mimi_sleepy.mp3,3.92,4990f9333f751fe4f91e
+43,Mimi,curious,It moved! Who's in there?,043_Mimi_curious.mp3,1.95,51b23fb3eeed99e78a76
+44,Mimi,excited,A cow!,044_Mimi_excited.mp3,1.03,fd7c7da4f7d65fab1b30
+45,Bao Bao,curious,Who's hiding in there?,045_BaoBao_curious.mp3,1.4,673a525b981e41830833
+46,Bao Bao,excited,A pig!,046_BaoBao_excited.mp3,1.06,4b50465ac84937bf45aa
+47,Bao Bao,excited,A sheep!,047_BaoBao_excited.mp3,0.98,156cada6b45b48117126
+48,Bao Bao,laugh,"Baa, baa!",048_BaoBao_laugh.mp3,2.31,a1105681a9eb8cc30f9f
+49,Bao Bao,happy,The sheep is so soft and fluffy!,049_BaoBao_happy.mp3,2.86,bff0b6fbdd037eb5b5e8
+50,Kiki,excited,A pig!,050_Kiki_excited.mp3,0.97,29f2900e8a1667378557
+51,Kiki,laugh,"Oink, oink!",051_Kiki_laugh.mp3,1.66,9d9d8e412b665df0b3df
+52,Kiki,laugh,The pig's nose is so round and cute!,052_Kiki_laugh.mp3,3.49,0b0e704c6a84021ade48
+53,Kiki,curious,It's shaking! Who can it be?,053_Kiki_curious.mp3,2.21,b98fa6d5b2e5534180a9
+54,Kiki,excited,A sheep!,054_Kiki_excited.mp3,0.97,c8bce41623c637be0471
+55,Ollie,excited,The cow!,055_Ollie_excited.mp3,1.12,59396c2da819fdeeb430
+56,Ollie,excited,The sheep!,056_Ollie_excited.mp3,0.93,cbb8df639d60ae8a7027
+57,Ollie,excited,The rooster!,057_Ollie_excited.mp3,1.22,792c94e2c2e5771a949e
+58,Ollie,excited,The pig!,058_Ollie_excited.mp3,1.05,62c7b644ff566ee40132
+59,Ollie,happy,This one! The sheep!,059_Ollie_happy.mp3,1.65,969fab19b4b3ddfbaec7
+60,Ollie,happy,"The rooster says, Cock-a-doodle-doo.",060_Ollie_happy.mp3,2.66,b65d3807d38a96d7707a
+61,Ollie,happy,"The cow says, Moo, moo.",061_Ollie_happy.mp3,2.4,fa5c433d50738a8e28c3
+62,Ollie,happy,"The pig says, Oink, oink.",062_Ollie_happy.mp3,2.15,653903b3d7cae0b8cc25
+63,Ollie,happy,"The sheep says, Baa, baa.",063_Ollie_happy.mp3,2.53,9bead69753fcfce67468
+64,Toby1x,excited,The cow!,064_Toby1x_excited.mp3,0.96,a286c369222914536739
+65,Toby1x,excited,The sheep!,065_Toby1x_excited.mp3,0.83,82603e0740eca73bb49d
+66,Toby1x,excited,The rooster!,066_Toby1x_excited.mp3,1.05,bf3e615a01fc87ae225c
+67,Toby1x,excited,The pig!,067_Toby1x_excited.mp3,0.8,aad0c66abcbef7a317fc
+68,Toby1x,happy,This one! The rooster!,068_Toby1x_happy.mp3,1.66,d415499c66aa9e848a57
+69,Toby1x,happy,"The rooster says, Cock-a-doodle-doo.",069_Toby1x_happy.mp3,2.28,b0d7822cfdf10fb712fb
+70,Toby1x,happy,"The cow says, Moo, moo.",070_Toby1x_happy.mp3,1.88,d40e53f295051d152f6f
+71,Toby1x,happy,"The pig says, Oink, oink.",071_Toby1x_happy.mp3,1.61,f523c1fb5e0c7e97a318
+72,Toby1x,happy,"The sheep says, Baa, baa.",072_Toby1x_happy.mp3,1.97,5d5c2c3e19fc9138e9a7

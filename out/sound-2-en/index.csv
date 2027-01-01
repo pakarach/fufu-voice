@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Who's in the Basket?,001_MrGeo_happy.mp3,1.16,7bea5960e8defb561248
+2,Mr. Geo,happy,"Today, we're learning animal sounds.",002_MrGeo_happy.mp3,2.29,ebc8eddb1378c3644579
+3,Mr. Geo,happy,It's called Who's in the Basket?.,003_MrGeo_happy.mp3,1.82,92e6c04247021b8b2a27
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Little friends are inside. Listen!,005_MrGeo_happy.mp3,2.11,6ebb180acd593f918e81
+6,Mr. Geo,curious,"Listen! Woof, woof! Who says that?",006_MrGeo_curious.mp3,2.81,4ad42a4db5e49561aa93
+7,Mr. Geo,happy,"The dog says, Woof, woof.",007_MrGeo_happy.mp3,2.14,a11b88dfe9efe12196da
+8,Mr. Geo,kind,"Now you try! Woof, woof!",008_MrGeo_kind.mp3,1.93,1ebf2c2daa8d3a97d5e0
+9,Mr. Geo,happy,"Bye-bye, dog!",009_MrGeo_happy.mp3,0.98,b9de90762e056f768a79
+10,Mr. Geo,curious,"Listen! Meow, meow! Who says that?",010_MrGeo_curious.mp3,2.88,64de9d12672a123ade19
+11,Mr. Geo,happy,"The cat says, Meow, meow.",011_MrGeo_happy.mp3,2.35,b2670fead08f8be3b19b
+12,Mr. Geo,kind,"Now you try! Meow, meow!",012_MrGeo_kind.mp3,2.59,d0c8bf569ca0ab96d791
+13,Mr. Geo,happy,"Bye-bye, cat!",013_MrGeo_happy.mp3,0.87,96f667685caae51c457e
+14,Mr. Geo,happy,There are more friends! Let's see.,014_MrGeo_happy.mp3,2.4,c97cb54465da17bb3877
+15,Mr. Geo,curious,"Listen! Tweet, tweet! Who says that?",015_MrGeo_curious.mp3,2.93,5d835e4153e2620a9112
+16,Mr. Geo,happy,"The bird says, Tweet, tweet.",016_MrGeo_happy.mp3,1.79,1868fbd7f9cc735ab74d
+17,Mr. Geo,kind,"Now you try! Tweet, tweet!",017_MrGeo_kind.mp3,2.16,9517488c3031066c4ff4
+18,Mr. Geo,happy,"Bye-bye, bird!",018_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
+19,Mr. Geo,curious,"Listen! Squeak, squeak! Who says that?",019_MrGeo_curious.mp3,2.85,e43128de1e489e4910a1
+20,Mr. Geo,happy,"The mouse says, Squeak, squeak.",020_MrGeo_happy.mp3,2.23,158b38cb1409eb65da08
+21,Mr. Geo,kind,"Now you try! Squeak, squeak!",021_MrGeo_kind.mp3,2.16,92119b34e4b402616e7f
+22,Mr. Geo,happy,"Bye-bye, mouse!",022_MrGeo_happy.mp3,1.08,8eaf1a98755b53e4d256
+23,Mr. Geo,curious,"Who says Meow, meow?",023_MrGeo_curious.mp3,1.83,9c9207300e87661e31bf
+24,Mr. Geo,curious,"Who says Squeak, squeak?",024_MrGeo_curious.mp3,1.57,d041da319c22428f5fc6
+25,Mr. Geo,curious,"Who says Woof, woof?",025_MrGeo_curious.mp3,1.61,dceea68af1f374053dbd
+26,Mr. Geo,curious,"Who says Tweet, tweet?",026_MrGeo_curious.mp3,1.55,5ca1d96e142f3887e8d1
+27,Mr. Geo,curious,Which one is the dog?,027_MrGeo_curious.mp3,1.41,1eb43d00c37b7e4a5567
+28,Mr. Geo,curious,Which one is the mouse?,028_MrGeo_curious.mp3,1.41,2128c62f3d2b08e28162
+29,Mr. Geo,excited,Let's all make the sounds together!,029_MrGeo_excited.mp3,1.92,d2c467a515846c0cff86
+30,Mr. Geo,cheer,Well done! You know every sound!,030_MrGeo_cheer.mp3,2.92,797195591ec497e2ce9c
+31,Mr. Geo,curious,May I get in the basket too?,031_MrGeo_curious.mp3,1.51,f3b614b4b44940865bde
+32,Mr. Geo,laugh,You're right! Bye-bye!,032_MrGeo_laugh.mp3,2.63,c95ea63a1faaf72bf41d
+33,Fufu,excited,There's a big basket at Fufu's house!,033_Fufu_excited.mp3,2.43,8df005118423c6c1d6e3
+34,Fufu,curious,What was that sound?,034_Fufu_curious.mp3,1.22,6dbc5aafce8e3508fe25
+35,Fufu,excited,A dog!,035_Fufu_excited.mp3,1.01,be69d0b1ab826c6316f3
+36,Fufu,laugh,Look at the dog wag its tail!,036_Fufu_laugh.mp3,2.49,74c6bd9e6e47fdf67962
+37,Fufu,excited,A cat!,037_Fufu_excited.mp3,0.91,3084cf1e4624f9daf1a8
+38,Fufu,laugh,"Meow, meow!",038_Fufu_laugh.mp3,2.01,8df35559181bc278ae8b
+39,Bao Bao,excited,A dog!,039_BaoBao_excited.mp3,1.14,f68a3fe5d7d8a7410a9d
+40,Bao Bao,laugh,"Woof, woof!",040_BaoBao_laugh.mp3,1.73,cf1b4bc0e64eedfea50e
+41,Bao Bao,curious,It moved! Who's in there?,041_BaoBao_curious.mp3,2.26,e27b395d9543641fa76d
+42,Bao Bao,excited,A cat!,042_BaoBao_excited.mp3,1.07,b0ca5ea79c07720d33c2
+43,Bao Bao,happy,"A cat, just like Mimi!",043_BaoBao_happy.mp3,2.36,d7f835436639aafec4b6
+44,Ollie,curious,Who's hiding in there?,044_Ollie_curious.mp3,1.23,7fe5ab6d448cd95f6e21
+45,Ollie,excited,A bird!,045_Ollie_excited.mp3,0.99,b16e4ea72ffc1d981616
+46,Ollie,excited,A mouse!,046_Ollie_excited.mp3,0.98,152bda7e923bdb17963c
+47,Ollie,laugh,"Squeak, squeak!",047_Ollie_laugh.mp3,1.86,66969fdf1c763ec34202
+48,Ollie,surprised,"Big ears, just like Ollie!",048_Ollie_surprised.mp3,2.28,e5e26db6182739ab47df
+49,Kiki,excited,A bird!,049_Kiki_excited.mp3,1.05,d9cdb766c5ed1a4ea018
+50,Kiki,laugh,"Tweet, tweet!",050_Kiki_laugh.mp3,1.48,e0960f29070c7f9af4ca
+51,Kiki,excited,The bird can fly!,051_Kiki_excited.mp3,1.75,9c2477196d71341045ce
+52,Kiki,curious,It's shaking! Who can it be?,052_Kiki_curious.mp3,2.21,b98fa6d5b2e5534180a9
+53,Kiki,excited,A mouse!,053_Kiki_excited.mp3,1.04,15775bdac2e1b283ab98
+54,Toby1x,excited,The cat!,054_Toby1x_excited.mp3,0.82,b7cd66da232843abfd0d
+55,Toby1x,excited,The mouse!,055_Toby1x_excited.mp3,0.92,05e79ae5e3cfbfdb293e
+56,Toby1x,excited,The dog!,056_Toby1x_excited.mp3,0.91,295467346c1fc9ef87d6
+57,Toby1x,excited,The bird!,057_Toby1x_excited.mp3,0.87,774f5bb64531ca991c8b
+58,Toby1x,happy,This one! The mouse!,058_Toby1x_happy.mp3,1.52,a626dcccb0e65afad809
+59,Toby1x,happy,"The dog says, Woof, woof.",059_Toby1x_happy.mp3,1.49,ffccea57b195955a812a
+60,Toby1x,happy,"The cat says, Meow, meow.",060_Toby1x_happy.mp3,1.92,332406175dc2b2a4d9e6
+61,Toby1x,happy,"The bird says, Tweet, tweet.",061_Toby1x_happy.mp3,1.59,5f2f02c3c9e1002b4ff7
+62,Toby1x,happy,"The mouse says, Squeak, squeak.",062_Toby1x_happy.mp3,1.92,e1b4b841b99b88310547
+63,Toby1x,laugh,Your neck will stick right out!,063_Toby1x_laugh.mp3,2.34,93aff0712474b88bbb39
+64,Mimi,excited,The cat!,064_Mimi_excited.mp3,0.91,04b7c836ec159669a0ea
+65,Mimi,excited,The mouse!,065_Mimi_excited.mp3,1.0,62b1683169cc0c5b3e27
+66,Mimi,excited,The dog!,066_Mimi_excited.mp3,0.87,7febf19240c6cca4d1b6
+67,Mimi,excited,The bird!,067_Mimi_excited.mp3,0.9,bc9eed02fa6aba716b90
+68,Mimi,happy,This one! The dog!,068_Mimi_happy.mp3,1.61,810868bb8e29efad70cc
+69,Mimi,happy,"The dog says, Woof, woof.",069_Mimi_happy.mp3,1.9,437ce0eeecb072e1f424
+70,Mimi,happy,"The cat says, Meow, meow.",070_Mimi_happy.mp3,2.17,93abaf1ce8ea110c5e18
+71,Mimi,happy,"The bird says, Tweet, tweet.",071_Mimi_happy.mp3,1.91,f917daec5ccc4d88bcbe
+72,Mimi,happy,"The mouse says, Squeak, squeak.",072_Mimi_happy.mp3,2.09,9e8122ecb546110f6437
