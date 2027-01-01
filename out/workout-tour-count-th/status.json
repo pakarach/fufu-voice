@@ -1,8 +1,8 @@
 {
  "project": "workout-tour-count-th",
  "lines": 10,
- "generated": 8,
- "cached": 2,
+ "generated": 0,
+ "cached": 10,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
