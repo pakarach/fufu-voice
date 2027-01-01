@@ -1,0 +1,83 @@
+Mr. Geo
+<curious> What's on Mr. Geo's Head?
+<happy> Good morning, children. What a windy day.
+<curious> Is something wrong?
+<happy> Today we'll learn about trees.
+<curious> What's so funny, Kiki?
+<happy> A tree has roots, and branches, and leaves.
+<curious> Who's seen a leaf up close?
+<surprised> Really? Where?
+<curious> Why does everybody keep looking over my head?
+<happy> Ah, the clouds.
+<curious> What are you whispering about?
+<sad> Am I being boring?
+<sad> Nobody's looked me in the eye all day.
+<curious> Of course. What is it?
+<surprised> Oh! A leaf?
+<laugh> Two of them! How long have they been there?
+<kind> Only a little. And I'm glad you told me kindly.
+<happy> Not at all. Thank you, Ollie.
+<shy> Then I have something to tell you kindly, too.
+<whisper> Kiki, there's rice on your cheek.
+<shy> Since this morning, too.
+<laugh> I thought you'd be embarrassed!
+<whisper> Then let's have a quiet lesson.
+<surprised> Why's that?
+
+Ollie
+<happy> Good morning, Mr. Geo. Um.
+<whisper> It's a leaf. A great big leaf!
+<scared> No, sir!
+<whisper> We don't want to embarrass him.
+<shy> We're looking at one now.
+<scared> Um, around here.
+<whisper> It's windy. It'll blow away by itself.
+<whisper> I'm too shy.
+<curious> How would you want us to tell you?
+<scared> No, no!
+<whisper> Oh no. Now he's sad.
+<neutral> I'll tell him.
+<shy> Mr. Geo, could you bend down, please?
+<whisper> There's a leaf on your horn.
+<happy> You're not mad?
+<curious> How about me? Is there anything on me?
+<whisper> I know. It's asleep.
+
+Kiki
+<whisper> Ollie, look at his horn.
+<scared> Nothing at all!
+<laugh> Pfft!
+<shy> Nothing. I'm just trying to hide a smile.
+<whisper> Shh. Nobody's told him yet.
+<shy> We're looking at one now.
+<surprised> Now there's another one!
+<whisper> Not me. I'll laugh.
+<shy> Since this morning.
+<curious> What is it?
+<surprised> What? Since when?
+<laugh> You didn't tell me, either!
+<happy> Mr. Geo, can we put the leaf back on?
+<laugh> So we can all hide a smile all day!
+
+Mimi
+<happy> I'm here! Good morning. Oh!
+<whisper> Why's there a tree on his head?
+<whisper> Why not?
+<shy> We're looking at one now.
+<scared> The clouds are pretty!
+<whisper> Somebody has to tell him.
+<whisper> If I had a leaf on my head, I'd want to know.
+<kind> Tell me kindly. Softly, with no laughing.
+<sorry> We're sorry. We thought you'd be embarrassed.
+<laugh> You were both so worried!
+<happy> No. Wait. There's a bird on your head.
+
+Fufu
+<happy> Today I learned to tell a friend kindly. If there's something on your face, I'll tell you softly!
+<happy> Let's open Fufu's sticker book!
+<curious> It's green, it grows on a branch, and the wind blows it down. It's a...?
+<neutral> Leaf.
+<curious> I want to laugh, but I cover my mouth. I...?
+<neutral> Hide a smile.
+<curious> My face is dirty. Whisper it, and don't laugh at me. Please...?
+<neutral> Tell me kindly.
