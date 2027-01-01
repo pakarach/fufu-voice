@@ -1,0 +1,90 @@
+Mimi
+<surprised> Mimi's Surprised Face
+<whisper> A party?
+<whisper> Pink? Then it must be for me!
+<excited> They're throwing me a party!
+<scared> Oh, no. I have to look like I don't know!
+<excited> Ollie, perfect! Help me rehearse!
+<proud> My surprised face.
+<proud> Number one. The princess surprise.
+<surprised> Oh, my goodness!
+<proud> Number two. The happy-tears surprise.
+<sad> Boo-hoo! I never knew you all loved me this much!
+<laugh> I'm rehearsing, Ollie.
+<excited> Number three. The fall-right-over surprise!
+<curious> Which one's the best, Ollie?
+<excited> Then I'll go with number two. One more time!
+<excited> Hold on. My tears aren't pretty enough yet.
+<happy> Just walking. I don't know a thing.
+<laugh> You're a terrible fibber, Fufu.
+<curious> He? What do you mean, he?
+<whisper> Here it comes. Tears, get ready.
+<sad> Boo-hoo! I never knew you all loved me...
+<surprised> Ollie?
+<whisper> It's not my party.
+<shy> Um, I'm so happy for him.
+<sad> It's his birthday, and I was with him all morning.
+<sorry> He tried to tell me, and I didn't listen.
+<surprised> You like pink?
+<sad> I never asked, either.
+<sorry> Ollie, I'm sorry.
+<sorry> I thought the party was for me. I didn't think of my friend.
+<shy> I'm so embarrassed.
+<surprised> A present?
+<laugh> Want to see it again?
+<proud> It's Ollie's party, so I'll put on a show!
+<excited> Number three! The fall-right-over surprise!
+<happy> So what does your surprised face look like?
+<kind> Ollie, what did you want to tell me this morning?
+<happy> Thank you for telling me. Happy birthday.
+
+Kiki
+<whisper> Not a word about the party today, okay?
+<whisper> And the present has to be pink.
+<whisper> Fufu, is he here yet?
+<excited> Mimi, perfect! Stand right here!
+<excited> He's coming! One, two, three!
+<excited> Surprise!
+<curious> Mimi, why are you crying before Ollie does?
+<excited> What is it? I want to see, too!
+<curious> That's your normal face.
+
+Fufu
+<whisper> I won't tell anyone. It's a surprise!
+<scared> Oh! Mimi! Um, what are you doing here?
+<scared> I don't know anything, either!
+<whisper> Not yet. Only Mimi.
+<excited> Surprise!
+<happy> Happy birthday, Ollie!
+<happy> Ollie, open your present!
+<laugh> She really fell over!
+<happy> Today I learned to think of your friend. Just stop and ask, how's your day? Then you'll both be happy!
+<happy> Let's open Fufu's sticker book!
+<curious> You do it again and again before the big day. You...?
+<neutral> Rehearse.
+<curious> There's cake, and flags, and lots of friends. It's a...?
+<neutral> Party.
+<curious> You stop and ask, how's your day? That's how you...?
+<neutral> Think of your friend.
+
+Ollie
+<neutral> Hi, Mimi.
+<curious> Rehearse what?
+<curious> You can rehearse being surprised?
+<neutral> That's pretty.
+<scared> Why are you crying?
+<surprised> Yikes! Now I'm the one who's surprised!
+<shy> I don't know. Nobody's ever surprised me.
+<whisper> Um, there's something I want to tell you.
+<sad> Oh. Never mind.
+<surprised> My birthday? You remembered?
+<excited> A pink blanket! My favorite color!
+<shy> I do. Nobody ever asked.
+<curious> Is that why you were rehearsing?
+<laugh> But I got to see all three! It was so much fun!
+<kind> That was my first present of the day.
+<happy> Number three, where you fell over, was the funniest!
+<laugh> Mimi, you're the funniest!
+<happy> Like this.
+<laugh> I'm surprised on the inside!
+<shy> That it's my birthday today.
