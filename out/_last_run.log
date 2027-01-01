@@ -288,8 +288,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
-mirror-fufu-en lines 85 generated 84 errors 0
-mirror-fufu-th lines 85 generated 84 errors 0
+mirror-fufu-en lines 85 generated 0 errors 0
+mirror-fufu-th lines 85 generated 0 errors 0
 missing-piece-en lines 80 generated 0 errors 0
 missing-piece-th lines 80 generated 0 errors 0
 mixed-mail-en lines 84 generated 0 errors 0
@@ -583,10 +583,16 @@ workout-moves-en lines 20 generated 0 errors 0
 workout-moves-th lines 20 generated 0 errors 0
 workout-moves2-en lines 31 generated 0 errors 0
 workout-moves2-th lines 31 generated 0 errors 0
+workout-tour-brazil-en lines 59 generated 59 errors 0
+workout-tour-brazil-th lines 59 generated 59 errors 0
 workout-tour-cards-en lines 6 generated 0 errors 0
 workout-tour-cards-th lines 6 generated 0 errors 0
 workout-tour-england-en lines 59 generated 0 errors 0
 workout-tour-england-th lines 59 generated 0 errors 0
+workout-tour-germany-en lines 60 generated 60 errors 0
+workout-tour-germany-th lines 60 generated 60 errors 0
+workout-tour-italy-en lines 59 generated 59 errors 0
+workout-tour-italy-th lines 59 generated 59 errors 0
 workout-tour-japan-en lines 59 generated 0 errors 0
 workout-tour-japan-th lines 59 generated 0 errors 0
 workout-tour-korea-en lines 60 generated 0 errors 0

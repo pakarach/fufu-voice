@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Stomp like a bear!,001_Fufu_excited.mp3,1.55,1cfa9837354ceba30a15
+2,Fufu,happy,Waddle like a penguin!,002_Fufu_happy.mp3,1.57,749fb6e82739267c5533
+3,Fufu,excited,Swing your trunk!,003_Fufu_excited.mp3,1.12,f8fe36166c1da2d5bf0a
+4,Fufu,excited,Swing like a monkey!,004_Fufu_excited.mp3,1.57,99bcdabe55b5becb43e0
+5,Fufu,happy,Lead the orchestra!,005_Fufu_happy.mp3,1.32,98ee374edaf426cb5188
+6,Fufu,excited,Lift like a crane!,006_Fufu_excited.mp3,1.56,8b474784b23a18c60992
+7,Fufu,excited,Wind up the anchor!,007_Fufu_excited.mp3,1.35,0db01c6e389c851c2069
+8,Fufu,happy,Step like a giant!,008_Fufu_happy.mp3,1.62,86e4b16c2e9f29feeb15
+9,Fufu,excited,Kick like a donkey!,009_Fufu_excited.mp3,1.48,76a67ef93aa9f6afd0ba
+10,Fufu,happy,Stretch like a cat!,010_Fufu_happy.mp3,1.52,a4e320d3bfb36ca96ff2
+11,Fufu,excited,Flap like a rooster!,011_Fufu_excited.mp3,1.44,75679e7f56fd33b8d131
+12,Fufu,happy,Blow the long horn!,012_Fufu_happy.mp3,1.73,37f4058c934b5cbde661
+13,Fufu,happy,Ring the cowbells!,013_Fufu_happy.mp3,1.43,e505b614c9770532fd1f
+14,Fufu,happy,Fly like a swan!,014_Fufu_happy.mp3,1.48,e67e76f7b63429ce9c24
+15,Fufu,excited,Pull the cable car!,015_Fufu_excited.mp3,1.42,eddcdd030f9d2c6a6c6d
+16,Fufu,excited,Slap your knees and feet!,016_Fufu_excited.mp3,1.62,fec709a532fea7bae323
+17,Fufu,happy,Twist like a pretzel!,017_Fufu_happy.mp3,1.4,7f5f4497b592281cdd03
+18,Fufu,happy,Dance with your hoop!,018_Fufu_happy.mp3,1.14,d84f7901abb3b0c40bb4
+19,Fufu,excited,"Today, the Fluffy Gang is taking you to Germany!",019_Fufu_excited.mp3,2.96,6f141da8258d5fcff2c5
+20,Fufu,happy,Let's wave to our friends in Germany. Hallo!,020_Fufu_happy.mp3,2.72,e035856dbf492220af7d
+21,Fufu,excited,"First stop, Berlin! The capital city of Germany.",021_Fufu_excited.mp3,3.65,a07e4944d93852c20233
+22,Fufu,excited,Take the train to Hamburg! A big harbor city.,022_Fufu_excited.mp3,3.0,80f0031491ca3b7236f5
+23,Fufu,excited,Hop on the bus to Bremen! The city of the animal musicians.,023_Fufu_excited.mp3,3.89,69cac1b0eb64f5702529
+24,Fufu,excited,Fly south to Füssen! A fairy-tale town by the Alps.,024_Fufu_excited.mp3,3.75,b238a4e5205e8d0c786d
+25,Fufu,excited,Take the train to Munich! A city of music and pretzels.,025_Fufu_excited.mp3,3.67,1e10ebd9a92cee27355d
+26,Fufu,excited,The Brandenburg Gate has four horses on top! Gallop with me.,026_Fufu_excited.mp3,3.87,7d9937f02f7b33fd212d
+27,Fufu,excited,The Berlin TV Tower is the tallest building in Germany! Grow taller and taller.,027_Fufu_excited.mp3,5.32,32cd049993f0d29c259e
+28,Fufu,happy,The Elephant Gate at Berlin Zoo! Swing your trunk.,028_Fufu_happy.mp3,3.37,dc9fa6ace9064206e93c
+29,Fufu,happy,The Elbphilharmonie is a concert hall with a wavy roof! Lead the orchestra.,029_Fufu_happy.mp3,4.6,ea0fb8ff9be7b3f988a6
+30,Fufu,excited,Speicherstadt has rows of old brick warehouses! Help me pull the rope.,030_Fufu_excited.mp3,4.4,5267c4e142553b1668d5
+31,Fufu,happy,"Miniatur Wunderland is a tiny, tiny world! Step over it like a giant.",031_Fufu_happy.mp3,4.86,71dbeb2181cc0cac32c3
+32,Fufu,happy,"The Town Musicians of Bremen! A donkey, a dog, a cat and a rooster.",032_Fufu_happy.mp3,5.04,4d1f2cd1c04b7d4271da
+33,Fufu,happy,"Bremen Town Hall is over six hundred years old! Squat, then stretch up high.",033_Fufu_happy.mp3,5.43,b4a213c4a430aae58811
+34,Fufu,excited,The Mill on the Wall is a big windmill! Make big arm circles.,034_Fufu_excited.mp3,4.43,659d3513ecb6fb22e3ab
+35,Fufu,happy,Neuschwanstein Castle looks like a fairy tale! Spread your swan wings.,035_Fufu_happy.mp3,4.38,0456ed08cc64c6c36ac6
+36,Fufu,excited,The Tegelberg Cable Car goes up the mountain! Help me pull.,036_Fufu_excited.mp3,3.72,cb281e70b328b83023c7
+37,Fufu,happy,The Lechfall is a wide blue waterfall! Twist with the water.,037_Fufu_happy.mp3,4.03,c3102398c3d73674b864
+38,Fufu,happy,"At Marienplatz, little figures dance in the clock! Dance with your hoop.",038_Fufu_happy.mp3,4.26,de95bd61170110d43c0e
+39,Fufu,happy,Nymphenburg Palace! Spin like a prince or princess.,039_Fufu_happy.mp3,3.65,e93078f9fb44b40b6cb0
+40,Fufu,excited,"The Olympic Park in Munich! Jumping jacks, sports stars.",040_Fufu_excited.mp3,4.15,d1a7c72d31adcb85565a
+41,Fufu,happy,"Look, a friendly Berlin bear!",041_Fufu_happy.mp3,2.23,2e5190b32009d01d767d
+42,Fufu,happy,"Look, cute little penguins!",042_Fufu_happy.mp3,2.02,7f862564148f866f828d
+43,Fufu,happy,So many colorful containers!,043_Fufu_happy.mp3,2.15,95da029b90c7fb2e4e78
+44,Fufu,happy,"Look, a big sailing ship!",044_Fufu_happy.mp3,2.19,7c1600cec18566169ff2
+45,Fufu,happy,"Look, old colorful houses!",045_Fufu_happy.mp3,2.4,4ce5151515fd11105ccd
+46,Fufu,happy,Look at the pretty tulips!,046_Fufu_happy.mp3,1.73,f9d96a0fa5be041c589c
+47,Fufu,happy,Look at the cows with bells!,047_Fufu_happy.mp3,1.92,0d6dcd290a7d2a045d77
+48,Fufu,happy,"Look, white swans!",048_Fufu_happy.mp3,1.97,9f14ab3b9fdeb148edfb
+49,Fufu,happy,Giant pretzels! Yum!,049_Fufu_happy.mp3,2.15,3492785060105a983ebf
+50,Fufu,happy,"Look, gingerbread hearts!",050_Fufu_happy.mp3,1.87,3bc21d5d5e320da359b7
+51,Fufu,excited,Berlin!,051_Fufu_excited.mp3,0.98,d02352d1f12abd4c589f
+52,Fufu,excited,Hamburg!,052_Fufu_excited.mp3,0.96,13adfe92d637217e5a88
+53,Fufu,excited,Bremen!,053_Fufu_excited.mp3,0.91,26d4e5b92f5d0fa2ccae
+54,Fufu,excited,Füssen!,054_Fufu_excited.mp3,0.85,557e2a57cd2f050ccd68
+55,Fufu,excited,Munich!,055_Fufu_excited.mp3,0.85,898d5cff8e92324ffc9e
+56,Fufu,excited,You got the Berlin card!,056_Fufu_excited.mp3,1.66,8a99680d42d2b88c6960
+57,Fufu,excited,You got the Hamburg card!,057_Fufu_excited.mp3,1.82,eade57c89e739ddc5988
+58,Fufu,excited,You got the Bremen card!,058_Fufu_excited.mp3,1.68,fc5f53b9aaf9dd376c1d
+59,Fufu,excited,You got the Füssen card!,059_Fufu_excited.mp3,1.65,027113d0ba15ee78502c
+60,Fufu,excited,You got the Munich card!,060_Fufu_excited.mp3,1.71,02cf4e31065d47c22813
