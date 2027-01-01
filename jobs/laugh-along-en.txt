@@ -1,0 +1,86 @@
+Ollie
+<curious> Ollie Laughs Along
+<surprised> Huh?
+<scared> Everyone is laughing. I'm the only one who doesn't get it.
+<laugh> Ha. Ha. Ha. So funny.
+<shy> Of course. Fish. Tuesday. Ha, ha.
+<sad> I laughed along. But I didn't get it at all.
+<curious> Fish. Piano. Tuesday.
+<curious> Maybe fish do their laundry on Tuesday?
+<sad> That can't be right. Fish don't wear shirts.
+<scared> Nothing! I'm just laughing. Ha, ha!
+<curious> Which part do you like best?
+<neutral> That's my favorite, too.
+<whisper> Mr. Geo, may I ask you something?
+<shy> Kiki's joke. Which part of it is funny?
+<surprised> You don't understand it, either?
+<surprised> So you didn't understand it, either?
+<neutral> And I thought it was only me.
+<neutral> It's all right. I'll tell him.
+<sorry> Kiki, I have something to tell you.
+<sorry> I don't understand the joke. I was just laughing along.
+<kind> Could you explain it to me? I want to laugh for real.
+<laugh> Ha, ha! Thursday!
+<laugh> For real! I understand this one!
+<curious> Is it because fish don't have any fingers?
+<shy> I was scared you'd feel sad.
+<happy> From now on, when I don't understand, I'll ask you to explain.
+<laugh> Ha, ha, ha!
+
+Kiki
+<excited> Everyone! I've got the funniest joke in the world. Listen!
+<proud> Why don't fish play the piano?
+<laugh> Because today is Tuesday! Ha, ha!
+<happy> You like it, too! I'm so happy!
+<excited> You're back! Shall I tell it again? Why don't fish play the piano?
+<surprised> You don't understand it?
+<shy> Explain it? Well, you see, I...
+<sad> I don't understand it, either.
+<sad> Uncle Monkey told it, and everybody laughed so hard. But I forgot the ending.
+<shy> So I put in Tuesday all by myself.
+<surprised> Are you laughing? For real, or are you laughing along?
+<excited> That's it! That's just what Uncle Monkey said!
+<kind> Thank you for telling me, Ollie.
+<happy> Not at all. It got even more fun when you asked.
+<curious> Why not?
+<laugh> Ha, ha, ha!
+
+Bao Bao
+<happy> Tell us! I love jokes.
+<laugh> Ha, ha! Tuesday!
+<happy> What are you doing, Ollie?
+<shy> Oh. Me, too. I'm also laughing. Ha, ha.
+<scared> The... um... the funny part.
+<surprised> What? But I was laughing along with you!
+<shy> Not one bit. I thought I was the only one.
+<scared> So who is going to tell Kiki?
+<shy> And I need to warm up first.
+<curious> And is today really Tuesday?
+<laugh> Ha, ha! No fingers! Now I understand!
+<excited> I have a joke, too! Why don't buns ride bicycles?
+<shy> I don't know. That's as far as I got.
+
+Mr. Geo
+<curious> Hmm. Why not, Kiki?
+<laugh> Ho, ho! Very funny, Kiki!
+<kind> Of course, Ollie. Ask me anything.
+<surprised> Um... which part, you say?
+<shy> For this one, I need a moment to think.
+<whisper> Shh. I saw Bao Bao laughing, so I laughed along.
+<happy> So three of us laughed, and nobody understood a thing.
+<shy> I, um, need to fix my tie.
+<surprised> What? You, too?
+<neutral> Today is Thursday.
+<curious> So what is the real ending? Why don't fish play the piano?
+<laugh> Ho, ho! So do I!
+<laugh> Ha, ha, ha!
+
+Fufu
+<happy> Today I learned about the word explain. If you don't understand, just ask. There's no need to be shy!
+<happy> Let's open Fufu's sticker book!
+<curious> Your friends are laughing, so you laugh, too, even if you don't know why. You...?
+<neutral> Laugh along.
+<curious> First you're puzzled, and then you say, aha! Now you...?
+<neutral> Understand.
+<curious> You tell your friend all about it, until it makes sense. You...?
+<neutral> Explain.

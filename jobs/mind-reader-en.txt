@@ -1,0 +1,84 @@
+Kiki
+<proud> Kiki the Mind Reader
+<proud> Fufu! Mimi! I have a special power. I can read minds!
+<neutral> Hmm. You are thinking about food.
+<proud> It's my special power.
+<neutral> You're thinking, I look so cute today.
+<proud> Ollie is... very, very happy!
+<whisper> It's a secret. I look at the look on your face.
+<whisper> You were licking your lips. And Mimi was looking at herself in the water.
+<curious> What is it? Tell me, too!
+<scared> Um, yes. I knew it already.
+<scared> Very funny. Ha, ha. So very funny.
+<sad> What was it about? I really want to know.
+<curious> What usual place?
+<scared> Oh. Yes. Of course I know.
+<surprised> What important thing?
+<sad> They're all gone. And I don't know anything.
+<curious> Oh, Ollie. You're still here?
+<proud> I know! You want to play in the water.
+<neutral> Then you want to build a sandcastle.
+<curious> Or are you hungry?
+<sad> That's strange. I can't read you at all.
+<surprised> You're not? I got it wrong?
+<sorry> Ollie, I can't really read minds. I was only guessing.
+<kind> So I'll just ask. Ollie, is something wrong?
+<kind> So that's why you're looking at the sea.
+<curious> What would you like me to do?
+<happy> I can do that. I'm great at standing.
+<sorry> I'm sorry. I can't read minds. I only see the look on your face.
+<curious> I'll just ask. What was the important thing?
+<shy> Me?
+<neutral> Wait. I can read the sea's mind. The sea says...
+
+Fufu
+<excited> You can read minds? Read mine!
+<surprised> That's right! How did you know?
+<excited> Ollie! Kiki can read minds!
+<whisper> Kiki, give me a hint. How do you read minds?
+<laugh> Oh! That's so clever!
+<laugh> Ha, ha! Really? Then what happened?
+<happy> Isn't it funny, Kiki?
+<happy> And don't forget the important thing, Kiki!
+<happy> Just read my mind! Bye!
+<laugh> I knew it! You forgot the important thing, too, didn't you?
+<happy> It was you, Kiki!
+<kind> Then let's all look at the sea together.
+<laugh> Kiki!
+<happy> Today I learned to just ask. If you want to know how your friend feels, ask your friend!
+<happy> Let's open Fufu's sticker book!
+<curious> You know what your friend is thinking before they say a word. You can...?
+<neutral> Read minds.
+<curious> A smile, a frown, a big surprise. Your friends can see it. It's the...?
+<neutral> Look on your face.
+<curious> You want to know, so you don't guess. You...?
+<neutral> Just ask.
+
+Mimi
+<excited> Me next! What am I thinking about?
+<surprised> Wow! Right again!
+<excited> Fufu, come here! I have a story. It's so funny!
+<happy> I don't need to. You can read my mind!
+<happy> Kiki, we'll meet you at the usual place!
+<laugh> Oh, come on. You know!
+<curious> Kiki, why didn't you come? We waited and waited!
+<kind> And Ollie, is everything all right?
+<laugh> Kiki!
+
+Ollie
+<happy> Hi, everyone. What are you doing?
+<shy> Oh. Um... I guess so.
+<neutral> Mm-hmm. I'm looking at the sea.
+<neutral> No, not really.
+<neutral> No, not that.
+<sad> No, not that, either.
+<sad> It's all right, Kiki. You said I was very happy.
+<sad> So I didn't want to say that I'm not.
+<surprised> Oh. Really?
+<sad> I miss my mom.
+<sad> She went to see my grandma on that island. She'll be back tomorrow.
+<shy> When I look, it feels like she's a little closer.
+<happy> Just stand here and look at the sea with me.
+<kind> I'm so glad you asked.
+<happy> I miss my mom. But I feel better now.
+<laugh> Kiki!
