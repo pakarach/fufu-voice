@@ -1,0 +1,83 @@
+Mimi
+<sad> Only One in the Audience
+<excited> Today is my big show! The seats will all be full.
+<curious> One, two, three, four, five seats. I made room for five.
+<happy> Please sit down. The others will be here soon.
+<curious> Let's wait a little more. Someone else might come.
+<sad> Nobody else is coming.
+<sad> Fufu, there's only one person in the audience.
+<sad> But I practiced for a big crowd. One is not the same.
+<shy> One person clapping is so quiet.
+<sad> I'll just do a tiny dance today.
+<neutral> One spin. The end.
+<neutral> That's it. Thank you for coming.
+<surprised> You liked it? But that was nothing.
+<surprised> Seven days?
+<sorry> Oh, Fufu. I did something not very nice.
+<sad> I was busy counting the empty seats.
+<sorry> I forgot to look at the one that wasn't empty.
+<excited> Bao Bao! Please don't go yet.
+<happy> That was only practice. The real show starts right now.
+<proud> This one is for the front row, seat number one. I'll give it my all!
+<excited> Number one. The flying butterfly!
+<excited> Number two. The ocean wave!
+<excited> And the last one. Three shooting star spins!
+<laugh> Just one person clapping, and it sounds like a full house!
+<curious> Why is this more fun than a big crowd?
+<happy> That's okay. I already had the best audience today.
+<kind> Bao Bao! Front row, seat number one.
+<kind> Just being here to watch helped me so much.
+<excited> Then let's have a special show! But with a new star.
+<happy> Bao Bao, come up on stage. I'll be your audience.
+<kind> That's okay. I'll be right here in the front row.
+<cheer> You're the best in the whole world!
+
+Fufu
+<happy> I'm doing the stage lights. All set!
+<neutral> It's time, Mimi.
+<curious> Well, that's an audience.
+<curious> How come?
+<excited> Lights on!
+<curious> What did you do?
+<happy> It's not too late. The lights are still on.
+<proud> And now, please welcome Mimi, the dancing star!
+<happy> That's because Bao Bao is giving it his all, too.
+<laugh> Give him a great big hand!
+<happy> Today I learned to give it your all. Even if only one friend is watching, that friend is special!
+<happy> Let's open Fufu's sticker book!
+<curious> They sit and watch the show, and then they clap. They're the...?
+<neutral> Audience.
+<curious> These seats are the closest to the stage. They're the...?
+<neutral> Front row.
+<curious> You try your very best, and you don't hold anything back. You...?
+<neutral> Give it your all.
+
+Bao Bao
+<happy> I'm here! I'm the first one.
+<excited> I want the front row, please.
+<happy> I can wait.
+<curious> That's it?
+<happy> That was so pretty! I loved the spin.
+<shy> I waited seven whole days to see it. I counted every night.
+<kind> I even wore my new apron, because it's a special day.
+<curious> I'm not going anywhere. I'm just enjoying the happy feeling.
+<excited> Yay! My paws are ready to clap.
+<surprised> Wow! Just like a real butterfly!
+<laugh> I'm swaying, too!
+<cheer> You're the best in the whole world!
+<kind> Because you were really dancing for me.
+<shy> I was only sitting here.
+<scared> Me? But I can't dance.
+<shy> Okay. Number one. The rolling panda.
+
+Toby1x
+<scared> I'm here, I'm here! Is it over?
+<sad> I wanted to see it, too. Aw.
+
+Kiki
+<scared> We mixed up the time! We thought it was this afternoon.
+<curious> Who?
+<curious> Who's the star?
+
+Ollie
+<sorry> I went to the wrong side of town. I'm sorry, Mimi.

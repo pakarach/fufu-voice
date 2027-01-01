@@ -1,0 +1,76 @@
+Ollie
+<sad> Ollie's Teddy Is Sick
+<shy> Hello, Doctor. I brought my teddy to see you.
+<sad> He has a tummy ache. He's had it since this morning.
+<scared> Doctor, does a check-up hurt?
+<shy> Um, yes. He has a very loud tummy.
+<shy> Six buns, and then two cups of ice cream.
+<scared> Um, he's a very good eater.
+<shy> He says, just a little.
+<sad> He's scared you'll be mad because he ate too much.
+<sad> And he's scared that if he's really sick, he can't play with his friends.
+<shy> Doctor, the teddy wants me to tell you something.
+<sad> The one with the tummy ache is me.
+<scared> Can my teddy sit next to me?
+<surprised> You're right. It just tickles a little.
+<happy> Okay. I feel lighter now that I told you.
+<shy> Excuse me. Both, I think.
+<happy> It gets better so much faster with friends.
+
+Kiki
+<happy> Doctor Kiki is open! Who's not feeling well?
+<curious> What's wrong with your teddy?
+<proud> Don't worry. Doctor Kiki will give him a check-up.
+<kind> Not at all. I just listen to his tummy, very gently.
+<curious> Let me listen. Hmm...
+<surprised> It's very, very quiet.
+<curious> Was that the teddy's tummy? That was a big growl.
+<curious> What did he eat?
+<whisper> Fufu, come here a second.
+<whisper> I don't think the teddy is our patient.
+<curious> Maybe he's scared of doctors.
+<proud> Doctor Kiki can be very scary, you know.
+<kind> I have an idea. Let's ask the teddy.
+<kind> Teddy, are you scared of the doctor?
+<kind> What are you scared of?
+<kind> Doctors are for helping, not for getting mad.
+<kind> But if you don't tell the doctor, the doctor can't help.
+<curious> What is it?
+<happy> Then the real patient can sit right here.
+<kind> Of course. He can be your family.
+<curious> Here's your check-up. See? It doesn't hurt.
+<laugh> Is that from telling us, or from the burp?
+<happy> Next patient, please!
+<laugh> Mr. Geo, you can just tell the doctor!
+
+Fufu
+<happy> I'm the helper. First patient, please!
+<sad> Oh, poor little guy.
+<curious> Do you hear anything, Doctor?
+<surprised> I heard something! It was loud!
+<curious> That's funny. It came from behind the teddy.
+<surprised> Six buns? But he's so tiny!
+<whisper> Me neither. Ollie keeps holding his tummy.
+<curious> Then why doesn't he just tell us?
+<surprised> But you're the doctor!
+<laugh> No, you can't!
+<kind> Teddy, the doctor won't be mad.
+<kind> Ollie, that was so brave.
+<happy> Mr. Geo, Ollie ate too much.
+<happy> Let's take a slow walk together.
+<laugh> Glasses don't have a neck, Mr. Geo!
+<happy> Today I learned to tell the doctor. If something hurts, tell a grown-up. They want to help you!
+<happy> Let's open Fufu's sticker book!
+<curious> You don't feel well, so you go to see the doctor. You're the...?
+<neutral> Patient.
+<curious> The doctor listens and looks to see how you are. It's a...?
+<neutral> Check-up.
+<curious> Your tummy hurts. Don't keep it a secret. You should...?
+<neutral> Tell the doctor.
+
+Mr. Geo
+<kind> I heard that tummy all the way from the classroom.
+<kind> Thank you for telling us, Ollie. Take a slow walk, have a rest, and it should feel better.
+<neutral> If it still hurts, tell a grown-up again, okay?
+<shy> Um, I brought my glasses. My glasses have a sore neck.
+<laugh> It's me, Doctor! I have a sore neck!

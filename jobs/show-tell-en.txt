@@ -1,0 +1,79 @@
+Bao Bao
+<sad> Bao Bao's Empty Paws
+<scared> I... um, I...
+<sad> I forgot. All I have is empty paws.
+<sad> I put it right by the door, but I was in a hurry.
+<curious> A pencil? No. A chair? No.
+<sad> Thanks. But that's your treasure, not mine.
+<curious> Toby let me borrow his ball. Mimi came to sit with me.
+<surprised> Oh! I've got it!
+<excited> My treasure has been in this room the whole time!
+<happy> It's too big to carry.
+<happy> Bigger. And it has a tail.
+<laugh> No, but it's just as loud.
+<proud> Let me introduce my treasure number one. Toby!
+<happy> Toby always comes bouncing back to me, just like his ball.
+<kind> When I'm slow, he runs ahead, and then he runs back to get me.
+<proud> My treasure number two. Mimi.
+<kind> You always save me the spot next to you.
+<happy> You can't carry friends. But they can walk here all by themselves!
+<curious> But who's going to introduce Mr. Geo?
+<happy> Yes, we do!
+<whisper> He's touched.
+<happy> Fufu! Thank you!
+<shy> It's a picture of all of us.
+<laugh> I forgot the box. But I didn't forget my friends.
+<kind> Of course! Let me introduce the friend who always comes running to help. Fufu!
+
+Mr. Geo
+<happy> It's show-and-tell day! Who wants to share a treasure?
+<curious> Why do you love it so much?
+<kind> That's lovely. Who's next?
+<happy> What about you, Bao Bao? What did you bring?
+<kind> That's all right. Take your time.
+<curious> You do?
+<happy> That is the best show-and-tell I've ever seen.
+<shy> Me? Oh, you don't have to.
+<sad> I... I have something in my eye.
+
+Toby1x
+<excited> Me first! This is my number one ball!
+<happy> Because it always bounces right back to me.
+<surprised> Wow! It still looks brand new.
+<surprised> You forgot?
+<kind> Do you want to borrow my ball?
+<sad> That's true.
+<excited> I'll sit with you, too!
+<curious> Where? I don't see it.
+<excited> A tail? Is it a dinosaur?
+<surprised> What? Me?
+<shy> I didn't know you noticed.
+<excited> Can I go again? I want to introduce Bao Bao!
+<happy> This is Bao Bao. He's super calm, and he shares his snack with me every day.
+<happy> Yes, we do!
+<happy> And he always bends down to listen to us.
+<curious> What's inside?
+
+Mimi
+<happy> Me! This is the bow Mommy gave me on my first day of school.
+<curious> Is there anything in here that you love?
+<kind> I'll sit with you while you think.
+<curious> Is it bigger than a table?
+<surprised> Me, too?
+<shy> That's because I like sitting next to you.
+<happy> And I'll introduce Toby. He makes me laugh till I forget I'm sad.
+<happy> Yes, we do!
+<proud> This is Mr. Geo. He has the longest neck and the kindest heart.
+<surprised> So your treasure was us all along!
+
+Fufu
+<excited> Bao Bao! You left this box by the door. I ran all the way here!
+<curious> Am I in the picture, too?
+<happy> Today I learned to introduce a friend. Tell everyone something good about them, and watch them smile!
+<happy> Let's open Fufu's sticker book!
+<curious> You keep it safe, because you love it so much. It's your...?
+<neutral> Treasure.
+<curious> You open your paws, and there's nothing in them at all. You have...?
+<neutral> Empty paws.
+<curious> You say, this is my friend, and here's what I like about them. You...?
+<neutral> Introduce.

@@ -1,0 +1,77 @@
+Toby1x
+<sad> One Minute Too Late
+<scared> Hurry! The train is leaving!
+<sad> And there it goes.
+<angry> Aw! If we didn't stop for your bow, we'd be on it!
+<curious> When does the next one come?
+<sad> Ugh! That's forever. I can't wait that long.
+<sad> Is it here yet?
+<sad> What about now?
+<sad> Now?
+<angry> This whole day is ruined. I wanted to get to the mountain fast.
+<neutral> That's no fun. It's just a flower.
+<curious> Wait, where? Let me see the bee's bottom!
+<laugh> It is round! And it's dancing!
+<excited> Wiggle left, wiggle right. Bzzz!
+<excited> Me first! One, two, three, four!
+<surprised> You missed it, Uncle Monkey?
+<curious> How is waiting fun?
+<surprised> I was so mad at the train, I almost missed the bee dance!
+<sorry> Mimi, Bao Bao, I wasn't nice before. I'm sorry.
+<surprised> Already? That was so fast!
+<sad> But I didn't get to hop on every square yet.
+<curious> Why?
+<excited> Now you do! You have three of us!
+<laugh> We all missed it! That's the best!
+<happy> On the way home, can we miss the train again?
+
+Mimi
+<scared> I'm running as fast as I can!
+<sad> We missed the train by just one minute.
+<angry> If you didn't forget your hat, we'd be on it, too!
+<neutral> Not for a while. Not till the long hand points up.
+<neutral> No.
+<neutral> Still no.
+<happy> How sweet! It's so tiny.
+<excited> Let's dance like the bee!
+<happy> The floor has squares, too. We can hop on them!
+<surprised> Every day?
+<happy> Or the flower. Or the bee.
+<kind> Me, too. I'm sorry.
+<laugh> Who said it would take forever?
+<surprised> Fufu! We thought you were on the first train.
+
+Bao Bao
+<sad> My legs are short! Wait for me!
+<sorry> If I didn't stop for a snack, we'd be on it.
+<sad> So, I guess it was all of us.
+<laugh> Toby, that was only three ticks.
+<curious> Oh, look. There's a flower growing in the crack.
+<happy> There's a bee on it. Its bottom is round like mine!
+<happy> I don't even need to practice!
+<happy> That's right. If we caught the train, we'd never have met you.
+<happy> I forgive everybody. Even me!
+<curious> Uncle Monkey, are you coming with us?
+<happy> Bye-bye, flower. Bye-bye, bee.
+
+Uncle Monkey
+<kind> Well, well. Did you miss the train, too?
+<laugh> I miss it every single day!
+<happy> Well, it's so much fun while you wait.
+<kind> I watch the clouds, and I talk to people. And today, I met you three.
+<happy> Listen. Here comes the next one.
+<shy> Me? I usually just sit and watch it go.
+<shy> Well, I have nobody to go with.
+<happy> Then today, I won't miss the train!
+
+Fufu
+<happy> Everyone! I'm up here! Come on!
+<laugh> I overslept! I missed the first one, too!
+<happy> Today I learned about while you wait. When you have to wait, look around. Something fun is hiding there!
+<happy> Let's open Fufu's sticker book!
+<curious> You get to the station, but the train is already gone. You...?
+<neutral> Miss the train.
+<curious> The first train is gone. That's okay. You can take...?
+<neutral> The next one.
+<curious> It isn't time yet, so you look at the clouds and play a little...?
+<neutral> While you wait.

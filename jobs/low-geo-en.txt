@@ -1,0 +1,73 @@
+Mr. Geo
+<sad> Mr. Geo Wants to Be Short
+<excited> That looks fun! Let me try.
+<happy> Here I go! I duck down, and then...
+<surprised> Oops! My neck is in, but the rest of me isn't.
+<sad> I don't think tunnels are for me.
+<happy> All right. I'll hide behind this bush.
+<shy> Oh. How about now?
+<sad> Oh, I wish I were short.
+<sad> When you're short, you get to play everything. I just stand and watch.
+<curious> You want to be tall?
+<curious> How do we do that?
+<happy> Like this?
+<laugh> Hello, Mr. Toby!
+<sad> Ooh. My knees are getting tired.
+<curious> Which way did it go?
+<neutral> Then let me stand up tall for a moment.
+<surprised> I see it! It's over there, on the hill with the yellow flowers.
+<happy> I forgot that being tall can help my friends.
+<shy> Just the way I am. You know, I'm starting to like it, too.
+<kind> Very good. Without your fast legs, the kite wouldn't be back.
+<sad> But I still want to play tunnel.
+<curious> Me? The tunnel?
+<laugh> I'm playing! I'm playing with everybody at the same time!
+
+Toby1x
+<excited> Mr. Geo, come play tunnel with us!
+<excited> I'm right behind you! Zoom!
+<curious> How about hide-and-seek?
+<laugh> Now we can see your horns!
+<sad> But I want to be tall like you!
+<sad> I jump and jump, but I can never reach the apples.
+<proud> I'm tall now! Hello, little Geo.
+<sad> My toes are tired, too. Being tall is hard!
+<sad> I'm on my tiptoes, and I still can't see.
+<excited> I'll go get it! I'm fast!
+<happy> What about me? Am I good just the way I am?
+<excited> The tallest tunnel in the world! Zoom!
+
+Kiki
+<happy> You go in here, and come out there. It's easy!
+<excited> Me first! Zoom!
+<laugh> Your face is over here, and your bottom is still over there!
+<laugh> Mr. Geo, we can see your head!
+<surprised> You want to be short?
+<excited> Then today, Mr. Geo is the short one, and Toby is the tall one!
+<proud> You bend your knees, and Toby walks on tiptoe.
+<laugh> You look so funny! You walk like a duck!
+<curious> I can't see it, either. The grass is in the way.
+<happy> Your neck is just like a lookout tower!
+<kind> If you were short, nobody would have seen that kite.
+<excited> I know! You can be the tunnel!
+<happy> You stand with your feet apart, and we go through!
+
+Bao Bao
+<sad> Mr. Geo, please help! I can't find my kite!
+<sad> I don't know. The wind took it far away, and I can't see it.
+<surprised> Wow! You can see that far away!
+<happy> I've got my kite back! Thanks, Toby. Thank you, Mr. Geo.
+<kind> I like you just the way you are.
+<happy> I went through, and I didn't even have to duck down!
+
+Fufu
+<excited> A new tunnel? I want to play!
+<laugh> This tunnel can laugh!
+<happy> Today I learned to like you just the way you are. Tall or short, everybody has something they're great at!
+<happy> Let's open Fufu's sticker book!
+<curious> The branch is very low. To get under it, you have to...?
+<neutral> Duck down.
+<curious> You stand up high, and you can see all the way to the mountains. You can...?
+<neutral> See far away.
+<curious> You don't have to be like anyone else. Your friends love you...?
+<neutral> Just the way you are.
