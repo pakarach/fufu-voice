@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,proud,Bao Bao's Secret Recipe,,0,8f7769e3bee77d5e8a48
+2,Bao Bao,happy,Sure. I made lots.,,0,f4de37d87f16c928d7d7
+3,Bao Bao,proud,That's a secret recipe.,,0,db48fc8a7293d39a1272
+4,Bao Bao,shy,I can't tell you.,,0,1259db6953b6a20191ee
+5,Bao Bao,whisper,"The truth is, I don't remember.",,0,a42b57dba426e9436288
+6,Bao Bao,scared,Right now?,,0,7521da1398834ed7e015
+7,Bao Bao,neutral,"Um, well. One pot of water.",,0,45ede9928ea53f39b71f
+8,Bao Bao,curious,Carrots. As many as want to jump in.,,0,f50c6c915a268bc79424
+9,Bao Bao,neutral,Three today.,,0,9e7635bcd3c01ca440fa
+10,Bao Bao,happy,And then a pinch of salt.,,0,81b4d1861d1dbd6036bc
+11,Bao Bao,scared,Mine. I think.,,0,f30234caa647b381a16f
+12,Bao Bao,sad,I don't know.,,0,7de0367880db56eb144d
+13,Bao Bao,sad,No. I really don't know.,,0,e675168626340a72f2d9
+14,Bao Bao,sorry,I called it a secret because I was embarrassed.,,0,911a3136cb357cebbde9
+15,Bao Bao,curious,"I thought, Fufu's coming today.",,0,504831244e37819f79e7
+16,Bao Bao,neutral,"He doesn't like onions, so I cut them tiny.",,0,fb93587e219a74447a6c
+17,Bao Bao,neutral,"Kiki likes sweet things, so I put in corn.",,0,76a461ee738af3613b6d
+18,Bao Bao,neutral,Then I stirred it slowly and waited for my friends.,,0,deb4e71c71814c45e2ed
+19,Bao Bao,shy,"I was so nervous, I didn't think about anybody.",,0,97fcbc1ad435b5aa03be
+20,Bao Bao,surprised,What is?,,0,4c8ac6b75025ed33877c
+21,Bao Bao,excited,Then I'll make another pot!,,0,9b6f2250f88ec271d6c2
+22,Bao Bao,happy,Teeny tiny onions for Fufu.,,0,8569c62ea80a6876b07f
+23,Bao Bao,happy,Lots of corn for Kiki.,,0,9e035042e543a6ed0959
+24,Bao Bao,curious,Me?,,0,9984093fa0f0421e5e7c
+25,Bao Bao,shy,I never put in anything for me.,,0,c5cc0979ba416f9fc232
+26,Bao Bao,surprised,And a pinch of salt. It smells so good.,,0,cafb259c75ce3da2b958
+27,Bao Bao,happy,That's because all three of us made it.,,0,cc4e0c9c7f1a750468ee
+28,Bao Bao,laugh,I'm great at step two!,,0,364cac7f786b198d4806
+29,Bao Bao,happy,I already finished it.,,0,0d10eec102dc1d706f3d
+30,Bao Bao,proud,Now that's a real secret!,,0,f3a7f64314d340f2eeff
+31,Fufu,excited,Your soup is the best ever!,,0,760792365039a6ed1d18
+32,Fufu,excited,Ooh! A secret!,,0,2e5555cbd06fbb33449b
+33,Fufu,whisper,It must be really secret.,,0,a95cc0b68d9345607031
+34,Fufu,happy,I'll write everything down.,,0,b87285a91001dec91684
+35,Fufu,neutral,One pot of water.,,0,f41de06c1a3a3b673759
+36,Fufu,curious,Is it done? Can we taste it?,,0,379e21edcc0ac07ce9e2
+37,Fufu,curious,What's missing?,,0,1fc991fd7c1c243bb8a7
+38,Fufu,kind,You don't have to be embarrassed.,,0,8926e572cb2e2eaf0ae2
+39,Fufu,excited,Let's think. What did you do this morning?,,0,1fdda04b86a087c44031
+40,Fufu,surprised,There were onions in it?,,0,3452b33d1b8264ae2a17
+41,Fufu,happy,And what about this pot?,,0,8b423c5ca03b1299f62e
+42,Fufu,excited,"Then I'll do it! Mushrooms, your favorite!",,0,43912196c8a93a2a4666
+43,Fufu,excited,Let's all taste it together!,,0,5e448d9f3338fd21af57
+44,Fufu,proud,I wrote down the recipe.,,0,a1a31dd6b4908cd5949f
+45,Fufu,happy,"Step one, think of your friends. Step two, get hungry.",,0,2024fb4de2279784177c
+46,Fufu,surprised,When did you do that?,,0,da3a2c81d1514435c064
+47,Fufu,happy,"Today I learned that things made with care are the best. Think of your friends, and the soup tastes better!",,0,d3a6aa5fd45ca0ab0ecc
+48,Fufu,happy,Let's open Fufu's sticker book!,048_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+49,Fufu,curious,Only the cook knows how to make it. Shh! It's a...?,,0,da115f5dff11ae2bab7f
+50,Fufu,neutral,Secret recipe.,,0,c02876473a12cab52e68
+51,Fufu,curious,Just a tiny bit of salt between my fingers. That's...?,,0,0d9fb12bd07a3ac2dc4f
+52,Fufu,neutral,A pinch.,,0,a344e0d7931d2a90ca3b
+53,Fufu,curious,"No rushing, and thinking of you at every step. It's...?",,0,3b7789dabeab9075dcb1
+54,Fufu,neutral,Made with care.,,0,1b6b27b63d9b0f7aeaab
+55,Kiki,excited,Can I have another bowl?,,0,0c5dfed6cd266d6210b2
+56,Kiki,curious,What did you put in it?,,0,59f830fe6592b5337095
+57,Kiki,excited,"Tell me! Please, please, please!",,0,6c191b6406850ce8c255
+58,Kiki,whisper,"Fufu, let's find out.",,0,d6aea746f19429fe80c5
+59,Kiki,excited,"Bao Bao, make another pot for us!",,0,eab5671b1e99cddee49f
+60,Kiki,curious,And how many want to jump in?,,0,c5fc12d664ca7dd88099
+61,Kiki,curious,Whose pinch? Ollie's or mine?,,0,7f8dedc8cbd69db06e65
+62,Kiki,surprised,Huh? It isn't the same.,,0,af151390a8b887b93422
+63,Kiki,curious,Are you keeping it from us on purpose?,,0,6187647633ffb6ebecf5
+64,Kiki,kind,I forget way more than that.,,0,cd2d1edfcba66b9fd472
+65,Kiki,surprised,For me?,,0,a8afcf29819738732810
+66,Kiki,excited,We found it! That's the secret!,,0,3b5c666cf2194b30fa15
+67,Kiki,happy,"It's made with care, for your friends.",,0,a5b1406396ef84dfb491
+68,Kiki,excited,And what about you?,,0,fc3e21fd9a0c79f37822
+69,Kiki,happy,I'll stir. Nice and slow.,,0,988ca1f5014c3c107353
+70,Kiki,surprised,Mmm! It's even better than the first pot!,,0,5a0aa93d0b956b8feec1
+71,Kiki,curious,Let me hear it.,,0,be119c8f6258ed4da328
+72,Kiki,curious,So who's going to eat the second pot?,,0,580889a0970d5aa1c89b
+73,Kiki,surprised,When did you do that?,,0,9c7d345604538a1bc733

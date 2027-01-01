@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,curious,What's on Mr. Geo's Head?,,0,edc911f04837a9197207
+2,Mr. Geo,happy,"Good morning, children. What a windy day.",,0,0fb46bad0d79b81b11b7
+3,Mr. Geo,curious,Is something wrong?,,0,af576ea0a7e09e33a21d
+4,Mr. Geo,happy,Today we'll learn about trees.,,0,33b90b75b33d1361614e
+5,Mr. Geo,curious,"What's so funny, Kiki?",,0,14e3139ecb12016a6d90
+6,Mr. Geo,happy,"A tree has roots, and branches, and leaves.",,0,6cde3f723ef95c1b0fa2
+7,Mr. Geo,curious,Who's seen a leaf up close?,,0,17e47a854e7048989db1
+8,Mr. Geo,surprised,Really? Where?,,0,bf8e3facaf868678dc97
+9,Mr. Geo,curious,Why does everybody keep looking over my head?,,0,77622fdacded37f0521f
+10,Mr. Geo,happy,"Ah, the clouds.",,0,f7bb5a25b84a29e6da1e
+11,Mr. Geo,curious,What are you whispering about?,,0,811217ac038b3faa3079
+12,Mr. Geo,sad,Am I being boring?,,0,6fe42473d4c6d91ad576
+13,Mr. Geo,sad,Nobody's looked me in the eye all day.,,0,d52ca79f3cb00412bd64
+14,Mr. Geo,curious,Of course. What is it?,,0,b871dae1564980bfcd8d
+15,Mr. Geo,surprised,Oh! A leaf?,,0,8025ce165653810910ab
+16,Mr. Geo,laugh,Two of them! How long have they been there?,,0,9c9dddf0d7d6576e1f7d
+17,Mr. Geo,kind,Only a little. And I'm glad you told me kindly.,,0,36f1deb411f924428283
+18,Mr. Geo,happy,"Not at all. Thank you, Ollie.",,0,7834a24fb145b4b7021e
+19,Mr. Geo,shy,"Then I have something to tell you kindly, too.",,0,f0d0762ca63fea631b33
+20,Mr. Geo,whisper,"Kiki, there's rice on your cheek.",,0,220cf61118594573b84c
+21,Mr. Geo,shy,"Since this morning, too.",,0,5610dee4085dd003d5d9
+22,Mr. Geo,laugh,I thought you'd be embarrassed!,,0,0576806e3acf8b53f293
+23,Mr. Geo,whisper,Then let's have a quiet lesson.,,0,0472fe30a1f61f3c3967
+24,Mr. Geo,surprised,Why's that?,,0,552b1e1a4b08d6d7fd3a
+25,Ollie,happy,"Good morning, Mr. Geo. Um.",,0,0d5eb33742cfa48aafd0
+26,Ollie,whisper,It's a leaf. A great big leaf!,,0,df3a80adc849720ecb87
+27,Ollie,scared,"No, sir!",,0,5c0a2d1750b4ff8de81b
+28,Ollie,whisper,We don't want to embarrass him.,,0,33a24a9b6d76ae6b6fff
+29,Ollie,shy,We're looking at one now.,,0,5bc5727181e914d8a7a2
+30,Ollie,scared,"Um, around here.",,0,e64f01eee80697081eba
+31,Ollie,whisper,It's windy. It'll blow away by itself.,,0,cefcbe6df8d6900a9447
+32,Ollie,whisper,I'm too shy.,,0,845d3998c6613a3fde4b
+33,Ollie,curious,How would you want us to tell you?,,0,5a177a7715a0b153b65e
+34,Ollie,scared,"No, no!",,0,e10e68c841f5c0494637
+35,Ollie,whisper,Oh no. Now he's sad.,,0,ed9567058f9b847fd6e2
+36,Ollie,neutral,I'll tell him.,,0,2a66e254d0b0488d46c2
+37,Ollie,shy,"Mr. Geo, could you bend down, please?",,0,fc4ab555d48835c9c834
+38,Ollie,whisper,There's a leaf on your horn.,,0,7e3b86da9a6db4f6eb17
+39,Ollie,happy,You're not mad?,,0,52546539d8d8429afff0
+40,Ollie,curious,How about me? Is there anything on me?,,0,5a766202d71da8e36c7d
+41,Ollie,whisper,I know. It's asleep.,,0,de6b31fe87222abb74a2
+42,Kiki,whisper,"Ollie, look at his horn.",,0,6550efecc41a010dd788
+43,Kiki,scared,Nothing at all!,,0,862d6cc34b7d7d5aacbb
+44,Kiki,laugh,Pfft!,,0,e357f4bad6bc5209c460
+45,Kiki,shy,Nothing. I'm just trying to hide a smile.,,0,7da7f5485086837a4020
+46,Kiki,whisper,Shh. Nobody's told him yet.,,0,29730472f86d381856d2
+47,Kiki,shy,We're looking at one now.,,0,a5a8725242b21d544fcd
+48,Kiki,surprised,Now there's another one!,,0,909a4d4234fe868fe738
+49,Kiki,whisper,Not me. I'll laugh.,,0,a266d6989a9ea15aee8e
+50,Kiki,shy,Since this morning.,,0,85c9dd57f51e11c3214d
+51,Kiki,curious,What is it?,051_Kiki_curious.mp3,0.75,a60365dd5ce0cefb06bb
+52,Kiki,surprised,What? Since when?,,0,61f7c8ed97861454b1bc
+53,Kiki,laugh,"You didn't tell me, either!",,0,74a753c2df1b598f0568
+54,Kiki,happy,"Mr. Geo, can we put the leaf back on?",,0,f1bf291cdccbd8673bc9
+55,Kiki,laugh,So we can all hide a smile all day!,,0,1ff31c556b64ac30a577
+56,Mimi,happy,I'm here! Good morning. Oh!,,0,fde4a23b217e47b77484
+57,Mimi,whisper,Why's there a tree on his head?,,0,6ded9f9968a1a25f339a
+58,Mimi,whisper,Why not?,,0,d8bafbdefbed864f1b9c
+59,Mimi,shy,We're looking at one now.,,0,2ec3a0af1845b870187b
+60,Mimi,scared,The clouds are pretty!,,0,89632dfdfb6102758d80
+61,Mimi,whisper,Somebody has to tell him.,061_Mimi_whisper.mp3,1.69,464744f69298b39e1acf
+62,Mimi,whisper,"If I had a leaf on my head, I'd want to know.",,0,2ee590c13530d65f62f7
+63,Mimi,kind,"Tell me kindly. Softly, with no laughing.",,0,3d50a6f6811241067ed3
+64,Mimi,sorry,We're sorry. We thought you'd be embarrassed.,,0,f1a59d38e9cd20a150af
+65,Mimi,laugh,You were both so worried!,,0,906636611fbab035dc6e
+66,Mimi,happy,No. Wait. There's a bird on your head.,,0,5f6b1ed7ef82dc53a9c4
+67,Fufu,happy,"Today I learned to tell a friend kindly. If there's something on your face, I'll tell you softly!",,0,d1ce2fcdddf8707c478f
+68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+69,Fufu,curious,"It's green, it grows on a branch, and the wind blows it down. It's a...?",,0,764e67bd609c8356de45
+70,Fufu,neutral,Leaf.,,0,27ccdcccf3d8031bbc98
+71,Fufu,curious,"I want to laugh, but I cover my mouth. I...?",,0,0dadde898a9dd2bf1b08
+72,Fufu,neutral,Hide a smile.,,0,f187b66480b445fa9edb
+73,Fufu,curious,"My face is dirty. Whisper it, and don't laugh at me. Please...?",,0,4651adcf630562cba6f8
+74,Fufu,neutral,Tell me kindly.,,0,b46de2555c092c5cfa95

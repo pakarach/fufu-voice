@@ -71,9 +71,13 @@ big-boom-v2-en lines 145 generated 0 errors 0
 big-boom-v2-th lines 145 generated 0 errors 0
 big-secret-en lines 81 generated 0 errors 0
 big-secret-th lines 81 generated 0 errors 0
+bird-coach-en lines 75 generated 0 errors 74
+bird-coach-th lines 75 generated 0 errors 74
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
+block-tower-en lines 81 generated 0 errors 76
+block-tower-th lines 81 generated 0 errors 76
 body-1-en lines 63 generated 0 errors 0
 body-1-th lines 63 generated 0 errors 0
 body-2-en lines 62 generated 0 errors 0
@@ -95,6 +99,8 @@ burnt-mallow-en lines 77 generated 0 errors 75
 burnt-mallow-th lines 77 generated 0 errors 76
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
+can-phone-en lines 70 generated 0 errors 69
+can-phone-th lines 70 generated 0 errors 69
 cant-choose-en lines 100 generated 0 errors 0
 cant-choose-th lines 100 generated 0 errors 0
 catch-tomorrow-en lines 133 generated 0 errors 0
@@ -306,6 +312,8 @@ last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
 leaf-boats-en lines 63 generated 0 errors 0
 leaf-boats-th lines 63 generated 0 errors 0
+leaf-head-en lines 74 generated 0 errors 71
+leaf-head-th lines 74 generated 0 errors 72
 left-hand-en lines 75 generated 0 errors 0
 left-hand-th lines 75 generated 0 errors 0
 let-me-help-en lines 119 generated 0 errors 0
@@ -501,6 +509,8 @@ plain-days-en lines 77 generated 0 errors 0
 plain-days-th lines 77 generated 0 errors 0
 potty-dance-en lines 87 generated 0 errors 0
 potty-dance-th lines 87 generated 0 errors 0
+puffy-fufu-en lines 72 generated 0 errors 71
+puffy-fufu-th lines 72 generated 0 errors 70
 rainbow-end-en lines 77 generated 0 errors 0
 rainbow-end-th lines 77 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
@@ -545,6 +555,8 @@ seat-saved-en lines 122 generated 0 errors 0
 seat-saved-th lines 122 generated 0 errors 0
 secret-house-en lines 126 generated 0 errors 0
 secret-house-th lines 126 generated 0 errors 0
+secret-recipe-en lines 73 generated 0 errors 72
+secret-recipe-th lines 73 generated 0 errors 72
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
@@ -605,6 +617,8 @@ stiff-neck-en lines 76 generated 0 errors 0
 stiff-neck-th lines 76 generated 0 errors 0
 still-frozen-en lines 95 generated 0 errors 0
 still-frozen-th lines 95 generated 0 errors 0
+stopped-clock-en lines 72 generated 0 errors 71
+stopped-clock-th lines 72 generated 0 errors 70
 stubborn-lid-en lines 78 generated 0 errors 0
 stubborn-lid-th lines 78 generated 0 errors 0
 stuck-song-en lines 66 generated 0 errors 0

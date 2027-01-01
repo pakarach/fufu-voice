@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,surprised,The Clock That Stopped,,0,08079ac97ee4a6884d5e
+2,Mimi,proud,Today I'm right on time.,,0,a672d1e2cf0b9981774e
+3,Mimi,proud,Half past ten. And it's ten o'clock now.,,0,7564e9b0a4f31c9c52db
+4,Mimi,curious,It's been a while. What time is it now?,,0,ceb590ac0c510ba16c60
+5,Mimi,curious,Huh? It was ten o'clock before.,,0,67a751e43f1e0e972eca
+6,Mimi,scared,Wait. The clock isn't moving!,,0,bcf02af8348e83cbc3f7
+7,Mimi,laugh,No. Just the clock stopped. Time keeps going.,,0,35685420fe222ef1bbca
+8,Mimi,scared,To the train. We may have missed it!,,0,ceeac324f8bfabbae85c
+9,Mimi,excited,That's it! We can tell time by buns!,,0,051a1289a90173f35aca
+10,Mimi,happy,Four buns is twenty minutes. We still have time!,,0,fd18aa6b33ceefbb5211
+11,Mimi,excited,"Mr. Geo, the station clock stopped!",,0,6415ad7ab9c5ccc2daf6
+12,Mimi,excited,May I wind it?,,0,08492448aa8e3c34280f
+13,Mimi,neutral,"Click, click, click.",,0,ccbfc39b0337d1330703
+14,Mimi,curious,But we have to set the right time. What time is it?,,0,8cd0a18ae8e9a0c5af9f
+15,Mimi,surprised,You have a watch?,,0,9cbac71a87dbf58c12ed
+16,Mimi,excited,Five more minutes. Let's go wait!,,0,6273806610fd8f0ffee2
+17,Mimi,laugh,Your tail's too fast. The train can't keep up!,,0,0a5f1868701ffbdc64e6
+18,Mimi,surprised,Ten thirty on the dot!,,0,7e27a356b92153038312
+19,Mimi,kind,"Thank you, Bao Bao, for being a great eater.",,0,b0933b7c7165d6d28edd
+20,Mimi,curious,How will you remember?,,0,f13d8681097fb3adda89
+21,Mimi,laugh,The bun clock wakes up the station clock!,,0,73ca82ba382f6d0f0261
+22,Mimi,surprised,Oh my! I forgot to buy the tickets!,,0,4b94ddecad5012c113ee
+23,Bao Bao,happy,"I'm here, too. What time's the train?",,0,6dad2a26fbfb38a19a28
+24,Bao Bao,happy,Then I'll have a bun first.,,0,c9428bb8809af1cd09cd
+25,Bao Bao,happy,Ten o'clock.,,0,13c48db849742e8aaada
+26,Bao Bao,happy,How nice! Time's waiting for me to eat.,,0,5e176f2d2696c845f8af
+27,Bao Bao,laugh,Nope! It's still ten o'clock!,,0,1fbc3fc9e094e77811f7
+28,Bao Bao,whisper,I stopped chewing.,,0,8f62a045d10c53de7485
+29,Bao Bao,scared,Oh! How many buns did I eat?,,0,7d2b9c93136c17165985
+30,Bao Bao,proud,One bun takes me five minutes.,,0,4c73c21c00a2b010d3fe
+31,Bao Bao,shy,"Three. Um, four.",,0,e6f81c89015bd3398392
+32,Bao Bao,proud,"Tick-tock, yum! Tick-tock, yum!",,0,8cd09b8cdc915689254d
+33,Bao Bao,curious,Like the clock gets to eat?,,0,1f9a56e4e6b9ab12cc67
+34,Bao Bao,excited,Tick-tock! It's moving!,,0,417b6bec6caa4c372672
+35,Bao Bao,happy,That's one more bun. Ten twenty-five!,,0,23d0eed0a4624f0594f4
+36,Bao Bao,sad,I'm out of buns.,,0,fb4f7bece90300170070
+37,Bao Bao,excited,The train's here!,,0,942af52e88f9ae2f241b
+38,Bao Bao,shy,I did it for everybody.,,0,fd501263dd0477bdf532
+39,Bao Bao,excited,I'll come eat buns here every morning!,,0,d1dc0c0309a3707d1633
+40,Toby1x,excited,I'm here! Am I late?,,0,1cceb4eb60f8712108a5
+41,Toby1x,excited,Hooray! I'm always late!,,0,f5e62b567facec4c3cb1
+42,Toby1x,surprised,Time stopped?,,0,ad23e0747115c498be2d
+43,Toby1x,curious,"If time stopped, do I have to stop?",,0,e3f1473899fccc7a3e26
+44,Toby1x,curious,Going where?,,0,fbd6c463e4d030e671d2
+45,Toby1x,curious,So how many was it?,,0,18de421bf8503fa84051
+46,Toby1x,laugh,You're a bun clock!,,0,e2870ace1ccddf381da3
+47,Toby1x,curious,Wind it up? What's that?,,0,61323939ad5a294f569a
+48,Toby1x,excited,Stand on this box!,,0,df80dce40df13d389959
+49,Toby1x,excited,Ask the bun clock!,,0,78c69420b1f32abe4816
+50,Toby1x,laugh,"You forget everything, Mr. Geo!",,0,a3e80518b26243ec2e11
+51,Toby1x,happy,Then we'll count with my tail.,,0,93ca85a011faca71cfbc
+52,Toby1x,excited,I'm on time for the first time ever!,,0,96334ec8db3dc9ee7037
+53,Toby1x,happy,So where does this train go?,,0,e07e9b411133016a3407
+54,Mr. Geo,sleepy,Yawn. Did somebody call me?,,0,a4fa316f482c44a7c236
+55,Mr. Geo,scared,Oh no! I'm in charge of the clock today!,,0,47a4f350732b26fd4a14
+56,Mr. Geo,sorry,I forgot to wind it up.,,0,f1d88f7e6dd9a171ab29
+57,Mr. Geo,happy,"I turn this key, and the clock gets its strength back.",,0,e97e0c788b86b51fbea9
+58,Mr. Geo,laugh,Exactly. It's a hungry clock.,,0,80227f6baf1f2037511a
+59,Mr. Geo,happy,Of course. But the keyhole's a bit high.,,0,9cf1a9a02546e15b6878
+60,Mr. Geo,surprised,That matches my watch exactly!,,0,119f49bf1d12e1a01e15
+61,Mr. Geo,shy,I do. I forgot I was wearing it.,,0,18a039e5f07a8b3dc65f
+62,Mr. Geo,happy,Do you hear that? Choo-choo!,,0,ffdee11d117a87252dfe
+63,Mr. Geo,happy,Tomorrow I won't forget to wind it.,,0,e334a8ad3183f8e9625e
+64,Mr. Geo,shy,Um. Good question.,,0,272dbee81169ac750d8e
+65,Fufu,happy,"Today I learned about being on time. Even when the clock stops, friends can work it out together!",,0,9bb8a68f7dd7ecb5290b
+66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+67,Fufu,curious,Tick-tock! It has a short hand and a long hand. It's a...?,,0,882fccc901130cad1f4d
+68,Fufu,neutral,Clock.,,0,5cb1369cd23d7ab8dbe0
+69,Fufu,curious,"Turn the key, click, click, and it can run again. We...?",,0,8e42afdf049006b6c6f1
+70,Fufu,neutral,Wind it up.,,0,87c55f334a29e3225da6
+71,Fufu,curious,"Not too early, not too late. Just right! That's...?",,0,475650f89763cc6225a0
+72,Fufu,neutral,On time.,,0,2f30d41ae8e36a847c87
