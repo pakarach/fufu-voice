@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,whisper,Who Are Toby's Flowers For?,001_Toby1x_whisper.mp3,1.98,7f245687f7fa6ca249ec
+2,Toby1x,whisper,Toby wants one bouquet. The prettiest one.,002_Toby1x_whisper.mp3,3.12,a691fa8b88a4ec2110b9
+3,Toby1x,shy,I can't say. It's a secret.,003_Toby1x_shy.mp3,2.48,7da99fd63a51ade76aeb
+4,Toby1x,curious,"Um, what color do you like?",004_Toby1x_curious.mp3,1.57,629a97720d6411d8c2f6
+5,Toby1x,excited,"Lots of blue, please!",005_Toby1x_excited.mp3,1.52,2149abf6e04764197d58
+6,Toby1x,scared,No!,006_Toby1x_scared.mp3,0.9,186efc4aedf9993baf73
+7,Toby1x,scared,"No, nothing!",007_Toby1x_scared.mp3,1.2,d11c32857544d63d86d6
+8,Toby1x,whisper,Which ribbon is best? Which one do you like?,008_Toby1x_whisper.mp3,2.91,a2a851eb9f7015bed343
+9,Toby1x,whisper,And which smell do you like?,009_Toby1x_whisper.mp3,1.75,a9660716d0e36772c9ac
+10,Toby1x,shy,"Ollie, did anyone ever give you flowers?",010_Toby1x_shy.mp3,2.53,266d002c4b173af712bf
+11,Toby1x,shy,Toby only thought of it yesterday.,011_Toby1x_shy.mp3,2.02,5f1af390d83596bb2fb6
+12,Toby1x,neutral,You hand flowers to everyone. And then your hands are empty.,012_Toby1x_neutral.mp3,3.37,6e89f5693f1c9070d0fe
+13,Toby1x,happy,"These are for you, Ollie.",013_Toby1x_happy.mp3,1.23,777989e38f9082114040
+14,Toby1x,laugh,You picked every flower yourself!,014_Toby1x_laugh.mp3,2.55,6d73e592ac5c4a5f6569
+15,Toby1x,shy,Toby learned it from you.,015_Toby1x_shy.mp3,1.59,6976596d8687d92a2e48
+16,Toby1x,surprised,Oops! Toby only has one coin!,016_Toby1x_surprised.mp3,2.31,4139f3e4eb7f6d50ad21
+17,Toby1x,cheer,Flowers for Ollie!,017_Toby1x_cheer.mp3,1.46,00fddab3604ca6c39b19
+18,Ollie,happy,Welcome to Ollie's flower shop.,018_Ollie_happy.mp3,2.09,114a6f2460b835acfb84
+19,Ollie,curious,Who is it for?,019_Ollie_curious.mp3,0.97,bea7bb82ba5bbd6096a8
+20,Ollie,happy,All right. What color do they like?,020_Ollie_happy.mp3,2.29,83158cdc1335cb72ca0b
+21,Ollie,happy,Ollie likes blue.,021_Ollie_happy.mp3,1.36,10d557579911988425f8
+22,Ollie,neutral,How funny. They like the same color as me.,022_Ollie_neutral.mp3,2.81,f129a641b8c58638d03f
+23,Ollie,kind,This one. It has little water drops.,023_Ollie_kind.mp3,2.45,1bdc46b48ad18be50774
+24,Ollie,happy,This one. It smells like rain.,024_Ollie_happy.mp3,2.48,baee2523b73495ac0314
+25,Ollie,happy,All done. The prettiest one I ever made.,025_Ollie_happy.mp3,3.12,e972350313543387e5d1
+26,Ollie,curious,Whoever gets it will be so happy.,026_Ollie_curious.mp3,2.37,11580349992388cfe091
+27,Ollie,neutral,"Me? No, never.",027_Ollie_neutral.mp3,2.0,dde36dc7a45d4a992e2b
+28,Ollie,happy,I'm the seller. They're for other people.,028_Ollie_happy.mp3,2.2,c3311e7885d339b0dc5f
+29,Ollie,surprised,Toby...,029_Ollie_surprised.mp3,1.1,2a4137527c4c3502e29c
+30,Ollie,sad,Really? For me?,030_Ollie_sad.mp3,1.77,ce31b7301cfc1edcc6d9
+31,Ollie,shy,Ollie doesn't know how to hold it.,031_Ollie_shy.mp3,1.91,e3b1e71fa403401b21d2
+32,Ollie,happy,It smells so good. Just like rain.,032_Ollie_happy.mp3,3.46,41f0780b9c52b385b18c
+33,Ollie,kind,"Toby, you are the best giver.",033_Ollie_kind.mp3,2.64,5e5b40075715c1810da3
+34,Ollie,curious,"Toby, did you pay for it?",034_Ollie_curious.mp3,1.86,9698caa46b8731d7ca02
+35,Ollie,laugh,That's exactly enough!,035_Ollie_laugh.mp3,2.6,b2f41cfc5a21f0c0da05
+36,Kiki,surprised,Toby is buying a bouquet!,036_Kiki_surprised.mp3,1.93,01e2c36f874ef2d1996b
+37,Kiki,whisper,It must be for Kiki. I shared my banana yesterday.,037_Kiki_whisper.mp3,3.84,512e4e26ae48bc46d5e1
+38,Kiki,curious,Do you like flowers?,038_Kiki_curious.mp3,1.4,4b7c4afd75ba05f3ce50
+39,Kiki,proud,"Hello, Toby. Do you have something for Kiki?",039_Kiki_proud.mp3,2.87,f67fb234a55ef607bde7
+40,Kiki,neutral,Very strange. We must find out his secret.,040_Kiki_neutral.mp3,3.42,4d02826a73f0303079f9
+41,Kiki,whisper,Knows what?,041_Kiki_whisper.mp3,1.06,75a24e08431cf2351212
+42,Kiki,sleepy,"Oh, Bao Bao.",042_Kiki_sleepy.mp3,1.47,c33d2f7fcb4d68a2b333
+43,Kiki,sad,That's true. I bought so many. I never gave you one.,043_Kiki_sad.mp3,4.47,dfbd89248e88cbd023ac
+44,Kiki,sorry,"Sorry, I thought it was mine.",044_Kiki_sorry.mp3,2.3,48549f213ed89d0856ab
+45,Kiki,happy,Kiki will help.,045_Kiki_happy.mp3,1.11,55029589539b4ee47ccd
+46,Kiki,cheer,Flowers for Ollie!,046_Kiki_cheer.mp3,1.7,ff52bf33357027b5d134
+47,Mimi,whisper,Who is it for?,047_Mimi_whisper.mp3,1.23,bc57bfb5c04fd2efb3bc
+48,Mimi,shy,I think it's for Mimi. Mimi loves flowers the most.,048_Mimi_shy.mp3,3.77,733dedced60dcdb8ae80
+49,Mimi,happy,And for Mimi?,049_Mimi_happy.mp3,0.93,2d9f62cb3a36681fe51c
+50,Mimi,whisper,He's asking Ollie about everything.,050_Mimi_whisper.mp3,2.37,789689265c8eb8656512
+51,Mimi,surprised,Never?,051_Mimi_surprised.mp3,0.77,485f6985b09183691e77
+52,Mimi,surprised,Wow!,052_Mimi_surprised.mp3,0.8,c4472647add212e85a61
+53,Mimi,kind,Like when you give it. But you don't give it.,053_Mimi_kind.mp3,2.4,47b1cb77deffbb86532f
+54,Mimi,happy,Mimi too!,054_Mimi_happy.mp3,1.1,01e3fcf03c453c4cd315
+55,Mimi,cheer,Flowers for Ollie!,055_Mimi_cheer.mp3,1.54,29d7dbdd3771f1a650e1
+56,Bao Bao,happy,Or maybe it's for Bao Bao.,056_BaoBao_happy.mp3,1.82,646d070c413a0f4538a0
+57,Bao Bao,happy,If I can eat them.,057_BaoBao_happy.mp3,1.36,e2fc92b6b761db55f0f8
+58,Bao Bao,whisper,Bao Bao knows.,058_BaoBao_whisper.mp3,1.41,2c07dd8c508c17344c30
+59,Bao Bao,whisper,Toby can't choose by himself.,059_BaoBao_whisper.mp3,2.43,c91217a2510fcbda4596
+60,Bao Bao,happy,Bao Bao isn't sad. You can't eat it.,060_BaoBao_happy.mp3,2.94,5996b823820392face6e
+61,Bao Bao,happy,Bao Bao has one bun.,061_BaoBao_happy.mp3,1.99,b446d03cae2881465785
+62,Bao Bao,cheer,Flowers for Ollie!,062_BaoBao_cheer.mp3,1.71,001a3c3fcde23203b662
+63,Fufu,happy,"Today Fufu learned about a giver. Someone gives to Fufu every day. Today, Fufu will give back!",063_Fufu_happy.mp3,6.51,04ef9a62704a65c61689
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"Many flowers together, with paper and a bow. It's a...?",065_Fufu_curious.mp3,3.73,86c619d31377e213afc6
+66,Fufu,neutral,Bouquet.,066_Fufu_neutral.mp3,0.78,0eca2775ad2fa2baad46
+67,Fufu,curious,Only you know it. You don't tell anyone. Shh! It's a...?,067_Fufu_curious.mp3,3.93,f65c57d526d758886234
+68,Fufu,neutral,Secret.,068_Fufu_neutral.mp3,0.86,2843047e49cf44658204
+69,Fufu,curious,You hand a present to your friend. You are the...?,069_Fufu_curious.mp3,2.79,f713caf27777ea190417
+70,Fufu,neutral,Giver.,070_Fufu_neutral.mp3,0.6,26bf43dcdb0c5471480f

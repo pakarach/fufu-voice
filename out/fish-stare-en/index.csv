@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Why Is This Fish Looking at Kiki?,001_Kiki_curious.mp3,2.27,0f5d2c9a0890bd6f2c58
+2,Kiki,curious,"Mr. Geo, this fish is looking at me.",002_Kiki_curious.mp3,2.91,86903cf06bf6687c6500
+3,Kiki,neutral,The round orange one. It doesn't even blink.,003_Kiki_neutral.mp3,3.19,b4c7e1e478298fbdf7b2
+4,Kiki,neutral,No. It's really looking at me.,004_Kiki_neutral.mp3,2.38,ee2e16d708f5c5f3bb0b
+5,Kiki,surprised,It's following me!,005_Kiki_surprised.mp3,1.32,6d6f78ab561c15d805cc
+6,Kiki,proud,Then try this. Bleh!,006_Kiki_proud.mp3,2.15,1352cbd773f7660563cf
+7,Kiki,excited,Puffy cheeks!,007_Kiki_excited.mp3,1.27,c1d9086ca35c17acc351
+8,Kiki,excited,"Now, dance!",008_Kiki_excited.mp3,1.48,82ba6557ca68497d8461
+9,Kiki,proud,See? It likes me.,009_Kiki_proud.mp3,1.78,779c6e3af25ad0b2dcb5
+10,Kiki,neutral,Fish can't talk.,010_Kiki_neutral.mp3,1.25,3c7c85576ea27ffb6c6d
+11,Kiki,curious,Where?,011_Kiki_curious.mp3,0.72,24d2dffd152d2c6aba7a
+12,Kiki,neutral,I see a monkey. Sticking out her tongue. Puffing up. Dancing.,012_Kiki_neutral.mp3,4.5,80432580b8766c28ec87
+13,Kiki,surprised,What? So I'm the one in the tank?,013_Kiki_surprised.mp3,2.53,337679834c5f57bef79a
+14,Kiki,shy,Is that why it's bringing its friends?,014_Kiki_shy.mp3,2.38,48c77af58bdce835812d
+15,Kiki,excited,"Then I'll knock, and more will come!",015_Kiki_excited.mp3,2.43,d7f3b041cfb648d64f95
+16,Kiki,surprised,Why not?,016_Kiki_surprised.mp3,0.92,1a5719fd595adae91b46
+17,Kiki,sorry,I only knocked a little.,017_Kiki_sorry.mp3,1.65,bfd01fc100761d76acec
+18,Kiki,sad,Did I scare my friend?,018_Kiki_sad.mp3,1.7,29a0193634dfb921d9d6
+19,Kiki,curious,How can I tell him?,019_Kiki_curious.mp3,1.37,40865257a3aa3972f9f1
+20,Kiki,whisper,"I won't knock. I'll just press my face, very softly.",020_Kiki_whisper.mp3,4.31,f3740e8bde076509e0a0
+21,Kiki,whisper,"I'm sorry, Orangey.",021_Kiki_whisper.mp3,1.62,1159c672465c4da3364d
+22,Kiki,happy,Our noses are touching. Only the glass is between us.,022_Kiki_happy.mp3,3.56,ed7c700174184c76386f
+23,Kiki,sad,"Bye-bye, Orangey.",023_Kiki_sad.mp3,1.47,56b545e2f14769a942a6
+24,Kiki,proud,Of course. I'm the star of this tank.,024_Kiki_proud.mp3,2.8,bbea3f43ffa520f190f1
+25,Kiki,surprised,"No, thanks! I can't swim well!",025_Kiki_surprised.mp3,2.21,001fb327e99dbb816132
+26,Mimi,excited,What a big aquarium!,026_Mimi_excited.mp3,1.93,9d4b99645e465851baed
+27,Mimi,laugh,"Walk that way, Kiki.",027_Mimi_laugh.mp3,2.14,a7cc0081a161cdc51e46
+28,Mimi,surprised,It opened its mouth too!,028_Mimi_surprised.mp3,1.82,6d1cd5bc0c9833fdad8e
+29,Mimi,happy,It's wagging its tail!,029_Mimi_happy.mp3,1.65,bc74455f948fcf48a8c5
+30,Mimi,whisper,It's blowing bubbles at you.,030_Mimi_whisper.mp3,2.0,a400f18333f91a31dd02
+31,Mimi,happy,I see a cat in a pink dress.,031_Mimi_happy.mp3,2.02,8f05c8dc00b58e97e914
+32,Mimi,laugh,The fish came to see the monkey!,032_Mimi_laugh.mp3,2.53,4269f664cbfe1ce63827
+33,Mimi,surprised,Wow! Everybody in the tank is here!,033_Mimi_surprised.mp3,2.63,9a9ea92afea7cc64e2a1
+34,Mimi,sad,The orange one is hiding behind a rock.,034_Mimi_sad.mp3,2.38,b6733a5c9013c17bb358
+35,Mimi,whisper,Your nose is so flat.,035_Mimi_whisper.mp3,1.97,bbcdc488aaf3001de892
+36,Mimi,kind,He's not upset anymore.,036_Mimi_kind.mp3,1.43,3d5fcec83c9391cf4792
+37,Mimi,curious,What if the fish wants to take you home?,037_Mimi_curious.mp3,2.11,24e135f51745837b071c
+38,Mimi,laugh,"Let's go home, superstar!",038_Mimi_laugh.mp3,2.34,726d03702ca1f211dc14
+39,Mr. Geo,happy,"Let's watch quietly, so we don't scare the fish.",039_MrGeo_happy.mp3,2.69,d4c196775c589ac137d0
+40,Mr. Geo,kind,"Fish have no eyelids, so they can't blink.",040_MrGeo_kind.mp3,2.73,5a31ff6418ef7523e3f8
+41,Mr. Geo,happy,"Kiki, come and look over here.",041_MrGeo_happy.mp3,1.79,e560f47d3d1072edd0a3
+42,Mr. Geo,kind,"Imagine you're the fish, looking out.",042_MrGeo_kind.mp3,2.55,d329f3b1cf9c119ee711
+43,Mr. Geo,happy,"If you were a fish, who would you watch?",043_MrGeo_happy.mp3,2.33,6f4cfaba135acbf74420
+44,Mr. Geo,surprised,"Kiki, please don't knock.",044_MrGeo_surprised.mp3,1.7,83ad4603cd0ac88f82af
+45,Mr. Geo,kind,"In the water, a knock on the glass is very loud.",045_MrGeo_kind.mp3,3.42,d68d701dc138ab28a5dc
+46,Mr. Geo,kind,He doesn't know you were playing.,046_MrGeo_kind.mp3,1.61,a995117bb6612cf4a1f2
+47,Mr. Geo,whisper,He's pressing his face too.,047_MrGeo_whisper.mp3,1.82,7746f42946d20fc30aff
+48,Mr. Geo,happy,"Time to go home, everyone.",048_MrGeo_happy.mp3,1.47,2c1fca41195b5b2fe94a
+49,Mr. Geo,laugh,"Let's go home, superstar!",049_MrGeo_laugh.mp3,2.71,429cb9bd7c5969a74ee6
+50,Bao Bao,curious,Which one?,050_BaoBao_curious.mp3,0.89,308059c76d5ec17eff5a
+51,Bao Bao,surprised,It is!,051_BaoBao_surprised.mp3,0.93,1c686b84c79962837805
+52,Bao Bao,laugh,The fish is puffy too!,052_BaoBao_laugh.mp3,2.71,22b905ef4b7e81f77c6e
+53,Bao Bao,curious,Or maybe it wants to tell you something?,053_BaoBao_curious.mp3,2.62,f49244f8115aeb4d4e02
+54,Bao Bao,curious,I see one panda.,054_BaoBao_curious.mp3,1.86,0821dac1c76c4b252be2
+55,Bao Bao,laugh,The monkey tank is open all day!,055_BaoBao_laugh.mp3,3.52,b2d4fc3cad05ea0ab953
+56,Bao Bao,sad,All the fish are gone.,056_BaoBao_sad.mp3,1.85,ced4c897df9ac947e724
+57,Bao Bao,kind,Stay still first. Like when he came to you.,057_BaoBao_kind.mp3,3.21,20fea3044cd81451f79f
+58,Bao Bao,whisper,He's coming out. Little by little.,058_BaoBao_whisper.mp3,2.85,cd4166bf65303ca6b2f2
+59,Bao Bao,surprised,"Kiki, look! They all came to say goodbye.",059_BaoBao_surprised.mp3,3.28,d0304a35e7e326e9895b
+60,Bao Bao,laugh,"Let's go home, superstar!",060_BaoBao_laugh.mp3,2.91,c4440e9e0f8401ff33d5
+61,Fufu,happy,Today Fufu learned about the aquarium. You can look. You can press your face. But don't knock!,061_Fufu_happy.mp3,6.02,8b6af51f1f57f205899b
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"A big clear box with water, and fish swim inside. It's an...?",063_Fufu_curious.mp3,4.3,89ae1f6ac8e1b251dd52
+64,Fufu,neutral,Aquarium.,064_Fufu_neutral.mp3,0.92,5e7b5b1467e025f034df
+65,Fufu,curious,It's hard and clear. You can see through it. Windows are made of...?,065_Fufu_curious.mp3,4.13,7b6d4f0fafe170c6780a
+66,Fufu,neutral,Glass.,066_Fufu_neutral.mp3,0.74,8af41e9047d710ebdaf8
+67,Fufu,curious,"Your nose is on the window, all flat. You...?",067_Fufu_curious.mp3,3.42,0aeebd66a35dc9a69a5d
+68,Fufu,neutral,Press your face.,068_Fufu_neutral.mp3,1.04,5c08387efac4a23cd646

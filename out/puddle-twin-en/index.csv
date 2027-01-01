@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Friend in the Puddle,001_Fufu_curious.mp3,1.43,db2cab2ad1ba030debcf
+2,Fufu,excited,The rain stopped! What a great big puddle!,002_Fufu_excited.mp3,2.99,4a6498d9d21033b9290a
+3,Fufu,surprised,Huh? There's somebody in the puddle!,003_Fufu_surprised.mp3,2.07,ce1b0fa06a9ecd97b621
+4,Fufu,curious,Hello! What's your name?,004_Fufu_curious.mp3,1.58,418711079f9eb7672a6d
+5,Fufu,surprised,He smiles when I smile! He even has goggles like mine!,005_Fufu_surprised.mp3,3.89,d8457a6851c20e945c47
+6,Fufu,excited,"I wave, and he waves back!",006_Fufu_excited.mp3,1.99,0fcccc6f297e8916f623
+7,Fufu,happy,I've got a new friend! A puddle friend!,007_Fufu_happy.mp3,2.66,14c42dd8b7144c4a605f
+8,Fufu,excited,"Let's play! Let's jump! One, two, hup!",008_Fufu_excited.mp3,3.2,0a35cda11935c0c68b9b
+9,Fufu,surprised,Oh! Where did my friend go?,009_Fufu_surprised.mp3,1.77,0cea36ecd7ad5b9245c8
+10,Fufu,scared,His face went all wobbly! Is he hurt?,010_Fufu_scared.mp3,2.77,aac41678c6f7a0092ea4
+11,Fufu,scared,"Stop, Ollie! Don't step on my friend!",011_Fufu_scared.mp3,2.57,53d6f823d184804b90bf
+12,Fufu,sad,In the water. But I made him disappear.,012_Fufu_sad.mp3,3.09,d6898644c3d7830b3403
+13,Fufu,surprised,Oh no! Now it ripples even more!,013_Fufu_surprised.mp3,2.69,bdb7119e67912c1cb899
+14,Fufu,scared,"Kiki, stop!",014_Fufu_scared.mp3,1.29,a825da98d3d94180521c
+15,Fufu,scared,Then where would he live?,015_Fufu_scared.mp3,1.46,ce229678f4634a16be19
+16,Fufu,sad,"Auntie Bear, my puddle friend is gone.",016_Fufu_sad.mp3,2.98,a701cd8ab0f38bd2531d
+17,Fufu,surprised,You have one too?,017_Fufu_surprised.mp3,1.18,e343202293f904c9f792
+18,Fufu,whisper,"One, two, three. He's still not here.",018_Fufu_whisper.mp3,3.27,5e0bf318f0ec8c0c6c8b
+19,Fufu,curious,Is my heart shaking too?,019_Fufu_curious.mp3,1.62,cd7c9e8d2ee1f91a88cd
+20,Fufu,neutral,Breathe in. Breathe out.,020_Fufu_neutral.mp3,2.12,8bd999ceaf034e60c000
+21,Fufu,excited,He's back! And he's smiling!,021_Fufu_excited.mp3,2.26,af9d12db62692eb6d1dc
+22,Fufu,surprised,Oh! My puddle friend is me!,022_Fufu_surprised.mp3,2.2,f8662ed911227355eb26
+23,Fufu,curious,"So when I'm sad, is he sad too?",023_Fufu_curious.mp3,2.34,513cb578bbefebfe29a2
+24,Fufu,kind,"Hello, puddle Fufu. You did great today!",024_Fufu_kind.mp3,2.99,753244605354f7f4df48
+25,Fufu,happy,Auntie Bear is smiling! And so is the one in the water!,025_Fufu_happy.mp3,3.37,cbec886de7daa91fa8d0
+26,Fufu,laugh,Yes! He'll come back. I know that now!,026_Fufu_laugh.mp3,3.31,18531f015cbd1fd3b398
+27,Fufu,excited,Auntie Bear! So high!,027_Fufu_excited.mp3,2.21,9cc733f508bef532ea5e
+28,Fufu,happy,"Today I learned to wait for it to settle. When my heart is shaky, I breathe slowly, and everything gets clear!",028_Fufu_happy.mp3,6.77,b13437c9b0b6a2d8a794
+29,Fufu,happy,Let's open my sticker book!,029_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+30,Fufu,curious,The rain stops and leaves water on the ground. It's a...?,030_Fufu_curious.mp3,3.28,f241e4af786a5dfbacf7
+31,Fufu,neutral,Puddle.,031_Fufu_neutral.mp3,0.58,9a0394470aa0bef84395
+32,Fufu,curious,"A drop falls in, and little rings spread out. It's a...?",032_Fufu_curious.mp3,3.94,a1e260f834e796dbd036
+33,Fufu,neutral,Ripple.,033_Fufu_neutral.mp3,0.64,71231760a02be28952ca
+34,Fufu,curious,"The water is all shaky, and we can't see a thing. So we...?",034_Fufu_curious.mp3,3.78,6dad003c08f02ccdf913
+35,Fufu,neutral,Wait for it to settle.,035_Fufu_neutral.mp3,1.22,da162bad20015db15006
+36,Ollie,happy,"Fufu, are you splashing? I want to play too!",036_Ollie_happy.mp3,3.44,706f7c2bc7ea1905a630
+37,Ollie,surprised,Your friend? Where?,037_Ollie_surprised.mp3,1.64,1cda64bcaeeed18ed5fb
+38,Ollie,curious,I'll help you look. Let me stir it with my trunk.,038_Ollie_curious.mp3,2.89,32fbb6901ecb43b5638b
+39,Ollie,scared,"Kiki, stop!",039_Ollie_scared.mp3,1.39,3af2de73d466fe5d4625
+40,Ollie,whisper,Fufu lost a friend in the water.,040_Ollie_whisper.mp3,2.57,563b4e51b1cc4606e369
+41,Ollie,whisper,I'm good at standing still.,041_Ollie_whisper.mp3,2.04,9ab09bac26389e9ea121
+42,Ollie,whisper,The leaf stopped spinning too.,042_Ollie_whisper.mp3,2.14,54cd2f06fc2ab6edd39e
+43,Ollie,laugh,Me too! Look how long my trunk is!,043_Ollie_laugh.mp3,3.67,489d728289a3939101d2
+44,Ollie,curious,And puddle Auntie Bear?,044_Ollie_curious.mp3,1.55,1a555a61aebe3e96aed3
+45,Ollie,excited,Auntie Bear! So high!,045_Ollie_excited.mp3,2.65,2277d35c9cbd00be71e1
+46,Kiki,excited,"Wow, a puddle! Who can jump the farthest?",046_Kiki_excited.mp3,3.22,e3dab1a251df269bd46e
+47,Kiki,surprised,You scared me! What is it?,047_Kiki_surprised.mp3,1.88,2f8b12724f1945205205
+48,Kiki,curious,Then shall I scoop all the water out?,048_Kiki_curious.mp3,1.97,37f3dbcb8003879143b0
+49,Kiki,curious,So how do we get her to come out?,049_Kiki_curious.mp3,1.91,36c4c342a6b62caa09dc
+50,Kiki,surprised,Do nothing? That's so hard!,050_Kiki_surprised.mp3,2.76,2f97e509bcd7a2531fdb
+51,Kiki,whisper,The water is getting smooth.,051_Kiki_whisper.mp3,2.01,892373ea95a6d4f68583
+52,Kiki,surprised,Huh? I'm in the water too!,052_Kiki_surprised.mp3,2.19,9c07e244046695a17069
+53,Kiki,happy,"Puddle Kiki, I love your flower!",053_Kiki_happy.mp3,2.64,913c90a7e17bbf87b35a
+54,Kiki,whisper,"So, can we jump now?",054_Kiki_whisper.mp3,1.86,c5ca1659a047558aa4a4
+55,Kiki,excited,Auntie Bear! So high!,055_Kiki_excited.mp3,2.28,dcfa117c37f6fa98e945
+56,Auntie Bear,curious,"What are you all standing around, dears?",056_AuntieBear_curious.mp3,2.0,09de0bfb674368f2d95a
+57,Auntie Bear,happy,"Oh, I know all about that. I have a puddle friend too.",057_AuntieBear_happy.mp3,3.63,8cf73be4f276bebc9038
+58,Auntie Bear,kind,"Oh yes. But she's shy. When the water ripples, she hides.",058_AuntieBear_kind.mp3,4.76,543b2961adb52f217b89
+59,Auntie Bear,whisper,You don't do anything at all. Just wait for it to settle.,059_AuntieBear_whisper.mp3,3.87,6571949ce861323dac4a
+60,Auntie Bear,whisper,"The water is still shaking, just like our hearts.",060_AuntieBear_whisper.mp3,3.63,26a6bdaf13080547332a
+61,Auntie Bear,kind,"You're afraid he's gone, aren't you? Breathe slowly with me.",061_AuntieBear_kind.mp3,3.81,830539a8ce9d9c5ad4b7
+62,Auntie Bear,happy,That's right. This friend goes everywhere with you.,062_AuntieBear_happy.mp3,3.19,c5d718b9f85358565e14
+63,Auntie Bear,kind,"Yes. And when you're kind to him, he smiles back.",063_AuntieBear_kind.mp3,3.53,b5f57aa26b7acb0beade
+64,Auntie Bear,shy,"Dear puddle bear, was it a long day at the shop?",064_AuntieBear_shy.mp3,3.41,a6be8f9e4dbbb0b31928
+65,Auntie Bear,excited,Then let me go first!,065_AuntieBear_excited.mp3,1.43,3d8e27505363b66b5daf

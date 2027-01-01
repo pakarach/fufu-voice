@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,sad,The Secret Handshake,001_Ollie_sad.mp3,1.73,fc521b03c447fa9134ed
+2,Ollie,curious,What are you doing?,002_Ollie_curious.mp3,1.06,45eb7a984b062c2e4d32
+3,Ollie,surprised,A secret handshake? I didn't know we had one.,003_Ollie_surprised.mp3,3.16,80083a1499958c30bbf2
+4,Ollie,shy,It's okay. I'll go look at the buns.,004_Ollie_shy.mp3,2.96,e36af2a6582c52de4dd3
+5,Ollie,sad,Our gang. But not me.,005_Ollie_sad.mp3,2.41,1115592a8eb41dd71787
+6,Ollie,whisper,"Pat, pat, spin, and then...",006_Ollie_whisper.mp3,2.71,2cb7c04933e955e6d692
+7,Ollie,surprised,Oops! My trunk got all tangled!,007_Ollie_surprised.mp3,2.45,9f6fe509daca0c1f9d94
+8,Ollie,shy,Mr. Mayor! I wasn't dancing.,008_Ollie_shy.mp3,2.89,95c7595b594d6746a866
+9,Ollie,sad,"My friends have a secret handshake, but I got left out.",009_Ollie_sad.mp3,3.92,e0097dcd25da32373e2a
+10,Ollie,curious,You get left out too?,010_Ollie_curious.mp3,1.41,d6199a16a27ac7be0708
+11,Ollie,laugh,You want to spin?,011_Ollie_laugh.mp3,1.94,e0c29fef0ba0c147cc02
+12,Ollie,shy,Not yet. I'm afraid they don't want me to.,012_Ollie_shy.mp3,3.09,d8290a000f1c119fc4a5
+13,Ollie,happy,Let's go! I'll be right next to you.,013_Ollie_happy.mp3,2.23,47cbd97d059e9d0ac352
+14,Ollie,shy,"Friends, I want to do the secret handshake too.",014_Ollie_shy.mp3,3.37,3d68e9b88af0dfbe5f9e
+15,Ollie,sad,Mm-hm. I thought I wasn't in the gang.,015_Ollie_sad.mp3,2.73,571a08117e981013e77a
+16,Ollie,excited,"Pat, pat, spin...",016_Ollie_excited.mp3,1.48,6e5f1f169a9dc8d5537f
+17,Ollie,scared,Sorry! My trunk went by itself!,017_Ollie_scared.mp3,2.45,4ce02b563db30aa0800d
+18,Ollie,surprised,My very own move?,018_Ollie_surprised.mp3,1.72,9b4cd5f1acf6a12ad5d1
+19,Ollie,excited,"Pat, pat, spin, toot!",019_Ollie_excited.mp3,2.11,b82b041eed2da0c4f294
+20,Ollie,kind,The mayor wants to spin too.,020_Ollie_kind.mp3,1.97,11e1a3f98358d8fdd431
+21,Ollie,excited,"Pat, pat, spin, toot, roar!",021_Ollie_excited.mp3,2.74,4c2f14ac1b52ef4349fc
+22,Ollie,laugh,It's our gang's secret handshake!,022_Ollie_laugh.mp3,2.99,55895c11596dc5ac88b5
+23,Ollie,happy,Come on! There's always room for one more. What's your move?,023_Ollie_happy.mp3,4.03,18ef3f7fb5ec217b22d4
+24,Kiki,excited,Mimi! Ready?,024_Kiki_excited.mp3,1.3,036f4f6fa2984de3ddfe
+25,Kiki,excited,"Pat, pat, spin, shh!",025_Kiki_excited.mp3,1.8,168d6a7e6cbaa40dcdbd
+26,Kiki,proud,It's our gang's secret handshake!,026_Kiki_proud.mp3,2.29,7ae87638af6ab92dba8c
+27,Kiki,sad,"No, no! We made it up when you were home with a cold.",027_Kiki_sad.mp3,3.7,abe961b695ec91add044
+28,Kiki,surprised,Oh! Your trunk patted my cheek!,028_Kiki_surprised.mp3,2.37,81e448fbe73c86900e1b
+29,Kiki,laugh,"That toot is so loud, it's not a secret anymore!",029_Kiki_laugh.mp3,4.31,25a15476d826f2c3c2b5
+30,Kiki,surprised,What? Can a mayor spin?,030_Kiki_surprised.mp3,2.21,ba210131c0995032b144
+31,Kiki,excited,Everybody together!,031_Kiki_excited.mp3,1.58,174a1d5c543a8524cba9
+32,Kiki,excited,"Pat, pat, spin, toot, roar!",032_Kiki_excited.mp3,2.53,b2872404d0d0c533c63e
+33,Mimi,excited,Ready!,033_Mimi_excited.mp3,0.68,4f17b5d42233956c9707
+34,Mimi,excited,"Pat, pat, spin, shh!",034_Mimi_excited.mp3,1.72,aab92e199cfb71bd9842
+35,Mimi,surprised,Oh! You didn't know?,035_Mimi_surprised.mp3,1.49,e5729ecd725950e03a51
+36,Mimi,surprised,"Ollie, were you sad?",036_Mimi_surprised.mp3,1.62,31aa42a47d83c5c01963
+37,Mimi,kind,Come here. I'll teach you slowly.,037_Mimi_kind.mp3,2.0,5f555c2266d0e21a1ebe
+38,Mimi,excited,Then let's add one more move! Ollie's trunk move!,038_Mimi_excited.mp3,3.39,f9533e47f93e22f5653d
+39,Mimi,excited,"Then what's your move, Mr. Mayor?",039_Mimi_excited.mp3,1.94,3247a2399efc60357648
+40,Mimi,excited,"Pat, pat, spin, toot, roar!",040_Mimi_excited.mp3,2.52,05ccb112620d9aa72391
+41,Mimi,laugh,Our secret handshake gets longer every day!,041_Mimi_laugh.mp3,3.59,2006747d3e87ca7f158c
+42,Bao Bao,laugh,"Pat, pat, spin, shh! I can do it too!",042_BaoBao_laugh.mp3,4.28,b9bdf98eaafb6d0952b2
+43,Bao Bao,shy,And I forgot to tell you. I'm sorry.,043_BaoBao_shy.mp3,3.27,5ac1f7420b16062bcd95
+44,Bao Bao,laugh,That's even funnier than before!,044_BaoBao_laugh.mp3,3.1,afe54613f73b16965293
+45,Bao Bao,curious,"Mr. Mayor, what are you smiling at?",045_BaoBao_curious.mp3,2.89,66fd35fdb6fb33d10d55
+46,Bao Bao,scared,Wow! I've got goosebumps!,046_BaoBao_scared.mp3,2.63,3e55562498af9653b8e1
+47,Bao Bao,excited,"Pat, pat, spin, toot, roar!",047_BaoBao_excited.mp3,2.81,d477e901cc094105a772
+48,Mayor,curious,"What are you dancing, little one?",048_Mayor_curious.mp3,1.83,0f328444f3f98c1e9a14
+49,Mayor,kind,"Oh, I know that feeling very well.",049_Mayor_kind.mp3,2.66,6da9d520a74ecdb9d990
+50,Mayor,shy,"Everybody shakes my paw politely. One shake, and it's over.",050_Mayor_shy.mp3,5.02,cd584445175be839e112
+51,Mayor,sad,"Nobody ever does pat, pat, spin with me.",051_Mayor_sad.mp3,3.2,3549874fcbd512cea723
+52,Mayor,excited,More than anything!,052_Mayor_excited.mp3,1.59,f81e28716409a3103cfd
+53,Mayor,curious,Did you tell your friends you want to join?,053_Mayor_curious.mp3,2.06,c6c600fc6db6ad440ff4
+54,Mayor,kind,I never told anyone either. Shall we go together?,054_Mayor_kind.mp3,3.17,02f88c0c8e53de9b3d37
+55,Mayor,shy,I practice every morning in the mirror.,055_Mayor_shy.mp3,2.29,7d6aa018f786923bafd1
+56,Mayor,proud,"I'm a lion, so... roar!",056_Mayor_proud.mp3,2.89,7ba9767d731718d6dc98
+57,Mayor,laugh,That's the best handshake of my whole life!,057_Mayor_laugh.mp3,3.6,f68ca837f6c0fb4703eb
+58,Fufu,scared,What was that? Does a lion have a tummy ache?,058_Fufu_scared.mp3,2.92,8abf00e60446fe5240c3
+59,Fufu,sad,I don't have a move yet.,059_Fufu_sad.mp3,1.61,52ae5064a76029e49923
+60,Fufu,excited,"I want to wag my tail! Swish, swish!",060_Fufu_excited.mp3,2.74,5be7a81c9baa3544ce1e
+61,Fufu,happy,"Today I learned to add one more move. If someone is left out, we can always make room!",061_Fufu_happy.mp3,5.04,efff7efde81aad304d35
+62,Fufu,happy,Let's open my sticker book!,062_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+63,Fufu,curious,"Pat, pat, spin! Only our gang knows it. What is it?",063_Fufu_curious.mp3,3.7,8d38dd508916773ff1e4
+64,Fufu,neutral,A secret handshake.,064_Fufu_neutral.mp3,1.41,a528ffe95cdd2622d4ba
+65,Fufu,curious,"Everybody joins in, but one friend doesn't. That friend feels...?",065_Fufu_curious.mp3,4.22,86848b13a357a5028fd8
+66,Fufu,neutral,Left out.,066_Fufu_neutral.mp3,0.92,ec6661a80ecfd4e5951e
+67,Fufu,curious,"A new friend comes, and there's no move for them yet. So we...?",067_Fufu_curious.mp3,3.82,271effb9f36c02d43eea
+68,Fufu,neutral,Add one more move.,068_Fufu_neutral.mp3,1.26,38543ced40a16a44283f

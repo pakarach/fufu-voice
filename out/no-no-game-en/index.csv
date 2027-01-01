@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,whisper,The No-No Game,001_Kiki_whisper.mp3,1.56,8852b99ced05de9a35b7
+2,Kiki,excited,Let's play a game today! Nobody can say no!,002_Kiki_excited.mp3,3.29,44090b6213b270a8bb29
+3,Kiki,proud,They get a red dot sticker on the nose!,003_Kiki_proud.mp3,2.62,9b2097fec4a575268ab8
+4,Kiki,excited,Yes! Start now!,004_Kiki_excited.mp3,1.82,375d16f2683328003abf
+5,Kiki,proud,No way!,005_Kiki_proud.mp3,1.21,7afedf23df0d267b4ec1
+6,Kiki,surprised,"No, no! Oops! No, I didn't mean it!",006_Kiki_surprised.mp3,3.06,2465746e2503b208b0e9
+7,Kiki,sad,That word just slips out!,007_Kiki_sad.mp3,1.94,5c55492df3a1cc622a1c
+8,Kiki,surprised,Huh? Is that me?,008_Kiki_surprised.mp3,1.62,c5a0e9a0ae03fb16a8a3
+9,Kiki,whisper,It's... it's... n...,009_Kiki_whisper.mp3,2.01,234a9251d99266bd0722
+10,Kiki,curious,Let me think of the right words.,010_Kiki_curious.mp3,1.91,11697017561cb028ba74
+11,Kiki,happy,I love this yellow!,011_Kiki_happy.mp3,1.63,ce172cc7af6fb3f3c09c
+12,Kiki,kind,"And I'd like a tail too. A long one, like mine!",012_Kiki_kind.mp3,3.8,f991d71660d4e33b5490
+13,Kiki,excited,"Toby, let's have a jumping race!",013_Kiki_excited.mp3,2.47,8392f4fe7caa53c2e1b2
+14,Kiki,surprised,"Toby! If it hurts, you have to tell us!",014_Kiki_surprised.mp3,3.19,f83a21e8a57d5dab8a3e
+15,Kiki,kind,Game on hold! The red dots too!,015_Kiki_kind.mp3,2.62,4293950597c21a518f2d
+16,Kiki,happy,You told us everything! Now we know what you want to do.,016_Kiki_happy.mp3,3.54,cb8d3bece4bf1d967aa7
+17,Kiki,whisper,"Fufu, do you want a red dot?",017_Kiki_whisper.mp3,2.59,83b501facd3e8507128d
+18,Kiki,laugh,"We got you, Fufu!",018_Kiki_laugh.mp3,2.26,c75e4f252e760967e04c
+19,Mr. Geo,curious,Sounds fun! What if somebody says it?,019_MrGeo_curious.mp3,2.53,548ddf39aa53e40d4c01
+20,Mr. Geo,surprised,Oh!,020_MrGeo_surprised.mp3,0.61,7411c41b0672b129ca45
+21,Mr. Geo,happy,I'm being very careful. I'll be fine.,021_MrGeo_happy.mp3,2.58,afbb81df7028c023ee0a
+22,Mr. Geo,happy,"No, I'm wide awake!",022_MrGeo_happy.mp3,1.57,9f2425ead3a079e9b2bc
+23,Mr. Geo,shy,"Oh dear, I fell right in.",023_MrGeo_shy.mp3,2.26,ff7d69cfb3fca5600c9c
+24,Mr. Geo,surprised,"Wow, clever! You answered without the word!",024_MrGeo_surprised.mp3,3.22,047cd494b125e3600146
+25,Mr. Geo,whisper,Try saying what you'd like to see.,025_MrGeo_whisper.mp3,1.94,745be3ff9fa98b94a852
+26,Mr. Geo,happy,"If she'd just said no, the picture would have no tail.",026_MrGeo_happy.mp3,3.51,9ded3cfbc9a2ac6a7c8e
+27,Mr. Geo,surprised,"Oh, and I was teaching so nicely!",027_MrGeo_surprised.mp3,2.41,c0b6f8fc65be3d32798a
+28,Mr. Geo,kind,"If you're hurt or scared, you can always say no. No game can stop that.",028_MrGeo_kind.mp3,5.31,01b413df2d569af42cce
+29,Mr. Geo,happy,Well done! Now you all know how to choose your words.,029_MrGeo_happy.mp3,3.61,f86c01ae6bcc7c873a23
+30,Mr. Geo,laugh,And that makes two!,030_MrGeo_laugh.mp3,2.4,9f8756b3785789648f10
+31,Toby1x,laugh,A bright red nose!,031_Toby1x_laugh.mp3,2.02,ff76c6fdba27b1aa0972
+32,Toby1x,happy,"Kiki, do you think you'll lose?",032_Toby1x_happy.mp3,1.58,40de81550424142f7f94
+33,Toby1x,laugh,"That's three dots, Kiki!",033_Toby1x_laugh.mp3,2.37,1f78fcb4853545a89cb9
+34,Toby1x,excited,"Got you, Mr. Geo!",034_Toby1x_excited.mp3,1.36,6f04b08e0c9ffc685577
+35,Toby1x,curious,"Bao Bao, can I have your whole watermelon?",035_Toby1x_curious.mp3,2.0,73a80329c9fd4c14851a
+36,Toby1x,laugh,So close! You almost said it!,036_Toby1x_laugh.mp3,2.58,25e8a02219ece3a47222
+37,Toby1x,proud,Look! I drew a picture of Kiki!,037_Toby1x_proud.mp3,2.13,b3f3d3c13380dd24ef2e
+38,Toby1x,happy,Does it look like you? Is it pretty?,038_Toby1x_happy.mp3,1.86,e854f8cfec8d7476824f
+39,Toby1x,surprised,You're right! I forgot the tail!,039_Toby1x_surprised.mp3,2.06,530a6698125b7c7d63b7
+40,Toby1x,excited,"There, a tail! It looks much more like you!",040_Toby1x_excited.mp3,2.73,b41ea96260e6012de11c
+41,Toby1x,sleepy,I... um... okay.,041_Toby1x_sleepy.mp3,2.21,ce1f12b7c11a8c81104f
+42,Toby1x,sad,My foot hurts. But I can't say that word.,042_Toby1x_sad.mp3,3.08,a163311a7e31bcc94ab6
+43,Toby1x,curious,Then what do I say?,043_Toby1x_curious.mp3,1.1,1a1673aa9c0775307f6e
+44,Toby1x,happy,No jumping for me. I want to sit and draw.,044_Toby1x_happy.mp3,2.41,aff309dac75d44a91f4b
+45,Toby1x,laugh,"We got you, Fufu!",045_Toby1x_laugh.mp3,1.91,61a7a610c41ba1544f14
+46,Bao Bao,curious,So now it's the forbidden word?,046_BaoBao_curious.mp3,2.24,8732d0d40584950b61ac
+47,Bao Bao,laugh,You said it! You're the very first one!,047_BaoBao_laugh.mp3,4.15,295ed69b94c6cec89669
+48,Bao Bao,curious,"Mr. Geo, are you sleepy?",048_BaoBao_curious.mp3,2.55,de989e82c656f37e4aeb
+49,Bao Bao,proud,My nose is still clean!,049_BaoBao_proud.mp3,2.13,92ee192293bc6862c367
+50,Bao Bao,scared,Um... n... mmm...,050_BaoBao_scared.mp3,2.04,5c32ebd94d5808f720c6
+51,Bao Bao,happy,I'd like to share half instead.,051_BaoBao_happy.mp3,2.0,6564b86e8e5c32a43fc5
+52,Bao Bao,whisper,"Careful, Kiki. That'll be dot number four.",052_BaoBao_whisper.mp3,3.51,0bd54794bb3854088034
+53,Bao Bao,laugh,"Mr. Geo, that's two!",053_BaoBao_laugh.mp3,3.24,7c035efee41285041935
+54,Bao Bao,curious,"Toby, you're limping.",054_BaoBao_curious.mp3,1.97,3cc63ea6085163b15238
+55,Bao Bao,excited,Then let's all draw together!,055_BaoBao_excited.mp3,2.12,1b110ee1531571f8e027
+56,Bao Bao,laugh,"We got you, Fufu!",056_BaoBao_laugh.mp3,2.79,c441a9bb5e891fecb9e1
+57,Fufu,surprised,Why does everybody have a red nose?,057_Fufu_surprised.mp3,2.4,d0f8d219e404f022ffd7
+58,Fufu,curious,"No, thank you. I like my black nose.",058_Fufu_curious.mp3,2.36,4c9549ab76efb690439e
+59,Fufu,surprised,Got what? I have no idea what's going on!,059_Fufu_surprised.mp3,2.86,155e4d0169e6728bf10f
+60,Fufu,happy,"Today I learned to choose my words. When I say what I'd like, my friends understand!",060_Fufu_happy.mp3,5.0,64c4607f36c81ee94b52
+61,Fufu,happy,Let's open my sticker book!,061_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+62,Fufu,curious,"Say this word in the game, and you get a red dot. What is it?",062_Fufu_curious.mp3,3.46,4b731deb0659ed597f8d
+63,Fufu,neutral,The forbidden word.,063_Fufu_neutral.mp3,1.43,3961869c322160232d87
+64,Fufu,curious,"You try to keep it in, but the word jumps out. The word...?",064_Fufu_curious.mp3,3.71,3d770d970457b0551b25
+65,Fufu,neutral,Slips out.,065_Fufu_neutral.mp3,0.87,03cb4fc29f3bbcea8fec
+66,Fufu,curious,We stop and think about how to say it. We...?,066_Fufu_curious.mp3,3.42,fd65ec4c4ca9e01203c7
+67,Fufu,neutral,Choose our words.,067_Fufu_neutral.mp3,1.19,bfa768ef59fd8897efc1

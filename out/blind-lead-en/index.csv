@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,scared,Follow My Voice,001_Mimi_scared.mp3,1.18,070d4d0ada8abd15110c
+2,Mimi,proud,Me! I'm great at walking!,002_Mimi_proud.mp3,2.12,9d5b1ec6f6ef3df43283
+3,Mimi,surprised,"Wow, it's so dark in here!",003_Mimi_surprised.mp3,2.12,e6c00db386b9b65eea9e
+4,Mimi,happy,"Straight, straight... This is easy!",004_Mimi_happy.mp3,2.7,70034b45f10a7cdf2f2c
+5,Mimi,curious,To the left... like this?,005_Mimi_curious.mp3,1.83,9d4e9f518358addf50fd
+6,Mimi,angry,But this is my left!,006_Mimi_angry.mp3,1.47,3c0236daafd330e18961
+7,Mimi,scared,Eek! Something is tickling my nose!,007_Mimi_scared.mp3,2.58,654f6286aa1c19abce4c
+8,Mimi,whisper,One tiny peek won't hurt.,008_Mimi_whisper.mp3,1.87,4e17ac95dad0628ce4a3
+9,Mimi,shy,I was scared I'd bump. Your voice took me to the bamboo.,009_Mimi_shy.mp3,3.81,71e9f6e83680563ec3cb
+10,Mimi,sad,"Toby says left, but there are two lefts.",010_Mimi_sad.mp3,3.28,91efda177e4877ece58c
+11,Mimi,scared,But I'm still a little scared.,011_Mimi_scared.mp3,1.71,40e4966153d8552d0993
+12,Mimi,neutral,Okay. One more try.,012_Mimi_neutral.mp3,1.57,c1e8c6f81cd285846f60
+13,Mimi,whisper,"One, two.",013_Mimi_whisper.mp3,1.37,3e0d4db4418a7befec7a
+14,Mimi,scared,Stop! I stepped on something crunchy!,014_Mimi_scared.mp3,2.89,8935937e17017f1bad88
+15,Mimi,happy,Oh! Then let's keep going.,015_Mimi_happy.mp3,1.88,98574cf8e8ab1010b7ba
+16,Mimi,excited,I made it! And I didn't peek at all!,016_Mimi_excited.mp3,2.71,81fa8306ca6acb477d76
+17,Mimi,excited,I know! We'll be your eyes!,017_Mimi_excited.mp3,2.22,fb2124a02d1631cd86fd
+18,Mimi,kind,"Three little steps, please.",018_Mimi_kind.mp3,1.63,b34230209e4034fa3def
+19,Mimi,kind,"I was scared too. But I trusted a friend's voice, and I made it.",019_Mimi_kind.mp3,4.22,029af8c33619d0236a85
+20,Mimi,curious,What's inside? They look so heavy!,020_Mimi_curious.mp3,2.73,7a794f87c53124fae004
+21,Mimi,laugh,How did you know?,021_Mimi_laugh.mp3,1.82,19411ce82d0dc405dd49
+22,Toby1x,excited,Let's play follow my voice! Who wants the blindfold first?,022_Toby1x_excited.mp3,2.98,25483da34e12ddf764e4
+23,Toby1x,happy,There's a bell over there. Ring it and you win!,023_Toby1x_happy.mp3,2.55,64c6e9b0741331fc1a32
+24,Toby1x,excited,"Don't worry, I'll be your eyes! Walk straight ahead!",024_Toby1x_excited.mp3,2.99,cce6c8df253b2fb84fa2
+25,Toby1x,excited,Now to the left! To the left!,025_Toby1x_excited.mp3,1.73,90e509ff24edd8d235b5
+26,Toby1x,surprised,"Oh no, not that way! That's the right!",026_Toby1x_surprised.mp3,2.31,d02392c809514fb7c815
+27,Toby1x,angry,But my left is over here!,027_Toby1x_angry.mp3,1.59,888a6f5a168f2126d29a
+28,Toby1x,laugh,Bamboo leaves! You walked up and sniffed the bamboo!,028_Toby1x_laugh.mp3,3.7,f555b9fbde7a23c26fd5
+29,Toby1x,surprised,Mimi! You're peeking!,029_Toby1x_surprised.mp3,1.61,932618cbdb528fe0cc1f
+30,Toby1x,sad,I really was trying.,030_Toby1x_sad.mp3,1.59,886d8ec41aede9fa4121
+31,Toby1x,surprised,You're right! I forgot to think like Mimi.,031_Toby1x_surprised.mp3,2.4,9b54efad891945d5da70
+32,Toby1x,curious,"Then I'll stand behind you, so our lefts match.",032_Toby1x_curious.mp3,2.09,8d3b9a444ce0e56c84a0
+33,Toby1x,kind,"I'll go slowly. If you're scared, just tell me to stop.",033_Toby1x_kind.mp3,2.89,7de15bf9b2f50a2ed63a
+34,Toby1x,whisper,Two little steps.,034_Toby1x_whisper.mp3,1.25,8e473a3c6e3c55e97eef
+35,Toby1x,happy,A bit to your left. Well done!,035_Toby1x_happy.mp3,1.94,2ad45167a2941ff96ce5
+36,Toby1x,kind,Just dry leaves. I'm right here.,036_Toby1x_kind.mp3,1.94,0d27ebda16e884f549ae
+37,Toby1x,excited,"Reach out your paw, right in front!",037_Toby1x_excited.mp3,1.78,a2ee4cd8d36563120902
+38,Toby1x,curious,Where are you going?,038_Toby1x_curious.mp3,0.87,c6681173c340416fc34a
+39,Toby1x,proud,"We have to stand behind him, so our lefts match.",039_Toby1x_proud.mp3,2.45,c86183759ad6ba5c421b
+40,Toby1x,excited,It's right in front! Put them down gently!,040_Toby1x_excited.mp3,2.73,a74c3fee86b84eb10d69
+41,Toby1x,excited,"Fufu, want to try following our voices?",041_Toby1x_excited.mp3,2.15,47b931395e384e0b7df2
+42,Kiki,curious,Why are you two so grumpy?,042_Kiki_curious.mp3,1.91,4f7f8087205f8afa8156
+43,Kiki,laugh,"You're facing each other, so your lefts are swapped!",043_Kiki_laugh.mp3,3.7,c03b12b489af0802b86a
+44,Kiki,excited,Toby's voice is like a long arm holding your paw!,044_Kiki_excited.mp3,3.32,6210e86707d66c7bd48a
+45,Kiki,surprised,The parcels are walking!,045_Kiki_surprised.mp3,1.86,c92a62ac2b5fb63b4b0c
+46,Kiki,excited,A bit to your left. A bit more. Stop!,046_Kiki_excited.mp3,2.89,8b99d48785d472a6c3f8
+47,Hoppy,surprised,Somebody help! I can't see where I'm going!,047_Hoppy_surprised.mp3,2.71,2312ea6e41c7367f88f2
+48,Hoppy,laugh,"It's me, Hoppy! The boxes are covering my eyes!",048_Hoppy_laugh.mp3,4.01,0c978483d5d63c30c061
+49,Hoppy,sad,To that tree stump. But I've walked in circles three times!,049_Hoppy_sad.mp3,4.14,81d147f57713f955d3d1
+50,Hoppy,happy,"One, two, three.",050_Hoppy_happy.mp3,1.82,4eaa698a718975402848
+51,Hoppy,scared,I'm scared I'll fall.,051_Hoppy_scared.mp3,1.37,9244c317855044a636a5
+52,Hoppy,kind,Then I'll trust your voices.,052_Hoppy_kind.mp3,1.87,14c6c9d6cf858df87cd2
+53,Hoppy,excited,"I can see again! Thank you, my six eyes!",053_Hoppy_excited.mp3,3.3,4f375097bcbc3b13c78d
+54,Hoppy,laugh,Straw hats! They're light as air. Just very tall!,054_Hoppy_laugh.mp3,4.44,fcfee2af5fcdd1e25b6d
+55,Fufu,curious,Why is everybody lined up behind Hoppy?,055_Fufu_curious.mp3,2.36,befb067e9bc17f8c5805
+56,Fufu,excited,Yes! But don't make me sniff the bamboo!,056_Fufu_excited.mp3,2.69,ca1292d13bb2199af239
+57,Fufu,laugh,There's still a leaf on your ear!,057_Fufu_laugh.mp3,2.41,ce05a4d6b74d55c759e1
+58,Fufu,happy,"Today I learned to trust a friend's voice. Even when I can't see, a friend can show the way!",058_Fufu_happy.mp3,5.44,57551605ebc5bc8db21c
+59,Fufu,happy,Let's open my sticker book!,059_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+60,Fufu,curious,"A cloth over your eyes, and it's all dark. What is it?",060_Fufu_curious.mp3,3.63,bd5c5bf9472aa924d09b
+61,Fufu,neutral,A blindfold.,061_Fufu_neutral.mp3,1.14,897e4eeb81c78b889ba8
+62,Fufu,curious,"Not to the right, but the other way. Which way?",062_Fufu_curious.mp3,2.84,24b80e1df25e18016a83
+63,Fufu,neutral,To the left.,063_Fufu_neutral.mp3,0.8,43adc9f457bd673440a0
+64,Fufu,curious,"We can't see the way, but a friend is telling us. So we...?",064_Fufu_curious.mp3,3.59,c0d75abf19d220106a68
+65,Fufu,neutral,Trust a friend's voice.,065_Fufu_neutral.mp3,1.4,f2259d14158830b13795

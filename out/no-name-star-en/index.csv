@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,The Star With No Name,001_Mimi_happy.mp3,1.71,419549b6d21c82a467b2
+2,Mimi,curious,May Mimi look first?,002_Mimi_curious.mp3,1.42,8df9086668dd73e79dc2
+3,Mimi,surprised,Wow. So many stars!,003_Mimi_surprised.mp3,2.31,7a7682ba085b94419db4
+4,Mimi,curious,"Mr. Geo, what about the tiny one in the corner?",004_Mimi_curious.mp3,3.15,a3aa7827884d73a3db31
+5,Mimi,curious,What's its name?,005_Mimi_curious.mp3,0.98,3c8aee2c09a6042340f5
+6,Mimi,sad,No name? Then how do its friends call it?,006_Mimi_sad.mp3,3.12,1a5c01f3a7cae6fd78fc
+7,Mimi,neutral,No. It has to be a name that it likes.,007_Mimi_neutral.mp3,2.71,571db1908c239db5f7e9
+8,Mimi,happy,Mimi will ask it.,008_Mimi_happy.mp3,1.1,e0b9be7cbbc364256138
+9,Mimi,kind,"Little star, do you like Glitter?",009_Mimi_kind.mp3,2.17,3784f28ff0c8be31d7fa
+10,Mimi,kind,How about Pearl?,010_Mimi_kind.mp3,1.07,41c355cb9851057774c3
+11,Mimi,kind,How about Princess Golden Ribbon?,011_Mimi_kind.mp3,2.09,0010d655ff5bf2271697
+12,Mimi,sad,Maybe Mimi made it shy.,012_Mimi_sad.mp3,1.86,4637dd2c7114b403d5ee
+13,Mimi,neutral,That's okay. Mimi will wait.,013_Mimi_neutral.mp3,1.93,602bf25a1db84651f8b8
+14,Mimi,shy,Because nobody picked it.,014_Mimi_shy.mp3,1.87,eaaeb691623bed671474
+15,Mimi,sad,"When we pick teams for ball, Mimi is always last.",015_Mimi_sad.mp3,4.0,93b27c805773f162f5f9
+16,Mimi,kind,It's okay. But Mimi knows how it feels.,016_Mimi_kind.mp3,2.78,12f4261d43c31ba7bbbd
+17,Mimi,curious,It's not small?,017_Mimi_curious.mp3,1.19,d7265f3a14343dd70563
+18,Mimi,whisper,The cloud is gone. It's back.,018_Mimi_whisper.mp3,2.43,7504466d8387bac14720
+19,Mimi,kind,Mimi knows what name to give it.,019_Mimi_kind.mp3,1.69,f29791312f6d41472dd0
+20,Mimi,happy,I See You.,020_Mimi_happy.mp3,1.07,c4b9227c7eb140f8cfe3
+21,Mimi,kind,"Yes. When you call it, it knows that somebody sees it.",021_Mimi_kind.mp3,3.54,823ea2dfe4cc2030769c
+22,Mimi,surprised,Really?,022_Mimi_surprised.mp3,0.7,1b3bb42fece8efaa3adf
+23,Mimi,cheer,"Good night, I See You!",023_Mimi_cheer.mp3,1.4,6513d9d9600b9c9c51dd
+24,Toby1x,excited,That telescope is as big as a house!,024_Toby1x_excited.mp3,2.24,261c5820a5a016b6f7ce
+25,Toby1x,excited,Toby wants the red one!,025_Toby1x_excited.mp3,1.56,a9dbdac65860e4ac946d
+26,Toby1x,happy,Then let's give it a name!,026_Toby1x_happy.mp3,1.23,73e0f8c883fe2a0ee402
+27,Toby1x,excited,No! Bone Star!,027_Toby1x_excited.mp3,1.56,a7495c59f4b59bbec368
+28,Toby1x,neutral,It doesn't look like you either.,028_Toby1x_neutral.mp3,1.5,bd56dd42a53cf43991fb
+29,Toby1x,curious,How do you know what it likes?,029_Toby1x_curious.mp3,1.34,b4dc2ac9ba1c87bfd4c1
+30,Toby1x,whisper,Still quiet.,030_Toby1x_whisper.mp3,1.13,f18c6e803efedd4be6c6
+31,Toby1x,surprised,Did it hate it that much?,031_Toby1x_surprised.mp3,1.52,015d3a49c5d905771fdc
+32,Toby1x,sleepy,Toby is sleepy.,032_Toby1x_sleepy.mp3,1.72,45358872a4087da51f73
+33,Toby1x,sorry,And Toby was the one picking. I'm sorry.,033_Toby1x_sorry.mp3,2.93,6aa1ecfded96b93e30b0
+34,Toby1x,surprised,And Toby almost missed it.,034_Toby1x_surprised.mp3,1.46,3f77fe53ed70f72f9c88
+35,Toby1x,curious,I See You? Is that a name?,035_Toby1x_curious.mp3,1.82,540781b8ad3077c59835
+36,Toby1x,excited,It twinkled! It likes the name!,036_Toby1x_excited.mp3,2.37,a56fbb451066f99e6420
+37,Toby1x,kind,"Tomorrow, when we play ball, I pick Mimi first.",037_Toby1x_kind.mp3,2.95,e1611c19b4e74c7c99f0
+38,Toby1x,happy,Really. I See You.,038_Toby1x_happy.mp3,1.65,ac0cf06d8142079273aa
+39,Toby1x,cheer,"Good night, I See You!",039_Toby1x_cheer.mp3,1.34,fce9b2be791e8b96b43d
+40,Mr. Geo,happy,Come in. The sky is very clear tonight.,040_MrGeo_happy.mp3,2.76,15020052d72ab87bb855
+41,Mr. Geo,kind,"Of course. Look in the telescope, and close one eye.",041_MrGeo_kind.mp3,3.59,8200850dc3de4b90a533
+42,Mr. Geo,curious,"Which one? Ah, that faint one.",042_MrGeo_curious.mp3,2.67,fbb24ed1d81a50b306f3
+43,Mr. Geo,neutral,It doesn't have a name yet.,043_MrGeo_neutral.mp3,1.35,6b528a2eb7e58727ab84
+44,Mr. Geo,happy,I suggest X two three seven nine.,044_MrGeo_happy.mp3,2.78,569db307d7ee794f8010
+45,Mr. Geo,shy,Astronomers like it.,045_MrGeo_shy.mp3,1.41,eb313a291a507d3ade2f
+46,Mr. Geo,kind,It's only a cloud. Wait a moment.,046_MrGeo_kind.mp3,2.51,88ffa76a262e631b1e65
+47,Mr. Geo,curious,"Mimi, why do you like this one?",047_MrGeo_curious.mp3,1.97,f47f906ba06a1fc621d0
+48,Mr. Geo,kind,Did you know? A faint star is not always a small star.,048_MrGeo_kind.mp3,4.14,afda928dea69dd228059
+49,Mr. Geo,happy,"It's just very, very far. It may be bigger than the sun.",049_MrGeo_happy.mp3,4.18,3c635c51642d326c3b0a
+50,Mr. Geo,happy,I'll write it in the star book.,050_MrGeo_happy.mp3,1.52,4dff88357e7aabb1a2d0
+51,Fufu,excited,That one is the brightest. It's mine!,051_Fufu_excited.mp3,2.56,5ef6a733e58e16c5fa59
+52,Fufu,excited,Fufu Star!,052_Fufu_excited.mp3,1.25,a1351a40fb1fa0282099
+53,Fufu,neutral,It doesn't look like a bone.,053_Fufu_neutral.mp3,1.65,e696a41ce9e5555a7eae
+54,Fufu,laugh,"Is that a name, or a room number?",054_Fufu_laugh.mp3,2.84,ee6803c4e80e8a483c90
+55,Fufu,whisper,It's quiet.,055_Fufu_whisper.mp3,1.19,896385d446611dbb1797
+56,Fufu,surprised,It's gone!,056_Fufu_surprised.mp3,0.93,895a6a44744474d821af
+57,Fufu,sleepy,Fufu too. The big ones are pretty enough.,057_Fufu_sleepy.mp3,3.36,5c9854bb7303c0272b6e
+58,Fufu,sad,That's true. Fufu never noticed.,058_Fufu_sad.mp3,2.98,2f2760d846de6947ec8b
+59,Fufu,surprised,Bigger than the sun?,059_Fufu_surprised.mp3,1.32,2eb26b3dfd1ae6545402
+60,Fufu,curious,What is it?,060_Fufu_curious.mp3,0.68,d525be9ae4ee857dfdc4
+61,Fufu,happy,I See You!,061_Fufu_happy.mp3,1.03,ea983f5a00645e0710d7
+62,Fufu,cheer,"Good night, I See You!",062_Fufu_cheer.mp3,1.52,5ed02bb71f2524a8d2f1
+63,Fufu,happy,Today Fufu learned about a faint star. Look around you. Who have you not noticed yet?,063_Fufu_happy.mp3,5.05,d152f46b94d8b2bdbcbf
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"A long tube. Look inside, and the moon is so close! It's a...?",065_Fufu_curious.mp3,5.04,80372b2ebfe503153f8a
+66,Fufu,neutral,Telescope.,066_Fufu_neutral.mp3,0.85,6d8df90ec24e00d19bb4
+67,Fufu,curious,You have a new teddy. What will you call it? You have to...?,067_Fufu_curious.mp3,3.43,5c90b1fdd5d4dc67b88d
+68,Fufu,neutral,Give a name.,068_Fufu_neutral.mp3,0.77,2dc566b1158eb44a5cb1
+69,Fufu,curious,A very small light. You can almost not see it. It's...?,069_Fufu_curious.mp3,4.24,69844b7e9a81e2043f4a
+70,Fufu,neutral,Faint.,070_Fufu_neutral.mp3,0.64,f3557572e24da35fb3e1
