@@ -1,0 +1,76 @@
+Ollie
+<shy> Ollie Wants to Be Little
+<happy> Okay.
+<neutral> Okay.
+<sleepy> Okay.
+<sad> Big brother. Every single day.
+<shy> Tonight, can Ollie be the little one?
+<shy> Just for one night.
+<laugh> It only fits my finger!
+<happy> It only covers my nose.
+<laugh> A mountain isn't little!
+<shy> Ollie didn't move at all.
+<sleepy> I'm this big. I can't be the little one.
+<shy> The little one gets a hug at bedtime.
+<sad> No one ever asks if Ollie is scared of the dark.
+<shy> A little bit.
+<kind> When I hold it, I'm not scared either.
+<kind> Big ones can have big scares too.
+<scared> Um. Ollie is the little one tonight.
+<kind> Kiki, wait. Let's go together.
+<happy> Yes. Hard work. But I like it.
+<curious> Can a big brother ask for a cuddle?
+<shy> Then, can Ollie have a hug?
+<happy> It's so warm.
+<happy> Ollie is. But with a cuddle every bedtime.
+
+Kiki
+<excited> Ollie, get the teddy from the shelf!
+<happy> It's so nice to have Ollie. He's our big brother.
+<excited> Then Kiki is the big one!
+<proud> Baby Ollie, here's your nightcap.
+<excited> Next, the big one carries the little one!
+<angry> Heave, heave! Why is baby so heavy?
+<surprised> But you hold Fufu's hand every night!
+<scared> What was that?
+<scared> Oh, right. Then... Kiki will look.
+<scared> The big one. Is not. Scared.
+<surprised> It's just a branch on the window!
+<shy> Being the big one is hard work.
+<happy> Of course he can!
+<laugh> Kiki can only hug one ear!
+<happy> Okay, big brother!
+
+Mimi
+<happy> Ollie, please push the bed for Mimi.
+<curious> Ollie, what's wrong?
+<kind> Baby Ollie, here's your blanket.
+<scared> Kiki, don't!
+<curious> Why do you want to be little, Ollie?
+<sad> Mimi thought big ones were never scared.
+<whisper> Kiki, your legs are shaking.
+<happy> Phew. What a relief.
+<kind> No. You can just ask for a cuddle.
+<curious> So who is the big one tomorrow?
+<happy> Okay, big brother!
+
+Fufu
+<sleepy> Ollie, Fufu is scared of the dark. Hold my hand.
+<surprised> The little one?
+<proud> Fufu will sing a lullaby.
+<happy> Little Ollie, little as a mountain.
+<surprised> Are you scared of the dark?
+<sad> Fufu never knew.
+<scared> Ollie, help!
+<scared> Fufu and Mimi too.
+<curious> Ollie, do you have to be little to get a hug?
+<happy> Here we come! Three of us can't reach around him!
+<happy> Okay, big brother!
+<happy> Today Fufu learned that big ones need cuddles too. Who takes care of you? Go and hug them tonight!
+<happy> Let's open Fufu's sticker book!
+<curious> He was born first, he's taller, and he holds your hand. He's your...?
+<neutral> Big brother.
+<curious> The tiniest one at home, and everybody takes care of them. Who is it?
+<neutral> The little one.
+<curious> You hold out your arms and make sweet eyes at Mommy. You...?
+<neutral> Ask for a cuddle.
