@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,There's Something Funny About Mimi's Mirror,001_Mimi_curious.mp3,2.44,c26fd3fbbf72fa47dd73
+2,Mimi,happy,"La, la, la! Time to practice my dance.",002_Mimi_happy.mp3,2.77,d34d58336acd86b063da
+3,Mimi,happy,"Hello, Mirror.",003_Mimi_happy.mp3,0.99,90caeaf8e5c06e6d54fd
+4,Mimi,happy,Let's wave.,004_Mimi_happy.mp3,0.96,ae1ceff31a4af79ecf65
+5,Mimi,curious,Hm. I look kind of red today.,005_Mimi_curious.mp3,2.17,ee96042d59f31ebdadf0
+6,Mimi,curious,Then why do I have goggles on my head?,006_Mimi_curious.mp3,2.08,661e5c1e5a5d9d08ac26
+7,Mimi,surprised,And my tail is so big and fluffy!,007_Mimi_surprised.mp3,2.67,684a9e32046d9d278150
+8,Mimi,happy,"Never mind. Let's practice, Mirror.",008_Mimi_happy.mp3,2.24,a90b6d51f6703ba3ec9e
+9,Mimi,excited,"Arms up, arms down.",009_Mimi_excited.mp3,1.8,c3c8f4a9b82f26f599fb
+10,Mimi,happy,Exactly the same. What a good mirror.,010_Mimi_happy.mp3,2.88,d19328e2ef430d5a94fd
+11,Mimi,excited,Down and up. Down and up.,011_Mimi_excited.mp3,2.35,0a7eeb1160e96b96dcdb
+12,Mimi,excited,And one big spin!,012_Mimi_excited.mp3,1.99,2e27e4cc7c45532637f5
+13,Mimi,laugh,Now a silly face! Bleh!,013_Mimi_laugh.mp3,2.56,c9828b688ab02b357af7
+14,Mimi,curious,Did my mirror just giggle?,014_Mimi_curious.mp3,1.62,4665927b681870c3e129
+15,Mimi,curious,"Mirror, was my dancing pretty today?",015_Mimi_curious.mp3,2.44,fa4441b3c6bebbad194b
+16,Mimi,surprised,It can nod all by itself!,016_Mimi_surprised.mp3,2.04,8f1e5b273e5be3a114ea
+17,Mimi,sad,"You know, I practice by myself every day.",017_Mimi_sad.mp3,3.36,0d1cf6e7ed887ef337c5
+18,Mimi,sad,My mirror is the only one who dances with me.,018_Mimi_sad.mp3,2.93,fd4d092b2a7bffbf9a62
+19,Mimi,shy,"Really, there's a friend I want to dance with.",019_Mimi_shy.mp3,2.84,d21973668b7587252fcc
+20,Mimi,shy,It's Fufu. Dancing looks so fun when Fufu does it.,020_Mimi_shy.mp3,4.28,c45bc735f06109fd2381
+21,Mimi,sad,But I'm too shy to ask. Maybe Fufu is too busy.,021_Mimi_sad.mp3,4.13,20d95b4d606c0e3164f9
+22,Mimi,shy,It's so much easier to tell a mirror.,022_Mimi_shy.mp3,2.38,8dca212e36adb08e4275
+23,Mimi,laugh,My mirror can talk!,023_Mimi_laugh.mp3,2.24,2c8bdce2d766605fb0c6
+24,Mimi,kind,I've known for a long time.,024_Mimi_kind.mp3,1.68,840b60118c54775e0b94
+25,Mimi,laugh,Since we waved. You used the wrong paw.,025_Mimi_laugh.mp3,3.44,181829fed81f158e3aa9
+26,Mimi,happy,Because it was fun. More fun than a real mirror.,026_Mimi_happy.mp3,3.19,fef0f3b63a8ff74a76f5
+27,Mimi,shy,"And I wanted to ask you, but I wasn't brave enough.",027_Mimi_shy.mp3,3.28,d725dee42b883c1a8ca0
+28,Mimi,happy,Then I'll be brave and ask.,028_Mimi_happy.mp3,1.57,3c9c1d88d3aa11932d82
+29,Mimi,kind,"Fufu, will you dance with me?",029_Mimi_kind.mp3,1.98,6e9fd6f7e22925d6f178
+30,Mimi,excited,I've got it. We'll do a living mirror show!,030_Mimi_excited.mp3,2.85,06f8fd9583c04f2949a1
+31,Mimi,happy,"Ready? One, two, three.",031_Mimi_happy.mp3,2.91,4762ef6fd950130f7e66
+32,Mimi,happy,I don't have to practice alone anymore.,032_Mimi_happy.mp3,2.07,27aa2a9c2783c0b0e55b
+33,Mimi,excited,Come on!,033_Mimi_excited.mp3,0.93,be3ebae3aef53b64437c
+34,Mimi,curious,Let me check the mirror one more time.,034_Mimi_curious.mp3,2.01,be276453cd8606464dcd
+35,Mimi,laugh,"Oh, my! Now I'm a panda!",035_Mimi_laugh.mp3,3.08,3b6a29b70e83b7a583a4
+36,Fufu,excited,The stage is all clean. Time for a happy spin!,036_Fufu_excited.mp3,3.41,af9b3deb2aabf91a7ce7
+37,Fufu,surprised,Oops! My tail bumped it!,037_Fufu_surprised.mp3,1.79,a798c79a24033c574c35
+38,Fufu,scared,Is it broken? Is it broken?,038_Fufu_scared.mp3,1.93,66fdbd6337dd1c1fedaa
+39,Fufu,sad,But it's so heavy. I can't put it back myself.,039_Fufu_sad.mp3,3.59,c3e3faaf3962767c6b7d
+40,Fufu,scared,It's Mimi! She loves that mirror so much.,040_Fufu_scared.mp3,3.2,c0c64d2c7673eb5ea1c7
+41,Fufu,whisper,I'm too scared. I'll hide behind the frame.,041_Fufu_whisper.mp3,3.03,59e6be8eceb62aba241f
+42,Fufu,excited,I'm not busy! I want to dance with you.,042_Fufu_excited.mp3,2.49,6706ce35219b071a5741
+43,Fufu,sorry,"I'm not a mirror. It's me, Fufu.",043_Fufu_sorry.mp3,2.89,aff1165e4bf90128c145
+44,Fufu,sorry,"My tail bumped your mirror, and it fell out.",044_Fufu_sorry.mp3,2.83,645fb4eccf0828d8aeb7
+45,Fufu,sad,"I was scared you'd be mad, so I didn't tell you.",045_Fufu_sad.mp3,3.1,e2bed3bf5e4f397aa68d
+46,Fufu,surprised,You knew? Since when?,046_Fufu_surprised.mp3,1.84,caf55591d723c782e8c2
+47,Fufu,curious,Then why didn't you say so?,047_Fufu_curious.mp3,1.58,47d886b7f280db04a521
+48,Fufu,laugh,"I was scared to tell, and you were scared to ask!",048_Fufu_laugh.mp3,3.61,00dfb9cc7fb1a9034fe1
+49,Fufu,excited,Yes! I was hoping you'd ask.,049_Fufu_excited.mp3,2.13,61f27611a2a7db73f11e
+50,Fufu,whisper,"This time, I'll use the right paw.",050_Fufu_whisper.mp3,2.34,73d41169a534cb26b8f2
+51,Fufu,happy,This is more fun than spinning by myself.,051_Fufu_happy.mp3,2.2,313e6b4a977dd110d094
+52,Fufu,laugh,"You can be brave and ask us, too.",052_Fufu_laugh.mp3,2.83,a5b010aa182a0d239491
+53,Fufu,excited,Come on!,053_Fufu_excited.mp3,0.87,48b8b0ccc8c209cb73f7
+54,Fufu,laugh,There really is something funny about this mirror!,054_Fufu_laugh.mp3,3.38,f454af0345f3493ed9ce
+55,Fufu,happy,"Today I learned to be brave and ask. If you want to play with someone, just ask them. They may be waiting for you!",055_Fufu_happy.mp3,6.44,5885ab32c194622f329f
+56,Fufu,happy,Let's open Fufu's sticker book!,056_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+57,Fufu,curious,"You look at it, and you see your own face inside. It's a...?",057_Fufu_curious.mp3,3.95,efa158841eb0aba08603
+58,Fufu,neutral,Mirror.,058_Fufu_neutral.mp3,0.69,947a95da26dc8f1f2c3e
+59,Fufu,curious,"You look left and right, and nothing is different at all. They're...?",059_Fufu_curious.mp3,4.06,c71bd9690122cf7b59dc
+60,Fufu,neutral,Exactly the same.,060_Fufu_neutral.mp3,1.4,bc677a8b3d8329c7c7bd
+61,Fufu,curious,"Your heart goes thump, thump, but you still say, want to play with me? You have to...?",061_Fufu_curious.mp3,5.51,b6254032bb42b5ea8323
+62,Fufu,neutral,Be brave and ask.,062_Fufu_neutral.mp3,1.51,a130dd326352c8ed97c7
+63,Bao Bao,scared,"Fufu, watch out for Mimi's mirror!",063_BaoBao_scared.mp3,2.6,d1f4ab8ee570954597f0
+64,Bao Bao,surprised,The mirror popped right out of the back.,064_BaoBao_surprised.mp3,2.37,a36e580771ecf6c4115d
+65,Bao Bao,happy,It's not broken. It just came out of the frame.,065_BaoBao_happy.mp3,3.16,fe83a30966e3411563e4
+66,Bao Bao,neutral,We'll need Mr. Geo to help.,066_BaoBao_neutral.mp3,2.07,8dc9c5935f648f524c8f
+67,Bao Bao,kind,You could just tell her.,067_BaoBao_kind.mp3,1.55,bfee152caed702c9fdc0
+68,Bao Bao,whisper,Uh-oh. She thinks Fufu is the mirror.,068_BaoBao_whisper.mp3,3.38,43016cd47b9348bca975
+69,Bao Bao,shy,"Um, it's just the stage lights.",069_BaoBao_shy.mp3,2.5,650ce04021cef1ce1776
+70,Bao Bao,scared,Goggles? They're very stylish.,070_BaoBao_scared.mp3,3.07,839fdc7262562d417a13
+71,Bao Bao,shy,Maybe you had a big breakfast.,071_BaoBao_shy.mp3,2.29,aa37fd97f8fba1868096
+72,Bao Bao,whisper,"Good job, Fufu. You almost kept up.",072_BaoBao_whisper.mp3,3.3,7404868dd2e72431c8c1
+73,Bao Bao,laugh,"Ha, ha! Exactly the same!",073_BaoBao_laugh.mp3,3.82,678eb50e832c63a51975
+74,Bao Bao,scared,No! That was me.,074_BaoBao_scared.mp3,1.95,d56d44870d976246a127
+75,Bao Bao,whisper,"Fufu, mirrors don't do that.",075_BaoBao_whisper.mp3,2.95,a91570f057f00657b21a
+76,Bao Bao,curious,Who is it?,076_BaoBao_curious.mp3,0.72,65de1d30984f510bb099
+77,Bao Bao,kind,Why don't you try asking?,077_BaoBao_kind.mp3,1.72,62b0d8d5dba0418cd0a0
+78,Bao Bao,laugh,And what kind of mirror has a fluffy tail?,078_BaoBao_laugh.mp3,3.86,c3c0c413c426c1b4d2e9
+79,Bao Bao,laugh,You two are exactly the same!,079_BaoBao_laugh.mp3,3.23,a992799d69355bf06dae
+80,Bao Bao,curious,But what about this empty frame?,080_BaoBao_curious.mp3,2.17,66eddcb527806d9a5cb3
+81,Bao Bao,proud,"Ladies and gentlemen, the amazing living mirror!",081_BaoBao_proud.mp3,3.9,86357daf0a2f19a74cd5
+82,Bao Bao,excited,Exactly the same! Exactly the same!,082_BaoBao_excited.mp3,3.52,a1fd6993af4c9b32b702
+83,Bao Bao,shy,"I want to dance, too. Will you ask me?",083_BaoBao_shy.mp3,3.46,d4de4959ba982203d5e9
+84,Bao Bao,happy,All right. May I dance with you?,084_BaoBao_happy.mp3,2.55,6869bb7e9e51569adc2c
+85,Bao Bao,laugh,The prettiest panda of all.,085_BaoBao_laugh.mp3,3.21,e2a7f5bbf098be72ca4a

@@ -288,6 +288,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
+mirror-fufu-en lines 85 generated 84 errors 0
+mirror-fufu-th lines 85 generated 84 errors 0
 missing-piece-en lines 80 generated 0 errors 0
 missing-piece-th lines 80 generated 0 errors 0
 mixed-mail-en lines 84 generated 0 errors 0
@@ -364,9 +366,7 @@ opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
 perfect-promise-en lines 82 generated 0 errors 0
 perfect-promise-th lines 82 generated 0 errors 0
-pet-rock-en lines 70 generated/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
-  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
- 0 errors 0
+pet-rock-en lines 70 generated 0 errors 0
 pet-rock-th lines 70 generated 0 errors 0
 phonics-1-en lines 64 generated 0 errors 0
 phonics-1-th lines 64 generated 0 errors 0
@@ -415,8 +415,8 @@ santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
 say-banana-th lines 102 generated 0 errors 0
-scarecrow-en lines 81 generated 80 errors 0
-scarecrow-th lines 81 generated 80 errors 0
+scarecrow-en lines 81 generated 0 errors 0
+scarecrow-th lines 81 generated 0 errors 0
 sea-calling-en lines 76 generated 0 errors 0
 sea-calling-th lines 76 generated 0 errors 0
 seat-saved-en lines 122 generated 0 errors 0
