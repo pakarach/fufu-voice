@@ -274,8 +274,8 @@ market-monkey-th lines 3 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
 market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
-mayor-toby-en lines 85 generated 0 errors 0
-mayor-toby-th lines 85 generated 0 errors 0
+mayor-toby-en lines 85 generated 1 errors 0
+mayor-toby-th lines 85 generated 2 errors 0
 melting-en lines 76 generated 0 errors 0
 melting-th lines 76 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
@@ -570,7 +570,7 @@ workout-fix1-en lines 11 generated 0 errors 0
 workout-fix1-th lines 23 generated 0 errors 0
 workout-fix2-th lines 28 generated 0 errors 0
 workout-fix3-th lines 3 generated 0 errors 0
-workout-fixasia-th lines 24 generated 24 errors 0
+workout-fixasia-th lines 24 generated 0 errors 0
 workout-fixeu-th lines 19 generated 0 errors 0
 workout-fixgb-th lines 22 generated 0 errors 0
 workout-fixgb2-en lines 1 generated 0 errors 0

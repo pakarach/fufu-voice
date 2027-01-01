@@ -29,7 +29,7 @@ no,character,emotion,text,file,seconds,hash
 28,Toby1x,ดีใจ,เหรียญนี้ คืนท่านนายกครับ,028_Toby1x_happy.mp3,1.66,8cbfd569df0ca73289c2
 29,Toby1x,เขิน,โทบี้ขอกฎข้อสุดท้าย ข้อเดียว ได้ไหมครับ,029_Toby1x_shy.mp3,2.87,f855d61d47ec3906e903
 30,Toby1x,ตื่นเต้น,ท่านนายกต้องได้เล่นทุกวัน!,030_Toby1x_excited.mp3,1.66,cb62ef55780c8194e208
-31,Mimi,สงสัย,ท่านนายกคะ ทาสีสะพานสีอะไรดีคะ,031_Mimi_curious.mp3,2.92,bbe04b893bf5b41bcd94
+31,Mimi,สงสัย,ท่านนายกเทศมนตรีคะ ทาสีสะพานสีอะไรดีคะ,031_Mimi_curious.mp3,3.59,796ca376bef6a10e07c9
 32,Mimi,หัวเราะ,สวัสดีค่ะ ท่านนายกโทบี้,032_Mimi_laugh.mp3,2.6,832b745b771826333da2
 33,Mimi,หัวเราะ,กระโดดเหรอ สนุกดีนะ,033_Mimi_laugh.mp3,2.56,ef5866248713e60a9d67
 34,Mimi,สงสัย,โฮ่ง มีมี่เป็นแมวนะ,034_Mimi_curious.mp3,1.86,849e23c6ce0b274985c0
@@ -45,7 +45,7 @@ no,character,emotion,text,file,seconds,hash
 44,Mayor,ง่วง,หกโมงเย็นครับ,044_Mayor_sleepy.mp3,1.37,5c286d4d597d585c5a75
 45,Mayor,เขิน,นายกอยากลองเล่นแบบโทบี้มากกว่าครับ,045_Mayor_shy.mp3,2.72,76502db3cd9ce9b6461c
 46,Mayor,ตกใจ,สลับกันเหรอครับ,046_Mayor_surprised.mp3,1.15,6a3e2d00455a1503b78a
-47,Mayor,ดีใจ,ใครใส่เหรียญนี้ คนนั้นเป็นนายกครับ,047_Mayor_happy.mp3,2.63,d1496ca4949828c3418d
+47,Mayor,ดีใจ,ใครใส่เหรียญนี้ คนนั้นเป็นนายกเทศมนตรีครับ,047_Mayor_happy.mp3,3.22,f7e05da5760cea9600e1
 48,Mayor,ตื่นเต้น,งั้นนายกไปเล่นนะครับ,048_Mayor_excited.mp3,1.43,294b0df56fdfc9dbb4d9
 49,Mayor,สงสัย,เอ่อ เล่นนี่ เริ่มยังไงครับ,049_Mayor_curious.mp3,2.01,433ccd43ab9b9fb5d907
 50,Mayor,สงสัย,นายกก็ต้องกระโดดด้วยเหรอครับ,050_Mayor_curious.mp3,1.76,090dfb954d4c9561ab5f
