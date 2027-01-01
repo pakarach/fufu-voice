@@ -1,0 +1,100 @@
+Ollie
+<happy> Ollie Remembers Everything
+<whisper> The star flag. I have to remember the star flag.
+<happy> Sure. I've been waiting for you.
+<proud> Well, elephants never forget.
+<happy> Shell under the umbrella. Got it.
+<happy> Toby jumped seven times. Okay.
+<curious> Left, left, spin.
+<surprised> Whoa. I can't go fast. It'll all spill.
+<shy> I think I'd better stand still.
+<scared> Orange, onions, shell, seven times.
+<neutral> Left, left, spin.
+<sleepy> Seven.
+<sleepy> Onions.
+<whisper> My head is full. It's really, really full.
+<scared> So full, I think one thing fell out.
+<scared> My trunk tickles. Oh, no. Oh, no.
+<surprised> Ah, ah, ah-choo!
+<sad> It's all gone. I can't remember anything.
+<sorry> I'm sorry. Elephants aren't supposed to forget.
+<shy> I just wanted to help everybody.
+<surprised> You all remembered by yourselves!
+<happy> My head feels so light!
+<laugh> I finally get to play!
+<curious> But there was something I had to remember, too.
+<sad> It fell out first. I can't think of it.
+<curious> Pointy. Five points. And yellow.
+<excited> The star flag. Now I remember!
+<proud> I've been keeping watermelon cool for all of you.
+<happy> I was afraid I'd forget, so I put up a flag.
+<shy> I'll never forget that.
+<curious> So, where was your shell again?
+
+Toby1x
+<excited> Ollie, let's go play!
+<excited> Me, too. I've jumped seven times!
+<excited> Come on, let's play!
+<happy> Here's one more. I like orange.
+<curious> How many jumps was that?
+<excited> Here comes the wind! It's so cool!
+<sad> I don't know how many times I jumped.
+<sorry> So did I. And you never got to play.
+<curious> But I'm not very good at writing.
+<curious> I'll draw my jumps. One, two, three...
+<excited> Seven. I jumped seven times!
+<curious> What was it?
+<curious> What did it look like? Was it round, or pointy?
+<surprised> A star! Like that flag over there!
+<happy> I'll remember the star flag.
+<surprised> Oh, no! The wind blew our pictures away!
+<laugh> Under the umbrella!
+
+Kiki
+<curious> Ollie, you have the best memory, right?
+<happy> Then remember this for me. My shell is under the umbrella.
+<laugh> Now I don't have to remember a thing!
+<happy> Me, too. I don't like onions.
+<curious> What don't I like?
+<laugh> Right, onions! This is so easy.
+<scared> Ollie, please don't sneeze!
+<scared> But where's my shell?
+<sorry> I gave you two whole things.
+<curious> If Ollie doesn't hold it, who will?
+<curious> I'll draw the umbrella. Umbrella, and...
+<excited> My shell. It's under the umbrella!
+<proud> When I write it down myself, it sticks.
+<excited> This time, we'll help you remember!
+<surprised> Watermelon. There's one for everybody!
+<happy> I'll remember the watermelon.
+<laugh> That's okay. I've got it now.
+<laugh> Under the umbrella!
+
+Mimi
+<happy> Remember my new dance. Left, left, spin.
+<excited> Ollie, come dance with us!
+<curious> Wait, which way do I go first?
+<happy> Thank you, Ollie. You're so good at this.
+<surprised> It all flew away!
+<scared> And my dance? Was it right? Or spin?
+<sad> Wait. This isn't your fault, Ollie.
+<sorry> We gave it all to you, and kept nothing ourselves.
+<excited> The sand. We can write it down in the sand!
+<kind> Just draw it. A picture works, too.
+<happy> Left, left, spin! I remember!
+<excited> Then come and dance! Left, left, spin!
+<sad> You remembered ours, and forgot your own.
+<curious> Five points, and yellow? That's a star!
+<kind> Next time, let's remember together. One thing each.
+<happy> And I'll remember to ask Ollie to play.
+<laugh> Under the umbrella!
+
+Fufu
+<happy> Today I learned that we can remember together. It's too heavy for one, but when we share, it's light as a feather!
+<happy> Let's open Fufu's sticker book!
+<curious> You put in so much that there's no room left. Now it's...?
+<neutral> Full.
+<curious> You don't want to forget, so you put it on paper. You...?
+<neutral> Write it down.
+<curious> There's too much for one friend, so everybody keeps one thing in mind. We...?
+<neutral> Remember together.
