@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Picky Shopping Cart,001_MrGeo_happy.mp3,1.68,f0731f959f6d0db23ae4
+2,Mr. Geo,happy,"Today, we're learning to sort things into groups.",002_MrGeo_happy.mp3,2.78,0a3b7ec9cae72e5f0caa
+3,Mr. Geo,happy,It's called The Picky Shopping Cart.,003_MrGeo_happy.mp3,2.12,48d773cc1cd1303604d0
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This cart is picky! It only takes one group at a time.,005_MrGeo_happy.mp3,3.73,50356f8935177f441057
+6,Mr. Geo,proud,Mr. Geo's rule! Things we use the same way go in the same group!,006_MrGeo_proud.mp3,4.88,e90b11b4dedaee594bea
+7,Mr. Geo,happy,The first group is food.,007_MrGeo_happy.mp3,1.82,db167986a5cbe5d7192f
+8,Mr. Geo,curious,Which one is food?,008_MrGeo_curious.mp3,1.28,6a70401537b63c87f692
+9,Mr. Geo,curious,"Which one is food, too?",009_MrGeo_curious.mp3,1.58,76ae36ed2f58cd8b2eab
+10,Mr. Geo,kind,"Ask yourself, can I eat it?",010_MrGeo_kind.mp3,2.24,50b5d6ec32407aaff1fb
+11,Mr. Geo,happy,The next group is clothes.,011_MrGeo_happy.mp3,1.71,8fd27cb743addf9a7c1e
+12,Mr. Geo,curious,Which one can we wear?,012_MrGeo_curious.mp3,1.26,d08a2e0b08097a28e8b5
+13,Mr. Geo,curious,Which one goes on our head?,013_MrGeo_curious.mp3,1.41,5830f2585b0413a2d50c
+14,Mr. Geo,curious,Which one goes on our feet?,014_MrGeo_curious.mp3,1.37,48019b0d5a54050d9987
+15,Mr. Geo,happy,"The sock belongs here, with the clothes!",015_MrGeo_happy.mp3,2.55,a4d992005e9e7a4f1cf2
+16,Mr. Geo,curious,Which one is a toy?,016_MrGeo_curious.mp3,1.27,82e79e16196479c8207c
+17,Mr. Geo,curious,And which one now?,017_MrGeo_curious.mp3,1.07,63d221d00f8ae59d1af5
+18,Mr. Geo,proud,"When things are sorted, they're easy to find!",018_MrGeo_proud.mp3,2.53,a48043febdc591b8f637
+19,Mr. Geo,happy,Say it after me!,019_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+20,Mr. Geo,happy,Food!,020_MrGeo_happy.mp3,0.94,dd609ca1327c79251a83
+21,Mr. Geo,happy,Clothes!,021_MrGeo_happy.mp3,0.91,9b31b31bcb8447a75672
+22,Mr. Geo,happy,Toys!,022_MrGeo_happy.mp3,0.92,8ce2d37ffd8132fc8b6a
+23,Mr. Geo,happy,Your turn! Which group is it?,023_MrGeo_happy.mp3,1.9,421e8f353cea9ccceff5
+24,Mr. Geo,curious,"A carrot. Is it food, or a toy?",024_MrGeo_curious.mp3,3.05,7e9c586df1b66ebfc7c2
+25,Mr. Geo,curious,"A hat. Is it a toy, or clothes?",025_MrGeo_curious.mp3,3.09,213c8d95be28e3b94b13
+26,Mr. Geo,curious,"A block. Is it a toy, or food?",026_MrGeo_curious.mp3,3.09,d4b48f4cae7ba160bc32
+27,Mr. Geo,curious,Which one is not food?,027_MrGeo_curious.mp3,1.64,17f222919f81be6bdbac
+28,Mr. Geo,proud,Great sorting! The shop is so tidy!,028_MrGeo_proud.mp3,3.03,65f86650f31de26ddf39
+29,Mr. Geo,happy,"Remember! Food, clothes, and toys go in different groups.",029_MrGeo_happy.mp3,4.18,f8829d5c2adfbf53e7d8
+30,Mr. Geo,proud,"You can't eat me, or wear me! I'm in the teacher group!",030_MrGeo_proud.mp3,4.13,8c938dbf9d4b1c8b3070
+31,Mimi,happy,Let's go shopping! This cart can smile!,031_Mimi_happy.mp3,2.91,a35db93a2af68357663c
+32,Mimi,happy,The cart likes it!,032_Mimi_happy.mp3,1.23,4c57df06f85c1fcdb38f
+33,Mimi,excited,The bread!,033_Mimi_excited.mp3,0.89,0ce774e5e28dac107ea0
+34,Mimi,laugh,A sock is not food!,034_Mimi_laugh.mp3,2.45,09194b8f318444d1fd0a
+35,Mimi,excited,Clothes!,035_Mimi_excited.mp3,0.87,ed14915737a6a8059302
+36,Mimi,excited,The car!,036_Mimi_excited.mp3,0.96,00bc7284742f13e4599a
+37,Toby1x,excited,The apple!,037_Toby1x_excited.mp3,0.91,773281d8b911e04dc917
+38,Toby1x,excited,Here's one! A strawberry sock!,038_Toby1x_excited.mp3,2.07,5264470bd06b2ad3aee5
+39,Toby1x,happy,I can eat a banana! In it goes!,039_Toby1x_happy.mp3,2.26,a9eb9dfc4df05198a393
+40,Toby1x,curious,Which group is Mr. Geo in?,040_Toby1x_curious.mp3,1.72,836f9183e39d3eca9316
+41,Toby1x,laugh,It thinks you're a big bunch of bananas!,041_Toby1x_laugh.mp3,2.85,3af692ddb0cb35b6dd8b
+42,Ollie,happy,"Apple, bread, banana! That's the food group!",042_Ollie_happy.mp3,3.52,d1b1ff7ab0033ac51f93
+43,Ollie,excited,The hat!,043_Ollie_excited.mp3,0.92,f54af51a3f3a7509baf2
+44,Ollie,happy,"Shirt, hat, shoes! We can wear them all!",044_Ollie_happy.mp3,3.28,85352cbc7bc0456b380b
+45,Ollie,surprised,But the cart wants to put you in the basket!,045_Ollie_surprised.mp3,2.6,0b6656adde5736a9e566
+46,Kiki,excited,The shirt!,046_Kiki_excited.mp3,0.97,a3444980dd3df21bf90f
+47,Kiki,excited,The shoes!,047_Kiki_excited.mp3,1.1,46c3e6ef064baed710fc
+48,Kiki,curious,What about Toby's sock?,048_Kiki_curious.mp3,1.66,fd024657db7f87262ce6
+49,Kiki,excited,Food!,049_Kiki_excited.mp3,0.79,de94b7a8b6620bf5aa26
+50,Kiki,excited,A toy!,050_Kiki_excited.mp3,1.08,5c854cd3852f3c0498b6
+51,Fufu,excited,The last group is Fufu's favorite. Toys!,051_Fufu_excited.mp3,3.5,d97ced559650e10259bb
+52,Fufu,excited,The block!,052_Fufu_excited.mp3,0.99,0cba6e870c65280f5733
+53,Fufu,happy,"We can sort at home, too! Toys go in the toy box.",053_Fufu_happy.mp3,3.31,40a385d77a05d2fcb3b3
+54,Bao Bao,excited,The ball!,054_BaoBao_excited.mp3,0.99,4c4507c345999dfb8482
+55,Bao Bao,happy,"A little car is a toy, too!",055_BaoBao_happy.mp3,2.24,ae827aa1a4118850ff7a
+56,Bao Bao,happy,And clothes go in the closet!,056_BaoBao_happy.mp3,1.99,9403e72e304c630a70ee

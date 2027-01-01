@@ -1,0 +1,87 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,curious,Toby Can't Whistle,001_Toby1x_curious.mp3,1.22,f2d9f19e736a1202bfd3
+2,Toby1x,surprised,That's so pretty! Is it a bird?,002_Toby1x_surprised.mp3,2.24,a338b62b40626ebf757c
+3,Toby1x,excited,Let me try!,003_Toby1x_excited.mp3,0.87,49ff51d3e24a4f2a7298
+4,Toby1x,neutral,Pfff.,004_Toby1x_neutral.mp3,0.58,0a43a8cbb307ef552f55
+5,Toby1x,neutral,"Pfff, pfff.",005_Toby1x_neutral.mp3,0.78,232b896e318fe8ef9863
+6,Toby1x,proud,"Round, like this.",006_Toby1x_proud.mp3,1.36,ecb7b2688620c028a7dd
+7,Toby1x,excited,Pfff!,007_Toby1x_excited.mp3,0.55,199af2048d54d292e7c2
+8,Toby1x,sorry,Sorry. The spit came out by itself.,008_Toby1x_sorry.mp3,2.57,9f30b905926f7edfa361
+9,Toby1x,sad,Why can't I do it?,009_Toby1x_sad.mp3,1.47,e29d3df0c8c282e67f8c
+10,Toby1x,scared,All of us?,010_Toby1x_scared.mp3,0.84,43660643035ba9a5f0ca
+11,Toby1x,whisper,I have to learn to whistle by tomorrow.,011_Toby1x_whisper.mp3,2.34,f71bad403d7e11e080b5
+12,Toby1x,neutral,"Pfff, pfff, pfff.",012_Toby1x_neutral.mp3,0.94,adf2994b98d8d0f19f58
+13,Toby1x,shy,I'm practicing my whistle.,013_Toby1x_shy.mp3,1.47,11aec07b4808160bd7aa
+14,Toby1x,surprised,Even you can't?,014_Toby1x_surprised.mp3,1.15,a98d41fd429e31fef140
+15,Toby1x,curious,What's that sound?,015_Toby1x_curious.mp3,1.0,688442b0b7fa9ece8f78
+16,Toby1x,sad,But I want to sound like my friends.,016_Toby1x_sad.mp3,1.97,97c45c4d1d41a870fcb2
+17,Toby1x,curious,Hiding in my mouth?,017_Toby1x_curious.mp3,1.16,a43152c7457ccf607754
+18,Toby1x,neutral,"Pfff, pfff, feee!",018_Toby1x_neutral.mp3,1.51,9880348868d77e5fb0b1
+19,Toby1x,surprised,What was that?,019_Toby1x_surprised.mp3,0.86,7a8900bbe76287948868
+20,Toby1x,excited,It came out of my missing tooth!,020_Toby1x_excited.mp3,1.61,ee2dd05a4b58acfbfb28
+21,Toby1x,excited,"Everybody, I've got a sound! Listen!",021_Toby1x_excited.mp3,2.27,1982c99635de7c83aa27
+22,Toby1x,proud,Feee!,022_Toby1x_proud.mp3,0.79,23edefa2f23ec63321c7
+23,Toby1x,sad,It doesn't?,023_Toby1x_sad.mp3,0.93,3280f0715f2dc1bdf7dd
+24,Toby1x,sad,"Then tomorrow, I'll just walk quietly.",024_Toby1x_sad.mp3,2.58,3151f5f164e38bd3ecb9
+25,Toby1x,whisper,I won't blow. I'll only walk.,025_Toby1x_whisper.mp3,2.35,d0af6383e0601384ce1b
+26,Toby1x,scared,Me? But I sound like a teakettle.,026_Toby1x_scared.mp3,2.3,2b0dc8ef2ee3a60c2f2d
+27,Toby1x,curious,"Okay. Missing tooth, are you ready?",027_Toby1x_curious.mp3,1.97,f2065b1ca609c268864d
+28,Toby1x,excited,Feee!,028_Toby1x_excited.mp3,0.98,cac22ee560210b1f1eec
+29,Toby1x,excited,"Feee, feee!",029_Toby1x_excited.mp3,1.22,992b02c0c671e25f78db
+30,Toby1x,proud,My sound was hiding in the gap in my teeth.,030_Toby1x_proud.mp3,2.17,af4bb3071f716811e175
+31,Toby1x,excited,Feee!,031_Toby1x_excited.mp3,0.98,cac22ee560210b1f1eec
+32,Toby1x,surprised,Oh. I didn't think of that.,032_Toby1x_surprised.mp3,1.59,033cdaeeac61af2d1ddb
+33,Toby1x,happy,Then I'd better use it while I can! Feee!,033_Toby1x_happy.mp3,2.89,07be97ce2c489cf7da4b
+34,Toby1x,surprised,Uh-oh. It's the whole pond!,034_Toby1x_surprised.mp3,1.98,a425a0b69143cb0fb331
+35,Mimi,happy,"Tweet, tweet, tweet.",035_Mimi_happy.mp3,1.04,f5951e1b735630b31a0c
+36,Mimi,proud,It's me. I learned how to whistle!,036_Mimi_proud.mp3,2.24,fd37000d8b137152e915
+37,Mimi,kind,"Make your lips round, and blow softly.",037_Mimi_kind.mp3,2.78,7a83dd0c36a2309677a6
+38,Mimi,surprised,Eek! You got my face all wet!,038_Mimi_surprised.mp3,2.27,d9a80e48eebdd8a658d6
+39,Mimi,happy,Tomorrow's the duckling parade. I'll whistle and lead the way.,039_Mimi_happy.mp3,3.73,9f9a39a91d3dd1f64530
+40,Mimi,curious,But it doesn't sound like a whistle.,040_Mimi_curious.mp3,1.84,3e861f8ce4655f2a9d0e
+41,Mimi,shy,It sounds more like a teakettle.,041_Mimi_shy.mp3,1.92,43d957ceeb2f629d94b4
+42,Mimi,sad,Was that mean of me?,042_Mimi_sad.mp3,1.29,de94c4253c26aeebc85a
+43,Mimi,excited,"Duckling parade, let's go!",043_Mimi_excited.mp3,2.04,f5debeebd21957afcac8
+44,Mimi,happy,"Tweet, tweet.",044_Mimi_happy.mp3,0.76,dd0c05189f9c0cf07528
+45,Mimi,curious,Tweet. Come this way!,045_Mimi_curious.mp3,1.47,b5a89a6954110b0475d5
+46,Mimi,scared,"Tweet, tweet! Why won't they listen?",046_Mimi_scared.mp3,2.62,e84502ed188e0a9477b1
+47,Mimi,surprised,Really high? Toby!,047_Mimi_surprised.mp3,2.17,e60ba4dda164a74b5fed
+48,Mimi,sorry,"I'm sorry. Nobody else sounds like you, and that's a good thing.",048_Mimi_sorry.mp3,4.11,74698fbc924b041a985c
+49,Mimi,excited,They're all coming! They're following Toby!,049_Mimi_excited.mp3,2.74,66717f5fcfe1ab0ab628
+50,Mimi,happy,Tweet.,050_Mimi_happy.mp3,0.58,1c0c050d534e765ab7cd
+51,Mimi,curious,"But Toby, what if your new tooth grows in?",051_Mimi_curious.mp3,2.84,528bcd804e7ea3d9acc8
+52,Bao Bao,excited,"I can whistle, too! Whoo, whoo!",052_BaoBao_excited.mp3,2.74,de20005b03193595656c
+53,Bao Bao,curious,Hmm. Is that a leaky balloon?,053_BaoBao_curious.mp3,2.65,d504dd6ff5beaec81f6e
+54,Bao Bao,laugh,"No music, but plenty of rain!",054_BaoBao_laugh.mp3,3.56,67e3ce94a7627e293602
+55,Bao Bao,excited,Let's all whistle together!,055_BaoBao_excited.mp3,1.8,30002d64505352b8f18a
+56,Bao Bao,surprised,Whoa! That's so high!,056_BaoBao_surprised.mp3,2.6,4f8a29b53d487b823fdb
+57,Bao Bao,curious,Or a tiny train.,057_BaoBao_curious.mp3,1.7,39f01aaaec49297d308d
+58,Bao Bao,sad,He's covering his mouth.,058_BaoBao_sad.mp3,1.91,ec6c78e5d399b28df40b
+59,Bao Bao,happy,"Whoo, whoo.",059_BaoBao_happy.mp3,1.21,225f0e73c4b596828db6
+60,Bao Bao,surprised,Wait. The ducklings stopped!,060_BaoBao_surprised.mp3,2.29,e78797bb0f431d519ca4
+61,Bao Bao,scared,They won't come. They're going back to the water!,061_BaoBao_scared.mp3,3.01,7c30a5a7ee1e305fff9b
+62,Bao Bao,excited,We need something really high!,062_BaoBao_excited.mp3,2.07,1ce59e5dac3d817ec5b4
+63,Bao Bao,excited,"Please try, Toby!",063_BaoBao_excited.mp3,1.72,bdf10189589361205b29
+64,Bao Bao,surprised,They turned around!,064_BaoBao_surprised.mp3,1.36,12795a4cecad11c4bbd6
+65,Bao Bao,happy,Whoo.,065_BaoBao_happy.mp3,0.72,55eda36e773baf5ba6bb
+66,Bao Bao,excited,It's a song!,066_BaoBao_excited.mp3,1.25,c355d3431c867d7df3b2
+67,Bao Bao,laugh,"Toby, here come even more ducks!",067_BaoBao_laugh.mp3,3.52,26279c8eff5e161c2044
+68,Mr. Geo,curious,"Toby, are you blowing out candles?",068_MrGeo_curious.mp3,2.11,62b37a25931b0163fd3d
+69,Mr. Geo,happy,"I can't whistle, either.",069_MrGeo_happy.mp3,1.4,f30d2353f4a1d32dba8a
+70,Mr. Geo,laugh,"All I can do is this. Pock, pock.",070_MrGeo_laugh.mp3,3.67,8fcfd568396f750eb3fc
+71,Mr. Geo,proud,I click my tongue. It's my very own sound.,071_MrGeo_proud.mp3,3.37,9c933411bbdd9390f1ef
+72,Mr. Geo,kind,Keep trying. Your sound may be hiding.,072_MrGeo_kind.mp3,2.69,5a8d2044f534b0a9cccb
+73,Mr. Geo,surprised,It came from you.,073_MrGeo_surprised.mp3,1.41,97d7f120e251b913d722
+74,Mr. Geo,happy,"Pock, pock.",074_MrGeo_happy.mp3,0.9,7fe2cd32d8557c291371
+75,Mr. Geo,curious,Maybe they can't hear you very well.,075_MrGeo_curious.mp3,1.82,b22669f3ff0566c3e469
+76,Mr. Geo,kind,Everybody has their own sound.,076_MrGeo_kind.mp3,1.84,c7afe34a8d2e4bf61d3b
+77,Mr. Geo,happy,Pock.,077_MrGeo_happy.mp3,0.55,a147aed393bfba2f5bd6
+78,Mr. Geo,laugh,Then you'll find a new sound.,078_MrGeo_laugh.mp3,2.69,b1389c80cdccc8e57ac9
+79,Fufu,happy,"Today I learned that everybody has their own sound. It doesn't have to match, because somebody needs to hear yours!",079_Fufu_happy.mp3,5.94,088f8f484bfd02e14fed
+80,Fufu,happy,Let's open Fufu's sticker book!,080_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+81,Fufu,curious,"Make your lips round, and blow out a tune. That's called a...?",081_Fufu_curious.mp3,3.51,ec0da25b57263f343729
+82,Fufu,neutral,Whistle.,082_Fufu_neutral.mp3,0.69,4ef3a48b9c643b41c462
+83,Fufu,curious,Smile big! There's a gap where something fell out. It's a...?,083_Fufu_curious.mp3,3.74,29281039a2e59cfebd97
+84,Fufu,neutral,Missing tooth.,084_Fufu_neutral.mp3,1.01,4ef54087ea87ea769e3f
+85,Fufu,curious,"It doesn't sound like anybody else in the world, because it's...?",085_Fufu_curious.mp3,3.37,f5e6ae7549aa4bdea9d5
+86,Fufu,neutral,Your own sound.,086_Fufu_neutral.mp3,1.28,162e6efb2eca0560d724

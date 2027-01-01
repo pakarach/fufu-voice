@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,scared,The Lights Went Out!,001_Ollie_scared.mp3,1.22,b9bc0ae29f6ecd9cef8d
+2,Ollie,happy,"Fufu, do you want to build a train with me?",002_Ollie_happy.mp3,2.56,2a83d4242c5bbf2ce5a9
+3,Ollie,happy,"How about you, Mimi? Want to build a train?",003_Ollie_happy.mp3,2.5,80bae05cc1a347190066
+4,Ollie,shy,Toby?,004_Ollie_shy.mp3,0.86,6cfd9a8934eaa0f6fdec
+5,Ollie,sad,"There are four of us here, and I'm building a train by myself.",005_Ollie_sad.mp3,4.16,b7279fb35dad37f04086
+6,Ollie,whisper,"It's so loud, and nobody's talking.",006_Ollie_whisper.mp3,3.07,2b4c4bb6ea0faf8ba7b9
+7,Ollie,kind,Where is everybody? I'm right here.,007_Ollie_kind.mp3,2.31,a56394a415e8549a57c4
+8,Ollie,happy,I've got a lantern behind my train. Just a second.,008_Ollie_happy.mp3,2.99,505f8ffe96bed2656d02
+9,Ollie,shy,A little. But it goes away when we're close.,009_Ollie_shy.mp3,3.12,b0fc033f7936f22bc585
+10,Ollie,whisper,"Listen. When it's very quiet, what can you hear?",010_Ollie_whisper.mp3,4.03,f800704a37b639f9491d
+11,Ollie,excited,You can make it into a bird.,011_Ollie_excited.mp3,1.84,7ec0b3a4acb85ebd9902
+12,Ollie,happy,Let's sit in a circle. I'll tell you a story.,012_Ollie_happy.mp3,2.62,69fe3aea2d2b5a697ceb
+13,Ollie,whisper,"Once upon a time, there was a train, and nobody was on it.",013_Ollie_whisper.mp3,4.76,6b2967994bf8e65f5ff2
+14,Ollie,whisper,"It asked everybody, do you want a ride?",014_Ollie_whisper.mp3,3.54,57a08dd231dc551542f8
+15,Ollie,whisper,"And everybody said, in a minute. Later. Wait.",015_Ollie_whisper.mp3,4.85,1d7ee138774e8bc57e21
+16,Ollie,happy,It's okay. The train's full now.,016_Ollie_happy.mp3,2.13,928127076c89ba7a084a
+17,Ollie,sad,Oh. Is the game over?,017_Ollie_sad.mp3,2.01,5ac88c1e8e4a3e326d57
+18,Ollie,surprised,You turned them off on purpose?,018_Ollie_surprised.mp3,2.23,7113e35c2e384bd44b06
+19,Ollie,laugh,Then this train is going all the way to the moon!,019_Ollie_laugh.mp3,4.02,2275eea17b5ce3c14087
+20,Fufu,neutral,In a minute. I'm watching my blinky lights.,020_Fufu_neutral.mp3,2.29,5fdb1a16728485c7a8d5
+21,Fufu,happy,"Blink, blink, blink.",021_Fufu_happy.mp3,1.36,93bc82a250516ade6184
+22,Fufu,scared,A power outage! The lights are out!,022_Fufu_scared.mp3,2.33,c1835207f9e33f44693a
+23,Fufu,scared,It's me. I'm scared.,023_Fufu_scared.mp3,2.08,52be9723af2197f1871a
+24,Fufu,happy,I can see your faces again. What a relief.,024_Fufu_happy.mp3,2.81,bd0c8bcb3db77554107d
+25,Fufu,whisper,It's very quiet.,025_Fufu_whisper.mp3,1.68,f93a797dcdfc4c074f9b
+26,Fufu,whisper,Grrr.,026_Fufu_whisper.mp3,0.89,989a020df56c10320608
+27,Fufu,shy,That was my tummy.,027_Fufu_shy.mp3,1.39,a64b044e21221eaf488d
+28,Fufu,laugh,Potatoes are easy!,028_Fufu_laugh.mp3,2.07,5174d01e1df093b0502e
+29,Fufu,curious,Hm. That sounds familiar.,029_Fufu_curious.mp3,2.05,ef349072e5a5fd7f7176
+30,Fufu,sorry,"I'm sorry. I watched my lights, and not my friend.",030_Fufu_sorry.mp3,3.71,dfac7a411f655eba8080
+31,Fufu,excited,Watch out for the dark tunnel!,031_Fufu_excited.mp3,1.66,b9736ef6f7e3f550e80f
+32,Fufu,neutral,You guys?,032_Fufu_neutral.mp3,0.79,642eaec17d03ae35f3a4
+33,Fufu,curious,Are you thinking what I'm thinking?,033_Fufu_curious.mp3,1.61,17caf8b7429dcc12b050
+34,Fufu,excited,"One, two, three, off!",034_Fufu_excited.mp3,2.01,66ee732f88d18a4d35cd
+35,Fufu,cheer,Yay! It's dark!,035_Fufu_cheer.mp3,1.57,56f445b410a0f8705fb1
+36,Fufu,happy,Let's sit in a circle again.,036_Fufu_happy.mp3,1.55,205e83a9891fde73cb63
+37,Fufu,shy,"Before the moon, can we stop for a snack?",037_Fufu_shy.mp3,3.01,af7d613eb2fc638689ca
+38,Fufu,happy,"Today I learned to sit in a circle with my friends. When everything's off, I can hear them so much better!",038_Fufu_happy.mp3,5.77,6ef90f4c8c61ffc17913
+39,Fufu,happy,Let's open Fufu's sticker book!,039_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+40,Fufu,curious,"Suddenly the whole house is dark, and the fan stops, too. It's a...?",040_Fufu_curious.mp3,4.44,68f8ee282bd6f37a1f4d
+41,Fufu,neutral,Power outage.,041_Fufu_neutral.mp3,1.05,018b363dd8a8d1fa00db
+42,Fufu,curious,"There's no sound at all, only the clock. It's...?",042_Fufu_curious.mp3,3.27,fa867373c86a154abe22
+43,Fufu,neutral,Very quiet.,043_Fufu_neutral.mp3,1.29,aef4e8ea5f6bfda710d9
+44,Fufu,curious,"We all sit facing each other, and listen to a story. We...?",044_Fufu_curious.mp3,3.7,51e8b715b762312a0d91
+45,Fufu,neutral,Sit in a circle.,045_Fufu_neutral.mp3,1.1,a24c73e446cae04a0c06
+46,Mimi,neutral,Later. I'm listening to my music.,046_Mimi_neutral.mp3,2.22,d1989971b82cbdc03555
+47,Mimi,happy,"La, la, la.",047_Mimi_happy.mp3,1.19,8c215aa8a641f73ba35c
+48,Mimi,surprised,Oh! My music stopped!,048_Mimi_surprised.mp3,1.83,1324e491fc3e51a411ba
+49,Mimi,scared,Who's holding my hand?,049_Mimi_scared.mp3,1.49,a10d5b7af88084060ca1
+50,Mimi,shy,That's me. Sorry.,050_Mimi_shy.mp3,1.62,72bfc96259606e5e5e26
+51,Mimi,curious,"Aren't you scared, Ollie?",051_Mimi_curious.mp3,1.43,491c25dc1ba3d956f82f
+52,Mimi,sad,"No music, no lights, no robot.",052_Mimi_sad.mp3,3.29,d9eb154875fd9e0ce7af
+53,Mimi,whisper,Whoo. The wind outside.,053_Mimi_whisper.mp3,2.0,23e43d9a88a00bf12a07
+54,Mimi,laugh,It's louder than my music!,054_Mimi_laugh.mp3,2.44,d135414791582cae1b16
+55,Mimi,excited,I'll make a butterfly!,055_Mimi_excited.mp3,1.49,567aa0cb03944fcde646
+56,Mimi,sad,Aw. What a lonely train.,056_Mimi_sad.mp3,2.3,5ee7d6f3230b38c43f33
+57,Mimi,sorry,And the train is Ollie.,057_Mimi_sorry.mp3,1.73,898210701116106b36cc
+58,Mimi,laugh,Line up! Hold on to my shoulders!,058_Mimi_laugh.mp3,3.0,37348b6237cad0d3624a
+59,Mimi,happy,And so is my music.,059_Mimi_happy.mp3,1.52,cefa8abcef8ed0f27136
+60,Mimi,excited,I am!,060_Mimi_excited.mp3,0.97,f6907530300ec11cf5b6
+61,Mimi,cheer,Yay! It's dark!,061_Mimi_cheer.mp3,1.66,415b6374796a826a10ae
+62,Mimi,kind,We want to hear the rest of your story.,062_Mimi_kind.mp3,1.98,1b6730a896860d560663
+63,Mimi,laugh,There goes his tummy again!,063_Mimi_laugh.mp3,2.33,29ac19f604ac07ff202a
+64,Toby1x,excited,"Wait, my robot's walking!",064_Toby1x_excited.mp3,1.88,972cd2eb5fb52a5f4577
+65,Toby1x,happy,"Beep, beep, beep.",065_Toby1x_happy.mp3,0.98,2e813dfcf9ba1eefc708
+66,Toby1x,scared,"My robot stopped, too!",066_Toby1x_scared.mp3,1.64,ee45ecac2244dac24065
+67,Toby1x,scared,It's so dark! I can't see a thing!,067_Toby1x_scared.mp3,2.55,f577382080002c44f1d6
+68,Toby1x,scared,And who's holding my tail?,068_Toby1x_scared.mp3,1.54,4afb995607d6457ea94b
+69,Toby1x,surprised,There's light!,069_Toby1x_surprised.mp3,0.92,269c82ab9f7256ac4d1b
+70,Toby1x,curious,So what do we do now?,070_Toby1x_curious.mp3,1.19,01f43a2df283cc196d29
+71,Toby1x,whisper,Tick-tock. The clock.,071_Toby1x_whisper.mp3,1.75,efd5e3f6770613ecb12c
+72,Toby1x,scared,What was that?,072_Toby1x_scared.mp3,0.92,3b2c69de238a226f8195
+73,Toby1x,curious,Look how big my shadow is!,073_Toby1x_curious.mp3,1.83,84aa72855667a9ec85e1
+74,Toby1x,excited,"I'll make, um, a potato.",074_Toby1x_excited.mp3,1.88,4b6a9eb486ae25d404a7
+75,Toby1x,sorry,"That's us, isn't it?",075_Toby1x_sorry.mp3,1.33,78fc86388aff2c8eee6b
+76,Toby1x,excited,Choo-choo! Toby's train is leaving!,076_Toby1x_excited.mp3,2.48,9d0ecf9f6762361556b3
+77,Toby1x,surprised,Oh! The lights are back!,077_Toby1x_surprised.mp3,1.4,ce5b3fbda7d19981c1e6
+78,Toby1x,neutral,My robot's walking again.,078_Toby1x_neutral.mp3,1.63,1f7b5b280905da0c59fc
+79,Toby1x,excited,Turn off the lights!,079_Toby1x_excited.mp3,1.14,bbd7f383414b7957bb40
+80,Toby1x,cheer,Yay! It's dark!,080_Toby1x_cheer.mp3,1.57,450d20e7476282deecd6
+81,Toby1x,happy,I call the front seat!,081_Toby1x_happy.mp3,1.05,57c2d7c6b4c16ff0778c

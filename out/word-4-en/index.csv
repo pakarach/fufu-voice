@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Bath Time,001_MrGeo_happy.mp3,1.07,99ef34151b6df4bf5ae5
+2,Mr. Geo,happy,"Today, we're learning bath time things.",002_MrGeo_happy.mp3,2.37,5e0ec41b7e4414249a06
+3,Mr. Geo,happy,It's called Bath Time.,003_MrGeo_happy.mp3,1.57,3496c4432548737a5a17
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The cloud brought us bath things!,005_MrGeo_happy.mp3,2.06,88869a2ccd155b3a9fd6
+6,Mr. Geo,curious,It is slippery and full of bubbles. What is it?,006_MrGeo_curious.mp3,3.09,4cfb5386cb5bbe85c1ed
+7,Mr. Geo,happy,Yes! This is soap.,007_MrGeo_happy.mp3,2.23,380eda47b024f2a797aa
+8,Mr. Geo,kind,Say it with me! Soap!,008_MrGeo_kind.mp3,2.01,8ed714b8991ae7687293
+9,Mr. Geo,happy,"Bye-bye, soap!",009_MrGeo_happy.mp3,1.0,21815057efd01adedb09
+10,Mr. Geo,curious,We brush our teeth with it. What is it?,010_MrGeo_curious.mp3,2.41,d4a622ae77acfb6f2e90
+11,Mr. Geo,happy,Yes! This is a toothbrush.,011_MrGeo_happy.mp3,2.5,daac42cbfc3ebd3ea4e8
+12,Mr. Geo,kind,Say it with me! Toothbrush!,012_MrGeo_kind.mp3,2.28,b09845c7eafb8cd5a3ea
+13,Mr. Geo,happy,"Bye-bye, toothbrush!",013_MrGeo_happy.mp3,1.32,89355395295a0fc2b957
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,It makes us nice and dry. What is it?,015_MrGeo_curious.mp3,2.57,45acae5a6ee76005b804
+16,Mr. Geo,happy,Yes! This is a towel.,016_MrGeo_happy.mp3,2.24,eb9257bc2941e7d263ac
+17,Mr. Geo,kind,Say it with me! Towel!,017_MrGeo_kind.mp3,2.14,945e9475e9f6859b3120
+18,Mr. Geo,happy,"Bye-bye, towel!",018_MrGeo_happy.mp3,1.08,7785469f749c9267a632
+19,Mr. Geo,curious,We splash in it. What is it?,019_MrGeo_curious.mp3,2.02,001d8b44d82d8d8b076c
+20,Mr. Geo,happy,Yes! This is a bathtub.,020_MrGeo_happy.mp3,2.62,36cfa40e0f643f1d8f93
+21,Mr. Geo,kind,Say it with me! Bathtub!,021_MrGeo_kind.mp3,2.26,4dbb6ec6c6c18e67db13
+22,Mr. Geo,happy,"Bye-bye, bathtub!",022_MrGeo_happy.mp3,1.26,ea99f94f349feb01af86
+23,Mr. Geo,curious,Where is the toothbrush?,023_MrGeo_curious.mp3,1.39,adcbc2cde80c6784293a
+24,Mr. Geo,curious,Where is the bathtub?,024_MrGeo_curious.mp3,1.39,d3aded241c0c13f9fca9
+25,Mr. Geo,curious,Where is the soap?,025_MrGeo_curious.mp3,1.21,d51d2e5a9ebe2ae38df9
+26,Mr. Geo,curious,Where is the towel?,026_MrGeo_curious.mp3,1.2,a14bbfbd8d6dcc2e87d0
+27,Mr. Geo,curious,Listen! It is slippery and full of bubbles. Which one?,027_MrGeo_curious.mp3,4.1,a705b5da50f9d6ff0c9e
+28,Mr. Geo,curious,Listen! We brush our teeth with it. Which one?,028_MrGeo_curious.mp3,3.23,45357f1bf4cdb5f25bea
+29,Mr. Geo,excited,Now the missing game! Look carefully.,029_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! The towel!,031_MrGeo_happy.mp3,1.77,28f376621a3c58fb0353
+32,Mr. Geo,curious,What's missing?,032_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+33,Mr. Geo,happy,That's right! The soap!,033_MrGeo_happy.mp3,1.76,b18dfa67d6b5380ea9fd
+34,Mr. Geo,curious,What's missing?,034_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+35,Mr. Geo,happy,That's right! The bathtub!,035_MrGeo_happy.mp3,1.99,1618dc16c9346e1d65eb
+36,Mr. Geo,cheer,Well done! You know them all!,036_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+37,Mr. Geo,curious,Can I fit in this tub?,037_MrGeo_curious.mp3,1.43,fa0763133f5bb0d62a38
+38,Mr. Geo,laugh,I'll take a shower! Bye-bye!,038_MrGeo_laugh.mp3,2.65,c5fab7ad1a44d6b1609b
+39,Ollie,excited,Ollie played in the sand and got so messy!,039_Ollie_excited.mp3,3.07,10caf7a8366c7ed664b0
+40,Ollie,curious,What's inside?,040_Ollie_curious.mp3,1.08,23fb7290a77ebca92c0c
+41,Ollie,excited,Soap!,041_Ollie_excited.mp3,0.78,14e06a957433d44dadc5
+42,Ollie,excited,A toothbrush!,042_Ollie_excited.mp3,1.29,55b2b273b1d44dafc7bc
+43,Ollie,laugh,Ollie brushes his tusks too!,043_Ollie_laugh.mp3,3.05,3c95fcfac6160d1f1071
+44,Kiki,excited,Soap!,044_Kiki_excited.mp3,0.8,e25dff888110ea322cf0
+45,Kiki,laugh,Bubbles are everywhere!,045_Kiki_laugh.mp3,2.42,5afced675de165c1d197
+46,Kiki,curious,Here comes another one!,046_Kiki_curious.mp3,1.33,35fc9c56fd374ed713aa
+47,Kiki,excited,A toothbrush!,047_Kiki_excited.mp3,1.32,c6346b780cf7a7a6f021
+48,Bao Bao,curious,It's shaking! What can it be?,048_BaoBao_curious.mp3,2.71,577184257926b6572cc4
+49,Bao Bao,excited,A towel!,049_BaoBao_excited.mp3,1.12,152d492fbfec9d7c549d
+50,Bao Bao,excited,A bathtub!,050_BaoBao_excited.mp3,1.36,475903e3446a544a2e19
+51,Bao Bao,laugh,A yellow duck is taking a bath!,051_BaoBao_laugh.mp3,3.25,4e2861d1cb8654a832a9
+52,Mimi,excited,A towel!,052_Mimi_excited.mp3,0.98,2a4f003bc6307bf9170f
+53,Mimi,happy,It is soft like a cloud!,053_Mimi_happy.mp3,2.01,f77f1f6d0a54bfaf3a72
+54,Mimi,curious,Is there one more?,054_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+55,Mimi,excited,A bathtub!,055_Mimi_excited.mp3,1.25,e0a1a51d28dd9a0b9995
+56,Fufu,excited,Here! The toothbrush!,056_Fufu_excited.mp3,1.55,aebc85b3cac0a080fea2
+57,Fufu,excited,Here! The bathtub!,057_Fufu_excited.mp3,1.47,9a38caf6fb9dd8cb3571
+58,Fufu,excited,Here! The soap!,058_Fufu_excited.mp3,1.22,a19e6b2bbdf70b42e35d
+59,Fufu,excited,Here! The towel!,059_Fufu_excited.mp3,1.27,56826da22c7449e7a7af
+60,Fufu,excited,Soap!,060_Fufu_excited.mp3,0.72,a3300eb1ffe3a32d9762
+61,Fufu,excited,The towel!,061_Fufu_excited.mp3,1.01,fd781397c017a331e85b
+62,Fufu,excited,The bathtub!,062_Fufu_excited.mp3,1.25,271dafacb3a1cb78e736
+63,Toby1x,excited,Here! The toothbrush!,063_Toby1x_excited.mp3,1.37,cd88ae92c747daff85e6
+64,Toby1x,excited,Here! The bathtub!,064_Toby1x_excited.mp3,1.35,9634d817cacdf1eb1094
+65,Toby1x,excited,Here! The soap!,065_Toby1x_excited.mp3,1.08,3c0d4dda353575d0e5a5
+66,Toby1x,excited,Here! The towel!,066_Toby1x_excited.mp3,1.12,0b6e2e9556327b5df062
+67,Toby1x,excited,The toothbrush!,067_Toby1x_excited.mp3,1.13,bcab38dbb2f595227e9b
+68,Toby1x,excited,The soap!,068_Toby1x_excited.mp3,0.77,2ef2761115d8b6b3897c
+69,Toby1x,laugh,Only one leg will fit!,069_Toby1x_laugh.mp3,1.94,89e8ab22c7b9b1dcd6df

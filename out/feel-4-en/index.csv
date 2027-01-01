@@ -1,0 +1,57 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,What a Scary Shadow,001_MrGeo_happy.mp3,1.85,3663bca382c8b112b79b
+2,Mr. Geo,happy,"Today, we're learning how to be brave when we feel scared.",002_MrGeo_happy.mp3,3.52,a6afc22643316a9dd8b0
+3,Mr. Geo,happy,It's called What a Scary Shadow.,003_MrGeo_happy.mp3,2.36,88451949ed307ba854ee
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,curious,"We're shaking, and we want to hide. How do we feel?",005_MrGeo_curious.mp3,3.59,6881a2c34b7bd20d1111
+6,Mr. Geo,proud,"Mr. Geo's rule! One, hold hands. Two, look closely. Three, say what it is!",006_MrGeo_proud.mp3,7.69,8037b1f16ccdb8b62afe
+7,Mr. Geo,curious,A shadow with long ears. What is it?,007_MrGeo_curious.mp3,2.99,9b34ed440acd1f1873b5
+8,Mr. Geo,happy,A shadow can look much bigger than the real thing.,008_MrGeo_happy.mp3,2.91,0a3b3a61f9878145e3d7
+9,Mr. Geo,curious,You feel scared. What's number one?,009_MrGeo_curious.mp3,2.58,1d4281578968f79894fc
+10,Mr. Geo,curious,"It has a handle, and keeps the rain off. What is it?",010_MrGeo_curious.mp3,3.24,35afe627555ee2ea8104
+11,Mr. Geo,kind,"Don't be shy. Everyone gets scared. I was scared of thunder, too.",011_MrGeo_kind.mp3,4.75,3288a8d355aecf91d683
+12,Mr. Geo,kind,Good! Laughing makes the scare smaller. Look again.,012_MrGeo_kind.mp3,3.85,a1721ba4c66366d2e142
+13,Mr. Geo,curious,It has eight arms. What is it?,013_MrGeo_curious.mp3,2.31,29c46d7e45e7997a215d
+14,Mr. Geo,curious,"Arms up, in a pot. What is it?",014_MrGeo_curious.mp3,2.37,e65773094e77a9f03217
+15,Mr. Geo,proud,Being brave doesn't mean never scared. It means you try anyway.,015_MrGeo_proud.mp3,4.36,fc15b9e8e54535039df8
+16,Mr. Geo,happy,Say it after me!,016_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+17,Mr. Geo,happy,Scared!,017_MrGeo_happy.mp3,0.99,792686303aa93b80c41b
+18,Mr. Geo,happy,Hold hands!,018_MrGeo_happy.mp3,1.03,266a66bb783e395e3393
+19,Mr. Geo,happy,Look closely!,019_MrGeo_happy.mp3,1.13,a5391ff2c69d8d2a8170
+20,Mr. Geo,happy,Brave!,020_MrGeo_happy.mp3,0.9,6f795bd5640d1c749f87
+21,Mr. Geo,happy,Your turn! Whose shadow is this?,021_MrGeo_happy.mp3,2.43,378292c79bbfafd24123
+22,Mr. Geo,curious,Long ears! Whose shadow?,022_MrGeo_curious.mp3,2.57,efbf13cd0780a6f714fb
+23,Mr. Geo,curious,It has a handle! What is it?,023_MrGeo_curious.mp3,2.07,c27bf809398b1e62639b
+24,Mr. Geo,curious,"A hat, and two round balls! Who is it?",024_MrGeo_curious.mp3,3.56,8f2ec6d088a1cf40fce6
+25,Mr. Geo,curious,"If you're scared, what do you do first?",025_MrGeo_curious.mp3,2.34,2e7efde8217398ef0d83
+26,Mr. Geo,proud,You're all so brave!,026_MrGeo_proud.mp3,1.95,fe4cbf79f1d46e39d40a
+27,Mr. Geo,happy,"Remember! It's okay to be scared. Hold hands, look closely, and say what it is.",027_MrGeo_happy.mp3,6.48,c86a498ff031ed17b91a
+28,Mr. Geo,laugh,"It scared me, too!",028_MrGeo_laugh.mp3,2.24,36d554c0a8d59127372d
+29,Fufu,surprised,Pretty lanterns! Oh! What's that shadow?,029_Fufu_surprised.mp3,3.14,cbaa7b35dc1f3859e7f6
+30,Fufu,excited,Scared!,030_Fufu_excited.mp3,0.99,0bb55a1196fc837f336c
+31,Fufu,curious,"Let's look closely. They're long and round, like ears!",031_Fufu_curious.mp3,3.68,5f98133ac8317c1af683
+32,Fufu,laugh,"Oh! Not horns, just bunny ears!",032_Fufu_laugh.mp3,3.58,e0aebb9b927d4f6554cd
+33,Fufu,excited,An umbrella!,033_Fufu_excited.mp3,1.1,5c0396bfdf37005d5589
+34,Fufu,excited,Hold hands!,034_Fufu_excited.mp3,1.14,d9979eca00ee90add7b2
+35,Bao Bao,scared,It has two tall horns!,035_BaoBao_scared.mp3,2.33,fb7a11aadfa679db4b51
+36,Bao Bao,happy,Bao Bao holds Fufu's hand. That's better.,036_BaoBao_happy.mp3,3.34,27e7926e3c9ee0a35dd5
+37,Bao Bao,excited,A rabbit!,037_BaoBao_excited.mp3,1.15,6449a11ae4fd2b5fe3b6
+38,Bao Bao,excited,The rabbit!,038_BaoBao_excited.mp3,1.2,ab46b013edbf8a216e3a
+39,Bao Bao,excited,A snowman!,039_BaoBao_excited.mp3,1.43,29c6900365899bae8388
+40,Ollie,scared,"Another shadow! It's round, with a pointy top!",040_Ollie_scared.mp3,3.77,b51a9fb9ed1a252c5d6b
+41,Ollie,excited,Hold hands!,041_Ollie_excited.mp3,1.18,6ab1332396b501d41cc6
+42,Ollie,laugh,Ollie was scared of an umbrella!,042_Ollie_laugh.mp3,3.1,927276cddcd6ba6193c4
+43,Ollie,scared,There's a shadow with a very long neck!,043_Ollie_scared.mp3,2.52,e1ea681d18dda2195a85
+44,Mimi,excited,Don't be scared! What's number one?,044_Mimi_excited.mp3,2.33,9f8858fb4457dfac7bb0
+45,Mimi,curious,"Number two, look closely. It has a handle!",045_Mimi_curious.mp3,3.22,cfdb8cd072e12a4e7a4f
+46,Mimi,excited,An umbrella!,046_Mimi_excited.mp3,1.08,07a4ad56da834026f958
+47,Mimi,happy,"Saying, I'm scared, makes it better.",047_Mimi_happy.mp3,2.43,aa9a9bf21c5a6651e6ec
+48,Mimi,laugh,That's Mr. Geo's shadow!,048_Mimi_laugh.mp3,2.51,bcc7f845465b7f01f4d6
+49,Kiki,scared,This shadow has so many arms! They wiggle!,049_Kiki_scared.mp3,3.29,b986eef1ff77b8bc7b5d
+50,Kiki,laugh,Spaghetti doesn't have a head!,050_Kiki_laugh.mp3,2.62,71a8bd4455936e74cf6e
+51,Kiki,happy,"Hello, little octopus!",051_Kiki_happy.mp3,1.78,c73205c20cb86ba3e6d6
+52,Kiki,excited,A cactus!,052_Kiki_excited.mp3,1.22,596a013be12c0ae0708b
+53,Toby1x,excited,Toby knows! It's walking spaghetti!,053_Toby1x_excited.mp3,2.7,9cd610031cb8853466ef
+54,Toby1x,excited,An octopus!,054_Toby1x_excited.mp3,1.18,a938b7ca5a4a713b7991
+55,Toby1x,curious,The last shadow! Its arms are up!,055_Toby1x_curious.mp3,2.12,b24972aaf06ab89dc63c
+56,Toby1x,proud,Toby isn't scared now! Toby is brave!,056_Toby1x_proud.mp3,2.84,cdd434ec472995abcfdd

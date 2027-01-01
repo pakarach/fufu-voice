@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Windy Fan,001_MrGeo_happy.mp3,1.79,8d3ad5c8b674b4c871a2
+2,Mr. Geo,happy,"Today, we're learning what the wind can blow away.",002_MrGeo_happy.mp3,2.98,fd1a66400af4b40613f7
+3,Mr. Geo,happy,It's called The Big Windy Fan.,003_MrGeo_happy.mp3,2.14,3ea6d5de26e1fc5e23dc
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This is the Big Windy Fan! It loves to blow things away.,005_MrGeo_happy.mp3,4.43,a40f767edd8e59b57294
+6,Mr. Geo,proud,Mr. Geo's rule! Light things fly. Heavy things stay!,006_MrGeo_proud.mp3,4.9,3ab801c8ad56a2a0caf8
+7,Mr. Geo,curious,"A leaf is very light. Will it fly, or stay?",007_MrGeo_curious.mp3,3.66,7ca7ddd7cdb43384fadf
+8,Mr. Geo,curious,"A rock is heavy. Will it fly, or stay?",008_MrGeo_curious.mp3,3.3,bc3c54edb23d4114be02
+9,Mr. Geo,happy,The rock is too heavy for the wind.,009_MrGeo_happy.mp3,2.35,1279b226302bd57d2902
+10,Mr. Geo,curious,"Is a feather light, or heavy?",010_MrGeo_curious.mp3,2.02,1a32bd3e6c98d2007191
+11,Mr. Geo,kind,Tie it to something heavy.,011_MrGeo_kind.mp3,1.41,b2e99831b577cad3e4bc
+12,Mr. Geo,curious,What should we tie the balloon to?,012_MrGeo_curious.mp3,1.7,aa98c03d753c1a07c254
+13,Mr. Geo,happy,But watch out for the spines! Pop!,013_MrGeo_happy.mp3,2.48,482a6dea4eba9f995d21
+14,Mr. Geo,curious,"It has a tail and a string, and it flies in the sky. What is it?",014_MrGeo_curious.mp3,4.71,2b080adb230cad34694a
+15,Mr. Geo,happy,"The wind pushes the kite up. When it stops, the kite comes down.",015_MrGeo_happy.mp3,4.46,5f64ab876fe554e7a439
+16,Mr. Geo,happy,"Wind can even make electricity! The fan spins, and lights turn on!",016_MrGeo_happy.mp3,4.71,4404819d997a49955605
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Wind!,018_MrGeo_happy.mp3,0.89,9ad73350ff7191a6964c
+19,Mr. Geo,happy,Leaf!,019_MrGeo_happy.mp3,0.76,a7fe13d75d0304ec7b5d
+20,Mr. Geo,happy,Feather!,020_MrGeo_happy.mp3,0.91,55e40fa86a211d4a7c4a
+21,Mr. Geo,happy,Balloon!,021_MrGeo_happy.mp3,0.99,778cab35ec223ee138ac
+22,Mr. Geo,happy,Kite!,022_MrGeo_happy.mp3,0.68,0ef5c5b930e14bd65ee5
+23,Mr. Geo,happy,Rock!,023_MrGeo_happy.mp3,0.75,95cff0530a1a12de539f
+24,Mr. Geo,happy,"Your turn! Will it fly, or stay?",024_MrGeo_happy.mp3,2.8,04c9663b6f7974585024
+25,Mr. Geo,curious,A leaf!,025_MrGeo_curious.mp3,0.89,68c775a88fe4a64482fa
+26,Mr. Geo,curious,A rock!,026_MrGeo_curious.mp3,0.93,b03c755f72ba8ef7f37d
+27,Mr. Geo,curious,A feather!,027_MrGeo_curious.mp3,0.92,231199d3f950042689f0
+28,Mr. Geo,curious,A big apple!,028_MrGeo_curious.mp3,1.32,d46d46d733f761bb0af3
+29,Mr. Geo,proud,"Great job! You know what's light, and what's heavy!",029_MrGeo_proud.mp3,3.6,4542e7346ac95ebad67f
+30,Mr. Geo,happy,Remember! Wind can blow light things away. Heavy things stay.,030_MrGeo_happy.mp3,4.72,1b7657d40601d7131f01
+31,Mr. Geo,proud,No way! I'm much too heavy!,031_MrGeo_proud.mp3,2.45,e404c9624d1deaf63f8d
+32,Fufu,surprised,What a giant fan! It has a face!,032_Fufu_surprised.mp3,2.92,37aaea2c813f5270d2dd
+33,Fufu,excited,It will fly!,033_Fufu_excited.mp3,1.29,2b6f50407a075a8f903b
+34,Fufu,curious,What about a rock?,034_Fufu_curious.mp3,1.12,16ce4b4b5f26735a5e3e
+35,Fufu,laugh,"It blew and blew, and the rock didn't move!",035_Fufu_laugh.mp3,3.67,48a4866292a4fd206fcf
+36,Fufu,excited,It stays!,036_Fufu_excited.mp3,1.12,a5bb83977eb647d0c164
+37,Fufu,excited,It stays!,037_Fufu_excited.mp3,1.12,a5bb83977eb647d0c164
+38,Toby1x,happy,Let's try a leaf first!,038_Toby1x_happy.mp3,1.44,091ff969f801f25c11f5
+39,Toby1x,excited,"It flew so far! Bye-bye, leaf!",039_Toby1x_excited.mp3,2.47,ca304deb7d8404b26bd6
+40,Toby1x,excited,It will stay!,040_Toby1x_excited.mp3,1.07,db32debc2f5bc5bcec5b
+41,Toby1x,excited,It flies!,041_Toby1x_excited.mp3,1.06,f03e54d309e6a4ee55dd
+42,Toby1x,excited,It flies!,042_Toby1x_excited.mp3,1.06,f03e54d309e6a4ee55dd
+43,Kiki,happy,Kiki has a feather!,043_Kiki_happy.mp3,1.52,7fa86bd4b1938ce363e0
+44,Kiki,happy,Even a soft wind makes it float!,044_Kiki_happy.mp3,2.4,e11829f6e5de3f97d9cd
+45,Kiki,excited,"Kiki will tie it to her ice cream, so it can't fly!",045_Kiki_excited.mp3,3.38,9bd18acce99cf3e969f9
+46,Kiki,happy,It stays! So clever!,046_Kiki_happy.mp3,2.37,3d45366a1603c27c6123
+47,Kiki,laugh,But your mustache is flying!,047_Kiki_laugh.mp3,2.73,8cc7e95bdcbe92b2d8b4
+48,Bao Bao,excited,Very light!,048_BaoBao_excited.mp3,1.41,f5c6c45d7778ca4b78e2
+49,Bao Bao,happy,Here's a balloon! Hold on tight!,049_BaoBao_happy.mp3,2.38,b0a74e7359c19fb25c0a
+50,Bao Bao,laugh,"Then your ice cream will fly away, too!",050_BaoBao_laugh.mp3,3.71,5b0a31652ac27dc842b8
+51,Bao Bao,excited,The cactus pot!,051_BaoBao_excited.mp3,1.46,146029dc33e27a0446ad
+52,Bao Bao,curious,Can the wind blow Mr. Geo away?,052_BaoBao_curious.mp3,2.53,e7b131552f4825a6ba61
+53,Bao Bao,laugh,We can fly a mustache kite!,053_BaoBao_laugh.mp3,2.98,fe62b70639b5a6dd297d
+54,Ollie,excited,What's the most fun on a windy day?,054_Ollie_excited.mp3,2.44,dbbfb28128458065309f
+55,Ollie,excited,"Run, and let it go!",055_Ollie_excited.mp3,1.93,f3c9a7e4d00c9101b922
+56,Ollie,surprised,Oh! Whose hat is this?,056_Ollie_surprised.mp3,1.78,7e1673740946f41b73b6
+57,Ollie,surprised,Wow! The wind is amazing!,057_Ollie_surprised.mp3,2.84,bbd456193b21987adb99
+58,Mimi,excited,A kite!,058_Mimi_excited.mp3,0.89,51b9894caa7d3a637c7b
+59,Mimi,surprised,So high! It's touching the clouds!,059_Mimi_surprised.mp3,3.1,4a0c8b47a751b69683d3
+60,Mimi,happy,"On windy days, hold on to your hat!",060_Mimi_happy.mp3,2.59,81a5a3c14d82e5a4d19c

@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Odd One Out Train,001_MrGeo_happy.mp3,1.8,5d3656b9297c795e9a89
+2,Mr. Geo,happy,"Today, we're learning to find the one that doesn't belong.",002_MrGeo_happy.mp3,3.29,0fb0626a1245fd331c2c
+3,Mr. Geo,happy,It's called The Odd One Out Train.,003_MrGeo_happy.mp3,2.28,a5a9aed9e4a0bcfd8100
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This train takes friends that belong together. But someone is always on the wrong train!,005_MrGeo_happy.mp3,5.47,6939aac31e734c8fb712
+6,Mr. Geo,proud,Mr. Geo's rule! Find how most are alike. Then find the one that's different!,006_MrGeo_proud.mp3,6.04,f03e491b93abb490c11d
+7,Mr. Geo,curious,Which one doesn't belong?,007_MrGeo_curious.mp3,1.51,08e96d315071deec6867
+8,Mr. Geo,curious,Why doesn't the cup belong?,008_MrGeo_curious.mp3,1.69,a9a48a864921f13a9c21
+9,Mr. Geo,proud,Excellent! Always say why!,009_MrGeo_proud.mp3,2.34,c53780fd4e3a74a58017
+10,Mr. Geo,curious,Which one doesn't belong?,010_MrGeo_curious.mp3,1.51,08e96d315071deec6867
+11,Mr. Geo,kind,"Think. Who lives in the sea, and who doesn't?",011_MrGeo_kind.mp3,3.19,a1b3185a9863470167c9
+12,Mr. Geo,curious,Which one doesn't belong?,012_MrGeo_curious.mp3,1.51,08e96d315071deec6867
+13,Mr. Geo,curious,Which one doesn't belong?,013_MrGeo_curious.mp3,1.51,08e96d315071deec6867
+14,Mr. Geo,proud,Great! You told us why!,014_MrGeo_proud.mp3,1.87,633c372e98811a62907b
+15,Mr. Geo,curious,Which one doesn't belong?,015_MrGeo_curious.mp3,1.51,08e96d315071deec6867
+16,Mr. Geo,proud,You're both right! There can be more than one reason.,016_MrGeo_proud.mp3,3.07,7ec6baf6cf4d17ad8e17
+17,Mr. Geo,happy,"A red apple, a red car, and a yellow banana.",017_MrGeo_happy.mp3,3.64,43735bbc54e1fb8e5cf0
+18,Mr. Geo,curious,Look at the colors. Which one is different?,018_MrGeo_curious.mp3,2.55,d01e6a211d9772ec8db1
+19,Mr. Geo,happy,Say it after me!,019_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+20,Mr. Geo,happy,Cup!,020_MrGeo_happy.mp3,0.54,34b37e06db5b71171afc
+21,Mr. Geo,happy,Shoes!,021_MrGeo_happy.mp3,0.94,2753cac4396c6c5eaf40
+22,Mr. Geo,happy,Lion!,022_MrGeo_happy.mp3,0.91,dfc08b894ef1cad2e0a3
+23,Mr. Geo,happy,Rock!,023_MrGeo_happy.mp3,0.75,95cff0530a1a12de539f
+24,Mr. Geo,happy,Car!,024_MrGeo_happy.mp3,0.9,1ef75d8311663fef1448
+25,Mr. Geo,happy,Your turn! Find the one that doesn't belong!,025_MrGeo_happy.mp3,2.84,79fd9a624f372e3f4255
+26,Mr. Geo,curious,"Cow, banana, pig.",026_MrGeo_curious.mp3,2.62,9f674007b11165e64d49
+27,Mr. Geo,curious,"Shirt, hat, fish.",027_MrGeo_curious.mp3,2.56,9cb077b7a31bfb2e3f3a
+28,Mr. Geo,curious,"Bird, shoes, bee.",028_MrGeo_curious.mp3,2.74,9506301230fc227abb16
+29,Mr. Geo,curious,"Ball, car, block, sheep.",029_MrGeo_curious.mp3,3.5,7b7762b2451a3805bee3
+30,Mr. Geo,proud,You think like real detectives!,030_MrGeo_proud.mp3,2.19,458eede8aa0121051863
+31,Mr. Geo,happy,"Remember! See what's alike, find the one that's different, and say why.",031_MrGeo_happy.mp3,4.75,1f2c6e16c032b3860bf5
+32,Mr. Geo,laugh,It must be me! I'm the only one with a mustache!,032_MrGeo_laugh.mp3,3.93,ef76abe80f7ca34b62ba
+33,Bao Bao,excited,The train is here for its riders!,033_BaoBao_excited.mp3,2.33,d8396a5b39ba4b1ae8ee
+34,Bao Bao,excited,The cup!,034_BaoBao_excited.mp3,0.89,a41df0555c20890fdb5e
+35,Bao Bao,happy,"Second train! Apple, banana, shoes, orange!",035_BaoBao_happy.mp3,4.69,d483edd82b9ccdc2088e
+36,Bao Bao,happy,Because you can't eat shoes!,036_BaoBao_happy.mp3,2.07,2415d85edc60e74e4b3e
+37,Bao Bao,excited,The fish!,037_BaoBao_excited.mp3,1.07,04f8178e09006a36ae3d
+38,Bao Bao,excited,The sheep!,038_BaoBao_excited.mp3,1.07,838a10d402f857f930fb
+39,Fufu,happy,"First train! Cow, pig, sheep, and a cup!",039_Fufu_happy.mp3,3.53,ad54d7e6885ba2116334
+40,Fufu,happy,Those three are animals. A cup is not!,040_Fufu_happy.mp3,3.05,cf0f86d03cd5ba4235bb
+41,Fufu,excited,The shoes!,041_Fufu_excited.mp3,1.05,aee7714c8619a0bf43eb
+42,Fufu,excited,The banana!,042_Fufu_excited.mp3,1.2,13bfe519cf45769366bb
+43,Fufu,excited,The shoes!,043_Fufu_excited.mp3,1.05,aee7714c8619a0bf43eb
+44,Toby1x,happy,"Third train! Fish, whale, lion, crab!",044_Toby1x_happy.mp3,3.23,44a2020a61b42b69e4d3
+45,Toby1x,excited,It's the fish! Because Toby likes to eat fish!,045_Toby1x_excited.mp3,2.8,44a10b9e2661bc70a3d0
+46,Toby1x,excited,The lion!,046_Toby1x_excited.mp3,1.05,b0f6574a741770913c4e
+47,Toby1x,happy,Rocks can't fly! They have no wings!,047_Toby1x_happy.mp3,2.52,29b2f6bfc64f353a2c37
+48,Toby1x,kind,But you still belong with us!,048_Toby1x_kind.mp3,1.8,26c17fc8ffe41fcb4fe6
+49,Ollie,laugh,"That's not the reason, Toby!",049_Ollie_laugh.mp3,2.63,bfbff8875a916eb5bbb4
+50,Ollie,happy,Lions don't live in the sea!,050_Ollie_happy.mp3,2.15,728ef72db1c96b6f44bd
+51,Ollie,curious,"Fourth train! Bird, bee, rock, butterfly!",051_Ollie_curious.mp3,4.71,5802ecb2a2ad484f54b1
+52,Ollie,excited,The rock!,052_Ollie_excited.mp3,1.04,e05996bc5f81f62f52db
+53,Mimi,curious,"This one is harder! Bear, rabbit, sheep, car!",053_Mimi_curious.mp3,4.6,b8f7515f7a989a04f3ec
+54,Mimi,happy,"Mimi says, three have legs, and the car has wheels!",054_Mimi_happy.mp3,3.86,be36861e33c7af2ae74e
+55,Mimi,excited,The banana! It's yellow!,055_Mimi_excited.mp3,2.09,1691cf6b3850dcaa188a
+56,Kiki,excited,The car!,056_Kiki_excited.mp3,0.98,e40d92a895b6cebd8396
+57,Kiki,happy,Three have fur. The car has none!,057_Kiki_happy.mp3,2.79,e65437f91507231bb3ab
+58,Kiki,curious,What about colors?,058_Kiki_curious.mp3,1.37,8cbdc1b5acfc39eb3d38
+59,Kiki,curious,"Fufu, Mimi, Toby, and Mr. Geo. Who's the odd one out?",059_Kiki_curious.mp3,4.58,2ce4c933fd19219838e1
+60,Kiki,happy,"All aboard, everyone!",060_Kiki_happy.mp3,1.56,769e52571cc44b325d4d

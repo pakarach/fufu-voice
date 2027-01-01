@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Shy Rainbow,001_MrGeo_happy.mp3,1.52,041fec859c73d8076318
+2,Mr. Geo,happy,"Today, we're learning where rainbows come from.",002_MrGeo_happy.mp3,2.62,06489b7618a2499beb00
+3,Mr. Geo,happy,It's called The Shy Rainbow.,003_MrGeo_happy.mp3,2.06,21dedc23fc306c4521b0
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,whisper,A shy rainbow! It only comes out when two friends come together.,005_MrGeo_whisper.mp3,4.75,9841e33cc970f4b65f74
+6,Mr. Geo,proud,"Mr. Geo's rule! We need sunshine, and we need rain!",006_MrGeo_proud.mp3,4.68,0d95bf35b6b069fef27a
+7,Mr. Geo,curious,We only have sun. Will the rainbow come out?,007_MrGeo_curious.mp3,2.74,da1020e1dddc048fed8b
+8,Mr. Geo,curious,The sun is here. Who is missing?,008_MrGeo_curious.mp3,2.23,0e36c71591da0d8f69aa
+9,Mr. Geo,happy,"Sunlight goes through raindrops, and splits into colors!",009_MrGeo_happy.mp3,3.94,1f30b71d41ba5ff08446
+10,Mr. Geo,kind,"We can see it, but we can't touch it.",010_MrGeo_kind.mp3,2.53,2e24169cdaadcde85b94
+11,Mr. Geo,curious,"After yellow, it's the color of a frog! What color?",011_MrGeo_curious.mp3,3.46,58be2ed2335957c6e6c9
+12,Mr. Geo,proud,That makes seven colors!,012_MrGeo_proud.mp3,1.78,418dc8b5b69ad52a3435
+13,Mr. Geo,happy,"Yes! No raindrops, no rainbow.",013_MrGeo_happy.mp3,3.17,21836481a001b184b95a
+14,Mr. Geo,happy,"Yes! Spray some water on a sunny day, with the sun behind you.",014_MrGeo_happy.mp3,4.24,9601de6a7eb683a116b6
+15,Mr. Geo,curious,"A rainbow needs sun, and what else?",015_MrGeo_curious.mp3,2.48,69b0d219204984179733
+16,Mr. Geo,happy,Say it after me!,016_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+17,Mr. Geo,happy,Sunny!,017_MrGeo_happy.mp3,0.9,5906eadd8fae1ca5bbad
+18,Mr. Geo,happy,Rainy!,018_MrGeo_happy.mp3,0.9,5b760c7cdabe8dd1dffd
+19,Mr. Geo,happy,Cloudy!,019_MrGeo_happy.mp3,0.84,a1eb2609d891e52a68b8
+20,Mr. Geo,happy,Windy!,020_MrGeo_happy.mp3,0.89,263f8a7b96c3b6283c9d
+21,Mr. Geo,happy,Snowy!,021_MrGeo_happy.mp3,1.08,3c3fe99a179d0198c971
+22,Mr. Geo,happy,Rainbow!,022_MrGeo_happy.mp3,1.01,63c5274549a6c661e824
+23,Mr. Geo,happy,Your turn! Let's remember all our weather!,023_MrGeo_happy.mp3,2.73,387ac1663e852ca91675
+24,Mr. Geo,curious,We open an umbrella. What's the weather?,024_MrGeo_curious.mp3,2.31,a166196a72739e477f43
+25,Mr. Geo,curious,We fly a kite. What's the weather?,025_MrGeo_curious.mp3,2.12,a65a67a736b1c5cc142b
+26,Mr. Geo,curious,We wear sunglasses. What's the weather?,026_MrGeo_curious.mp3,2.4,5578abb91709ffe8e62f
+27,Mr. Geo,curious,Sun and rain together! What do we see?,027_MrGeo_curious.mp3,2.91,3abd00768e28b9b8c13b
+28,Mr. Geo,proud,You remember everything! Great job!,028_MrGeo_proud.mp3,2.76,eeddf579fa7be85a8b55
+29,Mr. Geo,happy,Remember! Sun and rain together make a rainbow.,029_MrGeo_happy.mp3,3.73,3cfad3d92e17376075a9
+30,Mr. Geo,happy,Almost! My neck bends just like one!,030_MrGeo_happy.mp3,3.05,81d69946e9e2e38bf510
+31,Mr. Geo,kind,That's the end of our weather class. Look up at the sky every morning!,031_MrGeo_kind.mp3,3.89,2085f77d81a10801c372
+32,Fufu,curious,What are these two clouds hiding?,032_Fufu_curious.mp3,1.88,70ac224588666b7e63cc
+33,Fufu,excited,Not yet!,033_Fufu_excited.mp3,0.93,981a3c5a43f2f7b2d8d7
+34,Fufu,curious,We need one more friend.,034_Fufu_curious.mp3,1.58,19a75d4656909620884a
+35,Fufu,happy,"The first color is red, like a strawberry!",035_Fufu_happy.mp3,2.84,a5145917a36edfac719c
+36,Fufu,laugh,Then it's a rainbow with only yellow!,036_Fufu_laugh.mp3,2.99,a75a77dff98327621034
+37,Mimi,happy,Let's call the sun first!,037_Mimi_happy.mp3,1.58,7eb968f69535ed1396e9
+38,Mimi,excited,The rain!,038_Mimi_excited.mp3,1.01,5734bbe461e12bf53cbf
+39,Mimi,surprised,Colors are coming!,039_Mimi_surprised.mp3,1.26,7315cc6e00d444b3efca
+40,Mimi,excited,Rainy!,040_Mimi_excited.mp3,0.86,62f7e32108e912b42128
+41,Mimi,excited,Sunny!,041_Mimi_excited.mp3,0.87,446257da87e42e159d1a
+42,Bao Bao,excited,What color comes next?,042_BaoBao_excited.mp3,1.62,f8570c7742f087a55847
+43,Bao Bao,happy,"Then yellow, like a banana!",043_BaoBao_happy.mp3,2.29,ca7b90489f1b11c26ca7
+44,Bao Bao,laugh,A rainbow is light! You can't eat it!,044_BaoBao_laugh.mp3,4.08,488f20172aed8ca0b63e
+45,Bao Bao,happy,"Next is light blue, like the sky!",045_BaoBao_happy.mp3,2.74,c7c6b04d091beaca504b
+46,Bao Bao,surprised,"The last one is purple, like grapes!",046_BaoBao_surprised.mp3,2.88,239f7b2a707834b87d78
+47,Bao Bao,excited,Windy!,047_BaoBao_excited.mp3,1.04,467a398cd2abd2ad1627
+48,Bao Bao,excited,A rainbow!,048_BaoBao_excited.mp3,1.4,799c3eaa8dfd375db9c5
+49,Kiki,happy,"Orange, like an orange!",049_Kiki_happy.mp3,2.12,2be13369d025c6e611b6
+50,Kiki,excited,Kiki is hungry! She'll eat the rainbow!,050_Kiki_excited.mp3,3.02,b6105878426b2222c2b7
+51,Kiki,excited,Green!,051_Kiki_excited.mp3,0.84,134b42a6a81fe7a5b9c2
+52,Kiki,happy,"Then dark blue, like the deep sea!",052_Kiki_happy.mp3,2.8,a2609456097e091bd333
+53,Kiki,curious,Can anyone slide down a rainbow?,053_Kiki_curious.mp3,2.22,06ea004dbc1635d21158
+54,Kiki,happy,"Thank you, sun, rain, wind, snow, and Mr. Geo!",054_Kiki_happy.mp3,4.1,b668fb417c4ec573f071
+55,Toby1x,surprised,It's so pretty! But it's fading away!,055_Toby1x_surprised.mp3,2.92,c7633dc44667a1f39819
+56,Toby1x,curious,Can we make our own?,056_Toby1x_curious.mp3,1.13,e8e46503e932480bdf13
+57,Toby1x,excited,It's back! Ollie's trunk is amazing!,057_Toby1x_excited.mp3,2.67,b33914e2974a3b6e0816
+58,Toby1x,happy,"Say the rainbow! Red, orange, yellow, green, light blue, dark blue, purple!",058_Toby1x_happy.mp3,5.91,b4346c5a40e11e5e4046
+59,Ollie,curious,Did the rain stop?,059_Ollie_curious.mp3,1.13,0071cc366f889a6c33b3
+60,Ollie,excited,Ollie will spray!,060_Ollie_excited.mp3,1.54,699a58f46b2e7345c606
+61,Ollie,excited,Water!,061_Ollie_excited.mp3,0.89,ffad3b2ee68349ad5745

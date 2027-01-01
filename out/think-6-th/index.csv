@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กล่องปริศนาคู่หู,001_MrGeo_happy.mp3,1.73,6ea4e2bbfa89830063f9
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของที่ใช้คู่กัน แล้วเล่นทายปริศนาครับ,002_MrGeo_happy.mp3,4.4,c741f3ae750b83f1f4dc
+3,Mr. Geo,ดีใจ,ตอน กล่องปริศนาคู่หู,003_MrGeo_happy.mp3,2.5,f0ad068e6ebf50749212
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,กล่องนี้ส่งของออกมาทีละชิ้นครับ แต่ละชิ้นกำลังหาคู่หู,005_MrGeo_happy.mp3,4.24,4f1f8f682b746c64bb30
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ถามว่า ใช้กับอะไร แล้วหาคู่ให้เจอ,006_MrGeo_proud.mp3,4.82,a40fceef248c411a5756
+7,Mr. Geo,สงสัย,แปรงสีฟัน ใช้คู่กับอะไรครับ,007_MrGeo_curious.mp3,1.88,4af8ab12405eb45c9b6f
+8,Mr. Geo,สงสัย,กุญแจ ใช้คู่กับอะไรครับ,008_MrGeo_curious.mp3,1.77,310c4e16c1bbdda3a674
+9,Mr. Geo,ดีใจ,ของบางอย่าง อยู่คนเดียวใช้ไม่ได้ครับ ต้องมีคู่,009_MrGeo_happy.mp3,3.72,2b966551fbdd7cf77776
+10,Mr. Geo,ใจดี,ช้อนเอาไว้ตักอะไรครับ คิดดูดีๆ,010_MrGeo_kind.mp3,2.69,dddb1280d19c459a9aa1
+11,Mr. Geo,สงสัย,ช้อน ใช้คู่กับอะไรครับ,011_MrGeo_curious.mp3,1.68,9ee03b1d673bbb1eec95
+12,Mr. Geo,สงสัย,ถุงเท้า ใช้คู่กับอะไรครับ,012_MrGeo_curious.mp3,1.78,b783d579a4bf5719f34f
+13,Mr. Geo,สงสัย,ใช้ร่มตอนไหนครับ,013_MrGeo_curious.mp3,1.16,9ce427b351c5c06ece58
+14,Mr. Geo,ดีใจ,ฟังคำใบ้สามข้อ แล้วทายครับ,014_MrGeo_happy.mp3,2.16,c78a04b892de86af37d4
+15,Mr. Geo,ดีใจ,ข้อแรก ตัวยาวๆ ปลายแหลม เอาไว้เขียน,015_MrGeo_happy.mp3,3.43,3c52d52738e194d88ab2
+16,Mr. Geo,สงสัย,คืออะไรครับ,016_MrGeo_curious.mp3,0.78,d8b8af9c240f0fcf02d3
+17,Mr. Geo,ดีใจ,ข้อสอง หน้ากลมๆ มีเข็ม ร้อง ติ๊ก ต็อก,017_MrGeo_happy.mp3,4.38,90b14ade98f15023ed3a
+18,Mr. Geo,สงสัย,คืออะไรครับ,018_MrGeo_curious.mp3,0.78,d8b8af9c240f0fcf02d3
+19,Mr. Geo,ดีใจ,ข้อสาม ลอยได้ มีเชือก ถ้าโดนหนาม แตกดังโป๊ะ,019_MrGeo_happy.mp3,4.71,02fc1c771f538a1a610c
+20,Mr. Geo,สงสัย,คืออะไรครับ,020_MrGeo_curious.mp3,0.78,d8b8af9c240f0fcf02d3
+21,Mr. Geo,ดีใจ,พูดตามครูนะครับ,021_MrGeo_happy.mp3,1.16,42265b71204225aace06
+22,Mr. Geo,ดีใจ,แปรงสีฟัน!,022_MrGeo_happy.mp3,1.15,15b271974e32b7660bf7
+23,Mr. Geo,ดีใจ,กุญแจ!,023_MrGeo_happy.mp3,0.86,46ceb53ee77af317a060
+24,Mr. Geo,ดีใจ,ช้อน!,024_MrGeo_happy.mp3,0.8,64b9fa97b72ce485204e
+25,Mr. Geo,ดีใจ,ถุงเท้า!,025_MrGeo_happy.mp3,0.9,86fbf27443c2b26df573
+26,Mr. Geo,ดีใจ,ร่ม!,026_MrGeo_happy.mp3,0.7,c9eae0c19855c8790935
+27,Mr. Geo,ดีใจ,ดินสอ!,027_MrGeo_happy.mp3,0.91,35b7e5038e330d019f03
+28,Mr. Geo,ดีใจ,ตาคนดูแล้ว หาคู่หูให้หน่อยครับ,028_MrGeo_happy.mp3,2.17,90c7db57d08ed692d180
+29,Mr. Geo,สงสัย,กุญแจ คู่กับอะไรครับ,029_MrGeo_curious.mp3,1.46,903bc159146828d4e234
+30,Mr. Geo,สงสัย,ช้อน คู่กับอะไรครับ,030_MrGeo_curious.mp3,1.43,f953346f1db75003cf96
+31,Mr. Geo,สงสัย,แปรงสีฟัน คู่กับอะไรครับ,031_MrGeo_curious.mp3,1.73,ae7c659b0022d58b70be
+32,Mr. Geo,สงสัย,ร่ม คู่กับอะไรครับ,032_MrGeo_curious.mp3,1.33,a6e8ae03394a1abc4f47
+33,Mr. Geo,ภูมิใจ,จับคู่เก่งมากครับ กล่องดีใจใหญ่เลย,033_MrGeo_proud.mp3,3.22,03abdf22e7fba99cd3f5
+34,Mr. Geo,ดีใจ,จำไว้นะครับ ของหลายอย่างมีคู่หู ใช้ด้วยกันแล้วดีที่สุด,034_MrGeo_happy.mp3,4.49,632cc27cfc691c382ca4
+35,Mr. Geo,ใจดี,ครูคู่กับเด็กๆ ทุกคนครับ,035_MrGeo_kind.mp3,1.72,6a4e60b77aa5e9770946
+36,Mr. Geo,ใจดี,จบบทเรียนนักคิดตัวน้อยแล้ว คิดเก่งขึ้นทุกวันนะครับ,036_MrGeo_kind.mp3,3.54,39ed9c6465e228d7b7dc
+37,Mimi,ตกใจ,กล่องของขวัญใบเท่าบ้านเลยค่ะ,037_Mimi_surprised.mp3,2.11,5f5cd3b145c65a1d8742
+38,Mimi,ตื่นเต้น,ยาสีฟันค่ะ!,038_Mimi_excited.mp3,1.15,7a0f0610629ba77c763d
+39,Mimi,ดีใจ,ต่อไป กุญแจสีทอง,039_Mimi_happy.mp3,1.92,a75e616c9a5270ebe34f
+40,Mimi,ดีใจ,ไขแล้วดัง แกร๊ก เปิดได้เลย,040_Mimi_happy.mp3,2.21,a20a439c3c9bbe940f7c
+41,Mimi,ตื่นเต้น,ชามค่ะ!,041_Mimi_excited.mp3,0.82,4bad3b00e66db7f0bf87
+42,Mimi,ตื่นเต้น,ฝนค่ะ!,042_Mimi_excited.mp3,0.8,baf8e6f81208455f79cf
+43,Fufu,ดีใจ,ชิ้นแรก แปรงสีฟัน,043_Fufu_happy.mp3,1.85,b456e7851abdab801bc2
+44,Fufu,ดีใจ,แปรงฟันแล้ว ปากหอมเลย,044_Fufu_happy.mp3,2.13,2eaadd6d6320125797aa
+45,Fufu,ตื่นเต้น,แม่กุญแจ!,045_Fufu_excited.mp3,1.1,757cd1c26f626a86929a
+46,Fufu,ตื่นเต้น,แม่กุญแจ!,046_Fufu_excited.mp3,1.1,757cd1c26f626a86929a
+47,Fufu,ตื่นเต้น,ยาสีฟัน!,047_Fufu_excited.mp3,1.14,1ab338b105b8a9e4732c
+48,Kiki,ดีใจ,มีช้อนด้วย เงาวับเลย,048_Kiki_happy.mp3,2.41,37a7568003672799d627
+49,Kiki,ตื่นเต้น,ช้อนใช้คู่กับหมวก ตักหมวกกิน!,049_Kiki_excited.mp3,2.81,ff5119cce45c1a4b9ec9
+50,Kiki,ตื่นเต้น,ชามข้าว!,050_Kiki_excited.mp3,1.03,cfe9b2c455132d4d79eb
+51,Kiki,ดีใจ,ใส่ถุงเท้าก่อน แล้วใส่รองเท้า,051_Kiki_happy.mp3,2.44,2d11eec4b3aed24be512
+52,Kiki,ตื่นเต้น,ตอนฝนตก!,052_Kiki_excited.mp3,0.97,9f6e93d8edac26383f08
+53,Ollie,หัวเราะ,ไม่เอา หมวกไม่อร่อยนะ,053_Ollie_laugh.mp3,2.63,ee1d27fae0d2db602899
+54,Ollie,ดีใจ,ต่อไป ถุงเท้าสีฟ้า,054_Ollie_happy.mp3,1.93,41829a88670eca06d106
+55,Ollie,ตื่นเต้น,รองเท้า!,055_Ollie_excited.mp3,0.97,0d26ddcabe3690d18eb2
+56,Ollie,สงสัย,แล้วร่มล่ะ คู่กับอะไร,056_Ollie_curious.mp3,1.82,ca3175100160d0a8b796
+57,Ollie,สงสัย,แล้วครูจีโอ้คู่กับอะไร,057_Ollie_curious.mp3,1.82,17c2f5d7043a5460eefa
+58,Ollie,ดีใจ,ขอบคุณนะ กล่องปริศนา แล้วก็ครูจีโอ้,058_Ollie_happy.mp3,3.25,a6fe1a7570223cc60c81
+59,Toby1x,ตื่นเต้น,มาเล่นทายปริศนากัน,059_Toby1x_excited.mp3,1.43,a2dedb1c7a84824e7aef
+60,Toby1x,ดีใจ,คู่กับสมุดไง,060_Toby1x_happy.mp3,1.11,8dec1dee0717f37eead4
+61,Toby1x,ตื่นเต้น,นาฬิกา!,061_Toby1x_excited.mp3,0.94,160e7710cc00a6c3964d
+62,Toby1x,ตื่นเต้น,ไข่!,062_Toby1x_excited.mp3,0.64,1dbe964ff6c33bccbf7b
+63,Toby1x,หัวเราะ,กับผ้าพันคอเจ็ดผืนด้วย,063_Toby1x_laugh.mp3,2.3,5ec23484b0a0709fc12e
+64,Bao Bao,ตื่นเต้น,ดินสอ!,064_BaoBao_excited.mp3,1.04,1de1096d10b3561b2a62
+65,Bao Bao,ตื่นเต้น,ลูกโป่ง!,065_BaoBao_excited.mp3,1.04,3f19e258893305392740
+66,Bao Bao,ภูมิใจ,เปาเปาทายบ้าง กลมๆ ขาวๆ มีลูกเจี๊ยบอยู่ข้างใน,066_BaoBao_proud.mp3,4.81,0037496b91a36502b197

@@ -1,0 +1,85 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,curious,Mr. Geo Mixes Up the Names,001_BaoBao_curious.mp3,2.62,4a3a8abba789e5758110
+2,Bao Bao,curious,"Mr. Geo, I'm not Toby. I'm Bao Bao.",002_BaoBao_curious.mp3,3.99,822f6262e16592248f3d
+3,Bao Bao,surprised,"I'm not Kiki, either!",003_BaoBao_surprised.mp3,1.85,419787f71378a6bf7811
+4,Bao Bao,shy,It's funny. But I feel a little strange.,004_BaoBao_shy.mp3,3.96,eb6fbd97030b6285cc8c
+5,Bao Bao,happy,And mine has a steamed bun.,005_BaoBao_happy.mp3,2.2,af6dd10410f1c0238e63
+6,Bao Bao,shy,"Um, okay.",006_BaoBao_shy.mp3,1.7,a382aca0696eb74ccdb3
+7,Bao Bao,shy,"Mimi... um. One, two, three.",007_BaoBao_shy.mp3,5.25,4178d4ace8cecc76077f
+8,Bao Bao,sad,But I'm the one who counted.,008_BaoBao_sad.mp3,2.04,5390c582a561817bc1cb
+9,Bao Bao,sad,Then who am I?,009_BaoBao_sad.mp3,1.71,c7eda8801b3b56d2d9ce
+10,Bao Bao,sad,I don't talk like that.,010_BaoBao_sad.mp3,1.86,c6eee34b5527411a9ab0
+11,Bao Bao,sad,That was mine.,011_BaoBao_sad.mp3,1.49,9d942336d98c671ee0d5
+12,Bao Bao,sad,Nobody called me by my name all day.,012_BaoBao_sad.mp3,3.14,f494aa8f49306b8f9fc4
+13,Bao Bao,angry,I don't want to play anymore!,013_BaoBao_angry.mp3,1.76,f493bfdf5d81cf727240
+14,Bao Bao,sad,I want to be Bao Bao.,014_BaoBao_sad.mp3,2.0,df530111768f77ca990e
+15,Bao Bao,happy,You said it. You said my name.,015_BaoBao_happy.mp3,2.94,c7def4e0db3095fb3c8d
+16,Bao Bao,surprised,"There's a bun, too! How did you know?",016_BaoBao_surprised.mp3,3.08,85f50df14728bb6cb247
+17,Bao Bao,happy,Really?,017_BaoBao_happy.mp3,0.76,7e4f5b06bf419737d072
+18,Bao Bao,laugh,I really did say that!,018_BaoBao_laugh.mp3,2.69,1ef1f8f8df2c8a60c667
+19,Bao Bao,happy,"Hello, Kiki. Hello, Mimi. Hello, Toby.",019_BaoBao_happy.mp3,3.63,91c6dd8942aab91d7086
+20,Bao Bao,happy,I'll make you one! With a pencil!,020_BaoBao_happy.mp3,2.27,c3c333e203e3814e3506
+21,Bao Bao,laugh,Mr. Geo!,021_BaoBao_laugh.mp3,2.35,6bfb7dd0c7b13c5c46f2
+22,Mr. Geo,happy,Good morning. Is everybody ready?,022_MrGeo_happy.mp3,1.78,50a228fa15e44f584f80
+23,Mr. Geo,happy,"Let's see. Toby, can you answer this?",023_MrGeo_happy.mp3,2.31,01d0652ddb29ebe11ce3
+24,Mr. Geo,surprised,"Oh! I'm sorry, Kiki.",024_MrGeo_surprised.mp3,1.75,6841b55f46eee8eded11
+25,Mr. Geo,shy,My head's a little foggy today.,025_MrGeo_shy.mp3,1.92,e551852f55363b3c3beb
+26,Mr. Geo,curious,"Um, Mimi?",026_MrGeo_curious.mp3,1.2,b66efd76fc2b64f0ee96
+27,Mr. Geo,happy,What a great idea.,027_MrGeo_happy.mp3,1.51,118eea51a41109d82a5c
+28,Mr. Geo,happy,Wonderful. Now I can't get it wrong.,028_MrGeo_happy.mp3,2.69,0963342b1e1f923d5f8b
+29,Mr. Geo,proud,Banana is Kiki. Bone is Toby.,029_MrGeo_proud.mp3,3.27,8570c7f3db7faddbbd34
+30,Mr. Geo,happy,Bun is Bao Bao. Heart is Mimi.,030_MrGeo_happy.mp3,2.71,d3cd1ba5f967e857eaeb
+31,Mr. Geo,happy,"All right. Kiki, come here, please.",031_MrGeo_happy.mp3,2.62,178196c91bb0c853c576
+32,Mr. Geo,surprised,"Kiki, since when do you have floppy ears?",032_MrGeo_surprised.mp3,3.01,12ae282ba604fccf8c7a
+33,Mr. Geo,curious,"Mimi, could you count for us?",033_MrGeo_curious.mp3,1.7,4cd22eaa1209eb745e06
+34,Mr. Geo,happy,"Very good, Mimi.",034_MrGeo_happy.mp3,1.36,d3e304bf94672b2d5de5
+35,Mr. Geo,happy,Snack time. The first one's for Bao Bao.,035_MrGeo_happy.mp3,2.66,6fbffa5c8d5e60571642
+36,Mr. Geo,sorry,"I'm sorry, too. I was the one who started it.",036_MrGeo_sorry.mp3,3.31,1cd96944c0a3215d6675
+37,Mr. Geo,shy,"I was up late, writing all your names.",037_MrGeo_shy.mp3,2.48,0fe5143b1f087a124626
+38,Mr. Geo,kind,I made a name banner for our classroom.,038_MrGeo_kind.mp3,2.14,6c3afb0e8c96a70b5bb9
+39,Mr. Geo,kind,I've known your name since the very first day.,039_MrGeo_kind.mp3,2.59,480cce37af0f875e0337
+40,Mr. Geo,happy,"That day, you said, hello, I'm Bao Bao, and I'm hungry.",040_MrGeo_happy.mp3,4.21,872ab3a3eb642e3d0b44
+41,Mr. Geo,happy,That's all right. You all know who I am.,041_MrGeo_happy.mp3,2.31,c1bcadea3bb355381595
+42,Mr. Geo,happy,"Thank you very much, Toby.",042_MrGeo_happy.mp3,1.58,612e3e7f0554392f0acf
+43,Mr. Geo,laugh,"I'm only joking. Thank you, Bao Bao.",043_MrGeo_laugh.mp3,3.22,40f9e83f7b86fba2f94e
+44,Kiki,laugh,I'm over here!,044_Kiki_laugh.mp3,1.8,9e6e9ea8780dbb95fd2a
+45,Kiki,excited,Mine has a banana!,045_Kiki_excited.mp3,1.61,d03a9b19131f3f38d438
+46,Kiki,whisper,"Toby. Hey, Toby. Want to switch?",046_Kiki_whisper.mp3,2.63,80d8f7ff8ecd83d4873b
+47,Kiki,laugh,And Toby has a long tail now!,047_Kiki_laugh.mp3,3.05,0ebe2b0cb456c842a4ea
+48,Kiki,excited,This is fun! Switch again!,048_Kiki_excited.mp3,2.34,236f569ecb1b7a411189
+49,Kiki,happy,Now I'm Mimi!,049_Kiki_happy.mp3,1.4,1ce0bf69b5e0626a29e0
+50,Kiki,curious,The banana's left. You're Kiki!,050_Kiki_curious.mp3,2.67,33c1714036eb27573b84
+51,Kiki,curious,"Mr. Geo, why did you mix us up today?",051_Kiki_curious.mp3,2.96,4340326ecd4f78d4dcd6
+52,Kiki,excited,Wow! We're all on it!,052_Kiki_excited.mp3,2.3,b3d03725c8dfeba38e97
+53,Kiki,happy,"Hello, Bao Bao!",053_Kiki_happy.mp3,1.44,f016d43de806d04b42ef
+54,Kiki,laugh,Mr. Geo!,054_Kiki_laugh.mp3,2.12,2b54fc876f96f0bf3a34
+55,Toby1x,laugh,"What will you call me, Mr. Geo?",055_Toby1x_laugh.mp3,2.4,9b615ebddb0a59e57bfd
+56,Toby1x,laugh,Maybe I should wear a bow!,056_Toby1x_laugh.mp3,2.08,6ce24d3caa45f7d47e07
+57,Toby1x,happy,Mine has a bone.,057_Toby1x_happy.mp3,1.29,a97e143377b2e30591cc
+58,Toby1x,excited,Switch tags? Let's do it!,058_Toby1x_excited.mp3,1.84,7a0bd50f8af5a0de76dd
+59,Toby1x,laugh,Here I am! I'm Kiki!,059_Toby1x_laugh.mp3,2.26,1440d2b0d28f61c0bcc9
+60,Toby1x,happy,And I'm Bao Bao!,060_Toby1x_happy.mp3,1.19,7fedcf4750fb3c47b0e3
+61,Toby1x,laugh,I'm Bao Bao! I'm hungry! I want a bun!,061_Toby1x_laugh.mp3,3.46,25d06c580167f7ab2315
+62,Toby1x,excited,Yes! Thank you!,062_Toby1x_excited.mp3,1.39,b5f9a669334762f8848f
+63,Toby1x,sorry,I'm sorry. I got carried away.,063_Toby1x_sorry.mp3,1.95,54d5b6bdae52a39e1410
+64,Toby1x,kind,This snack is yours. The real Bao Bao's.,064_Toby1x_kind.mp3,2.86,aa80e2e53b60334dcb09
+65,Toby1x,happy,It feels so nice to hear my name.,065_Toby1x_happy.mp3,2.05,c07780513253b169bad5
+66,Toby1x,laugh,Mr. Geo!,066_Toby1x_laugh.mp3,1.9,f9752aa8994f2d856337
+67,Mimi,surprised,I'm right here!,067_Mimi_surprised.mp3,1.05,355f7ea9102620102af7
+68,Mimi,happy,I know! Let's make name tags!,068_Mimi_happy.mp3,2.29,668196b6af72070941a0
+69,Mimi,proud,Mine has a heart.,069_Mimi_proud.mp3,1.25,f3044908d1a291a2bb69
+70,Mimi,laugh,I'll switch with Bao Bao.,070_Mimi_laugh.mp3,2.0,e01fd1cb1252720595ff
+71,Mimi,happy,I'm Toby!,071_Mimi_happy.mp3,0.99,cf629afac11d1ddfd55d
+72,Mimi,surprised,"Bao Bao, what's the matter?",072_Mimi_surprised.mp3,1.7,163c41b2acbb1580bddb
+73,Mimi,curious,Why were you writing our names?,073_Mimi_curious.mp3,1.73,d8a60cfb4114a77b2cdc
+74,Mimi,kind,"From now on, let's call each other by our own names.",074_Mimi_kind.mp3,3.19,4845d762aabb67d7b1d8
+75,Mimi,curious,But Mr. Geo doesn't have a tag.,075_Mimi_curious.mp3,2.14,356f6cde0a7e3a9e08e0
+76,Mimi,laugh,Mr. Geo!,076_Mimi_laugh.mp3,1.92,fe6a120d8e295ea74689
+77,Fufu,happy,"Today I learned to call my friends by their names. A name is special. When somebody says mine, I can't help smiling!",077_Fufu_happy.mp3,7.0,6f293e737e7d2a6e20ee
+78,Fufu,happy,Let's open Fufu's sticker book!,078_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+79,Fufu,curious,"You wear it on your shirt, so everybody knows who you are. It's a...?",079_Fufu_curious.mp3,3.74,a124fa91fd2dccb7a3ea
+80,Fufu,neutral,Name tag.,080_Fufu_neutral.mp3,0.85,d722f657f1eb55b3c63c
+81,Fufu,curious,"Mine goes to you, and yours comes to me. We...?",081_Fufu_curious.mp3,3.46,0d4cec805d0ec568367e
+82,Fufu,neutral,Switch.,082_Fufu_neutral.mp3,0.69,20549f3fe9f304ad54b0
+83,Fufu,curious,"Don't just say, hey, you. Say Fufu! That means, please...?",083_Fufu_curious.mp3,4.61,54700a6026304bb3d076
+84,Fufu,neutral,Call me by my name.,084_Fufu_neutral.mp3,1.22,0373f3c2c180f6caef18

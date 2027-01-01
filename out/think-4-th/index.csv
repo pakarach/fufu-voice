@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,รถไฟเพื่อนไม่เข้าพวก,001_MrGeo_happy.mp3,1.7,0b694460ab69f2d34d75
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน หาอันที่ไม่เข้าพวกครับ,002_MrGeo_happy.mp3,3.1,c3f11da9653b158e1313
+3,Mr. Geo,ดีใจ,ตอน รถไฟเพื่อนไม่เข้าพวก,003_MrGeo_happy.mp3,2.4,22f8502d14f5259276df
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,รถไฟขบวนนี้รับเพื่อนพวกเดียวกันครับ แต่มักมีคนขึ้นผิด,005_MrGeo_happy.mp3,3.89,760e94b0844ba8fac049
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! หาว่าส่วนใหญ่เหมือนกันตรงไหน แล้วหาอันที่ต่าง,006_MrGeo_proud.mp3,4.78,12ea19fb32cbc859848a
+7,Mr. Geo,สงสัย,อันไหนไม่เข้าพวกครับ,007_MrGeo_curious.mp3,1.27,1ebbdabf0e611e9b3c47
+8,Mr. Geo,สงสัย,ทำไมแก้วไม่เข้าพวกครับ,008_MrGeo_curious.mp3,1.49,479277179260eb713abe
+9,Mr. Geo,ภูมิใจ,เยี่ยมมาก ต้องบอกเหตุผลได้ด้วยครับ,009_MrGeo_proud.mp3,2.48,50d5f4ba5a07d486de1f
+10,Mr. Geo,สงสัย,อันไหนไม่เข้าพวกครับ,010_MrGeo_curious.mp3,1.27,1ebbdabf0e611e9b3c47
+11,Mr. Geo,ใจดี,คิดดูครับ ใครอยู่ในทะเล ใครไม่อยู่ในทะเล,011_MrGeo_kind.mp3,4.04,7decec1c8dcc1ba0a58f
+12,Mr. Geo,สงสัย,อันไหนไม่เข้าพวกครับ,012_MrGeo_curious.mp3,1.27,1ebbdabf0e611e9b3c47
+13,Mr. Geo,สงสัย,อันไหนไม่เข้าพวกครับ,013_MrGeo_curious.mp3,1.27,1ebbdabf0e611e9b3c47
+14,Mr. Geo,ภูมิใจ,เก่งมาก บอกเหตุผลได้เองแล้ว,014_MrGeo_proud.mp3,2.55,a9bd70e31abcda2f814b
+15,Mr. Geo,สงสัย,อันไหนไม่เข้าพวกครับ,015_MrGeo_curious.mp3,1.27,1ebbdabf0e611e9b3c47
+16,Mr. Geo,ภูมิใจ,ถูกทั้งสองคนครับ เหตุผลมีได้หลายแบบ,016_MrGeo_proud.mp3,2.84,268b4f3e63229ce35b10
+17,Mr. Geo,ดีใจ,แอปเปิลแดง รถแดง กล้วยเหลือง,017_MrGeo_happy.mp3,2.48,18d524f964ed7459aabf
+18,Mr. Geo,สงสัย,ดูที่สี อันไหนไม่เข้าพวกครับ,018_MrGeo_curious.mp3,2.22,2a06ccd7d600a2ca2164
+19,Mr. Geo,ดีใจ,พูดตามครูนะครับ,019_MrGeo_happy.mp3,1.16,42265b71204225aace06
+20,Mr. Geo,ดีใจ,แก้ว!,020_MrGeo_happy.mp3,0.76,b70030e67b1d92208822
+21,Mr. Geo,ดีใจ,รองเท้า!,021_MrGeo_happy.mp3,1.01,9350ff53cf9840a57b52
+22,Mr. Geo,ดีใจ,สิงโต!,022_MrGeo_happy.mp3,0.98,fd6df57eba15a5b23c2a
+23,Mr. Geo,ดีใจ,ก้อนหิน!,023_MrGeo_happy.mp3,0.83,c8339369e485e0a1effe
+24,Mr. Geo,ดีใจ,รถ!,024_MrGeo_happy.mp3,0.63,127af8d3147c956bfa59
+25,Mr. Geo,ดีใจ,ตาคนดูแล้ว หาอันที่ไม่เข้าพวก,025_MrGeo_happy.mp3,2.36,99ee098da0d4612f5dcb
+26,Mr. Geo,สงสัย,วัว กล้วย หมู ครับ,026_MrGeo_curious.mp3,1.47,7f2aa6572b8fc5e351a4
+27,Mr. Geo,สงสัย,เสื้อ หมวก ปลา ครับ,027_MrGeo_curious.mp3,1.88,dd3e67288576cecc4abf
+28,Mr. Geo,สงสัย,นก รองเท้า ผึ้ง ครับ,028_MrGeo_curious.mp3,1.5,364a4199516d6c1ced93
+29,Mr. Geo,สงสัย,ลูกบอล รถ บล็อก แกะ ครับ,029_MrGeo_curious.mp3,2.2,8279e6676da670a1426b
+30,Mr. Geo,ภูมิใจ,คิดเก่งเหมือนนักสืบเลยครับ,030_MrGeo_proud.mp3,1.58,cb7e23bc5893243a07fb
+31,Mr. Geo,ดีใจ,จำไว้นะครับ ดูว่าอะไรเหมือนกัน แล้วหาอันที่ต่าง พร้อมบอกเหตุผล,031_MrGeo_happy.mp3,4.83,d0b40cff49ff4157f5e2
+32,Mr. Geo,หัวเราะ,ครูแน่ๆ เลย มีหนวดอยู่คนเดียว,032_MrGeo_laugh.mp3,3.34,0ffa58913fde394f083d
+33,Bao Bao,ตื่นเต้น,รถไฟมารับผู้โดยสารแล้ว,033_BaoBao_excited.mp3,1.97,680ae3f5b368700fb1ce
+34,Bao Bao,ตื่นเต้น,แก้ว!,034_BaoBao_excited.mp3,0.83,c95b0b40b3c36cd3d8d9
+35,Bao Bao,ดีใจ,ขบวนสอง แอปเปิล กล้วย รองเท้า ส้ม,035_BaoBao_happy.mp3,4.57,6a4a41c71176f445b93b
+36,Bao Bao,ดีใจ,เพราะรองเท้ากินไม่ได้,036_BaoBao_happy.mp3,1.78,858b2f1b5869c8608377
+37,Bao Bao,ตื่นเต้น,ปลา!,037_BaoBao_excited.mp3,0.68,29bf77ae4b222105c7b2
+38,Bao Bao,ตื่นเต้น,แกะ!,038_BaoBao_excited.mp3,0.53,83a644b69b59a95dd026
+39,Fufu,ดีใจ,ขบวนแรก วัว หมู แกะ แล้วก็แก้ว,039_Fufu_happy.mp3,3.61,b7d8507a5677b1906902
+40,Fufu,ดีใจ,เพราะสามตัวนั้นเป็นสัตว์ แก้วไม่ใช่สัตว์,040_Fufu_happy.mp3,2.43,a2f2ee1c9304d9a6d659
+41,Fufu,ตื่นเต้น,รองเท้า!,041_Fufu_excited.mp3,0.86,d7a3c1fe5dda51ed00da
+42,Fufu,ตื่นเต้น,กล้วย!,042_Fufu_excited.mp3,0.78,4b2a4e126fb7a826c5a7
+43,Fufu,ตื่นเต้น,รองเท้า!,043_Fufu_excited.mp3,0.86,d7a3c1fe5dda51ed00da
+44,Toby1x,ดีใจ,ขบวนสาม ปลา วาฬ สิงโต ปู,044_Toby1x_happy.mp3,3.2,330d81e2da3486da674c
+45,Toby1x,ตื่นเต้น,โทบี้ว่า ปลาไม่เข้าพวก เพราะโทบี้ชอบกินปลา!,045_Toby1x_excited.mp3,3.17,77e9c13cce2522431306
+46,Toby1x,ตื่นเต้น,สิงโต!,046_Toby1x_excited.mp3,0.85,7c66148814742b8f1f04
+47,Toby1x,ดีใจ,เพราะก้อนหินบินไม่ได้ ไม่มีปีก,047_Toby1x_happy.mp3,2.06,ddac029322a4c7bec12a
+48,Toby1x,ใจดี,แต่ครูก็เป็นพวกเดียวกับโทบี้นะ,048_Toby1x_kind.mp3,1.98,973695a00e07f5f50b36
+49,Ollie,หัวเราะ,นั่นไม่ใช่เหตุผลนะ,049_Ollie_laugh.mp3,2.27,1cbd124818f4ff523bb7
+50,Ollie,ดีใจ,เพราะสิงโตไม่ได้อยู่ในทะเล,050_Ollie_happy.mp3,2.04,24e3453ee2ef3f700fbe
+51,Ollie,สงสัย,ขบวนสี่ นก ผึ้ง ก้อนหิน ผีเสื้อ,051_Ollie_curious.mp3,4.47,b2fc3084b7357e0c99ee
+52,Ollie,ตื่นเต้น,ก้อนหิน!,052_Ollie_excited.mp3,0.82,174221bdd6e16c35c74b
+53,Mimi,สงสัย,ขบวนนี้ยากแล้วค่ะ หมี กระต่าย แกะ รถ,053_Mimi_curious.mp3,4.07,91457dfe18d734eb7fd6
+54,Mimi,ดีใจ,มีมี่ว่า สามตัวมีขา รถมีล้อ,054_Mimi_happy.mp3,3.27,e8860680af72beb0f5a0
+55,Mimi,ตื่นเต้น,กล้วยค่ะ เพราะสีเหลือง!,055_Mimi_excited.mp3,1.75,bebc4db59d00bafc4d54
+56,Kiki,ตื่นเต้น,รถ!,056_Kiki_excited.mp3,0.47,0d01b4a80b88c3f28694
+57,Kiki,ดีใจ,สามตัวมีขน รถไม่มีขน,057_Kiki_happy.mp3,2.63,17aeade6285ad2b35f08
+58,Kiki,สงสัย,แล้วถ้าเป็นสีล่ะ,058_Kiki_curious.mp3,1.29,5e29c8a5a1b93bef175b
+59,Kiki,สงสัย,ฟูฟู มีมี่ โทบี้ แล้วก็ครูจีโอ้ ใครไม่เข้าพวก,059_Kiki_curious.mp3,4.23,6786df6a475de35b31dc
+60,Kiki,ดีใจ,ขึ้นรถไฟไปด้วยกันเลย,060_Kiki_happy.mp3,1.7,d69ac9e2c65a681a00a3

@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Weather Wheel,001_MrGeo_happy.mp3,1.27,461fcf14e9a200cd9991
+2,Mr. Geo,happy,"Today, we're learning the names of different weather.",002_MrGeo_happy.mp3,2.77,cb9da93e9623e12523ca
+3,Mr. Geo,happy,It's called The Weather Wheel.,003_MrGeo_happy.mp3,1.77,22fbef90f7207628fbf7
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"It's the Weather Wheel! Where it stops, that's our weather!",005_MrGeo_happy.mp3,3.85,32d7ec39e66d998012d6
+6,Mr. Geo,proud,"Mr. Geo's rule! Look up, look around, then name the weather!",006_MrGeo_proud.mp3,4.97,f81bcf13bf7e15fabdca
+7,Mr. Geo,curious,"A clear sky, and a shining sun. What's the weather?",007_MrGeo_curious.mp3,3.73,878d3b6883696222a68d
+8,Mr. Geo,kind,"But don't forget a hat, and lots of water.",008_MrGeo_kind.mp3,2.6,9c67f591d896f435037e
+9,Mr. Geo,curious,"Fluffy and white, all over the sky. What's the weather?",009_MrGeo_curious.mp3,3.68,e2c61dfc33645371bf29
+10,Mr. Geo,happy,"Clouds are tiny drops of water, floating together.",010_MrGeo_happy.mp3,3.3,6da21d9b36bec5731b7f
+11,Mr. Geo,curious,Water falls from a gray cloud. What's the weather?,011_MrGeo_curious.mp3,3.13,3dcfb140800b06362fa5
+12,Mr. Geo,kind,"Yes! And if there's thunder, go inside right away.",012_MrGeo_kind.mp3,3.78,c4f9c8877acc0379fca0
+13,Mr. Geo,curious,"We can't see it, but we feel it. Whoosh! What's the weather?",013_MrGeo_curious.mp3,4.67,482464865129d2904cb8
+14,Mr. Geo,curious,"Very cold, with white flakes. What's the weather?",014_MrGeo_curious.mp3,3.49,d0037b48a49672fa8bb1
+15,Mr. Geo,happy,Some places never get snow. Some places get a lot!,015_MrGeo_happy.mp3,3.97,f3a5fa8bbd8bc4dce6a5
+16,Mr. Geo,happy,"Look out the window, and see!",016_MrGeo_happy.mp3,1.97,9d8bc3dd9f821854db21
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Sunny!,018_MrGeo_happy.mp3,0.9,5906eadd8fae1ca5bbad
+19,Mr. Geo,happy,Cloudy!,019_MrGeo_happy.mp3,0.84,a1eb2609d891e52a68b8
+20,Mr. Geo,happy,Rainy!,020_MrGeo_happy.mp3,0.9,5b760c7cdabe8dd1dffd
+21,Mr. Geo,happy,Windy!,021_MrGeo_happy.mp3,0.89,263f8a7b96c3b6283c9d
+22,Mr. Geo,happy,Snowy!,022_MrGeo_happy.mp3,1.08,3c3fe99a179d0198c971
+23,Mr. Geo,happy,Your turn! Name the weather!,023_MrGeo_happy.mp3,2.06,f1cf49e8d844d963da16
+24,Mr. Geo,curious,We need an umbrella and boots. What's the weather?,024_MrGeo_curious.mp3,2.76,341be52e52a0d4742f4e
+25,Mr. Geo,curious,"Kites fly high, and leaves blow. What's the weather?",025_MrGeo_curious.mp3,3.3,dcdde2d47c352e7ae9f9
+26,Mr. Geo,curious,"A clear sky, and sunglasses. What's the weather?",026_MrGeo_curious.mp3,3.44,52c8a5cd68a3ec28e730
+27,Mr. Geo,curious,We can build a snowman! What's the weather?,027_MrGeo_curious.mp3,2.62,7d5bb930ada2b7d1e5ef
+28,Mr. Geo,proud,You're all great weather reporters!,028_MrGeo_proud.mp3,2.09,c79d04c987fc6d58b717
+29,Mr. Geo,happy,"Remember! Look at the sky every morning, and you'll know the weather.",029_MrGeo_happy.mp3,4.07,e3afe4a8ff760843284c
+30,Mr. Geo,proud,Yes! The rain always hits my head first!,030_MrGeo_proud.mp3,3.19,bb52ed7c9ee380bf88df
+31,Mr. Geo,laugh,No wonder my ears are cold!,031_MrGeo_laugh.mp3,2.72,a25dcc478560fbe3815d
+32,Ollie,surprised,What's this wheel? It's full of pictures!,032_Ollie_surprised.mp3,2.81,25594bebeb3365311ddb
+33,Ollie,happy,"The sky is blue, and so bright!",033_Ollie_happy.mp3,2.94,5e2b961adbec1666530a
+34,Ollie,happy,Sunny days are great for playing outside!,034_Ollie_happy.mp3,2.78,c0b376cf26022746234a
+35,Ollie,excited,Spin it again!,035_Ollie_excited.mp3,1.28,e5d095ca099fc8deb6bf
+36,Ollie,excited,It's cloudy!,036_Ollie_excited.mp3,1.27,6d9aa4cbdf1c464447eb
+37,Ollie,laugh,There's a cloud on your head right now!,037_Ollie_laugh.mp3,2.86,538e73a909b3227cf378
+38,Mimi,excited,Spin it!,038_Mimi_excited.mp3,0.83,7b0623215088bfbbe395
+39,Mimi,excited,It's sunny!,039_Mimi_excited.mp3,1.07,add83a3959e1d38b203f
+40,Mimi,curious,The sun is hiding! There are fluffy things in the sky.,040_Mimi_curious.mp3,3.54,8d8a916782874501fb5d
+41,Mimi,happy,That one looks like a bunny!,041_Mimi_happy.mp3,1.57,7e56020d2f808f7a0a46
+42,Mimi,excited,Rainy!,042_Mimi_excited.mp3,0.86,62f7e32108e912b42128
+43,Mimi,excited,Sunny!,043_Mimi_excited.mp3,0.87,446257da87e42e159d1a
+44,Fufu,excited,Fufu's turn to spin!,044_Fufu_excited.mp3,1.5,c2efdbcc61c433800db0
+45,Fufu,excited,It's rainy!,045_Fufu_excited.mp3,1.13,5118c642e81a50ed68e4
+46,Fufu,excited,Fufu will wear a swimsuit to school!,046_Fufu_excited.mp3,2.19,d1480c0ed9e851468db8
+47,Fufu,surprised,Whoosh! Fufu's ears are flapping!,047_Fufu_surprised.mp3,2.49,add8fad26c02b21b1aef
+48,Fufu,happy,Windy days are fun for kites!,048_Fufu_happy.mp3,2.02,3700465400a00bd41c5d
+49,Fufu,excited,Windy!,049_Fufu_excited.mp3,0.87,0cd9826b8c81b58233cc
+50,Fufu,excited,Snowy!,050_Fufu_excited.mp3,1.08,31f931860ab73b794c04
+51,Bao Bao,surprised,"Drip, drop! Water is falling!",051_BaoBao_surprised.mp3,3.03,10f51021509b17a759a8
+52,Bao Bao,happy,Trees love the rain. They get a drink!,052_BaoBao_happy.mp3,2.95,a4a34f172d84123ce3f8
+53,Bao Bao,laugh,"On rainy days, we use an umbrella!",053_BaoBao_laugh.mp3,3.6,d4c02c96d3a90b3f8d0e
+54,Bao Bao,excited,Spin again!,054_BaoBao_excited.mp3,1.26,07911e9b073b2844e86d
+55,Bao Bao,excited,It's windy!,055_BaoBao_excited.mp3,1.42,9cf60b0317b1600294dd
+56,Bao Bao,curious,"You always know first, don't you?",056_BaoBao_curious.mp3,2.24,d0c6af773ad5b928719f
+57,Toby1x,excited,One more left! Spin it!,057_Toby1x_excited.mp3,1.75,4d284a0369183b10a915
+58,Toby1x,excited,It's snowy!,058_Toby1x_excited.mp3,1.15,a34a85ae096ef7b5d87a
+59,Toby1x,curious,What's the weather at your home today?,059_Toby1x_curious.mp3,1.5,4a77b02dd53ada0ae979
+60,Toby1x,happy,"Sunny in the morning, and rainy in the afternoon!",060_Toby1x_happy.mp3,2.74,5786e17f1ab3132df2fb
+61,Kiki,surprised,Brrr! White flakes are floating down!,061_Kiki_surprised.mp3,3.1,3370abc1df58d636cefd
+62,Kiki,happy,Every snowflake has six arms!,062_Kiki_happy.mp3,2.57,4f3e17f10040cd4b176b
+63,Kiki,happy,The weather can change every day!,063_Kiki_happy.mp3,2.35,68e537f6a0523c1fb945

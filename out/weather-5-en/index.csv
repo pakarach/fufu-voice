@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Shivering Fridge,001_MrGeo_happy.mp3,1.58,b01c72b573a36168b13a
+2,Mr. Geo,happy,"Today, we're learning where ice goes when it melts.",002_MrGeo_happy.mp3,2.96,3ce9caed9954700398d5
+3,Mr. Geo,happy,It's called The Shivering Fridge.,003_MrGeo_happy.mp3,2.08,92f9069a4efd6cc88801
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"It's so cold inside, the fridge is shivering!",005_MrGeo_happy.mp3,3.09,f03c9179a505a867726b
+6,Mr. Geo,proud,Mr. Geo's rule! Very cold makes ice. Warm makes it melt!,006_MrGeo_proud.mp3,5.47,9742bb3b6f9bd7104645
+7,Mr. Geo,curious,"It's cold, and hard, and clear. What is it?",007_MrGeo_curious.mp3,3.94,9c4a30c77bb753061265
+8,Mr. Geo,curious,"Ice, in the hot sun. What will happen?",008_MrGeo_curious.mp3,3.16,72127d816f4d7723d06b
+9,Mr. Geo,happy,Ice and water are the same thing! One is just colder.,009_MrGeo_happy.mp3,3.64,180849535f2a2ae70741
+10,Mr. Geo,curious,"Where should ice cream go? In the fridge, or in the sun?",010_MrGeo_curious.mp3,3.7,a81d41b5744a47238bd4
+11,Mr. Geo,curious,Very hot water turns into something. What is it?,011_MrGeo_curious.mp3,3.3,3b4b863cc447adb3e37a
+12,Mr. Geo,kind,Steam is very hot. Never touch it!,012_MrGeo_kind.mp3,3.0,583d4e184f3e6d70f8d8
+13,Mr. Geo,happy,"It joins the clouds, and comes back down as rain!",013_MrGeo_happy.mp3,3.38,7d987b72abd49660c6da
+14,Mr. Geo,curious,We want ice. Where do we put the water?,014_MrGeo_curious.mp3,2.67,635a43b9fe8f04edec24
+15,Mr. Geo,kind,Yes! Into the fridge he goes!,015_MrGeo_kind.mp3,2.47,cdc3b91b4ea901042158
+16,Mr. Geo,happy,Say it after me!,016_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+17,Mr. Geo,happy,Ice!,017_MrGeo_happy.mp3,0.75,9cfdcebaa253c7573625
+18,Mr. Geo,happy,Water!,018_MrGeo_happy.mp3,0.91,b378d51563f6fcfecda1
+19,Mr. Geo,happy,Steam!,019_MrGeo_happy.mp3,1.04,68fe20e7a6ce704ae716
+20,Mr. Geo,happy,Hot!,020_MrGeo_happy.mp3,0.69,c0afe896d1fefc055e8c
+21,Mr. Geo,happy,Cold!,021_MrGeo_happy.mp3,0.85,9a84ed6166584b6900bb
+22,Mr. Geo,happy,Your turn! Help us answer!,022_MrGeo_happy.mp3,1.93,eb72268b90047aa76e36
+23,Mr. Geo,curious,Ice melts. What does it become?,023_MrGeo_curious.mp3,2.34,a7f467ff5f115e354715
+24,Mr. Geo,curious,Water gets very cold. What does it become?,024_MrGeo_curious.mp3,3.22,8ad1857ac6012af818dd
+25,Mr. Geo,curious,Water gets very hot. What does it become?,025_MrGeo_curious.mp3,3.09,fc86ac886f9c6be72b58
+26,Mr. Geo,curious,Where does ice cream stay frozen?,026_MrGeo_curious.mp3,2.07,48471a9bd45b023bf489
+27,Mr. Geo,proud,You're all little scientists!,027_MrGeo_proud.mp3,2.06,b813dc1207cdbaa9cb04
+28,Mr. Geo,happy,Remember! Very cold is ice. Warmer is water. Very hot is steam.,028_MrGeo_happy.mp3,6.91,7c5b71770618285f2e93
+29,Mr. Geo,happy,"It can borrow my scarf, too.",029_MrGeo_happy.mp3,1.69,d9a6a8caea395c3c29e2
+30,Ollie,happy,Ollie's fridge wears a scarf!,030_Ollie_happy.mp3,2.11,720be8da0563b4e508a8
+31,Ollie,excited,Ice!,031_Ollie_excited.mp3,0.75,21ea5c9e6a145f200151
+32,Ollie,curious,What if we put it in the sun?,032_Ollie_curious.mp3,1.71,9584c2a9f348a012faca
+33,Ollie,surprised,It's water now! The ice didn't disappear!,033_Ollie_surprised.mp3,3.13,e3ca88db931f305eb533
+34,Ollie,excited,Ice!,034_Ollie_excited.mp3,0.75,21ea5c9e6a145f200151
+35,Ollie,excited,Somewhere cold!,035_Ollie_excited.mp3,1.48,2eabc01a7368eff8ea59
+36,Bao Bao,excited,Let's see what's inside!,036_BaoBao_excited.mp3,1.62,4850aca148553fc725c0
+37,Bao Bao,happy,Brrr! It's so cold!,037_BaoBao_happy.mp3,2.52,770e4b1a9b22f9c5ce19
+38,Bao Bao,excited,It melts into water!,038_BaoBao_excited.mp3,1.91,9a4b682e7adf266df256
+39,Bao Bao,excited,Water!,039_BaoBao_excited.mp3,1.07,b2009bd0acce5a34f609
+40,Bao Bao,excited,Steam!,040_BaoBao_excited.mp3,1.14,80eea0c4fbe2ba3c46c5
+41,Toby1x,happy,Toby has an ice cream!,041_Toby1x_happy.mp3,1.62,be9fdd6260d7780afbf0
+42,Toby1x,excited,I'll keep it in my pocket until tomorrow!,042_Toby1x_excited.mp3,2.02,e372eb954a724a1e6f99
+43,Toby1x,happy,It won't melt when it's cold!,043_Toby1x_happy.mp3,1.62,5f41ab36d1d39fda55c3
+44,Toby1x,excited,Steam!,044_Toby1x_excited.mp3,0.92,4d43cb6325ce354c7d6f
+45,Toby1x,laugh,"Your scarf is so long, it can wrap the whole house!",045_Toby1x_laugh.mp3,3.68,1063af7af97285baa3d6
+46,Kiki,laugh,Your pocket will be a sticky mess!,046_Kiki_laugh.mp3,2.92,3f30b1d568160b8d1287
+47,Kiki,excited,In the fridge!,047_Kiki_excited.mp3,1.08,db440a504756eac5d512
+48,Kiki,curious,What about hot water? Something white is coming up!,048_Kiki_curious.mp3,3.09,5d17f32e6a71c83e93e5
+49,Kiki,happy,"Steam is light. Up, up it goes!",049_Kiki_happy.mp3,2.95,cb3346570f3d729c7392
+50,Kiki,kind,The fridge is still cold. Let's give it a hug!,050_Kiki_kind.mp3,2.99,11518b7e4e809c551beb
+51,Kiki,laugh,"If the fridge gets warm, will the ice cream melt?",051_Kiki_laugh.mp3,3.68,dcafb1baa8621e04d3f1
+52,Mimi,curious,Can we turn water back into ice?,052_Mimi_curious.mp3,2.09,4900fbc1913f9eb61493
+53,Mimi,excited,Somewhere cold! In the fridge!,053_Mimi_excited.mp3,2.37,713b0f20016c68bcb171
+54,Mimi,happy,"Water, ice, steam! It keeps changing!",054_Mimi_happy.mp3,3.67,63ee1abac901e2c38346
+55,Mimi,sad,Then let's keep him somewhere cold.,055_Mimi_sad.mp3,1.99,c8c64768f99934d85203
+56,Fufu,curious,"Do we make it hot, or cold?",056_Fufu_curious.mp3,1.8,9f57fe5bd403123351b9
+57,Fufu,whisper,Now we wait. Shh!,057_Fufu_whisper.mp3,1.83,a7cd5801d03d20164eae
+58,Fufu,surprised,Look! It's hard now!,058_Fufu_surprised.mp3,1.7,dc21bc392d18ecf6c38f
+59,Fufu,happy,"Snowmen can melt, too!",059_Fufu_happy.mp3,1.63,15216ae2ec6448f1bce8

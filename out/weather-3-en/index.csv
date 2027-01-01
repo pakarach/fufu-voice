@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Clever Wardrobe,001_MrGeo_happy.mp3,1.46,b233c3eae6b07a784026
+2,Mr. Geo,happy,"Today, we're learning what to wear in different weather.",002_MrGeo_happy.mp3,3.19,231d4f6dcf108510f096
+3,Mr. Geo,happy,It's called The Clever Wardrobe.,003_MrGeo_happy.mp3,1.99,1839d0fa941dd97c5ffd
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Ask the Clever Wardrobe! But first, check the weather.",005_MrGeo_happy.mp3,3.45,7fdb1ab2a3b78e4e08d3
+6,Mr. Geo,proud,"Mr. Geo's rule! Look at the sky first, then get dressed!",006_MrGeo_proud.mp3,4.25,d5f28115a6b8137e68de
+7,Mr. Geo,curious,It's rainy. What keeps our body dry?,007_MrGeo_curious.mp3,2.77,662c7a68c8d4812fdf9e
+8,Mr. Geo,curious,What goes on our feet?,008_MrGeo_curious.mp3,1.33,4a24f226c5b25f3ae8d5
+9,Mr. Geo,curious,And what do we hold over our head?,009_MrGeo_curious.mp3,1.88,a4999832182acd7edb7b
+10,Mr. Geo,kind,"On hot days, wear light clothes, and stay in the shade.",010_MrGeo_kind.mp3,3.53,938c89b268077d6a33c8
+11,Mr. Geo,curious,It's sunny. What goes on our head?,011_MrGeo_curious.mp3,2.23,fa972e0face8b86ccbe2
+12,Mr. Geo,curious,The light is so bright! What goes on our eyes?,012_MrGeo_curious.mp3,3.31,c9d21271a07679db0be7
+13,Mr. Geo,happy,"Don't forget sunscreen, and drink some water.",013_MrGeo_happy.mp3,2.4,6518f0e912deb997a809
+14,Mr. Geo,curious,Our neck is cold. What can we wrap around it?,014_MrGeo_curious.mp3,2.8,c9532b75aa76388d19c5
+15,Mr. Geo,curious,Our hands are cold. What can we wear?,015_MrGeo_curious.mp3,2.37,7ceb53bebb6ff63dcc55
+16,Mr. Geo,curious,Our head is cold. What can we wear?,016_MrGeo_curious.mp3,2.4,85bbd6d47e27cc3dbbfc
+17,Mr. Geo,happy,Wearing layers keeps the warm air in.,017_MrGeo_happy.mp3,2.27,ac37a0c7032bf6b2465a
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Raincoat!,019_MrGeo_happy.mp3,1.0,9758fb3ae7f10141cd9a
+20,Mr. Geo,happy,Umbrella!,020_MrGeo_happy.mp3,1.0,558210aec168da1c3b9e
+21,Mr. Geo,happy,Rain Boots!,021_MrGeo_happy.mp3,1.11,e0ab24923809ef649d4a
+22,Mr. Geo,happy,Sun Hat!,022_MrGeo_happy.mp3,0.97,77dec6caf78da7a4a807
+23,Mr. Geo,happy,Scarf!,023_MrGeo_happy.mp3,0.92,9ef42f14b9aff8b53c79
+24,Mr. Geo,happy,Mittens!,024_MrGeo_happy.mp3,0.93,c40956fb2096643178ed
+25,Mr. Geo,happy,Your turn! Help us choose!,025_MrGeo_happy.mp3,2.02,3255a97594ad5a422b6b
+26,Mr. Geo,curious,It's rainy! What do we need?,026_MrGeo_curious.mp3,1.98,d72e74f40f396cf9f47a
+27,Mr. Geo,curious,It's sunny! What do we wear?,027_MrGeo_curious.mp3,1.99,076a58835482efa440e1
+28,Mr. Geo,curious,It's snowy! What goes on our hands?,028_MrGeo_curious.mp3,2.69,1728af5f49600e670652
+29,Mr. Geo,curious,There are puddles! What goes on our feet?,029_MrGeo_curious.mp3,2.6,cbeff657a66a6d63f035
+30,Mr. Geo,proud,Great job! You're ready for any weather!,030_MrGeo_proud.mp3,2.64,eeab8e9adefe1e210d3a
+31,Mr. Geo,happy,"Remember! Look at the sky, then pick the right clothes.",031_MrGeo_happy.mp3,4.01,3efe8461dd85c93949c8
+32,Mr. Geo,proud,Seven! One isn't enough for my long neck!,032_MrGeo_proud.mp3,3.19,b0ba4a82e249a4a2f92a
+33,Toby1x,excited,Time to play outside!,033_Toby1x_excited.mp3,1.37,2cbe7856daf445103884
+34,Toby1x,surprised,There's a gray cloud outside. It's raining!,034_Toby1x_surprised.mp3,2.76,627b9fe296cc97f7a923
+35,Toby1x,happy,The water rolls right off!,035_Toby1x_happy.mp3,1.49,97ecfa754d304756664e
+36,Toby1x,excited,Rain boots!,036_Toby1x_excited.mp3,1.01,b3cb68fe23a35bb8f71e
+37,Toby1x,happy,We're ready for the rain!,037_Toby1x_happy.mp3,1.36,f3245a624c3d8b631bf2
+38,Toby1x,excited,A sun hat!,038_Toby1x_excited.mp3,1.15,790feadb9ab1d9ecdf3d
+39,Toby1x,excited,Rain boots!,039_Toby1x_excited.mp3,1.01,b3cb68fe23a35bb8f71e
+40,Mimi,curious,What should we wear?,040_Mimi_curious.mp3,1.1,a4419c76e50ea6641483
+41,Mimi,excited,A raincoat!,041_Mimi_excited.mp3,1.21,1ae7c93f4975c6eff39a
+42,Mimi,laugh,"Splash, splash, in the puddles!",042_Mimi_laugh.mp3,2.8,12e19c3df762e5338b7a
+43,Mimi,excited,An umbrella!,043_Mimi_excited.mp3,1.08,07a4ad56da834026f958
+44,Mimi,excited,An umbrella!,044_Mimi_excited.mp3,1.08,07a4ad56da834026f958
+45,Mimi,excited,Mittens!,045_Mimi_excited.mp3,0.94,a9c635a911a4a5490982
+46,Ollie,happy,The rain stopped! The sun is shining!,046_Ollie_happy.mp3,2.87,01a34e896ecaddc70665
+47,Ollie,laugh,"You'll be so hot, Fufu!",047_Ollie_laugh.mp3,2.91,cc1240a8dc138a241ea2
+48,Ollie,happy,The wide brim keeps the sun off your face!,048_Ollie_happy.mp3,2.55,b4d777e0423279de8d53
+49,Ollie,excited,Sunglasses!,049_Ollie_excited.mp3,1.33,8516d7fc596e3fef071f
+50,Fufu,excited,Fufu will wear three scarves!,050_Fufu_excited.mp3,2.12,29c7f9ce5dee74ce9859
+51,Fufu,excited,A sun hat!,051_Fufu_excited.mp3,1.19,4494c4af5a6d244e5107
+52,Fufu,proud,Does Fufu look cool?,052_Fufu_proud.mp3,1.58,d6962131ae0c17a79429
+53,Fufu,curious,How many scarves does Mr. Geo need?,053_Fufu_curious.mp3,2.53,b279d95180b2fb11149e
+54,Fufu,laugh,We need a whole wardrobe just for your scarves!,054_Fufu_laugh.mp3,3.56,77057457b48c3a4e97bd
+55,Kiki,surprised,Brrr! It's snowing!,055_Kiki_surprised.mp3,2.07,c673d98c559584c07c4d
+56,Kiki,excited,A scarf!,056_Kiki_excited.mp3,1.08,bb3d1666522cbc7d63c6
+57,Kiki,happy,All the fingers snuggle together! So warm!,057_Kiki_happy.mp3,3.46,954903bff63171c948fa
+58,Kiki,laugh,We're as round as snowmen!,058_Kiki_laugh.mp3,2.66,4282fb81d293ecf73a89
+59,Kiki,laugh,The wardrobe is empty now!,059_Kiki_laugh.mp3,2.67,7eefd522969ada79dd4e
+60,Bao Bao,scared,"Cold neck, cold hands, cold head!",060_BaoBao_scared.mp3,3.54,8295ffb6c4e521634f1e
+61,Bao Bao,excited,Mittens!,061_BaoBao_excited.mp3,1.01,52b0ee4cd1d6581c0078
+62,Bao Bao,excited,A warm hat!,062_BaoBao_excited.mp3,1.47,72b1ccfe063af2dc739c

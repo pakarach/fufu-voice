@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Toy Box,001_MrGeo_happy.mp3,1.22,d689062f2726eaee2d40
+2,Mr. Geo,happy,"Today, we're learning toy names.",002_MrGeo_happy.mp3,2.12,6f92d657fbddf3ea7a39
+3,Mr. Geo,happy,It's called The Toy Box.,003_MrGeo_happy.mp3,1.76,06624c7fb0d618f16e83
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's a toy box. Let's guess what's inside!,005_MrGeo_happy.mp3,2.94,a251968041214ba6c2c8
+6,Mr. Geo,curious,It is round and it bounces. What is it?,006_MrGeo_curious.mp3,3.07,8b99a1e4dd5081ed2f18
+7,Mr. Geo,happy,Yes! This is a ball.,007_MrGeo_happy.mp3,2.42,d69a8d2d714694d58022
+8,Mr. Geo,kind,Say it with me! Ball!,008_MrGeo_kind.mp3,2.19,e4e57d5c07d1be35eb0c
+9,Mr. Geo,happy,"Bye-bye, ball!",009_MrGeo_happy.mp3,1.01,229a30ddc9fcd2896a2f
+10,Mr. Geo,curious,"It has wheels and goes beep, beep. What is it?",010_MrGeo_curious.mp3,3.3,c607cb4236ec7cc8ad25
+11,Mr. Geo,happy,Yes! This is a car.,011_MrGeo_happy.mp3,2.3,7779f3bb64e5c2e74f38
+12,Mr. Geo,kind,Say it with me! Car!,012_MrGeo_kind.mp3,2.07,e3f3bcd197a5b4755cb0
+13,Mr. Geo,happy,"Bye-bye, car!",013_MrGeo_happy.mp3,1.06,518bd251de11dc040ac5
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,We stack them up high. What is it?,015_MrGeo_curious.mp3,2.22,bc1d46960a883b69dbe5
+16,Mr. Geo,happy,Yes! These are blocks.,016_MrGeo_happy.mp3,2.29,4eef1f028cdbd7569bb7
+17,Mr. Geo,kind,Say it with me! Blocks!,017_MrGeo_kind.mp3,2.12,fa27e84d5f8d3cb23386
+18,Mr. Geo,happy,"Bye-bye, blocks!",018_MrGeo_happy.mp3,1.1,4da8bbf40c4559d5b3ba
+19,Mr. Geo,curious,It is soft and good for hugs. What is it?,019_MrGeo_curious.mp3,2.99,9b5a9558b384ba6f4abf
+20,Mr. Geo,happy,Yes! This is a teddy bear.,020_MrGeo_happy.mp3,2.51,bed00e3fddaf3e28ced2
+21,Mr. Geo,kind,Say it with me! Teddy bear!,021_MrGeo_kind.mp3,2.42,a5d54bac44e93ed86a72
+22,Mr. Geo,happy,"Bye-bye, teddy bear!",022_MrGeo_happy.mp3,1.28,b61d3b476ab19bb0d831
+23,Mr. Geo,curious,Where is the car?,023_MrGeo_curious.mp3,1.15,6942728e708e8a43bcc7
+24,Mr. Geo,curious,Where is the teddy bear?,024_MrGeo_curious.mp3,1.36,4e000bb90d2d0103816f
+25,Mr. Geo,curious,Where is the ball?,025_MrGeo_curious.mp3,1.12,32bff3c53798d6120aa4
+26,Mr. Geo,curious,Where are the blocks?,026_MrGeo_curious.mp3,1.2,0a7d9dc73cc73b3483e2
+27,Mr. Geo,curious,Listen! It is round and it bounces. Which one?,027_MrGeo_curious.mp3,3.89,51d1f163be2d87fcf102
+28,Mr. Geo,curious,"Listen! It has wheels and goes beep, beep. Which one?",028_MrGeo_curious.mp3,3.92,087db382432eb13dc0c6
+29,Mr. Geo,excited,Now the missing game! Look carefully.,029_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! The blocks!,031_MrGeo_happy.mp3,1.9,727fa459657189d7c236
+32,Mr. Geo,curious,What's missing?,032_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+33,Mr. Geo,happy,That's right! The ball!,033_MrGeo_happy.mp3,1.8,c922e6e37feb2f313bee
+34,Mr. Geo,curious,What's missing?,034_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+35,Mr. Geo,happy,That's right! The teddy bear!,035_MrGeo_happy.mp3,2.07,6adfbfd728f5c19f53a9
+36,Mr. Geo,cheer,Well done! You know them all!,036_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+37,Mr. Geo,curious,Do you know what my toy is?,037_MrGeo_curious.mp3,1.49,80e1a83b16e00bc83d5d
+38,Mr. Geo,laugh,These are real pencils! Bye-bye!,038_MrGeo_laugh.mp3,3.35,9c6126d40f840bfc5869
+39,Fufu,excited,A big box! Who sent it?,039_Fufu_excited.mp3,2.15,427347da26e1b973f11a
+40,Fufu,curious,What's inside?,040_Fufu_curious.mp3,1.06,ed6d9c0f713546c8f5f9
+41,Fufu,excited,A ball!,041_Fufu_excited.mp3,0.96,03c3b157685b0a0653a1
+42,Fufu,excited,A car!,042_Fufu_excited.mp3,0.94,43f275a4554786995685
+43,Fufu,laugh,"Beep, beep! Coming through!",043_Fufu_laugh.mp3,2.34,a477c14d58d5f7db66d1
+44,Toby1x,excited,A ball!,044_Toby1x_excited.mp3,0.87,ffb4dd97f8ed7672a41a
+45,Toby1x,laugh,Toby loves balls the most!,045_Toby1x_laugh.mp3,2.44,bd10876bbe35303dc843
+46,Toby1x,curious,Here comes another one!,046_Toby1x_curious.mp3,1.14,738dc67b4b53401c27ed
+47,Toby1x,excited,A car!,047_Toby1x_excited.mp3,0.92,808f5a8ee98786aae3bd
+48,Kiki,curious,It's shaking! What can it be?,048_Kiki_curious.mp3,2.3,104dba2be2d821b40108
+49,Kiki,excited,Blocks!,049_Kiki_excited.mp3,0.9,dd279852e0a3bbb260c7
+50,Kiki,excited,A teddy bear!,050_Kiki_excited.mp3,1.3,2db87d1e08b07b177673
+51,Kiki,happy,It is so warm to hug!,051_Kiki_happy.mp3,2.17,5fd82bec08f95bf405ed
+52,Mimi,excited,Blocks!,052_Mimi_excited.mp3,0.84,7d52dfc7c49f92753f75
+53,Mimi,laugh,It is taller than Mimi!,053_Mimi_laugh.mp3,2.4,1c74e15991e5fdae5345
+54,Mimi,curious,Is there one more?,054_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+55,Mimi,excited,A teddy bear!,055_Mimi_excited.mp3,1.21,2ace735b19f4ad6399c7
+56,Bao Bao,excited,Here! The car!,056_BaoBao_excited.mp3,1.5,7367d7416677ddc59f7f
+57,Bao Bao,excited,Here! The teddy bear!,057_BaoBao_excited.mp3,1.73,24dbeb14006125f87500
+58,Bao Bao,excited,Here! The ball!,058_BaoBao_excited.mp3,1.52,cd14f0f6cada63832877
+59,Bao Bao,excited,Here! The blocks!,059_BaoBao_excited.mp3,1.61,408fc06d4b179326157e
+60,Bao Bao,excited,The ball!,060_BaoBao_excited.mp3,0.99,4c4507c345999dfb8482
+61,Bao Bao,excited,The blocks!,061_BaoBao_excited.mp3,1.13,b114ee9f99f7de07c5cf
+62,Bao Bao,excited,The teddy bear!,062_BaoBao_excited.mp3,1.25,dfdbdae7d359a8f7fcb4
+63,Bao Bao,laugh,The pencils on your head!,063_BaoBao_laugh.mp3,2.69,651edc47fd0e37053172
+64,Ollie,excited,Here! The car!,064_Ollie_excited.mp3,1.29,5b4cc8c75253b67ae4b3
+65,Ollie,excited,Here! The teddy bear!,065_Ollie_excited.mp3,1.57,b033bf2102ab3ec5768c
+66,Ollie,excited,Here! The ball!,066_Ollie_excited.mp3,1.21,bb8880782df103b4e823
+67,Ollie,excited,Here! The blocks!,067_Ollie_excited.mp3,1.42,7adbefbe144b74b0a438
+68,Ollie,excited,The car!,068_Ollie_excited.mp3,0.93,1a640b7a3e8b7de403f5
+69,Ollie,excited,The ball!,069_Ollie_excited.mp3,0.96,7a1c044d55ffb7b4231a

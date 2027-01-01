@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กังหันจอมเป่า,001_MrGeo_happy.mp3,1.37,e9d5540190a1fbc9463c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ว่าลมพัดอะไรปลิวได้บ้างครับ,002_MrGeo_happy.mp3,3.51,59e9f2c126a5e8be6d08
+3,Mr. Geo,ดีใจ,ตอน กังหันจอมเป่า,003_MrGeo_happy.mp3,1.82,8583814d161e83c18406
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,นี่คือกังหันจอมเป่าครับ ชอบเป่าให้ของปลิว,005_MrGeo_happy.mp3,3.54,417ca9da78995b1eb051
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ของเบาปลิว ของหนักไม่ปลิว,006_MrGeo_proud.mp3,4.14,159a5ad5650de5a3daa5
+7,Mr. Geo,สงสัย,ใบไม้เบาหวิว จะปลิว หรือไม่ปลิวครับ,007_MrGeo_curious.mp3,2.93,348f7c7c8b6694071427
+8,Mr. Geo,สงสัย,ก้อนหินหนักๆ จะปลิว หรือไม่ปลิวครับ,008_MrGeo_curious.mp3,2.58,c82c86d89b704226b009
+9,Mr. Geo,ดีใจ,ก้อนหินหนักกว่าแรงลมครับ,009_MrGeo_happy.mp3,1.77,f4754f7e06a180eb931c
+10,Mr. Geo,สงสัย,ขนนกเบา หรือหนักครับ,010_MrGeo_curious.mp3,1.5,162352c3e820a6bc8478
+11,Mr. Geo,ใจดี,ต้องผูกกับของหนักๆ ครับ,011_MrGeo_kind.mp3,1.66,60821ad311f2c1fa008e
+12,Mr. Geo,สงสัย,ผูกลูกโป่งไว้กับอะไรดีครับ,012_MrGeo_curious.mp3,1.59,eaf333dad391ab7469b0
+13,Mr. Geo,ดีใจ,แต่ระวังหนาม เดี๋ยวลูกโป่งแตกนะครับ,013_MrGeo_happy.mp3,2.34,bf85e359d14b63248b60
+14,Mr. Geo,สงสัย,มีหาง ลอยบนฟ้า มีเชือกให้จับ คืออะไรครับ,014_MrGeo_curious.mp3,3.53,52488da2f082767e950b
+15,Mr. Geo,ดีใจ,ลมดันว่าวขึ้นไปครับ ถ้าลมหยุด ว่าวก็ค่อยๆ ลง,015_MrGeo_happy.mp3,3.79,a37ddf152a9a35596238
+16,Mr. Geo,ดีใจ,ลมช่วยทำไฟฟ้าได้ด้วยนะครับ กังหันหมุน ไฟก็ติด,016_MrGeo_happy.mp3,3.87,dbb6151bfa46b09f5e9b
+17,Mr. Geo,ดีใจ,พูดตามครูนะครับ,017_MrGeo_happy.mp3,1.16,42265b71204225aace06
+18,Mr. Geo,ดีใจ,ลม!,018_MrGeo_happy.mp3,0.77,c185d61852a688acc742
+19,Mr. Geo,ดีใจ,ใบไม้!,019_MrGeo_happy.mp3,0.91,5cba6227375f7c7e7e6c
+20,Mr. Geo,ดีใจ,ขนนก!,020_MrGeo_happy.mp3,0.79,7c3987c5f0426a414f0b
+21,Mr. Geo,ดีใจ,ลูกโป่ง!,021_MrGeo_happy.mp3,0.97,c3af7baee94f93ea7974
+22,Mr. Geo,ดีใจ,ว่าว!,022_MrGeo_happy.mp3,0.9,da88e3217594093b8c77
+23,Mr. Geo,ดีใจ,ก้อนหิน!,023_MrGeo_happy.mp3,0.83,c8339369e485e0a1effe
+24,Mr. Geo,ดีใจ,ตาคนดูแล้ว ปลิว หรือไม่ปลิว,024_MrGeo_happy.mp3,2.4,cc1747103348265ac0ae
+25,Mr. Geo,สงสัย,ใบไม้ครับ,025_MrGeo_curious.mp3,0.8,2966d5f4da1ccf8bfade
+26,Mr. Geo,สงสัย,ก้อนหินครับ,026_MrGeo_curious.mp3,0.82,4833cc4939753c4029fa
+27,Mr. Geo,สงสัย,ขนนกครับ,027_MrGeo_curious.mp3,0.79,e444656d4eab98822129
+28,Mr. Geo,สงสัย,แอปเปิลลูกใหญ่ครับ,028_MrGeo_curious.mp3,1.34,0884e59c409489252f27
+29,Mr. Geo,ภูมิใจ,เก่งมากครับ รู้แล้วว่าอะไรเบา อะไรหนัก,029_MrGeo_proud.mp3,3.01,8aefef9f0039be34b722
+30,Mr. Geo,ดีใจ,จำไว้นะครับ ลมพัดของเบาให้ปลิวได้ ของหนักอยู่กับที่,030_MrGeo_happy.mp3,4.68,dc5bfec410c2565050d4
+31,Mr. Geo,ภูมิใจ,ครูตัวหนัก ไม่ปลิวแน่นอนครับ,031_MrGeo_proud.mp3,2.23,105d0f9b4d2f2a264656
+32,Fufu,ตกใจ,กังหันใหญ่จัง มีหน้าด้วย,032_Fufu_surprised.mp3,2.24,cdbc6f5e5234409f922b
+33,Fufu,ตื่นเต้น,ปลิว!,033_Fufu_excited.mp3,0.67,f592d4609fdb4c90bc50
+34,Fufu,สงสัย,แล้วก้อนหินล่ะ,034_Fufu_curious.mp3,1.01,4addb59e69fab47b15c8
+35,Fufu,หัวเราะ,กังหันเป่าจนแก้มป่อง ก็ไม่ขยับ,035_Fufu_laugh.mp3,3.08,3dbb516fcd5b74bcdb0c
+36,Fufu,ตื่นเต้น,ไม่ปลิว!,036_Fufu_excited.mp3,1.04,2c58e04eb0c2044f0723
+37,Fufu,ตื่นเต้น,ไม่ปลิว!,037_Fufu_excited.mp3,1.04,2c58e04eb0c2044f0723
+38,Toby1x,ดีใจ,ลองใบไม้ก่อนเลย,038_Toby1x_happy.mp3,1.25,ea0aeadc79783185b4cb
+39,Toby1x,ตื่นเต้น,ลอยไปไกลเลย บ๊ายบายใบไม้,039_Toby1x_excited.mp3,2.26,839a6760b90d08905e3f
+40,Toby1x,ตื่นเต้น,ไม่ปลิว!,040_Toby1x_excited.mp3,0.93,405f7321175091669f26
+41,Toby1x,ตื่นเต้น,ปลิว!,041_Toby1x_excited.mp3,0.69,cbafacba09130b1f3d8a
+42,Toby1x,ตื่นเต้น,ปลิว!,042_Toby1x_excited.mp3,0.69,cbafacba09130b1f3d8a
+43,Kiki,ดีใจ,กิกิมีขนนกมาด้วย,043_Kiki_happy.mp3,1.8,3ea4ff876c4f6c517488
+44,Kiki,ดีใจ,ลมเบาๆ ก็ลอยแล้ว,044_Kiki_happy.mp3,1.79,023857b3023931dd94ac
+45,Kiki,ตื่นเต้น,กิกิจะผูกลูกโป่งไว้กับไอติม จะได้ไม่ปลิว!,045_Kiki_excited.mp3,3.12,e07b9a23d939cfab5351
+46,Kiki,ดีใจ,ไม่ปลิวแล้ว ฉลาดจัง,046_Kiki_happy.mp3,2.04,800e4000481774556ba0
+47,Kiki,หัวเราะ,แต่หนวดครูปลิวไปข้างหลังเลย,047_Kiki_laugh.mp3,2.83,ce2c7cf2b8149f73abf9
+48,Bao Bao,ตื่นเต้น,เบามาก!,048_BaoBao_excited.mp3,1.06,a24276add3a676412227
+49,Bao Bao,ดีใจ,มีลูกโป่งด้วย ถือไว้ดีๆ นะ,049_BaoBao_happy.mp3,2.53,a63ba5df1a714ea5c86b
+50,Bao Bao,หัวเราะ,เดี๋ยวไอติมก็ปลิวไปด้วยหรอก,050_BaoBao_laugh.mp3,2.79,9d614ad079cdb381381a
+51,Bao Bao,ตื่นเต้น,กระถางกระบองเพชร!,051_BaoBao_excited.mp3,1.33,ea6fd00992266abe84db
+52,Bao Bao,สงสัย,แล้วครูจีโอ้ปลิวไหม,052_BaoBao_curious.mp3,1.59,7d5ffca57533e1822f22
+53,Bao Bao,หัวเราะ,ไว้เล่นว่าวหนวดแทนก็ได้,053_BaoBao_laugh.mp3,2.8,135c643d73e6f6eeece6
+54,Ollie,ตื่นเต้น,ลมแรงแบบนี้ เล่นอะไรสนุกที่สุด,054_Ollie_excited.mp3,2.56,552bd5d6d2e174641437
+55,Ollie,ตื่นเต้น,วิ่งแล้วปล่อยเลย,055_Ollie_excited.mp3,1.32,f43ab5587081dbaa3946
+56,Ollie,ตกใจ,โอ๊ะ หมวกใครปลิวมา,056_Ollie_surprised.mp3,1.84,d50947af82829c1d134c
+57,Ollie,ตกใจ,โอ้โห ลมเก่งจัง,057_Ollie_surprised.mp3,1.95,adb7c994ac02304e21ab
+58,Mimi,ตื่นเต้น,ว่าวค่ะ!,058_Mimi_excited.mp3,0.9,70e5410269bb023a82ba
+59,Mimi,ตกใจ,สูงจังเลย แตะเมฆแล้ว,059_Mimi_surprised.mp3,2.27,bec2a044c1ea0fa5ff70
+60,Mimi,ดีใจ,ลมแรง ต้องจับหมวกไว้แน่นๆ ค่ะ,060_Mimi_happy.mp3,2.4,85749b1834cdcec7752b

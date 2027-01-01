@@ -1,8 +1,8 @@
 {
  "project": "potty-dance-en",
  "lines": 87,
- "generated": 82,
- "cached": 5,
+ "generated": 0,
+ "cached": 87,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

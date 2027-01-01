@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,whisper,The Rumor About Ollie,001_Mimi_whisper.mp3,1.86,41f30f0c5c11039f5cd1
+2,Mimi,kind,"Do you have a cold, Ollie?",002_Mimi_kind.mp3,1.49,f0bba128bee7588f6612
+3,Mimi,happy,You go. I'll let everyone know.,003_Mimi_happy.mp3,1.94,a21271db6db09e1b7c57
+4,Mimi,neutral,"He has a stuffy nose, so he's sitting under the big tree. Pass it on.",004_Mimi_neutral.mp3,4.3,90f09999f3d07ea1fc74
+5,Mimi,curious,What news?,005_Mimi_curious.mp3,0.82,d75be205ca4de05d9be6
+6,Mimi,surprised,"Oh, my! I was just talking to him!",006_Mimi_surprised.mp3,2.71,6ea8b1b47ae5b3b65649
+7,Mimi,scared,Why didn't anybody tell me?,007_Mimi_scared.mp3,1.73,abb414a26ad1aebffc26
+8,Mimi,sad,I'll tie a bow on his prettiest branch.,008_Mimi_sad.mp3,2.59,96e851c124c5f4aafba4
+9,Mimi,surprised,Me?,009_Mimi_surprised.mp3,0.57,a65e47e63f4d5924711c
+10,Mimi,curious,"All I said was, he has a stuffy nose, and he's sitting under a tree.",010_Mimi_curious.mp3,4.26,272c14900477e38d2595
+11,Mimi,curious,It got so mixed up. It was only a little cold.,011_Mimi_curious.mp3,3.25,2cfbef875748f3f2db64
+12,Mimi,proud,Then it's easy. Let's go ask him ourselves.,012_Mimi_proud.mp3,2.84,6dfb795d1b12371dbc32
+13,Mimi,curious,"Ollie, are you Ollie, or are you a tree?",013_Mimi_curious.mp3,3.1,04db6ca1fc58ac7a8c52
+14,Mimi,shy,Um...,014_Mimi_shy.mp3,0.7,39fa1f0e70c8aae99b3a
+15,Mimi,sorry,We passed it on till it got all mixed up. Nobody came to ask you.,015_Mimi_sorry.mp3,4.32,ee0d3b5470d64ef3195e
+16,Mimi,happy,"Tell only what you know, and ask them first.",016_Mimi_happy.mp3,2.83,901dd6d4d222fa44501a
+17,Mimi,cheer,That's exactly right!,017_Mimi_cheer.mp3,1.57,3923f58f9f2ea63b79c2
+18,Mimi,laugh,Toby!,018_Mimi_laugh.mp3,1.35,6c2ea477cefe13f93396
+19,Ollie,neutral,Achoo! My nose is a little stuffy.,019_Ollie_neutral.mp3,2.87,643f7a98343b1a9e3217
+20,Ollie,happy,I'm fine. I'll go sit under the big tree and smell some mint leaves.,020_Ollie_happy.mp3,4.4,94ae7a4cd77201601895
+21,Ollie,neutral,Achoo!,021_Ollie_neutral.mp3,0.77,6f1a794219fd6b011a56
+22,Ollie,curious,I'm Ollie. Why would you ask that?,022_Ollie_curious.mp3,2.17,b41d0d262defaa607ee6
+23,Ollie,laugh,"I sat here so long, the leaves fell on me.",023_Ollie_laugh.mp3,3.96,7bedae486c31062a7124
+24,Ollie,laugh,A peanut tree? Who said that?,024_Ollie_laugh.mp3,3.14,be5f876515120198e5ef
+25,Ollie,kind,I was wondering why nobody came to see me.,025_Ollie_kind.mp3,2.37,e05446a44e2a7149eb7b
+26,Ollie,happy,My nose feels better. Laughing fixed it.,026_Ollie_happy.mp3,2.77,b976fa83161e39783bdf
+27,Ollie,curious,"I am a little hungry for peanuts, though.",027_Ollie_curious.mp3,2.55,f182f5a6a51220dcb90b
+28,Toby1x,excited,Mimi! Where did Ollie go?,028_Toby1x_excited.mp3,1.76,de4b7ae7b56803edd4f5
+29,Toby1x,excited,You got it! I'm the fastest news dog in town!,029_Toby1x_excited.mp3,2.87,fed70901536cc6282c38
+30,Toby1x,excited,Kiki! Big news! Ollie's nose is stuck to the big tree!,030_Toby1x_excited.mp3,3.71,78089b4fd8e7c237bf5a
+31,Toby1x,curious,That's what Mimi said. I think.,031_Toby1x_curious.mp3,1.86,ac5a15da6d2ed85329d4
+32,Toby1x,scared,I didn't know it was a peanut tree!,032_Toby1x_scared.mp3,1.9,6c94076a4c770d1e4ae1
+33,Toby1x,neutral,Not me. Mimi told me.,033_Toby1x_neutral.mp3,1.48,4563e8af9e24346a2b2e
+34,Toby1x,shy,Oh. Sitting under the tree. Not stuck to the tree.,034_Toby1x_shy.mp3,3.7,83325a75ca08de640998
+35,Toby1x,scared,Yeah. I'm still scared.,035_Toby1x_scared.mp3,2.15,c840dc98faf8f06d7ed6
+36,Toby1x,scared,I don't see Ollie. Just some moving leaves.,036_Toby1x_scared.mp3,2.64,018d32b2135f3ae08d03
+37,Toby1x,happy,So you're not a peanut tree?,037_Toby1x_happy.mp3,1.59,19eb166d101c0a3df2b5
+38,Toby1x,shy,Um...,038_Toby1x_shy.mp3,0.74,4cf41b035486e2af3c47
+39,Toby1x,excited,Then we'll all stay with you now!,039_Toby1x_excited.mp3,1.7,7e2899c327c6da5a3108
+40,Toby1x,excited,Let me try again. Ollie's cold is gone! Pass it on!,040_Toby1x_excited.mp3,3.52,28d8a9a317659b32dc19
+41,Toby1x,excited,Big news! Ollie wants to be a peanut tree!,041_Toby1x_excited.mp3,2.86,2d02e834d812da070583
+42,Kiki,surprised,What? It's stuck to a tree?,042_Kiki_surprised.mp3,2.24,e48a5e406de25c1e33d9
+43,Kiki,excited,I have to go tell Bao Bao!,043_Kiki_excited.mp3,1.85,41181b028b5ed3fef48d
+44,Kiki,scared,"Bao Bao, it's terrible. Ollie turned into a big tree!",044_Kiki_scared.mp3,4.35,e4d19bcf375d63613bd3
+45,Kiki,scared,"First his nose got stuck, and then, I guess, the rest of him.",045_Kiki_scared.mp3,4.04,11d26096d3a5c47bde1d
+46,Kiki,sad,I'll sing to the Ollie tree every day.,046_Kiki_sad.mp3,2.64,89102dbdc8c4c23edada
+47,Kiki,neutral,Not me. Toby told me.,047_Kiki_neutral.mp3,1.98,998f27ca00d62fe86f7a
+48,Kiki,shy,"I added a little bit, to make it exciting.",048_Kiki_shy.mp3,2.93,2a858094395cc8e9448d
+49,Kiki,curious,But what if it's true?,049_Kiki_curious.mp3,1.54,81db351b66d885de99ab
+50,Kiki,scared,The leaves just sneezed!,050_Kiki_scared.mp3,1.77,a60d10537ea27a7544dd
+51,Kiki,shy,Um...,051_Kiki_shy.mp3,0.74,c5e058208d57213f089a
+52,Kiki,curious,What if there's new news?,052_Kiki_curious.mp3,1.72,a3ea4a8c5378d87fd2b9
+53,Kiki,happy,Ollie's cold is gone.,053_Kiki_happy.mp3,1.84,ac1f88734a8248a67098
+54,Kiki,laugh,Toby!,054_Kiki_laugh.mp3,1.52,c0a3da67abd3f50de5d3
+55,Bao Bao,surprised,He turned into a tree?,055_BaoBao_surprised.mp3,1.91,8b9136a0cd8169d6606f
+56,Bao Bao,sad,"Oh, poor Ollie. How will he eat cookies?",056_BaoBao_sad.mp3,4.0,931f005a1bf451e6485c
+57,Bao Bao,scared,I have to tell Fufu.,057_BaoBao_scared.mp3,1.68,09f1543f6587a947bd46
+58,Bao Bao,sad,"Fufu, take a deep breath.",058_BaoBao_sad.mp3,2.73,cfdbf8e88832762e45d4
+59,Bao Bao,sad,"Ollie is growing leaves. Soon he'll be growing fruit, too.",059_BaoBao_sad.mp3,4.72,9b38877e22b697900568
+60,Bao Bao,sad,I'm not sure. Maybe peanuts.,060_BaoBao_sad.mp3,3.19,fee46b386482fac4ea55
+61,Bao Bao,kind,I'll bring him plant food.,061_BaoBao_kind.mp3,1.44,859ed8910dacd8131430
+62,Bao Bao,neutral,Not me. Kiki told me.,062_BaoBao_neutral.mp3,2.27,473806ea55075f7696e8
+63,Bao Bao,shy,I added the leaves. And the peanuts.,063_BaoBao_shy.mp3,3.24,b4184b323ebac3fa77bb
+64,Bao Bao,scared,The tree can talk!,064_BaoBao_scared.mp3,1.64,4b5998d0335a2e73b729
+65,Bao Bao,shy,Um...,065_BaoBao_shy.mp3,0.85,040fa80b717621d2893a
+66,Bao Bao,sorry,"We were busy being scared, and you were all alone.",066_BaoBao_sorry.mp3,3.99,40601d97ff64d8a7e3ea
+67,Bao Bao,happy,Ollie's cold is gone.,067_BaoBao_happy.mp3,1.99,c260351c2fc8a8f11f47
+68,Bao Bao,laugh,Toby!,068_BaoBao_laugh.mp3,1.9,902f3718c1f60a53fd46
+69,Fufu,surprised,What? What kind of fruit?,069_Fufu_surprised.mp3,1.76,5556db6774dcc7976787
+70,Fufu,scared,Mimi! Did you hear the news?,070_Fufu_scared.mp3,1.87,355bbac7564168952acc
+71,Fufu,scared,"Ollie turned into a giant peanut tree, and we have to water him every day!",071_Fufu_scared.mp3,4.75,1e3ef8dda3bf20433e36
+72,Fufu,curious,Wait a minute. Who actually saw him turn into a tree?,072_Fufu_curious.mp3,3.21,aa17c3809a3ff74c47d5
+73,Fufu,laugh,That's called a rumor. It gets bigger every time you tell it!,073_Fufu_laugh.mp3,4.31,947e34a8611f7ca90833
+74,Fufu,whisper,There it is. The big tree.,074_Fufu_whisper.mp3,2.15,8ad8fdfa3a47019c159c
+75,Fufu,curious,Then why are there leaves all over your head?,075_Fufu_curious.mp3,2.17,64cf6e36ba5f8d9d2920
+76,Fufu,happy,Ollie's cold is gone.,076_Fufu_happy.mp3,1.75,121794c850fccb24a791
+77,Fufu,laugh,Toby!,077_Fufu_laugh.mp3,1.49,e4908bf7257e6e3b1016
+78,Fufu,happy,"Today I learned to ask them yourself. If you hear something about a friend, go and ask your friend first!",078_Fufu_happy.mp3,5.65,b015825cba3a950249b6
+79,Fufu,happy,Let's open Fufu's sticker book!,079_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+80,Fufu,curious,"Everybody is telling it, but nobody knows if it's true. It's a...?",080_Fufu_curious.mp3,4.4,3ed645ce26cf5e6898ee
+81,Fufu,neutral,Rumor.,081_Fufu_neutral.mp3,0.69,d44987e5229dfcaa6d3f
+82,Fufu,curious,"It started out one way, and it came out all different. It got...?",082_Fufu_curious.mp3,4.03,9956fae0c883d3c13555
+83,Fufu,neutral,Mixed up.,083_Fufu_neutral.mp3,0.8,19c4ca7b182b67a55fa8
+84,Fufu,curious,"You want to know about a friend, so you walk right up to that friend, and...?",084_Fufu_curious.mp3,4.13,667e1b1605e945a6b269
+85,Fufu,neutral,Ask them yourself.,085_Fufu_neutral.mp3,1.13,8d6533a4dacf5821d8e6

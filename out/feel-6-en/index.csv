@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Color-Changing Heart,001_MrGeo_happy.mp3,1.71,3f2f986f3abc395c00d5
+2,Mr. Geo,happy,"Today, we're learning to see how a friend feels, and how to help.",002_MrGeo_happy.mp3,3.96,218a4ce1cad0c788dd9d
+3,Mr. Geo,happy,It's called The Color-Changing Heart.,003_MrGeo_happy.mp3,2.21,d8f8a99560cd88ce8a3c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The Color Heart shows how a friend feels.,005_MrGeo_happy.mp3,2.53,75b99b950370a3276b33
+6,Mr. Geo,proud,"Mr. Geo's rule! Look at the face, ask, and then help!",006_MrGeo_proud.mp3,4.82,788bdb636056e4086ab4
+7,Mr. Geo,curious,How does Bear feel?,007_MrGeo_curious.mp3,1.27,eaa6bfe1dbba61f69ef3
+8,Mr. Geo,happy,Bear misses his mommy.,008_MrGeo_happy.mp3,1.86,7621f4a88706a5c916c0
+9,Mr. Geo,curious,"What should we do? Give a hug, or walk away?",009_MrGeo_curious.mp3,3.16,b044a503b77fef2108e9
+10,Mr. Geo,curious,How does Lion feel?,010_MrGeo_curious.mp3,1.41,1075c75fc4899c8e8225
+11,Mr. Geo,happy,Someone cut in line.,011_MrGeo_happy.mp3,1.49,76b94c7877b44639302e
+12,Mr. Geo,kind,Give him time. Let's breathe together.,012_MrGeo_kind.mp3,2.58,845303e75775c25e60b7
+13,Mr. Geo,curious,"A purple heart, and shaking. How does Rabbit feel?",013_MrGeo_curious.mp3,4.0,d2c06016237b9a781127
+14,Mr. Geo,happy,Rabbit is scared of seeing the doctor.,014_MrGeo_happy.mp3,2.27,570aafec18662a68a611
+15,Mr. Geo,curious,"Big eyes, and a round mouth. How does Frog feel?",015_MrGeo_curious.mp3,3.88,26f5422cd914782282be
+16,Mr. Geo,happy,Say it after me!,016_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+17,Mr. Geo,happy,Happy!,017_MrGeo_happy.mp3,0.79,6c253f3f3572aa32b11d
+18,Mr. Geo,happy,Sad!,018_MrGeo_happy.mp3,0.87,04e352fd5a9b0b3a21fc
+19,Mr. Geo,happy,Angry!,019_MrGeo_happy.mp3,0.87,9437612d2afc16aa497b
+20,Mr. Geo,happy,Scared!,020_MrGeo_happy.mp3,0.99,792686303aa93b80c41b
+21,Mr. Geo,happy,Surprised!,021_MrGeo_happy.mp3,1.04,efef845944e997754262
+22,Mr. Geo,happy,Calm!,022_MrGeo_happy.mp3,0.86,8de311594f9f102c5e0f
+23,Mr. Geo,happy,"Your turn! Look at the heart, and name the feeling!",023_MrGeo_happy.mp3,3.24,0ddd7e0c740eebea5615
+24,Mr. Geo,curious,"A yellow heart, and a big smile. How does it feel?",024_MrGeo_curious.mp3,3.66,893ade59e54cda61f2f1
+25,Mr. Geo,curious,"A blue heart, and a sad mouth.",025_MrGeo_curious.mp3,2.63,8274f678e2df2cbfcde6
+26,Mr. Geo,curious,"A red heart, with eyebrows down.",026_MrGeo_curious.mp3,2.52,210a07181732c189f287
+27,Mr. Geo,curious,"A purple heart, and shaking.",027_MrGeo_curious.mp3,2.37,95ab8dc9fd7b76c86923
+28,Mr. Geo,proud,You are all wonderful friends!,028_MrGeo_proud.mp3,2.29,635a9043557cb3e9a782
+29,Mr. Geo,happy,"Remember! Look at your friend, ask, and help.",029_MrGeo_happy.mp3,3.77,3cfdc7cc7aea66879beb
+30,Mr. Geo,kind,Yellow! Because I'm with all of you.,030_MrGeo_kind.mp3,2.2,e0ff5058ea6c70ba385d
+31,Mr. Geo,kind,That's the end of our feelings class. Tell your family how you feel today!,031_MrGeo_kind.mp3,3.9,2fbb2f0993ef2f93bd11
+32,Kiki,surprised,That big heart can change color!,032_Kiki_surprised.mp3,2.33,37bc70255f5c9ac5a190
+33,Kiki,curious,"The heart is blue, and the mouth goes down.",033_Kiki_curious.mp3,3.01,a1cb608e8abf1b7af259
+34,Kiki,excited,Give a hug!,034_Kiki_excited.mp3,1.07,ca8ea80e5bb5643d3fec
+35,Kiki,excited,Sad!,035_Kiki_excited.mp3,0.93,3e5203bbd6fe676229e5
+36,Kiki,excited,Scared!,036_Kiki_excited.mp3,0.99,240a25ef65a0b88257a4
+37,Fufu,curious,Bear is here first. Why so quiet?,037_Fufu_curious.mp3,2.53,dcb192f72acf6416c225
+38,Fufu,excited,Sad!,038_Fufu_excited.mp3,0.94,5459ef2b406f1283a238
+39,Fufu,kind,"What's wrong, Bear? Can Fufu help?",039_Fufu_kind.mp3,2.28,3bd7a4e952b6e3021a73
+40,Fufu,happy,The heart turned yellow! Bear is smiling!,040_Fufu_happy.mp3,3.13,2294df679169bb26f30e
+41,Fufu,excited,Happy!,041_Fufu_excited.mp3,0.84,2e9e3344b8f96eefe375
+42,Fufu,excited,Angry!,042_Fufu_excited.mp3,0.86,ada2e4b28d6495c6e920
+43,Bao Bao,surprised,Here comes Lion!,043_BaoBao_surprised.mp3,1.43,526962d8e0a869f041d3
+44,Bao Bao,excited,Angry!,044_BaoBao_excited.mp3,0.87,191370e1206760d38408
+45,Bao Bao,laugh,"His hair is fine, Ollie! He's just angry!",045_BaoBao_laugh.mp3,4.54,0858d29d521c5deb8986
+46,Bao Bao,happy,"Breathe in, breathe out.",046_BaoBao_happy.mp3,2.48,4f70337744348ebbc701
+47,Bao Bao,laugh,Your heart is so far from your head!,047_BaoBao_laugh.mp3,3.75,555cb8dbcd8a61380be6
+48,Ollie,curious,"The heart is red, and beating fast.",048_Ollie_curious.mp3,2.96,e62135bc2d8662f1cb7b
+49,Ollie,excited,Ollie will comb his mane! Then he won't be angry!,049_Ollie_excited.mp3,3.43,6b9d43c606129a09daf7
+50,Ollie,happy,The heart is green. He's calm now.,050_Ollie_happy.mp3,2.88,3cd0925e8a34238c197b
+51,Ollie,sorry,"Lion, let's line up together next time.",051_Ollie_sorry.mp3,2.91,24aad62f703db4849c40
+52,Ollie,curious,What color is Mr. Geo's heart?,052_Ollie_curious.mp3,2.28,3e5bd349006b1662779b
+53,Ollie,happy,"Thank you, all our feelings, and Mr. Geo!",053_Ollie_happy.mp3,3.29,6c59a9e035d0acf80f75
+54,Mimi,surprised,Rabbit is shaking!,054_Mimi_surprised.mp3,1.42,d8ee84d6a4c29354d3ee
+55,Mimi,kind,It's okay. The doctor is kind. Mimi will hold your hand.,055_Mimi_kind.mp3,3.93,f0796ef3a232bd08d474
+56,Mimi,curious,Look at Frog's round mouth!,056_Mimi_curious.mp3,1.93,f1faba42c48d12cee229
+57,Mimi,excited,Surprised!,057_Mimi_excited.mp3,1.03,a8347798e93f30c4a455
+58,Mimi,happy,"We can share happy feelings, too!",058_Mimi_happy.mp3,1.95,95e7cc90a299e3dd216f
+59,Toby1x,excited,Scared!,059_Toby1x_excited.mp3,0.89,427bb2e5222a36dd5a4c
+60,Toby1x,kind,"Toby is here, too!",060_Toby1x_kind.mp3,1.26,7673d24c6fc704a1d3c4
+61,Toby1x,happy,Because it's Frog's birthday! Here's a balloon!,061_Toby1x_happy.mp3,2.45,50422acd44a22db66c83

@@ -1,8 +1,8 @@
 {
  "project": "hue-6-th",
  "lines": 60,
- "generated": 41,
- "cached": 19,
+ "generated": 0,
+ "cached": 60,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

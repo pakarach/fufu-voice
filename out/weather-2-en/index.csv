@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Thirsty Flowerpot,001_MrGeo_happy.mp3,1.72,d60610905e6bd3c1dd4b
+2,Mr. Geo,happy,"Today, we're learning why plants need water and sunshine.",002_MrGeo_happy.mp3,3.63,e1977e0f1cad9149614d
+3,Mr. Geo,happy,It's called The Thirsty Flowerpot.,003_MrGeo_happy.mp3,2.24,e482e4523ff48c6d626d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's thirsty! There's one little seed inside.,005_MrGeo_happy.mp3,3.37,15b90a1c040f0a674fa7
+6,Mr. Geo,proud,"Mr. Geo's rule! Plants need water, sunshine, and time!",006_MrGeo_proud.mp3,5.01,878373b7221f08f4f55e
+7,Mr. Geo,curious,The pot is thirsty. What should we give it?,007_MrGeo_curious.mp3,2.55,ea3badbe62f104665f5b
+8,Mr. Geo,curious,Two little leaves! What is it called?,008_MrGeo_curious.mp3,2.56,1fe6e6f1bd865e496c8a
+9,Mr. Geo,happy,"The roots are down below. They drink water, like a straw!",009_MrGeo_happy.mp3,3.77,b433d6df9e0c4c2e6c84
+10,Mr. Geo,curious,What else does a plant need?,010_MrGeo_curious.mp3,1.48,6ab70c6a48fcb0fb3d70
+11,Mr. Geo,happy,Leaves use sunshine to make their own food!,011_MrGeo_happy.mp3,2.52,413375ea1056e9779d60
+12,Mr. Geo,kind,"Just water and sunshine, please!",012_MrGeo_kind.mp3,2.22,4b0b76a4558f12d624a8
+13,Mr. Geo,curious,A flower that isn't open yet. What is it called?,013_MrGeo_curious.mp3,3.2,3814f3f6dfe34020447d
+14,Mr. Geo,kind,No pulling! That hurts the plant. We have to wait.,014_MrGeo_kind.mp3,3.71,25cc2319afd76d95b8df
+15,Mr. Geo,happy,Too much isn't good. The roots can't breathe.,015_MrGeo_happy.mp3,2.78,8835575dda75ad494538
+16,Mr. Geo,curious,All the petals are open! What is it?,016_MrGeo_curious.mp3,2.19,59bec187cd0059aa1ce5
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Seed!,018_MrGeo_happy.mp3,0.87,378e572c1423af8d5fdc
+19,Mr. Geo,happy,Sprout!,019_MrGeo_happy.mp3,0.96,58ffb70109f791b8cca0
+20,Mr. Geo,happy,Bud!,020_MrGeo_happy.mp3,0.92,fd03f3c19f7bf1408b3d
+21,Mr. Geo,happy,Flower!,021_MrGeo_happy.mp3,0.96,3e3c72a7e6cb20c6593c
+22,Mr. Geo,happy,Water!,022_MrGeo_happy.mp3,0.91,b378d51563f6fcfecda1
+23,Mr. Geo,happy,Sunshine!,023_MrGeo_happy.mp3,1.18,886be0b71ab462fcb08c
+24,Mr. Geo,happy,Your turn! Let's grow another flower!,024_MrGeo_happy.mp3,2.55,e0ccecc285192c7a0c45
+25,Mr. Geo,curious,What do plants drink?,025_MrGeo_curious.mp3,1.44,0b88d9b6fa8024da28ae
+26,Mr. Geo,curious,What else do leaves need?,026_MrGeo_curious.mp3,1.4,320503c1338196d10011
+27,Mr. Geo,curious,"What comes first? A seed, or a flower?",027_MrGeo_curious.mp3,3.0,9ab01e1f0645aa17336f
+28,Mr. Geo,curious,"We want it to bloom. Do we pull, or wait?",028_MrGeo_curious.mp3,3.41,17eed1912942e2a6db48
+29,Mr. Geo,proud,You're all great little gardeners!,029_MrGeo_proud.mp3,2.05,eb6fb257de4d45a74087
+30,Mr. Geo,happy,"Remember! Water, sunshine, and time help plants grow.",030_MrGeo_happy.mp3,4.37,2d5bb77df3c33e75a648
+31,Mr. Geo,laugh,"I drink lots of water, and I love the sun!",031_MrGeo_laugh.mp3,3.82,6a6cd73b4dbcee46b278
+32,Kiki,curious,This flowerpot looks so tired.,032_Kiki_curious.mp3,2.48,17f3f0f15c634ee2d835
+33,Kiki,excited,Rain!,033_Kiki_excited.mp3,0.99,f0d0b7536df0e1fea4c5
+34,Kiki,surprised,Something green is coming up!,034_Kiki_surprised.mp3,1.84,0a0bf93ead7395312e7e
+35,Kiki,happy,"Hello, little sprout!",035_Kiki_happy.mp3,1.62,02deb04cee67759a3b6b
+36,Kiki,excited,Sunshine!,036_Kiki_excited.mp3,1.2,35bd6b0a8a24ca1417ac
+37,Kiki,excited,We wait!,037_Kiki_excited.mp3,0.98,45859e14933157287f08
+38,Ollie,curious,It's so tiny. Can it really grow?,038_Ollie_curious.mp3,3.06,6528e6252ba31f97356b
+39,Ollie,happy,"Drip, drop! The soil is wet!",039_Ollie_happy.mp3,2.51,68e85523a53b0f59cd92
+40,Ollie,excited,A sprout!,040_Ollie_excited.mp3,1.07,bfdccf9293389c5eefa9
+41,Ollie,excited,Water!,041_Ollie_excited.mp3,0.89,ffad3b2ee68349ad5745
+42,Ollie,excited,A seed!,042_Ollie_excited.mp3,0.99,f570c4d669a0bd9e65c1
+43,Fufu,curious,It stopped growing. Why?,043_Fufu_curious.mp3,2.12,c100583a43888db09600
+44,Fufu,happy,Warm sunshine! The leaves open up!,044_Fufu_happy.mp3,2.83,1f864176062eaef13655
+45,Fufu,excited,"Fufu will give it ice cream, so it grows fast!",045_Fufu_excited.mp3,2.86,439b21adbe3f2d381f71
+46,Fufu,excited,A bud!,046_Fufu_excited.mp3,0.98,16d5b7a05058cc358bf3
+47,Fufu,laugh,Then a flower will grow on your head!,047_Fufu_laugh.mp3,2.77,3891143d3f92b97d4068
+48,Mimi,curious,Maybe it's too dark in here?,048_Mimi_curious.mp3,1.7,842cc002134a742a0023
+49,Mimi,excited,Sunshine!,049_Mimi_excited.mp3,1.12,651c83d17a6f1bc39de3
+50,Mimi,laugh,Plants can't eat ice cream!,050_Mimi_laugh.mp3,2.62,e7120225122b23ccbeaf
+51,Mimi,surprised,"Look! It's taller, with a pink ball on top!",051_Mimi_surprised.mp3,3.31,c0f1a5655e3e103049c4
+52,Mimi,curious,"Mr. Geo, are you so tall because someone waters you?",052_Mimi_curious.mp3,3.7,adfdc9e15c324ea4bf2c
+53,Mimi,surprised,Look! A bee is already there!,053_Mimi_surprised.mp3,2.21,1e859826fd8b0d18648d
+54,Toby1x,excited,"Hurry up, flower! Toby can't wait!",054_Toby1x_excited.mp3,2.22,da52944a71a95afa261c
+55,Toby1x,curious,What about lots and lots of water?,055_Toby1x_curious.mp3,2.07,86287a9154eddaf9b7e0
+56,Toby1x,happy,"Wait one night, two nights, three nights.",056_Toby1x_happy.mp3,2.89,64cd3b8893252cb31442
+57,Toby1x,excited,A flower!,057_Toby1x_excited.mp3,1.08,697334c1195353a4920d
+58,Toby1x,surprised,"Here comes a bee! Buzz, buzz!",058_Toby1x_surprised.mp3,1.9,0876d01eba99e4e8d673
+59,Bao Bao,curious,Should we pull it?,059_BaoBao_curious.mp3,1.16,9ccc17565e2c0479663f
+60,Bao Bao,happy,Just enough to make it wet!,060_BaoBao_happy.mp3,1.84,8b11cbc10abd5c2259da
+61,Bao Bao,surprised,It's moving!,061_BaoBao_surprised.mp3,1.25,4cead927388f4944b575
+62,Bao Bao,happy,So beautiful! It was worth the wait!,062_BaoBao_happy.mp3,3.77,cf36de6293d0a1bdac4c

@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Crying Little Cloud,001_MrGeo_happy.mp3,1.76,d9385f90b8c85ca45976
+2,Mr. Geo,happy,"Today, we're learning what to do when we feel sad.",002_MrGeo_happy.mp3,3.03,8c2901b1b8967747f098
+3,Mr. Geo,happy,It's called The Crying Little Cloud.,003_MrGeo_happy.mp3,2.23,02ca2c4778a23a1f3aaa
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,That's Little Cloud. Little Cloud is crying.,005_MrGeo_kind.mp3,3.3,0e339db94f114d4754fa
+6,Mr. Geo,proud,"Mr. Geo's rule! It's okay to be sad. It's okay to cry. Then, tell someone.",006_MrGeo_proud.mp3,6.68,a4a0c51eaff3bb594534
+7,Mr. Geo,curious,Tears are falling. How does Little Cloud feel?,007_MrGeo_curious.mp3,3.08,abe946fad90d7a0a9812
+8,Mr. Geo,happy,Just being asked can help you feel a little better.,008_MrGeo_happy.mp3,2.62,9d9018152809c13fa024
+9,Mr. Geo,kind,"When a friend is sad, speak softly, and sit close.",009_MrGeo_kind.mp3,3.82,0b73882787a18bc1b6e3
+10,Mr. Geo,curious,"Your friend is sad. Should we hug, or laugh?",010_MrGeo_curious.mp3,3.24,324ba9f4f602dc9f4ddd
+11,Mr. Geo,happy,You can ask first. Can I give you a hug?,011_MrGeo_happy.mp3,2.47,2ae8d3b51bb6c59e1f80
+12,Mr. Geo,curious,"You feel sad. Tell a grown-up, or keep it all inside?",012_MrGeo_curious.mp3,3.93,088cef87019e076fdeb3
+13,Mr. Geo,happy,"Yes! Just say, I feel sad right now.",013_MrGeo_happy.mp3,3.25,c14bfe7df1ea0c390f9e
+14,Mr. Geo,curious,Will the sad feeling stay forever?,014_MrGeo_curious.mp3,2.06,be4f3462e55baff59b12
+15,Mr. Geo,kind,"Some days it takes longer. That's okay, too.",015_MrGeo_kind.mp3,2.86,bdf8e9f45d8fad7d9a3e
+16,Mr. Geo,happy,"Yes! Everyone gets sad. I have cried, too.",016_MrGeo_happy.mp3,3.64,3e8eebb02855358d359f
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Sad!,018_MrGeo_happy.mp3,0.87,04e352fd5a9b0b3a21fc
+19,Mr. Geo,happy,A hug!,019_MrGeo_happy.mp3,0.87,f6d27bdf24ad36c024ec
+20,Mr. Geo,happy,Happy!,020_MrGeo_happy.mp3,0.79,6c253f3f3572aa32b11d
+21,Mr. Geo,happy,Be kind!,021_MrGeo_happy.mp3,1.0,5bcfae835b768189f65e
+22,Mr. Geo,happy,Your turn! Help a friend who is sad.,022_MrGeo_happy.mp3,2.62,8233a050857715a592b8
+23,Mr. Geo,curious,Which face is sad?,023_MrGeo_curious.mp3,1.47,0f650bbf4f1752a8bf7f
+24,Mr. Geo,curious,Should we ask before we hug?,024_MrGeo_curious.mp3,1.66,f92edb7784121b94bd5b
+25,Mr. Geo,curious,"Your friend is crying. Should we ask, are you okay?",025_MrGeo_curious.mp3,3.56,b66413252d28657a3804
+26,Mr. Geo,curious,Is it bad to cry?,026_MrGeo_curious.mp3,1.43,416e5668b97f1e14d588
+27,Mr. Geo,curious,What can help us feel better?,027_MrGeo_curious.mp3,1.52,698948d18fbbdbe6ce32
+28,Mr. Geo,proud,You are all so kind! I'm proud of you!,028_MrGeo_proud.mp3,3.28,d7a655cec0532167d560
+29,Mr. Geo,happy,"Remember! You can be sad. You can cry. Tell someone, and it gets better.",029_MrGeo_happy.mp3,5.62,19187b7af44a8bee5a84
+30,Mr. Geo,happy,Beautiful! It's saying thank you.,030_MrGeo_happy.mp3,2.31,9526ad7d534d0a50353f
+31,Mr. Geo,laugh,It'll take me half a day to dry!,031_MrGeo_laugh.mp3,3.06,9e14ccd0eedd533c2581
+32,Mimi,surprised,Why is it raining in just one spot?,032_Mimi_surprised.mp3,2.45,6ef242f4f8cb2b535bc4
+33,Mimi,excited,Sad!,033_Mimi_excited.mp3,0.92,87ada0c544ebf8ebe7a9
+34,Mimi,curious,Oh! The balloon flew away!,034_Mimi_curious.mp3,2.14,93c1c1d480fe951ae3b7
+35,Mimi,kind,"Mimi will sit with you, Little Cloud.",035_Mimi_kind.mp3,1.9,94ab1be098b325bf71ae
+36,Mimi,surprised,Little Cloud made a rainbow!,036_Mimi_surprised.mp3,2.0,adab14c0f5723de1db59
+37,Bao Bao,curious,"What's wrong, Little Cloud?",037_BaoBao_curious.mp3,1.59,f6924ec7c79a04ca6ab0
+38,Bao Bao,kind,Let's ask why.,038_BaoBao_kind.mp3,1.41,f77e36824fc17acaa95b
+39,Bao Bao,sad,"We're sorry, Little Cloud.",039_BaoBao_sad.mp3,1.9,d52611e103e042d6f9ee
+40,Bao Bao,excited,This one!,040_BaoBao_excited.mp3,0.87,bae0f2e1bf4ee01538fb
+41,Bao Bao,excited,No! It's okay to cry!,041_BaoBao_excited.mp3,2.48,a0009e571f89af76b1c5
+42,Toby1x,excited,"Toby will help! With a loud, loud song!",042_Toby1x_excited.mp3,2.91,d5d42501e9468f47359f
+43,Toby1x,sorry,"Oh no! Sorry, Toby was too loud.",043_Toby1x_sorry.mp3,2.64,33e50f04038d618a63b4
+44,Toby1x,kind,Teddy will hug Little Cloud.,044_Toby1x_kind.mp3,1.56,650de8031082f033b683
+45,Toby1x,happy,"Little Cloud, can Toby hug you?",045_Toby1x_happy.mp3,1.87,7e56faf640043bd5283e
+46,Toby1x,excited,Yes! Can I hug you?,046_Toby1x_excited.mp3,1.57,e7ede6d55a25a079ffaf
+47,Toby1x,excited,Yes!,047_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
+48,Toby1x,excited,Hugging a teddy!,048_Toby1x_excited.mp3,1.12,0858dbea0ede6aa93062
+49,Fufu,surprised,Now it's crying even more!,049_Fufu_surprised.mp3,1.84,76139e101a2fce6a42e3
+50,Fufu,excited,A hug!,050_Fufu_excited.mp3,0.9,c72d55a9cd3c7b7a4e14
+51,Fufu,happy,The rain is getting lighter!,051_Fufu_happy.mp3,1.65,758dffe1380b5158edc0
+52,Fufu,laugh,It said yes! So soft!,052_Fufu_laugh.mp3,3.12,4cc7ae40650625669c7a
+53,Fufu,laugh,But your neck is all wet!,053_Fufu_laugh.mp3,2.19,71960f39df418fc47e68
+54,Kiki,curious,What if your ice cream falls?,054_Kiki_curious.mp3,1.82,5d855468709b426963ea
+55,Kiki,excited,Tell a grown-up!,055_Kiki_excited.mp3,1.23,103ee77dd58a71547523
+56,Kiki,happy,"Or draw a picture, or listen to a song!",056_Kiki_happy.mp3,2.77,01f7c7644631c66d8b69
+57,Kiki,curious,"Do moms and dads get sad, too?",057_Kiki_curious.mp3,2.23,cfbf1d15903e3d376704
+58,Kiki,surprised,Look! Little Cloud is smiling!,058_Kiki_surprised.mp3,2.49,1618cf6dc61311481d83
+59,Ollie,sad,Very sad! Ollie cried once.,059_Ollie_sad.mp3,3.1,ac38af85cd777829c329
+60,Ollie,kind,"Then take a deep breath, and hug a teddy.",060_Ollie_kind.mp3,3.01,00474c535935cdb1e1c4
+61,Ollie,happy,Or play ball with a friend!,061_Ollie_happy.mp3,1.69,44b4ff4d1bc44333d45a
+62,Ollie,excited,"No! Little by little, it goes away.",062_Ollie_excited.mp3,3.15,fc92fcc587fa445889d4
+63,Ollie,kind,Then Ollie will hug Mommy a lot!,063_Ollie_kind.mp3,2.51,f47d764d8f378711fdf1

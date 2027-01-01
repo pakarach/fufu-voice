@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Boiling Kettle,001_MrGeo_happy.mp3,1.4,0031ab3925062c3fe3f5
+2,Mr. Geo,happy,"Today, we're learning how to calm down when we feel angry.",002_MrGeo_happy.mp3,3.57,4e161f86a1bfee5512af
+3,Mr. Geo,happy,It's called The Boiling Kettle.,003_MrGeo_happy.mp3,1.93,6b31497e5bbeac592a8c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,kind,"Look at the kettle! It's boiling, just like Toby's heart.",005_MrGeo_kind.mp3,4.21,564f116c47e56d49b33c
+6,Mr. Geo,curious,"A red face, and shaking. How does it feel?",006_MrGeo_curious.mp3,3.27,669dc26116af6cbdd5d2
+7,Mr. Geo,proud,"Mr. Geo's rule! One, stop. Two, breathe. Three, use kind words.",007_MrGeo_proud.mp3,7.59,3c64b44c0c229180635b
+8,Mr. Geo,happy,"One, stop. No hitting, and no shouting.",008_MrGeo_happy.mp3,3.32,938349d2f6ed716cf424
+9,Mr. Geo,happy,"Two, breathe. In, nice and slow.",009_MrGeo_happy.mp3,3.92,059f13e9a411d6b93997
+10,Mr. Geo,kind,"Then out, slowly, like blowing out a candle.",010_MrGeo_kind.mp3,3.54,1ea8d1c5ea368c0f85a9
+11,Mr. Geo,happy,"Three, use kind words. Say what you want.",011_MrGeo_happy.mp3,3.56,795e9da0b936edc25f9e
+12,Mr. Geo,curious,"What comes first? Kick, or stop?",012_MrGeo_curious.mp3,2.85,96350bb1e391766da748
+13,Mr. Geo,curious,"Then what? Breathe, or shout?",013_MrGeo_curious.mp3,2.69,38207b426ab040bdaf0c
+14,Mr. Geo,curious,"And last? Use kind words, or scream?",014_MrGeo_curious.mp3,3.54,2b8ab69217f1c4b61d43
+15,Mr. Geo,happy,Give them some time. Don't go too close.,015_MrGeo_happy.mp3,2.36,a39283e48667f8656919
+16,Mr. Geo,kind,"Let's count to five. One, two, three, four, five.",016_MrGeo_kind.mp3,6.2,7c0262448d759f0b7b4f
+17,Mr. Geo,happy,"Count again! Or drink some water, take a walk, or hug a pillow.",017_MrGeo_happy.mp3,4.24,fff8139e584881633588
+18,Mr. Geo,proud,That's it! That's called being calm.,018_MrGeo_proud.mp3,2.87,c28d67c4b0748eb87aeb
+19,Mr. Geo,happy,Say it after me!,019_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+20,Mr. Geo,happy,Angry!,020_MrGeo_happy.mp3,0.87,9437612d2afc16aa497b
+21,Mr. Geo,happy,Stop!,021_MrGeo_happy.mp3,0.83,2d18d6f986c0fcc38beb
+22,Mr. Geo,happy,Breathe!,022_MrGeo_happy.mp3,0.87,7f0f533b33c61c780459
+23,Mr. Geo,happy,Calm!,023_MrGeo_happy.mp3,0.86,8de311594f9f102c5e0f
+24,Mr. Geo,happy,Your turn! Help the kettle calm down.,024_MrGeo_happy.mp3,2.65,96d3554e8b724c0fe72d
+25,Mr. Geo,curious,You're angry. What's number one?,025_MrGeo_curious.mp3,2.29,190cc9e7cbf2dea694c7
+26,Mr. Geo,curious,What's number two?,026_MrGeo_curious.mp3,1.04,3682cdbfe853b2e3dfef
+27,Mr. Geo,curious,What's number three?,027_MrGeo_curious.mp3,1.04,4a14b7bb00600fd16cd1
+28,Mr. Geo,curious,Which face is calm?,028_MrGeo_curious.mp3,1.51,c8eb10958dce999d3719
+29,Mr. Geo,proud,You're so good at calming down!,029_MrGeo_proud.mp3,2.16,c867bfcf2992b7633530
+30,Mr. Geo,happy,"Remember! It's okay to be angry. Stop, breathe, then use kind words.",030_MrGeo_happy.mp3,6.37,6c607e6e77562c83f5e9
+31,Mr. Geo,happy,"Yes! But my neck is so long, it's gone before it reaches my head!",031_MrGeo_happy.mp3,4.6,53cd82c14267036a2816
+32,Toby1x,happy,Toby is playing with his car.,032_Toby1x_happy.mp3,1.59,6ea7514302e7829dd574
+33,Toby1x,angry,Hey! That's Toby's!,033_Toby1x_angry.mp3,1.61,e796ea49314ccf0c248a
+34,Toby1x,neutral,Stop!,034_Toby1x_neutral.mp3,0.71,f54b156ef28667f8fdf8
+35,Toby1x,happy,Toby feels calm now.,035_Toby1x_happy.mp3,1.52,496dd82bd52757cccc83
+36,Toby1x,kind,"Bao Bao, Toby is still playing. May I have it back?",036_Toby1x_kind.mp3,3.17,0ea32dbcde922f034abf
+37,Toby1x,happy,Want to play together? We can take turns!,037_Toby1x_happy.mp3,2.04,ef74740b8fb9b5756dab
+38,Toby1x,curious,Does Mr. Geo ever get angry?,038_Toby1x_curious.mp3,1.92,a57a364406d073e7adaf
+39,Bao Bao,happy,Bao Bao takes the car!,039_BaoBao_happy.mp3,1.8,0021748dff97540a6ffc
+40,Bao Bao,excited,Angry!,040_BaoBao_excited.mp3,0.87,191370e1206760d38408
+41,Bao Bao,surprised,It's boiling a little less now!,041_BaoBao_surprised.mp3,2.16,f41dcce4399469a8bda8
+42,Bao Bao,sorry,I'm sorry. Bao Bao forgot to ask.,042_BaoBao_sorry.mp3,3.08,f11f78df6d22d9819bed
+43,Bao Bao,excited,"Yay! Thank you, Toby!",043_BaoBao_excited.mp3,2.2,4ad1b374d0cb95201a55
+44,Bao Bao,excited,Stop!,044_BaoBao_excited.mp3,0.96,f0529a2ff98708c5c14e
+45,Bao Bao,excited,Use kind words!,045_BaoBao_excited.mp3,1.79,ae79ae1f0b559d8a4e08
+46,Kiki,happy,Kiki made a tall tower!,046_Kiki_happy.mp3,1.98,e178de8270115affba72
+47,Kiki,angry,Kiki is so angry! She wants to kick it!,047_Kiki_angry.mp3,3.3,a849d6c1a06d0f7b64dc
+48,Kiki,excited,Breathe!,048_Kiki_excited.mp3,0.84,a91c94d6702886276592
+49,Kiki,excited,Use kind words!,049_Kiki_excited.mp3,1.65,d0ed0ad6889187252d86
+50,Kiki,sad,Kiki is upset. The tower fell down.,050_Kiki_sad.mp3,3.16,9ef9b904da795a95faa6
+51,Kiki,laugh,Kiki isn't angry now. This is more fun!,051_Kiki_laugh.mp3,3.9,f3a267e822e1ce76ea7c
+52,Kiki,excited,Take a deep breath!,052_Kiki_excited.mp3,1.44,c64ad6b3cd407d85e374
+53,Kiki,excited,This one!,053_Kiki_excited.mp3,0.86,df780f1afe42fdb6f22e
+54,Mimi,surprised,Oh no! It fell!,054_Mimi_surprised.mp3,1.68,08daf5bde609876dd49b
+55,Mimi,excited,Stop first!,055_Mimi_excited.mp3,1.15,7e7ecf4c56f1ce88ba79
+56,Mimi,kind,"Breathe in, breathe out. Let's do it together!",056_Mimi_kind.mp3,3.12,978dc8cd7fe0856feb5b
+57,Mimi,kind,Mimi will help you build it again!,057_Mimi_kind.mp3,1.79,e27b5d49d041bf18073c
+58,Mimi,happy,"This time, it's even taller!",058_Mimi_happy.mp3,2.06,154d579ede935a7705c4
+59,Fufu,curious,What if a friend is angry?,059_Fufu_curious.mp3,1.71,eb6ec322c60ef33e7202
+60,Fufu,laugh,"It's boiling even more, Ollie!",060_Fufu_laugh.mp3,2.69,0ef9ffdbef1899464116
+61,Fufu,happy,It's calm! It's smiling!,061_Fufu_happy.mp3,2.28,047502ec62ed672343a0
+62,Fufu,curious,What if we're still angry after counting?,062_Fufu_curious.mp3,2.21,b51a32619f5be475bbbc
+63,Fufu,laugh,A long neck is really useful!,063_Fufu_laugh.mp3,2.83,45c67d8fdcb759d25026
+64,Ollie,excited,Ollie will splash the kettle with cold water!,064_Ollie_excited.mp3,2.88,ab1fecc5f86c70ff1fc6
+65,Ollie,sorry,Sorry! Let's wait until it cools down.,065_Ollie_sorry.mp3,2.99,2a22ed87ac029f1fa854
+66,Ollie,kind,"Are you ready to talk, Kettle?",066_Ollie_kind.mp3,1.56,a3c8faae114d84cc5980
+67,Ollie,happy,Ollie likes hugging pillows best!,067_Ollie_happy.mp3,2.36,ff225842de465359f842

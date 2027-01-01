@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Twin Machine,001_MrGeo_happy.mp3,1.46,6453f2cdf9728d363fff
+2,Mr. Geo,happy,"Today, we're learning to find things that are the same.",002_MrGeo_happy.mp3,3.02,c1315d53110fc6bb5779
+3,Mr. Geo,happy,It's called The Twin Machine.,003_MrGeo_happy.mp3,1.94,0073da8748fb0e6bbf1c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This is the Twin Machine! It loves things that are the same.,005_MrGeo_happy.mp3,4.11,cbf12e907abc44a6971e
+6,Mr. Geo,proud,"Mr. Geo's rule! Look at the shape, the color, and the size. They must all match!",006_MrGeo_proud.mp3,6.23,1323f023ed7b1f64aad4
+7,Mr. Geo,curious,Which one is the same as this apple?,007_MrGeo_curious.mp3,2.04,317ae9aebf365d4b0257
+8,Mr. Geo,happy,That means they are the same!,008_MrGeo_happy.mp3,1.68,72d68918bad3e7b8f0f3
+9,Mr. Geo,curious,Which one is the same as this ball?,009_MrGeo_curious.mp3,1.97,285640164fb2173d4e3b
+10,Mr. Geo,proud,"Right! Both are round, but they're not twins.",010_MrGeo_proud.mp3,3.5,7674274e7dc791e70e6a
+11,Mr. Geo,kind,"Look at the shape first, then the color.",011_MrGeo_kind.mp3,2.5,9fc3e77eed4cc8275eda
+12,Mr. Geo,curious,Which one is the same as this star?,012_MrGeo_curious.mp3,2.02,a18ff7306fe1b7dec666
+13,Mr. Geo,curious,Which one is the same as this flower?,013_MrGeo_curious.mp3,2.04,8166fc5437d2215aa848
+14,Mr. Geo,happy,"When things are not the same, we say they are different.",014_MrGeo_happy.mp3,3.05,eec1920e24625c1520b8
+15,Mr. Geo,curious,"Are these two socks the same, or different?",015_MrGeo_curious.mp3,2.79,9cafed8d06779b5df368
+16,Mr. Geo,happy,Now let's look at size.,016_MrGeo_happy.mp3,1.54,080038d78c45cdcab6c8
+17,Mr. Geo,curious,Are these two rabbits the same size?,017_MrGeo_curious.mp3,2.2,2a0d242a49fe2b3cc121
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Apple!,019_MrGeo_happy.mp3,0.86,83922d72213a73da3ee5
+20,Mr. Geo,happy,Ball!,020_MrGeo_happy.mp3,0.72,7b925939587a7fce04cd
+21,Mr. Geo,happy,Flower!,021_MrGeo_happy.mp3,0.96,3e3c72a7e6cb20c6593c
+22,Mr. Geo,happy,Sock!,022_MrGeo_happy.mp3,0.79,20b4639fd6d7a1562e8e
+23,Mr. Geo,happy,Rabbit!,023_MrGeo_happy.mp3,0.77,896e2bb713985722d9da
+24,Mr. Geo,happy,Cup!,024_MrGeo_happy.mp3,0.54,34b37e06db5b71171afc
+25,Mr. Geo,happy,Your turn! Find the twins!,025_MrGeo_happy.mp3,2.05,17430b758423889da30f
+26,Mr. Geo,curious,"Are these two cups the same, or different?",026_MrGeo_curious.mp3,2.55,b98c7a9cfe537d35f8c4
+27,Mr. Geo,curious,"An apple, and an orange. The same, or different?",027_MrGeo_curious.mp3,3.72,df2262a3398d840cd857
+28,Mr. Geo,curious,Which one is the same as the ball?,028_MrGeo_curious.mp3,1.88,01621d6e56d3a6d9352a
+29,Mr. Geo,curious,"A rabbit, and a mouse. The same, or different?",029_MrGeo_curious.mp3,3.68,2118d3a28be12f4c98a9
+30,Mr. Geo,proud,What sharp eyes! Great job!,030_MrGeo_proud.mp3,2.55,b251049fcdf0392ccf84
+31,Mr. Geo,happy,"Remember! Shape, color, and size. If they all match, they are the same.",031_MrGeo_happy.mp3,5.36,f749617170a343801da9
+32,Mr. Geo,happy,Yes! I see him in the mirror every morning!,032_MrGeo_happy.mp3,3.08,f86704a9da70e540e8b3
+33,Mr. Geo,laugh,No wonder we always wear the same glasses!,033_MrGeo_laugh.mp3,3.32,fa20fd75e734c883cf1d
+34,Kiki,excited,"Kiki has a new machine! It has two faces, just the same!",034_Kiki_excited.mp3,4.54,5c5c62d7ca14180473c4
+35,Kiki,excited,The apple!,035_Kiki_excited.mp3,1.08,9b1597589ddf1ec446d0
+36,Kiki,happy,Here's Kiki's ball! Look at the stripes!,036_Kiki_happy.mp3,3.03,66a5007cb8d11f61b4d0
+37,Kiki,curious,"The orange is round, too. But it has no stripes!",037_Kiki_curious.mp3,3.52,43d130f8fb79c4a9864f
+38,Kiki,laugh,That's your own reflection!,038_Kiki_laugh.mp3,2.35,04f2d7f4ca5188f8b11a
+39,Fufu,happy,Fufu has one apple.,039_Fufu_happy.mp3,1.8,dd251ce5ebe54620fc16
+40,Fufu,happy,Both are red. Both are round.,040_Fufu_happy.mp3,2.22,b866379f218f77caac2d
+41,Fufu,excited,The ball!,041_Fufu_excited.mp3,0.96,22c1da392e7ea244eba9
+42,Fufu,excited,The same!,042_Fufu_excited.mp3,1.01,eeeede281f699a3decb2
+43,Fufu,excited,The ball!,043_Fufu_excited.mp3,0.96,22c1da392e7ea244eba9
+44,Ollie,happy,"This time, it's a star!",044_Ollie_happy.mp3,1.95,da2bc4f912a994d25e1c
+45,Ollie,laugh,"You don't have five points, Toby!",045_Ollie_laugh.mp3,3.01,895e8b47949598fbd1fd
+46,Ollie,happy,The very same points!,046_Ollie_happy.mp3,1.8,f01bf239b51ec72d70e5
+47,Ollie,excited,The open one!,047_Ollie_excited.mp3,1.36,6c00f6dedaadb5a17adb
+48,Ollie,excited,Different!,048_Ollie_excited.mp3,0.85,38cc8449b15f596d2bba
+49,Ollie,excited,Different! Look at the ears!,049_Ollie_excited.mp3,2.2,b1d810011e8858a76bc0
+50,Toby1x,excited,The star's twin is Toby!,050_Toby1x_excited.mp3,1.95,e702784d5e2a3c91c504
+51,Toby1x,excited,The star!,051_Toby1x_excited.mp3,1.01,d41abcd6aa5927a7bfcd
+52,Toby1x,happy,"Next, a flower!",052_Toby1x_happy.mp3,1.35,f1d8215ca06daa9e96bf
+53,Toby1x,curious,The other one is still closed. It's different!,053_Toby1x_curious.mp3,2.69,3bad83b37cbcc3ac9d2b
+54,Toby1x,curious,Does Mr. Geo have a twin?,054_Toby1x_curious.mp3,1.75,61373fc7526d1382f463
+55,Mimi,curious,This one is tricky! Two socks!,055_Mimi_curious.mp3,2.52,f515103e0655febf2c9a
+56,Mimi,happy,"One is blue, and one is green.",056_Mimi_happy.mp3,2.44,497f65480f0953ac5dfa
+57,Mimi,excited,No! Different sizes!,057_Mimi_excited.mp3,1.94,1a89c8891d2160c17bf2
+58,Mimi,kind,But they can still be friends!,058_Mimi_kind.mp3,1.71,f4f46490cd008c408633
+59,Bao Bao,excited,Different!,059_BaoBao_excited.mp3,0.93,f2835807277f823c37c3
+60,Bao Bao,laugh,And one is very stinky!,060_BaoBao_laugh.mp3,3.49,82a4c1ee3e4a1a551e8f
+61,Bao Bao,happy,One is big. One is small.,061_BaoBao_happy.mp3,2.57,2821bb4364ef00b661c6

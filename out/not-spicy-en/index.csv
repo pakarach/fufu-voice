@@ -1,0 +1,84 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Kiki Says It's Not Spicy,001_Kiki_proud.mp3,2.13,a2c3cd5b6d998da8975d
+2,Kiki,proud,I'll have three peppers!,002_Kiki_proud.mp3,1.63,12d56d72c10cbb9ebe44
+3,Kiki,proud,I'm not scared of spicy. I'm the bravest one here.,003_Kiki_proud.mp3,3.75,46a2bc1aee9127d1511d
+4,Kiki,proud,Watch this. First bite.,004_Kiki_proud.mp3,2.24,cfd428284db97e6bbadb
+5,Kiki,surprised,Not...,005_Kiki_surprised.mp3,0.76,d76e51943f10e47a4d81
+6,Kiki,scared,Not spicy at all.,006_Kiki_scared.mp3,1.63,d3e2eb0ddb5b77a8e3c3
+7,Kiki,shy,It's red because I'm happy!,007_Kiki_shy.mp3,1.98,51a9725ff8f56be23e9f
+8,Kiki,sad,I'm touched. It's a very touching soup.,008_Kiki_sad.mp3,3.51,09bb5ef5db2cc7e8a7f6
+9,Kiki,scared,"No! It's not spicy, so I don't need water!",009_Kiki_scared.mp3,3.42,4327990d7e561c67b617
+10,Kiki,whisper,A whole bowl?,010_Kiki_whisper.mp3,1.28,b87a126497d36c5e997a
+11,Kiki,excited,Second bite! Here we go!,011_Kiki_excited.mp3,2.08,e8f02e33e0bbda04182f
+12,Kiki,scared,Exercise!,012_Kiki_scared.mp3,1.14,e4338520e5628128ec87
+13,Kiki,scared,The air! It tastes so good!,013_Kiki_scared.mp3,2.52,21f67c66d15226650a7d
+14,Kiki,scared,I can't. I already told you I was brave.,014_Kiki_scared.mp3,3.06,80d7516f6129d85f17e4
+15,Kiki,surprised,You?,015_Kiki_surprised.mp3,0.72,6f0f1a51874c2c0b12d5
+16,Kiki,surprised,You like it? Your face isn't even red.,016_Kiki_surprised.mp3,2.79,bcbefaacbb8a5fd4c46c
+17,Kiki,sad,The one showing off was me.,017_Kiki_sad.mp3,1.94,052454a3f403d2441948
+18,Kiki,scared,It's spicy! It's spicy! It's so spicy!,018_Kiki_scared.mp3,3.6,b586e54c717dd143aa2d
+19,Kiki,sad,"Water, please! Somebody! Water, please!",019_Kiki_sad.mp3,4.06,58ec02a2e3a3bb068c64
+20,Kiki,happy,Ahh. I'm saved.,020_Kiki_happy.mp3,1.78,34ff4dea3cd639e705b1
+21,Kiki,shy,I was afraid I wouldn't be brave anymore.,021_Kiki_shy.mp3,2.44,918a6103ea8e1e39888b
+22,Kiki,happy,Really?,022_Kiki_happy.mp3,0.8,325f7cc204687ac1356a
+23,Kiki,proud,"Then I'll be brave, and say what I like.",023_Kiki_proud.mp3,2.89,757b99ae26e2279964dd
+24,Kiki,shy,No peppers at all.,024_Kiki_shy.mp3,1.83,918df19a046d280ecad2
+25,Kiki,happy,Yummy! My soup is just right for me.,025_Kiki_happy.mp3,2.89,2c731469ad529df91495
+26,Kiki,curious,You made it. Haven't you ever tried it?,026_Kiki_curious.mp3,2.29,edb1b9b1bd4c7d7f9892
+27,Kiki,laugh,Bao Bao!,027_Kiki_laugh.mp3,1.59,c039ac46e4dae1033cb7
+28,Kiki,curious,Only a tiny bit?,028_Kiki_curious.mp3,1.59,a2de9adb2447cca5f2ee
+29,Kiki,surprised,Mm. That's good. But...,029_Kiki_surprised.mp3,2.21,59f495d85eb8e0cc600e
+30,Kiki,laugh,"Water, please!",030_Kiki_laugh.mp3,1.83,34026091f574f6870fa8
+31,Bao Bao,excited,Today's new dish is Bao Bao's red pepper soup!,031_BaoBao_excited.mp3,3.6,96152612350cf7ed35fb
+32,Bao Bao,happy,"There are three levels. One pepper, two peppers, three peppers.",032_BaoBao_happy.mp3,4.88,a704b7af5d333e7a902f
+33,Bao Bao,surprised,Three? It's really spicy.,033_BaoBao_surprised.mp3,2.72,e00db3d6b8b47d539f50
+34,Bao Bao,happy,"Three peppers, coming up.",034_BaoBao_happy.mp3,1.77,67fd26271a92ee4f336b
+35,Bao Bao,curious,But your face is turning red.,035_BaoBao_curious.mp3,2.08,9b6ccf8072d82415af52
+36,Bao Bao,happy,Then keep going. You've still got a whole bowl.,036_BaoBao_happy.mp3,3.29,9e42804a58ac692c7543
+37,Bao Bao,surprised,And why is your tongue out?,037_BaoBao_surprised.mp3,1.95,f745a020eae421a9e8cd
+38,Bao Bao,whisper,"I think so, too.",038_BaoBao_whisper.mp3,1.49,6c88e20ed0bf27da33e8
+39,Bao Bao,scared,"Toby, it really is spicy.",039_BaoBao_scared.mp3,2.95,44e31fcdcb97b9055737
+40,Bao Bao,curious,Then why didn't you order it?,040_BaoBao_curious.mp3,1.78,5ca194000277c94d8423
+41,Bao Bao,excited,And milk! Milk helps with the burning!,041_BaoBao_excited.mp3,2.8,49fbe6ad74962ad80806
+42,Bao Bao,laugh,"You got it! One bowl, no peppers!",042_BaoBao_laugh.mp3,4.21,4db9cf6b5ec89ad40593
+43,Bao Bao,happy,"And for Toby, three peppers.",043_BaoBao_happy.mp3,2.47,b95014f3ccce55a510ae
+44,Bao Bao,surprised,Four peppers?,044_BaoBao_surprised.mp3,1.35,7644e2a21e0dbeb51b99
+45,Bao Bao,curious,So how many peppers should I have?,045_BaoBao_curious.mp3,2.16,fc58902915f293d8984b
+46,Bao Bao,shy,I did. I had to lie down.,046_BaoBao_shy.mp3,3.08,b747c2a9d25ce199c64e
+47,Mimi,curious,It's so red. Is it spicy?,047_Mimi_curious.mp3,2.37,a1376b0a64f6345633d9
+48,Mimi,shy,I'll have mine with no peppers at all.,048_Mimi_shy.mp3,2.09,b6be81fa84ff79148787
+49,Mimi,surprised,Wow. You're so brave!,049_Mimi_surprised.mp3,2.27,f9d5176ec959886a5177
+50,Mimi,curious,"How is it, Kiki?",050_Mimi_curious.mp3,1.1,d720bfb1922f7c8f30f1
+51,Mimi,curious,And why are your eyes watering?,051_Mimi_curious.mp3,1.77,b03cb6d945d4cadb39b0
+52,Mimi,surprised,"Kiki, why are you running around the table?",052_Mimi_surprised.mp3,2.62,e94fcb5c7ac9915745c5
+53,Mimi,whisper,I think she's showing off.,053_Mimi_whisper.mp3,1.77,58a01ad9332e0332ad5a
+54,Mimi,kind,"Kiki, if it's spicy, you can just say so.",054_Mimi_kind.mp3,3.07,9ca3d279d9a67848b32d
+55,Mimi,surprised,It's not spicy?,055_Mimi_surprised.mp3,1.3,6abde86409c307a2309f
+56,Mimi,excited,Here comes the water!,056_Mimi_excited.mp3,1.32,f78cd474505dcbf9afc7
+57,Mimi,kind,Why didn't you say so after the first bite?,057_Mimi_kind.mp3,2.27,5b108fb648e5cfb86849
+58,Mimi,laugh,Toby's the real champion!,058_Mimi_laugh.mp3,2.57,806b1fcf932b1f3e1d86
+59,Mimi,happy,"We all have our own, and every bowl is good.",059_Mimi_happy.mp3,2.95,39c3b2e092584ecdbb20
+60,Mimi,laugh,Bao Bao!,060_Mimi_laugh.mp3,1.61,086f8726db5ce8c3dea7
+61,Toby1x,whisper,"I'll have, um, I'll wait and see.",061_Toby1x_whisper.mp3,2.01,06741ae67dbb2ac1eb37
+62,Toby1x,curious,Can I smell it?,062_Toby1x_curious.mp3,0.82,3f99eab3c4276105ad5a
+63,Toby1x,happy,Mmm. It smells good.,063_Toby1x_happy.mp3,1.57,9591642bbb77f85a8860
+64,Toby1x,whisper,"Kiki, do you want some water?",064_Toby1x_whisper.mp3,1.94,a2248480e63f6b3555bd
+65,Toby1x,shy,"Um, could I try some?",065_Toby1x_shy.mp3,1.48,31bfe36ecfb58a97191c
+66,Toby1x,neutral,Hmm.,066_Toby1x_neutral.mp3,0.67,4e071a6526033c1684ab
+67,Toby1x,happy,Yummy!,067_Toby1x_happy.mp3,0.85,dabeb3338beba6e4a864
+68,Toby1x,happy,"Oh, it's spicy. It's very spicy. But I like it.",068_Toby1x_happy.mp3,3.24,a93821f3e88d79d59c08
+69,Toby1x,shy,We eat spicy food at my house every day.,069_Toby1x_shy.mp3,2.66,49f2cd313c76d4542c63
+70,Toby1x,shy,I was afraid you'd think I was showing off.,070_Toby1x_shy.mp3,2.06,001e06152fcae4171f1b
+71,Toby1x,kind,"I think it's brave to say, water, please.",071_Toby1x_kind.mp3,2.56,f7612aaba6c2d5f4e59a
+72,Toby1x,happy,Really. I was too shy to even say I liked it.,072_Toby1x_happy.mp3,2.64,a1a12a39258911b7dba5
+73,Toby1x,shy,"Um, Bao Bao? Do you have four?",073_Toby1x_shy.mp3,2.6,69608f6010c2a7ef52f7
+74,Toby1x,laugh,Bao Bao!,074_Toby1x_laugh.mp3,1.48,9b31152428d996be383d
+75,Toby1x,curious,"Kiki, want to try one tiny bit of pepper?",075_Toby1x_curious.mp3,2.44,4b8eec21fd3dbab67bc4
+76,Fufu,happy,"Today I learned to say, water, please. I don't have to show off, because my friends are ready to help!",076_Fufu_happy.mp3,5.44,26e241a1d1c31a602df9
+77,Fufu,happy,Let's open Fufu's sticker book!,077_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+78,Fufu,curious,"You eat a pepper, and your mouth feels like it's on fire. It's...?",078_Fufu_curious.mp3,3.97,53c501f757fae73294a5
+79,Fufu,neutral,Spicy.,079_Fufu_neutral.mp3,0.94,09542231b4cd361baa94
+80,Fufu,curious,"You can't do it, but you say, easy! You want everybody to look at you. You...?",080_Fufu_curious.mp3,5.18,f6435e2972a781373ca6
+81,Fufu,neutral,Show off.,081_Fufu_neutral.mp3,0.99,f9c3f0611911130b2579
+82,Fufu,curious,Your mouth is burning! So you tell your friends...?,082_Fufu_curious.mp3,3.05,ab72cd67bca3aeab48d3
+83,Fufu,neutral,"Water, please.",083_Fufu_neutral.mp3,0.96,91a8d57c591535602bb2

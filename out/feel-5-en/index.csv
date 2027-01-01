@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Bouncy Suitcase,001_MrGeo_happy.mp3,1.68,f80da690f6e7f3638fc2
+2,Mr. Geo,happy,"Today, we're learning about feeling excited, and feeling nervous.",002_MrGeo_happy.mp3,4.09,987f113c0922e26be2a0
+3,Mr. Geo,happy,It's called The Bouncy Suitcase.,003_MrGeo_happy.mp3,2.31,14cdb1c4bae27347b9db
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The suitcase is excited! It can't wait to go!,005_MrGeo_happy.mp3,3.21,fdfc1f95af30c98ba991
+6,Mr. Geo,curious,"A fast heart, a big smile, and bouncy feet. How does it feel?",006_MrGeo_curious.mp3,4.53,7baab4df6ed0c9cb5c88
+7,Mr. Geo,proud,"Mr. Geo's rule! It's okay to be excited. Breathe slowly, and calm your body.",007_MrGeo_proud.mp3,6.3,9590ebb25f2c9c9056b9
+8,Mr. Geo,happy,"Now, let's put everything back in.",008_MrGeo_happy.mp3,2.15,3148a551a3691466200d
+9,Mr. Geo,kind,That's called feeling nervous. We worry about something new.,009_MrGeo_kind.mp3,3.64,65d12906d3aeb32e31fe
+10,Mr. Geo,curious,"A funny tummy, and lots of worries. How does Toby feel?",010_MrGeo_curious.mp3,4.18,8ddf522c33110613d2c1
+11,Mr. Geo,happy,"Here's what to do. Ask! When we know more, the worry gets smaller.",011_MrGeo_happy.mp3,4.54,b775f4b30b9d46a4c63e
+12,Mr. Geo,happy,"A little, like a big fan.",012_MrGeo_happy.mp3,1.71,b47f68cc9c1a6887200f
+13,Mr. Geo,happy,"Maybe a bit. Swallow, or yawn a big yawn!",013_MrGeo_happy.mp3,3.95,78f1f88513a58c8f05da
+14,Mr. Geo,kind,It's not time yet. We have to wait.,014_MrGeo_kind.mp3,2.59,9ced20ee1fa3d2bf0c79
+15,Mr. Geo,happy,Let's find something to do while we wait. What's in the suitcase?,015_MrGeo_happy.mp3,3.28,ba405b95058776655385
+16,Mr. Geo,curious,"What can we do? Read a book, or bump into people?",016_MrGeo_curious.mp3,3.44,2d5649023fb8fc1f6648
+17,Mr. Geo,proud,"See? When you're good at waiting, time goes fast!",017_MrGeo_proud.mp3,3.48,d9345a6f6f25080135cd
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Excited!,019_MrGeo_happy.mp3,1.01,76d334a69ea998bea2de
+20,Mr. Geo,happy,Nervous!,020_MrGeo_happy.mp3,1.03,9b1a3e4b13141b32e50a
+21,Mr. Geo,happy,Calm!,021_MrGeo_happy.mp3,0.86,8de311594f9f102c5e0f
+22,Mr. Geo,happy,I can wait!,022_MrGeo_happy.mp3,0.87,8fd1c6384e70d6006591
+23,Mr. Geo,happy,Your turn! Tell us the feeling!,023_MrGeo_happy.mp3,2.11,cdbd79cdece33dea3a2c
+24,Mr. Geo,curious,"The suitcase is bouncing! Excited, or sad?",024_MrGeo_curious.mp3,3.56,fff5c7a63bb41741b6b8
+25,Mr. Geo,curious,"It's shaking, and worried. Nervous, or happy?",025_MrGeo_curious.mp3,4.38,5551e1e2f3dab386ff59
+26,Mr. Geo,curious,"You're nervous. Ask a grown-up, or say nothing?",026_MrGeo_curious.mp3,3.45,8cdf21cde4b13d0ee64b
+27,Mr. Geo,curious,What can we hug to feel better?,027_MrGeo_curious.mp3,1.73,54647314be9503d7d325
+28,Mr. Geo,proud,You're all ready to fly! Great job!,028_MrGeo_proud.mp3,2.52,1c72da6a56aba8b6e468
+29,Mr. Geo,happy,Remember! Excited? Breathe slowly. Nervous? Ask. And we can wait!,029_MrGeo_happy.mp3,6.49,f403ba5f711f8cbd3d6a
+30,Mr. Geo,proud,"I buy two seats! One for me, and one for my neck!",030_MrGeo_proud.mp3,3.86,732485da09780792ac31
+31,Mimi,excited,Today is Mimi's first airplane trip!,031_Mimi_excited.mp3,2.65,7e4b75c9ca77777d7568
+32,Mimi,excited,Excited!,032_Mimi_excited.mp3,1.0,7f50c03cdeeaa37416fe
+33,Mimi,surprised,Oh no! Things are popping out!,033_Mimi_surprised.mp3,2.28,c2373e6ad53569de63e4
+34,Mimi,happy,It stopped! Good job!,034_Mimi_happy.mp3,1.9,21893d416544dba8351c
+35,Mimi,excited,Nervous!,035_Mimi_excited.mp3,1.01,fe3f994616916d1da1fb
+36,Mimi,excited,A teddy bear!,036_Mimi_excited.mp3,1.21,2ace735b19f4ad6399c7
+37,Ollie,surprised,The suitcase is bouncing!,037_Ollie_surprised.mp3,1.85,6427855498afb74b71fd
+38,Ollie,excited,"Ollie is excited, too! Jump, jump!",038_Ollie_excited.mp3,2.83,a71414e40533603cbba9
+39,Ollie,happy,"Breathe in, breathe out. You too, Suitcase!",039_Ollie_happy.mp3,3.65,af70707f3a62be0eadbe
+40,Ollie,excited,Excited!,040_Ollie_excited.mp3,1.07,ed78a053ecf87cf73884
+41,Ollie,excited,Ask a grown-up!,041_Ollie_excited.mp3,1.29,af172ed530a0abf77a9e
+42,Toby1x,curious,But Toby's tummy feels funny.,042_Toby1x_curious.mp3,1.87,8dbbe45941f02ccb0a35
+43,Toby1x,scared,Will the plane be loud? Will it shake?,043_Toby1x_scared.mp3,2.24,42d3d0f4617e2c1207dc
+44,Toby1x,excited,Nervous!,044_Toby1x_excited.mp3,0.94,2187adc3685dacf53d96
+45,Toby1x,curious,Will our ears feel funny?,045_Toby1x_curious.mp3,1.36,b695a8fe098d80ba954a
+46,Toby1x,excited,"Then Toby will bring his bed, and yawn all day!",046_Toby1x_excited.mp3,3.1,0daf0d724d7d80d0bfde
+47,Toby1x,happy,"One hug, and Toby's tummy feels better!",047_Toby1x_happy.mp3,2.59,1c9d872d5902c482da19
+48,Toby1x,curious,How does Mr. Geo fit in an airplane?,048_Toby1x_curious.mp3,2.24,67411655b3a39b96dbb9
+49,Bao Bao,curious,"The suitcase is shaking a little, too.",049_BaoBao_curious.mp3,2.56,b62a50cb9fa473371a94
+50,Bao Bao,curious,Is the airplane loud?,050_BaoBao_curious.mp3,1.49,6ef436d104e575292960
+51,Bao Bao,laugh,A bed won't fit in a suitcase!,051_BaoBao_laugh.mp3,3.23,7ab7c95510bc5e9f011b
+52,Bao Bao,kind,Bring a teddy to hug!,052_BaoBao_kind.mp3,1.47,4bcb97ab18da73573355
+53,Kiki,curious,When do we get on?,053_Kiki_curious.mp3,1.22,5b1788e7df346af206ab
+54,Kiki,sad,Waiting is so long. Kiki is bored.,054_Kiki_sad.mp3,3.7,4a9811116993c98f6d39
+55,Kiki,happy,"We can play guessing games, and sing softly.",055_Kiki_happy.mp3,2.92,228bc53ee82109fa4b82
+56,Kiki,surprised,Oh! It's time already? That was fast!,056_Kiki_surprised.mp3,3.0,ca023225545431bc06c4
+57,Fufu,excited,Fufu wants to get on right now!,057_Fufu_excited.mp3,2.04,71d3d0557db7f550c6ec
+58,Fufu,excited,Read a book!,058_Fufu_excited.mp3,1.06,e39434938ad03fd15bdc
+59,Fufu,happy,"Or count the bags going by! One, two, three!",059_Fufu_happy.mp3,4.08,6712e27fa33e85ed5cf4
+60,Fufu,laugh,The suitcase is laughing and bouncing again!,060_Fufu_laugh.mp3,3.24,113c0907c3b6ac4008af

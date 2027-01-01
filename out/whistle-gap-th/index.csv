@@ -1,0 +1,87 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,สงสัย,โทบี้ผิวปากไม่เป็น,001_Toby1x_curious.mp3,1.43,222e6e96c6d546e5cb95
+2,Toby1x,ตกใจ,เสียงเพราะจัง นกเหรอ,002_Toby1x_surprised.mp3,1.93,f28afcb9859c5df2e13b
+3,Toby1x,ตื่นเต้น,โทบี้ทำด้วย!,003_Toby1x_excited.mp3,1.14,49c02cd7710e5089de45
+4,Toby1x,ปกติ,ฟู่,004_Toby1x_neutral.mp3,0.46,dd2ab5aa0811759b6219
+5,Toby1x,ปกติ,ฟู่ ฟู่,005_Toby1x_neutral.mp3,0.79,81abd8a9d89d0bef9ef8
+6,Toby1x,ภูมิใจ,จู๋ๆ แบบนี้,006_Toby1x_proud.mp3,1.25,6080e05d2043198ec966
+7,Toby1x,ตื่นเต้น,ฟู่!,007_Toby1x_excited.mp3,0.55,7ba3374617ccf3dac45b
+8,Toby1x,ขอโทษ,ขอโทษนะ น้ำลายมันออกมาเอง,008_Toby1x_sorry.mp3,2.36,e1d5a37f9f36fa1adb8d
+9,Toby1x,เศร้า,ทำไมโทบี้ทำไม่ได้ล่ะ,009_Toby1x_sad.mp3,1.71,14032674df94c1485399
+10,Toby1x,กลัว,ทุกคนเลยเหรอ,010_Toby1x_scared.mp3,1.08,120f56648ef2c7cb8f45
+11,Toby1x,กระซิบ,โทบี้ต้องผิวปากให้ได้ ก่อนพรุ่งนี้,011_Toby1x_whisper.mp3,2.52,d84886a5156fa132cc2f
+12,Toby1x,ปกติ,ฟู่ ฟู่ ฟู่,012_Toby1x_neutral.mp3,1.03,b453b4ff033166e1922e
+13,Toby1x,เขิน,โทบี้ฝึกผิวปากครับ,013_Toby1x_shy.mp3,1.46,7259621f26cc39bd1aa7
+14,Toby1x,ตกใจ,ครูก็ทำไม่ได้เหรอครับ,014_Toby1x_surprised.mp3,1.22,da7eee5225530fe6c15d
+15,Toby1x,สงสัย,นั่นเสียงอะไรครับ,015_Toby1x_curious.mp3,0.92,fe5f165c712cf09e4da4
+16,Toby1x,เศร้า,แต่โทบี้อยากได้เสียงเหมือนเพื่อน,016_Toby1x_sad.mp3,2.13,0dc83f17120863fd3cd1
+17,Toby1x,สงสัย,ซ่อนอยู่ในปากโทบี้เหรอ,017_Toby1x_curious.mp3,1.56,187632267eb5dfaedb59
+18,Toby1x,ปกติ,ฟู่ ฟู่ ฟี้!,018_Toby1x_neutral.mp3,1.16,ff7c61031a050c1e27cb
+19,Toby1x,ตกใจ,เมื่อกี้เสียงอะไรน่ะ!,019_Toby1x_surprised.mp3,1.11,261dcf48b008c7838088
+20,Toby1x,ตื่นเต้น,มันออกมาจาก ช่องฟันหลอ!,020_Toby1x_excited.mp3,1.69,9174f4cb9829c906fc2c
+21,Toby1x,ตื่นเต้น,ทุกคน โทบี้มีเสียงแล้ว ฟังนะ,021_Toby1x_excited.mp3,2.36,956fefec281770fdae3e
+22,Toby1x,ภูมิใจ,ฟี้!,022_Toby1x_proud.mp3,0.79,855400d1d32810ccd24f
+23,Toby1x,เศร้า,ไม่เหมือนเหรอ,023_Toby1x_sad.mp3,1.01,99cde8518cd19eeba4fa
+24,Toby1x,เศร้า,งั้นพรุ่งนี้ โทบี้เดินเงียบๆ ก็ได้,024_Toby1x_sad.mp3,2.52,aba3726ff2a5c9ec845c
+25,Toby1x,กระซิบ,โทบี้ไม่เป่า โทบี้แค่เดิน,025_Toby1x_whisper.mp3,2.65,2e842ef712afe88413ad
+26,Toby1x,กลัว,โทบี้เหรอ แต่มันเหมือนกาน้ำเดือด,026_Toby1x_scared.mp3,2.34,90a726517f39a88371d7
+27,Toby1x,สงสัย,ลองก็ได้ ช่องฟันหลอ พร้อมนะ,027_Toby1x_curious.mp3,2.08,c076d057d1eaac4c2df9
+28,Toby1x,ตื่นเต้น,ฟี้!,028_Toby1x_excited.mp3,0.77,57d365ca43580cb72160
+29,Toby1x,ตื่นเต้น,ฟี้ ฟี้!,029_Toby1x_excited.mp3,1.0,e211e84c6f312fb79073
+30,Toby1x,ภูมิใจ,เสียงของโทบี้ ซ่อนอยู่ตรงช่องฟันนี่เอง,030_Toby1x_proud.mp3,2.59,079255563f66f46fa131
+31,Toby1x,ตื่นเต้น,ฟี้!,031_Toby1x_excited.mp3,0.77,57d365ca43580cb72160
+32,Toby1x,ตกใจ,อ๊ะ จริงด้วย,032_Toby1x_surprised.mp3,1.01,d0c44bf11cf1b4aa70d9
+33,Toby1x,ดีใจ,งั้นวันนี้ เป่าให้คุ้มเลย ฟี้!,033_Toby1x_happy.mp3,2.73,b62966428c2e7ef8f62c
+34,Toby1x,ตกใจ,โอ๊ะ มาทั้งบ่อเลย!,034_Toby1x_surprised.mp3,1.56,589a3f76d59ff9e15aec
+35,Mimi,ดีใจ,วิ้ว วิ้ว วิ้ว,035_Mimi_happy.mp3,1.5,56f864499cb2ddd94f55
+36,Mimi,ภูมิใจ,มีมี่เอง มีมี่ผิวปากได้แล้ว!,036_Mimi_proud.mp3,2.58,346444d8e00f1b127e22
+37,Mimi,ใจดี,ทำปากจู๋ๆ แล้วเป่าเบาๆ นะ,037_Mimi_kind.mp3,2.22,43ad097f527cec13b9b3
+38,Mimi,ตกใจ,อุ๊ย หน้ามีมี่เปียกเลย,038_Mimi_surprised.mp3,2.02,8ddfc2dc3bd1c47ac58e
+39,Mimi,ดีใจ,พรุ่งนี้มีขบวนเป็ดน้อย มีมี่จะผิวปากนำขบวน,039_Mimi_happy.mp3,3.58,ab7b956bee275d470f8c
+40,Mimi,สงสัย,แต่มันไม่เหมือนผิวปากนะ,040_Mimi_curious.mp3,1.62,fb05d591031867eab0db
+41,Mimi,เขิน,มันเหมือน กาน้ำเดือด,041_Mimi_shy.mp3,1.77,4372ec57fbec423d568b
+42,Mimi,เศร้า,มีมี่พูดแรงไปหรือเปล่านะ,042_Mimi_sad.mp3,2.0,81e95fbe89a2a43e5ecb
+43,Mimi,ตื่นเต้น,ขบวนเป็ดน้อย ออกเดินได้!,043_Mimi_excited.mp3,2.21,aeeaa235b9f9b5977b65
+44,Mimi,ดีใจ,วิ้ว วิ้ว,044_Mimi_happy.mp3,1.2,02c2e4cf8b72ac80cfd5
+45,Mimi,สงสัย,วิ้ว มาทางนี้สิจ๊ะ,045_Mimi_curious.mp3,1.61,4b5a624c03070e162054
+46,Mimi,กลัว,วิ้ว วิ้ว ทำไมไม่ฟังมีมี่เลย,046_Mimi_scared.mp3,3.08,cc95c3ce969c7cf7ca4d
+47,Mimi,ตกใจ,เสียงแหลมๆ โทบี้ไง!,047_Mimi_surprised.mp3,2.13,a9ff9ec248d0943182f8
+48,Mimi,ขอโทษ,มีมี่ขอโทษนะ เสียงโทบี้ไม่เหมือนใคร แต่ดีมากเลย,048_Mimi_sorry.mp3,4.57,b036853a67a63de7c6ad
+49,Mimi,ตื่นเต้น,มากันหมดเลย เดินตามโทบี้ใหญ่เลย!,049_Mimi_excited.mp3,2.84,004b1bdfa06f6a596fc7
+50,Mimi,ดีใจ,วิ้ว,050_Mimi_happy.mp3,0.71,738a248a05b18114b104
+51,Mimi,สงสัย,โทบี้ แล้วถ้าฟันใหม่ขึ้นล่ะ,051_Mimi_curious.mp3,2.13,0bd75b55dd0c397202f7
+52,Bao Bao,ตื่นเต้น,เปาเปาก็ผิวปากได้ วู้ วู้,052_BaoBao_excited.mp3,2.72,94153777ba7dff52e162
+53,Bao Bao,สงสัย,อืม นั่นเสียงลูกโป่งรั่วหรือเปล่า,053_BaoBao_curious.mp3,2.63,70eb0ec2179c44d4c8cd
+54,Bao Bao,หัวเราะ,เสียงไม่ออก แต่ฝนออก!,054_BaoBao_laugh.mp3,3.05,0b14996a2da983f2e22a
+55,Bao Bao,ตื่นเต้น,ทุกคนผิวปากพร้อมกันเลยนะ!,055_BaoBao_excited.mp3,1.94,040011070cb076401206
+56,Bao Bao,ตกใจ,โอ้โห แหลมมาก!,056_BaoBao_surprised.mp3,2.13,86d694736d1f63eb2f2a
+57,Bao Bao,สงสัย,หรือรถไฟจิ๋ว,057_BaoBao_curious.mp3,1.32,f5057a33d526c8452773
+58,Bao Bao,เศร้า,โทบี้เอามือปิดปากไว้เลย,058_BaoBao_sad.mp3,2.3,f8f25b58085bf50250d5
+59,Bao Bao,ดีใจ,วู้ วู้,059_BaoBao_happy.mp3,0.99,34c513b89eddc5d68861
+60,Bao Bao,ตกใจ,เดี๋ยวก่อน เป็ดหยุดเดินแล้ว!,060_BaoBao_surprised.mp3,2.15,6f97709e83efd8dd65b7
+61,Bao Bao,กลัว,ไม่มาเลย เดินกลับลงน้ำไปแล้ว!,061_BaoBao_scared.mp3,2.85,8be2a4c5c2840c2136b1
+62,Bao Bao,ตื่นเต้น,ต้องใช้เสียงแหลมๆ!,062_BaoBao_excited.mp3,1.69,54ff0aad88e6a55a22bd
+63,Bao Bao,ตื่นเต้น,ลองหน่อยนะ โทบี้!,063_BaoBao_excited.mp3,1.49,6a79257f78cc61493129
+64,Bao Bao,ตกใจ,เป็ดหันมาแล้ว!,064_BaoBao_surprised.mp3,1.12,03071e7047b6263458ca
+65,Bao Bao,ดีใจ,วู้,065_BaoBao_happy.mp3,0.74,6454e2e2f78dbc419295
+66,Bao Bao,ตื่นเต้น,เป็นเพลงเลย!,066_BaoBao_excited.mp3,1.28,1ca7b002f6b61c6e6256
+67,Bao Bao,หัวเราะ,โทบี้ เป็ดมาเพิ่มอีกแล้ว!,067_BaoBao_laugh.mp3,3.34,5f8626cad609a88e6f2e
+68,Mr. Geo,สงสัย,โทบี้ เป่าเทียนอยู่เหรอครับ,068_MrGeo_curious.mp3,1.65,0726de67c54ed79a2add
+69,Mr. Geo,ดีใจ,ครูผิวปากไม่เป็นเหมือนกันครับ,069_MrGeo_happy.mp3,1.72,ef904c9349769e31bddc
+70,Mr. Geo,หัวเราะ,ทำได้แค่แบบนี้ ป๊อก ป๊อก,070_MrGeo_laugh.mp3,2.93,3e8a13e49d10848a2e46
+71,Mr. Geo,ภูมิใจ,เดาะลิ้นครับ เสียงของครูเอง,071_MrGeo_proud.mp3,2.28,0d482f6d9c38763e11c5
+72,Mr. Geo,ใจดี,ลองไปเรื่อยๆ ครับ เสียงอาจจะซ่อนอยู่,072_MrGeo_kind.mp3,2.86,910010fdcafcf8ee04ac
+73,Mr. Geo,ตกใจ,มาจากโทบี้ครับ,073_MrGeo_surprised.mp3,1.18,a0378bdb2be463fd50d7
+74,Mr. Geo,ดีใจ,ป๊อก ป๊อก,074_MrGeo_happy.mp3,0.85,829da00ac71934f87f56
+75,Mr. Geo,สงสัย,เป็ดน้อยอาจจะได้ยินไม่ชัดครับ,075_MrGeo_curious.mp3,1.75,cb0dfbfc0330175d90e3
+76,Mr. Geo,ใจดี,ทุกคนมีเสียงของตัวเองครับ,076_MrGeo_kind.mp3,1.66,1c472bf5f24ce1f97506
+77,Mr. Geo,ดีใจ,ป๊อก,077_MrGeo_happy.mp3,0.51,cadfbf225caaf3df03a8
+78,Mr. Geo,หัวเราะ,ก็ค่อยหาเสียงใหม่ไงครับ,078_MrGeo_laugh.mp3,2.43,84f4b2f66f1104882adb
+79,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องเสียงของตัวเอง ไม่ต้องเหมือนเพื่อนก็ได้ เพราะเสียงของฟูๆ ก็มีที่ของมันเหมือนกัน!,079_Fufu_happy.mp3,6.42,6455dfbfbdda837354a8
+80,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,080_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+81,Fufu,สงสัย,ทำปากจู๋ๆ แล้วเป่าออกมาเป็นเสียงเพลง เรียกว่า...?,081_Fufu_curious.mp3,3.29,7553088444da9c974556
+82,Fufu,ปกติ,ผิวปาก,082_Fufu_neutral.mp3,0.75,7da1f59230fa03d32cd8
+83,Fufu,สงสัย,ยิ้มกว้างๆ เห็นช่องว่างตรงฟันที่หลุดไป เรียกว่า...?,083_Fufu_curious.mp3,3.75,2e2b069ad0a53f153ac9
+84,Fufu,ปกติ,ฟันหลอ,084_Fufu_neutral.mp3,0.8,1e9854956784da7c0318
+85,Fufu,สงสัย,ไม่เหมือนเสียงใครในโลกเลย เพราะเป็น...?,085_Fufu_curious.mp3,2.52,d6583cc82230931c0b59
+86,Fufu,ปกติ,เสียงของตัวเอง,086_Fufu_neutral.mp3,1.19,e1780fc43ffbc77b7952

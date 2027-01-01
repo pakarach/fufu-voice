@@ -1,0 +1,84 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,surprised,Mimi's Surprised Face,001_Mimi_surprised.mp3,1.71,0ade43624b46617d7b94
+2,Mimi,whisper,A party?,002_Mimi_whisper.mp3,0.87,687433c2ac05bd967b24
+3,Mimi,whisper,Pink? Then it must be for me!,003_Mimi_whisper.mp3,2.48,d9494b6a6a401c20a246
+4,Mimi,excited,They're throwing me a party!,004_Mimi_excited.mp3,1.65,96351370f154ee15753b
+5,Mimi,scared,"Oh, no. I have to look like I don't know!",005_Mimi_scared.mp3,2.74,b94fef0d0ea1adb6c3ca
+6,Mimi,excited,"Ollie, perfect! Help me rehearse!",006_Mimi_excited.mp3,2.52,526788bce7f44c080fb7
+7,Mimi,proud,My surprised face.,007_Mimi_proud.mp3,1.43,951978c99efde672cdce
+8,Mimi,proud,Number one. The princess surprise.,008_Mimi_proud.mp3,2.78,bb1ed77be8f5364c8275
+9,Mimi,surprised,"Oh, my goodness!",009_Mimi_surprised.mp3,1.3,0a2e8e90d4fa75c11a5c
+10,Mimi,proud,Number two. The happy-tears surprise.,010_Mimi_proud.mp3,3.01,e1f66ca0479458a6cbc1
+11,Mimi,sad,Boo-hoo! I never knew you all loved me this much!,011_Mimi_sad.mp3,3.78,0cdbc66247c39a58fc5f
+12,Mimi,laugh,"I'm rehearsing, Ollie.",012_Mimi_laugh.mp3,2.17,10a6c89bddb0282cbf69
+13,Mimi,excited,Number three. The fall-right-over surprise!,013_Mimi_excited.mp3,3.29,16c840224a493558eb31
+14,Mimi,curious,"Which one's the best, Ollie?",014_Mimi_curious.mp3,1.59,61693da8d69bbb59cd6a
+15,Mimi,excited,Then I'll go with number two. One more time!,015_Mimi_excited.mp3,2.74,77bd72096f43978f6021
+16,Mimi,excited,Hold on. My tears aren't pretty enough yet.,016_Mimi_excited.mp3,2.64,053f43bd851acac0e3db
+17,Mimi,happy,Just walking. I don't know a thing.,017_Mimi_happy.mp3,2.15,60720d17fcfb2a6df298
+18,Mimi,laugh,"You're a terrible fibber, Fufu.",018_Mimi_laugh.mp3,2.72,b4318c22dbb9ab032dcd
+19,Mimi,curious,"He? What do you mean, he?",019_Mimi_curious.mp3,1.78,9d57a233b37f61946b4d
+20,Mimi,whisper,"Here it comes. Tears, get ready.",020_Mimi_whisper.mp3,2.71,9bda1d1fc2e699f5688f
+21,Mimi,sad,Boo-hoo! I never knew you all loved me...,021_Mimi_sad.mp3,3.24,934b54896a9e7ca4a237
+22,Mimi,surprised,Ollie?,022_Mimi_surprised.mp3,0.64,a534c3995a464ca3f413
+23,Mimi,whisper,It's not my party.,023_Mimi_whisper.mp3,1.36,6d763b2c957504937ed9
+24,Mimi,shy,"Um, I'm so happy for him.",024_Mimi_shy.mp3,2.47,bf3e2d32d4f4b286dede
+25,Mimi,sad,"It's his birthday, and I was with him all morning.",025_Mimi_sad.mp3,3.35,ad1085cd114e63918cb3
+26,Mimi,sorry,"He tried to tell me, and I didn't listen.",026_Mimi_sorry.mp3,2.59,9c19779e8d3c97b53212
+27,Mimi,surprised,You like pink?,027_Mimi_surprised.mp3,1.11,a00ba3a361b67cd00cb5
+28,Mimi,sad,"I never asked, either.",028_Mimi_sad.mp3,1.64,8e3ecd9ccb82dab5b582
+29,Mimi,sorry,"Ollie, I'm sorry.",029_Mimi_sorry.mp3,1.75,97285d064089492a2746
+30,Mimi,sorry,I thought the party was for me. I didn't think of my friend.,030_Mimi_sorry.mp3,3.82,f21653de2fbf565059b2
+31,Mimi,shy,I'm so embarrassed.,031_Mimi_shy.mp3,1.79,306c3596faa16e9691eb
+32,Mimi,surprised,A present?,032_Mimi_surprised.mp3,0.97,03b99c0c9838c918d4a5
+33,Mimi,laugh,Want to see it again?,033_Mimi_laugh.mp3,1.84,9ce2d2bbb1fc1b18b97e
+34,Mimi,proud,"It's Ollie's party, so I'll put on a show!",034_Mimi_proud.mp3,2.71,0f2d45f0f04c455589ad
+35,Mimi,excited,Number three! The fall-right-over surprise!,035_Mimi_excited.mp3,3.2,8284f38b4a96b4ec799c
+36,Mimi,happy,So what does your surprised face look like?,036_Mimi_happy.mp3,2.23,20a10a04a758198bde66
+37,Mimi,kind,"Ollie, what did you want to tell me this morning?",037_Mimi_kind.mp3,2.49,f4859dea275552983470
+38,Mimi,happy,Thank you for telling me. Happy birthday.,038_Mimi_happy.mp3,2.38,c8f8d866cac7cf7e28c7
+39,Kiki,whisper,"Not a word about the party today, okay?",039_Kiki_whisper.mp3,2.48,76ffc17a9ef96b9132f7
+40,Kiki,whisper,And the present has to be pink.,040_Kiki_whisper.mp3,2.15,7ffed4917c2d38bbaaac
+41,Kiki,whisper,"Fufu, is he here yet?",041_Kiki_whisper.mp3,2.12,d42d0e401bbb97e246c1
+42,Kiki,excited,"Mimi, perfect! Stand right here!",042_Kiki_excited.mp3,2.62,d471042a286eb6e16b30
+43,Kiki,excited,"He's coming! One, two, three!",043_Kiki_excited.mp3,2.96,160ba9b44e35d4a09e79
+44,Kiki,excited,Surprise!,044_Kiki_excited.mp3,1.19,ea72f7827cfcb3c7ca99
+45,Kiki,curious,"Mimi, why are you crying before Ollie does?",045_Kiki_curious.mp3,2.98,1148704f43f5aee396d1
+46,Kiki,excited,"What is it? I want to see, too!",046_Kiki_excited.mp3,2.13,78e4b4ce4590dc3561aa
+47,Kiki,curious,That's your normal face.,047_Kiki_curious.mp3,1.55,8511d57fada05b0f2110
+48,Fufu,whisper,I won't tell anyone. It's a surprise!,048_Fufu_whisper.mp3,2.86,0160106c0a107a657804
+49,Fufu,scared,"Oh! Mimi! Um, what are you doing here?",049_Fufu_scared.mp3,2.85,2027aa1ddac0c697a5bd
+50,Fufu,scared,"I don't know anything, either!",050_Fufu_scared.mp3,1.73,19e217f0683bffbb382f
+51,Fufu,whisper,Not yet. Only Mimi.,051_Fufu_whisper.mp3,2.11,dbf13b24fae0ecdccd44
+52,Fufu,excited,Surprise!,052_Fufu_excited.mp3,1.06,e212d3cc516c88e6432a
+53,Fufu,happy,"Happy birthday, Ollie!",053_Fufu_happy.mp3,1.51,679bbc40a4f2be19e661
+54,Fufu,happy,"Ollie, open your present!",054_Fufu_happy.mp3,1.79,cfd21a0736a88c161bb5
+55,Fufu,laugh,She really fell over!,055_Fufu_laugh.mp3,2.3,d9f0df49b3976f2ad38e
+56,Fufu,happy,"Today I learned to think of your friend. Just stop and ask, how's your day? Then you'll both be happy!",056_Fufu_happy.mp3,6.04,191969fba9f2c4c13b5f
+57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+58,Fufu,curious,You do it again and again before the big day. You...?,058_Fufu_curious.mp3,3.66,607c9f1b582cbad3d55f
+59,Fufu,neutral,Rehearse.,059_Fufu_neutral.mp3,0.82,b3bf49436775207be2cc
+60,Fufu,curious,"There's cake, and flags, and lots of friends. It's a...?",060_Fufu_curious.mp3,4.17,c0b0a705bec18f076074
+61,Fufu,neutral,Party.,061_Fufu_neutral.mp3,0.64,c51f8de585f9219ea8fc
+62,Fufu,curious,"You stop and ask, how's your day? That's how you...?",062_Fufu_curious.mp3,3.21,61aab6479747170d98c1
+63,Fufu,neutral,Think of your friend.,063_Fufu_neutral.mp3,1.05,a460c8e7953a250adecb
+64,Ollie,neutral,"Hi, Mimi.",064_Ollie_neutral.mp3,0.76,0385a17096a0e34e91df
+65,Ollie,curious,Rehearse what?,065_Ollie_curious.mp3,1.14,ba33873aa2e8ff3c3df7
+66,Ollie,curious,You can rehearse being surprised?,066_Ollie_curious.mp3,2.16,a1fe2076c30a17d0bb9b
+67,Ollie,neutral,That's pretty.,067_Ollie_neutral.mp3,0.93,d0070630e540b865d56c
+68,Ollie,scared,Why are you crying?,068_Ollie_scared.mp3,1.34,0b12e363233cbb8b7dc7
+69,Ollie,surprised,Yikes! Now I'm the one who's surprised!,069_Ollie_surprised.mp3,3.06,e3cbe9b2b360c8bcf7a0
+70,Ollie,shy,I don't know. Nobody's ever surprised me.,070_Ollie_shy.mp3,2.73,1bfd34837c8aeddfef4c
+71,Ollie,whisper,"Um, there's something I want to tell you.",071_Ollie_whisper.mp3,2.52,e7e74c2c8d9bfa620237
+72,Ollie,sad,Oh. Never mind.,072_Ollie_sad.mp3,1.78,de900d559c32834bb139
+73,Ollie,surprised,My birthday? You remembered?,073_Ollie_surprised.mp3,2.43,deb67bc3d7cdfae5fe9d
+74,Ollie,excited,A pink blanket! My favorite color!,074_Ollie_excited.mp3,3.13,0560dbe77e245fc29aa2
+75,Ollie,shy,I do. Nobody ever asked.,075_Ollie_shy.mp3,2.69,767534591452740bc9d0
+76,Ollie,curious,Is that why you were rehearsing?,076_Ollie_curious.mp3,1.62,1ab3a26a2da78b7ef3ac
+77,Ollie,laugh,But I got to see all three! It was so much fun!,077_Ollie_laugh.mp3,4.44,0a912f33144b2a100fc1
+78,Ollie,kind,That was my first present of the day.,078_Ollie_kind.mp3,2.24,3f89b880d854d8f93cbc
+79,Ollie,happy,"Number three, where you fell over, was the funniest!",079_Ollie_happy.mp3,3.58,687fe96d00e1096590a6
+80,Ollie,laugh,"Mimi, you're the funniest!",080_Ollie_laugh.mp3,2.72,58a0882daa12f58055d5
+81,Ollie,happy,Like this.,081_Ollie_happy.mp3,0.9,e0d0f6ce8dabb6847064
+82,Ollie,laugh,I'm surprised on the inside!,082_Ollie_laugh.mp3,2.8,daa67588dd77757d47be
+83,Ollie,shy,That it's my birthday today.,083_Ollie_shy.mp3,1.97,2337353a72906a9915f9

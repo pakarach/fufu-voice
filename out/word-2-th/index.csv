@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,โต๊ะกินข้าว,001_MrGeo_happy.mp3,1.07,6f6593f684df54f6b021
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของบนโต๊ะกินข้าว ครับ,002_MrGeo_happy.mp3,3.05,427e5d4c18dea83d203a
+3,Mr. Geo,ดีใจ,ตอน โต๊ะกินข้าว,003_MrGeo_happy.mp3,1.65,6deef43399a655a9fa41
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ต้องเตรียมของก่อนครับ อยู่ในตะกร้านี้เลย,005_MrGeo_happy.mp3,2.76,72462d1b90cff3d44414
+6,Mr. Geo,สงสัย,เอาไว้ดื่มน้ำ คืออะไรเอ่ย,006_MrGeo_curious.mp3,1.97,016ac42e657394f5240f
+7,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ แก้ว,007_MrGeo_happy.mp3,2.13,1331a257ffc09e4c071c
+8,Mr. Geo,ใจดี,พูดด้วยกันนะครับ แก้ว,008_MrGeo_kind.mp3,1.65,7c1feeb376079f347641
+9,Mr. Geo,ดีใจ,บ๊ายบาย แก้ว,009_MrGeo_happy.mp3,1.25,6c08829d2ed767c640b0
+10,Mr. Geo,สงสัย,เอาไว้ตักข้าว คืออะไรเอ่ย,010_MrGeo_curious.mp3,1.93,44dff7542b405ade3f9c
+11,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ ช้อน,011_MrGeo_happy.mp3,2.45,94fb9d5a2cba3ad049d8
+12,Mr. Geo,ใจดี,พูดด้วยกันนะครับ ช้อน,012_MrGeo_kind.mp3,1.97,766437082a18e528879d
+13,Mr. Geo,ดีใจ,บ๊ายบาย ช้อน,013_MrGeo_happy.mp3,1.26,0c0d6ebd78a6091b750e
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,เอาไว้ใส่ข้าว คืออะไรเอ่ย,015_MrGeo_curious.mp3,1.92,4bd7cef7de9d461d9141
+16,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ จาน,016_MrGeo_happy.mp3,2.35,bd6ec555778f2b085603
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ จาน,017_MrGeo_kind.mp3,1.87,9346b78857d1016a691c
+18,Mr. Geo,ดีใจ,บ๊ายบาย จาน,018_MrGeo_happy.mp3,1.32,c4700d24729a878632a7
+19,Mr. Geo,สงสัย,เอาไว้ต้มแกง คืออะไรเอ่ย,019_MrGeo_curious.mp3,1.83,ded7e239d0ce52947a94
+20,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ หม้อ,020_MrGeo_happy.mp3,2.51,0cd0ddbff7ab20eb473e
+21,Mr. Geo,ใจดี,พูดด้วยกันนะครับ หม้อ,021_MrGeo_kind.mp3,1.92,ce1f1cf597da2aa33b9c
+22,Mr. Geo,ดีใจ,บ๊ายบาย หม้อ,022_MrGeo_happy.mp3,1.15,a99a80042216ad38d2d9
+23,Mr. Geo,สงสัย,ช้อนอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.18,c1f02f69c79995aee052
+24,Mr. Geo,สงสัย,หม้ออยู่ไหนเอ่ย,024_MrGeo_curious.mp3,1.12,444c64402098129fb3c9
+25,Mr. Geo,สงสัย,แก้วอยู่ไหนเอ่ย,025_MrGeo_curious.mp3,1.08,375b73c2021c679431ec
+26,Mr. Geo,สงสัย,จานอยู่ไหนเอ่ย,026_MrGeo_curious.mp3,1.1,91b14571f0ceb430678b
+27,Mr. Geo,สงสัย,อันไหน เอาไว้ดื่มน้ำ,027_MrGeo_curious.mp3,1.52,b5f61a84feaf8ddd557c
+28,Mr. Geo,สงสัย,อันไหน เอาไว้ตักข้าว,028_MrGeo_curious.mp3,1.58,cbb0da1c150ae6cb2fb9
+29,Mr. Geo,ตื่นเต้น,เกมของหายครับ ดูดีๆ นะ,029_MrGeo_excited.mp3,1.93,e7427b3843cb4a58c8cd
+30,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,030_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+31,Mr. Geo,ดีใจ,ถูกต้องครับ จาน,031_MrGeo_happy.mp3,1.56,f8abbabff02e38021e4d
+32,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,032_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+33,Mr. Geo,ดีใจ,ถูกต้องครับ แก้ว,033_MrGeo_happy.mp3,1.36,603ccb23c81c95bfe501
+34,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,034_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+35,Mr. Geo,ดีใจ,ถูกต้องครับ หม้อ,035_MrGeo_happy.mp3,1.57,ac4aa816a55d236f99ca
+36,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกอย่างเลย,036_MrGeo_cheer.mp3,2.66,5e67b537e571be57dae5
+37,Mr. Geo,ดีใจ,พร้อมแล้ว กินข้าวกันครับ,037_MrGeo_happy.mp3,1.51,a8e17e4ae42b69b10b13
+38,Mr. Geo,ตกใจ,อ้าว จริงด้วยครับ บ๊ายบาย,038_MrGeo_surprised.mp3,1.99,5a7a8b6109661feb49ec
+39,Bao Bao,ตื่นเต้น,ท้องร้องแล้ว กินข้าวกันไหม,039_BaoBao_excited.mp3,2.09,11eb77feb6638d5792af
+40,Bao Bao,สงสัย,ข้างในมีอะไรนะ,040_BaoBao_curious.mp3,1.3,9db52f6c561d871560a8
+41,Bao Bao,ตื่นเต้น,แก้ว!,041_BaoBao_excited.mp3,0.83,c95b0b40b3c36cd3d8d9
+42,Bao Bao,ตื่นเต้น,ช้อน!,042_BaoBao_excited.mp3,0.82,60867101e82fdd53cc11
+43,Bao Bao,หัวเราะ,ช้อนใหญ่จัง ตักได้ทั้งหม้อเลย,043_BaoBao_laugh.mp3,3.86,c5848f18adb3a13ea28d
+44,Kiki,ตื่นเต้น,แก้ว!,044_Kiki_excited.mp3,0.71,d9a2e05309b3026010fc
+45,Kiki,หัวเราะ,อึก อึก อึก หมดแก้วเลย,045_Kiki_laugh.mp3,3.15,adbee41a57eec06c28e3
+46,Kiki,สงสัย,มาอีกแล้ว อะไรนะ,046_Kiki_curious.mp3,1.71,79019a7c3a84bf5bb6aa
+47,Kiki,ตื่นเต้น,ช้อน!,047_Kiki_excited.mp3,0.76,447bdd4517c5d5ad4078
+48,Fufu,สงสัย,สั่นใหญ่เลย อะไรเอ่ย,048_Fufu_curious.mp3,1.83,50f8b6a6ab8ffa9a5602
+49,Fufu,ตื่นเต้น,จาน!,049_Fufu_excited.mp3,0.82,7b8ad0eb2b9b696f1927
+50,Fufu,ตื่นเต้น,หม้อ!,050_Fufu_excited.mp3,0.75,0b275c646c9177cab0cb
+51,Fufu,หัวเราะ,ฝาหม้อเต้นแล้ว หอมจัง,051_Fufu_laugh.mp3,3.14,961df2ebc4999f120df5
+52,Ollie,ตื่นเต้น,จาน!,052_Ollie_excited.mp3,0.71,223c992067b9624b3171
+53,Ollie,หัวเราะ,จานกลมเหมือนพระจันทร์,053_Ollie_laugh.mp3,2.57,12ef1ba3040abc9ec917
+54,Ollie,สงสัย,มีอีกไหมนะ,054_Ollie_curious.mp3,0.89,30791444c8f47051bb2c
+55,Ollie,ตื่นเต้น,หม้อ!,055_Ollie_excited.mp3,0.76,d1eb5c5c8baf228909e2
+56,Mimi,ตื่นเต้น,อยู่นี่! ช้อน,056_Mimi_excited.mp3,1.42,e53c9cbff8a9a2437542
+57,Mimi,ตื่นเต้น,อยู่นี่! หม้อ,057_Mimi_excited.mp3,1.39,9a4e3f420ca9574645d4
+58,Mimi,ตื่นเต้น,อยู่นี่! แก้ว,058_Mimi_excited.mp3,1.28,75ef7fba1e89c86366b5
+59,Mimi,ตื่นเต้น,อยู่นี่! จาน,059_Mimi_excited.mp3,1.35,c79458cf2637447bb833
+60,Mimi,ตื่นเต้น,แก้ว!,060_Mimi_excited.mp3,0.67,fd6d575269e0df90171a
+61,Mimi,ตื่นเต้น,จานหายไป!,061_Mimi_excited.mp3,1.16,d5c537bf6ba943f9fac8
+62,Mimi,ตื่นเต้น,หม้อหายไป!,062_Mimi_excited.mp3,1.26,54250a1615afd5e5ad11
+63,Toby1x,ตื่นเต้น,อยู่นี่! ช้อน,063_Toby1x_excited.mp3,1.28,8ccfd85d1c800839f339
+64,Toby1x,ตื่นเต้น,อยู่นี่! หม้อ,064_Toby1x_excited.mp3,1.3,576cddf19fdc82885a38
+65,Toby1x,ตื่นเต้น,อยู่นี่! แก้ว,065_Toby1x_excited.mp3,1.18,8c697ccc2d576fdd1cd8
+66,Toby1x,ตื่นเต้น,อยู่นี่! จาน,066_Toby1x_excited.mp3,1.3,46cd13547ddcbebce2f0
+67,Toby1x,ตื่นเต้น,ช้อน!,067_Toby1x_excited.mp3,0.68,c22fb66e8d646569ead2
+68,Toby1x,ตื่นเต้น,แก้วหายไป!,068_Toby1x_excited.mp3,1.06,f2cd50909568c54ba435
+69,Toby1x,หัวเราะ,ครูลืมใส่ข้าวในจาน,069_Toby1x_laugh.mp3,2.19,99b0bc3aae388101b802

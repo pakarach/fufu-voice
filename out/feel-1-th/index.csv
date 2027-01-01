@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,จอหนังทำหน้า,001_MrGeo_happy.mp3,1.37,b1b260e5dfd13c3b7f70
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ความรู้สึกต่างๆ ครับ,002_MrGeo_happy.mp3,2.73,d7643c4c2626b08ac491
+3,Mr. Geo,ดีใจ,ตอน จอหนังทำหน้า,003_MrGeo_happy.mp3,1.86,acd19c09667082cd46a9
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,จอนี้ทำหน้าได้ทุกความรู้สึกครับ,005_MrGeo_happy.mp3,2.21,bc86b9de0e25c061e553
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ดูตา ดูปาก แล้วบอกว่ารู้สึกยังไง,006_MrGeo_proud.mp3,4.8,934a8a324b5b36db7cac
+7,Mr. Geo,สงสัย,ยิ้มกว้างแบบนี้ รู้สึกยังไงครับ,007_MrGeo_curious.mp3,2.21,2f04151e80acc760f59f
+8,Mr. Geo,ดีใจ,ได้เล่นกับเพื่อน ได้กอดแม่ ก็ดีใจครับ,008_MrGeo_happy.mp3,3.09,7a673b2047c77f26c0e0
+9,Mr. Geo,สงสัย,ปากคว่ำ คิ้วตก รู้สึกยังไงครับ,009_MrGeo_curious.mp3,2.65,2fc3a86f0102cf77e966
+10,Mr. Geo,ใจดี,เศร้าได้ครับ ไม่ผิดเลย บอกเพื่อน หรือบอกผู้ใหญ่นะ,010_MrGeo_kind.mp3,4.16,6684be7de31fa7aebc95
+11,Mr. Geo,ใจดี,คิ้วขมวด ปากคว่ำ แก้มร้อนๆ ครับ,011_MrGeo_kind.mp3,3.0,4d04b573ecd2935f8907
+12,Mr. Geo,สงสัย,คิ้วขมวดแบบนี้ รู้สึกยังไงครับ,012_MrGeo_curious.mp3,2.21,14fa4b2b23a43daeeac4
+13,Mr. Geo,ใจดี,โกรธได้ แต่ไม่ตี ไม่ผลัก หายใจลึกๆ ก่อนครับ,013_MrGeo_kind.mp3,4.08,06ea4ffc3508a784dd51
+14,Mr. Geo,สงสัย,ตัวสั่น ตาโต รู้สึกยังไงครับ,014_MrGeo_curious.mp3,2.66,55ab822a50f17c7076db
+15,Mr. Geo,ใจดี,กลัวแล้วทำยังไงดี จับมือผู้ใหญ่ไว้ครับ,015_MrGeo_kind.mp3,2.87,a363e8fc9f2e7c8f6440
+16,Mr. Geo,สงสัย,ตาโต ปากเป็นวงกลม รู้สึกยังไงครับ,016_MrGeo_curious.mp3,2.91,42d69fb5bcd95df96d7a
+17,Mr. Geo,ดีใจ,บางทีมีสองความรู้สึกพร้อมกันได้ครับ,017_MrGeo_happy.mp3,2.41,156e475734306d4e1452
+18,Mr. Geo,ดีใจ,พูดตามครูนะครับ,018_MrGeo_happy.mp3,1.16,42265b71204225aace06
+19,Mr. Geo,ดีใจ,ดีใจ!,019_MrGeo_happy.mp3,1.01,8a539b167d3183cdf8bf
+20,Mr. Geo,ดีใจ,เศร้า!,020_MrGeo_happy.mp3,0.92,1290702ecaeb8922725d
+21,Mr. Geo,ดีใจ,โกรธ!,021_MrGeo_happy.mp3,0.54,e383d388cf63e9ccb8e7
+22,Mr. Geo,ดีใจ,กลัว!,022_MrGeo_happy.mp3,0.72,4ce3decd719b7631dba4
+23,Mr. Geo,ดีใจ,ตกใจ!,023_MrGeo_happy.mp3,0.94,63cf2d2d12e2a5b2a33f
+24,Mr. Geo,ดีใจ,ตาคนดูแล้ว ดูหน้าบนจอ แล้วบอกให้หน่อย,024_MrGeo_happy.mp3,3.32,c5dccaa3c327f6a96403
+25,Mr. Geo,สงสัย,หน้านี้รู้สึกยังไงครับ,025_MrGeo_curious.mp3,1.34,f1e0b807b4370926a6fa
+26,Mr. Geo,สงสัย,แล้วหน้านี้ล่ะครับ,026_MrGeo_curious.mp3,1.03,4a3ab40e6b76d4caae59
+27,Mr. Geo,สงสัย,หน้านี้ล่ะครับ,027_MrGeo_curious.mp3,0.93,6616c10d7b97f026a4e5
+28,Mr. Geo,สงสัย,หน้าสุดท้าย ตัวสั่นเลย,028_MrGeo_curious.mp3,1.95,6d8cb2adbb6d090864d0
+29,Mr. Geo,ภูมิใจ,อ่านใจเก่งกันทุกคนเลยครับ,029_MrGeo_proud.mp3,1.77,d66e4f6b2bae8b094bf8
+30,Mr. Geo,ดีใจ,จำไว้นะครับ ทุกความรู้สึกมีชื่อ บอกออกมาได้เสมอ,030_MrGeo_happy.mp3,4.01,fc06fd6d61e29be07a11
+31,Mr. Geo,ดีใจ,ครูตื่นเต้น จะได้ดูหนังแล้ว,031_MrGeo_happy.mp3,2.26,815debc560d9f68d63f3
+32,Mr. Geo,เขิน,งั้นครูนั่งหลังสุดเอง,032_MrGeo_shy.mp3,1.72,9fca5f2d219e530ecc70
+33,Fufu,ตกใจ,จอหนังมีหน้าด้วย มองฟูๆ อยู่เลย,033_Fufu_surprised.mp3,2.56,d571655e058e0840df71
+34,Fufu,ตื่นเต้น,ดีใจ!,034_Fufu_excited.mp3,1.0,eb625038303b403f677d
+35,Fufu,สงสัย,เปลี่ยนหน้าแล้ว ปากคว่ำ คิ้วตก,035_Fufu_curious.mp3,2.51,a44ea194315de5616117
+36,Fufu,เศร้า,ของเล่นพัง ฟูๆ ก็เศร้าเหมือนกัน,036_Fufu_sad.mp3,3.1,62e6617867c1f640b5c0
+37,Fufu,ตื่นเต้น,ดีใจ!,037_Fufu_excited.mp3,1.0,eb625038303b403f677d
+38,Fufu,ตื่นเต้น,กลัว!,038_Fufu_excited.mp3,0.71,4eab5ff3c3939e9290af
+39,Kiki,ดีใจ,ตายิ้ม ปากยิ้มกว้าง,039_Kiki_happy.mp3,2.02,46ae4dc7d3bdcc221214
+40,Kiki,ตื่นเต้น,ดีใจแล้วอยากกระโดด,040_Kiki_excited.mp3,1.63,26e00d5e2418bbbea3aa
+41,Kiki,ตื่นเต้น,เศร้า!,041_Kiki_excited.mp3,0.9,9c12da8dccb7c8eee0b9
+42,Kiki,ใจดี,กิกิกอดก้อนเศร้าดีกว่า,042_Kiki_kind.mp3,1.94,d350d14a68ba575a9581
+43,Kiki,ตื่นเต้น,เศร้า!,043_Kiki_excited.mp3,0.9,9c12da8dccb7c8eee0b9
+44,Kiki,ตื่นเต้น,โกรธ!,044_Kiki_excited.mp3,0.57,6f0c49910ba0ffc4b665
+45,Toby1x,สงสัย,คราวนี้หน้าแดงเลย,045_Toby1x_curious.mp3,1.39,f6d3799136784f51b47d
+46,Toby1x,ตื่นเต้น,โทบี้รู้ มันเผ็ด!,046_Toby1x_excited.mp3,1.35,cbc0fc2508f7595a9865
+47,Toby1x,ตื่นเต้น,โกรธ!,047_Toby1x_excited.mp3,0.5,cd5aef181ec05d7dc47b
+48,Toby1x,ดีใจ,หายใจเข้า หายใจออก,048_Toby1x_happy.mp3,1.99,45a1b3f8c919db17aef2
+49,Toby1x,กลัว,ฟ้าร้องดังๆ โทบี้ก็กลัว,049_Toby1x_scared.mp3,2.29,853e952ffa694608d223
+50,Mimi,หัวเราะ,ไม่ใช่เผ็ดนะ ดูคิ้วสิ,050_Mimi_laugh.mp3,2.8,e2753d2c165882e4d2f8
+51,Mimi,ดีใจ,เพื่อนแย่งของ มีมี่ก็โกรธค่ะ,051_Mimi_happy.mp3,2.55,4fcab3f15cbef9526f3a
+52,Mimi,สงสัย,เอ๊ะ ตัวสั่นแล้ว ตาโตเลย,052_Mimi_curious.mp3,2.41,9fdbc3c7dafb8978bcc8
+53,Mimi,ตื่นเต้น,กลัวค่ะ!,053_Mimi_excited.mp3,0.86,e3cd0c8c1e58bbc4d6b4
+54,Mimi,สงสัย,แล้วครูจีโอ้รู้สึกยังไงคะ,054_Mimi_curious.mp3,1.83,c4840e0e184569035d87
+55,Ollie,สงสัย,หน้าต่อไป ปากเป็นวงกลม,055_Ollie_curious.mp3,2.19,10ff72cc7252f73af85f
+56,Ollie,ตกใจ,จ๊ะเอ๋! ตกใจไหม,056_Ollie_surprised.mp3,1.63,22524b7af1c49df41f74
+57,Ollie,ดีใจ,มาทำหน้าแข่งกัน ดีใจ เศร้า โกรธ,057_Ollie_happy.mp3,3.67,f367e80ff2b3b722ca72
+58,Ollie,หัวเราะ,แต่คนข้างหลังมองไม่เห็นจอครับ คอครูบัง,058_Ollie_laugh.mp3,3.89,f117798b42fdce04fbfb
+59,Bao Bao,ตื่นเต้น,ตกใจ!,059_BaoBao_excited.mp3,0.9,fbbefaec5232090047bd
+60,Bao Bao,หัวเราะ,ตกใจนิดเดียว แล้วก็ขำเลย,060_BaoBao_laugh.mp3,3.25,ec7103bc1690ea2b5451
+61,Bao Bao,สงสัย,แบบขึ้นสไลเดอร์สูงๆ ทั้งกลัว ทั้งสนุก,061_BaoBao_curious.mp3,3.81,1f22c4be6635cd8a9054
+62,Bao Bao,หัวเราะ,หน้าออลลี่ตอนโกรธ ตลกมาก,062_BaoBao_laugh.mp3,3.45,2505eace4ee1722c4630

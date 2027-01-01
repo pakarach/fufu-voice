@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ตู้เสื้อผ้ารู้ใจ,001_MrGeo_happy.mp3,1.59,9c8cf3aa9f7b8eae8eed
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เลือกเสื้อผ้าให้เข้ากับอากาศครับ,002_MrGeo_happy.mp3,3.65,b97abc40e1f669f4a5dd
+3,Mr. Geo,ดีใจ,ตอน ตู้เสื้อผ้ารู้ใจ,003_MrGeo_happy.mp3,1.98,d1207c7de7daf4c707aa
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ถามตู้เสื้อผ้ารู้ใจครับ แต่ต้องดูอากาศก่อน,005_MrGeo_happy.mp3,3.1,daf5a107a1291ca0c0a3
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! มองฟ้าก่อน แล้วค่อยแต่งตัว,006_MrGeo_proud.mp3,4.02,da7084230b72d3cd5242
+7,Mr. Geo,สงสัย,ฝนตก ใส่อะไรไม่ให้ตัวเปียกครับ,007_MrGeo_curious.mp3,2.21,629cceea7bec7c3b0205
+8,Mr. Geo,สงสัย,แล้วใส่อะไรที่เท้าครับ,008_MrGeo_curious.mp3,1.42,43e11d729254976dca07
+9,Mr. Geo,สงสัย,แล้วกางอะไรบนหัวครับ,009_MrGeo_curious.mp3,1.4,edfccbd5ade9708f15ad
+10,Mr. Geo,ใจดี,แดดร้อนๆ ต้องใส่บางๆ แล้วบังแดดครับ,010_MrGeo_kind.mp3,2.69,dab1aedf47b861e604b8
+11,Mr. Geo,สงสัย,แดดออก ใส่อะไรบนหัวดีครับ,011_MrGeo_curious.mp3,1.94,a149334d2e656cacb72c
+12,Mr. Geo,สงสัย,แสงจ้ามาก ใส่อะไรที่ตาครับ,012_MrGeo_curious.mp3,2.51,8acfe442d82e927a3006
+13,Mr. Geo,ดีใจ,อย่าลืมทาครีมกันแดด แล้วก็ดื่มน้ำครับ,013_MrGeo_happy.mp3,2.27,49ca4d85dbb6ed7bc9da
+14,Mr. Geo,สงสัย,คอเย็น พันอะไรดีครับ,014_MrGeo_curious.mp3,1.52,9afa2ca25034d27e4669
+15,Mr. Geo,สงสัย,มือเย็น ใส่อะไรดีครับ,015_MrGeo_curious.mp3,1.76,e10f64db33fc52540f58
+16,Mr. Geo,สงสัย,หัวเย็น ใส่อะไรดีครับ,016_MrGeo_curious.mp3,1.51,51134f42cabfe1c039ce
+17,Mr. Geo,ดีใจ,ใส่เสื้อหลายชั้น ช่วยเก็บความอุ่นไว้ครับ,017_MrGeo_happy.mp3,2.51,accdfadc7e929b571139
+18,Mr. Geo,ดีใจ,พูดตามครูนะครับ,018_MrGeo_happy.mp3,1.16,42265b71204225aace06
+19,Mr. Geo,ดีใจ,เสื้อกันฝน!,019_MrGeo_happy.mp3,1.04,d2d7ceb9223c4e55cb5d
+20,Mr. Geo,ดีใจ,ร่ม!,020_MrGeo_happy.mp3,0.7,c9eae0c19855c8790935
+21,Mr. Geo,ดีใจ,รองเท้าบูต!,021_MrGeo_happy.mp3,1.14,62f0f68a79f807334e0d
+22,Mr. Geo,ดีใจ,หมวกกันแดด!,022_MrGeo_happy.mp3,0.98,08fd0526c564d01e2a99
+23,Mr. Geo,ดีใจ,ผ้าพันคอ!,023_MrGeo_happy.mp3,1.13,3c24ad11c52aabdb1dea
+24,Mr. Geo,ดีใจ,ถุงมือ!,024_MrGeo_happy.mp3,1.0,133f55ac5852aed7252e
+25,Mr. Geo,ดีใจ,ตาคนดูแล้ว ช่วยเลือกให้หน่อยครับ,025_MrGeo_happy.mp3,1.94,3e6d5ac6cad548b7d280
+26,Mr. Geo,สงสัย,ฝนตก ใช้อะไรดีครับ,026_MrGeo_curious.mp3,1.58,4e494d335fc2ea65d9b4
+27,Mr. Geo,สงสัย,แดดจ้า ใส่อะไรดีครับ,027_MrGeo_curious.mp3,1.86,58637d6f3c1c3cc6bcb2
+28,Mr. Geo,สงสัย,หิมะตก ใส่อะไรที่มือครับ,028_MrGeo_curious.mp3,1.92,45c149f7e4719040fae5
+29,Mr. Geo,สงสัย,มีแอ่งน้ำเต็มเลย ใส่อะไรที่เท้าครับ,029_MrGeo_curious.mp3,2.77,c73a67edb56733d8b225
+30,Mr. Geo,ภูมิใจ,แต่งตัวเก่งมากครับ พร้อมทุกอากาศเลย,030_MrGeo_proud.mp3,2.77,e93212f035edbcc76842
+31,Mr. Geo,ดีใจ,จำไว้นะครับ มองฟ้าก่อน แล้วเลือกเสื้อผ้าให้ตรงกับอากาศ,031_MrGeo_happy.mp3,4.28,77aff192de150e5399db
+32,Mr. Geo,ภูมิใจ,เจ็ดผืนครับ คอครูยาว ผืนเดียวไม่พอ,032_MrGeo_proud.mp3,3.45,3bcd63d1c5a4ed6071f2
+33,Toby1x,ตื่นเต้น,จะออกไปเล่นข้างนอกแล้ว,033_Toby1x_excited.mp3,1.3,52c9c7fc8990e7ca97f5
+34,Toby1x,ตกใจ,นอกหน้าต่างมีเมฆสีเทา ฝนตกแล้ว,034_Toby1x_surprised.mp3,2.64,7a5fb0abd32908646265
+35,Toby1x,ดีใจ,น้ำกลิ้งลงมาเลย ไม่เปียก,035_Toby1x_happy.mp3,1.79,4599ed0f5cd71a251632
+36,Toby1x,ตื่นเต้น,รองเท้าบูต!,036_Toby1x_excited.mp3,0.94,d84a17c5915eef254ed2
+37,Toby1x,ดีใจ,ครบชุดหน้าฝนแล้ว,037_Toby1x_happy.mp3,1.37,f08eed9b05fee4eb1e76
+38,Toby1x,ตื่นเต้น,หมวกกันแดด!,038_Toby1x_excited.mp3,0.96,18adfbd4e71a83e292b7
+39,Toby1x,ตื่นเต้น,รองเท้าบูต!,039_Toby1x_excited.mp3,0.94,d84a17c5915eef254ed2
+40,Mimi,สงสัย,ใส่อะไรดีคะ,040_Mimi_curious.mp3,1.05,7b023e4ac7ae1ff71a41
+41,Mimi,ตื่นเต้น,เสื้อกันฝนค่ะ!,041_Mimi_excited.mp3,1.23,eb35eeae3878db50543f
+42,Mimi,หัวเราะ,กระโดดเหยียบน้ำ แผละ แผละ,042_Mimi_laugh.mp3,2.58,6fd7686a00c56626a40b
+43,Mimi,ตื่นเต้น,ร่มค่ะ!,043_Mimi_excited.mp3,0.79,6995dacd286cc5f77225
+44,Mimi,ตื่นเต้น,ร่มค่ะ!,044_Mimi_excited.mp3,0.79,6995dacd286cc5f77225
+45,Mimi,ตื่นเต้น,ถุงมือค่ะ!,045_Mimi_excited.mp3,0.94,f0831d4b8cb5074dc476
+46,Ollie,ดีใจ,ฝนหยุดแล้ว แดดจ้าเลย,046_Ollie_happy.mp3,2.36,679059eb3b3771661462
+47,Ollie,หัวเราะ,ร้อนตายเลยฟูฟู,047_Ollie_laugh.mp3,2.5,472e0f0402c0b5109d01
+48,Ollie,ดีใจ,ปีกกว้างๆ บังหน้าได้ด้วย,048_Ollie_happy.mp3,1.98,87e3ef437269e2f6d50a
+49,Ollie,ตื่นเต้น,แว่นกันแดด!,049_Ollie_excited.mp3,1.04,adc1d0e7bd06685ad68c
+50,Fufu,ตื่นเต้น,ฟูๆ จะใส่ผ้าพันคอสามผืน!,050_Fufu_excited.mp3,2.4,5446bb04ac6e77cf2955
+51,Fufu,ตื่นเต้น,หมวกกันแดด!,051_Fufu_excited.mp3,0.98,266aae8a0d785a3a4318
+52,Fufu,ภูมิใจ,เท่ไหม ฟูๆ ใส่แล้วหล่อเลย,052_Fufu_proud.mp3,2.76,1f7a328f64d32c93459b
+53,Fufu,สงสัย,แล้วครูจีโอ้พันผ้าพันคอกี่ผืน,053_Fufu_curious.mp3,2.41,e298a9d3a8b4a576d729
+54,Fufu,หัวเราะ,ต้องซื้อตู้ใหม่ไว้ใส่แต่ผ้าพันคอครู,054_Fufu_laugh.mp3,3.34,d58a3ed6fa07f58a1415
+55,Kiki,ตกใจ,อุ๊ย หนาวจัง มีหิมะด้วย,055_Kiki_surprised.mp3,2.56,e1ae32fbcf88dc5eceeb
+56,Kiki,ตื่นเต้น,ผ้าพันคอ!,056_Kiki_excited.mp3,1.21,043f7c98a6f2b528f520
+57,Kiki,ดีใจ,นิ้วทุกนิ้วอยู่ด้วยกัน อุ่นเลย,057_Kiki_happy.mp3,2.58,4f7d40443f04033c6baa
+58,Kiki,หัวเราะ,กลมเหมือนตุ๊กตาหิมะเลย,058_Kiki_laugh.mp3,2.77,25aeeaa0ed15e38a5e0e
+59,Kiki,หัวเราะ,ตู้เสื้อผ้าหมดเลย เหลือแต่ไม้แขวน,059_Kiki_laugh.mp3,3.34,a61083d0396c742f1760
+60,Bao Bao,กลัว,คอเย็น มือเย็น หัวเย็นไปหมด,060_BaoBao_scared.mp3,3.44,ea2239be187d8ce6c356
+61,Bao Bao,ตื่นเต้น,ถุงมือ!,061_BaoBao_excited.mp3,1.06,59833843a9f2565128c4
+62,Bao Bao,ตื่นเต้น,หมวกไหมพรม!,062_BaoBao_excited.mp3,1.3,cfb35ddb8efd7cc3999f

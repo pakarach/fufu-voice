@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The What Comes First Steps,001_MrGeo_happy.mp3,1.94,8ffdbe39634d484c083d
+2,Mr. Geo,happy,"Today, we're learning what comes first, next, and last.",002_MrGeo_happy.mp3,3.85,2b6a8772fa5a3c8784c7
+3,Mr. Geo,happy,It's called The What Comes First Steps.,003_MrGeo_happy.mp3,2.48,a3f920c32c08bc2bbda7
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"These steps go in order. One is first, two is next, three is last.",005_MrGeo_happy.mp3,5.33,0205322cb67c91eb3df0
+6,Mr. Geo,proud,"Mr. Geo's rule! Ask, what happens first? Then what happens next?",006_MrGeo_proud.mp3,5.81,905fc55e21a1e2ea03f2
+7,Mr. Geo,curious,What comes first?,007_MrGeo_curious.mp3,1.12,f4354274cba9136fe861
+8,Mr. Geo,curious,What comes out?,008_MrGeo_curious.mp3,0.91,7f5d7795a8c1ffa8a309
+9,Mr. Geo,curious,The chick grows up. What does it become?,009_MrGeo_curious.mp3,2.6,a654709825a9b74b3992
+10,Mr. Geo,curious,"To grow a flower, what do we start with?",010_MrGeo_curious.mp3,2.45,15e8dde2d56f5219b40b
+11,Mr. Geo,curious,And what do we get last?,011_MrGeo_curious.mp3,1.4,7af41b0cc54d268d6621
+12,Mr. Geo,curious,What goes on first?,012_MrGeo_curious.mp3,1.22,cbba8bef8d0618888f15
+13,Mr. Geo,happy,"The things we do every day have an order, too.",013_MrGeo_happy.mp3,2.85,9a478ab30a96cbbbb231
+14,Mr. Geo,curious,"What's first? Put on toothpaste, or rinse?",014_MrGeo_curious.mp3,2.91,c8f702ea9c9b6d8e9f0b
+15,Mr. Geo,curious,"Which comes first? A frog, or a tadpole?",015_MrGeo_curious.mp3,3.16,cc514275e0d2ccfe01f0
+16,Mr. Geo,curious,"In the morning, what's first? Wake up, or eat breakfast?",016_MrGeo_curious.mp3,3.7,a1836da4d0fdf9563aa7
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Egg!,018_MrGeo_happy.mp3,0.69,fd7cd7b312cc7f509347
+19,Mr. Geo,happy,Chick!,019_MrGeo_happy.mp3,0.65,91dff5193733f3b8522b
+20,Mr. Geo,happy,Hen!,020_MrGeo_happy.mp3,0.68,3a97b5402b8c3bf9cafe
+21,Mr. Geo,happy,Seed!,021_MrGeo_happy.mp3,0.87,378e572c1423af8d5fdc
+22,Mr. Geo,happy,Sprout!,022_MrGeo_happy.mp3,0.96,58ffb70109f791b8cca0
+23,Mr. Geo,happy,Flower!,023_MrGeo_happy.mp3,0.96,3e3c72a7e6cb20c6593c
+24,Mr. Geo,happy,Your turn! What comes first?,024_MrGeo_happy.mp3,1.98,64fc4d69d00d9372cffb
+25,Mr. Geo,curious,"The egg, or the chick?",025_MrGeo_curious.mp3,1.57,f261190dd9e6b7187d93
+26,Mr. Geo,curious,"The flower, or the seed?",026_MrGeo_curious.mp3,1.71,4e40e12d7c7a8f8264d5
+27,Mr. Geo,curious,"The socks, or the shoes?",027_MrGeo_curious.mp3,1.73,ec022c43a392272977ec
+28,Mr. Geo,curious,"Ice, out in the sun. What is it at last?",028_MrGeo_curious.mp3,3.17,73f394097490ab836821
+29,Mr. Geo,proud,You're great at putting things in order!,029_MrGeo_proud.mp3,1.99,09a24c9471665a854b99
+30,Mr. Geo,happy,"Remember! What's first, what's next, and what's last.",030_MrGeo_happy.mp3,4.15,7ae6fcee494b94238286
+31,Mr. Geo,happy,"First, I was small. Next, my neck got long. Last, I grew a mustache!",031_MrGeo_happy.mp3,6.22,b2d73e5b0c676323bc59
+32,Mr. Geo,laugh,The glasses came first!,032_MrGeo_laugh.mp3,2.62,f7100f3629f9e0183338
+33,Ollie,surprised,"A big frog, with three steps!",033_Ollie_surprised.mp3,2.93,939a7862d521453f829d
+34,Ollie,excited,The egg!,034_Ollie_excited.mp3,0.94,5df2e136c4544b6cbd70
+35,Ollie,excited,A hen!,035_Ollie_excited.mp3,0.94,acac3b97277000afe21b
+36,Ollie,happy,"First, the egg. Next, the chick. Last, the hen!",036_Ollie_happy.mp3,4.71,a45c8c0dbe97678ccbdc
+37,Ollie,excited,The seed!,037_Ollie_excited.mp3,1.05,b2f7913054be81b9d45e
+38,Ollie,excited,Water!,038_Ollie_excited.mp3,0.89,ffad3b2ee68349ad5745
+39,Fufu,happy,"We have an egg, a chick, and a hen.",039_Fufu_happy.mp3,2.73,99d3eea82133fafff903
+40,Fufu,curious,Then the egg cracks!,040_Fufu_curious.mp3,1.49,37b966e7df5c3ae7317e
+41,Fufu,excited,A chick!,041_Fufu_excited.mp3,0.85,52b29a6e27a69aac2de4
+42,Fufu,excited,The egg!,042_Fufu_excited.mp3,0.89,67d7848a99b691a23c54
+43,Fufu,excited,The socks!,043_Fufu_excited.mp3,1.08,51d533bfa655b90708de
+44,Kiki,happy,"Now, a flower!",044_Kiki_happy.mp3,1.58,36d0f7841a43698f2fce
+45,Kiki,happy,Then little leaves pop up!,045_Kiki_happy.mp3,1.86,fad357349363ee65dc3a
+46,Kiki,excited,A flower!,046_Kiki_excited.mp3,1.16,2ce988ac587507859956
+47,Kiki,laugh,Socks over shoes? That's so silly!,047_Kiki_laugh.mp3,3.53,2cd8dd837ca3c69c26c4
+48,Kiki,laugh,And the glasses? Which step was that?,048_Kiki_laugh.mp3,3.01,bdabc2b9f1ba4dddb7bb
+49,Toby1x,excited,A seed!,049_Toby1x_excited.mp3,0.91,8dce5511799aa9ed8836
+50,Toby1x,excited,"Toby puts on his shoes first, then his socks!",050_Toby1x_excited.mp3,2.77,18953b7a352a5686616e
+51,Toby1x,excited,Socks first!,051_Toby1x_excited.mp3,1.12,d66bd4eaf190891cab96
+52,Toby1x,curious,What was Mr. Geo like as a baby?,052_Toby1x_curious.mp3,1.94,e39cabcb766a59b96fce
+53,Mimi,happy,Mimi brushes her teeth before bed.,053_Mimi_happy.mp3,2.12,2b8ce2dbdd14f37320e6
+54,Mimi,happy,"Then brush, brush! And last, rinse!",054_Mimi_happy.mp3,3.05,4d76155b698b5e80cfec
+55,Mimi,excited,The tadpole!,055_Mimi_excited.mp3,1.19,fea6d76af6023d23ef36
+56,Mimi,laugh,The big frog is smiling! It was a tadpole once!,056_Mimi_laugh.mp3,4.18,0adca6c4281ed13b1279
+57,Bao Bao,excited,Put on toothpaste!,057_BaoBao_excited.mp3,1.44,b9f45cb677e99b821ea2
+58,Bao Bao,curious,What about a tadpole?,058_BaoBao_curious.mp3,1.49,7c3796178e0fac6ddb80
+59,Bao Bao,happy,"Then it grows legs, and becomes a frog!",059_BaoBao_happy.mp3,2.93,baf4a955a77c37b39963
+60,Bao Bao,excited,Wake up!,060_BaoBao_excited.mp3,0.94,c9c3299e3dd589412edd

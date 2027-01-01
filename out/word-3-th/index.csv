@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,แต่งตัวไปเที่ยว,001_MrGeo_happy.mp3,1.22,1a43f3041716bb51ed97
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของที่ใส่ไปเที่ยว ครับ,002_MrGeo_happy.mp3,3.02,f5663ef194bb87e16ce7
+3,Mr. Geo,ดีใจ,ตอน แต่งตัวไปเที่ยว,003_MrGeo_happy.mp3,1.73,0a7a8f21e040b7caa13b
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ไม่ต้องรีบครับ หีบนี้มีครบทุกอย่าง,005_MrGeo_happy.mp3,2.91,4ac07b2130c62367e803
+6,Mr. Geo,สงสัย,เอาไว้ใส่บนหัว คืออะไรเอ่ย,006_MrGeo_curious.mp3,2.06,86fe7a95b5424b330006
+7,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ หมวก,007_MrGeo_happy.mp3,2.2,e8c943ae64f5bb08eba2
+8,Mr. Geo,ใจดี,พูดด้วยกันนะครับ หมวก,008_MrGeo_kind.mp3,1.95,e0a75f19b505f91c402f
+9,Mr. Geo,ดีใจ,บ๊ายบาย หมวก,009_MrGeo_happy.mp3,1.22,9e43a352486974e7bbcf
+10,Mr. Geo,สงสัย,นุ่มๆ ใส่ที่เท้า คืออะไรเอ่ย,010_MrGeo_curious.mp3,2.33,b76019ac768a8459868c
+11,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ ถุงเท้า,011_MrGeo_happy.mp3,2.57,1e71a8be25da1e082642
+12,Mr. Geo,ใจดี,พูดด้วยกันนะครับ ถุงเท้า,012_MrGeo_kind.mp3,2.14,0aeeb759d79ad75b3a8a
+13,Mr. Geo,ดีใจ,บ๊ายบาย ถุงเท้า,013_MrGeo_happy.mp3,1.34,a4a84315449e5bb905e1
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ใส่แล้วออกไปเดิน คืออะไรเอ่ย,015_MrGeo_curious.mp3,2.13,c723cbf31955ad877d27
+16,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ รองเท้า,016_MrGeo_happy.mp3,2.27,4c6bf5f4a4a219b8180c
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ รองเท้า,017_MrGeo_kind.mp3,2.12,05ac60cfbe140ee5a1d3
+18,Mr. Geo,ดีใจ,บ๊ายบาย รองเท้า,018_MrGeo_happy.mp3,1.19,8c6140eef6596d5213d3
+19,Mr. Geo,สงสัย,เอาไว้กางตอนฝนตก คืออะไรเอ่ย,019_MrGeo_curious.mp3,2.24,90ddd3d35ea84e9d6d18
+20,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ ร่ม,020_MrGeo_happy.mp3,2.17,f7094013338b61bfdb48
+21,Mr. Geo,ใจดี,พูดด้วยกันนะครับ ร่ม,021_MrGeo_kind.mp3,1.86,d08a4ca53c74129d97f8
+22,Mr. Geo,ดีใจ,บ๊ายบาย ร่ม,022_MrGeo_happy.mp3,1.21,7ca169e629acc96722cd
+23,Mr. Geo,สงสัย,ถุงเท้าอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.27,c93085913bc698e8de82
+24,Mr. Geo,สงสัย,ร่มอยู่ไหนเอ่ย,024_MrGeo_curious.mp3,1.15,6e4691113ff6e1dd7e71
+25,Mr. Geo,สงสัย,หมวกอยู่ไหนเอ่ย,025_MrGeo_curious.mp3,1.12,d279674d3677a28fe3e5
+26,Mr. Geo,สงสัย,รองเท้าอยู่ไหนเอ่ย,026_MrGeo_curious.mp3,1.29,c432dc96413f96359ae3
+27,Mr. Geo,สงสัย,อันไหน เอาไว้ใส่บนหัว,027_MrGeo_curious.mp3,1.68,d9a40be5b63ceb5c2f57
+28,Mr. Geo,สงสัย,อันไหน นุ่มๆ ใส่ที่เท้า,028_MrGeo_curious.mp3,1.85,c9e72094c39ecc8e7ad9
+29,Mr. Geo,ตื่นเต้น,เกมของหายครับ ดูดีๆ นะ,029_MrGeo_excited.mp3,1.93,e7427b3843cb4a58c8cd
+30,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,030_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+31,Mr. Geo,ดีใจ,ถูกต้องครับ รองเท้า,031_MrGeo_happy.mp3,1.7,e811e3ee2cc71c1b02bd
+32,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,032_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+33,Mr. Geo,ดีใจ,ถูกต้องครับ หมวก,033_MrGeo_happy.mp3,1.48,26977e9c536d3bf73e31
+34,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,034_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+35,Mr. Geo,ดีใจ,ถูกต้องครับ ร่ม,035_MrGeo_happy.mp3,1.58,62d381ee6c9d02876c63
+36,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกอย่างเลย,036_MrGeo_cheer.mp3,2.66,5e67b537e571be57dae5
+37,Mr. Geo,ภูมิใจ,ครูใส่ผ้าพันคอยาวสิบเมตรครับ,037_MrGeo_proud.mp3,2.4,275f714e02ce19d4bd8e
+38,Mr. Geo,หัวเราะ,รอครูด้วยครับ บ๊ายบาย,038_MrGeo_laugh.mp3,2.71,d9ad5645b0e985817e8e
+39,Mimi,ตื่นเต้น,รถโรงเรียนจะมาแล้ว ยังไม่แต่งตัวเลย,039_Mimi_excited.mp3,2.76,8d3c54334ba8c337be6f
+40,Mimi,สงสัย,ข้างในมีอะไรนะ,040_Mimi_curious.mp3,1.12,f5c9dc9806e932d32caa
+41,Mimi,ตื่นเต้น,หมวก!,041_Mimi_excited.mp3,0.55,4bb4f531a146c0f6fd47
+42,Mimi,ตื่นเต้น,ถุงเท้า!,042_Mimi_excited.mp3,0.96,74fcaf6e882b3ed7a7d6
+43,Mimi,หัวเราะ,มีข้างเดียว อีกข้างหายไปไหน,043_Mimi_laugh.mp3,3.07,934498220ab00627633e
+44,Ollie,ตื่นเต้น,หมวก!,044_Ollie_excited.mp3,0.69,a1a98b32d7fdf8797999
+45,Ollie,หัวเราะ,หมวกนักมายากลหรือเปล่านะ,045_Ollie_laugh.mp3,2.85,ff82efd808902b23892a
+46,Ollie,สงสัย,มาอีกแล้ว อะไรนะ,046_Ollie_curious.mp3,1.73,6c44f65a11d10f039b69
+47,Ollie,ตื่นเต้น,ถุงเท้า!,047_Ollie_excited.mp3,0.97,06fc6843dcbf9fb9a1e1
+48,Toby1x,สงสัย,สั่นใหญ่เลย อะไรเอ่ย,048_Toby1x_curious.mp3,1.76,ff9b0f6fe0dcaefa2e3f
+49,Toby1x,ตื่นเต้น,รองเท้า!,049_Toby1x_excited.mp3,0.82,5f69b93c4ebb5422ad02
+50,Toby1x,ตื่นเต้น,ร่ม!,050_Toby1x_excited.mp3,0.6,b32e02a670b8e0e1eeee
+51,Toby1x,หัวเราะ,ฝนตกก็ไม่เปียกแล้ว,051_Toby1x_laugh.mp3,2.08,9ead30b735eb4550452e
+52,Bao Bao,ตื่นเต้น,รองเท้า!,052_BaoBao_excited.mp3,1.01,ec4bc3f70cc2d68bca7b
+53,Bao Bao,หัวเราะ,รองเท้าเดินเองได้ด้วย,053_BaoBao_laugh.mp3,2.71,9a3e9e6eaa7d2dc7e18c
+54,Bao Bao,สงสัย,มีอีกไหมนะ,054_BaoBao_curious.mp3,1.08,67d44acfc9b2f1a480eb
+55,Bao Bao,ตื่นเต้น,ร่ม!,055_BaoBao_excited.mp3,0.79,a17f2efcc4ba940c9811
+56,Kiki,ตื่นเต้น,อยู่นี่! ถุงเท้า,056_Kiki_excited.mp3,1.63,3d09c84add49e16818bc
+57,Kiki,ตื่นเต้น,อยู่นี่! ร่ม,057_Kiki_excited.mp3,1.48,f7cf3d94ff1b66b32bad
+58,Kiki,ตื่นเต้น,อยู่นี่! หมวก,058_Kiki_excited.mp3,1.4,f8df2b401e574c7cb219
+59,Kiki,ตื่นเต้น,อยู่นี่! รองเท้า,059_Kiki_excited.mp3,1.63,bcc3facf210b2924c952
+60,Kiki,ตื่นเต้น,หมวก!,060_Kiki_excited.mp3,0.6,6547370f8f65e244ca81
+61,Kiki,ตื่นเต้น,รองเท้าหายไป!,061_Kiki_excited.mp3,1.48,bc7a63814b0554727666
+62,Kiki,ตื่นเต้น,ร่มหายไป!,062_Kiki_excited.mp3,1.25,5957cf6b4843e9a12316
+63,Fufu,ตื่นเต้น,อยู่นี่! ถุงเท้า,063_Fufu_excited.mp3,1.55,abae5e0770b26bbc574a
+64,Fufu,ตื่นเต้น,อยู่นี่! ร่ม,064_Fufu_excited.mp3,1.33,22ce2bef2273d3a75a8b
+65,Fufu,ตื่นเต้น,อยู่นี่! หมวก,065_Fufu_excited.mp3,1.27,e33d27f636e893880e65
+66,Fufu,ตื่นเต้น,อยู่นี่! รองเท้า,066_Fufu_excited.mp3,1.52,de018f23e873b1c5adc6
+67,Fufu,ตื่นเต้น,ถุงเท้า!,067_Fufu_excited.mp3,0.91,55692d48ce31d9d87715
+68,Fufu,ตื่นเต้น,หมวกหายไป!,068_Fufu_excited.mp3,1.23,babf71bcf2c98a49ef4a
+69,Fufu,หัวเราะ,กว่าจะพันเสร็จ รถไปแล้ว,069_Fufu_laugh.mp3,2.63,fabe37a8a93c9f657ca2

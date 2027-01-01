@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Time to Eat,001_MrGeo_happy.mp3,0.97,4c5c7c787926e3d6086c
+2,Mr. Geo,happy,"Today, we're learning things we use to eat.",002_MrGeo_happy.mp3,2.45,e49aeeaeaa5e281752a7
+3,Mr. Geo,happy,It's called Time to Eat.,003_MrGeo_happy.mp3,1.64,973cf6b8f39d0a71880b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's get ready first. Look in the basket!,005_MrGeo_happy.mp3,2.41,4c39f6f72896e9f8e17d
+6,Mr. Geo,curious,We drink from it. What is it?,006_MrGeo_curious.mp3,2.08,966c7142a15a79803d3d
+7,Mr. Geo,happy,Yes! This is a cup.,007_MrGeo_happy.mp3,2.23,d290b7a9f88f886c9314
+8,Mr. Geo,kind,Say it with me! Cup!,008_MrGeo_kind.mp3,1.88,14f152520f16e14c3586
+9,Mr. Geo,happy,"Bye-bye, cup!",009_MrGeo_happy.mp3,0.96,aae723c8c0e64313c7ae
+10,Mr. Geo,curious,We eat with it. What is it?,010_MrGeo_curious.mp3,2.12,b22cdccf9c0d100c24f7
+11,Mr. Geo,happy,Yes! This is a spoon.,011_MrGeo_happy.mp3,2.5,4feae0a1036151a6e648
+12,Mr. Geo,kind,Say it with me! Spoon!,012_MrGeo_kind.mp3,2.26,b7a88be59562836bbb32
+13,Mr. Geo,happy,"Bye-bye, spoon!",013_MrGeo_happy.mp3,1.12,ffa792b210c007c9d7e9
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,We put food on it. What is it?,015_MrGeo_curious.mp3,2.05,8fac959965eb2e2e4afc
+16,Mr. Geo,happy,Yes! This is a plate.,016_MrGeo_happy.mp3,2.09,9c4196118dc0e55826eb
+17,Mr. Geo,kind,Say it with me! Plate!,017_MrGeo_kind.mp3,1.94,f0b05e23d716cfad2109
+18,Mr. Geo,happy,"Bye-bye, plate!",018_MrGeo_happy.mp3,1.04,9a8e0eda4d858a487bd1
+19,Mr. Geo,curious,We cook soup in it. What is it?,019_MrGeo_curious.mp3,2.14,942b37f20b4994b9c50c
+20,Mr. Geo,happy,Yes! This is a pot.,020_MrGeo_happy.mp3,2.3,73e02572d3c571216df3
+21,Mr. Geo,kind,Say it with me! Pot!,021_MrGeo_kind.mp3,1.87,a8426bf592bb63cd5269
+22,Mr. Geo,happy,"Bye-bye, pot!",022_MrGeo_happy.mp3,0.86,bdd6bb5c911da55e9953
+23,Mr. Geo,curious,Where is the spoon?,023_MrGeo_curious.mp3,1.36,22a70903e931d2be689a
+24,Mr. Geo,curious,Where is the pot?,024_MrGeo_curious.mp3,1.13,1d2d861355da1c556fa3
+25,Mr. Geo,curious,Where is the cup?,025_MrGeo_curious.mp3,1.07,88e1cbe81b217b66cb62
+26,Mr. Geo,curious,Where is the plate?,026_MrGeo_curious.mp3,1.13,5b4ca445b037796899bc
+27,Mr. Geo,curious,Listen! We drink from it. Which one?,027_MrGeo_curious.mp3,2.63,881005b758af3220b816
+28,Mr. Geo,curious,Listen! We eat with it. Which one?,028_MrGeo_curious.mp3,2.84,51d5909eaacec450874b
+29,Mr. Geo,excited,Now the missing game! Look carefully.,029_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! The plate!,031_MrGeo_happy.mp3,1.75,39bc59b3d58edc75d98e
+32,Mr. Geo,curious,What's missing?,032_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+33,Mr. Geo,happy,That's right! The cup!,033_MrGeo_happy.mp3,1.77,8308e918eaa8375ded27
+34,Mr. Geo,curious,What's missing?,034_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+35,Mr. Geo,happy,That's right! The pot!,035_MrGeo_happy.mp3,1.76,03ee137f15687e9c3c67
+36,Mr. Geo,cheer,Well done! You know them all!,036_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+37,Mr. Geo,happy,All ready! Let's eat!,037_MrGeo_happy.mp3,1.7,df358df755fbf1811b99
+38,Mr. Geo,surprised,"Oh no, you're right! Bye-bye!",038_MrGeo_surprised.mp3,2.35,0bf4de5f8cd783a705f8
+39,Bao Bao,excited,Bao Bao is hungry. Can we eat?,039_BaoBao_excited.mp3,2.56,8a707841ceaf5024b583
+40,Bao Bao,curious,What's inside?,040_BaoBao_curious.mp3,1.29,590c2b33df2decd40b06
+41,Bao Bao,excited,A cup!,041_BaoBao_excited.mp3,0.9,1f397e447d9e4516ef4f
+42,Bao Bao,excited,A spoon!,042_BaoBao_excited.mp3,1.26,6a26a0f0ab39134dcadc
+43,Bao Bao,laugh,Such a big spoon for a big lunch!,043_BaoBao_laugh.mp3,3.9,91b67f6fe33c610c0b66
+44,Kiki,excited,A cup!,044_Kiki_excited.mp3,0.84,d2e24ef94e307fec0b11
+45,Kiki,laugh,"Gulp, gulp, gulp! All gone!",045_Kiki_laugh.mp3,3.03,d57e9f722df6aa5cceda
+46,Kiki,curious,Here comes another one!,046_Kiki_curious.mp3,1.33,35fc9c56fd374ed713aa
+47,Kiki,excited,A spoon!,047_Kiki_excited.mp3,1.08,4ce3bb8b9d679f65f538
+48,Fufu,curious,It's shaking! What can it be?,048_Fufu_curious.mp3,2.23,3d3cef00dcc8ec0d035e
+49,Fufu,excited,A plate!,049_Fufu_excited.mp3,0.92,ce19fa9564e381b5530c
+50,Fufu,excited,A pot!,050_Fufu_excited.mp3,0.9,af608d4e0fcf3eef2a79
+51,Fufu,laugh,The lid is dancing! Smells good!,051_Fufu_laugh.mp3,3.36,b3ed56a54afb4d068e37
+52,Ollie,excited,A plate!,052_Ollie_excited.mp3,0.94,60613d31d8194553b1d5
+53,Ollie,laugh,The plate is round like the moon!,053_Ollie_laugh.mp3,3.05,0ff2af94d8edcbabf326
+54,Ollie,curious,Is there one more?,054_Ollie_curious.mp3,1.2,96bbbe8b9ba07655e1e5
+55,Ollie,excited,A pot!,055_Ollie_excited.mp3,0.97,afb1832d86656336fe20
+56,Mimi,excited,Here! The spoon!,056_Mimi_excited.mp3,1.49,3c2ff3ef0d387c045235
+57,Mimi,excited,Here! The pot!,057_Mimi_excited.mp3,1.37,48564f098dd642a7a2f3
+58,Mimi,excited,Here! The cup!,058_Mimi_excited.mp3,1.05,77a7be8e7ba8df641f39
+59,Mimi,excited,Here! The plate!,059_Mimi_excited.mp3,1.23,dada1d8caedacf099761
+60,Mimi,excited,The cup!,060_Mimi_excited.mp3,0.78,9c113bea32f9185a1c82
+61,Mimi,excited,The plate!,061_Mimi_excited.mp3,0.87,94c67c5191a1cb255030
+62,Mimi,excited,The pot!,062_Mimi_excited.mp3,0.92,3638e3d9e57830dcb019
+63,Toby1x,excited,Here! The spoon!,063_Toby1x_excited.mp3,1.23,8916c035e2b781538e48
+64,Toby1x,excited,Here! The pot!,064_Toby1x_excited.mp3,1.14,34bfafbcd94bdfdc2e93
+65,Toby1x,excited,Here! The cup!,065_Toby1x_excited.mp3,0.89,23ce427d3f83dd70ab2e
+66,Toby1x,excited,Here! The plate!,066_Toby1x_excited.mp3,1.11,75fa9e077758b1baa598
+67,Toby1x,excited,The spoon!,067_Toby1x_excited.mp3,0.91,7b585b70692c6d05d42b
+68,Toby1x,excited,The cup!,068_Toby1x_excited.mp3,0.71,d533c69a058d5948d5a2
+69,Toby1x,laugh,You forgot to put the food on the plate!,069_Toby1x_laugh.mp3,2.53,a390b684514c8b6c6adb

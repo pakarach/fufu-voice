@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,whisper,Toby's Scary Story,001_Toby1x_whisper.mp3,1.87,89228490f225581776b0
+2,Toby1x,proud,I know the scariest story in the whole world. Who's scared?,002_Toby1x_proud.mp3,3.52,98d88d5525a50ae20db6
+3,Toby1x,proud,I'm not scared of anything. I'm the bravest!,003_Toby1x_proud.mp3,2.86,85e10b7d7bb6094019e9
+4,Toby1x,whisper,"Once upon a time, there was a Hoo Hoo in the woods.",004_Toby1x_whisper.mp3,3.42,92c7a9fc853df471facf
+5,Toby1x,whisper,"It has eyes as big as plates, and it walks without a sound.",005_Toby1x_whisper.mp3,4.58,775cfd45069ac57cff73
+6,Toby1x,whisper,"It comes at night, when the fire is getting low.",006_Toby1x_whisper.mp3,3.05,1ea9c4c300d0b543dbda
+7,Toby1x,whisper,And then it goes...,007_Toby1x_whisper.mp3,1.43,ab6ad6e098aeb35d804e
+8,Toby1x,scared,Hoo! Hoo!,008_Toby1x_scared.mp3,0.87,207991fdc27d856aacf2
+9,Toby1x,laugh,"Ha, ha! You're all scared. It's not even real!",009_Toby1x_laugh.mp3,3.65,bae088c96359e66aad50
+10,Toby1x,proud,I made it all up. Aren't I good?,010_Toby1x_proud.mp3,1.84,d44c21b58b35e8156c89
+11,Toby1x,curious,It wasn't me.,011_Toby1x_curious.mp3,0.92,f7fda5eaeee851ccb876
+12,Toby1x,scared,A hoo hoo... from the woods.,012_Toby1x_scared.mp3,1.69,04d98bdfca0eb874ed3d
+13,Toby1x,scared,No way! I made that up!,013_Toby1x_scared.mp3,1.86,88b02d7652723888705c
+14,Toby1x,scared,I'm not scared. I'm just cold.,014_Toby1x_scared.mp3,2.24,dfecb65325888a2823d0
+15,Toby1x,sad,Then... then I'm cold on the inside.,015_Toby1x_sad.mp3,2.71,15a06c22180d419cd093
+16,Toby1x,sad,But I already said I'm the bravest.,016_Toby1x_sad.mp3,1.99,525031e5c6863e5ef78a
+17,Toby1x,shy,I... I'm the most scared of all.,017_Toby1x_shy.mp3,2.6,c470e79be3a794b1630c
+18,Toby1x,sad,The dark woods scare me. So I told a story to scare everyone else.,018_Toby1x_sad.mp3,4.47,26c7145f2495e24749a7
+19,Toby1x,shy,Thanks.,019_Toby1x_shy.mp3,0.65,875db5611610d26a638a
+20,Toby1x,scared,I didn't make up an ending yet.,020_Toby1x_scared.mp3,1.58,bf48ec567df9cc0ada07
+21,Toby1x,curious,I can change it?,021_Toby1x_curious.mp3,0.89,ed8ef267eecc35aacf1d
+22,Toby1x,curious,"Okay. Really, the Hoo Hoo didn't come to scare anybody.",022_Toby1x_curious.mp3,3.07,02a00543ae71eb51ba5a
+23,Toby1x,neutral,Its eyes are so big because it wants to see the campfire.,023_Toby1x_neutral.mp3,2.89,e5e4a098574e21234a6e
+24,Toby1x,happy,It's being polite. It doesn't want to wake anyone up.,024_Toby1x_happy.mp3,2.59,65d88a646b1cff5e2ebc
+25,Toby1x,excited,"That means, may I sit with you?",025_Toby1x_excited.mp3,1.8,b11475a98cc599dd6453
+26,Toby1x,shy,I'm not scared of it anymore.,026_Toby1x_shy.mp3,1.56,e678adce468ecf376638
+27,Toby1x,kind,"Hoo Hoo, you can come sit with us.",027_Toby1x_kind.mp3,1.88,92ceb0be1a73e2fa2f5e
+28,Toby1x,excited,I made up a true story!,028_Toby1x_excited.mp3,1.63,97e1d327b597fc9f8fce
+29,Toby1x,kind,Then let's be quiet. We don't want to scare our guest.,029_Toby1x_kind.mp3,2.81,8ace3a9255db45193c9b
+30,Toby1x,happy,"Sure. It's about the most scared dog ever, who had the most friends ever.",030_Toby1x_happy.mp3,4.62,9dfcbca3095118e0c713
+31,Ollie,happy,This campfire is so nice and warm.,031_Ollie_happy.mp3,3.12,f1e406f8db7abb223175
+32,Ollie,shy,"Then I'll sit close to Fufu, please.",032_Ollie_shy.mp3,2.47,947c7a1d667e9fc5b7ed
+33,Ollie,scared,The fire is getting low.,033_Ollie_scared.mp3,1.69,fe8b7da84cf0b48ccff7
+34,Ollie,scared,Not me.,034_Ollie_scared.mp3,0.97,ac5d25491e83bbb8f1d3
+35,Ollie,curious,But you're sitting right next to the fire.,035_Ollie_curious.mp3,2.23,cfa5bbafbd9a522df40e
+36,Ollie,kind,"I was scared, and I said so. Then I got to sit close, and I felt much better.",036_Ollie_kind.mp3,5.61,9f989dd1e77d2bbae9a8
+37,Ollie,scared,"What do we do? How does your story end, Toby?",037_Ollie_scared.mp3,3.17,ba79ada4440c1e38621b
+38,Ollie,curious,Then why did it come?,038_Ollie_curious.mp3,1.37,02f631087398e3ac14c8
+39,Ollie,happy,"Aw, the Hoo Hoo is so sweet.",039_Ollie_happy.mp3,2.55,7112673b2b4a39ea05fd
+40,Ollie,laugh,"Big eyes, no sound, and it says hoo hoo. Just like in the story!",040_Ollie_laugh.mp3,5.77,1a544ddcf197c6e994f5
+41,Ollie,happy,I love this one already.,041_Ollie_happy.mp3,1.79,29a3b95a4a87621769cd
+42,Fufu,excited,We're around a campfire. We have to tell stories!,042_Fufu_excited.mp3,3.12,10537a48cf874db820cf
+43,Fufu,curious,"Aren't you scared, Toby?",043_Fufu_curious.mp3,1.42,b96f120fa55d17dd5303
+44,Fufu,curious,What does a Hoo Hoo look like?,044_Fufu_curious.mp3,1.7,56cf301f7b52372b6fb3
+45,Fufu,scared,"Me, too! Look, my tail is all puffed up!",045_Fufu_scared.mp3,3.21,dad8f5c4f1c72b35f144
+46,Fufu,curious,Hm? Who made that sound?,046_Fufu_curious.mp3,1.76,f22d5246d44a761a83bd
+47,Fufu,whisper,Just like the Hoo Hoo in the story.,047_Fufu_whisper.mp3,2.29,c9e80906796f0d9b9b8d
+48,Fufu,kind,"Toby, it's okay to say you're scared.",048_Fufu_kind.mp3,2.45,bdccb2dc17d65986b790
+49,Fufu,laugh,And then the story came running back to you!,049_Fufu_laugh.mp3,3.1,5d4b7d9a5ce79fb7d3ed
+50,Fufu,scared,There it goes again! And it's closer!,050_Fufu_scared.mp3,2.29,9bb5c38858e7543477ab
+51,Fufu,happy,Of course. It's your story.,051_Fufu_happy.mp3,2.0,6af5c5b91048ac128f29
+52,Fufu,happy,"And why does it say, hoo, hoo?",052_Fufu_happy.mp3,2.16,a4144e38df06f741c997
+53,Fufu,laugh,It's just a tiny little owl!,053_Fufu_laugh.mp3,2.64,df348e363110461bfe46
+54,Fufu,curious,"Toby, will you tell another one?",054_Fufu_curious.mp3,1.76,d8ba6335158322332b4a
+55,Fufu,happy,"Today I learned to change the story. If the story in your head is too scary, make up a new ending!",055_Fufu_happy.mp3,5.95,64f41074801dbec1a67a
+56,Fufu,happy,Let's open Fufu's sticker book!,056_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+57,Fufu,curious,"You get a little scared, and tiny bumps pop up on your arms. They're...?",057_Fufu_curious.mp3,4.23,270ca2dcd08865750674
+58,Fufu,neutral,Goosebumps.,058_Fufu_neutral.mp3,1.04,9e763bf147e8c924d42c
+59,Fufu,curious,"You pile up some wood, and everybody sits around the warm fire. It's a...?",059_Fufu_curious.mp3,4.46,3f8f2170e6a066ee36a5
+60,Fufu,neutral,Campfire.,060_Fufu_neutral.mp3,0.9,7d899bcc2f1d9b174684
+61,Fufu,curious,"You don't like how the story goes, so you make it go a new way. You...?",061_Fufu_curious.mp3,4.15,a5101ab69fe00bce9918
+62,Fufu,neutral,Change the story.,062_Fufu_neutral.mp3,1.18,7b53698d5ec0e1033dea
+63,Mimi,shy,"I'm not scared. Well, just a tiny bit.",063_Mimi_shy.mp3,3.37,28917c536487dc7bef3a
+64,Mimi,scared,Not even a little sound?,064_Mimi_scared.mp3,1.63,87b99cfa8f70656c94e2
+65,Mimi,scared,Eek! I've got goosebumps all over!,065_Mimi_scared.mp3,2.62,684dc4f022e354a22c6c
+66,Mimi,scared,"It wasn't me, either.",066_Mimi_scared.mp3,1.55,f720d7f7c34559481f9c
+67,Mimi,curious,"Toby, you're shaking.",067_Mimi_curious.mp3,1.75,47d89685f4b0e61fdad6
+68,Mimi,shy,"I was scared, too. It feels good to say it.",068_Mimi_shy.mp3,3.12,f69b5f0c006187d077f1
+69,Mimi,kind,"Come sit in the middle, Toby.",069_Mimi_kind.mp3,1.48,ac4d80f6772012e0d08e
+70,Mimi,excited,"If you made the story up, then you can change the story!",070_Mimi_excited.mp3,3.23,4d75cd81d7f5267faca4
+71,Mimi,happy,And why does it walk without a sound?,071_Mimi_happy.mp3,2.21,c959fb694cb0fbff7260
+72,Mimi,surprised,"Look up on that branch! Two big, round eyes!",072_Mimi_surprised.mp3,3.78,59cf8834d324a4372887
+73,Mimi,happy,"It keeps looking at the fire. I think it wants to be warm, too.",073_Mimi_happy.mp3,3.78,f179ffeadb6520d4b1e4
