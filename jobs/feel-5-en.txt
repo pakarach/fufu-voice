@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Bouncy Suitcase
+<happy> Today, we're learning about feeling excited, and feeling nervous.
+<happy> It's called The Bouncy Suitcase.
+<excited> Ready? Let's go and play!
+<happy> The suitcase is excited! It can't wait to go!
+<curious> A fast heart, a big smile, and bouncy feet. How does it feel?
+<proud> Mr. Geo's rule! It's okay to be excited. Breathe slowly, and calm your body.
+<happy> Now, let's put everything back in.
+<kind> That's called feeling nervous. We worry about something new.
+<curious> A funny tummy, and lots of worries. How does Toby feel?
+<happy> Here's what to do. Ask! When we know more, the worry gets smaller.
+<happy> A little, like a big fan.
+<happy> Maybe a bit. Swallow, or yawn a big yawn!
+<kind> It's not time yet. We have to wait.
+<happy> Let's find something to do while we wait. What's in the suitcase?
+<curious> What can we do? Read a book, or bump into people?
+<proud> See? When you're good at waiting, time goes fast!
+<happy> Say it after me!
+<happy> Excited!
+<happy> Nervous!
+<happy> Calm!
+<happy> I_can_wait!
+<happy> Your turn! Tell us the feeling!
+<curious> The suitcase is bouncing! Excited, or sad?
+<curious> It's shaking, and worried. Nervous, or happy?
+<curious> You're nervous. Ask a grown-up, or say nothing?
+<curious> What can we hug to feel better?
+<proud> You're all ready to fly! Great job!
+<happy> Remember! Excited? Breathe slowly. Nervous? Ask. And we can wait!
+<proud> I buy two seats! One for me, and one for my neck!
+
+Mimi
+<excited> Today is Mimi's first airplane trip!
+<excited> Excited!
+<surprised> Oh no! Things are popping out!
+<happy> It stopped! Good job!
+<excited> Nervous!
+<excited> A teddy bear!
+
+Ollie
+<surprised> The suitcase is bouncing!
+<excited> Ollie is excited, too! Jump, jump!
+<happy> Breathe in, breathe out. You too, Suitcase!
+<excited> Excited!
+<excited> Ask a grown-up!
+
+Toby1x
+<curious> But Toby's tummy feels funny.
+<scared> Will the plane be loud? Will it shake?
+<excited> Nervous!
+<curious> Will our ears feel funny?
+<excited> Then Toby will bring his bed, and yawn all day!
+<happy> One hug, and Toby's tummy feels better!
+<curious> How does Mr. Geo fit in an airplane?
+
+Bao Bao
+<curious> The suitcase is shaking a little, too.
+<curious> Is the airplane loud?
+<laugh> A bed won't fit in a suitcase!
+<kind> Bring a teddy to hug!
+
+Kiki
+<curious> When do we get on?
+<sad> Waiting is so long. Kiki is bored.
+<happy> We can play guessing games, and sing softly.
+<surprised> Oh! It's time already? That was fast!
+
+Fufu
+<excited> Fufu wants to get on right now!
+<excited> Read a book!
+<happy> Or count the bags going by! One, two, three!
+<laugh> The suitcase is laughing and bouncing again!

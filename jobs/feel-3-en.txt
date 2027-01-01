@@ -1,0 +1,80 @@
+Mr. Geo
+<happy> The Boiling Kettle
+<happy> Today, we're learning how to calm down when we feel angry.
+<happy> It's called The Boiling Kettle.
+<excited> Ready? Let's go and play!
+<kind> Look at the kettle! It's boiling, just like Toby's heart.
+<curious> A red face, and shaking. How does it feel?
+<proud> Mr. Geo's rule! One, stop. Two, breathe. Three, use kind words.
+<happy> One, stop. No hitting, and no shouting.
+<happy> Two, breathe. In, nice and slow.
+<kind> Then out, slowly, like blowing out a candle.
+<happy> Three, use kind words. Say what you want.
+<curious> What comes first? Kick, or stop?
+<curious> Then what? Breathe, or shout?
+<curious> And last? Use kind words, or scream?
+<happy> Give them some time. Don't go too close.
+<kind> Let's count to five. One, two, three, four, five.
+<happy> Count again! Or drink some water, take a walk, or hug a pillow.
+<proud> That's it! That's called being calm.
+<happy> Say it after me!
+<happy> Angry!
+<happy> Stop!
+<happy> Breathe!
+<happy> Calm!
+<happy> Your turn! Help the kettle calm down.
+<curious> You're angry. What's number one?
+<curious> What's number two?
+<curious> What's number three?
+<curious> Which face is calm?
+<proud> You're so good at calming down!
+<happy> Remember! It's okay to be angry. Stop, breathe, then use kind words.
+<happy> Yes! But my neck is so long, it's gone before it reaches my head!
+
+Toby1x
+<happy> Toby is playing with his car.
+<angry> Hey! That's Toby's!
+<neutral> Stop!
+<happy> Toby feels calm now.
+<kind> Bao Bao, Toby is still playing. May I have it back?
+<happy> Want to play together? We can take turns!
+<curious> Does Mr. Geo ever get angry?
+
+Bao Bao
+<happy> Bao Bao takes the car!
+<excited> Angry!
+<surprised> It's boiling a little less now!
+<sorry> I'm sorry. Bao Bao forgot to ask.
+<excited> Yay! Thank you, Toby!
+<excited> Stop!
+<excited> Use kind words!
+
+Kiki
+<happy> Kiki made a tall tower!
+<angry> Kiki is so angry! She wants to kick it!
+<excited> Breathe!
+<excited> Use kind words!
+<sad> Kiki is upset. The tower fell down.
+<laugh> Kiki isn't angry now. This is more fun!
+<excited> Take a deep breath!
+<excited> This one!
+
+Mimi
+<surprised> Oh no! It fell!
+<excited> Stop first!
+<kind> Breathe in, breathe out. Let's do it together!
+<kind> Mimi will help you build it again!
+<happy> This time, it's even taller!
+
+Fufu
+<curious> What if a friend is angry?
+<laugh> It's boiling even more, Ollie!
+<happy> It's calm! It's smiling!
+<curious> What if we're still angry after counting?
+<laugh> A long neck is really useful!
+
+Ollie
+<excited> Ollie will splash the kettle with cold water!
+<sorry> Sorry! Let's wait until it cools down.
+<kind> Are you ready to talk, Kettle?
+<happy> Ollie likes hugging pillows best!
