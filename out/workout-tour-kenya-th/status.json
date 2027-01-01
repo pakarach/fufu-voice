@@ -1,0 +1,15 @@
+{
+ "project": "workout-tour-kenya-th",
+ "lines": 57,
+ "generated": 51,
+ "cached": 1,
+ "errors": [
+  "#53 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
+  "#54 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
+  "#55 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
+  "#56 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
+  "#57 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
+ ],
+ "warnings": [],
+ "model": "s3-pro"
+}
