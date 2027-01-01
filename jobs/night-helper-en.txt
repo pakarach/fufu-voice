@@ -1,0 +1,67 @@
+Ollie
+<whisper> Ollie on Night Watch
+<proud> Don't be scared! I'll keep watch tonight!
+<whisper> Good night. I won't sleep a wink.
+<neutral> All quiet. Still quiet.
+<sleepy> My eyes... are closing... by themselves...
+<surprised> No, no! I have to keep watch!
+<scared> Crunch, crunch... What was that?
+<scared> A floating light! It's coming this way!
+<surprised> Dr. Woolly! You scared me!
+<proud> I'm keeping watch for my friends.
+<shy> Um... nobody.
+<sad> Actually, I'm a little scared too.
+<sad> But if I fall asleep, who will look after them?
+<scared> Hoo, hoo. What's that?
+<curious> And that rumbling sound?
+<laugh> It is! He sounds like a train!
+<happy> When I know what it is, it isn't scary anymore.
+<surprised> The moon is on watch! And the stars too!
+<happy> The light is warm, like a hug.
+<surprised> Kiki! Why are you awake?
+<laugh> But you were snoring a minute ago!
+<curious> But what if we hear something?
+<sleepy> I feel so safe.
+<laugh> That was Bao Bao snoring. Nothing to be scared of!
+<shy> So a night watch can snore too?
+
+Bao Bao
+<sleepy> I'm sleepy. Let's go to bed.
+<happy> If you're on watch, I'll sleep so well.
+<sleepy> Me too. I brought you a blanket.
+<shy> I was worrying in my sleep.
+<happy> Then we listen together, and guess what it is!
+<surprised> But when I woke up, I heard two snores.
+
+Kiki
+<scared> Wait! There's a strange sound in the woods.
+<happy> We're counting on you, Ollie. Good night!
+<sleepy> Ollie, are you still up?
+<kind> I couldn't sleep. I was worried about our night watch.
+<excited> Let's all sleep close together. Then nobody has to watch alone.
+<whisper> He's asleep already. That was fast!
+<laugh> The other one was Ollie! Toot, toot!
+
+Dr. Woolly
+<happy> It's only me! This is my lantern.
+<curious> It's late. Why aren't you asleep?
+<curious> And who's watching over you?
+<kind> I walk around every night. I know all the sounds. Listen.
+<happy> An owl, singing to her babies.
+<laugh> That's Bao Bao, snoring.
+<kind> The night has lots of friends on watch. Look up.
+<kind> I'll hang my lantern right here, so you feel safe.
+<whisper> And I'll be walking nearby all night.
+<whisper> Good night, little night watch.
+
+Fufu
+<excited> Good morning! There was such a loud rumble last night!
+<happy> Snoring together, just like a band!
+<happy> Today I learned about feeling safe. When the dark is scary, tell a friend and stay close together!
+<happy> Let's open my sticker book!
+<curious> Everybody is asleep, but one friend stays up to look after them. They...?
+<neutral> Keep watch.
+<curious> We carry it in the dark, and it glows warm and orange. It's a...?
+<neutral> Lantern.
+<curious> A friend is right beside you, and nothing is scary. You...?
+<neutral> Feel safe.
