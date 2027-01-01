@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,whisper,Shh! Fufu's Foot Is Asleep,001_Fufu_whisper.mp3,2.64,09612b54216a6665fd1e
+2,Fufu,happy,And then the bear opened the door. Creak!,002_Fufu_happy.mp3,2.85,edf56ef37ecef3c2bb2d
+3,Fufu,proud,Since morning. I haven't moved one bit.,003_Fufu_proud.mp3,2.93,1d426cc97624d88c5ece
+4,Fufu,proud,Today I'm the stillest reader in the whole world.,004_Fufu_proud.mp3,3.09,93ad3f0c9947d61f0a4d
+5,Fufu,happy,The end! I'll go get another book.,005_Fufu_happy.mp3,2.28,4971a86fe804b8cb116b
+6,Fufu,surprised,Huh? Where did my foot go?,006_Fufu_surprised.mp3,1.98,080df90eb22649dd6a78
+7,Fufu,scared,"But I can't feel it! I poke it, and nothing!",007_Fufu_scared.mp3,3.22,9f421beccfee06df666e
+8,Fufu,surprised,Asleep? Feet can sleep?,008_Fufu_surprised.mp3,2.36,f0eff34ee5745ae4b866
+9,Fufu,whisper,Then be quiet. We'll wake it up.,009_Fufu_whisper.mp3,2.19,f656be31a25a426821d4
+10,Fufu,whisper,Shhh!,010_Fufu_whisper.mp3,0.83,6594e7ce1a8f62f87d54
+11,Fufu,whisper,My right foot.,011_Fufu_whisper.mp3,1.25,1b465223bceb8fa966de
+12,Fufu,curious,What should we do now?,012_Fufu_curious.mp3,1.3,73037aa76db5175fc147
+13,Fufu,whisper,Shhh! Don't move!,013_Fufu_whisper.mp3,1.49,ede6ddeea529027fe307
+14,Fufu,whisper,It's okay. Just stand over there for now.,014_Fufu_whisper.mp3,2.71,f4c0a1854c7f0520dfef
+15,Fufu,whisper,Not yet. It's a very good sleeper.,015_Fufu_whisper.mp3,2.94,eca503fe9444377053c4
+16,Fufu,surprised,"Ooh, ooh, it's all fizzy!",016_Fufu_surprised.mp3,2.0,952f82631e1be269efdb
+17,Fufu,scared,It's like there are soda bubbles in my foot!,017_Fufu_scared.mp3,2.45,0ad445ef5847d5b02812
+18,Fufu,curious,"Wait. Why aren't your feet asleep, Ollie?",018_Fufu_curious.mp3,2.44,ed3a3d0e1e6077f21263
+19,Fufu,surprised,Then what about the lullaby?,019_Fufu_surprised.mp3,1.48,b0d8e7562feec2837a62
+20,Fufu,excited,"Teach us, Ollie!",020_Fufu_excited.mp3,1.15,b522156a6fe72f49c5a7
+21,Fufu,cheer,"My foot's awake! Good morning, foot!",021_Fufu_cheer.mp3,2.38,b59847f9f18dffc608fd
+22,Fufu,proud,"From now on, one book, then one wiggle!",022_Fufu_proud.mp3,2.85,a765e77f76fa5128ed40
+23,Fufu,whisper,"Wiggle, wiggle. Shhh!",023_Fufu_whisper.mp3,1.86,44ac1266d31718196450
+24,Fufu,happy,"Today I learned to move around. When we sit for a long time, let's get up and wiggle!",024_Fufu_happy.mp3,4.82,dc80efb2168951cc8380
+25,Fufu,happy,Let's open Fufu's sticker book!,025_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+26,Fufu,curious,"You sit on your leg too long, and it feels fizzy and funny. That's...?",026_Fufu_curious.mp3,4.42,c168b961508d05a2a800
+27,Fufu,neutral,Pins and needles.,027_Fufu_neutral.mp3,1.27,0b6fc7fbe744d957d67b
+28,Fufu,curious,"Your friend is still sleeping, but it's time to go. So we help them...?",028_Fufu_curious.mp3,3.85,54fde144c3ea02f7c430
+29,Fufu,neutral,Wake up.,029_Fufu_neutral.mp3,0.72,3d18ba66a43d556b84e9
+30,Fufu,curious,"You sat too long, so you get up and stretch and wiggle. You...?",030_Fufu_curious.mp3,3.95,0303f4ce1308bbb651b1
+31,Fufu,neutral,Move around.,031_Fufu_neutral.mp3,0.94,82e9ede4b2fb893b206b
+32,Mimi,curious,"Fufu, how long have you been sitting like that?",032_Mimi_curious.mp3,2.71,d6c89d3378d9f8ea1b00
+33,Mimi,happy,"I can be still, too. Look! Just like a doll.",033_Mimi_happy.mp3,3.13,7bf91a21888d69466cbe
+34,Mimi,kind,"Ollie, dear, we stay still in the library.",034_Mimi_kind.mp3,2.92,e827e6153111379b6641
+35,Mimi,curious,"It's right there, at the end of your leg.",035_Mimi_curious.mp3,2.23,56353e5485d655c5ae94
+36,Mimi,proud,"Oh, I know this one! Mommy says the foot fell asleep.",036_Mimi_proud.mp3,3.46,ead9cfc6b72712f04587
+37,Mimi,whisper,You're right. It must be so tired.,037_Mimi_whisper.mp3,2.86,3ac2ea357e35efb4fe10
+38,Mimi,whisper,Shhh!,038_Mimi_whisper.mp3,0.74,6b308e234042fb655919
+39,Mimi,laugh,Toby! Don't sniff it!,039_Mimi_laugh.mp3,2.5,b8c0499b6d2898a95ee6
+40,Mimi,happy,Then I'll hum it a lullaby.,040_Mimi_happy.mp3,1.57,a5d0ef951f541b55924d
+41,Mimi,kind,"Sleep, little foot. All five toes, close your eyes.",041_Mimi_kind.mp3,3.89,33d90cbc7e36e84b4eb3
+42,Mimi,whisper,Shh! It's only a song.,042_Mimi_whisper.mp3,1.99,810343aa7a1b90dde68d
+43,Mimi,whisper,Shhh! Don't move!,043_Mimi_whisper.mp3,1.65,c53ac678f324d7966799
+44,Mimi,whisper,"I'm so still, my whiskers won't move.",044_Mimi_whisper.mp3,3.14,5d318942685c20c6da6e
+45,Mimi,scared,Mine too! Both of them!,045_Mimi_scared.mp3,2.06,a2668d196fed9524273d
+46,Mimi,scared,"Help, somebody! I can't get up!",046_Mimi_scared.mp3,2.36,243d5e25035ac9b9a2bc
+47,Mimi,surprised,That's right! You wiggle all day long!,047_Mimi_surprised.mp3,2.92,4f46b3594079bb32f17c
+48,Mimi,shy,I think I made it worse.,048_Mimi_shy.mp3,1.54,84a4f91b03c07980a92e
+49,Mimi,happy,I can feel my big toe again!,049_Mimi_happy.mp3,2.01,ea7630ba6dfd6b465afc
+50,Mimi,sorry,"Ollie, I'm sorry I kept telling you to be still.",050_Mimi_sorry.mp3,3.13,7710802c11b0d8326067
+51,Mimi,whisper,"Wiggle, wiggle. Shhh!",051_Mimi_whisper.mp3,1.98,d3905570c51002a09060
+52,Ollie,shy,I can't sit still for very long.,052_Ollie_shy.mp3,2.3,8eddc6920e63d6c42a3a
+53,Ollie,shy,"My legs just start to wiggle. Wiggle, wiggle.",053_Ollie_shy.mp3,3.46,2ec7545fee30d8255909
+54,Ollie,sorry,Sorry. I'll go and wiggle over there.,054_Ollie_sorry.mp3,2.92,b881dd264d1b07a10632
+55,Ollie,happy,"What's everybody doing? Wiggle, wiggle.",055_Ollie_happy.mp3,2.47,b93eb8a41262bd4e4063
+56,Ollie,sad,I'm trying. But my legs won't listen.,056_Ollie_sad.mp3,3.34,0c68458f23c8618092df
+57,Ollie,sad,Why is everyone else so good at being still?,057_Ollie_sad.mp3,3.08,a5971ae2c0c7f6ff5f4b
+58,Ollie,sad,Oh. All right.,058_Ollie_sad.mp3,1.52,9aba06e47a9fb5ff5f1a
+59,Ollie,surprised,I'm coming!,059_Ollie_surprised.mp3,0.91,d318e97349d4e19ccee0
+60,Ollie,curious,Hmm. Maybe because I never stay still.,060_Ollie_curious.mp3,2.7,63fdbb57c6186cbe7df6
+61,Ollie,neutral,Mommy has a name for it. It's called pins and needles.,061_Ollie_neutral.mp3,4.03,4781a36b195a4377be42
+62,Ollie,kind,You sat on your legs too long. They're not really asleep.,062_Ollie_kind.mp3,3.49,01d44b6639ccdb43785b
+63,Ollie,happy,"Just wiggle, wiggle, like me!",063_Ollie_happy.mp3,2.04,90a0fa6378fe21c96111
+64,Ollie,surprised,You want me to teach you?,064_Ollie_surprised.mp3,1.7,0429028a7ac8c7403390
+65,Ollie,happy,Okay! Roll your ankles. Round and round.,065_Ollie_happy.mp3,3.46,7302674b5d8f7eb0b080
+66,Ollie,excited,"Now stomp your feet. Boom, boom, boom!",066_Ollie_excited.mp3,3.14,193d2540167c6f40c4f6
+67,Ollie,kind,That's okay. Now I'm glad I've got wiggly legs.,067_Ollie_kind.mp3,3.67,e895c3738469aad70b9f
+68,Ollie,happy,We can move around softly. No noise at all.,068_Ollie_happy.mp3,3.52,b8f41a5c4f8f5e7440e7
+69,Ollie,whisper,"Wiggle, wiggle. Shhh!",069_Ollie_whisper.mp3,1.91,1830c7741a0b928bb0ea
+70,Toby1x,excited,"Fufu, Mimi, let's play!",070_Toby1x_excited.mp3,1.85,1d5b178f7250f1487b37
+71,Toby1x,whisper,Is somebody sleeping?,071_Toby1x_whisper.mp3,1.39,fbaa4d12142218bffddb
+72,Toby1x,whisper,Wow. Does it snore?,072_Toby1x_whisper.mp3,1.84,3c395aaed70a6a1575af
+73,Toby1x,curious,Let me listen.,073_Toby1x_curious.mp3,0.75,2968f6c904f83749f067
+74,Toby1x,whisper,No snoring. But it smells like cookies.,074_Toby1x_whisper.mp3,2.83,5e47ff8a24608106b148
+75,Toby1x,proud,We guard it until it wakes up by itself.,075_Toby1x_proud.mp3,2.33,f21c75c584a92901fa92
+76,Toby1x,curious,Toes have eyes?,076_Toby1x_curious.mp3,1.35,25b39388faa762f23a13
+77,Toby1x,whisper,Shhh! Don't move!,077_Toby1x_whisper.mp3,1.47,3a89bd4a519b1b327486
+78,Toby1x,whisper,Is it awake yet?,078_Toby1x_whisper.mp3,1.22,7167c360066e58dfd8f9
+79,Toby1x,scared,"Um... my foot feels funny, too.",079_Toby1x_scared.mp3,2.63,8bee972b3b8b643cc258
+80,Toby1x,surprised,Oh no! Sleepy feet are catching!,080_Toby1x_surprised.mp3,2.3,b27e3885fb014a6190c9
+81,Toby1x,scared,Mine feels like ants in a race!,081_Toby1x_scared.mp3,2.04,84758e8eb57e15219b78
+82,Toby1x,curious,So how do we wake them up?,082_Toby1x_curious.mp3,1.29,920ad938129fa9a294b1
+83,Toby1x,laugh,All the ants ran home!,083_Toby1x_laugh.mp3,2.06,ffa3ec4e74427e9258af
+84,Toby1x,whisper,"Tiptoe, wiggle, wiggle.",084_Toby1x_whisper.mp3,1.76,7f8e84f402c6118b21b8
+85,Toby1x,whisper,"Wiggle, wiggle. Shhh!",085_Toby1x_whisper.mp3,1.73,5f8b4428c453b06a30a8

@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,scared,Who Bit the Moon?,001_BaoBao_scared.mp3,1.55,59ffdd20d99325003bdf
+2,Bao Bao,surprised,"Everybody, look at the moon!",002_BaoBao_surprised.mp3,2.16,5725affbbdd60007adb9
+3,Bao Bao,scared,There's a piece missing!,003_BaoBao_scared.mp3,1.64,9c1ddaafe9794d748bac
+4,Bao Bao,surprised,Why is everybody looking at me?,004_BaoBao_surprised.mp3,1.94,8970dc09b5239b5cc0dc
+5,Bao Bao,shy,A cookie. It's round... and yellow.,005_BaoBao_shy.mp3,4.37,1d9558c79fafb9bcf854
+6,Bao Bao,scared,I didn't bite the moon!,006_BaoBao_scared.mp3,1.73,8c7298f8175ed9a29ca8
+7,Bao Bao,sad,Wait. Or did I?,007_BaoBao_sad.mp3,2.19,304a33d026e81f3ada91
+8,Bao Bao,sad,"Last night, I dreamed that I ate the moon.",008_BaoBao_sad.mp3,3.81,de226844083c1ff50a01
+9,Bao Bao,sad,"It was sweet and crunchy. So yummy, too.",009_BaoBao_sad.mp3,4.25,1891a62bd33e9f565167
+10,Bao Bao,sad,"And when I woke up, I had crumbs all over my mouth.",010_BaoBao_sad.mp3,4.56,66c6682676c182aa2559
+11,Bao Bao,sorry,"Moon, I'm so sorry.",011_BaoBao_sorry.mp3,2.62,403fa8bfc6335d7fb352
+12,Bao Bao,sad,What if I dream again? Will it be all gone?,012_BaoBao_sad.mp3,3.59,c5836528f65dc27cd34f
+13,Bao Bao,kind,With my cookie! It can fill the hole.,013_BaoBao_kind.mp3,2.99,54ed540b7689f8303cd7
+14,Bao Bao,kind,I'm sure. The moon must hurt more.,014_BaoBao_kind.mp3,3.05,1d187a8e8965932d246a
+15,Bao Bao,happy,"I hold it up, and close one eye...",015_BaoBao_happy.mp3,2.47,3407ed27b57b60465c93
+16,Bao Bao,excited,It fits! The moon is round again!,016_BaoBao_excited.mp3,3.12,bb00db2474e117532862
+17,Bao Bao,sad,My arm is getting wobbly.,017_BaoBao_sad.mp3,2.23,1ab68edf81c5f7633fcc
+18,Bao Bao,surprised,So I didn't eat the moon?,018_BaoBao_surprised.mp3,1.94,1388d8fe5d10a28e5148
+19,Bao Bao,surprised,"And tonight, it's even fatter!",019_BaoBao_surprised.mp3,2.74,1efaded5d0506369f4f2
+20,Bao Bao,happy,Phew! The moon isn't hurt.,020_BaoBao_happy.mp3,2.35,3e0e0fd1fdb920210433
+21,Bao Bao,happy,"That's okay. I said it was me, too.",021_BaoBao_happy.mp3,2.63,c54a2b093f999baf3f63
+22,Bao Bao,curious,So when will it be round?,022_BaoBao_curious.mp3,1.94,c57419b3041142b00226
+23,Bao Bao,happy,I think the moon had a good dinner.,023_BaoBao_happy.mp3,2.29,f1ebeab7f6d07c77627b
+24,Bao Bao,shy,Not yet. I saved my cookie to share with you.,024_BaoBao_shy.mp3,3.66,143902c193d912153279
+25,Bao Bao,happy,"And this time, anybody can take a bite.",025_BaoBao_happy.mp3,2.77,547670dcb3dbddd2b23b
+26,Bao Bao,cheer,"Good night, Moon!",026_BaoBao_cheer.mp3,1.18,b4fcc19d21456e7118f5
+27,Fufu,happy,This fire is so nice and warm.,027_Fufu_happy.mp3,2.48,edbe76fb72a6c9060368
+28,Fufu,surprised,You're right. It looks like a bite!,028_Fufu_surprised.mp3,2.21,f9a180e7986bc392eb6e
+29,Fufu,curious,"Round, yellow things...",029_Fufu_curious.mp3,1.83,8a2d02902de9cab55e96
+30,Fufu,surprised,What? You did?,030_Fufu_surprised.mp3,1.47,bb55c3d3d35aa67cdd04
+31,Fufu,kind,"Don't worry, Bao Bao. I'll help you fix it.",031_Fufu_kind.mp3,2.3,4f7444c0df8678488e33
+32,Fufu,surprised,But it's your last one. Are you sure?,032_Fufu_surprised.mp3,2.23,852bd52d0e8a22888ae9
+33,Fufu,curious,But will you stand like that all night?,033_Fufu_curious.mp3,2.13,7a6dbad03661633292cb
+34,Fufu,curious,Then who bit it?,034_Fufu_curious.mp3,1.15,0890fbfa723139a1ba80
+35,Fufu,curious,"The second night, the crescent got fatter.",035_Fufu_curious.mp3,2.64,c6d650456269361fcbad
+36,Fufu,excited,The moon isn't being eaten. It's growing every night!,036_Fufu_excited.mp3,3.68,06ba063f9b19b3734916
+37,Fufu,kind,"Toby, your drawings saved the moon.",037_Fufu_kind.mp3,2.6,a9077eee22a7b7789cf9
+38,Fufu,excited,Everybody! It's a full moon!,038_Fufu_excited.mp3,2.14,48184e520d7a076b7304
+39,Fufu,happy,"How about you, Bao Bao? Are you full, too?",039_Fufu_happy.mp3,2.35,81ae2cc6069756458af8
+40,Fufu,cheer,"Good night, Moon!",040_Fufu_cheer.mp3,1.11,7cd91658be96e7d2c3d4
+41,Fufu,happy,"Today I learned about the full moon. The moon changes a little every night, so look up and see!",041_Fufu_happy.mp3,5.39,8476d6d2df6f847d86e1
+42,Fufu,happy,Let's open Fufu's sticker book!,042_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+43,Fufu,curious,"The cookie was round, but somebody took some! Now it has a...?",043_Fufu_curious.mp3,4.0,e7c6be29e90e72063328
+44,Fufu,neutral,Missing bite.,044_Fufu_neutral.mp3,0.99,485f7cd06102de58dfb2
+45,Fufu,curious,"The moon is thin and curved, just like a banana. It's a...?",045_Fufu_curious.mp3,4.03,ec38a6f219252fd1c901
+46,Fufu,neutral,Crescent.,046_Fufu_neutral.mp3,0.78,97d80e21560549af6a81
+47,Fufu,curious,Tonight the moon is big and round and bright. It's a...?,047_Fufu_curious.mp3,3.68,f9a044a0983587ea95f3
+48,Fufu,neutral,Full moon.,048_Fufu_neutral.mp3,0.91,2452ab9a1fdf1a1eff89
+49,Toby1x,happy,Time for my drawing. I do one every night.,049_Toby1x_happy.mp3,2.43,94c8e5e643f6ab3bb1ee
+50,Toby1x,shy,It's not a banana. But it does look like one.,050_Toby1x_shy.mp3,3.41,75f29c7d565d52d449b3
+51,Toby1x,curious,"And who eats at night, too?",051_Toby1x_curious.mp3,1.57,67f4177842cb0d2c47bc
+52,Toby1x,scared,Then you really did bite it!,052_Toby1x_scared.mp3,1.61,9e66031ffc5e40d2c45a
+53,Toby1x,curious,"Hey, wait. Look at my drawings.",053_Toby1x_curious.mp3,1.82,4262e81b5caa12b0d0ce
+54,Toby1x,neutral,I drew the moon every single night.,054_Toby1x_neutral.mp3,2.17,ed55866948895a51c2ba
+55,Toby1x,proud,"The first night, it was thin. Just a tiny crescent.",055_Toby1x_proud.mp3,3.24,7106426572815387a2fe
+56,Toby1x,shy,I thought nobody wanted to see them.,056_Toby1x_shy.mp3,1.85,8901551a0f205680212c
+57,Toby1x,excited,"Let's watch together every night, until it's a full moon!",057_Toby1x_excited.mp3,3.01,71cab15a15c2af37cf86
+58,Toby1x,happy,"It's so round, it filled up my whole page!",058_Toby1x_happy.mp3,2.43,200fd39f4a411dcff4ef
+59,Toby1x,cheer,"Good night, Moon!",059_Toby1x_cheer.mp3,1.01,0866f602f28e4e510627
+60,Kiki,curious,What is it? A banana?,060_Kiki_curious.mp3,1.64,6c1c919bab5c4f218086
+61,Kiki,surprised,That's a great big missing bite. Who did it?,061_Kiki_surprised.mp3,3.37,a52a116610bef44da34b
+62,Kiki,proud,Detective Kiki will find out!,062_Kiki_proud.mp3,2.35,322098645833aa415f70
+63,Kiki,curious,"Now, who loves to eat round things?",063_Kiki_curious.mp3,2.65,b6f91fe939adc588a031
+64,Kiki,curious,What's that in your paw?,064_Kiki_curious.mp3,1.46,cb48057109007bf474fd
+65,Kiki,excited,Aha!,065_Kiki_excited.mp3,0.76,72588b7252ab00cbce0b
+66,Kiki,curious,Fix the moon? With what?,066_Kiki_curious.mp3,2.04,ed3c53fa9afb5170c30b
+67,Kiki,sorry,"Um, Bao Bao. I have to tell you something.",067_Kiki_sorry.mp3,3.43,1ef5f40fc8e6020704a5
+68,Kiki,shy,Those crumbs on your mouth? They're from my crackers.,068_Kiki_shy.mp3,3.57,5c1e6996abfe1070b9a7
+69,Kiki,shy,"I was eating in the dark, and I spilled them on your face.",069_Kiki_shy.mp3,3.28,bf992784ff6506bc46d0
+70,Kiki,surprised,Oh! So they were never bananas?,070_Kiki_surprised.mp3,2.43,921c0f37c2afb99297b1
+71,Kiki,surprised,Then nobody took a bite at all!,071_Kiki_surprised.mp3,2.12,9b8a9f0c8d9d244bdeaf
+72,Kiki,sorry,"I'm sorry I said it was you, Bao Bao.",072_Kiki_sorry.mp3,2.48,4d360c22aa79c9ba3259
+73,Kiki,laugh,"Now it's an orange, not a banana!",073_Kiki_laugh.mp3,3.15,90a0624631172a0ed8ec
+74,Kiki,excited,A full-moon cookie!,074_Kiki_excited.mp3,1.83,837223cfa65ab4fecc48
+75,Kiki,cheer,"Good night, Moon!",075_Kiki_cheer.mp3,1.21,00bfbc4b4537cc92611d

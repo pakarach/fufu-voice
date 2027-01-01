@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,What's Wrong with Mimi's Eyes?,001_Mimi_curious.mp3,1.72,b968d734f837299273d5
+2,Mimi,proud,Me! I have the best eyes of anyone.,002_Mimi_proud.mp3,2.98,6efdd51ac2f6d55dc5b7
+3,Mimi,happy,The first one is a star.,003_Mimi_happy.mp3,1.73,35deac5941af27b11a10
+4,Mimi,surprised,A flower?,004_Mimi_surprised.mp3,0.98,86ba494ebd89beb6a69f
+5,Mimi,curious,A fish. It's definitely a fish.,005_Mimi_curious.mp3,2.53,263a1ca740b091b7cda7
+6,Mimi,scared,A banana? That's two wrong!,006_Mimi_scared.mp3,2.45,37092cd4e622d1bd157a
+7,Mimi,scared,"An umbrella. It is an umbrella, right?",007_Mimi_scared.mp3,3.06,b9c157522beb21a0179a
+8,Mimi,sad,I got them all wrong. What's wrong with my eyes?,008_Mimi_sad.mp3,3.72,1b15f81c2fd2939578a7
+9,Mimi,sad,You really see a mushroom?,009_Mimi_sad.mp3,1.88,e7cd817fa73fbe1d86ac
+10,Mimi,sad,Everybody has good eyes except me.,010_Mimi_sad.mp3,2.42,67d5da500cbc30896280
+11,Mimi,scared,"If stars are flowers, then who are you?",011_Mimi_scared.mp3,3.02,e99cf1435fd650f8968a
+12,Mimi,scared,Are you sure? You're not a donut?,012_Mimi_scared.mp3,2.38,81c828cee7b3d3c53b3b
+13,Mimi,sad,Glasses are pretty. But I really did see a star.,013_Mimi_sad.mp3,3.8,d547ffc98679903d2fc6
+14,Mimi,scared,What if it really is a flower?,014_Mimi_scared.mp3,1.98,753059a59f6d5d257950
+15,Mimi,curious,"One, two, three, four, five points.",015_Mimi_curious.mp3,4.45,3bcaaab58c6d023096b4
+16,Mimi,surprised,A star. It is a star!,016_Mimi_surprised.mp3,2.51,d0ff22c59ab72349b1a1
+17,Mimi,curious,You saw an umbrella? Then why did you say mushroom?,017_Mimi_curious.mp3,3.44,dcb8bf86385f603170f4
+18,Mimi,whisper,Mr. Geo.,018_Mimi_whisper.mp3,1.34,f9b804f13fe1de2fef5b
+19,Mimi,shy,I will.,019_Mimi_shy.mp3,0.77,6f4537e0c2f8c07c206b
+20,Mimi,kind,"Mr. Geo, I trust my eyes. It's a star.",020_Mimi_kind.mp3,3.68,9d7edf49b0997fd1e862
+21,Mimi,curious,Red? There's no red in that picture.,021_Mimi_curious.mp3,2.41,5e71ccddef4398fe797e
+22,Mimi,surprised,"Mr. Geo, could you bend down, please?",022_Mimi_surprised.mp3,2.56,41504c089c215810d056
+23,Mimi,surprised,There's jam on your glasses!,023_Mimi_surprised.mp3,1.84,89f5fec986120d574a0b
+24,Mimi,kind,"Hold still, please. I'll wipe it off.",024_Mimi_kind.mp3,2.23,c9f9b52f48e24fefc460
+25,Mimi,curious,"Mr. Geo, what's the first picture?",025_Mimi_curious.mp3,2.42,f1531ce957f6ba09d55a
+26,Mimi,happy,There's nothing wrong with my eyes!,026_Mimi_happy.mp3,2.07,95f461ee9d5ed7453129
+27,Mimi,curious,Is...?,027_Mimi_curious.mp3,0.6,6ef427ded6f97f198f05
+28,Mimi,laugh,Correct! You have great eyes!,028_Mimi_laugh.mp3,3.1,804a6a94c1acf2c4f263
+29,Mr. Geo,happy,"Today, I'm the eye doctor. Come right in, children.",029_MrGeo_happy.mp3,3.21,86a5fdef4a545ec99e5b
+30,Mr. Geo,happy,"Thank you, Kiki.",030_MrGeo_happy.mp3,1.23,3a58d9b6e4b169efaeb9
+31,Mr. Geo,curious,All right. Who wants to go first?,031_MrGeo_curious.mp3,2.0,d9cb5cd65796eac6d7e3
+32,Mr. Geo,kind,"Stand right here, and tell me what you see.",032_MrGeo_kind.mp3,2.56,d77550acbd756a120417
+33,Mr. Geo,curious,Hmm. It looks like a flower to me.,033_MrGeo_curious.mp3,2.27,298db6d95bde8aae88ed
+34,Mr. Geo,curious,Let's try the next one.,034_MrGeo_curious.mp3,1.19,e29d535c30f0a8e8fe4b
+35,Mr. Geo,curious,I'd say that's a banana.,035_MrGeo_curious.mp3,1.55,fd3911c7688176361dd4
+36,Mr. Geo,kind,That's all right. Last one.,036_MrGeo_kind.mp3,1.91,4c994ff2afec661b646a
+37,Mr. Geo,neutral,It's a mushroom.,037_MrGeo_neutral.mp3,1.13,f9b88acc58c22fef9adc
+38,Mr. Geo,curious,Are you sure?,038_MrGeo_curious.mp3,0.89,748af471e7278474304c
+39,Mr. Geo,happy,That's right.,039_MrGeo_happy.mp3,0.8,65831f3dbdc3fcaac182
+40,Mr. Geo,happy,Very good. You have great eyes.,040_MrGeo_happy.mp3,2.7,11754d3cec7f1dae66f7
+41,Mr. Geo,happy,Your eyes are fine. Your tummy's hungry.,041_MrGeo_happy.mp3,2.63,ac1d56d89e773ec20103
+42,Mr. Geo,kind,"Mimi, you may need glasses like mine.",042_MrGeo_kind.mp3,2.78,a89bc394d84047a3523f
+43,Mr. Geo,surprised,"A star? But I see a flower. A red one, too.",043_MrGeo_surprised.mp3,3.88,f89050e1c41d15db015a
+44,Mr. Geo,curious,Red. All of you are red.,044_MrGeo_curious.mp3,2.34,24133f7d6a7f765d408f
+45,Mr. Geo,surprised,Jam?,045_MrGeo_surprised.mp3,0.72,7b866a7bca6aa71b36c2
+46,Mr. Geo,surprised,"Oh, my! Everything's so bright!",046_MrGeo_surprised.mp3,2.66,df9ace0c87f05c61c461
+47,Mr. Geo,happy,It's a star. Plain as day.,047_MrGeo_happy.mp3,2.26,f2a4249b2cffca8da192
+48,Mr. Geo,laugh,A fish. Definitely not a banana.,048_MrGeo_laugh.mp3,3.51,dbdefb9b2fd9cbdaf44b
+49,Mr. Geo,sorry,"I'm sorry, Mimi. You got every one right.",049_MrGeo_sorry.mp3,3.19,1c271995c96779ca7121
+50,Mr. Geo,kind,They're good eyes. And you were brave enough to tell me.,050_MrGeo_kind.mp3,3.16,c309c1aa8c7be6519010
+51,Mr. Geo,curious,Now test me. The last one is...,051_MrGeo_curious.mp3,2.3,c961c194ae022169c017
+52,Mr. Geo,happy,An umbrella!,052_MrGeo_happy.mp3,1.11,d07998d2300f5d6c81b5
+53,Kiki,excited,"Mr. Geo, your glasses are crooked. I'll fix them!",053_Kiki_excited.mp3,3.44,a2306a7c019bcdca2fbb
+54,Kiki,laugh,My jam sandwich was so good!,054_Kiki_laugh.mp3,3.37,474103277abf505986d3
+55,Kiki,excited,My turn! Star!,055_Kiki_excited.mp3,1.98,dc1cac51002f64b27cc1
+56,Kiki,shy,"Um, flower. I mean flower.",056_Kiki_shy.mp3,2.51,2d87b477e97ee1633c51
+57,Kiki,proud,Banana! And mushroom!,057_Kiki_proud.mp3,2.34,89f0d3afc8ccf03d49c2
+58,Kiki,whisper,"Um, well, Mr. Geo said so.",058_Kiki_whisper.mp3,3.09,fa2bab39c499283a6ab8
+59,Kiki,curious,"Mimi, why don't we go and look up close?",059_Kiki_curious.mp3,2.55,14cea5c71a7cd62bdb8c
+60,Kiki,shy,"And this is an umbrella. That's what I saw, too.",060_Kiki_shy.mp3,3.54,a081072a61ce1d9f6a97
+61,Kiki,sorry,I wanted him to say I was right.,061_Kiki_sorry.mp3,2.24,f9c1922187c468323147
+62,Kiki,whisper,Who's going to tell him?,062_Kiki_whisper.mp3,1.52,c79bbd7be97e645dbd49
+63,Kiki,scared,Jam. Red. Strawberry.,063_Kiki_scared.mp3,2.58,1a46657b3b6c53124042
+64,Kiki,sorry,It's mine. From when I fixed your glasses.,064_Kiki_sorry.mp3,3.02,5b6020627904e49ca932
+65,Kiki,sorry,"Next time, I'll say what I really see.",065_Kiki_sorry.mp3,2.63,ec79d42e56c0c5247b32
+66,Kiki,laugh,I will! But let me lick them first!,066_Kiki_laugh.mp3,3.27,df021dbd2bbece7f0332
+67,Kiki,curious,Is...?,067_Kiki_curious.mp3,0.61,81099466c9822d86242e
+68,Bao Bao,curious,"Kiki, is that jam on your hands?",068_BaoBao_curious.mp3,2.67,8f001430b52e3cce9ade
+69,Bao Bao,happy,"I see a donut, a donut, and a donut!",069_BaoBao_happy.mp3,3.73,fef15fc9c4a219dfbbf9
+70,Bao Bao,surprised,I'm Bao Bao!,070_BaoBao_surprised.mp3,1.25,ea07839123da66920cc5
+71,Bao Bao,laugh,I wish I was!,071_BaoBao_laugh.mp3,2.38,df7ea558c4ab7302cd51
+72,Bao Bao,kind,I'll go with you.,072_BaoBao_kind.mp3,0.97,dad73f6e641705626663
+73,Bao Bao,excited,The fish has fins and a tail! It's no banana!,073_BaoBao_excited.mp3,3.75,fe3e8483602548ba6ed6
+74,Bao Bao,whisper,So the one who sees it wrong is...,074_BaoBao_whisper.mp3,2.77,612337f018a7427ae53d
+75,Bao Bao,curious,"Mr. Geo, what color is my face?",075_BaoBao_curious.mp3,3.01,f3079be0c95e2c531e74
+76,Bao Bao,curious,And the second?,076_BaoBao_curious.mp3,0.97,d2e574d68f69b892cc57
+77,Bao Bao,happy,And you'll wash your hands first.,077_BaoBao_happy.mp3,2.01,910f8d71d768406418b2
+78,Bao Bao,curious,Is...?,078_BaoBao_curious.mp3,0.57,313b8d7c3882872b7abe
+79,Bao Bao,curious,"I still see donuts, though.",079_BaoBao_curious.mp3,1.98,296c1a37b233b3b68858
+80,Fufu,happy,"Today I learned to trust my eyes. Even when somebody says something different, I can say what I really see!",080_Fufu_happy.mp3,6.04,31de23a4a9e3a7e6dcfa
+81,Fufu,happy,Let's open Fufu's sticker book!,081_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+82,Fufu,curious,Mr. Geo wears them so he can see better. They're his...?,082_Fufu_curious.mp3,3.45,6de109f8be837f2e9287
+83,Fufu,neutral,Glasses.,083_Fufu_neutral.mp3,0.87,d642c9c4f600e98abf68
+84,Fufu,curious,"There's jam on it. Take a soft cloth, and...?",084_Fufu_curious.mp3,3.09,cee6ffec779b43ec93ce
+85,Fufu,neutral,Wipe.,085_Fufu_neutral.mp3,0.58,3b4ff82acc3aefbae916
+86,Fufu,curious,I really see a star. I don't have to copy anyone. I just...?,086_Fufu_curious.mp3,4.09,a036ad4617ae23a15b06
+87,Fufu,neutral,Trust your eyes.,087_Fufu_neutral.mp3,1.19,fc961953004e19b3e053

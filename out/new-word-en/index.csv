@@ -1,0 +1,90 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,happy,Fufu's New Word,001_Fufu_happy.mp3,1.47,1fb8911e1e11211b8f3c
+2,Fufu,whisper,Actually. Actually. It sounds so smart.,002_Fufu_whisper.mp3,3.73,23ad86ecf6c0402a339f
+3,Fufu,proud,I've got a new word!,003_Fufu_proud.mp3,1.34,9c35387f5e3dcab6487e
+4,Fufu,proud,Actually.,004_Fufu_proud.mp3,0.83,253399a1efe81919875c
+5,Fufu,happy,"Actually, you have a tail.",005_Fufu_happy.mp3,1.84,d715b35a36d724a5bf32
+6,Fufu,excited,"Actually, this is a book!",006_Fufu_excited.mp3,1.85,68caecb3ad1b48a081df
+7,Fufu,happy,"Go ahead. Actually, I'm very smart.",007_Fufu_happy.mp3,2.62,79549b203e99977a7b0f
+8,Fufu,proud,"Actually, hello.",008_Fufu_proud.mp3,1.47,c67c76dadec3b62d638d
+9,Fufu,happy,"Actually, your bow is pretty.",009_Fufu_happy.mp3,2.02,ab88aa6ff891089e2a25
+10,Fufu,surprised,Huh? No! I was being nice.,010_Fufu_surprised.mp3,2.53,e8f699ebd87c873b14b9
+11,Fufu,scared,"Let me try again. Ollie, actually...",011_Fufu_scared.mp3,2.95,d1bad915b6a3f4905dab
+12,Fufu,happy,"Actually, you're a good reader.",012_Fufu_happy.mp3,1.93,e92b50221df63a62715a
+13,Fufu,scared,"No! No, that's not it!",013_Fufu_scared.mp3,1.69,f1b5ea5475ad3de12505
+14,Fufu,shy,"It means, um...",014_Fufu_shy.mp3,1.61,21bf3f1008e5573f0359
+15,Fufu,scared,"It means, big. I think.",015_Fufu_scared.mp3,2.66,43d413b7ef6392c86181
+16,Fufu,sorry,I don't know. I don't know what it means.,016_Fufu_sorry.mp3,2.83,c9a2becd7d8db33e0538
+17,Fufu,sad,I was embarrassed. I wanted to sound smart.,017_Fufu_sad.mp3,3.25,28499686b9c2c53d9b96
+18,Fufu,sorry,"Mr. Geo, what does actually mean?",018_Fufu_sorry.mp3,3.19,9acd74618b1e10092665
+19,Fufu,surprised,And like I thought Ollie couldn't read!,019_Fufu_surprised.mp3,2.23,52ef1afabc5a92315568
+20,Fufu,excited,I have to go tell Ollie!,020_Fufu_excited.mp3,1.52,d345fa627f6199b3a164
+21,Fufu,sorry,"Ollie, I'm sorry. I used a word I didn't know.",021_Fufu_sorry.mp3,3.5,3d9e7f3de05620c37da3
+22,Fufu,shy,Sure. Lots of them.,022_Fufu_shy.mp3,1.72,467053eea2304fe1edac
+23,Fufu,sad,I was only pretending.,023_Fufu_sad.mp3,1.64,790ec40b5a5d37bf02d1
+24,Fufu,laugh,"I don't know it, either! None of us do!",024_Fufu_laugh.mp3,3.07,bc12589fa33489e23e4f
+25,Fufu,curious,mus...,025_Fufu_curious.mp3,0.68,ab58e69a137d7b175a9b
+26,Fufu,curious,Mr. Geo?,026_Fufu_curious.mp3,1.1,90a22924dc4e459badb7
+27,Fufu,happy,"And I'll say, I don't know.",027_Fufu_happy.mp3,1.78,16f10b15ff0e86c242a1
+28,Fufu,kind,"Ollie, you're a good reader. You really are.",028_Fufu_kind.mp3,2.98,21d44af413a2ba7cb452
+29,Fufu,laugh,"Actually, no!",029_Fufu_laugh.mp3,1.88,078a8f719c091bb55211
+30,Fufu,happy,"Today I learned it's okay not to know. Just say so, and find out together. It's way more fun than pretending!",030_Fufu_happy.mp3,6.46,acf79fdcf69899746386
+31,Fufu,happy,Let's open Fufu's sticker book!,031_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+32,Fufu,curious,You just heard it for the very first time. It's a...?,032_Fufu_curious.mp3,3.09,7545c974ea3882ac3402
+33,Fufu,neutral,New word.,033_Fufu_neutral.mp3,0.84,ee6a5f32356ba5a35efe
+34,Fufu,curious,"You don't understand a word, so you ask, what does it...?",034_Fufu_curious.mp3,3.14,1ce1197a81ce77f88077
+35,Fufu,neutral,Mean.,035_Fufu_neutral.mp3,0.77,9d64962bad285d9cbb23
+36,Fufu,curious,Your friend feels shy and can't answer. You can say...?,036_Fufu_curious.mp3,3.25,37e5fea7e1830079e848
+37,Fufu,neutral,It's okay not to know.,037_Fufu_neutral.mp3,1.34,08f4761c54ba2dca19ba
+38,Kiki,curious,"Fufu, who are you talking to?",038_Kiki_curious.mp3,2.07,b22a8d0c28a649800580
+39,Kiki,excited,A new word? Let me hear it!,039_Kiki_excited.mp3,2.06,d03a9903a7df8d7eb832
+40,Kiki,surprised,Wow. You sound like a grown-up.,040_Kiki_surprised.mp3,2.42,8fcc5e58e8bc630dcefb
+41,Kiki,laugh,"Actually, so do you!",041_Kiki_laugh.mp3,2.53,8b1a0661eaddfa3071be
+42,Kiki,excited,"Actually, this is the floor!",042_Kiki_excited.mp3,2.24,66e600b209c4911be20e
+43,Kiki,curious,Ollie's been on that page for a long time.,043_Kiki_curious.mp3,2.73,dbf58d844f4917403b32
+44,Kiki,proud,"It's Fufu's new word. Put it anywhere, and you sound smart.",044_Kiki_proud.mp3,4.39,935c6d0cff1aa58c97ff
+45,Kiki,sad,"Fufu, that word made Ollie sad.",045_Kiki_sad.mp3,3.03,1705160fd974874866cf
+46,Kiki,surprised,Actually means big?,046_Kiki_surprised.mp3,1.66,507723b77931f44c8ddc
+47,Kiki,excited,"Ollie, you used it just right!",047_Kiki_excited.mp3,2.6,869585b9bd03f2255bdd
+48,Kiki,curious,Which word? Let me see.,048_Kiki_curious.mp3,1.82,bfea0798769a42ecd3ac
+49,Kiki,surprised,"Whoa. I can't read it, either!",049_Kiki_surprised.mp3,2.24,fbb24e1d64685e16fa24
+50,Kiki,curious,"pot, a...",050_Kiki_curious.mp3,1.07,e3c649501c9b911b3608
+51,Kiki,curious,But what does it mean?,051_Kiki_curious.mp3,1.35,470b7b8d0f1483519b33
+52,Kiki,laugh,Mr. Geo is a hippopotamus!,052_Kiki_laugh.mp3,3.14,a433bfd10db7634f5b25
+53,Kiki,laugh,You got it right!,053_Kiki_laugh.mp3,1.95,7b8c34fdf032d9d87464
+54,Ollie,shy,"Um, Fufu? There's something I want to ask.",054_Ollie_shy.mp3,3.51,48c38bca08aa1e6d0318
+55,Ollie,sad,"Oh. Then, never mind.",055_Ollie_sad.mp3,2.28,686cfe074494d4a2b33e
+56,Ollie,surprised,Actually?,056_Ollie_surprised.mp3,0.84,5b58bce950230dbcdb86
+57,Ollie,sad,So everybody thought I was a bad reader?,057_Ollie_sad.mp3,2.66,051e5d370c2859893a97
+58,Ollie,sad,I think I'll go read over there.,058_Ollie_sad.mp3,1.85,a95b9f3437aa21517f33
+59,Ollie,surprised,"There are words you don't know, too?",059_Ollie_surprised.mp3,2.11,1b6f05c335a3b952021e
+60,Ollie,shy,"Well, actually, I can't read this page.",060_Ollie_shy.mp3,3.51,6c075fd2ad951299fbb2
+61,Ollie,sad,I've been stuck on one word since this morning.,061_Ollie_sad.mp3,3.08,725d88159e08e348f0f7
+62,Ollie,shy,Because you all looked so smart.,062_Ollie_shy.mp3,2.22,40bd850f039c86d6e971
+63,Ollie,curious,This one. It's very long.,063_Ollie_curious.mp3,2.31,218930d4cc517d0c404b
+64,Ollie,laugh,Not knowing together feels so much better.,064_Ollie_laugh.mp3,3.74,815662ae542407be5ce0
+65,Ollie,curious,"Hip, po...",065_Ollie_curious.mp3,1.29,6a3f2b68c49f0f293aac
+66,Ollie,excited,Hippopotamus! I can read it!,066_Ollie_excited.mp3,2.43,da3c583294038ac10a8f
+67,Ollie,proud,Tomorrow I'll find another new word to ask you all.,067_Ollie_proud.mp3,3.03,7ac13e2e350ad3617bcc
+68,Ollie,happy,Then we'll find out together.,068_Ollie_happy.mp3,1.7,c9729892c0aea3f4dc70
+69,Ollie,curious,No actually this time?,069_Ollie_curious.mp3,1.69,6b498fa92cf2cfd7acc9
+70,Ollie,laugh,You got it right!,070_Ollie_laugh.mp3,2.09,db82ecef894ee44b35f6
+71,Mimi,happy,"Hi, everyone. I came to return my book.",071_Mimi_happy.mp3,2.53,a3270cbc97a05f52db11
+72,Mimi,curious,Actually what?,072_Mimi_curious.mp3,0.96,eac44bd139aded57d411
+73,Mimi,neutral,Hm? So you thought it wasn't?,073_Mimi_neutral.mp3,1.93,b32aaef27347055ea8ed
+74,Mimi,sad,It didn't sound very nice.,074_Mimi_sad.mp3,1.8,7495d12f96abf635af55
+75,Mimi,curious,"Fufu, what does actually mean, anyway?",075_Mimi_curious.mp3,2.96,f17d5cdbaebbd54205cd
+76,Mimi,surprised,Oh! Why didn't you say so?,076_Mimi_surprised.mp3,1.85,766424794747f72d9291
+77,Mimi,happy,Oh! So that's why it sounded like you didn't like my bow.,077_Mimi_happy.mp3,3.36,983267f595dcec8068cc
+78,Mimi,kind,Why didn't you ask us?,078_Mimi_kind.mp3,1.49,c1dae048d7ddd9ce4c15
+79,Mimi,laugh,Neither can I!,079_Mimi_laugh.mp3,1.73,506cf5bb3d2958906f30
+80,Mimi,excited,Hippopotamus! It says hippopotamus!,080_Mimi_excited.mp3,3.1,004f45fc0a5000cc8512
+81,Mimi,laugh,"Me, too! Me, too!",081_Mimi_laugh.mp3,2.04,a413a75893a6d4e19909
+82,Mimi,laugh,You got it right!,082_Mimi_laugh.mp3,1.77,9183c84bb9d1a752b78e
+83,Mr. Geo,kind,Did somebody need help with actually?,083_MrGeo_kind.mp3,1.82,d265edb5fd3cb037571c
+84,Mr. Geo,happy,Great question. It means the truth is not what you thought.,084_MrGeo_happy.mp3,3.71,e9f83649d24c9df29732
+85,Mr. Geo,kind,It's okay not to know.,085_MrGeo_kind.mp3,1.46,0f5c9e5ee701b1c17656
+86,Mr. Geo,happy,"A word you don't know is a new word, waiting for you.",086_MrGeo_happy.mp3,3.28,aa3f964000c61e21db5d
+87,Mr. Geo,curious,Let's try it one piece at a time.,087_MrGeo_curious.mp3,1.88,8e9f2c93aacbe353ad10
+88,Mr. Geo,neutral,Hmm.,088_MrGeo_neutral.mp3,0.6,775b91c40b0fde0746fa
+89,Mr. Geo,shy,I'd better show you. It looks like this.,089_MrGeo_shy.mp3,2.84,f966b131d635bf352c32

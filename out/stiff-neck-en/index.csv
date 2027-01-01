@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Mr. Geo Looks One Way,001_Kiki_curious.mp3,2.08,c7e22e88fdb92ab47219
+2,Kiki,whisper,He's not watching the class. Time for a secret dance!,002_Kiki_whisper.mp3,3.64,27720852e8af9045cc3f
+3,Kiki,surprised,Oops! How did he see me?,003_Kiki_surprised.mp3,1.86,6e2be1328965c18133e5
+4,Kiki,whisper,Then I'll make a silly face. He won't see that.,004_Kiki_whisper.mp3,3.05,d6e1b06f340e1733d477
+5,Kiki,surprised,He saw me again!,005_Kiki_surprised.mp3,1.35,2eeac12ee78118496502
+6,Kiki,sad,Why is he looking only at me?,006_Kiki_sad.mp3,2.15,fafaed98d18b91e63ca6
+7,Kiki,curious,You want him to look. I want him not to look.,007_Kiki_curious.mp3,3.28,8bc1af76ff651cae654d
+8,Kiki,happy,Deal! Let's trade!,008_Kiki_happy.mp3,1.7,25e0c6251c4310aa4019
+9,Kiki,excited,And now I can dance all I want!,009_Kiki_excited.mp3,2.43,2481ab0fb565c7d66b55
+10,Kiki,curious,Mr. Geo? Aren't you going to stop me?,010_Kiki_curious.mp3,2.63,deca5d96ac6eec755815
+11,Kiki,sad,I'm right here.,011_Kiki_sad.mp3,1.23,99f3c7ecaf4818a4a438
+12,Kiki,sad,It's kind of lonely when nobody looks.,012_Kiki_sad.mp3,2.59,6117d2df0c37bdce6728
+13,Kiki,surprised,"With a neck that long, that's a very long stiff neck!",013_Kiki_surprised.mp3,4.11,f3c1228cd41a718b60e1
+14,Kiki,curious,"Can you see me, too?",014_Kiki_curious.mp3,1.26,7644c932a5fb7cc7acf1
+15,Kiki,laugh,Yay! I got caught!,015_Kiki_laugh.mp3,2.29,6e7429b677090dfca5e4
+16,Kiki,proud,I give good massages. I do it for Mommy every day.,016_Kiki_proud.mp3,3.68,0576bc3e1fceb6f986ff
+17,Kiki,kind,"Massage, massage. Right side, left side.",017_Kiki_kind.mp3,3.72,7e8ac4d0b4046c53896e
+18,Kiki,cheer,Yay! He can turn!,018_Kiki_cheer.mp3,1.98,80d5a7a0e5a0468e7a04
+19,Kiki,laugh,"You caught a stiff neck, too?",019_Kiki_laugh.mp3,2.33,d25b198362fc5aa07afd
+20,Kiki,excited,Massage Kiki to the rescue!,020_Kiki_excited.mp3,2.5,159175f7fc0be792759f
+21,Mr. Geo,neutral,"Good morning, children.",021_MrGeo_neutral.mp3,1.19,3ea337db8629b2b77427
+22,Mr. Geo,neutral,Mm-hm. I hear you.,022_MrGeo_neutral.mp3,1.42,0023e73c25edbed9f584
+23,Mr. Geo,neutral,Today's story is about very tasty leaves.,023_MrGeo_neutral.mp3,2.89,adb894ca3365dde71441
+24,Mr. Geo,neutral,"Kiki, I can see you.",024_MrGeo_neutral.mp3,1.76,706c37189236f26eff94
+25,Mr. Geo,neutral,"Very silly, Kiki.",025_MrGeo_neutral.mp3,1.62,c7b36d9918f8d63e7477
+26,Mr. Geo,neutral,Good. Very good.,026_MrGeo_neutral.mp3,1.59,70351f030eb5d31716c8
+27,Mr. Geo,happy,"I see you, Toby. I see you very well.",027_MrGeo_happy.mp3,2.93,e633ea9486751b9c682e
+28,Mr. Geo,neutral,"Where are you, Kiki?",028_MrGeo_neutral.mp3,1.3,2472e9165f64c8a550ef
+29,Mr. Geo,surprised,Oh! Ouch!,029_MrGeo_surprised.mp3,1.25,97e663a5c9ca11a40d72
+30,Mr. Geo,shy,The truth is... I can't turn my neck.,030_MrGeo_shy.mp3,3.14,6bc56b174d62be09d995
+31,Mr. Geo,sorry,"I slept in a funny way, and now I have a stiff neck.",031_MrGeo_sorry.mp3,3.44,f498b1df1b4ce7505a54
+32,Mr. Geo,sorry,I didn't want you to worry.,032_MrGeo_sorry.mp3,1.51,6012e7776fbe6272b914
+33,Mr. Geo,sorry,"I'm so sorry, Toby. I wanted to. Very much.",033_MrGeo_sorry.mp3,4.36,3b2def819acfa24827e9
+34,Mr. Geo,happy,Oh! Now I can see every one of you.,034_MrGeo_happy.mp3,2.65,19da189db9a750125787
+35,Mr. Geo,laugh,"I can. I can see your tongue, too.",035_MrGeo_laugh.mp3,3.63,eb933308a5f9f10bd1d1
+36,Mr. Geo,curious,"Gently, please.",036_MrGeo_curious.mp3,1.06,16c9d835a1e12a2345bc
+37,Mr. Geo,happy,Mmm. That feels lovely.,037_MrGeo_happy.mp3,2.09,ad35a69f5c5b20b59ea7
+38,Mr. Geo,scared,One... two...,038_MrGeo_scared.mp3,2.17,0937114853521dce0849
+39,Mr. Geo,excited,It turns!,039_MrGeo_excited.mp3,1.15,88f1913067e7ccc8e2e4
+40,Mr. Geo,happy,"Hello, window! Hello, blackboard!",040_MrGeo_happy.mp3,2.56,60d06972a5506aaf3977
+41,Mr. Geo,kind,"And hello to you, Toby.",041_MrGeo_kind.mp3,1.52,419602d95f477fe4d63e
+42,Mr. Geo,kind,"Next time something hurts, I'll tell you.",042_MrGeo_kind.mp3,2.34,ac8e6cfbf0e0f78610d6
+43,Mr. Geo,laugh,"Come here. This time, I'll turn to face you.",043_MrGeo_laugh.mp3,3.78,aea74c830458616da7f3
+44,Fufu,happy,"Good morning, Mr. Geo!",044_Fufu_happy.mp3,1.5,154433935b6c480c95fd
+45,Fufu,curious,It is strange. He's looked that way all morning.,045_Fufu_curious.mp3,3.02,090453ace221c9c89280
+46,Fufu,surprised,"Mr. Geo, watch out for the desk!",046_Fufu_surprised.mp3,2.17,ed4cbfb2728a8caab4f9
+47,Fufu,scared,Where does it hurt?,047_Fufu_scared.mp3,1.07,ecaf65ed60437b232d2a
+48,Fufu,curious,Why didn't you tell us?,048_Fufu_curious.mp3,1.43,1d680c543ba9f3911022
+49,Fufu,excited,"Yes! Everybody, come to this side!",049_Fufu_excited.mp3,2.41,957e005b25373c346c74
+50,Fufu,curious,Want to try turning? Slowly?,050_Fufu_curious.mp3,1.88,76500027638711ff0d00
+51,Fufu,cheer,Yay! He can turn!,051_Fufu_cheer.mp3,1.7,5dd98ae0cac292f0f107
+52,Fufu,happy,"And if somebody can't turn, friends turn to face them.",052_Fufu_happy.mp3,3.12,9927fa01621ec0872809
+53,Fufu,laugh,"Everybody, over to Toby's side!",053_Fufu_laugh.mp3,2.62,05f788bf18d39b2f812e
+54,Fufu,happy,"Today I learned to turn and face my friends. If a friend can't turn to me, I'll go to them!",054_Fufu_happy.mp3,5.38,28c5ca870a1a593aaaab
+55,Fufu,happy,Let's open Fufu's sticker book!,055_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+56,Fufu,curious,"You wake up, and your neck hurts when you turn it. You have a...?",056_Fufu_curious.mp3,3.65,8a1efc0479bd9dcef60a
+57,Fufu,neutral,Stiff neck.,057_Fufu_neutral.mp3,1.01,05a2a26aa01edb20c106
+58,Fufu,curious,You press gently with your paws to help a sore back. You give a...?,058_Fufu_curious.mp3,3.8,ec22a8ec9d445903ffdb
+59,Fufu,neutral,Massage.,059_Fufu_neutral.mp3,0.87,b839cb8f70b461a995e4
+60,Fufu,curious,"A friend calls from behind you. You want to see them, so you...?",060_Fufu_curious.mp3,3.49,531610a2f6cd924147a4
+61,Fufu,neutral,Turn to face.,061_Fufu_neutral.mp3,0.99,b6d112dead9b77063893
+62,Toby1x,excited,"Mr. Geo, I'm over here!",062_Toby1x_excited.mp3,1.84,876e2359fc5c94edcc44
+63,Toby1x,curious,But he didn't look at me.,063_Toby1x_curious.mp3,1.22,99feaaadf8aaaa635595
+64,Toby1x,excited,"Mr. Geo, look! I'm on one leg!",064_Toby1x_excited.mp3,2.34,dec847c758bbf9681849
+65,Toby1x,sad,He never even looked.,065_Toby1x_sad.mp3,1.48,5d144528cf5c49ae7c53
+66,Toby1x,sad,Is he mad at me?,066_Toby1x_sad.mp3,1.08,f5af6088b6acf51fd528
+67,Toby1x,excited,Then let's trade places!,067_Toby1x_excited.mp3,1.4,f8fe1623e662841cc0a1
+68,Toby1x,happy,"Mr. Geo, can you see me?",068_Toby1x_happy.mp3,1.64,fb90c48a4e837d43df8c
+69,Toby1x,excited,He's not mad at me!,069_Toby1x_excited.mp3,1.3,40416a157c4efcd1af0c
+70,Toby1x,surprised,Not at all?,070_Toby1x_surprised.mp3,1.0,6f5c784c8007a3a90d75
+71,Toby1x,kind,But I thought you didn't want to look at me.,071_Toby1x_kind.mp3,1.69,536b717cf1afd554b5e1
+72,Toby1x,proud,"That's okay! If you can't turn, I'll turn to face you.",072_Toby1x_proud.mp3,3.01,a3d8feafb73ee46ff19d
+73,Toby1x,cheer,Yay! He can turn!,073_Toby1x_cheer.mp3,1.54,5e1d9de91ba984de0ca1
+74,Toby1x,shy,"Hello, Mr. Geo.",074_Toby1x_shy.mp3,1.56,c7bbd459041ad60d3266
+75,Toby1x,scared,"Um, everybody? I have something to tell you.",075_Toby1x_scared.mp3,3.12,8d080c5b7923e45041bd
+76,Toby1x,scared,I looked at Mr. Geo too long. Now I can't turn back!,076_Toby1x_scared.mp3,3.41,d31ccc61c77241f9578a

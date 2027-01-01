@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,surprised,The Chick Who Followed Kiki,001_Kiki_surprised.mp3,1.95,6fe4b97919d3c1f2e558
+2,Kiki,excited,"Ollie, watch me jump over the puddle!",002_Kiki_excited.mp3,2.49,59adc5f652ff6ed675b2
+3,Kiki,happy,You're so careful about everything.,003_Kiki_happy.mp3,2.47,4af641276001ae72b56d
+4,Kiki,laugh,Who would do that?,004_Kiki_laugh.mp3,1.76,0f91df2cd53913802bfe
+5,Kiki,surprised,A chick!,005_Kiki_surprised.mp3,0.89,b35e56143f9cb87c1bd2
+6,Kiki,curious,Why is it looking at me like that?,006_Kiki_curious.mp3,1.85,37b01d41a6c7377e37c7
+7,Kiki,surprised,Its mommy? Me?,007_Kiki_surprised.mp3,1.78,9a04f968da76ecb35bd9
+8,Kiki,curious,"I walk over here, and it comes, too.",008_Kiki_curious.mp3,2.57,34248ef5e5ba0c01aca2
+9,Kiki,excited,It tags along everywhere I go!,009_Kiki_excited.mp3,2.42,891f73c3c89b583f771f
+10,Kiki,proud,Watch this. I jump!,010_Kiki_proud.mp3,2.09,b978c6084f2163144351
+11,Kiki,excited,I spin around!,011_Kiki_excited.mp3,1.35,e0ed526828acf2a8dd41
+12,Kiki,proud,I've got my very own student! How about that?,012_Kiki_proud.mp3,3.28,6ff1669b961084bc5dd2
+13,Kiki,happy,It's fine! It likes it.,013_Kiki_happy.mp3,1.73,53709fdd1c42d2de770b
+14,Kiki,excited,"And now, my best trick. Into the mud!",014_Kiki_excited.mp3,3.32,7e8df6787a8136fde76a
+15,Kiki,scared,Little chick! I'm right here!,015_Kiki_scared.mp3,2.07,f6e9caea42603605841b
+16,Kiki,sad,It's all muddy. And it's shivering.,016_Kiki_sad.mp3,2.85,caee99db3e01b185c16d
+17,Kiki,sorry,I'm sorry. I shouldn't have done that.,017_Kiki_sorry.mp3,2.51,730b247cd201e0cb6c03
+18,Kiki,curious,Does it really copy everything I do?,018_Kiki_curious.mp3,2.48,e46cf00b98ddc9a85264
+19,Kiki,scared,Then I can't even scratch my bottom!,019_Kiki_scared.mp3,2.41,957dc2ff7558349d6c4d
+20,Kiki,proud,Then I'll set a good example. You'll see.,020_Kiki_proud.mp3,2.64,00eaa47a5186aa2bcad6
+21,Kiki,neutral,Walk slowly. Back nice and straight.,021_Kiki_neutral.mp3,2.8,f6ce862220d00ec73dae
+22,Kiki,neutral,"Here's a puddle, so we walk around it.",022_Kiki_neutral.mp3,2.14,3a3ee0e0da06d1424827
+23,Kiki,neutral,"We meet a friend, so we say hello.",023_Kiki_neutral.mp3,2.23,6a991d4310e312dbdaf4
+24,Kiki,sleepy,Phew. Setting an example is hard work.,024_Kiki_sleepy.mp3,3.22,85b2d0041a5f93e9a5ad
+25,Kiki,curious,"How do you do this every day, Ollie?",025_Kiki_curious.mp3,2.45,69cf734ceb15f0d69591
+26,Kiki,curious,Who?,026_Kiki_curious.mp3,0.58,ccafada9034846a187bf
+27,Kiki,surprised,Me?,027_Kiki_surprised.mp3,0.64,7da9e269839553d42845
+28,Kiki,shy,So I'm Ollie's little chick.,028_Kiki_shy.mp3,2.41,4d6919969fb0760ddb2a
+29,Kiki,sad,But it's my chick.,029_Kiki_sad.mp3,1.5,cc80b04973364e33954d
+30,Kiki,sad,Because it will follow me?,030_Kiki_sad.mp3,1.68,6f464bdd923e161fe8c1
+31,Kiki,kind,"Come on, little one. Toddle along with me.",031_Kiki_kind.mp3,2.49,58c6cb01589f6a001663
+32,Kiki,happy,There's your real mommy. She's warmer than I am.,032_Kiki_happy.mp3,3.41,260fd20c72d1fb8157f3
+33,Kiki,sad,I guess it forgot me already.,033_Kiki_sad.mp3,2.02,60f1c9a44c2886078db0
+34,Kiki,surprised,It's bowing to me!,034_Kiki_surprised.mp3,1.43,4266b01907460c741493
+35,Kiki,happy,Bye-bye! See you soon.,035_Kiki_happy.mp3,1.77,765aa5f7e586ee58f9d3
+36,Kiki,proud,See? I can set a good example.,036_Kiki_proud.mp3,2.37,273c539df5be9c2f69a7
+37,Kiki,happy,"Wherever you go, I'll tag along.",037_Kiki_happy.mp3,2.28,d96576d5f11bfd705f02
+38,Kiki,excited,Okay! But with one little hop!,038_Kiki_excited.mp3,2.42,ee150e7f8039ed4e7a07
+39,Ollie,scared,"Careful, Kiki. You can walk around it.",039_Ollie_scared.mp3,2.64,6ffe2f07ce0880e76980
+40,Ollie,shy,I have to be. Somebody might do what I do.,040_Ollie_shy.mp3,3.31,d9ebe554edd269e429a4
+41,Ollie,neutral,A new chick thinks the first one it sees is its mommy.,041_Ollie_neutral.mp3,3.25,b969fa270d5904ab828a
+42,Ollie,scared,"Kiki, it's still very little.",042_Ollie_scared.mp3,2.55,2ed3cb64e3805c00c556
+43,Ollie,scared,"Kiki, no!",043_Ollie_scared.mp3,1.36,ec19c7e6c3e6419fb12f
+44,Ollie,kind,It's okay. Just wipe it gently.,044_Ollie_kind.mp3,2.43,5ffbc7b1464956040653
+45,Ollie,neutral,Everything.,045_Ollie_neutral.mp3,0.94,9a92db2afaaf2578a939
+46,Ollie,shy,"Well, somebody always tags along with me.",046_Ollie_shy.mp3,3.09,95c6b14dacb5b692f1d5
+47,Ollie,kind,"You do, Kiki.",047_Ollie_kind.mp3,1.46,66161e14b475e1da3b3a
+48,Ollie,laugh,The naughtiest chick ever.,048_Ollie_laugh.mp3,2.91,531a22689eda2518c094
+49,Ollie,happy,Its real mommy is looking for it.,049_Ollie_happy.mp3,2.34,e20fa667f8b6e63404cd
+50,Ollie,kind,Try walking to the mother hen first.,050_Ollie_kind.mp3,2.27,ec2e8a28772fe5885f95
+51,Ollie,kind,That's right.,051_Ollie_kind.mp3,0.93,15fd7157cd6b10205182
+52,Ollie,happy,That's what you taught it.,052_Ollie_happy.mp3,1.41,dd3d93ca78471b057b45
+53,Ollie,curious,"Where to now, Kiki?",053_Ollie_curious.mp3,1.39,c5f8d1b34dee8777f476
+54,Ollie,happy,Then we walk around the puddle.,054_Ollie_happy.mp3,1.71,bddcf654689d590da3fd
+55,Mimi,surprised,"Kiki, what's that behind you?",055_Mimi_surprised.mp3,1.94,e213e77d3f05fc58d7b7
+56,Mimi,happy,It just hatched! It's still so fluffy.,056_Mimi_happy.mp3,3.15,080234422d6abfd6630a
+57,Mimi,happy,"Look at it toddle! Toddle, toddle. So cute!",057_Mimi_happy.mp3,3.89,5cd619d30049d907fc2f
+58,Mimi,surprised,"It jumped, too!",058_Mimi_surprised.mp3,1.32,394eb5470c065dc195f1
+59,Mimi,laugh,"It's spinning, too! It's all wobbly!",059_Mimi_laugh.mp3,3.39,a61142a46a19675282bd
+60,Mimi,scared,The chick! It walked into the mud!,060_Mimi_scared.mp3,2.44,a3f86f316a0f35b3b243
+61,Mimi,kind,"Slowly. Get its cheeks, too.",061_Mimi_kind.mp3,2.43,f2dbada5f34879af2a25
+62,Mimi,laugh,"No, you can't!",062_Mimi_laugh.mp3,1.84,0c3c8995aeb335775bd3
+63,Mimi,curious,Kiki can walk around things?,063_Mimi_curious.mp3,1.83,4f01973eb5ce4f817c8c
+64,Mimi,surprised,"The chick bowed, too!",064_Mimi_surprised.mp3,1.55,c669db7449b0d8609c6d
+65,Mimi,happy,"It's true! Wherever Ollie goes, you go, too.",065_Mimi_happy.mp3,3.43,1b92132a4258a1c925ac
+66,Mimi,surprised,Listen! That's a mother hen!,066_Mimi_surprised.mp3,2.07,787f1d473d71411ff9da
+67,Mimi,happy,It's snuggling up to her!,067_Mimi_happy.mp3,1.69,49098b4fee89e33ea687
+68,Mimi,surprised,"Kiki, look!",068_Mimi_surprised.mp3,1.12,f5e09637ed6a5ec22ac6
+69,Mimi,laugh,"The chick hopped, too!",069_Mimi_laugh.mp3,2.04,319a327fac554793d928
+70,Fufu,happy,"Today I learned to set an example. Little ones are always watching, so let's show them good things!",070_Fufu_happy.mp3,5.53,5667ce2080ad1f2d23a6
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,"Your friend goes out, and you go, too. Everywhere they go, you...?",072_Fufu_curious.mp3,3.88,3ab15d5e467ee3922b65
+73,Fufu,neutral,Tag along.,073_Fufu_neutral.mp3,0.84,ba2a76c8dfdfee931d59
+74,Fufu,curious,The baby is learning to walk. Little wobbly steps! Babies...?,074_Fufu_curious.mp3,4.71,134698de2463693f7eb3
+75,Fufu,neutral,Toddle.,075_Fufu_neutral.mp3,0.62,2673ee50752527c87369
+76,Fufu,curious,"I do something good, and the little ones do it, too. That means I...?",076_Fufu_curious.mp3,4.18,1ec3aa3bbb2cbd9e2a08
+77,Fufu,neutral,Set an example.,077_Fufu_neutral.mp3,1.15,5138501e2a13ba89980e

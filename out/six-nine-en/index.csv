@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Is It a Six or a Nine?,001_Kiki_curious.mp3,1.91,c9439892ec5f168c5410
+2,Kiki,excited,There's a number on the ground!,002_Kiki_excited.mp3,1.66,36dfb212c449652a8e85
+3,Kiki,happy,It's a six. A great big six!,003_Kiki_happy.mp3,2.81,552eadd46ea48720cfd7
+4,Kiki,neutral,Six.,004_Kiki_neutral.mp3,0.74,08cc717eeb85a96833e1
+5,Kiki,angry,"Six, six, six!",005_Kiki_angry.mp3,2.08,4795408dcb44fac04fe0
+6,Kiki,excited,"Ollie, perfect timing. What number is this?",006_Kiki_excited.mp3,3.17,9987ad8aa8e962e50970
+7,Kiki,angry,It's not a snail!,007_Kiki_angry.mp3,1.48,c3a5e54c1256e74f6c45
+8,Kiki,proud,I can prove it's a six.,008_Kiki_proud.mp3,1.82,e853f91ed46a26ae20e2
+9,Kiki,proud,"See? Thin on top, round on the bottom. That's a six.",009_Kiki_proud.mp3,4.28,f7aa01b09bd0265b4996
+10,Kiki,curious,Maybe you're not looking right.,010_Kiki_curious.mp3,1.66,ef17f37fa96dacabed9c
+11,Kiki,angry,I'm not arguing. I'm telling the truth.,011_Kiki_angry.mp3,2.64,11cb50fff32e372a9565
+12,Kiki,angry,Then I won't play with someone who can't read numbers!,012_Kiki_angry.mp3,3.06,3afb2e4aa94bc6a1ee3a
+13,Kiki,proud,See? Even Bao Bao says six.,013_Kiki_proud.mp3,2.57,d2145f60587d0b83470f
+14,Kiki,angry,Okay. But it's still going to be a six.,014_Kiki_angry.mp3,2.78,78fd2fed9a188149bf1a
+15,Kiki,surprised,Huh?,015_Kiki_surprised.mp3,0.55,5c74ca6673803e835781
+16,Kiki,surprised,Who changed my number? It's a nine!,016_Kiki_surprised.mp3,2.79,b76e2ee3d9f3b4cb5d38
+17,Kiki,excited,See? A six!,017_Kiki_excited.mp3,1.65,98e0485d06628a8d766e
+18,Kiki,shy,"Um, well, it's a nine from here.",018_Kiki_shy.mp3,2.62,219530419aacbb413c04
+19,Kiki,surprised,Can we both be right?,019_Kiki_surprised.mp3,1.56,7b4d6f21b1b189d470b3
+20,Kiki,sorry,"I'm sorry, too. I never stood where you were.",020_Kiki_sorry.mp3,3.06,a778c5801573cc0afc64
+21,Kiki,curious,Good question. Did they mean six or nine?,021_Kiki_curious.mp3,3.07,3e6713ca19dfea99f787
+22,Kiki,surprised,Hold on. I can pick this number up!,022_Kiki_surprised.mp3,2.38,45a662de7a83d5848e3f
+23,Kiki,curious,Why didn't you say so before?,023_Kiki_curious.mp3,1.94,af9095e507765eec2347
+24,Kiki,excited,Let's play! I'll start from this side!,024_Kiki_excited.mp3,2.71,0fffbfd32ce539b955f3
+25,Kiki,surprised,Oh! We met in the middle.,025_Kiki_surprised.mp3,1.87,b264000a9a37c56246fc
+26,Kiki,happy,"No, you go first, Toby.",026_Kiki_happy.mp3,1.83,486f8713cdb2e2b2d04a
+27,Kiki,laugh,No more arguing!,027_Kiki_laugh.mp3,2.15,1e7f8804097acd544ffc
+28,Toby1x,curious,Where? Where? Let me see.,028_Toby1x_curious.mp3,1.29,b515bbf5948b95043c80
+29,Toby1x,curious,A six? That's a nine.,029_Toby1x_curious.mp3,1.86,146270b2779c5c15d22c
+30,Toby1x,neutral,Nine.,030_Toby1x_neutral.mp3,0.6,fb5cac9aa6170e904ccd
+31,Toby1x,angry,"Nine, nine, nine!",031_Toby1x_angry.mp3,1.57,4b0f948b94e6e6dbd4a8
+32,Toby1x,excited,Tell us first. Six or nine?,032_Toby1x_excited.mp3,1.93,4c2d6fc577cbf486bce1
+33,Toby1x,angry,It's not a snail!,033_Toby1x_angry.mp3,1.32,9929c27fb81f7144916b
+34,Toby1x,proud,I see a round head and a long tail. That's a nine.,034_Toby1x_proud.mp3,3.5,81d7eda8ba7f0a8e9bef
+35,Toby1x,sad,"No, you're not looking right.",035_Toby1x_sad.mp3,2.11,7dcb6d8e6668a4a74c2c
+36,Toby1x,angry,"I'm telling the truth, too!",036_Toby1x_angry.mp3,1.48,e8a30bd62f2387bfa52e
+37,Toby1x,sad,"Then I won't play with you, either!",037_Toby1x_sad.mp3,1.59,088e5bfbeb4403965790
+38,Toby1x,sad,Bao Bao's on Kiki's side.,038_Toby1x_sad.mp3,1.77,286c3241af6b30e4c58c
+39,Toby1x,curious,"The other side? I want to try, too.",039_Toby1x_curious.mp3,2.12,d69c192ff28bdd50ddb8
+40,Toby1x,surprised,Whoa! It really is a six!,040_Toby1x_surprised.mp3,2.17,ca2ff25dccf5275de9db
+41,Toby1x,laugh,But you just said it's a nine.,041_Toby1x_laugh.mp3,2.31,600b4f9bdeb035014be5
+42,Toby1x,sorry,I'm sorry I said you weren't looking right.,042_Toby1x_sorry.mp3,2.01,cf53eeb09d4e2d5dcc3a
+43,Toby1x,curious,But wait. Who wrote this number here?,043_Toby1x_curious.mp3,2.17,88439a9e1f5d9c8d912a
+44,Toby1x,surprised,A rope?,044_Toby1x_surprised.mp3,0.8,eaaac0b6efed9c6e6ee4
+45,Toby1x,laugh,We were arguing about a rope!,045_Toby1x_laugh.mp3,2.19,02b68cdd2a2448a0071c
+46,Toby1x,laugh,"You were looking from another side, too!",046_Toby1x_laugh.mp3,2.44,92e1cb85f01627a90bb9
+47,Toby1x,excited,I'll start from the other side!,047_Toby1x_excited.mp3,1.3,521d2ad2fad76e80f715
+48,Toby1x,happy,"You go first, Kiki.",048_Toby1x_happy.mp3,1.13,7d3c2b1993fcef36aa07
+49,Toby1x,laugh,No more arguing!,049_Toby1x_laugh.mp3,1.73,ca7fb441a2050a92b787
+50,Ollie,curious,"Um, has anybody seen...",050_Ollie_curious.mp3,1.83,f066a9fccc27e9cb1b96
+51,Ollie,scared,"Um, I'm only looking for something.",051_Ollie_scared.mp3,2.71,a54f42c8b1089e6f53ba
+52,Ollie,shy,"From here, it looks like a snail.",052_Ollie_shy.mp3,2.58,8a1f027199e5de7f22a6
+53,Ollie,scared,Please don't argue.,053_Ollie_scared.mp3,1.3,369f88a3d161c33887b5
+54,Ollie,sad,"Oh, no. They turned their backs on each other.",054_Ollie_sad.mp3,3.28,e52e43fab7219cad61bb
+55,Ollie,whisper,And where could my thing be?,055_Ollie_whisper.mp3,2.27,0d1bdfa287199b9747f8
+56,Ollie,kind,"Kiki, could you walk over here to me?",056_Ollie_kind.mp3,2.23,9888d340488e088ac175
+57,Ollie,kind,Now look down at the ground.,057_Ollie_kind.mp3,1.73,0332a4349492392a1fd3
+58,Ollie,happy,Nobody changed it. You're just on the other side.,058_Ollie_happy.mp3,3.1,480a92127d3b4453c246
+59,Ollie,happy,They're both right.,059_Ollie_happy.mp3,1.21,2782b3a0f5a6b122c9e0
+60,Ollie,kind,Kiki looked from there. Toby looked from here.,060_Ollie_kind.mp3,3.2,8a821e1a37f7d6ba78b3
+61,Ollie,neutral,Um.,061_Ollie_neutral.mp3,0.68,256080cdca704410adde
+62,Ollie,shy,My rope. A nice long rope.,062_Ollie_shy.mp3,3.27,a4c0a2e7250bee311c41
+63,Ollie,surprised,That's it! That's my rope!,063_Ollie_surprised.mp3,2.02,c3022e268341fe18fbf1
+64,Ollie,shy,"I put it down, and it curled up.",064_Ollie_shy.mp3,2.67,c1629e14861ea1b7eaf3
+65,Ollie,shy,It looked like a snail to me. I didn't know it was mine.,065_Ollie_shy.mp3,3.78,8335cb838331b33aac83
+66,Ollie,happy,I wanted us all to walk the line together.,066_Ollie_happy.mp3,2.57,34e41f01900a4044b7fb
+67,Ollie,laugh,You're both right. Go together!,067_Ollie_laugh.mp3,2.96,8a3e2a065bd89137fefb
+68,Ollie,laugh,No more arguing!,068_Ollie_laugh.mp3,2.23,40df9d31c3a074044d9f
+69,Bao Bao,happy,I've got fresh bread. Six pieces!,069_BaoBao_happy.mp3,2.89,43011a4c022db8e5b0ae
+70,Bao Bao,curious,"Six pieces of bread, I mean.",070_BaoBao_curious.mp3,2.08,f3cb8610249c4163d881
+71,Bao Bao,surprised,Whose side? I only counted bread!,071_BaoBao_surprised.mp3,2.87,562471b930bf7eea7d84
+72,Bao Bao,curious,So who's right?,072_BaoBao_curious.mp3,1.3,0dafdd7984012c420232
+73,Bao Bao,excited,Then let's eat some bread!,073_BaoBao_excited.mp3,1.63,d780aa448368df488dec
+74,Bao Bao,curious,"Ollie, what were you looking for before?",074_BaoBao_curious.mp3,2.53,1b805f698822e5511119
+75,Bao Bao,laugh,It's not a six! And it's not a nine!,075_BaoBao_laugh.mp3,4.07,e531e71f87a6b80d2bd2
+76,Bao Bao,curious,So what's the rope for?,076_BaoBao_curious.mp3,1.97,481befa9392be4b9989f
+77,Bao Bao,curious,"You know, that cloud looks like an eight.",077_BaoBao_curious.mp3,2.74,ba9f8812385a32d82a48
+78,Fufu,happy,"Today I learned that we can both be right. If a friend sees it differently, go look from the other side!",078_Fufu_happy.mp3,5.38,44a28f0abcbd5d6d4fe2
+79,Fufu,happy,Let's open Fufu's sticker book!,079_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+80,Fufu,curious,"One says yes, one says no, and nobody gives in. They...?",080_Fufu_curious.mp3,4.58,bdb7d11a5de8e3e203dd
+81,Fufu,neutral,Argue.,081_Fufu_neutral.mp3,0.74,ee8d8fb2bf8c798e7c2c
+82,Fufu,curious,Not this side. Walk across and look from...?,082_Fufu_curious.mp3,2.78,3e1a1027ddefee6db20e
+83,Fufu,neutral,The other side.,083_Fufu_neutral.mp3,1.07,488faf680ab63efc789a
+84,Fufu,curious,"My friend is telling the truth, and so am I. Nobody's wrong. We're...?",084_Fufu_curious.mp3,4.45,5cdebc010de9afb95b57
+85,Fufu,neutral,Both right.,085_Fufu_neutral.mp3,0.86,00bd497c1dcefe623448

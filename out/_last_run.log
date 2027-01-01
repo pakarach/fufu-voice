@@ -69,6 +69,8 @@ cant-choose-en lines 100 generated 0 errors 0
 cant-choose-th lines 100 generated 0 errors 0
 catch-tomorrow-en lines 133 generated 0 errors 0
 catch-tomorrow-th lines 133 generated 0 errors 0
+chick-kiki-en lines 77 generated 76 errors 0
+chick-kiki-th lines 77 generated 76 errors 0
 clap-trophy-en lines 81 generated 0 errors 0
 clap-trophy-th lines 81 generated 0 errors 0
 class-1-en lines 90 generated 0 errors 0
@@ -157,6 +159,8 @@ empty-tea-en lines 72 generated 0 errors 0
 empty-tea-th lines 72 generated 0 errors 0
 endless-story-en lines 74 generated 0 errors 0
 endless-story-th lines 74 generated 0 errors 0
+eye-chart-en lines 87 generated 86 errors 0
+eye-chart-th lines 87 generated 86 errors 0
 fire-truck-en lines 96 generated 0 errors 0
 fire-truck-th lines 96 generated 0 errors 0
 fire-truck-title-en lines 1 generated 0 errors 0
@@ -296,6 +300,8 @@ mixed-mail-en lines 84 generated 0 errors 0
 mixed-mail-th lines 84 generated 0 errors 0
 monster-door-en lines 87 generated 0 errors 0
 monster-door-th lines 87 generated 0 errors 0
+moon-bite-en lines 75 generated 74 errors 0
+moon-bite-th lines 75 generated 74 errors 0
 moon-follows-en lines 79 generated 0 errors 0
 moon-follows-th lines 79 generated 0 errors 0
 mountain-echo-en lines 92 generated 0 errors 0
@@ -304,6 +310,8 @@ mud-day-en lines 81 generated 0 errors 0
 mud-day-th lines 81 generated 0 errors 0
 new-bow-en lines 88 generated 0 errors 0
 new-bow-th lines 88 generated 0 errors 0
+new-word-en lines 89 generated 87 errors 0
+new-word-th lines 89 generated 88 errors 0
 new-year-fair-en lines 115 generated 0 errors 0
 new-year-fair-th lines 115 generated 0 errors 0
 new-year-market-en lines 110 generated 0 errors 0
@@ -387,6 +395,10 @@ phonics-8-th lines 57 generated 0 errors 0
 phonics-bank-en lines 156 generated 0 errors 0
 plain-days-en lines 77 generated 0 errors 0
 plain-days-th lines 77 generated 0 errors 0
+potty-dance-en lines 87 generated 82 errors 0
+potty-dance-th lines 87 generated 82 errors 0
+rainbow-end-en lines 77 generated 72 errors 0
+rainbow-end-th lines 77 generated 74 errors 0
 reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
@@ -441,8 +453,14 @@ shape-6-en lines 75 generated 0 errors 0
 shape-6-th lines 75 generated 0 errors 0
 sheep-ten-en lines 77 generated 0 errors 0
 sheep-ten-th lines 77 generated 0 errors 0
+shop-closed-en lines 79 generated 78 errors 0
+shop-closed-th lines 79 generated 78 errors 0
 shy-praise-en lines 67 generated 0 errors 0
 shy-praise-th lines 67 generated 0 errors 0
+six-nine-en lines 85 generated 83 errors 0
+six-nine-th lines 85 generated 84 errors 0
+sleepy-foot-en lines 85 generated 84 errors 0
+sleepy-foot-th lines 85 generated 84 errors 0
 slow-race-en lines 130 generated 0 errors 0
 slow-race-th lines 130 generated 0 errors 0
 snow-day-loop-en lines 100 generated 0 errors 0
@@ -453,18 +471,18 @@ so-bored-en lines 81 generated 0 errors 0
 so-bored-th lines 81 generated 0 errors 0
 sorry-chair-en lines 73 generated 0 errors 0
 sorry-chair-th lines 73 generated 0 errors 0
-sound-1-en lines 72 generated 71 errors 0
-sound-1-th lines 72 generated 71 errors 0
-sound-2-en lines 72 generated 65 errors 0
-sound-2-th lines 72 generated 65 errors 0
-sound-3-en lines 72 generated 66 errors 0
-sound-3-th lines 72 generated 65 errors 0
-sound-4-en lines 72 generated 67 errors 0
-sound-4-th lines 72 generated 67 errors 0
-sound-5-en lines 72 generated 65 errors 0
-sound-5-th lines 72 generated 67 errors 0
-sound-6-en lines 72 generated 41 errors 0
-sound-6-th lines 72 generated 37 errors 0
+sound-1-en lines 72 generated 0 errors 0
+sound-1-th lines 72 generated 0 errors 0
+sound-2-en lines 72 generated 0 errors 0
+sound-2-th lines 72 generated 0 errors 0
+sound-3-en lines 72 generated 0 errors 0
+sound-3-th lines 72 generated 0 errors 0
+sound-4-en lines 72 generated 0 errors 0
+sound-4-th lines 72 generated 0 errors 0
+sound-5-en lines 72 generated 0 errors 0
+sound-5-th lines 72 generated 0 errors 0
+sound-6-en lines 72 generated 0 errors 0
+sound-6-th lines 72 generated 1 errors 0
 squeaky-shoes-en lines 65 generated 0 errors 0
 squeaky-shoes-th lines 65 generated 0 errors 0
 stage-play-en lines 115 generated 0 errors 0
@@ -473,6 +491,10 @@ star-miss-en lines 88 generated 0 errors 0
 star-miss-th lines 88 generated 0 errors 0
 stare-off-en lines 74 generated 0 errors 0
 stare-off-th lines 74 generated 0 errors 0
+stiff-neck-en lines 76 generated 73 errors 0
+stiff-neck-th lines 76 generated 74 errors 0
+still-frozen-en lines 95 generated 94 errors 0
+still-frozen-th lines 95 generated 94 errors 0
 stubborn-lid-en lines 78 generated 0 errors 0
 stubborn-lid-th lines 78 generated 0 errors 0
 stuck-song-en lines 66 generated 0 errors 0
@@ -528,7 +550,9 @@ veggie-5-en lines 69 generated 0 errors 0
 veggie-5-th lines 69 generated 0 errors 0
 veggie-6-en lines 69 generated 0 errors 0
 veggie-6-th lines 69 generated 0 errors 0
-veggie-7-en lines 73 generated 0 errors 0
+veggie-7-en lines 73 generated/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+ 0 errors 0
 veggie-7-th lines 73 generated 0 errors 0
 veggie-8-en lines 50 generated 0 errors 0
 veggie-8-th lines 50 generated 0 errors 0
@@ -562,6 +586,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
+who-rang-en lines 77 generated 74 errors 0
+who-rang-th lines 77 generated 76 errors 0
 who-waiting-en lines 87 generated 0 errors 0
 who-waiting-th lines 87 generated 0 errors 0
 whose-birthday-en lines 123 generated 0 errors 0

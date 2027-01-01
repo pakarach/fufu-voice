@@ -1,0 +1,96 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Ollie Is Still Frozen,001_Ollie_happy.mp3,1.86,d902e94f2108ae43d6eb
+2,Ollie,shy,I'm so slow. I'll get caught first.,002_Ollie_shy.mp3,3.1,9c6a7b91bade2d57a1bc
+3,Ollie,happy,"I believe you, Kiki.",003_Ollie_happy.mp3,1.55,b1b65c3ac10f554aeeae
+4,Ollie,scared,Uh-oh. Here comes the wizard.,004_Ollie_scared.mp3,2.37,873efbccf5ab9fcc9425
+5,Ollie,happy,Aah! I can move!,005_Ollie_happy.mp3,1.83,1ba73618afb76e3ce899
+6,Ollie,laugh,My trunk has been so itchy! Let me scratch it.,006_Ollie_laugh.mp3,4.64,5732bef46e2aac6aa9ad
+7,Ollie,kind,It was a little lonely. But I knew you'd come.,007_Ollie_kind.mp3,2.87,b8db10bb3346b3db4fe3
+8,Ollie,happy,"And then Mimi stood with me, so I wasn't lonely anymore.",008_Ollie_happy.mp3,3.45,ff63c3fb5c6aba30f244
+9,Ollie,sad,Wait. There was watermelon?,009_Ollie_sad.mp3,2.45,40765ba64e63122e1a43
+10,Ollie,excited,The biggest one? Yay!,010_Ollie_excited.mp3,2.28,0f8ecb5abea9f8dfc867
+11,Ollie,kind,"Of course. Whenever you want to play, just come on in.",011_Ollie_kind.mp3,3.21,43c65bd55792a0c18fe0
+12,Toby1x,excited,"I'm the ice wizard! If I catch you, you have to stand still!",012_Toby1x_excited.mp3,3.77,08b2eb2d5d64901fbaef
+13,Toby1x,happy,"When a friend in the game tags you. One tag, and you melt.",013_Toby1x_happy.mp3,3.73,d524175be9f736dd2d32
+14,Toby1x,excited,Ready? Run!,014_Toby1x_excited.mp3,1.26,f179e3b86f4b79180df4
+15,Toby1x,cheer,Freeze!,015_Toby1x_cheer.mp3,0.75,9a26fb607af47acac610
+16,Toby1x,excited,Watermelon! Game over. Let's go eat!,016_Toby1x_excited.mp3,2.63,4b9a93c44824dec2fcf4
+17,Toby1x,curious,But it's so quiet. Something's missing.,017_Toby1x_curious.mp3,2.85,756298ad39850b780344
+18,Toby1x,laugh,That's Ollie!,018_Toby1x_laugh.mp3,1.51,e7a8ca5a5e7694f3c30f
+19,Toby1x,curious,No way. The game's been over for ages. He must be moving by now.,019_Toby1x_curious.mp3,3.74,706604330a3b95c49932
+20,Toby1x,surprised,He hasn't moved one bit. Wow!,020_Toby1x_surprised.mp3,2.4,d66dcb696b29382e3341
+21,Toby1x,curious,Why not? It's just one tag.,021_Toby1x_curious.mp3,1.97,ccf7f818086ef4659f63
+22,Toby1x,scared,I didn't even catch her!,022_Toby1x_scared.mp3,1.3,cfa18e9f8f2b0a2462d5
+23,Toby1x,excited,"I'll go tag Ollie, then. Tag!",023_Toby1x_excited.mp3,1.93,f97eb3e43b4bdc8e6533
+24,Toby1x,sad,"Oh, right. I'm the wizard. Wizards can't melt people.",024_Toby1x_sad.mp3,4.02,9e293e4aeb1b7975e5a8
+25,Toby1x,cheer,The wizard says yes!,025_Toby1x_cheer.mp3,1.57,1fb8d53949617f683759
+26,Toby1x,excited,New round! Mimi is the ice witch!,026_Toby1x_excited.mp3,2.56,e91cdca877b0f25d1cc6
+27,Toby1x,curious,So who's going to tag him?,027_Toby1x_curious.mp3,1.2,88858d51e2f0bc07b496
+28,Fufu,curious,So when can we move again?,028_Fufu_curious.mp3,1.48,f8002c91da01fa67b38f
+29,Fufu,surprised,Ollie's frozen!,029_Fufu_surprised.mp3,1.3,077f1d495fef2fe8a478
+30,Fufu,happy,Wait for me!,030_Fufu_happy.mp3,1.07,8ded5e66d0c604d9134e
+31,Fufu,happy,That watermelon was so yummy.,031_Fufu_happy.mp3,2.33,338eb8851826ba0de079
+32,Fufu,curious,"Who always says, yum, may I have one more?",032_Fufu_curious.mp3,2.85,e36e9b0fb30c6185963c
+33,Fufu,surprised,So where is Ollie?,033_Fufu_surprised.mp3,1.43,4210dce5af29e8c8375a
+34,Fufu,excited,Then let's hurry!,034_Fufu_excited.mp3,1.01,f9ccac26106091421557
+35,Fufu,excited,There he is! He's still in the very same spot!,035_Fufu_excited.mp3,2.92,45fbd5508c254b152356
+36,Fufu,excited,"Go on, Kiki. Tag him!",036_Fufu_excited.mp3,1.91,c68fd6edf589438dbb06
+37,Fufu,surprised,"Uh-oh. Now Kiki's frozen, too!",037_Fufu_surprised.mp3,2.45,e5f4430eff2bd28fb978
+38,Fufu,curious,He's not melting.,038_Fufu_curious.mp3,1.25,8aa7a2853513030fb525
+39,Fufu,excited,Then I'll do it!,039_Fufu_excited.mp3,1.13,855aed48fd0eaf4ae9ab
+40,Fufu,curious,Not me? You only want to wait for Kiki?,040_Fufu_curious.mp3,2.72,0470baff7a169c424096
+41,Fufu,laugh,Run!,041_Fufu_laugh.mp3,1.52,490c419ae4aabf0b2a45
+42,Fufu,laugh,Mr. Geo is frozen!,042_Fufu_laugh.mp3,2.51,5701cc24e3778d20b880
+43,Fufu,happy,"Today I learned to keep my word. When you make a promise, somebody is waiting for you!",043_Fufu_happy.mp3,4.78,9b87a6832e1e21e68f09
+44,Fufu,happy,Let's open Fufu's sticker book!,044_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+45,Fufu,curious,"You don't move one bit, just like a statue. You...?",045_Fufu_curious.mp3,3.86,92d6dcb3013a6eccb970
+46,Fufu,neutral,Stand still.,046_Fufu_neutral.mp3,0.94,82f4ebc1ad9be206226e
+47,Fufu,curious,"You touch a friend softly, just for a second. That's a...?",047_Fufu_curious.mp3,3.63,af9899b2e2fb7ea28882
+48,Fufu,neutral,Tag.,048_Fufu_neutral.mp3,0.61,6728c353d44e90b0b90f
+49,Fufu,curious,"You said you would come, and then you really came. You...?",049_Fufu_curious.mp3,3.61,7899ca2d48770e2af4b5
+50,Fufu,neutral,Keep your word.,050_Fufu_neutral.mp3,0.96,906baf0ae13188e405ae
+51,Kiki,proud,"Don't worry. If you freeze, I'll come save you. I promise!",051_Kiki_proud.mp3,3.82,3cd32354784aed399928
+52,Kiki,laugh,You can't catch me!,052_Kiki_laugh.mp3,2.0,c9774cb0fd3dafaeed6c
+53,Kiki,excited,"Hang on, Ollie. I'm coming to save you.",053_Kiki_excited.mp3,2.65,b2e723fb9c8dc2fe91ab
+54,Kiki,excited,I want the biggest piece!,054_Kiki_excited.mp3,1.78,820feef7c17267f23998
+55,Kiki,scared,"Oh, no! Ollie is still frozen!",055_Kiki_scared.mp3,2.69,7f1126140b89e20682c7
+56,Kiki,sad,No. He's waiting for me. I promised him.,056_Kiki_sad.mp3,3.75,74167ec70f00b458e05b
+57,Kiki,scared,I... I can't.,057_Kiki_scared.mp3,1.63,1f7c5a759220e25c3840
+58,Kiki,sad,"I promised him, and then I ran off for watermelon.",058_Kiki_sad.mp3,3.7,e9e82ae881c5e811e3ce
+59,Kiki,sad,He must be so mad at me. My feet won't move.,059_Kiki_sad.mp3,3.79,996864ea7e11494dba0c
+60,Kiki,sad,You still believe me?,060_Kiki_sad.mp3,1.52,59ab935819b81e66818d
+61,Kiki,surprised,Right now?,061_Kiki_surprised.mp3,0.93,c8561e8e46069d7383e8
+62,Kiki,happy,"I can move! Thanks, Mimi.",062_Kiki_happy.mp3,2.29,a5d0af6017e73d1330ad
+63,Kiki,sorry,"Ollie, I'm so late. I'm sorry.",063_Kiki_sorry.mp3,2.79,b3930075288300c56a65
+64,Kiki,kind,But I came to keep my word. Tag!,064_Kiki_kind.mp3,2.55,6e414423c977f4d5670d
+65,Kiki,curious,Aren't you mad at me?,065_Kiki_curious.mp3,1.23,96cd2937fdc31a03f9c9
+66,Kiki,proud,"Next time, I'll keep my word first and eat watermelon after.",066_Kiki_proud.mp3,3.9,ceb50a8f9e960b45ba4d
+67,Kiki,happy,"I will. I promise! And this time, I'm going right now.",067_Kiki_happy.mp3,4.23,0749aa15b94643c3fbd2
+68,Mr. Geo,happy,"Children, I have some nice cold watermelon.",068_MrGeo_happy.mp3,3.02,ab30ea81c1d793996890
+69,Mr. Geo,kind,"I saved the biggest piece for you, Ollie.",069_MrGeo_kind.mp3,2.33,1d3a6c017ec27f37d918
+70,Mr. Geo,curious,What are you all playing?,070_MrGeo_curious.mp3,1.08,66969f7b5e2a93856f32
+71,Mimi,happy,"La, la, la. The sun is so hot today.",071_Mimi_happy.mp3,3.09,3115e88458860955f9f1
+72,Mimi,surprised,"Oh! Ollie, what are you doing here?",072_Mimi_surprised.mp3,2.3,69512d2b79a80c6e8b63
+73,Mimi,curious,No answer. Are you a statue?,073_Mimi_curious.mp3,2.51,2d183c9ce3040d88a1e3
+74,Mimi,curious,But you can blink. One blink means yes. Two blinks mean no.,074_Mimi_curious.mp3,4.32,aa55cac49bbabc1d1e26
+75,Mimi,curious,Are you mad at somebody?,075_Mimi_curious.mp3,1.34,f29e8561d5a66b8b3a71
+76,Mimi,neutral,Two blinks. Not mad.,076_Mimi_neutral.mp3,1.75,431e344bcc0409b89d57
+77,Mimi,curious,Are you playing a game?,077_Mimi_curious.mp3,1.18,691633353345b9062847
+78,Mimi,happy,One blink. Yes!,078_Mimi_happy.mp3,1.66,7115496b8f3c6c204d88
+79,Mimi,curious,So where is everybody else?,079_Mimi_curious.mp3,1.63,340abc61f182a4077fde
+80,Mimi,sad,"Oh, what sad eyes. You're waiting for someone.",080_Mimi_sad.mp3,3.37,9f6bdedd2fd482f16844
+81,Mimi,kind,Then I'll wait with you. It's nice and shady here.,081_Mimi_kind.mp3,2.77,164c848cea29752bd458
+82,Mimi,kind,"You know what, Ollie? I stand right here a lot.",082_Mimi_kind.mp3,3.15,40a7ff60fd45da481341
+83,Mimi,shy,"I see you all running around every day. I want to play, too.",083_Mimi_shy.mp3,4.25,51dc4aa768cf106cca0d
+84,Mimi,sad,But I never know when to join in. So I just stand still and watch.,084_Mimi_sad.mp3,4.49,acfda6f3f2a5e5a3efd1
+85,Mimi,shy,"It's like I'm frozen, too.",085_Mimi_shy.mp3,1.88,797e57d43668788c641b
+86,Mimi,surprised,You're blinking so fast! What does that mean?,086_Mimi_surprised.mp3,2.86,87ebf59ba9979ec10c78
+87,Mimi,neutral,He's been waiting for a very long time.,087_Mimi_neutral.mp3,2.33,5362e2d5059016c69c1b
+88,Mimi,neutral,Wait. He blinked two times. That means no.,088_Mimi_neutral.mp3,3.24,22f13b788b570cf94c93
+89,Mimi,kind,One blink. Yes. He believes what Kiki said.,089_Mimi_kind.mp3,3.64,11cb09e12f55b03cfdc4
+90,Mimi,curious,"Kiki, can I play, too?",090_Mimi_curious.mp3,1.73,26d8d17e1107fd7e9539
+91,Mimi,excited,"If I'm in the game, I can tag you and melt you!",091_Mimi_excited.mp3,3.27,086306b3196ae0eaeafb
+92,Mimi,happy,"Tag! You're melted, Kiki.",092_Mimi_happy.mp3,2.16,861238c1757d25fd8666
+93,Mimi,shy,Am I still in the game?,093_Mimi_shy.mp3,1.43,96d9a9783bacb05b8f48
+94,Mimi,excited,"I'm a very good catcher, you know.",094_Mimi_excited.mp3,1.97,0f61843e56cf902c7d14
+95,Mimi,cheer,Freeze!,095_Mimi_cheer.mp3,0.8,c62ddc323b0809680b3a

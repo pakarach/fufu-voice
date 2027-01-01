@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Who Rang the Bell?,001_Fufu_curious.mp3,1.14,14fe87ac0f48acfdbbe7
+2,Fufu,happy,Coming!,002_Fufu_happy.mp3,0.71,d0f87a9f0a30b8b2b123
+3,Fufu,curious,Huh? Nobody's here.,003_Fufu_curious.mp3,1.63,df1d622648fe3301ea72
+4,Fufu,curious,Maybe the doorbell was dreaming.,004_Fufu_curious.mp3,1.73,ad4408b018f2712626b0
+5,Fufu,happy,"Coming, coming!",005_Fufu_happy.mp3,1.26,b98ddd4c8eb27d46b14b
+6,Fufu,sad,Nobody again.,006_Fufu_sad.mp3,1.51,d555ceb2b266d8f20805
+7,Fufu,sad,Ding-dong. And nobody's there.,007_Fufu_sad.mp3,2.47,40d8467950c86bacd963
+8,Fufu,sad,Is somebody teasing me?,008_Fufu_sad.mp3,1.7,c6d8c6fb434e23b7f51d
+9,Fufu,sad,I ran to the door every single time.,009_Fufu_sad.mp3,2.64,e465078995bbcb74b560
+10,Fufu,sad,I thought a friend came to see me.,010_Fufu_sad.mp3,1.99,3280990d88d7a1022c7c
+11,Fufu,surprised,Ollie?,011_Fufu_surprised.mp3,0.64,1cf7d62593a2a329e7c3
+12,Fufu,curious,Then why did you run away?,012_Fufu_curious.mp3,1.47,ed46dba2947229bd5124
+13,Fufu,curious,What did you want to say?,013_Fufu_curious.mp3,1.15,b7adf053443444dc8d20
+14,Fufu,surprised,Is that all?,014_Fufu_surprised.mp3,0.98,37a139f7af652a0e2217
+15,Fufu,happy,Of course! Any day you like!,015_Fufu_happy.mp3,2.08,650ea113575ec2219e37
+16,Fufu,shy,"The truth is, I was rehearsing inside, too.",016_Fufu_shy.mp3,3.31,c87070e0024c5cccc8d7
+17,Fufu,happy,How to ask you to come and play!,017_Fufu_happy.mp3,1.79,af07dd773a06e35e852c
+18,Fufu,happy,Words from the heart don't have to be long.,018_Fufu_happy.mp3,2.27,702c25e67c52610e6350
+19,Fufu,surprised,"Toby? Bao Bao? You're here, too?",019_Fufu_surprised.mp3,2.76,3f448a06cb220b6cdb4a
+20,Fufu,happy,That's okay. Now I've got three friends to play with!,020_Fufu_happy.mp3,2.81,913d7824092a7dbaf7a0
+21,Fufu,laugh,They're inside! Fresh and hot!,021_Fufu_laugh.mp3,2.94,8eb76fdae2416ab7173e
+22,Fufu,excited,Hello! Who is it?,022_Fufu_excited.mp3,1.37,5751ac273619280fb53d
+23,Fufu,happy,"Today I learned to speak from the heart. A few little words are enough, because friends will listen!",023_Fufu_happy.mp3,5.33,59d5d270c626fdeea6b5
+24,Fufu,happy,Let's open Fufu's sticker book!,024_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+25,Fufu,curious,Ding-dong! A friend is at the door. They pressed the...?,025_Fufu_curious.mp3,3.06,9b3e10de99503b2dd460
+26,Fufu,neutral,Doorbell.,026_Fufu_neutral.mp3,0.7,2af3517278d2695a5c88
+27,Fufu,curious,You say it again and again before the big day. You...?,027_Fufu_curious.mp3,3.54,6e613c2fbe495bfab868
+28,Fufu,neutral,Rehearse.,028_Fufu_neutral.mp3,0.82,b3bf49436775207be2cc
+29,Fufu,curious,"Not long, not fancy. You just say what you really feel. It comes...?",029_Fufu_curious.mp3,4.29,edde911a62451eeae1ce
+30,Fufu,neutral,From the heart.,030_Fufu_neutral.mp3,0.93,47e5987272e06544339b
+31,Ollie,neutral,"Hello, Fufu. Nice weather today.",031_Ollie_neutral.mp3,2.41,b259d3f7072bc049eed9
+32,Ollie,shy,"No, no. Start again.",032_Ollie_shy.mp3,1.63,b705e97c02cf67f8f080
+33,Ollie,neutral,Good afternoon. I've come about something important.,033_Ollie_neutral.mp3,3.09,a0d68e7fd61acb2b8e0a
+34,Ollie,happy,"I've got it! Now, the doorbell.",034_Ollie_happy.mp3,2.66,56cf2be7937927c69ed0
+35,Ollie,scared,Oh no! I forgot it all!,035_Ollie_scared.mp3,2.43,f98067bc765978f21159
+36,Ollie,sad,I almost did it.,036_Ollie_sad.mp3,1.37,8bea2e287729566156a3
+37,Ollie,whisper,Shh. I'm rehearsing what to say.,037_Ollie_whisper.mp3,2.47,5a807e79f3c9ceca33f0
+38,Ollie,shy,I want to ask Fufu something. But the words won't come out.,038_Ollie_shy.mp3,4.16,1a80ebdf0d4d116f7b91
+39,Ollie,scared,I have to shout?,039_Ollie_scared.mp3,1.18,5d6ca0289b7757596c82
+40,Ollie,neutral,"Okay. Hello, Fufu! Steamed buns! Nice weather!",040_Ollie_neutral.mp3,4.22,1658c07fda29f1ec12aa
+41,Ollie,scared,I can't! My legs just ran away!,041_Ollie_scared.mp3,2.77,b7e3ba54b05a21d1e2ed
+42,Ollie,scared,It's getting awfully long.,042_Ollie_scared.mp3,1.97,ad5358d179c0753386c5
+43,Ollie,scared,"One, spin. Two, shout. Three... what?",043_Ollie_scared.mp3,5.21,046bafb0af6c7e246eb2
+44,Ollie,sad,I'll try just one more time.,044_Ollie_sad.mp3,2.2,61a364f7d8e6a2a84050
+45,Ollie,sad,I made Fufu sad.,045_Ollie_sad.mp3,1.92,f72fa58ded6a5c5e93e3
+46,Ollie,kind,Fufu.,046_Ollie_kind.mp3,1.01,4a3369de74c98ec3aca0
+47,Ollie,sorry,It was me. I rang the doorbell.,047_Ollie_sorry.mp3,2.78,aeeb55004236c14d4d41
+48,Ollie,shy,"I rehearsed for so long. But when I saw you, I forgot it all.",048_Ollie_shy.mp3,4.98,b7dbb8017af0bef7fc0b
+49,Ollie,shy,I wanted to say...,049_Ollie_shy.mp3,1.34,211910f07568c1d82f42
+50,Ollie,kind,"Fufu, can I play with you?",050_Ollie_kind.mp3,2.08,8556f2691e9c326f7533
+51,Ollie,shy,That's all.,051_Ollie_shy.mp3,0.83,e6a1e8ea5382cde8beff
+52,Ollie,surprised,It was that easy?,052_Ollie_surprised.mp3,1.43,3c4a4b6281b243a66731
+53,Ollie,curious,Rehearsing what?,053_Ollie_curious.mp3,1.19,d1ceecbcbe1ca26b5327
+54,Ollie,laugh,We had the very same words!,054_Ollie_laugh.mp3,2.88,c0d6c67b11c8666eb7a7
+55,Ollie,curious,"Fufu, can I ring the doorbell one more time?",055_Ollie_curious.mp3,2.73,5f9991bfea3e704a66d1
+56,Ollie,proud,"This time, I won't run away.",056_Ollie_proud.mp3,2.27,165af4bdc63806072c17
+57,Ollie,happy,"It's me, Ollie! I've come to play!",057_Ollie_happy.mp3,2.8,f1407e4790a4d16a9d4b
+58,Toby1x,curious,"Ollie, what are you doing back here?",058_Toby1x_curious.mp3,1.69,84d25f8f54a313a1039e
+59,Toby1x,curious,Rehearsing with who? The flowerpot?,059_Toby1x_curious.mp3,1.97,538a0dfbde1719c7fba4
+60,Toby1x,proud,Talking? I'm the best at talking!,060_Toby1x_proud.mp3,2.44,284c5825f721445aa577
+61,Toby1x,proud,Make it long. Say lots and lots. And shout!,061_Toby1x_proud.mp3,3.16,f51b843c7d397b1fc21d
+62,Toby1x,surprised,Bao Bao! When did you get here?,062_Toby1x_surprised.mp3,1.76,77d77f72c410dff01e2b
+63,Toby1x,excited,"Great, go ring the bell!",063_Toby1x_excited.mp3,1.51,8ef6862c3f6def5d0f47
+64,Toby1x,excited,"This time, we add some moves!",064_Toby1x_excited.mp3,1.93,0f07d233e1fe50aeca4c
+65,Toby1x,neutral,"One, wave. Two, spin. Three, shout.",065_Toby1x_neutral.mp3,3.72,24006fecfcca7437b073
+66,Toby1x,sorry,"We were so busy rehearsing, we forgot about Fufu.",066_Toby1x_sorry.mp3,2.96,f75226df48a304d76df7
+67,Toby1x,curious,"Ollie, wait! Your speech isn't ready!",067_Toby1x_curious.mp3,1.99,62dd9e9521596e842885
+68,Toby1x,excited,So I don't have to spin anymore?,068_Toby1x_excited.mp3,1.55,9c3a9ece618a8a277b1c
+69,Toby1x,sorry,"I'm sorry, too.",069_Toby1x_sorry.mp3,1.15,2cbe1df2475ca0b7e4c7
+70,Bao Bao,happy,"If it were me, I'd start with food.",070_BaoBao_happy.mp3,2.57,280aea3df782d689d2a6
+71,Bao Bao,neutral,I saw you behind the bush. I thought it was a picnic.,071_BaoBao_neutral.mp3,3.57,3d53215938148742d758
+72,Bao Bao,curious,And a song at the end.,072_BaoBao_curious.mp3,1.52,52eba3356ce3a22a749a
+73,Bao Bao,happy,"Three, steamed buns.",073_BaoBao_happy.mp3,2.14,13e0ab13d3800ee2e2be
+74,Bao Bao,sad,Is he crying?,074_BaoBao_sad.mp3,1.35,7900f615a2a0badddedd
+75,Bao Bao,shy,"Sorry we left you standing there, Fufu.",075_BaoBao_shy.mp3,2.71,7d1246f46a9a1840e471
+76,Bao Bao,curious,And the steamed buns?,076_BaoBao_curious.mp3,1.49,af14babe94c210e0c1aa
+77,Bao Bao,excited,See? Always start with food!,077_BaoBao_excited.mp3,2.45,3e079906336dce42b688

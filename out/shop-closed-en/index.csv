@@ -1,0 +1,80 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,sleepy,Bao Bao Can't Close the Shop,001_BaoBao_sleepy.mp3,2.93,888dee8db000fcaef31e
+2,Bao Bao,sleepy,It's evening. Time to close up.,002_BaoBao_sleepy.mp3,3.03,54daaf23159c3fd2964c
+3,Bao Bao,happy,"One second, Ollie. I have to flip the sign.",003_BaoBao_happy.mp3,2.7,1a497e63e66dc9a36f79
+4,Bao Bao,surprised,"Um, well, the shop is about to...",004_BaoBao_surprised.mp3,2.79,86396319c798590fa8bf
+5,Bao Bao,shy,Okay. But you're the last one.,005_BaoBao_shy.mp3,3.15,0b9580814d8a98757a49
+6,Bao Bao,sleepy,Now I can close.,006_BaoBao_sleepy.mp3,1.91,acd9ff9f7a82e129520c
+7,Bao Bao,sleepy,"Um, well. I guess I am.",007_BaoBao_sleepy.mp3,3.38,836b6cfdc8793c6a31a8
+8,Bao Bao,sleepy,Sure. But you're really the last one.,008_BaoBao_sleepy.mp3,3.48,e5c874084830bbebadf1
+9,Bao Bao,sleepy,"Just a second, Ollie. Just a second.",009_BaoBao_sleepy.mp3,3.41,6cd0f1f79f6d62bad859
+10,Bao Bao,sleepy,Hello. Please have a seat.,010_BaoBao_sleepy.mp3,2.51,203e128324797637c5f2
+11,Bao Bao,surprised,Oh. That's not you?,011_BaoBao_surprised.mp3,1.83,f3d988b3f78eca3407e6
+12,Bao Bao,sleepy,Is it yummy?,012_BaoBao_sleepy.mp3,1.15,e6f0bf52eb59368d0ed4
+13,Bao Bao,sleepy,Sorry. I'll make you a new one.,013_BaoBao_sleepy.mp3,2.65,0efaa7d9f0afa5d94d29
+14,Bao Bao,sleepy,My eyes aren't closed. My shop's not closed.,014_BaoBao_sleepy.mp3,4.4,038ddd15c4e37701eadf
+15,Bao Bao,sleepy,Nothing's closed at all.,015_BaoBao_sleepy.mp3,2.33,7392440799fd76f8a913
+16,Bao Bao,sleepy,"Three donuts, coming up.",016_BaoBao_sleepy.mp3,2.29,fb52694dfbb13017dfcb
+17,Bao Bao,surprised,Huh? Who ordered donuts?,017_BaoBao_surprised.mp3,2.28,8fd837e7d2493fbaa3c3
+18,Bao Bao,shy,I'm not tired. I'm not...,018_BaoBao_shy.mp3,2.48,d5aa8fc5d5ac9bbd8b77
+19,Bao Bao,sad,"I'm tired. I'm so, so tired.",019_BaoBao_sad.mp3,4.09,c65c7adabdd5d599ea20
+20,Bao Bao,sad,But Toby ran all that way.,020_BaoBao_sad.mp3,2.55,0c91b0992e752fa83802
+21,Bao Bao,sad,"And if I say closed, nobody will come see me anymore.",021_BaoBao_sad.mp3,4.22,923a9bc25ada2aa596aa
+22,Bao Bao,surprised,Really? You'll really come back?,022_BaoBao_surprised.mp3,2.45,d7705dc874695a52ce44
+23,Bao Bao,shy,I've never sat here before. It's so soft.,023_BaoBao_shy.mp3,3.96,fa855b8b45271b28effe
+24,Bao Bao,surprised,Wait. What about Ollie?,024_BaoBao_surprised.mp3,1.98,72236fde2393a643d804
+25,Bao Bao,sorry,"You've been waiting so long, and I forgot you.",025_BaoBao_sorry.mp3,4.09,be69709c908d4b932530
+26,Bao Bao,curious,What did you want to buy?,026_BaoBao_curious.mp3,1.42,2d454581489a9d955db8
+27,Bao Bao,surprised,You weren't waiting for a snack. You were waiting for me.,027_BaoBao_surprised.mp3,3.85,5660c7a9d645f3b0c527
+28,Bao Bao,sorry,"If I had closed on time, we could've gone by now.",028_BaoBao_sorry.mp3,3.93,18b256c5a9214e780506
+29,Bao Bao,proud,Bao Bao's shop is...,029_BaoBao_proud.mp3,1.62,3332844f890426435412
+30,Bao Bao,excited,closed!,030_BaoBao_excited.mp3,0.99,5fcce33239a836e5e775
+31,Bao Bao,happy,Nope. We're closed. Come back tomorrow.,031_BaoBao_happy.mp3,2.86,b242b91e872346c973f4
+32,Bao Bao,sleepy,"Walk slowly, Ollie. My eyes are closed, too.",032_BaoBao_sleepy.mp3,4.42,118b87e074740f110ca0
+33,Ollie,shy,Bao Bao? Um...,033_Ollie_shy.mp3,1.9,5bef6ca94d111360a270
+34,Ollie,shy,"Bao Bao, I...",034_Ollie_shy.mp3,1.46,8f8cb214d5a316e606fd
+35,Ollie,happy,It's okay. I don't mind waiting.,035_Ollie_happy.mp3,1.93,39caae2c1b55c009b27c
+36,Ollie,shy,I didn't come to buy anything.,036_Ollie_shy.mp3,1.87,c5f053fedd1f24a38c14
+37,Ollie,shy,I saw you walking home alone every day.,037_Ollie_shy.mp3,3.13,ed9316bf25a3cccfc199
+38,Ollie,kind,"So I came to wait, and walk home together.",038_Ollie_kind.mp3,2.62,cd615ea8d65104b23125
+39,Ollie,happy,Yes. Since before Toby came.,039_Ollie_happy.mp3,2.53,44ae342bd956b09943d1
+40,Ollie,happy,Let's walk home together.,040_Ollie_happy.mp3,1.3,4751a0a832d232223fdc
+41,Toby1x,excited,"Bao Bao! One donut, please!",041_Toby1x_excited.mp3,1.9,4585a9514f6d6be1b313
+42,Toby1x,happy,I ran all this way.,042_Toby1x_happy.mp3,1.58,20707929f9bb54e7a512
+43,Toby1x,excited,Yay! Thank you!,043_Toby1x_excited.mp3,1.43,c5ef25631d91708581ec
+44,Toby1x,curious,"Bao Bao, my donut is a dishcloth.",044_Toby1x_curious.mp3,2.21,b20f9b15c79d3e7f583b
+45,Toby1x,surprised,It's a little too soft.,045_Toby1x_surprised.mp3,1.48,637529e904bb187b7277
+46,Toby1x,whisper,He fell asleep.,046_Toby1x_whisper.mp3,1.23,09cb13a5dd477c2a5235
+47,Toby1x,sorry,I don't only come for the donuts.,047_Toby1x_sorry.mp3,2.04,b07f45effd11087ca9cd
+48,Toby1x,kind,I come to see you.,048_Toby1x_kind.mp3,1.05,56a3bd07171c6047d42f
+49,Toby1x,excited,"Really! Now, sit down!",049_Toby1x_excited.mp3,1.73,3c28ba8538d0ac0d83fe
+50,Toby1x,proud,"Today, you're the customer!",050_Toby1x_proud.mp3,1.7,5677b72054ddb565961b
+51,Toby1x,excited,So close the shop! Close it right now!,051_Toby1x_excited.mp3,2.44,58cc0cc83b14444b2fa9
+52,Toby1x,cheer,Yay! Closed!,052_Toby1x_cheer.mp3,1.48,32ceac261c5d351aa61e
+53,Kiki,excited,"Bao Bao! You're still open, right?",053_Kiki_excited.mp3,2.19,ff173ad663a6b4ce0bf9
+54,Kiki,happy,"One steamed bun, please. And two cookies.",054_Kiki_happy.mp3,3.13,3dc7913b539bcdfd7b13
+55,Kiki,laugh,And my bun is your hat!,055_Kiki_laugh.mp3,2.79,b455952b48b153859143
+56,Kiki,whisper,He's sleeping standing up.,056_Kiki_whisper.mp3,1.99,d4d9a86c75bb2b9c06c9
+57,Kiki,laugh,He's selling donuts in his sleep!,057_Kiki_laugh.mp3,2.74,650bb4ce974d9dfa0c59
+58,Kiki,curious,Then why didn't you say you were closed?,058_Kiki_curious.mp3,2.22,6ff1c1fd5eab10f2a6cd
+59,Kiki,laugh,"I'll be here so early, you won't even be open!",059_Kiki_laugh.mp3,3.95,4c306654c19ca06cc2fd
+60,Kiki,excited,Toby wipes the table. I sweep the floor!,060_Kiki_excited.mp3,2.92,66c84f98a49f97e081f5
+61,Kiki,curious,Then why did you wait so long?,061_Kiki_curious.mp3,1.82,f40c513b60d8e2b2c67a
+62,Kiki,cheer,Yay! Closed!,062_Kiki_cheer.mp3,1.71,8e1a0a426d5050a0af88
+63,Kiki,curious,"But, Bao Bao? One more cookie?",063_Kiki_curious.mp3,2.4,edd9b10410906b6b65a9
+64,Kiki,laugh,Wow! You said it!,064_Kiki_laugh.mp3,2.22,912cd5bb7b850a085cf3
+65,Mimi,happy,"Hello! One cup of tea, please.",065_Mimi_happy.mp3,2.41,634be41458466f13ea52
+66,Mimi,curious,"Bao Bao, are you talking to the chair?",066_Mimi_curious.mp3,2.2,38a0d43b09ea1042c465
+67,Mimi,sad,Your eyes are closing.,067_Mimi_sad.mp3,1.61,7c9aa85e43bd428d649c
+68,Mimi,kind,"Nobody did. Bao Bao, are you tired?",068_Mimi_kind.mp3,3.12,282a69e7647852d00e62
+69,Mimi,happy,You can close. I'll be back tomorrow.,069_Mimi_happy.mp3,2.17,fa2adaf599d45009e656
+70,Mimi,happy,And I'll make you some nice warm tea.,070_Mimi_happy.mp3,2.27,f103dbe7d383dbf697d4
+71,Mimi,cheer,Yay! Closed!,071_Mimi_cheer.mp3,1.42,6f8b7001782a2733d32f
+72,Fufu,happy,"Today I learned it's okay to say you're tired. Close the shop, and walk home together. Your friends will be back tomorrow!",072_Fufu_happy.mp3,6.63,62eed202ef0626eea701
+73,Fufu,happy,Let's open Fufu's sticker book!,073_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+74,Fufu,curious,The shop is done for the day. Come back tomorrow. It's...?,074_Fufu_curious.mp3,2.99,e96bc53d2112952cecc3
+75,Fufu,neutral,Closed.,075_Fufu_neutral.mp3,0.72,212255ee7549a4a5a02f
+76,Fufu,curious,"You worked all day, and now you want to sit down. You feel...?",076_Fufu_curious.mp3,3.8,d0bb3101245e28265b60
+77,Fufu,neutral,Tired.,077_Fufu_neutral.mp3,0.83,caf93d2e37a0addc2f40
+78,Fufu,curious,"It's getting dark, but you're not alone. You and your friend...?",078_Fufu_curious.mp3,3.71,80ec8612d8d814e93644
+79,Fufu,neutral,Walk home together.,079_Fufu_neutral.mp3,1.14,6e61250a855b5b9dd9ce

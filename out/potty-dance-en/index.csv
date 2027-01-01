@@ -1,0 +1,88 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby's New Dance,001_Toby1x_excited.mp3,1.44,9205b83185e40cae51a4
+2,Toby1x,excited,I'm the lookout!,002_Toby1x_excited.mp3,1.07,7b3e0bae0046eaa4138e
+3,Toby1x,excited,"I see it! It's way, way out there!",003_Toby1x_excited.mp3,2.5,9658e7e9ce17893fcb3e
+4,Toby1x,surprised,Uh-oh.,004_Toby1x_surprised.mp3,0.51,f3fbc45bc3a47414892e
+5,Toby1x,shy,Nothing. It's nothing. Keep rowing!,005_Toby1x_shy.mp3,2.52,865cda8c00f17cea0dc7
+6,Toby1x,scared,"No leaning. No leaning, please.",006_Toby1x_scared.mp3,2.01,cae0d7df1a7d12e6d7ed
+7,Toby1x,whisper,I need to pee. I really need to pee.,007_Toby1x_whisper.mp3,2.52,03718086442c88b29eae
+8,Toby1x,whisper,"But if I go now, I'll miss Treasure Island.",008_Toby1x_whisper.mp3,2.66,a9d10e678d53c62b5040
+9,Toby1x,proud,I'll hold it. I can hold it.,009_Toby1x_proud.mp3,1.39,3e5be790b99de350b531
+10,Toby1x,surprised,Huh? A dance?,010_Toby1x_surprised.mp3,1.41,d6a399db6fe6c4e253ad
+11,Toby1x,shy,"Um, well, you twist like this.",011_Toby1x_shy.mp3,2.29,182a5f2bdf8fa34b3774
+12,Toby1x,scared,We don't have to bounce! No bouncing!,012_Toby1x_scared.mp3,2.17,b135fed3a7cfac9ccac2
+13,Toby1x,scared,No water!,013_Toby1x_scared.mp3,1.08,d737d62890e0d0501904
+14,Toby1x,scared,"Mimi, please don't make that sound!",014_Toby1x_scared.mp3,2.09,ed292920db2e1e020ffa
+15,Toby1x,scared,I'm not dancing.,015_Toby1x_scared.mp3,1.01,c322926ef360dc1b1ac2
+16,Toby1x,shy,"I, I need to pee!",016_Toby1x_shy.mp3,1.73,390484a60154e985c93a
+17,Toby1x,sad,"If I go, you'll all reach the island without me.",017_Toby1x_sad.mp3,3.34,3b719b57da7da97862cb
+18,Toby1x,sad,"I'm the lookout, and I won't even see it.",018_Toby1x_sad.mp3,2.63,3a1c93c987936cda1de8
+19,Toby1x,surprised,It can?,019_Toby1x_surprised.mp3,0.77,c1c16c4cb6066c0014ef
+20,Toby1x,excited,Then wait for me! Please wait for me!,020_Toby1x_excited.mp3,2.13,749e353e34e944bb4cb4
+21,Toby1x,happy,I feel so much better!,021_Toby1x_happy.mp3,1.55,2a5a95bff23415bdbcd3
+22,Toby1x,surprised,You really waited. The island's still there.,022_Toby1x_surprised.mp3,2.76,2d5fc7b71dc6ab2e2b08
+23,Toby1x,curious,"Were you holding it, too?",023_Toby1x_curious.mp3,1.34,c95b1e8582cfce42bd2b
+24,Toby1x,happy,"Next time, just say it. The ship can wait.",024_Toby1x_happy.mp3,2.36,cd2bc3a4a8111b24d491
+25,Toby1x,excited,I see the island! It's getting closer!,025_Toby1x_excited.mp3,2.36,029b81344d22c0458c11
+26,Toby1x,cheer,We made it! Treasure Island!,026_Toby1x_cheer.mp3,2.17,29c2f08be7f4ebaa13c2
+27,Toby1x,laugh,"This time, I really am dancing!",027_Toby1x_laugh.mp3,2.8,970394721035467ed406
+28,Toby1x,curious,"Wait, Kiki. Aren't you going a little fast?",028_Toby1x_curious.mp3,2.21,b5b6bd1242e91ead8187
+29,Bao Bao,excited,The pirate ship game starts now!,029_BaoBao_excited.mp3,2.78,ed59fad1915c439dc18b
+30,Bao Bao,excited,"Row faster! One, two!",030_BaoBao_excited.mp3,2.59,2f082fd35836c003beac
+31,Bao Bao,curious,"Toby, what's wrong?",031_BaoBao_curious.mp3,1.97,f5998c7fe095f0ab0f3a
+32,Bao Bao,excited,That's so cool! Teach me!,032_BaoBao_excited.mp3,2.51,195dea3c81724a270884
+33,Bao Bao,cheer,"Twist, twist, bounce, bounce!",033_BaoBao_cheer.mp3,2.51,baca4ed75e5f111a2e30
+34,Bao Bao,happy,"Dancing makes me thirsty. Want some water, Toby?",034_BaoBao_happy.mp3,3.28,4e414f6c9e9e704c8f31
+35,Bao Bao,excited,He's the best dancer on the ship!,035_BaoBao_excited.mp3,2.34,4212a3f4f639da949e62
+36,Bao Bao,surprised,Oh! Then why don't you go?,036_BaoBao_surprised.mp3,2.23,b5326d6ecf1ec51384b0
+37,Bao Bao,happy,The ship has stopped. So have the waves.,037_BaoBao_happy.mp3,3.02,4cbdd072fd9c0c34d8aa
+38,Bao Bao,happy,Don't forget to wash your hands!,038_BaoBao_happy.mp3,1.72,670388d9a7f6a0ca1fa4
+39,Bao Bao,neutral,Holding still.,039_BaoBao_neutral.mp3,1.2,2c08e1e5ea6b7d49c77a
+40,Bao Bao,whisper,"Mimi? I kind of, um...",040_BaoBao_whisper.mp3,2.71,32a0cd40c781995739b4
+41,Bao Bao,shy,I drank two cups of water.,041_BaoBao_shy.mp3,2.42,3d95eafd8cc36476aec0
+42,Bao Bao,excited,"Wait for me, too!",042_BaoBao_excited.mp3,1.48,44d25ba2b34987ecd095
+43,Bao Bao,happy,"Me, too! I feel as light as air!",043_BaoBao_happy.mp3,3.39,e8ce760bb09f55a72f0a
+44,Bao Bao,laugh,I thought it was only me.,044_BaoBao_laugh.mp3,2.65,a05c935caedc5e1ed7e4
+45,Bao Bao,excited,We all got here together!,045_BaoBao_excited.mp3,2.08,7aee1676cd7aa786b0ce
+46,Bao Bao,cheer,"Twist, twist, bounce, bounce!",046_BaoBao_cheer.mp3,2.51,baca4ed75e5f111a2e30
+47,Mimi,proud,"Captain Mimi, ready to sail!",047_Mimi_proud.mp3,2.19,32d21f7326ef39579580
+48,Mimi,happy,"Lookout, do you see Treasure Island?",048_Mimi_happy.mp3,2.29,fc1cce06c1744cc85adb
+49,Mimi,happy,Here comes a wave! Lean left! Lean right!,049_Mimi_happy.mp3,3.27,e1baced5397895f20e6a
+50,Mimi,happy,"Pirate ship. Come aboard, Kiki!",050_Mimi_happy.mp3,2.55,144ea4f9e859fda5297f
+51,Mimi,excited,"Everybody, do the Toby!",051_Mimi_excited.mp3,1.85,5c8b91808a010a889ef3
+52,Mimi,cheer,"Twist, twist, bounce, bounce!",052_Mimi_cheer.mp3,2.4,b75af35121cff85aedf8
+53,Mimi,happy,"Listen to the waterfall. Shhh, shhh.",053_Mimi_happy.mp3,2.7,16b9421149d44d54faf6
+54,Mimi,curious,Not dancing? Then what are you doing?,054_Mimi_curious.mp3,2.47,f4dc0625f20c33f37c62
+55,Mimi,kind,"Oh, Toby. A ship can stop, you know.",055_Mimi_kind.mp3,2.87,5411fa3b7396989e0924
+56,Mimi,proud,Captain's orders. Drop the anchor!,056_Mimi_proud.mp3,2.35,093dd050a69c6431177f
+57,Mimi,neutral,"Everybody, hold still. We're stopped.",057_Mimi_neutral.mp3,2.35,4b46f1c39f2f1c4ff477
+58,Mimi,curious,"Bao Bao, why are you doing the Toby?",058_Mimi_curious.mp3,2.24,285c60eefbae77565f18
+59,Mimi,laugh,"If you need to pee, just go! The ship can wait!",059_Mimi_laugh.mp3,3.63,fef4cf7fed7c5f45ac35
+60,Mimi,shy,"Um, I'm not dancing.",060_Mimi_shy.mp3,1.9,637f73b3332fd8141788
+61,Mimi,excited,"Kiki, watch the ship!",061_Mimi_excited.mp3,1.61,9c033786bb59d816eb1f
+62,Mimi,shy,The captain is back.,062_Mimi_shy.mp3,1.46,d64b2b3e31c4edec0897
+63,Mimi,shy,I was the captain. I didn't want to say.,063_Mimi_shy.mp3,2.81,31e1b168ae9134e49bb5
+64,Mimi,proud,Pull up the anchor! Set sail!,064_Mimi_proud.mp3,2.35,263695ac63b5d8c7773d
+65,Mimi,cheer,"Twist, twist, bounce, bounce!",065_Mimi_cheer.mp3,2.4,b75af35121cff85aedf8
+66,Kiki,happy,"What are you all playing? Can I play, too?",066_Kiki_happy.mp3,2.42,0408a8f4f6b2366619e7
+67,Kiki,surprised,"Whoa, Toby. Is that a new dance?",067_Kiki_surprised.mp3,2.72,efe89c16862f3c99b908
+68,Kiki,excited,"Twist your knees, shake your bottom, and bounce!",068_Kiki_excited.mp3,3.34,189205889807867a7dad
+69,Kiki,cheer,"Twist, twist, bounce, bounce!",069_Kiki_cheer.mp3,2.35,0855fd31c0b8dd572268
+70,Kiki,surprised,He's dancing even faster now!,070_Kiki_surprised.mp3,2.21,659d3768645444a9a690
+71,Kiki,excited,We'll wait! Now run!,071_Kiki_excited.mp3,1.77,f9d6b9feefc5a4e1b34e
+72,Kiki,neutral,"I'm holding still, too.",072_Kiki_neutral.mp3,1.52,cb4ae3f4ee2b605d7746
+73,Kiki,curious,"Mimi, is the Toby fun?",073_Kiki_curious.mp3,1.94,92277a2bda572a4b5024
+74,Kiki,surprised,"The captain needs to pee, too?",074_Kiki_surprised.mp3,2.0,f480ec9974cdbde10d48
+75,Kiki,surprised,Oh. Now it's only me.,075_Kiki_surprised.mp3,1.98,4143f18caba49c68ad7b
+76,Kiki,happy,"Toby, the ship's right where you left it. I watched it.",076_Kiki_happy.mp3,3.51,c088d5a88d4d06ffdbe1
+77,Kiki,excited,Let's celebrate with the Toby!,077_Kiki_excited.mp3,2.08,9ed9f7b3cca3a3765df2
+78,Kiki,cheer,"Twist, twist, bounce, bounce!",078_Kiki_cheer.mp3,2.35,0855fd31c0b8dd572268
+79,Kiki,shy,"Um, wait for me!",079_Kiki_shy.mp3,1.64,e1509852ffd3ab0cc3c8
+80,Fufu,happy,"Today I learned to say, wait for me. If you need to pee, just tell your friends. The game can wait!",080_Fufu_happy.mp3,5.61,e5171ca68f2d0bd7bd3e
+81,Fufu,happy,Let's open Fufu's sticker book!,081_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+82,Fufu,curious,"You drank a lot of water, and now you have to hurry to the bathroom. You...?",082_Fufu_curious.mp3,4.36,85cd94ac5eb46b73b1fe
+83,Fufu,neutral,Need to pee.,083_Fufu_neutral.mp3,0.93,659abecd9b6e036f3011
+84,Fufu,curious,"You're not at the bathroom yet, so you try not to let it out. You...?",084_Fufu_curious.mp3,4.02,f7208da9e6ca04c5f2fa
+85,Fufu,neutral,Hold it.,085_Fufu_neutral.mp3,0.53,b148c8b16d560680d859
+86,Fufu,curious,"You have to go for a minute, but you still want to play. You say...?",086_Fufu_curious.mp3,3.45,69d013f8dd168b1b3047
+87,Fufu,neutral,Wait for me.,087_Fufu_neutral.mp3,0.92,6f9458caff7a04c5c87a
