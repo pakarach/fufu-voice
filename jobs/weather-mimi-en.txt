@@ -1,0 +1,78 @@
+Mimi
+<happy> Mimi's Weather Show
+<proud> Hello! This is Mimi's weather forecast.
+<happy> It tells you the weather before it comes.
+<proud> Today, it will be sunny all day!
+<happy> You can trust Mimi.
+<surprised> Oh, no. It was sunny a minute ago!
+<shy> Sorry. Let Mimi make a new forecast.
+<neutral> From now on, rain all day.
+<scared> Mimi guessed wrong again.
+<sad> This time, strong wind. Hold on to your hats.
+<sad> Mimi doesn't want to do this anymore.
+<sad> I guessed wrong three times. Nobody will trust me.
+<shy> From what I wanted.
+<curious> Often? So it's not for sure?
+<surprised> Then what do they do?
+<neutral> Okay. Mimi will look first, then talk.
+<happy> Hello. Right now the sky is blue, and it's sunny.
+<neutral> But over there, I see one dark cloud.
+<proud> I think it might rain a little.
+<happy> Bring them, just in case.
+<sad> It didn't rain. Wrong again.
+<shy> You're not mad?
+<happy> Then, sorry, everyone. Mimi guessed wrong.
+<proud> See you again tomorrow.
+<whisper> Hmm. I think one bun will disappear.
+<excited> Yay! This time, Mimi was right!
+<laugh> What a great forecast!
+
+Toby1x
+<excited> What's a forecast?
+<excited> Toby doesn't need an umbrella!
+<surprised> It's raining!
+<happy> Then, raincoats on!
+<curious> Huh? It's sunny now.
+<curious> Try one more time, Mimi.
+<curious> There's no wind at all.
+<sad> Under the table. The show is over.
+<whisper> The show is back!
+<surprised> The cloud is coming. It's coming!
+<happy> That's okay. My umbrella is good for the sun.
+<laugh> No! It's fun! We never know!
+<curious> Mimi, one more forecast. What happens in one minute?
+<laugh> What a great forecast!
+
+Bao Bao
+<happy> Great. Bao Bao will bring buns for a picnic.
+<curious> Hey. Something dripped on my nose.
+<sad> The buns are all wet.
+<sleepy> And Bao Bao's boots.
+<sad> It's so hot in here.
+<curious> Where did Mimi go?
+<curious> Might? So do we need umbrellas?
+<surprised> And it just floated by.
+<happy> And the buns are dry too.
+<happy> It's okay to guess wrong. Just tell us.
+<surprised> What? Who ate it?
+<laugh> What a great forecast!
+
+Mr. Geo
+<kind> Mimi, I came to watch the weather show.
+<curious> What did you guess from?
+<kind> Ah. Would you like to guess from the sky?
+<neutral> Big dark clouds often bring rain.
+<happy> Right. Even real forecasters guess wrong sometimes.
+<kind> They say sorry. And tomorrow, they look at the sky again.
+<happy> I'm clapping for you.
+<shy> It was me. It was yummy.
+
+Fufu
+<happy> Today Fufu learned it's okay to guess wrong. Say sorry, and look at the sky again!
+<happy> Let's open Fufu's sticker book!
+<curious> Will it rain tomorrow? Will it be cold? It tells you before. It's a...?
+<neutral> Forecast.
+<curious> Blue sky, hats on, and the sand is warm. Today it's...?
+<neutral> Sunny.
+<curious> You said, it's a car. You open the box, and it's a teddy. You...?
+<neutral> Guess wrong.
