@@ -580,7 +580,8 @@ workout-fixkr-en lines 6 generated 0 errors 0
 workout-fixkr-th lines 22 generated 0 errors 0
 workout-fixkr2-th lines 4 generated 0 errors 0
 workout-fixsafari-th lines 14 generated 0 errors 0
-workout-fixworld-th lines 27 generated 27 errors 0
+workout-fixworld-th lines 27 generated 0 errors 0
+workout-fixworld2-th lines 1 generated 1 errors 0
 workout-kit-en lines 16 generated 0 errors 0
 workout-kit-th lines 16 generated 0 errors 0
 workout-moves-en lines 20 generated 0 errors 0
