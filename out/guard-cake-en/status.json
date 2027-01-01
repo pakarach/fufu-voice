@@ -1,8 +1,8 @@
 {
  "project": "guard-cake-en",
  "lines": 75,
- "generated": 73,
- "cached": 2,
+ "generated": 0,
+ "cached": 75,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
