@@ -1,0 +1,81 @@
+Toby1x
+<whisper> Who Are Toby's Flowers For?
+<whisper> Toby wants one bouquet. The prettiest one.
+<shy> I can't say. It's a secret.
+<curious> Um, what color do you like?
+<excited> Lots of blue, please!
+<scared> No!
+<scared> No, nothing!
+<whisper> Which ribbon is best? Which one do you like?
+<whisper> And which smell do you like?
+<shy> Ollie, did anyone ever give you flowers?
+<shy> Toby only thought of it yesterday.
+<neutral> You hand flowers to everyone. And then your hands are empty.
+<happy> These are for you, Ollie.
+<laugh> You picked every flower yourself!
+<shy> Toby learned it from you.
+<surprised> Oops! Toby only has one coin!
+<cheer> Flowers for Ollie!
+
+Ollie
+<happy> Welcome to Ollie's flower shop.
+<curious> Who is it for?
+<happy> All right. What color do they like?
+<happy> Ollie likes blue.
+<neutral> How funny. They like the same color as me.
+<kind> This one. It has little water drops.
+<happy> This one. It smells like rain.
+<happy> All done. The prettiest one I ever made.
+<curious> Whoever gets it will be so happy.
+<neutral> Me? No, never.
+<happy> I'm the seller. They're for other people.
+<surprised> Toby...
+<sad> Really? For me?
+<shy> Ollie doesn't know how to hold it.
+<happy> It smells so good. Just like rain.
+<kind> Toby, you are the best giver.
+<curious> Toby, did you pay for it?
+<laugh> That's exactly enough!
+
+Kiki
+<surprised> Toby is buying a bouquet!
+<whisper> It must be for Kiki. I shared my banana yesterday.
+<curious> Do you like flowers?
+<proud> Hello, Toby. Do you have something for Kiki?
+<neutral> Very strange. We must find out his secret.
+<whisper> Knows what?
+<sleepy> Oh, Bao Bao.
+<sad> That's true. I bought so many. I never gave you one.
+<sorry> Sorry, I thought it was mine.
+<happy> Kiki will help.
+<cheer> Flowers for Ollie!
+
+Mimi
+<whisper> Who is it for?
+<shy> I think it's for Mimi. Mimi loves flowers the most.
+<happy> And for Mimi?
+<whisper> He's asking Ollie about everything.
+<surprised> Never?
+<surprised> Wow!
+<kind> Like when you give it. But you don't give it.
+<happy> Mimi too!
+<cheer> Flowers for Ollie!
+
+Bao Bao
+<happy> Or maybe it's for Bao Bao.
+<happy> If I can eat them.
+<whisper> Bao Bao knows.
+<whisper> Toby can't choose by himself.
+<happy> Bao Bao isn't sad. You can't eat it.
+<happy> Bao Bao has one bun.
+<cheer> Flowers for Ollie!
+
+Fufu
+<happy> Today Fufu learned about a giver. Someone gives to Fufu every day. Today, Fufu will give back!
+<happy> Let's open Fufu's sticker book!
+<curious> Many flowers together, with paper and a bow. It's a...?
+<neutral> Bouquet.
+<curious> Only you know it. You don't tell anyone. Shh! It's a...?
+<neutral> Secret.
+<curious> You hand a present to your friend. You are the...?
+<neutral> Giver.
