@@ -1,0 +1,84 @@
+Fufu
+<curious> Who Rang the Bell?
+<happy> Coming!
+<curious> Huh? Nobody's here.
+<curious> Maybe the doorbell was dreaming.
+<happy> Coming, coming!
+<sad> Nobody again.
+<sad> Ding-dong. And nobody's there.
+<sad> Is somebody teasing me?
+<sad> I ran to the door every single time.
+<sad> I thought a friend came to see me.
+<surprised> Ollie?
+<curious> Then why did you run away?
+<curious> What did you want to say?
+<surprised> Is that all?
+<happy> Of course! Any day you like!
+<shy> The truth is, I was rehearsing inside, too.
+<happy> How to ask you to come and play!
+<happy> Words from the heart don't have to be long.
+<surprised> Toby? Bao Bao? You're here, too?
+<happy> That's okay. Now I've got three friends to play with!
+<laugh> They're inside! Fresh and hot!
+<excited> Hello! Who is it?
+<happy> Today I learned to speak from the heart. A few little words are enough, because friends will listen!
+<happy> Let's open Fufu's sticker book!
+<curious> Ding-dong! A friend is at the door. They pressed the...?
+<neutral> Doorbell.
+<curious> You say it again and again before the big day. You...?
+<neutral> Rehearse.
+<curious> Not long, not fancy. You just say what you really feel. It comes...?
+<neutral> From the heart.
+
+Ollie
+<neutral> Hello, Fufu. Nice weather today.
+<shy> No, no. Start again.
+<neutral> Good afternoon. I've come about something important.
+<happy> I've got it! Now, the doorbell.
+<scared> Oh no! I forgot it all!
+<sad> I almost did it.
+<whisper> Shh. I'm rehearsing what to say.
+<shy> I want to ask Fufu something. But the words won't come out.
+<scared> I have to shout?
+<neutral> Okay. Hello, Fufu! Steamed buns! Nice weather!
+<scared> I can't! My legs just ran away!
+<scared> It's getting awfully long.
+<scared> One, spin. Two, shout. Three... what?
+<sad> I'll try just one more time.
+<sad> I made Fufu sad.
+<kind> Fufu.
+<sorry> It was me. I rang the doorbell.
+<shy> I rehearsed for so long. But when I saw you, I forgot it all.
+<shy> I wanted to say...
+<kind> Fufu, can I play with you?
+<shy> That's all.
+<surprised> It was that easy?
+<curious> Rehearsing what?
+<laugh> We had the very same words!
+<curious> Fufu, can I ring the doorbell one more time?
+<proud> This time, I won't run away.
+<happy> It's me, Ollie! I've come to play!
+
+Toby1x
+<curious> Ollie, what are you doing back here?
+<curious> Rehearsing with who? The flowerpot?
+<proud> Talking? I'm the best at talking!
+<proud> Make it long. Say lots and lots. And shout!
+<surprised> Bao Bao! When did you get here?
+<excited> Great, go ring the bell!
+<excited> This time, we add some moves!
+<neutral> One, wave. Two, spin. Three, shout.
+<sorry> We were so busy rehearsing, we forgot about Fufu.
+<curious> Ollie, wait! Your speech isn't ready!
+<excited> So I don't have to spin anymore?
+<sorry> I'm sorry, too.
+
+Bao Bao
+<happy> If it were me, I'd start with food.
+<neutral> I saw you behind the bush. I thought it was a picnic.
+<curious> And a song at the end.
+<happy> Three, steamed buns.
+<sad> Is he crying?
+<shy> Sorry we left you standing there, Fufu.
+<curious> And the steamed buns?
+<excited> See? Always start with food!
