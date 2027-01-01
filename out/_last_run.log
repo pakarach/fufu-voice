@@ -570,7 +570,8 @@ workout-fix1-en lines 11 generated 0 errors 0
 workout-fix1-th lines 23 generated 0 errors 0
 workout-fix2-th lines 28 generated 0 errors 0
 workout-fix3-th lines 3 generated 0 errors 0
-workout-fixeu-th lines 19 generated 19 errors 0
+workout-fixasia-th lines 24 generated 24 errors 0
+workout-fixeu-th lines 19 generated 0 errors 0
 workout-fixgb-th lines 22 generated 0 errors 0
 workout-fixgb2-en lines 1 generated 0 errors 0
 workout-fixgb2-th lines 1 generated 0 errors 0
