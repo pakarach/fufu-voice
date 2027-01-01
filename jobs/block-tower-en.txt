@@ -1,0 +1,88 @@
+Kiki
+<excited> Kiki's Tall, Tall Tower
+<proud> My tower is the tallest in the world!
+<scared> Stop! Don't stomp!
+<scared> Shh! You'll knock it down!
+<neutral> No touching. Looking only.
+<curious> Quietly.
+<proud> Just one more block.
+<scared> I know! Nobody move!
+<scared> Don't you sneeze!
+<sleepy> Phew. That was close.
+<whisper> Shh!
+<angry> No eating!
+<sad> But it's so wobbly. If you move, it'll fall.
+<curious> Sure I am. Um.
+<sad> Actually, I'm mostly scared.
+<sad> Scared it'll fall. It was so fun to build.
+<sad> But now that it's tall, I have to guard it all the time.
+<happy> Putting on each block, and hoping it stays!
+<scared> What if it falls?
+<surprised> Oh! That's true!
+<excited> Here goes. The last block.
+<surprised> It stayed! It stayed!
+<laugh> Go ahead!
+<excited> It's going to fall! Count down, everybody!
+<excited> Three, two, one!
+<laugh> Crash! That was fun!
+<happy> Just a little. But I can build it again!
+<happy> Yes! You can touch, and breathe, and even crunch!
+<laugh> You're tall. You do the top!
+<laugh> Crash! Let's build it again!
+
+Bao Bao
+<happy> Wow. It's so pretty.
+<whisper> Okay. I'll walk softly.
+<curious> Can we breathe?
+<whisper> I'll just hold my breath.
+<scared> Hold it, Fufu!
+<whisper> Shh!
+<whisper> Kiki's tower doesn't like noise.
+<sad> But it's crackers. They crunch.
+<sad> And I'm hungry.
+<kind> Guarding a tower sounds tiring.
+<whisper> I can't look.
+<happy> So can I eat my cracker now?
+<happy> Crunch!
+<scared> That was my softest bite!
+<excited> Three, two, one!
+<excited> Hooray! A great big breath!
+<happy> My yellow one goes here.
+
+Fufu
+<excited> I'm here! Can I play?
+<whisper> I'm here. Can I play?
+<whisper> It's wobbly, Kiki.
+<whisper> My nose itches.
+<scared> Ah. Ah.
+<happy> It's gone. No sneeze.
+<whisper> Shh!
+<sad> Kiki, I'm getting tired.
+<curious> Kiki, are you having fun?
+<curious> What part did you like best?
+<happy> Then put on the last block!
+<cheer> Hooray! You did it!
+<surprised> Uh-oh. It's leaning!
+<excited> Three, two, one!
+<excited> Can I help this time?
+<happy> My red block goes here.
+<scared> Mr. Geo, don't sneeze!
+<happy> Today I learned to build it again. Towers fall down, but the fun doesn't. I can always start over!
+<happy> Let's open Fufu's sticker book!
+<curious> Block on block, higher and higher. It's a...?
+<neutral> Tower.
+<curious> It tips left, it tips right, it may fall. It's...?
+<neutral> Wobbly.
+<curious> It fell down? That's okay. Pick up a block and...?
+<neutral> Build it again.
+
+Mr. Geo
+<excited> Children! Snack time!
+<whisper> Oh, sorry. What's going on?
+<whisper> Then it's a quiet snack.
+<kind> Scared of what?
+<kind> Then you get to do your favorite part again.
+<surprised> You're not sad, Kiki?
+<curious> May I put one on?
+<happy> All done. Ah. Ah.
+<excited> Achoo!
