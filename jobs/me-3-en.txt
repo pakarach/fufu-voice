@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> My Hands and Tummy
+<happy> Today, we're learning about our body.
+<happy> It's called My Hands and Tummy.
+<excited> Ready? Let's go and play!
+<happy> Teddy loves books too. Let's look at Teddy's hands.
+<happy> These are hands.
+<curious> Where are your hands? Touch!
+<happy> Let's count. One, two!
+<kind> We use our hands to hold things.
+<kind> Clap your hands! Clap, clap, clap!
+<happy> Now, let's learn one more.
+<happy> This is the tummy.
+<curious> Where is your tummy? Touch!
+<happy> How many? Just one!
+<kind> We use our tummy to hold our food.
+<kind> Rub your tummy. So full!
+<happy> Let's play a game!
+<curious> Where are Teddy's hands?
+<curious> Where is Teddy's tummy?
+<excited> Touch your hands! Quick, quick!
+<excited> Touch your tummy! Quick, quick!
+<excited> Touch your hands! Quick, quick!
+<curious> Where is Teddy's tummy?
+<excited> Touch your tummy! Quick, quick!
+<curious> Do we use our hands to hold things?
+<happy> Time to guess! Teddy has a question.
+<curious> What do we use to hold things?
+<curious> What do we use to hold our food?
+<excited> Touch your tummy! Quick, quick!
+<excited> Touch your hands! Quick, quick!
+<cheer> Well done! You know your hands and tummy!
+<happy> My tummy is rumbling too. Rumble, rumble!
+<laugh> Let's go and eat! Bye-bye!
+
+Bao Bao
+<excited> The library! So many books!
+<excited> Hello, Teddy!
+<happy> Hands!
+<happy> Bao Bao's hands are right here!
+<curious> What's in the chest?
+<excited> Blocks!
+
+Toby1x
+<excited> Hello, Teddy!
+<happy> Hands!
+<laugh> Toby's hands are here too!
+<excited> Blocks!
+<happy> Toby can build with his hands!
+
+Mimi
+<happy> Tummy!
+<happy> Mimi's tummy is right here!
+<laugh> Rumble, rumble! Whose tummy is that?
+<excited> Here comes an apple!
+
+Fufu
+<happy> Tummy!
+<laugh> Fufu's tummy is here too!
+<shy> It's Fufu's tummy. Fufu is hungry!
+<excited> Here comes an apple!
+
+Ollie
+<excited> Hands! Right here!
+<excited> Tummy! Right here!
+<excited> Tummy! Right here!
+<excited> Yes!
+<excited> Our hands!
+<excited> Our tummy!
+<laugh> So fast! Ollie did it!
+
+Kiki
+<excited> Hands! Right here!
+<excited> Tummy! Right here!
+<excited> Tummy! Right here!
+<excited> Yes!
+<excited> Our hands!
+<excited> Our tummy!
+<laugh> Eat the apple on your desk!

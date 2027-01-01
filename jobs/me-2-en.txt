@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Nose and Mouth
+<happy> Today, we're learning about our body.
+<happy> It's called Nose and Mouth.
+<excited> Ready? Let's go and play!
+<happy> Let's use our nose and mouth. Teddy is here too!
+<happy> This is the nose.
+<curious> Where is your nose? Touch!
+<happy> How many? Just one!
+<kind> We use our nose to smell.
+<kind> Smell the flower with me. Mmm, so nice!
+<happy> Now, let's learn one more.
+<happy> This is the mouth.
+<curious> Where is your mouth? Touch!
+<happy> How many? Just one!
+<kind> We use our mouth to eat.
+<kind> Chew with me. Munch, munch, munch!
+<happy> Let's play a game!
+<curious> Where is Teddy's nose?
+<curious> Where is Teddy's mouth?
+<excited> Touch your nose! Quick, quick!
+<excited> Touch your mouth! Quick, quick!
+<excited> Touch your nose! Quick, quick!
+<curious> Where is Teddy's mouth?
+<excited> Touch your mouth! Quick, quick!
+<curious> Do we use our nose to smell?
+<happy> Time to guess! Teddy has a question.
+<curious> What do we use to smell?
+<curious> What do we use to eat?
+<excited> Touch your mouth! Quick, quick!
+<excited> Touch your nose! Quick, quick!
+<cheer> Well done! You know your nose and mouth!
+<curious> Who ate the whole banana?
+<shy> It was so yummy! Bye-bye!
+
+Ollie
+<excited> The market! What smells so good?
+<excited> Hello, Teddy!
+<happy> Nose!
+<happy> Ollie's nose is right here!
+<excited> A flower!
+<laugh> Ollie's long nose can smell from here!
+
+Kiki
+<excited> Hello, Teddy!
+<happy> Nose!
+<laugh> Kiki's nose is here too!
+<curious> Something smells nice in the basket.
+<excited> A flower!
+
+Fufu
+<happy> Mouth!
+<happy> Fufu's mouth is right here!
+<excited> A banana!
+<happy> Open wide! Yum!
+
+Toby1x
+<happy> Mouth!
+<laugh> Toby's mouth is here too!
+<curious> Toby is hungry. Is there any food?
+<excited> A banana!
+
+Mimi
+<excited> Nose! Right here!
+<excited> Mouth! Right here!
+<excited> Mouth! Right here!
+<excited> Yes!
+<excited> Our nose!
+<excited> Our mouth!
+<laugh> So fast! Mimi did it!
+
+Bao Bao
+<excited> Nose! Right here!
+<excited> Mouth! Right here!
+<excited> Mouth! Right here!
+<excited> Yes!
+<excited> Our nose!
+<excited> Our mouth!
+<laugh> There's banana on your moustache!

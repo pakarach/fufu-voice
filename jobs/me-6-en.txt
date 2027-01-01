@@ -1,0 +1,71 @@
+Mr. Geo
+<happy> Head, Ears, Eyes, Nose, Mouth
+<happy> Today, we're learning about our body.
+<happy> It's called Head, Ears, Eyes, Nose, Mouth.
+<excited> Ready? Let's go and play!
+<happy> Let's play the touching game. Ready?
+<curious> Where is Teddy's head?
+<curious> Where are Teddy's eyes?
+<curious> Where is Teddy's nose?
+<curious> Where is Teddy's mouth?
+<happy> Half the body to go. Here we go!
+<curious> Where are Teddy's ears?
+<curious> Where are Teddy's hands?
+<curious> Where is Teddy's tummy?
+<curious> Where are Teddy's feet?
+<excited> Now follow me. Slowly first.
+<happy> Touch your head!
+<happy> Touch your ears!
+<happy> Touch your eyes!
+<happy> Touch your nose!
+<happy> Touch your mouth!
+<happy> Touch your hands!
+<happy> Touch your tummy!
+<happy> Touch your feet!
+<excited> A little faster now!
+<excited> Touch your head!
+<excited> Touch your tummy!
+<excited> Touch your nose!
+<excited> Touch your feet!
+<excited> Touch your ears!
+<excited> Touch your hands!
+<cheer> Well done! You know your whole body!
+<happy> That's our whole body. You were amazing!
+<laugh> It's for big hugs! Bye-bye!
+
+Fufu
+<excited> Teddy is waiting at the playground!
+<excited> Ready!
+<excited> Head! Right here!
+<excited> Eyes! Right here!
+<excited> Nose! Right here!
+<excited> Mouth! Right here!
+
+Bao Bao
+<excited> Ready!
+<excited> Head! Right here!
+<excited> Eyes! Right here!
+<excited> Nose! Right here!
+<excited> Mouth! Right here!
+<laugh> Teddy is so ticklish!
+
+Kiki
+<excited> Ears! Right here!
+<excited> Hands! Right here!
+<excited> Tummy! Right here!
+<excited> Feet! Right here!
+<laugh> Oops! Kiki touched her nose, not her feet!
+
+Toby1x
+<excited> Ears! Right here!
+<excited> Hands! Right here!
+<excited> Tummy! Right here!
+<excited> Feet! Right here!
+
+Ollie
+<laugh> That's the whole body!
+<laugh> We did it!
+
+Mimi
+<laugh> We did it!
+<laugh> Mr. Geo has the longest neck in the world!

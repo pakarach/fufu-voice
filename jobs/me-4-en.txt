@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Happy Feet
+<happy> Today, we're learning about our body.
+<happy> It's called Happy Feet.
+<excited> Ready? Let's go and play!
+<happy> Teddy came for a walk. Look at Teddy's feet!
+<happy> These are feet.
+<curious> Where are your feet? Touch!
+<happy> Let's count. One, two!
+<kind> We use our feet to walk.
+<excited> Stomp your feet! Stomp, stomp, stomp!
+<happy> Now, let's learn one more.
+<happy> This is the head.
+<curious> Where is your head? Touch!
+<happy> How many? Just one!
+<kind> We use our head to think.
+<kind> Hands on your head. Sway left, sway right!
+<happy> Let's play a game!
+<curious> Where are Teddy's feet?
+<curious> Where is Teddy's head?
+<excited> Touch your feet! Quick, quick!
+<excited> Touch your head! Quick, quick!
+<excited> Touch your feet! Quick, quick!
+<curious> Where is Teddy's head?
+<excited> Touch your head! Quick, quick!
+<curious> Do we use our feet to walk?
+<happy> Time to guess! Teddy has a question.
+<curious> What do we use to walk?
+<curious> What do we use to think?
+<excited> Touch your head! Quick, quick!
+<excited> Touch your feet! Quick, quick!
+<cheer> Well done! You know your feet and head!
+<curious> Can I wear the hat?
+<laugh> I'll use an umbrella! Bye-bye!
+
+Kiki
+<excited> The beach! The sand feels so soft!
+<excited> Hello, Teddy!
+<happy> Feet!
+<happy> Kiki's feet are right here!
+<excited> A penguin!
+<laugh> The penguin goes waddle, waddle!
+
+Mimi
+<excited> Hello, Teddy!
+<happy> Feet!
+<laugh> Mimi's feet are here too!
+<curious> Who's in the egg?
+<excited> A penguin!
+
+Ollie
+<happy> Head!
+<happy> Ollie's head is right here!
+<curious> It's hot. Is there something for our head?
+<excited> A hat!
+
+Bao Bao
+<happy> Head!
+<laugh> Bao Bao's head is here too!
+<excited> A hat!
+<laugh> There's a sprout on Bao Bao's head. No hat!
+
+Toby1x
+<excited> Feet! Right here!
+<excited> Head! Right here!
+<excited> Head! Right here!
+<excited> Yes!
+<excited> Our feet!
+<excited> Our head!
+<laugh> So fast! Toby did it!
+<laugh> Your pencils are poking the hat!
+
+Fufu
+<excited> Feet! Right here!
+<excited> Head! Right here!
+<excited> Head! Right here!
+<excited> Yes!
+<excited> Our feet!
+<excited> Our head!

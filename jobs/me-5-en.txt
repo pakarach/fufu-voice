@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Wash, Wash, Teddy!
+<happy> Today, we're learning about our body.
+<happy> It's called Wash, Wash, Teddy!.
+<excited> Ready? Let's go and play!
+<happy> Let's help Teddy wash. First, the ears.
+<happy> These are ears.
+<curious> Where are your ears? Touch!
+<happy> Let's count. One, two!
+<kind> We use our ears to hear.
+<kind> Scrub your ears! Scrub, scrub, scrub!
+<happy> Now, let's learn one more.
+<happy> This is the nose.
+<curious> Where is your nose? Touch!
+<happy> How many? Just one!
+<kind> We use our nose to smell.
+<kind> Pat your nose. Pat, pat!
+<happy> Let's play a game!
+<curious> Where are Teddy's ears?
+<curious> Where is Teddy's nose?
+<excited> Touch your ears! Quick, quick!
+<excited> Touch your nose! Quick, quick!
+<excited> Touch your ears! Quick, quick!
+<curious> Where is Teddy's nose?
+<excited> Touch your nose! Quick, quick!
+<curious> Do we use our ears to hear?
+<happy> Time to guess! Teddy has a question.
+<curious> What do we use to hear?
+<curious> What do we use to smell?
+<excited> Touch your nose! Quick, quick!
+<excited> Touch your ears! Quick, quick!
+<cheer> Well done! You know your ears and nose!
+<happy> Teddy is all clean and smells so nice!
+<laugh> I had a bath too! Bye-bye!
+
+Toby1x
+<excited> Oh no, Teddy is messy again!
+<excited> Hello, Teddy!
+<happy> Ears!
+<happy> Toby's ears are right here!
+<excited> Soap!
+<laugh> Scrub the ears! So many bubbles!
+
+Ollie
+<excited> Hello, Teddy!
+<happy> Ears!
+<laugh> Ollie's ears are here too!
+<curious> The tub is going bubble, bubble!
+<excited> Soap!
+
+Bao Bao
+<happy> Nose!
+<happy> Bao Bao's nose is right here!
+<curious> Teddy's nose is wet. What can dry it?
+<excited> A towel!
+
+Mimi
+<happy> Nose!
+<laugh> Mimi's nose is here too!
+<excited> A towel!
+<happy> So soft! Pat the nose gently.
+
+Fufu
+<excited> Ears! Right here!
+<excited> Nose! Right here!
+<excited> Nose! Right here!
+<excited> Yes!
+<excited> Our ears!
+<excited> Our nose!
+<laugh> So fast! Fufu did it!
+
+Kiki
+<excited> Ears! Right here!
+<excited> Nose! Right here!
+<excited> Nose! Right here!
+<excited> Yes!
+<excited> Our ears!
+<excited> Our nose!
+<laugh> There are bubbles on your head!

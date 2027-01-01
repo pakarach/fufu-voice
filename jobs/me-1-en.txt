@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Eyes and Ears
+<happy> Today, we're learning about our body.
+<happy> It's called Eyes and Ears.
+<excited> Ready? Let's go and play!
+<happy> It's the doctor's room. Teddy will teach us about our body.
+<happy> These are eyes.
+<curious> Where are your eyes? Touch!
+<happy> Let's count. One, two!
+<kind> We use our eyes to see.
+<kind> Close your eyes. So dark! Open them. Peekaboo!
+<happy> Now, let's learn one more.
+<happy> These are ears.
+<curious> Where are your ears? Touch!
+<happy> Let's count. One, two!
+<kind> We use our ears to hear.
+<curious> Use your ears. What is that sound?
+<kind> Cup your ears. Can you hear it?
+<happy> Let's play a game!
+<curious> Where are Teddy's eyes?
+<curious> Where are Teddy's ears?
+<excited> Touch your eyes! Quick, quick!
+<excited> Touch your ears! Quick, quick!
+<excited> Touch your eyes! Quick, quick!
+<curious> Where are Teddy's ears?
+<excited> Touch your ears! Quick, quick!
+<curious> Do we use our eyes to see?
+<happy> Time to guess! Teddy has a question.
+<curious> What do we use to see?
+<curious> What do we use to hear?
+<excited> Touch your ears! Quick, quick!
+<excited> Touch your eyes! Quick, quick!
+<cheer> Well done! You know your eyes and ears!
+<curious> Now, where are my ears?
+<laugh> Found them! Bye-bye!
+
+Fufu
+<excited> Where are we? It is so clean!
+<excited> Hello, Teddy!
+<happy> Eyes!
+<happy> Fufu's eyes are right here!
+<excited> A red balloon!
+<laugh> Now Fufu can see it!
+
+Mimi
+<excited> Hello, Teddy!
+<happy> Eyes!
+<laugh> Mimi's eyes are here too!
+<curious> What's in the box? Mimi can't see it!
+<excited> A red balloon!
+
+Toby1x
+<happy> Ears!
+<happy> Toby's ears are right here!
+<excited> A bell! Ding, dong!
+
+Bao Bao
+<happy> Ears!
+<laugh> Bao Bao's ears are here too!
+<excited> A bell! Ding, dong!
+<laugh> Bao Bao's round ears hear it well!
+
+Kiki
+<excited> Eyes! Right here!
+<excited> Ears! Right here!
+<excited> Ears! Right here!
+<excited> Yes!
+<excited> Our eyes!
+<excited> Our ears!
+<laugh> So fast! Kiki did it!
+
+Ollie
+<excited> Eyes! Right here!
+<excited> Ears! Right here!
+<excited> Ears! Right here!
+<excited> Yes!
+<excited> Our eyes!
+<excited> Our ears!
+<laugh> Right next to the pencils on your head!
