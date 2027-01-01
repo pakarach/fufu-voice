@@ -1,9 +1,9 @@
 Mr. Geo
-<happy> Red, Red, Red!
+<happy> The Red Show
 <happy> Today, we're learning the color red.
-<happy> It's called Red, Red, Red!.
+<happy> It's called The Red Show.
 <excited> Ready? Let's go and play!
-<happy> The fire truck is red. Let's find red things!
+<happy> The curtain is red. Let's find red things!
 <happy> The apple is red.
 <kind> Say it with me! Red!
 <happy> Bye-bye, apple!
@@ -31,7 +31,7 @@ Mr. Geo
 <proud> That's right! My red bow tie! Bye-bye!
 
 Toby1x
-<excited> A big fire truck!
+<excited> Wow! A big stage and a big curtain!
 <curious> It's shaking! What is it?
 <excited> An apple!
 <excited> A car!
@@ -77,4 +77,4 @@ Kiki
 <happy> Red car!
 <happy> Red balloon!
 <happy> Red strawberry!
-<excited> Kiki found one! The fire truck is red!
+<excited> Kiki found one! The curtain is red!
