@@ -1,75 +1,75 @@
 no,character,emotion,text,file,seconds,hash
-1,Kiki,shy,Something in Kiki's Eye,,0,f458ae45cf954ae79be5
-2,Kiki,excited,What movie are we watching today?,,0,c223a7fe728e08410213
-3,Kiki,laugh,Sad? I never cry.,,0,548dd09935da09010992
-4,Kiki,proud,I'm as tough as a coconut.,,0,ae511c37536d2b792ce9
-5,Kiki,surprised,"Um, that's not the same!",,0,6fa45cf64cfed242f097
-6,Kiki,shy,Sniff.,,0,868b641b9693388b2d0a
-7,Kiki,shy,I've just got something in my eye.,,0,3373bf3cee166a61ecf1
-8,Kiki,surprised,No! It's gone now!,,0,0a31ebe62af3a5704abd
-9,Kiki,scared,This place is full of dust!,,0,657b44b6d2644c873e5f
-10,Kiki,surprised,"Mimi, are you crying?",,0,14a57f8994d8db9415f2
-11,Kiki,curious,That much dust?,,0,a136670115d8c4a59381
-12,Kiki,surprised,What? You just said it!,,0,68bf04249634ea97d423
-13,Kiki,curious,Touched? What's that?,,0,6104bfecef32991271dd
-14,Kiki,shy,Spills out of your eyes...,,0,a0b38bf61326a98afcca
-15,Kiki,shy,Don't look at me!,,0,005b0fbb116b139dee95
-16,Kiki,sad,I said I was as tough as a coconut.,,0,1a89306d80d5577ba988
-17,Kiki,sad,But I've been crying since the bear came on.,,0,eb0f3bd9eccead572a9f
-18,Kiki,shy,It wasn't even sad yet. He was just too cute!,,0,d7408dee6f4418c8e02b
-19,Kiki,surprised,So we all cried?,,0,1d1400c32988e7e18304
-20,Kiki,shy,I was scared you would laugh at me.,,0,5bbf36f8b89a0cee3ce0
-21,Kiki,happy,Yes.,,0,065fe7cf0ab326949443
-22,Kiki,excited,Yes! I won't cry at this one!,,0,efd3afa051b175673116
-23,Kiki,laugh,Ha ha ha! I'm crying again!,,0,1f229acebc4a3f4566be
-24,Kiki,proud,"Nope! I laughed so hard, I cried!",,0,0029deaaceb83dfce53f
-25,Kiki,laugh,"Again, again!",,0,bd1c5ec55b28a566ef14
-26,Ollie,happy,The one about a little bear who looks for his mommy.,,0,0d16f79064eb05edb0a7
-27,Ollie,sad,He's calling and calling for his mommy.,,0,c359e16117981771b854
-28,Ollie,curious,Your eyes are so red.,,0,da8f063fc273707cd598
-29,Ollie,sad,There's no dust.,,0,0cd41c12443893ab4c34
-30,Ollie,sad,I'm crying.,,0,2264ec843ab83a34b597
-31,Ollie,kind,He's hugging his mommy. I'm so touched.,,0,bf0088dc9cd110c8f9ed
-32,Ollie,kind,"Your heart gets so warm, it spills out of your eyes.",,0,94df5a0187eb9f06877b
-33,Ollie,curious,"Why did you turn around, Kiki?",,0,b864a5e854363d4ebd77
-34,Ollie,kind,"It's okay to cry, Kiki. You can still be tough.",,0,28b2d6185b16093c3d1e
-35,Ollie,happy,Even a tough coconut has sweet water inside.,,0,afc421d2a55d7f571fed
-36,Ollie,laugh,That duck has three hats on!,,0,c102824f68bcd9aafa32
-37,Ollie,happy,"It's okay to cry that way, too.",,0,ad82730867336bf60b6c
-38,Ollie,laugh,"Again, again!",,0,0b2baa8a43fab8a648a7
-39,Toby1x,excited,I heard the ending is so sad!,,0,5eac34a967d6a6cac563
-40,Toby1x,whisper,Shh! It's starting.,,0,ff241891aece0585e79f
-41,Toby1x,scared,He's lost!,,0,52e2b28f90d7839ad3b9
-42,Toby1x,curious,"In your eye? Here, let me blow.",,0,748cc4b8da8687b24759
-43,Toby1x,proud,Then I'll brush the dust away!,,0,07ecfd5ccb5edb741e10
-44,Toby1x,sad,Boo hoo! I've got something in both of mine!,,0,bcbec00db0c0108a78eb
-45,Toby1x,sad,It's even up my nose.,,0,e2b9b60f01bc5dc10369
-46,Toby1x,happy,The end! The little bear got home.,,0,74e6a6e519e96390f73b
-47,Toby1x,excited,The lights are on! Everybody's face is wet!,,0,730a597f09cb2dcce45e
-48,Toby1x,laugh,I cried when he ate his honey!,,0,b4e3cfb2bb5940463d61
-49,Toby1x,kind,We won't laugh. Want a hug?,,0,303e7c57bc7a9b845285
-50,Toby1x,laugh,Ha ha! My tummy hurts!,,0,6d1819758aa6a7e5d6e2
-51,Toby1x,laugh,"Again, again!",,0,4520fed8990d911eb4c5
-52,Mimi,curious,Isn't there water inside a coconut?,,0,7188ef4ab918e89b8e2e
-53,Mimi,happy,What a cute little bear.,,0,601701fdd3481aa065df
-54,Mimi,curious,"Kiki, are you okay?",,0,48b9124810e7afceb379
-55,Mimi,whisper,"Toby, sit down! I can't see the bear!",,0,f2cd50d7a5e0c14245e9
-56,Mimi,sad,"Oh! His mommy is looking for him, too.",,0,1a85665952e77e6de8d1
-57,Mimi,shy,"Sniff, sniff.",,0,6b1e35ded967c1395fa9
-58,Mimi,shy,"No! I've got something in my eye, too.",,0,6e5c9e88d5622b6be1d8
-59,Mimi,curious,"What about you, Ollie? Something in your eye?",,0,a1e14a3415a28ddc71c1
-60,Mimi,laugh,So is yours! Your nose is running!,,0,ea1f282c0192a5a27890
-61,Mimi,surprised,Since the very beginning?,,0,887cfe1f2b65a247127c
-62,Mimi,happy,I cried at the title.,,0,22311a2e52ed46e309c4
-63,Mimi,happy,See? I told you so.,,0,fe51dac1eb3dff72eccc
-64,Mimi,curious,There's a funny one next. Shall we stay?,,0,824b794b94050a061600
-65,Mimi,curious,Is it something in your eye again?,,0,97b55a1d75c2f4cf7f70
-66,Mimi,laugh,"Again, again!",,0,b9360a745fad5d7650d8
-67,Fufu,happy,"Today I learned that it's okay to cry. Sad tears, warm tears, even silly, laughing tears!",,0,37d29181f54752bd5a10
+1,Kiki,shy,Something in Kiki's Eye,001_Kiki_shy.mp3,2.12,f458ae45cf954ae79be5
+2,Kiki,excited,What movie are we watching today?,002_Kiki_excited.mp3,1.91,c223a7fe728e08410213
+3,Kiki,laugh,Sad? I never cry.,003_Kiki_laugh.mp3,2.86,548dd09935da09010992
+4,Kiki,proud,I'm as tough as a coconut.,004_Kiki_proud.mp3,1.95,ae511c37536d2b792ce9
+5,Kiki,surprised,"Um, that's not the same!",005_Kiki_surprised.mp3,1.83,6fa45cf64cfed242f097
+6,Kiki,shy,Sniff.,006_Kiki_shy.mp3,0.77,868b641b9693388b2d0a
+7,Kiki,shy,I've just got something in my eye.,007_Kiki_shy.mp3,2.11,3373bf3cee166a61ecf1
+8,Kiki,surprised,No! It's gone now!,008_Kiki_surprised.mp3,1.91,0a31ebe62af3a5704abd
+9,Kiki,scared,This place is full of dust!,009_Kiki_scared.mp3,2.09,657b44b6d2644c873e5f
+10,Kiki,surprised,"Mimi, are you crying?",010_Kiki_surprised.mp3,1.7,14a57f8994d8db9415f2
+11,Kiki,curious,That much dust?,011_Kiki_curious.mp3,1.5,a136670115d8c4a59381
+12,Kiki,surprised,What? You just said it!,012_Kiki_surprised.mp3,1.94,68bf04249634ea97d423
+13,Kiki,curious,Touched? What's that?,013_Kiki_curious.mp3,1.72,6104bfecef32991271dd
+14,Kiki,shy,Spills out of your eyes...,014_Kiki_shy.mp3,1.95,a0b38bf61326a98afcca
+15,Kiki,shy,Don't look at me!,015_Kiki_shy.mp3,1.27,005b0fbb116b139dee95
+16,Kiki,sad,I said I was as tough as a coconut.,016_Kiki_sad.mp3,2.47,1a89306d80d5577ba988
+17,Kiki,sad,But I've been crying since the bear came on.,017_Kiki_sad.mp3,2.89,eb0f3bd9eccead572a9f
+18,Kiki,shy,It wasn't even sad yet. He was just too cute!,018_Kiki_shy.mp3,3.66,d7408dee6f4418c8e02b
+19,Kiki,surprised,So we all cried?,019_Kiki_surprised.mp3,1.63,1d1400c32988e7e18304
+20,Kiki,shy,I was scared you would laugh at me.,020_Kiki_shy.mp3,2.04,5bbf36f8b89a0cee3ce0
+21,Kiki,happy,Yes.,021_Kiki_happy.mp3,0.72,065fe7cf0ab326949443
+22,Kiki,excited,Yes! I won't cry at this one!,022_Kiki_excited.mp3,2.51,efd3afa051b175673116
+23,Kiki,laugh,Ha ha ha! I'm crying again!,023_Kiki_laugh.mp3,2.96,1f229acebc4a3f4566be
+24,Kiki,proud,"Nope! I laughed so hard, I cried!",024_Kiki_proud.mp3,3.28,0029deaaceb83dfce53f
+25,Kiki,laugh,"Again, again!",025_Kiki_laugh.mp3,2.02,bd1c5ec55b28a566ef14
+26,Ollie,happy,The one about a little bear who looks for his mommy.,026_Ollie_happy.mp3,2.8,0d16f79064eb05edb0a7
+27,Ollie,sad,He's calling and calling for his mommy.,027_Ollie_sad.mp3,3.09,c359e16117981771b854
+28,Ollie,curious,Your eyes are so red.,028_Ollie_curious.mp3,1.84,da8f063fc273707cd598
+29,Ollie,sad,There's no dust.,029_Ollie_sad.mp3,1.35,0cd41c12443893ab4c34
+30,Ollie,sad,I'm crying.,030_Ollie_sad.mp3,1.27,2264ec843ab83a34b597
+31,Ollie,kind,He's hugging his mommy. I'm so touched.,031_Ollie_kind.mp3,3.35,bf0088dc9cd110c8f9ed
+32,Ollie,kind,"Your heart gets so warm, it spills out of your eyes.",032_Ollie_kind.mp3,3.74,94df5a0187eb9f06877b
+33,Ollie,curious,"Why did you turn around, Kiki?",033_Ollie_curious.mp3,1.85,b864a5e854363d4ebd77
+34,Ollie,kind,"It's okay to cry, Kiki. You can still be tough.",034_Ollie_kind.mp3,3.63,28b2d6185b16093c3d1e
+35,Ollie,happy,Even a tough coconut has sweet water inside.,035_Ollie_happy.mp3,3.22,afc421d2a55d7f571fed
+36,Ollie,laugh,That duck has three hats on!,036_Ollie_laugh.mp3,3.06,c102824f68bcd9aafa32
+37,Ollie,happy,"It's okay to cry that way, too.",037_Ollie_happy.mp3,2.02,ad82730867336bf60b6c
+38,Ollie,laugh,"Again, again!",038_Ollie_laugh.mp3,2.33,0b2baa8a43fab8a648a7
+39,Toby1x,excited,I heard the ending is so sad!,039_Toby1x_excited.mp3,2.21,5eac34a967d6a6cac563
+40,Toby1x,whisper,Shh! It's starting.,040_Toby1x_whisper.mp3,1.57,ff241891aece0585e79f
+41,Toby1x,scared,He's lost!,041_Toby1x_scared.mp3,1.11,52e2b28f90d7839ad3b9
+42,Toby1x,curious,"In your eye? Here, let me blow.",042_Toby1x_curious.mp3,1.99,748cc4b8da8687b24759
+43,Toby1x,proud,Then I'll brush the dust away!,043_Toby1x_proud.mp3,1.52,07ecfd5ccb5edb741e10
+44,Toby1x,sad,Boo hoo! I've got something in both of mine!,044_Toby1x_sad.mp3,2.95,bcbec00db0c0108a78eb
+45,Toby1x,sad,It's even up my nose.,045_Toby1x_sad.mp3,1.68,e2b9b60f01bc5dc10369
+46,Toby1x,happy,The end! The little bear got home.,046_Toby1x_happy.mp3,2.26,74e6a6e519e96390f73b
+47,Toby1x,excited,The lights are on! Everybody's face is wet!,047_Toby1x_excited.mp3,2.62,730a597f09cb2dcce45e
+48,Toby1x,laugh,I cried when he ate his honey!,048_Toby1x_laugh.mp3,2.45,b4e3cfb2bb5940463d61
+49,Toby1x,kind,We won't laugh. Want a hug?,049_Toby1x_kind.mp3,1.76,303e7c57bc7a9b845285
+50,Toby1x,laugh,Ha ha! My tummy hurts!,050_Toby1x_laugh.mp3,2.37,6d1819758aa6a7e5d6e2
+51,Toby1x,laugh,"Again, again!",051_Toby1x_laugh.mp3,1.7,4520fed8990d911eb4c5
+52,Mimi,curious,Isn't there water inside a coconut?,052_Mimi_curious.mp3,1.98,7188ef4ab918e89b8e2e
+53,Mimi,happy,What a cute little bear.,053_Mimi_happy.mp3,1.75,601701fdd3481aa065df
+54,Mimi,curious,"Kiki, are you okay?",054_Mimi_curious.mp3,1.64,48b9124810e7afceb379
+55,Mimi,whisper,"Toby, sit down! I can't see the bear!",055_Mimi_whisper.mp3,2.96,f2cd50d7a5e0c14245e9
+56,Mimi,sad,"Oh! His mommy is looking for him, too.",056_Mimi_sad.mp3,2.96,1a85665952e77e6de8d1
+57,Mimi,shy,"Sniff, sniff.",057_Mimi_shy.mp3,1.37,6b1e35ded967c1395fa9
+58,Mimi,shy,"No! I've got something in my eye, too.",058_Mimi_shy.mp3,2.99,6e5c9e88d5622b6be1d8
+59,Mimi,curious,"What about you, Ollie? Something in your eye?",059_Mimi_curious.mp3,2.58,a1e14a3415a28ddc71c1
+60,Mimi,laugh,So is yours! Your nose is running!,060_Mimi_laugh.mp3,3.27,ea1f282c0192a5a27890
+61,Mimi,surprised,Since the very beginning?,061_Mimi_surprised.mp3,1.66,887cfe1f2b65a247127c
+62,Mimi,happy,I cried at the title.,062_Mimi_happy.mp3,1.52,22311a2e52ed46e309c4
+63,Mimi,happy,See? I told you so.,063_Mimi_happy.mp3,1.65,fe51dac1eb3dff72eccc
+64,Mimi,curious,There's a funny one next. Shall we stay?,064_Mimi_curious.mp3,2.31,824b794b94050a061600
+65,Mimi,curious,Is it something in your eye again?,065_Mimi_curious.mp3,1.71,97b55a1d75c2f4cf7f70
+66,Mimi,laugh,"Again, again!",066_Mimi_laugh.mp3,1.8,b9360a745fad5d7650d8
+67,Fufu,happy,"Today I learned that it's okay to cry. Sad tears, warm tears, even silly, laughing tears!",067_Fufu_happy.mp3,6.41,37d29181f54752bd5a10
 68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-69,Fufu,curious,"The wind blows, and your eye feels itchy. You blink and blink. You've got...?",,0,fb363e94db983254b74f
-70,Fufu,neutral,Something in my eye.,,0,ddba8db13638299f4357
-71,Fufu,curious,"A friend does something so kind, and your heart feels warm and full. You feel...?",,0,6cf977b6a6a5f6e117e1
-72,Fufu,neutral,Touched.,,0,c58b624a833099b24977
-73,Fufu,curious,"Your friend is sad, and the tears are coming. You say...?",,0,ad9b7dc81919a9ac54dd
-74,Fufu,neutral,It's okay to cry.,,0,ae731381dc8aef2dc27b
+69,Fufu,curious,"The wind blows, and your eye feels itchy. You blink and blink. You've got...?",069_Fufu_curious.mp3,5.19,fb363e94db983254b74f
+70,Fufu,neutral,Something in my eye.,070_Fufu_neutral.mp3,1.33,ddba8db13638299f4357
+71,Fufu,curious,"A friend does something so kind, and your heart feels warm and full. You feel...?",071_Fufu_curious.mp3,5.32,6cf977b6a6a5f6e117e1
+72,Fufu,neutral,Touched.,072_Fufu_neutral.mp3,0.71,c58b624a833099b24977
+73,Fufu,curious,"Your friend is sad, and the tears are coming. You say...?",073_Fufu_curious.mp3,3.38,ad9b7dc81919a9ac54dd
+74,Fufu,neutral,It's okay to cry.,074_Fufu_neutral.mp3,1.2,ae731381dc8aef2dc27b

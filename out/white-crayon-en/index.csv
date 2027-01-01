@@ -1,73 +1,73 @@
 no,character,emotion,text,file,seconds,hash
-1,Mimi,sad,The White Crayon,,0,0454c937731ba7a3fc1c
-2,Mimi,happy,"I finished tidying up. May I have a crayon, too?",,0,ecbe4e6ffaa0a2123038
-3,Mimi,sad,White?,,0,f0e61413aace4bab6ae8
-4,Mimi,kind,It's all right. I can draw with it.,,0,34ad417307f113b8ed6a
-5,Mimi,proud,I drew so many things. Look!,,0,341cba303fe252eabba4
-6,Mimi,surprised,It is not! There's a bunny right here.,,0,129977d0f600943a7c18
-7,Mimi,sad,It's really there.,,0,d37cc2fb4a80720cc3db
-8,Mimi,sad,It's not a joke.,,0,f2ef4f14a74f5d98a706
-9,Mimi,sad,But nobody can see it.,,0,8dddc535c48b73c8f9c1
-10,Mimi,curious,Then what will you use?,,0,f7acda5d6e873a44e8ef
-11,Mimi,kind,Thank you. But I feel sorry for white.,,0,75c093d448899a196e88
-12,Mimi,sad,Look. All the others are short. Only white is still long.,,0,f9f8a3a5ef13e40dd48f
-13,Mimi,sad,Nobody ever picks it.,,0,83fa9ad99b5b62b29fd5
-14,Mimi,curious,White's friend?,,0,20a65518cb17d6bbbd03
-15,Mimi,surprised,Brighter in the dark...,,0,c805ac62e8546680c33c
-16,Mimi,excited,"Mr. Geo, do you have any black paper?",,0,8b1a354df269f2903fd2
-17,Mimi,happy,Black paper and a white crayon.,,0,883a2f9c06fde98478f1
-18,Mimi,whisper,Here we go.,,0,114ab31d33063117a451
-19,Mimi,shy,"That's me, waving at the moon.",,0,386025cf6fca14b4f007
-20,Mimi,happy,It's glowing! Look how bright it is!,,0,3672393e2167a9c1c659
-21,Mimi,kind,They were waiting for each other all along.,,0,b5d45ca24bc3ac8737d4
-22,Mimi,laugh,Line up! One at a time.,,0,ad05c9c926ff05806834
-23,Mimi,happy,It got a little bit shorter today.,,0,8b15e359b092511e8c7a
-24,Mimi,kind,It sure is. It means somebody loves it.,,0,6acdb18ad8099e20e436
-25,Mimi,cheer,Hooray for White!,,0,181621b92a12c7950068
-26,Mr. Geo,happy,"Today, draw anything you like. Take one crayon each.",,0,091719641ca2a7f37e34
-27,Mr. Geo,sorry,"Oh, dear. There's only one left. It's white.",,0,600449bc7bb51ed4ec25
-28,Mr. Geo,kind,Hmm. Maybe White just hasn't met its friend yet.,,0,a6ccad7477ac20f521ca
-29,Mr. Geo,happy,"I do. Nobody ever picks that, either.",,0,8a13356cd5ab353545a6
-30,Mr. Geo,kind,White was always good at this. It just needed a place to shine.,,0,6267a7459c14a4a42fdb
-31,Toby1x,excited,I want red!,,0,a93ea58cf5aa0e2140a4
-32,Toby1x,proud,All done! A fire truck!,,0,4157a923550a5822c161
-33,Toby1x,happy,The ladder goes all the way up to the clouds.,,0,f55031449e34ce740e96
-34,Toby1x,curious,An invisible bunny?,,0,0cc4371d1aeb3f18c296
-35,Toby1x,laugh,I drew a hundred invisible ghosts!,,0,d2a84bb3dcc8a9a73f58
-36,Toby1x,sorry,Do you want my red crayon?,,0,e1ea0dd0ad5ae128509f
-37,Toby1x,kind,I can use the white one.,,0,816e870bd68dfa2afb8d
-38,Toby1x,surprised,Oh! A cloud hid the sun. It's so dark!,,0,92b561cefcdb87a97382
-39,Toby1x,surprised,And a moon! And snow!,,0,70e15bc3c4351e8f1a43
-40,Toby1x,curious,And who's this little one here?,,0,6f60b69ea4881054585c
-41,Toby1x,excited,Can I borrow the white one?,,0,3988e49fba6a88e91162
-42,Toby1x,cheer,Hooray for White!,,0,7bcb3962dae57432f470
-43,Kiki,excited,Yellow for me!,,0,ad1d7de301c7013054cb
-44,Kiki,curious,White on white paper? Can you even see it?,,0,d6d145241b071372b11d
-45,Kiki,proud,My giant banana!,,0,dc52c05da0c7b20b0ca7
-46,Kiki,curious,Where? That paper's empty.,,0,2fc85d5edd4901afca38
-47,Kiki,laugh,"I can draw an invisible giant, too! Whoosh!",,0,31696d4e47a71e56eee6
-48,Kiki,curious,You feel sorry for a crayon?,,0,1fade01807fa52054cdf
-49,Kiki,sorry,"I once said it was useless. Sorry, White.",,0,ff7352222401aa6768d1
-50,Kiki,excited,A whole night on one piece of paper!,,0,1abadd8a5480b65e0e97
-51,Kiki,happy,"Two things nobody picked, and they found each other!",,0,1c2a7574e51b86b848f7
-52,Kiki,excited,Me too! I'll draw a real ghost!,,0,887bc70d8655c86c1bad
-53,Kiki,curious,Is shorter good?,,0,91d18930a4602713d75e
-54,Kiki,cheer,Hooray for White!,,0,7df7aebe5cc326431460
-55,Fufu,happy,I'll take orange.,,0,1180b433046037c9f3fc
-56,Fufu,happy,I drew the sun. It's smiling!,,0,f78cd362880b111c0be6
-57,Fufu,curious,"What did you draw, Mimi?",,0,892408e08c4aa51e7dae
-58,Fufu,curious,Let me touch it.,,0,1e4c453a7041a7d236cd
-59,Fufu,surprised,It is there! I can feel the lines.,,0,a2d1c94ef4b9e0618363
-60,Fufu,sad,It's true. It must wait in the box every day.,,0,9a941fe49e8a5bf77c16
-61,Fufu,curious,Look at the stars on the wall. They're brighter in the dark.,,0,34a0408423e5d4bce936
-62,Fufu,surprised,I see it! It's a bunny!,,0,123b51361eae84b9933b
-63,Fufu,laugh,Now there's a line for white!,,0,f34c0d17a9e532d4a103
-64,Fufu,cheer,Hooray for White!,,0,d3e46f6e3d92737c4da3
-65,Fufu,happy,Today I learned about black paper and white. Every color is good at something. It just needs the right place!,,0,deb183cd3ab1ea45553b
+1,Mimi,sad,The White Crayon,001_Mimi_sad.mp3,1.34,0454c937731ba7a3fc1c
+2,Mimi,happy,"I finished tidying up. May I have a crayon, too?",002_Mimi_happy.mp3,3.09,ecbe4e6ffaa0a2123038
+3,Mimi,sad,White?,003_Mimi_sad.mp3,0.78,f0e61413aace4bab6ae8
+4,Mimi,kind,It's all right. I can draw with it.,004_Mimi_kind.mp3,1.98,34ad417307f113b8ed6a
+5,Mimi,proud,I drew so many things. Look!,005_Mimi_proud.mp3,2.29,341cba303fe252eabba4
+6,Mimi,surprised,It is not! There's a bunny right here.,006_Mimi_surprised.mp3,2.78,129977d0f600943a7c18
+7,Mimi,sad,It's really there.,007_Mimi_sad.mp3,1.32,d37cc2fb4a80720cc3db
+8,Mimi,sad,It's not a joke.,008_Mimi_sad.mp3,1.26,f2ef4f14a74f5d98a706
+9,Mimi,sad,But nobody can see it.,009_Mimi_sad.mp3,1.59,8dddc535c48b73c8f9c1
+10,Mimi,curious,Then what will you use?,010_Mimi_curious.mp3,1.41,f7acda5d6e873a44e8ef
+11,Mimi,kind,Thank you. But I feel sorry for white.,011_Mimi_kind.mp3,2.74,75c093d448899a196e88
+12,Mimi,sad,Look. All the others are short. Only white is still long.,012_Mimi_sad.mp3,4.44,f9f8a3a5ef13e40dd48f
+13,Mimi,sad,Nobody ever picks it.,013_Mimi_sad.mp3,1.78,83fa9ad99b5b62b29fd5
+14,Mimi,curious,White's friend?,014_Mimi_curious.mp3,1.04,20a65518cb17d6bbbd03
+15,Mimi,surprised,Brighter in the dark...,015_Mimi_surprised.mp3,1.41,c805ac62e8546680c33c
+16,Mimi,excited,"Mr. Geo, do you have any black paper?",016_Mimi_excited.mp3,2.66,8b1a354df269f2903fd2
+17,Mimi,happy,Black paper and a white crayon.,017_Mimi_happy.mp3,2.01,883a2f9c06fde98478f1
+18,Mimi,whisper,Here we go.,018_Mimi_whisper.mp3,0.92,114ab31d33063117a451
+19,Mimi,shy,"That's me, waving at the moon.",019_Mimi_shy.mp3,2.04,386025cf6fca14b4f007
+20,Mimi,happy,It's glowing! Look how bright it is!,020_Mimi_happy.mp3,2.84,3672393e2167a9c1c659
+21,Mimi,kind,They were waiting for each other all along.,021_Mimi_kind.mp3,2.24,b5d45ca24bc3ac8737d4
+22,Mimi,laugh,Line up! One at a time.,022_Mimi_laugh.mp3,2.67,ad05c9c926ff05806834
+23,Mimi,happy,It got a little bit shorter today.,023_Mimi_happy.mp3,1.78,8b15e359b092511e8c7a
+24,Mimi,kind,It sure is. It means somebody loves it.,024_Mimi_kind.mp3,3.02,6acdb18ad8099e20e436
+25,Mimi,cheer,Hooray for White!,025_Mimi_cheer.mp3,1.37,181621b92a12c7950068
+26,Mr. Geo,happy,"Today, draw anything you like. Take one crayon each.",026_MrGeo_happy.mp3,3.78,091719641ca2a7f37e34
+27,Mr. Geo,sorry,"Oh, dear. There's only one left. It's white.",027_MrGeo_sorry.mp3,3.63,600449bc7bb51ed4ec25
+28,Mr. Geo,kind,Hmm. Maybe White just hasn't met its friend yet.,028_MrGeo_kind.mp3,3.2,a6ccad7477ac20f521ca
+29,Mr. Geo,happy,"I do. Nobody ever picks that, either.",029_MrGeo_happy.mp3,2.83,8a13356cd5ab353545a6
+30,Mr. Geo,kind,White was always good at this. It just needed a place to shine.,030_MrGeo_kind.mp3,4.13,6267a7459c14a4a42fdb
+31,Toby1x,excited,I want red!,031_Toby1x_excited.mp3,1.05,a93ea58cf5aa0e2140a4
+32,Toby1x,proud,All done! A fire truck!,032_Toby1x_proud.mp3,1.94,4157a923550a5822c161
+33,Toby1x,happy,The ladder goes all the way up to the clouds.,033_Toby1x_happy.mp3,2.4,f55031449e34ce740e96
+34,Toby1x,curious,An invisible bunny?,034_Toby1x_curious.mp3,1.42,0cc4371d1aeb3f18c296
+35,Toby1x,laugh,I drew a hundred invisible ghosts!,035_Toby1x_laugh.mp3,2.87,d2a84bb3dcc8a9a73f58
+36,Toby1x,sorry,Do you want my red crayon?,036_Toby1x_sorry.mp3,1.56,e1ea0dd0ad5ae128509f
+37,Toby1x,kind,I can use the white one.,037_Toby1x_kind.mp3,1.2,816e870bd68dfa2afb8d
+38,Toby1x,surprised,Oh! A cloud hid the sun. It's so dark!,038_Toby1x_surprised.mp3,3.45,92b561cefcdb87a97382
+39,Toby1x,surprised,And a moon! And snow!,039_Toby1x_surprised.mp3,2.13,70e15bc3c4351e8f1a43
+40,Toby1x,curious,And who's this little one here?,040_Toby1x_curious.mp3,1.51,6f60b69ea4881054585c
+41,Toby1x,excited,Can I borrow the white one?,041_Toby1x_excited.mp3,1.18,3988e49fba6a88e91162
+42,Toby1x,cheer,Hooray for White!,042_Toby1x_cheer.mp3,1.29,7bcb3962dae57432f470
+43,Kiki,excited,Yellow for me!,043_Kiki_excited.mp3,1.28,ad1d7de301c7013054cb
+44,Kiki,curious,White on white paper? Can you even see it?,044_Kiki_curious.mp3,2.98,d6d145241b071372b11d
+45,Kiki,proud,My giant banana!,045_Kiki_proud.mp3,1.91,dc52c05da0c7b20b0ca7
+46,Kiki,curious,Where? That paper's empty.,046_Kiki_curious.mp3,2.06,2fc85d5edd4901afca38
+47,Kiki,laugh,"I can draw an invisible giant, too! Whoosh!",047_Kiki_laugh.mp3,4.22,31696d4e47a71e56eee6
+48,Kiki,curious,You feel sorry for a crayon?,048_Kiki_curious.mp3,2.07,1fade01807fa52054cdf
+49,Kiki,sorry,"I once said it was useless. Sorry, White.",049_Kiki_sorry.mp3,3.21,ff7352222401aa6768d1
+50,Kiki,excited,A whole night on one piece of paper!,050_Kiki_excited.mp3,2.79,1abadd8a5480b65e0e97
+51,Kiki,happy,"Two things nobody picked, and they found each other!",051_Kiki_happy.mp3,3.28,1c2a7574e51b86b848f7
+52,Kiki,excited,Me too! I'll draw a real ghost!,052_Kiki_excited.mp3,2.73,887bc70d8655c86c1bad
+53,Kiki,curious,Is shorter good?,053_Kiki_curious.mp3,1.23,91d18930a4602713d75e
+54,Kiki,cheer,Hooray for White!,054_Kiki_cheer.mp3,1.52,7df7aebe5cc326431460
+55,Fufu,happy,I'll take orange.,055_Fufu_happy.mp3,1.13,1180b433046037c9f3fc
+56,Fufu,happy,I drew the sun. It's smiling!,056_Fufu_happy.mp3,2.42,f78cd362880b111c0be6
+57,Fufu,curious,"What did you draw, Mimi?",057_Fufu_curious.mp3,1.27,892408e08c4aa51e7dae
+58,Fufu,curious,Let me touch it.,058_Fufu_curious.mp3,0.92,1e4c453a7041a7d236cd
+59,Fufu,surprised,It is there! I can feel the lines.,059_Fufu_surprised.mp3,2.67,a2d1c94ef4b9e0618363
+60,Fufu,sad,It's true. It must wait in the box every day.,060_Fufu_sad.mp3,3.87,9a941fe49e8a5bf77c16
+61,Fufu,curious,Look at the stars on the wall. They're brighter in the dark.,061_Fufu_curious.mp3,3.02,34a0408423e5d4bce936
+62,Fufu,surprised,I see it! It's a bunny!,062_Fufu_surprised.mp3,1.76,123b51361eae84b9933b
+63,Fufu,laugh,Now there's a line for white!,063_Fufu_laugh.mp3,2.5,f34c0d17a9e532d4a103
+64,Fufu,cheer,Hooray for White!,064_Fufu_cheer.mp3,1.36,d3e46f6e3d92737c4da3
+65,Fufu,happy,Today I learned about black paper and white. Every color is good at something. It just needs the right place!,065_Fufu_happy.mp3,6.22,deb183cd3ab1ea45553b
 66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-67,Fufu,curious,"It's a little stick with a bright color, and you draw with it. It's a...?",,0,67a80af26c843296e5b0
-68,Fufu,neutral,Crayon.,,0,fcfaf720fb87ff9e65b6
-69,Fufu,curious,"It's really there, but your eyes can't find it. It's...?",,0,9a2db19215e4455628cc
+67,Fufu,curious,"It's a little stick with a bright color, and you draw with it. It's a...?",067_Fufu_curious.mp3,3.86,67a80af26c843296e5b0
+68,Fufu,neutral,Crayon.,068_Fufu_neutral.mp3,0.78,fcfaf720fb87ff9e65b6
+69,Fufu,curious,"It's really there, but your eyes can't find it. It's...?",069_Fufu_curious.mp3,4.0,9a2db19215e4455628cc
 70,Fufu,neutral,Invisible.,070_Fufu_neutral.mp3,0.97,56c1e8f23c981bc8bd87
-71,Fufu,curious,You want white stars to shine bright. So you draw them on...?,,0,a4774b14414329cf4c0b
-72,Fufu,neutral,Black paper.,,0,720286b696a67e6cd38d
+71,Fufu,curious,You want white stars to shine bright. So you draw them on...?,071_Fufu_curious.mp3,3.67,a4774b14414329cf4c0b
+72,Fufu,neutral,Black paper.,072_Fufu_neutral.mp3,0.93,720286b696a67e6cd38d

@@ -1,73 +1,73 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,surprised,Fufu Gets Too Puffy,,0,8631332248b182a6f002
-2,Fufu,happy,My bath's done. I smell so good.,,0,20dd9c310669b39969d6
-3,Fufu,excited,"Ooh, warm air. That's nice.",,0,63e54dd7a261cd0111e8
-4,Fufu,sleepy,Just a little more. It feels so good.,,0,7da45d3c179ac6771299
-5,Fufu,sleepy,Just a little more.,,0,0c9a416e756f43f4514b
-6,Fufu,happy,Yes?,,0,0d13468ac9e9906f7795
-7,Fufu,curious,I'm right here. I'm in the fur.,,0,a3aef4fecaf946328e52
-8,Fufu,surprised,It's me!,,0,0de2678399318df02ae9
-9,Fufu,scared,"Bao Bao, don't taste me!",,0,713af1ed41a87ba9e253
-10,Fufu,sad,You don't know me?,,0,3e27043c704796fae80d
-11,Fufu,happy,Everything!,,0,04023cdfde5f111d2182
-12,Fufu,sad,But I don't want to be this puffy.,,0,86a1f568591106898b84
-13,Fufu,sad,All I can see is fur.,,0,f889bc7d243d0fdf013e
-14,Fufu,curious,How do I look?,,0,22194f5ed53e8619afb5
-15,Fufu,sad,Will I be a fluff ball forever?,,0,cb4da292727b63fa78c5
-16,Fufu,sad,And will you still play with me?,,0,cd62520195eec0b1abf4
-17,Fufu,shy,Really?,,0,1fbf3e1ad59d9f02a3ae
-18,Fufu,happy,I make a great pillow!,,0,31a35a7abd281bf23fe2
-19,Fufu,excited,Baa! Baa! I'm a sheep!,,0,a7920b0c6e0b0c72be86
-20,Fufu,laugh,Being a fluff ball is kind of fun!,,0,9e19d792e8dfb53e6c94
-21,Fufu,surprised,Really? I can see my feet!,,0,b78bc641b9f0d008aa9c
-22,Fufu,happy,I can take a bath tomorrow and puff up again!,,0,45253500944995fa3644
-23,Fufu,happy,"Puffy or not, I'm still me!",,0,730a82d62e16a9f18127
-24,Fufu,laugh,Toby's puffy now!,,0,8c9c44819c1038e2f09a
-25,Fufu,happy,Today I learned that you can look different and still be you. Your friends love you just the same!,,0,6ba093e2e93bcb3c7d2a
+1,Fufu,surprised,Fufu Gets Too Puffy,001_Fufu_surprised.mp3,1.79,8631332248b182a6f002
+2,Fufu,happy,My bath's done. I smell so good.,002_Fufu_happy.mp3,2.92,20dd9c310669b39969d6
+3,Fufu,excited,"Ooh, warm air. That's nice.",003_Fufu_excited.mp3,2.64,63e54dd7a261cd0111e8
+4,Fufu,sleepy,Just a little more. It feels so good.,004_Fufu_sleepy.mp3,3.43,7da45d3c179ac6771299
+5,Fufu,sleepy,Just a little more.,005_Fufu_sleepy.mp3,1.61,0c9a416e756f43f4514b
+6,Fufu,happy,Yes?,006_Fufu_happy.mp3,0.69,0d13468ac9e9906f7795
+7,Fufu,curious,I'm right here. I'm in the fur.,007_Fufu_curious.mp3,1.91,a3aef4fecaf946328e52
+8,Fufu,surprised,It's me!,008_Fufu_surprised.mp3,0.9,0de2678399318df02ae9
+9,Fufu,scared,"Bao Bao, don't taste me!",009_Fufu_scared.mp3,1.87,713af1ed41a87ba9e253
+10,Fufu,sad,You don't know me?,010_Fufu_sad.mp3,1.29,3e27043c704796fae80d
+11,Fufu,happy,Everything!,011_Fufu_happy.mp3,0.99,04023cdfde5f111d2182
+12,Fufu,sad,But I don't want to be this puffy.,012_Fufu_sad.mp3,2.26,86a1f568591106898b84
+13,Fufu,sad,All I can see is fur.,013_Fufu_sad.mp3,1.79,f889bc7d243d0fdf013e
+14,Fufu,curious,How do I look?,014_Fufu_curious.mp3,0.87,22194f5ed53e8619afb5
+15,Fufu,sad,Will I be a fluff ball forever?,015_Fufu_sad.mp3,2.09,cb4da292727b63fa78c5
+16,Fufu,sad,And will you still play with me?,016_Fufu_sad.mp3,1.79,cd62520195eec0b1abf4
+17,Fufu,shy,Really?,017_Fufu_shy.mp3,0.78,1fbf3e1ad59d9f02a3ae
+18,Fufu,happy,I make a great pillow!,018_Fufu_happy.mp3,1.61,31a35a7abd281bf23fe2
+19,Fufu,excited,Baa! Baa! I'm a sheep!,019_Fufu_excited.mp3,2.26,a7920b0c6e0b0c72be86
+20,Fufu,laugh,Being a fluff ball is kind of fun!,020_Fufu_laugh.mp3,2.76,9e19d792e8dfb53e6c94
+21,Fufu,surprised,Really? I can see my feet!,021_Fufu_surprised.mp3,2.15,b78bc641b9f0d008aa9c
+22,Fufu,happy,I can take a bath tomorrow and puff up again!,022_Fufu_happy.mp3,2.5,45253500944995fa3644
+23,Fufu,happy,"Puffy or not, I'm still me!",023_Fufu_happy.mp3,1.99,730a82d62e16a9f18127
+24,Fufu,laugh,Toby's puffy now!,024_Fufu_laugh.mp3,2.02,8c9c44819c1038e2f09a
+25,Fufu,happy,Today I learned that you can look different and still be you. Your friends love you just the same!,025_Fufu_happy.mp3,5.31,6ba093e2e93bcb3c7d2a
 26,Fufu,happy,Let's open Fufu's sticker book!,026_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-27,Fufu,curious,My fur's all wet. Warm air makes it dry. That's a...?,,0,d15cb1f8002876c10a49
-28,Fufu,neutral,Blow-dry.,,0,46cf7614245763dd8b70
-29,Fufu,curious,"Soft and round, like a big cloud. It's...?",,0,87e1963c75faf9cce5ad
-30,Fufu,neutral,Puffy.,,0,0373848bcffc5ef3fd4a
-31,Fufu,curious,"New bow, new clothes, but inside you're...?",,0,e56af02732ce70f7575b
-32,Fufu,neutral,Still you.,,0,2cfe3ce29af9adba0146
-33,Mimi,happy,"Let's blow-dry your fur, or you'll catch a cold.",,0,8e0b0bf0ca728a6b1584
-34,Mimi,curious,Blow-dry here first. Are you dry yet?,,0,570b7d73f375b15bc214
-35,Mimi,neutral,Left ear. Right ear.,,0,79f33d41b5d3c8ec01f6
-36,Mimi,surprised,"Um, Fufu?",,0,ecad42efd413e8f0c5fc
-37,Mimi,surprised,Where did you go?,,0,2c389ce3bf40cd02930f
-38,Mimi,laugh,You're so puffy! You're a cloud!,,0,1b0d1b4380a242800c10
-39,Mimi,laugh,"You two, that's Fufu!",,0,8c608d01e2ce080e6d36
-40,Mimi,surprised,"You push here, and it pops out there!",,0,880800c5d6b22d8aad25
-41,Mimi,excited,"Let's brush it. Brush, brush, brush.",,0,9edfe0256809e030b79f
-42,Mimi,shy,Even puffier.,,0,135321a5e1ef7ff1d8ae
-43,Mimi,kind,"Fufu, come here.",,0,470d21af0fe861fc8175
-44,Mimi,kind,"However puffy you are outside, inside you're still you.",,0,a3d98229939d33bb6927
-45,Mimi,happy,"You can be a cloud, or a sheep, or anything.",,0,b82b6cb414f1e4cb4702
-46,Mimi,curious,"Huh. Fufu, you look smaller.",,0,56f1ced07440b8aca928
-47,Mimi,happy,All that playing smoothed your fur down.,,0,d5c06a6c41e1d3768e43
-48,Mimi,happy,You're back to normal.,,0,e98b0ddc5b16d785b3ab
-49,Mimi,surprised,Oops! It's pointing right at Toby!,,0,e257351632aa74f47311
-50,Toby1x,happy,"Fufu, let's play. Aah! What's that fluff?",,0,79b1f9c7329c9c4cfb0f
-51,Toby1x,scared,The fluff can talk!,,0,ad346252e4b48992abdf
-52,Toby1x,curious,No way. Fufu's smaller than that.,,0,c50266efd9075fd93821
-53,Toby1x,excited,Don't worry! I'll pat you flat!,,0,ac8e723603286c7d37bb
-54,Toby1x,happy,"Pat, pat, pat.",,0,3590d8423c6ba75faa1e
-55,Toby1x,laugh,The hat popped right off!,,0,bdddf590951602363d53
-56,Toby1x,happy,And you're even softer to hug!,,0,162b1693bf2ca927c3fb
-57,Toby1x,excited,Let me hug you again!,,0,b0613b43aa020f1feb71
-58,Toby1x,laugh,What kind of sheep wags its tail?,,0,f4c795ccc880bd65429d
-59,Toby1x,sad,Too bad. I liked you puffy.,,0,accb3b4986b34ce46c41
-60,Toby1x,curious,Why are you all looking at me?,,0,c6d30fb56b1d15aad461
-61,Toby1x,laugh,I'm still me in here!,,0,302351b9cadbf404ed46
-62,Bao Bao,excited,Giant cotton candy!,,0,a71ed966abd3e4e87aee
-63,Bao Bao,shy,It isn't sweet at all.,,0,275a7914cbd5353cef68
-64,Bao Bao,curious,"If you're really Fufu, you can answer a question.",,0,83a3b9a99df063997720
-65,Bao Bao,excited,What's my favorite food?,,0,ce2d7bd3621aac40891b
-66,Bao Bao,surprised,That's right! This is the real Fufu!,,0,846d0c704e4957023549
-67,Bao Bao,excited,Put a hat on it!,,0,9904b65c791e7f161009
-68,Bao Bao,kind,Yeah. And you still know my favorite food.,,0,b34da78d64407817132d
-69,Bao Bao,sleepy,Can I lean on you? So soft.,,0,33d8ab5dc86c134a4462
-70,Bao Bao,sad,My pillow went flat.,,0,48d05a6c792d0cd1d606
-71,Bao Bao,curious,"By the way, is the dryer still on?",,0,e88b34c5d3a330604d0a
-72,Bao Bao,excited,Hooray! My new pillow!,,0,9670997cde2333d6fe50
+27,Fufu,curious,My fur's all wet. Warm air makes it dry. That's a...?,027_Fufu_curious.mp3,3.77,d15cb1f8002876c10a49
+28,Fufu,neutral,Blow-dry.,028_Fufu_neutral.mp3,0.8,46cf7614245763dd8b70
+29,Fufu,curious,"Soft and round, like a big cloud. It's...?",029_Fufu_curious.mp3,3.54,87e1963c75faf9cce5ad
+30,Fufu,neutral,Puffy.,030_Fufu_neutral.mp3,0.69,0373848bcffc5ef3fd4a
+31,Fufu,curious,"New bow, new clothes, but inside you're...?",031_Fufu_curious.mp3,3.09,e56af02732ce70f7575b
+32,Fufu,neutral,Still you.,032_Fufu_neutral.mp3,0.99,2cfe3ce29af9adba0146
+33,Mimi,happy,"Let's blow-dry your fur, or you'll catch a cold.",033_Mimi_happy.mp3,2.65,8e0b0bf0ca728a6b1584
+34,Mimi,curious,Blow-dry here first. Are you dry yet?,034_Mimi_curious.mp3,2.24,570b7d73f375b15bc214
+35,Mimi,neutral,Left ear. Right ear.,035_Mimi_neutral.mp3,2.21,79f33d41b5d3c8ec01f6
+36,Mimi,surprised,"Um, Fufu?",036_Mimi_surprised.mp3,1.25,ecad42efd413e8f0c5fc
+37,Mimi,surprised,Where did you go?,037_Mimi_surprised.mp3,1.1,2c389ce3bf40cd02930f
+38,Mimi,laugh,You're so puffy! You're a cloud!,038_Mimi_laugh.mp3,3.56,1b0d1b4380a242800c10
+39,Mimi,laugh,"You two, that's Fufu!",039_Mimi_laugh.mp3,2.53,8c608d01e2ce080e6d36
+40,Mimi,surprised,"You push here, and it pops out there!",040_Mimi_surprised.mp3,2.66,880800c5d6b22d8aad25
+41,Mimi,excited,"Let's brush it. Brush, brush, brush.",041_Mimi_excited.mp3,2.58,9edfe0256809e030b79f
+42,Mimi,shy,Even puffier.,042_Mimi_shy.mp3,1.37,135321a5e1ef7ff1d8ae
+43,Mimi,kind,"Fufu, come here.",043_Mimi_kind.mp3,1.5,470d21af0fe861fc8175
+44,Mimi,kind,"However puffy you are outside, inside you're still you.",044_Mimi_kind.mp3,3.85,a3d98229939d33bb6927
+45,Mimi,happy,"You can be a cloud, or a sheep, or anything.",045_Mimi_happy.mp3,3.21,b82b6cb414f1e4cb4702
+46,Mimi,curious,"Huh. Fufu, you look smaller.",046_Mimi_curious.mp3,2.58,56f1ced07440b8aca928
+47,Mimi,happy,All that playing smoothed your fur down.,047_Mimi_happy.mp3,2.28,d5c06a6c41e1d3768e43
+48,Mimi,happy,You're back to normal.,048_Mimi_happy.mp3,1.28,e98b0ddc5b16d785b3ab
+49,Mimi,surprised,Oops! It's pointing right at Toby!,049_Mimi_surprised.mp3,2.44,e257351632aa74f47311
+50,Toby1x,happy,"Fufu, let's play. Aah! What's that fluff?",050_Toby1x_happy.mp3,3.07,79b1f9c7329c9c4cfb0f
+51,Toby1x,scared,The fluff can talk!,051_Toby1x_scared.mp3,1.41,ad346252e4b48992abdf
+52,Toby1x,curious,No way. Fufu's smaller than that.,052_Toby1x_curious.mp3,2.17,c50266efd9075fd93821
+53,Toby1x,excited,Don't worry! I'll pat you flat!,053_Toby1x_excited.mp3,1.98,ac8e723603286c7d37bb
+54,Toby1x,happy,"Pat, pat, pat.",054_Toby1x_happy.mp3,0.86,3590d8423c6ba75faa1e
+55,Toby1x,laugh,The hat popped right off!,055_Toby1x_laugh.mp3,1.98,bdddf590951602363d53
+56,Toby1x,happy,And you're even softer to hug!,056_Toby1x_happy.mp3,1.85,162b1693bf2ca927c3fb
+57,Toby1x,excited,Let me hug you again!,057_Toby1x_excited.mp3,1.3,b0613b43aa020f1feb71
+58,Toby1x,laugh,What kind of sheep wags its tail?,058_Toby1x_laugh.mp3,2.5,f4c795ccc880bd65429d
+59,Toby1x,sad,Too bad. I liked you puffy.,059_Toby1x_sad.mp3,2.31,accb3b4986b34ce46c41
+60,Toby1x,curious,Why are you all looking at me?,060_Toby1x_curious.mp3,1.3,c6d30fb56b1d15aad461
+61,Toby1x,laugh,I'm still me in here!,061_Toby1x_laugh.mp3,1.95,302351b9cadbf404ed46
+62,Bao Bao,excited,Giant cotton candy!,062_BaoBao_excited.mp3,2.05,a71ed966abd3e4e87aee
+63,Bao Bao,shy,It isn't sweet at all.,063_BaoBao_shy.mp3,2.19,275a7914cbd5353cef68
+64,Bao Bao,curious,"If you're really Fufu, you can answer a question.",064_BaoBao_curious.mp3,3.32,83a3b9a99df063997720
+65,Bao Bao,excited,What's my favorite food?,065_BaoBao_excited.mp3,1.7,ce2d7bd3621aac40891b
+66,Bao Bao,surprised,That's right! This is the real Fufu!,066_BaoBao_surprised.mp3,3.23,846d0c704e4957023549
+67,Bao Bao,excited,Put a hat on it!,067_BaoBao_excited.mp3,1.34,9904b65c791e7f161009
+68,Bao Bao,kind,Yeah. And you still know my favorite food.,068_BaoBao_kind.mp3,3.35,b34da78d64407817132d
+69,Bao Bao,sleepy,Can I lean on you? So soft.,069_BaoBao_sleepy.mp3,3.41,33d8ab5dc86c134a4462
+70,Bao Bao,sad,My pillow went flat.,070_BaoBao_sad.mp3,1.97,48d05a6c792d0cd1d606
+71,Bao Bao,curious,"By the way, is the dryer still on?",071_BaoBao_curious.mp3,2.47,e88b34c5d3a330604d0a
+72,Bao Bao,excited,Hooray! My new pillow!,072_BaoBao_excited.mp3,2.35,9670997cde2333d6fe50

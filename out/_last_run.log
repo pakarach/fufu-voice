@@ -1,3 +1,5 @@
+/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
 after-you-en lines 86 generated 0 errors 0
 after-you-th lines 86 generated 0 errors 0
 all-new-en lines 87 generated 0 errors 0
@@ -71,13 +73,13 @@ big-boom-v2-en lines 145 generated 0 errors 0
 big-boom-v2-th lines 145 generated 0 errors 0
 big-secret-en lines 81 generated 0 errors 0
 big-secret-th lines 81 generated 0 errors 0
-bird-coach-en lines 75 generated 0 errors 74
-bird-coach-th lines 75 generated 0 errors 74
+bird-coach-en lines 75 generated 74 errors 0
+bird-coach-th lines 75 generated 74 errors 0
 blanket-th lines 88 generated 0 errors 0
 blanket-v2-en lines 100 generated 0 errors 0
 blanket-v2-th lines 100 generated 0 errors 0
-block-tower-en lines 81 generated 0 errors 76
-block-tower-th lines 81 generated 0 errors 76
+block-tower-en lines 81 generated 76 errors 0
+block-tower-th lines 81 generated 76 errors 0
 body-1-en lines 63 generated 0 errors 0
 body-1-th lines 63 generated 0 errors 0
 body-2-en lines 62 generated 0 errors 0
@@ -95,12 +97,12 @@ book-notes-th lines 92 generated 0 errors 0
 box-in-box-en lines 74 generated 0 errors 0
 box-in-box-th lines 74 generated 0 errors 0
 brand-th lines 21 generated 0 errors 0
-burnt-mallow-en lines 77 generated 0 errors 75
-burnt-mallow-th lines 77 generated 0 errors 76
+burnt-mallow-en lines 77 generated 75 errors 0
+burnt-mallow-th lines 77 generated 76 errors 0
 bye-bye-snowy-en lines 146 generated 0 errors 0
 bye-bye-snowy-th lines 146 generated 0 errors 0
-can-phone-en lines 70 generated 0 errors 69
-can-phone-th lines 70 generated 0 errors 69
+can-phone-en lines 70 generated 69 errors 0
+can-phone-th lines 70 generated 69 errors 0
 cant-choose-en lines 100 generated 0 errors 0
 cant-choose-th lines 100 generated 0 errors 0
 catch-tomorrow-en lines 133 generated 0 errors 0
@@ -255,7 +257,7 @@ grown-up-kiki-th lines 77 generated 0 errors 0
 grumpy-fufu-en lines 80 generated 0 errors 0
 grumpy-fufu-th lines 80 generated 0 errors 0
 guard-cake-en lines 75 generated 0 errors 0
-guard-cake-th lines 75 generated 0 errors 25
+guard-cake-th lines 75 generated 25 errors 0
 heavy-bag-en lines 76 generated 0 errors 0
 heavy-bag-th lines 76 generated 0 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
@@ -312,8 +314,8 @@ last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
 leaf-boats-en lines 63 generated 0 errors 0
 leaf-boats-th lines 63 generated 0 errors 0
-leaf-head-en lines 74 generated 0 errors 71
-leaf-head-th lines 74 generated 0 errors 72
+leaf-head-en lines 74 generated 71 errors 0
+leaf-head-th lines 74 generated 72 errors 0
 left-hand-en lines 75 generated 0 errors 0
 left-hand-th lines 75 generated 0 errors 0
 let-me-help-en lines 119 generated 0 errors 0
@@ -406,12 +408,12 @@ move-5-en lines 54 generated 0 errors 0
 move-5-th lines 54 generated 0 errors 0
 move-6-en lines 45 generated 0 errors 0
 move-6-th lines 45 generated 0 errors 0
-movie-cry-en lines 74 generated 0 errors 73
-movie-cry-th lines 74 generated 0 errors 73
+movie-cry-en lines 74 generated 73 errors 0
+movie-cry-th lines 74 generated 73 errors 0
 mud-day-en lines 81 generated 0 errors 0
 mud-day-th lines 81 generated 0 errors 0
-my-hello-en lines 72 generated 0 errors 71
-my-hello-th lines 72 generated 0 errors 71
+my-hello-en lines 72 generated 71 errors 0
+my-hello-th lines 72 generated 71 errors 0
 name-tags-en lines 84 generated 0 errors 0
 name-tags-th lines 84 generated 0 errors 0
 narrow-bridge-en lines 82 generated 0 errors 0
@@ -509,8 +511,8 @@ plain-days-en lines 77 generated 0 errors 0
 plain-days-th lines 77 generated 0 errors 0
 potty-dance-en lines 87 generated 0 errors 0
 potty-dance-th lines 87 generated 0 errors 0
-puffy-fufu-en lines 72 generated 0 errors 71
-puffy-fufu-th lines 72 generated 0 errors 70
+puffy-fufu-en lines 72 generated 71 errors 0
+puffy-fufu-th lines 72 generated 70 errors 0
 rainbow-end-en lines 77 generated 0 errors 0
 rainbow-end-th lines 77 generated 0 errors 0
 reactions-en lines 30 generated 0 errors 0
@@ -543,8 +545,8 @@ santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
 say-banana-th lines 102 generated 0 errors 0
-say-no-en lines 76 generated 0 errors 73
-say-no-th lines 76 generated 0 errors 75
+say-no-en lines 76 generated 70 errors 0
+say-no-th lines 76 generated 72 errors 0
 scarecrow-en lines 81 generated 0 errors 0
 scarecrow-th lines 81 generated 0 errors 0
 scary-story-en lines 73 generated 0 errors 0
@@ -555,8 +557,8 @@ seat-saved-en lines 122 generated 0 errors 0
 seat-saved-th lines 122 generated 0 errors 0
 secret-house-en lines 126 generated 0 errors 0
 secret-house-th lines 126 generated 0 errors 0
-secret-recipe-en lines 73 generated 0 errors 72
-secret-recipe-th lines 73 generated 0 errors 72
+secret-recipe-en lines 73 generated 72 errors 0
+secret-recipe-th lines 73 generated 72 errors 0
 secret-santa-en lines 121 generated 0 errors 0
 secret-santa-th lines 121 generated 0 errors 0
 secret-santa-v2-en lines 109 generated 0 errors 0
@@ -617,8 +619,8 @@ stiff-neck-en lines 76 generated 0 errors 0
 stiff-neck-th lines 76 generated 0 errors 0
 still-frozen-en lines 95 generated 0 errors 0
 still-frozen-th lines 95 generated 0 errors 0
-stopped-clock-en lines 72 generated 0 errors 71
-stopped-clock-th lines 72 generated 0 errors 70
+stopped-clock-en lines 72 generated 71 errors 0
+stopped-clock-th lines 72 generated 70 errors 0
 stubborn-lid-en lines 78 generated 0 errors 0
 stubborn-lid-th lines 78 generated 0 errors 0
 stuck-song-en lines 66 generated 0 errors 0
@@ -736,8 +738,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 whistle-gap-en lines 86 generated 0 errors 0
 whistle-gap-th lines 86 generated 0 errors 0
-white-crayon-en lines 72 generated 0 errors 70
-white-crayon-th lines 72 generated 0 errors 71
+white-crayon-en lines 72 generated 70 errors 0
+white-crayon-th lines 72 generated 71 errors 0
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
 who-rang-en lines 77 generated 0 errors 0
@@ -831,4 +833,3 @@ workout-tour-usa-th lines 57 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
 yawn-chain-th lines 82 generated 0 errors 0
 search: voices 0 tested 0
-FAILED

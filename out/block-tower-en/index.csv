@@ -1,82 +1,82 @@
 no,character,emotion,text,file,seconds,hash
-1,Kiki,excited,"Kiki's Tall, Tall Tower",,0,b5f1fccbddab537bd6e6
-2,Kiki,proud,My tower is the tallest in the world!,,0,f195f15f50e0455eb48f
-3,Kiki,scared,Stop! Don't stomp!,,0,612b5e555786fffdc345
-4,Kiki,scared,Shh! You'll knock it down!,,0,3e0e81602cd6dbe5427d
-5,Kiki,neutral,No touching. Looking only.,,0,84816cd76964d5319097
-6,Kiki,curious,Quietly.,,0,5c994ed6fe9156a54dd4
-7,Kiki,proud,Just one more block.,,0,8614ade248fb4124873e
-8,Kiki,scared,I know! Nobody move!,,0,d9278d21bc1b8a413d35
-9,Kiki,scared,Don't you sneeze!,,0,e507eee1d87b5f738821
-10,Kiki,sleepy,Phew. That was close.,,0,4f5f4caded0aa56ce584
-11,Kiki,whisper,Shh!,,0,26fbd067042a5badd738
-12,Kiki,angry,No eating!,,0,e5b8cb251dce30856862
-13,Kiki,sad,"But it's so wobbly. If you move, it'll fall.",,0,41e33d6f0cf9c7e56800
-14,Kiki,curious,Sure I am. Um.,,0,4b3937d7faf23cbb6be9
-15,Kiki,sad,"Actually, I'm mostly scared.",,0,ab5e96537605586a831f
-16,Kiki,sad,Scared it'll fall. It was so fun to build.,,0,aabf857b5572fd209dbf
-17,Kiki,sad,"But now that it's tall, I have to guard it all the time.",,0,b47e554eaf18dbac108a
-18,Kiki,happy,"Putting on each block, and hoping it stays!",,0,9223176b217b16924829
-19,Kiki,scared,What if it falls?,,0,e60d542062e8f1cc8213
-20,Kiki,surprised,Oh! That's true!,,0,fe45cbe1538f5256dbd7
-21,Kiki,excited,Here goes. The last block.,,0,188ac630274cf5c81028
-22,Kiki,surprised,It stayed! It stayed!,,0,79c69e6cde2c083f659f
-23,Kiki,laugh,Go ahead!,,0,ab9549d2824771bdc8ce
-24,Kiki,excited,"It's going to fall! Count down, everybody!",,0,79f35b2bd66fe44ad004
+1,Kiki,excited,"Kiki's Tall, Tall Tower",001_Kiki_excited.mp3,2.26,b5f1fccbddab537bd6e6
+2,Kiki,proud,My tower is the tallest in the world!,002_Kiki_proud.mp3,2.96,f195f15f50e0455eb48f
+3,Kiki,scared,Stop! Don't stomp!,003_Kiki_scared.mp3,1.76,612b5e555786fffdc345
+4,Kiki,scared,Shh! You'll knock it down!,004_Kiki_scared.mp3,1.93,3e0e81602cd6dbe5427d
+5,Kiki,neutral,No touching. Looking only.,005_Kiki_neutral.mp3,2.05,84816cd76964d5319097
+6,Kiki,curious,Quietly.,006_Kiki_curious.mp3,0.94,5c994ed6fe9156a54dd4
+7,Kiki,proud,Just one more block.,007_Kiki_proud.mp3,1.65,8614ade248fb4124873e
+8,Kiki,scared,I know! Nobody move!,008_Kiki_scared.mp3,1.66,d9278d21bc1b8a413d35
+9,Kiki,scared,Don't you sneeze!,009_Kiki_scared.mp3,1.34,e507eee1d87b5f738821
+10,Kiki,sleepy,Phew. That was close.,010_Kiki_sleepy.mp3,2.52,4f5f4caded0aa56ce584
+11,Kiki,whisper,Shh!,011_Kiki_whisper.mp3,0.82,26fbd067042a5badd738
+12,Kiki,angry,No eating!,012_Kiki_angry.mp3,1.2,e5b8cb251dce30856862
+13,Kiki,sad,"But it's so wobbly. If you move, it'll fall.",013_Kiki_sad.mp3,3.73,41e33d6f0cf9c7e56800
+14,Kiki,curious,Sure I am. Um.,014_Kiki_curious.mp3,1.78,4b3937d7faf23cbb6be9
+15,Kiki,sad,"Actually, I'm mostly scared.",015_Kiki_sad.mp3,2.58,ab5e96537605586a831f
+16,Kiki,sad,Scared it'll fall. It was so fun to build.,016_Kiki_sad.mp3,3.51,aabf857b5572fd209dbf
+17,Kiki,sad,"But now that it's tall, I have to guard it all the time.",017_Kiki_sad.mp3,3.87,b47e554eaf18dbac108a
+18,Kiki,happy,"Putting on each block, and hoping it stays!",018_Kiki_happy.mp3,3.01,9223176b217b16924829
+19,Kiki,scared,What if it falls?,019_Kiki_scared.mp3,1.44,e60d542062e8f1cc8213
+20,Kiki,surprised,Oh! That's true!,020_Kiki_surprised.mp3,1.43,fe45cbe1538f5256dbd7
+21,Kiki,excited,Here goes. The last block.,021_Kiki_excited.mp3,2.28,188ac630274cf5c81028
+22,Kiki,surprised,It stayed! It stayed!,022_Kiki_surprised.mp3,2.06,79c69e6cde2c083f659f
+23,Kiki,laugh,Go ahead!,023_Kiki_laugh.mp3,1.58,ab9549d2824771bdc8ce
+24,Kiki,excited,"It's going to fall! Count down, everybody!",024_Kiki_excited.mp3,2.87,79f35b2bd66fe44ad004
 25,Kiki,excited,"Three, two, one!",025_Kiki_excited.mp3,2.08,9895c2d3cdc462323818
-26,Kiki,laugh,Crash! That was fun!,,0,b3bc295f5ad4d6394108
-27,Kiki,happy,Just a little. But I can build it again!,,0,fe342cbd212037fdf871
-28,Kiki,happy,"Yes! You can touch, and breathe, and even crunch!",,0,490a094828e19c90b227
-29,Kiki,laugh,You're tall. You do the top!,,0,afe16b4484f3bf5a4b45
-30,Kiki,laugh,Crash! Let's build it again!,,0,dc015e19a41ce7e35f6b
-31,Bao Bao,happy,Wow. It's so pretty.,,0,1e04697ea66fac7b306d
-32,Bao Bao,whisper,Okay. I'll walk softly.,,0,61cd3daf05aa7e7306d7
-33,Bao Bao,curious,Can we breathe?,,0,aab25b5d0e9704550965
-34,Bao Bao,whisper,I'll just hold my breath.,,0,620cf182de61a37e3d27
-35,Bao Bao,scared,"Hold it, Fufu!",,0,1f1490f5879f53061a8d
+26,Kiki,laugh,Crash! That was fun!,026_Kiki_laugh.mp3,2.76,b3bc295f5ad4d6394108
+27,Kiki,happy,Just a little. But I can build it again!,027_Kiki_happy.mp3,2.66,fe342cbd212037fdf871
+28,Kiki,happy,"Yes! You can touch, and breathe, and even crunch!",028_Kiki_happy.mp3,4.38,490a094828e19c90b227
+29,Kiki,laugh,You're tall. You do the top!,029_Kiki_laugh.mp3,2.79,afe16b4484f3bf5a4b45
+30,Kiki,laugh,Crash! Let's build it again!,030_Kiki_laugh.mp3,2.98,dc015e19a41ce7e35f6b
+31,Bao Bao,happy,Wow. It's so pretty.,031_BaoBao_happy.mp3,2.69,1e04697ea66fac7b306d
+32,Bao Bao,whisper,Okay. I'll walk softly.,032_BaoBao_whisper.mp3,2.41,61cd3daf05aa7e7306d7
+33,Bao Bao,curious,Can we breathe?,033_BaoBao_curious.mp3,1.22,aab25b5d0e9704550965
+34,Bao Bao,whisper,I'll just hold my breath.,034_BaoBao_whisper.mp3,1.76,620cf182de61a37e3d27
+35,Bao Bao,scared,"Hold it, Fufu!",035_BaoBao_scared.mp3,1.3,1f1490f5879f53061a8d
 36,Bao Bao,whisper,Shh!,036_BaoBao_whisper.mp3,0.9,d2e754a1e6647a245d7e
-37,Bao Bao,whisper,Kiki's tower doesn't like noise.,,0,f0e84515f8d2ed7c0482
-38,Bao Bao,sad,But it's crackers. They crunch.,,0,e64a744b648d68c5aeba
-39,Bao Bao,sad,And I'm hungry.,,0,140b77fb08bb4611121c
-40,Bao Bao,kind,Guarding a tower sounds tiring.,,0,308d08d493863843421b
-41,Bao Bao,whisper,I can't look.,,0,91ab148c62d47dc006d2
-42,Bao Bao,happy,So can I eat my cracker now?,,0,aa3cb785d54841965648
-43,Bao Bao,happy,Crunch!,,0,8b00e3fe2c0470d59110
-44,Bao Bao,scared,That was my softest bite!,,0,cbf1dfd2609024b2d85e
+37,Bao Bao,whisper,Kiki's tower doesn't like noise.,037_BaoBao_whisper.mp3,2.73,f0e84515f8d2ed7c0482
+38,Bao Bao,sad,But it's crackers. They crunch.,038_BaoBao_sad.mp3,3.06,e64a744b648d68c5aeba
+39,Bao Bao,sad,And I'm hungry.,039_BaoBao_sad.mp3,1.56,140b77fb08bb4611121c
+40,Bao Bao,kind,Guarding a tower sounds tiring.,040_BaoBao_kind.mp3,2.57,308d08d493863843421b
+41,Bao Bao,whisper,I can't look.,041_BaoBao_whisper.mp3,1.2,91ab148c62d47dc006d2
+42,Bao Bao,happy,So can I eat my cracker now?,042_BaoBao_happy.mp3,1.97,aa3cb785d54841965648
+43,Bao Bao,happy,Crunch!,043_BaoBao_happy.mp3,0.96,8b00e3fe2c0470d59110
+44,Bao Bao,scared,That was my softest bite!,044_BaoBao_scared.mp3,2.07,cbf1dfd2609024b2d85e
 45,Bao Bao,excited,"Three, two, one!",045_BaoBao_excited.mp3,2.5,7f80edbc7f917c0118a9
-46,Bao Bao,excited,Hooray! A great big breath!,,0,a0846817e5f8e583c1b4
-47,Bao Bao,happy,My yellow one goes here.,,0,fbbbddb3f24671ee874d
-48,Fufu,excited,I'm here! Can I play?,,0,27c47d23df1eeca3bf20
-49,Fufu,whisper,I'm here. Can I play?,,0,f0ad7b41123f103a256f
-50,Fufu,whisper,"It's wobbly, Kiki.",,0,00376851cbdab222eb04
-51,Fufu,whisper,My nose itches.,,0,b0bbb039a44857476e47
-52,Fufu,scared,Ah. Ah.,,0,790119702d5295e04740
-53,Fufu,happy,It's gone. No sneeze.,,0,2c6e10c627c2da20ce40
-54,Fufu,whisper,Shh!,,0,70d7d918d7d28a768138
-55,Fufu,sad,"Kiki, I'm getting tired.",,0,3e177ebe3406022273ea
-56,Fufu,curious,"Kiki, are you having fun?",,0,f00409679053575efc4e
-57,Fufu,curious,What part did you like best?,,0,5eeb451747e1345422df
-58,Fufu,happy,Then put on the last block!,,0,9e61b51f11f0c2669023
-59,Fufu,cheer,Hooray! You did it!,,0,8202bd230d901d7c3196
-60,Fufu,surprised,Uh-oh. It's leaning!,,0,2c7541f2cac6ccb877bb
+46,Bao Bao,excited,Hooray! A great big breath!,046_BaoBao_excited.mp3,3.12,a0846817e5f8e583c1b4
+47,Bao Bao,happy,My yellow one goes here.,047_BaoBao_happy.mp3,1.78,fbbbddb3f24671ee874d
+48,Fufu,excited,I'm here! Can I play?,048_Fufu_excited.mp3,1.64,27c47d23df1eeca3bf20
+49,Fufu,whisper,I'm here. Can I play?,049_Fufu_whisper.mp3,1.86,f0ad7b41123f103a256f
+50,Fufu,whisper,"It's wobbly, Kiki.",050_Fufu_whisper.mp3,1.68,00376851cbdab222eb04
+51,Fufu,whisper,My nose itches.,051_Fufu_whisper.mp3,1.46,b0bbb039a44857476e47
+52,Fufu,scared,Ah. Ah.,052_Fufu_scared.mp3,1.2,790119702d5295e04740
+53,Fufu,happy,It's gone. No sneeze.,053_Fufu_happy.mp3,2.0,2c6e10c627c2da20ce40
+54,Fufu,whisper,Shh!,054_Fufu_whisper.mp3,0.75,70d7d918d7d28a768138
+55,Fufu,sad,"Kiki, I'm getting tired.",055_Fufu_sad.mp3,2.35,3e177ebe3406022273ea
+56,Fufu,curious,"Kiki, are you having fun?",056_Fufu_curious.mp3,1.63,f00409679053575efc4e
+57,Fufu,curious,What part did you like best?,057_Fufu_curious.mp3,1.61,5eeb451747e1345422df
+58,Fufu,happy,Then put on the last block!,058_Fufu_happy.mp3,1.63,9e61b51f11f0c2669023
+59,Fufu,cheer,Hooray! You did it!,059_Fufu_cheer.mp3,1.8,8202bd230d901d7c3196
+60,Fufu,surprised,Uh-oh. It's leaning!,060_Fufu_surprised.mp3,1.68,2c7541f2cac6ccb877bb
 61,Fufu,excited,"Three, two, one!",061_Fufu_excited.mp3,2.01,f2ba61cf2c8ade9fe74d
-62,Fufu,excited,Can I help this time?,,0,9925aba9249a535880c0
-63,Fufu,happy,My red block goes here.,,0,bcaff55e5f6175bb9439
-64,Fufu,scared,"Mr. Geo, don't sneeze!",,0,83683bccf841f099c218
-65,Fufu,happy,"Today I learned to build it again. Towers fall down, but the fun doesn't. I can always start over!",,0,c096a9ac444e2b4baa03
+62,Fufu,excited,Can I help this time?,062_Fufu_excited.mp3,1.15,9925aba9249a535880c0
+63,Fufu,happy,My red block goes here.,063_Fufu_happy.mp3,1.65,bcaff55e5f6175bb9439
+64,Fufu,scared,"Mr. Geo, don't sneeze!",064_Fufu_scared.mp3,2.11,83683bccf841f099c218
+65,Fufu,happy,"Today I learned to build it again. Towers fall down, but the fun doesn't. I can always start over!",065_Fufu_happy.mp3,5.98,c096a9ac444e2b4baa03
 66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-67,Fufu,curious,"Block on block, higher and higher. It's a...?",,0,c22b27fc31467df362b3
-68,Fufu,neutral,Tower.,,0,ccd63ea9b7c27721dbdc
-69,Fufu,curious,"It tips left, it tips right, it may fall. It's...?",,0,7ef5da406524c9d02783
-70,Fufu,neutral,Wobbly.,,0,0b394a3700331b2702e5
-71,Fufu,curious,It fell down? That's okay. Pick up a block and...?,,0,6bf69f05ab6fa0e5761b
-72,Fufu,neutral,Build it again.,,0,ccffb9cdfbcbd734036b
-73,Mr. Geo,excited,Children! Snack time!,,0,bba20da009cc74e73627
-74,Mr. Geo,whisper,"Oh, sorry. What's going on?",,0,5703bed25691b9b239f7
-75,Mr. Geo,whisper,Then it's a quiet snack.,,0,e035600bf535212ca73d
-76,Mr. Geo,kind,Scared of what?,,0,c4c42a4b838c3917de60
-77,Mr. Geo,kind,Then you get to do your favorite part again.,,0,82555ca63fb685f2bbc6
-78,Mr. Geo,surprised,"You're not sad, Kiki?",,0,d24798ca8df74d83d0a9
-79,Mr. Geo,curious,May I put one on?,,0,d8eae384ca81bb612714
-80,Mr. Geo,happy,All done. Ah. Ah.,,0,b33d855abd798782f907
-81,Mr. Geo,excited,Achoo!,,0,5306f971b580ca86e4be
+67,Fufu,curious,"Block on block, higher and higher. It's a...?",067_Fufu_curious.mp3,3.23,c22b27fc31467df362b3
+68,Fufu,neutral,Tower.,068_Fufu_neutral.mp3,0.74,ccd63ea9b7c27721dbdc
+69,Fufu,curious,"It tips left, it tips right, it may fall. It's...?",069_Fufu_curious.mp3,3.6,7ef5da406524c9d02783
+70,Fufu,neutral,Wobbly.,070_Fufu_neutral.mp3,0.83,0b394a3700331b2702e5
+71,Fufu,curious,It fell down? That's okay. Pick up a block and...?,071_Fufu_curious.mp3,3.51,6bf69f05ab6fa0e5761b
+72,Fufu,neutral,Build it again.,072_Fufu_neutral.mp3,1.03,ccffb9cdfbcbd734036b
+73,Mr. Geo,excited,Children! Snack time!,073_MrGeo_excited.mp3,1.87,bba20da009cc74e73627
+74,Mr. Geo,whisper,"Oh, sorry. What's going on?",074_MrGeo_whisper.mp3,1.88,5703bed25691b9b239f7
+75,Mr. Geo,whisper,Then it's a quiet snack.,075_MrGeo_whisper.mp3,1.82,e035600bf535212ca73d
+76,Mr. Geo,kind,Scared of what?,076_MrGeo_kind.mp3,0.99,c4c42a4b838c3917de60
+77,Mr. Geo,kind,Then you get to do your favorite part again.,077_MrGeo_kind.mp3,2.4,82555ca63fb685f2bbc6
+78,Mr. Geo,surprised,"You're not sad, Kiki?",078_MrGeo_surprised.mp3,1.52,d24798ca8df74d83d0a9
+79,Mr. Geo,curious,May I put one on?,079_MrGeo_curious.mp3,1.08,d8eae384ca81bb612714
+80,Mr. Geo,happy,All done. Ah. Ah.,080_MrGeo_happy.mp3,2.27,b33d855abd798782f907
+81,Mr. Geo,excited,Achoo!,081_MrGeo_excited.mp3,0.79,5306f971b580ca86e4be

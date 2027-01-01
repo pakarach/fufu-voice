@@ -1,78 +1,78 @@
 no,character,emotion,text,file,seconds,hash
-1,Bao Bao,sad,Bao Bao's Burnt Marshmallow,,0,21c69bd2dd3102c1a6d5
-2,Bao Bao,excited,Marshmallow! My soft little puff!,,0,59162136d620ce17ce9d
-3,Bao Bao,excited,I'm hungry. Right into the fire!,,0,c31da71750f70416a3f8
-4,Bao Bao,happy,Closer means faster!,,0,0dd2954084c9cd842b0f
-5,Bao Bao,surprised,"Oh no, it's all black!",,0,fb2c50c1216cacb66b62
-6,Bao Bao,sad,It's burnt.,,0,a2912f3d9d24f6ac5222
-7,Bao Bao,excited,This one won't burn.,,0,8f61048f5bbcf087bc36
-8,Bao Bao,proud,I'll be faster than the fire!,,0,25619eb78dd4414df7a7
-9,Bao Bao,excited,"In, out, in, out, in, out!",,0,3b9d86804b777fc8c78a
-10,Bao Bao,scared,Oh. Black again.,,0,65e6162db982c14a0a45
-11,Bao Bao,angry,Why doesn't the fire like me?,,0,b9879ff2868f9f746159
-12,Bao Bao,sad,Mimi's is golden. Kiki's is golden.,,0,4b7166e5f69aecc25364
-13,Bao Bao,sad,Mine looks like a lump of coal.,,0,42ba0f8f28a7af9d99b9
-14,Bao Bao,shy,"No, thank you. I want to roast my own.",,0,f8a6f66dbe993b1bf258
-15,Bao Bao,curious,What are you doing with the stick?,,0,a5f26296f4a492cc475c
-16,Bao Bao,curious,Why do you turn it?,,0,bbba1dc82702dd95ac01
-17,Bao Bao,curious,What song?,,0,b5a02d0e1f7852d42689
-18,Bao Bao,surprised,Ooh! Yours is golden all over!,,0,471a5ec139de963a43eb
-19,Bao Bao,shy,Will you teach me?,,0,1916f34761f8827c896d
-20,Bao Bao,whisper,Scoot back a little.,,0,839ced1ab10048cb019a
-21,Bao Bao,happy,"Round and round, no need to run.",,0,dde1c5c12abf759fb920
-22,Bao Bao,whisper,Not yet.,,0,3b682c9e3c5630adbac0
-23,Bao Bao,laugh,"No need to run, Kiki!",,0,145cada31d662a5cd3db
-24,Bao Bao,excited,Golden all over! I did it!,,0,c5ec623d2ad9059d1924
-25,Bao Bao,happy,This one's for Ollie.,,0,761a9091f8797fcf2890
-26,Bao Bao,kind,"You taught me, so you get the first one.",,0,a002840d4bd1dafdbe22
-27,Bao Bao,curious,Hmm. What about the two black ones?,,0,b82faa80d4ef61992309
-28,Bao Bao,laugh,It looks like Toby covered in mud!,,0,7249e1016fb15cb4cc76
-29,Bao Bao,proud,This one's Hurry. That one's Hurrier.,,0,ae162f4d2a156adcf36e
-30,Bao Bao,happy,Slowly. He's in Ollie's tummy now!,,0,d08ae12b8df04b035bd6
-31,Bao Bao,proud,Come here. I'll teach you.,,0,e1ef83fddc92109f17ad
-32,Bao Bao,happy,Round and round.,,0,afe0e320e54e8feed88c
-33,Bao Bao,laugh,No need to run!,,0,98e9deb9707c793237a5
-34,Ollie,happy,The fire's ready. Time to roast!,,0,9dc52605c744dddcbdcc
-35,Ollie,neutral,Easy now. One at a time.,,0,a0f548b5c67b8ae8db5f
-36,Ollie,kind,That's okay. We have more.,,0,7b4e2ecb89a676323f5b
-37,Ollie,kind,The fire isn't mad at anybody.,,0,2f3d4b18c95a68020766
-38,Ollie,neutral,Not yet. I'm in no hurry.,,0,20110670e5eba0b7f1f3
-39,Ollie,happy,I turn it slowly.,,0,c2212f3c9a0d900add7d
-40,Ollie,neutral,So every side gets warm.,,0,9384cc075220416ea77c
-41,Ollie,whisper,And I hum a little song inside.,,0,4b85c5f050db474b60c5
-42,Ollie,happy,"Round and round, no need to run.",,0,c684e890bdd6b134e32b
-43,Ollie,kind,"Sure. First, scoot back a little.",,0,70a3a278295978c54941
-44,Ollie,happy,Then round and round.,,0,ec3f63075ed6a5a7b5db
-45,Ollie,cheer,"Hooray! Good job, Bao Bao!",,0,24ec253d86877e98be38
-46,Ollie,surprised,For me? But you haven't had any yet.,,0,83288344f9f3f5cd691d
-47,Ollie,shy,Thank you. It's so warm.,,0,41d1b976971582334d9f
-48,Ollie,laugh,And the golden one?,,0,360e6a05d338cf96db3a
-49,Mimi,happy,I like mine just a little golden.,,0,d2bcf75fa3f67de05698
-50,Mimi,curious,"Bao Bao, isn't that too close?",,0,3e3e62fa6193f0bc8934
-51,Mimi,curious,Faster than fire? How?,,0,d9946d2fcd37e854ec31
-52,Mimi,curious,"Wait. Ollie, yours still isn't done?",,0,6752d618e4d4e8e441dd
-53,Mimi,surprised,Look! It's turning golden!,,0,f3d78a2438081f74ef37
-54,Mimi,sad,I guess we throw them away.,,0,5857e1d1f43a6425a1d1
-55,Mimi,laugh,What should we name them?,,0,00c1b7790413398a00fb
+1,Bao Bao,sad,Bao Bao's Burnt Marshmallow,001_BaoBao_sad.mp3,2.35,21c69bd2dd3102c1a6d5
+2,Bao Bao,excited,Marshmallow! My soft little puff!,002_BaoBao_excited.mp3,3.17,59162136d620ce17ce9d
+3,Bao Bao,excited,I'm hungry. Right into the fire!,003_BaoBao_excited.mp3,2.87,c31da71750f70416a3f8
+4,Bao Bao,happy,Closer means faster!,004_BaoBao_happy.mp3,1.79,0dd2954084c9cd842b0f
+5,Bao Bao,surprised,"Oh no, it's all black!",005_BaoBao_surprised.mp3,2.49,fb2c50c1216cacb66b62
+6,Bao Bao,sad,It's burnt.,006_BaoBao_sad.mp3,1.21,a2912f3d9d24f6ac5222
+7,Bao Bao,excited,This one won't burn.,007_BaoBao_excited.mp3,1.58,8f61048f5bbcf087bc36
+8,Bao Bao,proud,I'll be faster than the fire!,008_BaoBao_proud.mp3,1.99,25619eb78dd4414df7a7
+9,Bao Bao,excited,"In, out, in, out, in, out!",009_BaoBao_excited.mp3,2.81,3b9d86804b777fc8c78a
+10,Bao Bao,scared,Oh. Black again.,010_BaoBao_scared.mp3,2.07,65e6162db982c14a0a45
+11,Bao Bao,angry,Why doesn't the fire like me?,011_BaoBao_angry.mp3,2.21,b9879ff2868f9f746159
+12,Bao Bao,sad,Mimi's is golden. Kiki's is golden.,012_BaoBao_sad.mp3,3.87,4b7166e5f69aecc25364
+13,Bao Bao,sad,Mine looks like a lump of coal.,013_BaoBao_sad.mp3,2.53,42ba0f8f28a7af9d99b9
+14,Bao Bao,shy,"No, thank you. I want to roast my own.",014_BaoBao_shy.mp3,3.59,f8a6f66dbe993b1bf258
+15,Bao Bao,curious,What are you doing with the stick?,015_BaoBao_curious.mp3,1.84,a5f26296f4a492cc475c
+16,Bao Bao,curious,Why do you turn it?,016_BaoBao_curious.mp3,1.37,bbba1dc82702dd95ac01
+17,Bao Bao,curious,What song?,017_BaoBao_curious.mp3,0.98,b5a02d0e1f7852d42689
+18,Bao Bao,surprised,Ooh! Yours is golden all over!,018_BaoBao_surprised.mp3,3.46,471a5ec139de963a43eb
+19,Bao Bao,shy,Will you teach me?,019_BaoBao_shy.mp3,1.35,1916f34761f8827c896d
+20,Bao Bao,whisper,Scoot back a little.,020_BaoBao_whisper.mp3,1.39,839ced1ab10048cb019a
+21,Bao Bao,happy,"Round and round, no need to run.",021_BaoBao_happy.mp3,2.42,dde1c5c12abf759fb920
+22,Bao Bao,whisper,Not yet.,022_BaoBao_whisper.mp3,1.01,3b682c9e3c5630adbac0
+23,Bao Bao,laugh,"No need to run, Kiki!",023_BaoBao_laugh.mp3,2.51,145cada31d662a5cd3db
+24,Bao Bao,excited,Golden all over! I did it!,024_BaoBao_excited.mp3,2.69,c5ec623d2ad9059d1924
+25,Bao Bao,happy,This one's for Ollie.,025_BaoBao_happy.mp3,1.54,761a9091f8797fcf2890
+26,Bao Bao,kind,"You taught me, so you get the first one.",026_BaoBao_kind.mp3,2.79,a002840d4bd1dafdbe22
+27,Bao Bao,curious,Hmm. What about the two black ones?,027_BaoBao_curious.mp3,2.84,b82faa80d4ef61992309
+28,Bao Bao,laugh,It looks like Toby covered in mud!,028_BaoBao_laugh.mp3,3.57,7249e1016fb15cb4cc76
+29,Bao Bao,proud,This one's Hurry. That one's Hurrier.,029_BaoBao_proud.mp3,2.87,ae162f4d2a156adcf36e
+30,Bao Bao,happy,Slowly. He's in Ollie's tummy now!,030_BaoBao_happy.mp3,3.35,d08ae12b8df04b035bd6
+31,Bao Bao,proud,Come here. I'll teach you.,031_BaoBao_proud.mp3,1.68,e1ef83fddc92109f17ad
+32,Bao Bao,happy,Round and round.,032_BaoBao_happy.mp3,1.49,afe0e320e54e8feed88c
+33,Bao Bao,laugh,No need to run!,033_BaoBao_laugh.mp3,2.11,98e9deb9707c793237a5
+34,Ollie,happy,The fire's ready. Time to roast!,034_Ollie_happy.mp3,2.44,9dc52605c744dddcbdcc
+35,Ollie,neutral,Easy now. One at a time.,035_Ollie_neutral.mp3,2.17,a0f548b5c67b8ae8db5f
+36,Ollie,kind,That's okay. We have more.,036_Ollie_kind.mp3,1.92,7b4e2ecb89a676323f5b
+37,Ollie,kind,The fire isn't mad at anybody.,037_Ollie_kind.mp3,2.29,2f3d4b18c95a68020766
+38,Ollie,neutral,Not yet. I'm in no hurry.,038_Ollie_neutral.mp3,1.94,20110670e5eba0b7f1f3
+39,Ollie,happy,I turn it slowly.,039_Ollie_happy.mp3,1.64,c2212f3c9a0d900add7d
+40,Ollie,neutral,So every side gets warm.,040_Ollie_neutral.mp3,1.97,9384cc075220416ea77c
+41,Ollie,whisper,And I hum a little song inside.,041_Ollie_whisper.mp3,2.44,4b85c5f050db474b60c5
+42,Ollie,happy,"Round and round, no need to run.",042_Ollie_happy.mp3,2.44,c684e890bdd6b134e32b
+43,Ollie,kind,"Sure. First, scoot back a little.",043_Ollie_kind.mp3,2.67,70a3a278295978c54941
+44,Ollie,happy,Then round and round.,044_Ollie_happy.mp3,1.83,ec3f63075ed6a5a7b5db
+45,Ollie,cheer,"Hooray! Good job, Bao Bao!",045_Ollie_cheer.mp3,2.57,24ec253d86877e98be38
+46,Ollie,surprised,For me? But you haven't had any yet.,046_Ollie_surprised.mp3,2.81,83288344f9f3f5cd691d
+47,Ollie,shy,Thank you. It's so warm.,047_Ollie_shy.mp3,2.45,41d1b976971582334d9f
+48,Ollie,laugh,And the golden one?,048_Ollie_laugh.mp3,2.07,360e6a05d338cf96db3a
+49,Mimi,happy,I like mine just a little golden.,049_Mimi_happy.mp3,2.09,d2bcf75fa3f67de05698
+50,Mimi,curious,"Bao Bao, isn't that too close?",050_Mimi_curious.mp3,2.05,3e3e62fa6193f0bc8934
+51,Mimi,curious,Faster than fire? How?,051_Mimi_curious.mp3,2.14,d9946d2fcd37e854ec31
+52,Mimi,curious,"Wait. Ollie, yours still isn't done?",052_Mimi_curious.mp3,2.71,6752d618e4d4e8e441dd
+53,Mimi,surprised,Look! It's turning golden!,053_Mimi_surprised.mp3,2.22,f3d78a2438081f74ef37
+54,Mimi,sad,I guess we throw them away.,054_Mimi_sad.mp3,1.76,5857e1d1f43a6425a1d1
+55,Mimi,laugh,What should we name them?,055_Mimi_laugh.mp3,1.93,00c1b7790413398a00fb
 56,Mimi,curious,Is it done yet?,056_Mimi_curious.mp3,0.98,e70d100cf042e485c9bf
-57,Kiki,excited,I'm going to eat three!,,0,30762dd595b4e4418efb
-58,Kiki,surprised,"Um, there's smoke.",,0,4c32efc127c59b93c8a5
-59,Kiki,laugh,It's like you're knocking on the fire's door!,,0,596ae66db460b72f849b
-60,Kiki,kind,You can have mine.,,0,da5a04479c34005df169
-61,Kiki,surprised,That's still your first one!,,0,cae7efaf314a17e8e030
-62,Kiki,whisper,Is it done yet?,,0,26761296f3049bc5d1c7
-63,Kiki,whisper,How about now?,,0,f9899a35895d696548f1
-64,Kiki,excited,Eat it! Eat it!,,0,1907c240a601e61b705b
-65,Kiki,excited,Wait! I have an idea!,,0,56dfa7f24e0f46fc9b55
-66,Kiki,happy,"Eyes, arms, and it's a charcoal buddy!",,0,4daa6a84368c1ad2ad49
-67,Kiki,excited,"I want to roast a slow one, too.",,0,04c511ac0d86b6590774
-68,Kiki,happy,No need to run.,,0,e948f8421bbcdf515860
-69,Kiki,laugh,No need to run!,,0,151e8311e4c31176bf69
-70,Fufu,happy,"Today I learned to turn it slowly. Some things burn when I rush. If I take my time, they turn golden!",,0,299dda2aa2ee228becea
+57,Kiki,excited,I'm going to eat three!,057_Kiki_excited.mp3,1.62,30762dd595b4e4418efb
+58,Kiki,surprised,"Um, there's smoke.",058_Kiki_surprised.mp3,1.66,4c32efc127c59b93c8a5
+59,Kiki,laugh,It's like you're knocking on the fire's door!,059_Kiki_laugh.mp3,3.22,596ae66db460b72f849b
+60,Kiki,kind,You can have mine.,060_Kiki_kind.mp3,1.22,da5a04479c34005df169
+61,Kiki,surprised,That's still your first one!,061_Kiki_surprised.mp3,1.84,cae7efaf314a17e8e030
+62,Kiki,whisper,Is it done yet?,062_Kiki_whisper.mp3,1.26,26761296f3049bc5d1c7
+63,Kiki,whisper,How about now?,063_Kiki_whisper.mp3,1.28,f9899a35895d696548f1
+64,Kiki,excited,Eat it! Eat it!,064_Kiki_excited.mp3,1.2,1907c240a601e61b705b
+65,Kiki,excited,Wait! I have an idea!,065_Kiki_excited.mp3,1.78,56dfa7f24e0f46fc9b55
+66,Kiki,happy,"Eyes, arms, and it's a charcoal buddy!",066_Kiki_happy.mp3,2.85,4daa6a84368c1ad2ad49
+67,Kiki,excited,"I want to roast a slow one, too.",067_Kiki_excited.mp3,2.2,04c511ac0d86b6590774
+68,Kiki,happy,No need to run.,068_Kiki_happy.mp3,1.21,e948f8421bbcdf515860
+69,Kiki,laugh,No need to run!,069_Kiki_laugh.mp3,1.84,151e8311e4c31176bf69
+70,Fufu,happy,"Today I learned to turn it slowly. Some things burn when I rush. If I take my time, they turn golden!",070_Fufu_happy.mp3,6.87,299dda2aa2ee228becea
 71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-72,Fufu,curious,"It's white and squishy, and we roast it on a stick. It's a...?",,0,90b07fd353397504cbb6
-73,Fufu,neutral,Marshmallow.,,0,ce49ba89f1d7c6d86f72
-74,Fufu,curious,Too close to the fire! It's all black and smoky. It's...?,,0,d2c4052b6f2058394fb5
-75,Fufu,neutral,Burnt.,,0,2f5210999d5e05edb9cf
-76,Fufu,curious,We want it golden all over. So what do we do with the stick?,,0,d3c65b31004cef698788
-77,Fufu,neutral,Turn it slowly.,,0,05b252fc5c999c540381
+72,Fufu,curious,"It's white and squishy, and we roast it on a stick. It's a...?",072_Fufu_curious.mp3,4.04,90b07fd353397504cbb6
+73,Fufu,neutral,Marshmallow.,073_Fufu_neutral.mp3,0.97,ce49ba89f1d7c6d86f72
+74,Fufu,curious,Too close to the fire! It's all black and smoky. It's...?,074_Fufu_curious.mp3,3.92,d2c4052b6f2058394fb5
+75,Fufu,neutral,Burnt.,075_Fufu_neutral.mp3,0.61,2f5210999d5e05edb9cf
+76,Fufu,curious,We want it golden all over. So what do we do with the stick?,076_Fufu_curious.mp3,3.37,d3c65b31004cef698788
+77,Fufu,neutral,Turn it slowly.,077_Fufu_neutral.mp3,1.21,05b252fc5c999c540381

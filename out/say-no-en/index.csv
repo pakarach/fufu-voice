@@ -1,77 +1,77 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,curious,Fufu Learns to Say No,,0,1c4892d2674413670a58
-2,Fufu,happy,Deal!,,0,61afefc376fa665bf517
-3,Fufu,happy,Deal!,,0,61afefc376fa665bf517
-4,Fufu,sleepy,D... deal.,,0,3545aa71860db1d95e1d
-5,Fufu,sleepy,I danced and tasted and horsied. All at once.,,0,2a81bbe85434eb59da70
-6,Fufu,scared,I can't! They would be sad.,,0,538dec4468ae5f967ab7
-7,Fufu,shy,N... n... no.,,0,df23bd147d9fd16d3cae
-8,Fufu,surprised,Wow! I said it! I feel so light!,,0,73d6d4db5fdb757d21fa
-9,Fufu,proud,No!,,0,36cd8c839ba38ae59bd3
-10,Fufu,proud,No!,,0,36cd8c839ba38ae59bd3
-11,Fufu,proud,No!,,0,36cd8c839ba38ae59bd3
+1,Fufu,curious,Fufu Learns to Say No,001_Fufu_curious.mp3,1.83,1c4892d2674413670a58
+2,Fufu,happy,Deal!,002_Fufu_happy.mp3,0.75,61afefc376fa665bf517
+3,Fufu,happy,Deal!,003_Fufu_happy.mp3,0.75,61afefc376fa665bf517
+4,Fufu,sleepy,D... deal.,004_Fufu_sleepy.mp3,1.93,3545aa71860db1d95e1d
+5,Fufu,sleepy,I danced and tasted and horsied. All at once.,005_Fufu_sleepy.mp3,4.42,2a81bbe85434eb59da70
+6,Fufu,scared,I can't! They would be sad.,006_Fufu_scared.mp3,2.3,538dec4468ae5f967ab7
+7,Fufu,shy,N... n... no.,007_Fufu_shy.mp3,1.18,df23bd147d9fd16d3cae
+8,Fufu,surprised,Wow! I said it! I feel so light!,008_Fufu_surprised.mp3,3.0,73d6d4db5fdb757d21fa
+9,Fufu,proud,No!,009_Fufu_proud.mp3,0.89,36cd8c839ba38ae59bd3
+10,Fufu,proud,No!,010_Fufu_proud.mp3,0.89,36cd8c839ba38ae59bd3
+11,Fufu,proud,No!,011_Fufu_proud.mp3,0.89,36cd8c839ba38ae59bd3
 12,Fufu,surprised,"Wait, what?",012_Fufu_surprised.mp3,0.97,838fe34d582fd3871ac5
-13,Fufu,sad,"No... I mean, yes... I mean, no!",,0,71899e29e6c3143899c5
-14,Fufu,scared,The no is stuck in my mouth!,,0,bb2c90d1af34771485df
+13,Fufu,sad,"No... I mean, yes... I mean, no!",013_Fufu_sad.mp3,3.59,71899e29e6c3143899c5
+14,Fufu,scared,The no is stuck in my mouth!,014_Fufu_scared.mp3,1.77,bb2c90d1af34771485df
 15,Fufu,scared,No!,015_Fufu_scared.mp3,0.84,577ab58a18ffede5eaac
-16,Fufu,happy,Phew! It's gone. I can talk again.,,0,136e33ac276dc4694a62
-17,Fufu,curious,Huh? Where did everybody go?,,0,6553b25380b00d36b723
-18,Fufu,sad,I just didn't want to be tired. I still want my friends.,,0,bd168d4b4236efa4cc72
-19,Fufu,sad,Always yes makes me tired. Always no makes me lonely.,,0,ffae9ca5acccb29d0690
-20,Fufu,curious,"Turn things down, and keep the door open?",,0,93e9a39949e7b9b47ce9
-21,Fufu,happy,Oh! So I say no kindly.,,0,92065a3fae8e19ec057f
-22,Fufu,kind,"Kiki, I'm sorry. I said it too hard.",,0,4d9f8f37c1748f5ac83c
-23,Fufu,kind,I do! But my legs are so tired. I can't be a horsey.,,0,08bb6130ddbcba0233ec
-24,Fufu,happy,How about we sit and play rocks?,,0,c8cae1372461c130a0b5
-25,Fufu,laugh,Rocks aren't loud!,,0,d50fac4ff4e4c67d9e25
-26,Fufu,kind,I was never mad. Only tired. Let's dance tomorrow!,,0,4010fa682e53e479b55b
-27,Fufu,kind,"Thank you, Bao Bao. But I'm full.",,0,521005781182c2398bb7
-28,Fufu,whisper,Ollie. Say no kindly.,,0,ee21fba21303d5becf33
-29,Fufu,happy,See? Nobody's sad.,,0,faf1c9ed1f447b01b74f
-30,Fufu,cheer,Let's all be rocks!,,0,f8612c9bc45d8f97a7da
-31,Fufu,happy,"Today I learned to say no kindly. When we're tired, we can tell our friends, and they're still our friends!",,0,dfcdafe503772f67af5f
+16,Fufu,happy,Phew! It's gone. I can talk again.,016_Fufu_happy.mp3,2.53,136e33ac276dc4694a62
+17,Fufu,curious,Huh? Where did everybody go?,017_Fufu_curious.mp3,2.02,6553b25380b00d36b723
+18,Fufu,sad,I just didn't want to be tired. I still want my friends.,018_Fufu_sad.mp3,3.97,bd168d4b4236efa4cc72
+19,Fufu,sad,Always yes makes me tired. Always no makes me lonely.,019_Fufu_sad.mp3,4.57,ffae9ca5acccb29d0690
+20,Fufu,curious,"Turn things down, and keep the door open?",020_Fufu_curious.mp3,2.35,93e9a39949e7b9b47ce9
+21,Fufu,happy,Oh! So I say no kindly.,021_Fufu_happy.mp3,2.28,92065a3fae8e19ec057f
+22,Fufu,kind,"Kiki, I'm sorry. I said it too hard.",022_Fufu_kind.mp3,2.87,4d9f8f37c1748f5ac83c
+23,Fufu,kind,I do! But my legs are so tired. I can't be a horsey.,023_Fufu_kind.mp3,4.75,08bb6130ddbcba0233ec
+24,Fufu,happy,How about we sit and play rocks?,024_Fufu_happy.mp3,1.83,c8cae1372461c130a0b5
+25,Fufu,laugh,Rocks aren't loud!,025_Fufu_laugh.mp3,2.04,d50fac4ff4e4c67d9e25
+26,Fufu,kind,I was never mad. Only tired. Let's dance tomorrow!,026_Fufu_kind.mp3,4.04,4010fa682e53e479b55b
+27,Fufu,kind,"Thank you, Bao Bao. But I'm full.",027_Fufu_kind.mp3,2.29,521005781182c2398bb7
+28,Fufu,whisper,Ollie. Say no kindly.,028_Fufu_whisper.mp3,2.23,ee21fba21303d5becf33
+29,Fufu,happy,See? Nobody's sad.,029_Fufu_happy.mp3,1.7,faf1c9ed1f447b01b74f
+30,Fufu,cheer,Let's all be rocks!,030_Fufu_cheer.mp3,1.42,f8612c9bc45d8f97a7da
+31,Fufu,happy,"Today I learned to say no kindly. When we're tired, we can tell our friends, and they're still our friends!",031_Fufu_happy.mp3,6.12,dfcdafe503772f67af5f
 32,Fufu,happy,Let's open Fufu's sticker book!,032_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-33,Fufu,curious,"Your friend has a fun idea, and you like it, too. You shake on it and say...?",,0,c8bcc635f21d52f4d7e9
-34,Fufu,neutral,Deal.,,0,20fc784d4d2142b5d063
-35,Fufu,curious,"Someone asks you, but you really can't do it. It's something you have to...?",,0,4b9426fa5ea809059b12
-36,Fufu,neutral,Turn down.,,0,a828225b42b3e5343e69
-37,Fufu,curious,"No shouting, no grumpy face. You tell your friend gently. You...?",,0,40d96a44bef08e16ef10
-38,Fufu,neutral,Say no kindly.,,0,769322572a7d4cd24523
-39,Mimi,happy,"Fufu, come and dance with me!",,0,ea7d3e4b54e6f15c82f1
-40,Mimi,happy,"Fufu, let's dance again!",,0,836f648d6b5b1e21c1e2
-41,Mimi,surprised,"Oh, my!",,0,f03369c605cc6e65aef7
-42,Mimi,curious,"Fufu, aren't you mad anymore?",,0,848ee5a23a894e14badd
-43,Mimi,happy,Deal!,,0,52e50e1a391397c38692
-44,Mimi,happy,"When you say it like that, I understand.",,0,690bec970cc31aca3df7
-45,Mimi,excited,"And dance with me, too!",,0,90d1c5b15e4f61f11758
-46,Mimi,cheer,Let's all be rocks!,,0,1f567c0de873b97dad3a
-47,Bao Bao,happy,"Fufu, come and try my soup.",,0,df56486909bb12ec25d2
-48,Bao Bao,happy,"Fufu, do you want some ice cream?",,0,35e9bebd88954c2d52ef
-49,Bao Bao,neutral,You don't? Then I'll eat it.,,0,83ba5965633fc5d5edb4
-50,Bao Bao,happy,"Fufu, another bowl of soup?",,0,2bc5c35d30e52f2fee04
-51,Bao Bao,happy,Great! Then it's all mine!,,0,15a77b3567386393c6dc
-52,Bao Bao,happy,And wash my pot.,,0,7229eda26b619f35cca6
-53,Bao Bao,cheer,Let's all be rocks!,,0,0d48d94e2fb3e92fc326
-54,Kiki,excited,"Fufu, be my horsey!",,0,71f086d65b7d57ca326d
-55,Kiki,excited,Fufu! Horsey again!,,0,f18c1664621cd7b23802
-56,Kiki,surprised,Oh.,,0,ade3e601251638c81e05
-57,Kiki,sad,I thought you didn't want to play with me anymore.,,0,d4daa8756a5cb2f914ab
-58,Kiki,excited,Rocks? I'll be the loudest rock ever!,,0,7bc0b17c4253d384e2d7
-59,Kiki,excited,"Then you be the horsey, Ollie!",,0,cceecc82c1a6ea39d4ae
-60,Kiki,excited,"A giant rock, yay!",,0,deed0b1cfb974d452d51
-61,Kiki,cheer,Let's all be rocks!,,0,c0420a8903ea1dd007a5
-62,Ollie,curious,"Fufu, why are your legs shaking?",,0,25fa70611fc865361f20
-63,Ollie,surprised,Why didn't you say no?,,0,a073fc9f9d67a1635c5c
-64,Ollie,kind,Just try it. It's only one word.,,0,6948187baf2332212b70
-65,Ollie,happy,Very good!,,0,5d4b487f80b9e3a8fb2f
-66,Ollie,curious,"Fufu, what's the matter?",,0,b00928900f120e27adda
-67,Ollie,curious,Is your name Fufu?,,0,dc8dcc8472623003370c
-68,Ollie,surprised,"Oh, dear.",,0,9e166e418b8e24af465b
-69,Ollie,neutral,Mimi went to dance all by herself.,,0,886af1d456e403b9b171
-70,Ollie,neutral,"Kiki's sitting under the tree, all alone.",,0,25281530caa01d8831a6
-71,Ollie,kind,You can turn things down. Just don't slam the door.,,0,49dedef4bdcd3c4e9c26
-72,Ollie,kind,"Say, I can't do this one. But I can do that one.",,0,ec968aaa31e6f95a1f92
-73,Ollie,shy,"I'm not so good at it, either.",,0,4d3bfff3f1a67fe63293
-74,Ollie,scared,D... d...,,0,98d30711ad6d106b8261
-75,Ollie,shy,Um... I can't be a horsey. But I can be a rock.,,0,852e7ddb9a3fea5a2e2e
-76,Ollie,happy,You're right. I do feel light.,,0,04fddc0a7ff9230aba97
+33,Fufu,curious,"Your friend has a fun idea, and you like it, too. You shake on it and say...?",033_Fufu_curious.mp3,4.25,c8bcc635f21d52f4d7e9
+34,Fufu,neutral,Deal.,034_Fufu_neutral.mp3,0.56,20fc784d4d2142b5d063
+35,Fufu,curious,"Someone asks you, but you really can't do it. It's something you have to...?",035_Fufu_curious.mp3,4.24,4b9426fa5ea809059b12
+36,Fufu,neutral,Turn down.,036_Fufu_neutral.mp3,0.89,a828225b42b3e5343e69
+37,Fufu,curious,"No shouting, no grumpy face. You tell your friend gently. You...?",037_Fufu_curious.mp3,4.58,40d96a44bef08e16ef10
+38,Fufu,neutral,Say no kindly.,038_Fufu_neutral.mp3,1.27,769322572a7d4cd24523
+39,Mimi,happy,"Fufu, come and dance with me!",039_Mimi_happy.mp3,1.95,ea7d3e4b54e6f15c82f1
+40,Mimi,happy,"Fufu, let's dance again!",040_Mimi_happy.mp3,1.91,836f648d6b5b1e21c1e2
+41,Mimi,surprised,"Oh, my!",041_Mimi_surprised.mp3,1.01,f03369c605cc6e65aef7
+42,Mimi,curious,"Fufu, aren't you mad anymore?",042_Mimi_curious.mp3,2.14,848ee5a23a894e14badd
+43,Mimi,happy,Deal!,043_Mimi_happy.mp3,0.61,52e50e1a391397c38692
+44,Mimi,happy,"When you say it like that, I understand.",044_Mimi_happy.mp3,2.31,690bec970cc31aca3df7
+45,Mimi,excited,"And dance with me, too!",045_Mimi_excited.mp3,1.54,90d1c5b15e4f61f11758
+46,Mimi,cheer,Let's all be rocks!,046_Mimi_cheer.mp3,1.52,1f567c0de873b97dad3a
+47,Bao Bao,happy,"Fufu, come and try my soup.",047_BaoBao_happy.mp3,2.47,df56486909bb12ec25d2
+48,Bao Bao,happy,"Fufu, do you want some ice cream?",048_BaoBao_happy.mp3,2.33,35e9bebd88954c2d52ef
+49,Bao Bao,neutral,You don't? Then I'll eat it.,049_BaoBao_neutral.mp3,2.2,83ba5965633fc5d5edb4
+50,Bao Bao,happy,"Fufu, another bowl of soup?",050_BaoBao_happy.mp3,2.15,2bc5c35d30e52f2fee04
+51,Bao Bao,happy,Great! Then it's all mine!,051_BaoBao_happy.mp3,2.34,15a77b3567386393c6dc
+52,Bao Bao,happy,And wash my pot.,052_BaoBao_happy.mp3,1.61,7229eda26b619f35cca6
+53,Bao Bao,cheer,Let's all be rocks!,053_BaoBao_cheer.mp3,1.7,0d48d94e2fb3e92fc326
+54,Kiki,excited,"Fufu, be my horsey!",054_Kiki_excited.mp3,2.11,71f086d65b7d57ca326d
+55,Kiki,excited,Fufu! Horsey again!,055_Kiki_excited.mp3,2.0,f18c1664621cd7b23802
+56,Kiki,surprised,Oh.,056_Kiki_surprised.mp3,0.5,ade3e601251638c81e05
+57,Kiki,sad,I thought you didn't want to play with me anymore.,057_Kiki_sad.mp3,2.69,d4daa8756a5cb2f914ab
+58,Kiki,excited,Rocks? I'll be the loudest rock ever!,058_Kiki_excited.mp3,3.24,7bc0b17c4253d384e2d7
+59,Kiki,excited,"Then you be the horsey, Ollie!",059_Kiki_excited.mp3,1.92,cceecc82c1a6ea39d4ae
+60,Kiki,excited,"A giant rock, yay!",060_Kiki_excited.mp3,2.16,deed0b1cfb974d452d51
+61,Kiki,cheer,Let's all be rocks!,061_Kiki_cheer.mp3,1.65,c0420a8903ea1dd007a5
+62,Ollie,curious,"Fufu, why are your legs shaking?",062_Ollie_curious.mp3,2.35,25fa70611fc865361f20
+63,Ollie,surprised,Why didn't you say no?,063_Ollie_surprised.mp3,1.52,a073fc9f9d67a1635c5c
+64,Ollie,kind,Just try it. It's only one word.,064_Ollie_kind.mp3,2.58,6948187baf2332212b70
+65,Ollie,happy,Very good!,065_Ollie_happy.mp3,1.27,5d4b487f80b9e3a8fb2f
+66,Ollie,curious,"Fufu, what's the matter?",066_Ollie_curious.mp3,1.68,b00928900f120e27adda
+67,Ollie,curious,Is your name Fufu?,067_Ollie_curious.mp3,1.44,dc8dcc8472623003370c
+68,Ollie,surprised,"Oh, dear.",068_Ollie_surprised.mp3,1.08,9e166e418b8e24af465b
+69,Ollie,neutral,Mimi went to dance all by herself.,069_Ollie_neutral.mp3,2.4,886af1d456e403b9b171
+70,Ollie,neutral,"Kiki's sitting under the tree, all alone.",070_Ollie_neutral.mp3,2.84,25281530caa01d8831a6
+71,Ollie,kind,You can turn things down. Just don't slam the door.,071_Ollie_kind.mp3,3.2,49dedef4bdcd3c4e9c26
+72,Ollie,kind,"Say, I can't do this one. But I can do that one.",072_Ollie_kind.mp3,3.95,ec968aaa31e6f95a1f92
+73,Ollie,shy,"I'm not so good at it, either.",073_Ollie_shy.mp3,1.92,4d3bfff3f1a67fe63293
+74,Ollie,scared,D... d...,074_Ollie_scared.mp3,1.12,98d30711ad6d106b8261
+75,Ollie,shy,Um... I can't be a horsey. But I can be a rock.,075_Ollie_shy.mp3,5.16,852e7ddb9a3fea5a2e2e
+76,Ollie,happy,You're right. I do feel light.,076_Ollie_happy.mp3,2.34,04fddc0a7ff9230aba97
