@@ -1,0 +1,78 @@
+Fufu
+<sad> Lost: One Good Mood
+<sad> Fufu wants to report something lost.
+<sad> Fufu's good mood. It's gone.
+<sad> I had it this morning. Then it was gone.
+<neutral> It's yellow and warm. It was right here.
+<sad> No.
+<sad> It's yellow, but not warm.
+<sad> It's warm, but not yellow.
+<sad> That's funny. But it's still not here.
+<angry> Stop!
+<sad> The more you rush it, the farther it runs.
+<sad> I don't have to smile?
+<neutral> A train is coming.
+<neutral> The sky is a little pink today.
+<sad> Actually, this morning, Fufu dropped his ice cream.
+<sad> And nobody was there.
+<shy> Yeah.
+<laugh> Ha! Kiki, your face is so funny!
+<surprised> Hey. It came back a little.
+<happy> Don't catch it. It's slowly coming back.
+<happy> Yes. Right here, in the middle of everyone.
+<laugh> Please report it lost, right here!
+<laugh> Take your time, Kiki's leg!
+<happy> Today Fufu learned that a good mood can get lost. No hurry. Sit with a friend, and it comes back!
+<happy> Let's open Fufu's sticker book!
+<curious> Your umbrella is gone, so you tell the man at the station. You...?
+<neutral> Report it lost.
+<curious> You want to sing and smile at everyone. You are in a...?
+<neutral> Good mood.
+<curious> It doesn't run. It doesn't jump. Bit by bit, it's...?
+<neutral> Slowly coming back.
+
+Kiki
+<proud> The lost and found is open! Who lost something?
+<excited> What is it? A hat? An umbrella? A sock?
+<surprised> Your good mood?
+<neutral> What color is it? How big?
+<proud> Got it. Search team, let's go!
+<curious> Is it under the bench?
+<curious> In this bag?
+<neutral> Fufu's good mood. Yellow and warm.
+<excited> Then Kiki will make one! Laugh, Fufu! Bleh!
+<angry> Try dancing! And jump! Hurry!
+<excited> Give us a big smile, Fufu!
+<sad> Kiki just wants you to feel better.
+<whisper> Then Kiki will sit quietly too.
+<sad> Oh, Fufu.
+<whisper> Kiki's leg fell asleep. But I won't move.
+<excited> Where? Should we catch it?
+<proud> So we found it. Case closed!
+<surprised> Ow! Where's my leg? I can't feel it!
+<laugh> Take your time, Kiki's leg!
+
+Ollie
+<happy> Ollie is the helper.
+<curious> When did you lose it?
+<neutral> Only a candy wrapper.
+<happy> How about a bun? It's warm.
+<kind> Fufu, do you want to sit here? You don't have to smile.
+<kind> No. Just sit. Ollie will sit with you.
+<neutral> And it's going.
+<happy> It is.
+<whisper> Fufu, you just laughed.
+<curious> Kiki, what about your leg?
+<happy> It's slowly coming back too.
+<laugh> Take your time, Kiki's leg!
+
+Mimi
+<curious> What are you looking for?
+<happy> Is this it? A banana.
+<excited> And sing too!
+<sad> Oh. Sorry.
+<whisper> Mimi too.
+<kind> Now there are three of us.
+<happy> Is it yellow and warm?
+<happy> Then let's all sit and wait for Kiki's leg.
+<laugh> Take your time, Kiki's leg!
