@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Head, Ears, Eyes, Nose, Mouth",001_MrGeo_happy.mp3,3.32,54854e41ad15df4a287b
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,"It's called Head, Ears, Eyes, Nose, Mouth.",003_MrGeo_happy.mp3,3.22,257980762afde3cfe37c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's play the touching game. Ready?,005_MrGeo_happy.mp3,2.02,0f6f78c09d96ede23b13
+6,Mr. Geo,curious,Where is Teddy's head?,006_MrGeo_curious.mp3,1.39,0b2fc62fa9a965f36484
+7,Mr. Geo,curious,Where are Teddy's eyes?,007_MrGeo_curious.mp3,1.54,303d29f873db8439138c
+8,Mr. Geo,curious,Where is Teddy's nose?,008_MrGeo_curious.mp3,1.58,8e455a58b64d596a3e3e
+9,Mr. Geo,curious,Where is Teddy's mouth?,009_MrGeo_curious.mp3,1.51,f7c51c06ce68ef4dbc31
+10,Mr. Geo,happy,Half the body to go. Here we go!,010_MrGeo_happy.mp3,2.51,986f0c214781d892d009
+11,Mr. Geo,curious,Where are Teddy's ears?,011_MrGeo_curious.mp3,1.57,eb9ff4a89c4c15496f17
+12,Mr. Geo,curious,Where are Teddy's hands?,012_MrGeo_curious.mp3,1.43,e8307abba8fa6913fb8a
+13,Mr. Geo,curious,Where is Teddy's tummy?,013_MrGeo_curious.mp3,1.55,86c541a3196199a33157
+14,Mr. Geo,curious,Where are Teddy's feet?,014_MrGeo_curious.mp3,1.36,28e4f787dec32a7b73d6
+15,Mr. Geo,excited,Now follow me. Slowly first.,015_MrGeo_excited.mp3,2.34,583537e47fe049811837
+16,Mr. Geo,happy,Touch your head!,016_MrGeo_happy.mp3,0.91,c888891f3d8450068504
+17,Mr. Geo,happy,Touch your ears!,017_MrGeo_happy.mp3,1.13,e2917f355d28ad173099
+18,Mr. Geo,happy,Touch your eyes!,018_MrGeo_happy.mp3,1.12,165d4c54b5c7df68c9f9
+19,Mr. Geo,happy,Touch your nose!,019_MrGeo_happy.mp3,1.06,fd71ec48b1448ab402dd
+20,Mr. Geo,happy,Touch your mouth!,020_MrGeo_happy.mp3,1.06,e0baa57d2ff8850d9d37
+21,Mr. Geo,happy,Touch your hands!,021_MrGeo_happy.mp3,1.1,361b771bbeb820b5bec4
+22,Mr. Geo,happy,Touch your tummy!,022_MrGeo_happy.mp3,1.1,b690ce61404dc47d161a
+23,Mr. Geo,happy,Touch your feet!,023_MrGeo_happy.mp3,0.93,3c6af102c6ccc1283f1c
+24,Mr. Geo,excited,A little faster now!,024_MrGeo_excited.mp3,1.36,5ac40382b664e88aa2fd
+25,Mr. Geo,excited,Touch your head!,025_MrGeo_excited.mp3,1.05,6992e09bbca2cd12257a
+26,Mr. Geo,excited,Touch your tummy!,026_MrGeo_excited.mp3,1.08,d3ff182990e52ba2d584
+27,Mr. Geo,excited,Touch your nose!,027_MrGeo_excited.mp3,1.16,b9c325487b3dc5d93f90
+28,Mr. Geo,excited,Touch your feet!,028_MrGeo_excited.mp3,1.01,826bffd92c8d089900b1
+29,Mr. Geo,excited,Touch your ears!,029_MrGeo_excited.mp3,1.22,1bc9c4104a7bb62ae903
+30,Mr. Geo,excited,Touch your hands!,030_MrGeo_excited.mp3,1.2,09eef68edbb370c0e71a
+31,Mr. Geo,cheer,Well done! You know your whole body!,031_MrGeo_cheer.mp3,2.99,c5ca983d86220d83d120
+32,Mr. Geo,happy,That's our whole body. You were amazing!,032_MrGeo_happy.mp3,3.12,c5912cae08968f146e24
+33,Mr. Geo,laugh,It's for big hugs! Bye-bye!,033_MrGeo_laugh.mp3,2.99,df23830936d8a7503d26
+34,Fufu,excited,Teddy is waiting at the playground!,034_Fufu_excited.mp3,1.99,6d0e54f3e624a1f21fbc
+35,Fufu,excited,Ready!,035_Fufu_excited.mp3,0.74,739a1f0cf836d7b61a68
+36,Fufu,excited,Head! Right here!,036_Fufu_excited.mp3,1.33,b23a6532ef4c6b949508
+37,Fufu,excited,Eyes! Right here!,037_Fufu_excited.mp3,1.5,668f47c90a3717e20018
+38,Fufu,excited,Nose! Right here!,038_Fufu_excited.mp3,1.66,71e87b39136193032969
+39,Fufu,excited,Mouth! Right here!,039_Fufu_excited.mp3,1.57,63a69f9c90804014fd1b
+40,Bao Bao,excited,Ready!,040_BaoBao_excited.mp3,0.79,3aabbf862d626223580d
+41,Bao Bao,excited,Head! Right here!,041_BaoBao_excited.mp3,1.8,b88086a8ab86b4ba03c1
+42,Bao Bao,excited,Eyes! Right here!,042_BaoBao_excited.mp3,1.76,a147bfc6dce78e7528d2
+43,Bao Bao,excited,Nose! Right here!,043_BaoBao_excited.mp3,1.84,e628e2a6cd1d6d720132
+44,Bao Bao,excited,Mouth! Right here!,044_BaoBao_excited.mp3,1.75,45f086f97bb7bb42fa0f
+45,Bao Bao,laugh,Teddy is so ticklish!,045_BaoBao_laugh.mp3,2.86,a399caea2bcda6336685
+46,Kiki,excited,Ears! Right here!,046_Kiki_excited.mp3,1.71,76c999915357b3bfd132
+47,Kiki,excited,Hands! Right here!,047_Kiki_excited.mp3,1.75,a16baa71d2c798378bb5
+48,Kiki,excited,Tummy! Right here!,048_Kiki_excited.mp3,1.57,c37bfe1f8bb7ef0fb2df
+49,Kiki,excited,Feet! Right here!,049_Kiki_excited.mp3,1.48,77618a7ca8818cdadeb4
+50,Kiki,laugh,"Oops! Kiki touched her nose, not her feet!",050_Kiki_laugh.mp3,3.97,62da86e1da50073b7ece
+51,Toby1x,excited,Ears! Right here!,051_Toby1x_excited.mp3,1.36,7445352a8e498d5c6f58
+52,Toby1x,excited,Hands! Right here!,052_Toby1x_excited.mp3,1.39,da58f7fd9f76f9456f34
+53,Toby1x,excited,Tummy! Right here!,053_Toby1x_excited.mp3,1.26,b75a7653bf1775885c98
+54,Toby1x,excited,Feet! Right here!,054_Toby1x_excited.mp3,1.14,dc1bf2dbe44acbcee430
+55,Ollie,laugh,That's the whole body!,055_Ollie_laugh.mp3,2.52,ea3a0034b66ad9e9471d
+56,Ollie,laugh,We did it!,056_Ollie_laugh.mp3,1.94,1d9ec510e08119028c48
+57,Mimi,laugh,We did it!,057_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
+58,Mimi,laugh,Mr. Geo has the longest neck in the world!,058_Mimi_laugh.mp3,3.85,92cce6b8a450569e929c

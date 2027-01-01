@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,หอยยักษ์อ้าปาก,001_MrGeo_happy.mp3,1.5,ec02e963c8895c0df7ab
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน สัตว์ทะเล แต่ละตัวมีอะไรพิเศษครับ,002_MrGeo_happy.mp3,4.1,4a38c5d1cee49a41eab7
+3,Mr. Geo,ดีใจ,ตอน หอยยักษ์อ้าปาก,003_MrGeo_happy.mp3,2.16,e46386b42661923e007d
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,หอยยักษ์ตัวนี้ชอบอ้าปากครับ ข้างในมีเพื่อนจากทะเล,005_MrGeo_happy.mp3,4.1,a2b1980973ef351ed938
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ดูว่าเขามีอะไรพิเศษ แล้วบอกชื่อ,006_MrGeo_proud.mp3,4.03,a6287c5278b8b8d7cd23
+7,Mr. Geo,ดีใจ,ตัวแรก มีครีบ มีหาง ว่ายน้ำปรื๋อ,007_MrGeo_happy.mp3,3.8,cf8e6a820761a4467fcd
+8,Mr. Geo,สงสัย,มีครีบ มีหาง ตัวอะไรครับ,008_MrGeo_curious.mp3,2.29,b35f9c05616d007755aa
+9,Mr. Geo,ดีใจ,ตัวต่อไป มีก้ามสองข้าง เดินเฉียงๆ,009_MrGeo_happy.mp3,3.14,8dd0cd036d30d98c08a4
+10,Mr. Geo,สงสัย,มีก้ามหนีบๆ ตัวอะไรครับ,010_MrGeo_curious.mp3,1.73,d23dd2c9dd4f15718512
+11,Mr. Geo,ดีใจ,ปูเดินข้างๆ เพราะขางอไปด้านข้างครับ,011_MrGeo_happy.mp3,2.72,14e01ced1465516e3c11
+12,Mr. Geo,ดีใจ,ตัวนี้มีแขนเยอะมาก มีตั้งแปดแขน,012_MrGeo_happy.mp3,3.2,977fcedb59710a4a5a8c
+13,Mr. Geo,สงสัย,มีแปดแขน ตัวอะไรครับ,013_MrGeo_curious.mp3,1.77,41744073cedae451f9d4
+14,Mr. Geo,ดีใจ,หมึกยักษ์ฉลาดมาก เปิดฝาขวดเองได้ด้วย,014_MrGeo_happy.mp3,3.38,51c43ba8368cb86c3499
+15,Mr. Geo,ดีใจ,ตัวต่อไป มีกระดองแข็งๆ อยู่บนหลัง,015_MrGeo_happy.mp3,2.66,6d04cb8f75b6cc7fa163
+16,Mr. Geo,ใจดี,ลองดูดีๆ นะครับ มีกระดอง แล้วก็ว่ายน้ำได้,016_MrGeo_kind.mp3,3.68,f06d983381eab568768f
+17,Mr. Geo,สงสัย,มีกระดองบนหลัง ตัวอะไรครับ,017_MrGeo_curious.mp3,2.0,65606ce4963a672c3908
+18,Mr. Geo,ดีใจ,ตัวนี้นิ่มๆ ใสๆ เหมือนร่มในน้ำ,018_MrGeo_happy.mp3,3.14,1f2313b233d179400478
+19,Mr. Geo,สงสัย,นิ่มๆ เหมือนร่ม ตัวอะไรครับ,019_MrGeo_curious.mp3,2.12,c55edb67523f2d0b8fd2
+20,Mr. Geo,ใจดี,แมงกะพรุนสวย แต่ห้ามจับนะครับ จับแล้วแสบ,020_MrGeo_kind.mp3,3.71,cb458d823fd47c066d4f
+21,Mr. Geo,ดีใจ,ใหญ่ที่สุดในทะเลเลย แล้วก็พ่นน้ำได้ด้วย,021_MrGeo_happy.mp3,3.23,292f2122020278d96075
+22,Mr. Geo,สงสัย,ตัวใหญ่ พ่นน้ำได้ ตัวอะไรครับ,022_MrGeo_curious.mp3,2.48,aa36ca95d080f2b60ce1
+23,Mr. Geo,ดีใจ,พูดตามครูนะครับ,023_MrGeo_happy.mp3,1.16,42265b71204225aace06
+24,Mr. Geo,ดีใจ,ปลา!,024_MrGeo_happy.mp3,0.78,bd981fbdaa45a7402e45
+25,Mr. Geo,ดีใจ,ปู!,025_MrGeo_happy.mp3,0.74,11d7ef066f1aa028b4ea
+26,Mr. Geo,ดีใจ,หมึกยักษ์!,026_MrGeo_happy.mp3,0.93,ea2d91b52be2d818f8ef
+27,Mr. Geo,ดีใจ,เต่า!,027_MrGeo_happy.mp3,0.76,951348aacff1861d1919
+28,Mr. Geo,ดีใจ,แมงกะพรุน!,028_MrGeo_happy.mp3,1.15,e4a1230f7825079c0dee
+29,Mr. Geo,ดีใจ,วาฬ!,029_MrGeo_happy.mp3,0.86,4b86debb614d8c5d8cce
+30,Mr. Geo,ดีใจ,ถึงตาคนดูแล้ว ดูให้ดีว่าใครมีอะไรพิเศษ,030_MrGeo_happy.mp3,3.61,df7948f3a84619777d1d
+31,Mr. Geo,สงสัย,ใครมีก้ามหนีบๆ ครับ,031_MrGeo_curious.mp3,1.44,beadc9759e92b6a1eed9
+32,Mr. Geo,สงสัย,ใครมีแปดแขนครับ,032_MrGeo_curious.mp3,1.25,f6a973b48eaa8816d487
+33,Mr. Geo,สงสัย,ใครมีกระดองบนหลังครับ,033_MrGeo_curious.mp3,1.5,5ed61fdd5ed536e23af9
+34,Mr. Geo,สงสัย,ใครตัวใหญ่ที่สุดครับ,034_MrGeo_curious.mp3,1.26,35978ecaa5bf1aaa6380
+35,Mr. Geo,ภูมิใจ,เก่งมากครับ รู้จักเพื่อนในทะเลหมดเลย,035_MrGeo_proud.mp3,2.87,ecc11e94122980744728
+36,Mr. Geo,ดีใจ,จำไว้นะครับ สัตว์ทะเลแต่ละตัว มีของพิเศษของตัวเอง,036_MrGeo_happy.mp3,4.03,058b9da1dbb9baccaefe
+37,Mr. Geo,ภูมิใจ,ครูมีคอยาวที่สุดในห้องเลยครับ,037_MrGeo_proud.mp3,2.02,c2758d3658cfe03b2307
+38,Mimi,ตกใจ,หอยตัวใหญ่กว่ามีมี่อีก,038_Mimi_surprised.mp3,1.72,44b4068a90a3faee791b
+39,Mimi,ตื่นเต้น,ปลาค่ะ!,039_Mimi_excited.mp3,0.78,08fff67aa6f00afdc27b
+40,Mimi,หัวเราะ,ว่ายน้ำแบบปลา บ๊วบ บ๊วบ,040_Mimi_laugh.mp3,2.83,f35f9744fe609237fab9
+41,Mimi,ดีใจ,หนีบ หนีบ หนีบ,041_Mimi_happy.mp3,1.27,1aef8fe8b2d199c707fe
+42,Mimi,หัวเราะ,มีมี่เดินแบบปูบ้าง ซ้าย ขวา,042_Mimi_laugh.mp3,3.7,24422b1c733179bdfe86
+43,Mimi,ตื่นเต้น,ปูค่ะ!,043_Mimi_excited.mp3,0.8,bd8a0a6bd83a4785f4b3
+44,Mimi,ตื่นเต้น,เต่าค่ะ!,044_Mimi_excited.mp3,0.8,acfe194384a1c08c5696
+45,Ollie,ตื่นเต้น,อ้าปากหน่อยครับ อ้า,045_Ollie_excited.mp3,1.62,c155744cc2a68645993b
+46,Ollie,ดีใจ,ลายส้มขาว สวยจัง,046_Ollie_happy.mp3,2.23,0ee27eeae4d6781081e0
+47,Ollie,ตื่นเต้น,ปู!,047_Ollie_excited.mp3,0.62,58b181eac5510efbbd4b
+48,Ollie,ตกใจ,เดินไปข้างๆ ด้วย,048_Ollie_surprised.mp3,1.43,5ba2be5f327a8a4c7060
+49,Bao Bao,สงสัย,หอยอมอะไรไว้ แก้มป่องเลย,049_BaoBao_curious.mp3,2.64,64784fab792c7cb52426
+50,Bao Bao,ดีใจ,กอดได้ทีละแปดคนเลย,050_BaoBao_happy.mp3,2.04,b0640186667569c8cdf4
+51,Bao Bao,หัวเราะ,กล่องข้าวว่ายน้ำไม่เป็นนะ,051_BaoBao_laugh.mp3,2.92,9f684d3dfa3fd7c4844b
+52,Bao Bao,ดีใจ,กระดองคือบ้านของเต่า หดหัวเข้าไปได้,052_BaoBao_happy.mp3,3.21,babfcdf3a949bc6c715f
+53,Bao Bao,ตื่นเต้น,หมึกยักษ์!,053_BaoBao_excited.mp3,0.89,53ff5b29926c0b32ab26
+54,Bao Bao,ตื่นเต้น,วาฬ!,054_BaoBao_excited.mp3,0.91,7ed51d91f13a1643139e
+55,Toby1x,ตื่นเต้น,หมึกยักษ์!,055_Toby1x_excited.mp3,0.72,8b9f7c951a8f3c8c3605
+56,Toby1x,ตื่นเต้น,โทบี้ขอกอดด้วย,056_Toby1x_excited.mp3,1.3,13eeebb76ca3e1fec8fd
+57,Toby1x,ตื่นเต้น,โทบี้รู้แล้ว กล่องข้าวเดินได้!,057_Toby1x_excited.mp3,2.16,d8a0d0a67b99d41442ac
+58,Toby1x,ตื่นเต้น,เต่าทะเล!,058_Toby1x_excited.mp3,0.92,9de2db807e3f893728a0
+59,Toby1x,ดีใจ,แล้วครูจีโอ้มีอะไรพิเศษ,059_Toby1x_happy.mp3,1.69,9244360e8f41719e5938
+60,Toby1x,หัวเราะ,ครูกลายเป็นต้นปะการังแล้ว,060_Toby1x_laugh.mp3,2.47,e1d5f8aa0790af67b106
+61,Kiki,ตกใจ,คราวนี้มีฟองเต็มเลย,061_Kiki_surprised.mp3,1.85,7fadc88e32f3ae916c8d
+62,Kiki,ดีใจ,ลอยขึ้น ลอยลง เหมือนเต้นรำ,062_Kiki_happy.mp3,2.79,6048f0b04897c550c641
+63,Kiki,สงสัย,ตัวสุดท้ายจะตัวเล็กหรือตัวใหญ่นะ,063_Kiki_curious.mp3,2.35,5fdc1e4e1be8a2b572b9
+64,Kiki,ตื่นเต้น,วาฬ!,064_Kiki_excited.mp3,0.85,5862e7891ee3a1fb9666
+65,Kiki,ตกใจ,ดาวทะเลนึกว่าเป็นเสา ปีนใหญ่แล้ว,065_Kiki_surprised.mp3,2.86,c7e4d368fef614ae122c
+66,Fufu,ตื่นเต้น,แมงกะพรุน!,066_Fufu_excited.mp3,1.13,7d42e9a0912ceffca03b
+67,Fufu,ดีใจ,ดูด้วยตา มือไม่จับ,067_Fufu_happy.mp3,1.68,25fc8925181badf8bb7e
+68,Fufu,หัวเราะ,ซู่! เปียกหมดเลย,068_Fufu_laugh.mp3,2.37,4baf26a02f58186acb85

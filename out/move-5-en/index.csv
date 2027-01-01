@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Sleep and Dance,001_MrGeo_happy.mp3,1.63,c06cf6dd28f0298bc4b7
+2,Mr. Geo,happy,"Today, we're going to move our body.",002_MrGeo_happy.mp3,2.22,b917db9b772eb345a7ba
+3,Mr. Geo,happy,It's called Sleep and Dance.,003_MrGeo_happy.mp3,2.08,de211d0748eeec45b1e6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's play at camp. Who is in the tent?,005_MrGeo_happy.mp3,2.45,1357e34cbde05c06d6f2
+6,Mr. Geo,kind,Stand up! Are you ready?,006_MrGeo_kind.mp3,1.75,6b878705febc06ef658c
+7,Mr. Geo,happy,"The owl goes to sleep. Zzz, zzz.",007_MrGeo_happy.mp3,3.57,310c184705f447d50329
+8,Mr. Geo,excited,"Go to sleep with us! Zzz, zzz!",008_MrGeo_excited.mp3,3.05,25ad4b7c7d8bb9a008cf
+9,Mr. Geo,excited,One more time! Go to sleep!,009_MrGeo_excited.mp3,2.42,928f63ef45800d33833a
+10,Mr. Geo,happy,"Bye-bye, owl!",010_MrGeo_happy.mp3,1.05,cbf85f00182cc5c7fec1
+11,Mr. Geo,happy,Well done! Let's do another one.,011_MrGeo_happy.mp3,2.29,42b6ba55acab627d602d
+12,Mr. Geo,happy,"Teddy is dancing. Boom, boom, boom.",012_MrGeo_happy.mp3,3.12,c9fb04aec7276b9765a9
+13,Mr. Geo,excited,"Dance with us! Boom, boom, boom!",013_MrGeo_excited.mp3,2.67,695a1793765bfd5b7404
+14,Mr. Geo,excited,One more time! Dance!,014_MrGeo_excited.mp3,2.07,48b03413cace14b2804a
+15,Mr. Geo,happy,"Bye-bye, Teddy!",015_MrGeo_happy.mp3,1.0,65d03b15caa1066b2986
+16,Mr. Geo,happy,"Two moves together! Go to sleep, then dance!",016_MrGeo_happy.mp3,3.44,b653a2e878be768a359d
+17,Mr. Geo,excited,"Again! Dance, then go to sleep!",017_MrGeo_excited.mp3,2.71,ac8ae82d12b72488e217
+18,Mr. Geo,happy,"Let's play green light, red light!",018_MrGeo_happy.mp3,1.94,33c0c09f01dc5bcee8ca
+19,Mr. Geo,kind,Green means go. Red means stop!,019_MrGeo_kind.mp3,2.87,a7b87f8a42c7b5906d6d
+20,Mr. Geo,excited,Green light! Go to sleep!,020_MrGeo_excited.mp3,1.97,77e2a15cdb0576d98554
+21,Mr. Geo,happy,Red light! Stop!,021_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+22,Mr. Geo,excited,Green light! Dance!,022_MrGeo_excited.mp3,1.83,72237edf7005939fb91d
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,excited,Green light! Go to sleep!,024_MrGeo_excited.mp3,1.97,77e2a15cdb0576d98554
+25,Mr. Geo,happy,Red light! Stop!,025_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+26,Mr. Geo,excited,Green light! Dance!,026_MrGeo_excited.mp3,1.83,72237edf7005939fb91d
+27,Mr. Geo,happy,Red light! Stop!,027_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+28,Mr. Geo,kind,Last round! Listen carefully.,028_MrGeo_kind.mp3,2.23,212dbd0f78ea9d779d27
+29,Mr. Geo,excited,Green light! Go to sleep!,029_MrGeo_excited.mp3,1.97,77e2a15cdb0576d98554
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,Green light! Dance!,031_MrGeo_excited.mp3,1.83,72237edf7005939fb91d
+32,Mr. Geo,happy,Red light! Stop!,032_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+33,Mr. Geo,kind,Take a deep breath in. And out. Whoosh!,033_MrGeo_kind.mp3,4.38,35a088b80b21f0007197
+34,Mr. Geo,cheer,Well done! You are great at moving!,034_MrGeo_cheer.mp3,2.86,ca4203740867f344b81e
+35,Mr. Geo,sleepy,"It's late, and I'm so sleepy.",035_MrGeo_sleepy.mp3,3.17,86dbda323e8466399d08
+36,Mr. Geo,laugh,Then I'll sleep under the stars! Bye-bye!,036_MrGeo_laugh.mp3,3.32,fc2afd7777669866124d
+37,Kiki,excited,The sky is full of stars!,037_Kiki_excited.mp3,2.35,4bd142f4d8fafc33bdba
+38,Kiki,excited,Ready!,038_Kiki_excited.mp3,0.72,14726a42a4b0f756b7c1
+39,Kiki,curious,The tent moved! Who is it?,039_Kiki_curious.mp3,2.23,60df8221df1f8f82d9d7
+40,Kiki,excited,An owl!,040_Kiki_excited.mp3,1.05,89269a05e157bf304e6c
+41,Kiki,happy,"Zzz, zzz!",041_Kiki_happy.mp3,1.39,50a62fd2d46c093521c0
+42,Ollie,excited,Ready!,042_Ollie_excited.mp3,0.71,91b35083e6f69e60c9df
+43,Ollie,excited,An owl!,043_Ollie_excited.mp3,1.05,b595c015f02436d99835
+44,Ollie,laugh,Ollie snores louder than the owl!,044_Ollie_laugh.mp3,3.15,d7476cf3e3bad20d5432
+45,Toby1x,curious,Who is dancing in the tent?,045_Toby1x_curious.mp3,1.54,a245191333636a9e2d06
+46,Toby1x,excited,Teddy!,046_Toby1x_excited.mp3,0.83,c75df03c101d862e36f0
+47,Toby1x,happy,"Boom, boom, boom!",047_Toby1x_happy.mp3,1.44,9c1b9ee2079f3705b07f
+48,Toby1x,laugh,So fun! Again!,048_Toby1x_laugh.mp3,2.15,5f7b4567ef5f394a09cf
+49,Bao Bao,excited,Teddy!,049_BaoBao_excited.mp3,0.91,2010a72fed1722afadbd
+50,Bao Bao,laugh,Teddy is the best dancer!,050_BaoBao_laugh.mp3,2.91,192e4e3fc52c76375e87
+51,Bao Bao,laugh,So fun! Again!,051_BaoBao_laugh.mp3,2.89,690711dd97a69aaad78a
+52,Mimi,laugh,Mimi really fell asleep!,052_Mimi_laugh.mp3,2.4,850e31be96013f9db413
+53,Fufu,happy,"Ahh, that feels good!",053_Fufu_happy.mp3,1.86,375ff2c4f4240d05957c
+54,Fufu,laugh,Your neck will stick out of the tent!,054_Fufu_laugh.mp3,2.56,91ff2359c817f24ebcfa

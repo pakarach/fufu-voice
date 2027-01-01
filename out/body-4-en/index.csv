@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Giant Sneezy Nose,001_MrGeo_happy.mp3,2.07,41d12fe325a10781eba1
+2,Mr. Geo,happy,"Today, we're learning to smell with our nose.",002_MrGeo_happy.mp3,2.74,1658bfa128e396e9c631
+3,Mr. Geo,happy,It's called The Giant Sneezy Nose.,003_MrGeo_happy.mp3,2.52,38f54239291996a39f08
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"When Giant Nose smells something, it sneezes it out!",005_MrGeo_happy.mp3,3.52,89f5d087a7df943dab16
+6,Mr. Geo,proud,"Mr. Geo's rule! Breathe in slowly, sniff softly, then guess!",006_MrGeo_proud.mp3,5.69,26dcb31f9b3deff02d68
+7,Mr. Geo,curious,"It smells warm, fresh from the oven. What is it?",007_MrGeo_curious.mp3,3.41,b912970d35254a3a82f2
+8,Mr. Geo,curious,It smells like a garden. What is it?,008_MrGeo_curious.mp3,2.41,7ee96d545ca43a2bf725
+9,Mr. Geo,happy,A nice smell can make us feel happy.,009_MrGeo_happy.mp3,2.31,23ea8fe233e8a4c57e38
+10,Mr. Geo,curious,"A round, orange fruit. What is it?",010_MrGeo_curious.mp3,2.8,b9a05d09fc508e069460
+11,Mr. Geo,curious,"It goes on your foot, and nobody washed it. What is it?",011_MrGeo_curious.mp3,3.58,58a022e7ecb062fdcc3d
+12,Mr. Geo,kind,"A bad smell tells us, it's time to wash!",012_MrGeo_kind.mp3,3.17,121635ed6c898f108623
+13,Mr. Geo,curious,It makes our hands clean. What is it?,013_MrGeo_curious.mp3,2.28,4bff80b7f373b0e0567a
+14,Mr. Geo,happy,"A good smell says, come closer. A bad smell says, be careful!",014_MrGeo_happy.mp3,5.02,7593046dd6938f7fb66a
+15,Mr. Geo,curious,"We put old things in it, and close the lid. What is it?",015_MrGeo_curious.mp3,3.56,b69ba96dbd536ea7eee5
+16,Mr. Geo,kind,Tell a grown-up right away!,016_MrGeo_kind.mp3,1.7,53b6e88a60a88d1f2948
+17,Mr. Geo,happy,"When our nose is stuffy, we can't smell well.",017_MrGeo_happy.mp3,2.71,70216a85cfa5540f3592
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Nose!,019_MrGeo_happy.mp3,0.96,d317a9d2222c99bc6529
+20,Mr. Geo,happy,Bread!,020_MrGeo_happy.mp3,0.8,08aabc4f57ae6e8fbaa6
+21,Mr. Geo,happy,Flower!,021_MrGeo_happy.mp3,0.96,3e3c72a7e6cb20c6593c
+22,Mr. Geo,happy,Orange!,022_MrGeo_happy.mp3,0.89,57456409a6f52035835a
+23,Mr. Geo,happy,Soap!,023_MrGeo_happy.mp3,0.8,315b94de02d71a35ae25
+24,Mr. Geo,happy,Stinky Sock!,024_MrGeo_happy.mp3,1.39,d20bf187546a04b8cc08
+25,Mr. Geo,happy,"Your turn! Does it smell good, or bad?",025_MrGeo_happy.mp3,3.0,b095954b808fb241d65c
+26,Mr. Geo,curious,"Fresh bread, or a trash can? Which smells good?",026_MrGeo_curious.mp3,3.24,c043c6c874de4f34f18f
+27,Mr. Geo,curious,"A flower, or a dirty sock? Which smells bad?",027_MrGeo_curious.mp3,3.51,602ef7367c978c5dadf6
+28,Mr. Geo,curious,Which one makes our hands clean?,028_MrGeo_curious.mp3,1.75,7a38f6e5a2f2d06fdb13
+29,Mr. Geo,curious,What do we smell with?,029_MrGeo_curious.mp3,1.34,a74170785fea2ac30472
+30,Mr. Geo,proud,What good noses! Great job!,030_MrGeo_proud.mp3,2.67,cde31380f8ec96773b9f
+31,Mr. Geo,happy,"Remember! We smell with our nose. Good or bad, every smell tells us something.",031_MrGeo_happy.mp3,6.02,d88c09385d5e3fc04cb0
+32,Mr. Geo,surprised,Achoo! My glasses are all wet!,032_MrGeo_surprised.mp3,2.58,b34ee6b2cd451d54f4f1
+33,Kiki,surprised,That nose is as big as a house!,033_Kiki_surprised.mp3,2.49,6fee48034177be3216b4
+34,Kiki,curious,"Sniff, sniff! It smells warm and yummy!",034_Kiki_curious.mp3,3.51,242012d6e0f851656497
+35,Kiki,excited,Bread!,035_Kiki_excited.mp3,0.8,2c6359e0de5a329f4d5a
+36,Kiki,happy,Breathe in. Mmm! Breathe out.,036_Kiki_happy.mp3,2.99,6ef0030173c4eb6463a3
+37,Kiki,excited,The sock!,037_Kiki_excited.mp3,0.96,449f72ffa7247d6a5da8
+38,Kiki,excited,With our nose!,038_Kiki_excited.mp3,1.3,cf8ca934a154f52bc9ea
+39,Ollie,happy,"Ollie's long nose is good at smelling, too!",039_Ollie_happy.mp3,2.89,41b36fb4d63e494a7159
+40,Ollie,happy,"It smells so good, my tummy is growling!",040_Ollie_happy.mp3,3.5,492d231adb1ad5a1a0be
+41,Ollie,curious,"The next smell is sweet, like a garden.",041_Ollie_curious.mp3,2.8,b50743a6935a03e6fa04
+42,Ollie,excited,A flower!,042_Ollie_excited.mp3,1.2,bc5f5c665c22007149a8
+43,Ollie,excited,Bread!,043_Ollie_excited.mp3,0.84,122733b6182293f07865
+44,Ollie,excited,Soap!,044_Ollie_excited.mp3,0.78,14e06a957433d44dadc5
+45,Fufu,curious,"This smells fresh, and a little sour.",045_Fufu_curious.mp3,2.66,ef309b4799315df5d658
+46,Fufu,excited,An orange!,046_Fufu_excited.mp3,1.13,e45241219466aaff9e49
+47,Fufu,surprised,Eww! It's so stinky!,047_Fufu_surprised.mp3,2.2,b59baec77e9038b619ea
+48,Fufu,laugh,"Toby, go wash your socks!",048_Fufu_laugh.mp3,2.59,c2055acc8bb9a1ffb2bf
+49,Fufu,happy,Then we need this! It makes bubbles!,049_Fufu_happy.mp3,2.59,397999150b7f7597f8f5
+50,Fufu,excited,Soap!,050_Fufu_excited.mp3,0.72,a3300eb1ffe3a32d9762
+51,Fufu,surprised,Giant Nose is going to sneeze again!,051_Fufu_surprised.mp3,2.19,837ec85395e7ce1e221b
+52,Fufu,laugh,It needs a tissue as big as a blanket!,052_Fufu_laugh.mp3,3.16,7c02b11f0334ef2ac108
+53,Toby1x,happy,"When you peel it, the smell goes everywhere!",053_Toby1x_happy.mp3,2.55,15107f5d68663721b13c
+54,Toby1x,curious,Why is the nose making that face?,054_Toby1x_curious.mp3,1.93,6004310c8646bad4fe37
+55,Toby1x,proud,Toby likes it! It smells like Toby's feet!,055_Toby1x_proud.mp3,2.78,937e15baee882cb1557d
+56,Toby1x,excited,A stinky sock!,056_Toby1x_excited.mp3,1.44,306194a158deab32601b
+57,Toby1x,happy,All clean! It smells great!,057_Toby1x_happy.mp3,2.02,8e61e8bbac5367f3144e
+58,Bao Bao,curious,What's the difference between a good smell and a bad one?,058_BaoBao_curious.mp3,3.39,b6bc8b03e996793ff3f7
+59,Bao Bao,happy,"Close the lid, and go wash your hands.",059_BaoBao_happy.mp3,2.58,2bda4af8a30597096c07
+60,Bao Bao,proud,Our nose helps keep us safe!,060_BaoBao_proud.mp3,2.19,40e310dd8207b8c2d430
+61,Mimi,curious,This is even worse than the sock!,061_Mimi_curious.mp3,2.05,62a5a4cc2c9ef7e6b51a
+62,Mimi,excited,A trash can!,062_Mimi_excited.mp3,1.26,fa3a0317bd2b8684f9a1
+63,Mimi,curious,What if we smell something burning?,063_Mimi_curious.mp3,1.9,22a4a85c9b0f39e71854
+64,Mimi,happy,And what if we have a cold?,064_Mimi_happy.mp3,1.59,8487e4308b5f69d13e74
+65,Mimi,laugh,Cover your nose when you sneeze!,065_Mimi_laugh.mp3,2.43,0f689b676b0dc5fdc760

@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,Who Is Fufu's Best Friend?,001_Fufu_curious.mp3,1.76,8b8374c154a0d226318e
+2,Fufu,happy,What a nice morning! My front yard is all clean.,002_Fufu_happy.mp3,3.34,3ea5676d513e249a482e
+3,Fufu,curious,Ask me! I can answer anything.,003_Fufu_curious.mp3,2.16,f3ac73ca74d07a321b62
+4,Fufu,surprised,Um... my best friend?,004_Fufu_surprised.mp3,1.75,341ed430516ce4c50c60
+5,Fufu,scared,Only one?,005_Fufu_scared.mp3,1.04,8656f2ab46e6a8a5b81a
+6,Fufu,scared,Uh-oh. They're both looking at me.,006_Fufu_scared.mp3,2.17,76bb6ca640c0885e84bf
+7,Fufu,laugh,"Ha, ha! You are so funny!",007_Fufu_laugh.mp3,2.96,c6c9705d341a19bea092
+8,Fufu,happy,That's right! You remembered!,008_Fufu_happy.mp3,1.97,ad847e7bb8fc167ac129
+9,Fufu,scared,"Um, I... I need to go think!",009_Fufu_scared.mp3,2.43,f6f98d79f2c846b080c8
+10,Fufu,sad,"Oh, dear. If I pick Kiki, Bao Bao will be sad.",010_Fufu_sad.mp3,4.25,566d23ec03aff3f38418
+11,Fufu,sad,"And if I pick Bao Bao, Kiki will be sad.",011_Fufu_sad.mp3,3.16,d048609a6f89c99a82d4
+12,Fufu,sad,"I have to pick one best friend, but I can't.",012_Fufu_sad.mp3,3.2,dd58b228f8a9571a7ef6
+13,Fufu,neutral,Kiki did.,013_Fufu_neutral.mp3,0.92,2b502d79c5564daa9529
+14,Fufu,curious,Which eye? I like both of them! They go together.,014_Fufu_curious.mp3,3.07,12c400c89f1f3c72c7e7
+15,Fufu,surprised,Oh! I can have lots of best friends!,015_Fufu_surprised.mp3,2.65,d650e7042f3870353dde
+16,Fufu,excited,"Thanks, Ollie! I have to go tell them.",016_Fufu_excited.mp3,2.12,9c4479379d30629b3bb3
+17,Fufu,excited,Everyone! I've got my answer!,017_Fufu_excited.mp3,2.2,63a67647107ce64ad7e0
+18,Fufu,happy,"Yes, I do. My best friend is Kiki.",018_Fufu_happy.mp3,2.88,0b922245d7593382f353
+19,Fufu,happy,"And Bao Bao, too!",019_Fufu_happy.mp3,1.48,4194a564581bb6dc0ae8
+20,Fufu,kind,Kiki is my laugh-till-my-tummy-hurts best friend.,020_Fufu_kind.mp3,3.13,1a2c9998be4368e61e6b
+21,Fufu,kind,Bao Bao is my sit-next-to-me-and-feel-warm best friend.,021_Fufu_kind.mp3,3.53,58e31cbf0acd0f414895
+22,Fufu,happy,You're special in different ways. I don't have to choose.,022_Fufu_happy.mp3,3.08,4a42a63eaa71653cdd1d
+23,Fufu,happy,Ollie helped me. Ollie is so kind.,023_Fufu_happy.mp3,2.79,5d1a5371f0eb30df3597
+24,Fufu,scared,"Oh, no! I forgot to tell him!",024_Fufu_scared.mp3,2.37,2b3f3838f85556a95867
+25,Fufu,sorry,Ollie! I ran off too fast. I'm sorry.,025_Fufu_sorry.mp3,3.44,43c9fa2e25f33de6716a
+26,Fufu,kind,You're my help-me-think-when-I'm-stuck best friend.,026_Fufu_kind.mp3,2.8,310e03899e779a312ae0
+27,Fufu,scared,"Oh, no, not again!",027_Fufu_scared.mp3,1.77,31fc40c2f799434f03b7
+28,Fufu,excited,All of us!,028_Fufu_excited.mp3,0.97,738a035b9da9ae7c13cb
+29,Fufu,happy,Today I learned that friends are special in different ways. Everybody has a place in your heart!,029_Fufu_happy.mp3,5.05,b9fa8367810caefaa771
+30,Fufu,happy,Let's open Fufu's sticker book!,030_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+31,Fufu,curious,"You feel happy with them, and you can tell them anything. They're your...?",031_Fufu_curious.mp3,3.87,bdea7cbb41d4b5dea7ab
+32,Fufu,neutral,Best friend.,032_Fufu_neutral.mp3,0.87,feb1edf21c3e5bd8013b
+33,Fufu,curious,"Your friends are playing, and nobody calls you. Your heart sinks a little. You...?",033_Fufu_curious.mp3,4.87,95ed34acc405093378f9
+34,Fufu,neutral,Feel left out.,034_Fufu_neutral.mp3,1.05,7cb3481c6e64e502965a
+35,Fufu,curious,"One is funny, one is gentle, and nobody has to be the same. They're...?",035_Fufu_curious.mp3,4.58,5ff8dcf3667336b6ec7e
+36,Fufu,neutral,Special in different ways.,036_Fufu_neutral.mp3,1.72,3315b28e43d369aecbf6
+37,Kiki,excited,Fufu! I have a very important question.,037_Kiki_excited.mp3,3.05,090bf7b8d3d1ed3c286c
+38,Kiki,curious,Who is your best friend?,038_Kiki_curious.mp3,1.43,a97329067529dec52f5e
+39,Kiki,happy,You have to pick just one. Tell me!,039_Kiki_happy.mp3,2.53,03a9ea9786b9fc46abf1
+40,Kiki,excited,Perfect! Fufu is about to tell us who his best friend is.,040_Kiki_excited.mp3,3.96,ef7cc89eac035a351074
+41,Kiki,proud,I make you laugh the most. Watch! Bleh!,041_Kiki_proud.mp3,3.23,d37a4dfc8ad0d6b3778a
+42,Kiki,neutral,I play with you every single day.,042_Kiki_neutral.mp3,2.21,22cfec3505610797456f
+43,Kiki,curious,"So, who is it?",043_Kiki_curious.mp3,1.21,89f664c0939e4dfcf48f
+44,Kiki,sad,"Yesterday, I saw you and Fufu sitting and talking, just you two.",044_Kiki_sad.mp3,4.91,3d245b2072bf32b80889
+45,Kiki,sad,"You were laughing so quietly, and nobody called me.",045_Kiki_sad.mp3,3.84,9ae1e8883522cbd8e4d8
+46,Kiki,sad,So I felt a little left out.,046_Kiki_sad.mp3,1.97,b1d4fcf9e4d856aecd7a
+47,Kiki,surprised,You did?,047_Kiki_surprised.mp3,0.94,835bd622310b2872fea5
+48,Kiki,laugh,And I thought Fufu liked you more!,048_Kiki_laugh.mp3,2.88,9499c371f8e1b0e3833f
+49,Kiki,scared,Wait! You don't have to answer anymore.,049_Kiki_scared.mp3,2.16,9716f1bdaf7decbfb5d1
+50,Kiki,surprised,Me?,050_Kiki_surprised.mp3,0.64,7da9e269839553d42845
+51,Kiki,happy,"I like it, too. Even more than winning.",051_Kiki_happy.mp3,2.7,f6abd24e72c0a27aab75
+52,Kiki,curious,And what kind of best friend is Ollie?,052_Kiki_curious.mp3,2.34,72ec9d5f9520d09edd5a
+53,Kiki,excited,Then I have one more important question.,053_Kiki_excited.mp3,2.51,2dc0aaed1d708ebd6a2a
+54,Kiki,laugh,Who wants a great big four-friend hug?,054_Kiki_laugh.mp3,3.35,a6114128f9f0775fa036
+55,Bao Bao,happy,Hello! I brought you the smell of cookies.,055_BaoBao_happy.mp3,3.02,f072e72102884714ec7a
+56,Bao Bao,shy,"Really? I want to know, too.",056_BaoBao_shy.mp3,2.84,b2e0a22a41933138ad84
+57,Bao Bao,shy,But I know you like your apples with the peel on.,057_BaoBao_shy.mp3,3.12,0d07cea53c81988d6048
+58,Bao Bao,neutral,"When you fell down, I sat right next to you.",058_BaoBao_neutral.mp3,3.23,67af87833f5e843976a2
+59,Bao Bao,curious,"Yes, who?",059_BaoBao_curious.mp3,1.37,a886c08cb26164320fb7
+60,Bao Bao,curious,"Kiki, why do you want to know so much?",060_BaoBao_curious.mp3,2.92,60304435e0f29ad8bc71
+61,Bao Bao,surprised,"Oh! But I felt left out, too.",061_BaoBao_surprised.mp3,3.05,65ce6776b75320ec061b
+62,Bao Bao,shy,"When you and Fufu run around, I can't keep up.",062_BaoBao_shy.mp3,3.72,8abab9f74f753068fc6a
+63,Bao Bao,sad,So I thought Fufu liked playing with you more.,063_BaoBao_sad.mp3,3.14,a27652446a1cd29db3d0
+64,Bao Bao,laugh,We were thinking the same thing!,064_BaoBao_laugh.mp3,2.93,dbbb70a19776baa5cfb6
+65,Bao Bao,sad,Oh. I understand.,065_BaoBao_sad.mp3,2.15,340cf0ffc72ca26c4f90
+66,Bao Bao,happy,Special in different ways. I like that.,066_BaoBao_happy.mp3,2.95,1dc098679b10caa16407
+67,Bao Bao,curious,So where did you find that answer?,067_BaoBao_curious.mp3,2.13,8fb062ab4d05e360542f
+68,Bao Bao,happy,Of course. Big and gentle. There's only one of you.,068_BaoBao_happy.mp3,4.69,38372f4b59acc0148e63
+69,Bao Bao,happy,Now that is an easy one.,069_BaoBao_happy.mp3,2.08,bde638425c700647f708
+70,Bao Bao,excited,All of us!,070_BaoBao_excited.mp3,1.01,4a972f5532a828a0d8cb
+71,Ollie,kind,"Why are you sighing over here, Fufu?",071_Ollie_kind.mp3,2.24,8bbf9edea0c3a43973c2
+72,Ollie,curious,Who says you have to pick one?,072_Ollie_curious.mp3,1.65,869c4ddf146a1962c360
+73,Ollie,happy,What if somebody asked which eye you like better?,073_Ollie_happy.mp3,2.74,d6bb27ce87aef9b2569b
+74,Ollie,laugh,There you go.,074_Ollie_laugh.mp3,1.92,7c92b0d084fa4bfdb57d
+75,Ollie,shy,"Fufu, what about me?",075_Ollie_shy.mp3,2.16,dbb4a1ca34bd9b6bdb9d
+76,Ollie,sad,And he's gone.,076_Ollie_sad.mp3,1.2,5ab10c9ea7417060fe11
+77,Ollie,sad,It's all right. I'll just stand over here.,077_Ollie_sad.mp3,2.86,97a1ed1bc8d6f3bd607c
+78,Ollie,shy,Really? I have my very own kind?,078_Ollie_shy.mp3,2.94,a612c8ae2a870659ba78
+79,Ollie,happy,I feel warm all over.,079_Ollie_happy.mp3,2.15,697a18cb9a701064c78a
+80,Ollie,excited,All of us!,080_Ollie_excited.mp3,0.97,1d25600aed89c18c5d71

@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Blue in the Snow,001_MrGeo_happy.mp3,1.43,ebb7c7fe7a623abea7eb
+2,Mr. Geo,happy,"Today, we're learning the color blue.",002_MrGeo_happy.mp3,2.29,d5aca839ca96c118fb67
+3,Mr. Geo,happy,It's called Blue in the Snow.,003_MrGeo_happy.mp3,1.83,d4daac57ef1b3808e9da
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The cloud brought us blue things!,005_MrGeo_happy.mp3,2.08,c4d9805d964ac02598a3
+6,Mr. Geo,happy,The whale is blue.,006_MrGeo_happy.mp3,1.57,b591776cf2d9b4d0f9e5
+7,Mr. Geo,kind,Say it with me! Blue!,007_MrGeo_kind.mp3,2.05,58061d26eb113a2c2b16
+8,Mr. Geo,happy,"Bye-bye, whale!",008_MrGeo_happy.mp3,1.06,bcb82a5130d0cf5b0c9c
+9,Mr. Geo,happy,The bird is blue.,009_MrGeo_happy.mp3,1.68,025f225d6bc68fad2095
+10,Mr. Geo,kind,Say it with me! Blue!,010_MrGeo_kind.mp3,2.05,58061d26eb113a2c2b16
+11,Mr. Geo,happy,"Bye-bye, bird!",011_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
+12,Mr. Geo,happy,There are more blue things!,012_MrGeo_happy.mp3,1.75,ead89c5688b58bc59b94
+13,Mr. Geo,happy,The hat is blue.,013_MrGeo_happy.mp3,1.51,989d3ee42ce42e9e7656
+14,Mr. Geo,kind,Say it with me! Blue!,014_MrGeo_kind.mp3,2.05,58061d26eb113a2c2b16
+15,Mr. Geo,happy,"Bye-bye, hat!",015_MrGeo_happy.mp3,1.16,32986f4f0fb3cd4e6b44
+16,Mr. Geo,happy,The sock is blue.,016_MrGeo_happy.mp3,1.62,93789b67ba44741980fd
+17,Mr. Geo,kind,Say it with me! Blue!,017_MrGeo_kind.mp3,2.05,58061d26eb113a2c2b16
+18,Mr. Geo,happy,"Bye-bye, sock!",018_MrGeo_happy.mp3,1.04,a092c46a5aa937b8cbce
+19,Mr. Geo,happy,Let's find blue!,019_MrGeo_happy.mp3,1.3,352ba0b9772482d9b229
+20,Mr. Geo,curious,Which one is blue?,020_MrGeo_curious.mp3,1.2,58487646618b60db36be
+21,Mr. Geo,curious,Which one is blue?,021_MrGeo_curious.mp3,1.2,58487646618b60db36be
+22,Mr. Geo,curious,Which one is blue?,022_MrGeo_curious.mp3,1.2,58487646618b60db36be
+23,Mr. Geo,curious,Which one is blue?,023_MrGeo_curious.mp3,1.2,58487646618b60db36be
+24,Mr. Geo,curious,Which one is blue?,024_MrGeo_curious.mp3,1.2,58487646618b60db36be
+25,Mr. Geo,curious,Which one is blue?,025_MrGeo_curious.mp3,1.2,58487646618b60db36be
+26,Mr. Geo,happy,Here are all our blue things. Say it with me!,026_MrGeo_happy.mp3,3.06,03a70ced45ab96dc6e31
+27,Mr. Geo,curious,Look around you. Can you see something blue?,027_MrGeo_curious.mp3,2.56,d5718f5a7df6b72aa947
+28,Mr. Geo,cheer,Well done! Now you know blue!,028_MrGeo_cheer.mp3,2.73,cf9942085e1335e006bb
+29,Mr. Geo,curious,Which pencil on my head is blue?,029_MrGeo_curious.mp3,2.01,d7a2ac3dd7a97c14aff7
+30,Mr. Geo,laugh,"Well done! Brrr, so cold! Bye-bye!",030_MrGeo_laugh.mp3,4.82,6882aca691781a5ede14
+31,Ollie,excited,"Snow, snow everywhere!",031_Ollie_excited.mp3,2.53,809293f36a58e28f1ff2
+32,Ollie,curious,It's shaking! What is it?,032_Ollie_curious.mp3,1.98,b651e5219816afd82178
+33,Ollie,excited,A whale!,033_Ollie_excited.mp3,1.16,b067348f346c8dc4f92d
+34,Ollie,laugh,"The whale goes splash, splash!",034_Ollie_laugh.mp3,3.38,6d26b76e8a9668bd4a69
+35,Ollie,excited,A bird!,035_Ollie_excited.mp3,0.99,b16e4ea72ffc1d981616
+36,Ollie,happy,Blue!,036_Ollie_happy.mp3,0.87,38c972b65854ef173cc7
+37,Fufu,excited,A whale!,037_Fufu_excited.mp3,1.07,552c6260a105dca2f9c4
+38,Fufu,happy,Blue!,038_Fufu_happy.mp3,0.86,d7c5271e3920d7ddb342
+39,Fufu,curious,Here comes another! What is it?,039_Fufu_curious.mp3,1.98,00353f930b818cf132c1
+40,Fufu,excited,A bird!,040_Fufu_excited.mp3,0.97,efd76ee1eb0c6730d413
+41,Fufu,laugh,The bird flies up and down!,041_Fufu_laugh.mp3,2.59,957f4a4ec834fa90f552
+42,Toby1x,curious,Something is coming out!,042_Toby1x_curious.mp3,1.36,44cfa5d758ad710ea8b4
+43,Toby1x,excited,A hat!,043_Toby1x_excited.mp3,0.84,bad91caa631962865863
+44,Toby1x,excited,A sock!,044_Toby1x_excited.mp3,0.89,34f2684caae845927555
+45,Toby1x,happy,Blue!,045_Toby1x_happy.mp3,0.74,594351b24994c657bf7a
+46,Toby1x,laugh,A warm sock for a cold day!,046_Toby1x_laugh.mp3,2.69,d8d2141f9fa21c24f3af
+47,Kiki,excited,A hat!,047_Kiki_excited.mp3,0.94,2f16f2b5abbd37cdd95e
+48,Kiki,happy,Blue!,048_Kiki_happy.mp3,0.85,ed93169440f78969dd72
+49,Kiki,laugh,The hat has a sweet smile!,049_Kiki_laugh.mp3,2.72,dec50f39fb8619e9eb7b
+50,Kiki,curious,Is there one more?,050_Kiki_curious.mp3,1.16,286e51ad1af24fab8274
+51,Kiki,excited,A sock!,051_Kiki_excited.mp3,0.99,0ca56dcba44628830dfe
+52,Mimi,excited,This one! Blue!,052_Mimi_excited.mp3,1.55,0400b7eb465f97376079
+53,Mimi,excited,This one! Blue!,053_Mimi_excited.mp3,1.55,0400b7eb465f97376079
+54,Mimi,excited,This one! Blue!,054_Mimi_excited.mp3,1.55,0400b7eb465f97376079
+55,Mimi,happy,Blue whale!,055_Mimi_happy.mp3,1.21,b38fea6a3354e320b213
+56,Mimi,happy,Blue bird!,056_Mimi_happy.mp3,0.96,1a0dff857bad4336520c
+57,Mimi,happy,Blue hat!,057_Mimi_happy.mp3,1.07,bdc497bbfd3c6fad95e5
+58,Mimi,happy,Blue sock!,058_Mimi_happy.mp3,1.0,d342dd8f92922efbeb88
+59,Mimi,laugh,"One is blue, and one is red!",059_Mimi_laugh.mp3,2.8,2c51dab3166224f2cd7c
+60,Bao Bao,excited,This one! Blue!,060_BaoBao_excited.mp3,1.69,1fca40405e0f66ad2e94
+61,Bao Bao,excited,This one! Blue!,061_BaoBao_excited.mp3,1.69,1fca40405e0f66ad2e94
+62,Bao Bao,excited,This one! Blue!,062_BaoBao_excited.mp3,1.69,1fca40405e0f66ad2e94
+63,Bao Bao,happy,Blue whale!,063_BaoBao_happy.mp3,1.41,743afb2ea2106f101109
+64,Bao Bao,happy,Blue bird!,064_BaoBao_happy.mp3,1.13,f085ca1e8afba9802eed
+65,Bao Bao,happy,Blue hat!,065_BaoBao_happy.mp3,1.25,a8367f876a150ec67f9f
+66,Bao Bao,happy,Blue sock!,066_BaoBao_happy.mp3,1.35,00be107933e284b75d7c
+67,Bao Bao,excited,Bao Bao found one! The sky is blue!,067_BaoBao_excited.mp3,3.53,3bbb85246c944dbb06c5

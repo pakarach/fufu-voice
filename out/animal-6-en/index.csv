@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Let's Find Mommy,001_MrGeo_happy.mp3,1.28,f3965c7cd1d6714a96dd
+2,Mr. Geo,happy,"Today, we're learning about baby animals and their moms.",002_MrGeo_happy.mp3,3.23,8a67e0d7dbc7bf967f8a
+3,Mr. Geo,happy,It's called Let's Find Mommy.,003_MrGeo_happy.mp3,2.07,e46e3f119fe7891c8122
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Some baby animals are lost. Let's help them find their moms.,005_MrGeo_happy.mp3,3.75,20c90f5b5afc85af93fd
+6,Mr. Geo,proud,"Mr. Geo's rule! Look at the color, the fur, and the face. Then find the mom!",006_MrGeo_proud.mp3,6.06,1aa97538afd66fc1817b
+7,Mr. Geo,curious,Who is the chick's mommy?,007_MrGeo_curious.mp3,1.47,d2d220c98459b2acf816
+8,Mr. Geo,happy,The next one is black and white.,008_MrGeo_happy.mp3,1.85,486d1e665352378cae40
+9,Mr. Geo,curious,Who is the calf's mommy?,009_MrGeo_curious.mp3,1.49,38248292ae170b08893d
+10,Mr. Geo,happy,A calf has no horns yet. They grow later.,010_MrGeo_happy.mp3,2.89,c222f2651cf04766e0e2
+11,Mr. Geo,curious,Who is the lamb's mommy?,011_MrGeo_curious.mp3,1.55,40ef65c844b9429a7ef4
+12,Mr. Geo,kind,Look again. Who has the same round nose?,012_MrGeo_kind.mp3,3.37,95a52e952a62cf8816ed
+13,Mr. Geo,curious,Who is the piglet's mommy?,013_MrGeo_curious.mp3,1.57,9cb43e128b2a5db8398f
+14,Mr. Geo,curious,Who is the duckling's mommy?,014_MrGeo_curious.mp3,1.55,28f748fafbac333f178a
+15,Mr. Geo,happy,This one is tricky. It's a tadpole. It lives in water.,015_MrGeo_happy.mp3,3.81,3ac8ecbb762308a82119
+16,Mr. Geo,happy,"No. When it grows up, it gets legs, and it can hop!",016_MrGeo_happy.mp3,3.74,0bb39c6adcce07a6bfef
+17,Mr. Geo,curious,Who is the tadpole's mommy?,017_MrGeo_curious.mp3,1.71,3f71a18072a6d66075f8
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Chick!,019_MrGeo_happy.mp3,0.65,91dff5193733f3b8522b
+20,Mr. Geo,happy,Calf!,020_MrGeo_happy.mp3,0.82,daf5c9a9999205bbd0b0
+21,Mr. Geo,happy,Lamb!,021_MrGeo_happy.mp3,0.9,38bd2afb27e8030d4153
+22,Mr. Geo,happy,Piglet!,022_MrGeo_happy.mp3,0.76,280d30ddfb316ccba972
+23,Mr. Geo,happy,Duckling!,023_MrGeo_happy.mp3,0.94,213b7403d271c4b2a492
+24,Mr. Geo,happy,Tadpole!,024_MrGeo_happy.mp3,1.03,89a2621fa4de8d21d083
+25,Mr. Geo,happy,Your turn! Help the babies go home.,025_MrGeo_happy.mp3,2.56,21b3c7aa6118cfd69760
+26,Mr. Geo,curious,Who is the chick's mommy?,026_MrGeo_curious.mp3,1.47,d2d220c98459b2acf816
+27,Mr. Geo,curious,Who is the calf's mommy?,027_MrGeo_curious.mp3,1.49,38248292ae170b08893d
+28,Mr. Geo,curious,Who is the piglet's mommy?,028_MrGeo_curious.mp3,1.57,9cb43e128b2a5db8398f
+29,Mr. Geo,curious,Who is the tadpole's mommy?,029_MrGeo_curious.mp3,1.71,3f71a18072a6d66075f8
+30,Mr. Geo,proud,Great job! Everyone is back with Mommy!,030_MrGeo_proud.mp3,3.07,eb3ae463ed4ff0749f80
+31,Mr. Geo,happy,Remember! Most baby animals look like their moms.,031_MrGeo_happy.mp3,3.31,b0cccf5d5482a58404d0
+32,Mr. Geo,happy,"Yes! So long, Mommy couldn't reach to put on my hat!",032_MrGeo_happy.mp3,3.56,27a9ecce376a41f06dbe
+33,Mr. Geo,kind,That's the end of our animal class. Don't forget to hug your mom!,033_MrGeo_kind.mp3,3.56,cbe7b67ac6803671b0b2
+34,Fufu,surprised,I hear a tiny cry. Who is it?,034_Fufu_surprised.mp3,2.41,de5b1c36023cc9adfcf8
+35,Fufu,happy,"The first one is yellow, and so small!",035_Fufu_happy.mp3,2.69,8ef0b8f88139a0c4eecc
+36,Fufu,happy,They're together again! So sweet!,036_Fufu_happy.mp3,2.62,cdc7deb2a5724844f4de
+37,Fufu,excited,The cow!,037_Fufu_excited.mp3,1.15,8e10fca08e72b1527d19
+38,Fufu,excited,The hen!,038_Fufu_excited.mp3,0.96,1d23e555c8fd451dd11d
+39,Fufu,excited,The pig!,039_Fufu_excited.mp3,1.05,e388c2ffa95b1f195542
+40,Bao Bao,kind,"Cheep, cheep! Don't cry, little one.",040_BaoBao_kind.mp3,2.74,f5f79c442c8ccc0a0336
+41,Bao Bao,excited,The hen!,041_BaoBao_excited.mp3,1.05,487fa9ba47be8fd45e51
+42,Bao Bao,happy,They have the same spots!,042_BaoBao_happy.mp3,1.98,7dc3a908ec358c1f80be
+43,Bao Bao,laugh,She needed a ladder!,043_BaoBao_laugh.mp3,2.4,f0ef3b6459192b36a921
+44,Mimi,curious,This one is so soft and fluffy!,044_Mimi_curious.mp3,2.53,4f6e073119ec8f957493
+45,Mimi,excited,The sheep!,045_Mimi_excited.mp3,0.8,bcd339e540e47b8e0a6a
+46,Mimi,laugh,"Toby, you're not a pig!",046_Mimi_laugh.mp3,2.7,70632c28607bea014c44
+47,Mimi,happy,The very same nose!,047_Mimi_happy.mp3,1.7,00c569d66d66232b03ef
+48,Mimi,excited,The cow!,048_Mimi_excited.mp3,0.92,0dc18b2d240fb3a544bc
+49,Mimi,excited,The frog!,049_Mimi_excited.mp3,0.99,e3c848b76ff332005993
+50,Toby1x,happy,"Soft mom, soft baby!",050_Toby1x_happy.mp3,2.22,46b15b2f61aae1688f8f
+51,Toby1x,curious,"The next one is pink, with a round nose.",051_Toby1x_curious.mp3,2.35,6711cbefb6f7a90ba8e8
+52,Toby1x,excited,Toby can be its mommy!,052_Toby1x_excited.mp3,1.49,4e5e163465cca74564b7
+53,Toby1x,excited,The pig!,053_Toby1x_excited.mp3,0.8,aad0c66abcbef7a317fc
+54,Ollie,happy,This one has flat feet!,054_Ollie_happy.mp3,1.79,883736cc48d460f5d069
+55,Ollie,laugh,"Follow Mommy! Quack, quack!",055_Ollie_laugh.mp3,2.87,6b5d5a5b31da0a790c75
+56,Ollie,curious,Is a fish its mommy?,056_Ollie_curious.mp3,1.57,aa01fd28a3bc319d651e
+57,Ollie,surprised,It doesn't look like its mom yet. But one day it will!,057_Ollie_surprised.mp3,3.71,691d97827f2c157ec952
+58,Kiki,excited,The duck!,058_Kiki_excited.mp3,0.98,fed8d75a71c71c1520b1
+59,Kiki,surprised,"Hmm! This one has no legs, just a tail!",059_Kiki_surprised.mp3,3.43,95d171efb6ba57770c9c
+60,Kiki,excited,The frog!,060_Kiki_excited.mp3,1.16,c94f3c6671666c69bc3b
+61,Kiki,curious,Did Mr. Geo have a long neck as a baby?,061_Kiki_curious.mp3,2.85,b5e45ba41c09ef3c781b
+62,Kiki,happy,"Thank you, animal friends, and Mr. Geo!",062_Kiki_happy.mp3,2.8,1f152b9915a6cc6f468a

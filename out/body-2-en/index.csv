@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Mystery Telescope,001_MrGeo_happy.mp3,1.71,e14d515db33ea0863923
+2,Mr. Geo,happy,"Today, we're learning to use our eyes, and look very closely.",002_MrGeo_happy.mp3,4.04,113ead1f99cb3dffb2b8
+3,Mr. Geo,happy,It's called The Mystery Telescope.,003_MrGeo_happy.mp3,2.36,7c846ad7e65a9e8ecb2f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"It zooms in so close, we only see a tiny bit!",005_MrGeo_happy.mp3,3.31,2cdb4f6ac44c5ed57358
+6,Mr. Geo,proud,Mr. Geo's rule! Look at the color. Look at the pattern. Then guess!,006_MrGeo_proud.mp3,5.33,e3af6e0a94be67fe1b57
+7,Mr. Geo,curious,Black and white stripes. What is it?,007_MrGeo_curious.mp3,2.37,08f42453a986036bec1c
+8,Mr. Geo,happy,Our eyes can see patterns so clearly.,008_MrGeo_happy.mp3,2.79,9fd8519e66eab03737d0
+9,Mr. Geo,curious,"Red, with little dots. What is it?",009_MrGeo_curious.mp3,2.77,afd2ce8c0a8c51ccbc86
+10,Mr. Geo,kind,"Look slowly. It has fur, and spots all over.",010_MrGeo_kind.mp3,3.78,a7775ab45c92681ae924
+11,Mr. Geo,curious,It has fur and spots. What is it?,011_MrGeo_curious.mp3,2.69,e3988eb1a8138cf781de
+12,Mr. Geo,happy,The next one has so many colors.,012_MrGeo_happy.mp3,2.19,18c0b8ff88a2a2e56a23
+13,Mr. Geo,curious,"So many colors, and it has wings. What is it?",013_MrGeo_curious.mp3,3.96,8051a5d5e7fedb2b1d90
+14,Mr. Geo,happy,"Our eyes need light. In the dark, we can't see well.",014_MrGeo_happy.mp3,3.58,d87fd46a82b161a74e62
+15,Mr. Geo,happy,Wear sunglasses. And never look right at the sun!,015_MrGeo_happy.mp3,3.41,6f9240b1cc10f6316a85
+16,Mr. Geo,curious,"Purple, with round bumps. What is it?",016_MrGeo_curious.mp3,2.8,ad0481f49789bfc05b59
+17,Mr. Geo,happy,"Let's rest our eyes. Close them. One, two, three.",017_MrGeo_happy.mp3,4.98,f8120956e54d481690af
+18,Mr. Geo,happy,Say it after me!,018_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+19,Mr. Geo,happy,Eyes!,019_MrGeo_happy.mp3,0.84,a4a7a7fc80d9b89a3261
+20,Mr. Geo,happy,Zebra!,020_MrGeo_happy.mp3,0.99,34bd80caba809bf4805a
+21,Mr. Geo,happy,Strawberry!,021_MrGeo_happy.mp3,1.13,caa97017afa8bad6c9d6
+22,Mr. Geo,happy,Leopard!,022_MrGeo_happy.mp3,0.92,578c2597c2ca0d544666
+23,Mr. Geo,happy,Butterfly!,023_MrGeo_happy.mp3,1.1,eb6fcc2b264a0f75e088
+24,Mr. Geo,happy,Octopus!,024_MrGeo_happy.mp3,1.12,e2eba791dcb9cd0b1246
+25,Mr. Geo,happy,Your turn! Look very closely!,025_MrGeo_happy.mp3,2.44,93d07dcadc624a257752
+26,Mr. Geo,curious,Whose pattern is this?,026_MrGeo_curious.mp3,1.39,f37d99ca75a97462d7be
+27,Mr. Geo,curious,And whose is this?,027_MrGeo_curious.mp3,1.23,4df9dc6933b5b4569941
+28,Mr. Geo,curious,What fruit is this?,028_MrGeo_curious.mp3,1.32,3ecf448647386207f188
+29,Mr. Geo,curious,What do we see with?,029_MrGeo_curious.mp3,1.13,fc0a8815b81c8c6e0649
+30,Mr. Geo,proud,What sharp eyes! Great job!,030_MrGeo_proud.mp3,2.55,b251049fcdf0392ccf84
+31,Mr. Geo,happy,"Remember! We see with our eyes. Look at colors, patterns, and look closely.",031_MrGeo_happy.mp3,5.95,32d5cb1f32f12e35c76f
+32,Mr. Geo,curious,I'm looking for a big star. Where did it go?,032_MrGeo_curious.mp3,2.96,8527f0fc592d67e22099
+33,Mr. Geo,laugh,No wonder! This star has a mustache!,033_MrGeo_laugh.mp3,3.9,f7d600da5fa28b54cf0b
+34,Bao Bao,surprised,What a big telescope! What can we see?,034_BaoBao_surprised.mp3,3.29,82d544f20b5e36c9b458
+35,Bao Bao,excited,A zebra!,035_BaoBao_excited.mp3,1.3,22c18f11b3931d9cba72
+36,Bao Bao,happy,Stripes all over!,036_BaoBao_happy.mp3,1.85,d245e3d5007f8496f32c
+37,Bao Bao,curious,"This one is red, with little dots!",037_BaoBao_curious.mp3,2.65,b408f079a738a7367e7d
+38,Bao Bao,happy,You have to look closely to see them.,038_BaoBao_happy.mp3,2.3,f27b0bf41c44a2d6a0bf
+39,Bao Bao,laugh,You're looking in the wrong end! That's your nose!,039_BaoBao_laugh.mp3,4.24,6359cd24e9e4f636cd9e
+40,Mimi,curious,I see black and white stripes!,040_Mimi_curious.mp3,1.93,656ba3f9ae1c6ba5b3f9
+41,Mimi,excited,A strawberry!,041_Mimi_excited.mp3,1.19,768cc3a85ce515652d06
+42,Mimi,happy,Those little dots are seeds!,042_Mimi_happy.mp3,1.87,b1b0bab9c8c533b6e2a4
+43,Mimi,excited,The zebra!,043_Mimi_excited.mp3,1.01,525eff9aa84a56e98e52
+44,Mimi,excited,A strawberry!,044_Mimi_excited.mp3,1.19,768cc3a85ce515652d06
+45,Kiki,curious,"The next one is yellow, with brown spots!",045_Kiki_curious.mp3,2.84,5212eb948f8711915616
+46,Kiki,laugh,"Bananas don't have fur, Toby!",046_Kiki_laugh.mp3,2.83,d30dc7318dac964b0fea
+47,Kiki,happy,Zebras have stripes. Leopards have spots.,047_Kiki_happy.mp3,3.24,29831c44eb7d7d86793a
+48,Kiki,excited,A butterfly!,048_Kiki_excited.mp3,1.34,32615786e9c59fcc9971
+49,Kiki,excited,The leopard!,049_Kiki_excited.mp3,1.18,dac64fd4c5097246968d
+50,Kiki,excited,With our eyes!,050_Kiki_excited.mp3,1.35,c76e8728e9cd6b39932b
+51,Toby1x,excited,Toby knows! An old banana!,051_Toby1x_excited.mp3,2.28,60ff687afb1ea5c22185
+52,Toby1x,excited,A leopard!,052_Toby1x_excited.mp3,0.96,5054220986748a34a1c5
+53,Toby1x,surprised,"Pink, and yellow, and blue!",053_Toby1x_surprised.mp3,2.11,500f1c060526b6e5c75a
+54,Toby1x,happy,So pretty! Toby could look all day!,054_Toby1x_happy.mp3,2.99,df7f70edd34039836143
+55,Fufu,whisper,It's a bit dark in here. It's hard to see.,055_Fufu_whisper.mp3,2.96,6970b7d8bd84a0f16683
+56,Fufu,curious,What if the sun is too bright?,056_Fufu_curious.mp3,1.8,4bd1c6f5827f4bf69a77
+57,Fufu,excited,An octopus!,057_Fufu_excited.mp3,1.34,addb27a8937fa8ceed24
+58,Fufu,sleepy,Fufu's eyes are getting tired.,058_Fufu_sleepy.mp3,2.22,15ff8f5663cfa3e63506
+59,Fufu,curious,"What are you looking for, Mr. Geo?",059_Fufu_curious.mp3,1.8,f7cd20a6d94995585364
+60,Ollie,happy,Turn on the light! Now it's bright!,060_Ollie_happy.mp3,2.65,58e3c4651c9523682569
+61,Ollie,curious,"The last one is purple, with round bumps.",061_Ollie_curious.mp3,2.91,9572cba75d35ffe20ba1
+62,Ollie,happy,Those round bumps help it hold on tight!,062_Ollie_happy.mp3,2.7,1f2b2c4c4daa5026fce5

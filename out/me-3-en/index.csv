@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,My Hands and Tummy,001_MrGeo_happy.mp3,1.49,2e8664f233880358b177
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,It's called My Hands and Tummy.,003_MrGeo_happy.mp3,2.01,dda6d386e1361f2cf33c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Teddy loves books too. Let's look at Teddy's hands.,005_MrGeo_happy.mp3,3.42,a01f7e8d2178f242cf2c
+6,Mr. Geo,happy,These are hands.,006_MrGeo_happy.mp3,1.46,afacc72a2491f2794b8b
+7,Mr. Geo,curious,Where are your hands? Touch!,007_MrGeo_curious.mp3,1.91,a11c79cc7f11e59c84e2
+8,Mr. Geo,happy,"Let's count. One, two!",008_MrGeo_happy.mp3,2.79,1623755efb0dbc58995c
+9,Mr. Geo,kind,We use our hands to hold things.,009_MrGeo_kind.mp3,2.08,5a2a322d6389d6c976b1
+10,Mr. Geo,kind,"Clap your hands! Clap, clap, clap!",010_MrGeo_kind.mp3,2.56,c61fef656b341a3b0181
+11,Mr. Geo,happy,"Now, let's learn one more.",011_MrGeo_happy.mp3,1.79,cc9b3075bb6df39f5af7
+12,Mr. Geo,happy,This is the tummy.,012_MrGeo_happy.mp3,1.32,0fff17d299137e07d313
+13,Mr. Geo,curious,Where is your tummy? Touch!,013_MrGeo_curious.mp3,1.88,99a12838341d458ac07d
+14,Mr. Geo,happy,How many? Just one!,014_MrGeo_happy.mp3,1.88,380b4be00c6ee5e890c6
+15,Mr. Geo,kind,We use our tummy to hold our food.,015_MrGeo_kind.mp3,2.07,49c51d89f5e21b7a0303
+16,Mr. Geo,kind,Rub your tummy. So full!,016_MrGeo_kind.mp3,2.52,c19063006ff7fe719585
+17,Mr. Geo,happy,Let's play a game!,017_MrGeo_happy.mp3,1.25,31c72175df140f9ca151
+18,Mr. Geo,curious,Where are Teddy's hands?,018_MrGeo_curious.mp3,1.43,e8307abba8fa6913fb8a
+19,Mr. Geo,curious,Where is Teddy's tummy?,019_MrGeo_curious.mp3,1.55,86c541a3196199a33157
+20,Mr. Geo,excited,"Touch your hands! Quick, quick!",020_MrGeo_excited.mp3,1.66,ec06664c7c2e7d8fc62e
+21,Mr. Geo,excited,"Touch your tummy! Quick, quick!",021_MrGeo_excited.mp3,1.73,0621296fabc6f8270cf8
+22,Mr. Geo,excited,"Touch your hands! Quick, quick!",022_MrGeo_excited.mp3,1.66,ec06664c7c2e7d8fc62e
+23,Mr. Geo,curious,Where is Teddy's tummy?,023_MrGeo_curious.mp3,1.55,86c541a3196199a33157
+24,Mr. Geo,excited,"Touch your tummy! Quick, quick!",024_MrGeo_excited.mp3,1.73,0621296fabc6f8270cf8
+25,Mr. Geo,curious,Do we use our hands to hold things?,025_MrGeo_curious.mp3,2.11,9584e48fc59a4f9dfab1
+26,Mr. Geo,happy,Time to guess! Teddy has a question.,026_MrGeo_happy.mp3,2.36,7f061b56b9708ade82c3
+27,Mr. Geo,curious,What do we use to hold things?,027_MrGeo_curious.mp3,1.88,6a77565ea89b44c843b4
+28,Mr. Geo,curious,What do we use to hold our food?,028_MrGeo_curious.mp3,1.84,960b70574be3fef03a45
+29,Mr. Geo,excited,"Touch your tummy! Quick, quick!",029_MrGeo_excited.mp3,1.73,0621296fabc6f8270cf8
+30,Mr. Geo,excited,"Touch your hands! Quick, quick!",030_MrGeo_excited.mp3,1.66,ec06664c7c2e7d8fc62e
+31,Mr. Geo,cheer,Well done! You know your hands and tummy!,031_MrGeo_cheer.mp3,3.14,66b4476993be67a53837
+32,Mr. Geo,happy,"My tummy is rumbling too. Rumble, rumble!",032_MrGeo_happy.mp3,3.53,b988411d495115159d39
+33,Mr. Geo,laugh,Let's go and eat! Bye-bye!,033_MrGeo_laugh.mp3,2.77,7c3d1f0f839b30e3bab5
+34,Bao Bao,excited,The library! So many books!,034_BaoBao_excited.mp3,3.16,86c0e2e5bf82162b2a0d
+35,Bao Bao,excited,"Hello, Teddy!",035_BaoBao_excited.mp3,1.39,233019649ae1720fa44c
+36,Bao Bao,happy,Hands!,036_BaoBao_happy.mp3,0.98,bf089cf06cb24fc3d620
+37,Bao Bao,happy,Bao Bao's hands are right here!,037_BaoBao_happy.mp3,2.27,3e832ee0c912dc543cd5
+38,Bao Bao,curious,What's in the chest?,038_BaoBao_curious.mp3,1.29,13dd90b323f0646e2900
+39,Bao Bao,excited,Blocks!,039_BaoBao_excited.mp3,0.93,26ff0cb9a5051ce574de
+40,Toby1x,excited,"Hello, Teddy!",040_Toby1x_excited.mp3,1.07,40c6cf08dcbd1db2fc21
+41,Toby1x,happy,Hands!,041_Toby1x_happy.mp3,0.78,349f1bc51d85d137722b
+42,Toby1x,laugh,Toby's hands are here too!,042_Toby1x_laugh.mp3,2.08,4192c3eee7ee443dca2b
+43,Toby1x,excited,Blocks!,043_Toby1x_excited.mp3,0.82,8d1b10c965cf8e0b49d0
+44,Toby1x,happy,Toby can build with his hands!,044_Toby1x_happy.mp3,1.8,87a41722402943479620
+45,Mimi,happy,Tummy!,045_Mimi_happy.mp3,0.76,cd0ae1efd5ce7942538d
+46,Mimi,happy,Mimi's tummy is right here!,046_Mimi_happy.mp3,2.06,bf0fbbdce3701e9869ed
+47,Mimi,laugh,"Rumble, rumble! Whose tummy is that?",047_Mimi_laugh.mp3,3.37,e7335366656999bb6b26
+48,Mimi,excited,Here comes an apple!,048_Mimi_excited.mp3,1.3,a9e4affdef5957e79aa9
+49,Fufu,happy,Tummy!,049_Fufu_happy.mp3,0.79,2d7e11870c018ef61e32
+50,Fufu,laugh,Fufu's tummy is here too!,050_Fufu_laugh.mp3,2.6,34fcf3a9f90ba94779f5
+51,Fufu,shy,It's Fufu's tummy. Fufu is hungry!,051_Fufu_shy.mp3,3.37,50a6dea5239251d19f9b
+52,Fufu,excited,Here comes an apple!,052_Fufu_excited.mp3,1.25,a3935795d212a4c1d2d0
+53,Ollie,excited,Hands! Right here!,053_Ollie_excited.mp3,1.49,16567c533ae62e5b68fd
+54,Ollie,excited,Tummy! Right here!,054_Ollie_excited.mp3,1.55,b43edb0919a0dab9c5de
+55,Ollie,excited,Tummy! Right here!,055_Ollie_excited.mp3,1.55,b43edb0919a0dab9c5de
+56,Ollie,excited,Yes!,056_Ollie_excited.mp3,0.82,f66651935f291af1f5c3
+57,Ollie,excited,Our hands!,057_Ollie_excited.mp3,1.12,0b9a82b194d7bb1ee9d5
+58,Ollie,excited,Our tummy!,058_Ollie_excited.mp3,1.15,9b328a8f6b0d9d25f02a
+59,Ollie,laugh,So fast! Ollie did it!,059_Ollie_laugh.mp3,3.25,2866df66a752d234b2b8
+60,Kiki,excited,Hands! Right here!,060_Kiki_excited.mp3,1.75,a16baa71d2c798378bb5
+61,Kiki,excited,Tummy! Right here!,061_Kiki_excited.mp3,1.57,c37bfe1f8bb7ef0fb2df
+62,Kiki,excited,Tummy! Right here!,062_Kiki_excited.mp3,1.57,c37bfe1f8bb7ef0fb2df
+63,Kiki,excited,Yes!,063_Kiki_excited.mp3,0.85,ab0515856ffd5caaa0f0
+64,Kiki,excited,Our hands!,064_Kiki_excited.mp3,1.19,8d3cf424248b35da9c89
+65,Kiki,excited,Our tummy!,065_Kiki_excited.mp3,1.11,78322074cf1db926441e
+66,Kiki,laugh,Eat the apple on your desk!,066_Kiki_laugh.mp3,2.58,6998da1a84235d7a0d45

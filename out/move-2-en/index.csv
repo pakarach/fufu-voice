@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Clap and Wave,001_MrGeo_happy.mp3,1.21,d9c95ecd5777e2f2a542
+2,Mr. Geo,happy,"Today, we're going to move our body.",002_MrGeo_happy.mp3,2.22,b917db9b772eb345a7ba
+3,Mr. Geo,happy,It's called Clap and Wave.,003_MrGeo_happy.mp3,1.93,c8a1e5b59e9fc7f348a1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,We have special guests today!,005_MrGeo_happy.mp3,1.85,736f48f34851950eedea
+6,Mr. Geo,kind,Stand up! Are you ready?,006_MrGeo_kind.mp3,1.75,6b878705febc06ef658c
+7,Mr. Geo,happy,"The penguin claps. Clap, clap, clap.",007_MrGeo_happy.mp3,2.86,6f5c7028d3456ab0be75
+8,Mr. Geo,excited,"Clap with us! Clap, clap, clap!",008_MrGeo_excited.mp3,2.47,a08b6cc4cb0a326f870c
+9,Mr. Geo,excited,One more time! Clap!,009_MrGeo_excited.mp3,1.76,98fefc2831e995d045d9
+10,Mr. Geo,happy,"Bye-bye, penguin!",010_MrGeo_happy.mp3,1.2,ce0092e8fe051bd2da40
+11,Mr. Geo,happy,Well done! Let's do another one.,011_MrGeo_happy.mp3,2.29,42b6ba55acab627d602d
+12,Mr. Geo,happy,"The monkey waves. Left, right, left, right.",012_MrGeo_happy.mp3,4.0,34241062110a81118cf8
+13,Mr. Geo,excited,"Wave with us! Left, right, left, right!",013_MrGeo_excited.mp3,3.48,988c38f4acdf3235d879
+14,Mr. Geo,excited,One more time! Wave!,014_MrGeo_excited.mp3,2.07,82cb640b17bf1b5f4db4
+15,Mr. Geo,happy,"Bye-bye, monkey!",015_MrGeo_happy.mp3,1.1,6d6fefc055486472e4b3
+16,Mr. Geo,happy,"Two moves together! Clap, then wave!",016_MrGeo_happy.mp3,2.89,d075b2aa65a46fd780ba
+17,Mr. Geo,excited,"Again! Wave, then clap!",017_MrGeo_excited.mp3,2.6,2ded378d4904b9191439
+18,Mr. Geo,happy,"Let's play green light, red light!",018_MrGeo_happy.mp3,1.94,33c0c09f01dc5bcee8ca
+19,Mr. Geo,kind,Green means go. Red means stop!,019_MrGeo_kind.mp3,2.87,a7b87f8a42c7b5906d6d
+20,Mr. Geo,excited,Green light! Clap!,020_MrGeo_excited.mp3,1.65,85d5d263d1b17683c0ef
+21,Mr. Geo,happy,Red light! Stop!,021_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+22,Mr. Geo,excited,Green light! Wave!,022_MrGeo_excited.mp3,1.77,b333d8d31a16024b7e9e
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,excited,Green light! Clap!,024_MrGeo_excited.mp3,1.65,85d5d263d1b17683c0ef
+25,Mr. Geo,happy,Red light! Stop!,025_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+26,Mr. Geo,excited,Green light! Wave!,026_MrGeo_excited.mp3,1.77,b333d8d31a16024b7e9e
+27,Mr. Geo,happy,Red light! Stop!,027_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+28,Mr. Geo,kind,Last round! Listen carefully.,028_MrGeo_kind.mp3,2.23,212dbd0f78ea9d779d27
+29,Mr. Geo,excited,Green light! Clap!,029_MrGeo_excited.mp3,1.65,85d5d263d1b17683c0ef
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,Green light! Wave!,031_MrGeo_excited.mp3,1.77,b333d8d31a16024b7e9e
+32,Mr. Geo,happy,Red light! Stop!,032_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+33,Mr. Geo,kind,Take a deep breath in. And out. Whoosh!,033_MrGeo_kind.mp3,4.38,35a088b80b21f0007197
+34,Mr. Geo,cheer,Well done! You are great at moving!,034_MrGeo_cheer.mp3,2.86,ca4203740867f344b81e
+35,Mr. Geo,happy,Give yourself a big clap!,035_MrGeo_happy.mp3,1.73,299f2ff83aa9283e1949
+36,Mr. Geo,shy,"Aww, thank you! Wave bye-bye!",036_MrGeo_shy.mp3,2.74,4a84d8b4a6298d9fc8a2
+37,Mimi,excited,What a big stage!,037_Mimi_excited.mp3,1.76,bea95c1dbd1a608f1afb
+38,Mimi,excited,Ready!,038_Mimi_excited.mp3,0.68,4f17b5d42233956c9707
+39,Mimi,curious,The box is shaking! Who is it?,039_Mimi_curious.mp3,2.42,ddc1791f55f9fb7dfa7f
+40,Mimi,excited,A penguin!,040_Mimi_excited.mp3,1.13,f3b329869e6254edbbe2
+41,Mimi,happy,"Clap, clap, clap!",041_Mimi_happy.mp3,1.18,b144f717b7d3ff68cdb3
+42,Kiki,excited,Ready!,042_Kiki_excited.mp3,0.72,14726a42a4b0f756b7c1
+43,Kiki,excited,A penguin!,043_Kiki_excited.mp3,1.15,e3ceaba757326bfd4bf4
+44,Kiki,laugh,Kiki claps the loudest!,044_Kiki_laugh.mp3,2.57,09361435288caf449874
+45,Bao Bao,curious,Who is our next guest?,045_BaoBao_curious.mp3,1.55,8223441f05a18c14f441
+46,Bao Bao,excited,A monkey!,046_BaoBao_excited.mp3,1.25,d0132b3b6552aa04ed0b
+47,Bao Bao,happy,"Left, right, left, right!",047_BaoBao_happy.mp3,2.77,694cb6b62f22ff42f251
+48,Bao Bao,laugh,So fun! Again!,048_BaoBao_laugh.mp3,2.89,690711dd97a69aaad78a
+49,Fufu,excited,A monkey!,049_Fufu_excited.mp3,1.07,1898e591b85b7cf2a456
+50,Fufu,laugh,"Hello, monkey! Fufu is waving!",050_Fufu_laugh.mp3,3.06,700cebf843295d8d40c4
+51,Fufu,laugh,So fun! Again!,051_Fufu_laugh.mp3,2.31,119479b54aa89990887e
+52,Toby1x,laugh,"Toby waved his tail, not his hand!",052_Toby1x_laugh.mp3,2.6,36db8b330626a03adb88
+53,Ollie,happy,"Ahh, that feels good!",053_Ollie_happy.mp3,1.91,29b1ef3cacd9cc076739
+54,Ollie,laugh,And a clap for Mr. Geo!,054_Ollie_laugh.mp3,3.25,1e1380323b4dba668d0f

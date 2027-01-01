@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Happy Feet,001_MrGeo_happy.mp3,0.97,1681450c76e5bfb1a619
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,It's called Happy Feet.,003_MrGeo_happy.mp3,1.48,516b9053c64ea7ff4c46
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Teddy came for a walk. Look at Teddy's feet!,005_MrGeo_happy.mp3,2.98,b478a6352a9d9e3c3e9c
+6,Mr. Geo,happy,These are feet.,006_MrGeo_happy.mp3,1.19,eb7eaeaa5cf0c31bf0a1
+7,Mr. Geo,curious,Where are your feet? Touch!,007_MrGeo_curious.mp3,1.7,01bf56ffa3267c97de51
+8,Mr. Geo,happy,"Let's count. One, two!",008_MrGeo_happy.mp3,2.79,1623755efb0dbc58995c
+9,Mr. Geo,kind,We use our feet to walk.,009_MrGeo_kind.mp3,1.72,b109715421551d07d90a
+10,Mr. Geo,excited,"Stomp your feet! Stomp, stomp, stomp!",010_MrGeo_excited.mp3,2.85,2b83d0ec68b195b03de3
+11,Mr. Geo,happy,"Now, let's learn one more.",011_MrGeo_happy.mp3,1.79,cc9b3075bb6df39f5af7
+12,Mr. Geo,happy,This is the head.,012_MrGeo_happy.mp3,1.36,8fc6859fbd52492a693b
+13,Mr. Geo,curious,Where is your head? Touch!,013_MrGeo_curious.mp3,1.87,fd6c0560ace4750e8182
+14,Mr. Geo,happy,How many? Just one!,014_MrGeo_happy.mp3,1.88,380b4be00c6ee5e890c6
+15,Mr. Geo,kind,We use our head to think.,015_MrGeo_kind.mp3,1.65,876fccce5e82c52c6325
+16,Mr. Geo,kind,"Hands on your head. Sway left, sway right!",016_MrGeo_kind.mp3,3.45,1e6a0d70658fc3cef6df
+17,Mr. Geo,happy,Let's play a game!,017_MrGeo_happy.mp3,1.25,31c72175df140f9ca151
+18,Mr. Geo,curious,Where are Teddy's feet?,018_MrGeo_curious.mp3,1.36,28e4f787dec32a7b73d6
+19,Mr. Geo,curious,Where is Teddy's head?,019_MrGeo_curious.mp3,1.39,0b2fc62fa9a965f36484
+20,Mr. Geo,excited,"Touch your feet! Quick, quick!",020_MrGeo_excited.mp3,1.82,8dd79acb63dd646f4b6e
+21,Mr. Geo,excited,"Touch your head! Quick, quick!",021_MrGeo_excited.mp3,1.76,f918cbef25364e0225ff
+22,Mr. Geo,excited,"Touch your feet! Quick, quick!",022_MrGeo_excited.mp3,1.82,8dd79acb63dd646f4b6e
+23,Mr. Geo,curious,Where is Teddy's head?,023_MrGeo_curious.mp3,1.39,0b2fc62fa9a965f36484
+24,Mr. Geo,excited,"Touch your head! Quick, quick!",024_MrGeo_excited.mp3,1.76,f918cbef25364e0225ff
+25,Mr. Geo,curious,Do we use our feet to walk?,025_MrGeo_curious.mp3,1.75,5beffceda2178e4b0ea8
+26,Mr. Geo,happy,Time to guess! Teddy has a question.,026_MrGeo_happy.mp3,2.36,7f061b56b9708ade82c3
+27,Mr. Geo,curious,What do we use to walk?,027_MrGeo_curious.mp3,1.5,9191f0040ce34e940148
+28,Mr. Geo,curious,What do we use to think?,028_MrGeo_curious.mp3,1.55,dc11ebf0854cbcec4757
+29,Mr. Geo,excited,"Touch your head! Quick, quick!",029_MrGeo_excited.mp3,1.76,f918cbef25364e0225ff
+30,Mr. Geo,excited,"Touch your feet! Quick, quick!",030_MrGeo_excited.mp3,1.82,8dd79acb63dd646f4b6e
+31,Mr. Geo,cheer,Well done! You know your feet and head!,031_MrGeo_cheer.mp3,3.1,879b14e596772105cab9
+32,Mr. Geo,curious,Can I wear the hat?,032_MrGeo_curious.mp3,1.08,4683bd01d6223041d159
+33,Mr. Geo,laugh,I'll use an umbrella! Bye-bye!,033_MrGeo_laugh.mp3,2.87,422fea2f5a8088f14fe4
+34,Kiki,excited,The beach! The sand feels so soft!,034_Kiki_excited.mp3,3.28,5640f707c515f8da3fc1
+35,Kiki,excited,"Hello, Teddy!",035_Kiki_excited.mp3,1.33,e3368ed55b9eaf06ca68
+36,Kiki,happy,Feet!,036_Kiki_happy.mp3,0.7,4616ac3be618947f0989
+37,Kiki,happy,Kiki's feet are right here!,037_Kiki_happy.mp3,2.02,4b6ed83dcf8c96b6ec17
+38,Kiki,excited,A penguin!,038_Kiki_excited.mp3,1.15,e3ceaba757326bfd4bf4
+39,Kiki,laugh,"The penguin goes waddle, waddle!",039_Kiki_laugh.mp3,2.89,ae6b93d07518a84dc8f2
+40,Mimi,excited,"Hello, Teddy!",040_Mimi_excited.mp3,1.21,65560a31a9573b994ed6
+41,Mimi,happy,Feet!,041_Mimi_happy.mp3,0.67,fcb2e5810e8d0e30966a
+42,Mimi,laugh,Mimi's feet are here too!,042_Mimi_laugh.mp3,2.37,2752d5151ba7dc3189cb
+43,Mimi,curious,Who's in the egg?,043_Mimi_curious.mp3,1.07,aae834a0dba64ccd5323
+44,Mimi,excited,A penguin!,044_Mimi_excited.mp3,1.13,f3b329869e6254edbbe2
+45,Ollie,happy,Head!,045_Ollie_happy.mp3,0.69,4de7f1b78658237408ed
+46,Ollie,happy,Ollie's head is right here!,046_Ollie_happy.mp3,1.93,40d1cdc3163c7ac9e3e7
+47,Ollie,curious,It's hot. Is there something for our head?,047_Ollie_curious.mp3,2.65,036f53f33e9328324ca9
+48,Ollie,excited,A hat!,048_Ollie_excited.mp3,0.97,51f41f09a6a38345ab12
+49,Bao Bao,happy,Head!,049_BaoBao_happy.mp3,0.72,ab68dc9394bf4a474fd0
+50,Bao Bao,laugh,Bao Bao's head is here too!,050_BaoBao_laugh.mp3,2.86,4154b6e9127e552117e9
+51,Bao Bao,excited,A hat!,051_BaoBao_excited.mp3,1.03,e5a54bb6e5a07f3672f9
+52,Bao Bao,laugh,There's a sprout on Bao Bao's head. No hat!,052_BaoBao_laugh.mp3,4.28,32acff3934b3a1cecea7
+53,Toby1x,excited,Feet! Right here!,053_Toby1x_excited.mp3,1.14,dc1bf2dbe44acbcee430
+54,Toby1x,excited,Head! Right here!,054_Toby1x_excited.mp3,1.23,8e8904e3639a995c946e
+55,Toby1x,excited,Head! Right here!,055_Toby1x_excited.mp3,1.23,8e8904e3639a995c946e
+56,Toby1x,excited,Yes!,056_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
+57,Toby1x,excited,Our feet!,057_Toby1x_excited.mp3,0.96,6e5bba857addbcf1ce86
+58,Toby1x,excited,Our head!,058_Toby1x_excited.mp3,0.93,935eb0794ecec2d4f387
+59,Toby1x,laugh,So fast! Toby did it!,059_Toby1x_laugh.mp3,2.6,61829c06e70b131a87b3
+60,Toby1x,laugh,Your pencils are poking the hat!,060_Toby1x_laugh.mp3,2.45,3924658000b0b30424aa
+61,Fufu,excited,Feet! Right here!,061_Fufu_excited.mp3,1.39,def5e7f9e288c8aa6c19
+62,Fufu,excited,Head! Right here!,062_Fufu_excited.mp3,1.33,b23a6532ef4c6b949508
+63,Fufu,excited,Head! Right here!,063_Fufu_excited.mp3,1.33,b23a6532ef4c6b949508
+64,Fufu,excited,Yes!,064_Fufu_excited.mp3,0.77,d2c533da021fbf0368ef
+65,Fufu,excited,Our feet!,065_Fufu_excited.mp3,0.91,1f4bef56ac0288178dfa
+66,Fufu,excited,Our head!,066_Fufu_excited.mp3,0.98,8f5458f62ed2de361a91

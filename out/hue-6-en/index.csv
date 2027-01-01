@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Five Color Balloons,001_MrGeo_happy.mp3,1.65,f827e05d8df3c65876bf
+2,Mr. Geo,happy,"Today, we're learning all five colors.",002_MrGeo_happy.mp3,2.66,ddf67648ccaf87a6b36d
+3,Mr. Geo,happy,It's called Five Color Balloons.,003_MrGeo_happy.mp3,2.15,1f8cb52c8c9346d2979f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The cloud has five balloons. Tell me the colors!,005_MrGeo_happy.mp3,3.19,7651cd9a7df49543ad45
+6,Mr. Geo,curious,What color is this balloon?,006_MrGeo_curious.mp3,1.58,828d457ac8aa78ac9521
+7,Mr. Geo,kind,Yes! Red!,007_MrGeo_kind.mp3,1.48,0772ec9c881a10a4b5bc
+8,Mr. Geo,curious,What color is this balloon?,008_MrGeo_curious.mp3,1.58,828d457ac8aa78ac9521
+9,Mr. Geo,kind,Yes! Yellow!,009_MrGeo_kind.mp3,1.61,3ea9e5557c07a5f16776
+10,Mr. Geo,curious,What color is this balloon?,010_MrGeo_curious.mp3,1.58,828d457ac8aa78ac9521
+11,Mr. Geo,kind,Yes! Blue!,011_MrGeo_kind.mp3,1.59,7cfa0a654a5f53fcf049
+12,Mr. Geo,happy,Two more colors!,012_MrGeo_happy.mp3,1.33,07738cbc3928b9997741
+13,Mr. Geo,curious,What color is this balloon?,013_MrGeo_curious.mp3,1.58,828d457ac8aa78ac9521
+14,Mr. Geo,kind,Yes! Green!,014_MrGeo_kind.mp3,1.69,fa44303281a91a822ed4
+15,Mr. Geo,curious,What color is this balloon?,015_MrGeo_curious.mp3,1.58,828d457ac8aa78ac9521
+16,Mr. Geo,kind,Yes! Orange!,016_MrGeo_kind.mp3,1.61,444653bb9eaeb75214e0
+17,Mr. Geo,happy,Let's find the colors!,017_MrGeo_happy.mp3,1.43,9790452286f70d1330be
+18,Mr. Geo,curious,Which one is red?,018_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+19,Mr. Geo,curious,Which one is yellow?,019_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+20,Mr. Geo,curious,Which one is blue?,020_MrGeo_curious.mp3,1.2,58487646618b60db36be
+21,Mr. Geo,curious,Which one is green?,021_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+22,Mr. Geo,curious,Which one is orange?,022_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+23,Mr. Geo,excited,All five colors together!,023_MrGeo_excited.mp3,1.95,d933adf09e49bb0f7b19
+24,Mr. Geo,kind,Which color do you like best?,024_MrGeo_kind.mp3,1.59,d9513a1e776c63346980
+25,Mr. Geo,cheer,Well done! You know five colors!,025_MrGeo_cheer.mp3,2.86,7f39def0230f73a543c0
+26,Mr. Geo,happy,That's all our colors. You were amazing!,026_MrGeo_happy.mp3,2.81,7ec2ed4952acada91b3d
+27,Mr. Geo,laugh,No thanks! My neck will get even longer. Bye-bye!,027_MrGeo_laugh.mp3,4.67,958b93a400fd11c2bff3
+28,Fufu,excited,A cloud came down to the playground!,028_Fufu_excited.mp3,2.27,a8825549d5959d61ea41
+29,Fufu,curious,Here comes the first balloon!,029_Fufu_curious.mp3,1.65,afac75f319708ae34392
+30,Fufu,excited,Red!,030_Fufu_excited.mp3,0.82,24ea7b29cd8828dd73e0
+31,Fufu,excited,Yellow!,031_Fufu_excited.mp3,0.9,8da7fa9397f1e09359cc
+32,Fufu,curious,What color is next?,032_Fufu_curious.mp3,1.3,8e3dee27e67f902ede7b
+33,Fufu,excited,Blue!,033_Fufu_excited.mp3,0.9,7f7261db55d358600ff4
+34,Mimi,excited,Red!,034_Mimi_excited.mp3,0.72,fda6edb254de6a18e15c
+35,Mimi,curious,What color is next?,035_Mimi_curious.mp3,1.35,33cd226901c9d0aa795d
+36,Mimi,excited,Yellow!,036_Mimi_excited.mp3,0.92,deeea0ada7903e1ecc59
+37,Mimi,excited,Blue!,037_Mimi_excited.mp3,0.82,beae5c9830a272ced9f7
+38,Bao Bao,curious,What color is next?,038_BaoBao_curious.mp3,1.46,0c1a6c2ff251f5bbc6e3
+39,Bao Bao,excited,Green!,039_BaoBao_excited.mp3,0.92,0e69bf3547630774861f
+40,Bao Bao,excited,Orange!,040_BaoBao_excited.mp3,0.97,dbfb3a3baab9fa4a986b
+41,Toby1x,excited,Green!,041_Toby1x_excited.mp3,0.76,6f4579cdcc81f8a8e89e
+42,Toby1x,curious,What color is next?,042_Toby1x_curious.mp3,1.14,d11e9afe754e80135401
+43,Toby1x,excited,Orange!,043_Toby1x_excited.mp3,0.82,f7cd031c847787cf9742
+44,Kiki,excited,This one! Red!,044_Kiki_excited.mp3,1.66,3ed3778813969ead1529
+45,Kiki,excited,This one! Blue!,045_Kiki_excited.mp3,1.64,46cc6b5f1f6b08cf17d4
+46,Kiki,excited,This one! Orange!,046_Kiki_excited.mp3,1.86,9d14e50e9c8fd6d29259
+47,Kiki,happy,Red!,047_Kiki_happy.mp3,0.76,8de54c9746d7f0bc7567
+48,Kiki,happy,Yellow!,048_Kiki_happy.mp3,1.04,cb11bfcde021a5c29acc
+49,Kiki,happy,Blue!,049_Kiki_happy.mp3,0.85,ed93169440f78969dd72
+50,Kiki,happy,Green!,050_Kiki_happy.mp3,0.87,101c457f40855d768d94
+51,Kiki,happy,Orange!,051_Kiki_happy.mp3,0.93,8a52ce75999a40f9cfed
+52,Kiki,laugh,Kiki loves every color!,052_Kiki_laugh.mp3,2.67,2086abd8a6f911d74114
+53,Ollie,excited,This one! Yellow!,053_Ollie_excited.mp3,1.63,e61f23e26394b8ef7924
+54,Ollie,excited,This one! Green!,054_Ollie_excited.mp3,1.58,d75bedd310d714c8d703
+55,Ollie,happy,Red!,055_Ollie_happy.mp3,0.82,d935295d0ad1d41c8e68
+56,Ollie,happy,Yellow!,056_Ollie_happy.mp3,0.92,713b00bae15fcc76ff3d
+57,Ollie,happy,Blue!,057_Ollie_happy.mp3,0.87,38c972b65854ef173cc7
+58,Ollie,happy,Green!,058_Ollie_happy.mp3,0.87,1b9c45f7da40c808476d
+59,Ollie,happy,Orange!,059_Ollie_happy.mp3,0.92,ebe21986d0bd53e31577
+60,Ollie,laugh,"If we tie balloons to your neck, you will fly!",060_Ollie_laugh.mp3,4.14,0f3e6fef43f82f9ec40c

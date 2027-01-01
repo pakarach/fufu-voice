@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Clam Says Ahh,001_MrGeo_happy.mp3,2.4,6670eee11a5f85c98c4a
+2,Mr. Geo,happy,"Today, we're learning about sea animals, and what makes them special.",002_MrGeo_happy.mp3,3.99,0d496903dcff3e09013e
+3,Mr. Geo,happy,It's called The Big Clam Says Ahh.,003_MrGeo_happy.mp3,2.74,97ef6befeef338da8947
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This big clam loves to say ahh! Sea friends are inside.,005_MrGeo_happy.mp3,4.52,cd1166ce85dd04b7c970
+6,Mr. Geo,proud,"Mr. Geo's rule! Find what's special, then say the name!",006_MrGeo_proud.mp3,4.46,5b89421e99d8bf43f4ae
+7,Mr. Geo,happy,The first one has fins and a tail. It swims so fast!,007_MrGeo_happy.mp3,4.38,dac7521b8c9e8f5178f4
+8,Mr. Geo,curious,It has fins and a tail. Who is it?,008_MrGeo_curious.mp3,2.62,54985913d1ed0b04c106
+9,Mr. Geo,happy,"The next one has two claws, and walks sideways.",009_MrGeo_happy.mp3,3.27,8c4c5822a82edd549b51
+10,Mr. Geo,curious,It has snappy claws. Who is it?,010_MrGeo_curious.mp3,2.62,b66be037fe8296770041
+11,Mr. Geo,happy,Crabs go sideways because their legs bend that way.,011_MrGeo_happy.mp3,2.88,3bb270c419f67ff86f69
+12,Mr. Geo,happy,This one has so many arms. Eight arms!,012_MrGeo_happy.mp3,3.28,a669ea538da341c2c582
+13,Mr. Geo,curious,It has eight arms. Who is it?,013_MrGeo_curious.mp3,2.4,4e9fa127761c0b2c2694
+14,Mr. Geo,happy,An octopus is very smart. It can even open a jar!,014_MrGeo_happy.mp3,3.87,a62fba072d8eea224977
+15,Mr. Geo,happy,The next one has a hard shell on its back.,015_MrGeo_happy.mp3,2.45,0f8ab324b7eb81bc4bba
+16,Mr. Geo,kind,"Look again. It has a shell, and it can swim.",016_MrGeo_kind.mp3,3.63,1a1830950e5ed9e2808c
+17,Mr. Geo,curious,It has a shell on its back. Who is it?,017_MrGeo_curious.mp3,2.58,db2d2255d981750ead8c
+18,Mr. Geo,happy,"This one is soft, like an umbrella in the water.",018_MrGeo_happy.mp3,2.96,df8d009cb249d4e5ea74
+19,Mr. Geo,curious,It looks like an umbrella. Who is it?,019_MrGeo_curious.mp3,2.26,149a0b45c97e51c00ae5
+20,Mr. Geo,kind,"Jellyfish are pretty, but don't touch. They can sting!",020_MrGeo_kind.mp3,3.74,7da0dcb06d80eb38beae
+21,Mr. Geo,happy,The biggest in the sea! And it can spray water!,021_MrGeo_happy.mp3,3.53,6cc25b5c0aed726f9041
+22,Mr. Geo,curious,"It's big, and it sprays water. Who is it?",022_MrGeo_curious.mp3,3.28,cd93b69f1d50d1abedd5
+23,Mr. Geo,happy,Say it after me!,023_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+24,Mr. Geo,happy,Fish!,024_MrGeo_happy.mp3,0.74,d935ba6ddbc279dbaa54
+25,Mr. Geo,happy,Crab!,025_MrGeo_happy.mp3,0.79,d930ae3c6451f350ffe8
+26,Mr. Geo,happy,Octopus!,026_MrGeo_happy.mp3,1.12,e2eba791dcb9cd0b1246
+27,Mr. Geo,happy,Turtle!,027_MrGeo_happy.mp3,0.84,87a3647236a5cc736313
+28,Mr. Geo,happy,Jellyfish!,028_MrGeo_happy.mp3,1.06,7e8206aa993cf6cee054
+29,Mr. Geo,happy,Whale!,029_MrGeo_happy.mp3,0.9,89a754db3dba777dc1d0
+30,Mr. Geo,happy,Your turn! Who has something special?,030_MrGeo_happy.mp3,2.34,8f5755a3c44bec4d86ca
+31,Mr. Geo,curious,Who has snappy claws?,031_MrGeo_curious.mp3,1.79,837d025af8b71bb36deb
+32,Mr. Geo,curious,Who has eight arms?,032_MrGeo_curious.mp3,1.52,b7f768f1f635e6e797f7
+33,Mr. Geo,curious,Who has a shell?,033_MrGeo_curious.mp3,1.2,a51f6068b1bfbf0bd0ce
+34,Mr. Geo,curious,Who is the biggest?,034_MrGeo_curious.mp3,1.25,bc29b690c0f4431ea038
+35,Mr. Geo,proud,Great job! You know all our sea friends!,035_MrGeo_proud.mp3,3.0,b37834318fc687dceb1b
+36,Mr. Geo,happy,Remember! Every sea animal has something special.,036_MrGeo_happy.mp3,3.51,c3a87f51694c6fb96ebb
+37,Mr. Geo,proud,I have the longest neck in the class!,037_MrGeo_proud.mp3,2.49,d84a8504dc3262b9320f
+38,Mimi,surprised,That clam is bigger than Mimi!,038_Mimi_surprised.mp3,2.16,589360a61f7e315df821
+39,Mimi,excited,A fish!,039_Mimi_excited.mp3,0.94,e2bd2a9195d3dc0ab0b4
+40,Mimi,laugh,"Swim like a fish! Blub, blub!",040_Mimi_laugh.mp3,3.05,dd7bc5e1b2cdb794b046
+41,Mimi,happy,"Snap, snap, snap!",041_Mimi_happy.mp3,1.4,09279600bdda5dcece38
+42,Mimi,laugh,"Mimi walks like a crab! Left, right!",042_Mimi_laugh.mp3,3.79,d75f5bc31594035ddf5c
+43,Mimi,excited,The crab!,043_Mimi_excited.mp3,0.99,99cd0ecd2b3c3de6f93b
+44,Mimi,excited,The turtle!,044_Mimi_excited.mp3,0.98,24b212fb275366b98d8a
+45,Ollie,excited,"Open wide, please! Say ahh!",045_Ollie_excited.mp3,2.56,3c296644b5bab39b1029
+46,Ollie,happy,Orange and white stripes! So pretty!,046_Ollie_happy.mp3,3.25,901d6df5c857535d58c1
+47,Ollie,excited,A crab!,047_Ollie_excited.mp3,1.08,fdacb9b45320fec79cb5
+48,Ollie,surprised,It's walking sideways!,048_Ollie_surprised.mp3,1.86,e8b27f09e60c49a6bb30
+49,Bao Bao,curious,What's in its mouth?,049_BaoBao_curious.mp3,1.46,aad9206098a3b8cc8cab
+50,Bao Bao,happy,It can hug eight friends at once!,050_BaoBao_happy.mp3,2.43,7df5cd5cb37bcbc13e2d
+51,Bao Bao,laugh,Lunch boxes can't swim!,051_BaoBao_laugh.mp3,2.92,d5f1e261b1b0e206d016
+52,Bao Bao,happy,"Its shell keeps it safe, like a little house.",052_BaoBao_happy.mp3,3.01,3774d4f2a0e47529be53
+53,Bao Bao,excited,The octopus!,053_BaoBao_excited.mp3,1.46,ab4c9418e48a0d48c84a
+54,Bao Bao,excited,The whale!,054_BaoBao_excited.mp3,1.12,b4fed91e386bdfa3f509
+55,Toby1x,excited,An octopus!,055_Toby1x_excited.mp3,1.18,a938b7ca5a4a713b7991
+56,Toby1x,excited,"Toby wants a hug, too!",056_Toby1x_excited.mp3,1.59,a9ce91ca1eeb6fa472c0
+57,Toby1x,excited,Toby knows! It's a walking lunch box!,057_Toby1x_excited.mp3,2.73,056f7a327cfe62a86b40
+58,Toby1x,excited,A sea turtle!,058_Toby1x_excited.mp3,1.19,a8d58de5303db0422535
+59,Toby1x,happy,What's special about Mr. Geo?,059_Toby1x_happy.mp3,1.85,80f6edd0903fed175c34
+60,Toby1x,laugh,Mr. Geo is a coral tree now!,060_Toby1x_laugh.mp3,2.95,9d74cbee2f210a7b5ddb
+61,Kiki,surprised,Look at all the bubbles!,061_Kiki_surprised.mp3,1.62,7d27471c3200b9226fba
+62,Kiki,happy,"Up and down, like it's dancing!",062_Kiki_happy.mp3,2.34,84c198f72a63d570c813
+63,Kiki,curious,"Will the last one be small, or big?",063_Kiki_curious.mp3,2.63,9429941f553831f387f4
+64,Kiki,excited,A whale!,064_Kiki_excited.mp3,1.13,cd90934b30c14f64de7b
+65,Kiki,surprised,The starfish thinks it's a pole!,065_Kiki_surprised.mp3,2.16,25b98595683241ea22e5
+66,Fufu,excited,A jellyfish!,066_Fufu_excited.mp3,1.29,93f2d7664bb5eec847ba
+67,Fufu,happy,"Look with your eyes, not with your hands!",067_Fufu_happy.mp3,2.42,dc562d4fa840fdb61206
+68,Fufu,laugh,Splash! We're all wet!,068_Fufu_laugh.mp3,2.7,bde13e09d97e2b6d22e0

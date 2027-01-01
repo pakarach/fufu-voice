@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กองฟางจั๊กจี้,001_MrGeo_happy.mp3,1.56,323d5159d60869cd731c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน สัตว์ในฟาร์ม กับเสียงร้องของเขาครับ,002_MrGeo_happy.mp3,3.96,12cf8e3f03bd971f491d
+3,Mr. Geo,ดีใจ,ตอน กองฟางจั๊กจี้,003_MrGeo_happy.mp3,2.29,40f2b681b5795aa65368
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,นี่คือกองฟางจั๊กจี้ครับ มีสัตว์ซ่อนอยู่ข้างใน,005_MrGeo_happy.mp3,3.58,16593d058bdeb17a8c3d
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ฟังเสียง ดูหาง แล้วทายชื่อ,006_MrGeo_proud.mp3,4.76,1fe9befa14b198635b96
+7,Mr. Geo,สงสัย,ร้อง มอ มอ ตัวอะไรครับ,007_MrGeo_curious.mp3,2.24,3fa7573faf39b7a794ce
+8,Mr. Geo,ดีใจ,ใช่แล้ว วัวให้นมสดด้วยนะ,008_MrGeo_happy.mp3,2.59,67ec8faf9d0553dcb6a4
+9,Mr. Geo,สงสัย,ร้อง ก้าบ ก้าบ ตัวอะไรครับ,009_MrGeo_curious.mp3,2.05,89258fc0bc702c7841fd
+10,Mr. Geo,ดีใจ,เป็ดมีเท้าแบน ว่ายน้ำเก่งมาก,010_MrGeo_happy.mp3,2.66,38d172ece8e4ab42d13f
+11,Mr. Geo,สงสัย,มันร้อง แบะ แบะ ตัวอะไรครับ,011_MrGeo_curious.mp3,2.08,2a026a66d8a68da478e7
+12,Mr. Geo,ดีใจ,ขนแกะเอาไปทำเสื้อกันหนาวได้ครับ,012_MrGeo_happy.mp3,2.01,2476cf0ba9b9f09c8f6b
+13,Mr. Geo,ใจดี,ฟังเสียงก่อนนะครับ แล้วค่อยทาย,013_MrGeo_kind.mp3,2.2,fe6238a40b43f23684c6
+14,Mr. Geo,สงสัย,มันร้อง อู๊ด อู๊ด ตัวอะไรครับ,014_MrGeo_curious.mp3,2.14,7d5128b570e3171aec9e
+15,Mr. Geo,สงสัย,มันร้อง กะต๊าก กะต๊าก ตัวอะไรครับ,015_MrGeo_curious.mp3,2.13,493112225fb1ec0d3274
+16,Mr. Geo,สงสัย,ไข่ของแม่ไก่ ข้างในมีลูกเจี๊ยบด้วยนะ,016_MrGeo_curious.mp3,2.66,32740cfb3eadeba6d4c1
+17,Mr. Geo,ดีใจ,ตัวสุดท้ายวิ่งเร็วที่สุดในฟาร์ม,017_MrGeo_happy.mp3,2.15,825777e8ae0102b9d0ae
+18,Mr. Geo,สงสัย,มันร้อง ฮี้ ฮี้ ตัวอะไรครับ,018_MrGeo_curious.mp3,2.23,d21085e127cc4779117e
+19,Mr. Geo,ดีใจ,พูดตามครูนะครับ,019_MrGeo_happy.mp3,1.16,42265b71204225aace06
+20,Mr. Geo,ดีใจ,วัว!,020_MrGeo_happy.mp3,0.76,1ded850852735db8aed0
+21,Mr. Geo,ดีใจ,เป็ด!,021_MrGeo_happy.mp3,0.38,a0333c6c0a64e27a77c6
+22,Mr. Geo,ดีใจ,แกะ!,022_MrGeo_happy.mp3,0.41,e23e5c06de94458ee8ed
+23,Mr. Geo,ดีใจ,หมู!,023_MrGeo_happy.mp3,0.82,cbd3dd341d4019ddde68
+24,Mr. Geo,ดีใจ,แม่ไก่!,024_MrGeo_happy.mp3,0.91,b57f0c8bda563307d61b
+25,Mr. Geo,ดีใจ,ม้า!,025_MrGeo_happy.mp3,0.84,be224798ed4a29b3d03d
+26,Mr. Geo,ดีใจ,คราวนี้ตาคนดูบ้าง ฟังดีๆ นะครับ,026_MrGeo_happy.mp3,2.65,8d3a63f510f484eacacb
+27,Mr. Geo,สงสัย,ใครร้อง มอ มอ ครับ,027_MrGeo_curious.mp3,2.11,cca46ecf24b188bf5ae0
+28,Mr. Geo,สงสัย,ใครร้อง ก้าบ ก้าบ ครับ,028_MrGeo_curious.mp3,1.57,2b0e9f94461879dd7271
+29,Mr. Geo,สงสัย,ใครร้อง แบะ แบะ ครับ,029_MrGeo_curious.mp3,1.8,ab942ae9e759a70af457
+30,Mr. Geo,สงสัย,ใครร้อง กะต๊าก กะต๊าก ครับ,030_MrGeo_curious.mp3,1.88,b372048e6866ed321c6a
+31,Mr. Geo,สงสัย,ใครร้อง ฮี้ ฮี้ ครับ,031_MrGeo_curious.mp3,1.62,fbce1991cb5922c84b6d
+32,Mr. Geo,ภูมิใจ,ฟังเก่งมากครับ ปรบมือ!,032_MrGeo_proud.mp3,2.15,036ee063cda44639da77
+33,Mr. Geo,ดีใจ,จำไว้นะครับ สัตว์แต่ละตัว มีเสียงของตัวเอง,033_MrGeo_happy.mp3,3.46,e42028109f27069931b9
+34,Mr. Geo,สงสัย,ยีราฟเหรอ ร้องว่า อืม,034_MrGeo_curious.mp3,2.91,47f260d5096325e19a9c
+35,Fufu,ตกใจ,กองฟางอะไร ทำไมยิ้มได้,035_Fufu_surprised.mp3,2.05,0791f540bbd49e6eef83
+36,Fufu,ดีใจ,มันร้องว่า มอ มอ,036_Fufu_happy.mp3,2.17,eec9d2b9d5fdd25dcde3
+37,Fufu,ตื่นเต้น,วัว!,037_Fufu_excited.mp3,0.92,373ef292682c3b73377d
+38,Fufu,สงสัย,ตัวต่อไปหางสั้นๆ ดุ๊กดิ๊ก,038_Fufu_curious.mp3,2.01,b3ee59dd269cfeb536bc
+39,Fufu,หัวเราะ,จั๊กจี้ จั๊กจี้ กองฟางหัวเราะแล้ว,039_Fufu_laugh.mp3,3.43,76338eec95cf469600cd
+40,Fufu,หัวเราะ,ก้าบ ก้าบ เดินแบบเป็ด,040_Fufu_laugh.mp3,2.3,99eb8741f6723b13c3ad
+41,Fufu,ตื่นเต้น,วัว!,041_Fufu_excited.mp3,0.92,373ef292682c3b73377d
+42,Fufu,ตื่นเต้น,แกะ!,042_Fufu_excited.mp3,0.43,b07fe8d3e48e613ea14e
+43,Fufu,ตื่นเต้น,ม้า!,043_Fufu_excited.mp3,0.77,5481a830b5b561949112
+44,Fufu,ดีใจ,ฟังเสียงก็รู้ ว่าใครมา,044_Fufu_happy.mp3,2.04,6eb6d14e9545df698601
+45,Fufu,หัวเราะ,กองฟางหัวเราะใหญ่เลย,045_Fufu_laugh.mp3,2.53,b1f86c74bd45befff70d
+46,Mimi,สงสัย,มีหางโผล่มาแล้ว มีพู่ด้วยค่ะ,046_Mimi_curious.mp3,2.48,0ea6f797722385f408f9
+47,Mimi,ตื่นเต้น,มอ มอ สวัสดีค่ะพี่วัว,047_Mimi_excited.mp3,2.26,bbe40b188d8d8add5774
+48,Mimi,ดีใจ,มันร้องว่า ก้าบ ก้าบ,048_Mimi_happy.mp3,1.85,ffa06109db2118082356
+49,Mimi,ตื่นเต้น,เป็ดค่ะ!,049_Mimi_excited.mp3,0.71,e8ee647761d96dea23aa
+50,Mimi,สงสัย,แล้วครูจีโอ้ร้องยังไงคะ,050_Mimi_curious.mp3,1.78,d081be8d08be1735fc0c
+51,Toby1x,ตื่นเต้น,โทบี้ขอทายบ้าง,051_Toby1x_excited.mp3,1.16,054f9c1b5bda5253d645
+52,Toby1x,หัวเราะ,นุ่มจัง อยากกอดเลย,052_Toby1x_laugh.mp3,2.5,a028af99fc06034c8fa3
+53,Toby1x,สงสัย,อันนี้หางม้วนๆ,053_Toby1x_curious.mp3,1.25,beeea33ffe7402ed7e2c
+54,Toby1x,ตื่นเต้น,โทบี้รู้แล้ว แมว!,054_Toby1x_excited.mp3,1.57,7841363e6727a8c5865b
+55,Toby1x,ตื่นเต้น,หมู! จมูกกลมด้วย,055_Toby1x_excited.mp3,1.86,9f72566d59f890dcf362
+56,Kiki,ตกใจ,หางฟูๆ เหมือนปุยนุ่น,056_Kiki_surprised.mp3,1.94,b1f84998073b2a90335a
+57,Kiki,ตื่นเต้น,แกะ!,057_Kiki_excited.mp3,0.48,e1825b3f3e49796dbb2d
+58,Kiki,หัวเราะ,แมวร้อง อู๊ด อู๊ด เหรอ,058_Kiki_laugh.mp3,2.64,f6047a5c690a77b32aa6
+59,Kiki,ดีใจ,อู๊ด อู๊ด แกะกับหมูเป็นเพื่อนกัน,059_Kiki_happy.mp3,2.78,08d75ddb100d8181d1d2
+60,Kiki,ตื่นเต้น,เป็ด!,060_Kiki_excited.mp3,0.39,ca7cf297241dfda992ec
+61,Kiki,ตื่นเต้น,แม่ไก่!,061_Kiki_excited.mp3,0.97,bf5e2375b213895cc77f
+62,Ollie,ดีใจ,ออลลี่ช่วยฟังด้วย หูใหญ่พอดีเลย,062_Ollie_happy.mp3,2.85,b265376cd934199aded2
+63,Ollie,ดีใจ,ยังมีสัตว์อีกไหมนะ,063_Ollie_happy.mp3,1.42,d9d3d7c5f66b8af706db
+64,Ollie,ตื่นเต้น,แม่ไก่!,064_Ollie_excited.mp3,0.89,04366333255e13de66ea
+65,Ollie,สงสัย,เอ๊ะ ใครตามแม่ไก่มา,065_Ollie_curious.mp3,2.01,e694054165ab97418b9e
+66,Ollie,ตื่นเต้น,วิ่ง กุบกับ กุบกับ,066_Ollie_excited.mp3,1.56,0b98847bf13e8337b7cd
+67,Bao Bao,ตกใจ,กองฟางสั่นใหญ่เลย,067_BaoBao_surprised.mp3,1.75,f3d6651c52f4fe3f5a18
+68,Bao Bao,ดีใจ,แม่ไก่ออกไข่ได้ทุกวันเลย,068_BaoBao_happy.mp3,2.36,4fcbcc38a97674aabf64
+69,Bao Bao,หัวเราะ,ลูกเจี๊ยบ ร้อง เจี๊ยบ เจี๊ยบ,069_BaoBao_laugh.mp3,3.15,f963106db096bb9681a6
+70,Bao Bao,สงสัย,ขายาวๆ แผงคอสวยๆ,070_BaoBao_curious.mp3,2.94,1d3d63d5bfb9e823cad1
+71,Bao Bao,ตื่นเต้น,ม้า!,071_BaoBao_excited.mp3,0.91,ea68bba2056fa1fb5e4f

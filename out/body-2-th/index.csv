@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กล้องส่องปริศนา,001_MrGeo_happy.mp3,1.54,bec12528ca89754929a3
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน การใช้ตามองให้ละเอียดครับ,002_MrGeo_happy.mp3,3.34,3ddc8bdebb0f0937e50d
+3,Mr. Geo,ดีใจ,ตอน กล้องส่องปริศนา,003_MrGeo_happy.mp3,1.84,4c53e0e677ecfa20d1e3
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,กล้องนี้ส่องใกล้มากครับ จนเห็นแค่นิดเดียว,005_MrGeo_happy.mp3,3.2,62d42f4eff7b147635b5
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ดูสี ดูลาย แล้วค่อยทาย,006_MrGeo_proud.mp3,4.3,1c828408613f4af1e34e
+7,Mr. Geo,สงสัย,ลายขาวดำ เป็นเส้นๆ คืออะไรครับ,007_MrGeo_curious.mp3,2.43,3e87db89c7435b5f7e74
+8,Mr. Geo,ดีใจ,ใช้ตามอง เห็นลายได้ชัดเลยครับ,008_MrGeo_happy.mp3,2.31,a888d56f8b6b91dfdc19
+9,Mr. Geo,สงสัย,สีแดง มีจุดเล็กๆ คืออะไรครับ,009_MrGeo_curious.mp3,2.24,a3830ea1771ea503a659
+10,Mr. Geo,ใจดี,มองช้าๆ ครับ มันมีขน แล้วก็มีจุดทั้งตัว,010_MrGeo_kind.mp3,3.84,296f73aaa5b9da93a02a
+11,Mr. Geo,สงสัย,มีขน มีจุดทั้งตัว คืออะไรครับ,011_MrGeo_curious.mp3,2.38,daeac9d0c406edfea5e1
+12,Mr. Geo,ดีใจ,อันต่อไป มีหลายสีเลยครับ,012_MrGeo_happy.mp3,1.91,844f4a9e27e08170c4d8
+13,Mr. Geo,สงสัย,หลายสี แล้วก็มีปีก คืออะไรครับ,013_MrGeo_curious.mp3,2.49,2d25e7d8045221c61ba5
+14,Mr. Geo,ดีใจ,ตาต้องใช้แสงครับ ถ้ามืดสนิท ตาก็มองไม่เห็น,014_MrGeo_happy.mp3,3.5,e653a0b119400a3d40ef
+15,Mr. Geo,ดีใจ,ใส่แว่นกันแดดครับ แล้วห้ามมองพระอาทิตย์ตรงๆ,015_MrGeo_happy.mp3,3.0,5d994dad6b417c9ab1be
+16,Mr. Geo,สงสัย,สีม่วง มีปุ่มกลมๆ คืออะไรครับ,016_MrGeo_curious.mp3,2.35,ce4513372b3943e8a70b
+17,Mr. Geo,ดีใจ,พักสายตากันครับ หลับตา หนึ่ง สอง สาม,017_MrGeo_happy.mp3,4.83,4ac03ba6dfd495a8b4a2
+18,Mr. Geo,ดีใจ,พูดตามครูนะครับ,018_MrGeo_happy.mp3,1.16,42265b71204225aace06
+19,Mr. Geo,ดีใจ,ตา!,019_MrGeo_happy.mp3,0.68,8f8afcd731157cc8bd59
+20,Mr. Geo,ดีใจ,ม้าลาย!,020_MrGeo_happy.mp3,1.0,e4066276af9a1ebb52af
+21,Mr. Geo,ดีใจ,สตรอว์เบอร์รี!,021_MrGeo_happy.mp3,1.13,dc3e5b0214cfd28205b3
+22,Mr. Geo,ดีใจ,เสือดาว!,022_MrGeo_happy.mp3,1.08,2201a81d0d4745cdd25d
+23,Mr. Geo,ดีใจ,ผีเสื้อ!,023_MrGeo_happy.mp3,0.94,6a75b263c6a2bcd894df
+24,Mr. Geo,ดีใจ,หมึกยักษ์!,024_MrGeo_happy.mp3,0.93,ea2d91b52be2d818f8ef
+25,Mr. Geo,ดีใจ,ตาคนดูแล้ว มองดีๆ นะครับ,025_MrGeo_happy.mp3,2.15,68c8c19d8255a03d9693
+26,Mr. Geo,สงสัย,นี่ลายของใครครับ,026_MrGeo_curious.mp3,1.16,4b96d2f0415c75b73f8b
+27,Mr. Geo,สงสัย,แล้วนี่ลายของใครครับ,027_MrGeo_curious.mp3,1.28,1541fbdad934eedb5974
+28,Mr. Geo,สงสัย,นี่ผลไม้อะไรครับ,028_MrGeo_curious.mp3,1.2,f4dfc40625899dba2411
+29,Mr. Geo,สงสัย,ใช้อะไรมองครับ,029_MrGeo_curious.mp3,1.1,e957a665c2f2210adeaf
+30,Mr. Geo,ภูมิใจ,ตาดีกันทุกคนเลย เก่งมาก,030_MrGeo_proud.mp3,2.22,daf5ca17d2312246d3e5
+31,Mr. Geo,ดีใจ,จำไว้นะครับ ใช้ตามอง ดูสี ดูลาย ดูใกล้ๆ,031_MrGeo_happy.mp3,4.71,72e49fe2ba30d2e28638
+32,Mr. Geo,สงสัย,ครูหาดาวดวงใหญ่ๆ มันหายไปไหนนะ,032_MrGeo_curious.mp3,2.58,687029d8f5e171937e0c
+33,Mr. Geo,หัวเราะ,มิน่า ดาวดวงนี้มีหนวดด้วย,033_MrGeo_laugh.mp3,3.5,076c26053fd3aabe8800
+34,Bao Bao,ตกใจ,กล้องใหญ่จัง ส่องอะไรได้บ้างนะ,034_BaoBao_surprised.mp3,2.8,e651157ecd025f5ac9e9
+35,Bao Bao,ตื่นเต้น,ม้าลาย!,035_BaoBao_excited.mp3,1.07,c0dedd32a22cbcf430c1
+36,Bao Bao,ดีใจ,ลายเป็นเส้นทั้งตัวเลย,036_BaoBao_happy.mp3,1.94,5e023990f997d9182111
+37,Bao Bao,สงสัย,อันนี้สีแดง มีจุดเล็กๆ,037_BaoBao_curious.mp3,2.27,542428829f62017e7d20
+38,Bao Bao,ดีใจ,ต้องมองใกล้ๆ ถึงจะเห็น,038_BaoBao_happy.mp3,2.01,371efb3d17ef14455c9d
+39,Bao Bao,หัวเราะ,ครูส่องกลับด้านครับ เห็นแต่จมูกตัวเอง,039_BaoBao_laugh.mp3,4.04,64c2b0aa424b4eaccf25
+40,Mimi,สงสัย,เห็นลายดำ สลับขาว,040_Mimi_curious.mp3,1.78,0607696b2d2214204ff9
+41,Mimi,ตื่นเต้น,สตรอว์เบอร์รีค่ะ!,041_Mimi_excited.mp3,1.13,dbb92d0ca1ac8102704f
+42,Mimi,ดีใจ,จุดเล็กๆ คือเมล็ดนะ,042_Mimi_happy.mp3,1.59,8b4505743aa94378f16e
+43,Mimi,ตื่นเต้น,ม้าลายค่ะ!,043_Mimi_excited.mp3,0.99,4b00a18460b7798e453b
+44,Mimi,ตื่นเต้น,สตรอว์เบอร์รีค่ะ!,044_Mimi_excited.mp3,1.13,dbb92d0ca1ac8102704f
+45,Kiki,สงสัย,อันต่อไป สีเหลือง มีจุดสีน้ำตาล,045_Kiki_curious.mp3,3.13,3d5da7d3eac82e0212e3
+46,Kiki,หัวเราะ,กล้วยไม่มีขนนะโทบี้,046_Kiki_laugh.mp3,2.58,e81788673aeebb328f0c
+47,Kiki,ดีใจ,ม้าลายเป็นเส้น เสือดาวเป็นจุด,047_Kiki_happy.mp3,2.55,b9c9ff6816ecd531f053
+48,Kiki,ตื่นเต้น,ผีเสื้อ!,048_Kiki_excited.mp3,0.93,38cef10a6cef78e737c6
+49,Kiki,ตื่นเต้น,เสือดาว!,049_Kiki_excited.mp3,1.04,107582f636cd227965a3
+50,Kiki,ตื่นเต้น,ใช้ตา!,050_Kiki_excited.mp3,0.96,ce86f916aeef8aee8141
+51,Toby1x,ตื่นเต้น,โทบี้รู้ กล้วยงอม!,051_Toby1x_excited.mp3,1.66,3ea660c5d4644d17bf29
+52,Toby1x,ตื่นเต้น,เสือดาว!,052_Toby1x_excited.mp3,0.96,5dc557f5b8b358e8f064
+53,Toby1x,ตกใจ,มีสีชมพู มีสีเหลือง มีสีฟ้า,053_Toby1x_surprised.mp3,2.71,00826e539a98222ae242
+54,Toby1x,ดีใจ,สวยมาก มองเพลินเลย,054_Toby1x_happy.mp3,1.97,61c7dd6690ae68a18234
+55,Fufu,กระซิบ,ในห้องนี้ค่อนข้างมืด มองไม่ค่อยเห็นเลย,055_Fufu_whisper.mp3,3.36,ad3852b15a997bfb3aca
+56,Fufu,สงสัย,แล้วถ้าแดดจ้ามากๆ ล่ะ,056_Fufu_curious.mp3,1.63,bcaf47e856903e78633c
+57,Fufu,ตื่นเต้น,หมึกยักษ์!,057_Fufu_excited.mp3,0.9,4f2510590a520349807b
+58,Fufu,ง่วง,มองนานๆ ตาเริ่มเมื่อยแล้ว,058_Fufu_sleepy.mp3,2.87,3aed8720ca16fb99040f
+59,Fufu,สงสัย,ครูจีโอ้หาอะไรอยู่,059_Fufu_curious.mp3,1.5,85d04f908fd4b609e4cc
+60,Ollie,ดีใจ,เปิดไฟแล้วสว่างเลย,060_Ollie_happy.mp3,1.72,b8b167302bc55ce618b9
+61,Ollie,สงสัย,อันสุดท้าย สีม่วง มีปุ่มกลมๆ,061_Ollie_curious.mp3,3.0,432dd75526850d8f5d29
+62,Ollie,ดีใจ,ปุ่มกลมๆ เอาไว้เกาะของ,062_Ollie_happy.mp3,1.99,7eff55988cab5c87cda7

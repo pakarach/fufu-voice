@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Slow Walk, Fast Run",001_MrGeo_happy.mp3,2.04,5682edee0b40dda4496f
+2,Mr. Geo,happy,"Today, we're going to move our body.",002_MrGeo_happy.mp3,2.22,b917db9b772eb345a7ba
+3,Mr. Geo,happy,"It's called Slow Walk, Fast Run.",003_MrGeo_happy.mp3,2.41,8f36f4f5d5f9a23fedac
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"We can walk, and we can run. Let's try!",005_MrGeo_happy.mp3,3.05,5fc44ff54598ee1857df
+6,Mr. Geo,kind,Stand up! Are you ready?,006_MrGeo_kind.mp3,1.75,6b878705febc06ef658c
+7,Mr. Geo,happy,"The turtle walks slowly. Step, step, step.",007_MrGeo_happy.mp3,4.37,80a2fc50cd5bbeb0af5e
+8,Mr. Geo,excited,"Walk slowly with us! Step, step, step!",008_MrGeo_excited.mp3,4.21,0ca4b28c7c6bd149185d
+9,Mr. Geo,excited,One more time! Walk slowly!,009_MrGeo_excited.mp3,2.56,04152cea0c947df07ee7
+10,Mr. Geo,happy,"Bye-bye, turtle!",010_MrGeo_happy.mp3,1.05,aeb2723a6ffdff893ae2
+11,Mr. Geo,happy,Well done! Let's do another one.,011_MrGeo_happy.mp3,2.29,42b6ba55acab627d602d
+12,Mr. Geo,happy,"The horse runs fast. Go, go, go.",012_MrGeo_happy.mp3,2.95,6703d38df57d76e96b67
+13,Mr. Geo,excited,"Run fast with us! Go, go, go!",013_MrGeo_excited.mp3,2.79,b19c2ba85cb01dff50d7
+14,Mr. Geo,excited,One more time! Run fast!,014_MrGeo_excited.mp3,2.2,4b8dcbe922bc48c700a6
+15,Mr. Geo,happy,"Bye-bye, horse!",015_MrGeo_happy.mp3,1.04,58632d3e2a3b938f255d
+16,Mr. Geo,happy,"Two moves together! Walk slowly, then run fast!",016_MrGeo_happy.mp3,4.07,c3d6e638bf07b06e126a
+17,Mr. Geo,excited,"Again! Run fast, then walk slowly!",017_MrGeo_excited.mp3,3.21,e7498d89d4c92108451f
+18,Mr. Geo,happy,"Let's play green light, red light!",018_MrGeo_happy.mp3,1.94,33c0c09f01dc5bcee8ca
+19,Mr. Geo,kind,Green means go. Red means stop!,019_MrGeo_kind.mp3,2.87,a7b87f8a42c7b5906d6d
+20,Mr. Geo,excited,Green light! Walk slowly!,020_MrGeo_excited.mp3,2.23,59560569ab832c30941d
+21,Mr. Geo,happy,Red light! Stop!,021_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+22,Mr. Geo,excited,Green light! Run fast!,022_MrGeo_excited.mp3,2.02,4937829ba388b93e972b
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,excited,Green light! Walk slowly!,024_MrGeo_excited.mp3,2.23,59560569ab832c30941d
+25,Mr. Geo,happy,Red light! Stop!,025_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+26,Mr. Geo,excited,Green light! Run fast!,026_MrGeo_excited.mp3,2.02,4937829ba388b93e972b
+27,Mr. Geo,happy,Red light! Stop!,027_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+28,Mr. Geo,kind,Last round! Listen carefully.,028_MrGeo_kind.mp3,2.23,212dbd0f78ea9d779d27
+29,Mr. Geo,excited,Green light! Walk slowly!,029_MrGeo_excited.mp3,2.23,59560569ab832c30941d
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,Green light! Run fast!,031_MrGeo_excited.mp3,2.02,4937829ba388b93e972b
+32,Mr. Geo,happy,Red light! Stop!,032_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+33,Mr. Geo,kind,Take a deep breath in. And out. Whoosh!,033_MrGeo_kind.mp3,4.38,35a088b80b21f0007197
+34,Mr. Geo,cheer,Well done! You are great at moving!,034_MrGeo_cheer.mp3,2.86,ca4203740867f344b81e
+35,Mr. Geo,curious,"If I race a turtle, who wins?",035_MrGeo_curious.mp3,2.22,c101b1503eaf340d9aba
+36,Mr. Geo,laugh,I win! Bye-bye!,036_MrGeo_laugh.mp3,2.76,af2195dc8bc685c08953
+37,Bao Bao,excited,"What a big, big field!",037_BaoBao_excited.mp3,2.58,f9b3d964b46bd2de234f
+38,Bao Bao,excited,Ready!,038_BaoBao_excited.mp3,0.79,3aabbf862d626223580d
+39,Bao Bao,curious,The basket is moving slowly. Who is it?,039_BaoBao_curious.mp3,3.37,b34654523b04ee9924d1
+40,Bao Bao,excited,A turtle!,040_BaoBao_excited.mp3,1.14,954117d89807dd4c48ff
+41,Bao Bao,happy,"Step, step, step!",041_BaoBao_happy.mp3,1.71,3e04fce7c6efc414eeac
+42,Bao Bao,laugh,Nice and slow. Bao Bao likes it!,042_BaoBao_laugh.mp3,4.17,35652e017a6dbe74ef4a
+43,Bao Bao,laugh,Your neck always gets there first!,043_BaoBao_laugh.mp3,3.29,b2e56c3142fb19f34153
+44,Ollie,excited,Ready!,044_Ollie_excited.mp3,0.71,91b35083e6f69e60c9df
+45,Ollie,excited,A turtle!,045_Ollie_excited.mp3,1.04,6af279c09de8cd9f0a5b
+46,Fufu,curious,Clip-clop! Who is that?,046_Fufu_curious.mp3,1.79,639ddb8e4f1abcd7c557
+47,Fufu,excited,A horse!,047_Fufu_excited.mp3,0.99,74b5fa45b51ffefe908a
+48,Fufu,happy,"Go, go, go!",048_Fufu_happy.mp3,1.23,728c9cddb1aa003f357f
+49,Fufu,laugh,Fufu runs fast like a horse!,049_Fufu_laugh.mp3,2.76,b752ecc59dbd93ac92c6
+50,Fufu,laugh,So fun! Again!,050_Fufu_laugh.mp3,2.31,119479b54aa89990887e
+51,Kiki,excited,A horse!,051_Kiki_excited.mp3,1.05,8047c6a0cdd75735f6e7
+52,Kiki,laugh,So fun! Again!,052_Kiki_laugh.mp3,2.51,2b88ee216b2d02643750
+53,Mimi,laugh,Oops! Mimi couldn't stop in time!,053_Mimi_laugh.mp3,3.14,2186afb083bd8b80f955
+54,Toby1x,happy,"Ahh, that feels good!",054_Toby1x_happy.mp3,1.62,9897120f722e79a13364

@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Nose and Mouth,001_MrGeo_happy.mp3,1.32,2db1771e6f29c2be0439
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,It's called Nose and Mouth.,003_MrGeo_happy.mp3,1.85,85d15bfcfd477292989e
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's use our nose and mouth. Teddy is here too!,005_MrGeo_happy.mp3,3.15,4639647a2dbe33fc0088
+6,Mr. Geo,happy,This is the nose.,006_MrGeo_happy.mp3,1.51,441a3e81b43312536dc1
+7,Mr. Geo,curious,Where is your nose? Touch!,007_MrGeo_curious.mp3,1.97,42542f4cfc502d2701e5
+8,Mr. Geo,happy,How many? Just one!,008_MrGeo_happy.mp3,1.88,380b4be00c6ee5e890c6
+9,Mr. Geo,kind,We use our nose to smell.,009_MrGeo_kind.mp3,1.82,65a526710c6329bc737e
+10,Mr. Geo,kind,"Smell the flower with me. Mmm, so nice!",010_MrGeo_kind.mp3,4.03,839596ae2c44aafb9bbc
+11,Mr. Geo,happy,"Now, let's learn one more.",011_MrGeo_happy.mp3,1.79,cc9b3075bb6df39f5af7
+12,Mr. Geo,happy,This is the mouth.,012_MrGeo_happy.mp3,1.35,fb226efac392562b60b6
+13,Mr. Geo,curious,Where is your mouth? Touch!,013_MrGeo_curious.mp3,1.98,a7ce154754ca2e7b68dc
+14,Mr. Geo,happy,How many? Just one!,014_MrGeo_happy.mp3,1.88,380b4be00c6ee5e890c6
+15,Mr. Geo,kind,We use our mouth to eat.,015_MrGeo_kind.mp3,1.68,8398b9990f1653f0c2ae
+16,Mr. Geo,kind,"Chew with me. Munch, munch, munch!",016_MrGeo_kind.mp3,2.98,ee1e72b534700f123260
+17,Mr. Geo,happy,Let's play a game!,017_MrGeo_happy.mp3,1.25,31c72175df140f9ca151
+18,Mr. Geo,curious,Where is Teddy's nose?,018_MrGeo_curious.mp3,1.58,8e455a58b64d596a3e3e
+19,Mr. Geo,curious,Where is Teddy's mouth?,019_MrGeo_curious.mp3,1.51,f7c51c06ce68ef4dbc31
+20,Mr. Geo,excited,"Touch your nose! Quick, quick!",020_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+21,Mr. Geo,excited,"Touch your mouth! Quick, quick!",021_MrGeo_excited.mp3,1.83,e873a9ca698cece968ec
+22,Mr. Geo,excited,"Touch your nose! Quick, quick!",022_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+23,Mr. Geo,curious,Where is Teddy's mouth?,023_MrGeo_curious.mp3,1.51,f7c51c06ce68ef4dbc31
+24,Mr. Geo,excited,"Touch your mouth! Quick, quick!",024_MrGeo_excited.mp3,1.83,e873a9ca698cece968ec
+25,Mr. Geo,curious,Do we use our nose to smell?,025_MrGeo_curious.mp3,1.83,cb9299bc18d80be9b6d5
+26,Mr. Geo,happy,Time to guess! Teddy has a question.,026_MrGeo_happy.mp3,2.36,7f061b56b9708ade82c3
+27,Mr. Geo,curious,What do we use to smell?,027_MrGeo_curious.mp3,1.63,cb581f1341e528da4d7d
+28,Mr. Geo,curious,What do we use to eat?,028_MrGeo_curious.mp3,1.4,c779ed6ffb8f04451289
+29,Mr. Geo,excited,"Touch your mouth! Quick, quick!",029_MrGeo_excited.mp3,1.83,e873a9ca698cece968ec
+30,Mr. Geo,excited,"Touch your nose! Quick, quick!",030_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+31,Mr. Geo,cheer,Well done! You know your nose and mouth!,031_MrGeo_cheer.mp3,3.12,6748df25481b7ce71a9d
+32,Mr. Geo,curious,Who ate the whole banana?,032_MrGeo_curious.mp3,1.61,8f529f03d1dc730084f0
+33,Mr. Geo,shy,It was so yummy! Bye-bye!,033_MrGeo_shy.mp3,2.86,6d6e28bfb08530d39961
+34,Ollie,excited,The market! What smells so good?,034_Ollie_excited.mp3,2.88,a0638c87f1abc7172d33
+35,Ollie,excited,"Hello, Teddy!",035_Ollie_excited.mp3,1.42,63221c4bd38998705228
+36,Ollie,happy,Nose!,036_Ollie_happy.mp3,0.97,dd62f75974589845b767
+37,Ollie,happy,Ollie's nose is right here!,037_Ollie_happy.mp3,1.93,8ba427a872d59c0922cf
+38,Ollie,excited,A flower!,038_Ollie_excited.mp3,1.2,bc5f5c665c22007149a8
+39,Ollie,laugh,Ollie's long nose can smell from here!,039_Ollie_laugh.mp3,3.59,5df4ec1a4718b5e8f851
+40,Kiki,excited,"Hello, Teddy!",040_Kiki_excited.mp3,1.33,e3368ed55b9eaf06ca68
+41,Kiki,happy,Nose!,041_Kiki_happy.mp3,0.94,9274128b1f55da362f11
+42,Kiki,laugh,Kiki's nose is here too!,042_Kiki_laugh.mp3,2.64,cad1ed582a016e7608a9
+43,Kiki,curious,Something smells nice in the basket.,043_Kiki_curious.mp3,2.15,696adc689c3c12d95166
+44,Kiki,excited,A flower!,044_Kiki_excited.mp3,1.16,2ce988ac587507859956
+45,Fufu,happy,Mouth!,045_Fufu_happy.mp3,0.6,65ddbc1f2764310136d4
+46,Fufu,happy,Fufu's mouth is right here!,046_Fufu_happy.mp3,1.82,49d2801b952bfeb3e261
+47,Fufu,excited,A banana!,047_Fufu_excited.mp3,1.14,2df2df3ce62f5748d95d
+48,Fufu,happy,Open wide! Yum!,048_Fufu_happy.mp3,1.92,3b07e41ab8308b9df4fc
+49,Toby1x,happy,Mouth!,049_Toby1x_happy.mp3,0.6,b287887e40fd3075017b
+50,Toby1x,laugh,Toby's mouth is here too!,050_Toby1x_laugh.mp3,2.23,489db396a382dee5d98d
+51,Toby1x,curious,Toby is hungry. Is there any food?,051_Toby1x_curious.mp3,2.01,d3b934eafbd671fb3899
+52,Toby1x,excited,A banana!,052_Toby1x_excited.mp3,1.06,5efbbc6cc1ee89e5cd59
+53,Mimi,excited,Nose! Right here!,053_Mimi_excited.mp3,1.63,c7fb2aca790c589ec048
+54,Mimi,excited,Mouth! Right here!,054_Mimi_excited.mp3,1.63,97dba2db14d7d49b73a8
+55,Mimi,excited,Mouth! Right here!,055_Mimi_excited.mp3,1.63,97dba2db14d7d49b73a8
+56,Mimi,excited,Yes!,056_Mimi_excited.mp3,0.82,f1bc5efadaffc573fcef
+57,Mimi,excited,Our nose!,057_Mimi_excited.mp3,1.05,9670bfce171a5957581e
+58,Mimi,excited,Our mouth!,058_Mimi_excited.mp3,1.03,b30639ac90b58aaf1a8a
+59,Mimi,laugh,So fast! Mimi did it!,059_Mimi_laugh.mp3,2.94,7642995638735f17ef87
+60,Bao Bao,excited,Nose! Right here!,060_BaoBao_excited.mp3,1.84,e628e2a6cd1d6d720132
+61,Bao Bao,excited,Mouth! Right here!,061_BaoBao_excited.mp3,1.75,45f086f97bb7bb42fa0f
+62,Bao Bao,excited,Mouth! Right here!,062_BaoBao_excited.mp3,1.75,45f086f97bb7bb42fa0f
+63,Bao Bao,excited,Yes!,063_BaoBao_excited.mp3,0.9,0e9f1eacf2ae64d67af5
+64,Bao Bao,excited,Our nose!,064_BaoBao_excited.mp3,1.32,4faf25776fe16e9e74cc
+65,Bao Bao,excited,Our mouth!,065_BaoBao_excited.mp3,1.2,618e944b4ff71215bdfc
+66,Bao Bao,laugh,There's banana on your moustache!,066_BaoBao_laugh.mp3,3.15,d1a0df01a349fc72f777

@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Hop Like a Frog,001_MrGeo_happy.mp3,1.4,b2801974e996678341ed
+2,Mr. Geo,happy,"Today, we're going to move our body.",002_MrGeo_happy.mp3,2.22,b917db9b772eb345a7ba
+3,Mr. Geo,happy,It's called Hop Like a Frog.,003_MrGeo_happy.mp3,1.82,8b2c56390e5086502f79
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's play by the pond. Who will join us?,005_MrGeo_happy.mp3,2.43,fa7017871ab43aabeef5
+6,Mr. Geo,kind,Stand up! Are you ready?,006_MrGeo_kind.mp3,1.75,6b878705febc06ef658c
+7,Mr. Geo,happy,"The frog jumps. Boing, boing, boing.",007_MrGeo_happy.mp3,3.38,23cc7c06fe2f0f98c0ab
+8,Mr. Geo,excited,"Jump with us! Boing, boing, boing!",008_MrGeo_excited.mp3,2.79,a0ad3813abc17a93fed2
+9,Mr. Geo,excited,One more time! Jump!,009_MrGeo_excited.mp3,1.82,6ab0e6b06f328d9569fe
+10,Mr. Geo,happy,"Bye-bye, frog!",010_MrGeo_happy.mp3,1.01,29a68c868f56008089c3
+11,Mr. Geo,happy,Well done! Let's do another one.,011_MrGeo_happy.mp3,2.29,42b6ba55acab627d602d
+12,Mr. Geo,happy,"The duck wiggles. Wiggle, wiggle, wiggle.",012_MrGeo_happy.mp3,2.64,2063dd3ff539bc0341fa
+13,Mr. Geo,excited,"Wiggle with us! Wiggle, wiggle, wiggle!",013_MrGeo_excited.mp3,2.85,fde56a0f1178132d72e3
+14,Mr. Geo,excited,One more time! Wiggle!,014_MrGeo_excited.mp3,1.97,9e227620e96b6a6fe19b
+15,Mr. Geo,happy,"Bye-bye, duck!",015_MrGeo_happy.mp3,0.98,16ea6acabbda9a632c74
+16,Mr. Geo,happy,"Two moves together! Jump, then wiggle!",016_MrGeo_happy.mp3,2.93,20ec9f3e9e59bd93d39e
+17,Mr. Geo,excited,"Again! Wiggle, then jump!",017_MrGeo_excited.mp3,2.34,594320853f7ccec8f85f
+18,Mr. Geo,happy,"Let's play green light, red light!",018_MrGeo_happy.mp3,1.94,33c0c09f01dc5bcee8ca
+19,Mr. Geo,kind,Green means go. Red means stop!,019_MrGeo_kind.mp3,2.87,a7b87f8a42c7b5906d6d
+20,Mr. Geo,excited,Green light! Jump!,020_MrGeo_excited.mp3,1.59,fa63b1c7e8251a836530
+21,Mr. Geo,happy,Red light! Stop!,021_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+22,Mr. Geo,excited,Green light! Wiggle!,022_MrGeo_excited.mp3,1.66,b1f4ae700c8eb26ad4f4
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,excited,Green light! Jump!,024_MrGeo_excited.mp3,1.59,fa63b1c7e8251a836530
+25,Mr. Geo,happy,Red light! Stop!,025_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+26,Mr. Geo,excited,Green light! Wiggle!,026_MrGeo_excited.mp3,1.66,b1f4ae700c8eb26ad4f4
+27,Mr. Geo,happy,Red light! Stop!,027_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+28,Mr. Geo,kind,Last round! Listen carefully.,028_MrGeo_kind.mp3,2.23,212dbd0f78ea9d779d27
+29,Mr. Geo,excited,Green light! Jump!,029_MrGeo_excited.mp3,1.59,fa63b1c7e8251a836530
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,Green light! Wiggle!,031_MrGeo_excited.mp3,1.66,b1f4ae700c8eb26ad4f4
+32,Mr. Geo,happy,Red light! Stop!,032_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+33,Mr. Geo,kind,Take a deep breath in. And out. Whoosh!,033_MrGeo_kind.mp3,4.38,35a088b80b21f0007197
+34,Mr. Geo,cheer,Well done! You are great at moving!,034_MrGeo_cheer.mp3,2.86,ca4203740867f344b81e
+35,Mr. Geo,proud,I can jump the highest!,035_MrGeo_proud.mp3,1.71,387c17b072ae8c566f16
+36,Mr. Geo,laugh,You got me! Bye-bye!,036_MrGeo_laugh.mp3,2.58,45445ed5eb19985262f4
+37,Fufu,excited,What a nice day! Fufu wants to play!,037_Fufu_excited.mp3,2.88,3c2c31344ed839de4063
+38,Fufu,excited,Ready!,038_Fufu_excited.mp3,0.74,739a1f0cf836d7b61a68
+39,Fufu,curious,The bush moved! Who is it?,039_Fufu_curious.mp3,2.09,09e71a5cf615335a70d5
+40,Fufu,excited,A frog!,040_Fufu_excited.mp3,1.0,c763b2fae34d30ccf714
+41,Fufu,happy,"Boing, boing, boing!",041_Fufu_happy.mp3,1.59,6c8bbf916a82a440c22e
+42,Ollie,excited,Ready!,042_Ollie_excited.mp3,0.71,91b35083e6f69e60c9df
+43,Ollie,excited,A frog!,043_Ollie_excited.mp3,1.1,148bb38bbca828518fa5
+44,Ollie,laugh,Ollie jumps and the ground shakes!,044_Ollie_laugh.mp3,3.27,52dd1aeaa48a84f2b808
+45,Kiki,curious,Who else is coming?,045_Kiki_curious.mp3,1.21,7d61ff2bfa86f15dabe4
+46,Kiki,excited,A duck!,046_Kiki_excited.mp3,0.92,3630bd92da70f9758859
+47,Kiki,happy,"Wiggle, wiggle, wiggle!",047_Kiki_happy.mp3,1.52,8dd11a774dadf7380840
+48,Kiki,laugh,So fun! Again!,048_Kiki_laugh.mp3,2.51,2b88ee216b2d02643750
+49,Toby1x,excited,A duck!,049_Toby1x_excited.mp3,0.8,6a6602ed44ddfcc6d43c
+50,Toby1x,laugh,Toby's tail is wiggling too!,050_Toby1x_laugh.mp3,2.56,330746ddebfb748a6e42
+51,Toby1x,laugh,So fun! Again!,051_Toby1x_laugh.mp3,2.15,5f7b4567ef5f394a09cf
+52,Bao Bao,laugh,Oops! Bao Bao didn't stop in time!,052_BaoBao_laugh.mp3,3.63,417e232036b9fe7ccf01
+53,Mimi,happy,"Ahh, that feels good!",053_Mimi_happy.mp3,1.7,0e1b3de199d3f5524864
+54,Mimi,laugh,You didn't jump. Your neck is just long!,054_Mimi_laugh.mp3,3.37,26e8acbde2d4d5731a8f

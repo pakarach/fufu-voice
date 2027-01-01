@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ล้างหน้าพี่หมี,001_MrGeo_happy.mp3,1.13,eb32360b7248c992a5f4
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ร่างกายของเพื่อนๆ ครับ,002_MrGeo_happy.mp3,2.99,af7f431139d8a43b1a88
+3,Mr. Geo,ดีใจ,ตอน ล้างหน้าพี่หมี,003_MrGeo_happy.mp3,1.8,9ce26302a9639201dd9a
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,มาช่วยพี่หมีอาบน้ำกันครับ เริ่มที่หู,005_MrGeo_happy.mp3,2.87,989f5bb899fcb3014eb6
+6,Mr. Geo,ดีใจ,นี่คือ หู ครับ,006_MrGeo_happy.mp3,1.28,e41d975f0e97009dcecd
+7,Mr. Geo,สงสัย,หูของเพื่อนๆ อยู่ไหน จับเลยครับ,007_MrGeo_curious.mp3,2.06,956fc2f6796f62678ca5
+8,Mr. Geo,ดีใจ,นับด้วยกันครับ หนึ่ง สอง,008_MrGeo_happy.mp3,2.95,c5f1867eeec7a73f8b52
+9,Mr. Geo,ใจดี,หูเอาไว้ฟังครับ,009_MrGeo_kind.mp3,1.19,1c03a171d9ed9c5bcb22
+10,Mr. Geo,ใจดี,ถูหูกันครับ ถู ถู ถู,010_MrGeo_kind.mp3,3.12,dc497235573f7cdea907
+11,Mr. Geo,ดีใจ,ต่อไป มีอีกอย่างหนึ่งครับ,011_MrGeo_happy.mp3,1.61,1a37fda2c3a4dcf82eb1
+12,Mr. Geo,ดีใจ,นี่คือ จมูก ครับ,012_MrGeo_happy.mp3,1.49,a890c14fcd3fb49b624b
+13,Mr. Geo,สงสัย,จมูกของเพื่อนๆ อยู่ไหน จับเลยครับ,013_MrGeo_curious.mp3,2.19,dbd12cece5d2ba65db7a
+14,Mr. Geo,ดีใจ,มีกี่อันเอ่ย มีหนึ่ง,014_MrGeo_happy.mp3,2.09,12a8d2f459bd547beaea
+15,Mr. Geo,ใจดี,จมูกเอาไว้ดมครับ,015_MrGeo_kind.mp3,1.32,34b7d5ae70455a5b338b
+16,Mr. Geo,ใจดี,เช็ดจมูกกันครับ แปะ แปะ,016_MrGeo_kind.mp3,2.48,0ab1b092ab81fb2f3394
+17,Mr. Geo,ดีใจ,มาเล่นเกมกันครับ,017_MrGeo_happy.mp3,1.05,d19028fddb610a29171e
+18,Mr. Geo,สงสัย,พี่หมี หูอยู่ไหนเอ่ย,018_MrGeo_curious.mp3,1.8,00115dd528d76eb17a05
+19,Mr. Geo,สงสัย,พี่หมี จมูกอยู่ไหนเอ่ย,019_MrGeo_curious.mp3,1.92,c6e75385607271b8f27a
+20,Mr. Geo,ตื่นเต้น,จับหู จับหู เร็วๆ,020_MrGeo_excited.mp3,1.71,b65e98afc1c84a946580
+21,Mr. Geo,ตื่นเต้น,จับจมูก จับจมูก เร็วๆ,021_MrGeo_excited.mp3,2.0,f3ce5f337b9a88c99f62
+22,Mr. Geo,ตื่นเต้น,จับหู จับหู เร็วๆ,022_MrGeo_excited.mp3,1.71,b65e98afc1c84a946580
+23,Mr. Geo,สงสัย,พี่หมี จมูกอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.92,c6e75385607271b8f27a
+24,Mr. Geo,ตื่นเต้น,จับจมูก จับจมูก เร็วๆ,024_MrGeo_excited.mp3,2.0,f3ce5f337b9a88c99f62
+25,Mr. Geo,สงสัย,หูเอาไว้ฟัง ใช่ไหมครับ,025_MrGeo_curious.mp3,1.59,d9c73bf031e3fcc2f8a6
+26,Mr. Geo,ดีใจ,ทายนะครับ พี่หมีจะถามแล้ว,026_MrGeo_happy.mp3,2.12,d83d42a9a99323f588e2
+27,Mr. Geo,สงสัย,เอาไว้ฟัง คืออะไรเอ่ย,027_MrGeo_curious.mp3,1.65,d59f23338180fdb034ea
+28,Mr. Geo,สงสัย,เอาไว้ดม คืออะไรเอ่ย,028_MrGeo_curious.mp3,1.71,882e6f84ac15d333d4f3
+29,Mr. Geo,ตื่นเต้น,จับจมูก จับจมูก เร็วๆ,029_MrGeo_excited.mp3,2.0,f3ce5f337b9a88c99f62
+30,Mr. Geo,ตื่นเต้น,จับหู จับหู เร็วๆ,030_MrGeo_excited.mp3,1.71,b65e98afc1c84a946580
+31,Mr. Geo,เชียร์,เก่งมาก! รู้จักหูกับจมูกแล้ว,031_MrGeo_cheer.mp3,2.6,d2d9f2c86c3cc53cffc1
+32,Mr. Geo,ดีใจ,พี่หมีสะอาดแล้ว หอมจังเลย,032_MrGeo_happy.mp3,2.43,4375148528696526f30b
+33,Mr. Geo,หัวเราะ,ครูอาบน้ำด้วยเลยครับ บ๊ายบาย,033_MrGeo_laugh.mp3,2.95,85f3650b6cbd1c3f7240
+34,Toby1x,ตื่นเต้น,พี่หมีเลอะมาอีกแล้ว,034_Toby1x_excited.mp3,1.35,32c8c1e5f7eb57a89385
+35,Toby1x,ตื่นเต้น,สวัสดี พี่หมี!,035_Toby1x_excited.mp3,1.15,e241fa00e0d095253c5c
+36,Toby1x,ดีใจ,หู!,036_Toby1x_happy.mp3,0.68,1386f87223a2a101a743
+37,Toby1x,ดีใจ,หูของโทบี้อยู่นี่ไง,037_Toby1x_happy.mp3,1.57,9e29c411d83a5267e825
+38,Toby1x,ตื่นเต้น,สบู่!,038_Toby1x_excited.mp3,0.84,050d48423a77a59a8030
+39,Toby1x,หัวเราะ,ถูหู ถูหู ฟองเต็มเลย,039_Toby1x_laugh.mp3,2.5,7157d4a383574b94ef9e
+40,Ollie,ตื่นเต้น,สวัสดี พี่หมี!,040_Ollie_excited.mp3,1.29,bebef065bfe55a4cce38
+41,Ollie,ดีใจ,หู!,041_Ollie_happy.mp3,0.85,e10b4285d67732adaac5
+42,Ollie,หัวเราะ,หูของออลลี่ก็อยู่นี่,042_Ollie_laugh.mp3,2.59,e12f828e7f61c08e8d9c
+43,Ollie,สงสัย,อ่างน้ำมีฟองปุดๆ,043_Ollie_curious.mp3,1.66,e4cb3defcd4ebf54449c
+44,Ollie,ตื่นเต้น,สบู่!,044_Ollie_excited.mp3,0.9,82f49d7409247f46fd18
+45,Bao Bao,ดีใจ,จมูก!,045_BaoBao_happy.mp3,1.01,14abdbf2bfc44e40e4ba
+46,Bao Bao,ดีใจ,จมูกของเปาเปาอยู่นี่ไง,046_BaoBao_happy.mp3,2.0,d0bb2e66e077dafdacfb
+47,Bao Bao,สงสัย,จมูกพี่หมีเปียก เช็ดด้วยอะไรดี,047_BaoBao_curious.mp3,2.65,11b2371040d17096a7ea
+48,Bao Bao,ตื่นเต้น,ผ้าเช็ดตัว!,048_BaoBao_excited.mp3,1.12,ea31bfd6e1ec9737429a
+49,Mimi,ดีใจ,จมูก!,049_Mimi_happy.mp3,0.86,9955560e00dea86918fd
+50,Mimi,หัวเราะ,จมูกของมีมี่ก็อยู่นี่,050_Mimi_laugh.mp3,2.44,7b1a55330fcad01b6c19
+51,Mimi,ตื่นเต้น,ผ้าเช็ดตัว!,051_Mimi_excited.mp3,1.06,25b93a3d38060af3d759
+52,Mimi,ดีใจ,นุ่มจัง เช็ดจมูกเบาๆ,052_Mimi_happy.mp3,2.27,71980a177c2cf760d7c8
+53,Fufu,ตื่นเต้น,หู อยู่นี่!,053_Fufu_excited.mp3,1.32,5dea2b7321c3cce6e3d6
+54,Fufu,ตื่นเต้น,จมูก อยู่นี่!,054_Fufu_excited.mp3,1.1,8b93312a8cd6261e52d6
+55,Fufu,ตื่นเต้น,จมูก อยู่นี่!,055_Fufu_excited.mp3,1.1,8b93312a8cd6261e52d6
+56,Fufu,ตื่นเต้น,ใช่!,056_Fufu_excited.mp3,0.67,fe861d88be6a82f37ab6
+57,Fufu,ตื่นเต้น,หู!,057_Fufu_excited.mp3,0.7,6e47b7faae3277a2b65e
+58,Fufu,ตื่นเต้น,จมูก!,058_Fufu_excited.mp3,0.83,c11542f73b2b2f8c3f97
+59,Fufu,หัวเราะ,เร็วจัง ฟูๆ ทำทันด้วย,059_Fufu_laugh.mp3,2.89,4e0c7c72d391b0dfd289
+60,Kiki,ตื่นเต้น,หู อยู่นี่!,060_Kiki_excited.mp3,1.44,3ff6a40b87abc6161834
+61,Kiki,ตื่นเต้น,จมูก อยู่นี่!,061_Kiki_excited.mp3,1.28,1af398e902329ca0eaac
+62,Kiki,ตื่นเต้น,จมูก อยู่นี่!,062_Kiki_excited.mp3,1.28,1af398e902329ca0eaac
+63,Kiki,ตื่นเต้น,ใช่!,063_Kiki_excited.mp3,0.71,3a35f310eb758a0ef1c8
+64,Kiki,ตื่นเต้น,หู!,064_Kiki_excited.mp3,0.72,8ca8c6b37de00c14ae0e
+65,Kiki,ตื่นเต้น,จมูก!,065_Kiki_excited.mp3,0.84,388df484d41bd9ba91af
+66,Kiki,หัวเราะ,มีฟองอยู่บนหัวครูด้วยค่ะ,066_Kiki_laugh.mp3,2.59,02192e3b84e6df218577

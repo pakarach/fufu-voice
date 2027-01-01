@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Orange Station,001_MrGeo_happy.mp3,1.26,a96066c387ec69923eaa
+2,Mr. Geo,happy,"Today, we're learning the color orange.",002_MrGeo_happy.mp3,2.42,43e72ea25bd2320a8e0e
+3,Mr. Geo,happy,It's called Orange Station.,003_MrGeo_happy.mp3,1.84,2fc848e1f8f4be426839
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This bag is full of orange things!,005_MrGeo_happy.mp3,2.48,74e7bdcdee91ad7fe53c
+6,Mr. Geo,happy,The orange is orange.,006_MrGeo_happy.mp3,1.56,27122820ccd51453bae0
+7,Mr. Geo,kind,Say it with me! Orange!,007_MrGeo_kind.mp3,2.21,dcd96beb06c61f1ed128
+8,Mr. Geo,happy,"Bye-bye, orange!",008_MrGeo_happy.mp3,1.12,9f02d8788fe615c97465
+9,Mr. Geo,happy,The carrot is orange.,009_MrGeo_happy.mp3,1.69,042462da5701fcd14a65
+10,Mr. Geo,kind,Say it with me! Orange!,010_MrGeo_kind.mp3,2.21,dcd96beb06c61f1ed128
+11,Mr. Geo,happy,"Bye-bye, carrot!",011_MrGeo_happy.mp3,0.96,c7b2985442b7b2d3e798
+12,Mr. Geo,happy,There are more orange things!,012_MrGeo_happy.mp3,1.9,35a7ce7746c67309b58f
+13,Mr. Geo,happy,The tiger is orange.,013_MrGeo_happy.mp3,1.7,74cd2c6193395f42623d
+14,Mr. Geo,kind,Say it with me! Orange!,014_MrGeo_kind.mp3,2.21,dcd96beb06c61f1ed128
+15,Mr. Geo,happy,"Bye-bye, tiger!",015_MrGeo_happy.mp3,1.11,bda710d0f8d0cf701988
+16,Mr. Geo,happy,The flower is orange.,016_MrGeo_happy.mp3,1.7,50c7e46ba759171f1c2a
+17,Mr. Geo,kind,Say it with me! Orange!,017_MrGeo_kind.mp3,2.21,dcd96beb06c61f1ed128
+18,Mr. Geo,happy,"Bye-bye, flower!",018_MrGeo_happy.mp3,1.11,d18b272e60fc03b56eca
+19,Mr. Geo,happy,Let's find orange!,019_MrGeo_happy.mp3,1.28,ed2cf541373a6fa29872
+20,Mr. Geo,curious,Which one is orange?,020_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+21,Mr. Geo,curious,Which one is orange?,021_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+22,Mr. Geo,curious,Which one is orange?,022_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+23,Mr. Geo,curious,Which one is orange?,023_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+24,Mr. Geo,curious,Which one is orange?,024_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+25,Mr. Geo,curious,Which one is orange?,025_MrGeo_curious.mp3,1.26,fea2598dfc10c9e099a3
+26,Mr. Geo,happy,Here are all our orange things. Say it with me!,026_MrGeo_happy.mp3,3.12,7a95eba8850edb05821a
+27,Mr. Geo,curious,Look around you. Can you see something orange?,027_MrGeo_curious.mp3,2.64,2b31a135efaf4ce3ff80
+28,Mr. Geo,cheer,Well done! Now you know orange!,028_MrGeo_cheer.mp3,2.8,b849fa3b59adc76a71e3
+29,Mr. Geo,curious,Whose bag is this?,029_MrGeo_curious.mp3,1.28,db105ff25bf768702fd8
+30,Mr. Geo,shy,Oh! It's my bag! Bye-bye!,030_MrGeo_shy.mp3,2.26,f7816f4142dc440f1f4e
+31,Bao Bao,excited,Who left this bag at the train station?,031_BaoBao_excited.mp3,2.51,5b4d5078d186eb93867b
+32,Bao Bao,curious,It's shaking! What is it?,032_BaoBao_curious.mp3,2.17,65fc6ae1c3a599b707b6
+33,Bao Bao,excited,An orange!,033_BaoBao_excited.mp3,1.28,26c1af4d73a63bb1fae6
+34,Bao Bao,excited,A carrot!,034_BaoBao_excited.mp3,1.21,6fc363319db7830c50ee
+35,Bao Bao,happy,Orange!,035_BaoBao_happy.mp3,0.99,3f13608a733481fb0472
+36,Bao Bao,laugh,"Crunch, crunch! Yummy carrot!",036_BaoBao_laugh.mp3,3.71,f93658498cf059e18747
+37,Mimi,excited,An orange!,037_Mimi_excited.mp3,1.11,f57f7d48443a05055eb1
+38,Mimi,happy,Orange!,038_Mimi_happy.mp3,0.86,45d903cb38456de8d455
+39,Mimi,laugh,The orange is rolling around!,039_Mimi_laugh.mp3,2.63,781a81da2f0183f29c04
+40,Mimi,curious,Here comes another! What is it?,040_Mimi_curious.mp3,1.8,cc28ac3a167d96db173b
+41,Mimi,excited,A carrot!,041_Mimi_excited.mp3,1.04,b7a38b0cd628b84a690b
+42,Fufu,curious,Something is coming out!,042_Fufu_curious.mp3,1.43,50716b74ce9a830e7658
+43,Fufu,excited,A tiger!,043_Fufu_excited.mp3,1.07,746476837b231253ff86
+44,Fufu,excited,A flower!,044_Fufu_excited.mp3,1.07,b1ef4d9f03a5308f2e51
+45,Fufu,happy,Orange!,045_Fufu_happy.mp3,0.92,3ed4ee0a8917b05839bc
+46,Fufu,happy,The flower smells so nice!,046_Fufu_happy.mp3,2.12,880345be93c3452d4ccc
+47,Ollie,excited,A tiger!,047_Ollie_excited.mp3,1.06,505e4497c2e05548f30e
+48,Ollie,happy,Orange!,048_Ollie_happy.mp3,0.92,ebe21986d0bd53e31577
+49,Ollie,laugh,What a smiley tiger!,049_Ollie_laugh.mp3,2.67,375fc7ce941626b54b27
+50,Ollie,curious,Is there one more?,050_Ollie_curious.mp3,1.2,96bbbe8b9ba07655e1e5
+51,Ollie,excited,A flower!,051_Ollie_excited.mp3,1.2,bc5f5c665c22007149a8
+52,Toby1x,excited,This one! Orange!,052_Toby1x_excited.mp3,1.48,ac565095a02c3ec7b0fe
+53,Toby1x,excited,This one! Orange!,053_Toby1x_excited.mp3,1.48,ac565095a02c3ec7b0fe
+54,Toby1x,excited,This one! Orange!,054_Toby1x_excited.mp3,1.48,ac565095a02c3ec7b0fe
+55,Toby1x,happy,Orange orange!,055_Toby1x_happy.mp3,1.23,7bcc13c954604b0a6c07
+56,Toby1x,happy,Orange carrot!,056_Toby1x_happy.mp3,1.25,2f9d6bb18901706f8541
+57,Toby1x,happy,Orange tiger!,057_Toby1x_happy.mp3,1.28,2ce45b91f83b2661d4c8
+58,Toby1x,happy,Orange flower!,058_Toby1x_happy.mp3,1.33,c08507f75675afdbcc20
+59,Toby1x,laugh,There's a picture of Mr. Geo inside!,059_Toby1x_laugh.mp3,2.72,f2ebfc2c39733d67d93c
+60,Kiki,excited,This one! Orange!,060_Kiki_excited.mp3,1.86,9d14e50e9c8fd6d29259
+61,Kiki,excited,This one! Orange!,061_Kiki_excited.mp3,1.86,9d14e50e9c8fd6d29259
+62,Kiki,excited,This one! Orange!,062_Kiki_excited.mp3,1.86,9d14e50e9c8fd6d29259
+63,Kiki,happy,Orange orange!,063_Kiki_happy.mp3,1.41,b1175cadfb979ea8edc9
+64,Kiki,happy,Orange carrot!,064_Kiki_happy.mp3,1.4,6df9f04e7fdaead23fc5
+65,Kiki,happy,Orange tiger!,065_Kiki_happy.mp3,1.43,822cd10752120969f842
+66,Kiki,happy,Orange flower!,066_Kiki_happy.mp3,1.28,ece509145a06f21616b7
+67,Kiki,excited,Kiki found one! Fufu is orange too!,067_Kiki_excited.mp3,3.07,c76826ba934af375297b

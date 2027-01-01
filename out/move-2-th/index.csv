@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ตบมือ โบกมือ,001_MrGeo_happy.mp3,1.66,65cf3c4517a75e8f0c45
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวน ขยับตัวกันครับ,002_MrGeo_happy.mp3,2.49,4140adcbe7c9e3c7137f
+3,Mr. Geo,ดีใจ,ตอน ตบมือ โบกมือ,003_MrGeo_happy.mp3,2.21,9d927958579242f3d91e
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้มีแขกมาโชว์ด้วยครับ,005_MrGeo_happy.mp3,1.63,e30ea293cb77017e78e6
+6,Mr. Geo,ใจดี,ลุกขึ้นยืนนะครับ พร้อมไหม,006_MrGeo_kind.mp3,1.92,a2a42aaf54df20988206
+7,Mr. Geo,ดีใจ,เพนกวินตบมือ แปะ แปะ แปะ,007_MrGeo_happy.mp3,2.42,1880507e23fe217c9cdd
+8,Mr. Geo,ตื่นเต้น,ตบมือด้วยกันครับ แปะ แปะ แปะ,008_MrGeo_excited.mp3,2.27,9fc592b635a28d580281
+9,Mr. Geo,ตื่นเต้น,อีกครั้งครับ ตบมือ,009_MrGeo_excited.mp3,1.63,a0ec8cfb38336bd5ec78
+10,Mr. Geo,ดีใจ,บ๊ายบาย เพนกวิน,010_MrGeo_happy.mp3,1.39,de438de9ed5284e9074f
+11,Mr. Geo,ดีใจ,เก่งมากครับ มาต่อกันเลย,011_MrGeo_happy.mp3,1.92,7a2e5c2022e286435bf4
+12,Mr. Geo,ดีใจ,ลิงโบกมือ ซ้าย ขวา ซ้าย ขวา,012_MrGeo_happy.mp3,3.35,e696e61cd1b669144550
+13,Mr. Geo,ตื่นเต้น,โบกมือด้วยกันครับ ซ้าย ขวา ซ้าย ขวา,013_MrGeo_excited.mp3,3.82,8c3f56a19e0053f43606
+14,Mr. Geo,ตื่นเต้น,อีกครั้งครับ โบกมือ,014_MrGeo_excited.mp3,1.66,48cd937a5fad570e2f8f
+15,Mr. Geo,ดีใจ,บ๊ายบาย ลิง,015_MrGeo_happy.mp3,1.16,7fe30a4409a9df005355
+16,Mr. Geo,ดีใจ,สองท่าต่อกันครับ ตบมือ แล้ว โบกมือ,016_MrGeo_happy.mp3,3.6,f28d9b982fb280abe2fa
+17,Mr. Geo,ตื่นเต้น,อีกรอบครับ โบกมือ แล้ว ตบมือ,017_MrGeo_excited.mp3,3.03,67edbd81f41dc93ab973
+18,Mr. Geo,ดีใจ,เล่นไฟเขียวไฟแดงกันครับ,018_MrGeo_happy.mp3,1.56,5a405d71401d5b5fa4e9
+19,Mr. Geo,ใจดี,ไฟเขียว ขยับได้ ไฟแดง ต้องหยุด,019_MrGeo_kind.mp3,3.34,9b2b8343f6b1dec4b724
+20,Mr. Geo,ตื่นเต้น,ไฟเขียว ตบมือ,020_MrGeo_excited.mp3,1.66,ac129c25e5d54e1f3ddf
+21,Mr. Geo,ดีใจ,ไฟแดง หยุด!,021_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+22,Mr. Geo,ตื่นเต้น,ไฟเขียว โบกมือ,022_MrGeo_excited.mp3,1.75,56f332da059f12e96657
+23,Mr. Geo,ดีใจ,ไฟแดง หยุด!,023_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+24,Mr. Geo,ตื่นเต้น,ไฟเขียว ตบมือ,024_MrGeo_excited.mp3,1.66,ac129c25e5d54e1f3ddf
+25,Mr. Geo,ดีใจ,ไฟแดง หยุด!,025_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+26,Mr. Geo,ตื่นเต้น,ไฟเขียว โบกมือ,026_MrGeo_excited.mp3,1.75,56f332da059f12e96657
+27,Mr. Geo,ดีใจ,ไฟแดง หยุด!,027_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+28,Mr. Geo,ใจดี,รอบสุดท้ายครับ ฟังดีๆ นะ,028_MrGeo_kind.mp3,2.11,f89da766e00672863944
+29,Mr. Geo,ตื่นเต้น,ไฟเขียว ตบมือ,029_MrGeo_excited.mp3,1.66,ac129c25e5d54e1f3ddf
+30,Mr. Geo,ดีใจ,ไฟแดง หยุด!,030_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+31,Mr. Geo,ตื่นเต้น,ไฟเขียว โบกมือ,031_MrGeo_excited.mp3,1.75,56f332da059f12e96657
+32,Mr. Geo,ดีใจ,ไฟแดง หยุด!,032_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+33,Mr. Geo,ใจดี,หายใจเข้าลึกๆ แล้วหายใจออก ฟู่,033_MrGeo_kind.mp3,3.82,d033d891315f381b6654
+34,Mr. Geo,เชียร์,เก่งมาก! ขยับตัวเก่งทุกคนเลย,034_MrGeo_cheer.mp3,2.6,0b9edd6619181e25d067
+35,Mr. Geo,ดีใจ,ตบมือให้ตัวเองด้วยครับ,035_MrGeo_happy.mp3,1.27,a62840d169369d001fd2
+36,Mr. Geo,เขิน,เขินเลยครับ โบกมือบ๊ายบาย,036_MrGeo_shy.mp3,2.24,e88d0004b4ab99762e48
+37,Mimi,ตื่นเต้น,เวทีใหญ่จังเลย,037_Mimi_excited.mp3,1.49,69d0060a8863197a6489
+38,Mimi,ตื่นเต้น,พร้อมแล้ว!,038_Mimi_excited.mp3,0.78,b89a3cc32165928e797a
+39,Mimi,สงสัย,กล่องสั่นแล้ว ใครนะ,039_Mimi_curious.mp3,1.83,ca93eabe7a0e1b848cbb
+40,Mimi,ตื่นเต้น,เพนกวิน!,040_Mimi_excited.mp3,0.87,10900e0d8a8ed772fc62
+41,Mimi,ดีใจ,แปะ แปะ แปะ,041_Mimi_happy.mp3,1.01,76107eb46aa96fc3482d
+42,Kiki,ตื่นเต้น,พร้อมแล้ว!,042_Kiki_excited.mp3,0.93,2176c22d9722066422d3
+43,Kiki,ตื่นเต้น,เพนกวิน!,043_Kiki_excited.mp3,0.91,6264551038b92849a807
+44,Kiki,หัวเราะ,กิกิตบมือเสียงดังที่สุด,044_Kiki_laugh.mp3,2.86,d8810e7c47245cf27a13
+45,Bao Bao,สงสัย,แขกคนต่อไปคือใครนะ,045_BaoBao_curious.mp3,1.86,4cb360becf7ead871c68
+46,Bao Bao,ตื่นเต้น,ลิง!,046_BaoBao_excited.mp3,0.82,4dc98ea5e92d974cb198
+47,Bao Bao,ดีใจ,ซ้าย ขวา ซ้าย ขวา,047_BaoBao_happy.mp3,2.67,6bdcdf9bc3877bbe8b53
+48,Bao Bao,หัวเราะ,สนุกจัง เอาอีก!,048_BaoBao_laugh.mp3,2.38,031b6c071b0a82ff27a1
+49,Fufu,ตื่นเต้น,ลิง!,049_Fufu_excited.mp3,0.67,05f0b643b0b144f308fe
+50,Fufu,หัวเราะ,สวัสดีลิง ฟูๆ โบกมือให้,050_Fufu_laugh.mp3,3.23,41ef05f002b9c5b1ec1d
+51,Fufu,หัวเราะ,สนุกจัง เอาอีก!,051_Fufu_laugh.mp3,2.11,539bbd723939f7abb06c
+52,Toby1x,หัวเราะ,โทบี้โบกหางแทนมือ,052_Toby1x_laugh.mp3,2.26,431d31c2a9605a63e6ae
+53,Ollie,ดีใจ,สบายจัง หายเหนื่อยแล้ว,053_Ollie_happy.mp3,2.17,0ff5e6068b8f318d9dbe
+54,Ollie,หัวเราะ,ตบมือให้ครูจีโอ้ด้วย,054_Ollie_laugh.mp3,2.59,5358cce3fe8c62ca2426

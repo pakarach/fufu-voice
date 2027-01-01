@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Tasting Mouth,001_MrGeo_happy.mp3,1.49,69ddeab1ac17450c0d8f
+2,Mr. Geo,happy,"Today, we're learning about tastes. Sweet, sour, salty, and bitter!",002_MrGeo_happy.mp3,5.3,8377493d5e2e327dcbfd
+3,Mr. Geo,happy,It's called The Tasting Mouth.,003_MrGeo_happy.mp3,1.93,a27d78bf7aba11988c57
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"The Tasting Mouth will taste for us. Watch its face, and guess the taste!",005_MrGeo_happy.mp3,4.81,d92656966291b3682da6
+6,Mr. Geo,proud,Mr. Geo's rule! Taste with your tongue. Just a tiny bite first!,006_MrGeo_proud.mp3,5.02,2bd8fb926df12fa5f250
+7,Mr. Geo,curious,What a big smile! How does cake taste?,007_MrGeo_curious.mp3,2.98,0732e30b1d80ede2a108
+8,Mr. Geo,kind,"Sweets are yummy, but just a little is enough.",008_MrGeo_kind.mp3,3.08,41f051ff749945b8d8ee
+9,Mr. Geo,curious,Look at that squishy face! How does a lemon taste?,009_MrGeo_curious.mp3,3.42,b4823dc53626ae92de32
+10,Mr. Geo,happy,There are tiny bumps on our tongue. They tell us the taste.,010_MrGeo_happy.mp3,3.59,4e1066ebf9354e59c70d
+11,Mr. Geo,happy,The next one is crunchy. It's made from potatoes.,011_MrGeo_happy.mp3,3.24,a8c3eb1f89f45ab36a6e
+12,Mr. Geo,kind,"Think of salt, and sea water.",012_MrGeo_kind.mp3,2.06,f8f86fb896a1e354a936
+13,Mr. Geo,curious,How do chips taste?,013_MrGeo_curious.mp3,1.32,93c5915b24eb4906afad
+14,Mr. Geo,curious,"Oh, a tear! How does it taste?",014_MrGeo_curious.mp3,2.62,c0c5e68df9afa23fcd0f
+15,Mr. Geo,happy,"A little bitter, but green veggies are good for you!",015_MrGeo_happy.mp3,2.98,6c7658961b27ef5ab8d3
+16,Mr. Geo,happy,You're both right! It's sweet and sour in one bite!,016_MrGeo_happy.mp3,3.82,757947c087fb8e78900b
+17,Mr. Geo,kind,"Blow on it first, or you'll hurt your tongue.",017_MrGeo_kind.mp3,2.47,5a243c1a0b5342fc41b7
+18,Mr. Geo,proud,That's right! Always ask a grown-up first.,018_MrGeo_proud.mp3,3.08,1f9caf234efa751e25fc
+19,Mr. Geo,happy,Say it after me!,019_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+20,Mr. Geo,happy,Sweet!,020_MrGeo_happy.mp3,0.84,69954bf048f1040cd790
+21,Mr. Geo,happy,Sour!,021_MrGeo_happy.mp3,0.96,62db3b256fdb5866041c
+22,Mr. Geo,happy,Salty!,022_MrGeo_happy.mp3,1.0,4d62726705082e50331a
+23,Mr. Geo,happy,Bitter!,023_MrGeo_happy.mp3,0.92,cd3d10fbb0ec72a4ce8f
+24,Mr. Geo,happy,Your turn! What does it taste like?,024_MrGeo_happy.mp3,2.13,5b43145c125c1193fa4c
+25,Mr. Geo,curious,Which one is sour?,025_MrGeo_curious.mp3,1.25,1c24c1b8c9aae2311af6
+26,Mr. Geo,curious,Which one is sweet?,026_MrGeo_curious.mp3,1.16,be5f096363fc7a4b941b
+27,Mr. Geo,curious,Which one is salty?,027_MrGeo_curious.mp3,1.3,2bdba46d7595b6b096c7
+28,Mr. Geo,curious,Which one is bitter?,028_MrGeo_curious.mp3,1.18,9b379ddeab6b82fa1ef0
+29,Mr. Geo,proud,You taste like real chefs!,029_MrGeo_proud.mp3,2.11,2c5fec8eae28bf8e260d
+30,Mr. Geo,happy,"Remember! Our tongue can tell sweet, sour, salty, and bitter.",030_MrGeo_happy.mp3,5.1,6757eaa6e9e209a0437f
+31,Mr. Geo,happy,"I like sweet! Hey, who's licking me?",031_MrGeo_happy.mp3,2.77,3365036559c443e76c71
+32,Toby1x,excited,What a big mouth! And a long tongue!,032_Toby1x_excited.mp3,2.7,3eaec96e2377894b344a
+33,Toby1x,excited,Chomp!,033_Toby1x_excited.mp3,0.67,bdbb59238b981b28b36e
+34,Toby1x,happy,"Sweet like honey, and ice cream!",034_Toby1x_happy.mp3,2.12,070f4ab5af88265f5e31
+35,Toby1x,excited,Take a bite!,035_Toby1x_excited.mp3,0.86,885229f70d126b054942
+36,Toby1x,excited,It's sour!,036_Toby1x_excited.mp3,1.13,ac1abb52fef144fb8993
+37,Toby1x,happy,"A sip of water. Gulp, gulp!",037_Toby1x_happy.mp3,1.83,f484bf7b1c3e533aac33
+38,Toby1x,laugh,The Mouth is tasting Mr. Geo!,038_Toby1x_laugh.mp3,2.77,9812dd9ec962dd296522
+39,Mimi,happy,"First, a great big cake!",039_Mimi_happy.mp3,2.17,8dcdc08dead10f9f0d7a
+40,Mimi,excited,It's sweet!,040_Mimi_excited.mp3,1.03,49afa6e961d26ca0f649
+41,Mimi,curious,"Next, something yellow!",041_Mimi_curious.mp3,1.73,6ab2904c4f51e240c18a
+42,Mimi,laugh,So sour! It makes you go like this!,042_Mimi_laugh.mp3,3.65,7782351b3dd81c1d68ee
+43,Mimi,curious,How does our tongue know?,043_Mimi_curious.mp3,1.36,a6648d2afc0274117459
+44,Mimi,excited,The lemon!,044_Mimi_excited.mp3,1.12,ae819828b4013cefb6e4
+45,Mimi,excited,The chips!,045_Mimi_excited.mp3,1.04,40e70d534e040c8791a8
+46,Bao Bao,happy,Bao Bao loves tasting!,046_BaoBao_happy.mp3,2.29,c5a0eef37a5a6d95df47
+47,Bao Bao,excited,"Crunch, crunch!",047_BaoBao_excited.mp3,1.34,080a2f729e086e4eac0d
+48,Bao Bao,laugh,"Yellow is a color, not a taste!",048_BaoBao_laugh.mp3,3.54,754c08dda484fd143bb0
+49,Bao Bao,happy,"After salty food, drink some water.",049_BaoBao_happy.mp3,2.63,6226ee00b4cdb05130da
+50,Bao Bao,curious,It's a bitter melon. Try a bite.,050_BaoBao_curious.mp3,2.35,8e2f91fe8ec051bc99a2
+51,Bao Bao,excited,It's bitter!,051_BaoBao_excited.mp3,1.34,ba7e3e2f725cee4625d6
+52,Bao Bao,excited,The ice cream!,052_BaoBao_excited.mp3,1.37,79e41dcd35ccf50c456e
+53,Bao Bao,excited,The bitter melon!,053_BaoBao_excited.mp3,1.46,a4eee709a56555d4dd8e
+54,Fufu,excited,Fufu thinks it tastes yellow!,054_Fufu_excited.mp3,2.06,48370032c8970244e4c9
+55,Fufu,excited,Salty!,055_Fufu_excited.mp3,1.03,4941cc26d367400b7349
+56,Fufu,curious,"The last one is green, and bumpy.",056_Fufu_curious.mp3,2.41,686e2dd21753f04e3c9b
+57,Fufu,happy,"If you don't like it, just say, no, thank you.",057_Fufu_happy.mp3,2.58,0346bf513b0277c6d873
+58,Ollie,curious,How does a strawberry taste?,058_Ollie_curious.mp3,1.87,9e41c8213c24d704f42c
+59,Ollie,happy,Ollie says sour!,059_Ollie_happy.mp3,1.63,f327fbba930411dfafeb
+60,Ollie,curious,What about hot food?,060_Ollie_curious.mp3,1.27,f0a42f78fc73ec143726
+61,Kiki,happy,Kiki says sweet!,061_Kiki_happy.mp3,1.68,bc44b8f749f1c242ca0e
+62,Kiki,surprised,Tastes can mix?,062_Kiki_surprised.mp3,1.51,58fefd18ed7131352245
+63,Kiki,happy,And never put strange things in your mouth!,063_Kiki_happy.mp3,2.71,408fb666737aba157242
+64,Kiki,curious,Which taste does Mr. Geo like?,064_Kiki_curious.mp3,2.33,97089295998db0c2217f
+65,Kiki,laugh,He must be very sweet!,065_Kiki_laugh.mp3,2.45,5f44f42d4d7867812845

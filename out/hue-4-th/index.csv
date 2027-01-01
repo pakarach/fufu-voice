@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ป่าสีเขียว,001_MrGeo_happy.mp3,1.22,4bd3fe053d042b4b9712
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน สีเขียว ครับ,002_MrGeo_happy.mp3,2.65,80426e54212424bea23f
+3,Mr. Geo,ดีใจ,ตอน ป่าสีเขียว,003_MrGeo_happy.mp3,1.77,80423ae084f3e165bd15
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ใช่ครับ วันนี้มาหาของสีเขียวกัน,005_MrGeo_happy.mp3,2.67,9c6dac3bf93bb73ee040
+6,Mr. Geo,ดีใจ,ใบไม้สีเขียว ครับ,006_MrGeo_happy.mp3,1.33,0158fe7e1021b5057b0f
+7,Mr. Geo,ใจดี,พูดด้วยกันนะครับ สีเขียว,007_MrGeo_kind.mp3,2.02,e2b15c7694669619b3fc
+8,Mr. Geo,ดีใจ,บ๊ายบาย ใบไม้,008_MrGeo_happy.mp3,1.36,0d956ca30540fcf67f94
+9,Mr. Geo,ดีใจ,กบสีเขียว ครับ,009_MrGeo_happy.mp3,1.2,ce8758ea0b2b4f858e6b
+10,Mr. Geo,ใจดี,พูดด้วยกันนะครับ สีเขียว,010_MrGeo_kind.mp3,2.02,e2b15c7694669619b3fc
+11,Mr. Geo,ดีใจ,บ๊ายบาย กบ,011_MrGeo_happy.mp3,0.9,1131e5e4bea831f4bdf0
+12,Mr. Geo,ดีใจ,มีของสีเขียวอีกครับ,012_MrGeo_happy.mp3,1.35,03c46135d9bedcbe2d21
+13,Mr. Geo,ดีใจ,แตงโมสีเขียว ครับ,013_MrGeo_happy.mp3,1.34,29cc61f708789ff7c764
+14,Mr. Geo,ใจดี,พูดด้วยกันนะครับ สีเขียว,014_MrGeo_kind.mp3,2.02,e2b15c7694669619b3fc
+15,Mr. Geo,ดีใจ,บ๊ายบาย แตงโม,015_MrGeo_happy.mp3,1.35,0003d8b0240b245a2818
+16,Mr. Geo,ดีใจ,ต้นไม้สีเขียว ครับ,016_MrGeo_happy.mp3,1.34,f05db777cb19f85ed9f7
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ สีเขียว,017_MrGeo_kind.mp3,2.02,e2b15c7694669619b3fc
+18,Mr. Geo,ดีใจ,บ๊ายบาย ต้นไม้,018_MrGeo_happy.mp3,1.22,b1d3f7ca04e7c565ef9d
+19,Mr. Geo,ดีใจ,มาเล่นเกมหาสีเขียวกันครับ,019_MrGeo_happy.mp3,1.69,db996bd5048c8774af05
+20,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,020_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+21,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,021_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+22,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,022_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+23,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,023_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+24,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,024_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+25,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,025_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+26,Mr. Geo,ดีใจ,ของสีเขียวมาครบแล้ว พูดพร้อมกันครับ,026_MrGeo_happy.mp3,2.66,19c0f84aac20f988e257
+27,Mr. Geo,สงสัย,มองรอบๆ ตัวนะครับ มีอะไรสีเขียวบ้าง,027_MrGeo_curious.mp3,2.8,1afb7fd02434a25d0287
+28,Mr. Geo,เชียร์,เก่งมาก! รู้จักสีเขียวแล้ว,028_MrGeo_cheer.mp3,2.21,0a00fb0cdc9e10d35a32
+29,Mr. Geo,สงสัย,เสื้อครูสีอะไรครับ,029_MrGeo_curious.mp3,1.33,29f9f76b9e51de171833
+30,Mr. Geo,หัวเราะ,ระวังนกมาทำรังนะครับ บ๊ายบาย,030_MrGeo_laugh.mp3,3.3,f5c7592a2d19fbd09335
+31,Mimi,ตื่นเต้น,ป่าไผ่ เขียวไปหมดเลย,031_Mimi_excited.mp3,1.95,b43173fa2277d12864a5
+32,Mimi,สงสัย,สั่นใหญ่เลย มีอะไรนะ,032_Mimi_curious.mp3,1.8,0bbeacfc912f6d8519de
+33,Mimi,ตื่นเต้น,ใบไม้!,033_Mimi_excited.mp3,0.93,78497a207840373479ae
+34,Mimi,หัวเราะ,ใบไม้โบกมือให้มีมี่,034_Mimi_laugh.mp3,2.53,c6df2a317cd2624ac54b
+35,Mimi,ตื่นเต้น,กบ!,035_Mimi_excited.mp3,0.38,59e5da089d0732c55370
+36,Mimi,ดีใจ,สีเขียว!,036_Mimi_happy.mp3,1.07,9a59b5844dc1567c9b6b
+37,Toby1x,ตื่นเต้น,ใบไม้!,037_Toby1x_excited.mp3,0.82,d28dc64563a83cec824e
+38,Toby1x,ดีใจ,สีเขียว!,038_Toby1x_happy.mp3,0.86,983228d26a51a47a69ae
+39,Toby1x,สงสัย,มาอีกแล้ว อะไรเอ่ย,039_Toby1x_curious.mp3,1.43,b2e4212ac9f050ea0193
+40,Toby1x,ตื่นเต้น,กบ!,040_Toby1x_excited.mp3,0.35,76a6758f03f4eb1a88b3
+41,Toby1x,หัวเราะ,กบกระโดดสูงกว่าโทบี้อีก,041_Toby1x_laugh.mp3,2.35,dc26ed359f15b1fb0a8c
+42,Kiki,สงสัย,จะออกมาแล้ว!,042_Kiki_curious.mp3,1.1,37efa32bc09c89f52474
+43,Kiki,ตื่นเต้น,แตงโม!,043_Kiki_excited.mp3,0.93,fbd61dbf9fe2c37ce09d
+44,Kiki,ตื่นเต้น,ต้นไม้!,044_Kiki_excited.mp3,0.85,e4e56b45eb1336f4d14a
+45,Kiki,ดีใจ,สีเขียว!,045_Kiki_happy.mp3,0.94,d271677880b765f8277c
+46,Kiki,หัวเราะ,ต้นไม้เต้นได้ด้วย,046_Kiki_laugh.mp3,2.19,7330354b40e0f001b082
+47,Ollie,ตื่นเต้น,แตงโม!,047_Ollie_excited.mp3,0.91,63ae94ffbd544bfbddf9
+48,Ollie,ดีใจ,สีเขียว!,048_Ollie_happy.mp3,1.04,2cafe950a96208eb4948
+49,Ollie,หัวเราะ,แตงโมกลมเหมือนท้องออลลี่,049_Ollie_laugh.mp3,2.83,4cc037fbf08d59a5c98b
+50,Ollie,สงสัย,มีอีกไหมนะ,050_Ollie_curious.mp3,0.89,30791444c8f47051bb2c
+51,Ollie,ตื่นเต้น,ต้นไม้!,051_Ollie_excited.mp3,0.9,4203fb43051313ca755c
+52,Fufu,ตื่นเต้น,อันนี้ สีเขียว,052_Fufu_excited.mp3,1.32,fb550cc873ad4446e1bd
+53,Fufu,ตื่นเต้น,อันนี้ สีเขียว,053_Fufu_excited.mp3,1.32,fb550cc873ad4446e1bd
+54,Fufu,ตื่นเต้น,อันนี้ สีเขียว,054_Fufu_excited.mp3,1.32,fb550cc873ad4446e1bd
+55,Fufu,ดีใจ,ใบไม้ สีเขียว,055_Fufu_happy.mp3,1.64,2f6c3cd7f7ce0171e2cf
+56,Fufu,ดีใจ,กบ สีเขียว,056_Fufu_happy.mp3,1.19,2c9ea5c246d3c5846154
+57,Fufu,ดีใจ,แตงโม สีเขียว,057_Fufu_happy.mp3,1.61,6a1337d71937cdb547a1
+58,Fufu,ดีใจ,ต้นไม้ สีเขียว,058_Fufu_happy.mp3,1.54,564c7d7b011049b91cc7
+59,Fufu,หัวเราะ,สีเขียว ครูเป็นต้นไม้คอยาว,059_Fufu_laugh.mp3,3.1,cccf59049acc0ae7e033
+60,Bao Bao,ตื่นเต้น,อันนี้ สีเขียว,060_BaoBao_excited.mp3,1.5,60200dddb25aa9816457
+61,Bao Bao,ตื่นเต้น,อันนี้ สีเขียว,061_BaoBao_excited.mp3,1.5,60200dddb25aa9816457
+62,Bao Bao,ตื่นเต้น,อันนี้ สีเขียว,062_BaoBao_excited.mp3,1.5,60200dddb25aa9816457
+63,Bao Bao,ดีใจ,ใบไม้ สีเขียว,063_BaoBao_happy.mp3,1.9,a2858012a0b3e43e8a90
+64,Bao Bao,ดีใจ,กบ สีเขียว,064_BaoBao_happy.mp3,1.4,1ca7c8b33afe122e95b4
+65,Bao Bao,ดีใจ,แตงโม สีเขียว,065_BaoBao_happy.mp3,1.82,9d46a781431349a65923
+66,Bao Bao,ดีใจ,ต้นไม้ สีเขียว,066_BaoBao_happy.mp3,1.77,c201332682dd7843477c
+67,Bao Bao,ตื่นเต้น,เปาเปาเจอแล้ว ต้นไผ่สีเขียว,067_BaoBao_excited.mp3,2.6,a6d5561f7c9718f1e911

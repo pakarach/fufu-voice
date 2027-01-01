@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Copycat Mirror,001_MrGeo_happy.mp3,1.64,b5689d134380a830f342
+2,Mr. Geo,happy,"Today, we're learning the parts of our body.",002_MrGeo_happy.mp3,2.62,926cf6cde55e129feb08
+3,Mr. Geo,happy,It's called The Copycat Mirror.,003_MrGeo_happy.mp3,2.08,728bc034beb48ad81b5f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"The mirror bear loves to copy. Say a body part, and watch!",005_MrGeo_happy.mp3,4.25,55b05efecac6435cd4f5
+6,Mr. Geo,proud,"Mr. Geo's rule! Say the name, then touch it!",006_MrGeo_proud.mp3,3.63,2e463d0cd958014dc759
+7,Mr. Geo,happy,"First, we have two of them. We use them to see.",007_MrGeo_happy.mp3,3.21,1b3f438c2a180609311e
+8,Mr. Geo,curious,"We have two, and we see with them. What are they?",008_MrGeo_curious.mp3,3.25,15533acf8a82e6f3e090
+9,Mr. Geo,happy,"Next, they're on the sides of your head. We listen with them.",009_MrGeo_happy.mp3,3.7,a7e251c470d321ec2865
+10,Mr. Geo,curious,"On the sides of our head, for listening. What are they?",010_MrGeo_curious.mp3,3.21,26bd6419cd8d1add3b61
+11,Mr. Geo,happy,"Of course! Next, it's in the middle of your face. We smell with it.",011_MrGeo_happy.mp3,4.49,4a7f255f795347b7cfd4
+12,Mr. Geo,curious,"In the middle of our face, for smelling. What is it?",012_MrGeo_curious.mp3,3.34,0e952f5cf000c60a7213
+13,Mr. Geo,happy,"It's under the nose. We eat, talk, and smile with it.",013_MrGeo_happy.mp3,4.07,80bdadda94ae179b54a5
+14,Mr. Geo,kind,Try a big smile. Then you'll know!,014_MrGeo_kind.mp3,2.57,48dee2f1e17d0575e157
+15,Mr. Geo,curious,We eat and smile with it. What is it?,015_MrGeo_curious.mp3,2.76,ed865ed28024aa783a46
+16,Mr. Geo,happy,"Next, we have two. We hold things and wave with them.",016_MrGeo_happy.mp3,3.59,109c270745b6b7d4c9ed
+17,Mr. Geo,curious,We hold and wave with them. What are they?,017_MrGeo_curious.mp3,2.78,0c0dffa4e2e4d6bd073d
+18,Mr. Geo,happy,The last ones are at the very bottom. We walk and jump with them!,018_MrGeo_happy.mp3,4.11,60c33d5648a4e1ebc0f7
+19,Mr. Geo,curious,"At the bottom, for walking. What are they?",019_MrGeo_curious.mp3,2.74,52b878dfa36aebe999dc
+20,Mr. Geo,happy,"Now fast! Eyes, nose, mouth, hands, feet!",020_MrGeo_happy.mp3,3.97,d502705fdf9e29789ee7
+21,Mr. Geo,happy,Say it after me!,021_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+22,Mr. Geo,happy,Eyes!,022_MrGeo_happy.mp3,0.84,a4a7a7fc80d9b89a3261
+23,Mr. Geo,happy,Ears!,023_MrGeo_happy.mp3,0.96,db32a91d17abaf6ce1d7
+24,Mr. Geo,happy,Nose!,024_MrGeo_happy.mp3,0.96,d317a9d2222c99bc6529
+25,Mr. Geo,happy,Mouth!,025_MrGeo_happy.mp3,0.77,91cb2bdab41c379710b9
+26,Mr. Geo,happy,Hands!,026_MrGeo_happy.mp3,0.86,b84911d924c877f6e889
+27,Mr. Geo,happy,Feet!,027_MrGeo_happy.mp3,0.72,99d9c44e0009bc657a2e
+28,Mr. Geo,happy,"Your turn! Touch your own body, too!",028_MrGeo_happy.mp3,2.45,69aa8914492b978c4645
+29,Mr. Geo,curious,What do we see with?,029_MrGeo_curious.mp3,1.13,fc0a8815b81c8c6e0649
+30,Mr. Geo,curious,What do we listen with?,030_MrGeo_curious.mp3,1.37,8fdbb597275396934f89
+31,Mr. Geo,curious,What do we smell with?,031_MrGeo_curious.mp3,1.34,a74170785fea2ac30472
+32,Mr. Geo,curious,What do we hold things with?,032_MrGeo_curious.mp3,1.54,2fca5526df4b519ce0d4
+33,Mr. Geo,proud,Great job! You know your body so well!,033_MrGeo_proud.mp3,3.09,b41e1dbdc0e7d8369453
+34,Mr. Geo,happy,Remember! Each part of our body has its own job.,034_MrGeo_happy.mp3,3.52,eb66fa160189336685f9
+35,Mr. Geo,proud,It's for looking far away! Look at mine!,035_MrGeo_proud.mp3,2.84,4bacadddcc3cd46a7e62
+36,Mimi,excited,This is Mimi's magic mirror! A bear lives inside!,036_Mimi_excited.mp3,3.89,b4f56922ef689e56e64f
+37,Mimi,happy,"Gently touch beside your eyes. Blink, blink!",037_Mimi_happy.mp3,3.09,38af28e42e44b109c281
+38,Mimi,excited,Ears!,038_Mimi_excited.mp3,0.79,24fd4cc9289cf3a2da13
+39,Mimi,laugh,So fast! The bear can hardly keep up!,039_Mimi_laugh.mp3,3.54,9c3b859fd5d1c5d4df73
+40,Mimi,excited,Ears!,040_Mimi_excited.mp3,0.79,24fd4cc9289cf3a2da13
+41,Mimi,excited,Hands!,041_Mimi_excited.mp3,0.84,096861666f178fbbad25
+42,Fufu,excited,Eyes!,042_Fufu_excited.mp3,0.9,244ef522fbf92e5b6997
+43,Fufu,happy,Hold your ears. They're so soft!,043_Fufu_happy.mp3,2.57,31400cc4867e8a903940
+44,Fufu,excited,"Eyes, ears, eyes, ears!",044_Fufu_excited.mp3,2.43,3093106317cec655982c
+45,Fufu,excited,Eyes!,045_Fufu_excited.mp3,0.9,244ef522fbf92e5b6997
+46,Fufu,excited,A nose!,046_Fufu_excited.mp3,1.06,2c49e969c7f4043c35cc
+47,Toby1x,curious,"Will the mirror copy Toby, too?",047_Toby1x_curious.mp3,1.86,1d835b51d84c026600dd
+48,Toby1x,happy,"Honk, honk! Press your nose!",048_Toby1x_happy.mp3,1.87,cfee4849001b7b1c0813
+49,Toby1x,excited,Toby knows! It's a knee!,049_Toby1x_excited.mp3,1.99,a99f0ac6b1366579fe86
+50,Toby1x,excited,A mouth!,050_Toby1x_excited.mp3,0.71,619dc15b563acc291772
+51,Toby1x,curious,What about the neck? What is it for?,051_Toby1x_curious.mp3,2.11,193ba25a2f48f93c67b7
+52,Toby1x,laugh,We need a taller mirror!,052_Toby1x_laugh.mp3,2.02,67abafb8707c1e21ee9b
+53,Ollie,excited,A nose!,053_Ollie_excited.mp3,1.13,65152ba86436d3da6b74
+54,Ollie,laugh,Ollie's nose is the longest!,054_Ollie_laugh.mp3,3.13,e1a03fa2376b0f4d475c
+55,Ollie,laugh,A knee can't eat lunch!,055_Ollie_laugh.mp3,2.69,47a5066a1a1f23a23a23
+56,Ollie,happy,"A big, big smile with white teeth!",056_Ollie_happy.mp3,2.91,a97d21d59552ae5f2b4e
+57,Kiki,happy,What about the rest of our body?,057_Kiki_happy.mp3,1.84,75c5d5a6f6933796fcaf
+58,Kiki,excited,Wave your hands! Now clap!,058_Kiki_excited.mp3,2.17,d6220b747533495c99bd
+59,Kiki,excited,Feet!,059_Kiki_excited.mp3,0.69,01652cb328d8e54838af
+60,Kiki,laugh,The bear is dizzy!,060_Kiki_laugh.mp3,2.15,217fe81d9f0a87db35b2
+61,Kiki,laugh,Your head doesn't fit in the mirror!,061_Kiki_laugh.mp3,2.7,9ef0b92d237fe3991c75
+62,Bao Bao,excited,Hands!,062_BaoBao_excited.mp3,0.93,74605653839428bb60b1
+63,Bao Bao,excited,"Stomp, stomp, stomp!",063_BaoBao_excited.mp3,1.82,1c482ba40f6c605f9280

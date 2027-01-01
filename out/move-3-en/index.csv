@@ -1,0 +1,55 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Spin and Stomp,001_MrGeo_happy.mp3,1.48,2d71133c3a682417725d
+2,Mr. Geo,happy,"Today, we're going to move our body.",002_MrGeo_happy.mp3,2.22,b917db9b772eb345a7ba
+3,Mr. Geo,happy,It's called Spin and Stomp.,003_MrGeo_happy.mp3,2.0,a4f6174109a09bbb142a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Some friends are coming on a cloud today!,005_MrGeo_happy.mp3,2.17,8c061e91f61729282197
+6,Mr. Geo,kind,Stand up! Are you ready?,006_MrGeo_kind.mp3,1.75,6b878705febc06ef658c
+7,Mr. Geo,happy,The robot spins. Round and round.,007_MrGeo_happy.mp3,3.17,0665d7ee2d69787b3787
+8,Mr. Geo,excited,Spin with us! Round and round!,008_MrGeo_excited.mp3,2.66,7544e6ce7112cd64cd14
+9,Mr. Geo,excited,One more time! Spin!,009_MrGeo_excited.mp3,1.97,ca4ae5b5d6572067672d
+10,Mr. Geo,happy,"Bye-bye, robot!",010_MrGeo_happy.mp3,0.99,a0fab0ee96d3e0f1fab0
+11,Mr. Geo,happy,Well done! Let's do another one.,011_MrGeo_happy.mp3,2.29,42b6ba55acab627d602d
+12,Mr. Geo,happy,"The elephant stomps. Stomp, stomp, stomp.",012_MrGeo_happy.mp3,3.57,670564f23c2fdc4bff22
+13,Mr. Geo,excited,"Stomp with us! Stomp, stomp, stomp!",013_MrGeo_excited.mp3,3.12,4d96f1693ab192a2cc34
+14,Mr. Geo,excited,One more time! Stomp!,014_MrGeo_excited.mp3,1.99,299fd56412f03a17c757
+15,Mr. Geo,happy,"Bye-bye, elephant!",015_MrGeo_happy.mp3,1.14,48af61fd4429edd64b04
+16,Mr. Geo,happy,"Two moves together! Spin, then stomp!",016_MrGeo_happy.mp3,3.09,bd06d0e766d0fdb5f662
+17,Mr. Geo,excited,"Again! Stomp, then spin!",017_MrGeo_excited.mp3,2.7,a73e79669e3314b2f3c6
+18,Mr. Geo,happy,"Let's play green light, red light!",018_MrGeo_happy.mp3,1.94,33c0c09f01dc5bcee8ca
+19,Mr. Geo,kind,Green means go. Red means stop!,019_MrGeo_kind.mp3,2.87,a7b87f8a42c7b5906d6d
+20,Mr. Geo,excited,Green light! Spin!,020_MrGeo_excited.mp3,1.78,29fa8fbbefc463a5caf5
+21,Mr. Geo,happy,Red light! Stop!,021_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+22,Mr. Geo,excited,Green light! Stomp!,022_MrGeo_excited.mp3,1.88,045d8c1b2c5c2029eaff
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,excited,Green light! Spin!,024_MrGeo_excited.mp3,1.78,29fa8fbbefc463a5caf5
+25,Mr. Geo,happy,Red light! Stop!,025_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+26,Mr. Geo,excited,Green light! Stomp!,026_MrGeo_excited.mp3,1.88,045d8c1b2c5c2029eaff
+27,Mr. Geo,happy,Red light! Stop!,027_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+28,Mr. Geo,kind,Last round! Listen carefully.,028_MrGeo_kind.mp3,2.23,212dbd0f78ea9d779d27
+29,Mr. Geo,excited,Green light! Spin!,029_MrGeo_excited.mp3,1.78,29fa8fbbefc463a5caf5
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,Green light! Stomp!,031_MrGeo_excited.mp3,1.88,045d8c1b2c5c2029eaff
+32,Mr. Geo,happy,Red light! Stop!,032_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+33,Mr. Geo,kind,Take a deep breath in. And out. Whoosh!,033_MrGeo_kind.mp3,4.38,35a088b80b21f0007197
+34,Mr. Geo,cheer,Well done! You are great at moving!,034_MrGeo_cheer.mp3,2.86,ca4203740867f344b81e
+35,Mr. Geo,surprised,"I spun around, and my neck got twisted!",035_MrGeo_surprised.mp3,2.77,bdee687c090b6afb354f
+36,Mr. Geo,laugh,All better! Bye-bye!,036_MrGeo_laugh.mp3,2.55,72410839a783420e2230
+37,Toby1x,excited,"Hooray, the playground!",037_Toby1x_excited.mp3,1.73,44004e7b0585d14c64ef
+38,Toby1x,excited,Ready!,038_Toby1x_excited.mp3,0.64,ded9174a66169425d8b3
+39,Toby1x,curious,The cloud is wiggling! Who is it?,039_Toby1x_curious.mp3,2.06,dd91d82a5907193171b9
+40,Toby1x,excited,A robot!,040_Toby1x_excited.mp3,1.16,6ce16d2688a788ee33ef
+41,Toby1x,happy,Round and round!,041_Toby1x_happy.mp3,1.27,b4b839f7377d0633fe58
+42,Mimi,excited,Ready!,042_Mimi_excited.mp3,0.68,4f17b5d42233956c9707
+43,Mimi,excited,A robot!,043_Mimi_excited.mp3,1.19,a29884bf0aaa7fedd1c9
+44,Mimi,laugh,Mimi spins and her dress goes whoosh!,044_Mimi_laugh.mp3,3.39,619d7d667d46093982d1
+45,Ollie,curious,It must be big! Who is it?,045_Ollie_curious.mp3,2.3,878441cc3cf810b0f766
+46,Ollie,excited,An elephant!,046_Ollie_excited.mp3,1.26,ec610b2dd882abf84233
+47,Ollie,happy,"Stomp, stomp, stomp!",047_Ollie_happy.mp3,1.76,397e5a6f430350b01795
+48,Ollie,laugh,Ollie is an elephant too. Great at stomping!,048_Ollie_laugh.mp3,4.38,4d92d053d64dd8e7948e
+49,Ollie,laugh,So fun! Again!,049_Ollie_laugh.mp3,2.58,c1b4999fa53f3e82bae9
+50,Fufu,excited,An elephant!,050_Fufu_excited.mp3,1.14,d26ac99289e361feb825
+51,Fufu,laugh,So fun! Again!,051_Fufu_laugh.mp3,2.31,119479b54aa89990887e
+52,Bao Bao,laugh,Bao Bao is so dizzy!,052_BaoBao_laugh.mp3,3.07,b9bf963abe35ebb22198
+53,Kiki,happy,"Ahh, that feels good!",053_Kiki_happy.mp3,1.97,eba6126e323e703c28e9
+54,Kiki,laugh,Spin the other way!,054_Kiki_laugh.mp3,2.02,fbcf77f586642cd1b5e5

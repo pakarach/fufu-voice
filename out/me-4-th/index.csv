@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เท้าเดินเล่น,001_MrGeo_happy.mp3,1.11,dbd6f03f69744e74df6c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ร่างกายของเพื่อนๆ ครับ,002_MrGeo_happy.mp3,2.99,af7f431139d8a43b1a88
+3,Mr. Geo,ดีใจ,ตอน เท้าเดินเล่น,003_MrGeo_happy.mp3,1.66,f8aec53e87aa51187ee8
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,พี่หมีก็มาเดินเล่นครับ ดูเท้าพี่หมีนะ,005_MrGeo_happy.mp3,2.72,161ac8f40432a4dfa9a5
+6,Mr. Geo,ดีใจ,นี่คือ เท้า ครับ,006_MrGeo_happy.mp3,1.27,9e6e38c8a81f7d3d5411
+7,Mr. Geo,สงสัย,เท้าของเพื่อนๆ อยู่ไหน จับเลยครับ,007_MrGeo_curious.mp3,2.0,7faa4666fbd1ae5569fd
+8,Mr. Geo,ดีใจ,นับด้วยกันครับ หนึ่ง สอง,008_MrGeo_happy.mp3,2.95,c5f1867eeec7a73f8b52
+9,Mr. Geo,ใจดี,เท้าเอาไว้เดินครับ,009_MrGeo_kind.mp3,1.22,eab68704b3186831a332
+10,Mr. Geo,ตื่นเต้น,ย่ำเท้ากันครับ ตึก ตึก ตึก,010_MrGeo_excited.mp3,2.27,e9e57df7f90395dc4227
+11,Mr. Geo,ดีใจ,ต่อไป มีอีกอย่างหนึ่งครับ,011_MrGeo_happy.mp3,1.61,1a37fda2c3a4dcf82eb1
+12,Mr. Geo,ดีใจ,นี่คือ หัว ครับ,012_MrGeo_happy.mp3,1.4,7a08368500b81fae1db8
+13,Mr. Geo,สงสัย,หัวของเพื่อนๆ อยู่ไหน จับเลยครับ,013_MrGeo_curious.mp3,2.04,9ddb7f34280900507b97
+14,Mr. Geo,ดีใจ,มีกี่อันเอ่ย มีหนึ่ง,014_MrGeo_happy.mp3,2.09,12a8d2f459bd547beaea
+15,Mr. Geo,ใจดี,หัวเอาไว้คิดครับ,015_MrGeo_kind.mp3,1.15,3bf158335f868424781c
+16,Mr. Geo,ใจดี,เอามือแตะหัวนะครับ โยกซ้าย โยกขวา,016_MrGeo_kind.mp3,3.65,94c77c09cc7f550e60c1
+17,Mr. Geo,ดีใจ,มาเล่นเกมกันครับ,017_MrGeo_happy.mp3,1.05,d19028fddb610a29171e
+18,Mr. Geo,สงสัย,พี่หมี เท้าอยู่ไหนเอ่ย,018_MrGeo_curious.mp3,1.75,98f1f11215f2187e6d12
+19,Mr. Geo,สงสัย,พี่หมี หัวอยู่ไหนเอ่ย,019_MrGeo_curious.mp3,1.71,2bc33bb2abf1846e2c81
+20,Mr. Geo,ตื่นเต้น,จับเท้า จับเท้า เร็วๆ,020_MrGeo_excited.mp3,1.83,3cbe45a686e1899cd8b6
+21,Mr. Geo,ตื่นเต้น,จับหัว จับหัว เร็วๆ,021_MrGeo_excited.mp3,1.88,04fa7a56c0fb81717e8f
+22,Mr. Geo,ตื่นเต้น,จับเท้า จับเท้า เร็วๆ,022_MrGeo_excited.mp3,1.83,3cbe45a686e1899cd8b6
+23,Mr. Geo,สงสัย,พี่หมี หัวอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.71,2bc33bb2abf1846e2c81
+24,Mr. Geo,ตื่นเต้น,จับหัว จับหัว เร็วๆ,024_MrGeo_excited.mp3,1.88,04fa7a56c0fb81717e8f
+25,Mr. Geo,สงสัย,เท้าเอาไว้เดิน ใช่ไหมครับ,025_MrGeo_curious.mp3,1.57,952a38e065774da90e0e
+26,Mr. Geo,ดีใจ,ทายนะครับ พี่หมีจะถามแล้ว,026_MrGeo_happy.mp3,2.12,d83d42a9a99323f588e2
+27,Mr. Geo,สงสัย,เอาไว้เดิน คืออะไรเอ่ย,027_MrGeo_curious.mp3,1.75,a120303f57ca808d97d6
+28,Mr. Geo,สงสัย,เอาไว้คิด คืออะไรเอ่ย,028_MrGeo_curious.mp3,1.71,b81abae7ba18c8ae3f65
+29,Mr. Geo,ตื่นเต้น,จับหัว จับหัว เร็วๆ,029_MrGeo_excited.mp3,1.88,04fa7a56c0fb81717e8f
+30,Mr. Geo,ตื่นเต้น,จับเท้า จับเท้า เร็วๆ,030_MrGeo_excited.mp3,1.83,3cbe45a686e1899cd8b6
+31,Mr. Geo,เชียร์,เก่งมาก! รู้จักเท้ากับหัวแล้ว,031_MrGeo_cheer.mp3,2.51,073c8aa206788675a90f
+32,Mr. Geo,สงสัย,ครูใส่หมวกได้ไหมครับ,032_MrGeo_curious.mp3,1.33,4c7b1d255905c7cdee94
+33,Mr. Geo,หัวเราะ,ครูใช้ร่มดีกว่าครับ บ๊ายบาย,033_MrGeo_laugh.mp3,3.03,6f8fb4bdca1f9b5e1b74
+34,Kiki,ตื่นเต้น,ชายหาด ทรายนุ่มเท้าจัง,034_Kiki_excited.mp3,2.19,baaa2c28ba22bc3cfdf2
+35,Kiki,ตื่นเต้น,สวัสดี พี่หมี!,035_Kiki_excited.mp3,1.32,e7abee6e2d4c6e2809ef
+36,Kiki,ดีใจ,เท้า!,036_Kiki_happy.mp3,0.77,1f2e0055677df7bff98b
+37,Kiki,ดีใจ,เท้าของกิกิอยู่นี่ไง,037_Kiki_happy.mp3,1.76,03868e4a3e0aeca9f0c6
+38,Kiki,ตื่นเต้น,เพนกวิน!,038_Kiki_excited.mp3,0.91,6264551038b92849a807
+39,Kiki,หัวเราะ,เพนกวินเดินเตาะแตะ,039_Kiki_laugh.mp3,2.15,acdd40e9c90ce30dba4f
+40,Mimi,ตื่นเต้น,สวัสดี พี่หมี!,040_Mimi_excited.mp3,1.29,f38891a7e27c162ff8f6
+41,Mimi,ดีใจ,เท้า!,041_Mimi_happy.mp3,0.68,fd3822c2ead3d04b834e
+42,Mimi,หัวเราะ,เท้าของมีมี่ก็อยู่นี่,042_Mimi_laugh.mp3,2.4,82ba4a58cf5011a4c1df
+43,Mimi,สงสัย,ในไข่มีใครนะ,043_Mimi_curious.mp3,1.3,e548e541f1f99b6ff170
+44,Mimi,ตื่นเต้น,เพนกวิน!,044_Mimi_excited.mp3,0.87,10900e0d8a8ed772fc62
+45,Ollie,ดีใจ,หัว!,045_Ollie_happy.mp3,0.75,f247f8ad1b58c4ec9a53
+46,Ollie,ดีใจ,หัวของออลลี่อยู่นี่ไง,046_Ollie_happy.mp3,1.88,2e27b67bf2651f9e31a6
+47,Ollie,สงสัย,ร้อนจัง มีอะไรใส่บนหัวไหม,047_Ollie_curious.mp3,2.62,fbc1bbd13d033f5ac695
+48,Ollie,ตื่นเต้น,หมวก!,048_Ollie_excited.mp3,0.69,a1a98b32d7fdf8797999
+49,Bao Bao,ดีใจ,หัว!,049_BaoBao_happy.mp3,0.6,99a39755ebbd168c9326
+50,Bao Bao,หัวเราะ,หัวของเปาเปาก็อยู่นี่,050_BaoBao_laugh.mp3,2.87,adf6d73e039ff48f6fdf
+51,Bao Bao,ตื่นเต้น,หมวก!,051_BaoBao_excited.mp3,0.76,858fefbea1ebbc7bc6f7
+52,Bao Bao,หัวเราะ,หัวเปาเปามีต้นไม้ ใส่หมวกไม่ได้,052_BaoBao_laugh.mp3,4.08,949010ad68983dcb21c8
+53,Toby1x,ตื่นเต้น,เท้า อยู่นี่!,053_Toby1x_excited.mp3,1.11,833bd5b310ea9f472b14
+54,Toby1x,ตื่นเต้น,หัว อยู่นี่!,054_Toby1x_excited.mp3,0.94,59e1be5d8184508e847e
+55,Toby1x,ตื่นเต้น,หัว อยู่นี่!,055_Toby1x_excited.mp3,0.94,59e1be5d8184508e847e
+56,Toby1x,ตื่นเต้น,ใช่!,056_Toby1x_excited.mp3,0.6,e187e44f9aef2bcedce9
+57,Toby1x,ตื่นเต้น,เท้า!,057_Toby1x_excited.mp3,0.64,37f85c343b2df3bab2e9
+58,Toby1x,ตื่นเต้น,หัว!,058_Toby1x_excited.mp3,0.5,2cb2671436ee1e9efa2a
+59,Toby1x,หัวเราะ,เร็วจัง โทบี้ทำทันด้วย,059_Toby1x_laugh.mp3,2.44,e812ecfa4419ed6d7bb0
+60,Toby1x,หัวเราะ,ดินสอบนหัวทิ่มหมวกแล้ว,060_Toby1x_laugh.mp3,2.57,93c1b4adaf55467a1e20
+61,Fufu,ตื่นเต้น,เท้า อยู่นี่!,061_Fufu_excited.mp3,1.06,4b3edef7f3c78fdea1da
+62,Fufu,ตื่นเต้น,หัว อยู่นี่!,062_Fufu_excited.mp3,1.27,4d329862afb750333030
+63,Fufu,ตื่นเต้น,หัว อยู่นี่!,063_Fufu_excited.mp3,1.27,4d329862afb750333030
+64,Fufu,ตื่นเต้น,ใช่!,064_Fufu_excited.mp3,0.67,fe861d88be6a82f37ab6
+65,Fufu,ตื่นเต้น,เท้า!,065_Fufu_excited.mp3,0.75,4f26c6a7bf0894699311
+66,Fufu,ตื่นเต้น,หัว!,066_Fufu_excited.mp3,0.67,655b9efad280f5c8e4a2

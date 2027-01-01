@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Eyes and Ears,001_MrGeo_happy.mp3,1.28,5a6198685c3e440029a1
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,It's called Eyes and Ears.,003_MrGeo_happy.mp3,1.82,c12c217a6c346b2f90a3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It's the doctor's room. Teddy will teach us about our body.,005_MrGeo_happy.mp3,3.58,b06403a9377b54c41cc0
+6,Mr. Geo,happy,These are eyes.,006_MrGeo_happy.mp3,1.33,3f9789c16112f1eaa1e1
+7,Mr. Geo,curious,Where are your eyes? Touch!,007_MrGeo_curious.mp3,1.9,ee436f5afc9ce4d5035c
+8,Mr. Geo,happy,"Let's count. One, two!",008_MrGeo_happy.mp3,2.79,1623755efb0dbc58995c
+9,Mr. Geo,kind,We use our eyes to see.,009_MrGeo_kind.mp3,1.85,f3ce160c41097abc1978
+10,Mr. Geo,kind,Close your eyes. So dark! Open them. Peekaboo!,010_MrGeo_kind.mp3,4.85,976b026f148f045b2719
+11,Mr. Geo,happy,"Now, let's learn one more.",011_MrGeo_happy.mp3,1.79,cc9b3075bb6df39f5af7
+12,Mr. Geo,happy,These are ears.,012_MrGeo_happy.mp3,1.5,6833663095a79d30a570
+13,Mr. Geo,curious,Where are your ears? Touch!,013_MrGeo_curious.mp3,1.97,845585ff270a272ff222
+14,Mr. Geo,happy,"Let's count. One, two!",014_MrGeo_happy.mp3,2.79,1623755efb0dbc58995c
+15,Mr. Geo,kind,We use our ears to hear.,015_MrGeo_kind.mp3,1.83,febeb600a626c48dbd3d
+16,Mr. Geo,curious,Use your ears. What is that sound?,016_MrGeo_curious.mp3,2.73,edbd0062981be8a07757
+17,Mr. Geo,kind,Cup your ears. Can you hear it?,017_MrGeo_kind.mp3,2.08,7e92d22fdfb9fdc7ad3b
+18,Mr. Geo,happy,Let's play a game!,018_MrGeo_happy.mp3,1.25,31c72175df140f9ca151
+19,Mr. Geo,curious,Where are Teddy's eyes?,019_MrGeo_curious.mp3,1.54,303d29f873db8439138c
+20,Mr. Geo,curious,Where are Teddy's ears?,020_MrGeo_curious.mp3,1.57,eb9ff4a89c4c15496f17
+21,Mr. Geo,excited,"Touch your eyes! Quick, quick!",021_MrGeo_excited.mp3,1.77,4e55a6cb18af01364432
+22,Mr. Geo,excited,"Touch your ears! Quick, quick!",022_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+23,Mr. Geo,excited,"Touch your eyes! Quick, quick!",023_MrGeo_excited.mp3,1.77,4e55a6cb18af01364432
+24,Mr. Geo,curious,Where are Teddy's ears?,024_MrGeo_curious.mp3,1.57,eb9ff4a89c4c15496f17
+25,Mr. Geo,excited,"Touch your ears! Quick, quick!",025_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+26,Mr. Geo,curious,Do we use our eyes to see?,026_MrGeo_curious.mp3,1.86,09528b708d355697e028
+27,Mr. Geo,happy,Time to guess! Teddy has a question.,027_MrGeo_happy.mp3,2.36,7f061b56b9708ade82c3
+28,Mr. Geo,curious,What do we use to see?,028_MrGeo_curious.mp3,1.62,8fc726552ca7caa34e45
+29,Mr. Geo,curious,What do we use to hear?,029_MrGeo_curious.mp3,1.51,4b679ea02639b01de20b
+30,Mr. Geo,excited,"Touch your ears! Quick, quick!",030_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+31,Mr. Geo,excited,"Touch your eyes! Quick, quick!",031_MrGeo_excited.mp3,1.77,4e55a6cb18af01364432
+32,Mr. Geo,cheer,Well done! You know your eyes and ears!,032_MrGeo_cheer.mp3,3.25,69fb82502839fd206649
+33,Mr. Geo,curious,"Now, where are my ears?",033_MrGeo_curious.mp3,1.91,b687f9026a6e2899ac50
+34,Mr. Geo,laugh,Found them! Bye-bye!,034_MrGeo_laugh.mp3,2.69,16dec9eeaabe0d2183bd
+35,Fufu,excited,Where are we? It is so clean!,035_Fufu_excited.mp3,3.0,faed91c2dcca71c97be4
+36,Fufu,excited,"Hello, Teddy!",036_Fufu_excited.mp3,1.13,11c67e1d62f00241b2aa
+37,Fufu,happy,Eyes!,037_Fufu_happy.mp3,0.85,ea1e32f9fb143a7ea57f
+38,Fufu,happy,Fufu's eyes are right here!,038_Fufu_happy.mp3,1.83,963dd22078bbc876721f
+39,Fufu,excited,A red balloon!,039_Fufu_excited.mp3,1.39,0517dd1e1a6cba12549f
+40,Fufu,laugh,Now Fufu can see it!,040_Fufu_laugh.mp3,2.28,28f09a706ff5d4bd96d0
+41,Mimi,excited,"Hello, Teddy!",041_Mimi_excited.mp3,1.21,65560a31a9573b994ed6
+42,Mimi,happy,Eyes!,042_Mimi_happy.mp3,0.8,f2bed0dd81e08f0e885c
+43,Mimi,laugh,Mimi's eyes are here too!,043_Mimi_laugh.mp3,2.44,8cb99bff9496b6f7ed6d
+44,Mimi,curious,What's in the box? Mimi can't see it!,044_Mimi_curious.mp3,2.58,970f3c219b93ed814f3a
+45,Mimi,excited,A red balloon!,045_Mimi_excited.mp3,1.36,32f4895a839b58b44838
+46,Toby1x,happy,Ears!,046_Toby1x_happy.mp3,0.84,96031a252ec6977062e8
+47,Toby1x,happy,Toby's ears are right here!,047_Toby1x_happy.mp3,1.69,ae8107ad6cb9ab00363b
+48,Toby1x,excited,"A bell! Ding, dong!",048_Toby1x_excited.mp3,1.79,5aa19f40eb4371b1ee40
+49,Bao Bao,happy,Ears!,049_BaoBao_happy.mp3,0.96,c970ff8820e4ee25f575
+50,Bao Bao,laugh,Bao Bao's ears are here too!,050_BaoBao_laugh.mp3,3.12,aefe54f5e74e99eb1cf9
+51,Bao Bao,excited,"A bell! Ding, dong!",051_BaoBao_excited.mp3,2.35,c20c34c45fef0995fe62
+52,Bao Bao,laugh,Bao Bao's round ears hear it well!,052_BaoBao_laugh.mp3,3.53,897031b538e74c37b8f3
+53,Kiki,excited,Eyes! Right here!,053_Kiki_excited.mp3,1.65,39ecff3dfdf99962010c
+54,Kiki,excited,Ears! Right here!,054_Kiki_excited.mp3,1.71,76c999915357b3bfd132
+55,Kiki,excited,Ears! Right here!,055_Kiki_excited.mp3,1.71,76c999915357b3bfd132
+56,Kiki,excited,Yes!,056_Kiki_excited.mp3,0.85,ab0515856ffd5caaa0f0
+57,Kiki,excited,Our eyes!,057_Kiki_excited.mp3,1.21,88bedffaa392f468fdca
+58,Kiki,excited,Our ears!,058_Kiki_excited.mp3,1.28,4e09e65a1afafb0cf2f7
+59,Kiki,laugh,So fast! Kiki did it!,059_Kiki_laugh.mp3,2.95,5509062fbebe25dce90b
+60,Ollie,excited,Eyes! Right here!,060_Ollie_excited.mp3,1.59,5c2160ab0e306d1e8080
+61,Ollie,excited,Ears! Right here!,061_Ollie_excited.mp3,1.54,8d69efd84f1a7dca7185
+62,Ollie,excited,Ears! Right here!,062_Ollie_excited.mp3,1.54,8d69efd84f1a7dca7185
+63,Ollie,excited,Yes!,063_Ollie_excited.mp3,0.82,f66651935f291af1f5c3
+64,Ollie,excited,Our eyes!,064_Ollie_excited.mp3,1.34,a16d7f12b0a0dc0b42c2
+65,Ollie,excited,Our ears!,065_Ollie_excited.mp3,1.36,737ebad856e8f12c12fa
+66,Ollie,laugh,Right next to the pencils on your head!,066_Ollie_laugh.mp3,3.08,abf521da7e3226c52596

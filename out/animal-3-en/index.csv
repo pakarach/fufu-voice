@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Who's Awake at Night?,001_MrGeo_happy.mp3,1.14,f03f335ee954f1b11646
+2,Mr. Geo,happy,"Today, we're learning about animals that are awake at night.",002_MrGeo_happy.mp3,3.17,39333c7420fec1cc194e
+3,Mr. Geo,happy,It's called Who's Awake at Night?,003_MrGeo_happy.mp3,1.76,5dc6575711bc84509d0c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Not yet! Some animals are just waking up, in this old stump.",005_MrGeo_happy.mp3,3.93,265971661f49c6de35c3
+6,Mr. Geo,proud,"Mr. Geo's rule! When you see round eyes, guess who!",006_MrGeo_proud.mp3,4.24,5a688b9fdca4553a8839
+7,Mr. Geo,happy,"Don't be scared. It says hoo, hoo, and turns its head far around.",007_MrGeo_happy.mp3,4.95,dbb1e6b185101e27277d
+8,Mr. Geo,curious,"It says hoo, hoo! Who is it?",008_MrGeo_curious.mp3,3.16,4745c2dc0a2f4f61c165
+9,Mr. Geo,happy,"This one has wings, but it's not a bird. It sleeps upside down!",009_MrGeo_happy.mp3,4.73,1f0b2d1c30de02a00a52
+10,Mr. Geo,curious,It sleeps upside down. Who is it?,010_MrGeo_curious.mp3,2.38,e2b8f9ae01dca703f572
+11,Mr. Geo,happy,Bats use their ears to find their way in the dark.,011_MrGeo_happy.mp3,2.8,a4337e8430d2cbc0f47e
+12,Mr. Geo,happy,This one has spines all over. It curls up like a ball!,012_MrGeo_happy.mp3,3.93,8782066222e2a103e105
+13,Mr. Geo,curious,It has spines all over. Who is it?,013_MrGeo_curious.mp3,2.81,4d000d5512369a7090d9
+14,Mr. Geo,happy,"It's small, with a long tail. It looks for food at night.",014_MrGeo_happy.mp3,3.77,372017ccc63370f6684b
+15,Mr. Geo,curious,"It's small, with a long tail. Who is it?",015_MrGeo_curious.mp3,3.15,93b2a623d62c2c1f8231
+16,Mr. Geo,happy,"The hen! When the sun goes down, she falls asleep.",016_MrGeo_happy.mp3,3.72,1e11800187dd3fa98593
+17,Mr. Geo,happy,"Butterflies sleep, too. They rest very still.",017_MrGeo_happy.mp3,3.48,d0c01db4c73a172f1157
+18,Mr. Geo,curious,"A hen, or an owl? Who sleeps at night?",018_MrGeo_curious.mp3,3.07,4acbf816d5865c640a60
+19,Mr. Geo,laugh,"Sorry, hen! Go back to sleep.",019_MrGeo_laugh.mp3,3.02,27d826c12c4295b698e5
+20,Mr. Geo,happy,Say it after me!,020_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+21,Mr. Geo,happy,Owl!,021_MrGeo_happy.mp3,0.83,6df9eb97c9628df2dbe4
+22,Mr. Geo,happy,Bat!,022_MrGeo_happy.mp3,0.64,9794ac0dcc5d83391eb6
+23,Mr. Geo,happy,Hedgehog!,023_MrGeo_happy.mp3,0.94,a7ca900bf9df0cc86a61
+24,Mr. Geo,happy,Mouse!,024_MrGeo_happy.mp3,0.84,986bfce9acf8b4f11cc7
+25,Mr. Geo,happy,Hen!,025_MrGeo_happy.mp3,0.68,3a97b5402b8c3bf9cafe
+26,Mr. Geo,happy,Butterfly!,026_MrGeo_happy.mp3,1.1,eb6fcc2b264a0f75e088
+27,Mr. Geo,happy,Your turn! Tell us who is awake at night.,027_MrGeo_happy.mp3,2.56,4698dc2297d98547c1a6
+28,Mr. Geo,curious,"The owl, or the hen?",028_MrGeo_curious.mp3,1.64,5cbb59e904f3726e49be
+29,Mr. Geo,curious,"The butterfly, or the bat?",029_MrGeo_curious.mp3,1.94,ece2d06392ab591b3907
+30,Mr. Geo,curious,Which one has spines?,030_MrGeo_curious.mp3,1.49,538b115017943d24f841
+31,Mr. Geo,curious,"Which one is tiny, with a long tail?",031_MrGeo_curious.mp3,2.5,de8adb142fb3f7addff0
+32,Mr. Geo,proud,Great job! You have eyes like an owl!,032_MrGeo_proud.mp3,2.96,25ec3f62760614868e46
+33,Mr. Geo,happy,"Remember! Some animals sleep in the day, and wake up at night.",033_MrGeo_happy.mp3,4.11,ee97d80a3569a9973fbb
+34,Mr. Geo,sleepy,"No, no. I'm very sleepy.",034_MrGeo_sleepy.mp3,2.79,5d4e3295c0556339961b
+35,Fufu,whisper,It's dark now. Is everyone asleep?,035_Fufu_whisper.mp3,2.8,2b3cb694122c803ac76a
+36,Fufu,scared,Who's there? Fufu got scared!,036_Fufu_scared.mp3,2.21,d6aee3ae6372125760e2
+37,Fufu,excited,An owl!,037_Fufu_excited.mp3,1.05,f6a772fff04b362ceec1
+38,Fufu,laugh,"Hoo, hoo! Fufu has big eyes, too!",038_Fufu_laugh.mp3,3.24,5cae89b3eb9609d01c6f
+39,Fufu,surprised,Look at those big wings!,039_Fufu_surprised.mp3,1.8,93feacfc11fb28b9852c
+40,Fufu,excited,The owl!,040_Fufu_excited.mp3,1.0,84dcddc385f33c633490
+41,Fufu,excited,The hedgehog!,041_Fufu_excited.mp3,1.12,2ffd778a68b573e77a07
+42,Ollie,surprised,I see two eyes in the hole!,042_Ollie_surprised.mp3,1.94,177531e9a288f17125ce
+43,Ollie,happy,Such big eyes! It can see in the dark!,043_Ollie_happy.mp3,3.3,b6eb4abdb78115a49166
+44,Ollie,curious,Another pair of eyes!,044_Ollie_curious.mp3,1.59,7e456300b74d172a5410
+45,Ollie,excited,A bat!,045_Ollie_excited.mp3,0.87,16bba5c0f60d1101a82a
+46,Ollie,happy,"Big ears, just like Ollie!",046_Ollie_happy.mp3,1.98,4cdb781e215954fdb160
+47,Ollie,laugh,He fell asleep with his glasses on!,047_Ollie_laugh.mp3,3.08,3d34d780e71b65960994
+48,Kiki,whisper,Shh! I hear something!,048_Kiki_whisper.mp3,1.79,90921c457c01815c0968
+49,Kiki,curious,Can Kiki hug it?,049_Kiki_curious.mp3,1.25,55a13300dda8b03b1cd1
+50,Kiki,happy,Then Kiki will wave!,050_Kiki_happy.mp3,1.78,a5a504fccd6e60e272d8
+51,Kiki,excited,I know! An elephant!,051_Kiki_excited.mp3,1.95,8a3ac84b9e40b9d52b63
+52,Kiki,excited,A mouse!,052_Kiki_excited.mp3,1.04,15775bdac2e1b283ab98
+53,Kiki,excited,The bat!,053_Kiki_excited.mp3,0.97,2358b77d0d643fca0ebb
+54,Kiki,excited,The mouse!,054_Kiki_excited.mp3,1.03,9bd0ddecd8f81ac6211e
+55,Bao Bao,excited,A hedgehog!,055_BaoBao_excited.mp3,1.21,18edda5a76b9ee5fcae5
+56,Bao Bao,laugh,No hugs! It would poke your tummy!,056_BaoBao_laugh.mp3,3.63,133c24ef0867fc17cd3d
+57,Bao Bao,curious,These eyes are tiny!,057_BaoBao_curious.mp3,1.94,a928ddacec33d2cc6d91
+58,Bao Bao,laugh,How could an elephant fit in there?,058_BaoBao_laugh.mp3,2.92,772dac4cc5c4524bb05a
+59,Bao Bao,happy,Hedgehog and mouse play together at night.,059_BaoBao_happy.mp3,2.73,cb4fea11f856b8ca00bc
+60,Toby1x,curious,So who sleeps at night?,060_Toby1x_curious.mp3,1.18,55c76be1b4c430a69a19
+61,Toby1x,sleepy,"Toby is sleepy, too.",061_Toby1x_sleepy.mp3,1.72,51c3ebebb3453d9123c1
+62,Toby1x,excited,The hen!,062_Toby1x_excited.mp3,0.85,5b558e2b00ae0c4c06df
+63,Mimi,whisper,Shh! The hen is sleeping.,063_Mimi_whisper.mp3,2.14,e591abd7b15bf474f359
+64,Mimi,happy,"Children sleep at night, too!",064_Mimi_happy.mp3,1.73,d3368a18429138a16c76
+65,Mimi,surprised,Oops! She woke up!,065_Mimi_surprised.mp3,1.39,c187e76081a205f245a6
+66,Mimi,curious,What about Mr. Geo? Is he a night animal?,066_Mimi_curious.mp3,2.88,986b51d0b70739ddf2c4
+67,Mimi,whisper,"Shh! Good night, Mr. Geo.",067_Mimi_whisper.mp3,2.38,ee7e828ea56b1786a77f

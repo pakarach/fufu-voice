@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Kind Cooking Pot,001_MrGeo_happy.mp3,1.59,538f0758e216eee4a786
+2,Mr. Geo,happy,"Today, we're learning what animals like to eat.",002_MrGeo_happy.mp3,2.67,42e87b47b299c7611ea3
+3,Mr. Geo,happy,It's called The Kind Cooking Pot.,003_MrGeo_happy.mp3,2.17,f4b34686b2508850a9ee
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The Kind Pot makes food for every animal.,005_MrGeo_happy.mp3,2.84,b59cce143143fd68b505
+6,Mr. Geo,proud,"Mr. Geo's rule! See who is here, then pick the right food!",006_MrGeo_proud.mp3,4.28,cc502874bd9430c2f8eb
+7,Mr. Geo,curious,What does a rabbit like to eat?,007_MrGeo_curious.mp3,1.68,e6f451695e47f3460e89
+8,Mr. Geo,happy,"Rabbits love veggies, and fresh grass, too.",008_MrGeo_happy.mp3,2.93,85e6462c62637258637c
+9,Mr. Geo,curious,What does a cow like to eat?,009_MrGeo_curious.mp3,1.69,047375b0320aff872ed6
+10,Mr. Geo,curious,What does a bear like to eat?,010_MrGeo_curious.mp3,1.66,73e6d7bf4c7919f1fab0
+11,Mr. Geo,happy,"Bears eat fish and berries, too.",011_MrGeo_happy.mp3,2.13,5511d81d67bce8f026ff
+12,Mr. Geo,kind,Pick something it can really eat.,012_MrGeo_kind.mp3,1.83,a323156f28e91a8e058b
+13,Mr. Geo,curious,What does a little mouse like to eat?,013_MrGeo_curious.mp3,1.9,b77c0c44806f42cdbdb9
+14,Mr. Geo,curious,What does a hen like to eat?,014_MrGeo_curious.mp3,1.63,e24ac05799ae74f18500
+15,Mr. Geo,curious,What does a penguin like to eat?,015_MrGeo_curious.mp3,1.72,fd3480b6b617a2305168
+16,Mr. Geo,happy,"Animals eat different food, because their bodies are different.",016_MrGeo_happy.mp3,3.16,39a208853a6853d53dc1
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Carrot!,018_MrGeo_happy.mp3,0.8,95e6e942cee568409cb5
+19,Mr. Geo,happy,Grass!,019_MrGeo_happy.mp3,0.92,abfc092a866dc2769892
+20,Mr. Geo,happy,Honey!,020_MrGeo_happy.mp3,0.78,0ff1fcb39b2d9c12a3fc
+21,Mr. Geo,happy,Cheese!,021_MrGeo_happy.mp3,0.77,0fb4b853bc7c07f9fc96
+22,Mr. Geo,happy,Corn!,022_MrGeo_happy.mp3,0.82,b89c0c0c535d8fb71316
+23,Mr. Geo,happy,Fish!,023_MrGeo_happy.mp3,0.74,d935ba6ddbc279dbaa54
+24,Mr. Geo,happy,Your turn! Help us pick the food.,024_MrGeo_happy.mp3,2.23,589f8a0c1d3d2e504d5d
+25,Mr. Geo,curious,What does the rabbit eat?,025_MrGeo_curious.mp3,1.43,21251b71d266e0a4120f
+26,Mr. Geo,curious,What does the bear eat?,026_MrGeo_curious.mp3,1.37,46a48c1e395de7a0a897
+27,Mr. Geo,curious,What does the cow eat?,027_MrGeo_curious.mp3,1.41,2a5062d6ca0e2ae1d2d1
+28,Mr. Geo,curious,What does the penguin eat?,028_MrGeo_curious.mp3,1.49,39641a6de9fdf638d6f8
+29,Mr. Geo,proud,You are all little chefs! Great job!,029_MrGeo_proud.mp3,3.03,26eda5fbf0afea6f57d7
+30,Mr. Geo,happy,Remember! Different animals like different food.,030_MrGeo_happy.mp3,3.1,a9d72229b5b6a2e662ea
+31,Mr. Geo,happy,"Giraffes eat leaves from tall, tall trees.",031_MrGeo_happy.mp3,3.29,65bc6884760505e5f5ad
+32,Bao Bao,excited,Smells yummy! This pot cooks all by itself!,032_BaoBao_excited.mp3,4.04,75ee202cfe04485df76d
+33,Bao Bao,excited,A carrot!,033_BaoBao_excited.mp3,1.21,6fc363319db7830c50ee
+34,Bao Bao,surprised,"I hear moo, moo, at the door!",034_BaoBao_surprised.mp3,2.44,a76756cc58600fbef194
+35,Bao Bao,happy,"Cows chew slowly, for a long, long time.",035_BaoBao_happy.mp3,4.09,f02aec6fd2b1a75755e2
+36,Bao Bao,curious,What does Mr. Geo eat?,036_BaoBao_curious.mp3,2.05,7e804502a0b3e31dc0ff
+37,Bao Bao,laugh,No problem! His neck is just right!,037_BaoBao_laugh.mp3,4.23,bb1da2160dfde14886c0
+38,Kiki,surprised,A rabbit is here! Look at those long ears!,038_Kiki_surprised.mp3,3.25,a890509b19ec35fee780
+39,Kiki,happy,"Crunch, crunch! So crunchy!",039_Kiki_happy.mp3,2.6,372cbcdc16e931d213f8
+40,Kiki,excited,Grass!,040_Kiki_excited.mp3,0.93,b547ffa553d5fa64f257
+41,Kiki,laugh,"Kiki chews slowly, too!",041_Kiki_laugh.mp3,2.73,7c43a0a0fbb512a17f73
+42,Kiki,excited,A carrot!,042_Kiki_excited.mp3,1.12,718005e300d1c3013696
+43,Kiki,excited,Grass!,043_Kiki_excited.mp3,0.93,b547ffa553d5fa64f257
+44,Fufu,curious,"Who's next? It's big, and brown!",044_Fufu_curious.mp3,2.76,701d31f240d21a1d4689
+45,Fufu,excited,Honey!,045_Fufu_excited.mp3,0.74,25a5cc9a333f17ba59a5
+46,Fufu,surprised,Oh! A tiny one is here!,046_Fufu_surprised.mp3,1.9,00175fd0574ab41de085
+47,Fufu,laugh,You can't eat socks! Look at the pot's face!,047_Fufu_laugh.mp3,3.9,310701198ef778d121ff
+48,Fufu,happy,"Tiny bites! Nibble, nibble!",048_Fufu_happy.mp3,1.91,6068057ba2271f8393c3
+49,Fufu,excited,Honey!,049_Fufu_excited.mp3,0.74,25a5cc9a333f17ba59a5
+50,Fufu,excited,Fish!,050_Fufu_excited.mp3,0.7,e6d78661b4f455dfe7fb
+51,Toby1x,excited,It's a bear!,051_Toby1x_excited.mp3,1.06,b7f5e0073ff7217f523f
+52,Toby1x,happy,"Sweet and sticky! Lick, lick!",052_Toby1x_happy.mp3,2.13,3229ffd9cd50172f796e
+53,Toby1x,excited,Toby will cook! Let's put in a sock!,053_Toby1x_excited.mp3,2.37,d57c3a7acff56cb7d9f8
+54,Toby1x,excited,Cheese!,054_Toby1x_excited.mp3,0.82,37e0debd6eeb775d4e68
+55,Mimi,curious,The pot isn't tired at all!,055_Mimi_curious.mp3,1.86,4ccb1e53978a5b53aeb6
+56,Mimi,excited,Corn!,056_Mimi_excited.mp3,0.92,37bbc0dd6d8ed2c2877e
+57,Mimi,surprised,"Brr, a cold breeze! Who is it?",057_Mimi_surprised.mp3,2.77,fbaf1b917a6631ab220c
+58,Mimi,happy,Gulp! What a full tummy!,058_Mimi_happy.mp3,2.31,552470a347654ec21e50
+59,Mimi,laugh,"It's ready, but how do we reach that high?",059_Mimi_laugh.mp3,3.32,c8f2750a00f2dd3f07e3
+60,Ollie,happy,"Here comes the hen! Cluck, cluck!",060_Ollie_happy.mp3,2.22,7c53a4323cf3641879f5
+61,Ollie,happy,"Peck, peck, peck! One by one!",061_Ollie_happy.mp3,2.33,87dc1079d4b50bc7af06
+62,Ollie,excited,"A penguin, from the land of snow!",062_Ollie_excited.mp3,2.93,8384f7d94e5a7d61639c
+63,Ollie,excited,Fish!,063_Ollie_excited.mp3,0.78,fa7742bac8758cc6d5d7

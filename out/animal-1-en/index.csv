@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Giggly Haystack,001_MrGeo_happy.mp3,1.52,1fae8c699b635401deaa
+2,Mr. Geo,happy,"Today, we're learning about farm animals, and the sounds they make.",002_MrGeo_happy.mp3,3.56,44415b32419e4c859b7e
+3,Mr. Geo,happy,It's called The Giggly Haystack.,003_MrGeo_happy.mp3,2.08,a1ae549efb90f33b58d8
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This is the Giggly Haystack! Animals are hiding inside.,005_MrGeo_happy.mp3,3.84,a23964f4e1b9505fd4dc
+6,Mr. Geo,proud,"Mr. Geo's rule! Listen, look at the tail, then guess!",006_MrGeo_proud.mp3,4.49,6e7937ea61c947d4874f
+7,Mr. Geo,curious,"It says moo, moo! Who is it?",007_MrGeo_curious.mp3,2.79,466d94cfd756f53cf593
+8,Mr. Geo,happy,Yes! And cows give us milk.,008_MrGeo_happy.mp3,2.5,d8d274abc23c9b2fe03c
+9,Mr. Geo,curious,"It says quack, quack! Who is it?",009_MrGeo_curious.mp3,2.47,b95ab7426e2bed28fd5e
+10,Mr. Geo,happy,Ducks have flat feet. They're great swimmers!,010_MrGeo_happy.mp3,3.06,5f98578d55a78791e263
+11,Mr. Geo,curious,"It says baa, baa! Who is it?",011_MrGeo_curious.mp3,2.88,718765818c77def507cd
+12,Mr. Geo,happy,Sheep's wool makes warm sweaters.,012_MrGeo_happy.mp3,2.34,20a56277d9043e8ce4cb
+13,Mr. Geo,kind,"Listen first, then guess.",013_MrGeo_kind.mp3,2.13,4ad550897dd54faf1338
+14,Mr. Geo,curious,"It says oink, oink! Who is it?",014_MrGeo_curious.mp3,2.67,366ffd2d607272b3a554
+15,Mr. Geo,curious,"It says cluck, cluck! Who is it?",015_MrGeo_curious.mp3,2.3,fe5810c2e978a9033486
+16,Mr. Geo,curious,Did you know? Chicks hatch from eggs!,016_MrGeo_curious.mp3,2.8,56c6885224723f3b17cd
+17,Mr. Geo,happy,The last one is the fastest on the farm.,017_MrGeo_happy.mp3,2.62,91fd8f5a6dcefa41733a
+18,Mr. Geo,curious,"It says neigh, neigh! Who is it?",018_MrGeo_curious.mp3,2.45,6839757d7a975a9e3c5f
+19,Mr. Geo,happy,Say it after me!,019_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+20,Mr. Geo,happy,Cow!,020_MrGeo_happy.mp3,0.82,d293874159d3ccbb901b
+21,Mr. Geo,happy,Duck!,021_MrGeo_happy.mp3,0.6,0d52280826cb5ed12494
+22,Mr. Geo,happy,Sheep!,022_MrGeo_happy.mp3,0.74,0ebb3389f7cd164d8bde
+23,Mr. Geo,happy,Pig!,023_MrGeo_happy.mp3,0.77,ca2b71a501a08ec7ce8c
+24,Mr. Geo,happy,Hen!,024_MrGeo_happy.mp3,0.68,3a97b5402b8c3bf9cafe
+25,Mr. Geo,happy,Horse!,025_MrGeo_happy.mp3,0.75,81afad77efd50a9e9ab3
+26,Mr. Geo,happy,Now it's your turn! Listen carefully.,026_MrGeo_happy.mp3,2.36,439f2919875581612abc
+27,Mr. Geo,curious,"Who says moo, moo?",027_MrGeo_curious.mp3,1.65,6b7d630c95011b3c5a7e
+28,Mr. Geo,curious,"Who says quack, quack?",028_MrGeo_curious.mp3,1.57,9df4c6b4bedd8ce6000f
+29,Mr. Geo,curious,"Who says baa, baa?",029_MrGeo_curious.mp3,1.75,03715ab1b9bc77755788
+30,Mr. Geo,curious,"Who says cluck, cluck?",030_MrGeo_curious.mp3,1.49,f6b66d65de313707e4a4
+31,Mr. Geo,curious,"Who says neigh, neigh?",031_MrGeo_curious.mp3,1.72,e2d9e743879b7b64e8e2
+32,Mr. Geo,proud,Great listening! Give yourself a clap!,032_MrGeo_proud.mp3,2.51,3045027108ee217b33f0
+33,Mr. Geo,happy,Remember! Every animal has its own sound.,033_MrGeo_happy.mp3,3.27,568a3e36b5e1acc3bcb4
+34,Mr. Geo,curious,"A giraffe? We say, hmmm.",034_MrGeo_curious.mp3,2.77,760062355696cc88256a
+35,Fufu,surprised,A haystack with a smile? Wow!,035_Fufu_surprised.mp3,2.85,8fc88166cd0bb0b90ed7
+36,Fufu,happy,"It says, moo, moo!",036_Fufu_happy.mp3,2.11,f53acd871d4c960d0897
+37,Fufu,excited,A cow!,037_Fufu_excited.mp3,1.0,8e1f908cb482ab0b9e57
+38,Fufu,curious,The next tail is short and wiggly!,038_Fufu_curious.mp3,2.15,cde7675b6f8f731c8dbe
+39,Fufu,laugh,"Tickle, tickle! It's laughing!",039_Fufu_laugh.mp3,2.74,e20fc4b06fb43c776a5d
+40,Fufu,laugh,"Quack, quack! Walk like a duck!",040_Fufu_laugh.mp3,2.74,e34366dcc86a5a096ecb
+41,Fufu,excited,A cow!,041_Fufu_excited.mp3,1.0,8e1f908cb482ab0b9e57
+42,Fufu,excited,A sheep!,042_Fufu_excited.mp3,0.83,dc8f92a680984a14a687
+43,Fufu,excited,A horse!,043_Fufu_excited.mp3,0.99,74b5fa45b51ffefe908a
+44,Fufu,happy,"We can listen, and know who's there!",044_Fufu_happy.mp3,2.2,d3b5bb9897474ff14309
+45,Fufu,laugh,The haystack can't stop laughing!,045_Fufu_laugh.mp3,2.83,8b12737cdc28f6891850
+46,Mimi,curious,"Look, a tail! It has a little tuft!",046_Mimi_curious.mp3,2.86,902d93a4aa2ca4cdef08
+47,Mimi,excited,"Moo, moo! Hello, cow!",047_Mimi_excited.mp3,2.22,bb05a4bacec8556a878a
+48,Mimi,happy,"It says, quack, quack!",048_Mimi_happy.mp3,1.62,8cdb56ba31132c2b0145
+49,Mimi,excited,A duck!,049_Mimi_excited.mp3,0.87,b6d50f0857f23c3a9005
+50,Mimi,curious,What sound does Mr. Geo make?,050_Mimi_curious.mp3,2.08,0cedcb9ff48ef66f6ffb
+51,Toby1x,excited,Toby's turn to guess!,051_Toby1x_excited.mp3,1.27,ecc19878217f46ed6468
+52,Toby1x,laugh,So soft! Toby wants a hug!,052_Toby1x_laugh.mp3,2.79,81320bc507c51041c291
+53,Toby1x,curious,This one has a curly tail!,053_Toby1x_curious.mp3,1.62,d457ea25ce0532114864
+54,Toby1x,excited,Toby knows! It's a cat!,054_Toby1x_excited.mp3,1.95,58aca7cc0e56f6d2f512
+55,Toby1x,excited,A pig! With a round nose!,055_Toby1x_excited.mp3,2.23,181a5c84247b2ccee74b
+56,Kiki,surprised,"This tail is fluffy, like cotton!",056_Kiki_surprised.mp3,2.7,f5886b264cdffbfb63c6
+57,Kiki,excited,A sheep!,057_Kiki_excited.mp3,0.97,c8bce41623c637be0471
+58,Kiki,laugh,"Does a cat say oink, oink?",058_Kiki_laugh.mp3,2.76,0bcef9264be03093d177
+59,Kiki,happy,"Oink, oink! Sheep and pig are friends!",059_Kiki_happy.mp3,2.86,caf6b12a712671f56718
+60,Kiki,excited,A duck!,060_Kiki_excited.mp3,0.92,3630bd92da70f9758859
+61,Kiki,excited,A hen!,061_Kiki_excited.mp3,1.0,3dac50d5216acbe788b7
+62,Ollie,happy,"Ollie will listen, too. Ollie has big ears!",062_Ollie_happy.mp3,3.36,567bd2fd473ff025667c
+63,Ollie,happy,Are there any more?,063_Ollie_happy.mp3,1.01,79f50f737f851e9e7a5e
+64,Ollie,excited,A hen!,064_Ollie_excited.mp3,0.94,acac3b97277000afe21b
+65,Ollie,curious,"Hey, who's that behind the hen?",065_Ollie_curious.mp3,1.88,6a5bce69d0f0e9e966b2
+66,Ollie,excited,"Clip, clop! Clip, clop!",066_Ollie_excited.mp3,1.86,df1243d32b4ef447ff16
+67,Bao Bao,surprised,The haystack is shaking a lot!,067_BaoBao_surprised.mp3,2.34,363c02b1df8aff01df0c
+68,Bao Bao,happy,Hens lay eggs!,068_BaoBao_happy.mp3,1.63,a09a6967b9b037fbd38d
+69,Bao Bao,laugh,"A baby chick! Cheep, cheep!",069_BaoBao_laugh.mp3,3.29,fcd1527b4d9f06db1b68
+70,Bao Bao,curious,"Long legs, and a pretty mane!",070_BaoBao_curious.mp3,2.99,078a9729ad9ee7179702
+71,Bao Bao,excited,A horse!,071_BaoBao_excited.mp3,1.15,d1989eaa508e300cff57

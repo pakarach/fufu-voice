@@ -1,0 +1,59 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,หัว หู ตา จมูก ปาก,001_MrGeo_happy.mp3,2.08,589891d4611c5f605471
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ร่างกายของเพื่อนๆ ครับ,002_MrGeo_happy.mp3,2.99,af7f431139d8a43b1a88
+3,Mr. Geo,ดีใจ,ตอน หัว หู ตา จมูก ปาก,003_MrGeo_happy.mp3,3.12,836244ceead796b87678
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้เล่นเกมจับให้ถูกครับ พร้อมไหม,005_MrGeo_happy.mp3,2.45,fca68314337bc768ab18
+6,Mr. Geo,สงสัย,พี่หมี หัวอยู่ไหนเอ่ย,006_MrGeo_curious.mp3,1.71,2bc33bb2abf1846e2c81
+7,Mr. Geo,สงสัย,พี่หมี ตาอยู่ไหนเอ่ย,007_MrGeo_curious.mp3,1.82,18cca178dc9a4494e0c2
+8,Mr. Geo,สงสัย,พี่หมี จมูกอยู่ไหนเอ่ย,008_MrGeo_curious.mp3,1.92,c6e75385607271b8f27a
+9,Mr. Geo,สงสัย,พี่หมี ปากอยู่ไหนเอ่ย,009_MrGeo_curious.mp3,1.83,b4973cc4483c94f87323
+10,Mr. Geo,ดีใจ,อีกครึ่งตัวครับ มาต่อกันเลย,010_MrGeo_happy.mp3,2.09,296dc570fc3494286526
+11,Mr. Geo,สงสัย,พี่หมี หูอยู่ไหนเอ่ย,011_MrGeo_curious.mp3,1.8,00115dd528d76eb17a05
+12,Mr. Geo,สงสัย,พี่หมี มืออยู่ไหนเอ่ย,012_MrGeo_curious.mp3,1.73,36cc44484a940c31ef0f
+13,Mr. Geo,สงสัย,พี่หมี ท้องอยู่ไหนเอ่ย,013_MrGeo_curious.mp3,1.76,5ff3779f3dc6e4e0d545
+14,Mr. Geo,สงสัย,พี่หมี เท้าอยู่ไหนเอ่ย,014_MrGeo_curious.mp3,1.75,98f1f11215f2187e6d12
+15,Mr. Geo,ตื่นเต้น,คราวนี้ทำตามครูนะครับ ช้าๆ ก่อน,015_MrGeo_excited.mp3,2.77,3d3c024f7def2d4171a9
+16,Mr. Geo,ดีใจ,จับหัว,016_MrGeo_happy.mp3,0.89,b5eaf550f5f265e28699
+17,Mr. Geo,ดีใจ,จับหู,017_MrGeo_happy.mp3,0.86,003d98d74bcad7d69569
+18,Mr. Geo,ดีใจ,จับตา,018_MrGeo_happy.mp3,0.91,47c31fd32a9fa9dd8d9a
+19,Mr. Geo,ดีใจ,จับจมูก,019_MrGeo_happy.mp3,0.89,d08afeaae3bd99f67404
+20,Mr. Geo,ดีใจ,จับปาก,020_MrGeo_happy.mp3,0.89,f299b7e3c47be83f770d
+21,Mr. Geo,ดีใจ,จับมือ,021_MrGeo_happy.mp3,0.85,102fb434a0d3889838a9
+22,Mr. Geo,ดีใจ,จับท้อง,022_MrGeo_happy.mp3,0.99,8eda7569e0f45658becc
+23,Mr. Geo,ดีใจ,จับเท้า,023_MrGeo_happy.mp3,0.97,87de8e3d886018cbeaab
+24,Mr. Geo,ตื่นเต้น,เร็วขึ้นอีกนิดครับ,024_MrGeo_excited.mp3,1.01,658e8cc70ba6ce69d41c
+25,Mr. Geo,ตื่นเต้น,จับหัว,025_MrGeo_excited.mp3,0.92,b7779c04da9bce2e2a7e
+26,Mr. Geo,ตื่นเต้น,จับท้อง,026_MrGeo_excited.mp3,0.96,5f344f0bcb31070633e6
+27,Mr. Geo,ตื่นเต้น,จับจมูก,027_MrGeo_excited.mp3,0.96,65a4bfa03c9ca8fc792c
+28,Mr. Geo,ตื่นเต้น,จับเท้า,028_MrGeo_excited.mp3,0.92,077c5515cb48274d5b25
+29,Mr. Geo,ตื่นเต้น,จับหู,029_MrGeo_excited.mp3,0.82,4098a6caf04c189692ac
+30,Mr. Geo,ตื่นเต้น,จับมือ,030_MrGeo_excited.mp3,0.85,f878f9f41cf4736b3bb3
+31,Mr. Geo,เชียร์,เก่งมาก! รู้จักร่างกายครบแล้ว,031_MrGeo_cheer.mp3,2.47,00f215c1157b3085281d
+32,Mr. Geo,ดีใจ,จบเรื่องร่างกายแล้ว เพื่อนๆ เก่งที่สุดเลย,032_MrGeo_happy.mp3,2.77,b496d3aaf60502bbe9fb
+33,Mr. Geo,หัวเราะ,เอาไว้ก้มมากอดทุกคนครับ บ๊ายบาย,033_MrGeo_laugh.mp3,3.21,90afe5e48b2675c2d750
+34,Fufu,ตื่นเต้น,พี่หมีมารอที่สนามเด็กเล่นแล้ว,034_Fufu_excited.mp3,1.97,a96c670b380b39bf8bee
+35,Fufu,ตื่นเต้น,พร้อมแล้ว!,035_Fufu_excited.mp3,0.87,f5e84154a2dd32d77922
+36,Fufu,ตื่นเต้น,หัว อยู่นี่!,036_Fufu_excited.mp3,1.27,4d329862afb750333030
+37,Fufu,ตื่นเต้น,ตา อยู่นี่!,037_Fufu_excited.mp3,0.99,8459210b03f06759f032
+38,Fufu,ตื่นเต้น,จมูก อยู่นี่!,038_Fufu_excited.mp3,1.1,8b93312a8cd6261e52d6
+39,Fufu,ตื่นเต้น,ปาก อยู่นี่!,039_Fufu_excited.mp3,0.93,8ae8433027ada215b56f
+40,Bao Bao,ตื่นเต้น,พร้อมแล้ว!,040_BaoBao_excited.mp3,0.91,f172f7753b4fb57a2894
+41,Bao Bao,ตื่นเต้น,หัว อยู่นี่!,041_BaoBao_excited.mp3,1.22,c3f6230a3fafeaba568e
+42,Bao Bao,ตื่นเต้น,ตา อยู่นี่!,042_BaoBao_excited.mp3,1.39,83e3fe074b303eacff05
+43,Bao Bao,ตื่นเต้น,จมูก อยู่นี่!,043_BaoBao_excited.mp3,1.27,0dee9202102c87702caa
+44,Bao Bao,ตื่นเต้น,ปาก อยู่นี่!,044_BaoBao_excited.mp3,1.12,5eee38d591ec5c7e9e3c
+45,Bao Bao,หัวเราะ,พี่หมีจั๊กจี้ใหญ่เลย,045_BaoBao_laugh.mp3,2.83,bdaa143fa751c407d280
+46,Kiki,ตื่นเต้น,หู อยู่นี่!,046_Kiki_excited.mp3,1.44,3ff6a40b87abc6161834
+47,Kiki,ตื่นเต้น,มือ อยู่นี่!,047_Kiki_excited.mp3,1.03,5cf6f5350493d1edd2d2
+48,Kiki,ตื่นเต้น,ท้อง อยู่นี่!,048_Kiki_excited.mp3,1.15,691165b9b9eda74f6a46
+49,Kiki,ตื่นเต้น,เท้า อยู่นี่!,049_Kiki_excited.mp3,1.26,0836cd118c0438103e87
+50,Kiki,หัวเราะ,กิกิจับจมูกแทนเท้า ผิดซะแล้ว,050_Kiki_laugh.mp3,3.48,8f133ae44343b96e1561
+51,Toby1x,ตื่นเต้น,หู อยู่นี่!,051_Toby1x_excited.mp3,1.05,4f4141ecc9f57940e914
+52,Toby1x,ตื่นเต้น,มือ อยู่นี่!,052_Toby1x_excited.mp3,1.08,cba7a9641b5673d626b5
+53,Toby1x,ตื่นเต้น,ท้อง อยู่นี่!,053_Toby1x_excited.mp3,0.96,4043415d77c6ccbd02a0
+54,Toby1x,ตื่นเต้น,เท้า อยู่นี่!,054_Toby1x_excited.mp3,1.11,833bd5b310ea9f472b14
+55,Ollie,หัวเราะ,ครบทั้งตัวแล้ว!,055_Ollie_laugh.mp3,2.35,0c30847db50d24cfae19
+56,Ollie,หัวเราะ,ทันหมดเลย!,056_Ollie_laugh.mp3,1.91,17571951636ba9ef910d
+57,Mimi,หัวเราะ,ทันหมดเลย!,057_Mimi_laugh.mp3,1.76,0da37a3a56ffb90d2f27
+58,Mimi,หัวเราะ,ครูจีโอ้มีคอยาวที่สุดในโลก,058_Mimi_laugh.mp3,3.06,c888ec69c6cba414d82e

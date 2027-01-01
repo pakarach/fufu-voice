@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Yellow Like the Sun,001_MrGeo_happy.mp3,1.55,6bd3aecabbe1e760340f
+2,Mr. Geo,happy,"Today, we're learning the color yellow.",002_MrGeo_happy.mp3,2.41,33487796fef4df2d9c81
+3,Mr. Geo,happy,It's called Yellow Like the Sun.,003_MrGeo_happy.mp3,2.0,fe927c9197c9fa89b772
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Today's treasure is yellow!,005_MrGeo_happy.mp3,1.83,303fc34436e1b357b883
+6,Mr. Geo,happy,The banana is yellow.,006_MrGeo_happy.mp3,1.77,1c33ea1e7a4cb141eddc
+7,Mr. Geo,kind,Say it with me! Yellow!,007_MrGeo_kind.mp3,2.19,491a9281c6eddc3b15eb
+8,Mr. Geo,happy,"Bye-bye, banana!",008_MrGeo_happy.mp3,1.19,58305c352cd3a5c05fa3
+9,Mr. Geo,happy,The sun is yellow.,009_MrGeo_happy.mp3,1.65,8cfe5bf1356a934f49e6
+10,Mr. Geo,kind,Say it with me! Yellow!,010_MrGeo_kind.mp3,2.19,491a9281c6eddc3b15eb
+11,Mr. Geo,happy,"Bye-bye, sun!",011_MrGeo_happy.mp3,1.06,099f86f6fbc76e5d39bc
+12,Mr. Geo,happy,There are more yellow things!,012_MrGeo_happy.mp3,1.78,6d7eac9f97309c05ea64
+13,Mr. Geo,happy,The chick is yellow.,013_MrGeo_happy.mp3,1.47,2888bcd161b2540a14db
+14,Mr. Geo,kind,Say it with me! Yellow!,014_MrGeo_kind.mp3,2.19,491a9281c6eddc3b15eb
+15,Mr. Geo,happy,"Bye-bye, chick!",015_MrGeo_happy.mp3,1.01,aa79c6e75b58637d8a45
+16,Mr. Geo,happy,The duck is yellow.,016_MrGeo_happy.mp3,1.52,ae90d1156965dac9dfbd
+17,Mr. Geo,kind,Say it with me! Yellow!,017_MrGeo_kind.mp3,2.19,491a9281c6eddc3b15eb
+18,Mr. Geo,happy,"Bye-bye, duck!",018_MrGeo_happy.mp3,0.98,16ea6acabbda9a632c74
+19,Mr. Geo,happy,Let's find yellow!,019_MrGeo_happy.mp3,1.34,23df3a48711eea90cff3
+20,Mr. Geo,curious,Which one is yellow?,020_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+21,Mr. Geo,curious,Which one is yellow?,021_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+22,Mr. Geo,curious,Which one is yellow?,022_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+23,Mr. Geo,curious,Which one is yellow?,023_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+24,Mr. Geo,curious,Which one is yellow?,024_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+25,Mr. Geo,curious,Which one is yellow?,025_MrGeo_curious.mp3,1.2,c45858ac8927b648dd72
+26,Mr. Geo,happy,Here are all our yellow things. Say it with me!,026_MrGeo_happy.mp3,3.08,2ed52c1e3910c468c47a
+27,Mr. Geo,curious,Look around you. Can you see something yellow?,027_MrGeo_curious.mp3,2.56,d7f69d937784476229b9
+28,Mr. Geo,cheer,Well done! Now you know yellow!,028_MrGeo_cheer.mp3,2.77,0a9a810f81676a5d82dd
+29,Mr. Geo,curious,And what color am I?,029_MrGeo_curious.mp3,1.2,a105e9c6863dd3e3c2ef
+30,Mr. Geo,laugh,Then I'm a treasure too! Bye-bye!,030_MrGeo_laugh.mp3,3.34,c5a2be10639f128db351
+31,Kiki,excited,A treasure chest on the beach!,031_Kiki_excited.mp3,2.08,05d5c5840d33f878c15d
+32,Kiki,curious,It's shaking! What is it?,032_Kiki_curious.mp3,2.04,75d77b5253a508a13f69
+33,Kiki,excited,A banana!,033_Kiki_excited.mp3,1.16,1f578f5e9c2adef9b379
+34,Kiki,excited,A sun!,034_Kiki_excited.mp3,1.04,d7cfbedc69d72c841fcd
+35,Kiki,happy,Yellow!,035_Kiki_happy.mp3,1.04,cb11bfcde021a5c29acc
+36,Kiki,laugh,The sun is smiling at us!,036_Kiki_laugh.mp3,2.64,b3dfe6f57fff70ba4bbb
+37,Bao Bao,excited,A banana!,037_BaoBao_excited.mp3,1.27,c6b315af2df8baa56c10
+38,Bao Bao,happy,Yellow!,038_BaoBao_happy.mp3,0.97,514118e8e7f9da788f48
+39,Bao Bao,laugh,Kiki wants to eat that banana!,039_BaoBao_laugh.mp3,3.16,2aff57a5ae2d2c786e00
+40,Bao Bao,curious,Here comes another! What is it?,040_BaoBao_curious.mp3,2.24,16c668849268d811f9ea
+41,Bao Bao,excited,A sun!,041_BaoBao_excited.mp3,1.06,586ac7bbba089f41457b
+42,Fufu,curious,Something is coming out!,042_Fufu_curious.mp3,1.43,50716b74ce9a830e7658
+43,Fufu,excited,A chick!,043_Fufu_excited.mp3,0.85,52b29a6e27a69aac2de4
+44,Fufu,excited,A duck!,044_Fufu_excited.mp3,0.92,69f27d187563fffc85d4
+45,Fufu,happy,Yellow!,045_Fufu_happy.mp3,0.97,d70f133901e8e375bf06
+46,Fufu,laugh,"Quack, quack! The duck is singing!",046_Fufu_laugh.mp3,2.8,db4684bf656757fb9826
+47,Mimi,excited,A chick!,047_Mimi_excited.mp3,0.87,379678f779286a237dda
+48,Mimi,happy,Yellow!,048_Mimi_happy.mp3,0.86,8d55031abe9c9569cf8d
+49,Mimi,laugh,"The chick goes boing, boing!",049_Mimi_laugh.mp3,2.65,ed04be3d50b468983be0
+50,Mimi,curious,Is there one more?,050_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+51,Mimi,excited,A duck!,051_Mimi_excited.mp3,0.87,b6d50f0857f23c3a9005
+52,Ollie,excited,This one! Yellow!,052_Ollie_excited.mp3,1.63,e61f23e26394b8ef7924
+53,Ollie,excited,This one! Yellow!,053_Ollie_excited.mp3,1.63,e61f23e26394b8ef7924
+54,Ollie,excited,This one! Yellow!,054_Ollie_excited.mp3,1.63,e61f23e26394b8ef7924
+55,Ollie,happy,Yellow banana!,055_Ollie_happy.mp3,1.42,abe651069bb137d483e4
+56,Ollie,happy,Yellow sun!,056_Ollie_happy.mp3,1.33,da7945c81ecd858a44be
+57,Ollie,happy,Yellow chick!,057_Ollie_happy.mp3,1.19,5bcb08815da99882f2fd
+58,Ollie,happy,Yellow duck!,058_Ollie_happy.mp3,1.18,f350011242a233b2e421
+59,Ollie,laugh,Mr. Geo is yellow too!,059_Ollie_laugh.mp3,3.02,9651a878127c88e1fbe3
+60,Toby1x,excited,This one! Yellow!,060_Toby1x_excited.mp3,1.32,eb0ddbcd47b1f9010006
+61,Toby1x,excited,This one! Yellow!,061_Toby1x_excited.mp3,1.32,eb0ddbcd47b1f9010006
+62,Toby1x,excited,This one! Yellow!,062_Toby1x_excited.mp3,1.32,eb0ddbcd47b1f9010006
+63,Toby1x,happy,Yellow banana!,063_Toby1x_happy.mp3,1.21,da03c1622cf711f01f98
+64,Toby1x,happy,Yellow sun!,064_Toby1x_happy.mp3,1.12,c06633090b6c2e70e612
+65,Toby1x,happy,Yellow chick!,065_Toby1x_happy.mp3,0.99,520e046cc10b5b6843b9
+66,Toby1x,happy,Yellow duck!,066_Toby1x_happy.mp3,1.0,730f313cc4a117667592
+67,Toby1x,excited,Toby found one! The sand is yellow!,067_Toby1x_excited.mp3,2.58,8d36d9297ee27c059ae0

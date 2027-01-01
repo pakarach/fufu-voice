@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Anything Is Fine,001_MrGeo_happy.mp3,1.3,ec4a8fd124f4f2f86bd7
+2,Mr. Geo,happy,"Hello, Bao Bao. I'm so hungry.",002_MrGeo_happy.mp3,2.73,3388beb95ea8955d6b46
+3,Mr. Geo,curious,Hm. That's a pink donut with little stars. How cute.,003_MrGeo_curious.mp3,3.99,e137e968744a4f478424
+4,Mr. Geo,shy,"Oh. It's for kids, is it?",004_MrGeo_shy.mp3,1.93,f99300164e2fb64e27ed
+5,Mr. Geo,shy,Then I'll have anything. Anything is fine.,005_MrGeo_shy.mp3,3.17,09f850cbabab2e3a7e09
+6,Mr. Geo,neutral,Hmm. It's nice.,006_MrGeo_neutral.mp3,1.44,34f942fc9be0a873531b
+7,Mr. Geo,neutral,Sure. Anything is fine.,007_MrGeo_neutral.mp3,1.7,ad73fde59320f7cbaacf
+8,Mr. Geo,neutral,Not really.,008_MrGeo_neutral.mp3,0.85,98d5557fab791c1af349
+9,Mr. Geo,laugh,"I think that's what you like, Kiki.",009_MrGeo_laugh.mp3,2.83,a57784c8c028d2f9b1fd
+10,Mr. Geo,happy,"Oh, yes. Thank you.",010_MrGeo_happy.mp3,1.56,dac5c898fa21e8ae7ae9
+11,Mr. Geo,scared,"N-no, no! I was only looking at the wall.",011_MrGeo_scared.mp3,3.07,7ec5f34e63b2b1dfdeb6
+12,Mr. Geo,shy,I'm a grown-up. How can I eat a donut with stars on it?,012_MrGeo_shy.mp3,3.92,40cb7de4144455c14092
+13,Mr. Geo,shy,"Well, it's for kids. I was afraid you'd all laugh at me.",013_MrGeo_shy.mp3,4.0,ac4940f3a9d7f748ca3f
+14,Mr. Geo,kind,So I said anything was fine. But that wasn't true.,014_MrGeo_kind.mp3,3.54,18a4ff7262c13bfbf3e2
+15,Mr. Geo,laugh,"Oh, my. Now you're teaching me!",015_MrGeo_laugh.mp3,3.53,b14b69f34067ac459f98
+16,Mr. Geo,shy,"I'd like, um, uh...",016_MrGeo_shy.mp3,2.14,854aed5568c7c174d4fe
+17,Mr. Geo,proud,"I'd like a pink donut with lots and lots of stars, please!",017_MrGeo_proud.mp3,3.82,d1dafd2889e94df0d290
+18,Mr. Geo,excited,"It's sweet, it's soft, and it has stars!",018_MrGeo_excited.mp3,3.53,6ea2c4c0dc4692a2ba97
+19,Mr. Geo,happy,And may I please have one more?,019_MrGeo_happy.mp3,1.87,6e45724e718acdb23d67
+20,Bao Bao,happy,My shop is open! Who will be my first customer today?,020_BaoBao_happy.mp3,4.24,3c3a3d9bbc6125bc3f77
+21,Bao Bao,happy,"Oh, anything, Ollie. I'm busy setting up.",021_BaoBao_happy.mp3,3.07,17dec902b6f89b58965b
+22,Bao Bao,excited,Mr. Geo! What would you like to eat?,022_BaoBao_excited.mp3,2.8,bafcf6f391e5dcdd52b0
+23,Bao Bao,proud,That one's for kids. Kids love it.,023_BaoBao_proud.mp3,2.79,d8b4805f60829848a9d3
+24,Bao Bao,excited,Anything! That's easy!,024_BaoBao_excited.mp3,2.11,c80bb8f6618cc7a5d36f
+25,Bao Bao,proud,"Here you go. A hot bun, fresh from the oven.",025_BaoBao_proud.mp3,3.44,52943d49659d0dbbe005
+26,Bao Bao,curious,He says it's nice. So why isn't he smiling?,026_BaoBao_curious.mp3,3.6,90d17ce5dd35bb035a30
+27,Bao Bao,happy,"How about some soft bread, then?",027_BaoBao_happy.mp3,2.2,a0228eeeaa391f7a7615
+28,Bao Bao,sad,He's still not smiling.,028_BaoBao_sad.mp3,2.02,02b0f958152246e22505
+29,Bao Bao,curious,"I can't find what Mr. Geo likes. He just says, anything.",029_BaoBao_curious.mp3,4.78,525e8f2d38b092722e08
+30,Bao Bao,happy,Thanks! What did you do?,030_BaoBao_happy.mp3,2.08,f8990e4f45e320e8905a
+31,Bao Bao,scared,"Oh, no! No wonder nobody's coming in!",031_BaoBao_scared.mp3,3.39,4c2925d7208bc9ed287d
+32,Bao Bao,sorry,You're right. I didn't tell you what I needed.,032_BaoBao_sorry.mp3,3.28,67add8076e89eae64407
+33,Bao Bao,happy,I wanted you to stack the plates.,033_BaoBao_happy.mp3,2.13,b2ed92cbbec14a3cdde6
+34,Bao Bao,surprised,"When you tell me, I can help you just right...",034_BaoBao_surprised.mp3,3.3,e3167f0a8dd9764ab625
+35,Bao Bao,curious,"Maybe Mr. Geo wants something, too, but he isn't telling us.",035_BaoBao_curious.mp3,4.47,176bd674eaade26a0916
+36,Bao Bao,happy,"Mr. Geo, here's a veggie sandwich.",036_BaoBao_happy.mp3,2.99,eda082f391980ad83638
+37,Bao Bao,surprised,The pink donut with the stars!,037_BaoBao_surprised.mp3,2.45,8a78491474481b67225e
+38,Bao Bao,sorry,Oh. I'm the one who said it's for kids.,038_BaoBao_sorry.mp3,3.21,9c49aab81262fe3e33bf
+39,Bao Bao,happy,Let's start over. Hello! What would you like today?,039_BaoBao_happy.mp3,3.65,75aa523ae4ea2f1e2bf7
+40,Bao Bao,excited,Coming right up!,040_BaoBao_excited.mp3,1.05,de5523ea9a035fbe2ac5
+41,Bao Bao,proud,Here it is. One pink donut for Mr. Geo.,041_BaoBao_proud.mp3,3.89,d68e075973154eb612d2
+42,Bao Bao,happy,That's the face I wanted to see.,042_BaoBao_happy.mp3,2.11,1d45cc0b73448d34783c
+43,Bao Bao,happy,"What would you like, Fufu?",043_BaoBao_happy.mp3,1.55,0091ce02067988c9d917
+44,Bao Bao,laugh,Phew! That was close!,044_BaoBao_laugh.mp3,3.29,0c0d7fb52e2838583cfd
+45,Ollie,excited,I came to help! What should I do?,045_Ollie_excited.mp3,2.19,e9a42f623b5c663c3cc8
+46,Ollie,curious,Anything? What does that mean?,046_Ollie_curious.mp3,2.01,924213e5b5a1581eaed6
+47,Ollie,happy,All done! I helped!,047_Ollie_happy.mp3,1.71,b91a0720f4aa817a6ae0
+48,Ollie,proud,"I turned your sign around, so the pretty side faces out.",048_Ollie_proud.mp3,3.3,42b9690459dcd3f5687d
+49,Ollie,sad,"But you said, anything.",049_Ollie_sad.mp3,2.3,6c5820cbc94e7452c121
+50,Ollie,curious,So what did you really want?,050_Ollie_curious.mp3,1.76,038a575f5822023d9af1
+51,Ollie,happy,That's all? I'm great at stacking plates!,051_Ollie_happy.mp3,3.02,c1729c7c9cb59012b5e5
+52,Ollie,kind,"When you tell me, I can help you just right.",052_Ollie_kind.mp3,3.06,389ba148ec28b3bf9b43
+53,Ollie,whisper,He's looking over there. At the donut shelf.,053_Ollie_whisper.mp3,3.02,539369d817d207d55f89
+54,Ollie,curious,Why can't you?,054_Ollie_curious.mp3,0.94,e0d68a737798ab416d29
+55,Ollie,kind,"Mr. Geo, if you don't tell him, Bao Bao can't know.",055_Ollie_kind.mp3,4.4,2dbaee3bcd321dae5f8d
+56,Ollie,happy,He's smiling! His smile is as long as his neck!,056_Ollie_happy.mp3,3.96,ec3ba7b134098e0098af
+57,Ollie,laugh,We're open! I turned the sign back.,057_Ollie_laugh.mp3,3.39,ccd8eab891c9f852d3af
+58,Kiki,excited,Kiki's here! What are you playing?,058_Kiki_excited.mp3,2.21,2f49fe574922ff1ac40d
+59,Kiki,proud,We have to guess! I'm the best guesser ever.,059_Kiki_proud.mp3,3.31,e0eba8a935db6c2ca2b8
+60,Kiki,curious,"He has a long neck, so he must like long food.",060_Kiki_curious.mp3,3.49,da4a61079f7ee59a250f
+61,Kiki,curious,He's yellow. So he likes bananas!,061_Kiki_curious.mp3,2.56,57b817cc47cb4aa32e54
+62,Kiki,surprised,Oops! How did you know?,062_Kiki_surprised.mp3,1.71,2fc8d648e911aba8acfa
+63,Kiki,surprised,But that side says closed!,063_Kiki_surprised.mp3,2.04,695459474cf9b4b01a89
+64,Kiki,whisper,Let's be detectives. Watch his eyes.,064_Kiki_whisper.mp3,2.91,711ac2e6f7a6d4300f1a
+65,Kiki,whisper,See? He's not looking at the sandwich at all.,065_Kiki_whisper.mp3,3.1,0233bcbedb97330f48cf
+66,Kiki,whisper,He looked again! That's three times.,066_Kiki_whisper.mp3,2.91,9bdeb3c8ecac495d9f10
+67,Kiki,laugh,"Is the wall yummy, Mr. Geo?",067_Kiki_laugh.mp3,2.93,2c3ad4017a95e5aabdbd
+68,Kiki,happy,You're the one who taught us to say what you want.,068_Kiki_happy.mp3,2.56,7a692a86491be17b3e06
+69,Kiki,cheer,"You can do it, Mr. Geo!",069_Kiki_cheer.mp3,1.98,f43f7d77b17e492e9488
+70,Kiki,scared,Don't say it!,070_Kiki_scared.mp3,1.12,60d2d4e202098b6a74a8
+71,Kiki,laugh,You're getting really good at saying what you want!,071_Kiki_laugh.mp3,3.37,2e8deac6e532d6a6c9a2
+72,Fufu,curious,Are you open or closed? I'm so confused.,072_Fufu_curious.mp3,3.03,534a718e0fb12ad73107
+73,Fufu,curious,Hmm. Any...,073_Fufu_curious.mp3,1.55,6e9c4b873ad7c3c23d8c
+74,Fufu,laugh,Any chance I can have a bun? I'd love one!,074_Fufu_laugh.mp3,3.39,334eecbbe482771d84ef
+75,Fufu,happy,Today I learned to say what you want. Nobody has to guess. Just say it nicely!,075_Fufu_happy.mp3,4.53,fb2c90caba8ec7d9d160
+76,Fufu,happy,Let's open Fufu's sticker book!,076_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+77,Fufu,curious,"You don't pick, and you let someone else pick for you. You say...?",077_Fufu_curious.mp3,3.81,82c1c6f402d8d7ff9a6f
+78,Fufu,neutral,Anything.,078_Fufu_neutral.mp3,0.83,9afca8fea5defa0510e6
+79,Fufu,curious,"You don't know what a friend is thinking, so you try to...?",079_Fufu_curious.mp3,2.89,9cbba51abc0d5f68f7b4
+80,Fufu,neutral,Guess.,080_Fufu_neutral.mp3,0.65,dac9598aae9518cd4b48
+81,Fufu,curious,"You like that one, so you tell them nicely. You...?",081_Fufu_curious.mp3,3.17,51b2cdf4363ea6bca9e9
+82,Fufu,neutral,Say what you want.,082_Fufu_neutral.mp3,1.13,c6f93ad7dff69a9f42fd

@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ลูกโป่งห้าสี,001_MrGeo_happy.mp3,1.39,c8df91ef016948d1f6dc
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน สีทั้งห้าสี ครับ,002_MrGeo_happy.mp3,3.17,3f89fc85cc99caf29638
+3,Mr. Geo,ดีใจ,ตอน ลูกโป่งห้าสี,003_MrGeo_happy.mp3,2.04,b78654fbbe824873c1b0
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เมฆมีลูกโป่งห้าสีครับ บอกสีให้ถูกนะ,005_MrGeo_happy.mp3,3.06,fedf89fdae01efd70c8e
+6,Mr. Geo,สงสัย,ลูกโป่งสีอะไรเอ่ย,006_MrGeo_curious.mp3,1.4,41d988478ab26871bdc4
+7,Mr. Geo,ใจดี,ใช่แล้วครับ สีแดง,007_MrGeo_kind.mp3,1.83,1014a3f0936c2c18add6
+8,Mr. Geo,สงสัย,ลูกโป่งสีอะไรเอ่ย,008_MrGeo_curious.mp3,1.4,41d988478ab26871bdc4
+9,Mr. Geo,ใจดี,ใช่แล้วครับ สีเหลือง,009_MrGeo_kind.mp3,1.8,37012581eee1d2d1a2ad
+10,Mr. Geo,สงสัย,ลูกโป่งสีอะไรเอ่ย,010_MrGeo_curious.mp3,1.4,41d988478ab26871bdc4
+11,Mr. Geo,ใจดี,ใช่แล้วครับ สีฟ้า,011_MrGeo_kind.mp3,1.8,4bae43185fdb8d6c8f9e
+12,Mr. Geo,ดีใจ,อีกสองสีครับ,012_MrGeo_happy.mp3,0.99,ce00ef9cb55233f02b29
+13,Mr. Geo,สงสัย,ลูกโป่งสีอะไรเอ่ย,013_MrGeo_curious.mp3,1.4,41d988478ab26871bdc4
+14,Mr. Geo,ใจดี,ใช่แล้วครับ สีเขียว,014_MrGeo_kind.mp3,1.87,c58c8e49297909a4756d
+15,Mr. Geo,สงสัย,ลูกโป่งสีอะไรเอ่ย,015_MrGeo_curious.mp3,1.4,41d988478ab26871bdc4
+16,Mr. Geo,ใจดี,ใช่แล้วครับ สีส้ม,016_MrGeo_kind.mp3,1.75,829154f88e2cd92cd165
+17,Mr. Geo,ดีใจ,มาหาสีกันครับ,017_MrGeo_happy.mp3,1.08,6fa87d62e23d3fda39e0
+18,Mr. Geo,สงสัย,อันไหน สีแดง เอ่ย,018_MrGeo_curious.mp3,1.51,a6dd316967a809c46bed
+19,Mr. Geo,สงสัย,อันไหน สีเหลือง เอ่ย,019_MrGeo_curious.mp3,1.57,e052b9cff42dd0b91029
+20,Mr. Geo,สงสัย,อันไหน สีฟ้า เอ่ย,020_MrGeo_curious.mp3,1.51,69b997caa9892b4e386c
+21,Mr. Geo,สงสัย,อันไหน สีเขียว เอ่ย,021_MrGeo_curious.mp3,1.58,e052aff1ef79a2ade194
+22,Mr. Geo,สงสัย,อันไหน สีส้ม เอ่ย,022_MrGeo_curious.mp3,1.55,e72884d75fd59b838970
+23,Mr. Geo,ตื่นเต้น,ห้าสีมาพร้อมกันแล้วครับ,023_MrGeo_excited.mp3,1.55,3467b9a76205124aebd4
+24,Mr. Geo,ใจดี,เพื่อนๆ ชอบสีไหนที่สุดครับ,024_MrGeo_kind.mp3,1.69,a410ff5b7eae51e2239b
+25,Mr. Geo,เชียร์,เก่งมาก! รู้จักห้าสีแล้ว,025_MrGeo_cheer.mp3,2.17,f55c1ad65d1eded9ace5
+26,Mr. Geo,ดีใจ,เรียนเรื่องสีจบแล้วครับ เพื่อนๆ เก่งที่สุด,026_MrGeo_happy.mp3,2.88,c051094056ab88478066
+27,Mr. Geo,หัวเราะ,ไม่เอาครับ คอจะยาวกว่านี้ บ๊ายบาย,027_MrGeo_laugh.mp3,3.79,8b4925f939f27ee4c4e0
+28,Fufu,ตื่นเต้น,ก้อนเมฆลงมาที่สนามเด็กเล่น!,028_Fufu_excited.mp3,2.04,3ba36c1fe01307a990d0
+29,Fufu,สงสัย,ลูกโป่งลูกแรกจะมาแล้ว,029_Fufu_curious.mp3,1.76,42a3d002191e6843af5f
+30,Fufu,ตื่นเต้น,สีแดง!,030_Fufu_excited.mp3,1.1,1cbdbae537ba25a401d1
+31,Fufu,ตื่นเต้น,สีเหลือง!,031_Fufu_excited.mp3,0.87,ae19f08c7292b4ca8e11
+32,Fufu,สงสัย,ลูกต่อไป สีอะไรนะ,032_Fufu_curious.mp3,1.56,a65ef8821ad37e9a7d82
+33,Fufu,ตื่นเต้น,สีฟ้า!,033_Fufu_excited.mp3,0.86,262c12f60e3b0c079bd9
+34,Mimi,ตื่นเต้น,สีแดง!,034_Mimi_excited.mp3,0.97,8b7cfee6f12035b28aac
+35,Mimi,สงสัย,ลูกต่อไป สีอะไรนะ,035_Mimi_curious.mp3,1.65,c3a52f902b73c50bd04e
+36,Mimi,ตื่นเต้น,สีเหลือง!,036_Mimi_excited.mp3,0.92,3dd63a4a0d453dcfa891
+37,Mimi,ตื่นเต้น,สีฟ้า!,037_Mimi_excited.mp3,0.92,f74fd96d9900590fd473
+38,Bao Bao,สงสัย,ลูกต่อไป สีอะไรนะ,038_BaoBao_curious.mp3,1.91,74728177575bcf322d13
+39,Bao Bao,ตื่นเต้น,สีเขียว!,039_BaoBao_excited.mp3,1.05,467d53ee390c482f7fe3
+40,Bao Bao,ตื่นเต้น,สีส้ม!,040_BaoBao_excited.mp3,0.99,09f20dd0ff3f48539eed
+41,Toby1x,ตื่นเต้น,สีเขียว!,041_Toby1x_excited.mp3,0.9,aeb153d9ff943f0911b5
+42,Toby1x,สงสัย,ลูกต่อไป สีอะไรนะ,042_Toby1x_curious.mp3,1.47,6a97cdc87b603e70ec8b
+43,Toby1x,ตื่นเต้น,สีส้ม!,043_Toby1x_excited.mp3,0.76,39af37021f74fe234dbb
+44,Kiki,ตื่นเต้น,อันนี้ สีแดง,044_Kiki_excited.mp3,1.57,39e1bb976983d4894554
+45,Kiki,ตื่นเต้น,อันนี้ สีฟ้า,045_Kiki_excited.mp3,1.42,f61435c26f36aa2177c9
+46,Kiki,ตื่นเต้น,อันนี้ สีส้ม,046_Kiki_excited.mp3,1.4,65774b0a251516e7b94c
+47,Kiki,ดีใจ,สีแดง,047_Kiki_happy.mp3,0.94,3775797b97bfa25d6295
+48,Kiki,ดีใจ,สีเหลือง,048_Kiki_happy.mp3,0.94,efb81c1de7cc436614a8
+49,Kiki,ดีใจ,สีฟ้า,049_Kiki_happy.mp3,0.98,1b08ab10b57fca317006
+50,Kiki,ดีใจ,สีเขียว,050_Kiki_happy.mp3,1.01,5380db8c1c519dd9cae6
+51,Kiki,ดีใจ,สีส้ม,051_Kiki_happy.mp3,0.92,a1f4f886d94ac0083cf7
+52,Kiki,หัวเราะ,กิกิชอบทุกสีเลย,052_Kiki_laugh.mp3,2.5,be7266f66fa49beff4b9
+53,Ollie,ตื่นเต้น,อันนี้ สีเหลือง,053_Ollie_excited.mp3,1.44,955394d9bdbc0091f513
+54,Ollie,ตื่นเต้น,อันนี้ สีเขียว,054_Ollie_excited.mp3,1.51,847eb642565423f81ce9
+55,Ollie,ดีใจ,สีแดง,055_Ollie_happy.mp3,0.94,5053a8e817cb45c40e85
+56,Ollie,ดีใจ,สีเหลือง,056_Ollie_happy.mp3,0.99,d52dfeaabb9e60d19704
+57,Ollie,ดีใจ,สีฟ้า,057_Ollie_happy.mp3,1.0,6caad16203111fbf5f4e
+58,Ollie,ดีใจ,สีเขียว,058_Ollie_happy.mp3,1.01,1b8f0f5577a411225ccc
+59,Ollie,ดีใจ,สีส้ม,059_Ollie_happy.mp3,0.93,108ca325c44e02db2ea1
+60,Ollie,หัวเราะ,ครูจีโอ้ผูกลูกโป่งไว้ที่คอ ลอยแน่เลย,060_Ollie_laugh.mp3,4.06,4d09a54cf2052acba2ca

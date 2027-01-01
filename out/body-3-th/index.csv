@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,แตรหูใหญ่,001_MrGeo_happy.mp3,1.25,ff5f936239dbc2b76a6e
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน การใช้หูฟังเสียงต่างๆ ครับ,002_MrGeo_happy.mp3,3.44,0b6600cf0f16d59e11ae
+3,Mr. Geo,ดีใจ,ตอน แตรหูใหญ่,003_MrGeo_happy.mp3,1.64,56ee7c3763e47fb45669
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,แตรหูใหญ่เก็บเสียงไว้เยอะเลยครับ มาฟังกัน,005_MrGeo_happy.mp3,3.07,9ac67386c139decb912b
+6,Mr. Geo,ภูมิใจ,กฎของครูจีโอ้! ปากเงียบ หูฟัง แล้วค่อยทาย,006_MrGeo_proud.mp3,4.1,eb52e987d9d754ceadee
+7,Mr. Geo,สงสัย,ตึง ตึง ตึง เสียงอะไรครับ,007_MrGeo_curious.mp3,2.47,ad0168267b71f348e4dd
+8,Mr. Geo,สงสัย,กริ๊ง กริ๊ง เสียงอะไรครับ,008_MrGeo_curious.mp3,1.95,0f67295718f3954848f9
+9,Mr. Geo,ดีใจ,หูมีสองข้าง ช่วยให้รู้ว่าเสียงมาจากทางไหนครับ,009_MrGeo_happy.mp3,3.35,f385dfecba79920f6648
+10,Mr. Geo,สงสัย,ติ๊ก ต็อก ติ๊ก ต็อก เสียงอะไรครับ,010_MrGeo_curious.mp3,2.29,42fe32de87326da754ae
+11,Mr. Geo,ใจดี,ฟังอีกครั้งนะครับ ปรี๊ด,011_MrGeo_kind.mp3,1.99,f3eade579ff34c577bd6
+12,Mr. Geo,สงสัย,ปรี๊ด ปรี๊ด เสียงอะไรครับ,012_MrGeo_curious.mp3,1.84,83eab6106a48539fc6f3
+13,Mr. Geo,สงสัย,แปร๊น แปร๊น เสียงอะไรครับ,013_MrGeo_curious.mp3,1.83,953b7b251f355f0ef38d
+14,Mr. Geo,ใจดี,เสียงดังเกินไป หูจะเจ็บได้ ให้ปิดหูหรือเดินออกมาครับ,014_MrGeo_kind.mp3,4.49,bf5e0412a6cf09020bb8
+15,Mr. Geo,ดีใจ,ใช่ครับ ในห้องสมุดใช้เสียงเบา ในสนามใช้เสียงดังได้,015_MrGeo_happy.mp3,4.32,0f007e9fefa0c11a1e9c
+16,Mr. Geo,ดีใจ,พูดตามครูนะครับ,016_MrGeo_happy.mp3,1.16,42265b71204225aace06
+17,Mr. Geo,ดีใจ,หู!,017_MrGeo_happy.mp3,0.83,b8f9b4ea98c5917edb4b
+18,Mr. Geo,ดีใจ,กลอง!,018_MrGeo_happy.mp3,0.76,ec240aa17e0f4ddf140f
+19,Mr. Geo,ดีใจ,กระดิ่ง!,019_MrGeo_happy.mp3,0.82,8e380c4ef111bfb45020
+20,Mr. Geo,ดีใจ,นาฬิกา!,020_MrGeo_happy.mp3,1.06,d7de96ba33abfd57c1a1
+21,Mr. Geo,ดีใจ,นกหวีด!,021_MrGeo_happy.mp3,0.82,4589df38070fed71e50a
+22,Mr. Geo,ดีใจ,แตร!,022_MrGeo_happy.mp3,0.71,57d49d77730b1c2d05f5
+23,Mr. Geo,ดีใจ,ตาคนดูแล้ว เงียบๆ แล้วฟังให้ดีครับ,023_MrGeo_happy.mp3,3.01,1b5d2603c751cd1f8402
+24,Mr. Geo,สงสัย,กริ๊ง กริ๊ง เสียงอะไรครับ,024_MrGeo_curious.mp3,1.95,0f67295718f3954848f9
+25,Mr. Geo,สงสัย,ตึง ตึง เสียงอะไรครับ,025_MrGeo_curious.mp3,1.95,88454b9a232f756071e1
+26,Mr. Geo,สงสัย,ติ๊ก ต็อก เสียงอะไรครับ,026_MrGeo_curious.mp3,1.52,5a3dac0352513177c8e9
+27,Mr. Geo,สงสัย,ใช้อะไรฟังครับ,027_MrGeo_curious.mp3,1.06,8376578e7dfdcf90d73f
+28,Mr. Geo,ภูมิใจ,หูไวกันทุกคนเลย เก่งมาก,028_MrGeo_proud.mp3,2.24,4cabc1464f8923a1a832
+29,Mr. Geo,ดีใจ,จำไว้นะครับ หูเอาไว้ฟัง เงียบก่อน แล้วจะได้ยินชัด,029_MrGeo_happy.mp3,4.2,65cec21fcf150355f71d
+30,Mr. Geo,เขิน,เปล่าครับ เสียงท้องครูเอง หิวข้าวแล้ว,030_MrGeo_shy.mp3,3.35,b06c91326a82cc78bd25
+31,Ollie,กระซิบ,ชู่ว์ ในห้องสมุดต้องเงียบๆ,031_Ollie_whisper.mp3,3.06,7f396d87c39de7c642bb
+32,Ollie,สงสัย,เสียงแรกมาแล้ว,032_Ollie_curious.mp3,1.48,dbd0dd87ed257a11fb6c
+33,Ollie,ตื่นเต้น,ตีกลองในอากาศ ตึง ตึง ตึง,033_Ollie_excited.mp3,2.89,1ea6b7a042ae53888a50
+34,Ollie,ตื่นเต้น,กระดิ่ง!,034_Ollie_excited.mp3,0.8,77bf1a842aba4ac16878
+35,Ollie,ตื่นเต้น,กลอง!,035_Ollie_excited.mp3,0.77,ee99c3f1fec85742cc6e
+36,Ollie,ตื่นเต้น,ใช้หู!,036_Ollie_excited.mp3,0.99,4d58a5b4d2faae8c4151
+37,Fufu,กระซิบ,ฟูๆ ได้ยินเสียงเบาๆ ด้วย,037_Fufu_whisper.mp3,2.43,0bf80f4e29308c57eafa
+38,Fufu,ตื่นเต้น,กลอง!,038_Fufu_excited.mp3,0.78,6dfdcf195aae31c3bd04
+39,Fufu,สงสัย,เสียงต่อไป ใสๆ กังวาน,039_Fufu_curious.mp3,2.31,7c8f311d2d1bedcb9f34
+40,Fufu,ดีใจ,สั่นแล้วดัง กริ๊ง กริ๊ง,040_Fufu_happy.mp3,1.79,3887fdcbe88a0926657a
+41,Fufu,ตื่นเต้น,กระดิ่ง!,041_Fufu_excited.mp3,0.82,796de702bfc10db7059d
+42,Fufu,ตื่นเต้น,นาฬิกา!,042_Fufu_excited.mp3,1.01,075e755b088e76b5aca4
+43,Kiki,สงสัย,เสียงต่อไปเบามากเลย,043_Kiki_curious.mp3,1.84,36a4cb88a8237a65d82c
+44,Kiki,ดีใจ,เสียงเบา ติ๊ก ต็อก ติ๊ก ต็อก,044_Kiki_happy.mp3,2.56,0b64500a71bc4dc739fe
+45,Kiki,ตื่นเต้น,ปรี๊ด! เสียงเพนกวินเป่าซุป,045_Kiki_excited.mp3,2.09,93675a084fe82ec345d7
+46,Kiki,ตื่นเต้น,นกหวีด!,046_Kiki_excited.mp3,0.89,f30321d16d3c0b527560
+47,Mimi,กระซิบ,ต้องเงียบ ถึงจะได้ยินค่ะ,047_Mimi_whisper.mp3,1.94,88f55e6b0da30d39d651
+48,Mimi,ตื่นเต้น,นาฬิกาค่ะ!,048_Mimi_excited.mp3,1.05,15b900f94ad167805311
+49,Mimi,สงสัย,ต่อไปจะเสียงดังหรือเบานะ,049_Mimi_curious.mp3,1.73,fd0358a072e6e952d43e
+50,Mimi,หัวเราะ,เพนกวินเป่าซุปไม่ดังขนาดนั้นนะ,050_Mimi_laugh.mp3,2.89,d6ae6fc0733957d954f2
+51,Mimi,ดีใจ,นกหวีดเสียงดัง นาฬิกาเสียงเบา,051_Mimi_happy.mp3,2.73,e7cb202cb41693da17da
+52,Mimi,สงสัย,เอ๊ะ เสียงครืดๆ อะไรคะ,052_Mimi_curious.mp3,1.99,d3e0a245dfddb57b81e4
+53,Mimi,หัวเราะ,แตรอัดเสียงท้องครูไว้ด้วยค่ะ,053_Mimi_laugh.mp3,2.7,1237c07de387cae02595
+54,Toby1x,ตื่นเต้น,โทบี้อยากฟังเสียงดังๆ,054_Toby1x_excited.mp3,1.69,f877b4c8e7997bba396a
+55,Toby1x,หัวเราะ,แปร๊น แปร๊น,055_Toby1x_laugh.mp3,1.79,ddd460edad51f2c01d92
+56,Toby1x,กระซิบ,พูดเบาๆ แบบนี้ใช่ไหม,056_Toby1x_whisper.mp3,1.75,9f4457fe858c7954d916
+57,Toby1x,ตกใจ,หนูตัวจิ๋วแอบกินขนม,057_Toby1x_surprised.mp3,1.84,0244be548a5f96b51e38
+58,Toby1x,ตื่นเต้น,เสียงเสือหรือเปล่า,058_Toby1x_excited.mp3,1.2,9915fbcb6e9fa1c80f32
+59,Bao Bao,ตกใจ,ดังมาก เปาเปาตกใจเลย,059_BaoBao_surprised.mp3,2.58,5d566847ed9bba2ec8dc
+60,Bao Bao,ตื่นเต้น,แตร!,060_BaoBao_excited.mp3,0.83,bab4147286287546630b
+61,Bao Bao,ดีใจ,แล้วห้ามตะโกนใส่หูเพื่อน,061_BaoBao_happy.mp3,1.98,ed4788117e6136922068
+62,Bao Bao,สงสัย,ชู่ว์ มีเสียงอะไรเล็กๆ,062_BaoBao_curious.mp3,2.24,eaf63fc1137660b01db2
+63,Bao Bao,หัวเราะ,หูดีจัง ได้ยินด้วย,063_BaoBao_laugh.mp3,3.0,d541b6f149c1532cd1f5

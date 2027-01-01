@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Red Show,001_MrGeo_happy.mp3,1.13,3f2e388fae2df96e0f80
+2,Mr. Geo,happy,"Today, we're learning the color red.",002_MrGeo_happy.mp3,2.3,35dc32fe20544240c0bf
+3,Mr. Geo,happy,It's called The Red Show.,003_MrGeo_happy.mp3,1.68,5f6c930e4905b7917907
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The curtain is red. Let's find red things!,005_MrGeo_happy.mp3,3.03,bb5ecd8f4337f9ba860f
+6,Mr. Geo,happy,The apple is red.,006_MrGeo_happy.mp3,1.54,cb9b94d9b26b958e807d
+7,Mr. Geo,kind,Say it with me! Red!,007_MrGeo_kind.mp3,2.02,9e4c5e335c75966c10f3
+8,Mr. Geo,happy,"Bye-bye, apple!",008_MrGeo_happy.mp3,1.15,e639d682d8f17d427204
+9,Mr. Geo,happy,The car is red.,009_MrGeo_happy.mp3,1.46,1ce3f6addf1486ac2686
+10,Mr. Geo,kind,Say it with me! Red!,010_MrGeo_kind.mp3,2.02,9e4c5e335c75966c10f3
+11,Mr. Geo,happy,"Bye-bye, car!",011_MrGeo_happy.mp3,1.06,518bd251de11dc040ac5
+12,Mr. Geo,happy,There are more red things!,012_MrGeo_happy.mp3,1.79,7c34afbb94e455fff295
+13,Mr. Geo,happy,The balloon is red.,013_MrGeo_happy.mp3,1.58,469eac402b7b30760330
+14,Mr. Geo,kind,Say it with me! Red!,014_MrGeo_kind.mp3,2.02,9e4c5e335c75966c10f3
+15,Mr. Geo,happy,"Bye-bye, balloon!",015_MrGeo_happy.mp3,1.19,3bfe43e6c844db1f1eb2
+16,Mr. Geo,happy,The strawberry is red.,016_MrGeo_happy.mp3,1.72,0f0b55883487f7252204
+17,Mr. Geo,kind,Say it with me! Red!,017_MrGeo_kind.mp3,2.02,9e4c5e335c75966c10f3
+18,Mr. Geo,happy,"Bye-bye, strawberry!",018_MrGeo_happy.mp3,1.32,32bc3acf66d08ec59540
+19,Mr. Geo,happy,Let's find red!,019_MrGeo_happy.mp3,1.23,f0adcafa407a18f93efb
+20,Mr. Geo,curious,Which one is red?,020_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+21,Mr. Geo,curious,Which one is red?,021_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+22,Mr. Geo,curious,Which one is red?,022_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+23,Mr. Geo,curious,Which one is red?,023_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+24,Mr. Geo,curious,Which one is red?,024_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+25,Mr. Geo,curious,Which one is red?,025_MrGeo_curious.mp3,1.16,a81c003a2e62c7b0f790
+26,Mr. Geo,happy,Here are all our red things. Say it with me!,026_MrGeo_happy.mp3,2.88,a7eed6c4d6287a700091
+27,Mr. Geo,curious,Look around you. Can you see something red?,027_MrGeo_curious.mp3,2.55,c31234f3765dabd098ce
+28,Mr. Geo,cheer,Well done! Now you know red!,028_MrGeo_cheer.mp3,2.67,8aa1e52330fda61b82a2
+29,Mr. Geo,curious,What do I have that is red?,029_MrGeo_curious.mp3,1.77,142f49703a5c9d7e435e
+30,Mr. Geo,proud,That's right! My red bow tie! Bye-bye!,030_MrGeo_proud.mp3,3.44,230c33b869c93073517d
+31,Toby1x,excited,Wow! A big stage and a big curtain!,031_Toby1x_excited.mp3,2.81,a7eb856ce1148cb38e12
+32,Toby1x,curious,It's shaking! What is it?,032_Toby1x_curious.mp3,1.59,060d0412417d202165f4
+33,Toby1x,excited,An apple!,033_Toby1x_excited.mp3,1.01,532d890ce4a3e8297440
+34,Toby1x,excited,A car!,034_Toby1x_excited.mp3,0.92,808f5a8ee98786aae3bd
+35,Toby1x,happy,Red!,035_Toby1x_happy.mp3,0.64,dfc8566c93aa6d97e8e6
+36,Toby1x,laugh,"Beep, beep! The car is moving!",036_Toby1x_laugh.mp3,2.59,cb8fbef761eff4730af9
+37,Fufu,excited,An apple!,037_Fufu_excited.mp3,1.03,90d1fd97cc14be566fbe
+38,Fufu,happy,Red!,038_Fufu_happy.mp3,0.75,e36f33549e9090a9148b
+39,Fufu,laugh,"The apple is red, just like Fufu!",039_Fufu_laugh.mp3,3.15,90f1227a8fcb0841a6c5
+40,Fufu,curious,Here comes another! What is it?,040_Fufu_curious.mp3,1.98,00353f930b818cf132c1
+41,Fufu,excited,A car!,041_Fufu_excited.mp3,0.94,43f275a4554786995685
+42,Mimi,curious,Something is coming out!,042_Mimi_curious.mp3,1.49,9aa54895e38f994e3ce6
+43,Mimi,excited,A balloon!,043_Mimi_excited.mp3,1.04,f2db0b911f0ce4127d74
+44,Mimi,excited,A strawberry!,044_Mimi_excited.mp3,1.19,768cc3a85ce515652d06
+45,Mimi,happy,Red!,045_Mimi_happy.mp3,0.69,198bef67a879c53851a7
+46,Mimi,happy,Mimi loves strawberries!,046_Mimi_happy.mp3,2.0,8f7c02f4fbbef75e94cf
+47,Ollie,excited,A balloon!,047_Ollie_excited.mp3,1.15,611ce787e8d3ceaf3ff3
+48,Ollie,happy,Red!,048_Ollie_happy.mp3,0.82,d935295d0ad1d41c8e68
+49,Ollie,laugh,The balloon is dancing!,049_Ollie_laugh.mp3,2.74,75114cb79332eb263339
+50,Ollie,curious,Is there one more?,050_Ollie_curious.mp3,1.2,96bbbe8b9ba07655e1e5
+51,Ollie,excited,A strawberry!,051_Ollie_excited.mp3,1.35,548edde7dca2d014c5ac
+52,Bao Bao,excited,This one! Red!,052_BaoBao_excited.mp3,1.66,65e29ebad58449a6f2ed
+53,Bao Bao,excited,This one! Red!,053_BaoBao_excited.mp3,1.66,65e29ebad58449a6f2ed
+54,Bao Bao,excited,This one! Red!,054_BaoBao_excited.mp3,1.66,65e29ebad58449a6f2ed
+55,Bao Bao,happy,Red apple!,055_BaoBao_happy.mp3,1.36,32663b1f4ce2cdf5a841
+56,Bao Bao,happy,Red car!,056_BaoBao_happy.mp3,1.27,5d3e1488d4cc8da88ee2
+57,Bao Bao,happy,Red balloon!,057_BaoBao_happy.mp3,1.42,6da745473691e8841ef7
+58,Bao Bao,happy,Red strawberry!,058_BaoBao_happy.mp3,1.57,8e6799ed416e0f1fd1e8
+59,Bao Bao,laugh,Your red bow tie!,059_BaoBao_laugh.mp3,2.44,b8ad5b544fd9880b3c2f
+60,Kiki,excited,This one! Red!,060_Kiki_excited.mp3,1.66,3ed3778813969ead1529
+61,Kiki,excited,This one! Red!,061_Kiki_excited.mp3,1.66,3ed3778813969ead1529
+62,Kiki,excited,This one! Red!,062_Kiki_excited.mp3,1.66,3ed3778813969ead1529
+63,Kiki,happy,Red apple!,063_Kiki_happy.mp3,1.21,02b57d6e58aebd7b6904
+64,Kiki,happy,Red car!,064_Kiki_happy.mp3,1.15,841003f20ab3ed318d5d
+65,Kiki,happy,Red balloon!,065_Kiki_happy.mp3,1.26,6633075eb941a9706950
+66,Kiki,happy,Red strawberry!,066_Kiki_happy.mp3,1.52,5633d207c8aa82937405
+67,Kiki,excited,Kiki found one! The curtain is red!,067_Kiki_excited.mp3,2.72,29043bd1707735810e6f

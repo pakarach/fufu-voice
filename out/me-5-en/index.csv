@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Wash, Wash, Teddy!",001_MrGeo_happy.mp3,1.44,a32ea8210a912b77623e
+2,Mr. Geo,happy,"Today, we're learning about our body.",002_MrGeo_happy.mp3,2.14,07ed06e723700da48e13
+3,Mr. Geo,happy,"It's called Wash, Wash, Teddy!.",003_MrGeo_happy.mp3,1.95,bf7ecd1c6825323ca343
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Let's help Teddy wash. First, the ears.",005_MrGeo_happy.mp3,3.06,1949130d87fa3440d614
+6,Mr. Geo,happy,These are ears.,006_MrGeo_happy.mp3,1.5,6833663095a79d30a570
+7,Mr. Geo,curious,Where are your ears? Touch!,007_MrGeo_curious.mp3,1.97,845585ff270a272ff222
+8,Mr. Geo,happy,"Let's count. One, two!",008_MrGeo_happy.mp3,2.79,1623755efb0dbc58995c
+9,Mr. Geo,kind,We use our ears to hear.,009_MrGeo_kind.mp3,1.83,febeb600a626c48dbd3d
+10,Mr. Geo,kind,"Scrub your ears! Scrub, scrub, scrub!",010_MrGeo_kind.mp3,3.0,00b6b77fb833f946ff8f
+11,Mr. Geo,happy,"Now, let's learn one more.",011_MrGeo_happy.mp3,1.79,cc9b3075bb6df39f5af7
+12,Mr. Geo,happy,This is the nose.,012_MrGeo_happy.mp3,1.51,441a3e81b43312536dc1
+13,Mr. Geo,curious,Where is your nose? Touch!,013_MrGeo_curious.mp3,1.97,42542f4cfc502d2701e5
+14,Mr. Geo,happy,How many? Just one!,014_MrGeo_happy.mp3,1.88,380b4be00c6ee5e890c6
+15,Mr. Geo,kind,We use our nose to smell.,015_MrGeo_kind.mp3,1.82,65a526710c6329bc737e
+16,Mr. Geo,kind,"Pat your nose. Pat, pat!",016_MrGeo_kind.mp3,2.19,f8fd3340e81a01fdcdf1
+17,Mr. Geo,happy,Let's play a game!,017_MrGeo_happy.mp3,1.25,31c72175df140f9ca151
+18,Mr. Geo,curious,Where are Teddy's ears?,018_MrGeo_curious.mp3,1.57,eb9ff4a89c4c15496f17
+19,Mr. Geo,curious,Where is Teddy's nose?,019_MrGeo_curious.mp3,1.58,8e455a58b64d596a3e3e
+20,Mr. Geo,excited,"Touch your ears! Quick, quick!",020_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+21,Mr. Geo,excited,"Touch your nose! Quick, quick!",021_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+22,Mr. Geo,excited,"Touch your ears! Quick, quick!",022_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+23,Mr. Geo,curious,Where is Teddy's nose?,023_MrGeo_curious.mp3,1.58,8e455a58b64d596a3e3e
+24,Mr. Geo,excited,"Touch your nose! Quick, quick!",024_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+25,Mr. Geo,curious,Do we use our ears to hear?,025_MrGeo_curious.mp3,1.77,3ddfe347c2c42eb5d182
+26,Mr. Geo,happy,Time to guess! Teddy has a question.,026_MrGeo_happy.mp3,2.36,7f061b56b9708ade82c3
+27,Mr. Geo,curious,What do we use to hear?,027_MrGeo_curious.mp3,1.51,4b679ea02639b01de20b
+28,Mr. Geo,curious,What do we use to smell?,028_MrGeo_curious.mp3,1.63,cb581f1341e528da4d7d
+29,Mr. Geo,excited,"Touch your nose! Quick, quick!",029_MrGeo_excited.mp3,1.79,deca9abf4308b79581db
+30,Mr. Geo,excited,"Touch your ears! Quick, quick!",030_MrGeo_excited.mp3,1.85,882a3689af7a8567d152
+31,Mr. Geo,cheer,Well done! You know your ears and nose!,031_MrGeo_cheer.mp3,3.17,8984966f25b464bd6857
+32,Mr. Geo,happy,Teddy is all clean and smells so nice!,032_MrGeo_happy.mp3,3.23,0f178fdb8ca2e606394e
+33,Mr. Geo,laugh,I had a bath too! Bye-bye!,033_MrGeo_laugh.mp3,3.05,a73359e3d955645034e6
+34,Toby1x,excited,"Oh no, Teddy is messy again!",034_Toby1x_excited.mp3,2.31,016426917380b38842c0
+35,Toby1x,excited,"Hello, Teddy!",035_Toby1x_excited.mp3,1.07,40c6cf08dcbd1db2fc21
+36,Toby1x,happy,Ears!,036_Toby1x_happy.mp3,0.84,96031a252ec6977062e8
+37,Toby1x,happy,Toby's ears are right here!,037_Toby1x_happy.mp3,1.69,ae8107ad6cb9ab00363b
+38,Toby1x,excited,Soap!,038_Toby1x_excited.mp3,0.72,c784750facf00a805171
+39,Toby1x,laugh,Scrub the ears! So many bubbles!,039_Toby1x_laugh.mp3,2.99,8c31a14721fe81e69132
+40,Ollie,excited,"Hello, Teddy!",040_Ollie_excited.mp3,1.42,63221c4bd38998705228
+41,Ollie,happy,Ears!,041_Ollie_happy.mp3,0.89,b37e3097397d08e6f0d1
+42,Ollie,laugh,Ollie's ears are here too!,042_Ollie_laugh.mp3,2.72,ae7e45c5bf568e6aef1d
+43,Ollie,curious,"The tub is going bubble, bubble!",043_Ollie_curious.mp3,2.41,573417822dcd8ea65928
+44,Ollie,excited,Soap!,044_Ollie_excited.mp3,0.78,14e06a957433d44dadc5
+45,Bao Bao,happy,Nose!,045_BaoBao_happy.mp3,1.04,f3663c25f6c7e17effc2
+46,Bao Bao,happy,Bao Bao's nose is right here!,046_BaoBao_happy.mp3,2.41,71d4d077e4214bc1ca26
+47,Bao Bao,curious,Teddy's nose is wet. What can dry it?,047_BaoBao_curious.mp3,3.17,dc036ee69d8ea110dc82
+48,Bao Bao,excited,A towel!,048_BaoBao_excited.mp3,1.12,152d492fbfec9d7c549d
+49,Mimi,happy,Nose!,049_Mimi_happy.mp3,0.86,8621c7df81ee207f1a16
+50,Mimi,laugh,Mimi's nose is here too!,050_Mimi_laugh.mp3,2.51,c1f2f7d32b5bddf077c6
+51,Mimi,excited,A towel!,051_Mimi_excited.mp3,0.98,2a4f003bc6307bf9170f
+52,Mimi,happy,So soft! Pat the nose gently.,052_Mimi_happy.mp3,3.07,4dc4fc731dcb48a6a242
+53,Fufu,excited,Ears! Right here!,053_Fufu_excited.mp3,1.5,23345cd9ed73a4506221
+54,Fufu,excited,Nose! Right here!,054_Fufu_excited.mp3,1.66,71e87b39136193032969
+55,Fufu,excited,Nose! Right here!,055_Fufu_excited.mp3,1.66,71e87b39136193032969
+56,Fufu,excited,Yes!,056_Fufu_excited.mp3,0.77,d2c533da021fbf0368ef
+57,Fufu,excited,Our ears!,057_Fufu_excited.mp3,1.2,881e34b6b3f154643f8b
+58,Fufu,excited,Our nose!,058_Fufu_excited.mp3,1.04,c34fc58d762e3197cbce
+59,Fufu,laugh,So fast! Fufu did it!,059_Fufu_laugh.mp3,2.76,6d399566c12f632a4b4f
+60,Kiki,excited,Ears! Right here!,060_Kiki_excited.mp3,1.71,76c999915357b3bfd132
+61,Kiki,excited,Nose! Right here!,061_Kiki_excited.mp3,1.61,ed933b92b2c89e51de73
+62,Kiki,excited,Nose! Right here!,062_Kiki_excited.mp3,1.61,ed933b92b2c89e51de73
+63,Kiki,excited,Yes!,063_Kiki_excited.mp3,0.85,ab0515856ffd5caaa0f0
+64,Kiki,excited,Our ears!,064_Kiki_excited.mp3,1.28,4e09e65a1afafb0cf2f7
+65,Kiki,excited,Our nose!,065_Kiki_excited.mp3,1.12,7c789b3734b2f343502d
+66,Kiki,laugh,There are bubbles on your head!,066_Kiki_laugh.mp3,2.37,4b29a0e9fdf20771a11c

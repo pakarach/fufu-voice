@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,Who Will Back Up?,001_Kiki_excited.mp3,1.28,5078c74f37b4672cd6c6
+2,Kiki,excited,"Hurry, hurry! I have to get to the other side.",002_Kiki_excited.mp3,2.85,21c39957fdf23b847b3d
+3,Kiki,surprised,"Whoa! Stop, stop, stop!",003_Kiki_surprised.mp3,2.06,799e958c38841b2f0e62
+4,Kiki,neutral,"Toby, I got on this bridge first.",004_Kiki_neutral.mp3,2.47,9e2192999bbd4d3e7eba
+5,Kiki,angry,It's too narrow for two. You back up.,005_Kiki_angry.mp3,2.93,ef85351fd8a0a29c3c35
+6,Kiki,proud,I'm not backing up.,006_Kiki_proud.mp3,1.49,435a102819261be92108
+7,Kiki,angry,"We met halfway, and Toby won't back up.",007_Kiki_angry.mp3,3.05,01e73329fc21432c8418
+8,Kiki,curious,"I'll count to three, and then you back up.",008_Kiki_curious.mp3,2.36,7dceb4d7a8628e7e5a3e
+9,Kiki,excited,"One, two, three!",009_Kiki_excited.mp3,2.11,dc97120336a40fa63b3b
+10,Kiki,laugh,"Nope, nope!",010_Kiki_laugh.mp3,1.78,54482a7f0f1218e1d6e1
+11,Kiki,angry,I'll stand here until tomorrow!,011_Kiki_angry.mp3,2.19,8f3491ad40c8ba93620e
+12,Kiki,shy,I'm going to see somebody.,012_Kiki_shy.mp3,1.78,5082340ac4d470e79eff
+13,Kiki,neutral,"They go out to play early, so I have to be quick.",013_Kiki_neutral.mp3,2.85,95eb5660d895d586287a
+14,Kiki,happy,"Super fast, with floppy ears and a really loud laugh.",014_Kiki_happy.mp3,3.84,236f280bd7c11248465d
+15,Kiki,curious,A long tail? Just like mine.,015_Kiki_curious.mp3,2.66,8732491e5fa71afb4249
+16,Kiki,surprised,You were coming to see me?,016_Kiki_surprised.mp3,1.55,2b2f4907e94f14728a29
+17,Kiki,shy,I wanted to ask you to play.,017_Kiki_shy.mp3,2.01,6098d06c3d0c085c5bd9
+18,Kiki,sorry,"But I wanted to win so much, I forgot why I came.",018_Kiki_sorry.mp3,3.93,6e07f064ed0a0e8db8ad
+19,Kiki,kind,Then I'll take one step back for you.,019_Kiki_kind.mp3,2.26,4aff163cdc4d9cb5cce1
+20,Kiki,laugh,I can back up.,020_Kiki_laugh.mp3,1.86,ab7d148c519c6b06571c
+21,Kiki,excited,One step back!,021_Kiki_excited.mp3,1.35,41a420df4dce0f2f5a8e
+22,Kiki,laugh,You're right! How can we play now?,022_Kiki_laugh.mp3,3.01,db35f809713d8bd7f27a
+23,Kiki,happy,Let Ollie go first. He's been waiting a long time.,023_Kiki_happy.mp3,3.39,28c15ec50957136aff4a
+24,Kiki,happy,Here I come! That was so easy.,024_Kiki_happy.mp3,2.8,1056294217410fe74139
+25,Kiki,excited,Sure! But there's a new rule.,025_Kiki_excited.mp3,2.28,83cb79a8f9bb4846edb8
+26,Kiki,laugh,"Come on, Toby. Let's go play.",026_Kiki_laugh.mp3,2.79,40640246292573bbd24f
+27,Toby1x,excited,"Quick, quick! I have to get across, too.",027_Toby1x_excited.mp3,2.01,becb70317acca0a0a5c7
+28,Toby1x,surprised,Oh! We almost bumped.,028_Toby1x_surprised.mp3,1.46,0b6ee8009adc38791fa8
+29,Toby1x,neutral,"No, you didn't. I got on first.",029_Toby1x_neutral.mp3,1.95,4944dacca7da5903b58e
+30,Toby1x,angry,Why me? You back up.,030_Toby1x_angry.mp3,1.88,15e11e69e39ce25fea6b
+31,Toby1x,proud,"I'm not backing up, either.",031_Toby1x_proud.mp3,1.57,f82226ad5962225da6b2
+32,Toby1x,angry,"No, Kiki won't back up!",032_Toby1x_angry.mp3,1.61,f4f3dbea2cb80f9f7a67
+33,Toby1x,laugh,"Nope! My turn. One, two, three!",033_Toby1x_laugh.mp3,3.97,2c38caa340aab8691502
+34,Toby1x,angry,No talking. I'll stand here all day long.,034_Toby1x_angry.mp3,2.63,015bcd126bdd63f22475
+35,Toby1x,sad,Dinner. I didn't think about that.,035_Toby1x_sad.mp3,2.24,adaae2be9391b77e9fba
+36,Toby1x,shy,"I'm going to see somebody, too.",036_Toby1x_shy.mp3,1.79,00a59fb87c7d72cc1172
+37,Toby1x,neutral,"They love climbing trees. If I'm late, I'll never find them.",037_Toby1x_neutral.mp3,3.37,664a3be764c14a5da871
+38,Toby1x,happy,"Super silly, with a long tail. The most fun friend ever.",038_Toby1x_happy.mp3,4.06,0fefd0cdda5aa7667cea
+39,Toby1x,curious,Floppy ears? Just like mine.,039_Toby1x_curious.mp3,2.04,19147eb76434fde1134e
+40,Toby1x,surprised,You were coming to see me?,040_Toby1x_surprised.mp3,1.41,12920956235fc38f60e6
+41,Toby1x,shy,"I wanted to ask you to play, too.",041_Toby1x_shy.mp3,1.9,cddb0c38b8342bb449af
+42,Toby1x,sorry,"I forgot, too.",042_Toby1x_sorry.mp3,1.25,3aee1f856baa3c1487c8
+43,Toby1x,kind,"No, no. I'll take one step back for you.",043_Toby1x_kind.mp3,2.57,3819a68f995a4e15e32f
+44,Toby1x,laugh,I'm better at backing up!,044_Toby1x_laugh.mp3,1.91,18e689fb1542cfb840fb
+45,Toby1x,excited,One step back!,045_Toby1x_excited.mp3,1.05,a04201e47ab8bc80a2f7
+46,Toby1x,happy,Oh. But now we're on different sides.,046_Toby1x_happy.mp3,2.58,9e38e7c54fcb4b9af237
+47,Toby1x,excited,"Your turn, Kiki. I'll wait right here.",047_Toby1x_excited.mp3,2.0,3048a46f80d712fc342d
+48,Toby1x,laugh,Way faster than arguing all morning.,048_Toby1x_laugh.mp3,2.56,0452da88fe8071110560
+49,Toby1x,excited,"If you meet in the middle, whoever backs up first gets a hug!",049_Toby1x_excited.mp3,3.08,f7b5186d5c1e4a319dda
+50,Toby1x,happy,Together this time. Same way!,050_Toby1x_happy.mp3,1.95,5e380f2dc4f2402a6c04
+51,Bao Bao,happy,"What a nice walk. Oh, what are you two doing there?",051_BaoBao_happy.mp3,4.08,a0492374a2cc46e6b603
+52,Bao Bao,neutral,Okay. I'll just sit here and wait.,052_BaoBao_neutral.mp3,2.55,1de4ef008012fadd376e
+53,Bao Bao,curious,"How about a big breath, and then try talking again?",053_BaoBao_curious.mp3,3.5,53a5a6270e23be5d5359
+54,Bao Bao,surprised,Wow. What about dinner?,054_BaoBao_surprised.mp3,2.29,129abc62e22b0758b656
+55,Bao Bao,neutral,"You'll have to wait, Ollie. There's a traffic jam.",055_BaoBao_neutral.mp3,3.27,2b8c814a7a5fd0db06ca
+56,Bao Bao,laugh,"Just two stubborn friends, stuck in the middle.",056_BaoBao_laugh.mp3,4.07,bc90251adbdfe8a0fcbb
+57,Bao Bao,whisper,"Ollie, did you hear what I just heard?",057_BaoBao_whisper.mp3,2.56,309fff68f3bd1fb0869d
+58,Bao Bao,curious,"Kiki, what's this friend of yours like?",058_BaoBao_curious.mp3,2.67,473b31764752aa2a72d1
+59,Bao Bao,laugh,"Well, of course!",059_BaoBao_laugh.mp3,2.2,2ee62c354a7a1d588b6c
+60,Bao Bao,laugh,Uh-oh. Now you're fighting over who backs up!,060_BaoBao_laugh.mp3,4.16,939bb513d36df87d9be8
+61,Bao Bao,curious,So who gets to cross first?,061_BaoBao_curious.mp3,1.88,3d2cb52abf19a8e91ca2
+62,Bao Bao,excited,Then I'll back up first!,062_BaoBao_excited.mp3,1.78,a346b7c58366cbc44330
+63,Ollie,happy,"I want to cross the bridge. Excuse me, please.",063_Ollie_happy.mp3,3.08,784e7ffc76b71afc1038
+64,Ollie,curious,A traffic jam? I don't see any cars.,064_Ollie_curious.mp3,2.87,56329d422d12bb32c455
+65,Ollie,curious,"Why are you in such a hurry, Kiki?",065_Ollie_curious.mp3,2.05,8fb2ae97f9e592b7b50f
+66,Ollie,curious,"What about you, Toby?",066_Ollie_curious.mp3,1.25,8f63b07c1064a9526fdd
+67,Ollie,whisper,I did. But they're not hearing each other at all.,067_Ollie_whisper.mp3,3.7,9316331354e23fe8fe60
+68,Ollie,curious,"And your friend, Toby?",068_Ollie_curious.mp3,1.47,b928c37947b6aec4c450
+69,Ollie,laugh,"You were going to see each other, and you spent all morning saying, go away!",069_Ollie_laugh.mp3,5.53,d36b923ed90d14ee3b60
+70,Ollie,happy,"Both of you, back up together. Then I can cross, too.",070_Ollie_happy.mp3,3.42,024063b85e34f75a9c29
+71,Ollie,happy,"Thank you, everybody.",071_Ollie_happy.mp3,1.23,15a6255cb1b5b54e7cce
+72,Ollie,laugh,Here we go. Another traffic jam!,072_Ollie_laugh.mp3,3.73,1368d0622e9a00416e5f
+73,Fufu,happy,Here I am! Can I cross the bridge yet?,073_Fufu_happy.mp3,2.07,02720d8c0b6a1eb3f498
+74,Fufu,laugh,"No, I'll back up first!",074_Fufu_laugh.mp3,2.43,0c5af3106f18e93a2d99
+75,Fufu,happy,Today I learned to take one step back. It doesn't mean you lose. It means you both get to go!,075_Fufu_happy.mp3,5.54,dee9bf2f4cb8397ee3c7
+76,Fufu,happy,Let's open Fufu's sticker book!,076_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+77,Fufu,curious,"There's water below, but you can walk right over it. It's a...?",077_Fufu_curious.mp3,3.94,edaa4584d8e339003e7c
+78,Fufu,neutral,Bridge.,078_Fufu_neutral.mp3,0.68,2ea7b76e706fca006354
+79,Fufu,curious,"One friend walks this way, one walks that way. In the middle, they...?",079_Fufu_curious.mp3,4.4,5c58550a80d24a369acc
+80,Fufu,neutral,Meet halfway.,080_Fufu_neutral.mp3,1.0,1d772c519966a97f3b7b
+81,Fufu,curious,"It's too narrow for two, so you move back just a little. You...?",081_Fufu_curious.mp3,4.38,479ff5ab8c4c3fa62646
+82,Fufu,neutral,Take one step back.,082_Fufu_neutral.mp3,1.35,0a14e1f8dc9df77a9219

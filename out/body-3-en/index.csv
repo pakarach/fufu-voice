@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Listening Horn,001_MrGeo_happy.mp3,1.82,5b03bdbe642e0e8e970f
+2,Mr. Geo,happy,"Today, we're learning to listen with our ears.",002_MrGeo_happy.mp3,2.79,f08c8fec5644cb74cf8c
+3,Mr. Geo,happy,It's called The Big Listening Horn.,003_MrGeo_happy.mp3,2.26,cc23cda28b1a93de5a32
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The Big Horn keeps lots of sounds. Let's listen!,005_MrGeo_happy.mp3,3.38,e04839b560da598f414e
+6,Mr. Geo,proud,"Mr. Geo's rule! Quiet mouth, open ears, then guess!",006_MrGeo_proud.mp3,4.87,eb527088e82ff9a1c4dc
+7,Mr. Geo,curious,"Boom, boom, boom! What is it?",007_MrGeo_curious.mp3,2.33,96f348affbf6776835cc
+8,Mr. Geo,curious,"Ding, ding! What is it?",008_MrGeo_curious.mp3,1.44,c47d56163eca2c3504a1
+9,Mr. Geo,happy,Two ears help us know where a sound comes from.,009_MrGeo_happy.mp3,2.67,b5f8cffbec8f566ea67e
+10,Mr. Geo,curious,"Tick, tock, tick, tock. What is it?",010_MrGeo_curious.mp3,3.73,513b981453f65f64569f
+11,Mr. Geo,kind,Let's listen again. Tweet!,011_MrGeo_kind.mp3,2.23,4bc642b3d83c1b8acff6
+12,Mr. Geo,curious,"Tweet, tweet! What is it?",012_MrGeo_curious.mp3,1.68,3bcc2760752e4802e35f
+13,Mr. Geo,curious,"Toot, toot! What is it?",013_MrGeo_curious.mp3,1.51,f8bab6dbb01a2e9657e4
+14,Mr. Geo,kind,"Very loud sounds can hurt our ears. Cover them, or step away.",014_MrGeo_kind.mp3,4.46,77b56977fc909bf8ab38
+15,Mr. Geo,happy,"Yes! Soft voices in the library, loud voices outside.",015_MrGeo_happy.mp3,4.6,4cd70f881b77db2d6fac
+16,Mr. Geo,happy,Say it after me!,016_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+17,Mr. Geo,happy,Ears!,017_MrGeo_happy.mp3,0.96,db32a91d17abaf6ce1d7
+18,Mr. Geo,happy,Drum!,018_MrGeo_happy.mp3,0.82,5f22687f4b89a0a957f6
+19,Mr. Geo,happy,Bell!,019_MrGeo_happy.mp3,0.7,04655bde8c368219020c
+20,Mr. Geo,happy,Clock!,020_MrGeo_happy.mp3,0.71,e44af42a3c78781d883d
+21,Mr. Geo,happy,Whistle!,021_MrGeo_happy.mp3,0.83,38441d12f90c35188f07
+22,Mr. Geo,happy,Trumpet!,022_MrGeo_happy.mp3,0.84,9f47d341945af61c4e8d
+23,Mr. Geo,happy,"Your turn! Be quiet, and listen!",023_MrGeo_happy.mp3,2.74,ec0f439dfeb6ae93e2a3
+24,Mr. Geo,curious,"Ding, ding! What is it?",024_MrGeo_curious.mp3,1.44,c47d56163eca2c3504a1
+25,Mr. Geo,curious,"Boom, boom! What is it?",025_MrGeo_curious.mp3,1.76,df27e24491eb4ca8ef8e
+26,Mr. Geo,curious,"Tick, tock. What is it?",026_MrGeo_curious.mp3,2.26,fbc74aa5f81a1771f235
+27,Mr. Geo,curious,What do we hear with?,027_MrGeo_curious.mp3,1.28,9cc10c0f3f5418c90aec
+28,Mr. Geo,proud,What great listeners!,028_MrGeo_proud.mp3,1.69,2910d5df0166d8b87845
+29,Mr. Geo,happy,"Remember! We hear with our ears. Be quiet first, and you'll hear better.",029_MrGeo_happy.mp3,5.19,863d43a2c55ab51be808
+30,Mr. Geo,shy,No. That's my tummy. I'm hungry!,030_MrGeo_shy.mp3,2.99,af2273a912d9805fe7c7
+31,Ollie,whisper,Shh! We must be quiet in the library.,031_Ollie_whisper.mp3,3.25,9bbcdd0a7c9c2fc99971
+32,Ollie,curious,Here comes the first sound!,032_Ollie_curious.mp3,1.63,3ea7bd5b34696a0c0575
+33,Ollie,excited,"Play the air drum! Boom, boom!",033_Ollie_excited.mp3,2.41,4eb286fff4095ccbb30a
+34,Ollie,excited,A bell!,034_Ollie_excited.mp3,0.93,d9595ca5a2cecfbd0806
+35,Ollie,excited,A drum!,035_Ollie_excited.mp3,1.1,105a3569e8331b01a9f1
+36,Ollie,excited,With our ears!,036_Ollie_excited.mp3,1.46,2e3101bb0e50445fda41
+37,Fufu,whisper,Fufu can hear a tiny sound.,037_Fufu_whisper.mp3,2.47,b2139aafea599c95958c
+38,Fufu,excited,A drum!,038_Fufu_excited.mp3,1.0,6aa60b6526f0de125cd8
+39,Fufu,curious,The next one is clear and bright.,039_Fufu_curious.mp3,2.07,2e623a8a1138369c5cd2
+40,Fufu,happy,"Shake it! Ding, ding!",040_Fufu_happy.mp3,1.57,f2bb2e0460ad5e485941
+41,Fufu,excited,A bell!,041_Fufu_excited.mp3,0.92,f75e6029ffa2d7acf705
+42,Fufu,excited,A clock!,042_Fufu_excited.mp3,0.92,7f06f79860d0082339d6
+43,Kiki,curious,The next one is very soft.,043_Kiki_curious.mp3,2.13,bccac3e7dd08c02f4229
+44,Kiki,happy,"A soft sound. Tick, tock.",044_Kiki_happy.mp3,2.56,be63b92b577497c713b4
+45,Kiki,excited,Tweet! A penguin blowing on soup!,045_Kiki_excited.mp3,2.73,4327f18b1d44158880b9
+46,Kiki,excited,A whistle!,046_Kiki_excited.mp3,1.03,9e71585895840d9779eb
+47,Mimi,whisper,We have to be quiet to hear it.,047_Mimi_whisper.mp3,2.12,f2d8c403ed839d0547ad
+48,Mimi,excited,A clock!,048_Mimi_excited.mp3,0.93,46f76c827c7671742861
+49,Mimi,curious,"Will the next one be loud, or soft?",049_Mimi_curious.mp3,2.44,86b9359605d1487a1fd7
+50,Mimi,laugh,"Soup isn't that loud, Kiki!",050_Mimi_laugh.mp3,2.65,18f8a4bc26c4d6028709
+51,Mimi,happy,The whistle is loud. The clock is soft.,051_Mimi_happy.mp3,3.14,f746d5cc1507d8769b51
+52,Mimi,curious,Hmm? What's that rumbling sound?,052_Mimi_curious.mp3,2.22,3e1357b4347c94b4462c
+53,Mimi,laugh,The horn recorded your tummy!,053_Mimi_laugh.mp3,2.52,48115abc7eb4dc476330
+54,Toby1x,excited,"Toby wants a big, loud sound!",054_Toby1x_excited.mp3,2.4,ccb40263be970a7926f3
+55,Toby1x,laugh,"Toot, toot, toot!",055_Toby1x_laugh.mp3,1.65,34949d6e03e58a769bc1
+56,Toby1x,whisper,Like this? Nice and soft?,056_Toby1x_whisper.mp3,2.34,a177f21e261b259d2352
+57,Toby1x,surprised,A little mouse is eating a snack!,057_Toby1x_surprised.mp3,1.92,9ac04a80d83e3f12cb40
+58,Toby1x,excited,Is it a tiger?,058_Toby1x_excited.mp3,1.01,2b96224e03d68a455e0b
+59,Bao Bao,surprised,So loud! Bao Bao jumped!,059_BaoBao_surprised.mp3,2.77,10455843c5a0802bc4b8
+60,Bao Bao,excited,A trumpet!,060_BaoBao_excited.mp3,1.33,0245c9b37d03d2fbbe08
+61,Bao Bao,happy,And never shout in a friend's ear.,061_BaoBao_happy.mp3,2.26,61e60683cf7bf6c56312
+62,Bao Bao,curious,Shh! What's that tiny sound?,062_BaoBao_curious.mp3,2.52,4667ff9ce4f250c485dc
+63,Bao Bao,laugh,What good ears we have!,063_BaoBao_laugh.mp3,2.85,fe9599aff2a6ec087d28

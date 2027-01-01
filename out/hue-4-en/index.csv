@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Green Forest,001_MrGeo_happy.mp3,1.48,37858209301e7efbdee8
+2,Mr. Geo,happy,"Today, we're learning the color green.",002_MrGeo_happy.mp3,2.36,43a2fedd0b9d3d63c5b3
+3,Mr. Geo,happy,It's called The Green Forest.,003_MrGeo_happy.mp3,1.97,bf4f5931aa438033e683
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Yes! Let's find green things today!,005_MrGeo_happy.mp3,2.76,ec52508312b9a3647c40
+6,Mr. Geo,happy,The leaf is green.,006_MrGeo_happy.mp3,1.61,cd9d73df230c5ef9c6df
+7,Mr. Geo,kind,Say it with me! Green!,007_MrGeo_kind.mp3,2.09,42376c5e544269c1c394
+8,Mr. Geo,happy,"Bye-bye, leaf!",008_MrGeo_happy.mp3,1.08,7db2bec2cae2ab547bf5
+9,Mr. Geo,happy,The frog is green.,009_MrGeo_happy.mp3,1.61,6d767b3e2da86ef0ecf3
+10,Mr. Geo,kind,Say it with me! Green!,010_MrGeo_kind.mp3,2.09,42376c5e544269c1c394
+11,Mr. Geo,happy,"Bye-bye, frog!",011_MrGeo_happy.mp3,1.01,29a68c868f56008089c3
+12,Mr. Geo,happy,There are more green things!,012_MrGeo_happy.mp3,1.85,fa07c7e1ec2b5be50c50
+13,Mr. Geo,happy,The watermelon is green.,013_MrGeo_happy.mp3,1.85,41fae396880a30d5d3eb
+14,Mr. Geo,kind,Say it with me! Green!,014_MrGeo_kind.mp3,2.09,42376c5e544269c1c394
+15,Mr. Geo,happy,"Bye-bye, watermelon!",015_MrGeo_happy.mp3,1.35,a1b3a6a974f91b63be1a
+16,Mr. Geo,happy,The tree is green.,016_MrGeo_happy.mp3,1.58,a85c0177029f6e510b59
+17,Mr. Geo,kind,Say it with me! Green!,017_MrGeo_kind.mp3,2.09,42376c5e544269c1c394
+18,Mr. Geo,happy,"Bye-bye, tree!",018_MrGeo_happy.mp3,1.03,22cd8edea2dbf0912484
+19,Mr. Geo,happy,Let's find green!,019_MrGeo_happy.mp3,1.35,18d215c01b9399b17067
+20,Mr. Geo,curious,Which one is green?,020_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+21,Mr. Geo,curious,Which one is green?,021_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+22,Mr. Geo,curious,Which one is green?,022_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+23,Mr. Geo,curious,Which one is green?,023_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+24,Mr. Geo,curious,Which one is green?,024_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+25,Mr. Geo,curious,Which one is green?,025_MrGeo_curious.mp3,1.3,e493b179da0b427c52c2
+26,Mr. Geo,happy,Here are all our green things. Say it with me!,026_MrGeo_happy.mp3,3.06,eedd969cc0fd78bacfb6
+27,Mr. Geo,curious,Look around you. Can you see something green?,027_MrGeo_curious.mp3,2.69,7963d4714bb9dd17bcea
+28,Mr. Geo,cheer,Well done! Now you know green!,028_MrGeo_cheer.mp3,2.67,4bb658aa2242c3395d68
+29,Mr. Geo,curious,What color is my vest?,029_MrGeo_curious.mp3,1.5,95d39704d6fe115c6f96
+30,Mr. Geo,laugh,"Oh no, a bird may build a nest on me! Bye-bye!",030_MrGeo_laugh.mp3,4.66,2322b5c481408afdbc54
+31,Mimi,excited,The bamboo forest! So green!,031_Mimi_excited.mp3,3.14,e2b793f6a967f6a0db7c
+32,Mimi,curious,It's shaking! What is it?,032_Mimi_curious.mp3,2.01,dd70afe469a1d097b45e
+33,Mimi,excited,A leaf!,033_Mimi_excited.mp3,0.84,003669eefc3195dbe13b
+34,Mimi,laugh,The leaf is waving at Mimi!,034_Mimi_laugh.mp3,2.56,ffc512702a42cdbe4ac0
+35,Mimi,excited,A frog!,035_Mimi_excited.mp3,0.97,0a21097f33d471d9c586
+36,Mimi,happy,Green!,036_Mimi_happy.mp3,0.78,600331682ebd329f08de
+37,Toby1x,excited,A leaf!,037_Toby1x_excited.mp3,0.67,d9aca1ce04d9d383b6a5
+38,Toby1x,happy,Green!,038_Toby1x_happy.mp3,0.75,8f78e6a0dafd10f97cad
+39,Toby1x,curious,Here comes another! What is it?,039_Toby1x_curious.mp3,1.57,91a355e5ff4138f27e57
+40,Toby1x,excited,A frog!,040_Toby1x_excited.mp3,0.93,db72ce6de12e067660ca
+41,Toby1x,laugh,The frog jumps higher than Toby!,041_Toby1x_laugh.mp3,2.4,9f2b3db54f9cd1496700
+42,Kiki,curious,Something is coming out!,042_Kiki_curious.mp3,1.57,f353c7f64961061b7c54
+43,Kiki,excited,A watermelon!,043_Kiki_excited.mp3,1.46,81716fc5f3d3f928ea7c
+44,Kiki,excited,A tree!,044_Kiki_excited.mp3,1.01,a2fca4d3ff60f7c06678
+45,Kiki,happy,Green!,045_Kiki_happy.mp3,0.87,101c457f40855d768d94
+46,Kiki,laugh,The tree can dance!,046_Kiki_laugh.mp3,2.42,c88586d600b10d9342a2
+47,Ollie,excited,A watermelon!,047_Ollie_excited.mp3,1.35,0b85a8c367e0c157c398
+48,Ollie,happy,Green!,048_Ollie_happy.mp3,0.87,1b9c45f7da40c808476d
+49,Ollie,laugh,The watermelon is round like Ollie's tummy!,049_Ollie_laugh.mp3,3.78,957d5b12d763474c8297
+50,Ollie,curious,Is there one more?,050_Ollie_curious.mp3,1.2,96bbbe8b9ba07655e1e5
+51,Ollie,excited,A tree!,051_Ollie_excited.mp3,1.06,02ffab4f31bdfa9b452c
+52,Fufu,excited,This one! Green!,052_Fufu_excited.mp3,1.7,16cfe68ac4a7550d2f6a
+53,Fufu,excited,This one! Green!,053_Fufu_excited.mp3,1.7,16cfe68ac4a7550d2f6a
+54,Fufu,excited,This one! Green!,054_Fufu_excited.mp3,1.7,16cfe68ac4a7550d2f6a
+55,Fufu,happy,Green leaf!,055_Fufu_happy.mp3,1.03,7722461029d365434f0c
+56,Fufu,happy,Green frog!,056_Fufu_happy.mp3,1.19,aed54dcfc61314f2a768
+57,Fufu,happy,Green watermelon!,057_Fufu_happy.mp3,1.42,a550f2e7fbce65fa8e7c
+58,Fufu,happy,Green tree!,058_Fufu_happy.mp3,1.11,b6ded1adfd14e809b298
+59,Fufu,laugh,Green! You're a tree with a long neck!,059_Fufu_laugh.mp3,3.39,76b24e2eb4e4e433ca7e
+60,Bao Bao,excited,This one! Green!,060_BaoBao_excited.mp3,1.75,ec8b3a0dce29779fae70
+61,Bao Bao,excited,This one! Green!,061_BaoBao_excited.mp3,1.75,ec8b3a0dce29779fae70
+62,Bao Bao,excited,This one! Green!,062_BaoBao_excited.mp3,1.75,ec8b3a0dce29779fae70
+63,Bao Bao,happy,Green leaf!,063_BaoBao_happy.mp3,1.25,aef015bdc069224b34db
+64,Bao Bao,happy,Green frog!,064_BaoBao_happy.mp3,1.36,dac608a47ae3a5f11486
+65,Bao Bao,happy,Green watermelon!,065_BaoBao_happy.mp3,1.68,1db407d6f21b4055d783
+66,Bao Bao,happy,Green tree!,066_BaoBao_happy.mp3,1.32,8c224f32f838251e437e
+67,Bao Bao,excited,Bao Bao found one! The bamboo is green!,067_BaoBao_excited.mp3,3.36,8ec7092e830501875a62

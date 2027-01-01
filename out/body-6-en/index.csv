@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Reach-In Box,001_MrGeo_happy.mp3,1.5,49049d400eea8495a597
+2,Mr. Geo,happy,"Today, we're learning to touch with our hands. Then we'll put all five senses together!",002_MrGeo_happy.mp3,5.37,48a21987a1a44d3fcf07
+3,Mr. Geo,happy,It's called The Reach-In Box.,003_MrGeo_happy.mp3,2.09,543fe812624c9c59209a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,No peeking! Just feel with your hands.,005_MrGeo_happy.mp3,2.7,47c52860fa9059a8426a
+6,Mr. Geo,proud,"Mr. Geo's rule! Touch gently, say how it feels, then guess!",006_MrGeo_proud.mp3,5.17,4cbd7bef509fbf2707cb
+7,Mr. Geo,curious,"It's soft, and nice to hug. What is it?",007_MrGeo_curious.mp3,3.16,6615ce07d4f0f5dacc95
+8,Mr. Geo,curious,"It's hard, and heavy. What is it?",008_MrGeo_curious.mp3,2.86,aae7ab728f85f53f77c3
+9,Mr. Geo,happy,Soft and hard are opposites.,009_MrGeo_happy.mp3,2.16,5e048be8517bf90b802a
+10,Mr. Geo,curious,"It's cold, and slippery. What is it?",010_MrGeo_curious.mp3,3.17,d5f24ac4c10be98acfd6
+11,Mr. Geo,kind,Don't reach in for the next one. It's hot!,011_MrGeo_kind.mp3,2.31,744b0810c09e97b10207
+12,Mr. Geo,curious,"It's hot, with steam coming up. What is it?",012_MrGeo_curious.mp3,3.22,2c510be9f49cc7491b04
+13,Mr. Geo,kind,Never touch hot things. Call a grown-up.,013_MrGeo_kind.mp3,2.96,a83b616d5060e0e3f1d6
+14,Mr. Geo,curious,"It's wet and squishy, for washing dishes. What is it?",014_MrGeo_curious.mp3,3.79,a8c3b77fdb8b642bcea2
+15,Mr. Geo,kind,Use your eyes for this one. It's too sharp to touch.,015_MrGeo_kind.mp3,3.49,02975c6a41060cdd1d54
+16,Mr. Geo,curious,"It has sharp spines, and sits in a pot. What is it?",016_MrGeo_curious.mp3,3.92,5a761bfef0f67c395e11
+17,Mr. Geo,happy,Say it after me!,017_MrGeo_happy.mp3,1.25,4e7a358f88d19f1dc34d
+18,Mr. Geo,happy,Soft!,018_MrGeo_happy.mp3,0.87,0a9db5ab28b6f539fa09
+19,Mr. Geo,happy,Hard!,019_MrGeo_happy.mp3,0.82,38b174a8465efbe78821
+20,Mr. Geo,happy,Cold!,020_MrGeo_happy.mp3,0.85,9a84ed6166584b6900bb
+21,Mr. Geo,happy,Hot!,021_MrGeo_happy.mp3,0.69,c0afe896d1fefc055e8c
+22,Mr. Geo,happy,Wet!,022_MrGeo_happy.mp3,0.75,06dfb3ad6419bad7e4c0
+23,Mr. Geo,happy,Prickly!,023_MrGeo_happy.mp3,0.84,c0ce31bdccf6c5d825b3
+24,Mr. Geo,happy,"Now let's use all five senses, on this apple!",024_MrGeo_happy.mp3,3.22,c3b0d148e30cc1356d76
+25,Mr. Geo,curious,We can see it's red. What do we see with?,025_MrGeo_curious.mp3,2.64,2730fccb830d5a983642
+26,Mr. Geo,curious,Crunch! What do we hear it with?,026_MrGeo_curious.mp3,2.11,c73516aea0a6ccaf6174
+27,Mr. Geo,curious,It smells nice. What do we smell with?,027_MrGeo_curious.mp3,2.62,78c7c8f7cf7d0134648f
+28,Mr. Geo,curious,It tastes sweet. What do we taste with?,028_MrGeo_curious.mp3,2.76,c34479ff506316a564a2
+29,Mr. Geo,curious,It feels smooth. What do we touch with?,029_MrGeo_curious.mp3,2.76,5aced73bc1380047e518
+30,Mr. Geo,proud,All five senses! Great job!,030_MrGeo_proud.mp3,2.78,b87101361c9f6bd1b4fa
+31,Mr. Geo,happy,"Remember! Eyes see, ears hear, nose smells, tongue tastes, and hands touch.",031_MrGeo_happy.mp3,7.12,4aad5d8e2385bfec2457
+32,Mr. Geo,surprised,Something is touching my neck! It tickles!,032_MrGeo_surprised.mp3,2.88,b6ffb67952d75847ca3f
+33,Mr. Geo,kind,That's the end of our body class. Take good care of yourself!,033_MrGeo_kind.mp3,3.34,28110336388efd1bc777
+34,Bao Bao,curious,This box has holes for your hands!,034_BaoBao_curious.mp3,2.56,f4223b078048950f80dd
+35,Bao Bao,happy,So soft! I could hug it all day!,035_BaoBao_happy.mp3,3.85,7f92acbea8c4ea6ce47a
+36,Bao Bao,curious,Bao Bao's turn. Oh! It's very hard!,036_BaoBao_curious.mp3,3.81,7df4c02b4c05ce97e4f2
+37,Bao Bao,excited,A rock!,037_BaoBao_excited.mp3,1.03,420c70807d2efec70a5c
+38,Bao Bao,laugh,"The box wants to touch you, too!",038_BaoBao_laugh.mp3,3.42,2e30a1223b100934958c
+39,Fufu,happy,Fufu feels something soft and furry!,039_Fufu_happy.mp3,2.4,3a8c7d6a3d66a0eeea71
+40,Fufu,excited,A teddy bear!,040_Fufu_excited.mp3,1.28,acbd6e1832a237b14801
+41,Fufu,happy,"Knock, knock! It's hard!",041_Fufu_happy.mp3,1.93,2d7f2cd8cf3cde80169e
+42,Fufu,excited,Our eyes!,042_Fufu_excited.mp3,1.11,0a5c2ea2c45ba89a48b3
+43,Fufu,excited,Our nose!,043_Fufu_excited.mp3,1.04,c34fc58d762e3197cbce
+44,Fufu,excited,Our hands!,044_Fufu_excited.mp3,1.11,7fbdfa2990f8e68818ab
+45,Ollie,surprised,Brrr! It's so cold!,045_Ollie_surprised.mp3,2.27,74840a4ceb2bdb2aa0da
+46,Ollie,excited,Ice!,046_Ollie_excited.mp3,0.75,21ea5c9e6a145f200151
+47,Ollie,laugh,The sun can't fit in a box!,047_Ollie_laugh.mp3,3.09,1a6354f4582f48644ff0
+48,Ollie,happy,"Cold, just for a moment. Hot, don't touch!",048_Ollie_happy.mp3,3.31,a3bf3a1db5b01b433c33
+49,Ollie,excited,Our ears!,049_Ollie_excited.mp3,1.36,737ebad856e8f12c12fa
+50,Ollie,excited,Our tongue!,050_Ollie_excited.mp3,1.08,64e613b02f230669c0ce
+51,Toby1x,happy,"If you hold it too long, your hand gets numb.",051_Toby1x_happy.mp3,2.34,1d2aa5ffdad36fc7648d
+52,Toby1x,excited,Toby knows! It's the sun!,052_Toby1x_excited.mp3,2.04,80a0d68c9d5fcc401ac6
+53,Toby1x,excited,A hot mug!,053_Toby1x_excited.mp3,1.12,7f6a8f1bb76cdb99949b
+54,Mimi,curious,"This is wet! Squeeze it, and water comes out!",054_Mimi_curious.mp3,3.32,e4a0d2955d94667d5f50
+55,Mimi,excited,A sponge!,,0,d1aaca26170de64cfaad
+56,Mimi,happy,Our hands can tell us so many things!,056_Mimi_happy.mp3,2.42,c4ee0bde4bad7c2ff30c
+57,Mimi,curious,Oh! The box is moving!,057_Mimi_curious.mp3,1.99,ef43e28554e34544cb05
+58,Mimi,happy,"Thank you, eyes, ears, nose, tongue, hands, and Mr. Geo!",058_Mimi_happy.mp3,4.75,0543f8af1fa205b20b0b
+59,Kiki,curious,The last one is prickly!,059_Kiki_curious.mp3,1.82,d9decf2dda1890c9c6a3
+60,Kiki,excited,A cactus!,060_Kiki_excited.mp3,1.22,596a013be12c0ae0708b
+61,Kiki,happy,"Soft, hard, cold, hot, wet, prickly!",061_Kiki_happy.mp3,4.21,5e0f44f5917639494f77
