@@ -1,0 +1,88 @@
+Ollie
+<scared> The Lights Went Out!
+<happy> Fufu, do you want to build a train with me?
+<happy> How about you, Mimi? Want to build a train?
+<shy> Toby?
+<sad> There are four of us here, and I'm building a train by myself.
+<whisper> It's so loud, and nobody's talking.
+<kind> Where is everybody? I'm right here.
+<happy> I've got a lantern behind my train. Just a second.
+<shy> A little. But it goes away when we're close.
+<whisper> Listen. When it's very quiet, what can you hear?
+<excited> You can make it into a bird.
+<happy> Let's sit in a circle. I'll tell you a story.
+<whisper> Once upon a time, there was a train, and nobody was on it.
+<whisper> It asked everybody, do you want a ride?
+<whisper> And everybody said, in a minute. Later. Wait.
+<happy> It's okay. The train's full now.
+<sad> Oh. Is the game over?
+<surprised> You turned them off on purpose?
+<laugh> Then this train is going all the way to the moon!
+
+Fufu
+<neutral> In a minute. I'm watching my blinky lights.
+<happy> Blink, blink, blink.
+<scared> A power outage! The lights are out!
+<scared> It's me. I'm scared.
+<happy> I can see your faces again. What a relief.
+<whisper> It's very quiet.
+<whisper> Grrr.
+<shy> That was my tummy.
+<laugh> Potatoes are easy!
+<curious> Hm. That sounds familiar.
+<sorry> I'm sorry. I watched my lights, and not my friend.
+<excited> Watch out for the dark tunnel!
+<neutral> You guys?
+<curious> Are you thinking what I'm thinking?
+<excited> One, two, three, off!
+<cheer> Yay! It's dark!
+<happy> Let's sit in a circle again.
+<shy> Before the moon, can we stop for a snack?
+<happy> Today I learned to sit in a circle with my friends. When everything's off, I can hear them so much better!
+<happy> Let's open Fufu's sticker book!
+<curious> Suddenly the whole house is dark, and the fan stops, too. It's a...?
+<neutral> Power outage.
+<curious> There's no sound at all, only the clock. It's...?
+<neutral> Very quiet.
+<curious> We all sit facing each other, and listen to a story. We...?
+<neutral> Sit in a circle.
+
+Mimi
+<neutral> Later. I'm listening to my music.
+<happy> La, la, la.
+<surprised> Oh! My music stopped!
+<scared> Who's holding my hand?
+<shy> That's me. Sorry.
+<curious> Aren't you scared, Ollie?
+<sad> No music, no lights, no robot.
+<whisper> Whoo. The wind outside.
+<laugh> It's louder than my music!
+<excited> I'll make a butterfly!
+<sad> Aw. What a lonely train.
+<sorry> And the train is Ollie.
+<laugh> Line up! Hold on to my shoulders!
+<happy> And so is my music.
+<excited> I am!
+<cheer> Yay! It's dark!
+<kind> We want to hear the rest of your story.
+<laugh> There goes his tummy again!
+
+Toby1x
+<excited> Wait, my robot's walking!
+<happy> Beep, beep, beep.
+<scared> My robot stopped, too!
+<scared> It's so dark! I can't see a thing!
+<scared> And who's holding my tail?
+<surprised> There's light!
+<curious> So what do we do now?
+<whisper> Tick-tock. The clock.
+<scared> What was that?
+<curious> Look how big my shadow is!
+<excited> I'll make, um, a potato.
+<sorry> That's us, isn't it?
+<excited> Choo-choo! Toby's train is leaving!
+<surprised> Oh! The lights are back!
+<neutral> My robot's walking again.
+<excited> Turn off the lights!
+<cheer> Yay! It's dark!
+<happy> I call the front seat!
