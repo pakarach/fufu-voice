@@ -1,0 +1,89 @@
+Toby1x
+<proud> Toby's Magic Show
+<excited> Ladies and gentlemen, welcome to the magic show!
+<proud> Today, I will disappear!
+<proud> I step into this magic box, say the magic word, and poof!
+<excited> Abraca-woof!
+<whisper> Kiki, are you ready? Stay behind the curtain.
+<whisper> And don't let anybody see you.
+<proud> Watch closely. I'm going into the box.
+<excited> One, two, three! Abraca-woof!
+<whisper> Kiki. The rope.
+<scared> Um, this is the standing-still trick!
+<excited> Let's try again! Abraca-woof!
+<sad> The trick is ruined.
+<angry> Kiki, why did you pull so hard?
+<sad> Now everybody knows I can't disappear.
+<surprised> Kiki?
+<sorry> She did. And I told her to hide.
+<sorry> I'm not the one who disappeared.
+<sad> Kiki did. I made her disappear.
+<sorry> Kiki, I'm sorry.
+<excited> Ladies and gentlemen, please meet my amazing helper, Kiki!
+<curious> My trick is broken.
+<surprised> What trick?
+<excited> Got it!
+<excited> Behind you!
+<happy> My helper thought of it.
+<happy> You are. I'll be the helper.
+<excited> Heave!
+
+Mimi
+<excited> Yay! Magic!
+<surprised> You can really disappear?
+<curious> Um.
+<whisper> Fufu, I can see Kiki's feet under the curtain.
+<surprised> Oh! The whole curtain fell down!
+<curious> Wait. Was Kiki on the rope the whole time?
+<curious> And the twinkly stars?
+<surprised> Kiki did everything!
+<cheer> Kiki! Kiki!
+<happy> One, two, three!
+<surprised> They're gone! Both of them!
+<curious> Toby? Kiki? Where are you?
+<laugh> That's amazing! I never saw it coming!
+<surprised> Oh! There goes the other curtain!
+
+Fufu
+<excited> I'm in the front row!
+<curious> What's the magic word?
+<curious> Toby's still there.
+<happy> Wow! He's so good at standing still!
+<whisper> So can I. Let's pretend we don't.
+<surprised> Kiki!
+<curious> And who opened the curtain?
+<surprised> What about the opening music?
+<cheer> Kiki! Kiki!
+<curious> What about the magic? Is it over?
+<happy> One, two, three!
+<surprised> They really disappeared!
+<laugh> Yikes! You scared me!
+<happy> Today I learned about helpers. Behind something wonderful, there's often a helper. Don't forget to call them out!
+<happy> Let's open Fufu's sticker book!
+<curious> A hat, a wand, and everybody goes, wow! It's a...?
+<neutral> Magic trick.
+<curious> It was right here, and now it's gone. Did it...?
+<neutral> Disappear.
+<curious> Somebody works behind the curtain, and makes the show happen. It's the...?
+<neutral> Helper.
+
+Kiki
+<whisper> Ready. I pull the rope, and you slip out the back.
+<whisper> I know, I know.
+<whisper> It's stuck! It won't move!
+<angry> Hmph!
+<shy> Um, hello.
+<sad> The rope was stuck!
+<sad> I rehearsed that rope for three days.
+<sad> And nobody even knew I was there.
+<shy> I did.
+<shy> I spun them.
+<shy> Ta, da, daa. That was me singing.
+<happy> It's so bright out here.
+<excited> I know a trick!
+<whisper> Toby, come here. Psst.
+<proud> Ladies and gentlemen, please close your eyes, and count to three!
+<excited> Behind you!
+<curious> So who's the magician next time?
+<happy> Then go and pull the rope!
+<laugh> You pulled too hard!
