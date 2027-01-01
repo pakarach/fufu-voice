@@ -1,0 +1,74 @@
+Mr. Geo
+<happy> The Twin Machine
+<happy> Today, we're learning to find things that are the same.
+<happy> It's called The Twin Machine.
+<excited> Ready? Let's go and play!
+<happy> This is the Twin Machine! It loves things that are the same.
+<proud> Mr. Geo's rule! Look at the shape, the color, and the size. They must all match!
+<curious> Which one is the same as this apple?
+<happy> That means they are the same!
+<curious> Which one is the same as this ball?
+<proud> Right! Both are round, but they're not twins.
+<kind> Look at the shape first, then the color.
+<curious> Which one is the same as this star?
+<curious> Which one is the same as this flower?
+<happy> When things are not the same, we say they are different.
+<curious> Are these two socks the same, or different?
+<happy> Now let's look at size.
+<curious> Are these two rabbits the same size?
+<happy> Say it after me!
+<happy> Apple!
+<happy> Ball!
+<happy> Flower!
+<happy> Sock!
+<happy> Rabbit!
+<happy> Cup!
+<happy> Your turn! Find the twins!
+<curious> Are these two cups the same, or different?
+<curious> An apple, and an orange. The same, or different?
+<curious> Which one is the same as the ball?
+<curious> A rabbit, and a mouse. The same, or different?
+<proud> What sharp eyes! Great job!
+<happy> Remember! Shape, color, and size. If they all match, they are the same.
+<happy> Yes! I see him in the mirror every morning!
+<laugh> No wonder we always wear the same glasses!
+
+Kiki
+<excited> Kiki has a new machine! It has two faces, just the same!
+<excited> The apple!
+<happy> Here's Kiki's ball! Look at the stripes!
+<curious> The orange is round, too. But it has no stripes!
+<laugh> That's your own reflection!
+
+Fufu
+<happy> Fufu has one apple.
+<happy> Both are red. Both are round.
+<excited> The ball!
+<excited> The same!
+<excited> The ball!
+
+Ollie
+<happy> This time, it's a star!
+<laugh> You don't have five points, Toby!
+<happy> The very same points!
+<excited> The open one!
+<excited> Different!
+<excited> Different! Look at the ears!
+
+Toby1x
+<excited> The star's twin is Toby!
+<excited> The star!
+<happy> Next, a flower!
+<curious> The other one is still closed. It's different!
+<curious> Does Mr. Geo have a twin?
+
+Mimi
+<curious> This one is tricky! Two socks!
+<happy> One is blue, and one is green.
+<excited> No! Different sizes!
+<kind> But they can still be friends!
+
+Bao Bao
+<excited> Different!
+<laugh> And one is very stinky!
+<happy> One is big. One is small.

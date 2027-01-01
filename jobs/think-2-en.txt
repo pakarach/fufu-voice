@@ -1,0 +1,69 @@
+Mr. Geo
+<happy> The Picky Shopping Cart
+<happy> Today, we're learning to sort things into groups.
+<happy> It's called The Picky Shopping Cart.
+<excited> Ready? Let's go and play!
+<happy> This cart is picky! It only takes one group at a time.
+<proud> Mr. Geo's rule! Things we use the same way go in the same group!
+<happy> The first group is food.
+<curious> Which one is food?
+<curious> Which one is food, too?
+<kind> Ask yourself, can I eat it?
+<happy> The next group is clothes.
+<curious> Which one can we wear?
+<curious> Which one goes on our head?
+<curious> Which one goes on our feet?
+<happy> The sock belongs here, with the clothes!
+<curious> Which one is a toy?
+<curious> And which one now?
+<proud> When things are sorted, they're easy to find!
+<happy> Say it after me!
+<happy> Food!
+<happy> Clothes!
+<happy> Toys!
+<happy> Your turn! Which group is it?
+<curious> A carrot. Is it food, or a toy?
+<curious> A hat. Is it a toy, or clothes?
+<curious> A block. Is it a toy, or food?
+<curious> Which one is not food?
+<proud> Great sorting! The shop is so tidy!
+<happy> Remember! Food, clothes, and toys go in different groups.
+<proud> You can't eat me, or wear me! I'm in the teacher group!
+
+Mimi
+<happy> Let's go shopping! This cart can smile!
+<happy> The cart likes it!
+<excited> The bread!
+<laugh> A sock is not food!
+<excited> Clothes!
+<excited> The car!
+
+Toby1x
+<excited> The apple!
+<excited> Here's one! A strawberry sock!
+<happy> I can eat a banana! In it goes!
+<curious> Which group is Mr. Geo in?
+<laugh> It thinks you're a big bunch of bananas!
+
+Ollie
+<happy> Apple, bread, banana! That's the food group!
+<excited> The hat!
+<happy> Shirt, hat, shoes! We can wear them all!
+<surprised> But the cart wants to put you in the basket!
+
+Kiki
+<excited> The shirt!
+<excited> The shoes!
+<curious> What about Toby's sock?
+<excited> Food!
+<excited> A toy!
+
+Fufu
+<excited> The last group is Fufu's favorite. Toys!
+<excited> The block!
+<happy> We can sort at home, too! Toys go in the toy box.
+
+Bao Bao
+<excited> The ball!
+<happy> A little car is a toy, too!
+<happy> And clothes go in the closet!
