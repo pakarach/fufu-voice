@@ -1,0 +1,67 @@
+Mr. Geo
+<happy> Sleep and Dance
+<happy> Today, we're going to move our body.
+<happy> It's called Sleep and Dance.
+<excited> Ready? Let's go and play!
+<happy> Let's play at camp. Who is in the tent?
+<kind> Stand up! Are you ready?
+<happy> The owl goes to sleep. Zzz, zzz.
+<excited> Go to sleep with us! Zzz, zzz!
+<excited> One more time! Go to sleep!
+<happy> Bye-bye, owl!
+<happy> Well done! Let's do another one.
+<happy> Teddy is dancing. Boom, boom, boom.
+<excited> Dance with us! Boom, boom, boom!
+<excited> One more time! Dance!
+<happy> Bye-bye, Teddy!
+<happy> Two moves together! Go to sleep, then dance!
+<excited> Again! Dance, then go to sleep!
+<happy> Let's play green light, red light!
+<kind> Green means go. Red means stop!
+<excited> Green light! Go to sleep!
+<happy> Red light! Stop!
+<excited> Green light! Dance!
+<happy> Red light! Stop!
+<excited> Green light! Go to sleep!
+<happy> Red light! Stop!
+<excited> Green light! Dance!
+<happy> Red light! Stop!
+<kind> Last round! Listen carefully.
+<excited> Green light! Go to sleep!
+<happy> Red light! Stop!
+<excited> Green light! Dance!
+<happy> Red light! Stop!
+<kind> Take a deep breath in. And out. Whoosh!
+<cheer> Well done! You are great at moving!
+<sleepy> It's late, and I'm so sleepy.
+<laugh> Then I'll sleep under the stars! Bye-bye!
+
+Kiki
+<excited> The sky is full of stars!
+<excited> Ready!
+<curious> The tent moved! Who is it?
+<excited> An owl!
+<happy> Zzz, zzz!
+
+Ollie
+<excited> Ready!
+<excited> An owl!
+<laugh> Ollie snores louder than the owl!
+
+Toby1x
+<curious> Who is dancing in the tent?
+<excited> Teddy!
+<happy> Boom, boom, boom!
+<laugh> So fun! Again!
+
+Bao Bao
+<excited> Teddy!
+<laugh> Teddy is the best dancer!
+<laugh> So fun! Again!
+
+Mimi
+<laugh> Mimi really fell asleep!
+
+Fufu
+<happy> Ahh, that feels good!
+<laugh> Your neck will stick out of the tent!

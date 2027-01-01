@@ -1,0 +1,67 @@
+Mr. Geo
+<happy> Spin and Stomp
+<happy> Today, we're going to move our body.
+<happy> It's called Spin and Stomp.
+<excited> Ready? Let's go and play!
+<happy> Some friends are coming on a cloud today!
+<kind> Stand up! Are you ready?
+<happy> The robot spins. Round and round.
+<excited> Spin with us! Round and round!
+<excited> One more time! Spin!
+<happy> Bye-bye, robot!
+<happy> Well done! Let's do another one.
+<happy> The elephant stomps. Stomp, stomp, stomp.
+<excited> Stomp with us! Stomp, stomp, stomp!
+<excited> One more time! Stomp!
+<happy> Bye-bye, elephant!
+<happy> Two moves together! Spin, then stomp!
+<excited> Again! Stomp, then spin!
+<happy> Let's play green light, red light!
+<kind> Green means go. Red means stop!
+<excited> Green light! Spin!
+<happy> Red light! Stop!
+<excited> Green light! Stomp!
+<happy> Red light! Stop!
+<excited> Green light! Spin!
+<happy> Red light! Stop!
+<excited> Green light! Stomp!
+<happy> Red light! Stop!
+<kind> Last round! Listen carefully.
+<excited> Green light! Spin!
+<happy> Red light! Stop!
+<excited> Green light! Stomp!
+<happy> Red light! Stop!
+<kind> Take a deep breath in. And out. Whoosh!
+<cheer> Well done! You are great at moving!
+<surprised> I spun around, and my neck got twisted!
+<laugh> All better! Bye-bye!
+
+Toby1x
+<excited> Hooray, the playground!
+<excited> Ready!
+<curious> The cloud is wiggling! Who is it?
+<excited> A robot!
+<happy> Round and round!
+
+Mimi
+<excited> Ready!
+<excited> A robot!
+<laugh> Mimi spins and her dress goes whoosh!
+
+Ollie
+<curious> It must be big! Who is it?
+<excited> An elephant!
+<happy> Stomp, stomp, stomp!
+<laugh> Ollie is an elephant too. Great at stomping!
+<laugh> So fun! Again!
+
+Fufu
+<excited> An elephant!
+<laugh> So fun! Again!
+
+Bao Bao
+<laugh> Bao Bao is so dizzy!
+
+Kiki
+<happy> Ahh, that feels good!
+<laugh> Spin the other way!

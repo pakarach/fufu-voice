@@ -1,0 +1,54 @@
+Mr. Geo
+<happy> Freeze Dance Party
+<happy> Today, we're having a freeze dance party.
+<happy> It's called Freeze Dance Party.
+<excited> Ready? Let's go and play!
+<happy> Green means move. Red means freeze!
+<kind> Stand up! Are you ready?
+<excited> Jump! Boing, boing, boing!
+<happy> Stop!
+<excited> Clap! Clap, clap, clap!
+<happy> Stop!
+<excited> Spin! Round and round!
+<happy> Stop!
+<excited> Stomp! Stomp, stomp, stomp!
+<happy> Stop!
+<happy> More friends are here. Keep going!
+<excited> Wiggle! Wiggle, wiggle, wiggle!
+<happy> Stop!
+<excited> Wave! Left, right, left, right!
+<happy> Stop!
+<excited> Run fast! Go, go, go!
+<happy> Stop!
+<excited> Walk slowly! Step, step, step!
+<happy> Stop!
+<excited> Last round! Dance as big as you can!
+<excited> Dance! Boom, boom, boom!
+<happy> Stop!
+<excited> Jump! Boing, boing, boing!
+<happy> Stop!
+<excited> Dance! Boom, boom, boom!
+<happy> Stop!
+<excited> Spin! Round and round!
+<happy> Stop!
+<excited> Clap! Clap, clap, clap!
+<happy> Stop!
+<kind> Take a deep breath in. And out. Whoosh!
+<cheer> Well done! What great dancers!
+<happy> Move every day and grow strong!
+<laugh> Wiggle, wiggle! Bye-bye!
+
+Fufu
+<excited> A party at Fufu's house!
+<excited> Ready!
+<laugh> When Mr. Geo dances, his neck dances too!
+
+Kiki
+<excited> Ready!
+<laugh> Oops! Kiki is still moving!
+
+Ollie
+<laugh> Ollie's trunk is waving too!
+
+Toby1x
+<sleepy> So tired! Toby needs a rest.

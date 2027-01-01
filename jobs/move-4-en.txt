@@ -1,0 +1,67 @@
+Mr. Geo
+<happy> Slow Walk, Fast Run
+<happy> Today, we're going to move our body.
+<happy> It's called Slow Walk, Fast Run.
+<excited> Ready? Let's go and play!
+<happy> We can walk, and we can run. Let's try!
+<kind> Stand up! Are you ready?
+<happy> The turtle walks slowly. Step, step, step.
+<excited> Walk slowly with us! Step, step, step!
+<excited> One more time! Walk slowly!
+<happy> Bye-bye, turtle!
+<happy> Well done! Let's do another one.
+<happy> The horse runs fast. Go, go, go.
+<excited> Run fast with us! Go, go, go!
+<excited> One more time! Run fast!
+<happy> Bye-bye, horse!
+<happy> Two moves together! Walk slowly, then run fast!
+<excited> Again! Run fast, then walk slowly!
+<happy> Let's play green light, red light!
+<kind> Green means go. Red means stop!
+<excited> Green light! Walk slowly!
+<happy> Red light! Stop!
+<excited> Green light! Run fast!
+<happy> Red light! Stop!
+<excited> Green light! Walk slowly!
+<happy> Red light! Stop!
+<excited> Green light! Run fast!
+<happy> Red light! Stop!
+<kind> Last round! Listen carefully.
+<excited> Green light! Walk slowly!
+<happy> Red light! Stop!
+<excited> Green light! Run fast!
+<happy> Red light! Stop!
+<kind> Take a deep breath in. And out. Whoosh!
+<cheer> Well done! You are great at moving!
+<curious> If I race a turtle, who wins?
+<laugh> I win! Bye-bye!
+
+Bao Bao
+<excited> What a big, big field!
+<excited> Ready!
+<curious> The basket is moving slowly. Who is it?
+<excited> A turtle!
+<happy> Step, step, step!
+<laugh> Nice and slow. Bao Bao likes it!
+<laugh> Your neck always gets there first!
+
+Ollie
+<excited> Ready!
+<excited> A turtle!
+
+Fufu
+<curious> Clip-clop! Who is that?
+<excited> A horse!
+<happy> Go, go, go!
+<laugh> Fufu runs fast like a horse!
+<laugh> So fun! Again!
+
+Kiki
+<excited> A horse!
+<laugh> So fun! Again!
+
+Mimi
+<laugh> Oops! Mimi couldn't stop in time!
+
+Toby1x
+<happy> Ahh, that feels good!
