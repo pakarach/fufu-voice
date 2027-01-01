@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby Is Mayor for a Day,001_Toby1x_excited.mp3,1.9,866ae4ab5a690008cbbb
+2,Toby1x,excited,"Wow, everybody has to ask the Mayor!",002_Toby1x_excited.mp3,2.24,68ed306179667bd16ae0
+3,Toby1x,happy,Being mayor must be so much fun. You get to make the rules.,003_Toby1x_happy.mp3,3.32,e1d1730a69ab4b33f0db
+4,Toby1x,curious,Then do you want to trade? Just for one day?,004_Toby1x_curious.mp3,2.11,929c28fcfd8b248b8e6f
+5,Toby1x,proud,Mayor Toby is here!,005_Toby1x_proud.mp3,1.47,a703ba20b1bbbc2a5479
+6,Toby1x,excited,"Rule number one! No walking, only hopping.",006_Toby1x_excited.mp3,3.21,fbb15243cd41a1015742
+7,Toby1x,happy,Everybody does. It's a rule.,007_Toby1x_happy.mp3,1.69,088ec5db057de09df787
+8,Toby1x,excited,"Rule number two! Before you talk, say woof.",008_Toby1x_excited.mp3,2.73,f40e8edf5f04d6cd6fe8
+9,Toby1x,laugh,Woof! This is the best!,009_Toby1x_laugh.mp3,2.33,fde3df49ceb41195c75d
+10,Toby1x,excited,"Rule number three! Hands on your head, all day long.",010_Toby1x_excited.mp3,3.32,48953bbdb0cc405b764f
+11,Toby1x,proud,That's right. All of them together!,011_Toby1x_proud.mp3,1.97,d6230399ba8004ce2902
+12,Toby1x,excited,Want more rules? I've got lots more!,012_Toby1x_excited.mp3,2.29,12fc4641b3ce95d84483
+13,Toby1x,curious,Huh? Why isn't anyone laughing?,013_Toby1x_curious.mp3,2.05,25e5f5815fc5b06861ae
+14,Toby1x,surprised,Oh! My nose itches.,014_Toby1x_surprised.mp3,1.66,f9b70ae43eaafd354eb1
+15,Toby1x,scared,I can't scratch it. My hands are on my head!,015_Toby1x_scared.mp3,2.55,c6d4e792998f281a40db
+16,Toby1x,sad,Are my rules making it hard for everyone?,016_Toby1x_sad.mp3,2.43,b04f833a8b5ce1723333
+17,Toby1x,sad,Then why didn't anyone tell me?,017_Toby1x_sad.mp3,1.8,06c1f5a520c0415f9147
+18,Toby1x,sorry,"Mr. Mayor, I'm not very good at being mayor.",018_Toby1x_sorry.mp3,2.96,197e585011b7c12211a3
+19,Toby1x,curious,So how do you know what everybody likes?,019_Toby1x_curious.mp3,1.9,bfdc5f10108eb3167225
+20,Toby1x,surprised,I thought everybody asked you!,020_Toby1x_surprised.mp3,1.78,76e5cd71fc075074a1d8
+21,Toby1x,proud,Then Mayor Toby has something to say!,021_Toby1x_proud.mp3,2.12,81d6d5deeb1f2ed957ce
+22,Toby1x,excited,"I cancel all three rules. Cancel, cancel, cancel!",022_Toby1x_excited.mp3,3.13,9ce3c1feabb517faa420
+23,Toby1x,kind,"I'm sorry. This time, I'll ask first.",023_Toby1x_kind.mp3,2.51,b9296c20424daa005ef3
+24,Toby1x,curious,What would everybody like?,024_Toby1x_curious.mp3,1.13,9c59ac647eae6c8fa8dd
+25,Toby1x,curious,"And what about you, Mr. Mayor?",025_Toby1x_curious.mp3,1.44,caf2b19815354ee14d19
+26,Toby1x,laugh,The Mayor likes rule number one!,026_Toby1x_laugh.mp3,2.56,8a86e08ee8baf817d9fb
+27,Toby1x,excited,"Then let's do them all. Snacks, dancing, and hopping!",027_Toby1x_excited.mp3,3.32,8b29bbc8ab2de191c6bf
+28,Toby1x,happy,"Here's your medal back, Mr. Mayor.",028_Toby1x_happy.mp3,1.69,1cb493a653ba1ed20da2
+29,Toby1x,shy,Can I make one last rule?,029_Toby1x_shy.mp3,1.68,cdcd0774f83cac3ddc1c
+30,Toby1x,excited,The Mayor has to play every single day!,030_Toby1x_excited.mp3,2.58,6ac52a299c4de85cc62d
+31,Mimi,curious,"Mr. Mayor, what color should the bridge be?",031_Mimi_curious.mp3,2.62,d9df1291bcf4d974f940
+32,Mimi,laugh,"Good morning, Mayor Toby.",032_Mimi_laugh.mp3,2.12,2206ba687986b7bb5884
+33,Mimi,laugh,Hopping? That sounds fun.,033_Mimi_laugh.mp3,2.77,ada3eb7ad93a52b8c582
+34,Mimi,curious,Woof. But I'm a cat.,034_Mimi_curious.mp3,1.87,d016b21950a4e21e883c
+35,Mimi,surprised,Woof. All day long?,035_Mimi_surprised.mp3,2.01,5f77d584a4de3048062f
+36,Mimi,sad,Woof. My arms are so tired.,036_Mimi_sad.mp3,3.07,c386613ccff07837c9b5
+37,Mimi,kind,"Woof. Well, it's your rule.",037_Mimi_kind.mp3,2.38,90130510f05766e9d2ba
+38,Mimi,shy,Woof. You're the mayor. And you never asked.,038_Mimi_shy.mp3,3.59,fb0ae5d7ed86ef59c4de
+39,Mimi,happy,My arms feel so light!,039_Mimi_happy.mp3,1.86,8a5a6e675132421a5147
+40,Mimi,happy,I'd like to dance around the pond.,040_Mimi_happy.mp3,1.92,8cc63641ee65055305a4
+41,Mimi,excited,"Hop if you want to hop, and dance if you want to dance!",041_Mimi_excited.mp3,3.24,0a651387ac8a2b1c6164
+42,Mimi,laugh,"Now, that's a rule I like!",042_Mimi_laugh.mp3,2.5,84ef3b8611954f05ef39
+43,Mayor,neutral,How about blue?,043_Mayor_neutral.mp3,1.23,8c479edba9ca19a9dfad
+44,Mayor,sleepy,At six o'clock.,044_Mayor_sleepy.mp3,1.58,f09cc7704031f8761246
+45,Mayor,shy,"I'd rather play, like you do.",045_Mayor_shy.mp3,2.38,b36ca1f24a31a86572cc
+46,Mayor,surprised,Trade places?,046_Mayor_surprised.mp3,1.26,24c8742f3c4420a682aa
+47,Mayor,happy,Whoever wears this medal is the mayor.,047_Mayor_happy.mp3,2.69,0950443cd7e1aeeca48c
+48,Mayor,excited,Then I'm off to play!,048_Mayor_excited.mp3,1.55,00086655e465fee76dca
+49,Mayor,curious,"Um, how do you start playing?",049_Mayor_curious.mp3,1.98,f4a4fa367ace587f9b61
+50,Mayor,curious,"Do I have to hop, too?",050_Mayor_curious.mp3,1.56,bd6c79431a32215c3d02
+51,Mayor,laugh,This is fun. The ground is bouncing!,051_Mayor_laugh.mp3,3.75,4e59627234581c5e75c2
+52,Mayor,happy,Woof. Good morning.,052_Mayor_happy.mp3,1.61,b2aefa7e02067e6637f7
+53,Mayor,sleepy,Woof. I can't hop anymore.,053_Mayor_sleepy.mp3,3.22,ecb7893c1152c62c8b61
+54,Mayor,kind,Woof. I used to be just like that.,054_Mayor_kind.mp3,2.71,72cb65b6c56cc4666d16
+55,Mayor,neutral,I never know.,055_Mayor_neutral.mp3,1.28,788f503d821aa4409d12
+56,Mayor,kind,So I ask. Every day. Everyone.,056_Mayor_kind.mp3,3.6,72b299abaae580944c29
+57,Mayor,happy,First I listen to everyone. Then I answer.,057_Mayor_happy.mp3,3.66,0ad8027c0efc7e4494f8
+58,Mayor,shy,Me? Nobody has ever asked me.,058_Mayor_shy.mp3,2.83,420bf7a1026a86cea886
+59,Mayor,whisper,I'd like to keep hopping.,059_Mayor_whisper.mp3,1.7,85d9f4f934a3df1a28ff
+60,Mayor,shy,I haven't hopped in a very long time.,060_Mayor_shy.mp3,2.42,b9426dd2863166f490fa
+61,Mayor,neutral,I thought a mayor had to stand up straight all day.,061_Mayor_neutral.mp3,2.8,eec93fd6e6ef07626cf4
+62,Mayor,laugh,"No rules, and we're still having fun together.",062_Mayor_laugh.mp3,3.79,e1a84f79057fe4fdd7d2
+63,Mayor,kind,You listened to everyone. That makes a very good mayor.,063_Mayor_kind.mp3,3.93,e83558124b8d42569307
+64,Mayor,curious,What is it?,064_Mayor_curious.mp3,0.8,e26c8737537ea7be877f
+65,Mayor,happy,Woof. Eight o'clock.,065_Mayor_happy.mp3,1.64,0e3e9ecc5448a86460e4
+66,Mayor,laugh,"Woof. Oh, dear. Now I can't stop!",066_Mayor_laugh.mp3,4.02,a5f44d5f0b33d342cd54
+67,Bao Bao,curious,"Mr. Mayor, what time does the snack shop close?",067_BaoBao_curious.mp3,3.45,6178f3ab72434bdc6765
+68,Bao Bao,happy,You don't start. You just play.,068_BaoBao_happy.mp3,2.62,8ad4e8bf49878c1fa939
+69,Bao Bao,happy,I'm hopping. That's the rule.,069_BaoBao_happy.mp3,2.11,f960ae0be715c393873f
+70,Bao Bao,laugh,Woof. And I'm a panda.,070_BaoBao_laugh.mp3,3.2,3b9782fb34929805edae
+71,Bao Bao,sad,"Woof. I'm hungry, but I can't pick up my bun.",071_BaoBao_sad.mp3,4.47,d5f8e8dd254617cf4b99
+72,Bao Bao,whisper,"Woof. No more, please.",072_BaoBao_whisper.mp3,2.43,616cb7c52041603273a1
+73,Bao Bao,shy,Woof. It was fun at first.,073_BaoBao_shy.mp3,3.08,420405e55149475a6889
+74,Bao Bao,happy,I can have my bun!,074_BaoBao_happy.mp3,1.63,981a004aa3a76029a241
+75,Bao Bao,happy,I'd like a snack time.,075_BaoBao_happy.mp3,1.5,9ae53ec83de91635cf38
+76,Bao Bao,curious,Why not?,076_BaoBao_curious.mp3,0.9,5979657bbe4445e7d207
+77,Bao Bao,curious,"Mr. Mayor, what time does the shop open tomorrow?",077_BaoBao_curious.mp3,3.31,bd0944e7bfabe438e73d
+78,Fufu,happy,"Today I learned to listen to everyone. Ask first, and then decide, and everybody gets to smile!",078_Fufu_happy.mp3,6.06,5f594aaf7008aee66d1b
+79,Fufu,happy,Let's open Fufu's sticker book!,079_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+80,Fufu,curious,"Something everyone has to follow, like wash your hands before you eat. It's a...?",080_Fufu_curious.mp3,4.47,715183a98d74bed6d329
+81,Fufu,neutral,Rule.,081_Fufu_neutral.mp3,0.69,32251c807480ff8f2ee6
+82,Fufu,curious,"We said we would do it, but now we won't anymore. We...?",082_Fufu_curious.mp3,3.44,c6585f43cb2208f63ddc
+83,Fufu,neutral,Cancel.,083_Fufu_neutral.mp3,0.64,a62b9f052d449c15dfce
+84,Fufu,curious,"Before you decide, ask each friend, and hear what they say. You...?",084_Fufu_curious.mp3,4.22,94c772a134f0d7fd91ea
+85,Fufu,neutral,Listen to everyone.,085_Fufu_neutral.mp3,1.36,f0eca3b8e2e7b40d8eb6

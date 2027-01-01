@@ -178,8 +178,8 @@ forgot-what-th lines 107 generated 0 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
-full-head-en lines 91 generated 89 errors 0
-full-head-th lines 91 generated 90 errors 0
+full-head-en lines 91 generated 0 errors 0
+full-head-th lines 91 generated 0 errors 0
 fun-train-en lines 80 generated 0 errors 0
 fun-train-th lines 80 generated 0 errors 0
 geo-dayoff-en lines 73 generated 0 errors 0
@@ -274,6 +274,8 @@ market-monkey-th lines 3 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
 market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
+mayor-toby-en lines 85 generated 83 errors 0
+mayor-toby-th lines 85 generated 84 errors 0
 melting-en lines 76 generated 0 errors 0
 melting-th lines 76 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
