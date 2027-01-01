@@ -1,0 +1,74 @@
+Ollie
+<happy> Just for a Minute
+<happy> Hello, Auntie Bear. Your oranges look so round today!
+<surprised> Me? You want me to mind it?
+<proud> Yes! I'll stand right here. I won't go anywhere.
+<neutral> One, two, three. That was a minute.
+<curious> She's not back yet.
+<sad> I can't. I'm minding the shop.
+<scared> But I promised I wouldn't go anywhere.
+<laugh> Toby, you're making me dizzy!
+<surprised> A customer! What do I do?
+<shy> Welcome! Which orange would you like?
+<curious> Um, I'm not sure. I'm not Auntie Bear.
+<proud> Then this one. It's the roundest in the shop.
+<sad> But she's been gone so long. Her minute is very long.
+<scared> My legs are tired. But I'll wait.
+<whisper> Whose ears? They're brown.
+<sad> You didn't go anywhere at all?
+<kind> You missed your shop too, didn't you?
+<kind> Shall we try again? I'll mind it once more.
+<proud> And I trust you'll come back.
+<happy> The shop is fine! Don't worry!
+<happy> Looking at flowers. She'll be back in a minute.
+<excited> I sold one orange!
+
+Auntie Bear
+<happy> Fruit! Fresh, sweet fruit!
+<kind> Ollie, just in time! Could you mind the shop for me?
+<kind> I'll be just a minute. I'll be right back.
+<happy> Thank you, dear. Off I go!
+<shy> Oh dear. You found me.
+<shy> I walked ten steps. Then my feet just stopped.
+<sad> No, dear. I've never left my shop with anyone before.
+<sad> I was afraid my shop would miss me.
+<shy> I did. My minute was long, too.
+<curious> Really? I've wanted to see the flowers over there for ages.
+<happy> I trust you, Ollie.
+<excited> I went past ten!
+<happy> I'm back! The flowers were lovely.
+<laugh> Better than my first day. I didn't sell any!
+<laugh> You can. But no running around the shop!
+
+Toby1x
+<excited> Ollie! Come play tag with us!
+<curious> Just for a minute. She won't even know.
+<sad> Aww. Then I've got nobody to chase.
+<excited> I know! I'll just run around you!
+<sleepy> I'm dizzy, too.
+<whisper> Smile first. Auntie Bear always smiles.
+<excited> Ollie, you sold one!
+<curious> Maybe she forgot she has a shop.
+<whisper> Ollie, there are round ears behind that stall.
+<surprised> Auntie Bear! You've been hiding right here!
+<curious> Were you scared Ollie would eat all the oranges?
+<excited> I'll walk with you. You won't be alone.
+<happy> One step, two steps, eleven steps!
+<curious> Auntie Bear, can I mind it tomorrow?
+
+Mr. Geo
+<happy> Hello. I'd like to buy one orange, please.
+<curious> Which one is the sweetest?
+<kind> A seller who says "I don't know" is an honest one.
+<happy> Thank you, shopkeeper.
+
+Fufu
+<curious> Ollie, where's Auntie Bear?
+<happy> Today I learned about trust. Sometimes we have to be brave enough to let go, and to wait!
+<happy> Let's open my sticker book!
+<curious> A friend looks after your stall while you're away. That's to...?
+<neutral> Mind the shop.
+<curious> Not long at all. I'll be right back. That's...?
+<neutral> Just a minute.
+<curious> You believe your friend can do it, so you don't need to peek. That's...?
+<neutral> Trust.
