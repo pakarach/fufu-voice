@@ -37,14 +37,14 @@ Mimi
 
 Fufu
 <excited> The stage is all clean. Time for a happy spin!
-<surprised> Oops! My tail bumped it!
+<scared> Whoa! I'm so dizzy. I can't stop!
 <scared> Is it broken? Is it broken?
-<sad> But it's so heavy. I can't put it back myself.
+<sad> But the glass is so heavy. We could only lift the frame.
 <scared> It's Mimi! She loves that mirror so much.
 <whisper> I'm too scared. I'll hide behind the frame.
 <excited> I'm not busy! I want to dance with you.
 <sorry> I'm not a mirror. It's me, Fufu.
-<sorry> My tail bumped your mirror, and it fell out.
+<sorry> I spun till I got dizzy, and I knocked your mirror over.
 <sad> I was scared you'd be mad, so I didn't tell you.
 <surprised> You knew? Since when?
 <curious> Then why didn't you say so?
@@ -66,8 +66,8 @@ Fufu
 
 Bao Bao
 <scared> Fufu, watch out for Mimi's mirror!
-<surprised> The mirror popped right out of the back.
-<happy> It's not broken. It just came out of the frame.
+<surprised> The mirror fell over.
+<happy> Phew! It landed right on the soft mat. It's not broken.
 <neutral> We'll need Mr. Geo to help.
 <kind> You could just tell her.
 <whisper> Uh-oh. She thinks Fufu is the mirror.
