@@ -1,622 +1,703 @@
 {
- "_help": "ref = ไฟล์เสียงต้นแบบ (สร้างได้ในแท็บ 'ตั้งเสียงตัวละคร'). ถ้าไม่มีไฟล์ จะใช้เสียง built-in ของ Chatterbox. make_ref = ค่าแปลงเสียงต้นแบบ (pitch_hz = ระดับเสียงเป้าหมาย, formant = ขนาดช่องเสียง; >1 = ตัวเล็ก/เด็ก). post = ปรับหลังสร้างเสียง (pitch_semitones, formant, speed). exaggeration_bias = บวกเพิ่มความโอเวอร์ของอารมณ์ fish_id = Voice ID จาก fish.audio (ตัวเลขท้าย URL หรือ modelId=...)",
- "characters": [
-  {
-   "id": "fufu",
-   "name": "Fufu",
-   "aliases": [
-    "fufu",
-    "ฟูฟู"
-   ],
-   "note": "Red panda, lead. Bright, curious, clear speech (Bing-like).",
-   "ref": "voices/fufu.wav",
-   "make_ref": {
-    "pitch_hz": 295,
-    "formant": 1.25,
-    "pitch_range": 1.2
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "f71a7a350ec945a0888cc54f44a23830"
-  },
-  {
-   "id": "baobao",
-   "name": "Bao Bao",
-   "aliases": [
-    "bao bao",
-    "baobao",
-    "bao",
-    "เปาเปา"
-   ],
-   "note": "Panda boy. Chill, kind, foodie. Slower, warmer.",
-   "ref": "voices/baobao.wav",
-   "make_ref": {
-    "pitch_hz": 250,
-    "formant": 1.18,
-    "pitch_range": 0.9
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.95
-   },
-   "exaggeration_bias": -0.05,
-   "fish_id": "32f5f7b797364dbd8ffcb0b048b584a7"
-  },
-  {
-   "id": "ollie",
-   "name": "Ollie",
-   "aliases": [
-    "ollie",
-    "ออลลี่"
-   ],
-   "note": "Elephant, bigger than the others, kind big brother. Lowest kid voice.",
-   "ref": "voices/ollie.wav",
-   "make_ref": {
-    "pitch_hz": 220,
-    "formant": 1.12,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.97
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "cde8192699474b86847bcfd5914df301"
-  },
-  {
-   "id": "mimi",
-   "name": "Mimi",
-   "aliases": [
-    "mimi",
-    "มีมี่"
-   ],
-   "note": "Cat girl. Dancer, neat, loves singing. Sweet and tidy.",
-   "ref": "voices/mimi.wav",
-   "make_ref": {
-    "pitch_hz": 320,
-    "formant": 1.28,
-    "pitch_range": 1.3
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.05,
-   "fish_id": "fd6912612c0c4096809ef017563ecaf6"
-  },
-  {
-   "id": "toby",
-   "name": "Toby",
-   "aliases": [
-    "toby",
-    "โทบี้"
-   ],
-   "note": "Dog boy. Boundless energy, naive and goofy. Fast, bouncy.",
-   "ref": "voices/toby.wav",
-   "make_ref": {
-    "pitch_hz": 285,
-    "formant": 1.22,
-    "pitch_range": 1.4
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.05
-   },
-   "exaggeration_bias": 0.1,
-   "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
-  },
-  {
-   "id": "kiki",
-   "name": "Kiki",
-   "aliases": [
-    "kiki",
-    "กิกิ"
-   ],
-   "note": "Monkey girl, class troublemaker. Highest, playful.",
-   "ref": "voices/kiki.wav",
-   "make_ref": {
-    "pitch_hz": 335,
-    "formant": 1.3,
-    "pitch_range": 1.4
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.03
-   },
-   "exaggeration_bias": 0.1,
-   "fish_id": "ff40ef32d1634b32bd73db8791a12b2a"
-  },
-  {
-   "id": "mrgeo",
-   "name": "Mr. Geo",
-   "aliases": [
-    "mr. geo",
-    "mr geo",
-    "geo",
-    "teacher",
-    "ครูจีโอ้",
-    "ครูจีโอ"
-   ],
-   "note": "Giraffe teacher. Kind adult man, leads songs, teaches simply.",
-   "ref": "voices/mrgeo.wav",
-   "make_ref": {
-    "pitch_hz": 125,
-    "formant": 1.0,
-    "pitch_range": 1.1
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.95
-   },
-   "exaggeration_bias": -0.05,
-   "fish_id": "536d3a5e000945adb7038665781a4aca"
-  },
-  {
-   "id": "mommytoby",
-   "name": "Mommy Toby",
-   "aliases": [
-    "mommy toby",
-    "toby mom",
-    "toby's mom",
-    "คุณแม่โทบี้",
-    "แม่โทบี้"
-   ],
-   "note": "Toby's mom (dog). Warm, gentle adult woman, coach-like energy but soft with Toby.",
-   "ref": "voices/mommytoby.wav",
-   "make_ref": {
-    "pitch_hz": 210,
-    "formant": 1.05,
-    "pitch_range": 1.1
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.97
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "933563129e564b19a115bedd57b7406a"
-  },
-  {
-   "id": "chef",
-   "name": "Chef",
-   "aliases": [
-    "chef",
-    "เชฟ"
-   ],
-   "note": "Elderly, dignified resident chef.",
-   "ref": "voices/chef.wav",
-   "make_ref": {
-    "pitch_hz": 105,
-    "formant": 0.95,
-    "pitch_range": 0.9
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.92
-   },
-   "exaggeration_bias": -0.1,
-   "fish_id": ""
-  },
-  {
-   "id": "narrator",
-   "name": "Narrator",
-   "aliases": [
-    "narrator",
-    "ผู้บรรยาย",
-    "บรรยาย"
-   ],
-   "note": "Storyteller. Mommy Toby voice, a little slower (picked by Claude 11 Dec 2026).",
-   "ref": "voices/narrator.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.95
-   },
-   "exaggeration_bias": -0.1,
-   "fish_id": "933563129e564b19a115bedd57b7406a"
-  },
-  {
-   "id": "mommybaobao",
-   "name": "Mommy Bao Bao",
-   "aliases": [
-    "mommy bao bao",
-    "คุณแม่เปาเปา"
-   ],
-   "note": "",
-   "ref": "voices/mommybaobao.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
-  },
-  {
-   "id": "auntiebear",
-   "name": "Auntie Bear",
-   "aliases": [
-    "auntie bear",
-    "ป้าหมี"
-   ],
-   "note": "Fruit vendor (bit part, new-year-market). Mommy Bao Bao voice, shifted.",
-   "post": {
-    "pitch_semitones": -1.5,
-    "formant": 1.0,
-    "speed": 1.05
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
-  },
-  {
-   "id": "unclemonkey",
-   "name": "Uncle Monkey",
-   "aliases": [
-    "uncle monkey",
-    "ลุงลิง"
-   ],
-   "note": "Balloon vendor (market episode), may recur. Own Fish voice 'ดีเจ' (public, Thai-native, bright energetic older man, median F0 ~192 Hz vs Mr. Geo ~115-136). Picked by Claude 21 Dec 2026 after Dan said the old voice (Mr. Geo pitched up) sounded the same as Mr. Geo. Alternates from the same search: ef8cdcdcd1024daf900cc12e1384ba67 (ลุงเอ), 7319687429bb4592a4b2ae3df1debed8 (Deadpool TH).",
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "e7d695302ee54861af92b7539ccb1998"
-  },
-  {
-   "id": "daddyfufu",
-   "name": "Daddy Fufu",
-   "aliases": [
-    "daddy fufu",
-    "คุณพ่อฟูฟู",
-    "พ่อฟูฟู"
-   ],
-   "note": "Fufu's dad (big-boom), recurring. Own Fish voice 'เสียงวัยรุ่นอบอุ่น' (public, Thai-native warm soft young male, median F0 ~101 Hz). Dan asked for a softer voice than Mr. Geo on 19 Dec 2026; candidates 2/3 were 0b74ead0 (CALM- NORMAL) and 4746f1b4 (w2w).",
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.97
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "c825e431016e48cb9bdf86519ecb8d6b"
-  },
-  {
-   "id": "mommyfufu",
-   "name": "Mommy Fufu",
-   "aliases": [
-    "mommy fufu",
-    "คุณแม่ฟูฟู",
-    "แม่ฟูฟู"
-   ],
-   "note": "Fufu's mom (big-boom). Mommy Bao Bao voice, shifted up.",
-   "post": {
-    "pitch_semitones": 1.5,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
-  },
-  {
-   "id": "mommykiki",
-   "name": "Mommy Kiki",
-   "aliases": [
-    "mommy kiki",
-    "คุณแม่กิกิ",
-    "แม่กิกิ"
-   ],
-   "note": "Kiki's mom (kiki-santa). Mommy Toby voice, shifted up.",
-   "post": {
-    "pitch_semitones": 1.5,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "933563129e564b19a115bedd57b7406a"
-  },
-  {
-   "id": "santa",
-   "name": "Santa",
-   "aliases": [
-    "santa",
-    "ซานต้า",
-    "ซานตา"
-   ],
-   "note": "Santa (kiki-santa). Mr. Geo voice, deeper and slower.",
-   "post": {
-    "pitch_semitones": -3.5,
-    "formant": 0.95,
-    "speed": 0.93
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "536d3a5e000945adb7038665781a4aca"
-  },
-  {
-   "id": "toby",
-   "name": "Toby1x",
-   "aliases": [
-    "toby1x"
-   ],
-   "note": "Toby voice without the 1.05 speed-up (crackled at line ends). Use for new episodes from 18 Dec 2026; old jobs keep Toby so their cache stays.",
-   "ref": "voices/toby.wav",
-   "make_ref": {
-    "pitch_hz": 285,
-    "formant": 1.22,
-    "pitch_range": 1.4
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.1,
-   "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
-  },
-  {
-   "id": "mommyollie",
-   "name": "Mommy Ollie",
-   "aliases": [
-    "mommy ollie",
-    "คุณแม่ออลลี่",
-    "แม่ออลลี่"
-   ],
-   "note": "Bit part (stage-play, Dec 2026): Ollie's mom, warm and soft. Uses the mommy bao bao voice, lower and slower.",
-   "fish_id": "9fddebe93c3b452d89d1767dbaf938de",
-   "post": {
-    "pitch_semitones": -1.0,
-    "formant": 0.95,
-    "speed": 0.97
-   }
-  },
-  {
-   "id": "auntiedog",
-   "name": "Auntie Dog",
-   "aliases": [
-    "auntie dog",
-    "ป้าหมา"
-   ],
-   "note": "Snack vendor (bit part, market-trip-v2, 19 Dec 2026). Mommy Toby voice, shifted up and a bit faster so it is not Toby's mom.",
-   "fish_id": "933563129e564b19a115bedd57b7406a",
-   "post": {
-    "pitch_semitones": 2.0,
-    "formant": 1.05,
-    "speed": 1.03
-   }
-  },
-  {
-   "id": "daddyollie",
-   "name": "Daddy Ollie",
-   "aliases": [
-    "daddy ollie",
-    "คุณพ่อออลลี่",
-    "พ่อออลลี่"
-   ],
-   "note": "Ollie's dad (elephant, firefighter), recurring. Own Fish voice 'Adrian' (public, generic deep calm male, median F0 ~103 Hz vs Mr. Geo ~115-136). Picked by Claude 19 Dec 2026 (fire-truck); English-native voice, so check the Thai accent.",
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 0.97
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "bf322df2096a46f18c579d0baa36f41d"
-  },
-  {
-   "id": "grandpasanta",
-   "name": "Grandpa Santa",
-   "aliases": [
-    "grandpa santa",
-    "ซานต้าคุณปู่"
-   ],
-   "note": "Santa, new sculpt (santa-hiding, 22 Dec 2026). Own Fish voice (public, Thai, warm gentle middle-aged male), lowered a little. Picked by Claude. The old 'Santa' entry (Mr. Geo lowered) stays for kiki-santa.",
-   "post": {
-    "pitch_semitones": -2.0,
-    "formant": 0.96,
-    "speed": 0.95
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "5b947314bfed4f0ab455c704df384e28"
-  },
-  {
-   "id": "rennie",
-   "name": "Rennie",
-   "aliases": [
-    "rennie",
-    "เรนนี่"
-   ],
-   "note": "Santa's little reindeer girl, may recur (santa-hiding, 22 Dec 2026). Fish voice chosen by Dan, 23 Dec 2026 (replaces 71ff5a8b9cfe4c7bbe1c8164e9f3eef6).",
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "2c50074572374568a79e3e38ad5c6147"
-  },
-  {
-   "id": "grandpasantafree",
-   "name": "Grandpa Santa Free",
-   "aliases": [
-    "grandpa santa free"
-   ],
-   "note": "Same as Grandpa Santa on Fish's free model s2.1-pro-free: laughs, whispers and a few lines of santa-hiding (paid credit ran out with 402 on 22 Dec 2026; the paid model's laughs also came out about an octave too high).",
-   "post": {
-    "pitch_semitones": -2.0,
-    "formant": 0.96,
-    "speed": 0.95
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "5b947314bfed4f0ab455c704df384e28",
-   "fish_model": "s2.1-pro-free"
-  },
-  {
-   "id": "roro",
-   "name": "Roro",
-   "aliases": [
-    "roro",
-    "โรโร่"
-   ],
-   "note": "T-rex boy (red). Loud and cool-looking, secretly timid and kind. Husky, lower than Fufu. Dino Island. Voice 'เสียงหนุ่มขี้เล่น' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/roro.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "da2e2ad36caf4ec19d6d49ea59b90f2e"
-  },
-  {
-   "id": "tata",
-   "name": "Tata",
-   "aliases": [
-    "tata",
-    "ทาทา"
-   ],
-   "note": "Triceratops boy (orange). Racer, impatient, always wants to be first. High and quick. Dino Island. Voice 'เสียงเด็กชายร่าเริง' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/tata.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "a28df5e43fae4e1e95ff87b30fbee38f"
-  },
-  {
-   "id": "bongo",
-   "name": "Bongo",
-   "aliases": [
-    "bongo",
-    "บงโก้"
-   ],
-   "note": "Ankylosaurus boy (purple). Drummer, easy-going. Low and round. Dino Island. Voice 'Rex The Dino' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/bongo.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "59c69a469e1d4748992e37a4ce08c2ec"
-  },
-  {
-   "id": "vivi",
-   "name": "Vivi",
-   "aliases": [
-    "vivi",
-    "วีวี่"
-   ],
-   "note": "Pteranodon girl (yellow). News reporter, excitable. Bright and assertive. Dino Island. Voice 'Energetic Anime girl' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/vivi.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "c5d8a284092847df9e3c7308aeedc5f2"
-  },
-  {
-   "id": "lulu",
-   "name": "Lulu",
-   "aliases": [
-    "lulu",
-    "ลูลู่"
-   ],
-   "note": "Long-neck girl (blue). Calm big sister who knows the island. Lowest of the girls. Dino Island. Voice 'เสียงใสวัยเยาว์สไตล์อนิเมะ' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/lulu.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "9a7d766edaf141e69bf9f9edbbe8b640"
-  },
-  {
-   "id": "stella",
-   "name": "Stella",
-   "aliases": [
-    "stella",
-    "สเตลล่า"
-   ],
-   "note": "Stegosaurus girl (pink). Shy, back plates change colour. Soft and sweet. Dino Island. Voice 'เสียงหญิงสาวขี้เล่นและอ่อนโยน' picked by Claude from Fish (24 Dec 2026).",
-   "ref": "voices/stella.wav",
-   "make_ref": {
-    "pitch_hz": 0,
-    "formant": 1.0,
-    "pitch_range": 1.0
-   },
-   "post": {
-    "pitch_semitones": 0,
-    "formant": 1.0,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "51aafe9937f44d0c98db515264c8217a"
-  },
-  {
-   "id": "mayor",
-   "name": "Mayor",
-   "aliases": [
-    "mayor",
-    "ท่านนายก"
-   ],
-   "note": "Mayor of Fluffy Town (bear, top hat), may recur. First episode: long-speech (ordinary days group 18, 31 Dec 2026). Own Fish voice 'เสียงเล่าเรื่องชาย' https://fish.audio/m/9acfbda90f1145c5a97efc0c47774daa/ (public, Thai-native, friendly expressive middle-aged man, F0 ~155 Hz vs Mr. Geo ~115-136 and Uncle Monkey ~192), lowered 1.5 semitones. Picked by Claude from tags and measured pitch, not by ear. Alternates: bf097353dd554e99b1132c472780f2aa (เสียงชายผู้รอบรู้), 291992e08fa741bf97c015121ca4e460 (เสียงผู้ประกาศชาย).",
-   "post": {
-    "pitch_semitones": -1.5,
-    "formant": 0.97,
-    "speed": 1.0
-   },
-   "exaggeration_bias": 0.0,
-   "fish_id": "9acfbda90f1145c5a97efc0c47774daa"
-  }
- ]
+  "_help": "ref = ไฟล์เสียงต้นแบบ (สร้างได้ในแท็บ 'ตั้งเสียงตัวละคร'). ถ้าไม่มีไฟล์ จะใช้เสียง built-in ของ Chatterbox. make_ref = ค่าแปลงเสียงต้นแบบ (pitch_hz = ระดับเสียงเป้าหมาย, formant = ขนาดช่องเสียง; >1 = ตัวเล็ก/เด็ก). post = ปรับหลังสร้างเสียง (pitch_semitones, formant, speed). exaggeration_bias = บวกเพิ่มความโอเวอร์ของอารมณ์ fish_id = Voice ID จาก fish.audio (ตัวเลขท้าย URL หรือ modelId=...)",
+  "characters": [
+    {
+      "id": "fufu",
+      "name": "Fufu",
+      "aliases": [
+        "fufu",
+        "ฟูฟู"
+      ],
+      "note": "Red panda, lead. Bright, curious, clear speech (Bing-like).",
+      "ref": "voices/fufu.wav",
+      "make_ref": {
+        "pitch_hz": 295,
+        "formant": 1.25,
+        "pitch_range": 1.2
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "f71a7a350ec945a0888cc54f44a23830"
+    },
+    {
+      "id": "baobao",
+      "name": "Bao Bao",
+      "aliases": [
+        "bao bao",
+        "baobao",
+        "bao",
+        "เปาเปา"
+      ],
+      "note": "Panda boy. Chill, kind, foodie. Slower, warmer.",
+      "ref": "voices/baobao.wav",
+      "make_ref": {
+        "pitch_hz": 250,
+        "formant": 1.18,
+        "pitch_range": 0.9
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.05,
+      "fish_id": "32f5f7b797364dbd8ffcb0b048b584a7"
+    },
+    {
+      "id": "ollie",
+      "name": "Ollie",
+      "aliases": [
+        "ollie",
+        "ออลลี่"
+      ],
+      "note": "Elephant, bigger than the others, kind big brother. Lowest kid voice.",
+      "ref": "voices/ollie.wav",
+      "make_ref": {
+        "pitch_hz": 220,
+        "formant": 1.12,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "cde8192699474b86847bcfd5914df301"
+    },
+    {
+      "id": "mimi",
+      "name": "Mimi",
+      "aliases": [
+        "mimi",
+        "มีมี่"
+      ],
+      "note": "Cat girl. Dancer, neat, loves singing. Sweet and tidy.",
+      "ref": "voices/mimi.wav",
+      "make_ref": {
+        "pitch_hz": 320,
+        "formant": 1.28,
+        "pitch_range": 1.3
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.05,
+      "fish_id": "fd6912612c0c4096809ef017563ecaf6"
+    },
+    {
+      "id": "toby",
+      "name": "Toby",
+      "aliases": [
+        "toby",
+        "โทบี้"
+      ],
+      "note": "Dog boy. Boundless energy, naive and goofy. Fast, bouncy.",
+      "ref": "voices/toby.wav",
+      "make_ref": {
+        "pitch_hz": 285,
+        "formant": 1.22,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
+    },
+    {
+      "id": "kiki",
+      "name": "Kiki",
+      "aliases": [
+        "kiki",
+        "กิกิ"
+      ],
+      "note": "Monkey girl, class troublemaker. Highest, playful.",
+      "ref": "voices/kiki.wav",
+      "make_ref": {
+        "pitch_hz": 335,
+        "formant": 1.3,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.03
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff40ef32d1634b32bd73db8791a12b2a"
+    },
+    {
+      "id": "mrgeo",
+      "name": "Mr. Geo",
+      "aliases": [
+        "mr. geo",
+        "mr geo",
+        "geo",
+        "teacher",
+        "ครูจีโอ้",
+        "ครูจีโอ"
+      ],
+      "note": "Giraffe teacher. Kind adult man, leads songs, teaches simply.",
+      "ref": "voices/mrgeo.wav",
+      "make_ref": {
+        "pitch_hz": 125,
+        "formant": 1.0,
+        "pitch_range": 1.1
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.05,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "mommytoby",
+      "name": "Mommy Toby",
+      "aliases": [
+        "mommy toby",
+        "toby mom",
+        "toby's mom",
+        "คุณแม่โทบี้",
+        "แม่โทบี้"
+      ],
+      "note": "Toby's mom (dog). Warm, gentle adult woman, coach-like energy but soft with Toby.",
+      "ref": "voices/mommytoby.wav",
+      "make_ref": {
+        "pitch_hz": 210,
+        "formant": 1.05,
+        "pitch_range": 1.1
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "933563129e564b19a115bedd57b7406a"
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "aliases": [
+        "chef",
+        "เชฟ"
+      ],
+      "note": "Elderly, dignified resident chef.",
+      "ref": "voices/chef.wav",
+      "make_ref": {
+        "pitch_hz": 105,
+        "formant": 0.95,
+        "pitch_range": 0.9
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.92
+      },
+      "exaggeration_bias": -0.1,
+      "fish_id": ""
+    },
+    {
+      "id": "narrator",
+      "name": "Narrator",
+      "aliases": [
+        "narrator",
+        "ผู้บรรยาย",
+        "บรรยาย"
+      ],
+      "note": "Storyteller. Mommy Toby voice, a little slower (picked by Claude 11 Dec 2026).",
+      "ref": "voices/narrator.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.95
+      },
+      "exaggeration_bias": -0.1,
+      "fish_id": "933563129e564b19a115bedd57b7406a"
+    },
+    {
+      "id": "mommybaobao",
+      "name": "Mommy Bao Bao",
+      "aliases": [
+        "mommy bao bao",
+        "คุณแม่เปาเปา"
+      ],
+      "note": "",
+      "ref": "voices/mommybaobao.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "auntiebear",
+      "name": "Auntie Bear",
+      "aliases": [
+        "auntie bear",
+        "ป้าหมี"
+      ],
+      "note": "Fruit vendor (bit part, new-year-market). Mommy Bao Bao voice, shifted.",
+      "post": {
+        "pitch_semitones": -1.5,
+        "formant": 1.0,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "unclemonkey",
+      "name": "Uncle Monkey",
+      "aliases": [
+        "uncle monkey",
+        "ลุงลิง"
+      ],
+      "note": "Balloon vendor (market episode), may recur. Own Fish voice 'ดีเจ' (public, Thai-native, bright energetic older man, median F0 ~192 Hz vs Mr. Geo ~115-136). Picked by Claude 21 Dec 2026 after Dan said the old voice (Mr. Geo pitched up) sounded the same as Mr. Geo. Alternates from the same search: ef8cdcdcd1024daf900cc12e1384ba67 (ลุงเอ), 7319687429bb4592a4b2ae3df1debed8 (Deadpool TH).",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "e7d695302ee54861af92b7539ccb1998"
+    },
+    {
+      "id": "daddyfufu",
+      "name": "Daddy Fufu",
+      "aliases": [
+        "daddy fufu",
+        "คุณพ่อฟูฟู",
+        "พ่อฟูฟู"
+      ],
+      "note": "Fufu's dad (big-boom), recurring. Own Fish voice 'เสียงวัยรุ่นอบอุ่น' (public, Thai-native warm soft young male, median F0 ~101 Hz). Dan asked for a softer voice than Mr. Geo on 19 Dec 2026; candidates 2/3 were 0b74ead0 (CALM- NORMAL) and 4746f1b4 (w2w).",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "c825e431016e48cb9bdf86519ecb8d6b"
+    },
+    {
+      "id": "mommyfufu",
+      "name": "Mommy Fufu",
+      "aliases": [
+        "mommy fufu",
+        "คุณแม่ฟูฟู",
+        "แม่ฟูฟู"
+      ],
+      "note": "Fufu's mom (big-boom). Mommy Bao Bao voice, shifted up.",
+      "post": {
+        "pitch_semitones": 1.5,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de"
+    },
+    {
+      "id": "mommykiki",
+      "name": "Mommy Kiki",
+      "aliases": [
+        "mommy kiki",
+        "คุณแม่กิกิ",
+        "แม่กิกิ"
+      ],
+      "note": "Kiki's mom (kiki-santa). Mommy Toby voice, shifted up.",
+      "post": {
+        "pitch_semitones": 1.5,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "933563129e564b19a115bedd57b7406a"
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "aliases": [
+        "santa",
+        "ซานต้า",
+        "ซานตา"
+      ],
+      "note": "Santa (kiki-santa). Mr. Geo voice, deeper and slower.",
+      "post": {
+        "pitch_semitones": -3.5,
+        "formant": 0.95,
+        "speed": 0.93
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "536d3a5e000945adb7038665781a4aca"
+    },
+    {
+      "id": "toby",
+      "name": "Toby1x",
+      "aliases": [
+        "toby1x"
+      ],
+      "note": "Toby voice without the 1.05 speed-up (crackled at line ends). Use for new episodes from 18 Dec 2026; old jobs keep Toby so their cache stays.",
+      "ref": "voices/toby.wav",
+      "make_ref": {
+        "pitch_hz": 285,
+        "formant": 1.22,
+        "pitch_range": 1.4
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.1,
+      "fish_id": "ff7b6a4903e649ce8123bba341a21f02"
+    },
+    {
+      "id": "mommyollie",
+      "name": "Mommy Ollie",
+      "aliases": [
+        "mommy ollie",
+        "คุณแม่ออลลี่",
+        "แม่ออลลี่"
+      ],
+      "note": "Bit part (stage-play, Dec 2026): Ollie's mom, warm and soft. Uses the mommy bao bao voice, lower and slower.",
+      "fish_id": "9fddebe93c3b452d89d1767dbaf938de",
+      "post": {
+        "pitch_semitones": -1.0,
+        "formant": 0.95,
+        "speed": 0.97
+      }
+    },
+    {
+      "id": "auntiedog",
+      "name": "Auntie Dog",
+      "aliases": [
+        "auntie dog",
+        "ป้าหมา"
+      ],
+      "note": "Snack vendor (bit part, market-trip-v2, 19 Dec 2026). Mommy Toby voice, shifted up and a bit faster so it is not Toby's mom.",
+      "fish_id": "933563129e564b19a115bedd57b7406a",
+      "post": {
+        "pitch_semitones": 2.0,
+        "formant": 1.05,
+        "speed": 1.03
+      }
+    },
+    {
+      "id": "daddyollie",
+      "name": "Daddy Ollie",
+      "aliases": [
+        "daddy ollie",
+        "คุณพ่อออลลี่",
+        "พ่อออลลี่"
+      ],
+      "note": "Ollie's dad (elephant, firefighter), recurring. Own Fish voice 'Adrian' (public, generic deep calm male, median F0 ~103 Hz vs Mr. Geo ~115-136). Picked by Claude 19 Dec 2026 (fire-truck); English-native voice, so check the Thai accent.",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 0.97
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "bf322df2096a46f18c579d0baa36f41d"
+    },
+    {
+      "id": "grandpasanta",
+      "name": "Grandpa Santa",
+      "aliases": [
+        "grandpa santa",
+        "ซานต้าคุณปู่"
+      ],
+      "note": "Santa, new sculpt (santa-hiding, 22 Dec 2026). Own Fish voice (public, Thai, warm gentle middle-aged male), lowered a little. Picked by Claude. The old 'Santa' entry (Mr. Geo lowered) stays for kiki-santa.",
+      "post": {
+        "pitch_semitones": -2.0,
+        "formant": 0.96,
+        "speed": 0.95
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "5b947314bfed4f0ab455c704df384e28"
+    },
+    {
+      "id": "rennie",
+      "name": "Rennie",
+      "aliases": [
+        "rennie",
+        "เรนนี่"
+      ],
+      "note": "Santa's little reindeer girl, may recur (santa-hiding, 22 Dec 2026). Fish voice chosen by Dan, 23 Dec 2026 (replaces 71ff5a8b9cfe4c7bbe1c8164e9f3eef6).",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "2c50074572374568a79e3e38ad5c6147"
+    },
+    {
+      "id": "grandpasantafree",
+      "name": "Grandpa Santa Free",
+      "aliases": [
+        "grandpa santa free"
+      ],
+      "note": "Same as Grandpa Santa on Fish's free model s2.1-pro-free: laughs, whispers and a few lines of santa-hiding (paid credit ran out with 402 on 22 Dec 2026; the paid model's laughs also came out about an octave too high).",
+      "post": {
+        "pitch_semitones": -2.0,
+        "formant": 0.96,
+        "speed": 0.95
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "5b947314bfed4f0ab455c704df384e28",
+      "fish_model": "s2.1-pro-free"
+    },
+    {
+      "id": "roro",
+      "name": "Roro",
+      "aliases": [
+        "roro",
+        "โรโร่"
+      ],
+      "note": "T-rex boy (red). Loud and cool-looking, secretly timid and kind. Husky, lower than Fufu. Dino Island. Voice 'เสียงหนุ่มขี้เล่น' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/roro.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "da2e2ad36caf4ec19d6d49ea59b90f2e"
+    },
+    {
+      "id": "tata",
+      "name": "Tata",
+      "aliases": [
+        "tata",
+        "ทาทา"
+      ],
+      "note": "Triceratops boy (orange). Racer, impatient, always wants to be first. High and quick. Dino Island. Voice 'เสียงเด็กชายร่าเริง' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/tata.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "a28df5e43fae4e1e95ff87b30fbee38f"
+    },
+    {
+      "id": "bongo",
+      "name": "Bongo",
+      "aliases": [
+        "bongo",
+        "บงโก้"
+      ],
+      "note": "Ankylosaurus boy (purple). Drummer, easy-going. Low and round. Dino Island. Voice 'Rex The Dino' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/bongo.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "59c69a469e1d4748992e37a4ce08c2ec"
+    },
+    {
+      "id": "vivi",
+      "name": "Vivi",
+      "aliases": [
+        "vivi",
+        "วีวี่"
+      ],
+      "note": "Pteranodon girl (yellow). News reporter, excitable. Bright and assertive. Dino Island. Voice 'Energetic Anime girl' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/vivi.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "c5d8a284092847df9e3c7308aeedc5f2"
+    },
+    {
+      "id": "lulu",
+      "name": "Lulu",
+      "aliases": [
+        "lulu",
+        "ลูลู่"
+      ],
+      "note": "Long-neck girl (blue). Calm big sister who knows the island. Lowest of the girls. Dino Island. Voice 'เสียงใสวัยเยาว์สไตล์อนิเมะ' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/lulu.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9a7d766edaf141e69bf9f9edbbe8b640"
+    },
+    {
+      "id": "stella",
+      "name": "Stella",
+      "aliases": [
+        "stella",
+        "สเตลล่า"
+      ],
+      "note": "Stegosaurus girl (pink). Shy, back plates change colour. Soft and sweet. Dino Island. Voice 'เสียงหญิงสาวขี้เล่นและอ่อนโยน' picked by Claude from Fish (24 Dec 2026).",
+      "ref": "voices/stella.wav",
+      "make_ref": {
+        "pitch_hz": 0,
+        "formant": 1.0,
+        "pitch_range": 1.0
+      },
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "51aafe9937f44d0c98db515264c8217a"
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "aliases": [
+        "mayor",
+        "ท่านนายก"
+      ],
+      "note": "Mayor of Fluffy Town (bear, top hat), may recur. First episode: long-speech (ordinary days group 18, 31 Dec 2026). Own Fish voice 'เสียงเล่าเรื่องชาย' https://fish.audio/m/9acfbda90f1145c5a97efc0c47774daa/ (public, Thai-native, friendly expressive middle-aged man, F0 ~155 Hz vs Mr. Geo ~115-136 and Uncle Monkey ~192), lowered 1.5 semitones. Picked by Claude from tags and measured pitch, not by ear. Alternates: bf097353dd554e99b1132c472780f2aa (เสียงชายผู้รอบรู้), 291992e08fa741bf97c015121ca4e460 (เสียงผู้ประกาศชาย).",
+      "post": {
+        "pitch_semitones": -1.5,
+        "formant": 0.97,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "9acfbda90f1145c5a97efc0c47774daa"
+    },
+    {
+      "id": "grannykoala",
+      "name": "Granny Koala",
+      "aliases": [
+        "granny koala",
+        "คุณยายโคอาลา"
+      ],
+      "note": "Fluffy Town townsfolk (createKhonFuTownsfolk), may recur. Ordinary days group 32, 1 Jan 2027. Own Fish voice 'คุณย่า ช่างเล่า' https://fish.audio/m/e97a1c96043b4c488b60a00a3e87b4ca/ (public, Thai, warm old woman, F0 ~200 Hz). Picked by Claude from tags and measured pitch, not by ear. Alternate: none.",
+      "post": {
+        "pitch_semitones": 0,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "e97a1c96043b4c488b60a00a3e87b4ca"
+    },
+    {
+      "id": "captainhippo",
+      "name": "Captain Hippo",
+      "aliases": [
+        "captain hippo",
+        "กัปตันฮิปโป"
+      ],
+      "note": "Fluffy Town townsfolk (createKhonFuTownsfolk), may recur. Ordinary days group 32, 1 Jan 2027. Own Fish voice 'เสียงคุณลุงใจดี' https://fish.audio/m/57792709d5224d439effdcfa81d6d055/ (public, Thai, warm relaxed uncle, F0 ~124 Hz, lowered). Picked by Claude from tags and measured pitch, not by ear. Alternate: 96b50a2c2987412ba683e043ffc01901.",
+      "post": {
+        "pitch_semitones": -2.5,
+        "formant": 0.95,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "57792709d5224d439effdcfa81d6d055"
+    },
+    {
+      "id": "hoppy",
+      "name": "Hoppy",
+      "aliases": [
+        "hoppy",
+        "พี่กระต่าย"
+      ],
+      "note": "Fluffy Town townsfolk (createKhonFuTownsfolk), may recur. Ordinary days group 32, 1 Jan 2027. Own Fish voice 'ชายหนุ่มผู้กล้าหาญ' https://fish.audio/m/d301d73f86f74324b83ba9c514b5fda9/ (public, Thai, young energetic friendly man, F0 ~135 Hz, raised). Picked by Claude from tags and measured pitch, not by ear. Alternate: 4a828ba98e5c42d0877d0b87b7d2f863.",
+      "post": {
+        "pitch_semitones": 2.5,
+        "formant": 1.03,
+        "speed": 1.05
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "d301d73f86f74324b83ba9c514b5fda9"
+    },
+    {
+      "id": "drwoolly",
+      "name": "Dr. Woolly",
+      "aliases": [
+        "dr. woolly",
+        "dr woolly",
+        "หมอแกะ"
+      ],
+      "note": "Fluffy Town townsfolk (createKhonFuTownsfolk), may recur. Ordinary days group 32, 1 Jan 2027. Own Fish voice 'เสียงเล่าเรื่องอบอุ่น' https://fish.audio/m/59ff29e8292f46b19113d4c91220aaae/ (public, Thai, deep warm calm man, F0 ~127 Hz). Picked by Claude from tags and measured pitch, not by ear. Alternate: bf097353dd554e99b1132c472780f2aa.",
+      "post": {
+        "pitch_semitones": 1,
+        "formant": 1.0,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "59ff29e8292f46b19113d4c91220aaae"
+    },
+    {
+      "id": "unclescoop",
+      "name": "Uncle Scoop",
+      "aliases": [
+        "uncle scoop",
+        "ลุงหมู"
+      ],
+      "note": "Fluffy Town townsfolk (createKhonFuTownsfolk), may recur. Ordinary days group 32, 1 Jan 2027. Own Fish voice 'เสียงชายไทยเล่าเรื่อง' https://fish.audio/m/89bbba3983cf4ebdbbd838c88e159222/ (public, Thai, energetic clear storyteller man, F0 ~202 Hz, lowered a little). Picked by Claude from tags and measured pitch, not by ear. Alternate: bf097353dd554e99b1132c472780f2aa.",
+      "post": {
+        "pitch_semitones": -1,
+        "formant": 0.98,
+        "speed": 1.0
+      },
+      "exaggeration_bias": 0.0,
+      "fish_id": "89bbba3983cf4ebdbbd838c88e159222"
+    }
+  ]
 }
