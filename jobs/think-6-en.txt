@@ -53,13 +53,13 @@ Fufu
 
 Kiki
 <happy> A shiny spoon!
-<excited> A spoon goes with a hat! To eat hair!
+<excited> A spoon goes with a hat! Let's eat a hat!
 <excited> A bowl!
 <happy> Socks first, then shoes!
 <excited> When it rains!
 
 Ollie
-<laugh> No, no! Hair isn't yummy!
+<laugh> No, no! Hats aren't yummy!
 <happy> Next, a blue sock!
 <excited> Shoes!
 <curious> What about an umbrella?
