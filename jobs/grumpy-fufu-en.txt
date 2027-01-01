@@ -1,0 +1,89 @@
+Fufu
+<angry> Fufu Wakes Up Grumpy
+<angry> The sun's too bright.
+<angry> My blanket's all bunched up. My pillow's flat.
+<angry> No, it's not.
+<angry> I don't know. I'm grumpy.
+<angry> I said I don't know!
+<neutral> Not funny.
+<angry> Too loud!
+<angry> You're making me dizzy!
+<angry> Stop it!
+<angry> I don't want to smile! Everybody, go away!
+<sad> They're all gone.
+<sad> I didn't want everybody to go.
+<surprised> Mimi! How long have you been there?
+<curious> Are you going to tell a joke?
+<curious> Are you going to dance?
+<curious> Then what are you going to do?
+<neutral> Mm.
+<whisper> I want some quiet time.
+<sleepy> The quiet feels nice.
+<curious> Mimi, am I being a pain?
+<surprised> You do?
+<laugh> At a spoon?
+<surprised> Oh. I laughed.
+<curious> The cloud in my head just went away by itself.
+<sorry> I yelled at everybody.
+<sorry> Everybody, I'm sorry.
+<shy> I was grumpy. But I wasn't mad at you.
+<happy> Just sit with me. That's enough.
+<laugh> Oh, Kiki!
+<curious> Toby, tell me that joke again.
+<laugh> That's funny! Now it's funny!
+<happy> Yeah. But my pillow's still flat.
+<happy> Today I learned to sit with a friend. When they're grumpy, you don't have to make them smile. Just being there helps a lot!
+<happy> Let's open Fufu's sticker book!
+<curious> You wake up, and nothing feels right. You're...?
+<neutral> Grumpy.
+<curious> You don't want any noise right now. You need...?
+<neutral> Some quiet time.
+<curious> You don't have to say a word. Just stay beside me, and...?
+<neutral> Sit with me.
+
+Kiki
+<excited> Good morning, Fufu! It's a beautiful day!
+<surprised> Oh. What's the matter?
+<curious> Grumpy about what?
+<scared> Whoa. I'd better get some help.
+<excited> Everybody, Mission Make Fufu Smile!
+<excited> Watch me dance! Look! Look!
+<excited> Then let's all do it together! One, two, three!
+<sad> Mission failed.
+<surprised> Just sit? That's easy!
+<proud> I can sit still. Watch.
+<whisper> One. Two.
+<excited> I can't take it!
+
+Toby1x
+<excited> Me first! A joke!
+<happy> What does a banana say on the phone? Yellow!
+<surprised> Not funny? That's my best one!
+<excited> Jokes! Jokes!
+<sad> I only wanted to help.
+<curious> What should we do next time you're grumpy?
+<happy> He's smiling! Mission complete!
+<excited> What does a banana say on the phone? Yellow!
+<proud> See? It is a good joke.
+
+Ollie
+<kind> I'll play you a song.
+<scared> Sorry.
+<sad> We're going.
+<happy> I know. I waited outside your door.
+<happy> And the sun looks nice now, doesn't it?
+
+Mimi
+<whisper> I'm still here.
+<neutral> A while. I was reading.
+<neutral> No.
+<neutral> No.
+<kind> Just sit with you.
+<whisper> Okay. Quiet time together.
+<whisper> I can hear the birds.
+<kind> No. I get grumpy some days, too.
+<shy> Yesterday, I got mad at a spoon.
+<laugh> It fell three times!
+<kind> Sometimes it only needs time.
+<kind> Want to go tell them?
+<laugh> It may be hard for you, Kiki.
