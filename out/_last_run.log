@@ -878,4 +878,4 @@ wrong-bus-en lines 72 generated 0 errors 0
 wrong-bus-th lines 72 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
 yawn-chain-th lines 82 generated 0 errors 0
-search: voices 208 tested 0
+search: voices 0 tested 16
