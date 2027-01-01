@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> Jungle Sounds
+<happy> Today, we're learning animal sounds.
+<happy> It's called Jungle Sounds.
+<excited> Ready? Let's go and play!
+<happy> Jungle animals are hiding in the bush. Listen!
+<curious> Listen! Toot, toot! Who says that?
+<happy> The elephant says, Toot, toot.
+<kind> Now you try! Toot, toot!
+<happy> Bye-bye, elephant!
+<curious> Listen! Ooh ooh, ah ah! Who says that?
+<happy> The monkey says, Ooh ooh, ah ah.
+<kind> Now you try! Ooh ooh, ah ah!
+<happy> Bye-bye, monkey!
+<happy> There are more friends! Let's see.
+<curious> Listen! Roar, roar! Who says that?
+<happy> The tiger says, Roar, roar.
+<kind> Now you try! Roar, roar!
+<happy> Bye-bye, tiger!
+<curious> Listen! Hiss, hiss! Who says that?
+<happy> The snake says, Hiss, hiss.
+<kind> Now you try! Hiss, hiss!
+<happy> Bye-bye, snake!
+<curious> Who says Ooh ooh, ah ah?
+<curious> Who says Hiss, hiss?
+<curious> Who says Toot, toot?
+<curious> Who says Roar, roar?
+<curious> Which one is the elephant?
+<curious> Which one is the snake?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<proud> I'm a giraffe. What sound do I make?
+<laugh> That's right! Hello, and bye-bye!
+
+Bao Bao
+<excited> This bush is smiling at Bao Bao!
+<curious> What was that sound?
+<excited> An elephant!
+<excited> A monkey!
+<laugh> Ooh ooh, ah ah!
+<laugh> The monkey is waving at us!
+
+Toby1x
+<excited> An elephant!
+<laugh> Toot, toot!
+<laugh> The elephant's trunk is so long!
+<curious> It moved! Who's in there?
+<excited> A monkey!
+
+Mimi
+<curious> Who's hiding in there?
+<excited> A tiger!
+<excited> A snake!
+<laugh> Hiss, hiss!
+<laugh> The snake is curled up like a bun!
+
+Fufu
+<excited> A tiger!
+<laugh> Roar, roar!
+<laugh> This tiger is kind, not scary!
+<curious> It's shaking! Who can it be?
+<excited> A snake!
+
+Kiki
+<excited> The monkey!
+<excited> The snake!
+<excited> The elephant!
+<excited> The tiger!
+<happy> This one! The snake!
+<happy> The elephant says, Toot, toot.
+<happy> The monkey says, Ooh ooh, ah ah.
+<happy> The tiger says, Roar, roar.
+<happy> The snake says, Hiss, hiss.
+
+Ollie
+<excited> The monkey!
+<excited> The snake!
+<excited> The elephant!
+<excited> The tiger!
+<happy> This one! The elephant!
+<happy> The elephant says, Toot, toot.
+<happy> The monkey says, Ooh ooh, ah ah.
+<happy> The tiger says, Roar, roar.
+<happy> The snake says, Hiss, hiss.
+<laugh> You say, hello children!

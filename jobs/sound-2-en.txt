@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> Who's in the Basket?
+<happy> Today, we're learning animal sounds.
+<happy> It's called Who's in the Basket?.
+<excited> Ready? Let's go and play!
+<happy> Little friends are inside. Listen!
+<curious> Listen! Woof, woof! Who says that?
+<happy> The dog says, Woof, woof.
+<kind> Now you try! Woof, woof!
+<happy> Bye-bye, dog!
+<curious> Listen! Meow, meow! Who says that?
+<happy> The cat says, Meow, meow.
+<kind> Now you try! Meow, meow!
+<happy> Bye-bye, cat!
+<happy> There are more friends! Let's see.
+<curious> Listen! Tweet, tweet! Who says that?
+<happy> The bird says, Tweet, tweet.
+<kind> Now you try! Tweet, tweet!
+<happy> Bye-bye, bird!
+<curious> Listen! Squeak, squeak! Who says that?
+<happy> The mouse says, Squeak, squeak.
+<kind> Now you try! Squeak, squeak!
+<happy> Bye-bye, mouse!
+<curious> Who says Meow, meow?
+<curious> Who says Squeak, squeak?
+<curious> Who says Woof, woof?
+<curious> Who says Tweet, tweet?
+<curious> Which one is the dog?
+<curious> Which one is the mouse?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<curious> May I get in the basket too?
+<laugh> You're right! Bye-bye!
+
+Fufu
+<excited> There's a big basket at Fufu's house!
+<curious> What was that sound?
+<excited> A dog!
+<laugh> Look at the dog wag its tail!
+<excited> A cat!
+<laugh> Meow, meow!
+
+Bao Bao
+<excited> A dog!
+<laugh> Woof, woof!
+<curious> It moved! Who's in there?
+<excited> A cat!
+<happy> A cat, just like Mimi!
+
+Ollie
+<curious> Who's hiding in there?
+<excited> A bird!
+<excited> A mouse!
+<laugh> Squeak, squeak!
+<surprised> Big ears, just like Ollie!
+
+Kiki
+<excited> A bird!
+<laugh> Tweet, tweet!
+<excited> The bird can fly!
+<curious> It's shaking! Who can it be?
+<excited> A mouse!
+
+Toby1x
+<excited> The cat!
+<excited> The mouse!
+<excited> The dog!
+<excited> The bird!
+<happy> This one! The mouse!
+<happy> The dog says, Woof, woof.
+<happy> The cat says, Meow, meow.
+<happy> The bird says, Tweet, tweet.
+<happy> The mouse says, Squeak, squeak.
+<laugh> Your neck will stick right out!
+
+Mimi
+<excited> The cat!
+<excited> The mouse!
+<excited> The dog!
+<excited> The bird!
+<happy> This one! The dog!
+<happy> The dog says, Woof, woof.
+<happy> The cat says, Meow, meow.
+<happy> The bird says, Tweet, tweet.
+<happy> The mouse says, Squeak, squeak.

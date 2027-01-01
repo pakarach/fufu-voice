@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> The Animal Concert
+<happy> Today, we're learning animal sounds.
+<happy> It's called The Animal Concert.
+<excited> Ready? Let's go and play!
+<happy> The animals are here to sing. Guess who!
+<curious> Listen! Roar! Who says that?
+<happy> The lion says, Roar.
+<kind> Now you try! Roar!
+<happy> Bye-bye, lion!
+<curious> Listen! Woof, woof! Who says that?
+<happy> The dog says, Woof, woof.
+<kind> Now you try! Woof, woof!
+<happy> Bye-bye, dog!
+<happy> There are more friends! Let's see.
+<curious> Listen! Moo, moo! Who says that?
+<happy> The cow says, Moo, moo.
+<kind> Now you try! Moo, moo!
+<happy> Bye-bye, cow!
+<curious> Listen! Quack, quack! Who says that?
+<happy> The duck says, Quack, quack.
+<kind> Now you try! Quack, quack!
+<happy> Bye-bye, duck!
+<curious> Who says Woof, woof?
+<curious> Who says Quack, quack?
+<curious> Who says Roar?
+<curious> Who says Moo, moo?
+<curious> Which one is the lion?
+<curious> Which one is the duck?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<happy> That's all the animal sounds. You were amazing!
+<laugh> Quack, quack! Bye-bye!
+
+Mimi
+<excited> A gift box on the stage! Whose is it?
+<curious> What was that sound?
+<excited> A lion!
+<excited> A dog!
+<laugh> Woof, woof!
+<laugh> A dog, just like Toby!
+
+Toby1x
+<excited> A lion!
+<laugh> Roar!
+<laugh> The lion's mane looks like a flower!
+<curious> It moved! Who's in there?
+<excited> A dog!
+
+Fufu
+<curious> Who's hiding in there?
+<excited> A cow!
+<excited> A duck!
+<laugh> Quack, quack!
+<laugh> The duck is a great dancer!
+
+Ollie
+<excited> A cow!
+<laugh> Moo, moo!
+<laugh> The cow is wearing a bell!
+<curious> It's shaking! Who can it be?
+<excited> A duck!
+
+Kiki
+<excited> The dog!
+<excited> The duck!
+<excited> The lion!
+<excited> The cow!
+<happy> This one! The duck!
+<happy> The lion says, Roar.
+<happy> The dog says, Woof, woof.
+<happy> The cow says, Moo, moo.
+<happy> The duck says, Quack, quack.
+
+Bao Bao
+<excited> The dog!
+<excited> The duck!
+<excited> The lion!
+<excited> The cow!
+<happy> This one! The lion!
+<happy> The lion says, Roar.
+<happy> The dog says, Woof, woof.
+<happy> The cow says, Moo, moo.
+<happy> The duck says, Quack, quack.
+<laugh> Mr. Geo, do the duck one more time!

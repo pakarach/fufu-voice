@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> The Magic Hat
+<happy> Today, we're learning animal sounds.
+<happy> It's called The Magic Hat.
+<excited> Ready? Let's go and play!
+<happy> It's a magic hat. Listen and guess!
+<curious> Listen! Buzz, buzz! Who says that?
+<happy> The bee says, Buzz, buzz.
+<kind> Now you try! Buzz, buzz!
+<happy> Bye-bye, bee!
+<curious> Listen! Neigh, neigh! Who says that?
+<happy> The horse says, Neigh, neigh.
+<kind> Now you try! Neigh, neigh!
+<happy> Bye-bye, horse!
+<happy> There are more friends! Let's see.
+<curious> Listen! Hoo, hoo! Who says that?
+<happy> The owl says, Hoo, hoo.
+<kind> Now you try! Hoo, hoo!
+<happy> Bye-bye, owl!
+<curious> Listen! Peep, peep! Who says that?
+<happy> The chick says, Peep, peep.
+<kind> Now you try! Peep, peep!
+<happy> Bye-bye, chick!
+<curious> Who says Neigh, neigh?
+<curious> Who says Peep, peep?
+<curious> Who says Buzz, buzz?
+<curious> Who says Hoo, hoo?
+<curious> Which one is the bee?
+<curious> Which one is the chick?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<happy> Let me try the hat on.
+<surprised> Buzz, buzz! No hat for me. Bye-bye!
+
+Kiki
+<excited> A giant hat with eyes!
+<curious> What was that sound?
+<excited> A bee!
+<excited> A horse!
+<laugh> Neigh, neigh!
+<laugh> The horse goes clip-clop, clip-clop!
+
+Fufu
+<excited> A bee!
+<laugh> Buzz, buzz!
+<laugh> The bee flies round and round!
+<curious> It moved! Who's in there?
+<excited> A horse!
+
+Toby1x
+<curious> Who's hiding in there?
+<excited> An owl!
+<excited> A chick!
+<laugh> Peep, peep!
+<happy> The chick is round and fluffy!
+
+Bao Bao
+<excited> An owl!
+<laugh> Hoo, hoo!
+<laugh> The owl has such big eyes!
+<curious> It's shaking! Who can it be?
+<excited> A chick!
+
+Mimi
+<excited> The horse!
+<excited> The chick!
+<excited> The bee!
+<excited> The owl!
+<happy> This one! The chick!
+<happy> The bee says, Buzz, buzz.
+<happy> The horse says, Neigh, neigh.
+<happy> The owl says, Hoo, hoo.
+<happy> The chick says, Peep, peep.
+<laugh> Careful! There's a bee in the hat!
+
+Ollie
+<excited> The horse!
+<excited> The chick!
+<excited> The bee!
+<excited> The owl!
+<happy> This one! The bee!
+<happy> The bee says, Buzz, buzz.
+<happy> The horse says, Neigh, neigh.
+<happy> The owl says, Hoo, hoo.
+<happy> The chick says, Peep, peep.

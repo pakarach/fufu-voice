@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> The Singing Farm
+<happy> Today, we're learning animal sounds.
+<happy> It's called The Singing Farm.
+<excited> Ready? Let's go and play!
+<happy> The animals are hiding in the hay. Listen and guess!
+<curious> Listen! Cock-a-doodle-doo! Who says that?
+<happy> The rooster says, Cock-a-doodle-doo.
+<kind> Now you try! Cock-a-doodle-doo!
+<happy> Bye-bye, rooster!
+<curious> Listen! Moo, moo! Who says that?
+<happy> The cow says, Moo, moo.
+<kind> Now you try! Moo, moo!
+<happy> Bye-bye, cow!
+<happy> There are more friends! Let's see.
+<curious> Listen! Oink, oink! Who says that?
+<happy> The pig says, Oink, oink.
+<kind> Now you try! Oink, oink!
+<happy> Bye-bye, pig!
+<curious> Listen! Baa, baa! Who says that?
+<happy> The sheep says, Baa, baa.
+<kind> Now you try! Baa, baa!
+<happy> Bye-bye, sheep!
+<curious> Who says Moo, moo?
+<curious> Who says Baa, baa?
+<curious> Who says Cock-a-doodle-doo?
+<curious> Who says Oink, oink?
+<curious> Which one is the rooster?
+<curious> Which one is the sheep?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<proud> I can do it too. Moo, moo!
+<laugh> Moo, moo! Bye-bye!
+
+Fufu
+<excited> Wow, a farm!
+<curious> What was that sound?
+<excited> A rooster!
+<excited> A cow!
+<laugh> Moo, moo!
+<laugh> A big cow with a big moo!
+<laugh> Mr. Geo is a cow with a long neck!
+
+Mimi
+<excited> A rooster!
+<laugh> Cock-a-doodle-doo!
+<sleepy> The rooster wakes up so early. Yawn!
+<curious> It moved! Who's in there?
+<excited> A cow!
+
+Bao Bao
+<curious> Who's hiding in there?
+<excited> A pig!
+<excited> A sheep!
+<laugh> Baa, baa!
+<happy> The sheep is so soft and fluffy!
+
+Kiki
+<excited> A pig!
+<laugh> Oink, oink!
+<laugh> The pig's nose is so round and cute!
+<curious> It's shaking! Who can it be?
+<excited> A sheep!
+
+Ollie
+<excited> The cow!
+<excited> The sheep!
+<excited> The rooster!
+<excited> The pig!
+<happy> This one! The sheep!
+<happy> The rooster says, Cock-a-doodle-doo.
+<happy> The cow says, Moo, moo.
+<happy> The pig says, Oink, oink.
+<happy> The sheep says, Baa, baa.
+
+Toby1x
+<excited> The cow!
+<excited> The sheep!
+<excited> The rooster!
+<excited> The pig!
+<happy> This one! The rooster!
+<happy> The rooster says, Cock-a-doodle-doo.
+<happy> The cow says, Moo, moo.
+<happy> The pig says, Oink, oink.
+<happy> The sheep says, Baa, baa.

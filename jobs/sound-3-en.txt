@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> Friends at the Pond
+<happy> Today, we're learning animal sounds.
+<happy> It's called Friends at the Pond.
+<excited> Ready? Let's go and play!
+<happy> It's a magic egg. Lots of animals can pop out!
+<curious> Listen! Quack, quack! Who says that?
+<happy> The duck says, Quack, quack.
+<kind> Now you try! Quack, quack!
+<happy> Bye-bye, duck!
+<curious> Listen! Ribbit, ribbit! Who says that?
+<happy> The frog says, Ribbit, ribbit.
+<kind> Now you try! Ribbit, ribbit!
+<happy> Bye-bye, frog!
+<happy> There are more friends! Let's see.
+<curious> Listen! Blub, blub! Who says that?
+<happy> The fish says, Blub, blub.
+<kind> Now you try! Blub, blub!
+<happy> Bye-bye, fish!
+<curious> Listen! Maa, maa! Who says that?
+<happy> The goat says, Maa, maa.
+<kind> Now you try! Maa, maa!
+<happy> Bye-bye, goat!
+<curious> Who says Ribbit, ribbit?
+<curious> Who says Maa, maa?
+<curious> Who says Quack, quack?
+<curious> Who says Blub, blub?
+<curious> Which one is the duck?
+<curious> Which one is the goat?
+<excited> Let's all make the sounds together!
+<cheer> Well done! You know every sound!
+<curious> Did I come out of an egg too?
+<laugh> Ha ha! Quack, quack! Bye-bye!
+
+Ollie
+<excited> A giant egg! Where did it come from?
+<curious> What was that sound?
+<excited> A duck!
+<excited> A frog!
+<laugh> Ribbit, ribbit!
+<laugh> The frog jumps so high!
+
+Mimi
+<excited> A duck!
+<laugh> Quack, quack!
+<laugh> The duck waddles side to side!
+<curious> It moved! Who's in there?
+<excited> A frog!
+
+Fufu
+<curious> Who's hiding in there?
+<excited> A fish!
+<excited> A goat!
+<laugh> Maa, maa!
+<laugh> The goat has horns!
+
+Toby1x
+<excited> A fish!
+<laugh> Blub, blub!
+<laugh> The fish blew bubbles at Toby!
+<curious> It's shaking! Who can it be?
+<excited> A goat!
+
+Bao Bao
+<excited> The frog!
+<excited> The goat!
+<excited> The duck!
+<excited> The fish!
+<happy> This one! The goat!
+<happy> The duck says, Quack, quack.
+<happy> The frog says, Ribbit, ribbit.
+<happy> The fish says, Blub, blub.
+<happy> The goat says, Maa, maa.
+
+Kiki
+<excited> The frog!
+<excited> The goat!
+<excited> The duck!
+<excited> The fish!
+<happy> This one! The duck!
+<happy> The duck says, Quack, quack.
+<happy> The frog says, Ribbit, ribbit.
+<happy> The fish says, Blub, blub.
+<happy> The goat says, Maa, maa.
+<laugh> That would be a very long egg!
