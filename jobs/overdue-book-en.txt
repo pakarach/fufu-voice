@@ -1,0 +1,74 @@
+Toby1x
+<scared> Toby's Late, Late Book
+<surprised> Huh? What's this book?
+<scared> Oh, no! Toby borrowed it from the library!
+<sad> Back when Toby had his old hat.
+<scared> Mr. Geo will be so mad.
+<scared> I can't. The later it gets, the scarier it gets.
+<sad> That's true.
+<whisper> Toby has a plan. Sneak in and leave it there.
+<whisper> Tiptoe, tiptoe, tiptoe.
+<scared> No! I mean, yes!
+<shy> Toby ate a big slice of bread.
+<whisper> Quick, behind the shelf.
+<curious> There's a little note on it.
+<sad> He saved its place all this time?
+<sad> Does Mimi wait every day?
+<sad> I only thought about Mr. Geo being mad.
+<sad> I didn't think of someone waiting.
+<neutral> No. Toby will give it back himself.
+<scared> Mr. Geo. My tummy isn't bread.
+<sorry> It's the snail book. I borrowed it and forgot.
+<sorry> I'm sorry it's so, so late.
+<surprised> You're not mad?
+<shy> Mimi, Toby is sorry you had to wait.
+<happy> Sure!
+<neutral> The snail walked, and walked, and walked.
+<laugh> Thirty more pages!
+<scared> Toby is scared to borrow again.
+<excited> Then I'll take this one. And I'll be the first one back!
+<cheer> Better late than never!
+
+Fufu
+<curious> The Snail Who Went to the Sea.
+<curious> When did you borrow it?
+<surprised> Wow. That's a long time ago.
+<kind> Just give it back.
+<neutral> Then tomorrow, it will be even later.
+<whisper> Fufu will keep watch.
+<whisper> Toby, the book is slipping.
+<surprised> Toby, look. There's one empty spot on this shelf.
+<neutral> It says, waiting for the snail to come home.
+<sad> It was under your bed. Nobody could read it.
+<curious> Leave it here? No one is looking.
+<sleepy> How many pages does it walk?
+<cheer> Better late than never!
+<happy> Today Fufu learned, better late than never. Did you forget to give something back? Do it today!
+<happy> Let's open Fufu's sticker book!
+<curious> You take your friend's book home for a while. You...?
+<neutral> Borrow.
+<curious> You're done with your friend's toy. Now you have to...?
+<neutral> Give back.
+<curious> You come late to the party. Your friend smiles and says...?
+<neutral> Better late than never.
+
+Mr. Geo
+<happy> Oh, Toby! Did you come to read?
+<curious> Why is your tummy square?
+<neutral> I see.
+<kind> Not yet, Mimi. It's having a long trip.
+<curious> It isn't?
+<happy> Welcome home, little snail.
+<kind> Better late than never.
+<happy> The snail is slow too. But it gets to the sea.
+<surprised> Oops. I'm sorry.
+<happy> What will you borrow next, Toby?
+<kind> You can. This bookmark has the day to bring it back.
+
+Mimi
+<sad> Mr. Geo, is the snail book back yet?
+<sad> Mimi really wants to know the ending.
+<surprised> Oh! You told the ending!
+<kind> That's okay. Can you read it to me?
+<laugh> It really is late!
+<cheer> Better late than never!
