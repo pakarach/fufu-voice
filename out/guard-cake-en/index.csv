@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,proud,Toby Guards the Cake,001_Toby1x_proud.mp3,1.5,529f7268a97c4a097a68
+2,Toby1x,excited,Wow! It smells so good!,002_Toby1x_excited.mp3,2.22,8a8f6c1a3bf6f8ff312d
+3,Toby1x,proud,You bet! I'm the best guard dog ever!,003_Toby1x_proud.mp3,2.81,7b00ddc8de62cfc8dc0f
+4,Toby1x,proud,No eating! Not one bite!,004_Toby1x_proud.mp3,2.11,baa385c0f7fec2d620b5
+5,Toby1x,proud,I'll guard it. I won't even blink.,005_Toby1x_proud.mp3,2.14,66c8d9043d37dd75c724
+6,Toby1x,neutral,"Guard, guard, guard.",006_Toby1x_neutral.mp3,1.25,1b1b914136a1bfbffa8c
+7,Toby1x,curious,Is that cake looking at me?,007_Toby1x_curious.mp3,1.55,68f250660a4d0648fba6
+8,Toby1x,whisper,"Hello, cake.",008_Toby1x_whisper.mp3,1.12,203494f1c4d588945ae8
+9,Toby1x,scared,No! No talking to the cake.,009_Toby1x_scared.mp3,1.73,eaa89fb8bca7430ed0ac
+10,Toby1x,sleepy,The smell is walking right up my nose.,010_Toby1x_sleepy.mp3,2.64,17ecead87653abfa61e8
+11,Toby1x,scared,"I'll turn around. If I can't see it, I won't want it.",011_Toby1x_scared.mp3,3.03,320871a5b2018388a719
+12,Toby1x,sad,I turned around. But my nose didn't.,012_Toby1x_sad.mp3,2.63,7b9b7f6e16daffc90ddc
+13,Toby1x,surprised,"Hey, right paw! Where are you going?",013_Toby1x_surprised.mp3,1.87,435ecb8a214915b8d62d
+14,Toby1x,scared,"Left paw, hold him back!",014_Toby1x_scared.mp3,1.59,346a5552a369bcbfddf0
+15,Toby1x,sleepy,Phew. It's harder to resist than to run!,015_Toby1x_sleepy.mp3,2.78,6da7feb566c0cc65faf0
+16,Toby1x,neutral,I'm trying to resist.,016_Toby1x_neutral.mp3,1.42,cc4f8a5861e8333ae522
+17,Toby1x,scared,No! Bao Bao is counting on me.,017_Toby1x_scared.mp3,2.14,5197fb8f616de9814c76
+18,Toby1x,sad,I will know.,018_Toby1x_sad.mp3,0.97,a9f4addce3c0dc0c00d6
+19,Toby1x,happy,Great! Two guards must be easier.,019_Toby1x_happy.mp3,2.07,641f074b83c5598c1fb4
+20,Toby1x,scared,Oh no! Hold my paws! Both of them!,020_Toby1x_scared.mp3,2.35,ef1595c0ffb05540d679
+21,Toby1x,scared,Guarding the cake!,021_Toby1x_scared.mp3,1.03,8b8252a7876c2bc855d5
+22,Toby1x,scared,"Mr. Geo, you have to resist, too!",022_Toby1x_scared.mp3,2.47,5dc2516062b1d7bf6ca4
+23,Toby1x,sleepy,And then we buy a cake.,023_Toby1x_sleepy.mp3,1.59,fb3a4d92a9ed9bb3bb60
+24,Toby1x,sad,There's only cake in my head.,024_Toby1x_sad.mp3,1.69,e0c60c0f63d4ada8fabf
+25,Toby1x,excited,Bao Bao! The cake is all here!,025_Toby1x_excited.mp3,2.07,f61d5fea329efbd92ccc
+26,Toby1x,proud,Not one crumb is missing.,026_Toby1x_proud.mp3,1.86,9936b35b943598de837e
+27,Toby1x,curious,"A name tag? Oh, it's on the back.",027_Toby1x_curious.mp3,2.14,6f5cbbe1cc4e03692260
+28,Toby1x,surprised,To... by.,028_Toby1x_surprised.mp3,1.2,461ea84b5ad4fd53e127
+29,Toby1x,surprised,That's my name!,029_Toby1x_surprised.mp3,0.98,72b5e82864ee2a1f1678
+30,Toby1x,sad,I was guarding the cake from me!,030_Toby1x_sad.mp3,1.9,3e22e196f7a9afe96b88
+31,Toby1x,curious,"But if I had eaten it, Bao Bao would've been sad.",031_Toby1x_curious.mp3,2.86,6782c7ee479a201a7d73
+32,Toby1x,happy,Then I'm glad I guarded it.,032_Toby1x_happy.mp3,1.48,b5c59e4faf2c8117dee6
+33,Toby1x,excited,Not anymore! Let's eat it together!,033_Toby1x_excited.mp3,2.21,aa1d089092fe7d71f381
+34,Toby1x,happy,"You too, right paw. You were very good.",034_Toby1x_happy.mp3,2.45,803ca12b8d6eddfe7f3c
+35,Toby1x,cheer,Yay! Toby's cake!,035_Toby1x_cheer.mp3,1.71,195051a62a792dcaf056
+36,Bao Bao,happy,All done! My strawberry cake.,036_BaoBao_happy.mp3,2.77,14a477c80188963a3abd
+37,Bao Bao,neutral,I have to run home and get a candle.,037_BaoBao_neutral.mp3,2.05,8806fa359d24b6223627
+38,Bao Bao,curious,"Toby, can you guard the cake for me?",038_BaoBao_curious.mp3,2.36,878ddde9c1be6b31de1e
+39,Bao Bao,curious,"No eating, okay?",039_BaoBao_curious.mp3,1.34,dcb890a2ecea268b7698
+40,Bao Bao,happy,"Thanks, Toby.",040_BaoBao_happy.mp3,1.13,630b07989a7712932de9
+41,Bao Bao,happy,I'm back!,041_BaoBao_happy.mp3,0.97,65e6ee91557c6fff5b83
+42,Bao Bao,surprised,You're right! But why are you all sweaty?,042_BaoBao_surprised.mp3,3.14,bb4ac3cb19146dc85a79
+43,Bao Bao,laugh,"Good job, Toby! But I forgot to tell you something.",043_BaoBao_laugh.mp3,4.57,6d37658faa67a0d1103a
+44,Bao Bao,happy,Look at the name tag on the cake.,044_BaoBao_happy.mp3,2.16,4ecbe3fe6f8a304691e2
+45,Bao Bao,kind,It's your cake! A thank-you for washing my dishes every day.,045_BaoBao_kind.mp3,4.5,7110e57e3baddeaf8e40
+46,Bao Bao,kind,I would. I wanted to see your face when you read it.,046_BaoBao_kind.mp3,3.81,db31e505a9a21aa6cdc2
+47,Bao Bao,cheer,Yay! Toby's cake!,047_BaoBao_cheer.mp3,2.22,d04695151a11160adfea
+48,Kiki,curious,"Toby, why are you holding your own paw?",048_Kiki_curious.mp3,2.6,c23fbe0d95c9e3ae0a42
+49,Kiki,excited,It's a cake! Eat it!,049_Kiki_excited.mp3,1.87,65c901dbf2e2d2daa797
+50,Kiki,curious,Just a tiny bit of cream. Nobody will know.,050_Kiki_curious.mp3,2.99,bf348636ecf05633ab17
+51,Kiki,surprised,Wow. That was so cool.,051_Kiki_surprised.mp3,2.41,9d460858ea6d44752f73
+52,Kiki,happy,Then I'll guard it with you.,052_Kiki_happy.mp3,1.55,a3c1cbee379da9bb4abe
+53,Kiki,whisper,"Toby, now I want to eat it, too.",053_Kiki_whisper.mp3,2.45,bf16e96982a7f879c80b
+54,Kiki,scared,Guarding the cake!,054_Kiki_scared.mp3,1.22,667af15be0f5a6312442
+55,Kiki,scared,Oh no! His neck is long enough to reach!,055_Kiki_scared.mp3,3.05,9fe0183b03fe4ae48e83
+56,Kiki,happy,We walk to the market. We buy a melon.,056_Kiki_happy.mp3,2.73,379b6064644cbf4aeca5
+57,Kiki,surprised,There's no cake in that song!,057_Kiki_surprised.mp3,1.82,ce626c2b2b3f7bcbcc14
+58,Kiki,proud,He had a fight with his own paw. And he won!,058_Kiki_proud.mp3,3.57,7e630fa64534f96c29f7
+59,Kiki,laugh,You could have eaten it the whole time!,059_Kiki_laugh.mp3,3.01,03fd6fa45233bf8da6e8
+60,Kiki,excited,"Right paw, you're free!",060_Kiki_excited.mp3,1.95,63dd3051871088dd3fc7
+61,Kiki,cheer,Yay! Toby's cake!,061_Kiki_cheer.mp3,1.99,59666f1ab0d9dc87da88
+62,Mr. Geo,curious,"What are you two playing, children?",062_MrGeo_curious.mp3,1.59,5ac33a2fe6376b0a9f20
+63,Mr. Geo,happy,Oh! Strawberry cake. My favorite.,063_MrGeo_happy.mp3,2.84,759d9fa50af7c80a956b
+64,Mr. Geo,shy,I will do my best.,064_MrGeo_shy.mp3,1.41,f0d2f282253925fe68a8
+65,Mr. Geo,whisper,"Shall we sing, so we don't think about cake?",065_MrGeo_whisper.mp3,2.41,a907f4fcb651ffc2baad
+66,Mr. Geo,curious,"Toby, do we still have to resist?",066_MrGeo_curious.mp3,2.23,ba578870998a6e7a54a5
+67,Mr. Geo,cheer,Yay! Toby's cake!,067_MrGeo_cheer.mp3,1.93,c2cb273262fc287a8062
+68,Fufu,happy,"Today I learned to resist. It's hard, but when you do it, you feel so proud!",068_Fufu_happy.mp3,5.21,9159653e897083f047c5
+69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+70,Fufu,curious,Your friend asks you to watch something and keep it safe. You...?,070_Fufu_curious.mp3,3.48,7edd106e10c2824cfde9
+71,Fufu,neutral,Guard.,071_Fufu_neutral.mp3,0.6,91e42f06a04b41c9fb27
+72,Fufu,curious,"You really want that candy, but it isn't time yet. You have to...?",072_Fufu_curious.mp3,4.01,05bde6d0ec93915f2925
+73,Fufu,neutral,Resist.,073_Fufu_neutral.mp3,0.87,228d0d7cc9ff8054f7ab
+74,Fufu,curious,Whose bag is this? You can find out if you read the...?,074_Fufu_curious.mp3,3.03,25259909cef71d459c5d
+75,Fufu,neutral,Name tag.,075_Fufu_neutral.mp3,0.85,d722f657f1eb55b3c63c

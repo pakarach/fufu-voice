@@ -182,7 +182,9 @@ doctor-fufu-th lines 82 generated 0 errors 0
 eighth-star-en lines 138 generated 0 errors 0
 eighth-star-th lines 138 generated 0 errors 0
 eighth-star-v2-en lines 2 generated 0 errors 0
-eighth-star-v2-th lines 2 generated 0 errors 0
+eighth-star-v2-th lines 2 generated/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+ 0 errors 0
 empty-shop-en lines 118 generated 0 errors 0
 empty-shop-th lines 118 generated 0 errors 0
 empty-tea-en lines 72 generated 0 errors 0
@@ -221,6 +223,8 @@ footprints-en lines 105 generated 0 errors 0
 footprints-th lines 105 generated 0 errors 0
 forgot-what-en lines 107 generated 0 errors 0
 forgot-what-th lines 107 generated 0 errors 0
+frog-choir-en lines 75 generated 73 errors 0
+frog-choir-th lines 75 generated 73 errors 0
 fufu-name-test lines 12 generated 0 errors 0
 fufu-name-test2 lines 34 generated 0 errors 0
 fufu-name-test3 lines 45 generated 0 errors 0
@@ -242,8 +246,10 @@ glass-glove-en lines 122 generated 0 errors 0
 glass-glove-th lines 122 generated 0 errors 0
 grown-up-kiki-en lines 77 generated 0 errors 0
 grown-up-kiki-th lines 77 generated 0 errors 0
-grumpy-fufu-en lines 80 generated 77 errors 0
-grumpy-fufu-th lines 80 generated 78 errors 0
+grumpy-fufu-en lines 80 generated 0 errors 0
+grumpy-fufu-th lines 80 generated 0 errors 0
+guard-cake-en lines 75 generated 73 errors 0
+guard-cake-th lines 75 generated 47 errors 25
 heavy-bag-en lines 76 generated 0 errors 0
 heavy-bag-th lines 76 generated 0 errors 0
 hiccup-ducks-en lines 112 generated 0 errors 0
@@ -300,8 +306,8 @@ last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
 leaf-boats-en lines 63 generated 0 errors 0
 leaf-boats-th lines 63 generated 0 errors 0
-left-hand-en lines 75 generated 74 errors 0
-left-hand-th lines 75 generated 74 errors 0
+left-hand-en lines 75 generated 0 errors 0
+left-hand-th lines 75 generated 0 errors 0
 let-me-help-en lines 119 generated 0 errors 0
 let-me-help-th lines 119 generated 0 errors 0
 lights-out-en lines 81 generated 0 errors 0
@@ -318,8 +324,8 @@ lucky-draw-en lines 76 generated 0 errors 0
 lucky-draw-th lines 76 generated 0 errors 0
 magic-cape-en lines 82 generated 0 errors 0
 magic-cape-th lines 82 generated 0 errors 0
-magic-toby-en lines 82 generated 77 errors 0
-magic-toby-th lines 82 generated 78 errors 0
+magic-toby-en lines 82 generated 0 errors 0
+magic-toby-th lines 82 generated 0 errors 0
 manners-1-en lines 70 generated 0 errors 0
 manners-1-th lines 70 generated 0 errors 0
 manners-2-en lines 81 generated 0 errors 0
@@ -392,8 +398,12 @@ move-5-en lines 54 generated 0 errors 0
 move-5-th lines 54 generated 0 errors 0
 move-6-en lines 45 generated 0 errors 0
 move-6-th lines 45 generated 0 errors 0
+movie-cry-en lines 74 generated 0 errors 73
+movie-cry-th lines 74 generated 0 errors 73
 mud-day-en lines 81 generated 0 errors 0
 mud-day-th lines 81 generated 0 errors 0
+my-hello-en lines 72 generated 0 errors 71
+my-hello-th lines 72 generated 0 errors 71
 name-tags-en lines 84 generated 0 errors 0
 name-tags-th lines 84 generated 0 errors 0
 narrow-bridge-en lines 82 generated 0 errors 0
@@ -497,8 +507,8 @@ reactions-en lines 30 generated 0 errors 0
 reactions-th lines 30 generated 0 errors 0
 robot-geo-en lines 119 generated 0 errors 0
 robot-geo-th lines 119 generated 0 errors 0
-rooster-bao-en lines 76 generated 75 errors 0
-rooster-bao-th lines 76 generated 74 errors 0
+rooster-bao-en lines 76 generated 0 errors 0
+rooster-bao-th lines 76 generated 0 errors 0
 routine-1-en lines 66 generated 0 errors 0
 routine-1-th lines 66 generated 0 errors 0
 routine-2-en lines 66 generated 0 errors 0
@@ -523,6 +533,8 @@ santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
 say-banana-th lines 102 generated 0 errors 0
+say-no-en lines 76 generated 0 errors 73
+say-no-th lines 76 generated 0 errors 75
 scarecrow-en lines 81 generated 0 errors 0
 scarecrow-th lines 81 generated 0 errors 0
 scary-story-en lines 73 generated 0 errors 0
@@ -698,8 +710,8 @@ weather-5-en lines 59 generated 0 errors 0
 weather-5-th lines 59 generated 0 errors 0
 weather-6-en lines 61 generated 0 errors 0
 weather-6-th lines 61 generated 0 errors 0
-wet-paint-en lines 85 generated 84 errors 0
-wet-paint-th lines 85 generated 84 errors 0
+wet-paint-en lines 85 generated 0 errors 0
+wet-paint-th lines 85 generated 0 errors 0
 what-line-en lines 65 generated 0 errors 0
 what-line-th lines 65 generated 0 errors 0
 wheres-my-mitten-v2-en lines 106 generated 0 errors 0
@@ -710,6 +722,8 @@ whispering-en lines 108 generated 0 errors 0
 whispering-th lines 108 generated 0 errors 0
 whistle-gap-en lines 86 generated 0 errors 0
 whistle-gap-th lines 86 generated 0 errors 0
+white-crayon-en lines 72 generated 0 errors 70
+white-crayon-th lines 72 generated 0 errors 71
 who-grew-en lines 118 generated 0 errors 0
 who-grew-th lines 118 generated 0 errors 0
 who-rang-en lines 77 generated 0 errors 0
@@ -737,11 +751,11 @@ word-2-th lines 69 generated 0 errors 0
 word-3-en lines 69 generated 0 errors 0
 word-3-th lines 69 generated 0 errors 0
 word-4-en lines 69 generated 0 errors 0
-word-4-th lines 69 generated 33 errors 0
-word-5-en lines 69 generated 59 errors 0
-word-5-th lines 69 generated 60 errors 0
-word-6-en lines 69 generated 43 errors 0
-word-6-th lines 69 generated 43 errors 0
+word-4-th lines 69 generated 0 errors 0
+word-5-en lines 69 generated 0 errors 0
+word-5-th lines 69 generated 0 errors 0
+word-6-en lines 69 generated 0 errors 0
+word-6-th lines 69 generated 0 errors 0
 workout-fix1-en lines 11 generated 0 errors 0
 workout-fix1-th lines 23 generated 0 errors 0
 workout-fix2-th lines 28 generated 0 errors 0
@@ -803,3 +817,4 @@ workout-tour-usa-th lines 57 generated 0 errors 0
 yawn-chain-en lines 82 generated 0 errors 0
 yawn-chain-th lines 82 generated 0 errors 0
 search: voices 0 tested 0
+FAILED

@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,The Frogs Who Wouldn't Sing,001_Mimi_curious.mp3,1.78,721058ea1532794b44f4
+2,Mimi,excited,"Three frogs, and they all sing at different times!",002_Mimi_excited.mp3,3.41,dd73a8e59e6cc24971c7
+3,Mimi,proud,They need a conductor. I'll do it!,003_Mimi_proud.mp3,2.26,3966c0d92d36908dadb4
+4,Mimi,proud,"The one in front, who tells everybody when to sing.",004_Mimi_proud.mp3,3.02,64b4c2256649f691ba6d
+5,Mimi,happy,"All right, frogs. Sit up nice and tall.",005_Mimi_happy.mp3,2.63,c0ea38b4e79cedd38d8f
+6,Mimi,neutral,"One, two, three, sing!",006_Mimi_neutral.mp3,2.21,1300b61d0fde3384ec5d
+7,Mimi,surprised,Huh? Not a sound.,007_Mimi_surprised.mp3,1.66,b6849125437d1db7d1dc
+8,Mimi,curious,Maybe they didn't hear me. Once more.,008_Mimi_curious.mp3,2.27,e41ac0f457508f18b835
+9,Mimi,neutral,"Left frog, sing low. Middle frog, sing high.",009_Mimi_neutral.mp3,3.78,33299b9170f5092bfad2
+10,Mimi,neutral,"Right frog, no eating bugs during the song.",010_Mimi_neutral.mp3,2.81,b460d4a2f6c7e1e4aece
+11,Mimi,proud,Of course! I want them to sing in harmony.,011_Mimi_proud.mp3,3.03,bd4a990dfb73cf1cb383
+12,Mimi,happy,"Different voices, all singing together, and it sounds lovely.",012_Mimi_happy.mp3,4.11,5e8c49ce1e1b00d30c97
+13,Mimi,neutral,"Ready? One, two, three, sing!",013_Mimi_neutral.mp3,3.57,35a6c9a5bf94d05a7472
+14,Mimi,sad,Why won't they listen to me?,014_Mimi_sad.mp3,1.64,c70d30ec6f13b50bc62b
+15,Mimi,neutral,Then I'll put the stick down.,015_Mimi_neutral.mp3,1.34,c933b6285fbb735641a2
+16,Mimi,happy,"Is that better, froggies?",016_Mimi_happy.mp3,1.42,e7d1bee1a9325d1c89bd
+17,Mimi,sad,I worked so hard. I only wanted it to be pretty.,017_Mimi_sad.mp3,3.82,efd80a8d90a355c8c7aa
+18,Mimi,sad,But the song isn't finished.,018_Mimi_sad.mp3,1.84,19c8b38993f3ea1ad5e9
+19,Mimi,surprised,Before I came?,019_Mimi_surprised.mp3,1.16,81ad48bf929e861eb88f
+20,Mimi,sad,It's all right. I'll stop.,020_Mimi_sad.mp3,1.83,0abbc8073bc1644c36ad
+21,Mimi,sleepy,I'm tired. I'll just lie down and watch the clouds.,021_Mimi_sleepy.mp3,3.78,8d8a7759dc191582f572
+22,Mimi,whisper,No counting. No telling.,022_Mimi_whisper.mp3,2.0,8d4b29e34a6e5c796578
+23,Mimi,surprised,The left frog is singing!,023_Mimi_surprised.mp3,1.86,cb1ed442fcf0372d6881
+24,Mimi,happy,They're not singing at the same time. But it's so pretty!,024_Mimi_happy.mp3,3.61,0fcbb1ba33ef0e6d777b
+25,Mimi,surprised,It really is harmony!,025_Mimi_surprised.mp3,1.69,b4a002b12407c628390d
+26,Mimi,shy,"I was so busy telling, I forgot to listen.",026_Mimi_shy.mp3,2.89,630fc0a1efa1760f6703
+27,Mimi,laugh,Then that makes four voices!,027_Mimi_laugh.mp3,2.62,2aa628fcfb5c798ce032
+28,Mimi,curious,I wonder if I could sing along.,028_Mimi_curious.mp3,1.68,dc7faa35428bb629d596
+29,Mimi,happy,"La, la, la.",029_Mimi_happy.mp3,1.19,8c215aa8a641f73ba35c
+30,Mimi,excited,They're letting me sing with them!,030_Mimi_excited.mp3,1.72,71dbc5fdadcea6f40996
+31,Mimi,happy,"Sing whenever you like, everybody!",031_Mimi_happy.mp3,1.84,6f67b17a27c89c8c3087
+32,Mimi,curious,"What is it, little one?",032_Mimi_curious.mp3,1.14,2a66222bc24810946cfc
+33,Mimi,surprised,You're going to conduct me?,033_Mimi_surprised.mp3,1.56,d15012bd4e3efb4ee480
+34,Mimi,laugh,"All right! This time, I'll follow you!",034_Mimi_laugh.mp3,3.54,4dbc8e4bb2a34f45f094
+35,Mimi,laugh,"Good night, little conductor!",035_Mimi_laugh.mp3,2.17,182cbc855981899936fb
+36,Bao Bao,happy,Let's sit and listen to the frogs sing.,036_BaoBao_happy.mp3,2.53,cac19e39a794d940675a
+37,Bao Bao,curious,What's a conductor?,037_BaoBao_curious.mp3,1.39,3a0d656c4a990546ba63
+38,Bao Bao,curious,Can frogs sit up tall?,038_BaoBao_curious.mp3,1.83,5b8720a8cb19661c4ab1
+39,Bao Bao,whisper,Frog practice.,039_BaoBao_whisper.mp3,1.59,310f39fbf506862e92ca
+40,Bao Bao,curious,Maybe they're scared of the stick.,040_BaoBao_curious.mp3,2.01,f0cecf51405847769951
+41,Bao Bao,kind,"Mimi, why don't you sit with me?",041_BaoBao_kind.mp3,2.4,a3f8ffade4a193abc57d
+42,Bao Bao,neutral,I've been sitting here doing nothing since morning.,042_BaoBao_neutral.mp3,3.13,a1318dcce68113a18b07
+43,Bao Bao,kind,"They sang so beautifully, before you came.",043_BaoBao_kind.mp3,3.44,85e622f8ba257af21bb6
+44,Bao Bao,sorry,"Oops. Sorry, Mimi.",044_BaoBao_sorry.mp3,2.16,ec6a9a412e255abc8dfc
+45,Bao Bao,happy,Good idea. Just let it be.,045_BaoBao_happy.mp3,2.22,95a8bd8036c8493823dd
+46,Bao Bao,whisper,"And the middle one, too.",046_BaoBao_whisper.mp3,1.73,49a0ca982a884f2997d9
+47,Bao Bao,happy,I like the left one. It sounds like a hungry tummy.,047_BaoBao_happy.mp3,3.41,ba6b05568dda31fc1747
+48,Bao Bao,kind,Try it. Softly.,048_BaoBao_kind.mp3,1.95,b667c8f392e648a6ff70
+49,Bao Bao,happy,"Ribbit, ribbit, ribbit.",049_BaoBao_happy.mp3,1.63,a02a589b4ae4534f353d
+50,Bao Bao,surprised,It's waving its leg like a conductor!,050_BaoBao_surprised.mp3,2.77,4b76b646c8624f106234
+51,Bao Bao,happy,That's how you let it be.,051_BaoBao_happy.mp3,1.71,ff795198124903b9ee5b
+52,Bao Bao,laugh,"Good night, little conductor!",052_BaoBao_laugh.mp3,2.52,29b988cb2ceff066896f
+53,Fufu,happy,"Mimi, Bao Bao! What are you doing?",053_Fufu_happy.mp3,2.41,20364c48bac721af8d41
+54,Fufu,surprised,Frogs have to practice?,054_Fufu_surprised.mp3,1.62,b656430c8adf2ed602b0
+55,Fufu,curious,What's harmony?,055_Fufu_curious.mp3,1.08,b14b3ea62de6d7699ceb
+56,Fufu,whisper,It's even quieter than before.,056_Fufu_whisper.mp3,2.21,7b5fe086739d15118cb5
+57,Fufu,surprised,They turned their backs on you!,057_Fufu_surprised.mp3,1.85,0098dabdae7ed90d662c
+58,Fufu,whisper,"Bao Bao, was that too honest?",058_Fufu_whisper.mp3,2.2,be24a59f384d982bcfcd
+59,Fufu,whisper,Shh. Do you hear that?,059_Fufu_whisper.mp3,1.69,b29d835e107d1c869117
+60,Fufu,whisper,And the right one. All three!,060_Fufu_whisper.mp3,2.38,f5a72448ac54e25d310c
+61,Fufu,happy,And nobody told them to.,061_Fufu_happy.mp3,1.78,cd5daada6429fa46226a
+62,Fufu,laugh,"That was your tummy, Bao Bao!",062_Fufu_laugh.mp3,2.52,bec76184028ec7d89b03
+63,Fufu,surprised,They didn't stop!,063_Fufu_surprised.mp3,1.14,e38c238cf3f8e045e629
+64,Fufu,excited,I'll tap the beat!,064_Fufu_excited.mp3,1.2,4150580c163f0f288531
+65,Fufu,surprised,Look! The little frog is hopping over to you!,065_Fufu_surprised.mp3,2.73,370d07eb592bb20abb84
+66,Fufu,laugh,But it fell asleep!,066_Fufu_laugh.mp3,2.0,8b43952ad3a699afcfeb
+67,Fufu,laugh,"Good night, little conductor!",067_Fufu_laugh.mp3,2.24,9e1affbc7de2e5a5f169
+68,Fufu,happy,Today I learned to let it be. Some songs are the prettiest when nobody tells them what to do!,068_Fufu_happy.mp3,5.15,752d72150d0eedeb7028
+69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+70,Fufu,curious,"Who stands in front of the band, waving a little stick? It's the...?",070_Fufu_curious.mp3,3.66,c129e1c162a362437720
+71,Fufu,neutral,Conductor.,071_Fufu_neutral.mp3,0.82,cf753d5306cab4ff597f
+72,Fufu,curious,"Many different voices sing together, and it sounds so lovely. That's...?",072_Fufu_curious.mp3,4.71,2a9695052fe6eb1a7eb7
+73,Fufu,neutral,Harmony.,073_Fufu_neutral.mp3,0.72,2912cbf6db72d1947e30
+74,Fufu,curious,No rushing and no telling. We just...?,074_Fufu_curious.mp3,2.59,e7e4c6071b176e2fe849
+75,Fufu,neutral,Let it be.,075_Fufu_neutral.mp3,0.87,2470aaf8621003d9bf78
