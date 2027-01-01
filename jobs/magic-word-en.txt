@@ -1,0 +1,80 @@
+Kiki
+<excited> Kiki's Magic Word
+<angry> Toby, give me the ball!
+<curious> Magic word? Like a magic spell?
+<neutral> Toby, can I have the ball, please?
+<surprised> Wow! The spell really works!
+<excited> Kiki has a magic spell! I can do anything!
+<proud> Bamboo, bend down, please!
+<curious> Why won't it bend?
+<whisper> Shh. Kiki is casting a spell.
+<proud> Rock, roll away, please!
+<angry> Cloud, take the rain away, please.
+<sad> Did the spell run out?
+<neutral> Fufu, can I have that leaf for the rain, please?
+<surprised> Oh! It works again!
+<excited> Mimi, give Kiki your bow, please!
+<excited> Toby, carry Kiki, please!
+<excited> Fufu, give me all the snacks, please, please!
+<surprised> What? But I said the spell.
+<angry> The spell is broken!
+<sad> Why is everyone making that face?
+<sad> Mr. Geo, my spell stopped working.
+<neutral> Maybe it has no ears.
+<curious> Because Fufu is kind.
+<shy> Then what is please for?
+<surprised> They can say no?
+<sad> Oh. Kiki was ordering everybody.
+<sorry> Mimi, here's your bow. I'm sorry.
+<shy> Everybody, do you want to play ball? It's okay to say no.
+<happy> That's okay.
+<laugh> Mr. Geo's spell worked!
+<whisper> Maybe the cloud just heard me.
+<cheer> Thank you, cloud!
+
+Toby1x
+<angry> No!
+<happy> Oh. Here you go.
+<sleepy> Uh. Okay.
+<excited> Yes, I do!
+<surprised> And the rain stopped!
+<cheer> Thank you, cloud!
+
+Mr. Geo
+<kind> Kiki, try the magic word.
+<whisper> Say, please.
+<shy> Um, it's not really a spell.
+<surprised> Kiki, wait.
+<kind> Come and sit here, Kiki.
+<curious> Why do you think the bamboo didn't bend?
+<happy> And why did Fufu share the leaf?
+<kind> That's right. The magic is in your friend, not the word.
+<kind> It's for asking nicely. They can say yes, or they can say no.
+<happy> If they can't say no, then it's an order.
+<curious> Kiki, may I play too, please?
+
+Fufu
+<curious> Kiki, why are you talking to the bamboo?
+<laugh> Maybe the rock is asleep.
+<surprised> Oh! A raindrop on Fufu's nose!
+<curious> Try it on Fufu?
+<happy> Sure. Come under here with me.
+<sad> No, Kiki.
+<sad> You did. But Fufu doesn't want to give them all.
+<happy> Fufu too!
+<cheer> Thank you, cloud!
+<happy> Today Fufu learned to ask nicely. Say please, and if your friend says no, that's okay too!
+<happy> Let's open Fufu's sticker book!
+<curious> In the story, she says it, and a pumpkin turns into a coach. It's a...?
+<neutral> Magic spell.
+<curious> Can I have some water? Now add the nice word...?
+<neutral> Please.
+<curious> Don't grab. Don't shout. Say it sweetly and wait. You...?
+<neutral> Ask nicely.
+
+Mimi
+<shy> Um, okay.
+<sad> Kiki, can Mimi have her bow back?
+<happy> Thank you.
+<shy> Mimi wants to sit and watch.
+<cheer> Thank you, cloud!
