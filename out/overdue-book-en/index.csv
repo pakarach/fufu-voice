@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,scared,"Toby's Late, Late Book",001_Toby1x_scared.mp3,1.92,06367b271b3c2d3707be
+2,Toby1x,surprised,Huh? What's this book?,002_Toby1x_surprised.mp3,1.51,060e3d74175a33c99dcc
+3,Toby1x,scared,"Oh, no! Toby borrowed it from the library!",003_Toby1x_scared.mp3,2.93,0bbab4ecf5dd0152002a
+4,Toby1x,sad,Back when Toby had his old hat.,004_Toby1x_sad.mp3,1.98,5add348ad8004d1a2ed2
+5,Toby1x,scared,Mr. Geo will be so mad.,005_Toby1x_scared.mp3,2.29,af9c56516a9454629243
+6,Toby1x,scared,"I can't. The later it gets, the scarier it gets.",006_Toby1x_scared.mp3,3.23,76bd06c446a478200ebb
+7,Toby1x,sad,That's true.,007_Toby1x_sad.mp3,1.03,07472a28e405c07168cc
+8,Toby1x,whisper,Toby has a plan. Sneak in and leave it there.,008_Toby1x_whisper.mp3,3.2,95399d9cbba7f5d9a7f8
+9,Toby1x,whisper,"Tiptoe, tiptoe, tiptoe.",009_Toby1x_whisper.mp3,2.52,ca99e44fa18510d44844
+10,Toby1x,scared,"No! I mean, yes!",010_Toby1x_scared.mp3,1.62,1f19cb797a36106254c1
+11,Toby1x,shy,Toby ate a big slice of bread.,011_Toby1x_shy.mp3,2.27,472106cf510d9b2baaa7
+12,Toby1x,whisper,"Quick, behind the shelf.",012_Toby1x_whisper.mp3,1.5,e9ea1876f971483c7234
+13,Toby1x,curious,There's a little note on it.,013_Toby1x_curious.mp3,1.13,a245c9ed870c41354ec2
+14,Toby1x,sad,He saved its place all this time?,014_Toby1x_sad.mp3,2.24,94602260f376aedb06d3
+15,Toby1x,sad,Does Mimi wait every day?,015_Toby1x_sad.mp3,1.84,8f7771ab54be05871520
+16,Toby1x,sad,I only thought about Mr. Geo being mad.,016_Toby1x_sad.mp3,2.49,0f6d10c47616285053f6
+17,Toby1x,sad,I didn't think of someone waiting.,017_Toby1x_sad.mp3,1.69,db543a57ab3b448b7a41
+18,Toby1x,neutral,No. Toby will give it back himself.,018_Toby1x_neutral.mp3,1.99,bf41b4095f959ec5c18a
+19,Toby1x,scared,Mr. Geo. My tummy isn't bread.,019_Toby1x_scared.mp3,2.63,8066bfb699c7396f48e5
+20,Toby1x,sorry,It's the snail book. I borrowed it and forgot.,020_Toby1x_sorry.mp3,3.31,6e7770aa2ccc12aa1599
+21,Toby1x,sorry,"I'm sorry it's so, so late.",021_Toby1x_sorry.mp3,2.34,2eec0e7d00a2fbbf2c27
+22,Toby1x,surprised,You're not mad?,022_Toby1x_surprised.mp3,1.0,172201fb2ece2c182180
+23,Toby1x,shy,"Mimi, Toby is sorry you had to wait.",023_Toby1x_shy.mp3,2.72,e255f07dd56d7957e7fa
+24,Toby1x,happy,Sure!,024_Toby1x_happy.mp3,0.62,bf8c723c2dac43819092
+25,Toby1x,neutral,"The snail walked, and walked, and walked.",025_Toby1x_neutral.mp3,3.37,354bf78068b625a53218
+26,Toby1x,laugh,Thirty more pages!,026_Toby1x_laugh.mp3,2.02,05fef96e58af2544efca
+27,Toby1x,scared,Toby is scared to borrow again.,027_Toby1x_scared.mp3,2.04,94da31ff730f8d9a6cc9
+28,Toby1x,excited,Then I'll take this one. And I'll be the first one back!,028_Toby1x_excited.mp3,2.59,ff952580ea2cf8b03e55
+29,Toby1x,cheer,Better late than never!,029_Toby1x_cheer.mp3,1.22,5a4051ba209da5316bfa
+30,Fufu,curious,The Snail Who Went to the Sea.,030_Fufu_curious.mp3,1.92,02c9c268324eeba2b66d
+31,Fufu,curious,When did you borrow it?,031_Fufu_curious.mp3,1.27,73b355c85666f0117f3c
+32,Fufu,surprised,Wow. That's a long time ago.,032_Fufu_surprised.mp3,2.33,cb9778afb263e2b9521e
+33,Fufu,kind,Just give it back.,033_Fufu_kind.mp3,1.18,63ddd2b07ee750cb0fdd
+34,Fufu,neutral,"Then tomorrow, it will be even later.",034_Fufu_neutral.mp3,2.27,18148af54613091607e0
+35,Fufu,whisper,Fufu will keep watch.,035_Fufu_whisper.mp3,1.86,362a3239ddde0db97098
+36,Fufu,whisper,"Toby, the book is slipping.",036_Fufu_whisper.mp3,2.05,6231c662381ad0ba4729
+37,Fufu,surprised,"Toby, look. There's one empty spot on this shelf.",037_Fufu_surprised.mp3,3.05,ee747e247c8a291cf5c0
+38,Fufu,neutral,"It says, waiting for the snail to come home.",038_Fufu_neutral.mp3,2.7,ee41b3a3473ec73a62f2
+39,Fufu,sad,It was under your bed. Nobody could read it.,039_Fufu_sad.mp3,3.05,ca8dc7ee7dc550df19ff
+40,Fufu,curious,Leave it here? No one is looking.,040_Fufu_curious.mp3,2.05,9642e4fbc2d492223758
+41,Fufu,sleepy,How many pages does it walk?,041_Fufu_sleepy.mp3,1.97,07349ea99b87ef0921a8
+42,Fufu,cheer,Better late than never!,042_Fufu_cheer.mp3,1.27,03f6b2f3e9c4ce8c7524
+43,Fufu,happy,"Today Fufu learned, better late than never. Did you forget to give something back? Do it today!",043_Fufu_happy.mp3,5.67,32e1822b1c3e6bab3f02
+44,Fufu,happy,Let's open Fufu's sticker book!,044_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+45,Fufu,curious,You take your friend's book home for a while. You...?,045_Fufu_curious.mp3,2.87,e0cc65510afb183d21f7
+46,Fufu,neutral,Borrow.,046_Fufu_neutral.mp3,0.74,7d3e5a8e8a647120d06d
+47,Fufu,curious,You're done with your friend's toy. Now you have to...?,047_Fufu_curious.mp3,2.85,39d433531667c7cac8e9
+48,Fufu,neutral,Give back.,048_Fufu_neutral.mp3,0.86,02f948d6a69ee20eb710
+49,Fufu,curious,You come late to the party. Your friend smiles and says...?,049_Fufu_curious.mp3,3.27,9bf5743067454f11cea4
+50,Fufu,neutral,Better late than never.,050_Fufu_neutral.mp3,1.12,612e8327771b755c2a32
+51,Mr. Geo,happy,"Oh, Toby! Did you come to read?",051_MrGeo_happy.mp3,2.23,a6b4ff087bbeafe5dfd3
+52,Mr. Geo,curious,Why is your tummy square?,052_MrGeo_curious.mp3,1.69,a1c7cdb5fbc0b9f3ec5a
+53,Mr. Geo,neutral,I see.,053_MrGeo_neutral.mp3,0.8,6e065814ab0b4e94cc8d
+54,Mr. Geo,kind,"Not yet, Mimi. It's having a long trip.",054_MrGeo_kind.mp3,2.86,26aad9d2ff07b6da7ec4
+55,Mr. Geo,curious,It isn't?,055_MrGeo_curious.mp3,0.71,8480fe9259734aef2264
+56,Mr. Geo,happy,"Welcome home, little snail.",056_MrGeo_happy.mp3,1.71,5ccaa562b6ea22a0eb8e
+57,Mr. Geo,kind,Better late than never.,057_MrGeo_kind.mp3,1.21,ed456535348d2a1071ff
+58,Mr. Geo,happy,The snail is slow too. But it gets to the sea.,058_MrGeo_happy.mp3,3.35,6db73fd9d8438f852469
+59,Mr. Geo,surprised,Oops. I'm sorry.,059_MrGeo_surprised.mp3,1.4,cc73377291be9a3045c1
+60,Mr. Geo,happy,"What will you borrow next, Toby?",060_MrGeo_happy.mp3,1.68,8dc667404f33c99637f0
+61,Mr. Geo,kind,You can. This bookmark has the day to bring it back.,061_MrGeo_kind.mp3,3.44,1862c8d3f287184a41f2
+62,Mimi,sad,"Mr. Geo, is the snail book back yet?",062_Mimi_sad.mp3,3.28,84d6e4edcef756b643a2
+63,Mimi,sad,Mimi really wants to know the ending.,063_Mimi_sad.mp3,2.4,61cb2476858c81462cdd
+64,Mimi,surprised,Oh! You told the ending!,064_Mimi_surprised.mp3,1.88,2306db2d485eb42c2d07
+65,Mimi,kind,That's okay. Can you read it to me?,065_Mimi_kind.mp3,2.16,01a4d478333f783b1aab
+66,Mimi,laugh,It really is late!,066_Mimi_laugh.mp3,2.04,6c50340ee02f68c11291
+67,Mimi,cheer,Better late than never!,067_Mimi_cheer.mp3,1.29,a52225e80bfa6b227981
