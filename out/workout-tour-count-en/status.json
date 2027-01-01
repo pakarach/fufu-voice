@@ -1,18 +1,9 @@
 {
  "project": "workout-tour-count-en",
  "lines": 10,
- "generated": 0,
+ "generated": 8,
  "cached": 2,
- "errors": [
-  "#3 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#4 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#5 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#6 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#7 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#8 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#9 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p",
-  "#10 Fufu: Fish API error 402: {\"status\":402,\"message\":\"Insufficient API credit for this model. For text-to-speech you can generate for free right now with the model s2.1-pro-free (send the header `model: s2.1-p"
- ],
+ "errors": [],
  "warnings": [],
  "model": "s3-pro"
 }

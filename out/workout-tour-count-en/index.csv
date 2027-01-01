@@ -1,11 +1,11 @@
 no,character,emotion,text,file,seconds,hash
 1,Fufu,excited,Four!,001_Fufu_excited.mp3,0.8,b82b71aa979282ba4f76
 2,Fufu,excited,Five!,002_Fufu_excited.mp3,0.67,f0f5d0ce06ae661d4792
-3,Fufu,excited,Six!,,0,b3e131594d7846547be4
-4,Fufu,excited,Seven!,,0,46049119f60fbf702673
-5,Fufu,excited,Eight!,,0,90dfa14510f156fb480e
-6,Fufu,excited,Two times!,,0,4933db01f5a3f2325287
-7,Fufu,excited,Three times!,,0,ff0b1d45f715a41ab80d
-8,Fufu,excited,Four times!,,0,bf8832de232985138dc5
-9,Fufu,excited,Six times!,,0,b64fc43e70a88aade3fd
-10,Fufu,excited,Eight times!,,0,1320fe3c1bfbdf8247e5
+3,Fufu,excited,Six!,003_Fufu_excited.mp3,0.78,b3e131594d7846547be4
+4,Fufu,excited,Seven!,004_Fufu_excited.mp3,0.84,46049119f60fbf702673
+5,Fufu,excited,Eight!,005_Fufu_excited.mp3,0.6,90dfa14510f156fb480e
+6,Fufu,excited,Two times!,006_Fufu_excited.mp3,1.1,4933db01f5a3f2325287
+7,Fufu,excited,Three times!,007_Fufu_excited.mp3,1.29,ff0b1d45f715a41ab80d
+8,Fufu,excited,Four times!,008_Fufu_excited.mp3,1.23,bf8832de232985138dc5
+9,Fufu,excited,Six times!,009_Fufu_excited.mp3,1.35,b64fc43e70a88aade3fd
+10,Fufu,excited,Eight times!,010_Fufu_excited.mp3,1.16,1320fe3c1bfbdf8247e5
