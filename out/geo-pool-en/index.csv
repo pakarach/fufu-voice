@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,scared,Mr. Geo and the Little Pool,001_MrGeo_scared.mp3,2.62,b230388cb283b269dc5a
+2,Mr. Geo,scared,"Um, I'll just watch from over here.",002_MrGeo_scared.mp3,2.53,0ed61a4c1a26b9c447ac
+3,Mr. Geo,shy,I just had a bath.,003_MrGeo_shy.mp3,1.59,e995d2a29b0fe4b89dfb
+4,Mr. Geo,shy,"Well, I forgot my towel.",004_MrGeo_shy.mp3,2.14,392c15ddba3d01e7f7bd
+5,Mr. Geo,scared,"Um, and I have to go water the clouds.",005_MrGeo_scared.mp3,2.67,0464f98dff6430af4b09
+6,Mr. Geo,sad,How did you know?,006_MrGeo_sad.mp3,1.19,2b43f5b8ef1d9404b1b3
+7,Mr. Geo,shy,It's true. I've been afraid since I was little.,007_MrGeo_shy.mp3,3.25,df5ea28bab3cb2a5be4a
+8,Mr. Geo,sad,I don't know how to swim.,008_MrGeo_sad.mp3,1.52,623ac266f73c2f1f2637
+9,Mr. Geo,sad,"I'm the teacher, so I was afraid to tell anybody.",009_MrGeo_sad.mp3,3.06,ac6045e77aec8d815880
+10,Mr. Geo,scared,"No, thank you!",010_MrGeo_scared.mp3,1.49,51d88e13c18d2e2a862b
+11,Mr. Geo,surprised,It's that shallow?,011_MrGeo_surprised.mp3,1.47,39286e17fdf9dcf611c4
+12,Mr. Geo,scared,Just one toe.,012_MrGeo_scared.mp3,1.51,0841eb6da4ec77a59bd6
+13,Mr. Geo,surprised,Ooh! It's cold!,013_MrGeo_surprised.mp3,1.65,6a80dfbcf7c72fd3ca68
+14,Mr. Geo,happy,You're right. It doesn't.,014_MrGeo_happy.mp3,1.56,7c94456a632dab1e52ff
+15,Mr. Geo,neutral,Little by little. Little by little.,015_MrGeo_neutral.mp3,2.91,ae8ca5c92c37fad2aca5
+16,Mr. Geo,scared,Don't let go of me yet.,016_MrGeo_scared.mp3,1.35,ece53781316323dc2da6
+17,Mr. Geo,surprised,I'm standing in water!,017_MrGeo_surprised.mp3,1.56,0ecf14fd831f650de575
+18,Mr. Geo,whisper,It tickles my feet.,018_MrGeo_whisper.mp3,1.55,89c3cafe5923244590a2
+19,Mr. Geo,laugh,This is fun! Why didn't anybody tell me?,019_MrGeo_laugh.mp3,3.7,da75ec328d93d36217b8
+20,Mr. Geo,curious,"Sit in the water? Um, little by little.",020_MrGeo_curious.mp3,3.15,e31b84d1070d275b1f27
+21,Mr. Geo,scared,"Slowly, slowly. Whoa!",021_MrGeo_scared.mp3,3.05,1643f8b7c469fdc7a86a
+22,Mr. Geo,shy,I'm a little too big.,022_MrGeo_shy.mp3,1.7,07ce8004f139d263c163
+23,Mr. Geo,laugh,Can we fill up the paddling pool again? I want to play some more!,023_MrGeo_laugh.mp3,4.11,0cf56ba272c72c23ebac
+24,Mr. Geo,kind,"Thank you, my little teachers.",024_MrGeo_kind.mp3,1.59,c4198c3135625f8a83e9
+25,Mr. Geo,curious,What's lesson two?,025_MrGeo_curious.mp3,1.19,bff3ba28512fadea8b01
+26,Mr. Geo,scared,"Little by little, Toby!",026_MrGeo_scared.mp3,1.52,141dd6fbc443e81e502a
+27,Mr. Geo,shy,"Oh. Um, clouds can water themselves.",027_MrGeo_shy.mp3,3.23,1788675ec1a5e317fc38
+28,Mr. Geo,excited,Hooray! The pool's filling up again!,028_MrGeo_excited.mp3,2.33,210b3af165e0e9524d41
+29,Toby1x,excited,The paddling pool's ready!,029_Toby1x_excited.mp3,1.49,4393edbf164671704383
+30,Toby1x,excited,"Mr. Geo, come play in the water!",030_Toby1x_excited.mp3,2.13,dc6b20ac350f7f6b93fd
+31,Toby1x,happy,I've got two!,031_Toby1x_happy.mp3,0.99,be9661233907afe6e9f4
+32,Toby1x,surprised,There's something even you can't do!,032_Toby1x_surprised.mp3,1.99,820bd26a148a441b40a2
+33,Toby1x,excited,Lesson one! Jump in!,033_Toby1x_excited.mp3,1.93,f200b28bdb2f9bd0e0ba
+34,Toby1x,happy,And it doesn't bite.,034_Toby1x_happy.mp3,1.25,4286be8edef51de1ace2
+35,Toby1x,cheer,Both feet! Hooray!,035_Toby1x_cheer.mp3,1.64,26af5332c067e977eed7
+36,Toby1x,laugh,We've been telling you all morning!,036_Toby1x_laugh.mp3,2.4,cf48ef92048964f440ff
+37,Toby1x,laugh,There's not a drop left!,037_Toby1x_laugh.mp3,2.09,d29210d1a90a0f1577bb
+38,Toby1x,proud,Tomorrow's lesson two!,038_Toby1x_proud.mp3,1.33,499952f62ec564fe19d8
+39,Toby1x,excited,Jump in!,039_Toby1x_excited.mp3,0.76,0fa20a1ebf53f21d8b6d
+40,Mimi,happy,The water feels so nice.,040_Mimi_happy.mp3,2.09,910da1ff94e5c3d410da
+41,Mimi,curious,Why? The water's so clear.,041_Mimi_curious.mp3,2.27,c82ab0430c7f39cb7994
+42,Mimi,whisper,Water the clouds? Something's up with Mr. Geo.,042_Mimi_whisper.mp3,4.15,eecbe855011a67e180ab
+43,Mimi,kind,That's okay. Today we'll be your teachers.,043_Mimi_kind.mp3,2.63,149ef0021aa130939640
+44,Mimi,happy,Look. The water's shallow. It's only up to my ankles.,044_Mimi_happy.mp3,3.56,6c7efd2fc863aa1506d0
+45,Mimi,happy,Good job! Now your whole foot.,045_Mimi_happy.mp3,2.23,e3a2ba7f6534edeff7c3
+46,Mimi,kind,We won't.,046_Mimi_kind.mp3,0.77,918ec2d78b7bcb052cda
+47,Mimi,surprised,Splash! All the water came out!,047_Mimi_surprised.mp3,2.62,8300d9c62791c2246f46
+48,Mimi,happy,He wants to play some more!,048_Mimi_happy.mp3,1.62,1fe46752cb5b11935ba2
+49,Mimi,curious,"Mr. Geo, what about watering the clouds?",049_Mimi_curious.mp3,2.99,3c280ebd7cdf08be45cc
+50,Ollie,excited,I filled it up with my trunk!,050_Ollie_excited.mp3,1.84,2f9dc5068298ff30551c
+51,Ollie,curious,But you were just having lunch.,051_Ollie_curious.mp3,1.63,41db9ff119f98a1b356e
+52,Ollie,kind,"Mr. Geo, are you afraid of water?",052_Ollie_kind.mp3,2.81,9e517548a07663001ffd
+53,Ollie,kind,"I make up excuses, too, when I'm scared.",053_Ollie_kind.mp3,2.67,c2a9f2b30f69d2a71bd1
+54,Ollie,neutral,"That's too fast, Toby. Little by little.",054_Ollie_neutral.mp3,2.93,d41c41415aa556069b6c
+55,Ollie,kind,You can start with just one toe.,055_Ollie_kind.mp3,2.15,752aaf39eebc35454d13
+56,Ollie,excited,One foot's in!,056_Ollie_excited.mp3,1.25,59bedaf2c731489febbf
+57,Ollie,laugh,"That's my trunk, not the water!",057_Ollie_laugh.mp3,2.95,214f865abc7c6879f838
+58,Ollie,happy,Do you want to try sitting down?,058_Ollie_happy.mp3,1.49,510e864dcf8d41ef781e
+59,Ollie,laugh,You're not afraid of water now. The water's afraid of you!,059_Ollie_laugh.mp3,4.68,2b4ff28959110ecda534
+60,Ollie,excited,I'll fill it up!,060_Ollie_excited.mp3,1.04,c3d80bafe5ee2ad0fedb
+61,Ollie,surprised,They sure can! It's raining!,061_Ollie_surprised.mp3,2.24,934e6d022fb2e68ece01
+62,Fufu,happy,"Today I learned to go little by little. If I'm scared, I don't have to jump right in. I can start with one toe!",062_Fufu_happy.mp3,6.63,2b93cc8d605323b88be5
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"Blow it up, fill it with water, and splash in the yard! It's a...?",064_Fufu_curious.mp3,3.96,3b4bf8888da2c220d968
+65,Fufu,neutral,Paddling pool.,065_Fufu_neutral.mp3,0.97,5b4b2ab0e5304a2cc91f
+66,Fufu,curious,The water only comes up to your ankles. It's...?,066_Fufu_curious.mp3,2.86,a4885efe102996cc30a2
+67,Fufu,neutral,Shallow.,067_Fufu_neutral.mp3,0.77,7845f17c50a9541865dd
+68,Fufu,curious,"First one toe, then one foot, then two. We go...?",068_Fufu_curious.mp3,4.39,7656a04db26063a34ce1
+69,Fufu,neutral,Little by little.,069_Fufu_neutral.mp3,1.12,855f779dc07a49753dd5

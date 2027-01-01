@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,กลัว,ลิ้นเปาเปาพันกัน,001_BaoBao_scared.mp3,2.0,5b2349db412c98496c22
+2,Bao Bao,ดีใจ,ได้เลย ต้องพูดว่าอะไร,002_BaoBao_happy.mp3,1.98,9a96cfe9c972b4f82e18
+3,Bao Bao,ปกติ,ง่ายมาก,003_BaoBao_neutral.mp3,0.96,e0d67d8e4abbf2003d29
+4,Bao Bao,สงสัย,ซาลาเปา เป่าเปา เบาเป่า,004_BaoBao_curious.mp3,3.02,fc78fcbfd07a82413e57
+5,Bao Bao,ตกใจ,เอ๊ะ เปาเปาลิ้นพันกัน,005_BaoBao_surprised.mp3,2.2,f9b33d964992d282fafe
+6,Bao Bao,โกรธ,ซาเปาลาเปา เบาๆ เป่า,006_BaoBao_angry.mp3,3.01,812f2ae890fbc003abb9
+7,Bao Bao,กลัว,เปาเปาพูดไม่ได้,007_BaoBao_scared.mp3,1.5,df718019eeff117c3a09
+8,Bao Bao,ง่วง,แอ่,008_BaoBao_sleepy.mp3,1.0,58357827ba71c7336558
+9,Bao Bao,ง่วง,แล้ แล้ แล้,009_BaoBao_sleepy.mp3,2.76,a5778f3410dc22eff056
+10,Bao Bao,กลัว,ซาเปาเบาลาเป่าเปาเบา!,010_BaoBao_scared.mp3,2.65,b2a44279ddf8db2427eb
+11,Bao Bao,โกรธ,ซาลาเบา!,011_BaoBao_angry.mp3,1.15,099d68b53555b8b91ed4
+12,Bao Bao,เศร้า,ไม่เอาแล้ว ให้คนอื่นเปิดเถอะ,012_BaoBao_sad.mp3,2.67,19f18bf4da299628e870
+13,Bao Bao,เศร้า,เมื่อวาน เปาเปาพูดได้นะ พูดกับซาลาเปาในครัว,013_BaoBao_sad.mp3,4.98,f73ed26490604e3c2005
+14,Bao Bao,เขิน,พอคิดว่าทุกคนจะมองเปาเปา ท้องก็หวิวๆ,014_BaoBao_shy.mp3,4.36,2020ccaedf56ee87d0c4
+15,Bao Bao,ตกใจ,มีมี่เนี่ยนะ ประหม่า,015_BaoBao_surprised.mp3,2.34,1afc327ff1eced9a5a25
+16,Bao Bao,สงสัย,อ๋อ ไม่ได้เป็นแค่เปาเปาคนเดียว,016_BaoBao_curious.mp3,2.7,8fbd9c2b445a78eb4a88
+17,Bao Bao,สงสัย,แล้วมีมี่ทำยังไง,017_BaoBao_curious.mp3,1.4,4da0b4bb96d3d311aa75
+18,Bao Bao,ปกติ,ซา ลา เปา,018_BaoBao_neutral.mp3,1.49,0d52257a34ebf8385f97
+19,Bao Bao,ปกติ,เปาเปา เป่าเบาๆ ก็อุ่น,019_BaoBao_neutral.mp3,2.57,57a196968dfd7915f040
+20,Bao Bao,ตกใจ,ช้าๆ ชัดๆ แล้วลิ้นไม่พันเลย,020_BaoBao_surprised.mp3,3.68,77f7719e08daa6f18678
+21,Bao Bao,กลัว,อ๊ะ ท้องหวิวอีกแล้ว,021_BaoBao_scared.mp3,2.07,0d22013648ecc9556747
+22,Bao Bao,กลัว,สวัสดีครับ ซา... ซาลา... ซาบู้!,022_BaoBao_scared.mp3,3.67,492d99a726eb0cfc8204
+23,Bao Bao,ตกใจ,อ้าว ทุกคนยิ้มให้เปาเปา,023_BaoBao_surprised.mp3,2.35,a943566bb40419294216
+24,Bao Bao,หัวเราะ,ซาบู้ คือซาลาเปาที่ตกใจครับ!,024_BaoBao_laugh.mp3,3.65,d5a96c5e4c8da2db35f3
+25,Bao Bao,ดีใจ,หัวเราะได้เลย เปาเปาก็หัวเราะ,025_BaoBao_happy.mp3,2.85,67657edf3b8e3431f852
+26,Bao Bao,ปกติ,เอาใหม่นะครับ ช้าๆ ชัดๆ,026_BaoBao_neutral.mp3,2.57,14c06769a1a3f844205b
+27,Bao Bao,ภูมิใจ,ซาลาเปาเปาเปา เป่าเบาๆ ก็อุ่น!,027_BaoBao_proud.mp3,3.07,1ba33f2527f0caf74189
+28,Bao Bao,หัวเราะ,ครูก็ลิ้นพันกัน!,028_BaoBao_laugh.mp3,2.65,44cd7ef676b0e49737ae
+29,Bao Bao,หัวเราะ,ช้าๆ ชัดๆ นะครู!,029_BaoBao_laugh.mp3,3.05,cc38370359bec170b0cd
+30,Mimi,ตื่นเต้น,เปาเปา เย็นนี้เปาเปาเป็นคนเปิดการแสดงนะจ๊ะ,030_Mimi_excited.mp3,3.31,ab7df82595bbcdaa7ef7
+31,Mimi,ดีใจ,พูดว่า ซาลาเปาเปาเปา เป่าเบาๆ ก็อุ่น,031_Mimi_happy.mp3,3.64,7771efa34519d8749a55
+32,Mimi,ใจดี,ลองใหม่นะจ๊ะ,032_Mimi_kind.mp3,1.08,f539706811a7255c836b
+33,Mimi,กลัว,หูมีมี่อื้อเลยจ้ะ,033_Mimi_scared.mp3,1.66,26bdbbd22ff93cfc73f8
+34,Mimi,กระซิบ,อยู่หลังม่านจ้ะ เห็นพุงโผล่มา,034_Mimi_whisper.mp3,2.86,9643b70cfd0e5fdb8f7f
+35,Mimi,ใจดี,แบบนี้เรียกว่าประหม่าจ้ะ มีมี่ก็เป็น,035_Mimi_kind.mp3,2.96,0f05283b682495a39aee
+36,Mimi,เขิน,ทุกครั้งที่ขึ้นเวทีเลยจ้ะ มือเย็นเจี๊ยบ,036_Mimi_shy.mp3,3.16,7cf5d6bc6dc98cfa0db3
+37,Mimi,ดีใจ,หายใจลึกๆ แล้วพูดช้าๆ ชัดๆ ทีละคำ,037_Mimi_happy.mp3,4.04,99db45c7810e4c348805
+38,Mimi,ดีใจ,ดีมากจ้ะ,038_Mimi_happy.mp3,0.98,605520d6b420008f1fbf
+39,Mimi,กระซิบ,ไปเลยจ้ะ ช้าๆ นะ,039_Mimi_whisper.mp3,1.86,afbb6788d71bfb6fb938
+40,Mimi,ตื่นเต้น,เย้ เปาเปาทำได้!,040_Mimi_excited.mp3,1.87,8b5b6b35e7c687c753d5
+41,Mimi,หัวเราะ,ช้าๆ ชัดๆ นะครู!,041_Mimi_laugh.mp3,2.45,2aaac0af336255938889
+42,Kiki,หัวเราะ,เป่าเปาเบาเป่า!,042_Kiki_laugh.mp3,2.11,817ede2795f63ac11104
+43,Kiki,หัวเราะ,ฮ่า ฮ่า ตลกที่สุดเลย!,043_Kiki_laugh.mp3,2.64,925b93229b779618c270
+44,Kiki,ตื่นเต้น,ลิ้นพันกันเหรอ กิกิแก้ให้ แลบลิ้นออกมา!,044_Kiki_excited.mp3,3.45,136a7f269d17cf723389
+45,Kiki,สงสัย,ไม่เห็นมีปมเลยนะ,045_Kiki_curious.mp3,1.39,dacd2d035eeb89e3ad1c
+46,Kiki,ตื่นเต้น,หรือว่าต้องพูดดังๆ!,046_Kiki_excited.mp3,1.51,909e1edb51120c4888dd
+47,Kiki,เขิน,กิกิหัวเราะเยอะไปหรือเปล่านะ,047_Kiki_shy.mp3,2.24,d7c21828819ff5fbd109
+48,Kiki,สงสัย,แล้ววันนี้ทำไมพูดไม่ได้ล่ะ,048_Kiki_curious.mp3,1.87,dc3c83125dc68de9dad1
+49,Kiki,เขิน,กิกิประหม่าแล้วหัวเราะดังๆ,049_Kiki_shy.mp3,2.16,d7d3636629adb79e9c04
+50,Kiki,กระซิบ,ผู้ชมมาแล้ว,050_Kiki_whisper.mp3,1.3,fa8151ae54db1b8ab0be
+51,Kiki,ใจดี,กิกิจะยืนข้างๆ ไม่หัวเราะเลย,051_Kiki_kind.mp3,2.65,a1d7f3a2c2e5c4e4c293
+52,Kiki,หัวเราะ,กิกิขอหัวเราะได้ไหม!,052_Kiki_laugh.mp3,2.34,37e4a315b2eb216a2e73
+53,Kiki,หัวเราะ,ช้าๆ ชัดๆ นะครู!,053_Kiki_laugh.mp3,2.47,82ae12a7c1a7cb355255
+54,Toby1x,ตื่นเต้น,ต้องออกกำลังลิ้น ซ้าย ขวา ซ้าย ขวา!,054_Toby1x_excited.mp3,2.86,9fbfff8a7f5a2ab47d96
+55,Toby1x,ภูมิใจ,เก่งมาก ทีนี้ลองพูดเร็วๆ,055_Toby1x_proud.mp3,1.79,66d44746a436b1188d4b
+56,Toby1x,ตกใจ,ยิ่งเร็วยิ่งพันเลย,056_Toby1x_surprised.mp3,1.39,c13242e4086bc5fbb06d
+57,Toby1x,สงสัย,เปาเปาหายไปไหน,057_Toby1x_curious.mp3,1.14,6f4ce3373f860c2b90d9
+58,Toby1x,เขิน,โทบี้ประหม่าแล้วหางสั่นเอง,058_Toby1x_shy.mp3,2.0,9c4157e2e5c2287ecf92
+59,Toby1x,ตกใจ,พูดได้แล้ว!,059_Toby1x_surprised.mp3,0.98,88735e19462990d89c64
+60,Toby1x,ตกใจ,ซาบู้!,060_Toby1x_surprised.mp3,0.87,1dc1a16d687989c2bdfb
+61,Toby1x,หัวเราะ,ช้าๆ ชัดๆ นะครู!,061_Toby1x_laugh.mp3,2.2,1ec46b6159301e896cb1
+62,Mr. Geo,หัวเราะ,ฮ่า ฮ่า ซาบู้คืออะไรครับ!,062_MrGeo_laugh.mp3,2.06,6edf48f5201d2e7e3547
+63,Mr. Geo,สงสัย,เอ่อ ครูลองบ้าง ซาเปาลาเบา,063_MrGeo_curious.mp3,2.6,ba116de3afa13f330b70
+64,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องช้าๆ ชัดๆ ประหม่าก็ไม่เป็นไร หายใจลึกๆ แล้วพูดทีละคำ!,064_Fufu_happy.mp3,6.81,fae255a74d8325bc536c
+65,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,065_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+66,Fufu,สงสัย,พูดผิดๆ ถูกๆ เหมือนลิ้นผูกโบว์ แบบนี้เรียกว่า...?,066_Fufu_curious.mp3,3.16,ea562c1d863abd052216
+67,Fufu,ปกติ,ลิ้นพันกัน,067_Fufu_neutral.mp3,1.08,8de42dc6da9db554c1ea
+68,Fufu,สงสัย,ท้องหวิวๆ มือเย็นๆ ก่อนขึ้นเวที เพราะฟูฟู...?,068_Fufu_curious.mp3,3.7,a15a1b771f468067baef
+69,Fufu,ปกติ,ประหม่า,069_Fufu_neutral.mp3,0.75,0a6ff7f737b83a4807cc
+70,Fufu,สงสัย,พูดแบบเต่าเดิน ทีละคำ ทุกคนฟังรู้เรื่อง คือพูด...?,070_Fufu_curious.mp3,4.06,0145b568f3109c36a31e
+71,Fufu,ปกติ,ช้าๆ ชัดๆ,071_Fufu_neutral.mp3,1.42,6142e099bbefb3dc879a

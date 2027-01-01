@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,excited,One Free Taste,001_BaoBao_excited.mp3,1.66,5fc95ce07823448b156c
+2,Bao Bao,excited,"I'd like a taste, please!",002_BaoBao_excited.mp3,1.64,53242139dc77e8a7dd5c
+3,Bao Bao,happy,"Mmm. So soft, and a little sweet.",003_BaoBao_happy.mp3,3.58,d1db9297456fbec9e8f4
+4,Bao Bao,excited,It's the best thing in the whole market!,004_BaoBao_excited.mp3,2.76,ac316d666ad718a88ebf
+5,Bao Bao,whisper,I want another one. But it's one each.,005_BaoBao_whisper.mp3,3.5,cf4783fb813b6f7d4720
+6,Bao Bao,curious,But what if I were somebody else?,006_BaoBao_curious.mp3,2.36,d5287c9b710d7ce57141
+7,Bao Bao,excited,Hello. I'm Mr. Hat.,007_BaoBao_excited.mp3,2.19,c6449ca222cc340875a3
+8,Bao Bao,proud,It's my very first time here.,008_BaoBao_proud.mp3,2.26,ac056e066bc882e46a70
+9,Bao Bao,happy,Mmm! It's as good as the last one!,009_BaoBao_happy.mp3,2.91,838e4ca98cabb30e03c6
+10,Bao Bao,scared,"Um, Mr. Hat has to go!",010_BaoBao_scared.mp3,2.42,5c840674fb4b5770a5ed
+11,Bao Bao,whisper,Shh. I'm in disguise.,011_BaoBao_whisper.mp3,2.38,80791309e563050815ba
+12,Bao Bao,excited,Hello. I'm Mr. Glasses.,012_BaoBao_excited.mp3,2.57,2b30d1f2edbc8bd061c6
+13,Bao Bao,excited,Mr. Glasses will take this one!,013_BaoBao_excited.mp3,2.37,330c5a02c4ec6fb4f75a
+14,Bao Bao,surprised,You didn't get any at all?,014_BaoBao_surprised.mp3,1.83,7264fe6c17aff47dc5a4
+15,Bao Bao,sad,Mr. Hat had one. Mr. Glasses had one.,015_BaoBao_sad.mp3,4.2,65d6f4de1a201ecffc99
+16,Bao Bao,sad,But they were all just me.,016_BaoBao_sad.mp3,2.09,0558b707ea8c8de759b6
+17,Bao Bao,sorry,"Fufu, Mr. Glasses is me.",017_BaoBao_sorry.mp3,3.44,586ad6a9099a27117a06
+18,Bao Bao,surprised,You knew? Why didn't you say so?,018_BaoBao_surprised.mp3,2.85,c5a79b87cdd2d998379e
+19,Bao Bao,sorry,"I'm sorry. I wanted more, but I was afraid to say it.",019_BaoBao_sorry.mp3,4.67,55c0eacbb8079fa913bc
+20,Bao Bao,curious,"If I just ask, will I get one?",020_BaoBao_curious.mp3,2.47,324329c84a423312310f
+21,Bao Bao,shy,Then I'm just going to ask.,021_BaoBao_shy.mp3,2.14,4fa6ffec400812e258cf
+22,Bao Bao,neutral,May I help you make a new batch for Fufu?,022_BaoBao_neutral.mp3,2.38,5e3334676de79981b282
+23,Bao Bao,happy,It smells so good. And I'm not sneaking a taste.,023_BaoBao_happy.mp3,4.18,6ae55fd9a36e4941e230
+24,Bao Bao,kind,"The first one's for you, Fufu.",024_BaoBao_kind.mp3,2.11,0f7d6eac17295f35db9b
+25,Bao Bao,surprised,You'd share with me?,025_BaoBao_surprised.mp3,1.4,1f7eee329a5b2180b5fa
+26,Bao Bao,happy,"Yes, please. Thank you, Fufu.",026_BaoBao_happy.mp3,2.81,1cc8980c18c083d520aa
+27,Mimi,happy,Free taste! One bite for everybody!,027_Mimi_happy.mp3,2.69,fb39593b2a6d167b8d6a
+28,Mimi,happy,Here you go. One each.,028_Mimi_happy.mp3,1.63,5834b5a9568eaecf20a8
+29,Mimi,whisper,"Kiki, that's Bao Bao.",029_Mimi_whisper.mp3,2.04,7d774732cb1a3056b722
+30,Mimi,happy,"Have a taste, Mr. Hat.",030_Mimi_happy.mp3,1.41,db3f1e2968086befa089
+31,Mimi,laugh,"Hello, Mr. Glasses! Hello, Mr. Scarf!",031_Mimi_laugh.mp3,3.49,b1ac8fa7abb8a8e37358
+32,Mimi,whisper,There's only one left.,032_Mimi_whisper.mp3,1.7,e9ec34224819d3d76d5a
+33,Mimi,kind,I wanted to see if you'd tell us yourself.,033_Mimi_kind.mp3,2.22,3d64cf87dfbecb756abc
+34,Mimi,kind,"Next time, you can just ask.",034_Mimi_kind.mp3,2.02,fd6c200e281b3d77f3fa
+35,Mimi,happy,"Sometimes yes, sometimes no. But you won't need the glasses.",035_Mimi_happy.mp3,3.85,cf8b0171534f002b2a3d
+36,Mimi,happy,"Stir, scoop, and wait.",036_Mimi_happy.mp3,2.2,de114aba9445313492c4
+37,Mimi,laugh,"Toby, you don't need a disguise!",037_Mimi_laugh.mp3,2.92,7ea4b5b46b9d2953612f
+38,Kiki,excited,Mimi and Kiki's pumpkin cakes!,038_Kiki_excited.mp3,2.43,6cb1a316211492ffb2ab
+39,Kiki,proud,"Thank you! Next, please!",039_Kiki_proud.mp3,1.84,524f9258d7bb9b56d696
+40,Kiki,curious,Mr. Hat?,040_Kiki_curious.mp3,1.04,17d639ddbd308b7b9a3c
+41,Kiki,whisper,I know. Let's wait and see.,041_Kiki_whisper.mp3,2.35,3fac3e38bb2349e73c91
+42,Kiki,curious,The last one?,042_Kiki_curious.mp3,1.07,514f1db7958c3998573a
+43,Kiki,whisper,"Mimi, we're running out.",043_Kiki_whisper.mp3,2.01,45ce438fc4dd0c0e75bc
+44,Kiki,surprised,That's it. That was the last one!,044_Kiki_surprised.mp3,2.3,2add85a7750b724f99e9
+45,Kiki,laugh,We could tell from the very first hat!,045_Kiki_laugh.mp3,3.14,cec1f7b4846a3a1be61f
+46,Kiki,excited,You bet! Come on back!,046_Kiki_excited.mp3,1.99,11c57b63c2c7d121e5bf
+47,Kiki,happy,Who wants another taste? Just say so!,047_Kiki_happy.mp3,2.59,875ff01899fa051b9dce
+48,Toby1x,happy,"Bao Bao, why are you wearing a hat?",048_Toby1x_happy.mp3,2.07,b2b672f74578ca1480d3
+49,Toby1x,excited,"That sounds fun! Me, too!",049_Toby1x_excited.mp3,1.95,17bb4e9e2ff526dad93e
+50,Toby1x,excited,"And I'm Toby! I mean, Mr. Scarf!",050_Toby1x_excited.mp3,2.45,2cc2cc0cae7b853c137d
+51,Toby1x,excited,They're done! They're done!,051_Toby1x_excited.mp3,1.43,e99d9312f4286c6c0865
+52,Toby1x,excited,Mr. Scarf would like one more!,052_Toby1x_excited.mp3,1.93,f43c5b25f39ca47edfe2
+53,Toby1x,laugh,But this scarf's so warm!,053_Toby1x_laugh.mp3,2.37,44eb7dd89eee161834ff
+54,Fufu,happy,I'm here! May I have a taste?,054_Fufu_happy.mp3,2.01,48b9b928c8697acd10e3
+55,Fufu,sad,Oh. They're all gone?,055_Fufu_sad.mp3,1.88,af41cb55b4053b06b412
+56,Fufu,sad,I've been looking forward to it all morning.,056_Fufu_sad.mp3,2.63,4021f79fa53ee596a64d
+57,Fufu,sad,No. But that's okay.,057_Fufu_sad.mp3,1.93,41e42599102ec586fc3e
+58,Fufu,surprised,Really? I couldn't tell!,058_Fufu_surprised.mp3,1.91,4e41b3060bcac0e064cd
+59,Fufu,happy,Mmm! It was worth the wait!,059_Fufu_happy.mp3,2.08,fd7f23c757691b72313b
+60,Fufu,kind,"Bao Bao, do you want to split it?",060_Fufu_kind.mp3,1.61,651e9ca6d98e5fe0fe2c
+61,Fufu,happy,I'm just asking!,061_Fufu_happy.mp3,1.25,226ec6b1fb7506991d27
+62,Fufu,happy,"Today I learned to just ask. If I want something, I tell my friends. No sneaking, and no disguise!",062_Fufu_happy.mp3,6.39,3cb8f05c15108662e118
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"Just one tiny bite, to find out what it's like. Have a...?",064_Fufu_curious.mp3,3.57,6bc4c33ed0a523c2a75b
+65,Fufu,neutral,Taste.,065_Fufu_neutral.mp3,0.7,14fc82335bfa77cabff3
+66,Fufu,curious,"A hat and funny glasses, so nobody knows it's me. I'm in...?",066_Fufu_curious.mp3,4.13,9edf6d1555a0f87de523
+67,Fufu,neutral,Disguise.,067_Fufu_neutral.mp3,1.03,8f78bf24180c8ae03d2b
+68,Fufu,curious,"May I have one more, please? See? It's easy. You can...?",068_Fufu_curious.mp3,3.6,b23a37b4535a7e16a1f6
+69,Fufu,neutral,Just ask.,069_Fufu_neutral.mp3,0.83,889cd9bfa082f9fe16d5

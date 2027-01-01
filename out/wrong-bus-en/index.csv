@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,The Wrong Bus,001_Toby1x_excited.mp3,1.32,15e047e6310997b34234
+2,Toby1x,excited,The bus is here! We're going to the beach!,002_Toby1x_excited.mp3,2.34,450f668ef1514f1b5ce2
+3,Toby1x,proud,I checked the number. It's bus six. All aboard!,003_Toby1x_proud.mp3,3.03,30c06c998532346d527f
+4,Toby1x,neutral,It's six for sure. Trust me.,004_Toby1x_neutral.mp3,1.75,75a8d38832f801cd78de
+5,Toby1x,excited,"Here I come, beach!",005_Toby1x_excited.mp3,1.28,b909c3cace9725ce14ac
+6,Toby1x,scared,"Um, we're almost there. I think.",006_Toby1x_scared.mp3,2.59,15aa95a6f438c4c8b0b5
+7,Toby1x,sad,I was holding the ticket upside down.,007_Toby1x_sad.mp3,2.23,af5d48616d4b62040f6e
+8,Toby1x,sorry,"I'm sorry, everybody. It's my fault.",008_Toby1x_sorry.mp3,2.41,ed86dfc0d3eaaee1c857
+9,Toby1x,sad,I ruined the whole day.,009_Toby1x_sad.mp3,1.7,a5e277179e11fe50cde0
+10,Toby1x,surprised,You're not mad at me?,010_Toby1x_surprised.mp3,1.1,fb0abaf3df82fd93e373
+11,Toby1x,happy,I see a rainbow over there!,011_Toby1x_happy.mp3,1.57,7e07e9978a7c752dc073
+12,Toby1x,curious,This is the last stop. Should we get off?,012_Toby1x_curious.mp3,1.93,05feb3e29abdfc6b183d
+13,Toby1x,surprised,We got to use everything!,013_Toby1x_surprised.mp3,1.65,15268677cc31f8506864
+14,Toby1x,happy,I thought you wouldn't want to play with me anymore.,014_Toby1x_happy.mp3,2.04,3f91e3c72ee955fedf98
+15,Toby1x,happy,"Next time, I'll ask you to check the ticket.",015_Toby1x_happy.mp3,1.94,be2f35bb379e582dffd9
+16,Toby1x,proud,Six. Or is it nine?,016_Toby1x_proud.mp3,2.04,f39e52f30a96c34c8282
+17,Toby1x,laugh,Just kidding! It's six. It's this one!,017_Toby1x_laugh.mp3,3.19,79b37550a7e6cd2fd615
+18,Toby1x,happy,Sure. Any bus is fun with you.,018_Toby1x_happy.mp3,2.06,6c0e4db8146bb1ac9f8b
+19,Fufu,excited,I brought my swim ring!,019_Fufu_excited.mp3,1.48,94461aa8edbde308bddf
+20,Fufu,happy,I'll build a sand castle as tall as this bus.,020_Fufu_happy.mp3,2.78,ce6e83ed24e6d8c24802
+21,Fufu,excited,"Off we go! Vroom, vroom!",021_Fufu_excited.mp3,2.42,bc788ec097425c73957d
+22,Fufu,curious,Why's it all trees?,022_Fufu_curious.mp3,1.4,8acebe8a856ae5393257
+23,Fufu,sad,So we're not going to the beach?,023_Fufu_sad.mp3,1.95,337e0018b1c5a217893d
+24,Fufu,curious,So where does this bus go?,024_Fufu_curious.mp3,1.52,060213003f3540e391d4
+25,Fufu,excited,A star? It must be something good!,025_Fufu_excited.mp3,2.57,8e127274f2bd22ae51eb
+26,Fufu,excited,Look! A cow with a bell!,026_Fufu_excited.mp3,2.02,ffe994ebed1fe61a71e6
+27,Fufu,happy,We'd never see this on bus nine.,027_Fufu_happy.mp3,2.07,1facd0a21d1a46493599
+28,Fufu,excited,A sea of flowers! Can we swim in it?,028_Fufu_excited.mp3,2.83,c05b5c58afbb30149167
+29,Fufu,laugh,I've got my swim ring on! Here I go!,029_Fufu_laugh.mp3,3.2,b6e35518e75eca31636f
+30,Fufu,curious,The wind's blowing. The flowers are making waves.,030_Fufu_curious.mp3,3.13,dd3b3047be1856dd542b
+31,Fufu,kind,No way! The bus would be too quiet without you.,031_Fufu_kind.mp3,3.19,fc60a9d3383ac3ae2a75
+32,Fufu,scared,Toby!,032_Fufu_scared.mp3,0.8,db2c767056774ae18df0
+33,Fufu,happy,Let's try for the beach again tomorrow.,033_Fufu_happy.mp3,1.97,8d0beb2c19030ee355b3
+34,Fufu,happy,"Today I learned to change the plan. Even when we go the wrong way, we can still find something fun!",034_Fufu_happy.mp3,5.59,a8023de29501a74e2c90
+35,Fufu,happy,Let's open Fufu's sticker book!,035_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+36,Fufu,curious,"It's big, with lots of seats, and it stops to pick people up. It's a...?",036_Fufu_curious.mp3,4.72,122727cb9be711b47e59
+37,Fufu,neutral,Bus.,037_Fufu_neutral.mp3,0.68,c0d0759a04aeaafef52e
+38,Fufu,curious,"We want the beach, but it's going to the mountains! Uh-oh! It's the...?",038_Fufu_curious.mp3,4.25,0a7017c9248981468560
+39,Fufu,neutral,Wrong bus.,039_Fufu_neutral.mp3,0.97,2cfe9569d2b4325641ee
+40,Fufu,curious,"We can't go there today, so let's try something new! We...?",040_Fufu_curious.mp3,3.57,e7ba401abcceb6ab132e
+41,Fufu,neutral,Change the plan.,041_Fufu_neutral.mp3,1.03,0a1f8628d03cb5a6c64b
+42,Mimi,happy,I brought my bucket and shovel.,042_Mimi_happy.mp3,1.71,80a8494fdaad87fe7ca8
+43,Mimi,curious,"Toby, isn't the beach bus number nine?",043_Mimi_curious.mp3,2.67,1b7281a1df4af2ac3354
+44,Mimi,happy,I'll look for pink seashells.,044_Mimi_happy.mp3,1.72,f8643c18eda871122a6c
+45,Mimi,neutral,Let me see the ticket.,045_Mimi_neutral.mp3,0.99,cfdde3b17949cae1aab6
+46,Mimi,surprised,It really is nine! We're on the wrong bus!,046_Mimi_surprised.mp3,3.16,0505fef7a992c1a6f8e0
+47,Mimi,sad,What do we do now?,047_Mimi_sad.mp3,1.4,7bed7cb6299fbb942e00
+48,Mimi,happy,Then let's change the plan!,048_Mimi_happy.mp3,1.55,7af61156e418bf1f8556
+49,Mimi,kind,I'm sad about the beach. But I'm not mad.,049_Mimi_kind.mp3,2.79,e1e33df34da89ce5b45a
+50,Mimi,excited,What a high bridge!,050_Mimi_excited.mp3,1.66,941c91c309c11edfe713
+51,Mimi,laugh,Wave to the cows! Hello!,051_Mimi_laugh.mp3,2.76,9edb16826f21568d6741
+52,Mimi,happy,Of course. We came all this way.,052_Mimi_happy.mp3,2.56,e7c6a0408d6e958b6dd2
+53,Mimi,surprised,It's like a purple sea!,053_Mimi_surprised.mp3,1.8,290194a53429d7f9d663
+54,Mimi,happy,And my bucket's just right for fallen flowers.,054_Mimi_happy.mp3,2.94,006788bfc9b12c5866b8
+55,Mimi,kind,"Toby, I'm glad we got on the wrong bus.",055_Mimi_kind.mp3,2.73,b66309706246e0f984e3
+56,Mimi,happy,Deal. And you hold it right side up.,056_Mimi_happy.mp3,2.43,add1c1f0846228553ec9
+57,Mimi,scared,Toby!,057_Mimi_scared.mp3,0.8,b37806f5ecbfd6e97dd9
+58,Ollie,happy,And I've got my hat.,058_Ollie_happy.mp3,1.47,cee54eef7c7cd9d48cd3
+59,Ollie,happy,And I get a window seat.,059_Ollie_happy.mp3,2.06,9b109a4f05539d00e445
+60,Ollie,curious,Does the beach have mountains?,060_Ollie_curious.mp3,1.7,607a99a805c0852f177f
+61,Ollie,sad,And I brought my hat and everything.,061_Ollie_sad.mp3,2.38,90ab01f9eaddf355205d
+62,Ollie,kind,"Well, six and nine do look alike.",062_Ollie_kind.mp3,2.58,77e99898aa840aefafe9
+63,Ollie,curious,"On the map, there's a star at the last stop.",063_Ollie_curious.mp3,2.83,976d2a8f63d16717dfb7
+64,Ollie,happy,It's fun just riding the bus.,064_Ollie_happy.mp3,2.07,6691d91210a25a9ba7b9
+65,Ollie,excited,There's a windmill!,065_Ollie_excited.mp3,1.32,a159c80d65ec73b46bc4
+66,Ollie,laugh,It swished its tail back!,066_Ollie_laugh.mp3,2.55,7ebb8668a633b564ec88
+67,Ollie,surprised,Wow! Flowers everywhere!,067_Ollie_surprised.mp3,2.6,50384563ac82444464bd
+68,Ollie,laugh,And I get to wear my hat!,068_Ollie_laugh.mp3,2.51,524faf7284dcf99291cb
+69,Ollie,happy,It even sounds like the sea.,069_Ollie_happy.mp3,1.92,de7d95e1fffa45f0f01f
+70,Ollie,curious,So what number bus takes us home?,070_Ollie_curious.mp3,2.0,f310301e8bf3692c612c
+71,Ollie,scared,Toby!,071_Ollie_scared.mp3,0.89,31efed65ae412897f42f
+72,Ollie,happy,As long as it has a window.,072_Ollie_happy.mp3,1.62,866f72d77f4a6cdb49c7

@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,Kiki's Magic Word,001_Kiki_excited.mp3,1.75,14cff93cec605b2c40d7
+2,Kiki,angry,"Toby, give me the ball!",002_Kiki_angry.mp3,1.73,a46463b4535541d5c76a
+3,Kiki,curious,Magic word? Like a magic spell?,003_Kiki_curious.mp3,2.67,c4c2eee38fee7ffd095d
+4,Kiki,neutral,"Toby, can I have the ball, please?",004_Kiki_neutral.mp3,2.08,b2afe73c4f4712e29267
+5,Kiki,surprised,Wow! The spell really works!,005_Kiki_surprised.mp3,2.6,fe710c9853b135a9f325
+6,Kiki,excited,Kiki has a magic spell! I can do anything!,006_Kiki_excited.mp3,3.49,d0443d596b5689eda062
+7,Kiki,proud,"Bamboo, bend down, please!",007_Kiki_proud.mp3,1.9,489db47ba968847c1aed
+8,Kiki,curious,Why won't it bend?,008_Kiki_curious.mp3,1.44,f359d6ea88ca960d98d1
+9,Kiki,whisper,Shh. Kiki is casting a spell.,009_Kiki_whisper.mp3,2.87,782a2202f995bc853458
+10,Kiki,proud,"Rock, roll away, please!",010_Kiki_proud.mp3,2.07,e62b0b956a8d5fcc6993
+11,Kiki,angry,"Cloud, take the rain away, please.",011_Kiki_angry.mp3,2.57,65639ce6289629b1f6c3
+12,Kiki,sad,Did the spell run out?,012_Kiki_sad.mp3,1.55,1ecca89b5f24f2c8df69
+13,Kiki,neutral,"Fufu, can I have that leaf for the rain, please?",013_Kiki_neutral.mp3,2.85,af69b213c166c1fbf9bb
+14,Kiki,surprised,Oh! It works again!,014_Kiki_surprised.mp3,1.65,64def2c60b3b2a35bfaa
+15,Kiki,excited,"Mimi, give Kiki your bow, please!",015_Kiki_excited.mp3,2.57,af421fd0fc298312eac5
+16,Kiki,excited,"Toby, carry Kiki, please!",016_Kiki_excited.mp3,2.3,2aff013bb9c204d82eb4
+17,Kiki,excited,"Fufu, give me all the snacks, please, please!",017_Kiki_excited.mp3,3.41,9230982e11ed3de4c5f3
+18,Kiki,surprised,What? But I said the spell.,018_Kiki_surprised.mp3,2.31,5b175ea55b96ee3415c0
+19,Kiki,angry,The spell is broken!,019_Kiki_angry.mp3,1.8,af72b3e8ec48ffcd3a93
+20,Kiki,sad,Why is everyone making that face?,020_Kiki_sad.mp3,2.3,61f2f2a2d254578c752b
+21,Kiki,sad,"Mr. Geo, my spell stopped working.",021_Kiki_sad.mp3,3.22,736efa179373553fc741
+22,Kiki,neutral,Maybe it has no ears.,022_Kiki_neutral.mp3,1.71,33e220af4072ea8511e8
+23,Kiki,curious,Because Fufu is kind.,023_Kiki_curious.mp3,1.88,9bf533322d6afaee656d
+24,Kiki,shy,Then what is please for?,024_Kiki_shy.mp3,1.88,0bd4800d5956cce7cd1a
+25,Kiki,surprised,They can say no?,025_Kiki_surprised.mp3,1.23,9e2fc36e40768c562006
+26,Kiki,sad,Oh. Kiki was ordering everybody.,026_Kiki_sad.mp3,3.12,8f2f8869b7fdeb67188a
+27,Kiki,sorry,"Mimi, here's your bow. I'm sorry.",027_Kiki_sorry.mp3,3.27,5d80ea0d3106b97c13e1
+28,Kiki,shy,"Everybody, do you want to play ball? It's okay to say no.",028_Kiki_shy.mp3,4.13,7025ae5e55b1b2807dce
+29,Kiki,happy,That's okay.,029_Kiki_happy.mp3,0.93,9306f0e447e9ee06698f
+30,Kiki,laugh,Mr. Geo's spell worked!,030_Kiki_laugh.mp3,2.7,9b87749017ae137bc315
+31,Kiki,whisper,Maybe the cloud just heard me.,031_Kiki_whisper.mp3,1.87,5c4fb905434967f08d04
+32,Kiki,cheer,"Thank you, cloud!",032_Kiki_cheer.mp3,1.23,5da38b26602a22957d2c
+33,Toby1x,angry,No!,033_Toby1x_angry.mp3,0.78,817b70b91e65ae131df8
+34,Toby1x,happy,Oh. Here you go.,034_Toby1x_happy.mp3,1.1,1a4ad2affd0c14298eea
+35,Toby1x,sleepy,Uh. Okay.,035_Toby1x_sleepy.mp3,1.34,72c6bb9752bf88c32a9c
+36,Toby1x,excited,"Yes, I do!",036_Toby1x_excited.mp3,1.1,b517765de3302eb27780
+37,Toby1x,surprised,And the rain stopped!,037_Toby1x_surprised.mp3,1.29,b7ba61d54da5d2877132
+38,Toby1x,cheer,"Thank you, cloud!",038_Toby1x_cheer.mp3,1.07,60b9051f525ab19c7ab6
+39,Mr. Geo,kind,"Kiki, try the magic word.",039_MrGeo_kind.mp3,2.08,da301a21b99e8e0cd6a5
+40,Mr. Geo,whisper,"Say, please.",040_MrGeo_whisper.mp3,1.35,56aa42d5ca55d0a51791
+41,Mr. Geo,shy,"Um, it's not really a spell.",041_MrGeo_shy.mp3,2.48,253b8cd3b6634c196eb7
+42,Mr. Geo,surprised,"Kiki, wait.",042_MrGeo_surprised.mp3,0.99,7a3b248f581987b6eaf1
+43,Mr. Geo,kind,"Come and sit here, Kiki.",043_MrGeo_kind.mp3,1.43,3d76b6bc195a624988df
+44,Mr. Geo,curious,Why do you think the bamboo didn't bend?,044_MrGeo_curious.mp3,2.09,222d282111d776bd63e7
+45,Mr. Geo,happy,And why did Fufu share the leaf?,045_MrGeo_happy.mp3,2.02,817b7323c95a9a3b6d39
+46,Mr. Geo,kind,"That's right. The magic is in your friend, not the word.",046_MrGeo_kind.mp3,3.85,458510b76d9f756b8e9b
+47,Mr. Geo,kind,"It's for asking nicely. They can say yes, or they can say no.",047_MrGeo_kind.mp3,4.13,c2c8ff9c50104bd10958
+48,Mr. Geo,happy,"If they can't say no, then it's an order.",048_MrGeo_happy.mp3,2.44,06422eebbff37e0962a1
+49,Mr. Geo,curious,"Kiki, may I play too, please?",049_MrGeo_curious.mp3,2.24,63bfd92cee8106b82bf2
+50,Fufu,curious,"Kiki, why are you talking to the bamboo?",050_Fufu_curious.mp3,2.31,e0dcdd0742b1b00cf894
+51,Fufu,laugh,Maybe the rock is asleep.,051_Fufu_laugh.mp3,2.27,12f9d1aea2e82323941c
+52,Fufu,surprised,Oh! A raindrop on Fufu's nose!,052_Fufu_surprised.mp3,2.63,d0332ec216e261c8dc83
+53,Fufu,curious,Try it on Fufu?,053_Fufu_curious.mp3,1.19,e45ecc77b07f3b303321
+54,Fufu,happy,Sure. Come under here with me.,054_Fufu_happy.mp3,1.77,696844a8145266c610dd
+55,Fufu,sad,"No, Kiki.",055_Fufu_sad.mp3,1.29,72432014591e16130373
+56,Fufu,sad,You did. But Fufu doesn't want to give them all.,056_Fufu_sad.mp3,3.41,0c88d54e8befb039c937
+57,Fufu,happy,Fufu too!,057_Fufu_happy.mp3,1.19,a28edb9e4f98fb9d93e5
+58,Fufu,cheer,"Thank you, cloud!",058_Fufu_cheer.mp3,1.21,1381dcaa0b1622470591
+59,Fufu,happy,"Today Fufu learned to ask nicely. Say please, and if your friend says no, that's okay too!",059_Fufu_happy.mp3,5.88,8aeb766ba3121c832588
+60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+61,Fufu,curious,"In the story, she says it, and a pumpkin turns into a coach. It's a...?",061_Fufu_curious.mp3,4.32,188d0649d7a94eeb91c9
+62,Fufu,neutral,Magic spell.,062_Fufu_neutral.mp3,1.15,3c70d6f3b92679567b39
+63,Fufu,curious,Can I have some water? Now add the nice word...?,063_Fufu_curious.mp3,3.0,e62184712f9e68b85515
+64,Fufu,neutral,Please.,064_Fufu_neutral.mp3,0.74,781d56426b6a8dbc5d01
+65,Fufu,curious,Don't grab. Don't shout. Say it sweetly and wait. You...?,065_Fufu_curious.mp3,4.53,ffacfc8d96aa0c1fada4
+66,Fufu,neutral,Ask nicely.,066_Fufu_neutral.mp3,1.1,def47e905159edfc9eae
+67,Mimi,shy,"Um, okay.",067_Mimi_shy.mp3,1.43,11dda4b213555304b0f3
+68,Mimi,sad,"Kiki, can Mimi have her bow back?",068_Mimi_sad.mp3,2.83,d55bfb890031a41e52b6
+69,Mimi,happy,Thank you.,069_Mimi_happy.mp3,0.82,654adf446abf87ef4872
+70,Mimi,shy,Mimi wants to sit and watch.,070_Mimi_shy.mp3,2.09,e08c5da2edc1b8db08f9
+71,Mimi,cheer,"Thank you, cloud!",071_Mimi_cheer.mp3,1.13,0d3dc8205c8bf9ad824a

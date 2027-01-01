@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,proud,The Fufu Museum,001_Fufu_proud.mp3,1.66,8952a1925fb7ba8b6d89
+2,Fufu,excited,Welcome to the Fufu Museum!,002_Fufu_excited.mp3,2.22,6f87eeaecf40526f309e
+3,Fufu,proud,The most important things in the world.,003_Fufu_proud.mp3,2.31,5108a7fcbe17aafda404
+4,Fufu,neutral,There's one rule. Don't touch.,004_Fufu_neutral.mp3,2.4,ab02fbd61444e497322f
+5,Fufu,proud,Number one. Please look.,005_Fufu_proud.mp3,1.86,3df4fd14b0038ac1b0db
+6,Fufu,proud,It's not just a spoon.,006_Fufu_proud.mp3,1.64,628a1cc7c1150ea5c93d
+7,Fufu,proud,Number two. One sock.,007_Fufu_proud.mp3,2.02,330800f8284dbb4afce4
+8,Fufu,whisper,That's the mystery.,008_Fufu_whisper.mp3,1.47,21913b6205f829909c8e
+9,Fufu,proud,Number three. A dry leaf.,009_Fufu_proud.mp3,2.21,1bd958dd2555e34cea42
+10,Fufu,surprised,Don't touch!,010_Fufu_surprised.mp3,0.85,673836110ce92646cc06
+11,Fufu,sad,Doesn't anyone like the Fufu Museum?,011_Fufu_sad.mp3,2.47,bca39084f88cbdb7e749
+12,Fufu,scared,Fufu's leaf!,012_Fufu_scared.mp3,1.28,52f3b454e78acb4aa825
+13,Fufu,sad,No other leaf is like this one.,013_Fufu_sad.mp3,2.06,12821d252bc07559a3e3
+14,Fufu,sad,"It fell on your head, Ollie. The day you and Fufu met.",014_Fufu_sad.mp3,3.95,d80228c3abce0940adbd
+15,Fufu,shy,You laughed. And then Fufu wasn't shy anymore.,015_Fufu_shy.mp3,3.7,b01f256c8aaf8f89e254
+16,Fufu,happy,Yes! Bao Bao dug hard ice cream for Fufu. I was sick that day.,016_Fufu_happy.mp3,4.83,9a7e6c20ca5d43c146e0
+17,Fufu,laugh,You made it a doll's hat. And you cried and kept it.,017_Fufu_laugh.mp3,4.04,f8124ae4c1722f4cefd4
+18,Fufu,happy,Kiki gave it to me. She said it looks like Fufu.,018_Fufu_happy.mp3,2.92,0c0186e72abe94d00bab
+19,Fufu,kind,Sure. You can even touch it.,019_Fufu_kind.mp3,1.72,dcf5164c783ee8c2342b
+20,Fufu,happy,"You can touch softly, if you hear the story.",020_Fufu_happy.mp3,2.49,62ad646b0396fbcda4e5
+21,Fufu,kind,Put the two bits together. Now it has one more story.,021_Fufu_kind.mp3,3.41,13d29046b691ed734ae4
+22,Fufu,laugh,Yes! The loudest sneeze in the museum!,022_Fufu_laugh.mp3,3.22,534e2dbb7fb12f3efa49
+23,Fufu,curious,"And you, Ollie?",023_Fufu_curious.mp3,0.99,dd67e290ae7e031d244b
+24,Fufu,curious,How do you put in today?,024_Fufu_curious.mp3,1.27,1a0dc8c5cc4948a19a2d
+25,Fufu,cheer,Everybody's museum!,025_Fufu_cheer.mp3,1.68,316247a0519266a92776
+26,Fufu,happy,Today Fufu learned that plain things hide a story. Ask Mom and Dad about an old thing at home!,026_Fufu_happy.mp3,5.66,b68b1244c7ea58ce7015
+27,Fufu,happy,Let's open Fufu's sticker book!,027_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+28,Fufu,curious,You walk around quietly and look at old things. Where are you?,028_Fufu_curious.mp3,3.81,2661b035233a2f93a9e1
+29,Fufu,neutral,Museum.,029_Fufu_neutral.mp3,0.87,a8689696ea6bd339ba6b
+30,Fufu,curious,The sign has a hand with a line across it. It means...?,030_Fufu_curious.mp3,3.34,b89613dbbb239e7f7a86
+31,Fufu,neutral,Don't touch.,031_Fufu_neutral.mp3,0.87,4e2c883aab171e8b5519
+32,Fufu,curious,Once upon a time. Everybody sits and listens. It's a...?,032_Fufu_curious.mp3,4.16,22891299382d92b95fb5
+33,Fufu,neutral,Story.,033_Fufu_neutral.mp3,0.77,b35039585efa60c30406
+34,Mimi,curious,A museum? Is there treasure?,034_Mimi_curious.mp3,2.2,f9ec60e8b4afdda9e61f
+35,Mimi,surprised,This is a bent spoon.,035_Mimi_surprised.mp3,1.63,f9f70aa855841de53348
+36,Mimi,shy,"Fufu, these are all plain old things.",036_Mimi_shy.mp3,2.84,5ab06d74f3fc336e7e99
+37,Mimi,sad,"No, no. Mimi just doesn't get it.",037_Mimi_sad.mp3,3.06,9b1d8f390f3b71d33274
+38,Mimi,scared,It broke in two.,038_Mimi_scared.mp3,1.43,0fc5122224ca8fbcc818
+39,Mimi,curious,What about the spoon? Does it have a story?,039_Mimi_curious.mp3,2.51,db2755855712456aa75e
+40,Mimi,excited,And the sock?,040_Mimi_excited.mp3,0.94,ad0e85c808f797fcd06c
+41,Mimi,shy,"Oh, my. That was Mimi?",041_Mimi_shy.mp3,2.3,5e5e27b1dacb3c79ac72
+42,Mimi,kind,"With a story, a plain thing isn't plain.",042_Mimi_kind.mp3,2.89,07c28deda9a666e25e45
+43,Mimi,surprised,What about don't touch?,043_Mimi_surprised.mp3,1.61,866a39f784b7ebec2fa9
+44,Mimi,excited,Can Mimi put something here too?,044_Mimi_excited.mp3,1.86,9c1d989d9d04a1032d8d
+45,Mimi,cheer,Everybody's museum!,045_Mimi_cheer.mp3,1.68,ad8e0a834f7f8eabb04c
+46,Bao Bao,curious,Is there any food?,046_BaoBao_curious.mp3,1.28,36897e3dae5b1e91aaa2
+47,Bao Bao,curious,Bao Bao has spoons at home too.,047_BaoBao_curious.mp3,2.26,e9e25f5a5dc3b04664a8
+48,Bao Bao,neutral,And this rock looks like any rock.,048_BaoBao_neutral.mp3,2.3,46cce7e84ce3f3b730c2
+49,Bao Bao,scared,Oops. Sorry.,049_BaoBao_scared.mp3,1.68,9291c0fcd4fa43851bcb
+50,Bao Bao,scared,"Ollie, no!",050_BaoBao_scared.mp3,1.22,aa894511c658d0465137
+51,Bao Bao,surprised,"Oh, that spoon! I dug until it bent!",051_BaoBao_surprised.mp3,3.95,955459010d80aa054f02
+52,Bao Bao,curious,And the rock?,052_BaoBao_curious.mp3,1.0,a4e776b086312012d3c4
+53,Bao Bao,happy,Can Bao Bao see the spoon again?,053_BaoBao_happy.mp3,2.01,4d8c347b0759ec33b048
+54,Bao Bao,excited,Me too! The paper from my first bun!,054_BaoBao_excited.mp3,3.36,4ec739c45ecaa94301df
+55,Bao Bao,cheer,Everybody's museum!,055_BaoBao_cheer.mp3,1.91,7cbdb957a48335ce18f8
+56,Ollie,happy,Ollie will keep his hands behind his back.,056_Ollie_happy.mp3,2.42,3bd3c072407c1c113395
+57,Ollie,curious,Where's the other one?,057_Ollie_curious.mp3,1.07,7942a685b73ce1bc0418
+58,Ollie,whisper,No one knows why they matter.,058_Ollie_whisper.mp3,2.31,0cb355ec3222be7f4949
+59,Ollie,scared,"Ah, ah.",059_Ollie_scared.mp3,1.01,29f002e9d1ca4d4e6d59
+60,Ollie,surprised,Achoo!,060_Ollie_surprised.mp3,0.85,0c23261fc53f9b84f6d9
+61,Ollie,sorry,Ollie is sorry. Do you want a new one? There are lots outside.,061_Ollie_sorry.mp3,4.58,fbf0e4ca1fe3e8675dd9
+62,Ollie,curious,What is this leaf like?,062_Ollie_curious.mp3,1.51,ff0485c43e0e8fb34375
+63,Ollie,surprised,The day we met?,063_Ollie_surprised.mp3,1.37,fc2edd6b8e9a0416d882
+64,Ollie,happy,Ollie remembers now!,064_Ollie_happy.mp3,1.63,12afe4626d8a3f37c620
+65,Ollie,laugh,It really does!,065_Ollie_laugh.mp3,2.09,8c06fc6a3e5f4e68fedc
+66,Ollie,shy,What about the broken leaf?,066_Ollie_shy.mp3,1.83,59014e79ac969b6fa348
+67,Ollie,happy,The story of Ollie's sneeze?,067_Ollie_happy.mp3,2.17,68c6c772c4d6dbfded0b
+68,Ollie,happy,"Ollie wants to put in, today.",068_Ollie_happy.mp3,1.88,a0e0a321ef5d821b10da
+69,Ollie,kind,With a picture of everybody in the museum.,069_Ollie_kind.mp3,2.48,8f9bf52a887d7ae88256
+70,Ollie,cheer,Everybody's museum!,070_Ollie_cheer.mp3,1.85,e4fee58fff23e97f218d

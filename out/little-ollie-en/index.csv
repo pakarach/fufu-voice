@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,shy,Ollie Wants to Be Little,001_Ollie_shy.mp3,1.75,569b93d4ac21774e313d
+2,Ollie,happy,Okay.,002_Ollie_happy.mp3,0.74,f5f5b78fae1c30aba0a2
+3,Ollie,neutral,Okay.,003_Ollie_neutral.mp3,0.67,76b4318d49d9694cceeb
+4,Ollie,sleepy,Okay.,004_Ollie_sleepy.mp3,1.01,e49e9ab30e71070cbec1
+5,Ollie,sad,Big brother. Every single day.,005_Ollie_sad.mp3,3.09,9e440b6f5accbd4c07d6
+6,Ollie,shy,"Tonight, can Ollie be the little one?",006_Ollie_shy.mp3,2.6,9ead8b40397f9adb44a1
+7,Ollie,shy,Just for one night.,007_Ollie_shy.mp3,1.4,dd3a42d778bb48a7f7c5
+8,Ollie,laugh,It only fits my finger!,008_Ollie_laugh.mp3,2.47,ab16e33c09664e83b7f3
+9,Ollie,happy,It only covers my nose.,009_Ollie_happy.mp3,1.75,0a1b3d997108833dabc0
+10,Ollie,laugh,A mountain isn't little!,010_Ollie_laugh.mp3,2.85,4c9053981128c35bfd89
+11,Ollie,shy,Ollie didn't move at all.,011_Ollie_shy.mp3,1.87,3cc570bbf98744d668f4
+12,Ollie,sleepy,I'm this big. I can't be the little one.,012_Ollie_sleepy.mp3,3.57,f1bee41e6beaaeaae9d3
+13,Ollie,shy,The little one gets a hug at bedtime.,013_Ollie_shy.mp3,2.74,37c911363fb2cb9a7742
+14,Ollie,sad,No one ever asks if Ollie is scared of the dark.,014_Ollie_sad.mp3,3.24,1dbf96ffcb37db86026a
+15,Ollie,shy,A little bit.,015_Ollie_shy.mp3,1.15,a642dca5086b66eb9300
+16,Ollie,kind,"When I hold it, I'm not scared either.",016_Ollie_kind.mp3,2.49,e9969c012718373d0b98
+17,Ollie,kind,Big ones can have big scares too.,017_Ollie_kind.mp3,2.43,7a1e66069e2e04539710
+18,Ollie,scared,Um. Ollie is the little one tonight.,018_Ollie_scared.mp3,2.85,15310fdda61a415c4521
+19,Ollie,kind,"Kiki, wait. Let's go together.",019_Ollie_kind.mp3,2.43,02088504b75318b52fd9
+20,Ollie,happy,Yes. Hard work. But I like it.,020_Ollie_happy.mp3,3.06,0f81086f9b47f58e1a87
+21,Ollie,curious,Can a big brother ask for a cuddle?,021_Ollie_curious.mp3,2.11,4963d6d2925765a5579a
+22,Ollie,shy,"Then, can Ollie have a hug?",022_Ollie_shy.mp3,2.21,25685ee14b0ce78d4e91
+23,Ollie,happy,It's so warm.,023_Ollie_happy.mp3,1.58,80e94031157f48407713
+24,Ollie,happy,Ollie is. But with a cuddle every bedtime.,024_Ollie_happy.mp3,3.28,3a1c1a6fd6c04a0418e8
+25,Kiki,excited,"Ollie, get the teddy from the shelf!",025_Kiki_excited.mp3,2.02,46e0d6a6f21fb5f9194c
+26,Kiki,happy,It's so nice to have Ollie. He's our big brother.,026_Kiki_happy.mp3,3.37,1e0ecd51fa2d356a08e7
+27,Kiki,excited,Then Kiki is the big one!,027_Kiki_excited.mp3,2.14,d58f3182ce355d110b31
+28,Kiki,proud,"Baby Ollie, here's your nightcap.",028_Kiki_proud.mp3,2.15,9eaf198db54987b505a1
+29,Kiki,excited,"Next, the big one carries the little one!",029_Kiki_excited.mp3,2.93,1ff25708012e200006ff
+30,Kiki,angry,"Heave, heave! Why is baby so heavy?",030_Kiki_angry.mp3,3.5,721b9e17466bc18a6297
+31,Kiki,surprised,But you hold Fufu's hand every night!,031_Kiki_surprised.mp3,2.76,62672832c50918cf2c08
+32,Kiki,scared,What was that?,032_Kiki_scared.mp3,1.11,9c299612ceb9fe8009fd
+33,Kiki,scared,"Oh, right. Then... Kiki will look.",033_Kiki_scared.mp3,3.0,f2acf89118101eba4837
+34,Kiki,scared,The big one. Is not. Scared.,034_Kiki_scared.mp3,3.28,07639bcbee69bdec9ee4
+35,Kiki,surprised,It's just a branch on the window!,035_Kiki_surprised.mp3,2.08,9cac853edfa78fc7b5c1
+36,Kiki,shy,Being the big one is hard work.,036_Kiki_shy.mp3,2.29,9fbb003df730dca14755
+37,Kiki,happy,Of course he can!,037_Kiki_happy.mp3,1.46,6d40461ed71c72ba2880
+38,Kiki,laugh,Kiki can only hug one ear!,038_Kiki_laugh.mp3,2.96,2b1975cb76389665ee26
+39,Kiki,happy,"Okay, big brother!",039_Kiki_happy.mp3,1.35,18bb09a593cc369a7fe3
+40,Mimi,happy,"Ollie, please push the bed for Mimi.",040_Mimi_happy.mp3,2.21,8325e3dbf401b755fde6
+41,Mimi,curious,"Ollie, what's wrong?",041_Mimi_curious.mp3,1.39,95c644ac9b728a371cde
+42,Mimi,kind,"Baby Ollie, here's your blanket.",042_Mimi_kind.mp3,1.93,01a59fd0b692b7f12fb6
+43,Mimi,scared,"Kiki, don't!",043_Mimi_scared.mp3,1.16,511052ff8fa85e0472ff
+44,Mimi,curious,"Why do you want to be little, Ollie?",044_Mimi_curious.mp3,1.8,421e6dd830a02986fa76
+45,Mimi,sad,Mimi thought big ones were never scared.,045_Mimi_sad.mp3,2.55,a2611b0b1b6f05703e2e
+46,Mimi,whisper,"Kiki, your legs are shaking.",046_Mimi_whisper.mp3,2.27,a88bea116ffc282c65f8
+47,Mimi,happy,Phew. What a relief.,047_Mimi_happy.mp3,1.76,847e2e96cb0c746f18d3
+48,Mimi,kind,No. You can just ask for a cuddle.,048_Mimi_kind.mp3,2.36,0a963872a09681128be9
+49,Mimi,curious,So who is the big one tomorrow?,049_Mimi_curious.mp3,1.8,09cb16d6b21d3778d948
+50,Mimi,happy,"Okay, big brother!",050_Mimi_happy.mp3,1.21,c1250521d3152f6948de
+51,Fufu,sleepy,"Ollie, Fufu is scared of the dark. Hold my hand.",051_Fufu_sleepy.mp3,3.96,06006b060466b03d5f96
+52,Fufu,surprised,The little one?,052_Fufu_surprised.mp3,0.98,a009b10d1d26b1079d70
+53,Fufu,proud,Fufu will sing a lullaby.,053_Fufu_proud.mp3,1.69,062260ae4dd2ff883401
+54,Fufu,happy,"Little Ollie, little as a mountain.",054_Fufu_happy.mp3,2.24,097cd1169ffeb876941d
+55,Fufu,surprised,Are you scared of the dark?,055_Fufu_surprised.mp3,1.58,2f2169cc9c9d10baa76e
+56,Fufu,sad,Fufu never knew.,056_Fufu_sad.mp3,1.35,e0512f5c1147edbb03b6
+57,Fufu,scared,"Ollie, help!",057_Fufu_scared.mp3,1.33,aa198830d68dc82978b9
+58,Fufu,scared,Fufu and Mimi too.,058_Fufu_scared.mp3,1.58,aec1c52db1f7ce95b67a
+59,Fufu,curious,"Ollie, do you have to be little to get a hug?",059_Fufu_curious.mp3,2.66,3f7d743d1a97ec614e95
+60,Fufu,happy,Here we come! Three of us can't reach around him!,060_Fufu_happy.mp3,2.92,ee1455699f24b95b9251
+61,Fufu,happy,"Okay, big brother!",061_Fufu_happy.mp3,1.32,51733961225b853f6b05
+62,Fufu,happy,Today Fufu learned that big ones need cuddles too. Who takes care of you? Go and hug them tonight!,062_Fufu_happy.mp3,5.92,387305db7f8e6f629798
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"He was born first, he's taller, and he holds your hand. He's your...?",064_Fufu_curious.mp3,4.38,ff581947788630dc8630
+65,Fufu,neutral,Big brother.,065_Fufu_neutral.mp3,0.85,fd6b2b4d573da6cf64c2
+66,Fufu,curious,"The tiniest one at home, and everybody takes care of them. Who is it?",066_Fufu_curious.mp3,4.37,d7aadc997b4c0485031a
+67,Fufu,neutral,The little one.,067_Fufu_neutral.mp3,0.97,f753345351ed758c1297
+68,Fufu,curious,You hold out your arms and make sweet eyes at Mommy. You...?,068_Fufu_curious.mp3,3.68,6a623502ae5394ee047c
+69,Fufu,neutral,Ask for a cuddle.,069_Fufu_neutral.mp3,1.15,290ddba24ece9e9c5128

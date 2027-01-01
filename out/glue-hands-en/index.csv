@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,surprised,Stuck Together,001_Kiki_surprised.mp3,1.3,411415e911ae2587985e
+2,Kiki,excited,I'm making a paper crown! I need lots of glue!,002_Kiki_excited.mp3,3.56,fa515ad49a2fe36e7ea9
+3,Kiki,proud,More glue means it sticks better!,003_Kiki_proud.mp3,2.12,aeb1a16c5f2596a3c9ff
+4,Kiki,excited,All done! High five!,004_Kiki_excited.mp3,1.79,69df238c9b8cd448b7fd
+5,Kiki,curious,"Huh? Bao Bao, you can let go now.",005_Kiki_curious.mp3,2.66,fe3344a9919a0c37b236
+6,Kiki,surprised,Our paws are stuck tight!,006_Kiki_surprised.mp3,1.9,9005e385f229a7b02135
+7,Kiki,excited,No problem! Let's go play over there!,007_Kiki_excited.mp3,2.52,1ab7b7fa2cb3373d2b63
+8,Kiki,angry,That way!,008_Kiki_angry.mp3,0.93,f87e3abcdffb7cd2d2b6
+9,Kiki,sad,We're not going anywhere.,009_Kiki_sad.mp3,1.88,a32b5a05ae9fed68a51b
+10,Kiki,curious,What do we do until then?,010_Kiki_curious.mp3,1.75,ef475b5691b7ce01d92b
+11,Kiki,happy,Hmm. We can have a snack first.,011_Kiki_happy.mp3,2.17,a5cefb6b9783d97e9e47
+12,Kiki,excited,"Together now! Left, right, left, right!",012_Kiki_excited.mp3,3.61,f466913559c3c3c800cd
+13,Kiki,happy,I'll hold the plate. You get the snack.,013_Kiki_happy.mp3,2.16,a5d275741b0c21a78117
+14,Kiki,laugh,And a bite for you. Open wide!,014_Kiki_laugh.mp3,3.17,648a759869b5e41329c5
+15,Kiki,laugh,"I'll draw the left half, and you draw the right!",015_Kiki_laugh.mp3,3.49,db697778b9f15d1aafcd
+16,Kiki,surprised,That's all it takes?,016_Kiki_surprised.mp3,1.44,fb8126ceebbc6a03adf3
+17,Kiki,excited,Hooray! I got my paw back!,017_Kiki_excited.mp3,2.35,7cee234307cb927ae3a9
+18,Kiki,happy,"Okay, I'm going to play over there.",018_Kiki_happy.mp3,2.02,737e372b5e923d9080bc
+19,Kiki,curious,"Um, Bao Bao?",019_Kiki_curious.mp3,1.21,7aaede9bd17d3bc48aae
+20,Kiki,shy,It feels funny. My paw's all empty.,020_Kiki_shy.mp3,3.07,a015e85fff03a2de14dd
+21,Kiki,curious,Do you want to go together again?,021_Kiki_curious.mp3,1.75,8565f90c3c3e0cfd1be5
+22,Kiki,laugh,We're not stuck! We're just holding on!,022_Kiki_laugh.mp3,3.21,8df6f98cb8bda5f054f5
+23,Kiki,curious,Wait. Where's my crown?,023_Kiki_curious.mp3,1.78,d021b1d42b0d0700da27
+24,Kiki,laugh,And it's stuck tight!,024_Kiki_laugh.mp3,2.24,acc35119f30d4174c5d3
+25,Bao Bao,happy,And I'm making a star for it.,025_BaoBao_happy.mp3,1.98,df35a77c3b9aeec9f237
+26,Bao Bao,curious,"Kiki, isn't that too much glue?",026_BaoBao_curious.mp3,2.63,128a0a3444c2e49fdba2
+27,Bao Bao,happy,High five!,027_BaoBao_happy.mp3,0.96,fcc6200ff7f68ab22789
+28,Bao Bao,curious,I did let go. You let go.,028_BaoBao_curious.mp3,2.79,ed5066260cca7af7ef9f
+29,Bao Bao,scared,I'm pulling. Hup! It won't come off!,029_BaoBao_scared.mp3,3.22,53f0e415a26a5b9b1b0b
+30,Bao Bao,happy,But I'm going over here for a snack.,030_BaoBao_happy.mp3,2.01,418226bd966ef337473b
+31,Bao Bao,angry,This way!,031_BaoBao_angry.mp3,0.91,3a56b8270570e36cf3d6
+32,Bao Bao,sad,It's not a dance. Our paws are glued together.,032_BaoBao_sad.mp3,4.36,26e1d803997585de5c48
+33,Bao Bao,curious,Where do you want to go first?,033_BaoBao_curious.mp3,1.54,2f54c3fc55164c360f08
+34,Bao Bao,happy,And then we'll play your game.,034_BaoBao_happy.mp3,1.93,b4adf9f51c4132623c71
+35,Bao Bao,excited,We're walking! We can go together!,035_BaoBao_excited.mp3,2.42,006e16694fe18e46a321
+36,Bao Bao,happy,Here's a bite for you.,036_BaoBao_happy.mp3,1.41,397bd50313bc7cb1ad00
+37,Bao Bao,proud,"When your paws are stuck, you have to think together, too.",037_BaoBao_proud.mp3,3.84,ca95c43e73d789fa3813
+38,Bao Bao,laugh,We made a monkey panda!,038_BaoBao_laugh.mp3,2.78,d9dad1941beaea7fe573
+39,Bao Bao,happy,"Ooh, it's nice and warm.",039_BaoBao_happy.mp3,2.27,745bb59826c55c20359f
+40,Bao Bao,happy,And I got mine back!,040_BaoBao_happy.mp3,1.69,498e0dff69aa9f7ff899
+41,Bao Bao,happy,And I'm going over here.,041_BaoBao_happy.mp3,1.72,29f7d990bf6f452c9923
+42,Bao Bao,curious,"Yes, Kiki?",042_BaoBao_curious.mp3,1.01,643d5b1c6c96ba0610f1
+43,Bao Bao,shy,"Mine, too.",043_BaoBao_shy.mp3,1.41,efc70e144992993f6add
+44,Bao Bao,happy,Sure. But no glue this time.,044_BaoBao_happy.mp3,2.59,0d7234ef30a986cb79ef
+45,Bao Bao,excited,"Left, right, left, right!",045_BaoBao_excited.mp3,2.42,81b6fb0e8bfc44b90055
+46,Bao Bao,laugh,Your bottom's wearing a crown!,046_BaoBao_laugh.mp3,3.02,1bed2cfcb65640550f7d
+47,Mimi,curious,What dance is that?,047_Mimi_curious.mp3,1.07,69f41dcd4490ba2cac83
+48,Mimi,surprised,Oh my! I'll go get Mr. Geo!,048_Mimi_surprised.mp3,2.41,c32d7ac517e254a787ae
+49,Mimi,happy,Mr. Geo's here! Over here!,049_Mimi_happy.mp3,2.31,d9dd414b2e9fa5519f52
+50,Mimi,excited,You're free!,050_Mimi_excited.mp3,1.03,df9c9a5737ea4ca56ccd
+51,Mimi,happy,"I want to hold on, too!",051_Mimi_happy.mp3,1.56,db0fc2a57c748edc8616
+52,Mimi,surprised,"Mr. Geo, behind you!",052_Mimi_surprised.mp3,1.91,aac87eeec890123ab697
+53,Toby1x,surprised,Wow. You two are good at that.,053_Toby1x_surprised.mp3,1.86,ce48bc8e438344dde352
+54,Toby1x,excited,Then draw something together!,054_Toby1x_excited.mp3,1.41,9cb8ace7fd1f7f93174f
+55,Toby1x,laugh,What? Are you stuck again?,055_Toby1x_laugh.mp3,2.07,0082972737ddc9886714
+56,Toby1x,excited,"Me, too! Let's make a chain!",056_Toby1x_excited.mp3,1.97,c24bd7388bb21563b0cf
+57,Mr. Geo,kind,Don't worry. This glue washes off in warm water.,057_MrGeo_kind.mp3,3.15,c0dad38b08af9663e657
+58,Mr. Geo,happy,Just a little soak.,058_MrGeo_happy.mp3,1.27,9632700c2abc33247c25
+59,Mr. Geo,happy,That kind doesn't wash off in warm water.,059_MrGeo_happy.mp3,2.37,4f1363e9adcfc3f20e7c
+60,Mr. Geo,surprised,What? What's stuck to my bottom?,060_MrGeo_surprised.mp3,2.35,b78dfa4a793134f693aa
+61,Fufu,happy,"Today I learned to go together. We take turns picking the way, step at the same time, and both have fun!",061_Fufu_happy.mp3,6.09,dfc199552146c0047d9f
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"It comes in a bottle, and it makes paper stick. It's...?",063_Fufu_curious.mp3,3.29,f0d72ac9a9c956d62b35
+64,Fufu,neutral,Glue.,064_Fufu_neutral.mp3,0.7,fed07127443a549a371d
+65,Fufu,curious,"Pull and pull, but it won't come off! It's...?",065_Fufu_curious.mp3,3.14,6b7e8279525f86380e20
+66,Fufu,neutral,Stuck tight.,066_Fufu_neutral.mp3,1.05,c7596439c55ee5d63da3
+67,Fufu,curious,"Left, right, side by side with a friend. We...?",067_Fufu_curious.mp3,3.44,13d34021d34f1cde4f79
+68,Fufu,neutral,Go together.,068_Fufu_neutral.mp3,0.86,ea57e4f9bc49b924a14f

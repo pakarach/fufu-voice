@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,surprised,The Radish That Pulled Back,001_Toby1x_surprised.mp3,1.78,5be68be089720e707db2
+2,Toby1x,surprised,Wow! It's bigger than Toby!,002_Toby1x_surprised.mp3,2.08,68b118fce5d0b61ac8d1
+3,Toby1x,proud,Toby will pull it. Toby is strong.,003_Toby1x_proud.mp3,2.26,518bc3614eb561f1ed2c
+4,Toby1x,angry,Heave!,004_Toby1x_angry.mp3,0.78,6d99d68a4be3357b5ce2
+5,Toby1x,surprised,It didn't move.,005_Toby1x_surprised.mp3,1.06,69dc5ee7b92bfa6989d7
+6,Toby1x,happy,"One, two, three, pull!",006_Toby1x_happy.mp3,2.72,e9f747df88945428cef0
+7,Toby1x,scared,The radish pulled back!,007_Toby1x_scared.mp3,1.46,08448234dbf6aab65995
+8,Toby1x,scared,It's true! It pulled back two times!,008_Toby1x_scared.mp3,2.52,1aca7ce82cb4360af96e
+9,Toby1x,scared,Toby told you. Somebody is down there.,009_Toby1x_scared.mp3,2.67,f4cb8ada798ef435a680
+10,Toby1x,scared,A ghost radish!,010_Toby1x_scared.mp3,1.32,d47a5ae3cdea6a0cd056
+11,Toby1x,curious,Who would pull a radish down?,011_Toby1x_curious.mp3,1.65,f3f07bda97f2760c0059
+12,Toby1x,neutral,"Knock, knock. Is anybody home?",012_Toby1x_neutral.mp3,1.69,cc5afe79422fe9b21309
+13,Toby1x,curious,Why are you hugging the radish so tight?,013_Toby1x_curious.mp3,1.95,0b3e4eedfefb90bea3ba
+14,Toby1x,surprised,That's the root of the radish!,014_Toby1x_surprised.mp3,1.82,96a97ca385dfd0cec72a
+15,Toby1x,sorry,"Mr. Mole, Toby is sorry.",015_Toby1x_sorry.mp3,2.41,f12cad40df986c8fffa6
+16,Toby1x,sad,And everyone is waiting for it.,016_Toby1x_sad.mp3,1.83,22caa132d820ea6e648b
+17,Toby1x,excited,Look! Mr. Mole is smiling!,017_Toby1x_excited.mp3,2.26,4b499a3060139a02cf72
+18,Toby1x,surprised,Carrots! Five big carrots.,018_Toby1x_surprised.mp3,2.43,67c8335e9cf1e176ae4e
+19,Toby1x,happy,"Next time, Toby will knock before he pulls.",019_Toby1x_happy.mp3,2.44,69b30db37a2938a134be
+20,Toby1x,cheer,"Knock, knock! Soup time!",020_Toby1x_cheer.mp3,1.71,b4574d4411702e02cc0f
+21,Bao Bao,excited,Look at Bao Bao's radish! It's the biggest ever!,021_BaoBao_excited.mp3,3.96,3cf98aa7abb440f66271
+22,Bao Bao,happy,Today I'll pull it up and make soup for everyone.,022_BaoBao_happy.mp3,3.13,fd3faf393389e0774041
+23,Bao Bao,curious,Is it coming up?,023_BaoBao_curious.mp3,1.1,904d7bbcbe63da5b7a09
+24,Bao Bao,curious,Vegetables can't pull.,024_BaoBao_curious.mp3,1.78,955f1f72f5b7f66d2e8e
+25,Bao Bao,happy,Good. Let's make a line.,025_BaoBao_happy.mp3,1.87,b456f5827c1cf1a13ecf
+26,Bao Bao,whisper,Listen. There's a sound under the ground.,026_BaoBao_whisper.mp3,3.3,928c9838172e129b2fa3
+27,Bao Bao,curious,Bao Bao will put an ear to the ground.,027_BaoBao_curious.mp3,2.23,662d7437f39d947d05d1
+28,Bao Bao,surprised,"Somebody is going heave, heave. Just like us!",028_BaoBao_surprised.mp3,4.17,452b721d035061c1d076
+29,Bao Bao,surprised,A mole! And it has glasses!,029_BaoBao_surprised.mp3,2.99,9e1b9c5671bff61e5b16
+30,Bao Bao,curious,May I look?,030_BaoBao_curious.mp3,0.94,cf3871be3e448735e624
+31,Bao Bao,surprised,Wow. There's an underground home down there.,031_BaoBao_surprised.mp3,3.29,3925a31219edefcbfe52
+32,Bao Bao,sad,"If we pull it up, their home falls down.",032_BaoBao_sad.mp3,3.42,7d8d25d752431fd601f2
+33,Bao Bao,neutral,"But, Bao Bao's soup.",033_BaoBao_neutral.mp3,2.08,a8bc57f8e2b1e6224477
+34,Bao Bao,happy,"Oh, I know! We only need the leaves.",034_BaoBao_happy.mp3,3.02,217c9927fa7854ca8ba0
+35,Bao Bao,proud,"Yes, and it's yummy. And the root stays right there.",035_BaoBao_proud.mp3,4.23,eef44f8873e1c3bcdcf6
+36,Bao Bao,happy,"Come and eat soup with us, Mr. Mole.",036_BaoBao_happy.mp3,2.16,3fcda4b01cccc8b865f8
+37,Bao Bao,laugh,Mr. Mole is shaking his head!,037_BaoBao_laugh.mp3,3.19,62bbb2dd9bfc0b4fabe8
+38,Bao Bao,cheer,"Knock, knock! Soup time!",038_BaoBao_cheer.mp3,2.06,fc56466dae8a651247b5
+39,Ollie,kind,Let Ollie help.,039_Ollie_kind.mp3,1.23,09743d3dfe639299f4df
+40,Ollie,surprised,Huh?,040_Ollie_surprised.mp3,0.55,933243ce438cac597ba4
+41,Ollie,surprised,It came up a little.,041_Ollie_surprised.mp3,1.14,8515eb93d0968ce7422f
+42,Ollie,whisper,"Knock, knock, knock.",042_Ollie_whisper.mp3,1.35,c383821272978eff60c4
+43,Ollie,curious,So they are pulling too.,043_Ollie_curious.mp3,1.82,4fb4fc77b1cb6a753d3c
+44,Ollie,surprised,Look! The ground is moving!,044_Ollie_surprised.mp3,2.06,adc6ade5f4df4a80915f
+45,Ollie,sad,It's pointing down. It wants to tell us something.,045_Ollie_sad.mp3,3.81,d518ff2c97d79eaf1333
+46,Ollie,curious,And that big white pole in the middle?,046_Ollie_curious.mp3,2.17,0827a0cdcf737fcbf7f4
+47,Ollie,kind,They weren't stealing. They were saving their home.,047_Ollie_kind.mp3,3.29,97c2c5f059ceec66607e
+48,Ollie,happy,And their home is safe.,048_Ollie_happy.mp3,1.7,57cd9963de68521b1b19
+49,Ollie,laugh,"These are not from your house, right?",049_Ollie_laugh.mp3,2.72,0cd0c7ee6b7809815f9c
+50,Ollie,cheer,"Knock, knock! Soup time!",050_Ollie_cheer.mp3,2.16,b7ff577f03c011cac867
+51,Kiki,excited,What's the fun? Kiki will help!,051_Kiki_excited.mp3,2.37,c8f692cb1ba70897a47d
+52,Kiki,excited,Pull together! Heave-ho!,052_Kiki_excited.mp3,2.45,7edfe458adb9a58f51e4
+53,Kiki,surprised,Oh! It went down again!,053_Kiki_surprised.mp3,1.86,d34cdd475895ba1710b6
+54,Kiki,scared,The radish is knocking!,054_Kiki_scared.mp3,1.68,e879c2ff14786c706fbc
+55,Kiki,excited,Knock back!,055_Kiki_excited.mp3,1.13,a7c942780f673f48989c
+56,Kiki,happy,And two teeny baby moles!,056_Kiki_happy.mp3,2.38,461a8ac2e681ecf2fb0c
+57,Kiki,excited,"A bed, a table, and a family picture!",057_Kiki_excited.mp3,3.34,de22685c13d877973723
+58,Kiki,sorry,And Kiki pulled the hardest.,058_Kiki_sorry.mp3,2.19,a9fa0ded230db57e2e13
+59,Kiki,curious,Can leaves make soup?,059_Kiki_curious.mp3,1.66,a7252fd685ad4c5748d6
+60,Kiki,surprised,The baby moles brought us something.,060_Kiki_surprised.mp3,2.15,145307457979a808cea5
+61,Kiki,cheer,"Knock, knock! Soup time!",061_Kiki_cheer.mp3,2.01,eebee6a44b0d324ff202
+62,Fufu,happy,"Today Fufu learned about an underground home. Before you pull hard, knock and ask first!",062_Fufu_happy.mp3,5.53,32ab141f2783f36ea3c4
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"Hold the leaves tight, and up comes the carrot. What do you do to it?",064_Fufu_curious.mp3,3.59,a0ee6e9ca579c3d29434
+65,Fufu,neutral,Pull up.,065_Fufu_neutral.mp3,0.6,30fb35e5770cb603a17f
+66,Fufu,curious,It hides in the dirt and drinks water for the tree. It's the...?,066_Fufu_curious.mp3,3.75,cc5284244efd6ffff9cb
+67,Fufu,neutral,Root.,067_Fufu_neutral.mp3,0.61,bb3f7d7d45073d285c4c
+68,Fufu,curious,"A mole digs down, down, down and sleeps in its...?",068_Fufu_curious.mp3,3.84,ba1b7ceb5efb08615142
+69,Fufu,neutral,Underground home.,069_Fufu_neutral.mp3,1.2,74bdf64f22e9a8e0a325

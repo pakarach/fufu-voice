@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,scared,The Bedsheet Ghost,001_Mimi_scared.mp3,1.62,0b4dd591afb83339d428
+2,Mimi,happy,"I'll do the socks, all in pretty colors.",002_Mimi_happy.mp3,2.53,255da0df03b44fc8f464
+3,Mimi,happy,Kiki and I will go get some orange juice.,003_Mimi_happy.mp3,2.2,f35c484834a5bbcfbd59
+4,Mimi,happy,Here's the juice. Huh? Where's Ollie?,004_Mimi_happy.mp3,2.77,877080f082e68af421a8
+5,Mimi,scared,A ghost! A bedsheet ghost!,005_Mimi_scared.mp3,2.41,444a03512eed178fa3b7
+6,Mimi,scared,It's chasing us!,006_Mimi_scared.mp3,1.35,4ce26a37cc25a6ec5c3e
+7,Mimi,scared,A bedsheet ghost! It ate Ollie!,007_Mimi_scared.mp3,2.69,47ec006b7c1ca86aa842
+8,Mimi,whisper,Wait a second. Let me take a good look.,008_Mimi_whisper.mp3,2.77,aa4ea88e6108485361e0
+9,Mimi,curious,Do ghosts wear blue shoes?,009_Mimi_curious.mp3,1.88,74c79ab7b3533b133bcd
+10,Mimi,surprised,"This ghost's scared, too.",010_Mimi_surprised.mp3,1.64,e8114ddcf9cc3750fb97
+11,Mimi,neutral,I'm scared. But I'm going to look again.,011_Mimi_neutral.mp3,2.64,a8709903275df9bdfc0c
+12,Mimi,whisper,"Ghost, what's your name?",012_Mimi_whisper.mp3,1.9,d74221ba91210f385648
+13,Mimi,happy,"No, it doesn't. I get it now.",013_Mimi_happy.mp3,2.19,cd16df29058028bd901d
+14,Mimi,kind,Hold still. I'll pull off the sheet.,014_Mimi_kind.mp3,2.08,fa61bc3b1ced0baa2fd8
+15,Mimi,excited,"One, two, three!",015_Mimi_excited.mp3,1.98,6b121167e99262c2ba1b
+16,Mimi,laugh,There's no ghost! Just a sheet and Ollie!,016_Mimi_laugh.mp3,3.64,aac3775804432c861a46
+17,Mimi,kind,"Me, too. When I looked again, I saw the shoes.",017_Mimi_kind.mp3,3.56,8fae8e10f73b371cbcf0
+18,Mimi,happy,Then let's all play ghosts.,018_Mimi_happy.mp3,1.73,7946fed8750887593777
+19,Mimi,laugh,"Ollie, look again!",019_Mimi_laugh.mp3,2.05,babb1d981e5ee05ada4a
+20,Mimi,surprised,Oh no! We have to wash it all over again!,020_Mimi_surprised.mp3,3.24,5e55c7b19ca1f0a82344
+21,Ollie,happy,What a sunny day! Let's hang out the wash.,021_Ollie_happy.mp3,2.78,3acb8a4205374feb183c
+22,Ollie,neutral,Just the big bedsheet left. I'll get it.,022_Ollie_neutral.mp3,2.67,866ae73b2a2820488e1e
+23,Ollie,happy,Okay. I'll be done in no time.,023_Ollie_happy.mp3,2.28,6c7ae85435b5edcfceb9
+24,Ollie,surprised,Whoa! It's so windy!,024_Ollie_surprised.mp3,2.31,200ab208ad94c51e6b03
+25,Ollie,scared,It's on my head! I can't see!,025_Ollie_scared.mp3,2.4,1668255dabdb5aa86935
+26,Ollie,sad,"Ooh, ooh. Help me.",026_Ollie_sad.mp3,2.51,d37c11d8332727ca3f0e
+27,Ollie,curious,A ghost? Where? I'm scared of ghosts!,027_Ollie_curious.mp3,3.35,93868d89fe7b975a25d5
+28,Ollie,scared,Wait for me!,028_Ollie_scared.mp3,1.03,91483fe21d6f25c6da8a
+29,Ollie,sad,"I want to get out, too.",029_Ollie_sad.mp3,1.55,c4e759cbacab69db5873
+30,Ollie,scared,Ouch! Who put a bucket here?,030_Ollie_scared.mp3,2.27,b8ab876142eb87011c75
+31,Ollie,sad,My name's Ollie.,031_Ollie_sad.mp3,1.32,1f90e7997c12916e75b1
+32,Ollie,happy,"I can see! Thank you, Mimi.",032_Ollie_happy.mp3,2.56,7a7c9e0984f13edbf80e
+33,Ollie,curious,Huh? Then what ghost were you running from?,033_Ollie_curious.mp3,2.85,525ab8495888b4f1d8d3
+34,Ollie,surprised,I was the ghost?,034_Ollie_surprised.mp3,1.4,c96a227e96ac8853b2d5
+35,Ollie,laugh,I was running away from myself!,035_Ollie_laugh.mp3,2.89,0f553fe343b0901d22c3
+36,Ollie,happy,It's a good thing I wore my blue shoes.,036_Ollie_happy.mp3,2.26,7d97a0503f280437978f
+37,Ollie,scared,Aah! Now there are two ghosts!,037_Ollie_scared.mp3,2.28,652ee8a8fd9cd588c34a
+38,Ollie,laugh,That ghost has a waggy tail!,038_Ollie_laugh.mp3,3.02,6caefd59fef3c26170a9
+39,Ollie,curious,"But look, the sheet's all dirty.",039_Ollie_curious.mp3,2.08,b324793fa921b4585058
+40,Kiki,excited,I'm done with the towels!,040_Kiki_excited.mp3,1.73,6ef185198956bdf81c9a
+41,Kiki,curious,"Mimi, what's that white thing?",041_Kiki_curious.mp3,1.98,c5c2ad1060305f3551d6
+42,Kiki,scared,"And it's going ooh, ooh!",042_Kiki_scared.mp3,2.31,e60f2c85da2e797d8736
+43,Kiki,scared,Yes! Look how big its tummy is!,043_Kiki_scared.mp3,2.89,fd231e25238b943efdc4
+44,Kiki,whisper,That's because he's in its tummy.,044_Kiki_whisper.mp3,2.23,8958321969fb553efd2c
+45,Kiki,curious,And do ghosts have trunks?,045_Kiki_curious.mp3,1.88,1f2d43494ca01959aeeb
+46,Kiki,whisper,What should we do?,046_Kiki_whisper.mp3,1.35,266fddbc94dc6fa199b1
+47,Kiki,scared,I can't look!,047_Kiki_scared.mp3,1.13,a3667810524e8b7dddc6
+48,Kiki,surprised,Ollie! The ghost spit you out!,048_Kiki_surprised.mp3,2.4,d8b91f28d812bc1957cc
+49,Kiki,shy,I was too scared to really look.,049_Kiki_shy.mp3,2.28,cdc940458cb351b6f712
+50,Kiki,excited,"Me, too! A towel will do!",050_Kiki_excited.mp3,2.29,76046156e5b66c3ab9f7
+51,Kiki,excited,"Ooh, ooh!",051_Kiki_excited.mp3,0.92,6b975eaef5e0203da7f8
+52,Kiki,laugh,And hang out the wash again!,052_Kiki_laugh.mp3,2.37,7caf13f6e3bec616acd4
+53,Toby1x,curious,What are you running from?,053_Toby1x_curious.mp3,1.08,6b8cd56903816eb3c35e
+54,Toby1x,surprised,The whole Ollie?,054_Toby1x_surprised.mp3,1.23,853380e8629d048cf169
+55,Toby1x,scared,"Ghost, let Ollie out!",055_Toby1x_scared.mp3,1.73,a81a305d30260eb04a69
+56,Toby1x,whisper,It sounds just like Ollie.,056_Toby1x_whisper.mp3,1.9,72c7ba2f80d44113d215
+57,Toby1x,curious,And it just bumped into the bucket.,057_Toby1x_curious.mp3,1.61,681664aa8a89a3ef67e0
+58,Toby1x,surprised,It has the same name as Ollie!,058_Toby1x_surprised.mp3,1.83,7757f0c8341482ff2e67
+59,Toby1x,laugh,You!,059_Toby1x_laugh.mp3,1.47,78129488e143ba0c373e
+60,Toby1x,excited,"I want to be a ghost, too!",060_Toby1x_excited.mp3,1.56,dc117e16435919c54014
+61,Toby1x,excited,"Ooh, ooh!",061_Toby1x_excited.mp3,0.77,0e2f69b482e4782e1997
+62,Fufu,happy,"Today I learned to look again. If something seems scary, it might be a friend under a sheet!",062_Fufu_happy.mp3,5.47,ebcde23fce5dd229bf1f
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,The clothes are clean and wet. Clip them on the line! Let's...?,064_Fufu_curious.mp3,3.58,6e3c0305456efe15e346
+65,Fufu,neutral,Hang out the wash.,065_Fufu_neutral.mp3,1.08,acdbbad4f63f5fbc4d26
+66,Fufu,curious,"In stories, it's white and floaty, and it says ooh, ooh. It's a...?",066_Fufu_curious.mp3,4.82,f223aaff6ba4a1603175
+67,Fufu,neutral,Ghost.,067_Fufu_neutral.mp3,0.76,de9f598481f890343a61
+68,Fufu,curious,It looked scary at first. But don't run away yet. Just...?,068_Fufu_curious.mp3,3.79,cc008a05860e05eb182b
+69,Fufu,neutral,Look again.,069_Fufu_neutral.mp3,0.85,d8aa2efc4c26201b272b

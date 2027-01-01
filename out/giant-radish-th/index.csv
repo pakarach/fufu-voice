@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,ตกใจ,หัวไชเท้ายักษ์ดึงไม่ขึ้น,001_Toby1x_surprised.mp3,1.72,d7b006751e82888715e0
+2,Toby1x,ตกใจ,โอ้โห ใหญ่กว่าโทบี้อีก!,002_Toby1x_surprised.mp3,2.08,643324a6481227f1505e
+3,Toby1x,ภูมิใจ,โทบี้ถอนเอง โทบี้แข็งแรง,003_Toby1x_proud.mp3,2.24,08cfaa87626372fe9fe2
+4,Toby1x,โกรธ,ฮึบ!,004_Toby1x_angry.mp3,0.39,9c9d1341b314ab4f4fae
+5,Toby1x,ตกใจ,ไม่ขยับเลย,005_Toby1x_surprised.mp3,0.98,a6122f8c257c991a2a83
+6,Toby1x,ดีใจ,หนึ่ง สอง สาม ดึง!,006_Toby1x_happy.mp3,1.92,3f268867fb2bd58eccc0
+7,Toby1x,กลัว,หัวไชเท้า มันดึงกลับ!,007_Toby1x_scared.mp3,1.71,e8cb4dedbea58f57392d
+8,Toby1x,กลัว,จริงๆ นะ มันดึงกลับตั้งสองที,008_Toby1x_scared.mp3,2.36,b7fd5eb9d9899772d19a
+9,Toby1x,กลัว,โทบี้บอกแล้ว ข้างล่างมีใครก็ไม่รู้,009_Toby1x_scared.mp3,2.41,c6ced4c2d017243907ec
+10,Toby1x,กลัว,ผักผี!,010_Toby1x_scared.mp3,0.82,540a868761f30cbab5e9
+11,Toby1x,สงสัย,ใครจะดึงหัวไชเท้าลงไปล่ะ,011_Toby1x_curious.mp3,1.71,4f929d2457f073788f27
+12,Toby1x,ปกติ,ก๊อก ก๊อก มีใครอยู่ไหมครับ,012_Toby1x_neutral.mp3,1.55,ab5e44cc8bfa9461c0f4
+13,Toby1x,สงสัย,ทำไมคุณตุ่นกอดหัวไชเท้าไว้แน่นเลย,013_Toby1x_curious.mp3,2.19,0663182fca6cae9c9f89
+14,Toby1x,ตกใจ,นั่นมันรากของหัวไชเท้า!,014_Toby1x_surprised.mp3,1.66,1707b7b27f7141aa65b2
+15,Toby1x,ขอโทษ,คุณตุ่น โทบี้ขอโทษนะ,015_Toby1x_sorry.mp3,2.12,1252ae8419fcb05928fe
+16,Toby1x,เศร้า,ทุกคนรอซุปอยู่ด้วย,016_Toby1x_sad.mp3,1.63,2f6df633e2036abf59c2
+17,Toby1x,ตื่นเต้น,ดูสิ คุณตุ่นยิ้มแล้ว!,017_Toby1x_excited.mp3,1.83,f039fbe008a39e4c6848
+18,Toby1x,ตกใจ,แคร์รอต แคร์รอตตั้งห้าหัว!,018_Toby1x_surprised.mp3,2.0,cdcfa691aba4f236f805
+19,Toby1x,ดีใจ,คราวหน้าก่อนถอน โทบี้จะเคาะก่อน,019_Toby1x_happy.mp3,2.36,202ad4d714f810889329
+20,Toby1x,เชียร์,ก๊อก ก๊อก กินซุปกัน!,020_Toby1x_cheer.mp3,1.56,77c2f0d372b57f8038bc
+21,Bao Bao,ตื่นเต้น,ดูสิ หัวไชเท้าของเปาเปา ใหญ่ที่สุดเลย!,021_BaoBao_excited.mp3,4.06,631a406d494975343042
+22,Bao Bao,ดีใจ,วันนี้จะถอนไปทำซุป ให้ทุกคนกิน,022_BaoBao_happy.mp3,2.87,2312f55a60d9d6d64859
+23,Bao Bao,สงสัย,ขึ้นไหม,023_BaoBao_curious.mp3,0.74,873f0eb9415bd4f8ed96
+24,Bao Bao,สงสัย,ผักดึงกลับไม่ได้หรอก,024_BaoBao_curious.mp3,1.55,fca2ed2606c5b2e2db89
+25,Bao Bao,ดีใจ,ดีเลย จับเอวต่อกันเป็นแถวนะ,025_BaoBao_happy.mp3,2.63,f7fc7fe73445b82fccee
+26,Bao Bao,กระซิบ,ฟังสิ มีเสียงใต้ดิน,026_BaoBao_whisper.mp3,2.5,c409cb7e6bea651a19d5
+27,Bao Bao,สงสัย,เปาเปาขอเอาหูแนบดินดู,027_BaoBao_curious.mp3,2.33,a228a43f3bab2f73fd5c
+28,Bao Bao,ตกใจ,มีเสียงฮึบๆ เหมือนพวกเราเลย,028_BaoBao_surprised.mp3,2.07,4e2f9eceaf22c3bd26a5
+29,Bao Bao,ตกใจ,ตุ่น! ตัวตุ่นใส่แว่นด้วย,029_BaoBao_surprised.mp3,2.42,481a0c92e72d423a0275
+30,Bao Bao,สงสัย,ขอดูหน่อยนะ,030_BaoBao_curious.mp3,1.04,c1549f44a2b5b757e28f
+31,Bao Bao,ตกใจ,โอ้โห ข้างล่างเป็นบ้านใต้ดิน,031_BaoBao_surprised.mp3,2.86,c66e35b12f2f897c26be
+32,Bao Bao,เศร้า,ถ้าถอนขึ้นมา บ้านใต้ดินก็พังเลย,032_BaoBao_sad.mp3,4.04,4d32c4729ae0432a4399
+33,Bao Bao,ปกติ,แต่ซุปของเปาเปา,033_BaoBao_neutral.mp3,1.65,6e48793d0e5bb0d782c8
+34,Bao Bao,ดีใจ,อ๊ะ เปาเปารู้แล้ว เอาแค่ใบก็พอ,034_BaoBao_happy.mp3,3.07,3261c4ae879537402d77
+35,Bao Bao,ภูมิใจ,ได้สิ อร่อยด้วย แล้วรากก็อยู่ที่เดิม,035_BaoBao_proud.mp3,3.39,c15f0abd934103ebc37c
+36,Bao Bao,ดีใจ,มากินซุปด้วยกันนะ คุณตุ่น,036_BaoBao_happy.mp3,2.07,a1bbad80ab2b1efa15ea
+37,Bao Bao,หัวเราะ,คุณตุ่นส่ายหัวใหญ่เลย!,037_BaoBao_laugh.mp3,2.96,5cdd2d8035e9d5de025a
+38,Bao Bao,เชียร์,ก๊อก ก๊อก กินซุปกัน!,038_BaoBao_cheer.mp3,2.0,302279238a4b351a76e3
+39,Ollie,ใจดี,ให้ออลลี่ช่วยนะ,039_Ollie_kind.mp3,1.37,c2c52ae2bcd141b21341
+40,Ollie,ตกใจ,เอ๊ะ,040_Ollie_surprised.mp3,0.46,70ac4faa6cec5ff42cc5
+41,Ollie,ตกใจ,ขึ้นมานิดหนึ่งแล้ว,041_Ollie_surprised.mp3,1.18,b57a6636982c32f1831c
+42,Ollie,กระซิบ,ก๊อก ก๊อก ก๊อก,042_Ollie_whisper.mp3,1.22,06b660559b743286deab
+43,Ollie,สงสัย,แปลว่า เขาก็กำลังดึงอยู่เหมือนกัน,043_Ollie_curious.mp3,2.44,12d089b22acd898b6b47
+44,Ollie,ตกใจ,ดูสิ ดินขยับแล้ว,044_Ollie_surprised.mp3,1.93,7089a8448bfa088cad31
+45,Ollie,เศร้า,คุณตุ่นชี้ไปข้างล่าง เหมือนจะบอกอะไร,045_Ollie_sad.mp3,2.94,8efbd465faa4e9856d26
+46,Ollie,สงสัย,แล้วเสากลางบ้านล่ะ ขาวๆ ใหญ่ๆ,046_Ollie_curious.mp3,2.76,7291c96a114f648d8d82
+47,Ollie,ใจดี,เขาไม่ได้แย่งหรอก เขารักษาบ้านไว้,047_Ollie_kind.mp3,2.95,9023b7b1a063e8429609
+48,Ollie,ดีใจ,บ้านใต้ดินก็ไม่พัง,048_Ollie_happy.mp3,1.73,69049539a905a77989d4
+49,Ollie,หัวเราะ,อันนี้ไม่ใช่เสาบ้านใช่ไหมจ๊ะ,049_Ollie_laugh.mp3,2.73,5df6084f45a06ad47d5c
+50,Ollie,เชียร์,ก๊อก ก๊อก กินซุปกัน!,050_Ollie_cheer.mp3,1.83,a55ca58dd5a172f615ba
+51,Kiki,ตื่นเต้น,มีเรื่องสนุกอะไรกัน กิกิช่วยด้วย!,051_Kiki_excited.mp3,2.78,fc7f2be63c9ffd91bbdd
+52,Kiki,ตื่นเต้น,ถอนพร้อมกัน ฮุยเลฮุย!,052_Kiki_excited.mp3,2.24,1423ab6562e57adb4ca3
+53,Kiki,ตกใจ,อ้าว ลงไปอีกแล้ว!,053_Kiki_surprised.mp3,1.54,1dbe9693716badbba852
+54,Kiki,กลัว,หัวไชเท้าเคาะประตู!,054_Kiki_scared.mp3,1.76,513d04876bad670101f0
+55,Kiki,ตื่นเต้น,เคาะตอบดูสิ!,055_Kiki_excited.mp3,1.15,2574fa67f904d3ca72fb
+56,Kiki,ดีใจ,มีลูกตุ่นตัวจิ๋วอีกสองตัว!,056_Kiki_happy.mp3,2.3,656abe08a086d92d89fc
+57,Kiki,ตื่นเต้น,มีเตียง มีโต๊ะ มีรูปครอบครัวด้วย!,057_Kiki_excited.mp3,3.13,54c146ad58b31789e126
+58,Kiki,ขอโทษ,กิกิก็ดึงแรงที่สุดเลยด้วย,058_Kiki_sorry.mp3,2.24,df1e2bbf431247ddad59
+59,Kiki,สงสัย,ใบก็ทำซุปได้เหรอ,059_Kiki_curious.mp3,1.71,5e90827f89c25799d84c
+60,Kiki,ตกใจ,ลูกตุ่นเอาของมาให้ด้วย,060_Kiki_surprised.mp3,1.7,f455df278814c654e38f
+61,Kiki,เชียร์,ก๊อก ก๊อก กินซุปกัน!,061_Kiki_cheer.mp3,1.83,f91cc713cd81a6e7a677
+62,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องบ้านใต้ดิน ก่อนดึงอะไรแรงๆ ลองเคาะถามก่อนนะ!,062_Fufu_happy.mp3,4.85,87be062434ef8c24459f
+63,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,063_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+64,Fufu,สงสัย,จับใบไว้แน่นๆ แล้วดึงผักขึ้นจากดิน ฟูๆ กำลัง...?,064_Fufu_curious.mp3,4.13,67dcb299024da0e2f99d
+65,Fufu,ปกติ,ถอน,065_Fufu_neutral.mp3,0.64,e6c2d82e2ff1af79abe5
+66,Fufu,สงสัย,ส่วนที่ซ่อนในดิน คอยดูดน้ำให้ต้นไม้ เรียกว่า...?,066_Fufu_curious.mp3,3.42,ff1620b196f80f977f52
+67,Fufu,ปกติ,ราก,067_Fufu_neutral.mp3,0.5,14c90edead1ddd174724
+68,Fufu,สงสัย,ตัวตุ่นขุดดินลงไป แล้วนอนหลับอุ่นๆ ใน...?,068_Fufu_curious.mp3,3.25,7eeaff1f1d6c1541e4f6
+69,Fufu,ปกติ,บ้านใต้ดิน,069_Fufu_neutral.mp3,1.11,95dae6ff7a18afb73481

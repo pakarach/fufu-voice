@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,ตกใจ,มือติดกาว,001_Kiki_surprised.mp3,1.22,8353546a3fcfbf9e4a5d
+2,Kiki,ตื่นเต้น,กิกิทำมงกุฎกระดาษ ต้องใช้กาวเยอะๆ!,002_Kiki_excited.mp3,2.98,7b5e11a1884e877c5653
+3,Kiki,ภูมิใจ,ยิ่งเยอะยิ่งติดแน่นไง!,003_Kiki_proud.mp3,1.93,6a3880f5b73746e4ed61
+4,Kiki,ตื่นเต้น,เสร็จแล้ว แปะมือกันหน่อย!,004_Kiki_excited.mp3,1.9,51d60887dcaca26f903c
+5,Kiki,สงสัย,เอ๊ะ เปาเปา ปล่อยมือได้แล้ว,005_Kiki_curious.mp3,2.27,4bcab9bc4a2bca594a89
+6,Kiki,ตกใจ,มือ ติดหนึบ เลย!,006_Kiki_surprised.mp3,1.7,6e31adda29ad903c8529
+7,Kiki,ตื่นเต้น,ไม่เป็นไร ไปเล่นทางโน้นกัน!,007_Kiki_excited.mp3,1.99,0e61c7186a3e1409eef2
+8,Kiki,โกรธ,ทางโน้น!,008_Kiki_angry.mp3,0.79,d43dcee5d60922c66143
+9,Kiki,เศร้า,ไม่ไปไหนเลยสักที,009_Kiki_sad.mp3,1.88,8b5f5c250b6aad797e8f
+10,Kiki,สงสัย,ระหว่างนี้ทำยังไงดี,010_Kiki_curious.mp3,1.59,878fe940a6129483f5e4
+11,Kiki,ดีใจ,อืม ไปกินขนมก่อนก็ได้,011_Kiki_happy.mp3,1.92,6e0784578f1936a8c446
+12,Kiki,ตื่นเต้น,พร้อมกันนะ ซ้าย ขวา ซ้าย ขวา!,012_Kiki_excited.mp3,3.31,f7a02947fa36dc913278
+13,Kiki,ดีใจ,กิกิถือจาน เปาเปาหยิบขนม,013_Kiki_happy.mp3,2.6,a7aa224ea83ab600e6c0
+14,Kiki,หัวเราะ,กิกิป้อนเปาเปาบ้าง อ้าม!,014_Kiki_laugh.mp3,2.92,678f86e7181d0793da45
+15,Kiki,หัวเราะ,กิกิวาดครึ่งซ้าย เปาเปาวาดครึ่งขวา!,015_Kiki_laugh.mp3,3.84,20f06bb7340b77f455fd
+16,Kiki,ตกใจ,ง่ายแค่นั้นเองเหรอคะ,016_Kiki_surprised.mp3,1.47,37b7dbdfc413f8186b82
+17,Kiki,ตื่นเต้น,เย้ มือกิกิกลับมาแล้ว!,017_Kiki_excited.mp3,2.52,f059530e04ecf556b7df
+18,Kiki,ดีใจ,งั้นกิกิไปเล่นทางโน้นนะ,018_Kiki_happy.mp3,1.75,9f8dae81d7149e457668
+19,Kiki,สงสัย,เอ่อ เปาเปา,019_Kiki_curious.mp3,1.55,3ab86b27745c2e921ca6
+20,Kiki,เขิน,มันแปลกๆ นะ มือว่างๆ,020_Kiki_shy.mp3,2.63,6e5bda8bbdadab748540
+21,Kiki,สงสัย,ไปด้วยกันอีกไหม,021_Kiki_curious.mp3,1.08,894e0e2f1f2db6b64c9d
+22,Kiki,หัวเราะ,ไม่ได้ติด จับเองต่างหาก!,022_Kiki_laugh.mp3,2.56,7682a0b6410cb86097b5
+23,Kiki,สงสัย,เอ๊ะ แล้วมงกุฎของกิกิอยู่ไหน,023_Kiki_curious.mp3,2.29,a5d353e98945cd0980fc
+24,Kiki,หัวเราะ,ติดหนึบเลย!,024_Kiki_laugh.mp3,1.85,742bae34ca1744aeca54
+25,Bao Bao,ดีใจ,เปาเปาก็ทำดาวติดมงกุฎ,025_BaoBao_happy.mp3,2.13,3fea4ac68dd5a1f58e62
+26,Bao Bao,สงสัย,กิกิ กาวเยอะไปไหม,026_BaoBao_curious.mp3,1.98,c0750bea24429583e3aa
+27,Bao Bao,ดีใจ,แปะ!,027_BaoBao_happy.mp3,0.36,335c4c3b3ceac49d729f
+28,Bao Bao,สงสัย,เปาเปาปล่อยแล้วนะ กิกิต่างหาก,028_BaoBao_curious.mp3,2.86,2f5ea93a7bb30e808be8
+29,Bao Bao,กลัว,ดึงแล้วนะ ฮึบ ไม่ออก!,029_BaoBao_scared.mp3,2.7,4bca6f0a37de151bb886
+30,Bao Bao,ดีใจ,แต่เปาเปาจะไปกินขนมทางนี้,030_BaoBao_happy.mp3,2.22,2af8c601c3a0509afdb2
+31,Bao Bao,โกรธ,ทางนี้!,031_BaoBao_angry.mp3,0.78,917c693bb534cf0bba69
+32,Bao Bao,เศร้า,ไม่ได้เต้น มือติดกาวอยู่,032_BaoBao_sad.mp3,3.13,269d107f205e3f0959f8
+33,Bao Bao,สงสัย,กิกิอยากไปไหนก่อน,033_BaoBao_curious.mp3,1.57,ef53e930dc07cf4577eb
+34,Bao Bao,ดีใจ,แล้วค่อยไปเล่นของกิกิ,034_BaoBao_happy.mp3,1.56,3ad571caba0d708dc26f
+35,Bao Bao,ตื่นเต้น,เดินได้แล้ว ไปด้วยกัน ได้แล้ว!,035_BaoBao_excited.mp3,2.76,c36c6520bed8f5fd7404
+36,Bao Bao,ดีใจ,เปาเปาป้อนกิกิคำหนึ่ง,036_BaoBao_happy.mp3,2.11,dba7058a6bcf912b1151
+37,Bao Bao,ภูมิใจ,มือติดกัน ต้องคิดพร้อมกันด้วย,037_BaoBao_proud.mp3,2.48,0fdf3e38e28c3187221d
+38,Bao Bao,หัวเราะ,ได้ลิงแพนด้าออกมาเลย!,038_BaoBao_laugh.mp3,2.91,649402b285f8bda662d3
+39,Bao Bao,ดีใจ,อุ่นดีจัง,039_BaoBao_happy.mp3,1.14,6f6b5296a4ea459f775e
+40,Bao Bao,ดีใจ,มือเปาเปาก็กลับมาแล้ว!,040_BaoBao_happy.mp3,2.12,d2bfa2a848209f532ddf
+41,Bao Bao,ดีใจ,เปาเปาไปทางนี้นะ,041_BaoBao_happy.mp3,1.46,5c15e3d9b44a3a35ab54
+42,Bao Bao,สงสัย,ว่าไง กิกิ,042_BaoBao_curious.mp3,1.19,fcfa819cb121ee42eeec
+43,Bao Bao,เขิน,เปาเปาก็รู้สึกเหมือนกัน,043_BaoBao_shy.mp3,1.98,50c87ea963976f9e2122
+44,Bao Bao,ดีใจ,ไปสิ แต่รอบนี้ไม่ต้องใช้กาวนะ,044_BaoBao_happy.mp3,2.86,ee598bc9e3fe6881bddc
+45,Bao Bao,ตื่นเต้น,ซ้าย ขวา ซ้าย ขวา!,045_BaoBao_excited.mp3,2.38,471f127b24fe1edc4bf3
+46,Bao Bao,หัวเราะ,ก้นครูใส่มงกุฎ!,046_BaoBao_laugh.mp3,2.63,36e8d1189c30ba9d8ea2
+47,Mimi,สงสัย,สองคนเต้นอะไรกันอยู่,047_Mimi_curious.mp3,1.52,8414798cd8162c4e3a35
+48,Mimi,ตกใจ,ตายแล้ว เดี๋ยวมีมี่ไปตามครูนะ!,048_Mimi_surprised.mp3,2.29,13e0a8c33156229035b3
+49,Mimi,ดีใจ,ครูมาแล้ว ครูคะ ทางนี้ค่ะ!,049_Mimi_happy.mp3,2.57,6e80c09745dae606b352
+50,Mimi,ตื่นเต้น,หลุดแล้ว!,050_Mimi_excited.mp3,0.83,3151288b056548e432b7
+51,Mimi,ดีใจ,มีมี่จับด้วย!,051_Mimi_happy.mp3,1.33,7b6d71dea7059af30de5
+52,Mimi,ตกใจ,ครูคะ ข้างหลังครู!,052_Mimi_surprised.mp3,1.66,ed7ce5baf3c77db7cbf8
+53,Toby1x,ตกใจ,ว้าว สองคนเก่งจังเลย,053_Toby1x_surprised.mp3,2.0,dd466d0abe86755aca0d
+54,Toby1x,ตื่นเต้น,งั้นมาวาดรูปพร้อมกันสิ!,054_Toby1x_excited.mp3,1.48,2ec570a8538a8e15fdff
+55,Toby1x,หัวเราะ,อ้าว มือติดกันอีกแล้วเหรอ!,055_Toby1x_laugh.mp3,2.52,a0473b7a1d2f3a00906a
+56,Toby1x,ตื่นเต้น,โทบี้ด้วย ต่อแถวเลย!,056_Toby1x_excited.mp3,1.71,3de9455a8bbe917de8a0
+57,Mr. Geo,ใจดี,ไม่ต้องตกใจนะครับ กาวนี้ล้างน้ำอุ่นก็ออก,057_MrGeo_kind.mp3,3.2,9fa96e13c8d68542a322
+58,Mr. Geo,ดีใจ,แช่มือแป๊บเดียวครับ,058_MrGeo_happy.mp3,1.33,9cd095fcb45d08a64f91
+59,Mr. Geo,ดีใจ,แบบนี้ล้างน้ำอุ่นก็ไม่ออกนะครับ,059_MrGeo_happy.mp3,2.07,7a25087db82783533f24
+60,Mr. Geo,ตกใจ,อะไรครับ มีอะไรติดก้นครูครับ,060_MrGeo_surprised.mp3,2.24,88a6b561bebe63a8b706
+61,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องไปด้วยกัน ผลัดกันเลือกทาง ก้าวพร้อมกัน แล้วก็สนุกทั้งสองคนเลยนะ!,061_Fufu_happy.mp3,6.03,1909d751722a5df6361e
+62,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,062_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+63,Fufu,สงสัย,ใช้ติดกระดาษเข้าด้วยกัน เหนียวๆ อยู่ในขวด คือ...?,063_Fufu_curious.mp3,3.51,c9f0742303e89ecf8f80
+64,Fufu,ปกติ,กาว,064_Fufu_neutral.mp3,0.62,538744a4ea22467744a2
+65,Fufu,สงสัย,ดึงยังไงก็ไม่ออก แน่นมาก เรียกว่า...?,065_Fufu_curious.mp3,3.23,b7fe371cca03b3a1a370
+66,Fufu,ปกติ,ติดหนึบ,066_Fufu_neutral.mp3,0.6,1667f327b5178588d3cf
+67,Fufu,สงสัย,ก้าวซ้าย ก้าวขวา พร้อมกันกับเพื่อน แบบนี้คือ...?,067_Fufu_curious.mp3,3.52,7280d0cd29558bc216ab
+68,Fufu,ปกติ,ไปด้วยกัน,068_Fufu_neutral.mp3,0.89,e610ba816e321057c75a
