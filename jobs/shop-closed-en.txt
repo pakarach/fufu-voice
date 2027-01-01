@@ -1,0 +1,90 @@
+Bao Bao
+<sleepy> Bao Bao Can't Close the Shop
+<sleepy> It's evening. Time to close up.
+<happy> One second, Ollie. I have to flip the sign.
+<surprised> Um, well, the shop is about to...
+<shy> Okay. But you're the last one.
+<sleepy> Now I can close.
+<sleepy> Um, well. I guess I am.
+<sleepy> Sure. But you're really the last one.
+<sleepy> Just a second, Ollie. Just a second.
+<sleepy> Hello. Please have a seat.
+<surprised> Oh. That's not you?
+<sleepy> Is it yummy?
+<sleepy> Sorry. I'll make you a new one.
+<sleepy> My eyes aren't closed. My shop's not closed.
+<sleepy> Nothing's closed at all.
+<sleepy> Three donuts, coming up.
+<surprised> Huh? Who ordered donuts?
+<shy> I'm not tired. I'm not...
+<sad> I'm tired. I'm so, so tired.
+<sad> But Toby ran all that way.
+<sad> And if I say closed, nobody will come see me anymore.
+<surprised> Really? You'll really come back?
+<shy> I've never sat here before. It's so soft.
+<surprised> Wait. What about Ollie?
+<sorry> You've been waiting so long, and I forgot you.
+<curious> What did you want to buy?
+<surprised> You weren't waiting for a snack. You were waiting for me.
+<sorry> If I had closed on time, we could've gone by now.
+<proud> Bao Bao's shop is...
+<excited> closed!
+<happy> Nope. We're closed. Come back tomorrow.
+<sleepy> Walk slowly, Ollie. My eyes are closed, too.
+
+Ollie
+<shy> Bao Bao? Um...
+<shy> Bao Bao, I...
+<happy> It's okay. I don't mind waiting.
+<shy> I didn't come to buy anything.
+<shy> I saw you walking home alone every day.
+<kind> So I came to wait, and walk home together.
+<happy> Yes. Since before Toby came.
+<happy> Let's walk home together.
+
+Toby1x
+<excited> Bao Bao! One donut, please!
+<happy> I ran all this way.
+<excited> Yay! Thank you!
+<curious> Bao Bao, my donut is a dishcloth.
+<surprised> It's a little too soft.
+<whisper> He fell asleep.
+<sorry> I don't only come for the donuts.
+<kind> I come to see you.
+<excited> Really! Now, sit down!
+<proud> Today, you're the customer!
+<excited> So close the shop! Close it right now!
+<cheer> Yay! Closed!
+
+Kiki
+<excited> Bao Bao! You're still open, right?
+<happy> One steamed bun, please. And two cookies.
+<laugh> And my bun is your hat!
+<whisper> He's sleeping standing up.
+<laugh> He's selling donuts in his sleep!
+<curious> Then why didn't you say you were closed?
+<laugh> I'll be here so early, you won't even be open!
+<excited> Toby wipes the table. I sweep the floor!
+<curious> Then why did you wait so long?
+<cheer> Yay! Closed!
+<curious> But, Bao Bao? One more cookie?
+<laugh> Wow! You said it!
+
+Mimi
+<happy> Hello! One cup of tea, please.
+<curious> Bao Bao, are you talking to the chair?
+<sad> Your eyes are closing.
+<kind> Nobody did. Bao Bao, are you tired?
+<happy> You can close. I'll be back tomorrow.
+<happy> And I'll make you some nice warm tea.
+<cheer> Yay! Closed!
+
+Fufu
+<happy> Today I learned it's okay to say you're tired. Close the shop, and walk home together. Your friends will be back tomorrow!
+<happy> Let's open Fufu's sticker book!
+<curious> The shop is done for the day. Come back tomorrow. It's...?
+<neutral> Closed.
+<curious> You worked all day, and now you want to sit down. You feel...?
+<neutral> Tired.
+<curious> It's getting dark, but you're not alone. You and your friend...?
+<neutral> Walk home together.
