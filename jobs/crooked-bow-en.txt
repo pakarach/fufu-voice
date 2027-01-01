@@ -1,0 +1,74 @@
+Mr. Geo
+<happy> The Crooked Bow
+<happy> Hello, everyone! I dressed up extra nicely today.
+<curious> What are you two whispering about?
+<proud> Thank you. I tied this bow all by myself.
+<curious> Why are you leaning, Bao Bao? Does your leg hurt?
+<neutral> So it is. I think tilted is rather cute.
+<happy> And where's Fufu?
+<surprised> Hello, Fufu. Oh!
+<whisper> There's jam on his cheek.
+<curious> Fufu, did you wash your face today?
+<shy> Ah, yes. Very clean indeed.
+<surprised> What? My bow is crooked?
+<sad> And I've been like this all day?
+<sorry> Me too. I saw the jam, and I didn't dare to say.
+<happy> Thank you. That didn't surprise me at all.
+<kind> Fufu, there's a tiny bit of jam on your left cheek.
+<proud> Is it straight now?
+<laugh> Telling each other like this is good for everyone.
+
+Mimi
+<surprised> Hello, Mr. Geo. Oh!
+<whisper> I see it. It's very crooked.
+<shy> Nothing! You look very handsome.
+<curious> How do we let him know without telling him?
+<excited> My turn. Mr. Geo, look at that picture. It's tilted!
+<sad> That didn't work.
+<whisper> We know. Nobody dares to say it.
+<curious> Why is such a little thing so hard to say?
+<scared> He said it so loudly.
+<kind> You weren't wrong, Hoppy. Just a little loud.
+<happy> Go up close, look them in the eye, and tell them gently.
+<happy> Yes! Even more handsome than before.
+<laugh> Fufu, there's still a little bit on your nose.
+
+Bao Bao
+<whisper> Mimi, his bow tie is crooked.
+<whisper> Oh no. He tied it himself. Now it's even harder to say.
+<happy> I'll lean over to show him.
+<shy> Um, no. I'm just stretching.
+<whisper> He doesn't dare to tell, either.
+<shy> I'm afraid he'll feel sad.
+<sorry> And I was so quiet that I didn't tell him at all.
+<curious> Hoppy, can I tell you something gently?
+<whisper> That letter is for next door. This is the wrong house.
+
+Fufu
+<excited> Here I am! Hello, Mr. Geo!
+<whisper> Mimi, his bow is crooked.
+<curious> Why does he keep looking at my cheek?
+<proud> Yes! It's very, very clean.
+<happy> Hello, Hoppy!
+<surprised> What? I have jam on me?
+<shy> And I said I was very clean.
+<curious> So how do we say it just right?
+<happy> Thank you! I'll go and wash it off.
+<excited> I'm clean! And this time it's true!
+<happy> Today I learned to tell them gently. When a friend tells me kindly, it makes me so happy!
+<happy> Let's open Fufu's sticker book!
+<curious> It leans to one side. It's not straight. It's...?
+<neutral> Crooked.
+<curious> When you talk, look at your friend's face. That's to...?
+<neutral> Look in the eye.
+<curious> Your friend has jam on his cheek. Don't shout, don't hide it. You should...?
+<neutral> Tell them gently.
+
+Hoppy
+<excited> Hello! Hoppy here, with the mail!
+<surprised> Whoa! Your bow is crooked! And Fufu, you've got jam all over!
+<sad> Um, did I say something wrong? Why is everyone quiet?
+<curious> Look them in the eye, and tell them gently. Let me try.
+<kind> Mr. Geo, your bow is a little crooked.
+<curious> Of course. What is it?
+<surprised> You're right! Thanks for telling me!
