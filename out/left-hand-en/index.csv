@@ -1,0 +1,76 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,curious,Toby's Left Hand,001_Toby1x_curious.mp3,1.23,41af939c7d660745ce18
+2,Toby1x,excited,Me!,002_Toby1x_excited.mp3,0.62,4a7e154253bff22246be
+3,Toby1x,curious,I think I'll draw a boat.,003_Toby1x_curious.mp3,1.2,e13deeb1c793c20329e2
+4,Toby1x,neutral,My right hand. Like this.,004_Toby1x_neutral.mp3,1.61,23525820ff5b96a41080
+5,Toby1x,sad,It's a boat. It just came out crooked.,005_Toby1x_sad.mp3,2.6,e13f9b8c86fc81269970
+6,Toby1x,sad,It's even more crooked.,006_Toby1x_sad.mp3,1.51,4095f3fb1dc009c050a6
+7,Toby1x,whisper,Why won't my hand listen to me?,007_Toby1x_whisper.mp3,1.87,85924b955062e9b77bb3
+8,Toby1x,whisper,Nobody's looking. I'll try this hand.,008_Toby1x_whisper.mp3,2.27,b89e2596e1b2c42c8296
+9,Toby1x,surprised,Oh! It's straight!,009_Toby1x_surprised.mp3,1.26,b0dc0716522e673dc180
+10,Toby1x,happy,A mast. A sail. Little waves.,010_Toby1x_happy.mp3,2.69,2d3b9b4bb82cb0699d32
+11,Toby1x,scared,No! Not yet!,011_Toby1x_scared.mp3,1.25,6b3686b606d843a50bf7
+12,Toby1x,scared,I'm not. I'm not hiding it.,012_Toby1x_scared.mp3,1.83,6b3a70beea99a674a8e1
+13,Toby1x,shy,"Um, the potato grew up.",013_Toby1x_shy.mp3,2.62,976d79fcfe4d2402d396
+14,Toby1x,scared,Let you watch?,014_Toby1x_scared.mp3,1.18,77afdb7acbd10da561ad
+15,Toby1x,sad,No. I can't let you watch.,015_Toby1x_sad.mp3,2.24,d40368df57600660c37a
+16,Toby1x,sad,Because I used the wrong hand.,016_Toby1x_sad.mp3,1.85,7715ff739bffb2ed758a
+17,Toby1x,shy,I used my left hand.,017_Toby1x_shy.mp3,1.55,7c0c49b3deceb0f01747
+18,Toby1x,sad,Mimi said you need your right hand to draw pretty lines.,018_Toby1x_sad.mp3,3.16,81e7cecc2bef89ad1d36
+19,Toby1x,curious,What does that mean?,019_Toby1x_curious.mp3,0.99,099ec222d95c761e023d
+20,Toby1x,happy,My left hand always listens to me.,020_Toby1x_happy.mp3,2.0,0228e22838a5f77c2a6a
+21,Toby1x,surprised,"It's hard for you, too?",021_Toby1x_surprised.mp3,1.41,7afd8f4a7d5dedf0d082
+22,Toby1x,happy,"It's okay. I never told anybody, either.",022_Toby1x_happy.mp3,2.16,d850c80137679e71f487
+23,Toby1x,surprised,"You, too?",023_Toby1x_surprised.mp3,0.87,1cc3ccd731658820042e
+24,Toby1x,sad,Was it hard?,024_Toby1x_sad.mp3,0.96,47f9a53406bb848c25fa
+25,Toby1x,excited,Then come and draw with me! Left hands!,025_Toby1x_excited.mp3,2.34,23e92ac113c087a3f534
+26,Toby1x,happy,What did you draw?,026_Toby1x_happy.mp3,0.98,fa81218fc79ac98325f9
+27,Toby1x,laugh,A potato with a long neck!,027_Toby1x_laugh.mp3,2.43,081d2bb2567331ae6bdb
+28,Toby1x,proud,Toby's boat. Drawn with my left hand.,028_Toby1x_proud.mp3,2.38,40a1a5426fd71d85b835
+29,Mr. Geo,happy,Who wants to draw a picture for the story corner?,029_MrGeo_happy.mp3,2.27,ef0def62ae2786a7d304
+30,Mr. Geo,kind,We're all comfortable with different hands.,030_MrGeo_kind.mp3,2.06,5985415fc1a41c22efd8
+31,Mr. Geo,happy,"It's the hand that feels easy, and does what you ask.",031_MrGeo_happy.mp3,3.24,372e82af6313eafedc61
+32,Mr. Geo,shy,"I have something to tell you, too.",032_MrGeo_shy.mp3,1.88,5f9b38f9523a932b5c4a
+33,Mr. Geo,happy,I'm left-handed.,033_MrGeo_happy.mp3,1.16,fcfd2dd3572f7a012f79
+34,Mr. Geo,shy,"When I was little, somebody told me it was the wrong hand. So I learned to use my right.",034_MrGeo_shy.mp3,5.07,1b17aeb67e5e6421928d
+35,Mr. Geo,kind,It was. And you won't have to do that.,035_MrGeo_kind.mp3,2.55,5de6b40733dab77dc810
+36,Mr. Geo,kind,Because there's no wrong hand.,036_MrGeo_kind.mp3,1.76,e8f7d6adb17f2db2fe61
+37,Mr. Geo,surprised,It's been so long. I wonder if I still can.,037_MrGeo_surprised.mp3,3.36,3297b6dde657adfe9f99
+38,Mr. Geo,happy,Oh. My left hand still remembers.,038_MrGeo_happy.mp3,2.48,109348f769c7dda13309
+39,Mr. Geo,laugh,It's supposed to be a giraffe.,039_MrGeo_laugh.mp3,2.65,fc6440b5ec661ec59502
+40,Mimi,happy,I'll draw a butterfly.,040_Mimi_happy.mp3,1.32,4c8b88d93bf128a45a80
+41,Mimi,proud,"Hold your pencil in your right hand, like this. Then your lines come out pretty.",041_Mimi_proud.mp3,4.49,f7101942953cf2c06ea9
+42,Mimi,kind,Try again. Go slowly.,042_Mimi_kind.mp3,1.99,b754026d4f10df90db5b
+43,Mimi,curious,Why are you hiding your hand?,043_Mimi_curious.mp3,1.58,b4425d3a85952a61779a
+44,Mimi,surprised,It was a potato a minute ago.,044_Mimi_surprised.mp3,1.93,8025cce18f3112fc1d56
+45,Mimi,happy,Yes. I want to see how you do it.,045_Mimi_happy.mp3,2.3,0bd3e10719c4524497d1
+46,Mimi,curious,The wrong hand?,046_Mimi_curious.mp3,1.07,564d49c160e7aa1f004d
+47,Mimi,surprised,Oh. I did say that.,047_Mimi_surprised.mp3,1.59,cef2484bcf56884e91ac
+48,Mimi,sorry,"I use my right hand, so I thought everybody did.",048_Mimi_sorry.mp3,2.94,875d372821b979c6f392
+49,Mimi,laugh,My butterfly's a cloud!,049_Mimi_laugh.mp3,2.59,eeecb8df9c7b50f53041
+50,Mimi,kind,It's so hard. Now I know how you felt.,050_Mimi_kind.mp3,3.19,a6a6373c43713fed69e4
+51,Mimi,sorry,I'm sorry I told you to use your right hand.,051_Mimi_sorry.mp3,2.57,c99734a600dd408ef755
+52,Mimi,surprised,But you write on the board with your right.,052_Mimi_surprised.mp3,2.16,e21e572a53ed3bff6221
+53,Mimi,happy,Let's put them all up in the story corner.,053_Mimi_happy.mp3,2.27,be8dc70ba16d637642d3
+54,Mimi,laugh,You'll get two potatoes!,054_Mimi_laugh.mp3,2.28,019f80ebb12d18b67268
+55,Kiki,excited,I'll draw a smiling banana!,055_Kiki_excited.mp3,2.06,cc662540b9bb979643a7
+56,Kiki,curious,"Toby, is that a boat, or a potato?",056_Kiki_curious.mp3,2.8,c58fed90226a398037f3
+57,Kiki,excited,"Toby, are you done?",057_Kiki_excited.mp3,1.52,6ba2197657b947f10bdc
+58,Kiki,surprised,Wow! This boat is beautiful!,058_Kiki_surprised.mp3,2.79,73704b52d3eab36699c7
+59,Kiki,excited,Draw another one! Let us watch!,059_Kiki_excited.mp3,2.5,2c0b433fbbf157c376a8
+60,Kiki,curious,Why not?,060_Kiki_curious.mp3,0.89,a89919ec34d6a5c8b9da
+61,Kiki,curious,What's wrong with that?,061_Kiki_curious.mp3,1.07,52f67ee4b52ba3cf5b5c
+62,Kiki,excited,I want to try my left hand!,062_Kiki_excited.mp3,1.79,b1e16d18bf7db6632eee
+63,Kiki,laugh,My banana turned into a rope!,063_Kiki_laugh.mp3,2.77,6274e3f54bb46dac82ac
+64,Kiki,curious,What is it?,064_Kiki_curious.mp3,0.75,a60365dd5ce0cefb06bb
+65,Kiki,excited,Try it! Try it!,065_Kiki_excited.mp3,1.34,022ae94ab5da6ce9c967
+66,Kiki,laugh,It looks like a potato!,066_Kiki_laugh.mp3,2.27,4bd3dafcd6156d368cc0
+67,Kiki,curious,What if I use both hands at once?,067_Kiki_curious.mp3,2.29,54b2ee3bd920f143f853
+68,Fufu,happy,"Today I learned there's no wrong hand. Use the one that feels right to you. Left is good, and right is good!",068_Fufu_happy.mp3,6.47,e9de4703e1e625866275
+69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+70,Fufu,curious,It's not your right hand. It's the other one. It's your...?,070_Fufu_curious.mp3,3.42,05d4737aa02b2fe2d5fd
+71,Fufu,neutral,Left hand.,071_Fufu_neutral.mp3,0.83,5f79f5b4f5048361f29a
+72,Fufu,curious,This hand feels easy to use. It's the one you're...?,072_Fufu_curious.mp3,3.05,5bf0022f519b2a9e21f0
+73,Fufu,neutral,Comfortable with.,073_Fufu_neutral.mp3,0.86,ef3df144f6faf8204dab
+74,Fufu,curious,"My friend draws with the other hand, and it's just as good. Because...?",074_Fufu_curious.mp3,4.11,765b291facd3a11e9019
+75,Fufu,neutral,There's no wrong hand.,075_Fufu_neutral.mp3,1.41,9e74d0dff4bcfe01ac7c

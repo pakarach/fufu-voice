@@ -1,8 +1,8 @@
 {
  "project": "think-4-en",
  "lines": 60,
- "generated": 50,
- "cached": 10,
+ "generated": 0,
+ "cached": 60,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

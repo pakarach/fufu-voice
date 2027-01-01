@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,excited,Bao Bao Crows for the Rooster,001_BaoBao_excited.mp3,2.55,a0efcdc83ea0ef1dfc56
+2,Bao Bao,surprised,"Mr. Rooster, what's the matter?",002_BaoBao_surprised.mp3,2.51,8275f4a02e8d605db1f6
+3,Bao Bao,proud,I will! I'll crow for him!,003_BaoBao_proud.mp3,2.52,fdbe1df65f29e291006f
+4,Bao Bao,excited,Listen! Cock-a-doodle-doo!,004_BaoBao_excited.mp3,2.63,875c0231e0d1c77de499
+5,Bao Bao,proud,"No problem. Early to bed, early to rise.",005_BaoBao_proud.mp3,3.48,026d600f56f44e4ea57f
+6,Bao Bao,whisper,"You rest now, Mr. Rooster.",006_BaoBao_whisper.mp3,2.26,c498eac3ff9ede4188d0
+7,Bao Bao,scared,"If I oversleep, everybody will oversleep.",007_BaoBao_scared.mp3,3.36,c691d34b3676aa2846fb
+8,Bao Bao,scared,I'd better not sleep. I'll wait right here.,008_BaoBao_scared.mp3,3.01,7a7a628661fe1f09ad22
+9,Bao Bao,sleepy,Is it morning yet?,009_BaoBao_sleepy.mp3,1.56,c185977bd676919ddf35
+10,Bao Bao,excited,It's light out! Cock-a-doodle-doo!,010_BaoBao_excited.mp3,3.31,777516bed7fc4b3763d4
+11,Bao Bao,shy,Oh. Sorry. Go back to sleep.,011_BaoBao_shy.mp3,3.09,68399f47269959fa41be
+12,Bao Bao,whisper,"This time, I'll look carefully.",012_BaoBao_whisper.mp3,2.47,ac54c32bbca4c2731349
+13,Bao Bao,excited,There's a light! Cock-a-doodle-doo!,013_BaoBao_excited.mp3,2.76,a908a3e93cfab88d15bc
+14,Bao Bao,sorry,"Sorry, Toby.",014_BaoBao_sorry.mp3,1.47,620c5eaef21e24fa2d1a
+15,Bao Bao,sad,It's so hard to be a rooster.,015_BaoBao_sad.mp3,2.56,1c9ea0adcbf16f938489
+16,Bao Bao,sleepy,Don't sleep. Don't sleep. Don't...,016_BaoBao_sleepy.mp3,4.57,fe889f1ce10505a852ee
+17,Bao Bao,sleepy,Cock-a-doodle...,017_BaoBao_sleepy.mp3,1.68,4260add7720857cc2c94
+18,Bao Bao,surprised,Huh? It's morning? It's already morning?,018_BaoBao_surprised.mp3,3.6,165c1f33efac3fdaf3c9
+19,Bao Bao,sad,I missed it. I couldn't do it.,019_BaoBao_sad.mp3,2.95,87b9fa2e7672d0495dcd
+20,Bao Bao,surprised,By yourselves?,020_BaoBao_surprised.mp3,1.28,b9369feab54c8e52452e
+21,Bao Bao,curious,So nobody has to crow?,021_BaoBao_curious.mp3,2.09,b638c99567d9657ff264
+22,Bao Bao,sad,He must think nobody needs him anymore.,022_BaoBao_sad.mp3,2.77,811c57eb6e25df45f258
+23,Bao Bao,kind,"Mr. Rooster, it's not like that.",023_BaoBao_kind.mp3,2.89,b636b752b1393296d1e3
+24,Bao Bao,kind,"I tried your job. It's very, very hard.",024_BaoBao_kind.mp3,4.08,4ca9a10133afb0c7ef39
+25,Bao Bao,proud,You're amazing for doing it every day.,025_BaoBao_proud.mp3,2.85,711b822d2b1944862959
+26,Bao Bao,laugh,That's the politest crow ever!,026_BaoBao_laugh.mp3,3.36,b09fe50a4b4bf1a472ea
+27,Bao Bao,cheer,Cock-a-doodle-doo!,027_BaoBao_cheer.mp3,1.85,997b869188d852ce7b31
+28,Bao Bao,happy,"One night of rest, and he's all better.",028_BaoBao_happy.mp3,2.76,685a2e5f94e7a774ea29
+29,Bao Bao,sleepy,"Then, may I have a day off, too?",029_BaoBao_sleepy.mp3,2.96,7c9a545ac52cfec7eeb5
+30,Bao Bao,sleepy,From being a rooster.,030_BaoBao_sleepy.mp3,1.87,21b8fc8a7722b6d05695
+31,Mr. Geo,curious,How strange. The rooster didn't crow this morning.,031_MrGeo_curious.mp3,3.01,808fcd1c78beb2105e8a
+32,Mr. Geo,kind,He's lost his crow. He's done it every day without a break.,032_MrGeo_kind.mp3,4.04,812862162efef2df2822
+33,Mr. Geo,kind,"You'll have to get up at the crack of dawn, you know.",033_MrGeo_kind.mp3,2.33,f98f6c1bab432861e77f
+34,Mr. Geo,happy,"Good morning. It's getting late, you know.",034_MrGeo_happy.mp3,2.24,b98cb0361bea63c98f6c
+35,Mr. Geo,whisper,He waited for morning all night long.,035_MrGeo_whisper.mp3,2.67,977de3435748dea7a3d9
+36,Mr. Geo,happy,And I smelled bread baking.,036_MrGeo_happy.mp3,1.92,67206c7482f241415280
+37,Mr. Geo,kind,"But if he never rests, he'll lose his voice again.",037_MrGeo_kind.mp3,2.85,5b72b8fb8ed885ef44fd
+38,Mr. Geo,proud,"Cock-a-doodle, good morning.",038_MrGeo_proud.mp3,1.78,c07030b135c4f4728f18
+39,Mr. Geo,happy,His voice is back!,039_MrGeo_happy.mp3,1.34,16df1b340724d27a3ca7
+40,Kiki,curious,"He opens his beak, but nothing comes out.",040_Kiki_curious.mp3,2.87,444271885c9567908be7
+41,Kiki,scared,Then who's going to crow tomorrow?,041_Kiki_scared.mp3,2.11,e9f2fd925de3eac494c4
+42,Kiki,surprised,You know how to crow?,042_Kiki_surprised.mp3,1.39,8bc82a279a658ae7de12
+43,Kiki,laugh,That's perfect!,043_Kiki_laugh.mp3,2.04,538a62ed500fa36edd3b
+44,Kiki,sleepy,Is it morning? So soon?,044_Kiki_sleepy.mp3,2.36,4e9454207d1b0291fc22
+45,Kiki,curious,"Bao Bao, that's the moon.",045_Kiki_curious.mp3,1.87,80828344bf38db13b258
+46,Kiki,sleepy,"Bao Bao, that's twice now.",046_Kiki_sleepy.mp3,2.29,6d0c2e1651c8d8606e60
+47,Kiki,sleepy,"Mr. Geo, why didn't anybody crow?",047_Kiki_sleepy.mp3,3.28,14faa11c2e56940b74e6
+48,Kiki,whisper,He's asleep on the hay.,048_Kiki_whisper.mp3,1.73,3613490a7fb2e197c486
+49,Kiki,kind,That's okay. We woke up by ourselves.,049_Kiki_kind.mp3,2.65,af733a4083faab935da6
+50,Kiki,happy,The sunshine woke me up.,050_Kiki_happy.mp3,1.72,ea9d874d6db7a7cc1ec4
+51,Kiki,curious,"Hey, where did Mr. Rooster go?",051_Kiki_curious.mp3,2.16,0db8e8480bcc262d955b
+52,Kiki,excited,"On his day off, we'll take turns crowing!",052_Kiki_excited.mp3,2.93,2940a21544304a0b6ee4
+53,Kiki,excited,Cock-a-doodle-eek-eek!,053_Kiki_excited.mp3,1.62,6fa98a24c5fd6cd743d3
+54,Kiki,surprised,Look! Mr. Rooster's laughing!,054_Kiki_surprised.mp3,2.49,2a6655c822748026163f
+55,Kiki,cheer,Cock-a-doodle-doo!,055_Kiki_cheer.mp3,1.61,1d87f0deba7413e6c31e
+56,Kiki,curious,From what?,056_Kiki_curious.mp3,0.89,1a47a510525fa0c515d3
+57,Kiki,whisper,"Mr. Rooster, no crowing, please.",057_Kiki_whisper.mp3,2.94,b4beab2fbcf9e16e34cd
+58,Toby1x,sleepy,Huh? I only got up to pee.,058_Toby1x_sleepy.mp3,3.15,b04cd2488a6d8cf4b7e3
+59,Toby1x,sleepy,This is my flashlight.,059_Toby1x_sleepy.mp3,1.73,b340c3be738e9555b797
+60,Toby1x,whisper,Shh. Look at Bao Bao.,060_Toby1x_whisper.mp3,1.88,e751106e2fffcc920051
+61,Toby1x,laugh,He's crowing in his dream!,061_Toby1x_laugh.mp3,2.34,d13d7d34fd2b26826836
+62,Toby1x,happy,Yes. My tummy woke me up.,062_Toby1x_happy.mp3,1.9,79c1369879965f72f87c
+63,Toby1x,surprised,Over there. He's drooping by the fence.,063_Toby1x_surprised.mp3,2.19,41df729a9ed9769b08e1
+64,Toby1x,excited,Then let's give him a day off!,064_Toby1x_excited.mp3,1.47,f7815ff9e5d5e624fd80
+65,Toby1x,excited,Cock-a-doodle-woof!,065_Toby1x_excited.mp3,1.03,c3f621d88972a198fe09
+66,Toby1x,surprised,Shh. He's taking a deep breath.,066_Toby1x_surprised.mp3,2.11,bb86afe754b9ffac7fbc
+67,Toby1x,cheer,Cock-a-doodle-doo!,067_Toby1x_cheer.mp3,1.58,a712af4302da5243846f
+68,Toby1x,whisper,He's asleep.,068_Toby1x_whisper.mp3,1.06,6e5db4bd4fe479b4df05
+69,Fufu,happy,"Today I learned to give a day off. Somebody who works for us every single day gets tired, too!",069_Fufu_happy.mp3,5.88,ce387afcfb0443817c20
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"The rooster stretches his neck, and wakes everybody up. He...?",071_Fufu_curious.mp3,4.04,bd06d8301cbcca9043c7
+72,Fufu,neutral,Crow.,072_Fufu_neutral.mp3,0.6,f81ff54b855500902f16
+73,Fufu,curious,"The sky's just getting light, and everybody's still asleep. It's the...?",073_Fufu_curious.mp3,4.17,8bd7be8273fab7f288ae
+74,Fufu,neutral,Crack of dawn.,074_Fufu_neutral.mp3,1.13,74f98efda333343eddb7
+75,Fufu,curious,"Your friend helps everybody every day. So today, let's...?",075_Fufu_curious.mp3,3.95,2609d4536da06c26d597
+76,Fufu,neutral,Give a day off.,076_Fufu_neutral.mp3,1.0,80b14047d84d07c66552

@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ห้องนอนแสนสบาย,001_MrGeo_happy.mp3,1.75,43fd19c303203fd6cbc8
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของในห้องนอน ครับ,002_MrGeo_happy.mp3,2.8,e48f96f12e8a7ae47330
+3,Mr. Geo,ดีใจ,ตอน ห้องนอนแสนสบาย,003_MrGeo_happy.mp3,2.51,25a3ba7b61bed0109885
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ในกระเป๋ามีของสำหรับนอนครับ,005_MrGeo_happy.mp3,1.9,06f3d0a8598781e40211
+6,Mr. Geo,สงสัย,นุ่มๆ เอาไว้หนุนหัว คืออะไรเอ่ย,006_MrGeo_curious.mp3,2.51,3f61f0c93b535e46461c
+7,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ หมอน,007_MrGeo_happy.mp3,2.22,a76608b9c529c850d3a6
+8,Mr. Geo,ใจดี,พูดด้วยกันนะครับ หมอน,008_MrGeo_kind.mp3,1.78,59c2e636b73189609d83
+9,Mr. Geo,ดีใจ,บ๊ายบาย หมอน,009_MrGeo_happy.mp3,1.2,ffceae9b0b51574ab023
+10,Mr. Geo,สงสัย,กดแล้วสว่าง คืออะไรเอ่ย,010_MrGeo_curious.mp3,1.78,c36ce9bea65ba5447ce4
+11,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ โคมไฟ,011_MrGeo_happy.mp3,2.57,76ef27da3bfe705fc39a
+12,Mr. Geo,ใจดี,พูดด้วยกันนะครับ โคมไฟ,012_MrGeo_kind.mp3,2.11,4461a258d76a067d74a4
+13,Mr. Geo,ดีใจ,บ๊ายบาย โคมไฟ,013_MrGeo_happy.mp3,1.32,01c5be22f48286498055
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ร้องติ๊กต็อก ติ๊กต็อก คืออะไรเอ่ย,015_MrGeo_curious.mp3,2.24,271482293bea33212d86
+16,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ นาฬิกา,016_MrGeo_happy.mp3,2.37,d5b535a48b16bebaa395
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ นาฬิกา,017_MrGeo_kind.mp3,2.17,297f0cc93f3407e8445c
+18,Mr. Geo,ดีใจ,บ๊ายบาย นาฬิกา,018_MrGeo_happy.mp3,1.57,7a08ae21cdbae07bc328
+19,Mr. Geo,สงสัย,เปิดอ่านได้ มีนิทาน คืออะไรเอ่ย,019_MrGeo_curious.mp3,2.56,e18267b78cdc16189aba
+20,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ หนังสือ,020_MrGeo_happy.mp3,2.62,2ea7969a14b1e3e2561a
+21,Mr. Geo,ใจดี,พูดด้วยกันนะครับ หนังสือ,021_MrGeo_kind.mp3,2.07,ca5ca34200a8a379b8f2
+22,Mr. Geo,ดีใจ,บ๊ายบาย หนังสือ,022_MrGeo_happy.mp3,1.28,c1a3e4dfc3e40ca7cca9
+23,Mr. Geo,สงสัย,โคมไฟอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.27,bb2fd2bafe7626ecbdc9
+24,Mr. Geo,สงสัย,หนังสืออยู่ไหนเอ่ย,024_MrGeo_curious.mp3,1.32,7721ec9981d979f31c2b
+25,Mr. Geo,สงสัย,หมอนอยู่ไหนเอ่ย,025_MrGeo_curious.mp3,1.18,ed9bc10e60edf623b7b5
+26,Mr. Geo,สงสัย,นาฬิกาอยู่ไหนเอ่ย,026_MrGeo_curious.mp3,1.32,db7eedfaaec549ce4fd4
+27,Mr. Geo,สงสัย,อันไหน นุ่มๆ เอาไว้หนุนหัว,027_MrGeo_curious.mp3,2.07,9893ec2993d82ecb9933
+28,Mr. Geo,สงสัย,อันไหน กดแล้วสว่าง,028_MrGeo_curious.mp3,1.63,21028d19dfe3e149d3c7
+29,Mr. Geo,ตื่นเต้น,เกมของหายครับ ดูดีๆ นะ,029_MrGeo_excited.mp3,1.93,e7427b3843cb4a58c8cd
+30,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,030_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+31,Mr. Geo,ดีใจ,ถูกต้องครับ นาฬิกา,031_MrGeo_happy.mp3,1.73,7d3fea05b404f1806e98
+32,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,032_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+33,Mr. Geo,ดีใจ,ถูกต้องครับ หมอน,033_MrGeo_happy.mp3,1.37,2e2fbcfbe0d1d73966ca
+34,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,034_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+35,Mr. Geo,ดีใจ,ถูกต้องครับ หนังสือ,035_MrGeo_happy.mp3,1.66,d069911bc896759adfff
+36,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกอย่างเลย,036_MrGeo_cheer.mp3,2.66,5e67b537e571be57dae5
+37,Mr. Geo,ง่วง,อ่านนิทานแล้ว ครูง่วงเลยครับ,037_MrGeo_sleepy.mp3,2.96,d74a0587d9e198ad302d
+38,Mr. Geo,หัวเราะ,ยืมหมอนหน่อยครับ บ๊ายบาย,038_MrGeo_laugh.mp3,2.67,c190d9af6f3c0b55b67e
+39,Toby1x,ตื่นเต้น,ห้องนอนฟูๆ น่ารักจัง,039_Toby1x_excited.mp3,1.8,14077f1103baf9022164
+40,Toby1x,สงสัย,ข้างในมีอะไรนะ,040_Toby1x_curious.mp3,1.04,cc3ec6a35c89311646de
+41,Toby1x,ตื่นเต้น,หมอน!,041_Toby1x_excited.mp3,0.68,a14c05b5eb9f046518ce
+42,Toby1x,ตื่นเต้น,โคมไฟ!,042_Toby1x_excited.mp3,0.86,e15da8b9b939a4352cb6
+43,Toby1x,หัวเราะ,ติด ดับ ติด ดับ,043_Toby1x_laugh.mp3,1.79,deda8f1175c2d310e5c5
+44,Kiki,ตื่นเต้น,หมอน!,044_Kiki_excited.mp3,0.72,c3917b047b70cf1b0432
+45,Kiki,ง่วง,นุ่มจัง อยากนอนเลย หาว,045_Kiki_sleepy.mp3,3.72,ec597524843e1c4d5104
+46,Kiki,สงสัย,มาอีกแล้ว อะไรนะ,046_Kiki_curious.mp3,1.71,79019a7c3a84bf5bb6aa
+47,Kiki,ตื่นเต้น,โคมไฟ!,047_Kiki_excited.mp3,0.98,9f903c329b0fa4de8fb7
+48,Ollie,สงสัย,สั่นใหญ่เลย อะไรเอ่ย,048_Ollie_curious.mp3,2.06,b33d9fdb9eaa52aca53b
+49,Ollie,ตื่นเต้น,นาฬิกา!,049_Ollie_excited.mp3,1.01,2a4ea3953a3006c599fd
+50,Ollie,ตื่นเต้น,หนังสือ!,050_Ollie_excited.mp3,0.89,3a1b1796b6fb2dbda2e8
+51,Ollie,ดีใจ,อ่านให้ฟังหน่อยนะ,051_Ollie_happy.mp3,1.08,2de8d672720eefe8f48b
+52,Mimi,ตื่นเต้น,นาฬิกา!,052_Mimi_excited.mp3,0.98,e2a1f1e42a9f290f3669
+53,Mimi,หัวเราะ,กริ๊ง กริ๊ง ตื่นได้แล้ว,053_Mimi_laugh.mp3,2.53,f3c0098ef491e05440df
+54,Mimi,สงสัย,มีอีกไหมนะ,054_Mimi_curious.mp3,0.89,cdfe14332bcf20ece64e
+55,Mimi,ตื่นเต้น,หนังสือ!,055_Mimi_excited.mp3,0.91,b20e7686e658286f8ed6
+56,Bao Bao,ตื่นเต้น,อยู่นี่! โคมไฟ,056_BaoBao_excited.mp3,1.84,2355f100cdfa6cce1f8f
+57,Bao Bao,ตื่นเต้น,อยู่นี่! หนังสือ,057_BaoBao_excited.mp3,1.64,000bf6a8a49a9f51c807
+58,Bao Bao,ตื่นเต้น,อยู่นี่! หมอน,058_BaoBao_excited.mp3,1.39,3cca31fe609a40facac2
+59,Bao Bao,ตื่นเต้น,อยู่นี่! นาฬิกา,059_BaoBao_excited.mp3,1.71,20419a0bc1c0cbb69468
+60,Bao Bao,ตื่นเต้น,หมอน!,060_BaoBao_excited.mp3,0.77,f50cb9b7d6db8643d877
+61,Bao Bao,ตื่นเต้น,นาฬิกาหายไป!,061_BaoBao_excited.mp3,1.52,f44866a66c9e1df0aa5d
+62,Bao Bao,ตื่นเต้น,หนังสือหายไป!,062_BaoBao_excited.mp3,1.55,f66d5de25c0e06093e9c
+63,Bao Bao,หัวเราะ,ครูต้องใช้หมอนสิบใบ หนุนคอ,063_BaoBao_laugh.mp3,3.87,5b24cdea29392b37e4b7
+64,Fufu,ตื่นเต้น,อยู่นี่! โคมไฟ,064_Fufu_excited.mp3,1.68,bd261520c208cd231a4d
+65,Fufu,ตื่นเต้น,อยู่นี่! หนังสือ,065_Fufu_excited.mp3,1.58,d2857ffb68ddc780dedc
+66,Fufu,ตื่นเต้น,อยู่นี่! หมอน,066_Fufu_excited.mp3,1.33,dc065b301bbab6a4ebd9
+67,Fufu,ตื่นเต้น,อยู่นี่! นาฬิกา,067_Fufu_excited.mp3,1.64,38d7c8a5f1003d364d9b
+68,Fufu,ตื่นเต้น,โคมไฟ!,068_Fufu_excited.mp3,0.99,ae09cb3cbe0a981d742d
+69,Fufu,ตื่นเต้น,หมอนหายไป!,069_Fufu_excited.mp3,1.15,03e3f48104dc7c92990a

@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,อาบน้ำซู่ซ่า,001_MrGeo_happy.mp3,1.5,581ea95dd4f98f409736
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของใช้อาบน้ำ ครับ,002_MrGeo_happy.mp3,2.92,15e3752cbf0d2782fbad
+3,Mr. Geo,ดีใจ,ตอน อาบน้ำซู่ซ่า,003_MrGeo_happy.mp3,1.84,d656fae119f476f3e2a3
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ก้อนเมฆเอาของอาบน้ำมาให้ครับ,005_MrGeo_happy.mp3,1.8,eb86c46fd0a4ff4c340e
+6,Mr. Geo,สงสัย,ลื่นๆ มีฟองเยอะ คืออะไรเอ่ย,006_MrGeo_curious.mp3,2.34,e1bb7b90a0b12a4fce55
+7,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ สบู่,007_MrGeo_happy.mp3,2.4,cf3b337359b927cfe28b
+8,Mr. Geo,ใจดี,พูดด้วยกันนะครับ สบู่,008_MrGeo_kind.mp3,2.11,4e1293127714be10a263
+9,Mr. Geo,ดีใจ,บ๊ายบาย สบู่,009_MrGeo_happy.mp3,1.27,73fc52486b7d70f763fb
+10,Mr. Geo,สงสัย,เอาไว้แปรงฟัน คืออะไรเอ่ย,010_MrGeo_curious.mp3,2.01,2249e92433bcbd273af9
+11,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ แปรงสีฟัน,011_MrGeo_happy.mp3,2.63,2be03dd78ee069bb9931
+12,Mr. Geo,ใจดี,พูดด้วยกันนะครับ แปรงสีฟัน,012_MrGeo_kind.mp3,2.38,6a5ef72f9d5049839506
+13,Mr. Geo,ดีใจ,บ๊ายบาย แปรงสีฟัน,013_MrGeo_happy.mp3,1.5,f9c8c41bcb4bafe88e7c
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,เอาไว้เช็ดตัวให้แห้ง คืออะไรเอ่ย,015_MrGeo_curious.mp3,2.16,036cc5222ca7dc7716f4
+16,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ ผ้าเช็ดตัว,016_MrGeo_happy.mp3,2.72,d649aba4546c57107be3
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ ผ้าเช็ดตัว,017_MrGeo_kind.mp3,2.13,3be57ffee1edc1d0a1ef
+18,Mr. Geo,ดีใจ,บ๊ายบาย ผ้าเช็ดตัว,018_MrGeo_happy.mp3,1.59,707e4014d7c29fb88c3a
+19,Mr. Geo,สงสัย,เอาไว้แช่น้ำเล่น คืออะไรเอ่ย,019_MrGeo_curious.mp3,2.12,bd84d66c500baeb6c9d2
+20,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ อ่างน้ำ,020_MrGeo_happy.mp3,2.65,2bcd731faec5fcbe0821
+21,Mr. Geo,ใจดี,พูดด้วยกันนะครับ อ่างน้ำ,021_MrGeo_kind.mp3,2.13,2d451a6d1bf26dd8c5f2
+22,Mr. Geo,ดีใจ,บ๊ายบาย อ่างน้ำ,022_MrGeo_happy.mp3,1.41,3b893b037fd613a04eb3
+23,Mr. Geo,สงสัย,แปรงสีฟันอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.4,692d980cf23c70a6b7e5
+24,Mr. Geo,สงสัย,อ่างน้ำอยู่ไหนเอ่ย,024_MrGeo_curious.mp3,1.3,bc71fafb71900a5f5971
+25,Mr. Geo,สงสัย,สบู่อยู่ไหนเอ่ย,025_MrGeo_curious.mp3,1.26,c17ce3f710c136169a62
+26,Mr. Geo,สงสัย,ผ้าเช็ดตัวอยู่ไหนเอ่ย,026_MrGeo_curious.mp3,1.34,4ace40a2ed185c1aaa37
+27,Mr. Geo,สงสัย,อันไหน ลื่นๆ มีฟองเยอะ,027_MrGeo_curious.mp3,1.84,ea5a5dc0143c6637158c
+28,Mr. Geo,สงสัย,อันไหน เอาไว้แปรงฟัน,028_MrGeo_curious.mp3,1.59,c15e7ba74cc552b2c683
+29,Mr. Geo,ตื่นเต้น,เกมของหายครับ ดูดีๆ นะ,029_MrGeo_excited.mp3,1.93,e7427b3843cb4a58c8cd
+30,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,030_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+31,Mr. Geo,ดีใจ,ถูกต้องครับ ผ้าเช็ดตัว,031_MrGeo_happy.mp3,1.9,68d05f353b3685dc6499
+32,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,032_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+33,Mr. Geo,ดีใจ,ถูกต้องครับ สบู่,033_MrGeo_happy.mp3,1.69,b059637886aa5e6063bd
+34,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,034_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+35,Mr. Geo,ดีใจ,ถูกต้องครับ อ่างน้ำ,035_MrGeo_happy.mp3,1.68,a1b3dd06cc6ae37be153
+36,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกอย่างเลย,036_MrGeo_cheer.mp3,2.66,5e67b537e571be57dae5
+37,Mr. Geo,สงสัย,อ่างนี้ครูลงได้ไหมครับ,037_MrGeo_curious.mp3,1.41,38e65df1dbe95535edd2
+38,Mr. Geo,หัวเราะ,ครูอาบฝักบัวดีกว่า บ๊ายบาย,038_MrGeo_laugh.mp3,3.12,3cab62d1b3412ec17a2b
+39,Ollie,ตื่นเต้น,เล่นทรายมา ตัวเลอะหมดเลย,039_Ollie_excited.mp3,2.34,45b5f26f8fdb9875c39b
+40,Ollie,สงสัย,ข้างในมีอะไรนะ,040_Ollie_curious.mp3,1.18,ab84b73c506d826d575c
+41,Ollie,ตื่นเต้น,สบู่!,041_Ollie_excited.mp3,0.9,82f49d7409247f46fd18
+42,Ollie,ตื่นเต้น,แปรงสีฟัน!,042_Ollie_excited.mp3,1.04,462809bee8af1e493fb8
+43,Ollie,หัวเราะ,งาออลลี่ก็ต้องแปรงด้วย,043_Ollie_laugh.mp3,2.77,77f5fbc784a2f509e4e3
+44,Kiki,ตื่นเต้น,สบู่!,044_Kiki_excited.mp3,0.98,6080e5eb40843d7b3f07
+45,Kiki,หัวเราะ,ฟองลอยเต็มไปหมด,045_Kiki_laugh.mp3,2.37,ce603116d128d34aed61
+46,Kiki,สงสัย,มาอีกแล้ว อะไรนะ,046_Kiki_curious.mp3,1.71,79019a7c3a84bf5bb6aa
+47,Kiki,ตื่นเต้น,แปรงสีฟัน!,047_Kiki_excited.mp3,1.13,5e71c72e27a213bdd32a
+48,Bao Bao,สงสัย,สั่นใหญ่เลย อะไรเอ่ย,048_BaoBao_curious.mp3,2.26,bde205cc39039f8ab0cb
+49,Bao Bao,ตื่นเต้น,ผ้าเช็ดตัว!,049_BaoBao_excited.mp3,1.12,ea31bfd6e1ec9737429a
+50,Bao Bao,ตื่นเต้น,อ่างน้ำ!,050_BaoBao_excited.mp3,0.91,804f140c4c5bd5a34de1
+51,Bao Bao,หัวเราะ,มีเป็ดเหลืองอาบน้ำอยู่ด้วย,051_BaoBao_laugh.mp3,3.01,37e1164febae0dadd5a1
+52,Mimi,ตื่นเต้น,ผ้าเช็ดตัว!,052_Mimi_excited.mp3,1.06,25b93a3d38060af3d759
+53,Mimi,ดีใจ,นุ่มเหมือนก้อนเมฆเลย,053_Mimi_happy.mp3,1.73,3196944c8ed1ef85fa35
+54,Mimi,สงสัย,มีอีกไหมนะ,054_Mimi_curious.mp3,0.89,cdfe14332bcf20ece64e
+55,Mimi,ตื่นเต้น,อ่างน้ำ!,055_Mimi_excited.mp3,0.9,90b5fcad96040177d460
+56,Fufu,ตื่นเต้น,อยู่นี่! แปรงสีฟัน,056_Fufu_excited.mp3,1.83,b71f2d660536d781825e
+57,Fufu,ตื่นเต้น,อยู่นี่! อ่างน้ำ,057_Fufu_excited.mp3,1.5,a4a0aaa61167dbc13dc6
+58,Fufu,ตื่นเต้น,อยู่นี่! สบู่,058_Fufu_excited.mp3,1.5,e68847bddfdbb92a25d4
+59,Fufu,ตื่นเต้น,อยู่นี่! ผ้าเช็ดตัว,059_Fufu_excited.mp3,1.69,87e8cb726c6aa6e501b5
+60,Fufu,ตื่นเต้น,สบู่!,060_Fufu_excited.mp3,0.92,335b56774a8a9422570f
+61,Fufu,ตื่นเต้น,ผ้าเช็ดตัวหายไป!,061_Fufu_excited.mp3,1.46,4eacf2405bda42eabd75
+62,Fufu,ตื่นเต้น,อ่างน้ำหายไป!,062_Fufu_excited.mp3,1.39,c245da74405a6c8628c2
+63,Toby1x,ตื่นเต้น,อยู่นี่! แปรงสีฟัน,063_Toby1x_excited.mp3,1.64,bd44d1c8675f8acbe097
+64,Toby1x,ตื่นเต้น,อยู่นี่! อ่างน้ำ,064_Toby1x_excited.mp3,1.44,468b8a286781b8d8356a
+65,Toby1x,ตื่นเต้น,อยู่นี่! สบู่,065_Toby1x_excited.mp3,1.39,67b11e1d660389cf7fd3
+66,Toby1x,ตื่นเต้น,อยู่นี่! ผ้าเช็ดตัว,066_Toby1x_excited.mp3,1.54,b188f3ea9b1c7b1edd27
+67,Toby1x,ตื่นเต้น,แปรงสีฟัน!,067_Toby1x_excited.mp3,1.01,625b40a3d2fdc87bb115
+68,Toby1x,ตื่นเต้น,สบู่หายไป!,068_Toby1x_excited.mp3,1.23,0bb943a826acdb389a23
+69,Toby1x,หัวเราะ,ได้แค่ขาข้างเดียว,069_Toby1x_laugh.mp3,1.95,b1c7d7c860439907c7f7

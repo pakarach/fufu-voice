@@ -1,0 +1,81 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,angry,Fufu Wakes Up Grumpy,001_Fufu_angry.mp3,1.75,65152c3798d9ef7863a8
+2,Fufu,angry,The sun's too bright.,002_Fufu_angry.mp3,1.61,74fe198ad7e34a8725d3
+3,Fufu,angry,My blanket's all bunched up. My pillow's flat.,003_Fufu_angry.mp3,3.14,5a1ccdb8752d773f25b8
+4,Fufu,angry,"No, it's not.",004_Fufu_angry.mp3,1.18,056bc22be8903c71ba88
+5,Fufu,angry,I don't know. I'm grumpy.,005_Fufu_angry.mp3,1.75,dc8cf8175b013bdb72b2
+6,Fufu,angry,I said I don't know!,006_Fufu_angry.mp3,1.63,2aa91e1fb6ad7d2f0f6d
+7,Fufu,neutral,Not funny.,007_Fufu_neutral.mp3,0.99,c27733fd842761ed37b6
+8,Fufu,angry,Too loud!,008_Fufu_angry.mp3,1.07,cf7a91bb58a287c85dbe
+9,Fufu,angry,You're making me dizzy!,009_Fufu_angry.mp3,1.49,a8835bbff5778c52cd4c
+10,Fufu,angry,Stop it!,010_Fufu_angry.mp3,0.98,6fcd3951e478a42452a8
+11,Fufu,angry,"I don't want to smile! Everybody, go away!",011_Fufu_angry.mp3,2.96,f828337b753dd430543c
+12,Fufu,sad,They're all gone.,012_Fufu_sad.mp3,1.28,7bb0fc0e0f2e788e1c8a
+13,Fufu,sad,I didn't want everybody to go.,013_Fufu_sad.mp3,2.02,5b80223466cd57de3dec
+14,Fufu,surprised,Mimi! How long have you been there?,014_Fufu_surprised.mp3,2.0,77adbe88e04c5909ea3f
+15,Fufu,curious,Are you going to tell a joke?,015_Fufu_curious.mp3,1.39,6f1edaef51d3df1f7cb5
+16,Fufu,curious,Are you going to dance?,016_Fufu_curious.mp3,1.19,9c682a155d52ac50e53d
+17,Fufu,curious,Then what are you going to do?,017_Fufu_curious.mp3,1.51,d686940eec5b97a2232b
+18,Fufu,neutral,Mm.,018_Fufu_neutral.mp3,0.69,aec210b02c7d31be6de9
+19,Fufu,whisper,I want some quiet time.,019_Fufu_whisper.mp3,2.0,c00dc5711e849696db84
+20,Fufu,sleepy,The quiet feels nice.,020_Fufu_sleepy.mp3,1.79,d9f65dfc14bd61a6a36d
+21,Fufu,curious,"Mimi, am I being a pain?",021_Fufu_curious.mp3,1.86,1bc835c52404c40b4315
+22,Fufu,surprised,You do?,022_Fufu_surprised.mp3,0.85,2e0c02012ddca6b245e4
+23,Fufu,laugh,At a spoon?,023_Fufu_laugh.mp3,1.7,8f6389abf79947cbd145
+24,Fufu,surprised,Oh. I laughed.,024_Fufu_surprised.mp3,1.55,81ffdb9e16f3dbc5b296
+25,Fufu,curious,The cloud in my head just went away by itself.,025_Fufu_curious.mp3,2.76,fdf26d5a0fb2643d9d54
+26,Fufu,sorry,I yelled at everybody.,026_Fufu_sorry.mp3,1.66,d6104b67d039a3bb3547
+27,Fufu,sorry,"Everybody, I'm sorry.",027_Fufu_sorry.mp3,2.06,e99ededa4cb487bfa1f3
+28,Fufu,shy,I was grumpy. But I wasn't mad at you.,028_Fufu_shy.mp3,2.87,9f92efe4128af05bab4b
+29,Fufu,happy,Just sit with me. That's enough.,029_Fufu_happy.mp3,1.75,06ebbf53ad55a81394e1
+30,Fufu,laugh,"Oh, Kiki!",030_Fufu_laugh.mp3,1.95,74b94c1aab47d11f21fe
+31,Fufu,curious,"Toby, tell me that joke again.",031_Fufu_curious.mp3,1.82,1de1de384ab3d277f870
+32,Fufu,laugh,That's funny! Now it's funny!,032_Fufu_laugh.mp3,2.77,738f0d79e1920cd9a577
+33,Fufu,happy,Yeah. But my pillow's still flat.,033_Fufu_happy.mp3,2.36,3ac2123cd2cf83107903
+34,Fufu,happy,"Today I learned to sit with a friend. When they're grumpy, you don't have to make them smile. Just being there helps a lot!",034_Fufu_happy.mp3,6.31,ccc99a60882e405a983f
+35,Fufu,happy,Let's open Fufu's sticker book!,035_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+36,Fufu,curious,"You wake up, and nothing feels right. You're...?",036_Fufu_curious.mp3,3.28,b01632d417a4a2badb9e
+37,Fufu,neutral,Grumpy.,037_Fufu_neutral.mp3,0.77,e5c417300e10f5f68bea
+38,Fufu,curious,You don't want any noise right now. You need...?,038_Fufu_curious.mp3,2.95,5e074c2e91373d2811c0
+39,Fufu,neutral,Some quiet time.,039_Fufu_neutral.mp3,1.22,77a493e10044eaaf3f96
+40,Fufu,curious,"You don't have to say a word. Just stay beside me, and...?",040_Fufu_curious.mp3,3.25,8b9b851e60ceb7c4cdd8
+41,Fufu,neutral,Sit with me.,041_Fufu_neutral.mp3,0.85,9a91e54b0081534509b0
+42,Kiki,excited,"Good morning, Fufu! It's a beautiful day!",042_Kiki_excited.mp3,3.15,fd6570f49758b1254c35
+43,Kiki,surprised,Oh. What's the matter?,043_Kiki_surprised.mp3,1.54,4f4e32f406cff3ede8a2
+44,Kiki,curious,Grumpy about what?,044_Kiki_curious.mp3,1.3,c9fa4a595cbdb2b23253
+45,Kiki,scared,Whoa. I'd better get some help.,045_Kiki_scared.mp3,2.21,e414b373aa9fa574425f
+46,Kiki,excited,"Everybody, Mission Make Fufu Smile!",046_Kiki_excited.mp3,2.99,381f409418185c777e5a
+47,Kiki,excited,Watch me dance! Look! Look!,047_Kiki_excited.mp3,2.31,66c82aa0475684b74df1
+48,Kiki,excited,"Then let's all do it together! One, two, three!",048_Kiki_excited.mp3,3.79,915aeafee6b98dc5b5c4
+49,Kiki,sad,Mission failed.,049_Kiki_sad.mp3,1.49,54a4b419a61282d62daf
+50,Kiki,surprised,Just sit? That's easy!,050_Kiki_surprised.mp3,2.15,0895abe776efc760cfd2
+51,Kiki,proud,I can sit still. Watch.,051_Kiki_proud.mp3,1.95,d31d55b1079aab66ec00
+52,Kiki,whisper,One. Two.,052_Kiki_whisper.mp3,1.52,15bb8352ad80556c66a2
+53,Kiki,excited,I can't take it!,053_Kiki_excited.mp3,1.4,f7f05e0c7774dc085d92
+54,Toby1x,excited,Me first! A joke!,054_Toby1x_excited.mp3,1.44,0cc35ae2fc1f2a80db4e
+55,Toby1x,happy,What does a banana say on the phone? Yellow!,055_Toby1x_happy.mp3,2.57,9590081b7aefb8f088c8
+56,Toby1x,surprised,Not funny? That's my best one!,056_Toby1x_surprised.mp3,2.41,0a198a39846c6518dbb5
+57,Toby1x,excited,Jokes! Jokes!,057_Toby1x_excited.mp3,1.26,cdb82789d9b59efe5532
+58,Toby1x,sad,I only wanted to help.,058_Toby1x_sad.mp3,1.41,9e1212f1990dd75e9fa4
+59,Toby1x,curious,What should we do next time you're grumpy?,059_Toby1x_curious.mp3,1.69,d74b1e5f10a92449728e
+60,Toby1x,happy,He's smiling! Mission complete!,060_Toby1x_happy.mp3,2.23,3f87a3ca5211d77a2da3
+61,Toby1x,excited,What does a banana say on the phone? Yellow!,061_Toby1x_excited.mp3,2.77,5c1fea0364ffc2fa34a4
+62,Toby1x,proud,See? It is a good joke.,062_Toby1x_proud.mp3,1.62,6a2221eda746f7a6a0d4
+63,Ollie,kind,I'll play you a song.,063_Ollie_kind.mp3,1.27,d1a6a45dbf8399ed742f
+64,Ollie,scared,Sorry.,064_Ollie_scared.mp3,0.98,fb27db634f4a67dd8569
+65,Ollie,sad,We're going.,065_Ollie_sad.mp3,0.98,459d57db7ea71d90b0f9
+66,Ollie,happy,I know. I waited outside your door.,066_Ollie_happy.mp3,2.38,d200df5867eadbc14d89
+67,Ollie,happy,"And the sun looks nice now, doesn't it?",067_Ollie_happy.mp3,2.12,3fe8f5ca7645867c536c
+68,Mimi,whisper,I'm still here.,068_Mimi_whisper.mp3,1.18,01bd7395a1d7cde1572c
+69,Mimi,neutral,A while. I was reading.,069_Mimi_neutral.mp3,1.71,a8a7f49948b70ee860b2
+70,Mimi,neutral,No.,070_Mimi_neutral.mp3,0.56,141101b23c5bdc1fb422
+71,Mimi,neutral,No.,071_Mimi_neutral.mp3,0.56,141101b23c5bdc1fb422
+72,Mimi,kind,Just sit with you.,072_Mimi_kind.mp3,0.98,0f96ad40899eb8bf932d
+73,Mimi,whisper,Okay. Quiet time together.,073_Mimi_whisper.mp3,2.2,ae0601d434bc31d2b5cf
+74,Mimi,whisper,I can hear the birds.,074_Mimi_whisper.mp3,1.64,1ac8fe4f05c7e5ca8e23
+75,Mimi,kind,"No. I get grumpy some days, too.",075_Mimi_kind.mp3,2.52,77be24a2513bed188738
+76,Mimi,shy,"Yesterday, I got mad at a spoon.",076_Mimi_shy.mp3,2.83,adc06888dd4d7f0e2118
+77,Mimi,laugh,It fell three times!,077_Mimi_laugh.mp3,2.38,3057ae2678ac613a2000
+78,Mimi,kind,Sometimes it only needs time.,078_Mimi_kind.mp3,2.15,dd3137926a82dbfaa98e
+79,Mimi,kind,Want to go tell them?,079_Mimi_kind.mp3,1.01,4c0e6369426a90097859
+80,Mimi,laugh,"It may be hard for you, Kiki.",080_Mimi_laugh.mp3,2.47,3c1f69d70a318e4b36ca

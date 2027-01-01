@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,My Cozy Bedroom,001_MrGeo_happy.mp3,1.56,7ce9fe50f3c5223997ca
+2,Mr. Geo,happy,"Today, we're learning bedroom things.",002_MrGeo_happy.mp3,2.26,9b8ee67442028ad01747
+3,Mr. Geo,happy,It's called My Cozy Bedroom.,003_MrGeo_happy.mp3,2.2,8ca2017f1f04b24f77c0
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This bag has things for bedtime!,005_MrGeo_happy.mp3,2.19,c1deb30729c31f52e8bc
+6,Mr. Geo,curious,It is soft and we rest our head on it. What is it?,006_MrGeo_curious.mp3,3.42,b3e072da22609a6881be
+7,Mr. Geo,happy,Yes! This is a pillow.,007_MrGeo_happy.mp3,2.3,102017e2d3f6b5619488
+8,Mr. Geo,kind,Say it with me! Pillow!,008_MrGeo_kind.mp3,2.23,787a3211fa458439d6d1
+9,Mr. Geo,happy,"Bye-bye, pillow!",009_MrGeo_happy.mp3,1.11,d416fccc75e8fd8c4ba9
+10,Mr. Geo,curious,It makes the room bright. What is it?,010_MrGeo_curious.mp3,2.29,fc0318a2e7a2b987b660
+11,Mr. Geo,happy,Yes! This is a lamp.,011_MrGeo_happy.mp3,2.28,34bc14e0ca06a5229eb0
+12,Mr. Geo,kind,Say it with me! Lamp!,012_MrGeo_kind.mp3,2.04,f0217af2c55fedfb22a7
+13,Mr. Geo,happy,"Bye-bye, lamp!",013_MrGeo_happy.mp3,0.97,8e4d17fa06b647a8a861
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,"It goes tick-tock, tick-tock. What is it?",015_MrGeo_curious.mp3,3.45,8a9374a11e8ffbab221f
+16,Mr. Geo,happy,Yes! This is a clock.,016_MrGeo_happy.mp3,2.23,96ebc310e7c15cb1b782
+17,Mr. Geo,kind,Say it with me! Clock!,017_MrGeo_kind.mp3,2.04,284f4c9b113c62b97f0a
+18,Mr. Geo,happy,"Bye-bye, clock!",018_MrGeo_happy.mp3,0.99,aff222532229bf60d5a4
+19,Mr. Geo,curious,We read stories in it. What is it?,019_MrGeo_curious.mp3,2.24,3b4131a75a64b2926ba2
+20,Mr. Geo,happy,Yes! This is a book.,020_MrGeo_happy.mp3,2.2,e9fe73eb0180bc602e4a
+21,Mr. Geo,kind,Say it with me! Book!,021_MrGeo_kind.mp3,1.87,3fb930d0844efad08d24
+22,Mr. Geo,happy,"Bye-bye, book!",022_MrGeo_happy.mp3,0.97,015787503b6928261bd0
+23,Mr. Geo,curious,Where is the lamp?,023_MrGeo_curious.mp3,1.15,04dab22c31f99588686a
+24,Mr. Geo,curious,Where is the book?,024_MrGeo_curious.mp3,1.13,307031688607a9934612
+25,Mr. Geo,curious,Where is the pillow?,025_MrGeo_curious.mp3,1.2,939f0ffa8303323056a0
+26,Mr. Geo,curious,Where is the clock?,026_MrGeo_curious.mp3,1.12,5444d015cd95dd41bb97
+27,Mr. Geo,curious,Listen! It is soft and we rest our head on it. Which one?,027_MrGeo_curious.mp3,4.21,0edef9050d47dbc02ce5
+28,Mr. Geo,curious,Listen! It makes the room bright. Which one?,028_MrGeo_curious.mp3,3.32,ec15ef2446e28959d9c2
+29,Mr. Geo,excited,Now the missing game! Look carefully.,029_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! The clock!,031_MrGeo_happy.mp3,1.78,46126c5f5cadf0394d35
+32,Mr. Geo,curious,What's missing?,032_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+33,Mr. Geo,happy,That's right! The pillow!,033_MrGeo_happy.mp3,1.85,bf1279221562f3fe8dca
+34,Mr. Geo,curious,What's missing?,034_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+35,Mr. Geo,happy,That's right! The book!,035_MrGeo_happy.mp3,1.73,83c3f22f339dddc4e704
+36,Mr. Geo,cheer,Well done! You know them all!,036_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+37,Mr. Geo,sleepy,Story time makes me sleepy.,037_MrGeo_sleepy.mp3,2.38,048d529e9ed4468e8c86
+38,Mr. Geo,laugh,May I borrow your pillow? Bye-bye!,038_MrGeo_laugh.mp3,3.14,fc7cd24bec7a7827f444
+39,Toby1x,excited,Fufu's bedroom is so cute!,039_Toby1x_excited.mp3,2.24,48e3d33df572d8afcdd7
+40,Toby1x,curious,What's inside?,040_Toby1x_curious.mp3,0.96,ae3ee838a79b2f7a560a
+41,Toby1x,excited,A pillow!,041_Toby1x_excited.mp3,0.92,cfc469b87cb691556552
+42,Toby1x,excited,A lamp!,042_Toby1x_excited.mp3,0.84,5afc49ab03c0e483dda7
+43,Toby1x,laugh,"On, off! On, off!",043_Toby1x_laugh.mp3,2.48,2b7580b6fdcb68f26164
+44,Kiki,excited,A pillow!,044_Kiki_excited.mp3,1.08,58dc252ad0e805ef6508
+45,Kiki,sleepy,So soft! Kiki wants to sleep. Yawn!,045_Kiki_sleepy.mp3,4.67,bad9053a6ac34043d675
+46,Kiki,curious,Here comes another one!,046_Kiki_curious.mp3,1.33,35fc9c56fd374ed713aa
+47,Kiki,excited,A lamp!,047_Kiki_excited.mp3,0.97,9dfd77caef3ac724cf7d
+48,Ollie,curious,It's shaking! What can it be?,048_Ollie_curious.mp3,2.24,195dc967f4b13d3c1d8f
+49,Ollie,excited,A clock!,049_Ollie_excited.mp3,0.96,a0ce53a237f41fa4a27a
+50,Ollie,excited,A book!,050_Ollie_excited.mp3,0.93,c64c2dc3c413ab2319cc
+51,Ollie,happy,Please read it to Ollie!,051_Ollie_happy.mp3,1.5,3c42e337b039944f3c1a
+52,Mimi,excited,A clock!,052_Mimi_excited.mp3,0.93,46f76c827c7671742861
+53,Mimi,laugh,"Ring, ring! Wake up!",053_Mimi_laugh.mp3,2.47,984a6803e9c3fefc39eb
+54,Mimi,curious,Is there one more?,054_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+55,Mimi,excited,A book!,055_Mimi_excited.mp3,0.92,20ffaf1a6a7e73acefeb
+56,Bao Bao,excited,Here! The lamp!,056_BaoBao_excited.mp3,1.46,06b9c40b1e0c5b806db1
+57,Bao Bao,excited,Here! The book!,057_BaoBao_excited.mp3,1.49,a9f909696246b982ed4c
+58,Bao Bao,excited,Here! The pillow!,058_BaoBao_excited.mp3,1.54,0fbfa102719732ee1157
+59,Bao Bao,excited,Here! The clock!,059_BaoBao_excited.mp3,1.54,3b60fd5815a90ed81fc7
+60,Bao Bao,excited,The pillow!,060_BaoBao_excited.mp3,1.14,18e31d708e2e7bac33f5
+61,Bao Bao,excited,The clock!,061_BaoBao_excited.mp3,0.96,2f900ece62eaed27ded2
+62,Bao Bao,excited,The book!,062_BaoBao_excited.mp3,0.9,9e64e71bd0b834a231d7
+63,Bao Bao,laugh,You need ten pillows for your neck!,063_BaoBao_laugh.mp3,3.27,687b6eea7b8d0aa229cc
+64,Fufu,excited,Here! The lamp!,064_Fufu_excited.mp3,1.23,0acbf57aef5749f34c8d
+65,Fufu,excited,Here! The book!,065_Fufu_excited.mp3,1.29,fd3ad41ecc5e868c0562
+66,Fufu,excited,Here! The pillow!,066_Fufu_excited.mp3,1.4,dc2edb2fac5f07f0959f
+67,Fufu,excited,Here! The clock!,067_Fufu_excited.mp3,1.33,f538fdd2e36116d2e183
+68,Fufu,excited,The lamp!,068_Fufu_excited.mp3,0.89,ba00572511f4d1587776
+69,Fufu,excited,The pillow!,069_Fufu_excited.mp3,1.15,1cbcdcb9041af4a37e62

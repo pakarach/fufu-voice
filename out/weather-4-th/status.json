@@ -1,8 +1,8 @@
 {
  "project": "weather-4-th",
  "lines": 60,
- "generated": 55,
- "cached": 5,
+ "generated": 0,
+ "cached": 60,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

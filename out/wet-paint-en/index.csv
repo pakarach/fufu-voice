@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,scared,The Wet Paint Bench,001_Ollie_scared.mp3,1.61,f61ff708a602a451bd79
+2,Ollie,happy,Wow! What a pretty bench.,002_Ollie_happy.mp3,2.22,45b24163badd41751864
+3,Ollie,sleepy,I'll sit for a while. Ahh. So comfy.,003_Ollie_sleepy.mp3,3.81,6026ceb579e0d0441df8
+4,Ollie,curious,Huh. My bottom feels cold.,004_Ollie_curious.mp3,2.52,e213ab819cfb514d7f3a
+5,Ollie,surprised,And why is it sticky?,005_Ollie_surprised.mp3,1.8,720817b807fb805f26e2
+6,Ollie,scared,Wet paint!,006_Ollie_scared.mp3,1.0,ff0e7cd0f6eda283f71c
+7,Ollie,scared,My bottom has blue and white stripes!,007_Ollie_scared.mp3,2.66,d562d67952d22673c504
+8,Ollie,scared,"If anybody sees, they'll laugh at me.",008_Ollie_scared.mp3,2.62,f7dab87e4313fe5d3a64
+9,Ollie,scared,"Mimi! Um, hi!",009_Ollie_scared.mp3,2.07,c8eef5920ccbc4cf5de9
+10,Ollie,shy,It's exercise. Walking backward is good for you.,010_Ollie_shy.mp3,3.46,99b8fdda38650b268f03
+11,Ollie,whisper,Over there? That bench?,011_Ollie_whisper.mp3,2.06,687563500fb9c07e927a
+12,Ollie,whisper,"If I tell her, she'll find out about my bottom.",012_Ollie_whisper.mp3,3.31,f40af76d1d30112fc0c4
+13,Ollie,shy,"Um, Mimi?",013_Ollie_shy.mp3,1.5,29b376009e932ceb44db
+14,Ollie,whisper,"Don't you tell, either.",014_Ollie_whisper.mp3,1.58,93278384d6f3902a3167
+15,Ollie,shy,This.,015_Ollie_shy.mp3,0.78,b08e8c899ce2ef172862
+16,Ollie,sorry,I was embarrassed. I thought you'd laugh.,016_Ollie_sorry.mp3,2.8,d9ff68a0d0a4f2d35f07
+17,Ollie,sorry,"I'm sorry, Mimi.",017_Ollie_sorry.mp3,1.46,f73f684a4f0b3bb5b494
+18,Ollie,scared,"Toby, don't sit! Wet paint!",018_Ollie_scared.mp3,2.49,19dfde27e562c44ccee8
+19,Ollie,shy,"Um, well...",019_Ollie_shy.mp3,1.36,f1aaf295284d760c5ac5
+20,Ollie,scared,Okay. I'll turn around.,020_Ollie_scared.mp3,2.05,ff8fc2c42d11d3b58293
+21,Ollie,scared,Go ahead. You can laugh.,021_Ollie_scared.mp3,2.13,f300e5eb4fa4f55c858e
+22,Ollie,surprised,Cool?,022_Ollie_surprised.mp3,0.77,0103df6de6b90b690ff5
+23,Ollie,scared,Don't!,023_Ollie_scared.mp3,0.77,5e2d73178eaff9f9cbce
+24,Ollie,laugh,"Toby's a zebra, too!",024_Ollie_laugh.mp3,2.59,92a4fc73b16b77fd601d
+25,Ollie,laugh,Too late!,025_Ollie_laugh.mp3,1.73,bb0b238c83be14de1191
+26,Ollie,curious,"Did you sit on the bench, too?",026_Ollie_curious.mp3,1.58,e136bf83ced0d1221cac
+27,Ollie,shy,I was so embarrassed at first.,027_Ollie_shy.mp3,2.33,c8b5070432502a5baece
+28,Ollie,happy,"If I'd warned my friend right away, Mimi would still be clean.",028_Ollie_happy.mp3,3.9,d6cc9edb761cea5c2b84
+29,Ollie,happy,"And draw my bottom on it, so everybody gets it.",029_Ollie_happy.mp3,3.05,02ec8e79a2744ff749f8
+30,Ollie,curious,Can we wait a while?,030_Ollie_curious.mp3,1.16,c5580a1bea3c12832721
+31,Ollie,happy,"Just one more day, please?",031_Ollie_happy.mp3,2.19,f24e7dad33b1ce2b7972
+32,Mimi,happy,"Ollie, let's go play on the swings!",032_Mimi_happy.mp3,2.29,aee4c2980038a0bacb29
+33,Mimi,curious,Why are you walking backward?,033_Mimi_curious.mp3,1.63,fd667de4cec9be44888f
+34,Mimi,curious,"Really? I'll try, too.",034_Mimi_curious.mp3,1.76,a94fb42e98374266a8a6
+35,Mimi,happy,This is fun. Let's go sit over there.,035_Mimi_happy.mp3,2.43,bf5bbd0d3f4ffee6e721
+36,Mimi,happy,Ahh. This is nice.,036_Mimi_happy.mp3,1.83,13b6709d95a23f5b1cec
+37,Mimi,surprised,Eek! My skirt!,037_Mimi_surprised.mp3,1.48,8d0ef611141567975858
+38,Mimi,scared,My skirt's all stripes!,038_Mimi_scared.mp3,1.78,35ca52188274dafa96ed
+39,Mimi,whisper,"Ollie, don't tell anybody.",039_Mimi_whisper.mp3,1.9,fc3ab9ac3b6cc9153936
+40,Mimi,curious,Tell what?,040_Mimi_curious.mp3,0.82,b93c2a8603131f33c943
+41,Mimi,surprised,"You've got stripes, too!",041_Mimi_surprised.mp3,1.51,ebcf59cec7f879082960
+42,Mimi,curious,Then why didn't you warn me?,042_Mimi_curious.mp3,1.57,7f6f0135772a936f35df
+43,Mimi,sad,"So now I'm a mess, too.",043_Mimi_sad.mp3,1.78,6bf9bd1483093ae760d9
+44,Mimi,scared,"Ollie, he's going to sit down!",044_Mimi_scared.mp3,2.01,34a13ba911379a5a6593
+45,Mimi,shy,What about mine?,045_Mimi_shy.mp3,1.21,b5092bf6c4ed0b4daae6
+46,Mimi,scared,Don't!,046_Mimi_scared.mp3,0.68,5f56c58456e7beac591e
+47,Mimi,laugh,You did it on purpose!,047_Mimi_laugh.mp3,2.34,99875530b9c4d1feb603
+48,Mimi,laugh,Too late!,048_Mimi_laugh.mp3,1.47,1a8c7155bb82e822d9e7
+49,Mimi,laugh,It's stuck to your back!,049_Mimi_laugh.mp3,2.17,5f71688262473c002a9f
+50,Mimi,kind,But you did warn Toby. That was brave.,050_Mimi_kind.mp3,2.8,2821abf2eb69e1758efe
+51,Mimi,happy,"It'll say, wet paint, do not sit.",051_Mimi_happy.mp3,2.86,6e487de5e7e195f2ea38
+52,Mimi,curious,"Mr. Geo, does this paint wash off?",052_Mimi_curious.mp3,2.73,c75f68da652cc8081aad
+53,Toby1x,happy,"Hey, look at the new bench!",053_Toby1x_happy.mp3,1.46,410f003fd2ccf3a531cd
+54,Toby1x,surprised,Whoa! I stopped just in time!,054_Toby1x_surprised.mp3,2.31,f89c242417b745f71fa8
+55,Toby1x,happy,"Thank you, Ollie. That was close.",055_Toby1x_happy.mp3,2.16,4bbdb08adaefdf5d9f9d
+56,Toby1x,curious,But how did you know?,056_Toby1x_curious.mp3,1.18,918528e746d85642e312
+57,Toby1x,surprised,Whoa.,057_Toby1x_surprised.mp3,0.76,7d19f20d51c01a2706c2
+58,Toby1x,excited,That's so cool! You look like a zebra!,058_Toby1x_excited.mp3,2.5,ba64b24520c742802620
+59,Toby1x,excited,"Like candy! I want some, too!",059_Toby1x_excited.mp3,2.12,b07bdee67d5aa8471b97
+60,Toby1x,excited,Let me sit down!,060_Toby1x_excited.mp3,1.08,0e6b1a243e7601415a32
+61,Toby1x,laugh,I've got stripes now!,061_Toby1x_laugh.mp3,1.97,23e8b548fcad3420bdb5
+62,Toby1x,laugh,Too late!,062_Toby1x_laugh.mp3,1.29,9aeece4c4cedb2ca1f18
+63,Toby1x,curious,Is it a yellow sign?,063_Toby1x_curious.mp3,1.15,e746864c8cbeca9f058d
+64,Toby1x,laugh,Mr. Geo's got stripes!,064_Toby1x_laugh.mp3,2.65,8c834b5c60474b044202
+65,Toby1x,laugh,And then I sat down anyway!,065_Toby1x_laugh.mp3,2.21,86667e70c9e38fcd40e4
+66,Toby1x,laugh,That's the best sign ever!,066_Toby1x_laugh.mp3,2.36,f0185a6bb75170219561
+67,Mr. Geo,scared,Children! Don't sit on the bench!,067_MrGeo_scared.mp3,2.14,22efda60ba1c884a61f2
+68,Mr. Geo,surprised,Oh.,068_MrGeo_surprised.mp3,0.54,27384aa6c16973c8816f
+69,Mr. Geo,sorry,I painted the bench for you. Then I went to get a warning sign.,069_MrGeo_sorry.mp3,4.06,5b636da0f6ab38c9c9d1
+70,Mr. Geo,shy,But I forgot where I put it.,070_MrGeo_shy.mp3,1.68,bb17a61bb81622a10087
+71,Mr. Geo,happy,Yes! Where did you see it?,071_MrGeo_happy.mp3,1.9,f010a18c1ab39dada04b
+72,Mr. Geo,surprised,My back?,072_MrGeo_surprised.mp3,0.96,23b7247f49b04fd2d16f
+73,Mr. Geo,shy,Only for a second. Just one second.,073_MrGeo_shy.mp3,2.55,04e35831950e2497bf75
+74,Mr. Geo,laugh,Then we're all on Team Zebra.,074_MrGeo_laugh.mp3,2.72,dd937533dd8e9622faea
+75,Mr. Geo,kind,And now?,075_MrGeo_kind.mp3,0.69,54f3264e7add7203e441
+76,Mr. Geo,happy,Come on. Let's put up that sign.,076_MrGeo_happy.mp3,2.12,692297fa21b1c3566c68
+77,Mr. Geo,happy,It washes right off with water.,077_MrGeo_happy.mp3,1.98,6a441e2952127a127add
+78,Fufu,happy,"Today I learned to warn a friend. Even if I feel a little shy, I speak up, so my friend stays clean!",078_Fufu_happy.mp3,6.13,d1cc1e15ab9e986bb641
+79,Fufu,happy,Let's open Fufu's sticker book!,079_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+80,Fufu,curious,"Somebody just painted it, and it sticks to your paw. It's...?",080_Fufu_curious.mp3,3.45,ff6be930b3ae97cb35af
+81,Fufu,neutral,Wet paint.,081_Fufu_neutral.mp3,0.87,2f8ee3b2f989e6b0c887
+82,Fufu,curious,"White, blue, white, blue, like a zebra! They're...?",082_Fufu_curious.mp3,4.82,04def5b03fd8faff8dbe
+83,Fufu,neutral,Stripes.,083_Fufu_neutral.mp3,0.8,9743f49f42cf79ef9234
+84,Fufu,curious,Be careful! Don't sit there! That's how you...?,084_Fufu_curious.mp3,2.48,f7751b4639d8b9cbb1e3
+85,Fufu,neutral,Warn a friend.,085_Fufu_neutral.mp3,0.96,2c12c745076307928de3

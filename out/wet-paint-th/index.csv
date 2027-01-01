@@ -1,0 +1,86 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,กลัว,ม้านั่งสีเปียก,001_Ollie_scared.mp3,1.5,1f860912d41a66cf26d2
+2,Ollie,ดีใจ,ว้าว ม้านั่งสวยจัง,002_Ollie_happy.mp3,2.19,0399d48fd8f666a81cd9
+3,Ollie,ง่วง,นั่งพักสักหน่อย อ่า สบายจัง,003_Ollie_sleepy.mp3,3.34,28778747a3785906496d
+4,Ollie,สงสัย,เอ๊ะ ก้นเย็นๆ,004_Ollie_curious.mp3,1.71,3acf08c5f2df5a241e5d
+5,Ollie,ตกใจ,ทำไมเหนียวด้วยล่ะ,005_Ollie_surprised.mp3,1.23,2e2d8d78037ab38f9ce1
+6,Ollie,กลัว,สีเปียก!,006_Ollie_scared.mp3,1.18,03db7aeaa4295f402cf5
+7,Ollie,กลัว,ก้นออลลี่ มีลายทางสีขาวฟ้าเลย,007_Ollie_scared.mp3,3.08,9f76c45283a894e23f2a
+8,Ollie,กลัว,ถ้าใครเห็น ต้องหัวเราะแน่ๆ,008_Ollie_scared.mp3,2.56,328981ee6b8db9ad84d0
+9,Ollie,กลัว,มีมี่! เอ่อ สวัสดี,009_Ollie_scared.mp3,2.05,df2c41fdaf252c625867
+10,Ollie,เขิน,ออกกำลังกาย เดินถอยหลังดีต่อสุขภาพนะ,010_Ollie_shy.mp3,3.24,ce0e4ee1f9dda7fedd33
+11,Ollie,กระซิบ,ตรงนั้น ม้านั่งตัวนั้น,011_Ollie_whisper.mp3,2.17,6d23addd06b165aa90e3
+12,Ollie,กระซิบ,ถ้าบอก มีมี่ก็รู้เรื่องก้นออลลี่,012_Ollie_whisper.mp3,3.08,d8f3f4a1b333daab0d8e
+13,Ollie,เขิน,เอ่อ มีมี่,013_Ollie_shy.mp3,1.39,4f5f38ba4f37d6444b3f
+14,Ollie,กระซิบ,มีมี่ก็อย่าบอกเหมือนกัน,014_Ollie_whisper.mp3,1.9,f2c29eb0c5c5b859f50f
+15,Ollie,เขิน,เรื่องนี้,015_Ollie_shy.mp3,1.01,6970cffada4db0cfbc86
+16,Ollie,ขอโทษ,ออลลี่อายนี่นา กลัวมีมี่หัวเราะ,016_Ollie_sorry.mp3,2.99,46bb00d0d3917584479f
+17,Ollie,ขอโทษ,ขอโทษนะ มีมี่,017_Ollie_sorry.mp3,1.68,075f094a601615b47e1d
+18,Ollie,กลัว,โทบี้ อย่านั่ง สีเปียก!,018_Ollie_scared.mp3,1.93,9302224c1c374f4ab089
+19,Ollie,เขิน,เอ่อ ก็,019_Ollie_shy.mp3,1.55,19b63612ba88110a8f09
+20,Ollie,กลัว,ออลลี่หันหลังให้ดูก็ได้,020_Ollie_scared.mp3,1.77,bbe8771d07d34ed413f3
+21,Ollie,กลัว,หัวเราะเลยก็ได้นะ,021_Ollie_scared.mp3,1.42,d4606a7faee9742076ed
+22,Ollie,ตกใจ,เท่เหรอ,022_Ollie_surprised.mp3,0.87,311a855ed8400a28abfa
+23,Ollie,กลัว,อย่านะ!,023_Ollie_scared.mp3,0.85,f705b721037352ffea43
+24,Ollie,หัวเราะ,โทบี้ก็เป็นม้าลายแล้ว!,024_Ollie_laugh.mp3,2.76,322b6c796ae18862b82d
+25,Ollie,หัวเราะ,สายไปแล้ว!,025_Ollie_laugh.mp3,2.07,00accceab507aba51694
+26,Ollie,สงสัย,ครูก็นั่งม้านั่งเหมือนกันเหรอครับ,026_Ollie_curious.mp3,1.8,423eb1d303ce3a2cc60c
+27,Ollie,เขิน,ทีแรกออลลี่อายมากเลยครับ,027_Ollie_shy.mp3,1.94,9dc29faee77f6b71e5df
+28,Ollie,ดีใจ,ถ้าออลลี่เตือนกันแต่แรก มีมี่ก็ไม่เปื้อน,028_Ollie_happy.mp3,3.14,d2919a642bb7cbafc082
+29,Ollie,ดีใจ,แล้ววาดก้นออลลี่ด้วย จะได้เข้าใจเลย,029_Ollie_happy.mp3,2.74,9d3baad919e7cf4ca774
+30,Ollie,สงสัย,ยังไม่ล้างได้ไหมครับ,030_Ollie_curious.mp3,1.26,b34d8fecea9d14ec1a4b
+31,Ollie,ดีใจ,ขออีกหนึ่งวันนะ,031_Ollie_happy.mp3,1.2,67662072bad85fafe731
+32,Mimi,ดีใจ,ออลลี่ ไปเล่นชิงช้ากัน,032_Mimi_happy.mp3,1.79,e628fdcb00556f048c06
+33,Mimi,สงสัย,ทำไมเดินถอยหลังล่ะ,033_Mimi_curious.mp3,1.41,8dd55ca528bb50cc1390
+34,Mimi,สงสัย,จริงเหรอ มีมี่ลองบ้าง,034_Mimi_curious.mp3,1.85,32ebe3736ee6988ff019
+35,Mimi,ดีใจ,สนุกดีนะ ไปนั่งพักตรงนั้นกัน,035_Mimi_happy.mp3,2.3,466a5bb73e04999605ad
+36,Mimi,ดีใจ,อ่า นั่งสบายจัง,036_Mimi_happy.mp3,1.63,07328956d39df14b4cd4
+37,Mimi,ตกใจ,ว้าย กระโปรงมีมี่!,037_Mimi_surprised.mp3,1.8,5ad41ab3492b3e719250
+38,Mimi,กลัว,กระโปรงมีมี่มีลายทางเต็มเลย!,038_Mimi_scared.mp3,2.28,6139360bffca00164613
+39,Mimi,กระซิบ,ออลลี่ อย่าบอกใครนะ,039_Mimi_whisper.mp3,2.02,9b930de1f43bef2f83a3
+40,Mimi,สงสัย,ไม่บอกเรื่องอะไร,040_Mimi_curious.mp3,1.13,e56894ab19b7091fbc8e
+41,Mimi,ตกใจ,ออลลี่ก็มีลาย!,041_Mimi_surprised.mp3,1.28,ef4c6803f54001ba492b
+42,Mimi,สงสัย,แล้วทำไมไม่เตือนมีมี่ล่ะ,042_Mimi_curious.mp3,1.62,9f3aa66e7ee102b60826
+43,Mimi,เศร้า,มีมี่เลยเปื้อนไปด้วยเลย,043_Mimi_sad.mp3,2.06,644d20e3dc4a4b88a3fa
+44,Mimi,กลัว,ออลลี่ โทบี้กำลังจะนั่ง!,044_Mimi_scared.mp3,2.2,3875a3b2c0fa3c2abde7
+45,Mimi,เขิน,ของมีมี่ล่ะ,045_Mimi_shy.mp3,1.3,3c2201cb9dc7dc511297
+46,Mimi,กลัว,อย่านะ!,046_Mimi_scared.mp3,0.77,abf83b079639bc2648c2
+47,Mimi,หัวเราะ,ตั้งใจนั่งเลยเหรอ!,047_Mimi_laugh.mp3,2.04,1bcbcef04f7c02ed09d1
+48,Mimi,หัวเราะ,สายไปแล้ว!,048_Mimi_laugh.mp3,1.69,ea634e0e2f2c6b4f6514
+49,Mimi,หัวเราะ,ติดอยู่ข้างหลังครู!,049_Mimi_laugh.mp3,2.14,d99e43b94e05e3b078ab
+50,Mimi,ใจดี,แต่ออลลี่ก็เตือนโทบี้นะ กล้ามากเลย,050_Mimi_kind.mp3,2.86,dea3dc02aaf7622f3d78
+51,Mimi,ดีใจ,เขียนว่า สีเปียก ห้ามนั่ง,051_Mimi_happy.mp3,2.42,45b727eb4a7ed5b7958f
+52,Mimi,สงสัย,ครูคะ แล้วสีนี้ล้างออกไหม,052_Mimi_curious.mp3,2.35,7f586e18129d4d795554
+53,Toby1x,ดีใจ,ทุกคน ดูม้านั่งใหม่สิ!,053_Toby1x_happy.mp3,1.71,dff31b6478788baafd82
+54,Toby1x,ตกใจ,โอ๊ะ เบรกทันพอดี!,054_Toby1x_surprised.mp3,1.43,d7eb58ca1c8d1cb56257
+55,Toby1x,ดีใจ,ขอบคุณนะ ออลลี่ เกือบไปแล้ว,055_Toby1x_happy.mp3,1.97,55fbb38f614c6a1a366b
+56,Toby1x,สงสัย,แต่ออลลี่รู้ได้ยังไง,056_Toby1x_curious.mp3,1.26,33da0f0e29fc685509b6
+57,Toby1x,ตกใจ,โอ้โห,057_Toby1x_surprised.mp3,0.87,0a26e2326bf822d6376f
+58,Toby1x,ตื่นเต้น,เท่มากเลย เหมือนม้าลาย!,058_Toby1x_excited.mp3,1.85,061b2fbad0e48acef235
+59,Toby1x,ตื่นเต้น,เหมือนลูกกวาด โทบี้อยากมีบ้าง!,059_Toby1x_excited.mp3,2.04,b24b75781106ef51cc36
+60,Toby1x,ตื่นเต้น,ขอนั่งหน่อยนะ!,060_Toby1x_excited.mp3,0.91,35f7697e385dd8b02026
+61,Toby1x,หัวเราะ,โทบี้มีลายทางแล้ว!,061_Toby1x_laugh.mp3,2.12,cfa20149321705469647
+62,Toby1x,หัวเราะ,สายไปแล้ว!,062_Toby1x_laugh.mp3,1.61,05555277349b686c2842
+63,Toby1x,สงสัย,ป้ายสีเหลืองๆ หรือเปล่า,063_Toby1x_curious.mp3,1.3,5a2a39eb7032fbe548de
+64,Toby1x,หัวเราะ,ครูก็มีลายทางด้วย!,064_Toby1x_laugh.mp3,2.07,e9e0297423223c9d27c1
+65,Toby1x,หัวเราะ,แล้วโทบี้ก็นั่งอยู่ดี!,065_Toby1x_laugh.mp3,1.92,941554c2bad29cc327ac
+66,Toby1x,หัวเราะ,ป้ายนี้ดีที่สุดเลย!,066_Toby1x_laugh.mp3,2.02,2c4cb6bd31a27a4d3d4c
+67,Mr. Geo,กลัว,เด็กๆ อย่านั่งม้านั่งนะครับ!,067_MrGeo_scared.mp3,2.04,f66fdf1f581d19451853
+68,Mr. Geo,ตกใจ,อ้าว,068_MrGeo_surprised.mp3,0.53,946eb1a5d5beadef7a64
+69,Mr. Geo,ขอโทษ,ครูทาสีม้านั่งให้ทุกคน แล้วไปหยิบป้ายเตือน,069_MrGeo_sorry.mp3,3.43,cff5340e1b2c3720fd70
+70,Mr. Geo,เขิน,แต่ครูลืมว่าวางป้ายไว้ไหนครับ,070_MrGeo_shy.mp3,2.02,cc8ec06082c8579ba112
+71,Mr. Geo,ดีใจ,ใช่ครับ เห็นที่ไหนครับ,071_MrGeo_happy.mp3,1.64,83aef0d001aad12cb2cf
+72,Mr. Geo,ตกใจ,ข้างหลังครูเหรอครับ!,072_MrGeo_surprised.mp3,1.15,4335172b2c18cc36b656
+73,Mr. Geo,เขิน,แป๊บเดียวครับ แค่แป๊บเดียว,073_MrGeo_shy.mp3,2.06,349a2dcc00eab64dc63a
+74,Mr. Geo,หัวเราะ,งั้นก็เป็นทีมม้าลายกันหมดเลยครับ,074_MrGeo_laugh.mp3,2.83,fbac7300e9e4c82a19ec
+75,Mr. Geo,ใจดี,แล้วตอนนี้ล่ะครับ,075_MrGeo_kind.mp3,1.05,97b02a6fce729ceb32d8
+76,Mr. Geo,ดีใจ,มาครับ ช่วยกันปักป้ายก่อน,076_MrGeo_happy.mp3,1.79,6244d28577b25851039e
+77,Mr. Geo,ดีใจ,ล้างน้ำออกครับ,077_MrGeo_happy.mp3,1.03,f17af559d677e0845293
+78,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องเตือนกัน ถึงจะอายนิดหน่อย แต่บอกเพื่อนไว้ก่อน เพื่อนจะได้ไม่เปื้อนนะ!,078_Fufu_happy.mp3,6.13,423a70b23d2cff2abb97
+79,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,079_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+80,Fufu,สงสัย,เพิ่งทาเสร็จใหม่ๆ แตะแล้วติดมือเลย เรียกว่า...?,080_Fufu_curious.mp3,3.52,83c2af0531b726d0e261
+81,Fufu,ปกติ,สีเปียก,081_Fufu_neutral.mp3,0.91,a4b9d8e3af078d06ae72
+82,Fufu,สงสัย,ขาว ฟ้า ขาว ฟ้า เหมือนตัวม้าลาย เรียกว่า...?,082_Fufu_curious.mp3,4.07,594f6fce201b862f04c3
+83,Fufu,ปกติ,ลายทาง,083_Fufu_neutral.mp3,0.92,52a518cd5652265c883f
+84,Fufu,สงสัย,ระวังนะ อย่าเพิ่งนั่ง! พูดแบบนี้คือ...?,084_Fufu_curious.mp3,2.79,427df3980c0c49e317bf
+85,Fufu,ปกติ,เตือนกัน,085_Fufu_neutral.mp3,0.8,bc8d014a62d8bb0e0097

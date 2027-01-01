@@ -1,8 +1,8 @@
 {
  "project": "passed-on-en",
  "lines": 85,
- "generated": 66,
- "cached": 19,
+ "generated": 0,
+ "cached": 85,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,กระเป๋าไปโรงเรียน,001_MrGeo_happy.mp3,1.43,6a0e7a8564243be955ae
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของไปโรงเรียน ครับ,002_MrGeo_happy.mp3,2.66,857c888722d5d7ac9142
+3,Mr. Geo,ดีใจ,ตอน กระเป๋าไปโรงเรียน,003_MrGeo_happy.mp3,1.86,820e8d70c5bd6add90c1
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เต็นท์นี้มีของไปโรงเรียนครับ มาทายกัน,005_MrGeo_happy.mp3,2.59,e04e8dca59aad2e1a326
+6,Mr. Geo,สงสัย,เอาไว้ใส่ของ คืออะไรเอ่ย,006_MrGeo_curious.mp3,1.94,12e4b3d53d4934271024
+7,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ กระเป๋า,007_MrGeo_happy.mp3,2.31,dd743a77131ee8a23c6c
+8,Mr. Geo,ใจดี,พูดด้วยกันนะครับ กระเป๋า,008_MrGeo_kind.mp3,2.09,7b693419b2b94a269f35
+9,Mr. Geo,ดีใจ,บ๊ายบาย กระเป๋า,009_MrGeo_happy.mp3,1.28,0ed0aef4fda9bcd43da8
+10,Mr. Geo,สงสัย,เอาไว้ไขประตู คืออะไรเอ่ย,010_MrGeo_curious.mp3,2.08,db67c4c4d36f7520567c
+11,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ กุญแจ,011_MrGeo_happy.mp3,2.47,f6e260bd29ee7b15c019
+12,Mr. Geo,ใจดี,พูดด้วยกันนะครับ กุญแจ,012_MrGeo_kind.mp3,2.11,6914817da29a68acf063
+13,Mr. Geo,ดีใจ,บ๊ายบาย กุญแจ,013_MrGeo_happy.mp3,1.32,19282b4d2f34d12de404
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,เอาไว้ดื่มน้ำ คืออะไรเอ่ย,015_MrGeo_curious.mp3,1.97,016ac42e657394f5240f
+16,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ แก้ว,016_MrGeo_happy.mp3,2.13,1331a257ffc09e4c071c
+17,Mr. Geo,ใจดี,พูดด้วยกันนะครับ แก้ว,017_MrGeo_kind.mp3,1.65,7c1feeb376079f347641
+18,Mr. Geo,ดีใจ,บ๊ายบาย แก้ว,018_MrGeo_happy.mp3,1.25,6c08829d2ed767c640b0
+19,Mr. Geo,สงสัย,เปิดอ่านได้ มีนิทาน คืออะไรเอ่ย,019_MrGeo_curious.mp3,2.56,e18267b78cdc16189aba
+20,Mr. Geo,ดีใจ,ใช่แล้วครับ นี่คือ หนังสือ,020_MrGeo_happy.mp3,2.62,2ea7969a14b1e3e2561a
+21,Mr. Geo,ใจดี,พูดด้วยกันนะครับ หนังสือ,021_MrGeo_kind.mp3,2.07,ca5ca34200a8a379b8f2
+22,Mr. Geo,ดีใจ,บ๊ายบาย หนังสือ,022_MrGeo_happy.mp3,1.28,c1a3e4dfc3e40ca7cca9
+23,Mr. Geo,สงสัย,กุญแจอยู่ไหนเอ่ย,023_MrGeo_curious.mp3,1.27,569ef65a9017989b3d12
+24,Mr. Geo,สงสัย,หนังสืออยู่ไหนเอ่ย,024_MrGeo_curious.mp3,1.32,7721ec9981d979f31c2b
+25,Mr. Geo,สงสัย,กระเป๋าอยู่ไหนเอ่ย,025_MrGeo_curious.mp3,1.29,118947fb82bd87896184
+26,Mr. Geo,สงสัย,แก้วอยู่ไหนเอ่ย,026_MrGeo_curious.mp3,1.08,375b73c2021c679431ec
+27,Mr. Geo,สงสัย,อันไหน เอาไว้ใส่ของ,027_MrGeo_curious.mp3,1.58,bb2327b0e9cf1aa69a97
+28,Mr. Geo,สงสัย,อันไหน เอาไว้ไขประตู,028_MrGeo_curious.mp3,1.65,23b04748253006861610
+29,Mr. Geo,ตื่นเต้น,เกมของหายครับ ดูดีๆ นะ,029_MrGeo_excited.mp3,1.93,e7427b3843cb4a58c8cd
+30,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,030_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+31,Mr. Geo,ดีใจ,ถูกต้องครับ แก้ว,031_MrGeo_happy.mp3,1.36,603ccb23c81c95bfe501
+32,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,032_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+33,Mr. Geo,ดีใจ,ถูกต้องครับ กระเป๋า,033_MrGeo_happy.mp3,1.55,42db0cf1cdad2b4252b9
+34,Mr. Geo,สงสัย,อะไรหายไปเอ่ย,034_MrGeo_curious.mp3,1.15,f27e3eac450786563535
+35,Mr. Geo,ดีใจ,ถูกต้องครับ หนังสือ,035_MrGeo_happy.mp3,1.66,d069911bc896759adfff
+36,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกอย่างเลย,036_MrGeo_cheer.mp3,2.66,5e67b537e571be57dae5
+37,Mr. Geo,ดีใจ,จบคำแรกใกล้ตัวแล้ว เพื่อนๆ เก่งที่สุดเลย,037_MrGeo_happy.mp3,3.08,56e0acc8cacef4c72199
+38,Mr. Geo,หัวเราะ,ขอบคุณที่บอกครับ บ๊ายบาย,038_MrGeo_laugh.mp3,2.74,946bfb782ea1f0c7dac9
+39,Mimi,ตื่นเต้น,วันนี้ใครมาโรงเรียนก่อน,039_Mimi_excited.mp3,1.55,4689a21220fec6d68292
+40,Mimi,สงสัย,ข้างในมีอะไรนะ,040_Mimi_curious.mp3,1.12,f5c9dc9806e932d32caa
+41,Mimi,ตื่นเต้น,กระเป๋า!,041_Mimi_excited.mp3,0.8,095c2837c51d2323bebd
+42,Mimi,ตื่นเต้น,กุญแจ!,042_Mimi_excited.mp3,0.85,fb7651c354b6e2c4549a
+43,Mimi,หัวเราะ,กุญแจเปิดประตู แกร๊ก,043_Mimi_laugh.mp3,2.5,f8883d22c4b49fabbc97
+44,Fufu,ตื่นเต้น,กระเป๋า!,044_Fufu_excited.mp3,0.85,47be052c72a656e1fc90
+45,Fufu,หัวเราะ,กระเป๋ายิ้มให้ฟูๆ ด้วย,045_Fufu_laugh.mp3,2.44,6c8ef6d657e65e822838
+46,Fufu,สงสัย,มาอีกแล้ว อะไรนะ,046_Fufu_curious.mp3,1.44,2ea5a26d7a98bfee1650
+47,Fufu,ตื่นเต้น,กุญแจ!,047_Fufu_excited.mp3,0.92,9858183aa6cb692616c4
+48,Kiki,สงสัย,สั่นใหญ่เลย อะไรเอ่ย,048_Kiki_curious.mp3,1.98,a342ec2a00643c8115c2
+49,Kiki,ตื่นเต้น,แก้ว!,049_Kiki_excited.mp3,0.71,d9a2e05309b3026010fc
+50,Kiki,ตื่นเต้น,หนังสือ!,050_Kiki_excited.mp3,0.92,0313a1a81baef643e232
+51,Kiki,หัวเราะ,เล่มนี้มีรูปลิงด้วย,051_Kiki_laugh.mp3,2.45,fff95cc9a3c079e82988
+52,Bao Bao,ตื่นเต้น,แก้ว!,052_BaoBao_excited.mp3,0.83,c95b0b40b3c36cd3d8d9
+53,Bao Bao,ดีใจ,เอาไว้ใส่นมของเปาเปา,053_BaoBao_happy.mp3,1.94,d9f3c2cdde1dd9fcf533
+54,Bao Bao,สงสัย,มีอีกไหมนะ,054_BaoBao_curious.mp3,1.08,67d44acfc9b2f1a480eb
+55,Bao Bao,ตื่นเต้น,หนังสือ!,055_BaoBao_excited.mp3,1.0,eaab12ec81c4974cc6fe
+56,Toby1x,ตื่นเต้น,อยู่นี่! กุญแจ,056_Toby1x_excited.mp3,1.4,c9c72e3db6b0c77ace88
+57,Toby1x,ตื่นเต้น,อยู่นี่! หนังสือ,057_Toby1x_excited.mp3,1.44,2ba8d706bbada476c444
+58,Toby1x,ตื่นเต้น,อยู่นี่! กระเป๋า,058_Toby1x_excited.mp3,1.28,62670dbe227956059b33
+59,Toby1x,ตื่นเต้น,อยู่นี่! แก้ว,059_Toby1x_excited.mp3,1.18,8c697ccc2d576fdd1cd8
+60,Toby1x,ตื่นเต้น,กระเป๋า!,060_Toby1x_excited.mp3,0.7,4e4c7d5937f12a8c623b
+61,Toby1x,ตื่นเต้น,แก้วหายไป!,061_Toby1x_excited.mp3,1.06,f2cd50909568c54ba435
+62,Toby1x,ตื่นเต้น,หนังสือหายไป!,062_Toby1x_excited.mp3,1.33,51a37df5454b0861fa58
+63,Ollie,ตื่นเต้น,อยู่นี่! กุญแจ,063_Ollie_excited.mp3,1.48,db59940e6c7b4e4db865
+64,Ollie,ตื่นเต้น,อยู่นี่! หนังสือ,064_Ollie_excited.mp3,1.55,d0f94471f9b2389828b7
+65,Ollie,ตื่นเต้น,อยู่นี่! กระเป๋า,065_Ollie_excited.mp3,1.58,3d70ab5a97a908a76bd9
+66,Ollie,ตื่นเต้น,อยู่นี่! แก้ว,066_Ollie_excited.mp3,1.43,282088ca7f28c8f56d9e
+67,Ollie,ตื่นเต้น,กุญแจ!,067_Ollie_excited.mp3,0.79,a826639308643bd43bd7
+68,Ollie,ตื่นเต้น,กระเป๋าหายไป!,068_Ollie_excited.mp3,1.36,84e452d0b64e2fe68d94
+69,Ollie,หัวเราะ,ครูจีโอ้ลืมกระเป๋าไว้บนคอ,069_Ollie_laugh.mp3,3.02,aee29fdd3c7d13acc5b4
