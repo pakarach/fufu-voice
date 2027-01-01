@@ -1,0 +1,75 @@
+Toby1x
+<whisper> The Quiet Game
+<excited> Let's play the quiet game! Who talks first, loses!
+<excited> The winner gets the biggest marshmallow.
+<neutral> One, two, three, quiet.
+<whisper> That's a tummy. It doesn't count.
+<surprised> And Mimi talked!
+<surprised> Only Bao Bao is left. Bao Bao wins!
+<neutral> One, two, three, quiet.
+<proud> Nn-nn.
+<surprised> What? Oh, no!
+<sad> It's all black.
+<curious> You almost won. Why did you talk?
+<sorry> Toby thought you were hungry.
+<kind> Toby thinks giving up like that is better than winning.
+<happy> The biggest one goes to Bao Bao.
+<whisper> I don't hear anything.
+<sleepy> When it's quiet, you can hear so much.
+<laugh> That's Bao Bao's tummy!
+
+Bao Bao
+<happy> That's easy. Bao Bao is good at quiet.
+<excited> Bao Bao will be the quietest in the world!
+<sleepy> Grumble.
+<neutral> Mm-hm.
+<proud> Mm-hm! Mm-hm!
+<surprised> Mm! Mm-mm!
+<scared> Mm! Mm! Mm!
+<scared> Toby! Your marshmallow is burning!
+<shy> Yes. Bao Bao gives up the game.
+<kind> It was burning. And the fire was close to your paw.
+<shy> Yes. Bao Bao was doing fire.
+<happy> That's true, too.
+<surprised> But I lost.
+<happy> Then let's cut it in four.
+<whisper> And the fire. Crackle, crackle.
+<sleepy> Grumble.
+
+Kiki
+<proud> Kiki will win. Kiki never talks much.
+<whisper> Mm.
+<laugh> You both lose!
+<surprised> Oops.
+<angry> One more time. For real now.
+<curious> Hmm?
+<neutral> Hmph.
+<surprised> Bao Bao talked first. So Bao Bao loses.
+<sorry> Kiki thought you were a dancing squid.
+<happy> You lost the game. You won Kiki's heart.
+<whisper> I hear crickets.
+<laugh> That's Bao Bao's tummy!
+
+Mimi
+<laugh> You? Never talk much?
+<whisper> Point, point.
+<surprised> Toby talked!
+<laugh> Kiki, you talked too!
+<happy> If you need to tell us something, mime it.
+<happy> Mm-hm, mm-hm.
+<scared> Put it out! Blow, blow!
+<sad> So that's what your mime was about?
+<kind> Bao Bao talked because he cared.
+<whisper> Shh. Listen, everyone.
+<whisper> Yes. This kind of quiet is pretty.
+<laugh> That's Bao Bao's tummy!
+
+Fufu
+<happy> Today Fufu learned this. If a friend could get hurt, give up the game and tell them fast!
+<happy> Let's open Fufu's sticker book!
+<curious> No talking, no noise. You can hear the crickets. It's so...?
+<neutral> Quiet.
+<curious> No words. You use your hands and your body, and friends guess. You...?
+<neutral> Mime.
+<curious> You almost won, but you stop to help your friend. You...?
+<neutral> Give up the game.
