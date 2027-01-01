@@ -1,0 +1,84 @@
+Toby1x
+<excited> The End of the Rainbow
+<surprised> Wow! A rainbow!
+<excited> It's by that tree! It's so close!
+<proud> I'm going to stand in it and turn all those colors!
+<excited> Let's go!
+<curious> Huh? We're at the tree. Where did it go?
+<excited> Then let's go over there!
+<happy> Thanks! I'll catch it and show you!
+<curious> It's even faster than me.
+<whisper> Then let's tiptoe.
+<excited> Got you!
+<curious> What did Mimi say?
+<excited> Come on! Just a little more!
+<sad> I can't run anymore, either.
+<sad> I ran and ran. But I never got there.
+<sad> I didn't get to the end of the rainbow.
+<surprised> When?
+<sorry> I thought you were only cheering.
+<curious> But why couldn't I see it?
+<excited> Then you go, Mimi! I'll watch for you!
+<kind> You didn't get a turn. You only watched us.
+<neutral> A little more to the right.
+<surprised> The rainbow is right on you, Mimi!
+<happy> It's right here! Right where you are!
+<kind> The prettiest ever.
+<curious> So where is the end of the rainbow?
+<happy> And you need a friend to see it for you.
+<laugh> Mud color!
+<laugh> The prettiest muddy tail ever!
+
+Mimi
+<happy> The rain has stopped.
+<curious> Where is the very end of it?
+<happy> I'll stay right here and watch.
+<excited> Toby, Kiki, you're doing great!
+<excited> You two, right there!
+<curious> You're back! Why the long faces?
+<surprised> What? But you did!
+<happy> Every time! I saw it with my own eyes.
+<happy> The rainbow came down right on top of your head.
+<excited> Really! Toby was red, and Kiki was purple!
+<sad> I called to you. But you couldn't hear me.
+<neutral> The one who's standing there can't see it.
+<surprised> Me?
+<shy> I did want to go, too.
+<happy> Here I go!
+<curious> Is it here?
+<curious> I can't see a thing. Is it really right here?
+<happy> Is it pretty?
+<happy> That's okay. We all got a turn.
+<kind> It's where your friend is.
+<laugh> The prettiest muddy tail ever!
+
+Kiki
+<excited> All those colors! It goes right across the sky!
+<excited> Me too! I want a purple tail!
+<surprised> It moved! It's over there now!
+<sleepy> Huff, puff. It ran away again.
+<curious> Maybe it's shy.
+<whisper> Don't let it hear us.
+<sad> You got some grass.
+<neutral> I think she's cheering.
+<sad> I can't. My legs are falling off.
+<sad> And my tail is still the same color.
+<surprised> Really?
+<excited> My tail was purple!
+<excited> Hurry! The rainbow is fading!
+<excited> One more step. Stop!
+<happy> Your crown has all the colors!
+<sad> Aw. It's gone.
+<curious> So what color is my tail now?
+<surprised> What?
+<laugh> The prettiest muddy tail ever!
+
+Fufu
+<happy> Today I learned that something beautiful may be right here. We just need a friend to help us see it!
+<happy> Let's open Fufu's sticker book!
+<curious> The rain stops, the sun comes out, and colors bend across the sky. It's a...?
+<neutral> Rainbow.
+<curious> You walk and walk until there is no more road. You're at...?
+<neutral> The very end.
+<curious> You looked everywhere, but it wasn't far away at all. It was...?
+<neutral> Right here.
