@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,curious,Is the Scarecrow Lonely?,001_Kiki_curious.mp3,1.58,a690d267e943f370b636
+2,Kiki,surprised,Oh! Who's that? He looks so grumpy.,002_Kiki_surprised.mp3,2.98,564c8281d78005f2aff4
+3,Kiki,curious,A scarecrow? What does he do?,003_Kiki_curious.mp3,2.41,e33a820b36247efa1452
+4,Kiki,sad,So his job is to make everybody go away?,004_Kiki_sad.mp3,3.08,9511f4ec0876b563352b
+5,Kiki,sad,Then isn't he awfully lonely?,005_Kiki_sad.mp3,2.28,fe9be830ea6f36f2820d
+6,Kiki,proud,Sure! You can count on me!,006_Kiki_proud.mp3,1.94,4346bcc32d3130bd5bca
+7,Kiki,kind,"Hello, Mr. Scarecrow.",007_Kiki_kind.mp3,1.59,ab3e0592c37730c25594
+8,Kiki,curious,Huh? Where's that little chirp coming from?,008_Kiki_curious.mp3,2.59,6a3aab346e906e237270
+9,Kiki,happy,"Here's a flower, so you won't feel lonely.",009_Kiki_happy.mp3,2.63,bf3b2d9ff12c6520ea0a
+10,Kiki,curious,But you still look grumpy.,010_Kiki_curious.mp3,1.68,1d6145c717a3f962d095
+11,Kiki,excited,I know! I'll turn your mouth upside down!,011_Kiki_excited.mp3,3.2,36dd46a3e5eb5147357d
+12,Kiki,laugh,See? You look so handsome when you smile.,012_Kiki_laugh.mp3,3.63,94d2313324c56223bf73
+13,Kiki,excited,"Birdies, come and play with Mr. Scarecrow!",013_Kiki_excited.mp3,2.92,c984bdbb24dded36d52d
+14,Kiki,happy,Here they come. So many of them!,014_Kiki_happy.mp3,2.57,4c4b82bd88ecc2276195
+15,Kiki,proud,"Now you've got friends, Mr. Scarecrow.",015_Kiki_proud.mp3,2.56,59c144450ccde9d368fc
+16,Kiki,curious,But what are they all doing down there?,016_Kiki_curious.mp3,2.06,895d2d9f37d623cfb40d
+17,Kiki,surprised,"Peck, peck, peck. They're pecking Ollie's seeds!",017_Kiki_surprised.mp3,3.09,55cb1122f63fd639707c
+18,Kiki,scared,"Shoo! Shoo, shoo!",018_Kiki_scared.mp3,1.57,a4486fc7c787f2b185da
+19,Kiki,surprised,Why aren't they scared?,019_Kiki_surprised.mp3,1.51,317cccdc123fa075982b
+20,Kiki,proud,Then I'll be the scarecrow!,020_Kiki_proud.mp3,1.99,f7a5c3aac3922ae41607
+21,Kiki,neutral,Stand still. Arms out. Grumpy face.,021_Kiki_neutral.mp3,2.96,bf5e093d7b690a7726e0
+22,Kiki,whisper,Am I scary yet?,022_Kiki_whisper.mp3,1.65,59510bfdd73979808612
+23,Kiki,laugh,Hee hee! That tickles! Get off my head!,023_Kiki_laugh.mp3,3.63,389ebd96a8f322ef201a
+24,Kiki,sad,"Mr. Geo, I'm no good at scaring anyone.",024_Kiki_sad.mp3,3.71,7ada996b2f13b64fb3c0
+25,Kiki,sorry,"I'm sorry, Ollie. I turned his mouth around.",025_Kiki_sorry.mp3,3.05,1078ff2fca54a32f3771
+26,Kiki,sorry,I just didn't want him to be lonely.,026_Kiki_sorry.mp3,2.26,1b075c47cd11f029ed30
+27,Kiki,sad,But then he won't have any friends again.,027_Kiki_sad.mp3,2.47,bd5facbdaf8826c212f1
+28,Kiki,curious,Where is she taking that seed?,028_Kiki_curious.mp3,1.88,a5d5e346008c2a6e12a8
+29,Kiki,whisper,"Chirp, chirp. I've been hearing that since this morning.",029_Kiki_whisper.mp3,3.49,0684f9207fe0ac37847e
+30,Kiki,surprised,There's a nest in his hat!,030_Kiki_surprised.mp3,1.71,0e7b91eb008e2c1c8611
+31,Kiki,happy,Then Mr. Scarecrow was never lonely at all!,031_Kiki_happy.mp3,3.15,6d9d3342dfbf0f5b5226
+32,Kiki,sad,But what about your corn?,032_Kiki_sad.mp3,1.66,80405d4b0be535f5a372
+33,Kiki,excited,I'll make a dinner plate for the birds!,033_Kiki_excited.mp3,2.33,029497fd117bad591b45
+34,Kiki,curious,"But should Mr. Scarecrow smile, or look grumpy?",034_Kiki_curious.mp3,3.32,526af4717d7a003b5e79
+35,Kiki,excited,Then let's give him both!,035_Kiki_excited.mp3,1.52,cd118acb8ef69576d0fb
+36,Kiki,proud,This side is grumpy. It watches the corn.,036_Kiki_proud.mp3,3.3,4f7b6ed27411e3c81148
+37,Kiki,happy,And this side smiles. It watches the birds.,037_Kiki_happy.mp3,3.3,27420020c676d93b46d3
+38,Kiki,happy,You can peck right here. Peck all you want.,038_Kiki_happy.mp3,3.1,77a33d9a6ea34a3d5ddb
+39,Kiki,excited,"And the baby birds got bigger, too!",039_Kiki_excited.mp3,2.28,3c7884ac6555297d41df
+40,Kiki,kind,And Mr. Scarecrow looks after them all.,040_Kiki_kind.mp3,2.66,87cb26370b46265c13ac
+41,Kiki,laugh,A bird is making a nest on your horns!,041_Kiki_laugh.mp3,3.25,72d8aeba3c18c7b9fb59
+42,Ollie,happy,I'm all done planting my corn seeds!,042_Ollie_happy.mp3,2.28,bd9ed0d8d36f96404498
+43,Ollie,happy,"When the birds see that grumpy face, they all fly away.",043_Ollie_happy.mp3,3.61,4a085e138ecfa8a97dc8
+44,Ollie,happy,"I'll go get some water. Will you watch my garden, Kiki?",044_Ollie_happy.mp3,2.98,7b9eaa3acf1d4d75dd01
+45,Ollie,happy,I'm back with the water.,045_Ollie_happy.mp3,1.35,2a08b8b8e816b8c10858
+46,Ollie,sad,"Oh, no. Half of my seeds are gone.",046_Ollie_sad.mp3,3.49,e3bb748acdef60150149
+47,Ollie,sad,"I understand. But my corn needs to grow, too.",047_Ollie_sad.mp3,3.85,688812b4da28309836e3
+48,Ollie,curious,Wait. Look at that little one. She isn't eating it.,048_Ollie_curious.mp3,3.58,dcf61c108ce129abe12f
+49,Ollie,whisper,Let's look very gently. Don't scare them.,049_Ollie_whisper.mp3,3.28,60d286598491c538f480
+50,Ollie,happy,Three baby birds. They're so tiny.,050_Ollie_happy.mp3,3.07,a165a3f6e18c5b9bc0aa
+51,Ollie,sad,I don't want to scare the mother bird away.,051_Ollie_sad.mp3,2.36,28651aa68e32edb19484
+52,Ollie,excited,I've got it. We can make room for both!,052_Ollie_excited.mp3,2.69,5122e0d02543ecef4f3d
+53,Ollie,happy,"This part is for the corn, and that part is for the birds.",053_Ollie_happy.mp3,3.94,3ef8ec84a30a5b0df18b
+54,Ollie,curious,"If he smiles, they'll come and eat the seeds.",054_Ollie_curious.mp3,3.1,5b9d8fd2ed21a4b2cf50
+55,Ollie,laugh,"Kiki, that's so clever!",055_Ollie_laugh.mp3,2.79,989a02b670c4ba1a4362
+56,Ollie,happy,Here comes the mother bird. And she's not touching the garden.,056_Ollie_happy.mp3,3.75,6de9631fc51bb93cafc1
+57,Ollie,excited,"Look, my corn is coming up!",057_Ollie_excited.mp3,2.07,3c4a066e7f5148c38258
+58,Ollie,happy,They're growing up together.,058_Ollie_happy.mp3,1.64,fca212277afb9418aeb3
+59,Ollie,laugh,"You're our new scarecrow, Mr. Geo!",059_Ollie_laugh.mp3,3.71,4a2b9ac918e438d4d143
+60,Mr. Geo,proud,"Good work, Ollie. What nice, neat rows.",060_MrGeo_proud.mp3,3.21,3ff81abd22d20106e453
+61,Mr. Geo,happy,"That's a scarecrow, Kiki.",061_MrGeo_happy.mp3,1.78,41b8da907b2b93378b37
+62,Mr. Geo,neutral,"He guards the seeds, so the birds won't peck at them.",062_MrGeo_neutral.mp3,2.87,2c43dd6d25de92ad30d5
+63,Mr. Geo,curious,"Well, yes. I suppose it is.",063_MrGeo_curious.mp3,2.4,75847547e76a91f6a897
+64,Mr. Geo,surprised,"Kiki, why are you covered in birds?",064_MrGeo_surprised.mp3,2.63,36c9080642e7f5b64faa
+65,Mr. Geo,neutral,Should I turn his mouth back to grumpy?,065_MrGeo_neutral.mp3,1.99,f6dc642439f867d3a237
+66,Mr. Geo,curious,She's flying up to the scarecrow's hat.,066_MrGeo_curious.mp3,2.17,df01a0c954acd319a8f3
+67,Mr. Geo,happy,So the mother bird was feeding her babies.,067_MrGeo_happy.mp3,2.51,51a461e9f927fe192d77
+68,Mr. Geo,kind,He's had a family on his head the whole time.,068_MrGeo_kind.mp3,2.6,b777e99a4a790853d759
+69,Mr. Geo,happy,And I'll bring some more seeds.,069_MrGeo_happy.mp3,1.51,21765ef58aa5ba8342ac
+70,Mr. Geo,curious,"And if he's grumpy, they won't dare come to dinner.",070_MrGeo_curious.mp3,2.89,0ea7f01cc5e856cd8310
+71,Mr. Geo,proud,"When we make room for each other, we can all live together.",071_MrGeo_proud.mp3,3.54,8bb2ff79ab7fd7593d3d
+72,Mr. Geo,surprised,"Um, children? What's that on my head?",072_MrGeo_surprised.mp3,2.99,0ff9ab691424b6c86ec3
+73,Mr. Geo,whisper,"Then I'd better stand very, very still.",073_MrGeo_whisper.mp3,3.13,45812593697ba621fc5d
+74,Fufu,happy,"Today I learned to make room for each other. Just a little room, and everyone can live together, corn and birds and all!",074_Fufu_happy.mp3,6.92,74840f0d5bbdeba33836
+75,Fufu,happy,Let's open Fufu's sticker book!,075_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+76,Fufu,curious,"He's made of straw, and he stands in the garden with his arms out. He's a...?",076_Fufu_curious.mp3,4.57,e61cbb778f69a82cef85
+77,Fufu,neutral,Scarecrow.,077_Fufu_neutral.mp3,0.92,9cc1370226e6d73dcd56
+78,Fufu,curious,"A bird eats seeds with its pointy beak. Tap, tap, tap. It goes...?",078_Fufu_curious.mp3,4.49,5c1ace8e1a8969ee4c82
+79,Fufu,neutral,Peck.,079_Fufu_neutral.mp3,0.51,9656461b1db26da255f6
+80,Fufu,curious,"Your friend wants to sit here, too, so you scoot over a little. You...?",080_Fufu_curious.mp3,3.88,b3731c8af5ce27757d9e
+81,Fufu,neutral,Make room.,081_Fufu_neutral.mp3,0.86,7e5d10d3ecdc136204d7

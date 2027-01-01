@@ -274,8 +274,8 @@ market-monkey-th lines 3 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
 market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
-mayor-toby-en lines 85 generated 83 errors 0
-mayor-toby-th lines 85 generated 84 errors 0
+mayor-toby-en lines 85 generated 0 errors 0
+mayor-toby-th lines 85 generated 0 errors 0
 melting-en lines 76 generated 0 errors 0
 melting-th lines 76 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
@@ -364,7 +364,9 @@ opposite-day-en lines 91 generated 0 errors 0
 opposite-day-th lines 91 generated 0 errors 0
 perfect-promise-en lines 82 generated 0 errors 0
 perfect-promise-th lines 82 generated 0 errors 0
-pet-rock-en lines 70 generated 0 errors 0
+pet-rock-en lines 70 generated/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
+  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
+ 0 errors 0
 pet-rock-th lines 70 generated 0 errors 0
 phonics-1-en lines 64 generated 0 errors 0
 phonics-1-th lines 64 generated 0 errors 0
@@ -413,6 +415,8 @@ santa-hiding-en lines 92 generated 0 errors 0
 santa-hiding-th lines 92 generated 0 errors 0
 say-banana-en lines 102 generated 0 errors 0
 say-banana-th lines 102 generated 0 errors 0
+scarecrow-en lines 81 generated 80 errors 0
+scarecrow-th lines 81 generated 80 errors 0
 sea-calling-en lines 76 generated 0 errors 0
 sea-calling-th lines 76 generated 0 errors 0
 seat-saved-en lines 122 generated 0 errors 0
