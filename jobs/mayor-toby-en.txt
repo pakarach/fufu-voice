@@ -49,7 +49,7 @@ Mayor
 <sleepy> At six o'clock.
 <shy> I'd rather play, like you do.
 <surprised> Trade places?
-<happy> Whoever wears this medal is the mayor.
+<happy> Whoever wears this medal is the mayor of our town.
 <excited> Then I'm off to play!
 <curious> Um, how do you start playing?
 <curious> Do I have to hop, too?
