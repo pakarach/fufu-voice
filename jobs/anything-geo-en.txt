@@ -1,0 +1,91 @@
+Mr. Geo
+<happy> Anything Is Fine
+<happy> Hello, Bao Bao. I'm so hungry.
+<curious> Hm. That's a pink donut with little stars. How cute.
+<shy> Oh. It's for kids, is it?
+<shy> Then I'll have anything. Anything is fine.
+<neutral> Hmm. It's nice.
+<neutral> Sure. Anything is fine.
+<neutral> Not really.
+<laugh> I think that's what you like, Kiki.
+<happy> Oh, yes. Thank you.
+<scared> N-no, no! I was only looking at the wall.
+<shy> I'm a grown-up. How can I eat a donut with stars on it?
+<shy> Well, it's for kids. I was afraid you'd all laugh at me.
+<kind> So I said anything was fine. But that wasn't true.
+<laugh> Oh, my. Now you're teaching me!
+<shy> I'd like, um, uh...
+<proud> I'd like a pink donut with lots and lots of stars, please!
+<excited> It's sweet, it's soft, and it has stars!
+<happy> And may I please have one more?
+
+Bao Bao
+<happy> My shop is open! Who will be my first customer today?
+<happy> Oh, anything, Ollie. I'm busy setting up.
+<excited> Mr. Geo! What would you like to eat?
+<proud> That one's for kids. Kids love it.
+<excited> Anything! That's easy!
+<proud> Here you go. A hot bun, fresh from the oven.
+<curious> He says it's nice. So why isn't he smiling?
+<happy> How about some soft bread, then?
+<sad> He's still not smiling.
+<curious> I can't find what Mr. Geo likes. He just says, anything.
+<happy> Thanks! What did you do?
+<scared> Oh, no! No wonder nobody's coming in!
+<sorry> You're right. I didn't tell you what I needed.
+<happy> I wanted you to stack the plates.
+<surprised> When you tell me, I can help you just right...
+<curious> Maybe Mr. Geo wants something, too, but he isn't telling us.
+<happy> Mr. Geo, here's a veggie sandwich.
+<surprised> The pink donut with the stars!
+<sorry> Oh. I'm the one who said it's for kids.
+<happy> Let's start over. Hello! What would you like today?
+<excited> Coming right up!
+<proud> Here it is. One pink donut for Mr. Geo.
+<happy> That's the face I wanted to see.
+<happy> What would you like, Fufu?
+<laugh> Phew! That was close!
+
+Ollie
+<excited> I came to help! What should I do?
+<curious> Anything? What does that mean?
+<happy> All done! I helped!
+<proud> I turned your sign around, so the pretty side faces out.
+<sad> But you said, anything.
+<curious> So what did you really want?
+<happy> That's all? I'm great at stacking plates!
+<kind> When you tell me, I can help you just right.
+<whisper> He's looking over there. At the donut shelf.
+<curious> Why can't you?
+<kind> Mr. Geo, if you don't tell him, Bao Bao can't know.
+<happy> He's smiling! His smile is as long as his neck!
+<laugh> We're open! I turned the sign back.
+
+Kiki
+<excited> Kiki's here! What are you playing?
+<proud> We have to guess! I'm the best guesser ever.
+<curious> He has a long neck, so he must like long food.
+<curious> He's yellow. So he likes bananas!
+<surprised> Oops! How did you know?
+<surprised> But that side says closed!
+<whisper> Let's be detectives. Watch his eyes.
+<whisper> See? He's not looking at the sandwich at all.
+<whisper> He looked again! That's three times.
+<laugh> Is the wall yummy, Mr. Geo?
+<happy> You're the one who taught us to say what you want.
+<cheer> You can do it, Mr. Geo!
+<scared> Don't say it!
+<laugh> You're getting really good at saying what you want!
+
+Fufu
+<curious> Are you open or closed? I'm so confused.
+<curious> Hmm. Any...
+<laugh> Any chance I can have a bun? I'd love one!
+<happy> Today I learned to say what you want. Nobody has to guess. Just say it nicely!
+<happy> Let's open Fufu's sticker book!
+<curious> You don't pick, and you let someone else pick for you. You say...?
+<neutral> Anything.
+<curious> You don't know what a friend is thinking, so you try to...?
+<neutral> Guess.
+<curious> You like that one, so you tell them nicely. You...?
+<neutral> Say what you want.

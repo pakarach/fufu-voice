@@ -1,0 +1,87 @@
+Fufu
+<curious> Who Is Fufu's Best Friend?
+<happy> What a nice morning! My front yard is all clean.
+<curious> Ask me! I can answer anything.
+<surprised> Um... my best friend?
+<scared> Only one?
+<scared> Uh-oh. They're both looking at me.
+<laugh> Ha, ha! You are so funny!
+<happy> That's right! You remembered!
+<scared> Um, I... I need to go think!
+<sad> Oh, dear. If I pick Kiki, Bao Bao will be sad.
+<sad> And if I pick Bao Bao, Kiki will be sad.
+<sad> I have to pick one best friend, but I can't.
+<neutral> Kiki did.
+<curious> Which eye? I like both of them! They go together.
+<surprised> Oh! I can have lots of best friends!
+<excited> Thanks, Ollie! I have to go tell them.
+<excited> Everyone! I've got my answer!
+<happy> Yes, I do. My best friend is Kiki.
+<happy> And Bao Bao, too!
+<kind> Kiki is my laugh-till-my-tummy-hurts best friend.
+<kind> Bao Bao is my sit-next-to-me-and-feel-warm best friend.
+<happy> You're special in different ways. I don't have to choose.
+<happy> Ollie helped me. Ollie is so kind.
+<scared> Oh, no! I forgot to tell him!
+<sorry> Ollie! I ran off too fast. I'm sorry.
+<kind> You're my help-me-think-when-I'm-stuck best friend.
+<scared> Oh, no, not again!
+<excited> All of us!
+<happy> Today I learned that friends are special in different ways. Everybody has a place in your heart!
+<happy> Let's open Fufu's sticker book!
+<curious> You feel happy with them, and you can tell them anything. They're your...?
+<neutral> Best friend.
+<curious> Your friends are playing, and nobody calls you. Your heart sinks a little. You...?
+<neutral> Feel left out.
+<curious> One is funny, one is gentle, and nobody has to be the same. They're...?
+<neutral> Special in different ways.
+
+Kiki
+<excited> Fufu! I have a very important question.
+<curious> Who is your best friend?
+<happy> You have to pick just one. Tell me!
+<excited> Perfect! Fufu is about to tell us who his best friend is.
+<proud> I make you laugh the most. Watch! Bleh!
+<neutral> I play with you every single day.
+<curious> So, who is it?
+<sad> Yesterday, I saw you and Fufu sitting and talking, just you two.
+<sad> You were laughing so quietly, and nobody called me.
+<sad> So I felt a little left out.
+<surprised> You did?
+<laugh> And I thought Fufu liked you more!
+<scared> Wait! You don't have to answer anymore.
+<surprised> Me?
+<happy> I like it, too. Even more than winning.
+<curious> And what kind of best friend is Ollie?
+<excited> Then I have one more important question.
+<laugh> Who wants a great big four-friend hug?
+
+Bao Bao
+<happy> Hello! I brought you the smell of cookies.
+<shy> Really? I want to know, too.
+<shy> But I know you like your apples with the peel on.
+<neutral> When you fell down, I sat right next to you.
+<curious> Yes, who?
+<curious> Kiki, why do you want to know so much?
+<surprised> Oh! But I felt left out, too.
+<shy> When you and Fufu run around, I can't keep up.
+<sad> So I thought Fufu liked playing with you more.
+<laugh> We were thinking the same thing!
+<sad> Oh. I understand.
+<happy> Special in different ways. I like that.
+<curious> So where did you find that answer?
+<happy> Of course. Big and gentle. There's only one of you.
+<happy> Now that is an easy one.
+<excited> All of us!
+
+Ollie
+<kind> Why are you sighing over here, Fufu?
+<curious> Who says you have to pick one?
+<happy> What if somebody asked which eye you like better?
+<laugh> There you go.
+<shy> Fufu, what about me?
+<sad> And he's gone.
+<sad> It's all right. I'll just stand over here.
+<shy> Really? I have my very own kind?
+<happy> I feel warm all over.
+<excited> All of us!

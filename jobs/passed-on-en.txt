@@ -1,0 +1,96 @@
+Mimi
+<whisper> The Rumor About Ollie
+<kind> Do you have a cold, Ollie?
+<happy> You go. I'll let everyone know.
+<neutral> He has a stuffy nose, so he's sitting under the big tree. Pass it on.
+<curious> What news?
+<surprised> Oh, my! I was just talking to him!
+<scared> Why didn't anybody tell me?
+<sad> I'll tie a bow on his prettiest branch.
+<surprised> Me?
+<curious> All I said was, he has a stuffy nose, and he's sitting under a tree.
+<curious> It got so mixed up. It was only a little cold.
+<proud> Then it's easy. Let's go ask him ourselves.
+<curious> Ollie, are you Ollie, or are you a tree?
+<shy> Um...
+<sorry> We passed it on till it got all mixed up. Nobody came to ask you.
+<happy> Tell only what you know, and ask them first.
+<cheer> That's exactly right!
+<laugh> Toby!
+
+Ollie
+<neutral> Achoo! My nose is a little stuffy.
+<happy> I'm fine. I'll go sit under the big tree and smell some mint leaves.
+<neutral> Achoo!
+<curious> I'm Ollie. Why would you ask that?
+<laugh> I sat here so long, the leaves fell on me.
+<laugh> A peanut tree? Who said that?
+<kind> I was wondering why nobody came to see me.
+<happy> My nose feels better. Laughing fixed it.
+<curious> I am a little hungry for peanuts, though.
+
+Toby1x
+<excited> Mimi! Where did Ollie go?
+<excited> You got it! I'm the fastest news dog in town!
+<excited> Kiki! Big news! Ollie's nose is stuck to the big tree!
+<curious> That's what Mimi said. I think.
+<scared> I didn't know it was a peanut tree!
+<neutral> Not me. Mimi told me.
+<shy> Oh. Sitting under the tree. Not stuck to the tree.
+<scared> Yeah. I'm still scared.
+<scared> I don't see Ollie. Just some moving leaves.
+<happy> So you're not a peanut tree?
+<shy> Um...
+<excited> Then we'll all stay with you now!
+<excited> Let me try again. Ollie's cold is gone! Pass it on!
+<excited> Big news! Ollie wants to be a peanut tree!
+
+Kiki
+<surprised> What? It's stuck to a tree?
+<excited> I have to go tell Bao Bao!
+<scared> Bao Bao, it's terrible. Ollie turned into a big tree!
+<scared> First his nose got stuck, and then, I guess, the rest of him.
+<sad> I'll sing to the Ollie tree every day.
+<neutral> Not me. Toby told me.
+<shy> I added a little bit, to make it exciting.
+<curious> But what if it's true?
+<scared> The leaves just sneezed!
+<shy> Um...
+<curious> What if there's new news?
+<happy> Ollie's cold is gone.
+<laugh> Toby!
+
+Bao Bao
+<surprised> He turned into a tree?
+<sad> Oh, poor Ollie. How will he eat cookies?
+<scared> I have to tell Fufu.
+<sad> Fufu, take a deep breath.
+<sad> Ollie is growing leaves. Soon he'll be growing fruit, too.
+<sad> I'm not sure. Maybe peanuts.
+<kind> I'll bring him plant food.
+<neutral> Not me. Kiki told me.
+<shy> I added the leaves. And the peanuts.
+<scared> The tree can talk!
+<shy> Um...
+<sorry> We were busy being scared, and you were all alone.
+<happy> Ollie's cold is gone.
+<laugh> Toby!
+
+Fufu
+<surprised> What? What kind of fruit?
+<scared> Mimi! Did you hear the news?
+<scared> Ollie turned into a giant peanut tree, and we have to water him every day!
+<curious> Wait a minute. Who actually saw him turn into a tree?
+<laugh> That's called a rumor. It gets bigger every time you tell it!
+<whisper> There it is. The big tree.
+<curious> Then why are there leaves all over your head?
+<happy> Ollie's cold is gone.
+<laugh> Toby!
+<happy> Today I learned to ask them yourself. If you hear something about a friend, go and ask your friend first!
+<happy> Let's open Fufu's sticker book!
+<curious> Everybody is telling it, but nobody knows if it's true. It's a...?
+<neutral> Rumor.
+<curious> It started out one way, and it came out all different. It got...?
+<neutral> Mixed up.
+<curious> You want to know about a friend, so you walk right up to that friend, and...?
+<neutral> Ask them yourself.

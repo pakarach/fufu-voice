@@ -1,0 +1,91 @@
+Kiki
+<excited> Who Will Back Up?
+<excited> Hurry, hurry! I have to get to the other side.
+<surprised> Whoa! Stop, stop, stop!
+<neutral> Toby, I got on this bridge first.
+<angry> It's too narrow for two. You back up.
+<proud> I'm not backing up.
+<angry> We met halfway, and Toby won't back up.
+<curious> I'll count to three, and then you back up.
+<excited> One, two, three!
+<laugh> Nope, nope!
+<angry> I'll stand here until tomorrow!
+<shy> I'm going to see somebody.
+<neutral> They go out to play early, so I have to be quick.
+<happy> Super fast, with floppy ears and a really loud laugh.
+<curious> A long tail? Just like mine.
+<surprised> You were coming to see me?
+<shy> I wanted to ask you to play.
+<sorry> But I wanted to win so much, I forgot why I came.
+<kind> Then I'll take one step back for you.
+<laugh> I can back up.
+<excited> One step back!
+<laugh> You're right! How can we play now?
+<happy> Let Ollie go first. He's been waiting a long time.
+<happy> Here I come! That was so easy.
+<excited> Sure! But there's a new rule.
+<laugh> Come on, Toby. Let's go play.
+
+Toby1x
+<excited> Quick, quick! I have to get across, too.
+<surprised> Oh! We almost bumped.
+<neutral> No, you didn't. I got on first.
+<angry> Why me? You back up.
+<proud> I'm not backing up, either.
+<angry> No, Kiki won't back up!
+<laugh> Nope! My turn. One, two, three!
+<angry> No talking. I'll stand here all day long.
+<sad> Dinner. I didn't think about that.
+<shy> I'm going to see somebody, too.
+<neutral> They love climbing trees. If I'm late, I'll never find them.
+<happy> Super silly, with a long tail. The most fun friend ever.
+<curious> Floppy ears? Just like mine.
+<surprised> You were coming to see me?
+<shy> I wanted to ask you to play, too.
+<sorry> I forgot, too.
+<kind> No, no. I'll take one step back for you.
+<laugh> I'm better at backing up!
+<excited> One step back!
+<happy> Oh. But now we're on different sides.
+<excited> Your turn, Kiki. I'll wait right here.
+<laugh> Way faster than arguing all morning.
+<excited> If you meet in the middle, whoever backs up first gets a hug!
+<happy> Together this time. Same way!
+
+Bao Bao
+<happy> What a nice walk. Oh, what are you two doing there?
+<neutral> Okay. I'll just sit here and wait.
+<curious> How about a big breath, and then try talking again?
+<surprised> Wow. What about dinner?
+<neutral> You'll have to wait, Ollie. There's a traffic jam.
+<laugh> Just two stubborn friends, stuck in the middle.
+<whisper> Ollie, did you hear what I just heard?
+<curious> Kiki, what's this friend of yours like?
+<laugh> Well, of course!
+<laugh> Uh-oh. Now you're fighting over who backs up!
+<curious> So who gets to cross first?
+<excited> Then I'll back up first!
+
+Ollie
+<happy> I want to cross the bridge. Excuse me, please.
+<curious> A traffic jam? I don't see any cars.
+<curious> Why are you in such a hurry, Kiki?
+<curious> What about you, Toby?
+<whisper> I did. But they're not hearing each other at all.
+<curious> And your friend, Toby?
+<laugh> You were going to see each other, and you spent all morning saying, go away!
+<happy> Both of you, back up together. Then I can cross, too.
+<happy> Thank you, everybody.
+<laugh> Here we go. Another traffic jam!
+
+Fufu
+<happy> Here I am! Can I cross the bridge yet?
+<laugh> No, I'll back up first!
+<happy> Today I learned to take one step back. It doesn't mean you lose. It means you both get to go!
+<happy> Let's open Fufu's sticker book!
+<curious> There's water below, but you can walk right over it. It's a...?
+<neutral> Bridge.
+<curious> One friend walks this way, one walks that way. In the middle, they...?
+<neutral> Meet halfway.
+<curious> It's too narrow for two, so you move back just a little. You...?
+<neutral> Take one step back.
