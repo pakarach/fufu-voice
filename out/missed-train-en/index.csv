@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,sad,One Minute Too Late,001_Toby1x_sad.mp3,1.49,8b823dba2011b31b7382
+2,Toby1x,scared,Hurry! The train is leaving!,002_Toby1x_scared.mp3,1.92,6764e22103c42f0a7b24
+3,Toby1x,sad,And there it goes.,003_Toby1x_sad.mp3,1.19,7e9e2e6d9773d2f0b9f7
+4,Toby1x,angry,"Aw! If we didn't stop for your bow, we'd be on it!",004_Toby1x_angry.mp3,2.95,68f6d27fdf00ff994c55
+5,Toby1x,curious,When does the next one come?,005_Toby1x_curious.mp3,1.3,32a2ba654026842aa2b2
+6,Toby1x,sad,Ugh! That's forever. I can't wait that long.,006_Toby1x_sad.mp3,3.07,79df16774fe9f148ecf0
+7,Toby1x,sad,Is it here yet?,007_Toby1x_sad.mp3,1.15,f50af1a849e5e2115ced
+8,Toby1x,sad,What about now?,008_Toby1x_sad.mp3,1.11,2551ce68b89fbdfde999
+9,Toby1x,sad,Now?,009_Toby1x_sad.mp3,0.76,4f2e49004c844b3bc1bb
+10,Toby1x,angry,This whole day is ruined. I wanted to get to the mountain fast.,010_Toby1x_angry.mp3,3.7,4d0b23843a1b413606e8
+11,Toby1x,neutral,That's no fun. It's just a flower.,011_Toby1x_neutral.mp3,2.31,23d928f171c64a68ba1d
+12,Toby1x,curious,"Wait, where? Let me see the bee's bottom!",012_Toby1x_curious.mp3,2.15,b5564086028d057a3b2c
+13,Toby1x,laugh,It is round! And it's dancing!,013_Toby1x_laugh.mp3,2.84,93c1ba326e14fa9dbb12
+14,Toby1x,excited,"Wiggle left, wiggle right. Bzzz!",014_Toby1x_excited.mp3,2.21,f515d661523f269100f2
+15,Toby1x,excited,"Me first! One, two, three, four!",015_Toby1x_excited.mp3,3.07,b17b43fdb1a9c9b75ac4
+16,Toby1x,surprised,"You missed it, Uncle Monkey?",016_Toby1x_surprised.mp3,1.46,fd415ff1f4365ebcf86a
+17,Toby1x,curious,How is waiting fun?,017_Toby1x_curious.mp3,1.51,705b839a8404377f8c08
+18,Toby1x,surprised,"I was so mad at the train, I almost missed the bee dance!",018_Toby1x_surprised.mp3,3.15,8f690db4b1bce93b36e3
+19,Toby1x,sorry,"Mimi, Bao Bao, I wasn't nice before. I'm sorry.",019_Toby1x_sorry.mp3,4.21,d3fc06e800ad2a0eac8e
+20,Toby1x,surprised,Already? That was so fast!,020_Toby1x_surprised.mp3,2.22,aaa9462de8c885dab489
+21,Toby1x,sad,But I didn't get to hop on every square yet.,021_Toby1x_sad.mp3,2.41,563b7f1ac7a50680f0e7
+22,Toby1x,curious,Why?,022_Toby1x_curious.mp3,0.55,b90996b5da41a6e4992e
+23,Toby1x,excited,Now you do! You have three of us!,023_Toby1x_excited.mp3,2.23,b7dbda10880be72923b6
+24,Toby1x,laugh,We all missed it! That's the best!,024_Toby1x_laugh.mp3,2.89,27ef5b11122df7d1836a
+25,Toby1x,happy,"On the way home, can we miss the train again?",025_Toby1x_happy.mp3,2.02,d323fc98e7eb406f2a95
+26,Mimi,scared,I'm running as fast as I can!,026_Mimi_scared.mp3,1.97,a6110ca601373c802b2a
+27,Mimi,sad,We missed the train by just one minute.,027_Mimi_sad.mp3,2.71,4fa0238e1dcd1e3cadbf
+28,Mimi,angry,"If you didn't forget your hat, we'd be on it, too!",028_Mimi_angry.mp3,2.84,da53c74723aec563332d
+29,Mimi,neutral,Not for a while. Not till the long hand points up.,029_Mimi_neutral.mp3,3.2,aef1b5addd52d7877e45
+30,Mimi,neutral,No.,030_Mimi_neutral.mp3,0.56,141101b23c5bdc1fb422
+31,Mimi,neutral,Still no.,031_Mimi_neutral.mp3,0.86,f0d22157ca251eec1c94
+32,Mimi,happy,How sweet! It's so tiny.,032_Mimi_happy.mp3,2.66,38e68f02425a66f73192
+33,Mimi,excited,Let's dance like the bee!,033_Mimi_excited.mp3,1.7,93e85a2ce6998494eb27
+34,Mimi,happy,"The floor has squares, too. We can hop on them!",034_Mimi_happy.mp3,2.99,02088942b3af8e493f5c
+35,Mimi,surprised,Every day?,035_Mimi_surprised.mp3,1.1,c92d0aa010d0488309d6
+36,Mimi,happy,Or the flower. Or the bee.,036_Mimi_happy.mp3,1.99,1bca344057c683707697
+37,Mimi,kind,"Me, too. I'm sorry.",037_Mimi_kind.mp3,1.88,bd4ced5a7d56b98822c7
+38,Mimi,laugh,Who said it would take forever?,038_Mimi_laugh.mp3,2.24,f82491c91d2298b38cc8
+39,Mimi,surprised,Fufu! We thought you were on the first train.,039_Mimi_surprised.mp3,2.86,10a3ec2acb8ab522f629
+40,Bao Bao,sad,My legs are short! Wait for me!,040_BaoBao_sad.mp3,3.17,491460b7b22ea577f42e
+41,Bao Bao,sorry,"If I didn't stop for a snack, we'd be on it.",041_BaoBao_sorry.mp3,3.44,5a84bfe910daad75822d
+42,Bao Bao,sad,"So, I guess it was all of us.",042_BaoBao_sad.mp3,3.27,ec1486b7b8c08fa3c445
+43,Bao Bao,laugh,"Toby, that was only three ticks.",043_BaoBao_laugh.mp3,3.59,20815d6e64b7ff626183
+44,Bao Bao,curious,"Oh, look. There's a flower growing in the crack.",044_BaoBao_curious.mp3,3.15,173e70bc55299397dce1
+45,Bao Bao,happy,There's a bee on it. Its bottom is round like mine!,045_BaoBao_happy.mp3,3.97,14e34f9dacbfa8f2e542
+46,Bao Bao,happy,I don't even need to practice!,046_BaoBao_happy.mp3,2.01,b0d57fc21cbcfbdcaf72
+47,Bao Bao,happy,"That's right. If we caught the train, we'd never have met you.",047_BaoBao_happy.mp3,4.07,0f08e0caee7fcdfe7027
+48,Bao Bao,happy,I forgive everybody. Even me!,048_BaoBao_happy.mp3,2.83,27abda9e8f2adcb6071c
+49,Bao Bao,curious,"Uncle Monkey, are you coming with us?",049_BaoBao_curious.mp3,2.34,c1f9e93452c4acc0d6e7
+50,Bao Bao,happy,"Bye-bye, flower. Bye-bye, bee.",050_BaoBao_happy.mp3,2.57,aae4dff70b8415d5ea34
+51,Uncle Monkey,kind,"Well, well. Did you miss the train, too?",051_UncleMonkey_kind.mp3,2.84,9a75ee53790be4bb8e0d
+52,Uncle Monkey,laugh,I miss it every single day!,052_UncleMonkey_laugh.mp3,3.0,3435fdf23c4b5c369720
+53,Uncle Monkey,happy,"Well, it's so much fun while you wait.",053_UncleMonkey_happy.mp3,2.72,a23c3e71dea637c34c85
+54,Uncle Monkey,kind,"I watch the clouds, and I talk to people. And today, I met you three.",054_UncleMonkey_kind.mp3,5.02,5da541951fd98fab7cf2
+55,Uncle Monkey,happy,Listen. Here comes the next one.,055_UncleMonkey_happy.mp3,2.35,5b688f5e117919854099
+56,Uncle Monkey,shy,Me? I usually just sit and watch it go.,056_UncleMonkey_shy.mp3,3.36,742e1fd586550aa95be3
+57,Uncle Monkey,shy,"Well, I have nobody to go with.",057_UncleMonkey_shy.mp3,2.7,31d4cb5a9a127d70e46e
+58,Uncle Monkey,happy,"Then today, I won't miss the train!",058_UncleMonkey_happy.mp3,2.55,d4ed19f61fe20cb6a554
+59,Fufu,happy,Everyone! I'm up here! Come on!,059_Fufu_happy.mp3,2.47,89886977e161c9b78bd3
+60,Fufu,laugh,"I overslept! I missed the first one, too!",060_Fufu_laugh.mp3,3.53,e179a04654104a1a8b53
+61,Fufu,happy,"Today I learned about while you wait. When you have to wait, look around. Something fun is hiding there!",061_Fufu_happy.mp3,5.73,2aef416979ac42beec90
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"You get to the station, but the train is already gone. You...?",063_Fufu_curious.mp3,3.59,b153f717d55f1d5f811e
+64,Fufu,neutral,Miss the train.,064_Fufu_neutral.mp3,1.05,d945026a8326034de511
+65,Fufu,curious,The first train is gone. That's okay. You can take...?,065_Fufu_curious.mp3,3.16,0c34f98d1231115db390
+66,Fufu,neutral,The next one.,066_Fufu_neutral.mp3,0.85,849935e3b5ac8249de17
+67,Fufu,curious,"It isn't time yet, so you look at the clouds and play a little...?",067_Fufu_curious.mp3,3.38,3e6b037ba17d73924450
+68,Fufu,neutral,While you wait.,068_Fufu_neutral.mp3,0.92,af862d50b281df26f286

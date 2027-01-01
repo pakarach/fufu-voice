@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,sad,Mr. Geo Wants to Be Short,001_MrGeo_sad.mp3,2.24,62aeea0ab52ad3bf7bd6
+2,Mr. Geo,excited,That looks fun! Let me try.,002_MrGeo_excited.mp3,2.09,550c8a8cccc753672ec1
+3,Mr. Geo,happy,"Here I go! I duck down, and then...",003_MrGeo_happy.mp3,3.02,d3b87ea678d6df705468
+4,Mr. Geo,surprised,"Oops! My neck is in, but the rest of me isn't.",004_MrGeo_surprised.mp3,3.08,918710668ccd3cdda40c
+5,Mr. Geo,sad,I don't think tunnels are for me.,005_MrGeo_sad.mp3,1.77,5a6cff113eac4d9ef606
+6,Mr. Geo,happy,All right. I'll hide behind this bush.,006_MrGeo_happy.mp3,2.47,c2b2a5167faff182ba0d
+7,Mr. Geo,shy,Oh. How about now?,007_MrGeo_shy.mp3,2.05,4ebcf9214c5c636b4b2a
+8,Mr. Geo,sad,"Oh, I wish I were short.",008_MrGeo_sad.mp3,2.16,2ae99cb9e55a0a0ba345
+9,Mr. Geo,sad,"When you're short, you get to play everything. I just stand and watch.",009_MrGeo_sad.mp3,5.09,151e5e7c7a2298731f4d
+10,Mr. Geo,curious,You want to be tall?,010_MrGeo_curious.mp3,1.15,95189a36a1d913b728c1
+11,Mr. Geo,curious,How do we do that?,011_MrGeo_curious.mp3,1.11,151c571e528023e3bcd3
+12,Mr. Geo,happy,Like this?,012_MrGeo_happy.mp3,0.78,8e25cb2a31ab45d397f8
+13,Mr. Geo,laugh,"Hello, Mr. Toby!",013_MrGeo_laugh.mp3,2.27,f2a6d4a38471d6159f29
+14,Mr. Geo,sad,Ooh. My knees are getting tired.,014_MrGeo_sad.mp3,2.47,ccde74c6ed6fa1c2056c
+15,Mr. Geo,curious,Which way did it go?,015_MrGeo_curious.mp3,1.19,2c562a3af95ab6e4db83
+16,Mr. Geo,neutral,Then let me stand up tall for a moment.,016_MrGeo_neutral.mp3,2.11,a7b4a4453c9f87619505
+17,Mr. Geo,surprised,"I see it! It's over there, on the hill with the yellow flowers.",017_MrGeo_surprised.mp3,3.48,8c15fad06acb7bc3844b
+18,Mr. Geo,happy,I forgot that being tall can help my friends.,018_MrGeo_happy.mp3,2.59,2ac4d211f25a76410019
+19,Mr. Geo,shy,"Just the way I am. You know, I'm starting to like it, too.",019_MrGeo_shy.mp3,3.82,b7232a52488f35e20a53
+20,Mr. Geo,kind,"Very good. Without your fast legs, the kite wouldn't be back.",020_MrGeo_kind.mp3,4.23,5eeae99c3cdc3e0aadca
+21,Mr. Geo,sad,But I still want to play tunnel.,021_MrGeo_sad.mp3,1.85,158fac948f3601d1b17b
+22,Mr. Geo,curious,Me? The tunnel?,022_MrGeo_curious.mp3,1.52,75ccfa8e912b6c01d3da
+23,Mr. Geo,laugh,I'm playing! I'm playing with everybody at the same time!,023_MrGeo_laugh.mp3,4.44,71b0cc585d0138c6c66d
+24,Toby1x,excited,"Mr. Geo, come play tunnel with us!",024_Toby1x_excited.mp3,2.23,ffd9b47ef38f20de7415
+25,Toby1x,excited,I'm right behind you! Zoom!,025_Toby1x_excited.mp3,2.02,122b39cf6b5b9dee6e81
+26,Toby1x,curious,How about hide-and-seek?,026_Toby1x_curious.mp3,1.22,b8d12ae37a7de1b754f8
+27,Toby1x,laugh,Now we can see your horns!,027_Toby1x_laugh.mp3,2.23,b9fd8ff494afe8766ba7
+28,Toby1x,sad,But I want to be tall like you!,028_Toby1x_sad.mp3,2.05,b7123d5ae5d15baf6022
+29,Toby1x,sad,"I jump and jump, but I can never reach the apples.",029_Toby1x_sad.mp3,3.15,c46b21e95c07266e3cec
+30,Toby1x,proud,"I'm tall now! Hello, little Geo.",030_Toby1x_proud.mp3,2.4,e7c26a502ad023a0b333
+31,Toby1x,sad,"My toes are tired, too. Being tall is hard!",031_Toby1x_sad.mp3,3.74,1d5b2f52d9778c9d9bbf
+32,Toby1x,sad,"I'm on my tiptoes, and I still can't see.",032_Toby1x_sad.mp3,2.76,e2e71d22015d7a22979a
+33,Toby1x,excited,I'll go get it! I'm fast!,033_Toby1x_excited.mp3,1.62,fef61653280d3d37d445
+34,Toby1x,happy,What about me? Am I good just the way I am?,034_Toby1x_happy.mp3,2.29,f8434f88a43a5f4a8f30
+35,Toby1x,excited,The tallest tunnel in the world! Zoom!,035_Toby1x_excited.mp3,2.73,c04a012c5979f15f39cf
+36,Kiki,happy,"You go in here, and come out there. It's easy!",036_Kiki_happy.mp3,3.2,45a1bbef1dffa1daf496
+37,Kiki,excited,Me first! Zoom!,037_Kiki_excited.mp3,1.87,afebb84e9fa4c9d92f8e
+38,Kiki,laugh,"Your face is over here, and your bottom is still over there!",038_Kiki_laugh.mp3,4.36,06856b99055bee6810e4
+39,Kiki,laugh,"Mr. Geo, we can see your head!",039_Kiki_laugh.mp3,3.22,f391c6b74f23136da0de
+40,Kiki,surprised,You want to be short?,040_Kiki_surprised.mp3,1.49,1d89fbee8c6e527bc083
+41,Kiki,excited,"Then today, Mr. Geo is the short one, and Toby is the tall one!",041_Kiki_excited.mp3,4.91,5fadc524315aa6ceb6bd
+42,Kiki,proud,"You bend your knees, and Toby walks on tiptoe.",042_Kiki_proud.mp3,3.22,5b6de50ac57874495945
+43,Kiki,laugh,You look so funny! You walk like a duck!,043_Kiki_laugh.mp3,3.77,0636cb0ee7c3c2aa04c1
+44,Kiki,curious,"I can't see it, either. The grass is in the way.",044_Kiki_curious.mp3,2.98,4ab3a9a319c6666c91c7
+45,Kiki,happy,Your neck is just like a lookout tower!,045_Kiki_happy.mp3,2.6,dabf4f3f28ab6304540c
+46,Kiki,kind,"If you were short, nobody would have seen that kite.",046_Kiki_kind.mp3,3.03,5facdc48c8a593bca994
+47,Kiki,excited,I know! You can be the tunnel!,047_Kiki_excited.mp3,2.22,d03fa58aef084e228098
+48,Kiki,happy,"You stand with your feet apart, and we go through!",048_Kiki_happy.mp3,3.01,d1fc09c83c2eebbf6123
+49,Bao Bao,sad,"Mr. Geo, please help! I can't find my kite!",049_BaoBao_sad.mp3,4.73,4d350ea95eaef64a4fad
+50,Bao Bao,sad,"I don't know. The wind took it far away, and I can't see it.",050_BaoBao_sad.mp3,5.02,a505d51aae1c9424cf98
+51,Bao Bao,surprised,Wow! You can see that far away!,051_BaoBao_surprised.mp3,2.85,88abfc4128371b36cbd7
+52,Bao Bao,happy,"I've got my kite back! Thanks, Toby. Thank you, Mr. Geo.",052_BaoBao_happy.mp3,4.87,76840295201b1873bfb3
+53,Bao Bao,kind,I like you just the way you are.,053_BaoBao_kind.mp3,2.4,4630967cde0114095714
+54,Bao Bao,happy,"I went through, and I didn't even have to duck down!",054_BaoBao_happy.mp3,3.29,e6358d8446a8f008f51c
+55,Fufu,excited,A new tunnel? I want to play!,055_Fufu_excited.mp3,2.14,994375193330f66efc99
+56,Fufu,laugh,This tunnel can laugh!,056_Fufu_laugh.mp3,2.05,791c973e6b23aed25b49
+57,Fufu,happy,"Today I learned to like you just the way you are. Tall or short, everybody has something they're great at!",057_Fufu_happy.mp3,5.73,be4a39a8badf89b894d3
+58,Fufu,happy,Let's open Fufu's sticker book!,058_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+59,Fufu,curious,"The branch is very low. To get under it, you have to...?",059_Fufu_curious.mp3,3.44,bdcf81fce09287ffcca6
+60,Fufu,neutral,Duck down.,060_Fufu_neutral.mp3,0.86,2b1af5c228c0ad99ebf1
+61,Fufu,curious,"You stand up high, and you can see all the way to the mountains. You can...?",061_Fufu_curious.mp3,4.22,9e68b0e204a14fd3451d
+62,Fufu,neutral,See far away.,062_Fufu_neutral.mp3,1.27,2d83247975ea0ba8e53c
+63,Fufu,curious,You don't have to be like anyone else. Your friends love you...?,063_Fufu_curious.mp3,3.42,b2abaf15509d074869c8
+64,Fufu,neutral,Just the way you are.,064_Fufu_neutral.mp3,1.23,00ce34030373bcd2a9dd

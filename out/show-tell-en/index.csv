@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,sad,Bao Bao's Empty Paws,001_BaoBao_sad.mp3,2.2,bcc4a643752548cb105f
+2,Bao Bao,scared,"I... um, I...",002_BaoBao_scared.mp3,2.52,f240b36f9b0ad466798c
+3,Bao Bao,sad,I forgot. All I have is empty paws.,003_BaoBao_sad.mp3,4.17,829e557797caffc30ff2
+4,Bao Bao,sad,"I put it right by the door, but I was in a hurry.",004_BaoBao_sad.mp3,3.53,3f36f5a66c15aaab3a06
+5,Bao Bao,curious,A pencil? No. A chair? No.,005_BaoBao_curious.mp3,4.36,e8c3e9d71da50c7c6c7a
+6,Bao Bao,sad,"Thanks. But that's your treasure, not mine.",006_BaoBao_sad.mp3,3.92,4e87911c1377c619cbea
+7,Bao Bao,curious,Toby let me borrow his ball. Mimi came to sit with me.,007_BaoBao_curious.mp3,3.61,c6fc6a1216e1b10c6949
+8,Bao Bao,surprised,Oh! I've got it!,008_BaoBao_surprised.mp3,1.61,8dff45e6d993d157f3b5
+9,Bao Bao,excited,My treasure has been in this room the whole time!,009_BaoBao_excited.mp3,3.36,c21422023c5b13d07783
+10,Bao Bao,happy,It's too big to carry.,010_BaoBao_happy.mp3,2.05,3ecdf906c685f8dd9d25
+11,Bao Bao,happy,Bigger. And it has a tail.,011_BaoBao_happy.mp3,2.4,be0c7c1d5a30673f0c8b
+12,Bao Bao,laugh,"No, but it's just as loud.",012_BaoBao_laugh.mp3,3.5,f6d8b2c3d336799485b8
+13,Bao Bao,proud,Let me introduce my treasure number one. Toby!,013_BaoBao_proud.mp3,3.7,d134730837af908bea34
+14,Bao Bao,happy,"Toby always comes bouncing back to me, just like his ball.",014_BaoBao_happy.mp3,4.02,bb37a213fc43e3c4ef93
+15,Bao Bao,kind,"When I'm slow, he runs ahead, and then he runs back to get me.",015_BaoBao_kind.mp3,4.39,6e08ece66d4ba031a02a
+16,Bao Bao,proud,My treasure number two. Mimi.,016_BaoBao_proud.mp3,2.93,e2ffd6c452222ea60d42
+17,Bao Bao,kind,You always save me the spot next to you.,017_BaoBao_kind.mp3,2.65,c959aa3f17f159af3b1e
+18,Bao Bao,happy,You can't carry friends. But they can walk here all by themselves!,018_BaoBao_happy.mp3,4.58,3a9ea1e48d8adfe2286e
+19,Bao Bao,curious,But who's going to introduce Mr. Geo?,019_BaoBao_curious.mp3,2.63,b5ecf7eaf68367929372
+20,Bao Bao,happy,"Yes, we do!",020_BaoBao_happy.mp3,1.51,66a9a2265d7d177f9f7d
+21,Bao Bao,whisper,He's touched.,021_BaoBao_whisper.mp3,1.32,42a10102b1a6f769e22c
+22,Bao Bao,happy,Fufu! Thank you!,022_BaoBao_happy.mp3,2.0,ea9276fc5e396f783e79
+23,Bao Bao,shy,It's a picture of all of us.,023_BaoBao_shy.mp3,2.2,bad0dd17972fdb419ddc
+24,Bao Bao,laugh,I forgot the box. But I didn't forget my friends.,024_BaoBao_laugh.mp3,4.64,b327b047edb158ba813a
+25,Bao Bao,kind,Of course! Let me introduce the friend who always comes running to help. Fufu!,025_BaoBao_kind.mp3,6.2,7bd627dde044a236ada6
+26,Mr. Geo,happy,It's show-and-tell day! Who wants to share a treasure?,026_MrGeo_happy.mp3,3.15,7f050384a23162867b42
+27,Mr. Geo,curious,Why do you love it so much?,027_MrGeo_curious.mp3,1.55,a55cd7bb8021216e02cc
+28,Mr. Geo,kind,That's lovely. Who's next?,028_MrGeo_kind.mp3,1.88,75a57e7ac8ad0404abb4
+29,Mr. Geo,happy,"What about you, Bao Bao? What did you bring?",029_MrGeo_happy.mp3,2.33,58d64f9e269a4c0a57fa
+30,Mr. Geo,kind,That's all right. Take your time.,030_MrGeo_kind.mp3,1.9,dd443dcae55a6d2b882c
+31,Mr. Geo,curious,You do?,031_MrGeo_curious.mp3,0.69,c0204f94465d0aec4755
+32,Mr. Geo,happy,That is the best show-and-tell I've ever seen.,032_MrGeo_happy.mp3,2.91,f67a520ff38ad02681c1
+33,Mr. Geo,shy,"Me? Oh, you don't have to.",033_MrGeo_shy.mp3,2.24,da95c6c6d2d41458d2cb
+34,Mr. Geo,sad,I... I have something in my eye.,034_MrGeo_sad.mp3,2.64,b0b3da4e99b1483ffbc7
+35,Toby1x,excited,Me first! This is my number one ball!,035_Toby1x_excited.mp3,2.38,e8a7469825f39869d4a6
+36,Toby1x,happy,Because it always bounces right back to me.,036_Toby1x_happy.mp3,2.24,99bd2616b0f53e812049
+37,Toby1x,surprised,Wow! It still looks brand new.,037_Toby1x_surprised.mp3,2.29,97ee89a6cafc549b4b68
+38,Toby1x,surprised,You forgot?,038_Toby1x_surprised.mp3,0.94,447ce334b59459d971e7
+39,Toby1x,kind,Do you want to borrow my ball?,039_Toby1x_kind.mp3,1.25,623072d25f07e1786491
+40,Toby1x,sad,That's true.,040_Toby1x_sad.mp3,1.03,07472a28e405c07168cc
+41,Toby1x,excited,"I'll sit with you, too!",041_Toby1x_excited.mp3,1.15,86933c69f584ecbe0ba1
+42,Toby1x,curious,Where? I don't see it.,042_Toby1x_curious.mp3,1.42,e8cb57756a6a1ca5fc95
+43,Toby1x,excited,A tail? Is it a dinosaur?,043_Toby1x_excited.mp3,2.13,4b8b464e3015ce9b146b
+44,Toby1x,surprised,What? Me?,044_Toby1x_surprised.mp3,1.23,e56e9ee062cda2f4a400
+45,Toby1x,shy,I didn't know you noticed.,045_Toby1x_shy.mp3,1.47,d99208195758aad7f76e
+46,Toby1x,excited,Can I go again? I want to introduce Bao Bao!,046_Toby1x_excited.mp3,2.49,470e7050643918e84e03
+47,Toby1x,happy,"This is Bao Bao. He's super calm, and he shares his snack with me every day.",047_Toby1x_happy.mp3,4.18,dedcd9211eca70d9ad89
+48,Toby1x,happy,"Yes, we do!",048_Toby1x_happy.mp3,1.16,a486c594fc39dfd48464
+49,Toby1x,happy,And he always bends down to listen to us.,049_Toby1x_happy.mp3,2.24,bfcfeb7728244f2c5a1f
+50,Toby1x,curious,What's inside?,050_Toby1x_curious.mp3,0.96,ae3ee838a79b2f7a560a
+51,Mimi,happy,Me! This is the bow Mommy gave me on my first day of school.,051_Mimi_happy.mp3,3.66,16c862a8fc82bfc73a33
+52,Mimi,curious,Is there anything in here that you love?,052_Mimi_curious.mp3,2.06,c7c8a9f552b4e35f8a7d
+53,Mimi,kind,I'll sit with you while you think.,053_Mimi_kind.mp3,1.48,698d2f80969a2149afbd
+54,Mimi,curious,Is it bigger than a table?,054_Mimi_curious.mp3,1.51,6a5ceaad7fc4bf50b432
+55,Mimi,surprised,"Me, too?",055_Mimi_surprised.mp3,0.96,a6eed6f7bf10300ad393
+56,Mimi,shy,That's because I like sitting next to you.,056_Mimi_shy.mp3,2.37,19318efa04286f0d2196
+57,Mimi,happy,And I'll introduce Toby. He makes me laugh till I forget I'm sad.,057_Mimi_happy.mp3,4.08,1e5b7dd3fa5113fe341f
+58,Mimi,happy,"Yes, we do!",058_Mimi_happy.mp3,1.18,f9c9dc8b4398e318735d
+59,Mimi,proud,This is Mr. Geo. He has the longest neck and the kindest heart.,059_Mimi_proud.mp3,4.67,158e0b784e15aa2d5f27
+60,Mimi,surprised,So your treasure was us all along!,060_Mimi_surprised.mp3,2.45,6ccf5ca985215af5fa8c
+61,Fufu,excited,Bao Bao! You left this box by the door. I ran all the way here!,061_Fufu_excited.mp3,4.08,ab4cec9d153f575de836
+62,Fufu,curious,"Am I in the picture, too?",062_Fufu_curious.mp3,1.37,94420849274c29ad1e00
+63,Fufu,happy,"Today I learned to introduce a friend. Tell everyone something good about them, and watch them smile!",063_Fufu_happy.mp3,5.61,544277219efcb5e38b45
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"You keep it safe, because you love it so much. It's your...?",065_Fufu_curious.mp3,3.5,94f8641b08018631c38f
+66,Fufu,neutral,Treasure.,066_Fufu_neutral.mp3,0.74,958a153b3e259471435f
+67,Fufu,curious,"You open your paws, and there's nothing in them at all. You have...?",067_Fufu_curious.mp3,4.37,f614dd09f9029b444370
+68,Fufu,neutral,Empty paws.,068_Fufu_neutral.mp3,1.15,588d897f7cfa5c1f30ea
+69,Fufu,curious,"You say, this is my friend, and here's what I like about them. You...?",069_Fufu_curious.mp3,4.64,be3a59aecc1096d1dc96
+70,Fufu,neutral,Introduce.,070_Fufu_neutral.mp3,0.94,65f4195b24d82cba63cb

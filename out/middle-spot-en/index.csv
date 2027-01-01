@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,whisper,Who Gets the Middle?,001_Kiki_whisper.mp3,1.37,d5224b53b31896846950
+2,Kiki,excited,A sleepover tonight! This is going to be so fun!,002_Kiki_excited.mp3,3.64,581124c1d2ee676bcae7
+3,Kiki,excited,I call it! I get to sleep in the middle!,003_Kiki_excited.mp3,2.57,334b213b10cc5ca90a29
+4,Kiki,proud,But I called it first.,004_Kiki_proud.mp3,1.49,373ef02345678a6b2dc0
+5,Kiki,angry,"So it's you or me, Mimi. Who gets the middle?",005_Kiki_angry.mp3,3.2,b940ced149b99502186f
+6,Kiki,proud,Easy!,006_Kiki_proud.mp3,0.77,a6ccffd93edfe3453fa3
+7,Kiki,whisper,"Mimi, did you open your eyes?",007_Kiki_whisper.mp3,2.2,ca461b46c7f0b8a59319
+8,Kiki,excited,Then let's race! First one there gets it!,008_Kiki_excited.mp3,2.87,c253a918d20531e2f401
+9,Kiki,sad,Two in the middle is a little too tight.,009_Kiki_sad.mp3,2.64,94d95a1db53ee7136efb
+10,Kiki,proud,Because the middle is the best.,010_Kiki_proud.mp3,2.12,132832d936d36289ab40
+11,Kiki,shy,"Well, it's... it's warm.",011_Kiki_shy.mp3,2.42,bd357f78ca8412223446
+12,Kiki,whisper,And the one on the end is by the window.,012_Kiki_whisper.mp3,2.55,69d695bf5ac4b2abacde
+13,Kiki,scared,"It's dark out there, and I don't like it.",013_Kiki_scared.mp3,2.83,d2117f9ce99b74ffba2a
+14,Kiki,surprised,What? Then why did you say you'd take the end?,014_Kiki_surprised.mp3,2.87,a29caaa0b82ced8cf807
+15,Kiki,sad,We're all scared of the end. So who will sleep there?,015_Kiki_sad.mp3,3.73,7b6869deb2ccfdbab7f8
+16,Kiki,curious,Not in a row? Then how?,016_Kiki_curious.mp3,2.28,52006d5beeb7aedbe52f
+17,Kiki,excited,Then everyone's in the middle!,017_Kiki_excited.mp3,1.91,1bbc32c95e1287c1cfbd
+18,Kiki,happy,Let's turn the beds. Heave-ho!,018_Kiki_happy.mp3,2.84,56d6a2e764e2396dc193
+19,Kiki,whisper,But I can still see the window from here.,019_Kiki_whisper.mp3,2.52,9750d4d83c1201b127a5
+20,Kiki,happy,And I'm not scared of doors. Let's trade!,020_Kiki_happy.mp3,2.89,8f1e309adab992eeacab
+21,Kiki,sorry,"Mimi, I'm sorry I tried to grab the spot.",021_Kiki_sorry.mp3,3.19,6caf91c97afe69895e10
+22,Kiki,excited,Fufu! Do you want to sleep with us?,022_Kiki_excited.mp3,2.4,9cb4d8d7ba049ebeb5a8
+23,Kiki,happy,In the middle!,023_Kiki_happy.mp3,1.04,9a53ca361ca967e3097c
+24,Kiki,whisper,"Mimi, are you asleep?",024_Kiki_whisper.mp3,1.77,bd5b438848d8b3c302b0
+25,Kiki,laugh,Oops. Good point.,025_Kiki_laugh.mp3,2.26,07b6eab477d1d22826c9
+26,Mimi,happy,"I made three beds, all in a row.",026_Mimi_happy.mp3,2.31,07aed70a8606eed55c99
+27,Mimi,curious,"Oh. I wanted the middle, too.",027_Mimi_curious.mp3,2.12,76c8563ed10610d45412
+28,Mimi,sad,But I'm the one who made the beds.,028_Mimi_sad.mp3,2.01,ee94497aa6bfb603a3ff
+29,Mimi,excited,Let's have a contest. Whoever keeps their eyes shut longer wins.,029_Mimi_excited.mp3,4.07,e238652cd7c9fd9bd640
+30,Mimi,whisper,"If you can see that, then yours are open, too.",030_Mimi_whisper.mp3,3.19,2ecae6c209f2ff5834e7
+31,Mimi,surprised,"Ow! Kiki, you're squishing me!",031_Mimi_surprised.mp3,2.47,9d0d36ba1fa9a4dfae11
+32,Mimi,shy,"I think it's warm, too.",032_Mimi_shy.mp3,1.66,c01f41c8d788c79304f3
+33,Mimi,surprised,"I'm scared of the end, too! The one by the door.",033_Mimi_surprised.mp3,3.13,85f931eb5e0c2b836b79
+34,Mimi,kind,"Big friends can be scared, too, Ollie.",034_Mimi_kind.mp3,2.21,b2d65039c3b9fc7de24a
+35,Mimi,curious,"If we sleep in a row, somebody has to be on the end.",035_Mimi_curious.mp3,3.09,cb2e52ac2924473fcf4b
+36,Mimi,excited,A flower with three petals!,036_Mimi_excited.mp3,2.08,fb2ae858eebab3c1a869
+37,Mimi,happy,And nobody's on the end.,037_Mimi_happy.mp3,1.62,259231615f8b22e4a79f
+38,Mimi,kind,Want to trade places? I'm not scared of windows.,038_Mimi_kind.mp3,3.08,9a398c656dc44fa0fa15
+39,Mimi,kind,And I only said I wanted it. I didn't say why.,039_Mimi_kind.mp3,3.06,f8ef7d88afcec144f10b
+40,Mimi,happy,In the middle!,040_Mimi_happy.mp3,0.93,77f903c4c7caef0f31bb
+41,Mimi,sleepy,"Good night, everybody.",041_Mimi_sleepy.mp3,1.28,a8d96cb1fc2cd1b8fe0b
+42,Mimi,whisper,"If I answer that, then no.",042_Mimi_whisper.mp3,1.98,5c7012d0f68655a88b28
+43,Ollie,happy,"Thank you, Mimi. They look so cozy.",043_Ollie_happy.mp3,3.08,32aa56981b58769679a6
+44,Ollie,kind,I can sleep anywhere. I'll take the end.,044_Ollie_kind.mp3,2.79,18528412a2a4f8e692b7
+45,Ollie,neutral,Go.,045_Ollie_neutral.mp3,0.49,fcbef4951a544371454a
+46,Ollie,laugh,It's a tie! You're both peeking!,046_Ollie_laugh.mp3,3.16,ade238b9a02ceb83f019
+47,Ollie,curious,Why does it have to be the middle?,047_Ollie_curious.mp3,1.69,94ee223ae18a23dc81db
+48,Ollie,curious,What's so good about it?,048_Ollie_curious.mp3,1.37,58c1b7c8ca452ee2c29e
+49,Ollie,kind,Oh. Is that all?,049_Ollie_kind.mp3,1.51,5f0ec6cbbd62212e6418
+50,Ollie,shy,"Um, I'm a little scared of it, too.",050_Ollie_shy.mp3,2.57,eae5f8aa1f5851db3617
+51,Ollie,shy,I'm big. I thought big friends aren't supposed to be scared.,051_Ollie_shy.mp3,4.3,9eae05ce0d7252b96f7e
+52,Ollie,curious,What if we don't sleep in a row?,052_Ollie_curious.mp3,1.86,f9434ae1c23445b78a20
+53,Ollie,happy,"We put our heads together in the middle, like a flower!",053_Ollie_happy.mp3,2.96,04e7b80a18bc6bcc6838
+54,Ollie,happy,All done. It's even cozier than before.,054_Ollie_happy.mp3,3.03,f968e520137f8415f72c
+55,Ollie,laugh,That was easy.,055_Ollie_laugh.mp3,1.86,0b53e65006dc7f0a3fe1
+56,Ollie,happy,"When we said why, we could fix it together.",056_Ollie_happy.mp3,2.71,311c84357ff389bec210
+57,Ollie,happy,In the middle!,057_Ollie_happy.mp3,1.0,7ee43efd7238b5b192b8
+58,Ollie,happy,We'll just scoot over. Now it's four petals!,058_Ollie_happy.mp3,3.07,e45bf60daddaf181a291
+59,Ollie,sleepy,Good night.,059_Ollie_sleepy.mp3,0.97,aad2c40ab5f7c6d7a4ac
+60,Fufu,sleepy,Who's talking so loud? You woke me up.,060_Fufu_sleepy.mp3,3.1,f276406153f72fb48a2b
+61,Fufu,sleepy,Where do I sleep?,061_Fufu_sleepy.mp3,1.62,5aedc796abc9abf5429c
+62,Fufu,curious,But there are already three heads in the middle.,062_Fufu_curious.mp3,2.34,571c3d14110b10f4b7e3
+63,Fufu,whisper,Go to sleep!,063_Fufu_whisper.mp3,1.06,2efce1784a37b4ad3287
+64,Fufu,happy,"Today I learned to trade places. If you both want the same spot, say why, and work it out together!",064_Fufu_happy.mp3,5.92,962affe54de693adb2d7
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,"There's a friend on this side, and a friend on that side. You are...?",066_Fufu_curious.mp3,3.92,7b72b8970110a0bf7530
+67,Fufu,neutral,In the middle.,067_Fufu_neutral.mp3,0.74,d21e9725187fbb980ef2
+68,Fufu,curious,"There's a friend on one side, and nobody on the other. You are...?",068_Fufu_curious.mp3,3.97,6d472eeb1c40fc23b2d9
+69,Fufu,neutral,On the end.,069_Fufu_neutral.mp3,0.77,470e8203c8f5391854cf
+70,Fufu,curious,"You come to my spot, and I go to yours. We...?",070_Fufu_curious.mp3,3.16,6739440af1d816cc8195
+71,Fufu,neutral,Trade places.,071_Fufu_neutral.mp3,1.07,91d0b5c97baac8060d71

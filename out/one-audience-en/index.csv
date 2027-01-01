@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,sad,Only One in the Audience,001_Mimi_sad.mp3,1.79,713283ab313bd824acd6
+2,Mimi,excited,Today is my big show! The seats will all be full.,002_Mimi_excited.mp3,3.63,3d0230f1400b29734c98
+3,Mimi,curious,"One, two, three, four, five seats. I made room for five.",003_Mimi_curious.mp3,5.9,d2a338a59a4b032f3853
+4,Mimi,happy,Please sit down. The others will be here soon.,004_Mimi_happy.mp3,2.56,7c773db738f12f45f170
+5,Mimi,curious,Let's wait a little more. Someone else might come.,005_Mimi_curious.mp3,2.64,d887630d88e0b270ea9f
+6,Mimi,sad,Nobody else is coming.,006_Mimi_sad.mp3,1.55,c41641394abcc2a019c5
+7,Mimi,sad,"Fufu, there's only one person in the audience.",007_Mimi_sad.mp3,3.39,b645853c9b1f96699f14
+8,Mimi,sad,But I practiced for a big crowd. One is not the same.,008_Mimi_sad.mp3,3.92,37c63a7c765e6c9b394b
+9,Mimi,shy,One person clapping is so quiet.,009_Mimi_shy.mp3,2.76,3ce7f49a39080c964931
+10,Mimi,sad,I'll just do a tiny dance today.,010_Mimi_sad.mp3,2.16,f311a1c066ad29d632cc
+11,Mimi,neutral,One spin. The end.,011_Mimi_neutral.mp3,1.73,d85e2877bd06096963d6
+12,Mimi,neutral,That's it. Thank you for coming.,012_Mimi_neutral.mp3,1.76,c9a81219c64819d76f5b
+13,Mimi,surprised,You liked it? But that was nothing.,013_Mimi_surprised.mp3,2.47,dd3195fc457c3d4e19d1
+14,Mimi,surprised,Seven days?,014_Mimi_surprised.mp3,1.36,a3585e9cba91359033f5
+15,Mimi,sorry,"Oh, Fufu. I did something not very nice.",015_Mimi_sorry.mp3,3.5,76183f93c6799aa83c42
+16,Mimi,sad,I was busy counting the empty seats.,016_Mimi_sad.mp3,2.33,1bf1a447232c435cc5a4
+17,Mimi,sorry,I forgot to look at the one that wasn't empty.,017_Mimi_sorry.mp3,2.64,df197e7841e2136be58a
+18,Mimi,excited,Bao Bao! Please don't go yet.,018_Mimi_excited.mp3,2.17,c3e16d284ea4fca070e4
+19,Mimi,happy,That was only practice. The real show starts right now.,019_Mimi_happy.mp3,3.6,7c27c1ea495002e71d36
+20,Mimi,proud,"This one is for the front row, seat number one. I'll give it my all!",020_Mimi_proud.mp3,4.4,6e609498f0f2220087b0
+21,Mimi,excited,Number one. The flying butterfly!,021_Mimi_excited.mp3,3.0,b5d0abd106ab49d81963
+22,Mimi,excited,Number two. The ocean wave!,022_Mimi_excited.mp3,2.4,cef5c7e7fa65b6ab5510
+23,Mimi,excited,And the last one. Three shooting star spins!,023_Mimi_excited.mp3,3.28,5174aff5e7c78d5b43ad
+24,Mimi,laugh,"Just one person clapping, and it sounds like a full house!",024_Mimi_laugh.mp3,4.18,cadf07f747ee4deded30
+25,Mimi,curious,Why is this more fun than a big crowd?,025_Mimi_curious.mp3,2.41,e441c3bf822ee7bcc4d0
+26,Mimi,happy,That's okay. I already had the best audience today.,026_Mimi_happy.mp3,3.19,ee72764dfc5651bb7ee6
+27,Mimi,kind,"Bao Bao! Front row, seat number one.",027_Mimi_kind.mp3,2.72,ac66ac51b550a5eb6b02
+28,Mimi,kind,Just being here to watch helped me so much.,028_Mimi_kind.mp3,2.7,0829cbb7e684d204daf6
+29,Mimi,excited,Then let's have a special show! But with a new star.,029_Mimi_excited.mp3,3.27,7ca55d7fc53239b06b52
+30,Mimi,happy,"Bao Bao, come up on stage. I'll be your audience.",030_Mimi_happy.mp3,3.17,db13841a45f5e047c069
+31,Mimi,kind,That's okay. I'll be right here in the front row.,031_Mimi_kind.mp3,2.64,76d8b3513edac0e03771
+32,Mimi,cheer,You're the best in the whole world!,032_Mimi_cheer.mp3,2.26,ce68bacd8d39c4acf696
+33,Fufu,happy,I'm doing the stage lights. All set!,033_Fufu_happy.mp3,2.22,547746f58e2c03bd26d1
+34,Fufu,neutral,"It's time, Mimi.",034_Fufu_neutral.mp3,1.15,d3c4540cd42e33ee0b20
+35,Fufu,curious,"Well, that's an audience.",035_Fufu_curious.mp3,1.65,4520235bd824df28dbf2
+36,Fufu,curious,How come?,036_Fufu_curious.mp3,0.76,498f9f9481a60ee00da4
+37,Fufu,excited,Lights on!,037_Fufu_excited.mp3,1.01,03181b0fee79b4ec9de1
+38,Fufu,curious,What did you do?,038_Fufu_curious.mp3,1.15,6caa9f75647bf2bfece4
+39,Fufu,happy,It's not too late. The lights are still on.,039_Fufu_happy.mp3,2.56,2d0c5cf8b85bee3b974a
+40,Fufu,proud,"And now, please welcome Mimi, the dancing star!",040_Fufu_proud.mp3,3.41,0127cd6e32834aa3dcc2
+41,Fufu,happy,"That's because Bao Bao is giving it his all, too.",041_Fufu_happy.mp3,2.89,da29a56feee2324c970d
+42,Fufu,laugh,Give him a great big hand!,042_Fufu_laugh.mp3,2.44,c1ae935d20d634f19b3d
+43,Fufu,happy,"Today I learned to give it your all. Even if only one friend is watching, that friend is special!",043_Fufu_happy.mp3,5.72,1efe40cf992a5df5cdb9
+44,Fufu,happy,Let's open Fufu's sticker book!,044_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+45,Fufu,curious,"They sit and watch the show, and then they clap. They're the...?",045_Fufu_curious.mp3,3.5,b0237a8b86b2d2357799
+46,Fufu,neutral,Audience.,046_Fufu_neutral.mp3,0.78,649078a7d2f8ba5d5e2e
+47,Fufu,curious,These seats are the closest to the stage. They're the...?,047_Fufu_curious.mp3,2.86,588bf2c99d1083b559f0
+48,Fufu,neutral,Front row.,048_Fufu_neutral.mp3,0.83,04e44aee3a37e8e138e7
+49,Fufu,curious,"You try your very best, and you don't hold anything back. You...?",049_Fufu_curious.mp3,4.21,0317ca23c8da1a428407
+50,Fufu,neutral,Give it your all.,050_Fufu_neutral.mp3,1.08,9fd1a43a6cd021d86e95
+51,Bao Bao,happy,I'm here! I'm the first one.,051_BaoBao_happy.mp3,2.47,21f7b072b3428013bca1
+52,Bao Bao,excited,"I want the front row, please.",052_BaoBao_excited.mp3,1.88,1b33c3b7393d6b9c3496
+53,Bao Bao,happy,I can wait.,053_BaoBao_happy.mp3,0.96,2f4c6b2bfd367026365a
+54,Bao Bao,curious,That's it?,054_BaoBao_curious.mp3,0.92,d236222f270d1cd9929e
+55,Bao Bao,happy,That was so pretty! I loved the spin.,055_BaoBao_happy.mp3,3.52,9d5288319b84555a4bd9
+56,Bao Bao,shy,I waited seven whole days to see it. I counted every night.,056_BaoBao_shy.mp3,5.09,7c48ae0ecb35edb6044e
+57,Bao Bao,kind,"I even wore my new apron, because it's a special day.",057_BaoBao_kind.mp3,3.67,a1021f776eab329f93aa
+58,Bao Bao,curious,I'm not going anywhere. I'm just enjoying the happy feeling.,058_BaoBao_curious.mp3,4.45,93952e5cef6fc92d3d31
+59,Bao Bao,excited,Yay! My paws are ready to clap.,059_BaoBao_excited.mp3,2.85,3fd97ff36230ba957fff
+60,Bao Bao,surprised,Wow! Just like a real butterfly!,060_BaoBao_surprised.mp3,3.16,993715e7be7ee5a8920c
+61,Bao Bao,laugh,"I'm swaying, too!",061_BaoBao_laugh.mp3,2.33,a900641cbb154b4fc2a8
+62,Bao Bao,cheer,You're the best in the whole world!,062_BaoBao_cheer.mp3,2.49,9567891b7843fb5eccae
+63,Bao Bao,kind,Because you were really dancing for me.,063_BaoBao_kind.mp3,2.6,cbfcebf63c3db54e83b6
+64,Bao Bao,shy,I was only sitting here.,064_BaoBao_shy.mp3,1.84,8bba1ec36ab21be8050c
+65,Bao Bao,scared,Me? But I can't dance.,065_BaoBao_scared.mp3,2.47,2a4d6e69badab4087044
+66,Bao Bao,shy,Okay. Number one. The rolling panda.,066_BaoBao_shy.mp3,4.66,bfc75a364df1ec994e8e
+67,Toby1x,scared,"I'm here, I'm here! Is it over?",067_Toby1x_scared.mp3,1.94,044db68baf8b06023117
+68,Toby1x,sad,"I wanted to see it, too. Aw.",068_Toby1x_sad.mp3,2.35,ed3f0bb603595331847c
+69,Kiki,scared,We mixed up the time! We thought it was this afternoon.,069_Kiki_scared.mp3,3.36,8bff9c2850c3d58b85b3
+70,Kiki,curious,Who?,070_Kiki_curious.mp3,0.58,ccafada9034846a187bf
+71,Kiki,curious,Who's the star?,071_Kiki_curious.mp3,1.16,f4ca292e32b312a45547
+72,Ollie,sorry,"I went to the wrong side of town. I'm sorry, Mimi.",072_Ollie_sorry.mp3,3.53,522a0c1be7054204a223
