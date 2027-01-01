@@ -153,6 +153,8 @@ cozy-trade-up-v2-en lines 125 generated 0 errors 0
 cozy-trade-up-v2-th lines 125 generated 0 errors 0
 crab-house-en lines 71 generated 0 errors 0
 crab-house-th lines 71 generated 0 errors 0
+cross-mimi-en lines 81 generated 79 errors 0
+cross-mimi-th lines 81 generated 79 errors 0
 dino-1-en lines 87 generated 0 errors 0
 dino-1-th lines 87 generated 0 errors 0
 dino-10-en lines 85 generated 0 errors 0
@@ -310,6 +312,8 @@ kokai-7-th lines 55 generated 0 errors 0
 kokai-8-th lines 76 generated 0 errors 0
 last-cookie-en lines 121 generated 0 errors 0
 last-cookie-th lines 121 generated 0 errors 0
+laugh-along-en lines 77 generated 74 errors 0
+laugh-along-th lines 77 generated 75 errors 0
 leaf-boats-en lines 63 generated 0 errors 0
 leaf-boats-th lines 63 generated 0 errors 0
 leaf-head-en lines 74 generated 0 errors 0
@@ -328,8 +332,8 @@ lost-mimi-en lines 70 generated 0 errors 0
 lost-mimi-th lines 70 generated 0 errors 0
 lost-voice-en lines 86 generated 0 errors 0
 lost-voice-th lines 86 generated 0 errors 0
-low-geo-en lines 64 generated 63 errors 0
-low-geo-th lines 64 generated 63 errors 0
+low-geo-en lines 64 generated 0 errors 0
+low-geo-th lines 64 generated 0 errors 0
 lucky-draw-en lines 76 generated 0 errors 0
 lucky-draw-th lines 76 generated 0 errors 0
 magic-cape-en lines 82 generated 0 errors 0
@@ -370,14 +374,12 @@ me-5-en lines 66 generated 0 errors 0
 me-5-th lines 66 generated 0 errors 0
 me-6-en lines 58 generated 0 errors 0
 me-6-th lines 58 generated 0 errors 0
-melting-en/home/runner/work/fufu-voice/fufu-voice/engine.py:93: PraatWarning: There were no voiced segments found.
-  out = call(snd, "Change gender", 75, 600, float(formant), target, float(pitch_range), 1.0 / float(speed))
- lines 76 generated 0 errors 0
+melting-en lines 76 generated 0 errors 0
 melting-th lines 76 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
 memory-box-th lines 125 generated 0 errors 0
-middle-spot-en lines 71 generated 69 errors 0
-middle-spot-th lines 71 generated 70 errors 0
+middle-spot-en lines 71 generated 0 errors 0
+middle-spot-th lines 71 generated 0 errors 0
 mimi-cloud-en lines 101 generated 0 errors 0
 mimi-cloud-th lines 101 generated 0 errors 0
 mimi-fix-en lines 4 generated 0 errors 0
@@ -386,10 +388,12 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
+mind-reader-en lines 77 generated 74 errors 0
+mind-reader-th lines 77 generated 74 errors 0
 mirror-fufu-en lines 85 generated 0 errors 0
 mirror-fufu-th lines 85 generated 0 errors 0
-missed-train-en lines 68 generated 65 errors 0
-missed-train-th lines 68 generated 67 errors 0
+missed-train-en lines 68 generated 0 errors 0
+missed-train-th lines 68 generated 0 errors 0
 missing-piece-en lines 80 generated 0 errors 0
 missing-piece-th lines 80 generated 0 errors 0
 mixed-mail-en lines 84 generated 0 errors 0
@@ -466,8 +470,8 @@ ollie-countdown-v2-en lines 252 generated 0 errors 0
 ollie-countdown-v2-th lines 252 generated 0 errors 0
 ollie-new-year-en lines 217 generated 0 errors 0
 ollie-new-year-th lines 217 generated 0 errors 0
-one-audience-en lines 72 generated 69 errors 0
-one-audience-th lines 72 generated 70 errors 0
+one-audience-en lines 72 generated 0 errors 0
+one-audience-th lines 72 generated 0 errors 0
 one-coin-en lines 73 generated 0 errors 0
 one-coin-th lines 73 generated 0 errors 0
 one-missing-en lines 126 generated 0 errors 0
@@ -587,8 +591,8 @@ sheep-ten-en lines 77 generated 0 errors 0
 sheep-ten-th lines 77 generated 0 errors 0
 shop-closed-en lines 79 generated 0 errors 0
 shop-closed-th lines 79 generated 0 errors 0
-show-tell-en lines 70 generated 66 errors 0
-show-tell-th lines 70 generated 69 errors 0
+show-tell-en lines 70 generated 0 errors 0
+show-tell-th lines 70 generated 0 errors 0
 shy-praise-en lines 67 generated 0 errors 0
 shy-praise-th lines 67 generated 0 errors 0
 six-nine-en lines 85 generated 0 errors 0
@@ -635,6 +639,8 @@ stubborn-lid-en lines 78 generated 0 errors 0
 stubborn-lid-th lines 78 generated 0 errors 0
 stuck-song-en lines 66 generated 0 errors 0
 stuck-song-th lines 66 generated 0 errors 0
+super-name-en lines 77 generated 75 errors 0
+super-name-th lines 77 generated 75 errors 0
 surprise-face-en lines 83 generated 0 errors 0
 surprise-face-th lines 83 generated 0 errors 0
 swallowed-seed-en lines 133 generated 0 errors 0
@@ -660,6 +666,8 @@ think-5-en lines 60 generated 0 errors 0
 think-5-th lines 60 generated 0 errors 0
 think-6-en lines 66 generated 0 errors 0
 think-6-th lines 66 generated 0 errors 0
+think-walk-en lines 76 generated 74 errors 0
+think-walk-th lines 76 generated 75 errors 0
 tickle-kiki-en lines 72 generated 0 errors 0
 tickle-kiki-th lines 72 generated 0 errors 0
 tidy-up-en lines 106 generated 0 errors 0
@@ -682,12 +690,14 @@ toby-tells-en lines 114 generated 0 errors 0
 toby-tells-th lines 114 generated 0 errors 0
 too-pretty-en lines 117 generated 0 errors 0
 too-pretty-th lines 117 generated 0 errors 0
-toy-checkup-en lines 69 generated 67 errors 0
-toy-checkup-th lines 69 generated 68 errors 0
+toy-checkup-en lines 69 generated 0 errors 0
+toy-checkup-th lines 69 generated 0 errors 0
 treasure-map-en lines 78 generated 0 errors 0
 treasure-map-th lines 78 generated 0 errors 0
 twinkle-en lines 100 generated 0 errors 0
 twinkle-th lines 100 generated 0 errors 0
+two-and-half-en lines 81 generated 73 errors 0
+two-and-half-th lines 81 generated 72 errors 0
 upside-down-en lines 113 generated 0 errors 0
 upside-down-th lines 113 generated 0 errors 0
 veggie-1-en lines 70 generated 0 errors 0

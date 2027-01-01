@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,neutral,Why Is Mimi Cross?,001_Mimi_neutral.mp3,1.54,cc01f19511fcf8385909
+2,Mimi,proud,I'm in a huff with Toby. A very big huff.,002_Mimi_proud.mp3,3.32,ea4206eb74a8eabeab9d
+3,Mimi,proud,It was something really big. I don't want to talk about it.,003_Mimi_proud.mp3,3.54,cb7cb6b8a255b883b22a
+4,Mimi,neutral,"Fufu, please tell Toby that I can't hear him.",004_Mimi_neutral.mp3,2.94,d883d2f060ea846838bf
+5,Mimi,surprised,"Um... I didn't hear that one, either.",005_Mimi_surprised.mp3,2.22,6543776dc8640987f8f1
+6,Mimi,proud,"Well, this morning, Toby went and...",006_Mimi_proud.mp3,2.5,4b23bc6c8b4b160f79d4
+7,Mimi,surprised,Toby...,007_Mimi_surprised.mp3,0.9,9ca969f951cacaeb2243
+8,Mimi,whisper,"Fufu, I forgot.",008_Mimi_whisper.mp3,1.82,ca0195a97c2bc2b9753d
+9,Mimi,whisper,Shh! Not so loud! Toby will find out.,009_Mimi_whisper.mp3,3.48,6e52ce839e8dbbc79054
+10,Mimi,shy,I can't. I've been cross all morning. It would be embarrassing to just stop.,010_Mimi_shy.mp3,5.38,18bdea10e23c02719a71
+11,Mimi,neutral,I'll cross my arms and stay cross until I remember.,011_Mimi_neutral.mp3,3.16,b355afea347f8a2bc6e4
+12,Mimi,surprised,That was you? I thought it was the rain!,012_Mimi_surprised.mp3,2.67,ae9765b96ab86dd57a8b
+13,Mimi,proud,No. But now I'm even more cross.,013_Mimi_proud.mp3,2.76,6bf89d769fd029640b69
+14,Mimi,surprised,You told the ducks what?,014_Mimi_surprised.mp3,1.69,17f9a14290e18a8e04fd
+15,Mimi,surprised,Copied it how? Show me right now!,015_Mimi_surprised.mp3,2.36,17a35877886e24d95e20
+16,Mimi,laugh,"Ha, ha!",016_Mimi_laugh.mp3,1.75,5cdef9c677d040ec99a0
+17,Mimi,proud,I did not laugh. I coughed.,017_Mimi_proud.mp3,2.13,5e5e93723e234e33782f
+18,Mimi,sad,Toby...,018_Mimi_sad.mp3,1.12,f87048042858412cf4a5
+19,Mimi,sorry,"Toby, I have to own up to something, too.",019_Mimi_sorry.mp3,2.85,6cfd10b0f37db55bcadf
+20,Mimi,sorry,I forgot what I was cross about.,020_Mimi_sorry.mp3,1.99,1b8efe6184e06402f43f
+21,Mimi,shy,Since before you told me about the mud castle.,021_Mimi_shy.mp3,2.78,12706b168d1ff4dc0e8b
+22,Mimi,kind,"Not for nothing. When you told me, my huff went away.",022_Mimi_kind.mp3,3.43,e209fddf3c047ff893be
+23,Mimi,surprised,I remember now!,023_Mimi_surprised.mp3,1.3,c1b91cf3cfcd94e43061
+24,Mimi,excited,"This morning I said hello to you, and you walked right past me!",024_Mimi_excited.mp3,3.93,5cec165376b83ff945d2
+25,Mimi,surprised,"Something nice, to me? What was it?",025_Mimi_surprised.mp3,2.85,187d18d76bb9fcd9df20
+26,Mimi,shy,"Oh, my. I can't be cross at that.",026_Mimi_shy.mp3,2.64,d9cd596407b7e818803d
+27,Mimi,happy,"Toby, let's start the day over.",027_Mimi_happy.mp3,2.02,c1e8cd4ae324f58e089e
+28,Mimi,happy,"Next time I'm cross, I'll say why right away, before I forget.",028_Mimi_happy.mp3,3.99,3381e3c1a2fdae8f9143
+29,Mimi,laugh,"Toby, Fufu is in a huff!",029_Mimi_laugh.mp3,2.89,772f5da20f3ce7fdad7d
+30,Fufu,happy,"Good morning, Mimi! Why did you cross your arms?",030_Fufu_happy.mp3,2.81,7be3d5f542d62fae8c01
+31,Fufu,surprised,A huff? What did Toby do?,031_Fufu_surprised.mp3,2.28,7e08070c141b8569374c
+32,Fufu,whisper,"Toby, Mimi is in a huff with you.",032_Fufu_whisper.mp3,2.58,2b73495254714666fb33
+33,Fufu,curious,I don't know. Do you want me to ask her?,033_Fufu_curious.mp3,2.01,96972ade491278310768
+34,Fufu,curious,"Mimi, what did Toby do to you?",034_Fufu_curious.mp3,2.2,d0446711cdc0b4c5c24b
+35,Fufu,curious,Toby what?,035_Fufu_curious.mp3,1.03,61e12101751982e39158
+36,Fufu,surprised,You forgot! You forgot why you're cross?,036_Fufu_surprised.mp3,2.84,77e9c55087d40ceae432
+37,Fufu,happy,"If you forgot, you can just stop being cross.",037_Fufu_happy.mp3,2.59,d6b8a1844b008848a3d1
+38,Fufu,neutral,So what do we do?,038_Fufu_neutral.mp3,1.13,f625503b7db5c9d4ad5b
+39,Fufu,scared,"Very big. So big that, um, she can't even say it.",039_Fufu_scared.mp3,4.79,3411c0a8d763348c2801
+40,Fufu,surprised,A lot of things?,040_Fufu_surprised.mp3,1.21,196185c45a5294f2a756
+41,Fufu,whisper,"Toby, maybe stop owning up for now.",041_Fufu_whisper.mp3,2.74,b63a8c361c9eabe115af
+42,Fufu,laugh,"Ha, ha! That's just like her!",042_Fufu_laugh.mp3,3.0,50948cd62305d103a190
+43,Fufu,whisper,"Mimi, you should tell him.",043_Fufu_whisper.mp3,2.05,a9afdd3e32435490973c
+44,Fufu,laugh,You owned up to everything for nothing!,044_Fufu_laugh.mp3,3.19,2516ee2e60fe9d7b9a79
+45,Fufu,curious,Why were you walking with your eyes closed?,045_Fufu_curious.mp3,2.15,66c04ea005b16ed9073a
+46,Fufu,surprised,My hat? What about my hat?,046_Fufu_surprised.mp3,2.14,d9d52e1175bfdec7d584
+47,Fufu,proud,"Mimi, please tell Toby that I'm in a huff.",047_Fufu_proud.mp3,2.42,f148687d04df4ba8309c
+48,Fufu,happy,"Today I learned we can start over. If something bothers you, say it kindly, and begin again together!",048_Fufu_happy.mp3,6.08,d9daed3e23fd27b514f3
+49,Fufu,happy,Let's open Fufu's sticker book!,049_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+50,Fufu,curious,You fold both arms in front of your chest when you're cross. You...?,050_Fufu_curious.mp3,3.77,511dc277e85bf42bb45a
+51,Fufu,neutral,Cross your arms.,051_Fufu_neutral.mp3,1.12,5b047c61d21e10ef6016
+52,Fufu,curious,"You did something wrong, and you tell the truth about it. You...?",052_Fufu_curious.mp3,4.01,66d9f2af3eedc23a8cfe
+53,Fufu,neutral,Own up.,053_Fufu_neutral.mp3,0.65,32b4091e5d24cb724639
+54,Fufu,curious,"The old trouble is over, so you go back to the beginning and try again. You...?",054_Fufu_curious.mp3,4.62,eca812eabb8741add645
+55,Fufu,neutral,Start over.,055_Fufu_neutral.mp3,0.87,c39342759dd3e8e46d4b
+56,Toby1x,excited,Fufu! Mimi! Let's play!,056_Toby1x_excited.mp3,2.16,cbea2b60ede7f9677a95
+57,Toby1x,curious,"If you can't hear me, how do you know I said something?",057_Toby1x_curious.mp3,2.52,67165bb062765a905869
+58,Toby1x,scared,With me? What for?,058_Toby1x_scared.mp3,1.75,75bd6e9835807cbe2345
+59,Toby1x,scared,"Yes! Go and ask her, quick!",059_Toby1x_scared.mp3,1.97,3e7018fce6460bbdaff3
+60,Toby1x,scared,"Fufu, what did she say? Is it big?",060_Toby1x_scared.mp3,2.34,b8dd5d205fe05a0b0c96
+61,Toby1x,scared,"Oh, no. Which thing was it? There are a lot of things.",061_Toby1x_scared.mp3,3.43,6e8e54fb02b2e458dee9
+62,Toby1x,sorry,"Mimi, I have to own up. I'm the one who stepped on your mud castle.",062_Toby1x_sorry.mp3,4.29,9dfa3320adc511a58523
+63,Toby1x,surprised,Oh. It's not that one?,063_Toby1x_surprised.mp3,1.42,1d3bb361c90a348f91e0
+64,Toby1x,sorry,Then was it when I told the ducks that you sing like a frog?,064_Toby1x_sorry.mp3,2.95,69285c9d1a141a5648ca
+65,Toby1x,scared,"Not that one, either?",065_Toby1x_scared.mp3,1.35,e0edbddbd62d7e4d5eb9
+66,Toby1x,sad,Or was it when I copied the way you walk?,066_Toby1x_sad.mp3,2.15,9724381caa6ab1cd984e
+67,Toby1x,shy,Like this. I'm Mimi! I'm pretty with every step!,067_Toby1x_shy.mp3,3.44,ca60ea9db24e6dcda6e2
+68,Toby1x,excited,Mimi laughed!,068_Toby1x_excited.mp3,1.15,787a431cea145681de19
+69,Toby1x,sad,I can't think of any more. Did I really make you feel bad so many times?,069_Toby1x_sad.mp3,4.64,959d69f0f8a016a9b691
+70,Toby1x,sad,"I'm sorry, Mimi. For all of it. What I remember, and what I don't.",070_Toby1x_sad.mp3,4.85,8691c9ee91b819ac3957
+71,Toby1x,surprised,You forgot! Since when?,071_Toby1x_surprised.mp3,1.94,5b709b1e055b0a37dd21
+72,Toby1x,surprised,You mean I didn't have to tell you any of it?,072_Toby1x_surprised.mp3,2.17,3710789c84911b18c4cd
+73,Toby1x,happy,"Then let's start over. Good morning, Mimi!",073_Toby1x_happy.mp3,2.26,727a6dd2f4a9aceb8fd9
+74,Toby1x,scared,You remember what?,074_Toby1x_scared.mp3,1.15,a1706317acfc047116d4
+75,Toby1x,surprised,This morning? Oh! My eyes were closed!,075_Toby1x_surprised.mp3,2.93,1fc51af0a6a791cf5af1
+76,Toby1x,shy,I was learning something nice to say to Mimi. I didn't want to forget it.,076_Toby1x_shy.mp3,3.66,c05c426b71e136081611
+77,Toby1x,kind,"Mimi, you're the friend who makes every morning fun.",077_Toby1x_kind.mp3,2.92,bd5af746361a6c65dc29
+78,Toby1x,happy,"Start over! Hello, Mimi!",078_Toby1x_happy.mp3,2.0,7fc6cece2548beae513c
+79,Toby1x,curious,"By the way, I never told you about Fufu's hat.",079_Toby1x_curious.mp3,2.51,dc665be87dd0eaf60712
+80,Toby1x,scared,"Um, nothing. Nothing at all.",080_Toby1x_scared.mp3,2.38,9c60fdb1c903710262ce
+81,Toby1x,laugh,I'm sorry!,081_Toby1x_laugh.mp3,1.54,1d80555bab2fa421ce79

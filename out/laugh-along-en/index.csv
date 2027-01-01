@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,Ollie Laughs Along,001_Ollie_curious.mp3,1.37,d28d2b6d65d78be2eb31
+2,Ollie,surprised,Huh?,002_Ollie_surprised.mp3,0.55,933243ce438cac597ba4
+3,Ollie,scared,Everyone is laughing. I'm the only one who doesn't get it.,003_Ollie_scared.mp3,4.02,0b8bfea7a91c62a8c31e
+4,Ollie,laugh,Ha. Ha. Ha. So funny.,004_Ollie_laugh.mp3,3.88,4aecf67652cf941b55ee
+5,Ollie,shy,"Of course. Fish. Tuesday. Ha, ha.",005_Ollie_shy.mp3,3.61,056c03e74a6d48fc1397
+6,Ollie,sad,I laughed along. But I didn't get it at all.,006_Ollie_sad.mp3,3.39,7a40e7223e6f11740182
+7,Ollie,curious,Fish. Piano. Tuesday.,007_Ollie_curious.mp3,2.93,79b29a9857d4ddcf1ded
+8,Ollie,curious,Maybe fish do their laundry on Tuesday?,008_Ollie_curious.mp3,2.48,f2f93c6e717c1de0b1f8
+9,Ollie,sad,That can't be right. Fish don't wear shirts.,009_Ollie_sad.mp3,3.46,8cef728b2b0e40563623
+10,Ollie,scared,"Nothing! I'm just laughing. Ha, ha!",010_Ollie_scared.mp3,2.91,e1314b8587fad12bcd4e
+11,Ollie,curious,Which part do you like best?,011_Ollie_curious.mp3,1.57,a08263a3edd75980a427
+12,Ollie,neutral,"That's my favorite, too.",012_Ollie_neutral.mp3,1.55,69a0f5042324ae055cb1
+13,Ollie,whisper,"Mr. Geo, may I ask you something?",013_Ollie_whisper.mp3,3.08,4961ebb70881dc00dc6e
+14,Ollie,shy,Kiki's joke. Which part of it is funny?,014_Ollie_shy.mp3,3.52,e845c1a6dd5cee63b46c
+15,Ollie,surprised,"You don't understand it, either?",015_Ollie_surprised.mp3,1.82,763a1c374cb90285c816
+16,Ollie,surprised,"So you didn't understand it, either?",016_Ollie_surprised.mp3,2.14,b7560f946333005c0b2e
+17,Ollie,neutral,And I thought it was only me.,017_Ollie_neutral.mp3,1.75,ec816e65db0ee91a8034
+18,Ollie,neutral,It's all right. I'll tell him.,018_Ollie_neutral.mp3,1.58,1a85fb6e010881c57407
+19,Ollie,sorry,"Kiki, I have something to tell you.",019_Ollie_sorry.mp3,2.63,9e3f7f625b8fa8663fcf
+20,Ollie,sorry,I don't understand the joke. I was just laughing along.,020_Ollie_sorry.mp3,3.77,b99c022c88f445f74553
+21,Ollie,kind,Could you explain it to me? I want to laugh for real.,021_Ollie_kind.mp3,3.27,20ae4e2310c5dca0e714
+22,Ollie,laugh,"Ha, ha! Thursday!",022_Ollie_laugh.mp3,2.62,d8c73253ef5e98151041
+23,Ollie,laugh,For real! I understand this one!,023_Ollie_laugh.mp3,3.28,547af3b2e3fa2dde1dea
+24,Ollie,curious,Is it because fish don't have any fingers?,024_Ollie_curious.mp3,2.33,aa12f769012b1d663a07
+25,Ollie,shy,I was scared you'd feel sad.,025_Ollie_shy.mp3,1.92,31cb5a5167e2cb61f9da
+26,Ollie,happy,"From now on, when I don't understand, I'll ask you to explain.",026_Ollie_happy.mp3,4.22,de2a2d4632c8bc44a255
+27,Ollie,laugh,"Ha, ha, ha!",027_Ollie_laugh.mp3,1.83,787b6dd56425652a83e3
+28,Kiki,excited,Everyone! I've got the funniest joke in the world. Listen!,028_Kiki_excited.mp3,3.85,e3479d6eb98cfdad29af
+29,Kiki,proud,Why don't fish play the piano?,029_Kiki_proud.mp3,2.02,4508c93ed2f20fa4d1d7
+30,Kiki,laugh,"Because today is Tuesday! Ha, ha!",030_Kiki_laugh.mp3,3.01,5bc5ebca72043693d4c7
+31,Kiki,happy,"You like it, too! I'm so happy!",031_Kiki_happy.mp3,2.88,259110ca402ae4de9a41
+32,Kiki,excited,You're back! Shall I tell it again? Why don't fish play the piano?,032_Kiki_excited.mp3,4.51,79a923c07b7f09e3fce6
+33,Kiki,surprised,You don't understand it?,033_Kiki_surprised.mp3,1.39,0c8891a9a921dc444350
+34,Kiki,shy,"Explain it? Well, you see, I...",034_Kiki_shy.mp3,3.32,d99cebeeacb9dfe35d4f
+35,Kiki,sad,"I don't understand it, either.",035_Kiki_sad.mp3,1.99,188448bfaacc3784f793
+36,Kiki,sad,"Uncle Monkey told it, and everybody laughed so hard. But I forgot the ending.",036_Kiki_sad.mp3,6.12,9ad5fbce7172b757a78a
+37,Kiki,shy,So I put in Tuesday all by myself.,037_Kiki_shy.mp3,3.16,d1c5e147d1faa5545d67
+38,Kiki,surprised,"Are you laughing? For real, or are you laughing along?",038_Kiki_surprised.mp3,3.6,540544d77fce4d56c0ab
+39,Kiki,excited,That's it! That's just what Uncle Monkey said!,039_Kiki_excited.mp3,2.91,48a2b2c103affb170082
+40,Kiki,kind,"Thank you for telling me, Ollie.",040_Kiki_kind.mp3,1.68,7390eed143ee9d7a40b4
+41,Kiki,happy,Not at all. It got even more fun when you asked.,041_Kiki_happy.mp3,3.3,afb92498b28c6c13d327
+42,Kiki,curious,Why not?,042_Kiki_curious.mp3,0.89,a89919ec34d6a5c8b9da
+43,Kiki,laugh,"Ha, ha, ha!",043_Kiki_laugh.mp3,1.49,40fd03f082737c67fa4e
+44,Bao Bao,happy,Tell us! I love jokes.,044_BaoBao_happy.mp3,2.29,2acfad842d8807db8da6
+45,Bao Bao,laugh,"Ha, ha! Tuesday!",045_BaoBao_laugh.mp3,2.93,59a3194b6a3fe61b1f01
+46,Bao Bao,happy,"What are you doing, Ollie?",046_BaoBao_happy.mp3,1.54,58da879d868dd1564458
+47,Bao Bao,shy,"Oh. Me, too. I'm also laughing. Ha, ha.",047_BaoBao_shy.mp3,4.64,2951641833593c95af2a
+48,Bao Bao,scared,The... um... the funny part.,048_BaoBao_scared.mp3,3.2,e175a1e0db544076e053
+49,Bao Bao,surprised,What? But I was laughing along with you!,049_BaoBao_surprised.mp3,3.37,c69412729794b4186885
+50,Bao Bao,shy,Not one bit. I thought I was the only one.,050_BaoBao_shy.mp3,3.84,4430698bd85b88d49d6b
+51,Bao Bao,scared,So who is going to tell Kiki?,051_BaoBao_scared.mp3,2.31,086be6f79ea173587d4b
+52,Bao Bao,shy,And I need to warm up first.,052_BaoBao_shy.mp3,2.37,d71b88d524ddb6742615
+53,Bao Bao,curious,And is today really Tuesday?,053_BaoBao_curious.mp3,2.36,a8f3ed37d566d443e854
+54,Bao Bao,laugh,"Ha, ha! No fingers! Now I understand!",054_BaoBao_laugh.mp3,5.02,48ab61795d1fa415205d
+55,Bao Bao,excited,"I have a joke, too! Why don't buns ride bicycles?",055_BaoBao_excited.mp3,4.0,b783a826bbdc478cfd91
+56,Bao Bao,shy,I don't know. That's as far as I got.,056_BaoBao_shy.mp3,2.96,e78a6e45d8b078a4e7d3
+57,Mr. Geo,curious,"Hmm. Why not, Kiki?",057_MrGeo_curious.mp3,1.86,d90712a76e0d7a69148a
+58,Mr. Geo,laugh,"Ho, ho! Very funny, Kiki!",058_MrGeo_laugh.mp3,3.15,8c6c9e30e9d2ef041ef1
+59,Mr. Geo,kind,"Of course, Ollie. Ask me anything.",059_MrGeo_kind.mp3,2.15,6ec0fe250d84dd0404bd
+60,Mr. Geo,surprised,"Um... which part, you say?",060_MrGeo_surprised.mp3,1.98,4375097eddddf51725c0
+61,Mr. Geo,shy,"For this one, I need a moment to think.",061_MrGeo_shy.mp3,2.52,f2b8708d9b71e61bf3c7
+62,Mr. Geo,whisper,"Shh. I saw Bao Bao laughing, so I laughed along.",062_MrGeo_whisper.mp3,3.87,1b85d957fdb77ba84ebe
+63,Mr. Geo,happy,"So three of us laughed, and nobody understood a thing.",063_MrGeo_happy.mp3,3.48,3bea91acfbadabd725a6
+64,Mr. Geo,shy,"I, um, need to fix my tie.",064_MrGeo_shy.mp3,2.49,e2e86f768f04853b7a5c
+65,Mr. Geo,surprised,"What? You, too?",065_MrGeo_surprised.mp3,1.72,8db883e4e0f79c6535c4
+66,Mr. Geo,neutral,Today is Thursday.,066_MrGeo_neutral.mp3,1.29,f28c823776c0c6378428
+67,Mr. Geo,curious,So what is the real ending? Why don't fish play the piano?,067_MrGeo_curious.mp3,4.03,8659913a5a1b88fd068c
+68,Mr. Geo,laugh,"Ho, ho! So do I!",068_MrGeo_laugh.mp3,2.66,5ff55c02ad19a7f157c9
+69,Mr. Geo,laugh,"Ha, ha, ha!",069_MrGeo_laugh.mp3,1.95,c5bb70ff8272a28caef8
+70,Fufu,happy,"Today I learned about the word explain. If you don't understand, just ask. There's no need to be shy!",070_Fufu_happy.mp3,5.72,d960649474257925a4a0
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,"Your friends are laughing, so you laugh, too, even if you don't know why. You...?",072_Fufu_curious.mp3,4.74,8032721d80b06cfc4b68
+73,Fufu,neutral,Laugh along.,073_Fufu_neutral.mp3,1.01,6d96be7a80ce05617dc7
+74,Fufu,curious,"First you're puzzled, and then you say, aha! Now you...?",074_Fufu_curious.mp3,3.58,5bac8b190dac3c955115
+75,Fufu,neutral,Understand.,075_Fufu_neutral.mp3,0.86,6bd94163b2ea42c66e32
+76,Fufu,curious,"You tell your friend all about it, until it makes sense. You...?",076_Fufu_curious.mp3,3.92,b26d36bfbf89babd6632
+77,Fufu,neutral,Explain.,077_Fufu_neutral.mp3,0.86,a9ba8bbaab3dd7f4c0fc

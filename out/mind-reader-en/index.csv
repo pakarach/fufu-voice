@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Kiki the Mind Reader,001_Kiki_proud.mp3,1.76,32f387168970479ce59d
+2,Kiki,proud,Fufu! Mimi! I have a special power. I can read minds!,002_Kiki_proud.mp3,5.03,6d9677e4d69134e01f98
+3,Kiki,neutral,Hmm. You are thinking about food.,003_Kiki_neutral.mp3,2.41,6c015275663fae6e6548
+4,Kiki,proud,It's my special power.,004_Kiki_proud.mp3,1.76,42740411c00c7ae82630
+5,Kiki,neutral,"You're thinking, I look so cute today.",005_Kiki_neutral.mp3,2.77,addb141ac452921cb650
+6,Kiki,proud,"Ollie is... very, very happy!",006_Kiki_proud.mp3,2.89,21d4f4a01235b438e06b
+7,Kiki,whisper,It's a secret. I look at the look on your face.,007_Kiki_whisper.mp3,3.36,19c0b0e28e0180252724
+8,Kiki,whisper,You were licking your lips. And Mimi was looking at herself in the water.,008_Kiki_whisper.mp3,4.8,9b9e0325a28d8b2d08b4
+9,Kiki,curious,"What is it? Tell me, too!",009_Kiki_curious.mp3,1.76,a611aec61ff2dc2e0ed6
+10,Kiki,scared,"Um, yes. I knew it already.",010_Kiki_scared.mp3,2.67,04519d3ca3c2101d57b1
+11,Kiki,scared,"Very funny. Ha, ha. So very funny.",011_Kiki_scared.mp3,3.79,fcf3a964b6201bf78bb4
+12,Kiki,sad,What was it about? I really want to know.,012_Kiki_sad.mp3,3.17,a22ede876fbf9fe179ab
+13,Kiki,curious,What usual place?,013_Kiki_curious.mp3,1.66,6e26e69be5e72e05710a
+14,Kiki,scared,Oh. Yes. Of course I know.,014_Kiki_scared.mp3,2.17,032f424f15fce3ab8dad
+15,Kiki,surprised,What important thing?,015_Kiki_surprised.mp3,1.43,2be0b54e5a92c982b549
+16,Kiki,sad,They're all gone. And I don't know anything.,016_Kiki_sad.mp3,3.09,a7961caf1d4a66437961
+17,Kiki,curious,"Oh, Ollie. You're still here?",017_Kiki_curious.mp3,1.86,83bc4da3c5c5aeb3262d
+18,Kiki,proud,I know! You want to play in the water.,018_Kiki_proud.mp3,2.64,0d3c1a72acd239e95cea
+19,Kiki,neutral,Then you want to build a sandcastle.,019_Kiki_neutral.mp3,2.15,6bf3856265d05945b989
+20,Kiki,curious,Or are you hungry?,020_Kiki_curious.mp3,1.32,71dce4b4e13de71676e3
+21,Kiki,sad,That's strange. I can't read you at all.,021_Kiki_sad.mp3,2.76,daaf369b6aff8bccbde1
+22,Kiki,surprised,You're not? I got it wrong?,022_Kiki_surprised.mp3,2.17,30ed6d8d36d15172022d
+23,Kiki,sorry,"Ollie, I can't really read minds. I was only guessing.",023_Kiki_sorry.mp3,4.22,828aeae6dc35a15ee75f
+24,Kiki,kind,"So I'll just ask. Ollie, is something wrong?",024_Kiki_kind.mp3,3.17,6cc9176105d65b391cee
+25,Kiki,kind,So that's why you're looking at the sea.,025_Kiki_kind.mp3,2.17,d9d2e71d3e641c316d08
+26,Kiki,curious,What would you like me to do?,026_Kiki_curious.mp3,1.43,e1404ddcbf1575bb070e
+27,Kiki,happy,I can do that. I'm great at standing.,027_Kiki_happy.mp3,2.63,161c1b7367c79da85f3f
+28,Kiki,sorry,I'm sorry. I can't read minds. I only see the look on your face.,028_Kiki_sorry.mp3,4.71,a74d5746888bb6ec33cc
+29,Kiki,curious,I'll just ask. What was the important thing?,029_Kiki_curious.mp3,2.56,60e562836f0e8bbd9667
+30,Kiki,shy,Me?,030_Kiki_shy.mp3,0.7,c1af38bed0295d341125
+31,Kiki,neutral,Wait. I can read the sea's mind. The sea says...,031_Kiki_neutral.mp3,4.01,00a5e789472a44b43e56
+32,Fufu,excited,You can read minds? Read mine!,032_Fufu_excited.mp3,2.29,24bc3d2af3c8bbb9d616
+33,Fufu,surprised,That's right! How did you know?,033_Fufu_surprised.mp3,1.86,f135b5a93a0f230797f2
+34,Fufu,excited,Ollie! Kiki can read minds!,034_Fufu_excited.mp3,2.35,149fd53ac8174d0ecd7b
+35,Fufu,whisper,"Kiki, give me a hint. How do you read minds?",035_Fufu_whisper.mp3,3.49,f7932926984eecbdbae9
+36,Fufu,laugh,Oh! That's so clever!,036_Fufu_laugh.mp3,2.79,a574a4ee31fe47af00e1
+37,Fufu,laugh,"Ha, ha! Really? Then what happened?",037_Fufu_laugh.mp3,3.1,c588d4d5532e69704055
+38,Fufu,happy,"Isn't it funny, Kiki?",038_Fufu_happy.mp3,1.46,3c5e97550de612c35b7f
+39,Fufu,happy,"And don't forget the important thing, Kiki!",039_Fufu_happy.mp3,2.2,b8d6dcd36f0d283eb04c
+40,Fufu,happy,Just read my mind! Bye!,040_Fufu_happy.mp3,2.02,3394d8312619c49cf6b2
+41,Fufu,laugh,"I knew it! You forgot the important thing, too, didn't you?",041_Fufu_laugh.mp3,4.04,686a6e38ec89dcf2249b
+42,Fufu,happy,"It was you, Kiki!",042_Fufu_happy.mp3,1.5,18641bc9b0e5b8719472
+43,Fufu,kind,Then let's all look at the sea together.,043_Fufu_kind.mp3,2.0,f3a35a58fcc04d2ab7c6
+44,Fufu,laugh,Kiki!,044_Fufu_laugh.mp3,1.55,4dd4db69efaf671d2f11
+45,Fufu,happy,"Today I learned to just ask. If you want to know how your friend feels, ask your friend!",045_Fufu_happy.mp3,4.98,0ddac66b17c07c07195b
+46,Fufu,happy,Let's open Fufu's sticker book!,046_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+47,Fufu,curious,You know what your friend is thinking before they say a word. You can...?,047_Fufu_curious.mp3,3.68,c9dcfc888ac5c8e03918
+48,Fufu,neutral,Read minds.,048_Fufu_neutral.mp3,1.13,77766a6e68d892e8c9d6
+49,Fufu,curious,"A smile, a frown, a big surprise. Your friends can see it. It's the...?",049_Fufu_curious.mp3,4.91,cc3db33319571f384649
+50,Fufu,neutral,Look on your face.,050_Fufu_neutral.mp3,1.23,0f0256ff730c4403b69f
+51,Fufu,curious,"You want to know, so you don't guess. You...?",051_Fufu_curious.mp3,3.08,3567b9bbd52c44d39226
+52,Fufu,neutral,Just ask.,052_Fufu_neutral.mp3,0.83,889cd9bfa082f9fe16d5
+53,Mimi,excited,Me next! What am I thinking about?,053_Mimi_excited.mp3,2.11,5875d9a9865644d8656c
+54,Mimi,surprised,Wow! Right again!,054_Mimi_surprised.mp3,1.71,71b728e9093d06bfcc4c
+55,Mimi,excited,"Fufu, come here! I have a story. It's so funny!",055_Mimi_excited.mp3,3.89,b0ed945ce168cdbbcccd
+56,Mimi,happy,I don't need to. You can read my mind!,056_Mimi_happy.mp3,2.6,a491aa1df995697e9cf5
+57,Mimi,happy,"Kiki, we'll meet you at the usual place!",057_Mimi_happy.mp3,2.41,50b0b172c6ad9c52ff3b
+58,Mimi,laugh,"Oh, come on. You know!",058_Mimi_laugh.mp3,2.15,34e2ee9930e7560161ec
+59,Mimi,curious,"Kiki, why didn't you come? We waited and waited!",059_Mimi_curious.mp3,3.6,2a1da4dfb02cdb6a0583
+60,Mimi,kind,"And Ollie, is everything all right?",060_Mimi_kind.mp3,2.06,85a237513f131881625e
+61,Mimi,laugh,Kiki!,061_Mimi_laugh.mp3,1.42,e9ed37f4a2b41a55f300
+62,Ollie,happy,"Hi, everyone. What are you doing?",062_Ollie_happy.mp3,1.92,8e4e2bc2348622d1f73e
+63,Ollie,shy,Oh. Um... I guess so.,063_Ollie_shy.mp3,2.64,ca531fb4746399eff3a0
+64,Ollie,neutral,Mm-hmm. I'm looking at the sea.,064_Ollie_neutral.mp3,2.04,3f0b5902a8c4d3c9b1de
+65,Ollie,neutral,"No, not really.",065_Ollie_neutral.mp3,1.32,63e219691d9937877d0a
+66,Ollie,neutral,"No, not that.",066_Ollie_neutral.mp3,1.26,c8b64d2fdc47103ed369
+67,Ollie,sad,"No, not that, either.",067_Ollie_sad.mp3,2.31,07e5768c8f8122d3ba5a
+68,Ollie,sad,"It's all right, Kiki. You said I was very happy.",068_Ollie_sad.mp3,3.77,fc810dadfe9c381b47fb
+69,Ollie,sad,So I didn't want to say that I'm not.,069_Ollie_sad.mp3,2.17,a99e8ae1d669964d9b03
+70,Ollie,surprised,Oh. Really?,070_Ollie_surprised.mp3,1.34,8c9e5737c54ca8da921d
+71,Ollie,sad,I miss my mom.,071_Ollie_sad.mp3,1.48,f4ef2c58d0b6e3a0e9fc
+72,Ollie,sad,She went to see my grandma on that island. She'll be back tomorrow.,072_Ollie_sad.mp3,4.37,5559cd950728eee07aef
+73,Ollie,shy,"When I look, it feels like she's a little closer.",073_Ollie_shy.mp3,3.43,1446334648c8c79be1cc
+74,Ollie,happy,Just stand here and look at the sea with me.,074_Ollie_happy.mp3,2.59,427626b668fca03c7c4e
+75,Ollie,kind,I'm so glad you asked.,075_Ollie_kind.mp3,1.77,8cdf82c5495ccddce8be
+76,Ollie,happy,I miss my mom. But I feel better now.,076_Ollie_happy.mp3,2.96,2505899709a124990a7f
+77,Ollie,laugh,Kiki!,077_Ollie_laugh.mp3,1.56,3ce4be4179dc7b23bd14

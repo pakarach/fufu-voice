@@ -1,0 +1,82 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,curious,"One, Two, Two and a Half",001_BaoBao_curious.mp3,3.63,0e2634afed6a8fefd766
+2,Bao Bao,scared,This stream looks so wide.,002_BaoBao_scared.mp3,2.34,2a69eae124182b7bcdd7
+3,Bao Bao,shy,"All right. I'll count to three, and then I'll jump.",003_BaoBao_shy.mp3,4.24,39173f73161ad44b9a91
+4,Bao Bao,neutral,One.,004_BaoBao_neutral.mp3,0.67,7f3c9c7fd23097e0ab99
+5,Bao Bao,neutral,Two.,005_BaoBao_neutral.mp3,0.56,dd9a24cdf1488396182c
+6,Bao Bao,scared,Two and a half.,006_BaoBao_scared.mp3,1.34,83da519d697f60eded07
+7,Bao Bao,shy,Of course. It comes before three.,007_BaoBao_shy.mp3,2.93,ca8a53e84d61d461fb0b
+8,Bao Bao,neutral,"One, two, two and a half...",008_BaoBao_neutral.mp3,3.46,a4145363939dea928fbf
+9,Bao Bao,scared,Two and a half and a tiny bit...,009_BaoBao_scared.mp3,3.16,015b78f4fe3fb1827f4f
+10,Bao Bao,scared,Two and a half and two tiny bits...,010_BaoBao_scared.mp3,3.39,c6506425e6f64fb78355
+11,Bao Bao,sad,I'm sorry. My legs don't want to get to three.,011_BaoBao_sad.mp3,3.94,8187d28886ec4b9b718f
+12,Bao Bao,curious,"You weren't scared, not even a little?",012_BaoBao_curious.mp3,2.81,16c7b0d10008946df903
+13,Bao Bao,happy,Then could you show me? I'll do what you do.,013_BaoBao_happy.mp3,2.85,f9149b573a6fed97dadd
+14,Bao Bao,surprised,"You have a two and a half, too?",014_BaoBao_surprised.mp3,2.06,94c0e8b16260af5fdb28
+15,Bao Bao,kind,"You know what, Toby? I'm so glad.",015_BaoBao_kind.mp3,3.06,3bee9ff45efe67b757c8
+16,Bao Bao,happy,I'm glad I'm not the only one.,016_BaoBao_happy.mp3,2.09,df79ebd1fe66b26efa33
+17,Bao Bao,neutral,"Mimi, when you jumped over, weren't you scared?",017_BaoBao_neutral.mp3,3.46,745a78c857fd2cd337cc
+18,Bao Bao,surprised,Ten times?,018_BaoBao_surprised.mp3,1.33,f25b4c1166a19a665b74
+19,Bao Bao,happy,"Toby, shall we be brave together?",019_BaoBao_happy.mp3,2.57,aa817cb329c934c34ebf
+20,Bao Bao,kind,"You have half a brave, and I have half a brave. Together, that makes one!",020_BaoBao_kind.mp3,6.05,48749698d11c096e5061
+21,Bao Bao,neutral,One.,021_BaoBao_neutral.mp3,0.67,7f3c9c7fd23097e0ab99
+22,Bao Bao,neutral,Two.,022_BaoBao_neutral.mp3,0.56,dd9a24cdf1488396182c
+23,Bao Bao,scared,Two and a half.,023_BaoBao_scared.mp3,1.34,83da519d697f60eded07
+24,Bao Bao,excited,Let's go!,024_BaoBao_excited.mp3,1.08,41940c8e5c132af0220c
+25,Bao Bao,surprised,Am I really on this side?,025_BaoBao_surprised.mp3,2.17,b7d8331d23dcdcccdc74
+26,Bao Bao,happy,This stream is so small! Why did it look so wide before?,026_BaoBao_happy.mp3,4.42,f094847e505a209be95a
+27,Bao Bao,happy,And I'll bring you the other half.,027_BaoBao_happy.mp3,1.73,f64c2f6519b6b103d8c9
+28,Bao Bao,surprised,Oh! It's on the other side.,028_BaoBao_surprised.mp3,1.92,9252ae516ad9a0c3b3b4
+29,Bao Bao,laugh,"One, two, two and a half!",029_BaoBao_laugh.mp3,3.88,fbb06f18800b074b8578
+30,Mimi,happy,"Bao Bao, jump over the stream! There are so many flowers on this side!",030_Mimi_happy.mp3,4.57,6d1578b955cb2ac387d4
+31,Mimi,happy,Good idea! I'll wait for you right here.,031_Mimi_happy.mp3,2.35,b316426556b3aa1e5df4
+32,Mimi,surprised,There's a two and a half?,032_Mimi_surprised.mp3,1.52,178ffe4fcf7ecace0dc9
+33,Mimi,laugh,"Ha, ha! You count so well! You made up new numbers!",033_Mimi_laugh.mp3,4.53,40f1c58a6f027e90d59c
+34,Mimi,kind,It's all right. There's no hurry.,034_Mimi_kind.mp3,1.91,cf4dd2b07bb76e6112b2
+35,Mimi,happy,"Oh, good! I didn't see you cross, either.",035_Mimi_happy.mp3,2.52,1a882a59ed85c50f2308
+36,Mimi,curious,There's no wind at all.,036_Mimi_curious.mp3,1.58,cc880a95994a56027536
+37,Mimi,curious,You just told me you were hungry.,037_Mimi_curious.mp3,1.78,e96d457da3d13caea970
+38,Mimi,curious,"Toby, how did you really get across?",038_Mimi_curious.mp3,2.62,d2f87abe39183be5d104
+39,Mimi,happy,Go on! Take the bridge!,039_Mimi_happy.mp3,1.75,90f9e1748fcb73fb41b5
+40,Mimi,shy,"Oh, I was. I counted ten times in my head.",040_Mimi_shy.mp3,3.41,4afddd5d68715d16b89b
+41,Mimi,happy,I had more two-and-a-halves than you!,041_Mimi_happy.mp3,2.14,cf13125c84bc6dd90bc1
+42,Mimi,excited,I made room for you! Come on!,042_Mimi_excited.mp3,1.98,5061c4453a2b6fd87587
+43,Mimi,happy,You can go on two and a half. You don't have to wait for three!,043_Mimi_happy.mp3,3.31,083e2edfd8effd06a897
+44,Mimi,excited,You did it! You both made it across!,044_Mimi_excited.mp3,2.66,6057fd45f72d36932849
+45,Mimi,kind,Because you were looking at it all alone.,045_Mimi_kind.mp3,2.09,cacc2857eba80ea3efcb
+46,Mimi,curious,"By the way, where's the snack basket?",046_Mimi_curious.mp3,2.27,ca511e470bffb9a17dbd
+47,Toby1x,excited,Just jump! It's super easy!,047_Toby1x_excited.mp3,1.99,db219a6555f9a039003b
+48,Toby1x,proud,It's not wide at all. I got across in no time.,048_Toby1x_proud.mp3,2.64,22e4aa9720fdfd50997b
+49,Toby1x,excited,"Try again! This time, go all the way to three!",049_Toby1x_excited.mp3,2.83,3c9eff232170d202dac1
+50,Toby1x,curious,"And then three, right?",050_Toby1x_curious.mp3,1.05,334da92d93e0e62ade35
+51,Toby1x,sleepy,I'm getting sleepy just waiting.,051_Toby1x_sleepy.mp3,2.19,b36a27634a2a02672a8f
+52,Toby1x,proud,"You have to be like me. Don't think, don't be scared, just jump!",052_Toby1x_proud.mp3,3.92,dc82e6bcab4ef6bc4e29
+53,Toby1x,proud,Not at all. I'm the bravest one in this meadow.,053_Toby1x_proud.mp3,2.72,808d4814f6b6145c9095
+54,Toby1x,scared,What? Show you? Right now?,054_Toby1x_scared.mp3,2.26,605a64fa3b7cb2bcaf77
+55,Toby1x,shy,Um... it's too windy today.,055_Toby1x_shy.mp3,2.23,be62b88cb02425881bdb
+56,Toby1x,shy,I just had my lunch.,056_Toby1x_shy.mp3,1.4,98ad019ecb80a761deec
+57,Toby1x,scared,"Fine, I'll jump. But I have to count first.",057_Toby1x_scared.mp3,2.71,26029f68941dbea446a8
+58,Toby1x,neutral,"One, two...",058_Toby1x_neutral.mp3,1.43,04c4f87a260fd24f3b1c
+59,Toby1x,scared,Two and a half...,059_Toby1x_scared.mp3,1.2,acd3c86ac0a8f12d6073
+60,Toby1x,sorry,I walked all the way around to the bridge.,060_Toby1x_sorry.mp3,2.17,6015140ce8144308ea21
+61,Toby1x,sad,I was scared to tell you. I thought I wouldn't be the bravest anymore.,061_Toby1x_sad.mp3,3.73,cce64f50ae3800d07125
+62,Toby1x,curious,You're glad that I'm scared?,062_Toby1x_curious.mp3,1.64,af3672aedec23c6395cb
+63,Toby1x,happy,Then I'll come over to your side. Wait for me!,063_Toby1x_happy.mp3,2.17,a5e220ab1d9258735e37
+64,Toby1x,excited,I'm back! Now I'm on your side.,064_Toby1x_excited.mp3,2.23,9e1c9fddd24ac1aad455
+65,Toby1x,happy,How do we do that?,065_Toby1x_happy.mp3,0.92,3c6ed8938f8c83462aeb
+66,Toby1x,excited,You're right! Let's be brave together!,066_Toby1x_excited.mp3,2.31,a6da0e1c3b004fb0960f
+67,Toby1x,neutral,One.,067_Toby1x_neutral.mp3,0.57,29130dc2db31c8bcf149
+68,Toby1x,neutral,Two.,068_Toby1x_neutral.mp3,0.46,b2611bbacd2152021ac3
+69,Toby1x,scared,Two and a half.,069_Toby1x_scared.mp3,1.08,52d1208da25459c6f550
+70,Toby1x,excited,Let's go!,070_Toby1x_excited.mp3,0.82,191c9a5f1655210812ff
+71,Toby1x,laugh,"Me, too! And this time I really jumped!",071_Toby1x_laugh.mp3,3.06,c85f2aa27dcaf5667e6b
+72,Toby1x,shy,"Next time I'm scared, I'll just say so.",072_Toby1x_shy.mp3,2.67,7d020b37df233fe8851e
+73,Toby1x,scared,We have to jump back again?,073_Toby1x_scared.mp3,1.69,fb8f30c80a540b83465a
+74,Fufu,happy,"Today I learned to be brave together. You can tell a friend you're scared, and then be brave side by side!",074_Fufu_happy.mp3,6.38,8d823b75b7b8f00ec9ce
+75,Fufu,happy,Let's open Fufu's sticker book!,075_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+76,Fufu,curious,It's a little line of water that runs through the grass. It's a...?,076_Fufu_curious.mp3,3.53,a9b96d9431a28b16a445
+77,Fufu,neutral,Stream.,077_Fufu_neutral.mp3,0.78,49249a81320cc0a72c63
+78,Fufu,curious,You have two apples and another half of an apple. That makes...?,078_Fufu_curious.mp3,3.84,1c4b50ab2a1c6bd108a5
+79,Fufu,neutral,Two and a half.,079_Fufu_neutral.mp3,0.96,311b65b3ebada40a4bc2
+80,Fufu,curious,"You're a little scared, and so is your friend, but you do it side by side. You're...?",080_Fufu_curious.mp3,5.22,f73226005d752106c81c
+81,Fufu,neutral,Be brave together.,081_Fufu_neutral.mp3,1.32,ecb54059b2d365c44805
