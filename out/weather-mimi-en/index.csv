@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Mimi's Weather Show,001_Mimi_happy.mp3,1.44,2fd28f173a8e6a274bad
+2,Mimi,proud,Hello! This is Mimi's weather forecast.,002_Mimi_proud.mp3,2.88,72171a6787676015cf5a
+3,Mimi,happy,It tells you the weather before it comes.,003_Mimi_happy.mp3,2.21,9c14356080e5f60a6ffc
+4,Mimi,proud,"Today, it will be sunny all day!",004_Mimi_proud.mp3,2.57,93ed116b1037c32c1111
+5,Mimi,happy,You can trust Mimi.,005_Mimi_happy.mp3,1.41,6e63c02394ce187b5885
+6,Mimi,surprised,"Oh, no. It was sunny a minute ago!",006_Mimi_surprised.mp3,2.72,c72c35ed05bc86e03d3c
+7,Mimi,shy,Sorry. Let Mimi make a new forecast.,007_Mimi_shy.mp3,2.72,3fa3f414d39bb5d3f1ac
+8,Mimi,neutral,"From now on, rain all day.",008_Mimi_neutral.mp3,2.24,f1c4f4bd242bbc121e3a
+9,Mimi,scared,Mimi guessed wrong again.,009_Mimi_scared.mp3,1.83,ec2569f1e9a839eaa3b5
+10,Mimi,sad,"This time, strong wind. Hold on to your hats.",010_Mimi_sad.mp3,3.77,7394e4e276a26d4746a7
+11,Mimi,sad,Mimi doesn't want to do this anymore.,011_Mimi_sad.mp3,2.17,a15c2a4b8b602fead5cd
+12,Mimi,sad,I guessed wrong three times. Nobody will trust me.,012_Mimi_sad.mp3,4.21,1fa68c99d786f308cc08
+13,Mimi,shy,From what I wanted.,013_Mimi_shy.mp3,1.29,11f51cdd02b2462a4c5c
+14,Mimi,curious,Often? So it's not for sure?,014_Mimi_curious.mp3,2.38,4ed3f863a1d7de3460a8
+15,Mimi,surprised,Then what do they do?,015_Mimi_surprised.mp3,1.26,4744d9daad208aa9ce32
+16,Mimi,neutral,"Okay. Mimi will look first, then talk.",016_Mimi_neutral.mp3,2.81,54251711f3aadc23bb05
+17,Mimi,happy,"Hello. Right now the sky is blue, and it's sunny.",017_Mimi_happy.mp3,3.41,45b2eb2000b97bcdda4c
+18,Mimi,neutral,"But over there, I see one dark cloud.",018_Mimi_neutral.mp3,2.77,5b74b9c55b88348b30a7
+19,Mimi,proud,I think it might rain a little.,019_Mimi_proud.mp3,1.54,8bcd4f11fca7ee3f8969
+20,Mimi,happy,"Bring them, just in case.",020_Mimi_happy.mp3,1.57,35aa0d777f5217ebc7c9
+21,Mimi,sad,It didn't rain. Wrong again.,021_Mimi_sad.mp3,2.5,372bc50f18e43f38eda3
+22,Mimi,shy,You're not mad?,022_Mimi_shy.mp3,1.19,9c335a3023a87afd6a81
+23,Mimi,happy,"Then, sorry, everyone. Mimi guessed wrong.",023_Mimi_happy.mp3,2.89,3b80f31b863d69e0f28f
+24,Mimi,proud,See you again tomorrow.,024_Mimi_proud.mp3,1.32,31ddcf2e90c9b8017606
+25,Mimi,whisper,Hmm. I think one bun will disappear.,025_Mimi_whisper.mp3,3.0,fbac314cfba049e3bdad
+26,Mimi,excited,"Yay! This time, Mimi was right!",026_Mimi_excited.mp3,2.72,3162d4ddac002d7fa96c
+27,Mimi,laugh,What a great forecast!,027_Mimi_laugh.mp3,2.48,d5940831730ccad0819e
+28,Toby1x,excited,What's a forecast?,028_Toby1x_excited.mp3,1.29,17f075531f928c8b6681
+29,Toby1x,excited,Toby doesn't need an umbrella!,029_Toby1x_excited.mp3,1.77,21aad765db17fa0ea9be
+30,Toby1x,surprised,It's raining!,030_Toby1x_surprised.mp3,1.08,d401e78040ebb6a75aef
+31,Toby1x,happy,"Then, raincoats on!",031_Toby1x_happy.mp3,1.52,4d88ef67d1d1e6ba0835
+32,Toby1x,curious,Huh? It's sunny now.,032_Toby1x_curious.mp3,1.56,ff03f7973ab0e2a64769
+33,Toby1x,curious,"Try one more time, Mimi.",033_Toby1x_curious.mp3,1.36,920b504227e545f7d612
+34,Toby1x,curious,There's no wind at all.,034_Toby1x_curious.mp3,1.25,99e18876f526af7f9970
+35,Toby1x,sad,Under the table. The show is over.,035_Toby1x_sad.mp3,2.77,86a8ea3f855eeb49abc4
+36,Toby1x,whisper,The show is back!,036_Toby1x_whisper.mp3,1.39,035b448a2af0d7f89f4e
+37,Toby1x,surprised,The cloud is coming. It's coming!,037_Toby1x_surprised.mp3,1.99,ce700fe090fa940bf8c3
+38,Toby1x,happy,That's okay. My umbrella is good for the sun.,038_Toby1x_happy.mp3,2.36,8043c3b22b5a9fa52738
+39,Toby1x,laugh,No! It's fun! We never know!,039_Toby1x_laugh.mp3,2.84,0516ec1b829fc6631250
+40,Toby1x,curious,"Mimi, one more forecast. What happens in one minute?",040_Toby1x_curious.mp3,3.02,60949a0a03a8a9eaa970
+41,Toby1x,laugh,What a great forecast!,041_Toby1x_laugh.mp3,2.08,948700124085739dda0e
+42,Bao Bao,happy,Great. Bao Bao will bring buns for a picnic.,042_BaoBao_happy.mp3,3.24,457bd0c278520663bd1d
+43,Bao Bao,curious,Hey. Something dripped on my nose.,043_BaoBao_curious.mp3,2.78,9fca26638a6ff30d2b26
+44,Bao Bao,sad,The buns are all wet.,044_BaoBao_sad.mp3,1.9,f04151662ceb40d387b6
+45,Bao Bao,sleepy,And Bao Bao's boots.,045_BaoBao_sleepy.mp3,2.21,638bb49ea610bb7caf74
+46,Bao Bao,sad,It's so hot in here.,046_BaoBao_sad.mp3,2.15,c6cd4606069cc46b477c
+47,Bao Bao,curious,Where did Mimi go?,047_BaoBao_curious.mp3,1.42,ea338cd77e9a3c1c130a
+48,Bao Bao,curious,Might? So do we need umbrellas?,048_BaoBao_curious.mp3,2.91,4fe5fdc4021449742707
+49,Bao Bao,surprised,And it just floated by.,049_BaoBao_surprised.mp3,1.87,1d1f700749fd3650088c
+50,Bao Bao,happy,And the buns are dry too.,050_BaoBao_happy.mp3,1.94,b6c95c6d9355e1216d17
+51,Bao Bao,happy,It's okay to guess wrong. Just tell us.,051_BaoBao_happy.mp3,2.89,15f80e01694f66276d4f
+52,Bao Bao,surprised,What? Who ate it?,052_BaoBao_surprised.mp3,1.97,b6b6067b925e235a68b3
+53,Bao Bao,laugh,What a great forecast!,053_BaoBao_laugh.mp3,2.86,48b1c3a0f3dcc4e2f202
+54,Mr. Geo,kind,"Mimi, I came to watch the weather show.",054_MrGeo_kind.mp3,2.38,12b36198599d1443b380
+55,Mr. Geo,curious,What did you guess from?,055_MrGeo_curious.mp3,1.19,eeaeafb90a2226aee16f
+56,Mr. Geo,kind,Ah. Would you like to guess from the sky?,056_MrGeo_kind.mp3,2.74,d6a42fa0a1a575259f40
+57,Mr. Geo,neutral,Big dark clouds often bring rain.,057_MrGeo_neutral.mp3,2.41,96aa325762d60f6bbdeb
+58,Mr. Geo,happy,Right. Even real forecasters guess wrong sometimes.,058_MrGeo_happy.mp3,3.56,958e7679631331f1ac97
+59,Mr. Geo,kind,"They say sorry. And tomorrow, they look at the sky again.",059_MrGeo_kind.mp3,3.73,9506a577a92fa2642665
+60,Mr. Geo,happy,I'm clapping for you.,060_MrGeo_happy.mp3,1.35,fffa8fba360708872100
+61,Mr. Geo,shy,It was me. It was yummy.,061_MrGeo_shy.mp3,2.57,f5ff9c17dc086e923e4c
+62,Fufu,happy,"Today Fufu learned it's okay to guess wrong. Say sorry, and look at the sky again!",062_Fufu_happy.mp3,5.04,97a86c1f290946192731
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,Will it rain tomorrow? Will it be cold? It tells you before. It's a...?,064_Fufu_curious.mp3,4.39,7c3d602a19939b839c78
+65,Fufu,neutral,Forecast.,065_Fufu_neutral.mp3,0.85,f3c97ce3caf82bc35132
+66,Fufu,curious,"Blue sky, hats on, and the sand is warm. Today it's...?",066_Fufu_curious.mp3,4.24,8eca7c31f0983c8f059a
+67,Fufu,neutral,Sunny.,067_Fufu_neutral.mp3,0.67,19e878ba12bb4c863173
+68,Fufu,curious,"You said, it's a car. You open the box, and it's a teddy. You...?",068_Fufu_curious.mp3,4.74,bb2d53e5040866b0a2ea
+69,Fufu,neutral,Guess wrong.,069_Fufu_neutral.mp3,0.99,a5f875bc0bb3e585a28e

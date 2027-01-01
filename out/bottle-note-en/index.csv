@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,surprised,Kiki's Mystery Bottle,001_Kiki_surprised.mp3,1.77,c1a70903c76cbe915e5d
+2,Kiki,surprised,Look! A bottle is floating here!,002_Kiki_surprised.mp3,2.33,0b9493877717b37033d1
+3,Kiki,excited,Kiki will open it. Pop!,003_Kiki_excited.mp3,1.88,b8286eb7690a29a19b60
+4,Kiki,neutral,To whoever finds this bottle.,004_Kiki_neutral.mp3,1.93,b1bd8683aa7a706bcff5
+5,Kiki,neutral,"Don't forget the promise, even when you grow up.",005_Kiki_neutral.mp3,2.8,92fc5598e31a57ec7316
+6,Kiki,excited,It's a map. Let's go find it!,006_Kiki_excited.mp3,2.16,d3b5736780dd1cb9a71d
+7,Kiki,neutral,No. It has legs.,007_Kiki_neutral.mp3,1.94,e2736581735f5ab782a3
+8,Kiki,excited,It's treasure that can run!,008_Kiki_excited.mp3,2.0,7811c2275830a4c1a5ea
+9,Kiki,whisper,"It's a world secret, Ollie.",009_Kiki_whisper.mp3,2.11,de4e6881591de19dc0b5
+10,Kiki,curious,On the sand? Don't. Forget.,010_Kiki_curious.mp3,2.71,dd99089270e27535872d
+11,Kiki,surprised,What? Kiki wrote it?,011_Kiki_surprised.mp3,2.11,7414cc72eac9fa852867
+12,Kiki,shy,Kiki forgot.,012_Kiki_shy.mp3,1.41,8ad9ebca86932f420e49
+13,Kiki,sad,What did I promise? And to whom?,013_Kiki_sad.mp3,2.74,a017918753a78695b942
+14,Kiki,surprised,Oh! The yellow umbrella!,014_Kiki_surprised.mp3,1.98,ff7079ebf5e345118ecd
+15,Kiki,neutral,It rained so hard. Ollie held his umbrella over me.,015_Kiki_neutral.mp3,3.84,e8dd1e09237c0ecb6225
+16,Kiki,sad,But it was so small. Ollie got all wet.,016_Kiki_sad.mp3,3.63,2461da1e0c207235e422
+17,Kiki,kind,"So I promised. One day, I'll hold an umbrella for Ollie.",017_Kiki_kind.mp3,4.01,f61ba657057d2e19477f
+18,Kiki,sad,Not yet. Kiki forgot the promise for a whole year.,018_Kiki_sad.mp3,4.03,30cf042db472267e68c6
+19,Kiki,proud,"No, it's not. Wait here!",019_Kiki_proud.mp3,2.2,e1f680662c880e7175bc
+20,Kiki,angry,Heave! It's heavier than I thought.,020_Kiki_angry.mp3,2.42,fe6a09b53b7bb7fb1a3f
+21,Kiki,happy,"Ollie, come in. You won't get wet this time.",021_Kiki_happy.mp3,2.88,562168cb92760d804961
+22,Kiki,shy,Then it's for the sun. The rain can come later.,022_Kiki_shy.mp3,3.01,8f92ee5dd79a0704e050
+23,Kiki,excited,Yes! To next year's Kiki.,023_Kiki_excited.mp3,2.48,ab6327817e7e5b64c185
+24,Kiki,laugh,You wrote this yourself. Remember! And we'll bury it under the tree.,024_Kiki_laugh.mp3,5.03,f5dd1a0135517d8259af
+25,Kiki,cheer,"See you next year, bottle!",025_Kiki_cheer.mp3,1.57,9cc8b7982ef7d8128dd8
+26,Fufu,excited,There's a paper inside.,026_Fufu_excited.mp3,1.46,a617cd26f5ebefdad84e
+27,Fufu,curious,What does the message say?,027_Fufu_curious.mp3,1.34,d512e7c6531702ccb944
+28,Fufu,curious,There's a drawing. A yellow blob and two trees.,028_Fufu_curious.mp3,3.46,9b85063e69284de28b09
+29,Fufu,curious,And the yellow blob?,029_Fufu_curious.mp3,1.15,a33dd9ab08bbc21eb754
+30,Fufu,surprised,A pineapple with legs?,030_Fufu_surprised.mp3,1.75,6de3f44ceea38a04e852
+31,Fufu,sad,Nothing. Only sand.,031_Fufu_sad.mp3,2.34,e89083288a6f44b5a0f4
+32,Fufu,curious,Do you know who wrote it?,032_Fufu_curious.mp3,1.15,6ac515d50d9e19a01ae7
+33,Fufu,laugh,"But the message says, don't forget!",033_Fufu_laugh.mp3,2.94,ec7b784f7cfc23a154cf
+34,Fufu,neutral,A yellow blob with legs. And a hat.,034_Fufu_neutral.mp3,2.81,32e51599a0b56531aa1b
+35,Fufu,sad,Did you do it?,035_Fufu_sad.mp3,0.98,ff77864e6591893bd481
+36,Fufu,excited,Fufu will help!,036_Fufu_excited.mp3,1.2,89675b01617623c81e11
+37,Fufu,curious,What will it say?,037_Fufu_curious.mp3,1.16,53f616a3d3304c9cd26c
+38,Fufu,cheer,"See you next year, bottle!",038_Fufu_cheer.mp3,1.46,cdc2e719f8c6e55f19ef
+39,Fufu,happy,"Today Fufu learned about a promise. Even if you forgot for a long time, you can still keep it!",039_Fufu_happy.mp3,5.59,6b093e3e63513a432e50
+40,Fufu,happy,Let's open Fufu's sticker book!,040_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+41,Fufu,curious,"It holds water, or a note. Close it, and it floats. It's a...?",041_Fufu_curious.mp3,4.37,199ea64073f5dc61fdc5
+42,Fufu,neutral,Bottle.,042_Fufu_neutral.mp3,0.64,3464eb7de2600b73d53c
+43,Fufu,curious,You write it down and send it to a friend. It's a...?,043_Fufu_curious.mp3,2.71,ba001880a824f3359450
+44,Fufu,neutral,Message.,044_Fufu_neutral.mp3,0.78,d5ff5cc883e8ba76e35b
+45,Fufu,curious,"Link your little fingers and say, I will. That's a...?",045_Fufu_curious.mp3,3.45,b7983bbe7d40542be018
+46,Fufu,neutral,Promise.,046_Fufu_neutral.mp3,0.78,0574c82c59ca8a664b65
+47,Bao Bao,curious,Is it from a pirate?,047_BaoBao_curious.mp3,1.5,552cd4ba833177c2d8c3
+48,Bao Bao,scared,What promise? That's spooky.,048_BaoBao_scared.mp3,2.92,d3d19a4f110071d30393
+49,Bao Bao,curious,Two trees. Is it these?,049_BaoBao_curious.mp3,2.52,91d2a601c5fb44b20e5a
+50,Bao Bao,happy,A pineapple. It must be a pineapple!,050_BaoBao_happy.mp3,3.34,6fa04ea85f5f1cd5e061
+51,Bao Bao,sleepy,Bao Bao is tired of digging.,051_BaoBao_sleepy.mp3,2.95,9851b1217e4c8f701955
+52,Bao Bao,surprised,The letters have the same curly tails!,052_BaoBao_surprised.mp3,2.76,ebf1949bcf61664cde74
+53,Bao Bao,laugh,You even forgot you wrote it!,053_BaoBao_laugh.mp3,2.94,a6c81215657dc0414050
+54,Bao Bao,curious,Yellow. Legs. A hat.,054_BaoBao_curious.mp3,3.57,d68440fe7b36d88ed61d
+55,Bao Bao,surprised,Kiki brought the whole beach umbrella!,055_BaoBao_surprised.mp3,2.49,b9823d70e45404e7c524
+56,Bao Bao,curious,Will you write a new bottle?,056_BaoBao_curious.mp3,1.52,6594f4fc070749c4a49a
+57,Bao Bao,cheer,"See you next year, bottle!",057_BaoBao_cheer.mp3,1.69,27c939510f5b99b921a4
+58,Ollie,happy,What are you all looking for?,058_Ollie_happy.mp3,1.36,cb84570b84a55a2b5168
+59,Ollie,curious,May Ollie see it?,059_Ollie_curious.mp3,1.14,bd5767a510fb965bb268
+60,Ollie,surprised,Oh. This writing.,060_Ollie_surprised.mp3,1.66,4cafcd24020d5bd49ff6
+61,Ollie,kind,"Kiki, try writing the words, don't forget.",061_Ollie_kind.mp3,3.03,c22124597b06d12c9dd8
+62,Ollie,happy,"Last year, you put it in the sea yourself.",062_Ollie_happy.mp3,2.6,c207c5b6e5888d4103d1
+63,Ollie,whisper,"Think of that rainy day, under these two trees.",063_Ollie_whisper.mp3,3.9,edc5f796c07af7c80e39
+64,Ollie,shy,Ollie likes to be wet.,064_Ollie_shy.mp3,1.76,6e7fc141ae491984cb45
+65,Ollie,kind,"It's okay, Kiki.",065_Ollie_kind.mp3,1.47,be1a9a012547339275f4
+66,Ollie,surprised,But it's not raining today.,066_Ollie_surprised.mp3,1.59,ac950bfd218d0301378d
+67,Ollie,happy,"Thank you, Kiki. It's the best shade ever.",067_Ollie_happy.mp3,3.38,8fa95372bae27169f9f8
+68,Ollie,cheer,"See you next year, bottle!",068_Ollie_cheer.mp3,1.71,97018bff07c138debd64

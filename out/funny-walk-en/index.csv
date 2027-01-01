@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,Ollie's Funny Walk,001_Kiki_excited.mp3,1.65,ac202244fa69ee45df7d
+2,Kiki,curious,Look! How is Ollie walking?,002_Kiki_curious.mp3,2.35,e22a67534f80d776b7ed
+3,Kiki,excited,"Ollie, that walk is so cool!",003_Kiki_excited.mp3,2.55,dcf948218b1bd1f992fb
+4,Kiki,excited,"Stomp, tap. Like this?",004_Kiki_excited.mp3,2.11,f467c1f0fce1bff538da
+5,Kiki,happy,Let's show everybody!,005_Kiki_happy.mp3,1.65,785aaab42514470f72b0
+6,Kiki,proud,The Ollie walk! It's very trendy.,006_Kiki_proud.mp3,2.84,70406c589940f3366156
+7,Kiki,happy,It means everyone copies it.,007_Kiki_happy.mp3,2.09,140a3cb98b4f65fb0295
+8,Kiki,excited,"Ollie, you go first! The Ollie parade!",008_Kiki_excited.mp3,3.09,4343b65ad1f460f46f08
+9,Kiki,laugh,"Stomp, ouch! Stomp, ouch!",009_Kiki_laugh.mp3,3.22,ae864d07d0fa565376d5
+10,Kiki,sad,What? It wasn't a cool walk?,010_Kiki_sad.mp3,2.5,e92429c3ad2be1ac5f95
+11,Kiki,sorry,Why didn't you tell us?,011_Kiki_sorry.mp3,1.76,a7c8ec310856555d6746
+12,Kiki,surprised,Can a tiny pebble hurt a big elephant?,012_Kiki_surprised.mp3,2.88,c1814803c1ab14b1dddc
+13,Kiki,curious,So how do you really walk?,013_Kiki_curious.mp3,1.77,4ee872835ff1b02dc524
+14,Kiki,curious,And the pebble? Throw it away?,014_Kiki_curious.mp3,2.01,5a9366c3b75ca1cdddd4
+15,Kiki,excited,"Sit down, Toby! Shoe off!",015_Kiki_excited.mp3,1.99,c5ce5b508c8180c2acb5
+16,Toby1x,curious,"Stomp, tap. Stomp, tap.",016_Toby1x_curious.mp3,2.11,62c816b056474576dd9b
+17,Toby1x,excited,Teach Toby too!,017_Toby1x_excited.mp3,1.26,3e90f613e738b11d4fc5
+18,Toby1x,laugh,"Toby can do it! Stomp, tap!",018_Toby1x_laugh.mp3,2.56,3f790d2c8f32501d8357
+19,Toby1x,excited,Toby adds a hop!,019_Toby1x_excited.mp3,1.22,8342c5c0cc7eeafac059
+20,Toby1x,excited,"A new move! Stomp, ouch!",020_Toby1x_excited.mp3,2.23,76d297ba21af940efa7f
+21,Toby1x,surprised,Limping?,021_Toby1x_surprised.mp3,0.8,89a900e3986ce9246f45
+22,Toby1x,sad,I copied you all day. But I never asked.,022_Toby1x_sad.mp3,3.29,d4ba0405c73a5e311b69
+23,Toby1x,sorry,I'm sorry. I didn't look at your face.,023_Toby1x_sorry.mp3,2.27,8c90af17c16c4839a76a
+24,Toby1x,happy,That's cool too!,024_Toby1x_happy.mp3,1.07,92b1fff58dfdabb90679
+25,Toby1x,surprised,Ouch! Something is in Toby's shoe!,025_Toby1x_surprised.mp3,2.26,7dbd78109def33208ea3
+26,Ollie,shy,Hello.,026_Ollie_shy.mp3,0.99,35ec83548c93e8379ab7
+27,Ollie,surprised,What? Cool?,027_Ollie_surprised.mp3,1.56,a454f94886a02ea43ba2
+28,Ollie,shy,"Um, it's not really a walk.",028_Ollie_shy.mp3,2.36,e72ddfab2d585a907a5e
+29,Ollie,shy,"Well, Ollie...",029_Ollie_shy.mp3,1.51,eb8d6084a8ad7ca5071c
+30,Ollie,whisper,Ouch.,030_Ollie_whisper.mp3,0.84,92ae4eeb44dd96363f1e
+31,Ollie,shy,Nothing. It's nothing.,031_Ollie_shy.mp3,1.93,d1e9b7c04b2fb6313611
+32,Ollie,sad,"Stomp, ouch. Stomp, ouch.",032_Ollie_sad.mp3,3.65,1662e345908feb18b13e
+33,Ollie,shy,It's okay. Everyone is having fun.,033_Ollie_shy.mp3,2.69,b1aeaee5e46b9bd39b8d
+34,Ollie,sad,Ollie's foot has hurt since this morning.,034_Ollie_sad.mp3,2.74,3090acaddda56fe2c920
+35,Ollie,shy,You all said it was cool. I was too shy to stop.,035_Ollie_shy.mp3,3.93,4163bf505c065b72204b
+36,Ollie,kind,"If you step on it every step, even a tiny one hurts.",036_Ollie_kind.mp3,4.36,33a9d34bc81ec569878f
+37,Ollie,happy,Ahh. It doesn't hurt now.,037_Ollie_happy.mp3,1.97,1eb99a7f026fc42fa382
+38,Ollie,happy,"Just like this. Stomp, stomp, stomp.",038_Ollie_happy.mp3,3.38,8e952711620f1fa30a5e
+39,Ollie,curious,But Ollie wants to try Mimi's twirl.,039_Ollie_curious.mp3,2.37,7c2b8e168ebdb6f7c1f2
+40,Ollie,laugh,It doesn't hurt now! This is fun!,040_Ollie_laugh.mp3,3.65,c6915f5d9b43820a9c56
+41,Ollie,kind,Let's keep it. It made you all ask about me.,041_Ollie_kind.mp3,2.95,fb67acdc62661ca78fed
+42,Ollie,excited,"Sit down, Toby! Shoe off!",042_Ollie_excited.mp3,2.15,9f504ff7373f3fb94506
+43,Mimi,curious,What is everybody doing?,043_Mimi_curious.mp3,1.43,aff9a0077e4ca69b9394
+44,Mimi,curious,What does trendy mean?,044_Mimi_curious.mp3,1.51,d7ec5693d123d7fedd86
+45,Mimi,excited,"Mimi adds a spin! Stomp, tap, twirl!",045_Mimi_excited.mp3,3.44,d68061fc8d9e0bdd4dab
+46,Mimi,curious,"Ollie, do you want to sit down?",046_Mimi_curious.mp3,1.83,b13bea176db1b99abefd
+47,Mimi,sad,"Ollie, are you limping?",047_Mimi_sad.mp3,1.92,8a67bfb4923a00ae24aa
+48,Mimi,neutral,It's how you walk when one foot hurts.,048_Mimi_neutral.mp3,2.16,f7c80e676421e2600c4f
+49,Mimi,surprised,There's something in your shoe.,049_Mimi_surprised.mp3,1.55,29134f6c9fc0e5bc9b91
+50,Mimi,happy,"Come on! Stomp, tap, twirl!",050_Mimi_happy.mp3,2.42,80d7adab29f33a6afb8b
+51,Mimi,excited,"Sit down, Toby! Shoe off!",051_Mimi_excited.mp3,1.97,72b6bf68e45c301d687c
+52,Bao Bao,happy,Bao Bao adds a belly bounce.,052_BaoBao_happy.mp3,2.17,1129b8766d23e16003fb
+53,Bao Bao,curious,"What did you say, Ollie?",053_BaoBao_curious.mp3,1.32,65a3b61e766ac90a3ae7
+54,Bao Bao,curious,"Hey, why does this move need a sad face?",054_BaoBao_curious.mp3,3.21,4a2e90b69b42ada272fc
+55,Bao Bao,sad,"Ollie, there's a tear in your eye.",055_BaoBao_sad.mp3,2.77,dc19ee4e4dbd8ef58487
+56,Bao Bao,kind,Let me see your foot.,056_BaoBao_kind.mp3,1.32,86398b446338521ca5d1
+57,Bao Bao,surprised,A pebble! It's so tiny.,057_BaoBao_surprised.mp3,2.78,f653ac420a155de9d624
+58,Bao Bao,happy,Now it can be really trendy.,058_BaoBao_happy.mp3,2.33,25a586a1ec96cd3c3ab8
+59,Bao Bao,excited,"Sit down, Toby! Shoe off!",059_BaoBao_excited.mp3,2.24,c61f181acfb1cd8d1ac8
+60,Fufu,happy,"Today Fufu learned about a tiny pebble. If it hurts, say so. And if a friend looks sad, ask!",060_Fufu_happy.mp3,6.34,9dcf85de6e8e9b7046c0
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"One foot hurts, so you walk all wobbly. You...?",062_Fufu_curious.mp3,3.43,597423d01f4cf42ca9de
+63,Fufu,neutral,Limp.,063_Fufu_neutral.mp3,0.6,f25e35ce8a3c79e959d1
+64,Fufu,curious,Everyone wears this hat and sings this song. It's so...?,064_Fufu_curious.mp3,3.63,455f2907837c821775d3
+65,Fufu,neutral,Trendy.,065_Fufu_neutral.mp3,0.69,e34506629793aff02eaf
+66,Fufu,curious,A tiny round stone that hides in your shoe. It's a...?,066_Fufu_curious.mp3,3.75,521a1648c65aebf1a867
+67,Fufu,neutral,Pebble.,067_Fufu_neutral.mp3,0.55,99e86ee05ca984a0915c

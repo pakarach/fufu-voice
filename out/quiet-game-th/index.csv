@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,กระซิบ,เกมใครพูดก่อนแพ้,001_Toby1x_whisper.mp3,1.65,5046225e93ed00c8c198
+2,Toby1x,ตื่นเต้น,มาเล่นเกมเงียบกัน ใครพูดก่อนแพ้!,002_Toby1x_excited.mp3,2.2,4e102e085073b9273be5
+3,Toby1x,ตื่นเต้น,คนชนะได้มาร์ชเมลโลว์ชิ้นใหญ่ที่สุด,003_Toby1x_excited.mp3,2.43,50b3f55a3348cddfd15a
+4,Toby1x,ปกติ,หนึ่ง สอง สาม เงียบ,004_Toby1x_neutral.mp3,1.9,6b2670b5b02b2b54e89f
+5,Toby1x,กระซิบ,เสียงท้อง ไม่นับ,005_Toby1x_whisper.mp3,1.47,2b21f2dfca9982d4e43b
+6,Toby1x,ตกใจ,มีมี่ก็พูดแล้ว!,006_Toby1x_surprised.mp3,1.2,10e5b1ac99d3b9554329
+7,Toby1x,ตกใจ,เหลือเปาเปาคนเดียว เปาเปาชนะ!,007_Toby1x_surprised.mp3,2.15,018f108196880e692163
+8,Toby1x,ปกติ,หนึ่ง สอง สาม เงียบ,008_Toby1x_neutral.mp3,1.9,6b2670b5b02b2b54e89f
+9,Toby1x,ภูมิใจ,อื้อ,009_Toby1x_proud.mp3,0.48,cec4f5bacfedb7339cfe
+10,Toby1x,ตกใจ,หา จริงด้วย!,010_Toby1x_surprised.mp3,1.29,131d2257201f8eeee47a
+11,Toby1x,เศร้า,ดำปี๋เลย,011_Toby1x_sad.mp3,1.36,09e57008aaaf676b9480
+12,Toby1x,สงสัย,เปาเปาเกือบชนะแล้ว พูดทำไมล่ะ,012_Toby1x_curious.mp3,2.16,ef54851035916b88daf8
+13,Toby1x,ขอโทษ,โทบี้นึกว่าเปาเปาบอกว่าหิว,013_Toby1x_sorry.mp3,2.13,0a852c939870ee757ca3
+14,Toby1x,ใจดี,โทบี้ว่า คนยอมแพ้แบบนี้ เก่งกว่าคนชนะอีก,014_Toby1x_kind.mp3,3.34,cb72bf42865a9536e9d6
+15,Toby1x,ดีใจ,ชิ้นใหญ่ที่สุด ให้เปาเปา,015_Toby1x_happy.mp3,1.99,13150a0c796731860fff
+16,Toby1x,กระซิบ,ไม่เห็นมีเสียงอะไรเลย,016_Toby1x_whisper.mp3,1.63,e13c72659e696eab43b4
+17,Toby1x,ง่วง,เงียบแล้วได้ยินตั้งเยอะเลย,017_Toby1x_sleepy.mp3,1.84,733f95b8b222e6dcb678
+18,Toby1x,หัวเราะ,อันนี้ท้องเปาเปา!,018_Toby1x_laugh.mp3,2.12,86290dadac0c2eda4642
+19,Bao Bao,ดีใจ,ง่ายมาก เปาเปาเงียบเก่ง,019_BaoBao_happy.mp3,2.81,b84690e90229f95b0b6a
+20,Bao Bao,ตื่นเต้น,เปาเปาจะเงียบที่สุดในโลก!,020_BaoBao_excited.mp3,2.08,c687e72a13f119f113b8
+21,Bao Bao,ง่วง,โครก,021_BaoBao_sleepy.mp3,1.22,b5f8d451962bd05302ba
+22,Bao Bao,ปกติ,อืม,022_BaoBao_neutral.mp3,0.7,14009de7acc97ade6258
+23,Bao Bao,ภูมิใจ,อื้ม อื้ม,023_BaoBao_proud.mp3,0.98,85a2e6d41b11f670e8bd
+24,Bao Bao,ตกใจ,อื้อ! อื้อ,024_BaoBao_surprised.mp3,1.2,cc523fe773b191f9e465
+25,Bao Bao,กลัว,อื้อ อื้อ อื้อ!,025_BaoBao_scared.mp3,1.36,7af2908591a4528ca626
+26,Bao Bao,กลัว,โทบี้ มาร์ชเมลโลว์ไหม้!,026_BaoBao_scared.mp3,2.55,69c03452522d8728f457
+27,Bao Bao,เขิน,อืม เปาเปายอมแพ้,027_BaoBao_shy.mp3,2.28,8c1f0490c0bbfd3bc130
+28,Bao Bao,ใจดี,ก็มาร์ชเมลโลว์โทบี้ไหม้อยู่ ไฟเกือบโดนมือโทบี้ด้วย,028_BaoBao_kind.mp3,4.72,921f98795040fdc361b4
+29,Bao Bao,เขิน,ใช่ เปาเปาทำท่าไฟแล้ว,029_BaoBao_shy.mp3,2.81,f6e61ffa8c2f0191b6f5
+30,Bao Bao,ดีใจ,อันนั้นก็จริง,030_BaoBao_happy.mp3,1.29,1fd06953efb2cc4a4d2d
+31,Bao Bao,ตกใจ,แต่เปาเปาแพ้นะ,031_BaoBao_surprised.mp3,1.56,bc02ca0590225657b79a
+32,Bao Bao,ดีใจ,งั้นแบ่งกันสี่คนเลย,032_BaoBao_happy.mp3,1.76,51d83243fe2abda6c817
+33,Bao Bao,กระซิบ,มีเสียงไฟ เปรี๊ยะ เปรี๊ยะ,033_BaoBao_whisper.mp3,2.22,bb782d4ed656aaf8383b
+34,Bao Bao,ง่วง,โครก,034_BaoBao_sleepy.mp3,1.22,b5f8d451962bd05302ba
+35,Kiki,ภูมิใจ,กิกิชนะแน่ กิกิไม่ชอบพูดอยู่แล้ว,035_Kiki_proud.mp3,3.05,b6ab8897492dcc0c563e
+36,Kiki,กระซิบ,อื้ม,036_Kiki_whisper.mp3,0.57,b81b2c20e0ab564e1745
+37,Kiki,หัวเราะ,แพ้ทั้งคู่เลย!,037_Kiki_laugh.mp3,2.11,15c779c0f8742b57afbf
+38,Kiki,ตกใจ,อุ๊ย,038_Kiki_surprised.mp3,0.41,0a4885b38e61dd493749
+39,Kiki,โกรธ,ขออีกรอบ คราวนี้เอาจริง,039_Kiki_angry.mp3,2.09,9a6e3292c47caeeb1489
+40,Kiki,สงสัย,อื้ม,040_Kiki_curious.mp3,0.6,896a8df78c299af8c9f1
+41,Kiki,ปกติ,ฮึ,041_Kiki_neutral.mp3,0.4,2879e2fe931ab1bc7674
+42,Kiki,ตกใจ,เปาเปาพูดก่อน เปาเปาแพ้นะ,042_Kiki_surprised.mp3,2.44,67e403922e8b0d8eae7d
+43,Kiki,ขอโทษ,กิกินึกว่าเปาเปาเต้นเป็นปลาหมึก,043_Kiki_sorry.mp3,2.4,2777feff0f8ed9a2902f
+44,Kiki,ดีใจ,แพ้เกม แต่ชนะใจกิกิ,044_Kiki_happy.mp3,2.24,bf41567e315abc2df2ba
+45,Kiki,กระซิบ,มีเสียงจิ้งหรีดด้วย,045_Kiki_whisper.mp3,1.7,bd68c078006c2bbb9070
+46,Kiki,หัวเราะ,อันนี้ท้องเปาเปา!,046_Kiki_laugh.mp3,2.2,c55d8b82fa3c73f858e6
+47,Mimi,หัวเราะ,กิกิเนี่ยนะ ไม่ชอบพูด!,047_Mimi_laugh.mp3,2.72,0647841a441388f4ef38
+48,Mimi,กระซิบ,ชี้ ชี้,048_Mimi_whisper.mp3,1.23,87fb655a087da585b6d8
+49,Mimi,ตกใจ,โทบี้พูดแล้ว!,049_Mimi_surprised.mp3,1.25,1ad4a17aa2a179216fdb
+50,Mimi,หัวเราะ,กิกิก็พูดแล้วจ้ะ!,050_Mimi_laugh.mp3,2.06,765c1dcd1d31edb640ea
+51,Mimi,ดีใจ,ถ้าจะบอกอะไร ให้ทำท่าใบ้นะจ๊ะ,051_Mimi_happy.mp3,2.3,e5dda5393bb2150b6f49
+52,Mimi,ดีใจ,อื้ม อื้ม,052_Mimi_happy.mp3,0.77,3904ce8062f5f2142959
+53,Mimi,กลัว,ดับเร็ว เป่า เป่า!,053_Mimi_scared.mp3,1.87,36377da5c3771a17f0ac
+54,Mimi,เศร้า,ที่เปาเปาทำท่าใบ้ คือจะบอกอันนี้เหรอ,054_Mimi_sad.mp3,3.06,288be130dd6926532e27
+55,Mimi,ใจดี,เปาเปาพูดเพราะห่วงเพื่อนนะจ๊ะ,055_Mimi_kind.mp3,2.15,72c950af2aca6a8ebeaf
+56,Mimi,กระซิบ,ชู่ว์ ทุกคน ฟังสิ,056_Mimi_whisper.mp3,2.31,0306409c2386c06a57ce
+57,Mimi,กระซิบ,ใช่จ้ะ เงียบแบบนี้ เพราะดี,057_Mimi_whisper.mp3,2.92,53f4c7fab39922688669
+58,Mimi,หัวเราะ,อันนี้ท้องเปาเปา!,058_Mimi_laugh.mp3,2.21,b4c08c15705207f562c8
+59,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้ว่า ถ้าเพื่อนจะเจ็บ ยอมแพ้เกมแล้วรีบบอกเลย เก่งที่สุด!,059_Fufu_happy.mp3,5.59,e795c40def2c620cf5b8
+60,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,060_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+61,Fufu,สงสัย,ปิดปาก ไม่มีเสียงเลย ได้ยินแต่จิ้งหรีด แบบนี้คือ...?,061_Fufu_curious.mp3,4.1,93e3ae1fd92cbaa1615b
+62,Fufu,ปกติ,เงียบ,062_Fufu_neutral.mp3,0.62,4f1388f36f0704faf9a1
+63,Fufu,สงสัย,ไม่พูดเลย แต่ใช้มือทำเป็นรูปต่างๆ ให้เพื่อนทาย คือ...?,063_Fufu_curious.mp3,4.22,34f62fa63a7946d9e5d3
+64,Fufu,ปกติ,ท่าใบ้,064_Fufu_neutral.mp3,0.78,6b4070f2ca052ee8b6ca
+65,Fufu,สงสัย,เกือบชนะแล้ว แต่หยุดเล่นเพื่อไปช่วยเพื่อน แบบนี้คือ...?,065_Fufu_curious.mp3,3.86,99583785b85233aa488d
+66,Fufu,ปกติ,ยอมแพ้,066_Fufu_neutral.mp3,0.89,5427698bf07cdf151789

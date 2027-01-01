@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,whisper,The Quiet Game,001_Toby1x_whisper.mp3,1.35,120aab9d885c77719eae
+2,Toby1x,excited,"Let's play the quiet game! Who talks first, loses!",002_Toby1x_excited.mp3,3.31,80c1e4964defc3e78f96
+3,Toby1x,excited,The winner gets the biggest marshmallow.,003_Toby1x_excited.mp3,2.23,29daa65db6c6e231f05d
+4,Toby1x,neutral,"One, two, three, quiet.",004_Toby1x_neutral.mp3,2.45,70d5bfc2fc6162fa644f
+5,Toby1x,whisper,That's a tummy. It doesn't count.,005_Toby1x_whisper.mp3,2.2,352157608bceff778d38
+6,Toby1x,surprised,And Mimi talked!,006_Toby1x_surprised.mp3,1.37,2f62f5272eca7da166c1
+7,Toby1x,surprised,Only Bao Bao is left. Bao Bao wins!,007_Toby1x_surprised.mp3,2.79,daea5b1306f9a9c35ce1
+8,Toby1x,neutral,"One, two, three, quiet.",008_Toby1x_neutral.mp3,2.45,70d5bfc2fc6162fa644f
+9,Toby1x,proud,Nn-nn.,009_Toby1x_proud.mp3,0.54,b178f7e8f1f9ce9f405b
+10,Toby1x,surprised,"What? Oh, no!",010_Toby1x_surprised.mp3,1.62,badf7c4a7cbede4de195
+11,Toby1x,sad,It's all black.,011_Toby1x_sad.mp3,1.34,9c9447e245e2c08617a9
+12,Toby1x,curious,You almost won. Why did you talk?,012_Toby1x_curious.mp3,2.34,8c50c8afba2266fce095
+13,Toby1x,sorry,Toby thought you were hungry.,013_Toby1x_sorry.mp3,1.7,72f7f4da7eb85c36bc45
+14,Toby1x,kind,Toby thinks giving up like that is better than winning.,014_Toby1x_kind.mp3,2.67,a2e9eea37dac8b7828d0
+15,Toby1x,happy,The biggest one goes to Bao Bao.,015_Toby1x_happy.mp3,2.06,3f6dfb0a91c944c1f803
+16,Toby1x,whisper,I don't hear anything.,016_Toby1x_whisper.mp3,1.41,f0607ba3255bc9b5c0d0
+17,Toby1x,sleepy,"When it's quiet, you can hear so much.",017_Toby1x_sleepy.mp3,2.86,b4ac17e151ed0b87ffe2
+18,Toby1x,laugh,That's Bao Bao's tummy!,018_Toby1x_laugh.mp3,2.07,0c11e7027bf3dbaef81d
+19,Bao Bao,happy,That's easy. Bao Bao is good at quiet.,019_BaoBao_happy.mp3,3.3,13e0187a8202406d1b24
+20,Bao Bao,excited,Bao Bao will be the quietest in the world!,020_BaoBao_excited.mp3,2.8,b62eb2321fd18f4a5d57
+21,Bao Bao,sleepy,Grumble.,021_BaoBao_sleepy.mp3,1.34,56abf67ef95c1a144e9b
+22,Bao Bao,neutral,Mm-hm.,022_BaoBao_neutral.mp3,0.71,7e1a648d572800b0ffd8
+23,Bao Bao,proud,Mm-hm! Mm-hm!,023_BaoBao_proud.mp3,1.27,d51c486cfe42287aa202
+24,Bao Bao,surprised,Mm! Mm-mm!,024_BaoBao_surprised.mp3,1.55,3826fc439ed9baacf8df
+25,Bao Bao,scared,Mm! Mm! Mm!,025_BaoBao_scared.mp3,1.7,316f24d258dd3508ebd9
+26,Bao Bao,scared,Toby! Your marshmallow is burning!,026_BaoBao_scared.mp3,2.64,af4723d0b87848a45c29
+27,Bao Bao,shy,Yes. Bao Bao gives up the game.,027_BaoBao_shy.mp3,3.32,f35343994f5f748965e9
+28,Bao Bao,kind,It was burning. And the fire was close to your paw.,028_BaoBao_kind.mp3,4.14,c23cacf6e195dedd9c73
+29,Bao Bao,shy,Yes. Bao Bao was doing fire.,029_BaoBao_shy.mp3,3.12,39f355834473e5ff9b71
+30,Bao Bao,happy,"That's true, too.",030_BaoBao_happy.mp3,1.4,704a43b0e91f0847d7ec
+31,Bao Bao,surprised,But I lost.,031_BaoBao_surprised.mp3,1.29,0b886b2a48843216d848
+32,Bao Bao,happy,Then let's cut it in four.,032_BaoBao_happy.mp3,1.75,55af4c6b914413d8dd25
+33,Bao Bao,whisper,"And the fire. Crackle, crackle.",033_BaoBao_whisper.mp3,3.2,4f481b24cde333b04242
+34,Bao Bao,sleepy,Grumble.,034_BaoBao_sleepy.mp3,1.34,56abf67ef95c1a144e9b
+35,Kiki,proud,Kiki will win. Kiki never talks much.,035_Kiki_proud.mp3,3.1,602a96839bf4e5335bad
+36,Kiki,whisper,Mm.,036_Kiki_whisper.mp3,0.91,8b470c3016edb1142b72
+37,Kiki,laugh,You both lose!,037_Kiki_laugh.mp3,2.0,7ed064091b8ccc19345d
+38,Kiki,surprised,Oops.,038_Kiki_surprised.mp3,0.62,d468b001e1c74bbda663
+39,Kiki,angry,One more time. For real now.,039_Kiki_angry.mp3,2.33,acb584330e3ad382f962
+40,Kiki,curious,Hmm?,040_Kiki_curious.mp3,0.43,4b60f20fc52efeb3997d
+41,Kiki,neutral,Hmph.,041_Kiki_neutral.mp3,0.41,bb1d335e2c54a1e4fc04
+42,Kiki,surprised,Bao Bao talked first. So Bao Bao loses.,042_Kiki_surprised.mp3,3.38,b15f3cea1e77ca1f5b22
+43,Kiki,sorry,Kiki thought you were a dancing squid.,043_Kiki_sorry.mp3,2.48,7853c433e8115a6300d4
+44,Kiki,happy,You lost the game. You won Kiki's heart.,044_Kiki_happy.mp3,3.15,f8675301eb1548dee99e
+45,Kiki,whisper,I hear crickets.,045_Kiki_whisper.mp3,1.42,193384f3d991d1e5db6f
+46,Kiki,laugh,That's Bao Bao's tummy!,046_Kiki_laugh.mp3,2.41,fc3485c2b0e97488a750
+47,Mimi,laugh,You? Never talk much?,047_Mimi_laugh.mp3,2.77,702a64945a20a912972b
+48,Mimi,whisper,"Point, point.",048_Mimi_whisper.mp3,1.2,ccc013764d990f9d71ff
+49,Mimi,surprised,Toby talked!,049_Mimi_surprised.mp3,1.3,66a59e81404a2133b118
+50,Mimi,laugh,"Kiki, you talked too!",050_Mimi_laugh.mp3,2.55,55646a2d22a2616c02b5
+51,Mimi,happy,"If you need to tell us something, mime it.",051_Mimi_happy.mp3,2.4,566203034015a5b68859
+52,Mimi,happy,"Mm-hm, mm-hm.",052_Mimi_happy.mp3,1.04,7ab07a79ff3b38ffacb2
+53,Mimi,scared,"Put it out! Blow, blow!",053_Mimi_scared.mp3,2.0,421545cd9ab75d853ab1
+54,Mimi,sad,So that's what your mime was about?,054_Mimi_sad.mp3,2.08,77f0988a2dad46570603
+55,Mimi,kind,Bao Bao talked because he cared.,055_Mimi_kind.mp3,1.93,570ad3b213e21efe7a46
+56,Mimi,whisper,"Shh. Listen, everyone.",056_Mimi_whisper.mp3,2.08,9c41a72211870e969e2d
+57,Mimi,whisper,Yes. This kind of quiet is pretty.,057_Mimi_whisper.mp3,2.98,f5036ae56b466ae33062
+58,Mimi,laugh,That's Bao Bao's tummy!,058_Mimi_laugh.mp3,2.15,9d98716d20bbeb3d0fcd
+59,Fufu,happy,"Today Fufu learned this. If a friend could get hurt, give up the game and tell them fast!",059_Fufu_happy.mp3,5.4,93b34ec24538f3d42d5f
+60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+61,Fufu,curious,"No talking, no noise. You can hear the crickets. It's so...?",061_Fufu_curious.mp3,4.28,f5c496fb6cc62eec95b6
+62,Fufu,neutral,Quiet.,062_Fufu_neutral.mp3,0.74,a4065cb76b58841019da
+63,Fufu,curious,"No words. You use your hands and your body, and friends guess. You...?",063_Fufu_curious.mp3,4.97,510973d7c6ae9374a24a
+64,Fufu,neutral,Mime.,064_Fufu_neutral.mp3,0.7,e9b14c670b59dd7ca083
+65,Fufu,curious,"You almost won, but you stop to help your friend. You...?",065_Fufu_curious.mp3,3.97,27610e241dd53c632e61
+66,Fufu,neutral,Give up the game.,066_Fufu_neutral.mp3,1.12,fe5acbcc84015de7dbd5

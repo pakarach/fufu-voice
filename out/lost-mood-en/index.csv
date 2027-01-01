@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,sad,Lost: One Good Mood,001_Fufu_sad.mp3,2.16,18dca502477ac9216726
+2,Fufu,sad,Fufu wants to report something lost.,002_Fufu_sad.mp3,2.43,4bdcad03831c5f63d65e
+3,Fufu,sad,Fufu's good mood. It's gone.,003_Fufu_sad.mp3,2.45,51fa7d005b832968725f
+4,Fufu,sad,I had it this morning. Then it was gone.,004_Fufu_sad.mp3,2.83,fbeb9f56e79df51ad188
+5,Fufu,neutral,It's yellow and warm. It was right here.,005_Fufu_neutral.mp3,2.99,4d7ca98217a4b234c12b
+6,Fufu,sad,No.,006_Fufu_sad.mp3,0.89,aa9a47ecec56e82bc2b5
+7,Fufu,sad,"It's yellow, but not warm.",007_Fufu_sad.mp3,2.3,1f284147dae499bf1c9a
+8,Fufu,sad,"It's warm, but not yellow.",008_Fufu_sad.mp3,2.4,d819d273e3acdc224ca9
+9,Fufu,sad,That's funny. But it's still not here.,009_Fufu_sad.mp3,2.84,7df156cbe907702a51b6
+10,Fufu,angry,Stop!,010_Fufu_angry.mp3,0.82,652f071977bcf60a6359
+11,Fufu,sad,"The more you rush it, the farther it runs.",011_Fufu_sad.mp3,2.92,6536f6cfd84e5536aae3
+12,Fufu,sad,I don't have to smile?,012_Fufu_sad.mp3,1.57,db56a221258cee253890
+13,Fufu,neutral,A train is coming.,013_Fufu_neutral.mp3,1.18,d775e6ab4e933d34bc0a
+14,Fufu,neutral,The sky is a little pink today.,014_Fufu_neutral.mp3,1.84,0dfc68c0613acd2bafb3
+15,Fufu,sad,"Actually, this morning, Fufu dropped his ice cream.",015_Fufu_sad.mp3,3.39,28f387412b1070d434a1
+16,Fufu,sad,And nobody was there.,016_Fufu_sad.mp3,1.48,cccd025db1cde8a69888
+17,Fufu,shy,Yeah.,017_Fufu_shy.mp3,0.76,8207d8ce682d140c292a
+18,Fufu,laugh,"Ha! Kiki, your face is so funny!",018_Fufu_laugh.mp3,3.88,6a5d1cec7043796fe609
+19,Fufu,surprised,Hey. It came back a little.,019_Fufu_surprised.mp3,1.65,95570ae6ddfa1e33ace2
+20,Fufu,happy,Don't catch it. It's slowly coming back.,020_Fufu_happy.mp3,2.57,b0bd9d168c4969724030
+21,Fufu,happy,"Yes. Right here, in the middle of everyone.",021_Fufu_happy.mp3,2.85,b09a5f997ddc84e4650d
+22,Fufu,laugh,"Please report it lost, right here!",022_Fufu_laugh.mp3,2.74,36d53e4a62d85264817d
+23,Fufu,laugh,"Take your time, Kiki's leg!",023_Fufu_laugh.mp3,2.37,30e3bd296b1d89907763
+24,Fufu,happy,"Today Fufu learned that a good mood can get lost. No hurry. Sit with a friend, and it comes back!",024_Fufu_happy.mp3,5.97,02aa405bc34b4f76be39
+25,Fufu,happy,Let's open Fufu's sticker book!,025_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+26,Fufu,curious,"Your umbrella is gone, so you tell the man at the station. You...?",026_Fufu_curious.mp3,3.85,bbb5f7d595034a5f6e4d
+27,Fufu,neutral,Report it lost.,027_Fufu_neutral.mp3,1.2,1e6fdc895e237fe46ce2
+28,Fufu,curious,You want to sing and smile at everyone. You are in a...?,028_Fufu_curious.mp3,3.02,4f0da69188d320b92465
+29,Fufu,neutral,Good mood.,029_Fufu_neutral.mp3,0.78,a7910b945c84aef66d6b
+30,Fufu,curious,"It doesn't run. It doesn't jump. Bit by bit, it's...?",030_Fufu_curious.mp3,3.97,f996bea4db50276f89df
+31,Fufu,neutral,Slowly coming back.,031_Fufu_neutral.mp3,1.47,d54858132420dbcdeeab
+32,Kiki,proud,The lost and found is open! Who lost something?,032_Kiki_proud.mp3,3.27,03c59fbfe1c8def4d608
+33,Kiki,excited,What is it? A hat? An umbrella? A sock?,033_Kiki_excited.mp3,3.22,1b7817772d061061a782
+34,Kiki,surprised,Your good mood?,034_Kiki_surprised.mp3,1.22,0b923ed9be92b0d8c410
+35,Kiki,neutral,What color is it? How big?,035_Kiki_neutral.mp3,2.14,1126243dc49c0397dfca
+36,Kiki,proud,"Got it. Search team, let's go!",036_Kiki_proud.mp3,2.57,bac8de93a569b77092e5
+37,Kiki,curious,Is it under the bench?,037_Kiki_curious.mp3,1.37,af47ed2da94605bf9c69
+38,Kiki,curious,In this bag?,038_Kiki_curious.mp3,0.98,b14648a14f23188c470b
+39,Kiki,neutral,Fufu's good mood. Yellow and warm.,039_Kiki_neutral.mp3,2.96,30007b359a2509357eb2
+40,Kiki,excited,"Then Kiki will make one! Laugh, Fufu! Bleh!",040_Kiki_excited.mp3,3.71,62d48adced5e2e2a564b
+41,Kiki,angry,Try dancing! And jump! Hurry!,041_Kiki_angry.mp3,2.92,cd3acef39bfc0fd40a3b
+42,Kiki,excited,"Give us a big smile, Fufu!",042_Kiki_excited.mp3,2.15,97a1c0d7b11313c00b1a
+43,Kiki,sad,Kiki just wants you to feel better.,043_Kiki_sad.mp3,2.2,b03b9657898634931461
+44,Kiki,whisper,Then Kiki will sit quietly too.,044_Kiki_whisper.mp3,2.44,bd86a7571b3c92001e7d
+45,Kiki,sad,"Oh, Fufu.",045_Kiki_sad.mp3,1.35,a97ffc2aa6089d6e54eb
+46,Kiki,whisper,Kiki's leg fell asleep. But I won't move.,046_Kiki_whisper.mp3,3.15,92e5492c6654569e819e
+47,Kiki,excited,Where? Should we catch it?,047_Kiki_excited.mp3,1.61,7af017a0cbaa8ca6ca16
+48,Kiki,proud,So we found it. Case closed!,048_Kiki_proud.mp3,2.44,a436a90380dcf64585a6
+49,Kiki,surprised,Ow! Where's my leg? I can't feel it!,049_Kiki_surprised.mp3,3.06,4d07024528996f7b28db
+50,Kiki,laugh,"Take your time, Kiki's leg!",050_Kiki_laugh.mp3,2.65,98fdcd56654a09984b97
+51,Ollie,happy,Ollie is the helper.,051_Ollie_happy.mp3,1.51,0a8f1f355ef7ced1ed7c
+52,Ollie,curious,When did you lose it?,052_Ollie_curious.mp3,1.18,9f06b8a52a0c1c27fcb3
+53,Ollie,neutral,Only a candy wrapper.,053_Ollie_neutral.mp3,1.55,e517752a220f0c2f0b0c
+54,Ollie,happy,How about a bun? It's warm.,054_Ollie_happy.mp3,1.98,4c77ad0617b61e43ad86
+55,Ollie,kind,"Fufu, do you want to sit here? You don't have to smile.",055_Ollie_kind.mp3,3.65,9d585faaeb2919c42002
+56,Ollie,kind,No. Just sit. Ollie will sit with you.,056_Ollie_kind.mp3,3.13,f2f7b4d256736b612be9
+57,Ollie,neutral,And it's going.,057_Ollie_neutral.mp3,1.08,e5721a7f62678add3793
+58,Ollie,happy,It is.,058_Ollie_happy.mp3,0.9,a15be6597f49f44d2a58
+59,Ollie,whisper,"Fufu, you just laughed.",059_Ollie_whisper.mp3,2.38,864859c8ececeaa45842
+60,Ollie,curious,"Kiki, what about your leg?",060_Ollie_curious.mp3,1.8,2aae06c9c22ea32c086e
+61,Ollie,happy,It's slowly coming back too.,061_Ollie_happy.mp3,2.05,c68fbb40e65b38daa217
+62,Ollie,laugh,"Take your time, Kiki's leg!",062_Ollie_laugh.mp3,3.12,0210ac11335efa953150
+63,Mimi,curious,What are you looking for?,063_Mimi_curious.mp3,1.19,60e8a44bb6ac50767a73
+64,Mimi,happy,Is this it? A banana.,064_Mimi_happy.mp3,1.92,9534c269572764b2cb4d
+65,Mimi,excited,And sing too!,065_Mimi_excited.mp3,1.25,29f5771bf6b6960a820c
+66,Mimi,sad,Oh. Sorry.,066_Mimi_sad.mp3,1.52,ab616d316049075881d5
+67,Mimi,whisper,Mimi too.,067_Mimi_whisper.mp3,1.05,ac819d33f030569b67ca
+68,Mimi,kind,Now there are three of us.,068_Mimi_kind.mp3,1.52,6534fae6b1d7d361809a
+69,Mimi,happy,Is it yellow and warm?,069_Mimi_happy.mp3,1.48,88176a442c1d95e5cd54
+70,Mimi,happy,Then let's all sit and wait for Kiki's leg.,070_Mimi_happy.mp3,2.42,66524f966c2208cbbe82
+71,Mimi,laugh,"Take your time, Kiki's leg!",071_Mimi_laugh.mp3,2.56,26d9ed156c58e6a78b89
