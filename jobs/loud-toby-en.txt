@@ -1,0 +1,75 @@
+Toby1x
+<excited> Toby's Big Voice
+<excited> Hello, Dr. Woolly!
+<excited> Who's sleeping?
+<surprised> But this is my normal voice!
+<whisper> Oh. Then I'll use my soft voice.
+<neutral> Is this soft?
+<curious> How about this?
+<sad> I only come with a loud voice.
+<whisper> Then I won't talk at all.
+<surprised> There's a knob on my tummy?
+<whisper> Number one.
+<neutral> Number two. Hello, Mimi.
+<curious> And what about number four?
+<whisper> Somebody's sleeping here, so I need number one.
+<laugh> Doesn't the captain have a knob when he sleeps?
+<curious> So, can I use number four?
+<excited> Kiki! Catch the cart!
+<sorry> Sorry, Captain. I woke you up.
+<happy> Really? My loud voice is useful?
+<whisper> Fufu, turn your knob to number two.
+<laugh> On your tummy! I'll show you!
+
+Dr. Woolly
+<whisper> Shh. A patient is sleeping.
+<whisper> Captain Hippo just fell asleep. He was up all night.
+<kind> You don't have to lock it all away. Come and look at this.
+<happy> Everybody has a volume knob, right here on the tummy.
+<kind> Put your paw here. Number one: a whisper.
+<kind> Number two: talking with a friend.
+<happy> Number three: playground voice.
+<laugh> Number four is for when somebody far away has to hear you.
+<laugh> His knob is asleep too!
+<surprised> Oh my! It's rolling down the hill!
+<excited> Number four! Go!
+
+Mimi
+<whisper> Toby, that's too loud.
+<whisper> Still loud.
+<sad> Toby's gone all quiet.
+<surprised> That really was soft!
+<whisper> Well done, Toby!
+<scared> Dr. Woolly! Look out the window! The captain's cart is rolling away!
+<whisper> Kiki!
+<happy> Yes! You just need to know when to use which number.
+
+Bao Bao
+<whisper> Your normal is as loud as a car horn.
+<whisper> A tiny bit softer. But the cups are still shaking.
+<curious> Toby, do you want to tell us something?
+<happy> That's just right for my ears!
+<scared> Wow! The captain snores even louder than Toby!
+<scared> Kiki's out there! But she's so far away!
+<sad> Your voice won't reach that far.
+
+Captain Hippo
+<sleepy> Snore... whew... snore... whew...
+<surprised> Huh? Who's calling me?
+<happy> I'd rather wake up with a cart than without one!
+<kind> I'd love to have a big voice like that on my boat.
+
+Kiki
+<excited> Got it! I heard you loud and clear!
+
+Fufu
+<excited> Dr. Woolly, I'm here!
+<curious> What knob? Where is it?
+<happy> Today I learned to turn my voice up or down. Soft when someone is sleeping, and loud when someone is far away!
+<happy> Let's open my sticker book!
+<curious> A friend is far away, and you have to shout. You use your...?
+<neutral> Loud voice.
+<curious> Someone is sleeping, so you whisper. You use your...?
+<neutral> Soft voice.
+<curious> Your voice is too big, so you twist the knob on your tummy. You...?
+<neutral> Turn it down.
