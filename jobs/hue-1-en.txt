@@ -1,0 +1,80 @@
+Mr. Geo
+<happy> Red, Red, Red!
+<happy> Today, we're learning the color red.
+<happy> It's called Red, Red, Red!.
+<excited> Ready? Let's go and play!
+<happy> The fire truck is red. Let's find red things!
+<happy> The apple is red.
+<kind> Say it with me! Red!
+<happy> Bye-bye, apple!
+<happy> The car is red.
+<kind> Say it with me! Red!
+<happy> Bye-bye, car!
+<happy> There are more red things!
+<happy> The balloon is red.
+<kind> Say it with me! Red!
+<happy> Bye-bye, balloon!
+<happy> The strawberry is red.
+<kind> Say it with me! Red!
+<happy> Bye-bye, strawberry!
+<happy> Let's find red!
+<curious> Which one is red?
+<curious> Which one is red?
+<curious> Which one is red?
+<curious> Which one is red?
+<curious> Which one is red?
+<curious> Which one is red?
+<happy> Here are all our red things. Say it with me!
+<curious> Look around you. Can you see something red?
+<cheer> Well done! Now you know red!
+<curious> What do I have that is red?
+<proud> That's right! My red bow tie! Bye-bye!
+
+Toby1x
+<excited> A big fire truck!
+<curious> It's shaking! What is it?
+<excited> An apple!
+<excited> A car!
+<happy> Red!
+<laugh> Beep, beep! The car is moving!
+
+Fufu
+<excited> An apple!
+<happy> Red!
+<laugh> The apple is red, just like Fufu!
+<curious> Here comes another! What is it?
+<excited> A car!
+
+Mimi
+<curious> Something is coming out!
+<excited> A balloon!
+<excited> A strawberry!
+<happy> Red!
+<happy> Mimi loves strawberries!
+
+Ollie
+<excited> A balloon!
+<happy> Red!
+<laugh> The balloon is dancing!
+<curious> Is there one more?
+<excited> A strawberry!
+
+Bao Bao
+<excited> This one! Red!
+<excited> This one! Red!
+<excited> This one! Red!
+<happy> Red apple!
+<happy> Red car!
+<happy> Red balloon!
+<happy> Red strawberry!
+<laugh> Your red bow tie!
+
+Kiki
+<excited> This one! Red!
+<excited> This one! Red!
+<excited> This one! Red!
+<happy> Red apple!
+<happy> Red car!
+<happy> Red balloon!
+<happy> Red strawberry!
+<excited> Kiki found one! The fire truck is red!

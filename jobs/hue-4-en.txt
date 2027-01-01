@@ -1,0 +1,80 @@
+Mr. Geo
+<happy> The Green Forest
+<happy> Today, we're learning the color green.
+<happy> It's called The Green Forest.
+<excited> Ready? Let's go and play!
+<happy> Yes! Let's find green things today!
+<happy> The leaf is green.
+<kind> Say it with me! Green!
+<happy> Bye-bye, leaf!
+<happy> The frog is green.
+<kind> Say it with me! Green!
+<happy> Bye-bye, frog!
+<happy> There are more green things!
+<happy> The watermelon is green.
+<kind> Say it with me! Green!
+<happy> Bye-bye, watermelon!
+<happy> The tree is green.
+<kind> Say it with me! Green!
+<happy> Bye-bye, tree!
+<happy> Let's find green!
+<curious> Which one is green?
+<curious> Which one is green?
+<curious> Which one is green?
+<curious> Which one is green?
+<curious> Which one is green?
+<curious> Which one is green?
+<happy> Here are all our green things. Say it with me!
+<curious> Look around you. Can you see something green?
+<cheer> Well done! Now you know green!
+<curious> What color is my vest?
+<laugh> Oh no, a bird may build a nest on me! Bye-bye!
+
+Mimi
+<excited> The bamboo forest! So green!
+<curious> It's shaking! What is it?
+<excited> A leaf!
+<laugh> The leaf is waving at Mimi!
+<excited> A frog!
+<happy> Green!
+
+Toby1x
+<excited> A leaf!
+<happy> Green!
+<curious> Here comes another! What is it?
+<excited> A frog!
+<laugh> The frog jumps higher than Toby!
+
+Kiki
+<curious> Something is coming out!
+<excited> A watermelon!
+<excited> A tree!
+<happy> Green!
+<laugh> The tree can dance!
+
+Ollie
+<excited> A watermelon!
+<happy> Green!
+<laugh> The watermelon is round like Ollie's tummy!
+<curious> Is there one more?
+<excited> A tree!
+
+Fufu
+<excited> This one! Green!
+<excited> This one! Green!
+<excited> This one! Green!
+<happy> Green leaf!
+<happy> Green frog!
+<happy> Green watermelon!
+<happy> Green tree!
+<laugh> Green! You're a tree with a long neck!
+
+Bao Bao
+<excited> This one! Green!
+<excited> This one! Green!
+<excited> This one! Green!
+<happy> Green leaf!
+<happy> Green frog!
+<happy> Green watermelon!
+<happy> Green tree!
+<excited> Bao Bao found one! The bamboo is green!

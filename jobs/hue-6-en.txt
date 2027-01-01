@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> Five Color Balloons
+<happy> Today, we're learning all five colors.
+<happy> It's called Five Color Balloons.
+<excited> Ready? Let's go and play!
+<happy> The cloud has five balloons. Tell me the colors!
+<curious> What color is this balloon?
+<kind> Yes! Red!
+<curious> What color is this balloon?
+<kind> Yes! Yellow!
+<curious> What color is this balloon?
+<kind> Yes! Blue!
+<happy> Two more colors!
+<curious> What color is this balloon?
+<kind> Yes! Green!
+<curious> What color is this balloon?
+<kind> Yes! Orange!
+<happy> Let's find the colors!
+<curious> Which one is red?
+<curious> Which one is yellow?
+<curious> Which one is blue?
+<curious> Which one is green?
+<curious> Which one is orange?
+<excited> All five colors together!
+<kind> Which color do you like best?
+<cheer> Well done! You know five colors!
+<happy> That's all our colors. You were amazing!
+<laugh> No thanks! My neck will get even longer. Bye-bye!
+
+Fufu
+<excited> A cloud came down to the playground!
+<curious> Here comes the first balloon!
+<excited> Red!
+<excited> Yellow!
+<curious> What color is next?
+<excited> Blue!
+
+Mimi
+<excited> Red!
+<curious> What color is next?
+<excited> Yellow!
+<excited> Blue!
+
+Bao Bao
+<curious> What color is next?
+<excited> Green!
+<excited> Orange!
+
+Toby1x
+<excited> Green!
+<curious> What color is next?
+<excited> Orange!
+
+Kiki
+<excited> This one! Red!
+<excited> This one! Blue!
+<excited> This one! Orange!
+<happy> Red!
+<happy> Yellow!
+<happy> Blue!
+<happy> Green!
+<happy> Orange!
+<laugh> Kiki loves every color!
+
+Ollie
+<excited> This one! Yellow!
+<excited> This one! Green!
+<happy> Red!
+<happy> Yellow!
+<happy> Blue!
+<happy> Green!
+<happy> Orange!
+<laugh> If we tie balloons to your neck, you will fly!
