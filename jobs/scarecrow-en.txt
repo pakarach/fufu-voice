@@ -1,0 +1,88 @@
+Kiki
+<curious> Is the Scarecrow Lonely?
+<surprised> Oh! Who's that? He looks so grumpy.
+<curious> A scarecrow? What does he do?
+<sad> So his job is to make everybody go away?
+<sad> Then isn't he awfully lonely?
+<proud> Sure! You can count on me!
+<kind> Hello, Mr. Scarecrow.
+<curious> Huh? Where's that little chirp coming from?
+<happy> Here's a flower, so you won't feel lonely.
+<curious> But you still look grumpy.
+<excited> I know! I'll turn your mouth upside down!
+<laugh> See? You look so handsome when you smile.
+<excited> Birdies, come and play with Mr. Scarecrow!
+<happy> Here they come. So many of them!
+<proud> Now you've got friends, Mr. Scarecrow.
+<curious> But what are they all doing down there?
+<surprised> Peck, peck, peck. They're pecking Ollie's seeds!
+<scared> Shoo! Shoo, shoo!
+<surprised> Why aren't they scared?
+<proud> Then I'll be the scarecrow!
+<neutral> Stand still. Arms out. Grumpy face.
+<whisper> Am I scary yet?
+<laugh> Hee hee! That tickles! Get off my head!
+<sad> Mr. Geo, I'm no good at scaring anyone.
+<sorry> I'm sorry, Ollie. I turned his mouth around.
+<sorry> I just didn't want him to be lonely.
+<sad> But then he won't have any friends again.
+<curious> Where is she taking that seed?
+<whisper> Chirp, chirp. I've been hearing that since this morning.
+<surprised> There's a nest in his hat!
+<happy> Then Mr. Scarecrow was never lonely at all!
+<sad> But what about your corn?
+<excited> I'll make a dinner plate for the birds!
+<curious> But should Mr. Scarecrow smile, or look grumpy?
+<excited> Then let's give him both!
+<proud> This side is grumpy. It watches the corn.
+<happy> And this side smiles. It watches the birds.
+<happy> You can peck right here. Peck all you want.
+<excited> And the baby birds got bigger, too!
+<kind> And Mr. Scarecrow looks after them all.
+<laugh> A bird is making a nest on your horns!
+
+Ollie
+<happy> I'm all done planting my corn seeds!
+<happy> When the birds see that grumpy face, they all fly away.
+<happy> I'll go get some water. Will you watch my garden, Kiki?
+<happy> I'm back with the water.
+<sad> Oh, no. Half of my seeds are gone.
+<sad> I understand. But my corn needs to grow, too.
+<curious> Wait. Look at that little one. She isn't eating it.
+<whisper> Let's look very gently. Don't scare them.
+<happy> Three baby birds. They're so tiny.
+<sad> I don't want to scare the mother bird away.
+<excited> I've got it. We can make room for both!
+<happy> This part is for the corn, and that part is for the birds.
+<curious> If he smiles, they'll come and eat the seeds.
+<laugh> Kiki, that's so clever!
+<happy> Here comes the mother bird. And she's not touching the garden.
+<excited> Look, my corn is coming up!
+<happy> They're growing up together.
+<laugh> You're our new scarecrow, Mr. Geo!
+
+Mr. Geo
+<proud> Good work, Ollie. What nice, neat rows.
+<happy> That's a scarecrow, Kiki.
+<neutral> He guards the seeds, so the birds won't peck at them.
+<curious> Well, yes. I suppose it is.
+<surprised> Kiki, why are you covered in birds?
+<neutral> Should I turn his mouth back to grumpy?
+<curious> She's flying up to the scarecrow's hat.
+<happy> So the mother bird was feeding her babies.
+<kind> He's had a family on his head the whole time.
+<happy> And I'll bring some more seeds.
+<curious> And if he's grumpy, they won't dare come to dinner.
+<proud> When we make room for each other, we can all live together.
+<surprised> Um, children? What's that on my head?
+<whisper> Then I'd better stand very, very still.
+
+Fufu
+<happy> Today I learned to make room for each other. Just a little room, and everyone can live together, corn and birds and all!
+<happy> Let's open Fufu's sticker book!
+<curious> He's made of straw, and he stands in the garden with his arms out. He's a...?
+<neutral> Scarecrow.
+<curious> A bird eats seeds with its pointy beak. Tap, tap, tap. It goes...?
+<neutral> Peck.
+<curious> Your friend wants to sit here, too, so you scoot over a little. You...?
+<neutral> Make room.
