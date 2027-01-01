@@ -1,0 +1,77 @@
+Fufu
+<proud> The Fufu Museum
+<excited> Welcome to the Fufu Museum!
+<proud> The most important things in the world.
+<neutral> There's one rule. Don't touch.
+<proud> Number one. Please look.
+<proud> It's not just a spoon.
+<proud> Number two. One sock.
+<whisper> That's the mystery.
+<proud> Number three. A dry leaf.
+<surprised> Don't touch!
+<sad> Doesn't anyone like the Fufu Museum?
+<scared> Fufu's leaf!
+<sad> No other leaf is like this one.
+<sad> It fell on your head, Ollie. The day you and Fufu met.
+<shy> You laughed. And then Fufu wasn't shy anymore.
+<happy> Yes! Bao Bao dug hard ice cream for Fufu. I was sick that day.
+<laugh> You made it a doll's hat. And you cried and kept it.
+<happy> Kiki gave it to me. She said it looks like Fufu.
+<kind> Sure. You can even touch it.
+<happy> You can touch softly, if you hear the story.
+<kind> Put the two bits together. Now it has one more story.
+<laugh> Yes! The loudest sneeze in the museum!
+<curious> And you, Ollie?
+<curious> How do you put in today?
+<cheer> Everybody's museum!
+<happy> Today Fufu learned that plain things hide a story. Ask Mom and Dad about an old thing at home!
+<happy> Let's open Fufu's sticker book!
+<curious> You walk around quietly and look at old things. Where are you?
+<neutral> Museum.
+<curious> The sign has a hand with a line across it. It means...?
+<neutral> Don't touch.
+<curious> Once upon a time. Everybody sits and listens. It's a...?
+<neutral> Story.
+
+Mimi
+<curious> A museum? Is there treasure?
+<surprised> This is a bent spoon.
+<shy> Fufu, these are all plain old things.
+<sad> No, no. Mimi just doesn't get it.
+<scared> It broke in two.
+<curious> What about the spoon? Does it have a story?
+<excited> And the sock?
+<shy> Oh, my. That was Mimi?
+<kind> With a story, a plain thing isn't plain.
+<surprised> What about don't touch?
+<excited> Can Mimi put something here too?
+<cheer> Everybody's museum!
+
+Bao Bao
+<curious> Is there any food?
+<curious> Bao Bao has spoons at home too.
+<neutral> And this rock looks like any rock.
+<scared> Oops. Sorry.
+<scared> Ollie, no!
+<surprised> Oh, that spoon! I dug until it bent!
+<curious> And the rock?
+<happy> Can Bao Bao see the spoon again?
+<excited> Me too! The paper from my first bun!
+<cheer> Everybody's museum!
+
+Ollie
+<happy> Ollie will keep his hands behind his back.
+<curious> Where's the other one?
+<whisper> No one knows why they matter.
+<scared> Ah, ah.
+<surprised> Achoo!
+<sorry> Ollie is sorry. Do you want a new one? There are lots outside.
+<curious> What is this leaf like?
+<surprised> The day we met?
+<happy> Ollie remembers now!
+<laugh> It really does!
+<shy> What about the broken leaf?
+<happy> The story of Ollie's sneeze?
+<happy> Ollie wants to put in, today.
+<kind> With a picture of everybody in the museum.
+<cheer> Everybody's museum!
