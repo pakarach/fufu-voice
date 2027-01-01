@@ -1,0 +1,96 @@
+Toby1x
+<excited> Toby's New Dance
+<excited> I'm the lookout!
+<excited> I see it! It's way, way out there!
+<surprised> Uh-oh.
+<shy> Nothing. It's nothing. Keep rowing!
+<scared> No leaning. No leaning, please.
+<whisper> I need to pee. I really need to pee.
+<whisper> But if I go now, I'll miss Treasure Island.
+<proud> I'll hold it. I can hold it.
+<surprised> Huh? A dance?
+<shy> Um, well, you twist like this.
+<scared> We don't have to bounce! No bouncing!
+<scared> No water!
+<scared> Mimi, please don't make that sound!
+<scared> I'm not dancing.
+<shy> I, I need to pee!
+<sad> If I go, you'll all reach the island without me.
+<sad> I'm the lookout, and I won't even see it.
+<surprised> It can?
+<excited> Then wait for me! Please wait for me!
+<happy> I feel so much better!
+<surprised> You really waited. The island's still there.
+<curious> Were you holding it, too?
+<happy> Next time, just say it. The ship can wait.
+<excited> I see the island! It's getting closer!
+<cheer> We made it! Treasure Island!
+<laugh> This time, I really am dancing!
+<curious> Wait, Kiki. Aren't you going a little fast?
+
+Bao Bao
+<excited> The pirate ship game starts now!
+<excited> Row faster! One, two!
+<curious> Toby, what's wrong?
+<excited> That's so cool! Teach me!
+<cheer> Twist, twist, bounce, bounce!
+<happy> Dancing makes me thirsty. Want some water, Toby?
+<excited> He's the best dancer on the ship!
+<surprised> Oh! Then why don't you go?
+<happy> The ship has stopped. So have the waves.
+<happy> Don't forget to wash your hands!
+<neutral> Holding still.
+<whisper> Mimi? I kind of, um...
+<shy> I drank two cups of water.
+<excited> Wait for me, too!
+<happy> Me, too! I feel as light as air!
+<laugh> I thought it was only me.
+<excited> We all got here together!
+<cheer> Twist, twist, bounce, bounce!
+
+Mimi
+<proud> Captain Mimi, ready to sail!
+<happy> Lookout, do you see Treasure Island?
+<happy> Here comes a wave! Lean left! Lean right!
+<happy> Pirate ship. Come aboard, Kiki!
+<excited> Everybody, do the Toby!
+<cheer> Twist, twist, bounce, bounce!
+<happy> Listen to the waterfall. Shhh, shhh.
+<curious> Not dancing? Then what are you doing?
+<kind> Oh, Toby. A ship can stop, you know.
+<proud> Captain's orders. Drop the anchor!
+<neutral> Everybody, hold still. We're stopped.
+<curious> Bao Bao, why are you doing the Toby?
+<laugh> If you need to pee, just go! The ship can wait!
+<shy> Um, I'm not dancing.
+<excited> Kiki, watch the ship!
+<shy> The captain is back.
+<shy> I was the captain. I didn't want to say.
+<proud> Pull up the anchor! Set sail!
+<cheer> Twist, twist, bounce, bounce!
+
+Kiki
+<happy> What are you all playing? Can I play, too?
+<surprised> Whoa, Toby. Is that a new dance?
+<excited> Twist your knees, shake your bottom, and bounce!
+<cheer> Twist, twist, bounce, bounce!
+<surprised> He's dancing even faster now!
+<excited> We'll wait! Now run!
+<neutral> I'm holding still, too.
+<curious> Mimi, is the Toby fun?
+<surprised> The captain needs to pee, too?
+<surprised> Oh. Now it's only me.
+<happy> Toby, the ship's right where you left it. I watched it.
+<excited> Let's celebrate with the Toby!
+<cheer> Twist, twist, bounce, bounce!
+<shy> Um, wait for me!
+
+Fufu
+<happy> Today I learned to say, wait for me. If you need to pee, just tell your friends. The game can wait!
+<happy> Let's open Fufu's sticker book!
+<curious> You drank a lot of water, and now you have to hurry to the bathroom. You...?
+<neutral> Need to pee.
+<curious> You're not at the bathroom yet, so you try not to let it out. You...?
+<neutral> Hold it.
+<curious> You have to go for a minute, but you still want to play. You say...?
+<neutral> Wait for me.
