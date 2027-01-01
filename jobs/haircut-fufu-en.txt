@@ -1,0 +1,77 @@
+Fufu
+<scared> Fufu Won't Get a Haircut
+<curious> Over where? Fufu can't see.
+<neutral> No, it's not. Hello, Mimi.
+<scared> No! It will hurt.
+<shy> No.
+<scared> What's that? It has teeth!
+<curious> What does it say?
+<scared> It's very hungry. Fufu has to go!
+<sad> Ouch. Who is in my way?
+<neutral> Let it poke. Fufu won't cut it.
+<curious> Does it hurt?
+<sad> But Fufu is different.
+<sad> My name is Fufu because I'm so fluffy.
+<sad> If you cut it, I won't be Fufu anymore.
+<sad> Just Fu. Only one fluff.
+<happy> Apples.
+<happy> All of you.
+<shy> Fufu is.
+<surprised> That's right.
+<curious> It really grows back?
+<shy> Then, just a little. Just a tiny bit.
+<scared> Ouch!
+<shy> Oh. It didn't?
+<surprised> Done already? Wow! This shop has colors!
+<happy> Toby, I can see your face! And Mimi's whiskers!
+<happy> It's Fufu! And I'm still fluffy!
+<surprised> That's all? I was scared of that?
+<happy> Let's give it to the birds, for a nest!
+<happy> Today Fufu learned about haircuts. Hair grows back, and Fufu is still Fufu!
+<happy> Let's open Fufu's sticker book!
+<curious> Two holes for your fingers. It cuts paper, snip, snip! It's...?
+<neutral> Scissors.
+<curious> Your hair is too long. Ouch! It will...?
+<neutral> Poke your eye.
+<curious> You cut the grass. Soon it's tall again, because it...?
+<neutral> Grows back.
+
+Toby1x
+<happy> Fufu, over here!
+<laugh> That's a chair! Mimi is over here!
+<curious> Did you ever get one?
+<laugh> That's you!
+<curious> Then Toby will go first. Snip!
+<happy> Not at all. It just tickles.
+<curious> Then who would you be?
+<curious> Who is scared of scissors?
+<laugh> It always had colors!
+<curious> Ollie, what about the hair you cut?
+<cheer> A fluffy nest from Fufu!
+
+Mimi
+<surprised> Your hair is covering your eyes!
+<kind> We're at the barber shop. Just a little trim?
+<surprised> Fufu, that's the mirror!
+<happy> Mimi too. Snip.
+<sad> Oh. So that's what you're afraid of.
+<kind> Who are your friends?
+<laugh> It didn't touch you yet!
+<happy> And who is that in the mirror?
+<cheer> A fluffy nest from Fufu!
+
+Ollie
+<happy> Welcome! Today, Ollie is the barber.
+<kind> It's just scissors. They eat hair, not Fufu.
+<happy> Snip, snip, snip.
+<kind> Hair this long will poke your eye.
+<curious> Different how?
+<kind> Fufu, close your eyes for a moment.
+<kind> What do you like to eat?
+<happy> See? None of that is in your hair.
+<kind> Hair grows back, just like grass.
+<happy> It really does.
+<neutral> Snip.
+<happy> Snip. All done!
+<happy> It's right here. Just one little tuft.
+<cheer> A fluffy nest from Fufu!
