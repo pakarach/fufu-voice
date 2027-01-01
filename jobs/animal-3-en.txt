@@ -1,0 +1,80 @@
+Mr. Geo
+<happy> Who's Awake at Night?
+<happy> Today, we're learning about animals that are awake at night.
+<happy> It's called Who's Awake at Night?
+<excited> Ready? Let's go and play!
+<happy> Not yet! Some animals are just waking up, in this old stump.
+<proud> Mr. Geo's rule! When you see round eyes, guess who!
+<happy> Don't be scared. It says hoo, hoo, and turns its head far around.
+<curious> It says hoo, hoo! Who is it?
+<happy> This one has wings, but it's not a bird. It sleeps upside down!
+<curious> It sleeps upside down. Who is it?
+<happy> Bats use their ears to find their way in the dark.
+<happy> This one has spines all over. It curls up like a ball!
+<curious> It has spines all over. Who is it?
+<happy> It's small, with a long tail. It looks for food at night.
+<curious> It's small, with a long tail. Who is it?
+<happy> The hen! When the sun goes down, she falls asleep.
+<happy> Butterflies sleep, too. They rest very still.
+<curious> A hen, or an owl? Who sleeps at night?
+<laugh> Sorry, hen! Go back to sleep.
+<happy> Say it after me!
+<happy> Owl!
+<happy> Bat!
+<happy> Hedgehog!
+<happy> Mouse!
+<happy> Hen!
+<happy> Butterfly!
+<happy> Your turn! Tell us who is awake at night.
+<curious> The owl, or the hen?
+<curious> The butterfly, or the bat?
+<curious> Which one has spines?
+<curious> Which one is tiny, with a long tail?
+<proud> Great job! You have eyes like an owl!
+<happy> Remember! Some animals sleep in the day, and wake up at night.
+<sleepy> No, no. I'm very sleepy.
+
+Fufu
+<whisper> It's dark now. Is everyone asleep?
+<scared> Who's there? Fufu got scared!
+<excited> An owl!
+<laugh> Hoo, hoo! Fufu has big eyes, too!
+<surprised> Look at those big wings!
+<excited> The owl!
+<excited> The hedgehog!
+
+Ollie
+<surprised> I see two eyes in the hole!
+<happy> Such big eyes! It can see in the dark!
+<curious> Another pair of eyes!
+<excited> A bat!
+<happy> Big ears, just like Ollie!
+<laugh> He fell asleep with his glasses on!
+
+Kiki
+<whisper> Shh! I hear something!
+<curious> Can Kiki hug it?
+<happy> Then Kiki will wave!
+<excited> I know! An elephant!
+<excited> A mouse!
+<excited> The bat!
+<excited> The mouse!
+
+Bao Bao
+<excited> A hedgehog!
+<laugh> No hugs! It would poke your tummy!
+<curious> These eyes are tiny!
+<laugh> How could an elephant fit in there?
+<happy> Hedgehog and mouse play together at night.
+
+Toby1x
+<curious> So who sleeps at night?
+<sleepy> Toby is sleepy, too.
+<excited> The hen!
+
+Mimi
+<whisper> Shh! The hen is sleeping.
+<happy> Children sleep at night, too!
+<surprised> Oops! She woke up!
+<curious> What about Mr. Geo? Is he a night animal?
+<whisper> Shh! Good night, Mr. Geo.
