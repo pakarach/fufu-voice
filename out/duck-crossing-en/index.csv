@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Ollie and the Duck Crossing,001_Ollie_happy.mp3,1.94,3e1957cb0338d4399264
+2,Ollie,curious,"Where are you going, Mama Duck?",002_Ollie_curious.mp3,1.56,be647038936fdb4b2988
+3,Ollie,surprised,Oh! You want to cross the road to the pond?,003_Ollie_surprised.mp3,2.56,56e5ea6a63d6e96744f0
+4,Ollie,scared,"Stop, Toby! Ducks!",004_Ollie_scared.mp3,1.94,cea3d85606b5030679f6
+5,Ollie,proud,Ollie is big. Everyone can see Ollie.,005_Ollie_proud.mp3,3.32,c7b512697bd4411698fd
+6,Ollie,happy,So Ollie will take you across.,006_Ollie_happy.mp3,1.85,c84665487d494f5e8443
+7,Ollie,neutral,How do you blow a whistle? Tweet.,007_Ollie_neutral.mp3,2.15,a35e30a3528e6bb0bc65
+8,Ollie,shy,Ollie doesn't want to scare the cars.,008_Ollie_shy.mp3,2.3,530915375e3d0253dd11
+9,Ollie,excited,Tweet!,009_Ollie_excited.mp3,0.65,7195b4fddde1554b70a4
+10,Ollie,happy,Please stop. Ducks go first.,010_Ollie_happy.mp3,2.34,7a1bc3e4208d590bf714
+11,Ollie,neutral,"Here we go. One, two, three, four, five.",011_Ollie_neutral.mp3,5.12,45a37a488adc5065cc89
+12,Ollie,surprised,Huh? Why is Mama Duck coming back?,012_Ollie_surprised.mp3,2.85,43cbbdb3418228ecbcf4
+13,Ollie,excited,Tweet! Please stop.,013_Ollie_excited.mp3,1.85,820bf7202f2dc28654f8
+14,Ollie,sleepy,That's seven times. Ollie's legs are so tired.,014_Ollie_sleepy.mp3,5.0,13067841cdf29094e806
+15,Ollie,curious,They follow me?,015_Ollie_curious.mp3,1.1,d78e33c670e36d6a1d04
+16,Ollie,surprised,It's true. They don't want to cross. They just follow me.,016_Ollie_surprised.mp3,4.08,eb8588107d34ca690d92
+17,Ollie,shy,Ollie was scared a car would come when they're alone.,017_Ollie_shy.mp3,2.85,aebc77364ccd440a606b
+18,Ollie,sad,And what if Ollie is not here tomorrow?,018_Ollie_sad.mp3,2.43,b01582c0cbfc471ac1a4
+19,Ollie,happy,That's great. A duck crosswalk.,019_Ollie_happy.mp3,2.89,7bed21515cfbd9238147
+20,Ollie,kind,"Mama Duck, before you cross, look both ways.",020_Ollie_kind.mp3,3.63,b21371e6ec2c6f308933
+21,Ollie,neutral,Look both ways. No cars? Then you walk.,021_Ollie_neutral.mp3,3.34,231c4cfd765c0df3a5bc
+22,Ollie,whisper,Ollie will stand right here. I won't walk.,022_Ollie_whisper.mp3,3.27,4761c1a26df5515cb7ac
+23,Ollie,happy,You did it all by yourself. Well done!,023_Ollie_happy.mp3,3.19,a41114ea1cffa79357ed
+24,Ollie,shy,Ollie is happy. And I miss them a little.,024_Ollie_shy.mp3,3.17,cad6fb91d452233b1a8f
+25,Ollie,happy,You're welcome. Come and visit.,025_Ollie_happy.mp3,1.91,f9d143e9343d40211d9b
+26,Ollie,excited,Tweet! Stop!,026_Ollie_excited.mp3,1.33,259a4c42ac93a38e9661
+27,Kiki,curious,She keeps looking at the other side.,027_Kiki_curious.mp3,2.14,a691111e04cc13b91fe6
+28,Kiki,scared,The ducklings are so tiny. You can't even see them.,028_Kiki_scared.mp3,3.7,abee7921b94d2fd3859e
+29,Kiki,excited,You need a whistle. Here!,029_Kiki_excited.mp3,1.79,5e17c79d3a096ad8ed81
+30,Kiki,happy,"Louder, Ollie!",030_Kiki_happy.mp3,1.26,165c8edfd31cab884079
+31,Kiki,happy,"They made it! Good job, Ollie.",031_Kiki_happy.mp3,2.41,f96e71d0e41d87f7e880
+32,Kiki,surprised,They came back. And now they're going again!,032_Kiki_surprised.mp3,2.79,a6c76f9dbc90009c8ab0
+33,Kiki,curious,"Ollie, why do they follow you every time?",033_Kiki_curious.mp3,2.93,2aefb4525df6aa082781
+34,Kiki,neutral,"Look. Wherever you go, they go.",034_Kiki_neutral.mp3,2.65,a8fdae5a9200015e757d
+35,Kiki,excited,Let's paint them a crosswalk!,035_Kiki_excited.mp3,1.92,a7673f298a9d9055c6e8
+36,Kiki,whisper,"Ollie, she's turning her head too.",036_Kiki_whisper.mp3,2.26,fbbd1d8305f5b897f8ca
+37,Kiki,excited,She's walking! On the crosswalk!,037_Kiki_excited.mp3,2.66,8f5e926e33412d67ae2d
+38,Kiki,laugh,One snail!,038_Kiki_laugh.mp3,1.9,3337b338146a4b74db1c
+39,Toby1x,excited,"Vroom, here comes Toby's car!",039_Toby1x_excited.mp3,2.16,03961298dc57bb188833
+40,Toby1x,surprised,Oops. That was close.,040_Toby1x_surprised.mp3,1.63,7269bff23ffc92533885
+41,Toby1x,laugh,That's so quiet. Nobody can hear it!,041_Toby1x_laugh.mp3,2.81,b25889f1b525e8df0d60
+42,Toby1x,surprised,Wow! Toby's ears folded!,042_Toby1x_surprised.mp3,2.0,ca33852abce471b6fe16
+43,Toby1x,curious,Did she forget something?,043_Toby1x_curious.mp3,1.28,d16eda4fe04dae61445b
+44,Toby1x,sleepy,Toby hasn't driven anywhere yet.,044_Toby1x_sleepy.mp3,2.27,4f88afd1fe31c5f2968b
+45,Toby1x,laugh,So you're the one going back and forth!,045_Toby1x_laugh.mp3,2.26,2cf9a02765a8e1c166aa
+46,Toby1x,happy,"Toby paints it white. Fufu, help me.",046_Toby1x_happy.mp3,2.5,b9034b3893d6b5eda3da
+47,Toby1x,whisper,She looked right.,047_Toby1x_whisper.mp3,1.18,1c2994c774b8a43a196c
+48,Toby1x,kind,"Ollie, are you crying?",048_Toby1x_kind.mp3,1.59,fc72634be447abefaadd
+49,Toby1x,excited,Now it's Toby's turn to drive. Vroom!,049_Toby1x_excited.mp3,2.66,5f7e595e381e9c9ea4fe
+50,Toby1x,surprised,What? Who's crossing now?,050_Toby1x_surprised.mp3,1.8,5de6737cea06ccc07444
+51,Toby1x,laugh,"Oh, no! We'll be here until dinner!",051_Toby1x_laugh.mp3,2.95,38fe34e640c252ccf511
+52,Fufu,happy,Fufu can wait. Go ahead!,052_Fufu_happy.mp3,1.72,a5a8b186de98257e3029
+53,Fufu,happy,Fufu can wait.,053_Fufu_happy.mp3,1.18,b0b0438fc0c72e5624ab
+54,Fufu,sleepy,Fufu is waiting. It's been a long time.,054_Fufu_sleepy.mp3,3.24,7af8c4feed5dfdc4c3ed
+55,Fufu,curious,Then teach them where to cross.,055_Fufu_curious.mp3,1.68,4e5ce0f7e27c91366809
+56,Fufu,whisper,She looked left.,056_Fufu_whisper.mp3,1.3,8358c85a635ec7cca544
+57,Fufu,surprised,Look! Mama Duck is bowing to you.,057_Fufu_surprised.mp3,2.45,652cebe5bcc68a9746ae
+58,Fufu,laugh,"Oh, no! We'll be here until dinner!",058_Fufu_laugh.mp3,3.16,a104ad1b08ab9959e3cc
+59,Fufu,happy,"Today Fufu learned to cross the road. Hold a grown-up's hand, and always look both ways!",059_Fufu_happy.mp3,5.27,1a494c737f15607eb217
+60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+61,Fufu,curious,"It's small. Blow it, and it goes tweet! It's a...?",061_Fufu_curious.mp3,3.75,1f676dde66b1bc2972d6
+62,Fufu,neutral,Whistle.,062_Fufu_neutral.mp3,0.69,4ef3a48b9c643b41c462
+63,Fufu,curious,White stripes on the road where we walk across. It's a...?,063_Fufu_curious.mp3,3.22,333b68a0331e6f04d927
+64,Fufu,neutral,Crosswalk.,064_Fufu_neutral.mp3,0.85,6c6f12b43e90b571ebef
+65,Fufu,curious,"Before you cross, turn this way, then turn that way. You...?",065_Fufu_curious.mp3,4.16,88863798560f148754e4
+66,Fufu,neutral,Look both ways.,066_Fufu_neutral.mp3,1.15,1769e13e718b5976c3a3
