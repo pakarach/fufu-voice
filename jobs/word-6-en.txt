@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> My School Bag
+<happy> Today, we're learning things for school.
+<happy> It's called My School Bag.
+<excited> Ready? Let's go and play!
+<happy> This tent is full of school things. Guess!
+<curious> We carry things in it. What is it?
+<happy> Yes! This is a bag.
+<kind> Say it with me! Bag!
+<happy> Bye-bye, bag!
+<curious> It opens the door. What is it?
+<happy> Yes! This is a key.
+<kind> Say it with me! Key!
+<happy> Bye-bye, key!
+<happy> There is more! Let's see.
+<curious> We drink from it. What is it?
+<happy> Yes! This is a cup.
+<kind> Say it with me! Cup!
+<happy> Bye-bye, cup!
+<curious> We read stories in it. What is it?
+<happy> Yes! This is a book.
+<kind> Say it with me! Book!
+<happy> Bye-bye, book!
+<curious> Where is the key?
+<curious> Where is the book?
+<curious> Where is the bag?
+<curious> Where is the cup?
+<curious> Listen! We carry things in it. Which one?
+<curious> Listen! It opens the door. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The cup!
+<curious> What's missing?
+<happy> That's right! The bag!
+<curious> What's missing?
+<happy> That's right! The book!
+<cheer> Well done! You know them all!
+<happy> That's all our first words. You were amazing!
+<laugh> Thank you for telling me! Bye-bye!
+
+Mimi
+<excited> Who came to school first today?
+<curious> What's inside?
+<excited> A bag!
+<excited> A key!
+<laugh> Click! The key opens the door!
+
+Fufu
+<excited> A bag!
+<laugh> The bag is smiling at Fufu!
+<curious> Here comes another one!
+<excited> A key!
+
+Kiki
+<curious> It's shaking! What can it be?
+<excited> A cup!
+<excited> A book!
+<laugh> There's a monkey in this book!
+
+Bao Bao
+<excited> A cup!
+<happy> It's for Bao Bao's milk!
+<curious> Is there one more?
+<excited> A book!
+
+Toby1x
+<excited> Here! The key!
+<excited> Here! The book!
+<excited> Here! The bag!
+<excited> Here! The cup!
+<excited> The bag!
+<excited> The cup!
+<excited> The book!
+
+Ollie
+<excited> Here! The key!
+<excited> Here! The book!
+<excited> Here! The bag!
+<excited> Here! The cup!
+<excited> The key!
+<excited> The bag!
+<laugh> Mr. Geo, your bag is on your neck!

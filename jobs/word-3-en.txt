@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> Let's Get Dressed
+<happy> Today, we're learning things we wear.
+<happy> It's called Let's Get Dressed.
+<excited> Ready? Let's go and play!
+<happy> Don't worry. This chest has everything!
+<curious> We wear it on our head. What is it?
+<happy> Yes! This is a hat.
+<kind> Say it with me! Hat!
+<happy> Bye-bye, hat!
+<curious> It is soft and keeps our foot warm. What is it?
+<happy> Yes! This is a sock.
+<kind> Say it with me! Sock!
+<happy> Bye-bye, sock!
+<happy> There is more! Let's see.
+<curious> We wear it when we go for a walk. What is it?
+<happy> Yes! This is a shoe.
+<kind> Say it with me! Shoe!
+<happy> Bye-bye, shoe!
+<curious> We open it when it rains. What is it?
+<happy> Yes! This is an umbrella.
+<kind> Say it with me! Umbrella!
+<happy> Bye-bye, umbrella!
+<curious> Where is the sock?
+<curious> Where is the umbrella?
+<curious> Where is the hat?
+<curious> Where is the shoe?
+<curious> Listen! We wear it on our head. Which one?
+<curious> Listen! It is soft and keeps our foot warm. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The shoe!
+<curious> What's missing?
+<happy> That's right! The hat!
+<curious> What's missing?
+<happy> That's right! The umbrella!
+<cheer> Well done! You know them all!
+<proud> My scarf has to be very, very long!
+<laugh> Wait for me! Bye-bye!
+
+Mimi
+<excited> The bus is coming, and Mimi isn't ready!
+<curious> What's inside?
+<excited> A hat!
+<excited> A sock!
+<laugh> Just one! Where is the other sock?
+
+Ollie
+<excited> A hat!
+<laugh> Is it a magician's hat?
+<curious> Here comes another one!
+<excited> A sock!
+
+Toby1x
+<curious> It's shaking! What can it be?
+<excited> A shoe!
+<excited> An umbrella!
+<laugh> We won't get wet in the rain!
+
+Bao Bao
+<excited> A shoe!
+<laugh> The shoe can walk by itself!
+<curious> Is there one more?
+<excited> An umbrella!
+
+Kiki
+<excited> Here! The sock!
+<excited> Here! The umbrella!
+<excited> Here! The hat!
+<excited> Here! The shoe!
+<excited> The hat!
+<excited> The shoe!
+<excited> The umbrella!
+
+Fufu
+<excited> Here! The sock!
+<excited> Here! The umbrella!
+<excited> Here! The hat!
+<excited> Here! The shoe!
+<excited> The sock!
+<excited> The hat!
+<laugh> The bus will leave before you finish!

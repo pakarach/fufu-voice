@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> Bath Time
+<happy> Today, we're learning bath time things.
+<happy> It's called Bath Time.
+<excited> Ready? Let's go and play!
+<happy> The cloud brought us bath things!
+<curious> It is slippery and full of bubbles. What is it?
+<happy> Yes! This is soap.
+<kind> Say it with me! Soap!
+<happy> Bye-bye, soap!
+<curious> We brush our teeth with it. What is it?
+<happy> Yes! This is a toothbrush.
+<kind> Say it with me! Toothbrush!
+<happy> Bye-bye, toothbrush!
+<happy> There is more! Let's see.
+<curious> It makes us nice and dry. What is it?
+<happy> Yes! This is a towel.
+<kind> Say it with me! Towel!
+<happy> Bye-bye, towel!
+<curious> We splash in it. What is it?
+<happy> Yes! This is a bathtub.
+<kind> Say it with me! Bathtub!
+<happy> Bye-bye, bathtub!
+<curious> Where is the toothbrush?
+<curious> Where is the bathtub?
+<curious> Where is the soap?
+<curious> Where is the towel?
+<curious> Listen! It is slippery and full of bubbles. Which one?
+<curious> Listen! We brush our teeth with it. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The towel!
+<curious> What's missing?
+<happy> That's right! The soap!
+<curious> What's missing?
+<happy> That's right! The bathtub!
+<cheer> Well done! You know them all!
+<curious> Can I fit in this tub?
+<laugh> I'll take a shower! Bye-bye!
+
+Ollie
+<excited> Ollie played in the sand and got so messy!
+<curious> What's inside?
+<excited> Soap!
+<excited> A toothbrush!
+<laugh> Ollie brushes his tusks too!
+
+Kiki
+<excited> Soap!
+<laugh> Bubbles are everywhere!
+<curious> Here comes another one!
+<excited> A toothbrush!
+
+Bao Bao
+<curious> It's shaking! What can it be?
+<excited> A towel!
+<excited> A bathtub!
+<laugh> A yellow duck is taking a bath!
+
+Mimi
+<excited> A towel!
+<happy> It is soft like a cloud!
+<curious> Is there one more?
+<excited> A bathtub!
+
+Fufu
+<excited> Here! The toothbrush!
+<excited> Here! The bathtub!
+<excited> Here! The soap!
+<excited> Here! The towel!
+<excited> Soap!
+<excited> The towel!
+<excited> The bathtub!
+
+Toby1x
+<excited> Here! The toothbrush!
+<excited> Here! The bathtub!
+<excited> Here! The soap!
+<excited> Here! The towel!
+<excited> The toothbrush!
+<excited> The soap!
+<laugh> Only one leg will fit!

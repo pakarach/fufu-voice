@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> Time to Eat
+<happy> Today, we're learning things we use to eat.
+<happy> It's called Time to Eat.
+<excited> Ready? Let's go and play!
+<happy> Let's get ready first. Look in the basket!
+<curious> We drink from it. What is it?
+<happy> Yes! This is a cup.
+<kind> Say it with me! Cup!
+<happy> Bye-bye, cup!
+<curious> We eat with it. What is it?
+<happy> Yes! This is a spoon.
+<kind> Say it with me! Spoon!
+<happy> Bye-bye, spoon!
+<happy> There is more! Let's see.
+<curious> We put food on it. What is it?
+<happy> Yes! This is a plate.
+<kind> Say it with me! Plate!
+<happy> Bye-bye, plate!
+<curious> We cook soup in it. What is it?
+<happy> Yes! This is a pot.
+<kind> Say it with me! Pot!
+<happy> Bye-bye, pot!
+<curious> Where is the spoon?
+<curious> Where is the pot?
+<curious> Where is the cup?
+<curious> Where is the plate?
+<curious> Listen! We drink from it. Which one?
+<curious> Listen! We eat with it. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The plate!
+<curious> What's missing?
+<happy> That's right! The cup!
+<curious> What's missing?
+<happy> That's right! The pot!
+<cheer> Well done! You know them all!
+<happy> All ready! Let's eat!
+<surprised> Oh no, you're right! Bye-bye!
+
+Bao Bao
+<excited> Bao Bao is hungry. Can we eat?
+<curious> What's inside?
+<excited> A cup!
+<excited> A spoon!
+<laugh> Such a big spoon for a big lunch!
+
+Kiki
+<excited> A cup!
+<laugh> Gulp, gulp, gulp! All gone!
+<curious> Here comes another one!
+<excited> A spoon!
+
+Fufu
+<curious> It's shaking! What can it be?
+<excited> A plate!
+<excited> A pot!
+<laugh> The lid is dancing! Smells good!
+
+Ollie
+<excited> A plate!
+<laugh> The plate is round like the moon!
+<curious> Is there one more?
+<excited> A pot!
+
+Mimi
+<excited> Here! The spoon!
+<excited> Here! The pot!
+<excited> Here! The cup!
+<excited> Here! The plate!
+<excited> The cup!
+<excited> The plate!
+<excited> The pot!
+
+Toby1x
+<excited> Here! The spoon!
+<excited> Here! The pot!
+<excited> Here! The cup!
+<excited> Here! The plate!
+<excited> The spoon!
+<excited> The cup!
+<laugh> You forgot to put the food on the plate!

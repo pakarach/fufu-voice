@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> The Toy Box
+<happy> Today, we're learning toy names.
+<happy> It's called The Toy Box.
+<excited> Ready? Let's go and play!
+<happy> It's a toy box. Let's guess what's inside!
+<curious> It is round and it bounces. What is it?
+<happy> Yes! This is a ball.
+<kind> Say it with me! Ball!
+<happy> Bye-bye, ball!
+<curious> It has wheels and goes beep, beep. What is it?
+<happy> Yes! This is a car.
+<kind> Say it with me! Car!
+<happy> Bye-bye, car!
+<happy> There is more! Let's see.
+<curious> We stack them up high. What is it?
+<happy> Yes! These are blocks.
+<kind> Say it with me! Blocks!
+<happy> Bye-bye, blocks!
+<curious> It is soft and good for hugs. What is it?
+<happy> Yes! This is a teddy bear.
+<kind> Say it with me! Teddy bear!
+<happy> Bye-bye, teddy bear!
+<curious> Where is the car?
+<curious> Where is the teddy bear?
+<curious> Where is the ball?
+<curious> Where are the blocks?
+<curious> Listen! It is round and it bounces. Which one?
+<curious> Listen! It has wheels and goes beep, beep. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The blocks!
+<curious> What's missing?
+<happy> That's right! The ball!
+<curious> What's missing?
+<happy> That's right! The teddy bear!
+<cheer> Well done! You know them all!
+<curious> Do you know what my toy is?
+<laugh> These are real pencils! Bye-bye!
+
+Fufu
+<excited> A big box! Who sent it?
+<curious> What's inside?
+<excited> A ball!
+<excited> A car!
+<laugh> Beep, beep! Coming through!
+
+Toby1x
+<excited> A ball!
+<laugh> Toby loves balls the most!
+<curious> Here comes another one!
+<excited> A car!
+
+Kiki
+<curious> It's shaking! What can it be?
+<excited> Blocks!
+<excited> A teddy bear!
+<happy> It is so warm to hug!
+
+Mimi
+<excited> Blocks!
+<laugh> It is taller than Mimi!
+<curious> Is there one more?
+<excited> A teddy bear!
+
+Bao Bao
+<excited> Here! The car!
+<excited> Here! The teddy bear!
+<excited> Here! The ball!
+<excited> Here! The blocks!
+<excited> The ball!
+<excited> The blocks!
+<excited> The teddy bear!
+<laugh> The pencils on your head!
+
+Ollie
+<excited> Here! The car!
+<excited> Here! The teddy bear!
+<excited> Here! The ball!
+<excited> Here! The blocks!
+<excited> The car!
+<excited> The ball!

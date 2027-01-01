@@ -1,0 +1,82 @@
+Mr. Geo
+<happy> My Cozy Bedroom
+<happy> Today, we're learning bedroom things.
+<happy> It's called My Cozy Bedroom.
+<excited> Ready? Let's go and play!
+<happy> This bag has things for bedtime!
+<curious> It is soft and we rest our head on it. What is it?
+<happy> Yes! This is a pillow.
+<kind> Say it with me! Pillow!
+<happy> Bye-bye, pillow!
+<curious> It makes the room bright. What is it?
+<happy> Yes! This is a lamp.
+<kind> Say it with me! Lamp!
+<happy> Bye-bye, lamp!
+<happy> There is more! Let's see.
+<curious> It goes tick-tock, tick-tock. What is it?
+<happy> Yes! This is a clock.
+<kind> Say it with me! Clock!
+<happy> Bye-bye, clock!
+<curious> We read stories in it. What is it?
+<happy> Yes! This is a book.
+<kind> Say it with me! Book!
+<happy> Bye-bye, book!
+<curious> Where is the lamp?
+<curious> Where is the book?
+<curious> Where is the pillow?
+<curious> Where is the clock?
+<curious> Listen! It is soft and we rest our head on it. Which one?
+<curious> Listen! It makes the room bright. Which one?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The clock!
+<curious> What's missing?
+<happy> That's right! The pillow!
+<curious> What's missing?
+<happy> That's right! The book!
+<cheer> Well done! You know them all!
+<sleepy> Story time makes me sleepy.
+<laugh> May I borrow your pillow? Bye-bye!
+
+Toby1x
+<excited> Fufu's bedroom is so cute!
+<curious> What's inside?
+<excited> A pillow!
+<excited> A lamp!
+<laugh> On, off! On, off!
+
+Kiki
+<excited> A pillow!
+<sleepy> So soft! Kiki wants to sleep. Yawn!
+<curious> Here comes another one!
+<excited> A lamp!
+
+Ollie
+<curious> It's shaking! What can it be?
+<excited> A clock!
+<excited> A book!
+<happy> Please read it to Ollie!
+
+Mimi
+<excited> A clock!
+<laugh> Ring, ring! Wake up!
+<curious> Is there one more?
+<excited> A book!
+
+Bao Bao
+<excited> Here! The lamp!
+<excited> Here! The book!
+<excited> Here! The pillow!
+<excited> Here! The clock!
+<excited> The pillow!
+<excited> The clock!
+<excited> The book!
+<laugh> You need ten pillows for your neck!
+
+Fufu
+<excited> Here! The lamp!
+<excited> Here! The book!
+<excited> Here! The pillow!
+<excited> Here! The clock!
+<excited> The lamp!
+<excited> The pillow!
