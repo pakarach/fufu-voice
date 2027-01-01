@@ -20,7 +20,7 @@ Mr. Geo
 <happy> Excited!
 <happy> Nervous!
 <happy> Calm!
-<happy> I_can_wait!
+<happy> I can wait!
 <happy> Your turn! Tell us the feeling!
 <curious> The suitcase is bouncing! Excited, or sad?
 <curious> It's shaking, and worried. Nervous, or happy?

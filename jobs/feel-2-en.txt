@@ -17,9 +17,9 @@ Mr. Geo
 <happy> Yes! Everyone gets sad. I have cried, too.
 <happy> Say it after me!
 <happy> Sad!
-<happy> A_hug!
+<happy> A hug!
 <happy> Happy!
-<happy> Be_kind!
+<happy> Be kind!
 <happy> Your turn! Help a friend who is sad.
 <curious> Which face is sad?
 <curious> Should we ask before we hug?

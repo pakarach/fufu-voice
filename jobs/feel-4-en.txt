@@ -16,8 +16,8 @@ Mr. Geo
 <proud> Being brave doesn't mean never scared. It means you try anyway.
 <happy> Say it after me!
 <happy> Scared!
-<happy> Hold_hands!
-<happy> Look_closely!
+<happy> Hold hands!
+<happy> Look closely!
 <happy> Brave!
 <happy> Your turn! Whose shadow is this?
 <curious> Long ears! Whose shadow?

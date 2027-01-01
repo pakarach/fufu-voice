@@ -15,6 +15,11 @@ Mr. Geo
 <happy> Rabbit is scared of seeing the doctor.
 <curious> Big eyes, and a round mouth. How does Frog feel?
 <happy> Say it after me!
+<happy> Happy!
+<happy> Sad!
+<happy> Angry!
+<happy> Scared!
+<happy> Surprised!
 <happy> Calm!
 <happy> Your turn! Look at the heart, and name the feeling!
 <curious> A yellow heart, and a big smile. How does it feel?

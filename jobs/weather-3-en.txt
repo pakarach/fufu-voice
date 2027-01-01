@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> The Clever Wardrobe
+<happy> Today, we're learning what to wear in different weather.
+<happy> It's called The Clever Wardrobe.
+<excited> Ready? Let's go and play!
+<happy> Ask the Clever Wardrobe! But first, check the weather.
+<proud> Mr. Geo's rule! Look at the sky first, then get dressed!
+<curious> It's rainy. What keeps our body dry?
+<curious> What goes on our feet?
+<curious> And what do we hold over our head?
+<kind> On hot days, wear light clothes, and stay in the shade.
+<curious> It's sunny. What goes on our head?
+<curious> The light is so bright! What goes on our eyes?
+<happy> Don't forget sunscreen, and drink some water.
+<curious> Our neck is cold. What can we wrap around it?
+<curious> Our hands are cold. What can we wear?
+<curious> Our head is cold. What can we wear?
+<happy> Wearing layers keeps the warm air in.
+<happy> Say it after me!
+<happy> Raincoat!
+<happy> Umbrella!
+<happy> Rain Boots!
+<happy> Sun Hat!
+<happy> Scarf!
+<happy> Mittens!
+<happy> Your turn! Help us choose!
+<curious> It's rainy! What do we need?
+<curious> It's sunny! What do we wear?
+<curious> It's snowy! What goes on our hands?
+<curious> There are puddles! What goes on our feet?
+<proud> Great job! You're ready for any weather!
+<happy> Remember! Look at the sky, then pick the right clothes.
+<proud> Seven! One isn't enough for my long neck!
+
+Toby1x
+<excited> Time to play outside!
+<surprised> There's a gray cloud outside. It's raining!
+<happy> The water rolls right off!
+<excited> Rain boots!
+<happy> We're ready for the rain!
+<excited> A sun hat!
+<excited> Rain boots!
+
+Mimi
+<curious> What should we wear?
+<excited> A raincoat!
+<laugh> Splash, splash, in the puddles!
+<excited> An umbrella!
+<excited> An umbrella!
+<excited> Mittens!
+
+Ollie
+<happy> The rain stopped! The sun is shining!
+<laugh> You'll be so hot, Fufu!
+<happy> The wide brim keeps the sun off your face!
+<excited> Sunglasses!
+
+Fufu
+<excited> Fufu will wear three scarves!
+<excited> A sun hat!
+<proud> Does Fufu look cool?
+<curious> How many scarves does Mr. Geo need?
+<laugh> We need a whole wardrobe just for your scarves!
+
+Kiki
+<surprised> Brrr! It's snowing!
+<excited> A scarf!
+<happy> All the fingers snuggle together! So warm!
+<laugh> We're as round as snowmen!
+<laugh> The wardrobe is empty now!
+
+Bao Bao
+<scared> Cold neck, cold hands, cold head!
+<excited> Mittens!
+<excited> A warm hat!
