@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Just for a Minute,001_Ollie_happy.mp3,1.16,9fab1aefd94f09538d9b
+2,Ollie,happy,"Hello, Auntie Bear. Your oranges look so round today!",002_Ollie_happy.mp3,4.06,8b24f004083f9e400d2b
+3,Ollie,surprised,Me? You want me to mind it?,003_Ollie_surprised.mp3,2.28,0252a4c9131b245ab753
+4,Ollie,proud,Yes! I'll stand right here. I won't go anywhere.,004_Ollie_proud.mp3,3.92,71ecb18e75af8efe62b5
+5,Ollie,neutral,"One, two, three. That was a minute.",005_Ollie_neutral.mp3,3.36,63f5d30288baae09d637
+6,Ollie,curious,She's not back yet.,006_Ollie_curious.mp3,1.28,34efc55c37c072e7bce8
+7,Ollie,sad,I can't. I'm minding the shop.,007_Ollie_sad.mp3,2.99,1c2412583e1b0dcea0b7
+8,Ollie,scared,But I promised I wouldn't go anywhere.,008_Ollie_scared.mp3,2.19,8028ad34de1d86b6e5b4
+9,Ollie,laugh,"Toby, you're making me dizzy!",009_Ollie_laugh.mp3,3.01,23226a87d641e7d789e9
+10,Ollie,surprised,A customer! What do I do?,010_Ollie_surprised.mp3,2.22,802672fc68dcbb2aa495
+11,Ollie,shy,Welcome! Which orange would you like?,011_Ollie_shy.mp3,2.67,2cfc270fd0abb9209570
+12,Ollie,curious,"Um, I'm not sure. I'm not Auntie Bear.",012_Ollie_curious.mp3,3.22,5062cbf57630179c2118
+13,Ollie,proud,Then this one. It's the roundest in the shop.,013_Ollie_proud.mp3,2.96,93b6537f23183f98498a
+14,Ollie,sad,But she's been gone so long. Her minute is very long.,014_Ollie_sad.mp3,4.76,afc4c4bc5a4ec1d5fb82
+15,Ollie,scared,My legs are tired. But I'll wait.,015_Ollie_scared.mp3,2.73,e1c3e32a176c34e28f47
+16,Ollie,whisper,Whose ears? They're brown.,016_Ollie_whisper.mp3,2.47,fd79d828699d153074ea
+17,Ollie,sad,You didn't go anywhere at all?,017_Ollie_sad.mp3,2.27,bd1e8d04e1e04061ed8d
+18,Ollie,kind,"You missed your shop too, didn't you?",018_Ollie_kind.mp3,2.0,9a4a3e57d566d1757ea3
+19,Ollie,kind,Shall we try again? I'll mind it once more.,019_Ollie_kind.mp3,3.06,4c60b44df46300eab7b3
+20,Ollie,proud,And I trust you'll come back.,020_Ollie_proud.mp3,1.82,168712340a82e243c462
+21,Ollie,happy,The shop is fine! Don't worry!,021_Ollie_happy.mp3,2.42,2584837d84d4a21f0486
+22,Ollie,happy,Looking at flowers. She'll be back in a minute.,022_Ollie_happy.mp3,2.62,134aae8ebd3656ad280a
+23,Ollie,excited,I sold one orange!,023_Ollie_excited.mp3,1.82,fb5055891dfb30591011
+24,Auntie Bear,happy,"Fruit! Fresh, sweet fruit!",024_AuntieBear_happy.mp3,2.52,d8caa95c1e10cbaf2717
+25,Auntie Bear,kind,"Ollie, just in time! Could you mind the shop for me?",025_AuntieBear_kind.mp3,3.19,9c88176725da2a1d72f2
+26,Auntie Bear,kind,I'll be just a minute. I'll be right back.,026_AuntieBear_kind.mp3,2.3,4198d4becfaecc6ce96b
+27,Auntie Bear,happy,"Thank you, dear. Off I go!",027_AuntieBear_happy.mp3,1.94,4bc22c7d5f52a562f79f
+28,Auntie Bear,shy,Oh dear. You found me.,028_AuntieBear_shy.mp3,2.48,3d1a8b1859def0f2ed64
+29,Auntie Bear,shy,I walked ten steps. Then my feet just stopped.,029_AuntieBear_shy.mp3,3.8,948f6be67e85696c3083
+30,Auntie Bear,sad,"No, dear. I've never left my shop with anyone before.",030_AuntieBear_sad.mp3,3.81,f0957a56c427dccb561d
+31,Auntie Bear,sad,I was afraid my shop would miss me.,031_AuntieBear_sad.mp3,2.15,04ac220d6ebda4199f64
+32,Auntie Bear,shy,"I did. My minute was long, too.",032_AuntieBear_shy.mp3,2.79,3ee21002077ffd479f21
+33,Auntie Bear,curious,Really? I've wanted to see the flowers over there for ages.,033_AuntieBear_curious.mp3,3.72,141a412d0700985145ef
+34,Auntie Bear,happy,"I trust you, Ollie.",034_AuntieBear_happy.mp3,1.33,cc2aa7f37bc21d1bb6ea
+35,Auntie Bear,excited,I went past ten!,035_AuntieBear_excited.mp3,1.54,4cf802b77ae7ee091234
+36,Auntie Bear,happy,I'm back! The flowers were lovely.,036_AuntieBear_happy.mp3,2.6,2ea931bcc75943d55720
+37,Auntie Bear,laugh,Better than my first day. I didn't sell any!,037_AuntieBear_laugh.mp3,3.79,754157fa95bf65d55dab
+38,Auntie Bear,laugh,You can. But no running around the shop!,038_AuntieBear_laugh.mp3,3.53,190d7be084189612ea97
+39,Toby1x,excited,Ollie! Come play tag with us!,039_Toby1x_excited.mp3,1.82,291b738131799d6aa1ab
+40,Toby1x,curious,Just for a minute. She won't even know.,040_Toby1x_curious.mp3,2.04,5eb4d78d8977c8059551
+41,Toby1x,sad,Aww. Then I've got nobody to chase.,041_Toby1x_sad.mp3,2.42,e11ee208dd87d0b0fbe6
+42,Toby1x,excited,I know! I'll just run around you!,042_Toby1x_excited.mp3,1.98,1708c6d36401334ce1c0
+43,Toby1x,sleepy,"I'm dizzy, too.",043_Toby1x_sleepy.mp3,1.61,e9021a6345317c1793b0
+44,Toby1x,whisper,Smile first. Auntie Bear always smiles.,044_Toby1x_whisper.mp3,3.44,87059fee2820dd00fe83
+45,Toby1x,excited,"Ollie, you sold one!",045_Toby1x_excited.mp3,1.47,13600a407db47569f7f7
+46,Toby1x,curious,Maybe she forgot she has a shop.,046_Toby1x_curious.mp3,1.64,01ce812a362b879cf515
+47,Toby1x,whisper,"Ollie, there are round ears behind that stall.",047_Toby1x_whisper.mp3,3.06,e94301b09d9dcd421551
+48,Toby1x,surprised,Auntie Bear! You've been hiding right here!,048_Toby1x_surprised.mp3,2.37,4962aafed68d57f07da4
+49,Toby1x,curious,Were you scared Ollie would eat all the oranges?,049_Toby1x_curious.mp3,2.36,227245ed034518c3fc04
+50,Toby1x,excited,I'll walk with you. You won't be alone.,050_Toby1x_excited.mp3,1.85,c261f039a2b0ce7df06c
+51,Toby1x,happy,"One step, two steps, eleven steps!",051_Toby1x_happy.mp3,2.93,3a0f3c0b6683cc201f07
+52,Toby1x,curious,"Auntie Bear, can I mind it tomorrow?",052_Toby1x_curious.mp3,1.88,80bf9a1095209417b505
+53,Mr. Geo,happy,"Hello. I'd like to buy one orange, please.",053_MrGeo_happy.mp3,2.85,10766ea20810431e69f4
+54,Mr. Geo,curious,Which one is the sweetest?,054_MrGeo_curious.mp3,1.59,03138d24319569d9a112
+55,Mr. Geo,kind,"A seller who says ""I don't know"" is an honest one.",055_MrGeo_kind.mp3,3.37,991c6fd051af6d416e9d
+56,Mr. Geo,happy,"Thank you, shopkeeper.",056_MrGeo_happy.mp3,1.26,960950d04af5e4f2cc57
+57,Fufu,curious,"Ollie, where's Auntie Bear?",057_Fufu_curious.mp3,1.75,a3a522f2a461aadac997
+58,Fufu,happy,"Today I learned about trust. Sometimes we have to be brave enough to let go, and to wait!",058_Fufu_happy.mp3,5.39,09da66426d9c42692680
+59,Fufu,happy,Let's open my sticker book!,059_Fufu_happy.mp3,1.62,2da71ac1d45367af2827
+60,Fufu,curious,A friend looks after your stall while you're away. That's to...?,060_Fufu_curious.mp3,3.36,5d3a2a335dfa1d91f42c
+61,Fufu,neutral,Mind the shop.,061_Fufu_neutral.mp3,0.97,180515c266a51261b90e
+62,Fufu,curious,Not long at all. I'll be right back. That's...?,062_Fufu_curious.mp3,2.89,3bc9ffd2a8416b298505
+63,Fufu,neutral,Just a minute.,063_Fufu_neutral.mp3,0.83,03078159bf200730d351
+64,Fufu,curious,"You believe your friend can do it, so you don't need to peek. That's...?",064_Fufu_curious.mp3,3.88,d343e23921c056ef6063
+65,Fufu,neutral,Trust.,065_Fufu_neutral.mp3,0.74,6a48a25341ae6bea3109

@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Crooked Bow,001_MrGeo_happy.mp3,1.35,b742c70f285b0efbf201
+2,Mr. Geo,happy,"Hello, everyone! I dressed up extra nicely today.",002_MrGeo_happy.mp3,3.5,b6af1c0bea676a72d726
+3,Mr. Geo,curious,What are you two whispering about?,003_MrGeo_curious.mp3,1.65,b69732c57d5ae86c5c9e
+4,Mr. Geo,proud,Thank you. I tied this bow all by myself.,004_MrGeo_proud.mp3,3.2,3ad0ebfd24ea247f3b65
+5,Mr. Geo,curious,"Why are you leaning, Bao Bao? Does your leg hurt?",005_MrGeo_curious.mp3,2.73,82f2048e978ed37df1a5
+6,Mr. Geo,neutral,So it is. I think tilted is rather cute.,006_MrGeo_neutral.mp3,3.15,331986d8a8f52813dffa
+7,Mr. Geo,happy,And where's Fufu?,007_MrGeo_happy.mp3,1.26,88f4b0cce56b46aa8153
+8,Mr. Geo,surprised,"Hello, Fufu. Oh!",008_MrGeo_surprised.mp3,2.06,9cc73faa282cf2e976dc
+9,Mr. Geo,whisper,There's jam on his cheek.,009_MrGeo_whisper.mp3,1.69,0dcb4553d241e7dd2502
+10,Mr. Geo,curious,"Fufu, did you wash your face today?",010_MrGeo_curious.mp3,2.22,ea7a1c28c7cf62116b58
+11,Mr. Geo,shy,"Ah, yes. Very clean indeed.",011_MrGeo_shy.mp3,2.63,446631479d4f1388ab99
+12,Mr. Geo,surprised,What? My bow is crooked?,012_MrGeo_surprised.mp3,2.12,1989ce1a6a5cf4308b86
+13,Mr. Geo,sad,And I've been like this all day?,013_MrGeo_sad.mp3,2.04,aeaf2b1c80e9b931fd80
+14,Mr. Geo,sorry,"Me too. I saw the jam, and I didn't dare to say.",014_MrGeo_sorry.mp3,3.79,b0f803f5479bb30febe8
+15,Mr. Geo,happy,Thank you. That didn't surprise me at all.,015_MrGeo_happy.mp3,2.27,df203539d66070af1bd9
+16,Mr. Geo,kind,"Fufu, there's a tiny bit of jam on your left cheek.",016_MrGeo_kind.mp3,3.52,7fcfdfbbcdbf177b8dac
+17,Mr. Geo,proud,Is it straight now?,017_MrGeo_proud.mp3,1.04,c45027b668d44f24f828
+18,Mr. Geo,laugh,Telling each other like this is good for everyone.,018_MrGeo_laugh.mp3,3.61,c8e04c3ad403f9f56704
+19,Mimi,surprised,"Hello, Mr. Geo. Oh!",019_Mimi_surprised.mp3,1.99,32d5d93dca38a82b88f6
+20,Mimi,whisper,I see it. It's very crooked.,020_Mimi_whisper.mp3,2.48,4eb37edb91db7e26a195
+21,Mimi,shy,Nothing! You look very handsome.,021_Mimi_shy.mp3,2.5,3cc63702e17c1e49fd71
+22,Mimi,curious,How do we let him know without telling him?,022_Mimi_curious.mp3,2.19,d7a3ec3c8e67195bb344
+23,Mimi,excited,"My turn. Mr. Geo, look at that picture. It's tilted!",023_Mimi_excited.mp3,4.25,d3c3f1e874db4e20d005
+24,Mimi,sad,That didn't work.,024_Mimi_sad.mp3,1.18,e8eaa3d0c7a9232d649b
+25,Mimi,whisper,We know. Nobody dares to say it.,025_Mimi_whisper.mp3,3.03,f68098bcf49a84721c3a
+26,Mimi,curious,Why is such a little thing so hard to say?,026_Mimi_curious.mp3,2.72,e03bf6f817a728c74bd1
+27,Mimi,scared,He said it so loudly.,027_Mimi_scared.mp3,1.87,e710a65ce7cfd6d1ad70
+28,Mimi,kind,"You weren't wrong, Hoppy. Just a little loud.",028_Mimi_kind.mp3,2.76,43f77fc86f130456e619
+29,Mimi,happy,"Go up close, look them in the eye, and tell them gently.",029_Mimi_happy.mp3,3.57,1651e481d6cf401d9df3
+30,Mimi,happy,Yes! Even more handsome than before.,030_Mimi_happy.mp3,2.79,1707af60c394bffc942b
+31,Mimi,laugh,"Fufu, there's still a little bit on your nose.",031_Mimi_laugh.mp3,3.53,6d0806d09b7a117ac9dd
+32,Bao Bao,whisper,"Mimi, his bow tie is crooked.",032_BaoBao_whisper.mp3,2.77,fee9104b391b958e3f5f
+33,Bao Bao,whisper,Oh no. He tied it himself. Now it's even harder to say.,033_BaoBao_whisper.mp3,5.12,e79a28077ead10db6c59
+34,Bao Bao,happy,I'll lean over to show him.,034_BaoBao_happy.mp3,1.7,7666941dbc25734610cb
+35,Bao Bao,shy,"Um, no. I'm just stretching.",035_BaoBao_shy.mp3,3.06,c6aff24b1876dcc33a48
+36,Bao Bao,whisper,"He doesn't dare to tell, either.",036_BaoBao_whisper.mp3,2.41,e5a1865a783da56762cb
+37,Bao Bao,shy,I'm afraid he'll feel sad.,037_BaoBao_shy.mp3,2.12,85f7b0306a1046b70e70
+38,Bao Bao,sorry,And I was so quiet that I didn't tell him at all.,038_BaoBao_sorry.mp3,3.54,cb0850809988a3a6a539
+39,Bao Bao,curious,"Hoppy, can I tell you something gently?",039_BaoBao_curious.mp3,2.96,416802bc548e2a758f09
+40,Bao Bao,whisper,That letter is for next door. This is the wrong house.,040_BaoBao_whisper.mp3,4.08,0f272a288a45ee1684f2
+41,Fufu,excited,"Here I am! Hello, Mr. Geo!",041_Fufu_excited.mp3,2.29,9d34ea6107b699efaf45
+42,Fufu,whisper,"Mimi, his bow is crooked.",042_Fufu_whisper.mp3,2.21,4a95d66c571081950a39
+43,Fufu,curious,Why does he keep looking at my cheek?,043_Fufu_curious.mp3,2.04,db3d093f1d2f4ab9b786
+44,Fufu,proud,"Yes! It's very, very clean.",044_Fufu_proud.mp3,2.56,452976108dd678386abc
+45,Fufu,happy,"Hello, Hoppy!",045_Fufu_happy.mp3,1.1,0876ffca7b778a19460b
+46,Fufu,surprised,What? I have jam on me?,046_Fufu_surprised.mp3,2.0,ec938602de602a9f8f62
+47,Fufu,shy,And I said I was very clean.,047_Fufu_shy.mp3,2.28,4bb2baa4f6ff8143aab5
+48,Fufu,curious,So how do we say it just right?,048_Fufu_curious.mp3,1.99,b912e9975820da1aee60
+49,Fufu,happy,Thank you! I'll go and wash it off.,049_Fufu_happy.mp3,1.95,67b524257775b36b3496
+50,Fufu,excited,I'm clean! And this time it's true!,050_Fufu_excited.mp3,2.59,ef411502dc60b9582b16
+51,Fufu,happy,"Today I learned to tell them gently. When a friend tells me kindly, it makes me so happy!",051_Fufu_happy.mp3,5.67,f45557e3bf48371dad4d
+52,Fufu,happy,Let's open Fufu's sticker book!,052_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+53,Fufu,curious,It leans to one side. It's not straight. It's...?,053_Fufu_curious.mp3,3.46,c8ca27167855ec39c9e1
+54,Fufu,neutral,Crooked.,054_Fufu_neutral.mp3,0.64,d43012bfd08fa7dad32a
+55,Fufu,curious,"When you talk, look at your friend's face. That's to...?",055_Fufu_curious.mp3,3.27,2fad97bc35810a7836e6
+56,Fufu,neutral,Look in the eye.,056_Fufu_neutral.mp3,1.01,d7df22d10ec97ecb0e7e
+57,Fufu,curious,"Your friend has jam on his cheek. Don't shout, don't hide it. You should...?",057_Fufu_curious.mp3,4.42,2b640c7a6a3eacc998c9
+58,Fufu,neutral,Tell them gently.,058_Fufu_neutral.mp3,1.16,e9d6051c9ddefcc10b56
+59,Hoppy,excited,"Hello! Hoppy here, with the mail!",059_Hoppy_excited.mp3,2.23,4db10d73b98ec2f5cf18
+60,Hoppy,surprised,"Whoa! Your bow is crooked! And Fufu, you've got jam all over!",060_Hoppy_surprised.mp3,4.89,f3c547cb20bab27886b2
+61,Hoppy,sad,"Um, did I say something wrong? Why is everyone quiet?",061_Hoppy_sad.mp3,3.94,0e0d207303e1ff3f8fc1
+62,Hoppy,curious,"Look them in the eye, and tell them gently. Let me try.",062_Hoppy_curious.mp3,3.46,ef5a8b49d7e22e32a8cc
+63,Hoppy,kind,"Mr. Geo, your bow is a little crooked.",063_Hoppy_kind.mp3,2.67,2e5b7bb6c75471ff7bf9
+64,Hoppy,curious,Of course. What is it?,064_Hoppy_curious.mp3,1.37,440069a17890d451a662
+65,Hoppy,surprised,You're right! Thanks for telling me!,065_Hoppy_surprised.mp3,1.94,01b3a0dfe8a45176019a

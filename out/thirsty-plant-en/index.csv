@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,sad,Bao Bao's Little Sprout,001_BaoBao_sad.mp3,2.12,d529b8897c8b006ac536
+2,Bao Bao,happy,My sprout came up! It has two leaves!,002_BaoBao_happy.mp3,3.34,b5f1806c36bba3cdded9
+3,Bao Bao,proud,A sunflower! As tall as Mr. Geo!,003_BaoBao_proud.mp3,3.59,87104d442a84992e87d9
+4,Bao Bao,kind,"Water it once a day, and tell it to grow big.",004_BaoBao_kind.mp3,3.51,e36ea9f4119d015deeb8
+5,Bao Bao,happy,That's okay. I watered it this morning.,005_BaoBao_happy.mp3,2.63,b0ddd302f7efa76e8595
+6,Bao Bao,sleepy,"I'm off for a nap. Grow big, little sprout.",006_BaoBao_sleepy.mp3,4.11,cbb4d25dfccac76e18b3
+7,Bao Bao,surprised,Oh no! Its leaves are all droopy!,007_BaoBao_surprised.mp3,3.32,0c07929d2fe111038e5a
+8,Bao Bao,sad,I'll go and get Dr. Woolly.,008_BaoBao_sad.mp3,1.9,e5624b3ccd5848c12c0d
+9,Bao Bao,sad,"My sprout, Doctor. Please help it.",009_BaoBao_sad.mp3,3.36,ff0b5388b8b2ae5b1b95
+10,Bao Bao,surprised,But I only watered it once.,010_BaoBao_surprised.mp3,2.01,a17f04b757b535ec55ac
+11,Bao Bao,surprised,All of you?,011_BaoBao_surprised.mp3,0.93,b2ef36ed7701dcf1a91c
+12,Bao Bao,sad,And I never said I'd like some help.,012_BaoBao_sad.mp3,2.6,e0f40ba0ae4f4cb89414
+13,Bao Bao,curious,"Doctor, will it get better?",013_BaoBao_curious.mp3,2.23,1856f702a855afc10fd1
+14,Bao Bao,excited,I know! Why don't we take turns?,014_BaoBao_excited.mp3,2.63,fb01b58532d4b010af3e
+15,Bao Bao,surprised,"You want to water it, Dr. Woolly?",015_BaoBao_surprised.mp3,2.13,b1488865ed98ea640e6d
+16,Bao Bao,happy,Of course! You get day five.,016_BaoBao_happy.mp3,2.8,3dd5757b1c598ced09d4
+17,Bao Bao,excited,My little sprout is taller than me!,017_BaoBao_excited.mp3,2.85,cc7e278950438cb15b7b
+18,Bao Bao,laugh,You're right. It's ours.,018_BaoBao_laugh.mp3,3.05,ce9af06e14efa09f9c22
+19,Mimi,happy,So cute! Such tiny green leaves.,019_Mimi_happy.mp3,3.45,d8faea4a8f9ab325a82b
+20,Mimi,curious,How do you take care of it?,020_Mimi_curious.mp3,1.26,d148d43f824425aacf63
+21,Mimi,whisper,"I'll give it a little more, just in case it's thirsty.",021_Mimi_whisper.mp3,3.28,bca553b51ccb78b03130
+22,Mimi,happy,There. I don't need to tell anyone.,022_Mimi_happy.mp3,2.04,77aba6a3aa7c2fd0332f
+23,Mimi,scared,What? It was standing up just now.,023_Mimi_scared.mp3,2.38,9a9aad18b5c2d946fd15
+24,Mimi,shy,I gave it a little.,024_Mimi_shy.mp3,1.33,e390f896d07294ddf122
+25,Mimi,sorry,"I'm sorry, Bao Bao. I wanted it to grow fast.",025_Mimi_sorry.mp3,3.43,a4302d02db2bdf7666bc
+26,Mimi,excited,"Bao Bao today, and me tomorrow.",026_Mimi_excited.mp3,2.19,d41ae4b4787f527bdaba
+27,Mimi,excited,"Everyone, come quick! It's blooming!",027_Mimi_excited.mp3,2.6,49d44d5521e74c6c824c
+28,Kiki,excited,What will it be when it grows up?,028_Kiki_excited.mp3,1.91,0fbc58b4b900d744fbd1
+29,Kiki,excited,That's easy! I'll help water it!,029_Kiki_excited.mp3,2.3,2779ed4e2e901af74d43
+30,Kiki,whisper,Nobody's looking. I'll sneak it some more.,030_Kiki_whisper.mp3,2.65,69a96d1b34cdb5b54024
+31,Kiki,happy,"Drink up, so you'll grow fast!",031_Kiki_happy.mp3,2.11,0082db5c7849a37d1074
+32,Kiki,scared,Maybe it's thirsty. Should we water it again?,032_Kiki_scared.mp3,2.94,a3f6bc752445752c01d6
+33,Kiki,shy,I gave it a lot.,033_Kiki_shy.mp3,1.46,0d38f82d03b93ed59511
+34,Kiki,sorry,I did it in secret. I was afraid you'd say no.,034_Kiki_sorry.mp3,3.38,7ee312cb607a1b7bb5a3
+35,Kiki,happy,I touched it. It's very damp. It can wait!,035_Kiki_happy.mp3,3.35,d7b7e4a75be955446b35
+36,Kiki,excited,"Then me, and then Fufu!",036_Kiki_excited.mp3,2.41,ef7754a9863bc016b56b
+37,Kiki,proud,You mean our little sprout!,037_Kiki_proud.mp3,2.15,de295efab6bcb0129f66
+38,Fufu,whisper,"Little sprout, I'll water you. It's a secret.",038_Fufu_whisper.mp3,3.41,d489e730f697be7e4771
+39,Fufu,happy,I'm so nice.,039_Fufu_happy.mp3,1.34,a2e002f03f8cba401b24
+40,Fufu,scared,Um.,040_Fufu_scared.mp3,0.89,38599fd8abeb5fba7ff5
+41,Fufu,sorry,"I did, too. I thought I was the only one.",041_Fufu_sorry.mp3,3.27,3914d4e03f7535d2f953
+42,Fufu,curious,How much water is just right?,042_Fufu_curious.mp3,1.88,9134413bf0811df5a925
+43,Fufu,happy,No more secrets. We can just tell each other.,043_Fufu_happy.mp3,2.64,a94cdb4184e12df78ec4
+44,Fufu,happy,"Look, it's smiling at all of us.",044_Fufu_happy.mp3,2.38,1789046bbc54143d0463
+45,Fufu,happy,"Today I learned to take turns. When we help together, let's tell each other first, so it's just right!",045_Fufu_happy.mp3,5.9,b355f459b90777d96463
+46,Fufu,happy,Let's open Fufu's sticker book!,046_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+47,Fufu,curious,It just popped out of the soil with two tiny leaves. It's a...?,047_Fufu_curious.mp3,3.82,f5925ebc7a2c08a755b3
+48,Fufu,neutral,Sprout.,048_Fufu_neutral.mp3,0.78,dc46f396abacbefc84d3
+49,Fufu,curious,"Not too much, and not too little. It's...?",049_Fufu_curious.mp3,2.85,f8b4444f9364206764d3
+50,Fufu,neutral,Just right.,050_Fufu_neutral.mp3,0.96,147c3ded8074117bdc09
+51,Fufu,curious,"You do it today, and I do it tomorrow. We...?",051_Fufu_curious.mp3,3.08,c67f81a82f904a9c3ff6
+52,Fufu,neutral,Take turns.,052_Fufu_neutral.mp3,0.92,c95c2c709484fa8a4152
+53,Dr. Woolly,kind,Let me see. Who isn't feeling well?,053_DrWoolly_kind.mp3,2.77,0c7bb82196b0ab7d236d
+54,Dr. Woolly,curious,Hmm. This soil is soaking wet. It isn't thirsty at all.,054_DrWoolly_curious.mp3,4.9,d7c5a117a4c232295e29
+55,Dr. Woolly,neutral,It drank so much that it has a tummy ache.,055_DrWoolly_neutral.mp3,3.19,9d74cb46276594b88187
+56,Dr. Woolly,curious,Did anyone else water it?,056_DrWoolly_curious.mp3,1.65,f6131274e19154b83aa4
+57,Dr. Woolly,kind,You all love it. It just got too much love at once.,057_DrWoolly_kind.mp3,3.66,dcd7ea1d9633e8487d0c
+58,Dr. Woolly,happy,It will. Let it rest in the warm sun. No more water today.,058_DrWoolly_happy.mp3,4.6,c67402fc58b8474e63bc
+59,Dr. Woolly,kind,"Touch the soil. If it's still damp, it can wait.",059_DrWoolly_kind.mp3,3.88,efb2276c508e238978f4
+60,Dr. Woolly,shy,"Um, may I have a turn, too?",060_DrWoolly_shy.mp3,2.31,5979a8db1691cfff9ff0
+61,Dr. Woolly,laugh,"I look after everyone, but I've never grown anything myself.",061_DrWoolly_laugh.mp3,4.91,ed4e8bee86e6fb323e80
+62,Dr. Woolly,happy,It was my turn yesterday. I touched the soil first!,062_DrWoolly_happy.mp3,3.68,ce27681b3bc8ceacd324

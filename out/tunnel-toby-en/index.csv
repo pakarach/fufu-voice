@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Two Sides of the Tunnel,001_Toby1x_excited.mp3,1.43,ae8a0f46e6e39860f601
+2,Toby1x,excited,What a big pile of sand! I'm going to dig a tunnel!,002_Toby1x_excited.mp3,3.17,08e8857981f6f5b412af
+3,Toby1x,proud,I'm the fastest digger. We'll meet in no time.,003_Toby1x_proud.mp3,2.81,84247c93492d6cdae4f4
+4,Toby1x,excited,"Dig, dig, dig!",004_Toby1x_excited.mp3,1.11,508df48d6d182b603ca6
+5,Toby1x,curious,Why can't I feel your paw yet?,005_Toby1x_curious.mp3,1.65,bacfb612200ad73b4c70
+6,Toby1x,surprised,"Kiki, come down!",006_Toby1x_surprised.mp3,1.27,a94b1aafe90fcd62336b
+7,Toby1x,proud,I started first. You have to follow me.,007_Toby1x_proud.mp3,2.21,c46b96221af93f74bfc5
+8,Toby1x,excited,I'll dig even harder!,008_Toby1x_excited.mp3,1.39,f3ef8d1417eae8a4ab43
+9,Toby1x,sad,My tunnel.,009_Toby1x_sad.mp3,1.06,f9b3e7685cad159bc5e1
+10,Toby1x,sad,"Captain, our tunnels won't meet.",010_Toby1x_sad.mp3,2.63,483face9898bc55f83dd
+11,Toby1x,shy,"Um, no.",011_Toby1x_shy.mp3,1.29,50ca1b54295c2bc238de
+12,Toby1x,excited,"I've got it! Let's try again, Kiki.",012_Toby1x_excited.mp3,2.11,0927ae93e5b3187adc46
+13,Toby1x,surprised,I hear it! It's a little bit higher.,013_Toby1x_surprised.mp3,2.04,cc14354fe9e14a35a133
+14,Toby1x,whisper,"My turn. Knock, knock, knock.",014_Toby1x_whisper.mp3,1.9,7d7b43594d4c050ebbc6
+15,Toby1x,curious,"Kiki, I feel something soft.",015_Toby1x_curious.mp3,1.93,3bbf48b35bdda3cf9a39
+16,Toby1x,excited,We met! The tunnel goes all the way through!,016_Toby1x_excited.mp3,2.64,a596f24b21d153d185b8
+17,Toby1x,curious,"What do you see, Captain?",017_Toby1x_curious.mp3,1.1,f98b228f6120758c23c2
+18,Toby1x,excited,Let's pull together. Listen to Kiki count!,018_Toby1x_excited.mp3,2.63,81689df663cca579f20e
+19,Toby1x,laugh,And this time nobody shouted over anybody.,019_Toby1x_laugh.mp3,3.17,18c136925720f4106055
+20,Toby1x,surprised,Fufu! His voice is coming from the other side!,020_Toby1x_surprised.mp3,2.59,a0fff67061a2eb95ac0c
+21,Kiki,excited,Me too! We'll dig from two sides and meet in the middle!,021_Kiki_excited.mp3,3.68,b5be46ceb644eb75a0a8
+22,Kiki,excited,Ready? Dig!,022_Kiki_excited.mp3,1.51,b01d399569951f5443fa
+23,Kiki,happy,My arm is halfway in!,023_Kiki_happy.mp3,1.86,a0372b42773267f86ee6
+24,Kiki,angry,"No, you come up!",024_Kiki_angry.mp3,1.55,b9b30aa7d0f02f67beaa
+25,Kiki,proud,Mine is prettier. You have to follow me.,025_Kiki_proud.mp3,2.83,a7ab7c3c8a9889317296
+26,Kiki,excited,I'll dig harder than that!,026_Kiki_excited.mp3,1.73,d9b59b39f20d9df97b59
+27,Kiki,sad,"Mine, too.",027_Kiki_sad.mp3,1.18,b7b3f22f6389d6d6df63
+28,Kiki,proud,Of course! I shouted lots of times.,028_Kiki_proud.mp3,2.98,297ff4ad01a21224a895
+29,Kiki,curious,"You stop first, and then you listen?",029_Kiki_curious.mp3,2.37,8ca60c50386c02718272
+30,Kiki,happy,"This time I'll knock, and you listen.",030_Kiki_happy.mp3,2.6,c85db7ca0b7d78931b3b
+31,Kiki,whisper,"Knock, knock.",031_Kiki_whisper.mp3,1.03,e1b0ce5d5f04edb4b509
+32,Kiki,surprised,You're on the left! I'll turn and dig to you.,032_Kiki_surprised.mp3,2.71,efa79ac8c7933e671ab9
+33,Kiki,excited,That's my paw!,033_Kiki_excited.mp3,1.28,a3eee06a6230cddd7056
+34,Kiki,surprised,Did you forget to tie it up?,034_Kiki_surprised.mp3,1.66,70e8369cb513d7bff23b
+35,Kiki,excited,"One, two, pull!",035_Kiki_excited.mp3,2.12,58c56c1aafb6e5a05b0a
+36,Kiki,happy,That's because we listen first. That's how the tunnels met.,036_Kiki_happy.mp3,3.79,66a2631b109045d09486
+37,Ollie,happy,I'll watch and tell you who's getting close.,037_Ollie_happy.mp3,2.31,e4f733a5bd47df46a5b9
+38,Ollie,curious,"Um, Toby is digging down, and Kiki is digging up.",038_Ollie_curious.mp3,4.09,455ba42f7b89ec12ee26
+39,Ollie,scared,The sand is starting to shake.,039_Ollie_scared.mp3,1.87,490a0e094295f3f5bc8c
+40,Ollie,surprised,Oh! It fell down!,040_Ollie_surprised.mp3,1.61,bc330fc03b6bcafc568d
+41,Ollie,happy,"Hello, Captain Hippo!",041_Ollie_happy.mp3,1.57,2fb60331dcc9a042fb8f
+42,Ollie,curious,Then how do you know which way to go?,042_Ollie_curious.mp3,1.8,a79193dbbe55836ac2f9
+43,Ollie,whisper,You're close. Just a little more.,043_Ollie_whisper.mp3,2.49,a9665bb7616472dbe701
+44,Ollie,excited,I can see the sea on the other side!,044_Ollie_excited.mp3,2.29,44b8ea6086431be43a59
+45,Ollie,excited,It's still close! I'll help pull the rope!,045_Ollie_excited.mp3,2.51,fdc8c9c6cf44dff5ddd4
+46,Captain Hippo,happy,Ho ho! Who's making all that digging noise?,046_CaptainHippo_happy.mp3,3.22,d8e949ef6b7b6b74386f
+47,Captain Hippo,curious,Did the two sides talk to each other?,047_CaptainHippo_curious.mp3,2.15,9ef5e9983d0da2a4a2a7
+48,Captain Hippo,laugh,"Oh, I heard the shouting. But was anyone listening?",048_CaptainHippo_laugh.mp3,4.72,aaa32b6d583ee8b0c163
+49,Captain Hippo,kind,"When I sail home in the fog, I can't see the shore at all.",049_CaptainHippo_kind.mp3,4.21,64a3ab4becefbc91ea82
+50,Captain Hippo,kind,I stop the boat and listen for the bell on the other side.,050_CaptainHippo_kind.mp3,3.74,65a32f19938405492225
+51,Captain Hippo,happy,That's right. A soft little bell can bring a big boat home.,051_CaptainHippo_happy.mp3,4.17,95a4ef2e9005a964f9ca
+52,Captain Hippo,happy,"Well done, little ones! Let me peek through.",052_CaptainHippo_happy.mp3,3.07,ebc7187b467d06c925f4
+53,Captain Hippo,surprised,I see my boat. It's floating away!,053_CaptainHippo_surprised.mp3,2.72,3320bb21be0cddf1a8ee
+54,Captain Hippo,shy,"I heard you having fun, and I came right over to look.",054_CaptainHippo_shy.mp3,3.77,28f56111ca6c0967d02b
+55,Captain Hippo,happy,"I got my boat back! Thank you, everyone.",055_CaptainHippo_happy.mp3,3.05,931822c2c676530d0b17
+56,Captain Hippo,laugh,"Hello! I'm here, too!",056_CaptainHippo_laugh.mp3,2.91,75aa12a535ff70029962
+57,Fufu,curious,Hello? Is anybody in this hole?,057_Fufu_curious.mp3,2.02,f2594437a5afc5112fcd
+58,Fufu,happy,I can hear you so clearly!,058_Fufu_happy.mp3,1.92,8c6ab4211bb6fff049e6
+59,Fufu,laugh,Wow! You fill up the whole hole!,059_Fufu_laugh.mp3,3.3,172faeb15453d2af51f2
+60,Fufu,happy,"Today I learned to listen first. If we all talk at once, nobody hears. Take turns, and we'll meet!",060_Fufu_happy.mp3,6.34,c371e7bdb4118a94b09f
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,A long hole that goes in here and comes out there. It's a...?,062_Fufu_curious.mp3,4.03,d4b84108b61d3c6d315f
+63,Fufu,neutral,Tunnel.,063_Fufu_neutral.mp3,0.61,257f7d2cc61f52402033
+64,Fufu,curious,It's far across from here. You have to look through to see it. It's...?,064_Fufu_curious.mp3,3.95,95cea8834558a1f02785
+65,Fufu,neutral,The other side.,065_Fufu_neutral.mp3,1.07,488faf680ab63efc789a
+66,Fufu,curious,"Stop talking for a moment, and hear what your friend says. That's to...?",066_Fufu_curious.mp3,3.95,70049a44843c949f2c41
+67,Fufu,neutral,Listen first.,067_Fufu_neutral.mp3,1.05,863bbe013b056c85403a

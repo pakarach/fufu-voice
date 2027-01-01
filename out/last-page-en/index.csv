@@ -1,0 +1,65 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,sad,The Missing Last Page,001_Mimi_sad.mp3,1.79,911553363c3153c1fca8
+2,Mimi,happy,And then the little pig climbed to the top of the mountain.,002_Mimi_happy.mp3,3.12,86f50eff8f2429fc860e
+3,Mimi,scared,"The shadow slowly turned around, and...",003_Mimi_scared.mp3,2.83,1485610dfada82ae149e
+4,Mimi,surprised,Oh! That's all. The last page is gone!,004_Mimi_surprised.mp3,2.8,edd4e0b7fdbcb1a47aae
+5,Mimi,sad,"Without the ending, I'll never fall asleep.",005_Mimi_sad.mp3,2.77,9b0e8b0004b21bcf1fd1
+6,Mimi,sad,"Granny, this book has no last page.",006_Mimi_sad.mp3,3.1,e8e3950607811e0ba7ac
+7,Mimi,happy,And they hug on the mountain top. So warm.,007_Mimi_happy.mp3,3.06,f27fa798a31ab79e3276
+8,Mimi,shy,I'm afraid to guess. What if I'm wrong?,008_Mimi_shy.mp3,2.84,9c2ee01e2971f380b694
+9,Mimi,sad,I want to know the real ending.,009_Mimi_sad.mp3,1.99,03329ca0fbb02339bc58
+10,Mimi,surprised,That's the last page!,010_Mimi_surprised.mp3,1.51,7981aa5b89fee4516487
+11,Mimi,kind,Shall we look together? I'll be right beside you.,011_Mimi_kind.mp3,2.92,915435b613ce5fd74853
+12,Mimi,surprised,Huh? It's empty. There are just a few words.,012_Mimi_surprised.mp3,3.41,fc545eea1d1030db8f88
+13,Mimi,happy,"It says: ""The ending is for you to make up.",013_Mimi_happy.mp3,2.84,94a640f1a9073d495c18
+14,Mimi,proud,Now I'm brave enough to make one up.,014_Mimi_proud.mp3,1.99,0e48c01d911439efafd9
+15,Mimi,happy,"The shadow was a granny pig, waiting for someone to share a story with.",015_Mimi_happy.mp3,4.18,c5fb186ff98d8e1e71f0
+16,Mimi,kind,She's not alone anymore.,016_Mimi_kind.mp3,1.49,970b99f3b4be2876022b
+17,Mimi,excited,A story with four endings!,017_Mimi_excited.mp3,2.12,d4d1f41960b4034bc0c3
+18,Toby1x,excited,And then? And then what?,018_Toby1x_excited.mp3,1.66,a1861f5fd0bc3a0682b8
+19,Toby1x,excited,And what?,019_Toby1x_excited.mp3,0.78,1d69e1f9acd2eddf7ed9
+20,Toby1x,sad,What? Then who was the shadow?,020_Toby1x_sad.mp3,2.4,c43eec55dac53ba725c2
+21,Toby1x,curious,Is it under the table? No.,021_Toby1x_curious.mp3,1.92,49a25f40dd642d157ce6
+22,Toby1x,excited,Let's ask Granny Koala!,022_Toby1x_excited.mp3,1.55,405283f4e6c1b050d260
+23,Toby1x,excited,Then I'll guess! The shadow is a dragon!,023_Toby1x_excited.mp3,2.5,93edfd3755ac0b87c932
+24,Toby1x,happy,"It breathes fire, and they roast corn together!",024_Toby1x_happy.mp3,2.91,43e574f002f499397a3b
+25,Toby1x,curious,"Granny, there's some paper peeking out of your pocket.",025_Toby1x_curious.mp3,2.31,8eccc7fafc7861083801
+26,Toby1x,surprised,"So you don't know the ending, either?",026_Toby1x_surprised.mp3,1.71,e703c6409268f683881b
+27,Toby1x,surprised,So my dragon wasn't wrong!,027_Toby1x_surprised.mp3,1.83,54bf270f52e3d5aa0c22
+28,Toby1x,excited,"My ending can come, too! The dragon roasts corn for Granny!",028_Toby1x_excited.mp3,3.95,c415e29f5881fbf718bf
+29,Toby1x,laugh,And he flies over for the corn!,029_Toby1x_laugh.mp3,2.3,1033a7f2288d8e98cfb6
+30,Ollie,scared,There's a great big shadow up there.,030_Ollie_scared.mp3,2.29,79d328bd74bfb554fe64
+31,Ollie,sad,We don't even know if the little pig is okay.,031_Ollie_sad.mp3,2.6,c789b3806ddbbdc0b60b
+32,Ollie,curious,"Is it on the shelf? Not there, either.",032_Ollie_curious.mp3,2.58,14766792be109d37dbaf
+33,Ollie,whisper,Granny has a funny look on her face.,033_Ollie_whisper.mp3,2.41,d1bcb956eb2e635d6b1a
+34,Ollie,laugh,I like the corn part.,034_Ollie_laugh.mp3,2.33,6245d991d6222d2399b3
+35,Ollie,kind,"I think the shadow is the mother pig, looking for him.",035_Ollie_kind.mp3,3.21,64f4a7fa950a425654db
+36,Ollie,curious,Why did you keep it?,036_Ollie_curious.mp3,1.25,e77f7766cceddd5472b6
+37,Ollie,curious,"What does it say, Mimi?",037_Ollie_curious.mp3,1.21,ccbb97a32ab7a0e74433
+38,Ollie,happy,"Mine wasn't wrong, either.",038_Ollie_happy.mp3,1.62,15b333a73db8ee6ce61b
+39,Ollie,laugh,And the mother pig joins them.,039_Ollie_laugh.mp3,2.83,a8596738817a14463929
+40,Granny Koala,kind,"Shh. What's the matter, little ones?",040_GrannyKoala_kind.mp3,2.36,bdf3b1855969dd063931
+41,Granny Koala,surprised,Oh. It's that book.,041_GrannyKoala_surprised.mp3,1.7,2ee9cd4fe70496fcaa6d
+42,Granny Koala,shy,"Um, I don't know where it went, dear.",042_GrannyKoala_shy.mp3,2.43,344522885a129177b072
+43,Granny Koala,curious,"And you, Mimi? What's your guess?",043_GrannyKoala_curious.mp3,2.2,a4678c862ca517ba6925
+44,Granny Koala,sad,The real ending...,044_GrannyKoala_sad.mp3,1.41,0ff17cb4b1008d45ef75
+45,Granny Koala,shy,Oh my. You saw it.,045_GrannyKoala_shy.mp3,2.22,cc2c3cd3ebec4078072a
+46,Granny Koala,sorry,"I'm sorry, dears. I've kept it since I was as small as you.",046_GrannyKoala_sorry.mp3,4.04,c6b91e23dc5eeef1e796
+47,Granny Koala,shy,"When I was little, I was scared of the ending. I never looked.",047_GrannyKoala_shy.mp3,4.36,9b65024d5a11f7c00134
+48,Granny Koala,sad,"No, dear. I haven't dared to look for years and years.",048_GrannyKoala_sad.mp3,4.47,3e54557a4a4e0b44030a
+49,Granny Koala,scared,"All right. One, two, three.",049_GrannyKoala_scared.mp3,3.32,88afa6d80e3bb1a915a3
+50,Granny Koala,laugh,"Oh, my. All these years I was scared of an empty page.",050_GrannyKoala_laugh.mp3,5.33,e6cc3b44c416ff031150
+51,Granny Koala,surprised,"A granny pig, waiting all alone?",051_GrannyKoala_surprised.mp3,2.57,483baf7687a5bffa4c4a
+52,Granny Koala,happy,I love this ending best of all.,052_GrannyKoala_happy.mp3,2.52,00590a1b90f2921942ef
+53,Granny Koala,kind,"All of them, dear. Would you like to make up number five?",053_GrannyKoala_kind.mp3,3.22,2f572387ac8af8301ee7
+54,Fufu,curious,What's everyone reading?,054_Fufu_curious.mp3,1.25,22c62ecef2a8a5fa3f54
+55,Fufu,surprised,Four? Which one is the real one?,055_Fufu_surprised.mp3,2.29,8dfdfeb7c8f4f414b042
+56,Fufu,excited,Yes! The little pig can fly!,056_Fufu_excited.mp3,2.69,b5f457a459b34d5d0cbb
+57,Fufu,happy,Today I learned to make it up. There's no right or wrong. You can dream up your very own story!,057_Fufu_happy.mp3,5.5,6a4c555be7e1f81acca8
+58,Fufu,happy,Let's open Fufu's sticker book!,058_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+59,Fufu,curious,It's the very last part of a story. It's the...?,059_Fufu_curious.mp3,3.01,092cd0bed0e4a85ce01e
+60,Fufu,neutral,Ending.,060_Fufu_neutral.mp3,0.69,7a82aeaafe3732dd0b22
+61,Fufu,curious,"You don't know the answer yet, but you try one anyway. You...?",061_Fufu_curious.mp3,3.72,c8335d0911f8bd5e1577
+62,Fufu,neutral,Guess.,062_Fufu_neutral.mp3,0.65,dac9598aae9518cd4b48
+63,Fufu,curious,Nobody tells you the story. It comes from your own head. You...?,063_Fufu_curious.mp3,4.23,f4e3a8b41bcd68ce7949
+64,Fufu,neutral,Make it up.,064_Fufu_neutral.mp3,0.8,85b6faaed5815043d4d5

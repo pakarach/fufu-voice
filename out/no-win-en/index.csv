@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,angry,Always a Tie,001_Kiki_angry.mp3,1.39,4dcf31799b7dcd34c117
+2,Kiki,excited,"Uncle Scoop! One banana pop, please!",002_Kiki_excited.mp3,2.77,3857fc624fadd2e71f15
+3,Kiki,proud,I asked first.,003_Kiki_proud.mp3,1.32,a21f12a55cc7f9815e80
+4,Kiki,excited,Yes! I'm really good at it!,004_Kiki_excited.mp3,2.38,d112148ffc7ca9dfcf27
+5,Kiki,excited,"Rock, paper, scissors!",005_Kiki_excited.mp3,1.72,eda67273c2e85260e71a
+6,Kiki,happy,Again! I'll win this time.,006_Kiki_happy.mp3,2.31,4761f965bf40be2ffce2
+7,Kiki,excited,"Rock, paper, scissors!",007_Kiki_excited.mp3,1.72,eda67273c2e85260e71a
+8,Kiki,angry,I was not! You're copying me!,008_Kiki_angry.mp3,2.47,3eff7881e83a6a3038e7
+9,Kiki,angry,"Rock, paper, scissors!",009_Kiki_angry.mp3,1.86,dae70f2c0d19026752ff
+10,Kiki,proud,Good! Now we'll find out.,010_Kiki_proud.mp3,2.0,e3a94afb95315077f57a
+11,Kiki,excited,"Rock, paper, scissors!",011_Kiki_excited.mp3,1.72,eda67273c2e85260e71a
+12,Kiki,surprised,How is that possible?,012_Kiki_surprised.mp3,1.5,62ec4b8bb40f25cd354a
+13,Kiki,whisper,Paper. Because Mimi likes rock.,013_Kiki_whisper.mp3,2.81,10fda60392903c23930e
+14,Kiki,surprised,You know I like rock?,014_Kiki_surprised.mp3,1.43,1cb2fad0987cd118217b
+15,Kiki,shy,And I know you touch your ear before paper.,015_Kiki_shy.mp3,2.77,a7503e0cbc50e5136fff
+16,Kiki,curious,But there's only one pop.,016_Kiki_curious.mp3,1.7,3d93727cab7745601209
+17,Kiki,happy,Yum! Even half makes me cold all over.,017_Kiki_happy.mp3,3.65,0edf2690943cdf15e2b9
+18,Kiki,excited,"No losers, no winners. Just fun!",018_Kiki_excited.mp3,3.12,80206939741c35971c31
+19,Kiki,excited,"Rock, paper, scissors!",019_Kiki_excited.mp3,1.72,eda67273c2e85260e71a
+20,Kiki,laugh,He's happier to tie than I am to win!,020_Kiki_laugh.mp3,3.31,3d6d2d8dcb411e5a5d93
+21,Kiki,whisper,"Fufu, pick rock.",021_Kiki_whisper.mp3,1.83,98aa80b3f1a84e540317
+22,Uncle Scoop,happy,"Ice cream! Nice, cold ice cream!",022_UncleScoop_happy.mp3,3.53,3730f00aaf09a23ac20e
+23,Uncle Scoop,sad,"Oh dear. There's only one banana pop left, little ones.",023_UncleScoop_sad.mp3,3.99,be2ecafef2039c609f34
+24,Uncle Scoop,curious,How about rock paper scissors? The winner gets it.,024_UncleScoop_curious.mp3,2.95,eaeddff1931fdc2bfb61
+25,Uncle Scoop,surprised,Rock and rock. It's a tie!,025_UncleScoop_surprised.mp3,1.98,f05c6e6a662c18bfdde6
+26,Uncle Scoop,surprised,Paper and paper. Another tie!,026_UncleScoop_surprised.mp3,2.73,edd7c9612c03082f94b4
+27,Uncle Scoop,laugh,Scissors and scissors! I've never seen anything like it.,027_UncleScoop_laugh.mp3,4.69,af38ec1bd7b8670da659
+28,Uncle Scoop,surprised,Rock and rock! Even back to back!,028_UncleScoop_surprised.mp3,2.38,08bd63f4f08a3d1cc0af
+29,Uncle Scoop,kind,You always tie because you always know each other's hearts.,029_UncleScoop_kind.mp3,4.08,a37d2504f049fd49da0f
+30,Uncle Scoop,happy,"I can snap it in half. It's a twin pop, you know.",030_UncleScoop_happy.mp3,3.09,479ba748bc98563a90dd
+31,Uncle Scoop,laugh,"I was having so much fun watching, I forgot!",031_UncleScoop_laugh.mp3,3.67,f551e69618baa5e0654f
+32,Uncle Scoop,shy,"Could I play rock paper scissors with you, too?",032_UncleScoop_shy.mp3,2.55,72f97bb25922481da07e
+33,Uncle Scoop,sad,I push my cart alone all day. I haven't played in a long time.,033_UncleScoop_sad.mp3,4.95,5f4776111f31e858106d
+34,Uncle Scoop,excited,Four rocks! I tied! I tied!,034_UncleScoop_excited.mp3,2.64,99cf2b081e01058c02d3
+35,Uncle Scoop,happy,Come on over! I'll teach you. I'm very good at tying.,035_UncleScoop_happy.mp3,3.14,2b85dd621564a67d4afa
+36,Mimi,excited,"I'd like banana, too.",036_Mimi_excited.mp3,1.44,1541bb70eabe64df5093
+37,Mimi,proud,But I saw the cart first.,037_Mimi_proud.mp3,1.78,2aa23855be680ff5977e
+38,Mimi,excited,"Rock, paper, scissors!",038_Mimi_excited.mp3,1.72,2a6935ba4e4b045ee424
+39,Mimi,excited,"Rock, paper, scissors!",039_Mimi_excited.mp3,1.72,2a6935ba4e4b045ee424
+40,Mimi,curious,"Kiki, were you peeking?",040_Mimi_curious.mp3,1.73,cdea38315b8aaa9a7cd8
+41,Mimi,angry,I am not copying you.,041_Mimi_angry.mp3,1.78,bb97d0d2a15e2fda0ae9
+42,Mimi,angry,"Rock, paper, scissors!",042_Mimi_angry.mp3,1.73,6cb6728dae4bb934788a
+43,Mimi,curious,Let's stand back to back. Then we can't see.,043_Mimi_curious.mp3,2.6,281f900f5b300081b348
+44,Mimi,excited,"Rock, paper, scissors!",044_Mimi_excited.mp3,1.72,2a6935ba4e4b045ee424
+45,Mimi,sad,Kiki and I tie every single time.,045_Mimi_sad.mp3,2.8,4e141827315ef6d98add
+46,Mimi,whisper,Paper. Because Kiki likes rock.,046_Mimi_whisper.mp3,2.91,a2ae4a72540586cee2cc
+47,Mimi,shy,Of course. We play together every day.,047_Mimi_shy.mp3,2.67,87bd37196d95c0d6006a
+48,Mimi,laugh,Really? I never noticed!,048_Mimi_laugh.mp3,2.66,3d90b0b4a75d899c897e
+49,Mimi,surprised,A twin pop! Why didn't you say so?,049_Mimi_surprised.mp3,2.7,972fc77e2b4995a203c2
+50,Mimi,curious,"You want to play, Uncle Scoop?",050_Mimi_curious.mp3,1.48,ccede4ee8601151f2f12
+51,Mimi,excited,"Rock, paper, scissors!",051_Mimi_excited.mp3,1.72,2a6935ba4e4b045ee424
+52,Mimi,happy,Because we get to play together.,052_Mimi_happy.mp3,1.71,58f8832e1f84ab0291e0
+53,Bao Bao,curious,What are you doing? I've heard ten rounds already.,053_BaoBao_curious.mp3,3.42,d07994db273f9eb90757
+54,Bao Bao,curious,"What will you pick next, Kiki? Whisper it to me.",054_BaoBao_curious.mp3,3.36,d9625587ed53e7efcfdc
+55,Bao Bao,curious,"And you, Mimi?",055_BaoBao_curious.mp3,1.06,4b6299d798712d3902c4
+56,Bao Bao,laugh,You think exactly the same!,056_BaoBao_laugh.mp3,2.92,116abcef3c98c0f80832
+57,Bao Bao,happy,A tie is like both of you winning.,057_BaoBao_happy.mp3,2.33,5aebc2fa6b7b37f6a91f
+58,Bao Bao,kind,"Then let's all play, the four of us!",058_BaoBao_kind.mp3,2.67,142be3733d35dda37809
+59,Bao Bao,excited,"Rock, paper, scissors!",059_BaoBao_excited.mp3,1.87,52de291dbe162616eb74
+60,Bao Bao,happy,It means you know your friends well.,060_BaoBao_happy.mp3,2.12,2b9d7baa6e9ba5975590
+61,Fufu,excited,"What are you playing? Can I play, too?",061_Fufu_excited.mp3,2.05,78f5e6afbf05c4d51cb7
+62,Fufu,curious,Good at tying? What does that mean?,062_Fufu_curious.mp3,2.23,fc04b5c1ecdda2d50e64
+63,Fufu,laugh,Okay! Rock for everybody!,063_Fufu_laugh.mp3,3.02,dc568433734d04c4eab7
+64,Fufu,happy,Today I learned it's fun to play together. We don't have to win. Having a friend to play with is the best!,064_Fufu_happy.mp3,5.96,d716b15f673c8cf88a3d
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,"Pick one and show your paw. One, two, three! It's...?",066_Fufu_curious.mp3,4.6,c10c0af0feda11f4d3b4
+67,Fufu,neutral,Rock paper scissors.,067_Fufu_neutral.mp3,1.39,af81ba0d699e49467c11
+68,Fufu,curious,Nobody wins and nobody loses. You're just the same. It's a...?,068_Fufu_curious.mp3,4.22,596e3f80b4d125df5c18
+69,Fufu,neutral,Tie.,069_Fufu_neutral.mp3,0.6,58b3e93320de4ff68173
+70,Fufu,curious,The best part isn't winning. The best part is when we...?,070_Fufu_curious.mp3,3.15,d481223a25e262df86c0
+71,Fufu,neutral,Play together.,071_Fufu_neutral.mp3,0.89,17de87987ee9ffbe4ac1
