@@ -1,0 +1,81 @@
+Mimi
+<surprised> The Clock That Stopped
+<proud> Today I'm right on time.
+<proud> Half past ten. And it's ten o'clock now.
+<curious> It's been a while. What time is it now?
+<curious> Huh? It was ten o'clock before.
+<scared> Wait. The clock isn't moving!
+<laugh> No. Just the clock stopped. Time keeps going.
+<scared> To the train. We may have missed it!
+<excited> That's it! We can tell time by buns!
+<happy> Four buns is twenty minutes. We still have time!
+<excited> Mr. Geo, the station clock stopped!
+<excited> May I wind it?
+<neutral> Click, click, click.
+<curious> But we have to set the right time. What time is it?
+<surprised> You have a watch?
+<excited> Five more minutes. Let's go wait!
+<laugh> Your tail's too fast. The train can't keep up!
+<surprised> Ten thirty on the dot!
+<kind> Thank you, Bao Bao, for being a great eater.
+<curious> How will you remember?
+<laugh> The bun clock wakes up the station clock!
+<surprised> Oh my! I forgot to buy the tickets!
+
+Bao Bao
+<happy> I'm here, too. What time's the train?
+<happy> Then I'll have a bun first.
+<happy> Ten o'clock.
+<happy> How nice! Time's waiting for me to eat.
+<laugh> Nope! It's still ten o'clock!
+<whisper> I stopped chewing.
+<scared> Oh! How many buns did I eat?
+<proud> One bun takes me five minutes.
+<shy> Three. Um, four.
+<proud> Tick-tock, yum! Tick-tock, yum!
+<curious> Like the clock gets to eat?
+<excited> Tick-tock! It's moving!
+<happy> That's one more bun. Ten twenty-five!
+<sad> I'm out of buns.
+<excited> The train's here!
+<shy> I did it for everybody.
+<excited> I'll come eat buns here every morning!
+
+Toby1x
+<excited> I'm here! Am I late?
+<excited> Hooray! I'm always late!
+<surprised> Time stopped?
+<curious> If time stopped, do I have to stop?
+<curious> Going where?
+<curious> So how many was it?
+<laugh> You're a bun clock!
+<curious> Wind it up? What's that?
+<excited> Stand on this box!
+<excited> Ask the bun clock!
+<laugh> You forget everything, Mr. Geo!
+<happy> Then we'll count with my tail.
+<excited> I'm on time for the first time ever!
+<happy> So where does this train go?
+
+Mr. Geo
+<sleepy> Yawn. Did somebody call me?
+<scared> Oh no! I'm in charge of the clock today!
+<sorry> I forgot to wind it up.
+<happy> I turn this key, and the clock gets its strength back.
+<laugh> Exactly. It's a hungry clock.
+<happy> Of course. But the keyhole's a bit high.
+<surprised> That matches my watch exactly!
+<shy> I do. I forgot I was wearing it.
+<happy> Do you hear that? Choo-choo!
+<happy> Tomorrow I won't forget to wind it.
+<shy> Um. Good question.
+
+Fufu
+<happy> Today I learned about being on time. Even when the clock stops, friends can work it out together!
+<happy> Let's open Fufu's sticker book!
+<curious> Tick-tock! It has a short hand and a long hand. It's a...?
+<neutral> Clock.
+<curious> Turn the key, click, click, and it can run again. We...?
+<neutral> Wind it up.
+<curious> Not too early, not too late. Just right! That's...?
+<neutral> On time.
