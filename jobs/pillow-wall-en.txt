@@ -1,0 +1,67 @@
+Mimi
+<angry> The Pillow Wall
+<angry> Kiki! Your tail knocked down my tower again!
+<angry> Then let's split the room! Half and half!
+<proud> This is my side. That's your side.
+<excited> I wouldn't dream of it!
+<happy> On my side, my tower never falls.
+<proud> The crayons are on my side.
+<surprised> What? The cookies too?
+<whisper> That's fine. I'm not hungry.
+<excited> Come to my side! I have a pretty tower!
+<sad> My tower is done. But nobody's clapping.
+<whisper> Ollie, tell Kiki she's great at jumping.
+<shy> Kiki, I'm lonely too.
+<sorry> And I'm sorry I built it in your way.
+<curious> But I still like having my own side.
+<excited> A pillow door! Knock first, then cross!
+<happy> Come on over!
+<excited> And you can share my crayons!
+<happy> Knock first!
+<happy> Come on over! Any side you like!
+
+Kiki
+<angry> Well, your tower is right in my way!
+<proud> Fine! We'll make a dividing line with pillows!
+<excited> We stay on our own sides! No crossing over!
+<happy> On my side, I can jump all I want!
+<curious> I want to draw. Oh. The crayons are over there.
+<proud> Well, the cookies are on my side.
+<proud> Ollie, pick a side!
+<excited> Come to my side! I have cookies!
+<sad> No crayons to draw with. And nobody to watch me jump.
+<whisper> Ollie, go tell Mimi her tower is pretty.
+<whisper> Tell Mimi that... um... I'm lonely.
+<sorry> I'm sorry my tail hit your tower.
+<curious> So, shall we put the pillows away?
+<surprised> Me too! I can jump as much as I want.
+<happy> Knock, knock! May I come over?
+<excited> I brought you cookies!
+<happy> Knock first!
+<laugh> Now both sides have cookies!
+
+Ollie
+<curious> Why are there pillows across the room?
+<surprised> I have to pick?
+<sad> I'm too big. Can I sit in the middle?
+<surprised> Oh! My head is on Mimi's side, and my bottom is on Kiki's!
+<neutral> Mimi, Kiki says your tower is pretty.
+<neutral> Kiki, Mimi says you're great at jumping.
+<curious> I think you two can hear each other just fine.
+<kind> The wall is only one pillow high.
+<excited> I've got it! Make a door!
+<laugh> Now my head and my bottom can be on the same side!
+<happy> I'll stay by the door. That way I see everybody!
+
+Fufu
+<curious> Wow, a pillow wall! Can I come in?
+<happy> Knock, knock, knock!
+<excited> I want the cookie side!
+<happy> Today I learned to say, come on over! It's nice to have your own side, and even nicer to open the door!
+<happy> Let's open my sticker book!
+<curious> A row of pillows splits the room in two. It's a...?
+<neutral> Dividing line.
+<curious> One stays here, and one stays there. They stay on...?
+<neutral> Their own sides.
+<curious> A friend goes knock, knock! So we say...?
+<neutral> Come on over!
