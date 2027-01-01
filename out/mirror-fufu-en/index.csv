@@ -35,14 +35,14 @@ no,character,emotion,text,file,seconds,hash
 34,Mimi,curious,Let me check the mirror one more time.,034_Mimi_curious.mp3,2.01,be276453cd8606464dcd
 35,Mimi,laugh,"Oh, my! Now I'm a panda!",035_Mimi_laugh.mp3,3.08,3b6a29b70e83b7a583a4
 36,Fufu,excited,The stage is all clean. Time for a happy spin!,036_Fufu_excited.mp3,3.41,af9b3deb2aabf91a7ce7
-37,Fufu,surprised,Oops! My tail bumped it!,037_Fufu_surprised.mp3,1.79,a798c79a24033c574c35
+37,Fufu,scared,Whoa! I'm so dizzy. I can't stop!,037_Fufu_scared.mp3,3.16,388c459259af8db9bbbe
 38,Fufu,scared,Is it broken? Is it broken?,038_Fufu_scared.mp3,1.93,66fdbd6337dd1c1fedaa
-39,Fufu,sad,But it's so heavy. I can't put it back myself.,039_Fufu_sad.mp3,3.59,c3e3faaf3962767c6b7d
+39,Fufu,sad,But the glass is so heavy. We could only lift the frame.,039_Fufu_sad.mp3,3.86,26efc0a87b9afa0accb4
 40,Fufu,scared,It's Mimi! She loves that mirror so much.,040_Fufu_scared.mp3,3.2,c0c64d2c7673eb5ea1c7
 41,Fufu,whisper,I'm too scared. I'll hide behind the frame.,041_Fufu_whisper.mp3,3.03,59e6be8eceb62aba241f
 42,Fufu,excited,I'm not busy! I want to dance with you.,042_Fufu_excited.mp3,2.49,6706ce35219b071a5741
 43,Fufu,sorry,"I'm not a mirror. It's me, Fufu.",043_Fufu_sorry.mp3,2.89,aff1165e4bf90128c145
-44,Fufu,sorry,"My tail bumped your mirror, and it fell out.",044_Fufu_sorry.mp3,2.83,645fb4eccf0828d8aeb7
+44,Fufu,sorry,"I spun till I got dizzy, and I knocked your mirror over.",044_Fufu_sorry.mp3,3.79,e95d32fe1d9063ba17e4
 45,Fufu,sad,"I was scared you'd be mad, so I didn't tell you.",045_Fufu_sad.mp3,3.1,e2bed3bf5e4f397aa68d
 46,Fufu,surprised,You knew? Since when?,046_Fufu_surprised.mp3,1.84,caf55591d723c782e8c2
 47,Fufu,curious,Then why didn't you say so?,047_Fufu_curious.mp3,1.58,47d886b7f280db04a521
@@ -62,8 +62,8 @@ no,character,emotion,text,file,seconds,hash
 61,Fufu,curious,"Your heart goes thump, thump, but you still say, want to play with me? You have to...?",061_Fufu_curious.mp3,5.51,b6254032bb42b5ea8323
 62,Fufu,neutral,Be brave and ask.,062_Fufu_neutral.mp3,1.51,a130dd326352c8ed97c7
 63,Bao Bao,scared,"Fufu, watch out for Mimi's mirror!",063_BaoBao_scared.mp3,2.6,d1f4ab8ee570954597f0
-64,Bao Bao,surprised,The mirror popped right out of the back.,064_BaoBao_surprised.mp3,2.37,a36e580771ecf6c4115d
-65,Bao Bao,happy,It's not broken. It just came out of the frame.,065_BaoBao_happy.mp3,3.16,fe83a30966e3411563e4
+64,Bao Bao,surprised,The mirror fell over.,064_BaoBao_surprised.mp3,1.51,848f4d1d5694c65a78d3
+65,Bao Bao,happy,Phew! It landed right on the soft mat. It's not broken.,065_BaoBao_happy.mp3,4.56,1d194e4b53857d5e669d
 66,Bao Bao,neutral,We'll need Mr. Geo to help.,066_BaoBao_neutral.mp3,2.07,8dc9c5935f648f524c8f
 67,Bao Bao,kind,You could just tell her.,067_BaoBao_kind.mp3,1.55,bfee152caed702c9fdc0
 68,Bao Bao,whisper,Uh-oh. She thinks Fufu is the mirror.,068_BaoBao_whisper.mp3,3.38,43016cd47b9348bca975

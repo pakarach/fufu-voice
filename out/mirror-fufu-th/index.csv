@@ -35,14 +35,14 @@ no,character,emotion,text,file,seconds,hash
 34,Mimi,สงสัย,ไหนลองส่องกระจกดูอีกทีซิ,034_Mimi_curious.mp3,1.84,1b73f3bc990ebb0bc87e
 35,Mimi,หัวเราะ,อ้าว คราวนี้มีมี่เป็นแพนด้า!,035_Mimi_laugh.mp3,3.0,3fe68bcd17deed478cac
 36,Fufu,ตื่นเต้น,ฟูๆ กวาดเวทีเสร็จแล้ว หมุนฉลองหนึ่งที!,036_Fufu_excited.mp3,3.38,758930dc0f265801389b
-37,Fufu,ตกใจ,อุ๊ย หางฟูๆ ไปโดน!,037_Fufu_surprised.mp3,1.85,866e133a3fe18511c87a
+37,Fufu,กลัว,โอ๊ยๆ ฟูๆ เวียนหัว หยุดไม่อยู่!,037_Fufu_scared.mp3,3.16,b2c9f4a0d8a74cc85861
 38,Fufu,กลัว,แตกไหม แตกไหม,038_Fufu_scared.mp3,1.42,45b6a0f895c3678a7de8
-39,Fufu,เศร้า,แต่มันหนักมาก ใส่กลับเองไม่ได้,039_Fufu_sad.mp3,2.74,0802332c037802c9e517
+39,Fufu,เศร้า,แต่กระจกหนักมาก ยกขึ้นมาได้แต่กรอบ,039_Fufu_sad.mp3,3.09,06fbff26fb7c79a274c2
 40,Fufu,กลัว,มีมี่มาแล้ว มีมี่รักกระจกบานนี้มากเลย,040_Fufu_scared.mp3,3.24,ea1e6bc403f68ee7a120
 41,Fufu,กระซิบ,ฟูๆ ไม่กล้า ฟูๆ หลบหลังกรอบก่อนนะ,041_Fufu_whisper.mp3,3.57,061c0ac6a794de3a6ef7
 42,Fufu,ตื่นเต้น,ฟูๆ ว่าง! ฟูๆ อยากเต้นด้วย,042_Fufu_excited.mp3,2.63,d4c4eccdf81bdd97b132
 43,Fufu,ขอโทษ,ไม่ใช่กระจกหรอก นี่ฟูๆ เอง,043_Fufu_sorry.mp3,2.42,258e24ccd2272564b753
-44,Fufu,ขอโทษ,หางฟูๆ ไปโดน กระจกเลยหลุดออกไป,044_Fufu_sorry.mp3,2.83,60e6557af72cd7c96b45
+44,Fufu,ขอโทษ,ฟูๆ หมุนจนเวียนหัว เลยเซไปชนกระจกล้ม,044_Fufu_sorry.mp3,4.33,e8239fc13f5a4d8d7fea
 45,Fufu,เศร้า,ฟูๆ กลัวมีมี่โกรธ เลยไม่กล้าบอก,045_Fufu_sad.mp3,3.15,8ccd380135d6f2c3403b
 46,Fufu,ตกใจ,รู้แล้วเหรอ รู้ตั้งแต่เมื่อไหร่,046_Fufu_surprised.mp3,2.06,00110fe7211756a4be39
 47,Fufu,สงสัย,แล้วทำไมมีมี่ไม่บอกล่ะ,047_Fufu_curious.mp3,1.61,aa0f357aaefb4f2a9f47
@@ -62,8 +62,8 @@ no,character,emotion,text,file,seconds,hash
 61,Fufu,สงสัย,ใจเต้นตึกตัก แต่ก็เดินไปบอกว่า มาเล่นด้วยกันไหม เรียกว่า...?,061_Fufu_curious.mp3,4.22,fb6c5a8e883fe80ddbfb
 62,Fufu,ปกติ,กล้าชวน,062_Fufu_neutral.mp3,0.91,46bee858857357a17f68
 63,Bao Bao,กลัว,ฟูฟู ระวังกระจกของมีมี่!,063_BaoBao_scared.mp3,2.41,b082f5aa2474fe17f888
-64,Bao Bao,ตกใจ,กระจกหลุดออกไปข้างหลังเลย,064_BaoBao_surprised.mp3,1.99,480be8a18e71d3f4fe29
-65,Bao Bao,ดีใจ,ไม่แตก แค่หลุดจากกรอบเฉยๆ,065_BaoBao_happy.mp3,2.66,b82c6eaf236c737c355c
+64,Bao Bao,ตกใจ,กระจกล้มไปแล้ว,064_BaoBao_surprised.mp3,1.42,107e89e79ccc5bf742b6
+65,Bao Bao,ดีใจ,โชคดีจัง ล้มลงบนเบาะพอดี เลยไม่แตก,065_BaoBao_happy.mp3,3.49,c2fd15c07f54a8bcffcf
 66,Bao Bao,ปกติ,ต้องรอครูจีโอ้มาช่วย,066_BaoBao_neutral.mp3,1.87,e5fddf345b45ce1f93f6
 67,Bao Bao,ใจดี,บอกมีมี่ไปตรงๆ ก็ได้นะ,067_BaoBao_kind.mp3,2.09,5404a0b14a456cb896a2
 68,Bao Bao,กระซิบ,แย่แล้ว มีมี่นึกว่าเป็นกระจก,068_BaoBao_whisper.mp3,2.96,a1145c2b4ae67e8b8309

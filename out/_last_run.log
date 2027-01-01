@@ -274,8 +274,8 @@ market-monkey-th lines 3 generated 0 errors 0
 market-title-en lines 2 generated 0 errors 0
 market-trip-v2-en lines 138 generated 0 errors 0
 market-trip-v2-th lines 138 generated 0 errors 0
-mayor-toby-en lines 85 generated 1 errors 0
-mayor-toby-th lines 85 generated 2 errors 0
+mayor-toby-en lines 85 generated 0 errors 0
+mayor-toby-th lines 85 generated 0 errors 0
 melting-en lines 76 generated 0 errors 0
 melting-th lines 76 generated 0 errors 0
 memory-box-en lines 126 generated 0 errors 0
@@ -288,8 +288,8 @@ mimi-leaving-en lines 134 generated 0 errors 0
 mimi-leaving-th lines 134 generated 0 errors 0
 mimi-voice-en lines 97 generated 0 errors 0
 mimi-voice-th lines 97 generated 0 errors 0
-mirror-fufu-en lines 85 generated 0 errors 0
-mirror-fufu-th lines 85 generated 0 errors 0
+mirror-fufu-en lines 85 generated 5 errors 0
+mirror-fufu-th lines 85 generated 5 errors 0
 missing-piece-en lines 80 generated 0 errors 0
 missing-piece-th lines 80 generated 0 errors 0
 mixed-mail-en lines 84 generated 0 errors 0
