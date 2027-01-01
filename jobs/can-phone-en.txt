@@ -1,0 +1,77 @@
+Toby1x
+<excited> The Tin Can Phone
+<proud> Look! I made a phone out of tin cans!
+<excited> Hold this one to your ear, and listen.
+<excited> Hello, hello! Ollie!
+<curious> Huh? Not in the can?
+<sad> Phone. But it's broken.
+<surprised> Does it have to be tight?
+<excited> It's tight!
+<whisper> Hello. This is Toby.
+<excited> Really? Now you talk!
+<excited> An omelet, and a cucumber!
+<excited> And guess what, I saw a crab!
+<angry> Wait! I wasn't done!
+<curious> Oh. Then who's listening?
+<curious> But how do we know whose turn it is?
+<excited> Great! Hello, I saw a crab, over!
+<happy> As big as my nose. Over.
+<shy> It pinched my tail. Over.
+<surprised> Oh. Nobody ever asked me that.
+<kind> That's because I never stop talking.
+<laugh> Over!
+<happy> Here, take my can.
+<curious> What did you say?
+<sad> I couldn't hear a thing.
+<happy> Okay. I can wait and listen.
+<proud> I'm a good listener now. Over.
+<happy> Sure. Then we take turns talking. Over.
+<scared> Me, too. But watch out for the crab. Over.
+<surprised> It's on my tail again, over!
+
+Ollie
+<curious> Tin cans can talk?
+<neutral> I heard you. But I heard you without the can.
+<sad> It's very quiet in the can.
+<surprised> Whoa! Toby's in my ear!
+<whisper> Hello. It's Ollie. What did you have for lunch?
+<excited> I had an omelet, too!
+<excited> And I found a seashell.
+<surprised> What? I couldn't hear you. I was talking.
+<shy> Nobody.
+<happy> When you're done, say, over!
+<happy> Was it big? Over.
+<laugh> Did it pinch you? Over!
+<kind> Did it hurt? Over.
+<whisper> You forgot to say over.
+<whisper> What secret? Over.
+<shy> Um, nothing.
+<curious> We can say over without the can?
+<happy> I'm coming, too. Over.
+<laugh> Run, over!
+
+Mimi
+<curious> What are you playing?
+<curious> The string's all droopy. It's dragging on the ground.
+<happy> Try it. Each of you, step back a little.
+<laugh> You've both got the cans on your mouths!
+<happy> You have to take turns talking.
+<neutral> One talks, and one listens.
+<excited> Let me try, too!
+<whisper> Hello, Ollie. I've got a secret. Over.
+<whisper> Tomorrow I'm making Toby a cake. Over.
+<happy> Wait till tomorrow. Then you'll know.
+<surprised> Ooh! Toby can wait now!
+<happy> I want to go find seashells. Over.
+<curious> Why? Over.
+<laugh> Run, over!
+
+Fufu
+<happy> Today I learned to take turns talking. One talks, one listens, and then we really hear each other. Over!
+<happy> Let's open Fufu's sticker book!
+<curious> It's round and made of metal. It can hold corn or fish. It's a...?
+<neutral> Tin can.
+<curious> Pull both ends, and the string's perfectly straight. It's...?
+<neutral> Tight.
+<curious> I'm done. Now it's your turn. That's how we...?
+<neutral> Take turns talking.
