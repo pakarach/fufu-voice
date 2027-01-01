@@ -1,0 +1,78 @@
+Mimi
+<scared> The Bedsheet Ghost
+<happy> I'll do the socks, all in pretty colors.
+<happy> Kiki and I will go get some orange juice.
+<happy> Here's the juice. Huh? Where's Ollie?
+<scared> A ghost! A bedsheet ghost!
+<scared> It's chasing us!
+<scared> A bedsheet ghost! It ate Ollie!
+<whisper> Wait a second. Let me take a good look.
+<curious> Do ghosts wear blue shoes?
+<surprised> This ghost's scared, too.
+<neutral> I'm scared. But I'm going to look again.
+<whisper> Ghost, what's your name?
+<happy> No, it doesn't. I get it now.
+<kind> Hold still. I'll pull off the sheet.
+<excited> One, two, three!
+<laugh> There's no ghost! Just a sheet and Ollie!
+<kind> Me, too. When I looked again, I saw the shoes.
+<happy> Then let's all play ghosts.
+<laugh> Ollie, look again!
+<surprised> Oh no! We have to wash it all over again!
+
+Ollie
+<happy> What a sunny day! Let's hang out the wash.
+<neutral> Just the big bedsheet left. I'll get it.
+<happy> Okay. I'll be done in no time.
+<surprised> Whoa! It's so windy!
+<scared> It's on my head! I can't see!
+<sad> Ooh, ooh. Help me.
+<curious> A ghost? Where? I'm scared of ghosts!
+<scared> Wait for me!
+<sad> I want to get out, too.
+<scared> Ouch! Who put a bucket here?
+<sad> My name's Ollie.
+<happy> I can see! Thank you, Mimi.
+<curious> Huh? Then what ghost were you running from?
+<surprised> I was the ghost?
+<laugh> I was running away from myself!
+<happy> It's a good thing I wore my blue shoes.
+<scared> Aah! Now there are two ghosts!
+<laugh> That ghost has a waggy tail!
+<curious> But look, the sheet's all dirty.
+
+Kiki
+<excited> I'm done with the towels!
+<curious> Mimi, what's that white thing?
+<scared> And it's going ooh, ooh!
+<scared> Yes! Look how big its tummy is!
+<whisper> That's because he's in its tummy.
+<curious> And do ghosts have trunks?
+<whisper> What should we do?
+<scared> I can't look!
+<surprised> Ollie! The ghost spit you out!
+<shy> I was too scared to really look.
+<excited> Me, too! A towel will do!
+<excited> Ooh, ooh!
+<laugh> And hang out the wash again!
+
+Toby1x
+<curious> What are you running from?
+<surprised> The whole Ollie?
+<scared> Ghost, let Ollie out!
+<whisper> It sounds just like Ollie.
+<curious> And it just bumped into the bucket.
+<surprised> It has the same name as Ollie!
+<laugh> You!
+<excited> I want to be a ghost, too!
+<excited> Ooh, ooh!
+
+Fufu
+<happy> Today I learned to look again. If something seems scary, it might be a friend under a sheet!
+<happy> Let's open Fufu's sticker book!
+<curious> The clothes are clean and wet. Clip them on the line! Let's...?
+<neutral> Hang out the wash.
+<curious> In stories, it's white and floaty, and it says ooh, ooh. It's a...?
+<neutral> Ghost.
+<curious> It looked scary at first. But don't run away yet. Just...?
+<neutral> Look again.
