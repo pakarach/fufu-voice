@@ -22,7 +22,7 @@ Ollie
 <surprised> Ah... ah... ah... It's coming! It's really coming!
 <neutral> Choo.
 <happy> Oh, that feels so good!
-<laugh> Ha, ha! Fufu, your goggles are crooked!
+<laugh> Ha, ha! Fufu, your goggles fell down!
 <excited> Take cover!
 
 Mimi
