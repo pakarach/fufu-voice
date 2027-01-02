@@ -4,19 +4,23 @@ Fufu
 <happy> Yesterday was the best, too.
 <happy> But rain makes puddles!
 <surprised> Really? Then which one is it?
+<curious> Do I get points, too?
 <excited> Yay! The best!
 <happy> We can look for things to put in it!
 <happy> That cloud looks like a bunny! Look, Kiki!
 <whisper> It tickles! This is the best.
 <surprised> Oh. But I think it's the best.
+<kind> I see the bad things, too, Kiki.
 <shy> To tell the truth, I'm hungry, too.
 <shy> And I'm sad about the snacks.
 <kind> Every night, Mommy asks me, what was good today?
 <happy> So I save up little things to tell her.
 <happy> This little is okay. One night, I told her about a button.
 <proud> A button that rolled away, and then rolled back!
+<happy> She laughed, and said that was the good thing of her day.
 <happy> I'll put in one bunny cloud.
 <kind> Just look around.
+<happy> Look! The basket is full now.
 <laugh> But you said there can only be one!
 <happy> The best day ever!
 <happy> Today I learned about little things. Look around, and save some to tell your mommy at bedtime!
@@ -33,10 +37,12 @@ Kiki
 <neutral> You said it the day before. You even said it when it rained!
 <curious> There can only be one best day. Best means number one.
 <proud> I'll help you find it. Let's give today some points!
+<neutral> No. Only the day gets points.
 <neutral> A picnic. Five points.
 <proud> We're finding the best day. Sunshine, plus one!
 <scared> The basket is empty? Minus ten!
 <sad> Minus five more, because I'm hungry.
+<neutral> Today, it can.
 <sad> A cloud over the sun. Minus one.
 <neutral> I can't look. I'm counting.
 <neutral> A butterfly. Plus half a point.
@@ -58,12 +64,15 @@ Mimi
 <happy> Picnic time! I brought the picnic basket!
 <curious> What are you doing, Kiki?
 <sorry> Um, everybody? I forgot to pack the snacks.
+<curious> Can a day really lose points?
 <happy> There's a butterfly on your ear, Fufu!
 <curious> How many points is it now?
 <curious> How little?
+<curious> What did your mommy say?
 <excited> Then let's fill the empty basket with little things!
 <happy> I'll put in the sound of the wind. Whoosh!
 <kind> That one isn't little. That one is big.
+<happy> It's full, but it isn't heavy at all.
 <excited> My snacks! Thank you!
 <happy> The best day ever!
 

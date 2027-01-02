@@ -4,19 +4,24 @@ Toby1x
 <happy> Good night.
 <whisper> Mimi, is it morning yet?
 <whisper> How about now?
+<whisper> But it feels a little bit like morning.
 <whisper> Fufu, is it morning yet?
 <whisper> I'll close my eyes, and when I open them, it'll be morning.
 <surprised> Oh. It's still dark.
+<curious> Should we call it?
 <excited> I know! We have to help the morning come faster!
 <proud> When the rooster crows, it's morning. So I'll crow!
 <excited> Cock-a-doodle-doo!
 <shy> It was me, Mommy.
+<sleepy> Yes, Mommy. Cluck, cluck.
 <sad> What if I fall asleep, and everybody goes without me?
 <laugh> Promise?
 <happy> Does the sea sleep, too?
 <sleepy> Shh, shaa. Shh, shaa.
 <sleepy> Five more minutes.
+<curious> Did I? I don't remember.
 <excited> I'm up! To the sea!
+<excited> But Mommy, the sea is waiting for you!
 <laugh> Mommy Toby!
 
 Mommy Toby
@@ -32,6 +37,7 @@ Mommy Toby
 <whisper> They're asleep. So sweet.
 <happy> The sea! Oh, I can't wait, either!
 <whisper> Is it morning yet?
+<shy> Oops! Sorry, dear. Good night.
 <sleepy> Five more minutes, dear.
 
 Mimi
@@ -39,7 +45,9 @@ Mimi
 <happy> Good night.
 <sleepy> No. We just turned off the light.
 <sleepy> No.
+<sleepy> It feels a lot like night.
 <sleepy> It's not morning. Go to sleep, Fufu.
+<whisper> Shh!
 <scared> Toby, don't!
 <sleepy> Oh, no. It is not morning!
 <kind> I'll wake you up before anyone else.
@@ -55,9 +63,12 @@ Fufu
 <happy> Good night.
 <sleepy> Huh? Is it morning? To the sea!
 <sleepy> Oh.
+<curious> Maybe the sun is lost.
+<excited> Mr. Sun! Over here!
 <curious> How?
 <excited> It's morning! To the sea!
 <kind> I'll tickle your nose to wake you up!
+<whisper> I can hear it, too.
 <sleepy> Shh.
 <excited> It's morning! It really is this time!
 <laugh> You asked us all night long!

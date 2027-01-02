@@ -6,6 +6,7 @@ Mimi
 <scared> No, no. After you, Kiki.
 <proud> I'm just waiting for the ghosts to get ready.
 <scared> It sounds like someone crying.
+<scared> My feet won't move!
 <surprised> Uncle Scoop, why are you crying?
 <sad> But nobody has ever looked inside.
 <kind> I'll go in. I'll give it a chance.
@@ -14,6 +15,7 @@ Mimi
 <surprised> Oh!
 <happy> It's not scary at all. It's so cute!
 <excited> Then let's change the sign! The Friendly Ghost House!
+<surprised> Bao Bao!
 <kind> I was scared, too. But give it a chance.
 <happy> Of course. Come on!
 <happy> Boo!
@@ -25,11 +27,13 @@ Kiki
 <shy> And I was just keeping her company.
 <scared> You go first, Mimi. You're braver than me.
 <scared> Hey. Did you hear that?
+<scared> Let's run!
 <curious> Wait. That's not a ghost. It's Uncle Scoop!
 <shy> We got scared before we looked.
 <surprised> Really, Mimi?
 <shy> And I'll hold Bao Bao's.
 <surprised> The little ghost has a bow on!
+<happy> Hello, little bats! There are three of them!
 <laugh> This ghost has the sweetest smile.
 <excited> I'll call everyone! The Friendly Ghost House! It's not scary at all!
 <happy> Boo!
@@ -37,14 +41,19 @@ Kiki
 Bao Bao
 <scared> I think I'll go and get a snack.
 <scared> Eek!
+<shy> And I was keeping my snack company.
 <neutral> Nobody is going in.
 <happy> That's called putting on a brave face.
 <scared> A crying ghost!
+<scared> Mine are moving, but the wrong way!
 <curious> You made them? But you sell ice cream.
 <shy> Then I'll hold your hand.
 <laugh> This spider is knitting a scarf!
+<whisper> They're shy. They don't say a word.
 <happy> Just like you, Uncle Scoop!
 <happy> Do the ghosts have snacks?
+<excited> Then I'll go in ten times!
+<proud> I'm giving the ice cream a chance!
 <happy> Boo!
 
 Uncle Scoop
@@ -59,11 +68,13 @@ Uncle Scoop
 <excited> The Friendly Ghost House! I love it!
 <happy> There's ice cream for everyone who comes in!
 <laugh> I smiled so much that my cheeks hurt!
+<happy> Every night! The little ghosts will be waiting.
 
 Toby1x
 <scared> I don't dare. It's a ghost house!
 <shy> Will you hold my hand?
 <laugh> Wow! A ghost with a bow! I want to go again!
+<excited> Can we come back tomorrow?
 <happy> Boo!
 
 Fufu

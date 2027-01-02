@@ -11,6 +11,7 @@ Ollie
 <scared> All the sheep are drinking water!
 <whisper> Think of dry things. Sand. Crackers.
 <scared> Crackers... in milk!
+<sad> Why is everything so wet tonight?
 <shy> Toby. Um. I...
 <shy> Nothing. Go back to sleep.
 <whisper> I can't tell him. He'll think I'm a baby.
@@ -23,6 +24,7 @@ Ollie
 <surprised> Mr. Geo! What are you doing here?
 <happy> Then come with us, Mr. Geo! You can walk in the middle.
 <scared> Don't go away, okay?
+<excited> Louder! I can't hear you!
 <happy> Phew! That's so much better!
 <surprised> Look! The sky is full of stars!
 <kind> Thank you for coming with me.
@@ -34,9 +36,11 @@ Mr. Geo
 <curious> Are you sure? You had three cups of milk.
 <kind> Then good night, everyone.
 <shy> It's only me.
+<scared> You scared me, too! I thought I saw a monster with three heads!
 <shy> I need to go, too.
 <shy> Well, trees make funny faces at night.
 <happy> Thank you. I feel much better now.
+<happy> La, la, la!
 <neutral> And me.
 <laugh> Oh, no!
 
@@ -46,13 +50,16 @@ Toby1x
 <sleepy> Ollie, why are you shaking?
 <sleepy> What is it?
 <sleepy> Me, too! I was waiting for someone to say it first.
+<shy> I counted a hundred leaves.
 <scared> But it's dark out there.
 <happy> And I'll go with both of you!
 <scared> And it's big!
 <excited> Here we are! Ollie, you go first!
 <happy> We're right here. We'll even sing for you!
 <happy> La, la, la, la, la.
+<happy> La, la, la!
 <happy> If we didn't need to go, we'd never have seen this.
+<laugh> And that one looks like a toilet!
 <laugh> Oh, no!
 
 Bao Bao
@@ -62,11 +69,15 @@ Bao Bao
 <shy> I want to tell you something, but I'm too shy.
 <whisper> Then let's say it together. One, two, three.
 <whisper> I need to go!
+<surprised> So all of us were awake, all this time?
 <happy> Of course! You go with a friend, and a friend goes with you.
 <scared> Something is walking behind us.
+<scared> Mr. Geo! You scared us!
 <laugh> Were you scared to go by yourself?
 <happy> La, la, la, la, la.
+<happy> La, la, la!
 <happy> Me, too.
+<happy> That one looks like a steamed bun.
 <shy> Um, everybody?
 <shy> The stars make me thirsty.
 

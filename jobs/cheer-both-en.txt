@@ -7,6 +7,7 @@ Mimi
 <excited> Go, Kiki! Don't give up!
 <excited> Toby! Kiki! Toki! Kiby!
 <scared> But I cheered the same for both!
+<curious> How do you measure a cheer?
 <sad> I can't choose.
 <sad> Toby saved my hat. Kiki shared her umbrella.
 <sad> If I cheer for one, the other will be sad.
@@ -14,6 +15,7 @@ Mimi
 <surprised> Really?
 <excited> Then give me one minute!
 <proud> Like this! Turn left, cheer for red. Turn right, cheer for blue!
+<scared> Red, blue, red, blue. Whoa!
 <excited> See? You can do that!
 <excited> Go, red! Go, blue!
 <happy> Then I win, too! I cheered for both!
@@ -23,15 +25,18 @@ Mimi
 Ollie
 <happy> It's race day! Toby is the red team. Kiki is the blue team.
 <curious> For which team?
+<happy> Take your time. But the race starts now!
 <excited> Round one! Ready, set, go!
 <laugh> Who is Kiby?
 <happy> Toby is first! One point for red!
 <kind> Mimi, come and have a little rest.
 <neutral> Round two. Ready, set, go.
 <neutral> Kiki is first. One point each.
+<shy> I can cheer, if you like. Hooray.
 <happy> Two friends? You can love them the same!
 <surprised> Mr. Mayor! Which team do you cheer for?
 <excited> Last round! Ready, set, go!
+<laugh> You're cheering for the trees?
 <surprised> They finished together! It's a tie!
 <excited> Go, Mimi!
 
@@ -41,6 +46,7 @@ Toby1x
 <sad> No, you cheered louder for Kiki!
 <neutral> Yes. Choose!
 <sad> It's so quiet. My legs feel heavy.
+<sad> Thank you, Ollie. That was very quiet.
 <curious> Kiki, I liked it better with Mimi.
 <sorry> Mimi, you don't have to choose.
 <excited> Yay, a tie! That means we both win!
@@ -52,6 +58,7 @@ Kiki
 <surprised> Both?
 <curious> You can only cheer for one, Mimi.
 <sad> You cheered louder for Toby.
+<neutral> Then let's measure it with a ruler.
 <neutral> Then you have to choose.
 <sad> It's no fun to run like this.
 <sad> I won. But nobody cheered.
@@ -65,6 +72,7 @@ Mayor
 <happy> Hello, children! May I cheer, too?
 <proud> A mayor cheers for everybody!
 <excited> Go, everybody! You, too, trees!
+<proud> Well, they've been standing there all day!
 <sleepy> Oh, my. I'm dizzy. Left, right, left, right.
 
 Fufu

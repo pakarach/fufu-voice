@@ -5,7 +5,9 @@ Fufu
 <happy> All right. Miss Bear, Miss Bear. I've got it!
 <whisper> Shh! Bao Bao, you have to say Miss Bear.
 <neutral> It's hard. We're so used to the old name.
+<curious> A schoolgirl who sells vegetables?
 <whisper> Kiki, did you hear? She called herself Auntie!
+<whisper> Not yet. Look how happy she is.
 <curious> Miss Bear, why don't you want to be called Auntie?
 <laugh> What did he call the pole?
 <kind> I don't think Auntie means old.
@@ -26,6 +28,9 @@ Auntie Bear
 <sad> Miss, dear. Miss.
 <sleepy> I can hear you.
 <laugh> Miss Auntie Bear! Well, that's a little closer.
+<kind> Try this. When you call me, think of something very young.
+<surprised> A little older than that!
+<proud> That's the one!
 <happy> I'm right here! Call me Miss Bear.
 <surprised> What do you need Auntie for?
 <kind> Oh, my dear. Come here. Auntie will make it better. Poof!
@@ -33,11 +38,14 @@ Auntie Bear
 <sad> So I started to think. Am I really that old?
 <neutral> About this small. He couldn't see well. He had just walked into a pole.
 <laugh> He called it Uncle!
+<laugh> No, but he kissed a pumpkin goodbye!
 <curious> Then what does it mean, dear?
 <shy> Oh, children. Now my eyes are all wet.
 <kind> So Auntie is a word full of love.
 <happy> Call me Auntie, just like before. And say it loud!
 <laugh> Yes, dears! Here I am!
+<happy> Say it one more time for me?
+<laugh> Oh, that's better than music!
 <kind> Here you are. And one extra!
 <excited> Of course! Auntie spins even better than Miss Bear!
 
@@ -48,6 +56,7 @@ Kiki
 <whisper> It's Auntie Bear!
 <happy> We need to practice. Miss Bear, Miss Bear, Miss Bear!
 <whisper> You're right!
+<whisper> Should we tell her?
 <curious> How little was he?
 <laugh> Ha, ha! Then he got everybody wrong!
 <happy> It means, someone who tells you off, and then hugs you.
@@ -60,8 +69,12 @@ Bao Bao
 <curious> Who is Miss Bear?
 <neutral> Then, um, Miss Auntie Bear?
 <happy> Miss Bear, Miss Bear, Auntie Bear. Oops!
+<curious> A baby?
 <surprised> Great-Granny!
+<curious> Did he call a cabbage Mommy?
 <happy> It means, someone who always gives you one extra orange.
+<happy> Softer than a steamed bun!
+<happy> Auntie Bear!
 <happy> Auntie Bear!
 <happy> Auntie Bear, one apple, please.
 
@@ -71,5 +84,6 @@ Ollie
 <sad> I fell down and hurt my knee. When Auntie blows on it, it always gets better.
 <happy> It's all better! It really is you, Auntie Bear!
 <happy> It means, someone who makes your knee better.
+<kind> And the warmest hugs in town!
 <happy> Auntie Bear!
 <happy> Can you still spin, Auntie?

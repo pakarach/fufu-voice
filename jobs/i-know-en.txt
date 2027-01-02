@@ -4,20 +4,27 @@ Kiki
 <proud> I just like to be ready.
 <excited> A duck! It's a duck!
 <excited> A towel!
+<laugh> Pop, pop, pop!
 <excited> A comb! A comb, a comb!
 <shy> Oops. It just popped out.
 <proud> All right! I'll keep my mouth shut.
+<proud> Watch me. One, two, three, shut!
 <whisper> Mmm! Mmm! Mmm!
 <excited> A snail! Phew! That feels better.
 <sad> Did I make Ollie sad?
 <excited> I know! Cake!
 <curious> Then balloons! Bananas! Blankets!
 <sad> I don't know. Nothing is popping out!
+<curious> Is it mud?
+<proud> Something nice? Then it's me!
 <curious> Ollie, you're so quiet. Are you thinking?
 <whisper> I won't talk. I'll wait.
 <whisper> I can almost hear him thinking.
 <excited> Wow! Ollie, that was amazing!
+<laugh> And now Mr. Geo is smiling!
 <happy> Your answer was slow, but it was so lovely.
+<curious> Hmm. Give me some time to think.
+<excited> It's me!
 <whisper> Mmm! Mmm! Ollie, you say it!
 <laugh> It's Fufu!
 
@@ -37,8 +44,12 @@ Mr. Geo
 <curious> What is it? The more you share it, the more you have.
 <happy> If you share cake, it's all gone.
 <kind> Not yet.
+<neutral> If you share mud, all you get is a muddy friend.
+<laugh> Ha, ha! So close! But this is something nice.
+<kind> You are very nice, Kiki. But there's only one of you.
 <kind> Good. Let's give him time to think.
 <excited> That's right! The more you share, the more you have!
+<happy> The whole class has one now!
 <happy> We have fast ones and slow ones. How lucky we are!
 <laugh> It's Fufu!
 
@@ -56,16 +67,22 @@ Ollie
 <proud> It's a smile.
 <shy> Thank you for waiting, Kiki.
 <kind> And yours are fast. Just like a rocket!
+<happy> Now I have one for Kiki. What is small, and brown, and very, very fast?
+<kind> Take your time. I can wait.
 <laugh> A very old carrot!
 <laugh> It's Fufu!
 
 Fufu
+<laugh> Kiki, you're just like a popcorn machine!
 <curious> Ollie, did you know the answer?
 <surprised> Kiki, that one was for Ollie.
+<curious> Can you really do it?
 <scared> Kiki, your face is puffing up!
 <kind> Yes. He wants to find the answer himself.
 <curious> It's so hard. I don't know, either.
+<curious> Is it a cold?
 <whisper> It's so quiet.
+<excited> Look! I smile at Kiki, and Kiki smiles, too!
 <happy> My turn! What is orange, and fluffy, and the cutest of all?
 <surprised> No!
 <happy> Today I learned to give time to think. Some answers come slowly. Wait a little, and you'll hear something lovely!
