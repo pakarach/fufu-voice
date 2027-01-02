@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> Mr. Geo Airways
+<kind> What shall we play while we wait?
+<surprised> Me? An airplane?
+<excited> Vroom! Mr. Geo Airways is ready for passengers!
+<happy> Welcome aboard! I can fly all day today!
+<curious> Passengers, what's our destination today?
+<surprised> Three destinations! But there's only one airplane!
+<excited> All right! Everyone, line up behind me! Vroom!
+<happy> Next stop, the sea! Turning left! Vroom!
+<neutral> All right. Turning right. Vroom.
+<sleepy> Vroom. The moon. Yes.
+<sleepy> It's just the wind. A little wind.
+<scared> I'm fine. I said I could fly all day, didn't I?
+<shy> Mine? Well...
+<shy> That soft rug. Right over there.
+<sleepy> It is. But I never seem to get there.
+<shy> You were all waiting so long. I didn't want you to be bored.
+<happy> This flight is coming in to land.
+<happy> Ahh. It feels so good to land.
+<kind> Of course. That's why they stop and fill up.
+<happy> How beautiful. This is the very best seat.
+<laugh> Oh, no! Toby is the airplane on the next flight!
+
+Toby1x
+<sad> The plane has been sitting there forever. When will it fly?
+<excited> Mr. Geo, you're tall, and your arms are long. You can be an airplane!
+<excited> The moon!
+<excited> The moon first! It's the farthest!
+<excited> We're on the moon! Hop very lightly!
+<excited> Back to the moon! I forgot to pick up a rock!
+<excited> Yay! Then let's go to Mars!
+<curious> Ask it what?
+<surprised> There? That's a lot closer than the moon!
+<sorry> Because I asked for the moon three times.
+<excited> I'll be the control tower! You can land! The way is clear!
+<curious> Mr. Geo, do real airplanes get tired like this?
+<surprised> Oh! So that one out there isn't being lazy!
+<kind> Take a good rest, airplane. I can wait.
+<excited> Vroom! It's really taking off!
+<happy> Mr. Geo Airways! Where do you want to go, Fufu?
+<excited> Vroom! Toby Airways! All aboard!
+<excited> To the moon!
+
+Ollie
+<neutral> They said we have to wait. The plane is filling up its energy.
+<excited> Spread your wings, Mr. Geo!
+<happy> My grandma's house!
+<happy> Grandma's house, too! She must be making curry for us.
+<curious> Mr. Geo, your wings are shaking.
+<neutral> Wait. Did anyone ask the airplane?
+<kind> Ask where it wants to go.
+<kind> You were tired. Why didn't you tell us?
+<happy> I'll be the guiding light. Follow me!
+<happy> It's resting, just like Mr. Geo.
+<excited> It's had a good rest! Go, go!
+<laugh> Toby, don't forget to land!
+<excited> To the moon!
+
+Mimi
+<happy> I want to see it go up into the sky, from right here.
+<excited> How cute! One ticket for me, please!
+<happy> The sea!
+<curious> What about my sea?
+<excited> The sea is so pretty! One more time, please!
+<curious> Why is the airplane flying lower and lower?
+<surprised> Oh! All the destinations were ours.
+<curious> Mr. Geo, what's your destination?
+<kind> Airplanes have to land, too, you know.
+<whisper> Softly. Slowly. Touchdown!
+<excited> Look! It's starting to move! It's going to fly!
+<excited> To the moon!
+
+Fufu
+<excited> Hi, everyone! I'm here! What are you playing?
+<happy> To the moon!
+<excited> To the moon!
+<happy> Today I learned that even airplanes have to land. People who play with us need a rest, too!
+<happy> Let's open Fufu's sticker book!
+<curious> It has wings, and it takes people far across the sky. It's an...?
+<neutral> Airplane.
+<curious> The place you want to get to is called your...?
+<neutral> Destination.
+<curious> The plane comes down and touches the ground. It's going to...?
+<neutral> Land.
