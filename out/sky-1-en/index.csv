@@ -1,69 +1,69 @@
 no,character,emotion,text,file,seconds,hash
 1,Mr. Geo,happy,Up in the Sky,001_MrGeo_happy.mp3,1.26,710b410aa7e6eac690ee
-2,Mr. Geo,happy,"Today, we're learning about the sky.",,0,f357574926e442d85fb0
+2,Mr. Geo,happy,"Today, we're learning about the sky.",002_MrGeo_happy.mp3,2.29,f357574926e442d85fb0
 3,Mr. Geo,happy,It's called Up in the Sky.,003_MrGeo_happy.mp3,1.86,df88d15e05eb5d979f38
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,What is up in the sky? Let's guess!,,0,cd091753dbd5729916ac
-6,Mr. Geo,curious,It is round and bright in the morning sky. What is it?,,0,f3933de0b329436ea5fc
-7,Mr. Geo,happy,Yes! It is the sun.,,0,8427ee6809b8c525c89d
-8,Mr. Geo,excited,"Make a big sun over your head! Shine, shine!",,0,2acb514da003c56ffb19
+5,Mr. Geo,happy,What is up in the sky? Let's guess!,005_MrGeo_happy.mp3,2.67,cd091753dbd5729916ac
+6,Mr. Geo,curious,It is round and bright in the morning sky. What is it?,006_MrGeo_curious.mp3,3.63,f3933de0b329436ea5fc
+7,Mr. Geo,happy,Yes! It is the sun.,007_MrGeo_happy.mp3,2.17,8427ee6809b8c525c89d
+8,Mr. Geo,excited,"Make a big sun over your head! Shine, shine!",008_MrGeo_excited.mp3,3.63,2acb514da003c56ffb19
 9,Mr. Geo,happy,"Bye-bye, sun!",009_MrGeo_happy.mp3,1.06,099f86f6fbc76e5d39bc
-10,Mr. Geo,curious,"It is white and fluffy, and it floats. What is it?",,0,70cc5a05e6ae40237e6b
-11,Mr. Geo,happy,Yes! It is a cloud.,,0,b72c6fd0b6952eb6cee9
-12,Mr. Geo,excited,"Float side to side like a cloud! Float, float!",,0,f74ec5a8fb575bed08f0
-13,Mr. Geo,happy,"Bye-bye, cloud!",,0,ac03e355e878d15f0eaa
+10,Mr. Geo,curious,"It is white and fluffy, and it floats. What is it?",010_MrGeo_curious.mp3,3.65,70cc5a05e6ae40237e6b
+11,Mr. Geo,happy,Yes! It is a cloud.,011_MrGeo_happy.mp3,2.08,b72c6fd0b6952eb6cee9
+12,Mr. Geo,excited,"Float side to side like a cloud! Float, float!",012_MrGeo_excited.mp3,3.96,f74ec5a8fb575bed08f0
+13,Mr. Geo,happy,"Bye-bye, cloud!",013_MrGeo_happy.mp3,1.14,ac03e355e878d15f0eaa
 14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
-15,Mr. Geo,curious,It has many colors and comes after the rain. What is it?,,0,5079b70238811bed5bb8
-16,Mr. Geo,happy,Yes! It is a rainbow.,,0,32ddfee7de858fb6ae23
-17,Mr. Geo,excited,Draw a big rainbow! Whoosh!,,0,795d3ba77675c6ac068c
-18,Mr. Geo,happy,"Bye-bye, rainbow!",,0,a8f2d550703b258507ee
-19,Mr. Geo,curious,"It has wings and it goes tweet, tweet. What is it?",,0,0dc3436a4a7a78e8722f
-20,Mr. Geo,happy,Yes! It is a bird.,,0,1589d48d01b392d7cb69
-21,Mr. Geo,excited,"Flap your wings! Flap, flap!",,0,225ad8f142148509ca85
+15,Mr. Geo,curious,It has many colors and comes after the rain. What is it?,015_MrGeo_curious.mp3,3.61,5079b70238811bed5bb8
+16,Mr. Geo,happy,Yes! It is a rainbow.,016_MrGeo_happy.mp3,2.12,32ddfee7de858fb6ae23
+17,Mr. Geo,excited,Draw a big rainbow! Whoosh!,017_MrGeo_excited.mp3,2.86,795d3ba77675c6ac068c
+18,Mr. Geo,happy,"Bye-bye, rainbow!",018_MrGeo_happy.mp3,1.21,a8f2d550703b258507ee
+19,Mr. Geo,curious,"It has wings and it goes tweet, tweet. What is it?",019_MrGeo_curious.mp3,3.32,0dc3436a4a7a78e8722f
+20,Mr. Geo,happy,Yes! It is a bird.,020_MrGeo_happy.mp3,2.12,1589d48d01b392d7cb69
+21,Mr. Geo,excited,"Flap your wings! Flap, flap!",021_MrGeo_excited.mp3,2.47,225ad8f142148509ca85
 22,Mr. Geo,happy,"Bye-bye, bird!",022_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
-23,Mr. Geo,curious,What is bright and warm?,,0,eb3cadf2ebd8edf112be
-24,Mr. Geo,curious,What is white and fluffy?,,0,e67d5365272b323d07d9
-25,Mr. Geo,curious,What has many colors?,,0,7092f79d96bd50a2e6fd
-26,Mr. Geo,curious,Who has wings?,,0,4a2cf8ad1f12c19e117a
+23,Mr. Geo,curious,What is bright and warm?,023_MrGeo_curious.mp3,1.85,eb3cadf2ebd8edf112be
+24,Mr. Geo,curious,What is white and fluffy?,024_MrGeo_curious.mp3,1.79,e67d5365272b323d07d9
+25,Mr. Geo,curious,What has many colors?,025_MrGeo_curious.mp3,1.54,7092f79d96bd50a2e6fd
+26,Mr. Geo,curious,Who has wings?,026_MrGeo_curious.mp3,1.19,4a2cf8ad1f12c19e117a
 27,Mr. Geo,excited,Now the missing game! Look carefully.,027_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
 28,Mr. Geo,curious,What's missing?,028_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-29,Mr. Geo,happy,That's right! The cloud!,,0,f81428f1063a49a760f7
+29,Mr. Geo,happy,That's right! The cloud!,029_MrGeo_happy.mp3,2.01,f81428f1063a49a760f7
 30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-31,Mr. Geo,happy,That's right! The bird!,,0,a5005f11959af7101e8f
-32,Mr. Geo,happy,Stand up! Let's play the moving game!,,0,cfdf9bb4237835675d9e
-33,Mr. Geo,excited,Show me the rainbow!,,0,842f3c017d920114f5f5
-34,Mr. Geo,excited,"Next, show me the sun!",,0,3e136205da571e836354
-35,Mr. Geo,excited,Now be the bird!,,0,6ffdbdbaa367153814f1
-36,Mr. Geo,excited,Last one! Show me the cloud!,,0,e3c58f76f69924178560
+31,Mr. Geo,happy,That's right! The bird!,031_MrGeo_happy.mp3,1.8,a5005f11959af7101e8f
+32,Mr. Geo,happy,Stand up! Let's play the moving game!,032_MrGeo_happy.mp3,2.51,cfdf9bb4237835675d9e
+33,Mr. Geo,excited,Show me the rainbow!,033_MrGeo_excited.mp3,1.65,842f3c017d920114f5f5
+34,Mr. Geo,excited,"Next, show me the sun!",034_MrGeo_excited.mp3,1.97,3e136205da571e836354
+35,Mr. Geo,excited,Now be the bird!,035_MrGeo_excited.mp3,1.48,6ffdbdbaa367153814f1
+36,Mr. Geo,excited,Last one! Show me the cloud!,036_MrGeo_excited.mp3,2.36,e3c58f76f69924178560
 37,Mr. Geo,cheer,Well done! You know them all!,037_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
-38,Mr. Geo,proud,I am the closest to the sky!,,0,bc2261ff67f8306beb41
-39,Mr. Geo,laugh,Only my ears are cold! Bye-bye!,,0,2eacaa375059e54f3c32
-40,Kiki,excited,Let's look at the sky!,,0,74d331bfd57dfcec556c
-41,Kiki,curious,Who is coming?,,0,3cd293091b473a941b76
-42,Kiki,excited,The sun!,,0,8b43af251cc50830e728
-43,Kiki,excited,A cloud!,,0,defdf34aa6086fa05e85
-44,Kiki,laugh,It looks like cotton candy!,,0,1e0d650a84532e9aed33
-45,Fufu,excited,The sun!,,0,e09777b09b10118e4d3b
-46,Fufu,laugh,So warm! Fufu's fur is fluffy!,,0,6794f75fc25208c88668
+38,Mr. Geo,proud,I am the closest to the sky!,038_MrGeo_proud.mp3,2.19,bc2261ff67f8306beb41
+39,Mr. Geo,laugh,Only my ears are cold! Bye-bye!,039_MrGeo_laugh.mp3,3.15,2eacaa375059e54f3c32
+40,Kiki,excited,Let's look at the sky!,040_Kiki_excited.mp3,1.56,74d331bfd57dfcec556c
+41,Kiki,curious,Who is coming?,041_Kiki_curious.mp3,1.07,3cd293091b473a941b76
+42,Kiki,excited,The sun!,042_Kiki_excited.mp3,1.13,8b43af251cc50830e728
+43,Kiki,excited,A cloud!,043_Kiki_excited.mp3,1.08,defdf34aa6086fa05e85
+44,Kiki,laugh,It looks like cotton candy!,044_Kiki_laugh.mp3,2.56,1e0d650a84532e9aed33
+45,Fufu,excited,The sun!,045_Fufu_excited.mp3,1.12,e09777b09b10118e4d3b
+46,Fufu,laugh,So warm! Fufu's fur is fluffy!,046_Fufu_laugh.mp3,3.67,6794f75fc25208c88668
 47,Fufu,curious,Here comes another one!,047_Fufu_curious.mp3,1.22,e373e5d4ae0ff6d4b63d
 48,Fufu,excited,A cloud!,048_Fufu_excited.mp3,1.07,c8ae96c1cc4e232710b6
-49,Fufu,laugh,Oops! Fufu bumped into a cloud!,,0,bcd6ce37baf0347db9f3
-50,Bao Bao,curious,It moved! What is it?,,0,d5bb400686b5eabc785a
+49,Fufu,laugh,Oops! Fufu bumped into a cloud!,049_Fufu_laugh.mp3,3.15,bcd6ce37baf0347db9f3
+50,Bao Bao,curious,It moved! What is it?,050_BaoBao_curious.mp3,2.31,d5bb400686b5eabc785a
 51,Bao Bao,excited,A rainbow!,051_BaoBao_excited.mp3,1.4,799c3eaa8dfd375db9c5
-52,Bao Bao,excited,A bird!,,0,262d894db4da5cf6ee9a
-53,Bao Bao,laugh,It wants to sit on Bao Bao's head!,,0,d1bac06e772d316b41ce
-54,Mimi,excited,A rainbow!,,0,c8b7287d02ecbf3673f4
-55,Mimi,laugh,Mimi wants to slide down it!,,0,07a195af0bdcb70eb4a7
+52,Bao Bao,excited,A bird!,052_BaoBao_excited.mp3,1.05,262d894db4da5cf6ee9a
+53,Bao Bao,laugh,It wants to sit on Bao Bao's head!,053_BaoBao_laugh.mp3,3.13,d1bac06e772d316b41ce
+54,Mimi,excited,A rainbow!,054_Mimi_excited.mp3,1.23,c8b7287d02ecbf3673f4
+55,Mimi,laugh,Mimi wants to slide down it!,055_Mimi_laugh.mp3,2.44,07a195af0bdcb70eb4a7
 56,Mimi,curious,Is there one more?,056_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
 57,Mimi,excited,A bird!,057_Mimi_excited.mp3,0.91,2191ca5a61ed80806b25
-58,Toby1x,excited,The sun!,,0,f442bc6d3c2b9bf1d86b
-59,Toby1x,excited,The cloud!,,0,144f9dc59cc52b05fbb5
-60,Toby1x,excited,The rainbow!,,0,008872dbdf01a48ccb50
+58,Toby1x,excited,The sun!,058_Toby1x_excited.mp3,0.94,f442bc6d3c2b9bf1d86b
+59,Toby1x,excited,The cloud!,059_Toby1x_excited.mp3,0.94,144f9dc59cc52b05fbb5
+60,Toby1x,excited,The rainbow!,060_Toby1x_excited.mp3,1.11,008872dbdf01a48ccb50
 61,Toby1x,excited,The bird!,061_Toby1x_excited.mp3,0.87,774f5bb64531ca991c8b
-62,Toby1x,excited,The cloud!,,0,144f9dc59cc52b05fbb5
-63,Toby1x,curious,Is it cold up there?,,0,7c1ed6f5e19117df6879
-64,Ollie,excited,The sun!,,0,04ff5b4267aba38568c1
-65,Ollie,excited,The cloud!,,0,36957c19ef62102ff138
-66,Ollie,excited,The rainbow!,,0,da4e49083855af00f023
-67,Ollie,excited,The bird!,,0,bf48229429be0e4209dd
-68,Ollie,excited,The bird!,,0,bf48229429be0e4209dd
+62,Toby1x,excited,The cloud!,062_Toby1x_excited.mp3,0.94,144f9dc59cc52b05fbb5
+63,Toby1x,curious,Is it cold up there?,063_Toby1x_curious.mp3,1.03,7c1ed6f5e19117df6879
+64,Ollie,excited,The sun!,064_Ollie_excited.mp3,1.04,04ff5b4267aba38568c1
+65,Ollie,excited,The cloud!,065_Ollie_excited.mp3,1.08,36957c19ef62102ff138
+66,Ollie,excited,The rainbow!,066_Ollie_excited.mp3,1.33,da4e49083855af00f023
+67,Ollie,excited,The bird!,067_Ollie_excited.mp3,1.01,bf48229429be0e4209dd
+68,Ollie,excited,The bird!,068_Ollie_excited.mp3,1.01,bf48229429be0e4209dd

@@ -1,69 +1,69 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,In the Garden,,0,85b6296d9d8b9050d008
-2,Mr. Geo,happy,"Today, we're learning about the garden.",,0,630130ae91cfc2ad6ea7
-3,Mr. Geo,happy,It's called In the Garden.,,0,fddeccab44c11f90f5ab
+1,Mr. Geo,happy,In the Garden,001_MrGeo_happy.mp3,1.04,85b6296d9d8b9050d008
+2,Mr. Geo,happy,"Today, we're learning about the garden.",002_MrGeo_happy.mp3,2.19,630130ae91cfc2ad6ea7
+3,Mr. Geo,happy,It's called In the Garden.,003_MrGeo_happy.mp3,1.79,fddeccab44c11f90f5ab
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,There are many friends in the garden!,,0,b37b6aaf21ebbd504aac
-6,Mr. Geo,curious,It is pretty and smells so nice. What is it?,,0,25edb3c319b3a2290d22
-7,Mr. Geo,happy,Yes! It is a flower.,,0,67418e18e6d410adff1d
-8,Mr. Geo,excited,Open up like a flower! Bloom!,,0,b5e1b4ef72b6ab8622e5
+5,Mr. Geo,happy,There are many friends in the garden!,005_MrGeo_happy.mp3,1.98,b37b6aaf21ebbd504aac
+6,Mr. Geo,curious,It is pretty and smells so nice. What is it?,006_MrGeo_curious.mp3,3.43,25edb3c319b3a2290d22
+7,Mr. Geo,happy,Yes! It is a flower.,007_MrGeo_happy.mp3,2.22,67418e18e6d410adff1d
+8,Mr. Geo,excited,Open up like a flower! Bloom!,008_MrGeo_excited.mp3,2.79,b5e1b4ef72b6ab8622e5
 9,Mr. Geo,happy,"Bye-bye, flower!",009_MrGeo_happy.mp3,1.11,d18b272e60fc03b56eca
-10,Mr. Geo,curious,It has pretty wings and loves flowers. What is it?,,0,4f0cbd3a4051df3122c0
-11,Mr. Geo,happy,Yes! It is a butterfly.,,0,0c66841f1ecd24fd0348
-12,Mr. Geo,excited,"Flutter like a butterfly! Flutter, flutter!",,0,8480823108aa6b305871
+10,Mr. Geo,curious,It has pretty wings and loves flowers. What is it?,010_MrGeo_curious.mp3,3.29,4f0cbd3a4051df3122c0
+11,Mr. Geo,happy,Yes! It is a butterfly.,011_MrGeo_happy.mp3,2.36,0c66841f1ecd24fd0348
+12,Mr. Geo,excited,"Flutter like a butterfly! Flutter, flutter!",012_MrGeo_excited.mp3,3.43,8480823108aa6b305871
 13,Mr. Geo,happy,"Bye-bye, butterfly!",013_MrGeo_happy.mp3,1.34,6e2b838c03033b827df9
 14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
-15,Mr. Geo,curious,It is tall and full of leaves. What is it?,,0,80a940c39f7f512cbd9e
-16,Mr. Geo,happy,Yes! It is a tree.,,0,8fa6d57fe659c4ba0629
-17,Mr. Geo,excited,"Stand tall like a tree! Sway, sway!",,0,022dedc057b04b9e75cf
+15,Mr. Geo,curious,It is tall and full of leaves. What is it?,015_MrGeo_curious.mp3,3.01,80a940c39f7f512cbd9e
+16,Mr. Geo,happy,Yes! It is a tree.,016_MrGeo_happy.mp3,1.93,8fa6d57fe659c4ba0629
+17,Mr. Geo,excited,"Stand tall like a tree! Sway, sway!",017_MrGeo_excited.mp3,3.57,022dedc057b04b9e75cf
 18,Mr. Geo,happy,"Bye-bye, tree!",018_MrGeo_happy.mp3,1.03,22cd8edea2dbf0912484
-19,Mr. Geo,curious,It carries its house and moves very slowly. What is it?,,0,d46a47c1a19c39b32c03
-20,Mr. Geo,happy,Yes! It is a snail.,,0,37cf8f6c232d144c0daa
-21,Mr. Geo,excited,"Walk slowly like a snail! Slow, slow!",,0,6addb56be83d1b064eef
+19,Mr. Geo,curious,It carries its house and moves very slowly. What is it?,019_MrGeo_curious.mp3,3.82,d46a47c1a19c39b32c03
+20,Mr. Geo,happy,Yes! It is a snail.,020_MrGeo_happy.mp3,2.14,37cf8f6c232d144c0daa
+21,Mr. Geo,excited,"Walk slowly like a snail! Slow, slow!",021_MrGeo_excited.mp3,3.85,6addb56be83d1b064eef
 22,Mr. Geo,happy,"Bye-bye, snail!",022_MrGeo_happy.mp3,1.11,efdf4fff65a59b5e31e3
-23,Mr. Geo,curious,What smells nice?,,0,8ba45fc40af2818c8d87
-24,Mr. Geo,curious,Who has pretty wings?,,0,3d146e09afe4dd858c5b
-25,Mr. Geo,curious,What is full of leaves?,,0,b246289cd13ea63f24e0
-26,Mr. Geo,curious,Who walks very slowly?,,0,95e9bb8139fef994df93
+23,Mr. Geo,curious,What smells nice?,023_MrGeo_curious.mp3,1.34,8ba45fc40af2818c8d87
+24,Mr. Geo,curious,Who has pretty wings?,024_MrGeo_curious.mp3,1.57,3d146e09afe4dd858c5b
+25,Mr. Geo,curious,What is full of leaves?,025_MrGeo_curious.mp3,1.64,b246289cd13ea63f24e0
+26,Mr. Geo,curious,Who walks very slowly?,026_MrGeo_curious.mp3,1.93,95e9bb8139fef994df93
 27,Mr. Geo,excited,Now the missing game! Look carefully.,027_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
 28,Mr. Geo,curious,What's missing?,028_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-29,Mr. Geo,happy,That's right! The butterfly!,,0,0152ac56dc8dacd212ca
+29,Mr. Geo,happy,That's right! The butterfly!,029_MrGeo_happy.mp3,2.2,0152ac56dc8dacd212ca
 30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-31,Mr. Geo,happy,That's right! The snail!,,0,d617dcdcb5c8106ee24f
-32,Mr. Geo,happy,Stand up! Let's play the moving game!,,0,cfdf9bb4237835675d9e
-33,Mr. Geo,excited,Show me the tree!,,0,34f27b2003365840628f
-34,Mr. Geo,excited,"Next, show me the flower!",,0,a458722c1b7cc2a9460e
-35,Mr. Geo,excited,Now be the snail!,,0,4c45f1f5fc0ec6f58ef6
-36,Mr. Geo,excited,Last one! Show me the butterfly!,,0,2d21e40b0a40a654f8b2
+31,Mr. Geo,happy,That's right! The snail!,031_MrGeo_happy.mp3,1.9,d617dcdcb5c8106ee24f
+32,Mr. Geo,happy,Stand up! Let's play the moving game!,032_MrGeo_happy.mp3,2.51,cfdf9bb4237835675d9e
+33,Mr. Geo,excited,Show me the tree!,033_MrGeo_excited.mp3,1.39,34f27b2003365840628f
+34,Mr. Geo,excited,"Next, show me the flower!",034_MrGeo_excited.mp3,2.08,a458722c1b7cc2a9460e
+35,Mr. Geo,excited,Now be the snail!,035_MrGeo_excited.mp3,1.57,4c45f1f5fc0ec6f58ef6
+36,Mr. Geo,excited,Last one! Show me the butterfly!,036_MrGeo_excited.mp3,2.53,2d21e40b0a40a654f8b2
 37,Mr. Geo,cheer,Well done! You know them all!,037_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
-38,Mr. Geo,happy,Birds love to sit on my neck!,,0,050f37e2351b6777163e
-39,Mr. Geo,laugh,A tree with glasses! Bye-bye!,,0,4f5665d75cec482cbcf4
-40,Fufu,excited,What a pretty garden!,,0,356240de3aa212665346
-41,Fufu,curious,Who is coming?,,0,e68c4d8bea00b1c6f38a
+38,Mr. Geo,happy,Birds love to sit on my neck!,038_MrGeo_happy.mp3,1.92,050f37e2351b6777163e
+39,Mr. Geo,laugh,A tree with glasses! Bye-bye!,039_MrGeo_laugh.mp3,3.46,4f5665d75cec482cbcf4
+40,Fufu,excited,What a pretty garden!,040_Fufu_excited.mp3,1.7,356240de3aa212665346
+41,Fufu,curious,Who is coming?,041_Fufu_curious.mp3,0.92,e68c4d8bea00b1c6f38a
 42,Fufu,excited,A flower!,042_Fufu_excited.mp3,1.07,b1ef4d9f03a5308f2e51
-43,Fufu,excited,A butterfly!,,0,93fff21a6adf0c9043f8
-44,Fufu,laugh,It looks like a pretty new dress!,,0,0042a117dc1110eca442
+43,Fufu,excited,A butterfly!,043_Fufu_excited.mp3,1.29,93fff21a6adf0c9043f8
+44,Fufu,laugh,It looks like a pretty new dress!,044_Fufu_laugh.mp3,2.49,0042a117dc1110eca442
 45,Ollie,excited,A flower!,045_Ollie_excited.mp3,1.2,bc5f5c665c22007149a8
-46,Ollie,laugh,Ollie's trunk can smell it from here!,,0,a38d467107a998adfdc9
+46,Ollie,laugh,Ollie's trunk can smell it from here!,046_Ollie_laugh.mp3,3.29,a38d467107a998adfdc9
 47,Ollie,curious,Here comes another one!,047_Ollie_curious.mp3,1.34,9828b29648f737392f7f
 48,Ollie,excited,A butterfly!,048_Ollie_excited.mp3,1.32,39f1f1a3a38e23665676
-49,Ollie,laugh,Ollie is the biggest tree here!,,0,a9f28d60efc2cf5f3625
-50,Mimi,curious,It moved! What is it?,,0,a00bd8eb585222365448
-51,Mimi,excited,A tree!,,0,c629d142bc370243d09b
+49,Ollie,laugh,Ollie is the biggest tree here!,049_Ollie_laugh.mp3,3.1,a9f28d60efc2cf5f3625
+50,Mimi,curious,It moved! What is it?,050_Mimi_curious.mp3,1.9,a00bd8eb585222365448
+51,Mimi,excited,A tree!,051_Mimi_excited.mp3,0.94,c629d142bc370243d09b
 52,Mimi,excited,A snail!,052_Mimi_excited.mp3,1.05,9d2a353affe64108099e
-53,Mimi,laugh,It never gets lost. It brings its house!,,0,ac74db78971a25558318
+53,Mimi,laugh,It never gets lost. It brings its house!,053_Mimi_laugh.mp3,3.56,ac74db78971a25558318
 54,Kiki,excited,A tree!,054_Kiki_excited.mp3,1.01,a2fca4d3ff60f7c06678
-55,Kiki,laugh,Can Kiki climb it?,,0,8823378bba9226f3ecb0
+55,Kiki,laugh,Can Kiki climb it?,055_Kiki_laugh.mp3,2.15,8823378bba9226f3ecb0
 56,Kiki,curious,Is there one more?,056_Kiki_curious.mp3,1.16,286e51ad1af24fab8274
-57,Kiki,excited,A snail!,,0,906a600c16a173e467ad
-58,Bao Bao,excited,The flower!,,0,dc4f7e2daffd7787fd77
-59,Bao Bao,excited,The butterfly!,,0,7e87f98c19a9fce32193
-60,Bao Bao,excited,The tree!,,0,132452ade01cb1b03128
-61,Bao Bao,excited,The snail!,,0,f92f658a294d4665af99
-62,Bao Bao,excited,The butterfly!,,0,7e87f98c19a9fce32193
-63,Bao Bao,laugh,They think you are a tree!,,0,2362e63efa4b615ccc9c
+57,Kiki,excited,A snail!,057_Kiki_excited.mp3,1.16,906a600c16a173e467ad
+58,Bao Bao,excited,The flower!,058_BaoBao_excited.mp3,1.18,dc4f7e2daffd7787fd77
+59,Bao Bao,excited,The butterfly!,059_BaoBao_excited.mp3,1.47,7e87f98c19a9fce32193
+60,Bao Bao,excited,The tree!,060_BaoBao_excited.mp3,1.14,132452ade01cb1b03128
+61,Bao Bao,excited,The snail!,061_BaoBao_excited.mp3,1.3,f92f658a294d4665af99
+62,Bao Bao,excited,The butterfly!,062_BaoBao_excited.mp3,1.47,7e87f98c19a9fce32193
+63,Bao Bao,laugh,They think you are a tree!,063_BaoBao_laugh.mp3,2.85,2362e63efa4b615ccc9c
 64,Toby1x,excited,The flower!,064_Toby1x_excited.mp3,1.08,f285e2777435c878cbc6
 65,Toby1x,excited,The butterfly!,065_Toby1x_excited.mp3,1.35,6e448546819ce7f16294
 66,Toby1x,excited,The tree!,066_Toby1x_excited.mp3,0.93,38db61d3919185f59a6e
-67,Toby1x,excited,The snail!,,0,4cf26cb394a9270906ff
-68,Toby1x,excited,The snail!,,0,4cf26cb394a9270906ff
+67,Toby1x,excited,The snail!,067_Toby1x_excited.mp3,0.96,4cf26cb394a9270906ff
+68,Toby1x,excited,The snail!,068_Toby1x_excited.mp3,0.96,4cf26cb394a9270906ff

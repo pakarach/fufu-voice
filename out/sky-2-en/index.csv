@@ -1,69 +1,69 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,The Pretty Night,,0,df667c0a662cc6f0104c
-2,Mr. Geo,happy,"Today, we're learning about the night.",,0,fad79a8095dca0a8bbd6
-3,Mr. Geo,happy,It's called The Pretty Night.,,0,5db0118f47c5f490b6dc
+1,Mr. Geo,happy,The Pretty Night,001_MrGeo_happy.mp3,1.22,df667c0a662cc6f0104c
+2,Mr. Geo,happy,"Today, we're learning about the night.",002_MrGeo_happy.mp3,2.17,fad79a8095dca0a8bbd6
+3,Mr. Geo,happy,It's called The Pretty Night.,003_MrGeo_happy.mp3,1.65,5db0118f47c5f490b6dc
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,The night is full of pretty things!,,0,ef3f05c4cdef7d917917
-6,Mr. Geo,curious,It comes out at night. What is it?,,0,5d8c58d7114370315253
-7,Mr. Geo,happy,Yes! It is the moon.,,0,b07a782e722509de5da6
-8,Mr. Geo,excited,The moon is here. Close your eyes and sleep!,,0,a843629fbdc466132cb6
-9,Mr. Geo,happy,"Bye-bye, moon!",,0,a928c845c009c556a961
-10,Mr. Geo,curious,"It is tiny and goes twinkle, twinkle. What is it?",,0,ebfcebd74bf7b16f6251
-11,Mr. Geo,happy,Yes! It is a star.,,0,4c7601c21383eb403a3d
-12,Mr. Geo,excited,"Twinkle your hands like a star! Twinkle, twinkle!",,0,90352b0082b9c62734c4
+5,Mr. Geo,happy,The night is full of pretty things!,005_MrGeo_happy.mp3,2.41,ef3f05c4cdef7d917917
+6,Mr. Geo,curious,It comes out at night. What is it?,006_MrGeo_curious.mp3,2.36,5d8c58d7114370315253
+7,Mr. Geo,happy,Yes! It is the moon.,007_MrGeo_happy.mp3,1.94,b07a782e722509de5da6
+8,Mr. Geo,excited,The moon is here. Close your eyes and sleep!,008_MrGeo_excited.mp3,3.3,a843629fbdc466132cb6
+9,Mr. Geo,happy,"Bye-bye, moon!",009_MrGeo_happy.mp3,1.06,a928c845c009c556a961
+10,Mr. Geo,curious,"It is tiny and goes twinkle, twinkle. What is it?",010_MrGeo_curious.mp3,3.54,ebfcebd74bf7b16f6251
+11,Mr. Geo,happy,Yes! It is a star.,011_MrGeo_happy.mp3,2.17,4c7601c21383eb403a3d
+12,Mr. Geo,excited,"Twinkle your hands like a star! Twinkle, twinkle!",012_MrGeo_excited.mp3,3.5,90352b0082b9c62734c4
 13,Mr. Geo,happy,"Bye-bye, star!",013_MrGeo_happy.mp3,1.1,01a939472bfd699a9c30
 14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
-15,Mr. Geo,curious,It is a tiny bug with a little light. What is it?,,0,40c4189096905817c725
-16,Mr. Geo,happy,Yes! It is a firefly.,,0,d14a51909b5dbb1d9a32
-17,Mr. Geo,excited,"Light on, light off! Blink, blink!",,0,476fdd292f439b864af6
-18,Mr. Geo,happy,"Bye-bye, firefly!",,0,f38aa87d021c01c2b162
-19,Mr. Geo,curious,"It has big eyes and says hoo, hoo. What is it?",,0,7417d82c4b6cec18a008
-20,Mr. Geo,happy,Yes! It is an owl.,,0,393e8ef94951d976a91a
-21,Mr. Geo,excited,"Make big owl eyes! Hoo, hoo!",,0,6981ea3ea25be901cc81
+15,Mr. Geo,curious,It is a tiny bug with a little light. What is it?,015_MrGeo_curious.mp3,3.42,40c4189096905817c725
+16,Mr. Geo,happy,Yes! It is a firefly.,016_MrGeo_happy.mp3,2.36,d14a51909b5dbb1d9a32
+17,Mr. Geo,excited,"Light on, light off! Blink, blink!",017_MrGeo_excited.mp3,2.77,476fdd292f439b864af6
+18,Mr. Geo,happy,"Bye-bye, firefly!",018_MrGeo_happy.mp3,1.49,f38aa87d021c01c2b162
+19,Mr. Geo,curious,"It has big eyes and says hoo, hoo. What is it?",019_MrGeo_curious.mp3,3.56,7417d82c4b6cec18a008
+20,Mr. Geo,happy,Yes! It is an owl.,020_MrGeo_happy.mp3,1.93,393e8ef94951d976a91a
+21,Mr. Geo,excited,"Make big owl eyes! Hoo, hoo!",021_MrGeo_excited.mp3,2.84,6981ea3ea25be901cc81
 22,Mr. Geo,happy,"Bye-bye, owl!",022_MrGeo_happy.mp3,1.05,cbf85f00182cc5c7fec1
-23,Mr. Geo,curious,What is yellow and curvy?,,0,1d5d438173772e8eb426
-24,Mr. Geo,curious,"What goes twinkle, twinkle?",,0,0d5092bf2769cfc14a67
-25,Mr. Geo,curious,Who has a light on its bottom?,,0,3ef023a03ce3a8c66366
-26,Mr. Geo,curious,"Who says hoo, hoo?",,0,daf8d1cb082c4bdfa6ce
+23,Mr. Geo,curious,What is yellow and curvy?,023_MrGeo_curious.mp3,1.88,1d5d438173772e8eb426
+24,Mr. Geo,curious,"What goes twinkle, twinkle?",024_MrGeo_curious.mp3,1.86,0d5092bf2769cfc14a67
+25,Mr. Geo,curious,Who has a light on its bottom?,025_MrGeo_curious.mp3,1.72,3ef023a03ce3a8c66366
+26,Mr. Geo,curious,"Who says hoo, hoo?",026_MrGeo_curious.mp3,1.46,daf8d1cb082c4bdfa6ce
 27,Mr. Geo,excited,Now the missing game! Look carefully.,027_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
 28,Mr. Geo,curious,What's missing?,028_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-29,Mr. Geo,happy,That's right! The star!,,0,7e8bb77f1bff0983b616
+29,Mr. Geo,happy,That's right! The star!,029_MrGeo_happy.mp3,1.93,7e8bb77f1bff0983b616
 30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
-31,Mr. Geo,happy,That's right! The owl!,,0,0a6d90f1757ec3ef903b
-32,Mr. Geo,happy,Stand up! Let's play the moving game!,,0,cfdf9bb4237835675d9e
-33,Mr. Geo,excited,Show me the firefly!,,0,d620940043062678ed64
-34,Mr. Geo,excited,"Next, show me the moon!",,0,ca1aa03b76b0d06cfd43
-35,Mr. Geo,excited,Now be the owl!,,0,50907983904b29ab9256
-36,Mr. Geo,excited,Last one! Show me the star!,,0,96e55f89c90bdcb5c4e1
+31,Mr. Geo,happy,That's right! The owl!,031_MrGeo_happy.mp3,2.01,0a6d90f1757ec3ef903b
+32,Mr. Geo,happy,Stand up! Let's play the moving game!,032_MrGeo_happy.mp3,2.51,cfdf9bb4237835675d9e
+33,Mr. Geo,excited,Show me the firefly!,033_MrGeo_excited.mp3,1.75,d620940043062678ed64
+34,Mr. Geo,excited,"Next, show me the moon!",034_MrGeo_excited.mp3,2.01,ca1aa03b76b0d06cfd43
+35,Mr. Geo,excited,Now be the owl!,035_MrGeo_excited.mp3,1.63,50907983904b29ab9256
+36,Mr. Geo,excited,Last one! Show me the star!,036_MrGeo_excited.mp3,2.38,96e55f89c90bdcb5c4e1
 37,Mr. Geo,cheer,Well done! You know them all!,037_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
-38,Mr. Geo,sleepy,I'm sleepy now. Yawn!,,0,b46e2dff5ac59a7348c8
-39,Mr. Geo,sleepy,Sweet dreams! Bye-bye!,,0,451d06b4aef7269897c6
-40,Mimi,excited,"It's dark, but it's not scary!",,0,2f958b0cc51d66af0400
-41,Mimi,curious,Who is coming?,,0,d215ee82218c8eb246e1
-42,Mimi,excited,The moon!,,0,30597fb7c34e368b66c7
+38,Mr. Geo,sleepy,I'm sleepy now. Yawn!,038_MrGeo_sleepy.mp3,3.59,b46e2dff5ac59a7348c8
+39,Mr. Geo,sleepy,Sweet dreams! Bye-bye!,039_MrGeo_sleepy.mp3,2.24,451d06b4aef7269897c6
+40,Mimi,excited,"It's dark, but it's not scary!",040_Mimi_excited.mp3,2.43,2f958b0cc51d66af0400
+41,Mimi,curious,Who is coming?,041_Mimi_curious.mp3,0.94,d215ee82218c8eb246e1
+42,Mimi,excited,The moon!,042_Mimi_excited.mp3,1.03,30597fb7c34e368b66c7
 43,Mimi,excited,A star!,043_Mimi_excited.mp3,1.1,0914ffbc8ad072015577
-44,Mimi,happy,Mimi wishes you sweet dreams!,,0,6a54a180a06f4b4a3442
+44,Mimi,happy,Mimi wishes you sweet dreams!,044_Mimi_happy.mp3,2.15,6a54a180a06f4b4a3442
 45,Toby1x,excited,The moon!,045_Toby1x_excited.mp3,1.01,ddedb8ae4cac18a63f64
-46,Toby1x,laugh,It looks like a flying banana!,,0,d7e4e6d9e763f8f57ac9
+46,Toby1x,laugh,It looks like a flying banana!,046_Toby1x_laugh.mp3,2.3,d7e4e6d9e763f8f57ac9
 47,Toby1x,curious,Here comes another one!,047_Toby1x_curious.mp3,1.14,738dc67b4b53401c27ed
-48,Toby1x,excited,A star!,,0,ab1b71cd95a8e2ee1dac
-49,Toby1x,laugh,Toby almost fell asleep!,,0,450ec65a307d0ebb87f3
-50,Ollie,curious,It moved! What is it?,,0,139f2f96911eb41160b6
-51,Ollie,excited,A firefly!,,0,9be6c5d1a1e8761b09fd
+48,Toby1x,excited,A star!,048_Toby1x_excited.mp3,1.06,ab1b71cd95a8e2ee1dac
+49,Toby1x,laugh,Toby almost fell asleep!,049_Toby1x_laugh.mp3,2.12,450ec65a307d0ebb87f3
+50,Ollie,curious,It moved! What is it?,050_Ollie_curious.mp3,1.95,139f2f96911eb41160b6
+51,Ollie,excited,A firefly!,051_Ollie_excited.mp3,1.43,9be6c5d1a1e8761b09fd
 52,Ollie,excited,An owl!,052_Ollie_excited.mp3,1.05,b595c015f02436d99835
-53,Ollie,laugh,It can turn its head around. Cool!,,0,0e3fb4d66ac3321c4617
-54,Bao Bao,excited,A firefly!,,0,e3bdb26744b6881d2e88
-55,Bao Bao,laugh,It has a flashlight on its bottom!,,0,447f2672765078e8a4c5
+53,Ollie,laugh,It can turn its head around. Cool!,053_Ollie_laugh.mp3,3.16,0e3fb4d66ac3321c4617
+54,Bao Bao,excited,A firefly!,054_BaoBao_excited.mp3,1.47,e3bdb26744b6881d2e88
+55,Bao Bao,laugh,It has a flashlight on its bottom!,055_BaoBao_laugh.mp3,3.12,447f2672765078e8a4c5
 56,Bao Bao,curious,Is there one more?,056_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
 57,Bao Bao,excited,An owl!,057_BaoBao_excited.mp3,1.15,d98506f0ac81a9c79b1c
 58,Fufu,excited,The moon!,058_Fufu_excited.mp3,1.03,48fad95c67372a36e849
-59,Fufu,excited,The star!,,0,7c250f19461294578d80
-60,Fufu,excited,The firefly!,,0,b03d6f9cc40242bec180
+59,Fufu,excited,The star!,059_Fufu_excited.mp3,1.13,7c250f19461294578d80
+60,Fufu,excited,The firefly!,060_Fufu_excited.mp3,1.42,b03d6f9cc40242bec180
 61,Fufu,excited,The owl!,061_Fufu_excited.mp3,1.0,84dcddc385f33c633490
-62,Fufu,excited,The star!,,0,7c250f19461294578d80
-63,Fufu,laugh,That yawn was as long as your neck!,,0,ca5a4df7fada027f6198
+62,Fufu,excited,The star!,062_Fufu_excited.mp3,1.13,7c250f19461294578d80
+63,Fufu,laugh,That yawn was as long as your neck!,063_Fufu_laugh.mp3,2.92,ca5a4df7fada027f6198
 64,Kiki,excited,The moon!,064_Kiki_excited.mp3,1.14,1a1ac8918e77752dfa79
-65,Kiki,excited,The star!,,0,fb8a1da68d567c2e1330
-66,Kiki,excited,The firefly!,,0,27f1d0359f481315cf8a
-67,Kiki,excited,The owl!,,0,3ecd7c1b44cf34ee9867
-68,Kiki,excited,The owl!,,0,3ecd7c1b44cf34ee9867
+65,Kiki,excited,The star!,065_Kiki_excited.mp3,1.13,fb8a1da68d567c2e1330
+66,Kiki,excited,The firefly!,066_Kiki_excited.mp3,1.42,27f1d0359f481315cf8a
+67,Kiki,excited,The owl!,067_Kiki_excited.mp3,1.14,3ecd7c1b44cf34ee9867
+68,Kiki,excited,The owl!,068_Kiki_excited.mp3,1.14,3ecd7c1b44cf34ee9867

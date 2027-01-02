@@ -1,73 +1,73 @@
 no,character,emotion,text,file,seconds,hash
-1,Bao Bao,sad,Let's Take a Vote,,0,44e2f6c8cfe6fb213e1f
-2,Bao Bao,neutral,I want to sit and watch the birds.,,0,ea1f8928907dc86276a5
-3,Bao Bao,neutral,Okay. I'll play hide and seek.,,0,63dfdf0b93d12178c551
-4,Bao Bao,excited,Snack time!,,0,1f3fc07dee780930bcbd
-5,Bao Bao,sad,I lost again.,,0,58750279f2f3c88948fd
-6,Bao Bao,neutral,A slow song.,,0,2707ef4218317f4d55a5
-7,Bao Bao,sad,It's fun when you win.,,0,a6b6af535f76f35b7e9d
-8,Bao Bao,neutral,Nothing. I'm going to go and sit over there.,,0,64f81d78df9e6d987ee4
-9,Bao Bao,curious,Do you really want to know?,,0,e3ec6b3e47a6b2c80fce
-10,Bao Bao,neutral,I saw a mother bird making a nest on that branch.,,0,1146daa215a4c0806ba1
-11,Bao Bao,happy,"The eggs may hatch today. If we're too loud, she'll be scared.",,0,6d4027e04e6f3800f014
-12,Bao Bao,whisper,Shh. Quietly.,,0,416a8113b2a3bad89994
-13,Bao Bao,kind,"It's okay. I didn't tell you, either.",,0,b78c79d3117eb5ea172f
-14,Bao Bao,surprised,Three. Four! That's everyone!,,0,0c2558e8ac12ee788732
-15,Bao Bao,happy,"Hello, baby bird. Welcome to the tree house.",,0,beed51c4f2acaf00c0d5
-16,Bao Bao,happy,"And now, who wants a snack? Hands up!",,0,7edb664f02a72255d99d
-17,Bao Bao,laugh,I finally won a vote!,,0,5a7f6c8426d3042c1031
-18,Toby1x,excited,"Welcome to the tree house! Here, we vote on everything!",,0,b9a6830f7f57e55ab1a5
+1,Bao Bao,sad,Let's Take a Vote,001_BaoBao_sad.mp3,1.39,44e2f6c8cfe6fb213e1f
+2,Bao Bao,neutral,I want to sit and watch the birds.,002_BaoBao_neutral.mp3,2.29,ea1f8928907dc86276a5
+3,Bao Bao,neutral,Okay. I'll play hide and seek.,003_BaoBao_neutral.mp3,2.26,63dfdf0b93d12178c551
+4,Bao Bao,excited,Snack time!,004_BaoBao_excited.mp3,1.19,1f3fc07dee780930bcbd
+5,Bao Bao,sad,I lost again.,005_BaoBao_sad.mp3,1.59,58750279f2f3c88948fd
+6,Bao Bao,neutral,A slow song.,006_BaoBao_neutral.mp3,1.29,2707ef4218317f4d55a5
+7,Bao Bao,sad,It's fun when you win.,007_BaoBao_sad.mp3,1.84,a6b6af535f76f35b7e9d
+8,Bao Bao,neutral,Nothing. I'm going to go and sit over there.,008_BaoBao_neutral.mp3,2.7,64f81d78df9e6d987ee4
+9,Bao Bao,curious,Do you really want to know?,009_BaoBao_curious.mp3,1.71,e3ec6b3e47a6b2c80fce
+10,Bao Bao,neutral,I saw a mother bird making a nest on that branch.,010_BaoBao_neutral.mp3,3.05,1146daa215a4c0806ba1
+11,Bao Bao,happy,"The eggs may hatch today. If we're too loud, she'll be scared.",011_BaoBao_happy.mp3,4.3,6d4027e04e6f3800f014
+12,Bao Bao,whisper,Shh. Quietly.,012_BaoBao_whisper.mp3,1.95,416a8113b2a3bad89994
+13,Bao Bao,kind,"It's okay. I didn't tell you, either.",013_BaoBao_kind.mp3,2.96,b78c79d3117eb5ea172f
+14,Bao Bao,surprised,Three. Four! That's everyone!,014_BaoBao_surprised.mp3,3.23,0c2558e8ac12ee788732
+15,Bao Bao,happy,"Hello, baby bird. Welcome to the tree house.",015_BaoBao_happy.mp3,3.41,beed51c4f2acaf00c0d5
+16,Bao Bao,happy,"And now, who wants a snack? Hands up!",016_BaoBao_happy.mp3,3.08,7edb664f02a72255d99d
+17,Bao Bao,laugh,I finally won a vote!,017_BaoBao_laugh.mp3,2.91,5a7f6c8426d3042c1031
+18,Toby1x,excited,"Welcome to the tree house! Here, we vote on everything!",018_Toby1x_excited.mp3,3.23,b9a6830f7f57e55ab1a5
 19,Toby1x,excited,Me!,019_Toby1x_excited.mp3,0.62,4a7e154253bff22246be
-20,Toby1x,excited,Play time!,,0,677d4c3daf6e31194460
-21,Toby1x,curious,"A fast song, or a slow song?",,0,c572766af76c5afa90ae
-22,Toby1x,excited,A fast song!,,0,b6b5feeff0aa9da13d89
-23,Toby1x,curious,Time for the next vote! Huh? Where's Bao Bao?,,0,2264017f95ef59792335
-24,Toby1x,sad,But isn't voting fair?,,0,a3e83fc8b949afe927c0
-25,Toby1x,sad,"Granny, we voted on everything, and Bao Bao lost every time.",,0,d16259dd0640343fc3bb
-26,Toby1x,happy,We really do.,,0,8bb7e1faf658e6fa6d86
-27,Toby1x,sad,I didn't know. I was only counting hands.,,0,055210e911354fd37022
-28,Toby1x,whisper,Me!,,0,607e4c7d3b590ad6d04c
-29,Toby1x,whisper,Look! An egg is moving!,,0,5ef845bdbb1ebf2b87b9
-30,Toby1x,whisper,"From now on, if you're the only one, you get to tell us why first!",,0,23478c44c1e044c0dad4
-31,Toby1x,whisper,Two hands up!,,0,9001f93f3d0d5953338a
-32,Mimi,happy,Who wants to play hide and seek? Hands up!,,0,6bedddf1f75de27fd87e
-33,Mimi,happy,Three for hide and seek. One for the birds. Hide and seek wins!,,0,f2fd40ab64038e909606
-34,Mimi,happy,"Next! Snack time, or play time?",,0,652d46bfe3f17fc99896
-35,Mimi,excited,Play time!,,0,95c78da46d1b33b660bc
-36,Mimi,excited,A fast song!,,0,63f18395243f144dd641
-37,Mimi,curious,"What did you say, Bao Bao?",,0,68c94306a622b631a62b
-38,Mimi,curious,We voted ten times. How many times did he lose?,,0,55b6f44410e0ea910cae
-39,Mimi,sad,It's fair. But Bao Bao never gets to choose.,,0,26d76d9525327e3cf7c4
-40,Mimi,kind,"Bao Bao, why did you want to watch the birds?",,0,356c95455bfd642fa28a
-41,Mimi,sad,So that's why you wanted to sit still and sing a slow song.,,0,5d100e3cf373e33b84e0
-42,Mimi,happy,Then let's vote again. Who wants to sit and watch the birds?,,0,d079c39fad5f8000c946
-43,Mimi,whisper,Me!,,0,1cf0ffc6d9e631cd1a29
-44,Mimi,kind,"If we hadn't listened to you, we would have missed it.",,0,17439b0176f0cd5257ac
-45,Mimi,whisper,Two hands up!,,0,305aae3d44bebf515ac2
+20,Toby1x,excited,Play time!,020_Toby1x_excited.mp3,0.91,677d4c3daf6e31194460
+21,Toby1x,curious,"A fast song, or a slow song?",021_Toby1x_curious.mp3,1.76,c572766af76c5afa90ae
+22,Toby1x,excited,A fast song!,022_Toby1x_excited.mp3,1.15,b6b5feeff0aa9da13d89
+23,Toby1x,curious,Time for the next vote! Huh? Where's Bao Bao?,023_Toby1x_curious.mp3,2.69,2264017f95ef59792335
+24,Toby1x,sad,But isn't voting fair?,024_Toby1x_sad.mp3,1.47,a3e83fc8b949afe927c0
+25,Toby1x,sad,"Granny, we voted on everything, and Bao Bao lost every time.",025_Toby1x_sad.mp3,4.61,d16259dd0640343fc3bb
+26,Toby1x,happy,We really do.,026_Toby1x_happy.mp3,1.19,8bb7e1faf658e6fa6d86
+27,Toby1x,sad,I didn't know. I was only counting hands.,027_Toby1x_sad.mp3,2.67,055210e911354fd37022
+28,Toby1x,whisper,Me!,028_Toby1x_whisper.mp3,0.55,607e4c7d3b590ad6d04c
+29,Toby1x,whisper,Look! An egg is moving!,029_Toby1x_whisper.mp3,2.04,5ef845bdbb1ebf2b87b9
+30,Toby1x,whisper,"From now on, if you're the only one, you get to tell us why first!",030_Toby1x_whisper.mp3,4.78,23478c44c1e044c0dad4
+31,Toby1x,whisper,Two hands up!,031_Toby1x_whisper.mp3,1.13,9001f93f3d0d5953338a
+32,Mimi,happy,Who wants to play hide and seek? Hands up!,032_Mimi_happy.mp3,2.42,6bedddf1f75de27fd87e
+33,Mimi,happy,Three for hide and seek. One for the birds. Hide and seek wins!,033_Mimi_happy.mp3,4.18,f2fd40ab64038e909606
+34,Mimi,happy,"Next! Snack time, or play time?",034_Mimi_happy.mp3,2.87,652d46bfe3f17fc99896
+35,Mimi,excited,Play time!,035_Mimi_excited.mp3,1.04,95c78da46d1b33b660bc
+36,Mimi,excited,A fast song!,036_Mimi_excited.mp3,1.2,63f18395243f144dd641
+37,Mimi,curious,"What did you say, Bao Bao?",037_Mimi_curious.mp3,1.34,68c94306a622b631a62b
+38,Mimi,curious,We voted ten times. How many times did he lose?,038_Mimi_curious.mp3,3.53,55b6f44410e0ea910cae
+39,Mimi,sad,It's fair. But Bao Bao never gets to choose.,039_Mimi_sad.mp3,3.37,26d76d9525327e3cf7c4
+40,Mimi,kind,"Bao Bao, why did you want to watch the birds?",040_Mimi_kind.mp3,2.86,356c95455bfd642fa28a
+41,Mimi,sad,So that's why you wanted to sit still and sing a slow song.,041_Mimi_sad.mp3,3.73,5d100e3cf373e33b84e0
+42,Mimi,happy,Then let's vote again. Who wants to sit and watch the birds?,042_Mimi_happy.mp3,3.57,d079c39fad5f8000c946
+43,Mimi,whisper,Me!,043_Mimi_whisper.mp3,0.62,1cf0ffc6d9e631cd1a29
+44,Mimi,kind,"If we hadn't listened to you, we would have missed it.",044_Mimi_kind.mp3,2.49,17439b0176f0cd5257ac
+45,Mimi,whisper,Two hands up!,045_Mimi_whisper.mp3,1.12,305aae3d44bebf515ac2
 46,Kiki,excited,"Me, too!",046_Kiki_excited.mp3,1.08,b4fd60871b267bd13d5f
-47,Kiki,proud,That's called the majority.,,0,1972bc752b4dc5c663d8
-48,Kiki,excited,Play time!,,0,a629d101d1fa192e5512
-49,Kiki,excited,A fast song!,,0,824fbd7caf11ceed4aac
-50,Kiki,happy,Voting is so much fun!,,0,ac4b120a5667ab4da563
-51,Kiki,curious,He's sitting over there by himself.,,0,255c1120bffff364d4ae
-52,Kiki,surprised,"One, two... ten! He lost all ten times!",,0,c926a5ae2aa6919b30c9
-53,Kiki,curious,No. We just counted hands.,,0,f7da2e6b6ffda4d6ccaa
-54,Kiki,surprised,What? There's a nest up there?,,0,534fbef49c268290e206
+47,Kiki,proud,That's called the majority.,047_Kiki_proud.mp3,1.91,1972bc752b4dc5c663d8
+48,Kiki,excited,Play time!,048_Kiki_excited.mp3,1.05,a629d101d1fa192e5512
+49,Kiki,excited,A fast song!,049_Kiki_excited.mp3,1.27,824fbd7caf11ceed4aac
+50,Kiki,happy,Voting is so much fun!,050_Kiki_happy.mp3,2.07,ac4b120a5667ab4da563
+51,Kiki,curious,He's sitting over there by himself.,051_Kiki_curious.mp3,1.91,255c1120bffff364d4ae
+52,Kiki,surprised,"One, two... ten! He lost all ten times!",052_Kiki_surprised.mp3,4.57,c926a5ae2aa6919b30c9
+53,Kiki,curious,No. We just counted hands.,053_Kiki_curious.mp3,2.21,f7da2e6b6ffda4d6ccaa
+54,Kiki,surprised,What? There's a nest up there?,054_Kiki_surprised.mp3,2.19,534fbef49c268290e206
 55,Kiki,sorry,"I'm sorry, Bao Bao.",055_Kiki_sorry.mp3,1.64,829980be7039fb981d10
-56,Kiki,whisper,Me!,,0,fe81a320c3599bf78dd3
-57,Kiki,whisper,It's out! A teeny tiny baby bird!,,0,50ef7e47fff935e8d2f1
-58,Kiki,whisper,Who agrees? Hands up!,,0,bc8e2bf3c7791d34d2b0
-59,Kiki,whisper,Two hands up!,,0,4f7f5165c2c057800612
-60,Granny Koala,happy,"Hello, children. Why the long faces?",,0,649124e1e5d35ddba043
-61,Granny Koala,kind,I see. Did anyone ask him why he chose those things?,,0,6210f1ce74735b4b5e35
-62,Granny Koala,kind,"After you count the hands, you should hear why, too.",,0,b995600c42c655e972f4
-63,Granny Koala,whisper,"My hand is up, too.",,0,26696b7f012b1a4c22c5
-64,Granny Koala,kind,Sometimes one voice sees what nobody else can see.,,0,dd44431ab5d6f3f019b0
-65,Fufu,happy,"Today I learned to hear why. We don't just count the voices. We listen to them, too!",,0,d71a9c80a793a5270839
+56,Kiki,whisper,Me!,056_Kiki_whisper.mp3,0.65,fe81a320c3599bf78dd3
+57,Kiki,whisper,It's out! A teeny tiny baby bird!,057_Kiki_whisper.mp3,3.16,50ef7e47fff935e8d2f1
+58,Kiki,whisper,Who agrees? Hands up!,058_Kiki_whisper.mp3,2.0,bc8e2bf3c7791d34d2b0
+59,Kiki,whisper,Two hands up!,059_Kiki_whisper.mp3,1.29,4f7f5165c2c057800612
+60,Granny Koala,happy,"Hello, children. Why the long faces?",060_GrannyKoala_happy.mp3,2.98,649124e1e5d35ddba043
+61,Granny Koala,kind,I see. Did anyone ask him why he chose those things?,061_GrannyKoala_kind.mp3,3.71,6210f1ce74735b4b5e35
+62,Granny Koala,kind,"After you count the hands, you should hear why, too.",062_GrannyKoala_kind.mp3,3.14,b995600c42c655e972f4
+63,Granny Koala,whisper,"My hand is up, too.",063_GrannyKoala_whisper.mp3,1.77,26696b7f012b1a4c22c5
+64,Granny Koala,kind,Sometimes one voice sees what nobody else can see.,064_GrannyKoala_kind.mp3,3.96,dd44431ab5d6f3f019b0
+65,Fufu,happy,"Today I learned to hear why. We don't just count the voices. We listen to them, too!",065_Fufu_happy.mp3,5.04,d71a9c80a793a5270839
 66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-67,Fufu,curious,Who likes this one? Hands up! Then we count. We take a...?,,0,f085c493d38bb5b75421
-68,Fufu,neutral,Vote.,,0,b630298e6de6776a994b
-69,Fufu,curious,Most of us picked the same thing. That's the...?,,0,521e0525d3908724b0d5
-70,Fufu,neutral,Majority.,,0,38404d247f3af5a46977
-71,Fufu,curious,"Don't just count hands. Ask your friend, and...?",,0,174ba7fed2c5c6b73a0c
-72,Fufu,neutral,Hear why.,,0,3664db7726658fb0878a
+67,Fufu,curious,Who likes this one? Hands up! Then we count. We take a...?,067_Fufu_curious.mp3,3.61,f085c493d38bb5b75421
+68,Fufu,neutral,Vote.,068_Fufu_neutral.mp3,0.62,b630298e6de6776a994b
+69,Fufu,curious,Most of us picked the same thing. That's the...?,069_Fufu_curious.mp3,2.72,521e0525d3908724b0d5
+70,Fufu,neutral,Majority.,070_Fufu_neutral.mp3,0.87,38404d247f3af5a46977
+71,Fufu,curious,"Don't just count hands. Ask your friend, and...?",071_Fufu_curious.mp3,2.93,174ba7fed2c5c6b73a0c
+72,Fufu,neutral,Hear why.,072_Fufu_neutral.mp3,0.83,3664db7726658fb0878a

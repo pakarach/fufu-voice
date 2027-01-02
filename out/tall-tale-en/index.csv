@@ -1,70 +1,70 @@
 no,character,emotion,text,file,seconds,hash
-1,Kiki,excited,The Story That Kept Growing,,0,8f9fdeecb8ece1ad0fbb
-2,Kiki,excited,Toby! I just met a great big worm!,,0,029a1c4ce9be4ea76164
-3,Kiki,proud,As big as my arm!,,0,918543ef098635e3ec68
-4,Kiki,neutral,"Oh, I forgot to say. That worm was wearing shoes.",,0,b0ee7ddceee35ec2b6b8
-5,Kiki,excited,And my worm can drive a train!,,0,4fa2a9065fc5785ebe0b
-6,Kiki,shy,"Um, it uses its hat.",,0,134375ff8bfbe7dba62c
-7,Kiki,excited,My worm took me there before you!,,0,048bb2513880aa77e2ea
-8,Kiki,laugh,"Great one! Your turn, Ollie! Tell us a tall tale!",,0,5ca05d1a8fa5c8dfcb36
-9,Kiki,excited,"Seven! Now that's a tall tale, Ollie!",,0,47bf192775e928b68697
-10,Kiki,laugh,And were they wearing shoes?,,0,064df916177bf615fe73
-11,Kiki,happy,"Oh, come on. Let's keep playing. Once I... huh?",,0,7d4672ea035ba835f9da
-12,Kiki,scared,A wasp! There's a wasp on Toby's hat!,,0,61b9b1eb8c9d0505a7c0
-13,Kiki,scared,I'm not making it up! It's really there!,,0,2b17a3be31b875ad86e8
-14,Kiki,scared,"Toby, please believe me! Don't move!",,0,39098ae98b59689dcc98
-15,Kiki,sad,"I told you three times, and you didn't believe me.",,0,1dceacc0cdfdd26d0afc
-16,Kiki,surprised,Oh. I told so many tall tales that my true story got lost in them.,,0,7beb17a55e375a6bbdc8
-17,Kiki,sorry,"But we didn't believe him about the birds. I'm sorry, Ollie.",,0,57c68632dcce6c7f33c7
-18,Kiki,whisper,"Birds! One, two, three...",,0,d3342303b1c9b057b1dc
-19,Kiki,whisper,"It's better than my tall tales, because it's real.",,0,eb69610df1b27e572307
-20,Kiki,shy,As big as my little finger. And it wasn't wearing shoes.,,0,3bcdd3c0ef4c6ac44921
-21,Kiki,excited,This one is a tall tale! Tomorrow I'll ride a worm to the moon!,,0,77af65dd271283e6a6b4
-22,Toby1x,curious,How big?,,0,c881f6d0abef7ced3c96
-23,Toby1x,proud,That's nothing. Yesterday I met a butterfly as big as me!,,0,90be66ba959cc489639f
-24,Toby1x,excited,"Well, my butterfly can sing!",,0,d4122fef81dd22cb915d
-25,Toby1x,excited,My butterfly flew me to the sun!,,0,ddd45dc42502a315ec69
-26,Toby1x,happy,"Tall tales are fun! Want to try, Fufu?",,0,fe3b8d9600e4ed4223f1
-27,Toby1x,laugh,"Ollie, that one is just true!",,0,92665d5a703a28409698
-28,Toby1x,laugh,I don't believe it. It's too good to be true!,,0,38d2c39720342836ed8a
-29,Toby1x,laugh,Were they driving a train?,,0,a6a6b8a2b40e83aa6104
-30,Toby1x,laugh,"Ha, ha! Is it wearing shoes?",,0,23ea849fd390253ee96d
-31,Toby1x,laugh,"And it came by train, right?",,0,8d9aad0f6dbd37166183
-32,Toby1x,scared,Ollie said it. Then it's really there!,,0,837f8d2e4af5016aac28
-33,Toby1x,happy,"Phew. Thank you, Ollie.",,0,59d2b1832f8c1a6ffe83
-34,Toby1x,sorry,"Well, you just told me that a worm can drive a train.",,0,752fc7ce0dbfc6591863
-35,Toby1x,sorry,I'm sorry I laughed at you.,,0,092629b2bd4941341d87
-36,Toby1x,whisper,"Four, five, six, seven! All seven!",,0,6f108314c7a9ba95cb58
-37,Toby1x,curious,"Kiki, how big was that worm, really?",,0,59d82237487d5628d2e8
-38,Toby1x,shy,And my butterfly was only a leaf.,,0,0472db1e94377f801261
-39,Toby1x,laugh,Take us with you!,,0,7fa201cb038ea4138bc2
-40,Ollie,surprised,As big as you?,,0,9c4ad382e001a8ad37db
-41,Ollie,curious,But worms don't have hands. How does it drive?,,0,b077af3205981f512783
-42,Ollie,neutral,Kiki and Toby are having a story contest. The stories keep growing.,,0,2c9517410be84e4d584e
-43,Ollie,shy,"I, um, had two plates of rice today.",,0,adbb84c83f7090d0851c
-44,Ollie,neutral,"Oh, and this morning, seven birds sat on my head.",,0,efc2f65ab0eed52ea452
-45,Ollie,neutral,No. It really happened.,,0,582fe63ed177de5f723c
-46,Ollie,sad,It did. They were all in a row.,,0,1fcc9db8b0cc67d04cf5
-47,Ollie,sad,Nobody believes me.,,0,78d084a9a9436dc02596
-48,Ollie,neutral,"Toby, don't move. There is a wasp.",,0,67366c78d7d72884499f
-49,Ollie,happy,It's gone. It flew off to that tree.,,0,c5da4c9b7691ac8de2cf
-50,Ollie,kind,"That's all right. I was surprised, too. Seven birds!",,0,f7cdcc8104d918017e98
-51,Ollie,whisper,See? I told you.,,0,61069815b5e21507ecad
-52,Ollie,laugh,We can still play tall tales. Just say first that it's a tall tale!,,0,ec7195896e1f35f57a32
-53,Ollie,laugh,Take us with you!,,0,bf9d54ba5da0f0860053
-54,Fufu,happy,What are you playing? I could hear you all the way from the rope bridge!,,0,4ca58d2c66390da6c64d
-55,Fufu,laugh,"Ha, ha! You two tell tall tales!",,0,34ef23ff7a6e47a9f28c
-56,Fufu,happy,I eat clouds for breakfast!,,0,76ab9e089f6f16c8d753
-57,Fufu,neutral,Ollie never makes things up. I've never heard him do it.,,0,e63580360eb7cc20fc13
-58,Fufu,whisper,Stay very still. It will go away by itself.,,0,c592917a99873c060b00
-59,Fufu,kind,"Ollie only tells true stories. He said it once, and we all believed him.",,0,f8a6908f6b8e3ec48b96
-60,Fufu,whisper,"Everybody, don't move. Look at Ollie's head.",,0,2fd4111d5419359ae47e
-61,Fufu,laugh,Take us with you!,,0,cbd070bea2b3ee5e9dec
-62,Fufu,happy,"Today I learned that tall tales are fun, but a true story needs friends who can trust you!",,0,eaf7a069994410284e1f
+1,Kiki,excited,The Story That Kept Growing,001_Kiki_excited.mp3,2.13,8f9fdeecb8ece1ad0fbb
+2,Kiki,excited,Toby! I just met a great big worm!,002_Kiki_excited.mp3,3.05,029a1c4ce9be4ea76164
+3,Kiki,proud,As big as my arm!,003_Kiki_proud.mp3,1.84,918543ef098635e3ec68
+4,Kiki,neutral,"Oh, I forgot to say. That worm was wearing shoes.",004_Kiki_neutral.mp3,3.51,b0ee7ddceee35ec2b6b8
+5,Kiki,excited,And my worm can drive a train!,005_Kiki_excited.mp3,2.36,4fa2a9065fc5785ebe0b
+6,Kiki,shy,"Um, it uses its hat.",006_Kiki_shy.mp3,2.33,134375ff8bfbe7dba62c
+7,Kiki,excited,My worm took me there before you!,007_Kiki_excited.mp3,2.29,048bb2513880aa77e2ea
+8,Kiki,laugh,"Great one! Your turn, Ollie! Tell us a tall tale!",008_Kiki_laugh.mp3,4.64,5ca05d1a8fa5c8dfcb36
+9,Kiki,excited,"Seven! Now that's a tall tale, Ollie!",009_Kiki_excited.mp3,3.17,47bf192775e928b68697
+10,Kiki,laugh,And were they wearing shoes?,010_Kiki_laugh.mp3,2.33,064df916177bf615fe73
+11,Kiki,happy,"Oh, come on. Let's keep playing. Once I... huh?",011_Kiki_happy.mp3,3.52,7d4672ea035ba835f9da
+12,Kiki,scared,A wasp! There's a wasp on Toby's hat!,012_Kiki_scared.mp3,2.94,61b9b1eb8c9d0505a7c0
+13,Kiki,scared,I'm not making it up! It's really there!,013_Kiki_scared.mp3,2.78,2b17a3be31b875ad86e8
+14,Kiki,scared,"Toby, please believe me! Don't move!",014_Kiki_scared.mp3,2.94,39098ae98b59689dcc98
+15,Kiki,sad,"I told you three times, and you didn't believe me.",015_Kiki_sad.mp3,3.32,1dceacc0cdfdd26d0afc
+16,Kiki,surprised,Oh. I told so many tall tales that my true story got lost in them.,016_Kiki_surprised.mp3,4.71,7beb17a55e375a6bbdc8
+17,Kiki,sorry,"But we didn't believe him about the birds. I'm sorry, Ollie.",017_Kiki_sorry.mp3,3.97,57c68632dcce6c7f33c7
+18,Kiki,whisper,"Birds! One, two, three...",018_Kiki_whisper.mp3,2.85,d3342303b1c9b057b1dc
+19,Kiki,whisper,"It's better than my tall tales, because it's real.",019_Kiki_whisper.mp3,3.38,eb69610df1b27e572307
+20,Kiki,shy,As big as my little finger. And it wasn't wearing shoes.,020_Kiki_shy.mp3,4.2,3bcdd3c0ef4c6ac44921
+21,Kiki,excited,This one is a tall tale! Tomorrow I'll ride a worm to the moon!,021_Kiki_excited.mp3,4.9,77af65dd271283e6a6b4
+22,Toby1x,curious,How big?,022_Toby1x_curious.mp3,0.8,c881f6d0abef7ced3c96
+23,Toby1x,proud,That's nothing. Yesterday I met a butterfly as big as me!,023_Toby1x_proud.mp3,3.88,90be66ba959cc489639f
+24,Toby1x,excited,"Well, my butterfly can sing!",024_Toby1x_excited.mp3,2.12,d4122fef81dd22cb915d
+25,Toby1x,excited,My butterfly flew me to the sun!,025_Toby1x_excited.mp3,2.13,ddd45dc42502a315ec69
+26,Toby1x,happy,"Tall tales are fun! Want to try, Fufu?",026_Toby1x_happy.mp3,2.4,fe3b8d9600e4ed4223f1
+27,Toby1x,laugh,"Ollie, that one is just true!",027_Toby1x_laugh.mp3,2.45,92665d5a703a28409698
+28,Toby1x,laugh,I don't believe it. It's too good to be true!,028_Toby1x_laugh.mp3,3.23,38d2c39720342836ed8a
+29,Toby1x,laugh,Were they driving a train?,029_Toby1x_laugh.mp3,2.0,a6a6b8a2b40e83aa6104
+30,Toby1x,laugh,"Ha, ha! Is it wearing shoes?",030_Toby1x_laugh.mp3,2.48,23ea849fd390253ee96d
+31,Toby1x,laugh,"And it came by train, right?",031_Toby1x_laugh.mp3,2.04,8d9aad0f6dbd37166183
+32,Toby1x,scared,Ollie said it. Then it's really there!,032_Toby1x_scared.mp3,2.35,837f8d2e4af5016aac28
+33,Toby1x,happy,"Phew. Thank you, Ollie.",033_Toby1x_happy.mp3,1.5,59d2b1832f8c1a6ffe83
+34,Toby1x,sorry,"Well, you just told me that a worm can drive a train.",034_Toby1x_sorry.mp3,2.99,752fc7ce0dbfc6591863
+35,Toby1x,sorry,I'm sorry I laughed at you.,035_Toby1x_sorry.mp3,1.66,092629b2bd4941341d87
+36,Toby1x,whisper,"Four, five, six, seven! All seven!",036_Toby1x_whisper.mp3,3.58,6f108314c7a9ba95cb58
+37,Toby1x,curious,"Kiki, how big was that worm, really?",037_Toby1x_curious.mp3,2.36,59d82237487d5628d2e8
+38,Toby1x,shy,And my butterfly was only a leaf.,038_Toby1x_shy.mp3,2.16,0472db1e94377f801261
+39,Toby1x,laugh,Take us with you!,039_Toby1x_laugh.mp3,1.65,7fa201cb038ea4138bc2
+40,Ollie,surprised,As big as you?,040_Ollie_surprised.mp3,1.44,9c4ad382e001a8ad37db
+41,Ollie,curious,But worms don't have hands. How does it drive?,041_Ollie_curious.mp3,3.05,b077af3205981f512783
+42,Ollie,neutral,Kiki and Toby are having a story contest. The stories keep growing.,042_Ollie_neutral.mp3,4.82,2c9517410be84e4d584e
+43,Ollie,shy,"I, um, had two plates of rice today.",043_Ollie_shy.mp3,3.32,adbb84c83f7090d0851c
+44,Ollie,neutral,"Oh, and this morning, seven birds sat on my head.",044_Ollie_neutral.mp3,3.45,efc2f65ab0eed52ea452
+45,Ollie,neutral,No. It really happened.,045_Ollie_neutral.mp3,1.97,582fe63ed177de5f723c
+46,Ollie,sad,It did. They were all in a row.,046_Ollie_sad.mp3,2.84,1fcc9db8b0cc67d04cf5
+47,Ollie,sad,Nobody believes me.,047_Ollie_sad.mp3,1.68,78d084a9a9436dc02596
+48,Ollie,neutral,"Toby, don't move. There is a wasp.",048_Ollie_neutral.mp3,2.78,67366c78d7d72884499f
+49,Ollie,happy,It's gone. It flew off to that tree.,049_Ollie_happy.mp3,2.69,c5da4c9b7691ac8de2cf
+50,Ollie,kind,"That's all right. I was surprised, too. Seven birds!",050_Ollie_kind.mp3,4.01,f7cdcc8104d918017e98
+51,Ollie,whisper,See? I told you.,051_Ollie_whisper.mp3,1.82,61069815b5e21507ecad
+52,Ollie,laugh,We can still play tall tales. Just say first that it's a tall tale!,052_Ollie_laugh.mp3,5.21,ec7195896e1f35f57a32
+53,Ollie,laugh,Take us with you!,053_Ollie_laugh.mp3,2.02,bf9d54ba5da0f0860053
+54,Fufu,happy,What are you playing? I could hear you all the way from the rope bridge!,054_Fufu_happy.mp3,3.41,4ca58d2c66390da6c64d
+55,Fufu,laugh,"Ha, ha! You two tell tall tales!",055_Fufu_laugh.mp3,3.37,34ef23ff7a6e47a9f28c
+56,Fufu,happy,I eat clouds for breakfast!,056_Fufu_happy.mp3,1.97,76ab9e089f6f16c8d753
+57,Fufu,neutral,Ollie never makes things up. I've never heard him do it.,057_Fufu_neutral.mp3,2.96,e63580360eb7cc20fc13
+58,Fufu,whisper,Stay very still. It will go away by itself.,058_Fufu_whisper.mp3,3.64,c592917a99873c060b00
+59,Fufu,kind,"Ollie only tells true stories. He said it once, and we all believed him.",059_Fufu_kind.mp3,4.47,f8a6908f6b8e3ec48b96
+60,Fufu,whisper,"Everybody, don't move. Look at Ollie's head.",060_Fufu_whisper.mp3,3.23,2fd4111d5419359ae47e
+61,Fufu,laugh,Take us with you!,061_Fufu_laugh.mp3,1.8,cbd070bea2b3ee5e9dec
+62,Fufu,happy,"Today I learned that tall tales are fun, but a true story needs friends who can trust you!",062_Fufu_happy.mp3,5.04,eaf7a069994410284e1f
 63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-64,Fufu,curious,"You make a little story bigger and bigger, just for fun. You...?",,0,71407308c406f742f105
-65,Fufu,neutral,Tell tall tales.,,0,03d522527c5e3d6ab951
-66,Fufu,curious,It sounds so amazing that you can't believe it. It's...?,,0,d66d36dfbcb620e900a9
-67,Fufu,neutral,Too good to be true.,,0,b60db1e32500c688d031
-68,Fufu,curious,"It really happened, and nobody made it up. It's a...?",,0,616f955de39b5c6a0709
-69,Fufu,neutral,True story.,,0,71276059290b6de4c756
+64,Fufu,curious,"You make a little story bigger and bigger, just for fun. You...?",064_Fufu_curious.mp3,3.77,71407308c406f742f105
+65,Fufu,neutral,Tell tall tales.,065_Fufu_neutral.mp3,1.41,03d522527c5e3d6ab951
+66,Fufu,curious,It sounds so amazing that you can't believe it. It's...?,066_Fufu_curious.mp3,3.39,d66d36dfbcb620e900a9
+67,Fufu,neutral,Too good to be true.,067_Fufu_neutral.mp3,1.49,b60db1e32500c688d031
+68,Fufu,curious,"It really happened, and nobody made it up. It's a...?",068_Fufu_curious.mp3,3.73,616f955de39b5c6a0709
+69,Fufu,neutral,True story.,069_Fufu_neutral.mp3,0.93,71276059290b6de4c756

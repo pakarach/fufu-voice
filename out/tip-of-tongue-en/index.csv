@@ -1,67 +1,67 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,curious,On the Tip of Mr. Geo's Tongue,,0,05944f01371f0867f1fc
-2,Mr. Geo,happy,"Oh, I know that one very well! It's called...",,0,1a9a6769b88ec374afdc
-3,Mr. Geo,surprised,It's called...,,0,4d4c7a01f41613a393d9
-4,Mr. Geo,neutral,"Um, wait. It's right on the tip of my tongue.",,0,e0c0cd6a31608b5b483d
-5,Mr. Geo,curious,You want me to stick it out? Like this?,,0,53442a1f31bb3065b1e4
-6,Mr. Geo,laugh,It didn't really fall. It means I almost remember it.,,0,791f6630136abff5f37d
-7,Mr. Geo,neutral,"My clue is, it starts with the letter...",,0,ff304e10430b376a69c3
-8,Mr. Geo,sad,"I forgot that, too.",,0,d33155a462df0161d27e
-9,Mr. Geo,sad,"No, no, and no.",,0,bc4fbbfec00672c114fc
-10,Mr. Geo,scared,I have to remember. I'm a teacher. I have to know!,,0,74b2a6a53f941b6fed6a
-11,Mr. Geo,scared,"It's a, it's a, hmm!",,0,5293f9df145739924494
-12,Mr. Geo,sad,"It's so strange. The more I chase it, the faster it runs away.",,0,b7f247f3a7c7a8efca14
-13,Mr. Geo,curious,As if I don't care?,,0,6992de02a13d49c5590a
-14,Mr. Geo,neutral,"All right. I'm not thinking about it. La, la, la.",,0,aa576b9a02ac22254718
-15,Mr. Geo,laugh,"Ha, ha! It has a long neck, too!",,0,7de27e5bf462bb708b32
-16,Mr. Geo,happy,I like the ones that grew beside my grandma's house.,,0,608b8290bd2d44109702
-17,Mr. Geo,kind,"She watered them every evening, and she hummed a little song.",,0,579ee6d0a77046c00d32
-18,Mr. Geo,happy,"La, la, lavender.",,0,6c72bf235f047a6b6f41
-19,Mr. Geo,surprised,Lavender!,,0,398b6f2c0e67832b9041
-20,Mr. Geo,excited,Lavender! This flower is called lavender!,,0,54ce94ee91562592d8b1
-21,Mr. Geo,shy,I'm sorry I couldn't answer right away.,,0,d182f36f552f04459fe4
-22,Mr. Geo,kind,She would have loved all of you.,,0,98f32be63973591f5e88
-23,Mr. Geo,surprised,"Ah, that one is called, um...",,0,294cac8f59a5954d7920
-24,Mr. Geo,laugh,"La, la, la. Who wants a snack?",,0,12231a414c9c2b43dcc4
-25,Mr. Geo,surprised,Daisy!,,0,f280130a4e8dc7b37359
-26,Mimi,happy,"Mr. Geo, what's the name of this purple flower?",,0,5695ba023287346bdf19
-27,Mimi,neutral,I don't see any flower.,,0,80249adf91b3aff595db
-28,Mimi,happy,Then we'll help you! Give us a clue!,,0,9f01cfd608d526f82bbf
-29,Mimi,excited,A Princess Skirt!,,0,20575bd466ad2ed4480c
-30,Mimi,whisper,He's frowning so hard.,,0,b1c3b49a70b0e2c6fef9
-31,Mimi,neutral,I know all about cats. You have to act as if you don't care.,,0,b00425e29cf582314a30
-32,Mimi,proud,"Yes. When you're not looking, it comes to you.",,0,bb475c0462a5a4bc7c34
-33,Mimi,kind,What did she hum?,,0,80217faf17712317650a
-34,Mimi,happy,"See? You don't have to chase it. You just say, it will come to me.",,0,1ef8fee79578cb802255
-35,Mimi,happy,"And we got to know your grandma, too.",,0,19731a37d5b2d23b69e9
-36,Mimi,laugh,Quick! Act as if you don't care!,,0,669bc60d1a9fa3ae7cfe
-37,Mimi,happy,Me! The name will follow us there.,,0,c5409fe8786734bb3e42
-38,Kiki,curious,Called what?,,0,c2ffb148ba7d2fc07b41
-39,Kiki,surprised,On the tip of your tongue? Let me see!,,0,2a185fa96667656fc1bb
-40,Kiki,excited,Maybe it rolled off!,,0,0f77630007b2dfb2c364
-41,Kiki,curious,"What does a name look like, Mr. Geo?",,0,ef0e9a4fb1ca8b5f3c80
-42,Kiki,excited,A Giant's Hat!,,0,1209369fc7224c15644a
-43,Kiki,happy,"Just like a cat! When I chase one, it always runs away!",,0,a1d9a1e5457c80718cb0
-44,Kiki,excited,"Mr. Geo, this yellow one looks just like you!",,0,be1f7525f3492110d4a2
-45,Kiki,excited,It came! The name came all by itself!,,0,1b8d17e4ac656f3c78ca
-46,Kiki,happy,That's all right! It was more fun this way!,,0,c1fd97ae2a5bdd3d771b
-47,Kiki,laugh,It's on the tip of his tongue again!,,0,9e7e2fcff32abf76ef4d
-48,Kiki,laugh,Quick! Act as if you don't care!,,0,c726492b7e9a8fdad82d
-49,Fufu,excited,"Quick, look on the floor!",,0,e2b6dd43f0da0ecdaf66
-50,Fufu,curious,I only found a petal.,,0,d425b3a64cbe00424768
-51,Fufu,excited,Is it a Purple?,,0,36413de348ccb7a79b14
-52,Fufu,curious,"Mr. Geo, there's going to be smoke coming out of your ears.",,0,afd27b780f646442f2f3
-53,Fufu,happy,Then let's look at other flowers! No more thinking!,,0,2f7866f005e2b2725be5
-54,Fufu,curious,Which one do you like the best?,,0,b0572834ee361d47cffe
-55,Fufu,happy,It will come to me. Just like a cat!,,0,15f77cf6b65dcee07fdf
-56,Fufu,curious,"Mr. Geo, what about this white one?",,0,eab76bcce9269672d181
-57,Fufu,laugh,Quick! Act as if you don't care!,,0,a919e5257cbef7ae6244
-58,Fufu,laugh,That was faster than a cat!,,0,4366c535884260caa769
-59,Fufu,happy,"Today I learned not to worry when I can't remember. Take a rest, and it will come to me!",,0,27889859e8dbb725085f
+1,Mr. Geo,curious,On the Tip of Mr. Geo's Tongue,001_MrGeo_curious.mp3,2.31,05944f01371f0867f1fc
+2,Mr. Geo,happy,"Oh, I know that one very well! It's called...",002_MrGeo_happy.mp3,2.94,1a9a6769b88ec374afdc
+3,Mr. Geo,surprised,It's called...,003_MrGeo_surprised.mp3,0.87,4d4c7a01f41613a393d9
+4,Mr. Geo,neutral,"Um, wait. It's right on the tip of my tongue.",004_MrGeo_neutral.mp3,3.07,e0c0cd6a31608b5b483d
+5,Mr. Geo,curious,You want me to stick it out? Like this?,005_MrGeo_curious.mp3,2.48,53442a1f31bb3065b1e4
+6,Mr. Geo,laugh,It didn't really fall. It means I almost remember it.,006_MrGeo_laugh.mp3,4.17,791f6630136abff5f37d
+7,Mr. Geo,neutral,"My clue is, it starts with the letter...",007_MrGeo_neutral.mp3,2.72,ff304e10430b376a69c3
+8,Mr. Geo,sad,"I forgot that, too.",008_MrGeo_sad.mp3,1.49,d33155a462df0161d27e
+9,Mr. Geo,sad,"No, no, and no.",009_MrGeo_sad.mp3,2.58,bc4fbbfec00672c114fc
+10,Mr. Geo,scared,I have to remember. I'm a teacher. I have to know!,010_MrGeo_scared.mp3,3.94,74b2a6a53f941b6fed6a
+11,Mr. Geo,scared,"It's a, it's a, hmm!",011_MrGeo_scared.mp3,2.12,5293f9df145739924494
+12,Mr. Geo,sad,"It's so strange. The more I chase it, the faster it runs away.",012_MrGeo_sad.mp3,4.68,b7f247f3a7c7a8efca14
+13,Mr. Geo,curious,As if I don't care?,013_MrGeo_curious.mp3,1.46,6992de02a13d49c5590a
+14,Mr. Geo,neutral,"All right. I'm not thinking about it. La, la, la.",014_MrGeo_neutral.mp3,3.07,aa576b9a02ac22254718
+15,Mr. Geo,laugh,"Ha, ha! It has a long neck, too!",015_MrGeo_laugh.mp3,3.43,7de27e5bf462bb708b32
+16,Mr. Geo,happy,I like the ones that grew beside my grandma's house.,016_MrGeo_happy.mp3,2.58,608b8290bd2d44109702
+17,Mr. Geo,kind,"She watered them every evening, and she hummed a little song.",017_MrGeo_kind.mp3,3.8,579ee6d0a77046c00d32
+18,Mr. Geo,happy,"La, la, lavender.",018_MrGeo_happy.mp3,1.86,6c72bf235f047a6b6f41
+19,Mr. Geo,surprised,Lavender!,019_MrGeo_surprised.mp3,0.97,398b6f2c0e67832b9041
+20,Mr. Geo,excited,Lavender! This flower is called lavender!,020_MrGeo_excited.mp3,3.16,54ce94ee91562592d8b1
+21,Mr. Geo,shy,I'm sorry I couldn't answer right away.,021_MrGeo_shy.mp3,2.11,d182f36f552f04459fe4
+22,Mr. Geo,kind,She would have loved all of you.,022_MrGeo_kind.mp3,1.83,98f32be63973591f5e88
+23,Mr. Geo,surprised,"Ah, that one is called, um...",023_MrGeo_surprised.mp3,2.07,294cac8f59a5954d7920
+24,Mr. Geo,laugh,"La, la, la. Who wants a snack?",024_MrGeo_laugh.mp3,3.38,12231a414c9c2b43dcc4
+25,Mr. Geo,surprised,Daisy!,025_MrGeo_surprised.mp3,0.78,f280130a4e8dc7b37359
+26,Mimi,happy,"Mr. Geo, what's the name of this purple flower?",026_Mimi_happy.mp3,3.19,5695ba023287346bdf19
+27,Mimi,neutral,I don't see any flower.,027_Mimi_neutral.mp3,1.39,80249adf91b3aff595db
+28,Mimi,happy,Then we'll help you! Give us a clue!,028_Mimi_happy.mp3,2.29,9f01cfd608d526f82bbf
+29,Mimi,excited,A Princess Skirt!,029_Mimi_excited.mp3,1.44,20575bd466ad2ed4480c
+30,Mimi,whisper,He's frowning so hard.,030_Mimi_whisper.mp3,1.91,b1c3b49a70b0e2c6fef9
+31,Mimi,neutral,I know all about cats. You have to act as if you don't care.,031_Mimi_neutral.mp3,3.88,b00425e29cf582314a30
+32,Mimi,proud,"Yes. When you're not looking, it comes to you.",032_Mimi_proud.mp3,3.01,bb475c0462a5a4bc7c34
+33,Mimi,kind,What did she hum?,033_Mimi_kind.mp3,1.14,80217faf17712317650a
+34,Mimi,happy,"See? You don't have to chase it. You just say, it will come to me.",034_Mimi_happy.mp3,4.13,1ef8fee79578cb802255
+35,Mimi,happy,"And we got to know your grandma, too.",035_Mimi_happy.mp3,2.01,19731a37d5b2d23b69e9
+36,Mimi,laugh,Quick! Act as if you don't care!,036_Mimi_laugh.mp3,2.58,669bc60d1a9fa3ae7cfe
+37,Mimi,happy,Me! The name will follow us there.,037_Mimi_happy.mp3,2.34,c5409fe8786734bb3e42
+38,Kiki,curious,Called what?,038_Kiki_curious.mp3,0.98,c2ffb148ba7d2fc07b41
+39,Kiki,surprised,On the tip of your tongue? Let me see!,039_Kiki_surprised.mp3,2.65,2a185fa96667656fc1bb
+40,Kiki,excited,Maybe it rolled off!,040_Kiki_excited.mp3,1.29,0f77630007b2dfb2c364
+41,Kiki,curious,"What does a name look like, Mr. Geo?",041_Kiki_curious.mp3,2.55,ef0e9a4fb1ca8b5f3c80
+42,Kiki,excited,A Giant's Hat!,042_Kiki_excited.mp3,1.55,1209369fc7224c15644a
+43,Kiki,happy,"Just like a cat! When I chase one, it always runs away!",043_Kiki_happy.mp3,3.97,a1d9a1e5457c80718cb0
+44,Kiki,excited,"Mr. Geo, this yellow one looks just like you!",044_Kiki_excited.mp3,3.65,be1f7525f3492110d4a2
+45,Kiki,excited,It came! The name came all by itself!,045_Kiki_excited.mp3,3.09,1b8d17e4ac656f3c78ca
+46,Kiki,happy,That's all right! It was more fun this way!,046_Kiki_happy.mp3,2.58,c1fd97ae2a5bdd3d771b
+47,Kiki,laugh,It's on the tip of his tongue again!,047_Kiki_laugh.mp3,2.77,9e7e2fcff32abf76ef4d
+48,Kiki,laugh,Quick! Act as if you don't care!,048_Kiki_laugh.mp3,2.83,c726492b7e9a8fdad82d
+49,Fufu,excited,"Quick, look on the floor!",049_Fufu_excited.mp3,1.48,e2b6dd43f0da0ecdaf66
+50,Fufu,curious,I only found a petal.,050_Fufu_curious.mp3,1.37,d425b3a64cbe00424768
+51,Fufu,excited,Is it a Purple?,051_Fufu_excited.mp3,1.07,36413de348ccb7a79b14
+52,Fufu,curious,"Mr. Geo, there's going to be smoke coming out of your ears.",052_Fufu_curious.mp3,3.53,afd27b780f646442f2f3
+53,Fufu,happy,Then let's look at other flowers! No more thinking!,053_Fufu_happy.mp3,2.83,2f7866f005e2b2725be5
+54,Fufu,curious,Which one do you like the best?,054_Fufu_curious.mp3,1.58,b0572834ee361d47cffe
+55,Fufu,happy,It will come to me. Just like a cat!,055_Fufu_happy.mp3,2.26,15f77cf6b65dcee07fdf
+56,Fufu,curious,"Mr. Geo, what about this white one?",056_Fufu_curious.mp3,2.5,eab76bcce9269672d181
+57,Fufu,laugh,Quick! Act as if you don't care!,057_Fufu_laugh.mp3,2.67,a919e5257cbef7ae6244
+58,Fufu,laugh,That was faster than a cat!,058_Fufu_laugh.mp3,2.47,4366c535884260caa769
+59,Fufu,happy,"Today I learned not to worry when I can't remember. Take a rest, and it will come to me!",059_Fufu_happy.mp3,4.88,27889859e8dbb725085f
 60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-61,Fufu,curious,"You almost have the word, but you can't say it yet. It's...?",,0,88a9a2a08a203348512a
-62,Fufu,neutral,On the tip of my tongue.,,0,b6c30ae06ab3224a4d11
-63,Fufu,curious,"It's not the answer, but it helps you guess. It's a...?",,0,643a42cf192ccffcb453
-64,Fufu,neutral,Clue.,,0,4f0ad136fd057109711d
-65,Fufu,curious,"Don't chase the word. Take a rest, and say...?",,0,478815e10bbf503c171c
-66,Fufu,neutral,It will come to me.,,0,b85ff12c20e7b6f51201
+61,Fufu,curious,"You almost have the word, but you can't say it yet. It's...?",061_Fufu_curious.mp3,3.56,88a9a2a08a203348512a
+62,Fufu,neutral,On the tip of my tongue.,062_Fufu_neutral.mp3,1.49,b6c30ae06ab3224a4d11
+63,Fufu,curious,"It's not the answer, but it helps you guess. It's a...?",063_Fufu_curious.mp3,3.28,643a42cf192ccffcb453
+64,Fufu,neutral,Clue.,064_Fufu_neutral.mp3,0.57,4f0ad136fd057109711d
+65,Fufu,curious,"Don't chase the word. Take a rest, and say...?",065_Fufu_curious.mp3,2.92,478815e10bbf503c171c
+66,Fufu,neutral,It will come to me.,066_Fufu_neutral.mp3,1.08,b85ff12c20e7b6f51201

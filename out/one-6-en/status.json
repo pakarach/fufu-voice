@@ -1,8 +1,8 @@
 {
  "project": "one-6-en",
  "lines": 74,
- "generated": 32,
- "cached": 42,
+ "generated": 0,
+ "cached": 74,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

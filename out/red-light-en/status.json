@@ -1,8 +1,8 @@
 {
  "project": "red-light-en",
  "lines": 67,
- "generated": 65,
- "cached": 2,
+ "generated": 0,
+ "cached": 67,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -1,68 +1,68 @@
 no,character,emotion,text,file,seconds,hash
-1,Toby1x,sad,Just a Little Too Short,,0,4927d0b2f15765048d15
-2,Toby1x,excited,The Ferris wheel! I waited all year for this!,,0,430d88183408e02e049a
-3,Toby1x,curious,What's this for?,,0,ced3b94690c347853190
-4,Toby1x,proud,I'm sure I can reach it!,,0,bc009e6c643536be0367
-5,Toby1x,surprised,Just a tiny bit? Can't we say it's close enough?,,0,ba4abc22264c20b45682
-6,Toby1x,excited,"Mimi, I have a plan. I'm going to get taller right now!",,0,63ba79fbdb316ced5981
-7,Toby1x,happy,"I'll stretch. Stretch, stretch, stretch!",,0,bafc4464c1f494c5284d
-8,Toby1x,neutral,Then I'll stand on tiptoe.,,0,d83fb03bca7111fbccf4
-9,Toby1x,excited,Then I'll put my ears up!,,0,7c24550efda4884a5863
-10,Toby1x,sad,"Oh, ears. Why won't you help me?",,0,093fd4576bdf65ecd289
-11,Toby1x,sad,You're so lucky. You're tall enough.,,0,904c10295a8a190677a6
-12,Toby1x,surprised,Me? How?,,0,4e63833a47b3176ea788
-13,Toby1x,kind,"I'm short, but I'm not scared at all.",,0,96d8292c832324715483
-14,Toby1x,laugh,You've got both!,,0,9b7943e260febbe6b0f2
-15,Toby1x,excited,Ah! Then let's make our own Ferris wheel!,,0,5dd5df8a3886e59c1ab9
-16,Toby1x,happy,"We stand in a circle, and we all go round and round!",,0,e1cece910c4ce6bb9e28
-17,Toby1x,excited,I'm at the top! I can see Bao Bao's house! It's so tiny!,,0,f149811bbc7d3d83be52
-18,Toby1x,proud,It's our Ferris wheel. Everyone is tall enough for this one!,,0,f2b5e8c1736d35447ad3
-19,Toby1x,happy,This is our own fun!,,0,b87e3b7ab604516e9c21
-20,Toby1x,excited,"Next year, I'll reach the line!",,0,b8629139cdbb5789f0de
-21,Toby1x,happy,"Then let's ride together next year, Ollie.",,0,91cb08077762812bea60
-22,Toby1x,kind,I'll hold it tight.,,0,b80fdd5bdd40738214ba
-23,Toby1x,excited,One more time around!,,0,f0011ea52aaa7e3d44cb
-24,Mimi,happy,It's so tall! You can see the whole town from up there.,,0,287e252d57a4613095cc
-25,Mimi,curious,Right now? How?,,0,2be345f26c24e1223f0f
-26,Mimi,laugh,Only your arms got longer!,,0,b213bc1f7e2951db4346
-27,Mimi,neutral,Your ears are floppy. They don't go up.,,0,a9bc7cc9ed6a67126f9b
-28,Mimi,surprised,Oh! Are you afraid of high places?,,0,e7ed1018494c6a0e102c
-29,Mimi,curious,"What about me? I'm too short, and a little scared, too.",,0,6d865f5e08c3885d704e
-30,Mimi,excited,How?,,0,0080f0926cfe902c316f
-31,Mimi,happy,Whoever is at the back is at the top. Tell us what you see!,,0,80f522a0e2dc8137fa94
-32,Mimi,laugh,I can see my mom waving!,,0,a38d6ce3aac5967fbd5e
-33,Mimi,happy,"It's the best view, isn't it?",,0,9763ddd509b7556980d9
-34,Mimi,curious,And what about today? What's next?,,0,11c3945847c6117c9df1
-35,Mimi,excited,One more time around!,,0,b23d626fc7f5fcba1536
-36,Uncle Monkey,happy,"Hello, kids! Before you ride, come and stand right here.",,0,5240bafd5cb087fc4488
-37,Uncle Monkey,kind,Your head has to reach the red line. That keeps you safe.,,0,181ca28076c435f41589
-38,Uncle Monkey,sad,"Hmm. You're not tall enough, buddy. Just by a tiny bit.",,0,3fb834fd50f9081bbf91
-39,Uncle Monkey,sorry,I really can't. I'm sorry.,,0,7e82f5afc130df217f47
-40,Uncle Monkey,laugh,I can see you. Your heels are up!,,0,4e35a7c8bcb7bd9da90d
-41,Uncle Monkey,happy,"Ollie, you're way over the line. You can ride!",,0,615bfa15de7b70ae0977
-42,Uncle Monkey,curious,"What are you playing, kids? It looks like fun!",,0,cfdd634ec275053b3ea9
-43,Uncle Monkey,shy,"Can I play, too? I run the wheel all day, but I never get a turn.",,0,03360a4200ad3dd2c342
-44,Uncle Monkey,excited,I'm at the top! And I see three kids laughing!,,0,00925c2237fafcb0283b
-45,Uncle Monkey,kind,The best I've ever seen.,,0,b1c43d2007a00b110361
-46,Uncle Monkey,kind,"Toby, I'll remember how tall you are today.",,0,ccbc645d22d2a549a91b
-47,Uncle Monkey,happy,"Come back next year, and we'll see how much you grew.",,0,3c17b44382a5892210f1
-48,Ollie,happy,"Toby! Mimi! Did you come for the Ferris wheel, too?",,0,a5f0fd0229c4c8c0e9be
-49,Ollie,scared,Um. I can?,,0,e31e1d39810fef0b2ee3
-50,Ollie,sad,I think you're the lucky one.,,0,a00d86fb4660aec27b69
-51,Ollie,shy,"You want to go, but you can't. I can go, but I'm too scared.",,0,1ed8692b3142800b16c0
-52,Ollie,sad,Yes. Everyone thinks big kids are never scared.,,0,0f4af71f46b3488f8fab
-53,Ollie,happy,I wish we could trade.,,0,8ff1235ad7348c9a2d5e
-54,Ollie,happy,I'm not scared of this one! My feet are on the ground!,,0,24e8a2bba89795e0cee7
-55,Ollie,surprised,"My turn! Oh, wow! I can see the sea!",,0,0f7e66d3f71a12ba54c7
-56,Ollie,happy,Come on in!,,0,cb93d34edb687f90d2c0
-57,Ollie,shy,"And next year, I'll be a little braver.",,0,538dbc696a6022800c39
-58,Ollie,happy,All right. But you have to hold my hand.,,0,c5e30c69145408373c3b
-59,Ollie,excited,One more time around!,,0,c0801c4637cf1f4fa099
-60,Fufu,happy,"Today I learned about our own fun. If you can't do something yet, you can make your own fun!",,0,bd117247e01cc129b6ac
+1,Toby1x,sad,Just a Little Too Short,001_Toby1x_sad.mp3,1.75,4927d0b2f15765048d15
+2,Toby1x,excited,The Ferris wheel! I waited all year for this!,002_Toby1x_excited.mp3,2.92,430d88183408e02e049a
+3,Toby1x,curious,What's this for?,003_Toby1x_curious.mp3,0.92,ced3b94690c347853190
+4,Toby1x,proud,I'm sure I can reach it!,004_Toby1x_proud.mp3,1.32,bc009e6c643536be0367
+5,Toby1x,surprised,Just a tiny bit? Can't we say it's close enough?,005_Toby1x_surprised.mp3,2.6,ba4abc22264c20b45682
+6,Toby1x,excited,"Mimi, I have a plan. I'm going to get taller right now!",006_Toby1x_excited.mp3,3.31,63ba79fbdb316ced5981
+7,Toby1x,happy,"I'll stretch. Stretch, stretch, stretch!",007_Toby1x_happy.mp3,2.74,bafc4464c1f494c5284d
+8,Toby1x,neutral,Then I'll stand on tiptoe.,008_Toby1x_neutral.mp3,1.33,d83fb03bca7111fbccf4
+9,Toby1x,excited,Then I'll put my ears up!,009_Toby1x_excited.mp3,1.14,7c24550efda4884a5863
+10,Toby1x,sad,"Oh, ears. Why won't you help me?",010_Toby1x_sad.mp3,2.51,093fd4576bdf65ecd289
+11,Toby1x,sad,You're so lucky. You're tall enough.,011_Toby1x_sad.mp3,2.33,904c10295a8a190677a6
+12,Toby1x,surprised,Me? How?,012_Toby1x_surprised.mp3,1.19,4e63833a47b3176ea788
+13,Toby1x,kind,"I'm short, but I'm not scared at all.",013_Toby1x_kind.mp3,1.9,96d8292c832324715483
+14,Toby1x,laugh,You've got both!,014_Toby1x_laugh.mp3,1.56,9b7943e260febbe6b0f2
+15,Toby1x,excited,Ah! Then let's make our own Ferris wheel!,015_Toby1x_excited.mp3,2.41,5dd5df8a3886e59c1ab9
+16,Toby1x,happy,"We stand in a circle, and we all go round and round!",016_Toby1x_happy.mp3,3.03,e1cece910c4ce6bb9e28
+17,Toby1x,excited,I'm at the top! I can see Bao Bao's house! It's so tiny!,017_Toby1x_excited.mp3,3.94,f149811bbc7d3d83be52
+18,Toby1x,proud,It's our Ferris wheel. Everyone is tall enough for this one!,018_Toby1x_proud.mp3,2.99,f2b5e8c1736d35447ad3
+19,Toby1x,happy,This is our own fun!,019_Toby1x_happy.mp3,1.39,b87e3b7ab604516e9c21
+20,Toby1x,excited,"Next year, I'll reach the line!",020_Toby1x_excited.mp3,1.97,b8629139cdbb5789f0de
+21,Toby1x,happy,"Then let's ride together next year, Ollie.",021_Toby1x_happy.mp3,1.94,91cb08077762812bea60
+22,Toby1x,kind,I'll hold it tight.,022_Toby1x_kind.mp3,0.97,b80fdd5bdd40738214ba
+23,Toby1x,excited,One more time around!,023_Toby1x_excited.mp3,1.47,f0011ea52aaa7e3d44cb
+24,Mimi,happy,It's so tall! You can see the whole town from up there.,024_Mimi_happy.mp3,3.74,287e252d57a4613095cc
+25,Mimi,curious,Right now? How?,025_Mimi_curious.mp3,1.59,2be345f26c24e1223f0f
+26,Mimi,laugh,Only your arms got longer!,026_Mimi_laugh.mp3,2.43,b213bc1f7e2951db4346
+27,Mimi,neutral,Your ears are floppy. They don't go up.,027_Mimi_neutral.mp3,2.38,a9bc7cc9ed6a67126f9b
+28,Mimi,surprised,Oh! Are you afraid of high places?,028_Mimi_surprised.mp3,2.38,e7ed1018494c6a0e102c
+29,Mimi,curious,"What about me? I'm too short, and a little scared, too.",029_Mimi_curious.mp3,3.87,6d865f5e08c3885d704e
+30,Mimi,excited,How?,030_Mimi_excited.mp3,0.65,0080f0926cfe902c316f
+31,Mimi,happy,Whoever is at the back is at the top. Tell us what you see!,031_Mimi_happy.mp3,3.6,80f522a0e2dc8137fa94
+32,Mimi,laugh,I can see my mom waving!,032_Mimi_laugh.mp3,2.42,a38d6ce3aac5967fbd5e
+33,Mimi,happy,"It's the best view, isn't it?",033_Mimi_happy.mp3,1.87,9763ddd509b7556980d9
+34,Mimi,curious,And what about today? What's next?,034_Mimi_curious.mp3,2.16,11c3945847c6117c9df1
+35,Mimi,excited,One more time around!,035_Mimi_excited.mp3,1.54,b23d626fc7f5fcba1536
+36,Uncle Monkey,happy,"Hello, kids! Before you ride, come and stand right here.",036_UncleMonkey_happy.mp3,3.86,5240bafd5cb087fc4488
+37,Uncle Monkey,kind,Your head has to reach the red line. That keeps you safe.,037_UncleMonkey_kind.mp3,3.79,181ca28076c435f41589
+38,Uncle Monkey,sad,"Hmm. You're not tall enough, buddy. Just by a tiny bit.",038_UncleMonkey_sad.mp3,4.42,3fb834fd50f9081bbf91
+39,Uncle Monkey,sorry,I really can't. I'm sorry.,039_UncleMonkey_sorry.mp3,2.2,7e82f5afc130df217f47
+40,Uncle Monkey,laugh,I can see you. Your heels are up!,040_UncleMonkey_laugh.mp3,3.59,4e35a7c8bcb7bd9da90d
+41,Uncle Monkey,happy,"Ollie, you're way over the line. You can ride!",041_UncleMonkey_happy.mp3,3.41,615bfa15de7b70ae0977
+42,Uncle Monkey,curious,"What are you playing, kids? It looks like fun!",042_UncleMonkey_curious.mp3,2.66,cfdd634ec275053b3ea9
+43,Uncle Monkey,shy,"Can I play, too? I run the wheel all day, but I never get a turn.",043_UncleMonkey_shy.mp3,4.93,03360a4200ad3dd2c342
+44,Uncle Monkey,excited,I'm at the top! And I see three kids laughing!,044_UncleMonkey_excited.mp3,3.46,00925c2237fafcb0283b
+45,Uncle Monkey,kind,The best I've ever seen.,045_UncleMonkey_kind.mp3,2.06,b1c43d2007a00b110361
+46,Uncle Monkey,kind,"Toby, I'll remember how tall you are today.",046_UncleMonkey_kind.mp3,3.02,ccbc645d22d2a549a91b
+47,Uncle Monkey,happy,"Come back next year, and we'll see how much you grew.",047_UncleMonkey_happy.mp3,3.13,3c17b44382a5892210f1
+48,Ollie,happy,"Toby! Mimi! Did you come for the Ferris wheel, too?",048_Ollie_happy.mp3,3.49,a5f0fd0229c4c8c0e9be
+49,Ollie,scared,Um. I can?,049_Ollie_scared.mp3,2.04,e31e1d39810fef0b2ee3
+50,Ollie,sad,I think you're the lucky one.,050_Ollie_sad.mp3,1.71,a00d86fb4660aec27b69
+51,Ollie,shy,"You want to go, but you can't. I can go, but I'm too scared.",051_Ollie_shy.mp3,5.19,1ed8692b3142800b16c0
+52,Ollie,sad,Yes. Everyone thinks big kids are never scared.,052_Ollie_sad.mp3,4.29,0f4af71f46b3488f8fab
+53,Ollie,happy,I wish we could trade.,053_Ollie_happy.mp3,1.54,8ff1235ad7348c9a2d5e
+54,Ollie,happy,I'm not scared of this one! My feet are on the ground!,054_Ollie_happy.mp3,3.73,24e8a2bba89795e0cee7
+55,Ollie,surprised,"My turn! Oh, wow! I can see the sea!",055_Ollie_surprised.mp3,3.89,0f7e66d3f71a12ba54c7
+56,Ollie,happy,Come on in!,056_Ollie_happy.mp3,0.9,cb93d34edb687f90d2c0
+57,Ollie,shy,"And next year, I'll be a little braver.",057_Ollie_shy.mp3,2.64,538dbc696a6022800c39
+58,Ollie,happy,All right. But you have to hold my hand.,058_Ollie_happy.mp3,2.7,c5e30c69145408373c3b
+59,Ollie,excited,One more time around!,059_Ollie_excited.mp3,1.62,c0801c4637cf1f4fa099
+60,Fufu,happy,"Today I learned about our own fun. If you can't do something yet, you can make your own fun!",060_Fufu_happy.mp3,4.93,bd117247e01cc129b6ac
 61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-62,Fufu,curious,"It's a great big wheel. It takes you up high, and brings you down again. It's a...?",,0,21144c6bf80eed99c1dc
-63,Fufu,neutral,Ferris wheel.,,0,78499fae5f46c548d7b5
-64,Fufu,curious,Toby's head is just below the red line. He's...?,,0,0ee399f33dae5aa7e190
-65,Fufu,neutral,Not tall enough.,,0,6829d7a45e668d9f86dd
-66,Fufu,curious,"We think up a game, and we play it our way. It's...?",,0,04f6056fbd6159fe6d70
-67,Fufu,neutral,Our own fun.,,0,2f5bec53a3958c5a7449
+62,Fufu,curious,"It's a great big wheel. It takes you up high, and brings you down again. It's a...?",062_Fufu_curious.mp3,5.34,21144c6bf80eed99c1dc
+63,Fufu,neutral,Ferris wheel.,063_Fufu_neutral.mp3,0.92,78499fae5f46c548d7b5
+64,Fufu,curious,Toby's head is just below the red line. He's...?,064_Fufu_curious.mp3,3.25,0ee399f33dae5aa7e190
+65,Fufu,neutral,Not tall enough.,065_Fufu_neutral.mp3,0.99,6829d7a45e668d9f86dd
+66,Fufu,curious,"We think up a game, and we play it our way. It's...?",066_Fufu_curious.mp3,3.15,04f6056fbd6159fe6d70
+67,Fufu,neutral,Our own fun.,067_Fufu_neutral.mp3,1.12,2f5bec53a3958c5a7449

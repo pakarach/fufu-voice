@@ -1,8 +1,8 @@
 {
  "project": "peek-3-en",
  "lines": 65,
- "generated": 42,
- "cached": 23,
+ "generated": 0,
+ "cached": 65,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

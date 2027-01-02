@@ -1,61 +1,61 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,The Bus to the Farm,,0,4000ffc0d0b2884d18bd
-2,Mr. Geo,happy,"Today, we're going to the farm.",,0,9106ce8c807b28f5fbd9
-3,Mr. Geo,happy,It's called The Bus to the Farm.,,0,54f32a0bcbafc7227fdc
+1,Mr. Geo,happy,The Bus to the Farm,001_MrGeo_happy.mp3,1.52,4000ffc0d0b2884d18bd
+2,Mr. Geo,happy,"Today, we're going to the farm.",002_MrGeo_happy.mp3,1.86,9106ce8c807b28f5fbd9
+3,Mr. Geo,happy,It's called The Bus to the Farm.,003_MrGeo_happy.mp3,2.11,54f32a0bcbafc7227fdc
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Let's go to the farm! Come with us!,,0,521932e0a01f344c4863
-6,Mr. Geo,curious,"Listen! Honk, honk! What will we ride?",,0,cc1a1ea545060ed27f90
-7,Mr. Geo,kind,"Get in, sit down, buckle up! Click!",,0,65f1ce20273c2310f2ab
-8,Mr. Geo,excited,Off we go! Hold the wheel!,,0,454196fd1f464a7c9940
-9,Mr. Geo,curious,"It has spots and says moo, moo. What is it?",,0,4ead7541bb1f6df964f4
-10,Mr. Geo,kind,"Say hello to the cow! Moo, moo!",,0,7790526cc75ef3cab84f
+5,Mr. Geo,happy,Let's go to the farm! Come with us!,005_MrGeo_happy.mp3,2.23,521932e0a01f344c4863
+6,Mr. Geo,curious,"Listen! Honk, honk! What will we ride?",006_MrGeo_curious.mp3,3.06,cc1a1ea545060ed27f90
+7,Mr. Geo,kind,"Get in, sit down, buckle up! Click!",007_MrGeo_kind.mp3,2.86,65f1ce20273c2310f2ab
+8,Mr. Geo,excited,Off we go! Hold the wheel!,008_MrGeo_excited.mp3,2.14,454196fd1f464a7c9940
+9,Mr. Geo,curious,"It has spots and says moo, moo. What is it?",009_MrGeo_curious.mp3,3.72,4ead7541bb1f6df964f4
+10,Mr. Geo,kind,"Say hello to the cow! Moo, moo!",010_MrGeo_kind.mp3,3.1,7790526cc75ef3cab84f
 11,Mr. Geo,happy,"Bye-bye, cow!",011_MrGeo_happy.mp3,1.06,57d4bea06b14c6061a0c
-12,Mr. Geo,excited,"A bumpy road! Bump, bump, bump!",,0,8de492730d5da81d2c9a
-13,Mr. Geo,curious,It is tall and full of leaves. What is it?,,0,80a940c39f7f512cbd9e
+12,Mr. Geo,excited,"A bumpy road! Bump, bump, bump!",012_MrGeo_excited.mp3,3.07,8de492730d5da81d2c9a
+13,Mr. Geo,curious,It is tall and full of leaves. What is it?,013_MrGeo_curious.mp3,3.01,80a940c39f7f512cbd9e
 14,Mr. Geo,kind,"Sway like the tree! Sway, sway!",014_MrGeo_kind.mp3,3.54,800773caa083bf3e94e3
 15,Mr. Geo,happy,"Bye-bye, tree!",015_MrGeo_happy.mp3,1.03,22cd8edea2dbf0912484
-16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
-17,Mr. Geo,excited,"Up the hill, slowly, slowly!",,0,b3bf0cd6c65096c1dd88
-18,Mr. Geo,curious,"It runs fast. Clip-clop, clip-clop. What is it?",,0,157d4ef5a2dac8044f24
-19,Mr. Geo,kind,Gallop like a horse! Clip-clop!,,0,3e388c4cc75a24382c69
+16,Mr. Geo,happy,Time for new friends to ride!,016_MrGeo_happy.mp3,1.73,967a5664a5422dac0ee4
+17,Mr. Geo,excited,"Up the hill, slowly, slowly!",017_MrGeo_excited.mp3,2.81,b3bf0cd6c65096c1dd88
+18,Mr. Geo,curious,"It runs fast. Clip-clop, clip-clop. What is it?",018_MrGeo_curious.mp3,4.0,157d4ef5a2dac8044f24
+19,Mr. Geo,kind,Gallop like a horse! Clip-clop!,019_MrGeo_kind.mp3,2.36,3e388c4cc75a24382c69
 20,Mr. Geo,happy,"Bye-bye, horse!",020_MrGeo_happy.mp3,1.04,58632d3e2a3b938f255d
-21,Mr. Geo,excited,"Down the hill! Fast, fast!",,0,d4eb5f22773b5ee6eb93
-22,Mr. Geo,curious,It is pretty and smells so nice. What is it?,,0,25edb3c319b3a2290d22
-23,Mr. Geo,kind,Smell the flower! Mmm!,,0,6e02a7c38d9c507849e9
+21,Mr. Geo,excited,"Down the hill! Fast, fast!",021_MrGeo_excited.mp3,2.13,d4eb5f22773b5ee6eb93
+22,Mr. Geo,curious,It is pretty and smells so nice. What is it?,022_MrGeo_curious.mp3,3.43,25edb3c319b3a2290d22
+23,Mr. Geo,kind,Smell the flower! Mmm!,023_MrGeo_kind.mp3,2.5,6e02a7c38d9c507849e9
 24,Mr. Geo,happy,"Bye-bye, flower!",024_MrGeo_happy.mp3,1.11,d18b272e60fc03b56eca
-25,Mr. Geo,excited,We are at the farm!,,0,d32fcca6ac4314eea18c
-26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
-27,Mr. Geo,curious,We saw a cow. Which one is it?,,0,c0ddfaec505d0021d89d
-28,Mr. Geo,curious,We saw a tree. Which one is it?,,0,50606e8fb15a49b8ba0a
-29,Mr. Geo,curious,We saw a horse. Which one is it?,,0,f74ad173a0467520e64e
-30,Mr. Geo,curious,We saw a flower. Which one is it?,,0,7ac8980cd69592bb5353
-31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
-32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
-33,Mr. Geo,curious,Can I sit in the back on the way home?,,0,6af77906d1bae755a933
-34,Mr. Geo,laugh,I need the whole bus! Bye-bye!,,0,664329420040568dd68e
-35,Kiki,excited,Where are we going today?,,0,d21c875ebc51df966b72
-36,Kiki,excited,A bus!,,0,2f6c9771f402d0fbd0aa
-37,Kiki,curious,Stop! What is that?,,0,892ae45b99f06259ded7
-38,Kiki,excited,A cow!,,0,899247a694710afa9c9b
-39,Kiki,laugh,It won't stop chewing!,,0,6216fa2a9f70bca5b7d3
+25,Mr. Geo,excited,We are at the farm!,025_MrGeo_excited.mp3,1.54,d32fcca6ac4314eea18c
+26,Mr. Geo,happy,What did we see today? Do you remember?,026_MrGeo_happy.mp3,2.08,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a cow. Which one is it?,027_MrGeo_curious.mp3,2.16,c0ddfaec505d0021d89d
+28,Mr. Geo,curious,We saw a tree. Which one is it?,028_MrGeo_curious.mp3,2.09,50606e8fb15a49b8ba0a
+29,Mr. Geo,curious,We saw a horse. Which one is it?,029_MrGeo_curious.mp3,2.05,f74ad173a0467520e64e
+30,Mr. Geo,curious,We saw a flower. Which one is it?,030_MrGeo_curious.mp3,2.07,7ac8980cd69592bb5353
+31,Mr. Geo,happy,That is everything we saw!,031_MrGeo_happy.mp3,1.9,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,032_MrGeo_cheer.mp3,2.53,6b43a063dee12841ba94
+33,Mr. Geo,curious,Can I sit in the back on the way home?,033_MrGeo_curious.mp3,1.73,6af77906d1bae755a933
+34,Mr. Geo,laugh,I need the whole bus! Bye-bye!,034_MrGeo_laugh.mp3,3.14,664329420040568dd68e
+35,Kiki,excited,Where are we going today?,035_Kiki_excited.mp3,1.46,d21c875ebc51df966b72
+36,Kiki,excited,A bus!,036_Kiki_excited.mp3,0.99,2f6c9771f402d0fbd0aa
+37,Kiki,curious,Stop! What is that?,037_Kiki_curious.mp3,1.92,892ae45b99f06259ded7
+38,Kiki,excited,A cow!,038_Kiki_excited.mp3,1.11,899247a694710afa9c9b
+39,Kiki,laugh,It won't stop chewing!,039_Kiki_laugh.mp3,2.4,6216fa2a9f70bca5b7d3
 40,Kiki,excited,A tree!,040_Kiki_excited.mp3,1.01,a2fca4d3ff60f7c06678
 41,Toby1x,excited,A bus!,041_Toby1x_excited.mp3,0.85,633a47c0684a50781334
 42,Toby1x,excited,A cow!,042_Toby1x_excited.mp3,0.99,ec0da9f6517eaedbf545
-43,Toby1x,curious,Look over there! What is it?,,0,b8c32f9c929adac2ba13
-44,Toby1x,excited,A tree!,,0,e877a990325f96812b7c
-45,Toby1x,laugh,It is nice and cool under it!,,0,ee2677c689aa1b43ee1c
-46,Bao Bao,curious,"Stop, stop! Something else!",,0,1b1729441a8faa691662
+43,Toby1x,curious,Look over there! What is it?,043_Toby1x_curious.mp3,1.46,b8c32f9c929adac2ba13
+44,Toby1x,excited,A tree!,044_Toby1x_excited.mp3,0.98,e877a990325f96812b7c
+45,Toby1x,laugh,It is nice and cool under it!,045_Toby1x_laugh.mp3,2.33,ee2677c689aa1b43ee1c
+46,Bao Bao,curious,"Stop, stop! Something else!",046_BaoBao_curious.mp3,2.13,1b1729441a8faa691662
 47,Bao Bao,excited,A horse!,047_BaoBao_excited.mp3,1.15,d1989eaa508e300cff57
-48,Bao Bao,laugh,Do you want to race the bus?,,0,3979d08ab0fc8775488a
+48,Bao Bao,laugh,Do you want to race the bus?,048_BaoBao_laugh.mp3,2.62,3979d08ab0fc8775488a
 49,Bao Bao,excited,A flower!,049_BaoBao_excited.mp3,1.21,4f919c7e9bbe2989191e
-50,Mimi,excited,A horse!,,0,347c8b9a003d65220cd2
-51,Mimi,curious,Look! Something is in our way!,,0,a09dfbb059ea0a220fee
-52,Mimi,excited,A flower!,,0,9fd81feb094d11463768
-53,Mimi,laugh,Can Mimi take one home to Mommy?,,0,5dcbafd900ad02c753d6
-54,Fufu,excited,Hooray! We made it!,,0,4978746487dda0ce026c
-55,Fufu,excited,Here! The cow!,,0,6964f301e86d723d3456
-56,Fufu,excited,Here! The horse!,,0,fc54f072747f499565ae
-57,Ollie,excited,Hooray! We made it!,,0,b51dd861d773e32d7dfd
-58,Ollie,excited,Here! The tree!,,0,6e359fb74941ad732941
-59,Ollie,excited,Here! The flower!,,0,d52c9ec646a7d7ce3a6d
-60,Ollie,laugh,"Sure, but your head will still be in front!",,0,e2fb393aace182f54995
+50,Mimi,excited,A horse!,050_Mimi_excited.mp3,1.05,347c8b9a003d65220cd2
+51,Mimi,curious,Look! Something is in our way!,051_Mimi_curious.mp3,2.04,a09dfbb059ea0a220fee
+52,Mimi,excited,A flower!,052_Mimi_excited.mp3,1.12,9fd81feb094d11463768
+53,Mimi,laugh,Can Mimi take one home to Mommy?,053_Mimi_laugh.mp3,2.52,5dcbafd900ad02c753d6
+54,Fufu,excited,Hooray! We made it!,054_Fufu_excited.mp3,1.64,4978746487dda0ce026c
+55,Fufu,excited,Here! The cow!,055_Fufu_excited.mp3,1.37,6964f301e86d723d3456
+56,Fufu,excited,Here! The horse!,056_Fufu_excited.mp3,1.36,fc54f072747f499565ae
+57,Ollie,excited,Hooray! We made it!,057_Ollie_excited.mp3,1.85,b51dd861d773e32d7dfd
+58,Ollie,excited,Here! The tree!,058_Ollie_excited.mp3,1.39,6e359fb74941ad732941
+59,Ollie,excited,Here! The flower!,059_Ollie_excited.mp3,1.46,d52c9ec646a7d7ce3a6d
+60,Ollie,laugh,"Sure, but your head will still be in front!",060_Ollie_laugh.mp3,3.48,e2fb393aace182f54995

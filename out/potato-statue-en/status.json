@@ -1,8 +1,8 @@
 {
  "project": "potato-statue-en",
  "lines": 71,
- "generated": 67,
- "cached": 4,
+ "generated": 0,
+ "cached": 71,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
