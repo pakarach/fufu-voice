@@ -1,0 +1,74 @@
+Bao Bao
+<happy> Just Looking Today
+<proud> Kiki, I'm just looking today. My mom said so.
+<proud> Yes. No buying, no asking. Just looking. Easy!
+<neutral> No, thank you. Just looking.
+<proud> I'm sure.
+<surprised> Oh, wow.
+<scared> Oops! That wasn't me. It went by itself!
+<neutral> Good idea. Paws, stay there. Don't go anywhere.
+<scared> Feet! Come back here!
+<whisper> Kiki, I think the robot is calling my name.
+<whisper> It says, Bao Bao, take me home with you.
+<scared> I can't! Any closer, and I'll melt!
+<sad> I promised her. No asking today.
+<sad> But I feel all wiggly in here.
+<surprised> You do?
+<surprised> Three years! Doesn't it make you sad?
+<curious> You can take the smile home?
+<excited> Then I'll look the way you do!
+<happy> Hello, robot. My name is Bao Bao.
+<happy> You have pretty eyes. And your arms can move. You're so clever!
+<happy> Hey! The wiggly feeling is gone.
+<kind> I still like it. But I looked, and it's enough.
+<proud> Nothing! We were just looking.
+<happy> I'm taking the smile home with me.
+<happy> Paws behind your back. Then say, hello, doll.
+<happy> Bye-bye, toys!
+
+Kiki
+<surprised> Just looking? In a toy shop?
+<excited> Bao Bao, look at that robot! Its eyes light up!
+<happy> Bao Bao, your paw is moving.
+<laugh> Then put your paws behind your back.
+<curious> What about your feet? They're walking away, too!
+<whisper> What is it saying?
+<curious> Why don't you ask your mom?
+<curious> What do you want in there?
+<laugh> You're telling it your name?
+<excited> Me, too! Hello, big bear. Here's a hug from over here!
+<curious> You don't want it any more?
+<laugh> Mimi, your paw is moving!
+<happy> Bye-bye, toys!
+
+Hoppy
+<happy> Hello, children! Welcome to the toy shop!
+<happy> I'm minding the shop for a friend. Tell me if you want anything!
+<curious> Are you sure?
+<curious> Would you like a closer look?
+<kind> I know that feeling. I get it every day.
+<shy> I bring the mail past this shop every morning. And I always stop at the window.
+<shy> That merry-go-round. I've been looking at it for three years.
+<happy> Not at all. Looking makes me happy. I walk away still smiling.
+<kind> Of course. And it doesn't cost a thing.
+<happy> Hello, merry-go-round. You're as pretty as ever.
+<kind> Well done, Bao Bao. Some grown-ups can't do that!
+<happy> See you again, everyone!
+
+Mimi
+<happy> Bao Bao! Kiki! What did you buy?
+<surprised> Just looking? Then why such a big smile?
+<excited> Wow! Look at that doll! I want it!
+<scared> Oops! It went by itself!
+<shy> Hello, doll. What a pretty dress.
+<happy> Bye-bye, toys!
+
+Fufu
+<happy> Today I learned about enough. Sometimes just looking can make you happy!
+<happy> Let's open Fufu's sticker book!
+<curious> No buying, no asking. You only use your eyes. You are...?
+<neutral> Just looking.
+<curious> A robot, a doll, a ball. You play with it. It's a...?
+<neutral> Toy.
+<curious> You feel happy and full. You don't need any more. It's...?
+<neutral> Enough.
