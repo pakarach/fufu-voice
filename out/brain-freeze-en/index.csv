@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,scared,Brain Freeze!,001_Kiki_scared.mp3,1.22,cca7c4c766718880005c
+2,Kiki,excited,I'm going to finish first!,002_Kiki_excited.mp3,1.78,7ed21722707a429b1e45
+3,Kiki,excited,"Chomp, chomp, chomp, chomp!",003_Kiki_excited.mp3,1.92,9c75f07361d5880ca68b
+4,Kiki,scared,Aaah! My head!,004_Kiki_scared.mp3,1.78,54d75a74d1297d135d20
+5,Kiki,scared,There's a snowstorm in my head! It's a brain freeze!,005_Kiki_scared.mp3,3.43,108ca43ea2aac33390f2
+6,Kiki,angry,Don't say cool!,006_Kiki_angry.mp3,1.36,214ab282871f3205bc28
+7,Kiki,neutral,Ike ish?,007_Kiki_neutral.mp3,0.79,963e9d489dcb57a31a01
+8,Kiki,happy,It's gone! It really worked!,008_Kiki_happy.mp3,2.33,0540f696676a5e513158
+9,Kiki,scared,Aaah!,009_Kiki_scared.mp3,0.97,6858600b7ec0322afb13
+10,Kiki,sad,Ow. I finished. But my head hurts.,010_Kiki_sad.mp3,3.67,01d5130f614650a68777
+11,Kiki,curious,I did. I think.,011_Kiki_curious.mp3,1.85,a10284fffb453e5b1cd0
+12,Kiki,curious,"It was, um... what flavor was it?",012_Kiki_curious.mp3,2.7,9c6d03073162b674ecc8
+13,Kiki,sad,"Uncle Scoop, I ate the whole cup, and I don't know how it tasted.",013_Kiki_sad.mp3,4.89,6ef2156b53addedc2d35
+14,Kiki,curious,"Bao Bao, what does it taste like? Please tell me.",014_Kiki_curious.mp3,3.02,a07454811ff606dc9b0f
+15,Kiki,sad,I was so busy racing that I missed it all.,015_Kiki_sad.mp3,2.92,ff75659e234d0189e9cf
+16,Kiki,laugh,Can a tongue listen?,016_Kiki_laugh.mp3,2.11,4c2b468988f706e12785
+17,Kiki,sad,But I don't have any left.,017_Kiki_sad.mp3,1.85,9825342ea35a640f6fd1
+18,Kiki,neutral,"Slowly, Kiki. Slowly.",018_Kiki_neutral.mp3,2.44,10d70f02044bd26948a9
+19,Kiki,surprised,Mango! I found the mango!,019_Kiki_surprised.mp3,2.22,0fd88d020e5442a76b27
+20,Kiki,excited,And the sea!,020_Kiki_excited.mp3,1.22,6458f7baa97726c42aa3
+21,Kiki,happy,"So if I eat it fast, my day at the beach is over fast!",021_Kiki_happy.mp3,3.9,1acb6ec63c552fd80d38
+22,Kiki,laugh,"Ha, ha, ha!",022_Kiki_laugh.mp3,1.49,40fd03f082737c67fa4e
+23,Uncle Scoop,happy,"Here's your ice cream, kids! One cup each!",023_UncleScoop_happy.mp3,2.92,49ea8d7b8bf7afbb15ca
+24,Uncle Scoop,laugh,"Ha, ha! You ate too fast! Push your tongue up to the top of your mouth.",024_UncleScoop_laugh.mp3,5.14,953c76d80be3d2a63b7a
+25,Uncle Scoop,happy,"It warms up all by itself. One, two, three.",025_UncleScoop_happy.mp3,4.35,c2102ba05ccdddae5a8b
+26,Uncle Scoop,surprised,Wait a second!,026_UncleScoop_surprised.mp3,1.06,6ec7d7158ae7b7ee2b47
+27,Uncle Scoop,happy,"So, was it good? It's my brand-new flavor.",027_UncleScoop_happy.mp3,3.15,b94df44c9e47938f4f35
+28,Uncle Scoop,sad,"Oh, dear. I worked on that recipe for three months.",028_UncleScoop_sad.mp3,4.07,20874de028ad62201abe
+29,Uncle Scoop,sad,"Bao Bao, I'm going to cry. You tasted everything!",029_UncleScoop_sad.mp3,4.24,1b56fb318304a5527d83
+30,Uncle Scoop,excited,"I'm so happy! I call this flavor, A Day at the Beach!",030_UncleScoop_excited.mp3,4.49,f8f230d17a6943eb2387
+31,Uncle Scoop,scared,Again?,031_UncleScoop_scared.mp3,0.94,6e510f3056a61f845f5b
+32,Uncle Scoop,laugh,"Ha, ha, ha!",032_UncleScoop_laugh.mp3,1.94,1f0afb3957e728d6540b
+33,Toby1x,excited,No way! I'm faster!,033_Toby1x_excited.mp3,1.82,e23720f049d6907c6fa9
+34,Toby1x,excited,"Chomp, chomp, chomp!",034_Toby1x_excited.mp3,1.18,f7329f0dc54fbc6888a1
+35,Toby1x,scared,"Aaah! My head, too!",035_Toby1x_scared.mp3,1.82,282e79ff3a8dedbc4c4c
+36,Toby1x,scared,I'm turning into ice!,036_Toby1x_scared.mp3,1.43,5818c16e1f1d56bbb1f7
+37,Toby1x,neutral,Ish ogay ow.,037_Toby1x_neutral.mp3,1.41,8a0855d207941682ae38
+38,Toby1x,excited,"Mine, too! Let's race again!",038_Toby1x_excited.mp3,1.93,7d92820aff9ac876486d
+39,Toby1x,scared,Aaah!,039_Toby1x_scared.mp3,0.96,124a7a7c8d7ed72749d4
+40,Toby1x,sad,"Me, too. So who won?",040_Toby1x_sad.mp3,2.16,468b306ca996dd3aad0d
+41,Toby1x,curious,I think it was... cold flavor.,041_Toby1x_curious.mp3,2.34,804094c5b97fe6270e2b
+42,Toby1x,surprised,What? You didn't even eat half of it!,042_Toby1x_surprised.mp3,2.3,12f0a727f29307440c44
+43,Toby1x,surprised,"All of that was in my cup, too?",043_Toby1x_surprised.mp3,1.86,3ef00da716fc8eba3be4
+44,Toby1x,surprised,Really? But you were enjoying it so much!,044_Toby1x_surprised.mp3,2.78,abc7ef1fb3c5646003d1
+45,Toby1x,surprised,Flowers! There are flowers in my mouth!,045_Toby1x_surprised.mp3,2.35,8b6407b976405be9a9a6
+46,Toby1x,excited,And the sea!,046_Toby1x_excited.mp3,1.05,54c10634f1cea09c0b25
+47,Toby1x,excited,"Uncle Scoop, can we race again?",047_Toby1x_excited.mp3,1.82,65fb64c379b457ee7844
+48,Toby1x,happy,The slowest one wins!,048_Toby1x_happy.mp3,1.57,1d64fe7035b9200ca165
+49,Toby1x,laugh,"Ha, ha, ha!",049_Toby1x_laugh.mp3,1.51,ac13b90e58c8c1d58563
+50,Bao Bao,happy,I'm not racing. I'm just eating.,050_BaoBao_happy.mp3,2.64,654288e909638963e901
+51,Bao Bao,surprised,What's wrong?,051_BaoBao_surprised.mp3,0.97,08b3523cfdc9b8e8ce3f
+52,Bao Bao,neutral,"Stay cool, guys.",052_BaoBao_neutral.mp3,1.39,64afa3f9d24481c8ba6a
+53,Bao Bao,sorry,"Oops, sorry. Then, stay warm!",053_BaoBao_sorry.mp3,3.51,de2493f9e9a32a16fab5
+54,Bao Bao,curious,What did Kiki say?,054_BaoBao_curious.mp3,1.36,b9c793a14fb9ae8617d3
+55,Bao Bao,happy,I still have a lot left.,055_BaoBao_happy.mp3,1.93,3120e4562c3a783fd847
+56,Bao Bao,happy,It's so good. I want it to last.,056_BaoBao_happy.mp3,3.51,423d4074a1568082055b
+57,Bao Bao,neutral,"The first bite is sweet, like a mango.",057_BaoBao_neutral.mp3,2.98,a15af76945b00729b5a1
+58,Bao Bao,neutral,"And when it melts on your tongue, it smells like flowers.",058_BaoBao_neutral.mp3,4.03,b741d7c4148c89277d62
+59,Bao Bao,kind,"And at the very end, there's a little salt, like the wind from the sea.",059_BaoBao_kind.mp3,4.96,7ee95cb11f51d445e90d
+60,Bao Bao,kind,You have to slow down. Give your tongue some time to listen.,060_BaoBao_kind.mp3,4.67,7f8634e691ae2b3d2d9f
+61,Bao Bao,happy,Sure it can. Enjoy every bite. Just a little at a time.,061_BaoBao_happy.mp3,4.85,83cb7693b227114bb253
+62,Bao Bao,kind,You can each have a spoon of mine.,062_BaoBao_kind.mp3,1.95,243e0df51b74d8156eec
+63,Bao Bao,happy,It tastes even better when we share.,063_BaoBao_happy.mp3,2.45,93be5e35e88330c94a3c
+64,Bao Bao,happy,That's right.,064_BaoBao_happy.mp3,1.11,2f7eddb2678a1e0298a8
+65,Bao Bao,sleepy,I'm going to win. I'm still eating my first cup!,065_BaoBao_sleepy.mp3,5.0,efd10ac0d3e7b0fbf6d3
+66,Fufu,happy,"Today I learned to enjoy every bite. Good things are not a race, and there's something nice in every bite!",066_Fufu_happy.mp3,6.3,7d99c2daadc592b46060
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,"You eat something cold too fast, and ouch, your head! It's a...?",068_Fufu_curious.mp3,4.24,e8aafbdb7fc07d533aec
+69,Fufu,neutral,Brain freeze.,069_Fufu_neutral.mp3,1.12,dfecb2859984f8c159b0
+70,Fufu,curious,Don't hurry. Take one tiny spoon at a time. Just...?,070_Fufu_curious.mp3,3.66,917ac9f2ca6c79c55692
+71,Fufu,neutral,Slow down.,071_Fufu_neutral.mp3,1.01,7ed3e5fb729bd492269b
+72,Fufu,curious,Is it sweet? Is it salty? Take your time and...?,072_Fufu_curious.mp3,3.34,a3e112731853180df813
+73,Fufu,neutral,Enjoy every bite.,073_Fufu_neutral.mp3,1.57,aa50effd37292baf1791

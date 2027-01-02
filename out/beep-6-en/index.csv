@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Beep Parade,001_MrGeo_happy.mp3,1.87,657751b63decdb72c932
+2,Mr. Geo,happy,"Today, we're learning about the train and guessing them all.",002_MrGeo_happy.mp3,3.2,7ea7108b11f08d6b3466
+3,Mr. Geo,happy,It's called The Big Beep Parade.,003_MrGeo_happy.mp3,2.29,c363e897bf191117e8ee
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,All our vehicles are here. Listen and guess!,005_MrGeo_happy.mp3,3.0,d2c1a57ea1b1326c1296
+6,Mr. Geo,curious,Listen! Choo-choo! What is it?,006_MrGeo_curious.mp3,2.52,b41b478e46a2a534e52d
+7,Mr. Geo,happy,The train runs on the track.,007_MrGeo_happy.mp3,1.8,73d5ea66f930fbde283c
+8,Mr. Geo,excited,Be a train with us! Choo-choo!,008_MrGeo_excited.mp3,2.63,2770aee93ce7d5785ae4
+9,Mr. Geo,happy,"Bye-bye, train!",009_MrGeo_happy.mp3,1.08,29a5c85e2f784415ab61
+10,Mr. Geo,curious,"Beep, beep! What is it?",010_MrGeo_curious.mp3,1.49,b93cf4cc2484bb54f290
+11,Mr. Geo,happy,"Go, car, go!",011_MrGeo_happy.mp3,1.49,87f5d90b02781f01acf4
+12,Mr. Geo,curious,"Wee-oo, wee-oo! What is it?",012_MrGeo_curious.mp3,2.11,20f318c6adc3983b9900
+13,Mr. Geo,happy,"Go, fire truck, go!",013_MrGeo_happy.mp3,1.85,9adfbf4087bfd603dfd1
+14,Mr. Geo,happy,The parade goes on!,014_MrGeo_happy.mp3,1.58,d2061c22749282593533
+15,Mr. Geo,curious,Whoosh! What is it?,015_MrGeo_curious.mp3,1.65,90ec6a243417caa2b585
+16,Mr. Geo,happy,"Go, airplane, go!",016_MrGeo_happy.mp3,1.63,1946c94a70910a39908e
+17,Mr. Geo,curious,"Toot, toot! What is it?",017_MrGeo_curious.mp3,1.51,f8bab6dbb01a2e9657e4
+18,Mr. Geo,happy,"Go, boat, go!",018_MrGeo_happy.mp3,1.42,516d8f839dae38ad6a03
+19,Mr. Geo,curious,"Ring, ring! What is it?",019_MrGeo_curious.mp3,1.79,3702747068958f9fe867
+20,Mr. Geo,happy,"Go, bike, go!",020_MrGeo_happy.mp3,1.49,5029241e3a94f54b9519
+21,Mr. Geo,curious,"Scoop, scoop! What is it?",021_MrGeo_curious.mp3,1.64,957c8b67425ab3768d6c
+22,Mr. Geo,happy,"Go, digger, go!",022_MrGeo_happy.mp3,1.51,fe68ef77532f5bcc466a
+23,Mr. Geo,happy,"Now, let's pick one!",023_MrGeo_happy.mp3,1.47,843bc8acacdbaacac57f
+24,Mr. Geo,curious,Which one flies straight up?,024_MrGeo_curious.mp3,1.62,765d754f0f8bf10f537f
+25,Mr. Geo,curious,Which one keeps us safe?,025_MrGeo_curious.mp3,1.56,2cc8b2101105c56fbfdb
+26,Mr. Geo,curious,Which one takes us to the doctor?,026_MrGeo_curious.mp3,1.71,ee7f9aa2ae0d7f463d8a
+27,Mr. Geo,curious,Which one flies to the stars?,027_MrGeo_curious.mp3,1.9,30df49e2a68625d7548f
+28,Mr. Geo,curious,Which one runs on the track?,028_MrGeo_curious.mp3,1.58,ab7ed6f8ac23361c7413
+29,Mr. Geo,excited,"Let's drive home! Beep, beep!",029_MrGeo_excited.mp3,2.31,eaea593fe5347b403119
+30,Mr. Geo,cheer,Well done! You guessed them all!,030_MrGeo_cheer.mp3,2.34,4bc0770eeb3e51ded11f
+31,Mr. Geo,happy,That's all our vehicles. You were amazing!,031_MrGeo_happy.mp3,2.86,c3f62a9c9f09cc315b03
+32,Mr. Geo,laugh,I get the best view! Bye-bye!,032_MrGeo_laugh.mp3,3.38,a003ae08d3216ddaf947
+33,Kiki,excited,A fun park! And a parade!,033_Kiki_excited.mp3,2.59,b4100fd55af32d63cf65
+34,Kiki,curious,Did you hear that? What is it?,034_Kiki_curious.mp3,1.97,f0d865adbeb98baa498f
+35,Kiki,excited,A train!,035_Kiki_excited.mp3,1.07,4b70bcf34cd6e4521668
+36,Kiki,laugh,The train is long like Kiki's tail!,036_Kiki_laugh.mp3,3.24,8518d45a938c13aa3cdb
+37,Kiki,excited,A car!,037_Kiki_excited.mp3,1.03,6b125cce8ba998c65e4d
+38,Kiki,excited,A fire truck!,038_Kiki_excited.mp3,1.36,a43ad3c08fa7acda06da
+39,Ollie,excited,A train!,039_Ollie_excited.mp3,1.07,c94755e379b1671818d1
+40,Ollie,laugh,Choo-choo!,040_Ollie_laugh.mp3,1.9,9df029b42e2ff625365a
+41,Ollie,excited,A car!,041_Ollie_excited.mp3,0.93,d115ef092a2a7e6eeb6e
+42,Ollie,excited,A fire truck!,042_Ollie_excited.mp3,1.32,c095514792f5a91c23fe
+43,Ollie,laugh,"On the train, your neck will poke out the roof!",043_Ollie_laugh.mp3,4.09,01c213b3c6be0eefc1b7
+44,Fufu,excited,An airplane!,044_Fufu_excited.mp3,1.29,c34be6bd9ffe8b032f43
+45,Fufu,excited,A boat!,045_Fufu_excited.mp3,0.91,1df6130b59feea449337
+46,Fufu,excited,A bike!,046_Fufu_excited.mp3,0.94,e891e5467ae98155b673
+47,Fufu,excited,A digger!,047_Fufu_excited.mp3,1.04,1edd49d3bff39eabf97c
+48,Toby1x,excited,An airplane!,048_Toby1x_excited.mp3,1.11,d1ef5df8628e8c292d36
+49,Toby1x,excited,A boat!,049_Toby1x_excited.mp3,0.89,0cee39995501994bfd47
+50,Toby1x,excited,A bike!,050_Toby1x_excited.mp3,0.87,52b935e88e2af8351ba5
+51,Toby1x,excited,A digger!,051_Toby1x_excited.mp3,0.99,e59ca6fc05996e9c24d1
+52,Mimi,excited,This one! The helicopter!,052_Mimi_excited.mp3,2.01,fc6ff1899dff50b79462
+53,Mimi,excited,This one! The ambulance!,053_Mimi_excited.mp3,1.93,31fe766e4c41dd6b1fb2
+54,Mimi,excited,This one! The train!,054_Mimi_excited.mp3,1.72,8d2f0aa1def5251affb3
+55,Bao Bao,excited,This one! The police car!,055_BaoBao_excited.mp3,2.17,eb0ed04bc8ec72cdd10e
+56,Bao Bao,excited,This one! The rocket!,056_BaoBao_excited.mp3,2.01,9941be26bc55bc73e337
+57,Bao Bao,laugh,Oops! Bao Bao is driving in circles!,057_BaoBao_laugh.mp3,4.13,fc8cd359048c1eac7d99

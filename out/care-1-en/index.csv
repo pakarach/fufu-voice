@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Feed the Animals,001_MrGeo_happy.mp3,1.3,ed841c9d0b88b1008310
+2,Mr. Geo,happy,"Today, we're feeding hungry animals.",002_MrGeo_happy.mp3,2.51,dc038695777f447b544b
+3,Mr. Geo,happy,It's called Feed the Animals.,003_MrGeo_happy.mp3,1.93,9ffc3fa8fc1ead0a9877
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals haven't had breakfast yet!,005_MrGeo_happy.mp3,1.95,d0de19804f6b6dcff909
+6,Mr. Geo,kind,The rabbit is hungry. Its tummy is rumbling.,006_MrGeo_kind.mp3,3.38,78c07c1511e5279ca38e
+7,Mr. Geo,curious,What can help?,007_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+8,Mr. Geo,kind,"Let's eat with the rabbit! Yum, yum!",008_MrGeo_kind.mp3,2.76,f787b337fd105e3ce315
+9,Mr. Geo,happy,The rabbit is full and happy!,009_MrGeo_happy.mp3,2.16,5298245db06e3d41f519
+10,Mr. Geo,kind,The mouse is hungry. Its tummy is rumbling.,010_MrGeo_kind.mp3,3.51,bc908826710708a8a156
+11,Mr. Geo,curious,What can help?,011_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+12,Mr. Geo,kind,"Let's eat with the mouse! Yum, yum!",012_MrGeo_kind.mp3,2.69,8e60c71c4fb9ad5ed3fb
+13,Mr. Geo,happy,The mouse is full and happy!,013_MrGeo_happy.mp3,2.09,ae12afef5ad9b0dc2ea2
+14,Mr. Geo,happy,Great job! Let's help more friends.,014_MrGeo_happy.mp3,2.4,1fbf62a92dd74b72e8e8
+15,Mr. Geo,kind,The cow is hungry. Its tummy is rumbling.,015_MrGeo_kind.mp3,3.32,92bbe4487aef60d3d4fd
+16,Mr. Geo,curious,What can help?,016_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+17,Mr. Geo,kind,"Let's eat with the cow! Yum, yum!",017_MrGeo_kind.mp3,2.84,59b325c0ebc4397edc55
+18,Mr. Geo,happy,The cow is full and happy!,018_MrGeo_happy.mp3,1.98,02555798e6e466976407
+19,Mr. Geo,kind,The chick is hungry. Its tummy is rumbling.,019_MrGeo_kind.mp3,3.27,9fefb36ede2d16950bfc
+20,Mr. Geo,curious,What can help?,020_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+21,Mr. Geo,kind,"Let's eat with the chick! Yum, yum!",021_MrGeo_kind.mp3,2.66,e103824b0fb74cb539b5
+22,Mr. Geo,happy,The chick is full and happy!,022_MrGeo_happy.mp3,1.97,5d975bc7a7d4c80c822e
+23,Mr. Geo,excited,Do you remember? Let's play!,023_MrGeo_excited.mp3,2.05,556c552c7ea6ac8b0cec
+24,Mr. Geo,curious,What does the rabbit love to eat?,024_MrGeo_curious.mp3,1.91,0f318bcce03e81d09044
+25,Mr. Geo,curious,What does the mouse love to eat?,025_MrGeo_curious.mp3,1.97,411a4a7bfb3a00a511b7
+26,Mr. Geo,curious,What does the cow love to eat?,026_MrGeo_curious.mp3,1.85,7d4ac56aa3da72438ded
+27,Mr. Geo,curious,What does the chick love to eat?,027_MrGeo_curious.mp3,1.8,08384eee03d98f693db9
+28,Mr. Geo,happy,Everyone is full now!,028_MrGeo_happy.mp3,1.56,2ecb651d47a7a885a0a6
+29,Mr. Geo,kind,Give yourself a big hug! You are so kind!,029_MrGeo_kind.mp3,3.24,ab6a63098193df7ec4cc
+30,Mr. Geo,cheer,Well done! You helped everyone!,030_MrGeo_cheer.mp3,2.64,b04dda6c0374f4ac8e11
+31,Mr. Geo,curious,How long does food take to reach my tummy?,031_MrGeo_curious.mp3,2.21,84aa02980404cae5f14b
+32,Mr. Geo,laugh,Then I have to eat early! Bye-bye!,032_MrGeo_laugh.mp3,3.24,cd73c316bb57c6075096
+33,Bao Bao,excited,"Good morning, farm! Who is hungry?",033_BaoBao_excited.mp3,2.94,077a9a547a90ffbb8c21
+34,Bao Bao,curious,Who is over there?,034_BaoBao_curious.mp3,1.25,9f97dab9fb098b257592
+35,Bao Bao,excited,A rabbit!,035_BaoBao_excited.mp3,1.15,6449a11ae4fd2b5fe3b6
+36,Bao Bao,excited,A mouse!,036_BaoBao_excited.mp3,1.01,d8d984779d9fa2e6727f
+37,Bao Bao,excited,The cheese!,037_BaoBao_excited.mp3,1.25,e2c87a41246d7d0154fc
+38,Bao Bao,laugh,"So small, but it eats so much!",038_BaoBao_laugh.mp3,4.06,227fb968a41e0ce827e8
+39,Bao Bao,laugh,Breakfast gets there at dinner time!,039_BaoBao_laugh.mp3,3.23,d091793f7dcd79936498
+40,Kiki,excited,A rabbit!,040_Kiki_excited.mp3,1.15,7b15f7d0c7d2c0f64170
+41,Kiki,excited,The carrot!,041_Kiki_excited.mp3,1.16,e48f7e0e2ff40b65b70f
+42,Kiki,laugh,"Crunch, crunch! So noisy!",042_Kiki_laugh.mp3,3.31,746d3294c4b36e661698
+43,Kiki,curious,Another friend is here!,043_Kiki_curious.mp3,1.48,dca45f14694541b63211
+44,Kiki,excited,A mouse!,044_Kiki_excited.mp3,1.04,15775bdac2e1b283ab98
+45,Fufu,curious,Who else is coming?,045_Fufu_curious.mp3,1.07,4e44fc43a0d9280c2ed7
+46,Fufu,excited,A cow!,046_Fufu_excited.mp3,1.0,8e1f908cb482ab0b9e57
+47,Fufu,excited,A chick!,047_Fufu_excited.mp3,0.85,52b29a6e27a69aac2de4
+48,Fufu,excited,The corn!,048_Fufu_excited.mp3,1.13,f21b47942ef60db3b3cb
+49,Fufu,laugh,"Peck, peck, peck!",049_Fufu_laugh.mp3,1.77,2c17e73f8413dd63687e
+50,Toby1x,excited,A cow!,050_Toby1x_excited.mp3,0.99,ec0da9f6517eaedbf545
+51,Toby1x,excited,The grass!,051_Toby1x_excited.mp3,0.94,ad8cff8d8cf98a7e8d06
+52,Toby1x,laugh,It says thank you! Moo!,052_Toby1x_laugh.mp3,2.69,9f5bf58eac87f718cb4c
+53,Toby1x,curious,Does anyone else need help?,053_Toby1x_curious.mp3,1.22,d6759563432c72ba76a8
+54,Toby1x,excited,A chick!,054_Toby1x_excited.mp3,0.8,7c10b31e7b5dedda4a68
+55,Ollie,excited,The carrot!,055_Ollie_excited.mp3,1.07,47ab1b6df5433443fea2
+56,Ollie,excited,The grass!,056_Ollie_excited.mp3,1.08,a877b1b193100a4eed57
+57,Ollie,happy,Now Ollie is hungry too!,057_Ollie_happy.mp3,2.0,814cc71fd6df1b3e42da
+58,Mimi,excited,The cheese!,058_Mimi_excited.mp3,1.08,33aa577defee51eb59ff
+59,Mimi,excited,The corn!,059_Mimi_excited.mp3,1.01,4af04122c0812421398c

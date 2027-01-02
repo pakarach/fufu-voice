@@ -1,0 +1,52 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Little Rabbit's Day,001_MrGeo_happy.mp3,1.34,10efdcf24e0874fc2532
+2,Mr. Geo,happy,"Today, we're taking care of a little rabbit.",002_MrGeo_happy.mp3,2.41,cf7a9ddedd7db190d15c
+3,Mr. Geo,happy,It's called Little Rabbit's Day.,003_MrGeo_happy.mp3,1.93,fd1cffd42591bf78365b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,curious,Who is in the basket?,005_MrGeo_curious.mp3,1.23,a2178c36537bd04116b3
+6,Mr. Geo,kind,Let's take care of this little one today!,006_MrGeo_kind.mp3,2.05,d8f544a9074850bd7b4b
+7,Mr. Geo,happy,Say hello to the rabbit! Hello!,007_MrGeo_happy.mp3,2.48,d8afcea05866c6fef616
+8,Mr. Geo,kind,It is morning. The rabbit is hungry.,008_MrGeo_kind.mp3,2.65,f2e4ca40ca14e0e8f5bf
+9,Mr. Geo,curious,What can help?,009_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+10,Mr. Geo,kind,"Let's eat together! Yum, yum!",010_MrGeo_kind.mp3,2.49,03d9a095007323f9f400
+11,Mr. Geo,happy,The rabbit is full!,011_MrGeo_happy.mp3,1.59,bb334ac21329bfaf21a8
+12,Mr. Geo,happy,The rabbit played in the mud!,012_MrGeo_happy.mp3,1.88,2fb3fc5695ec3145e710
+13,Mr. Geo,kind,Oh my! So messy!,013_MrGeo_kind.mp3,2.24,a20b0a3a767bcabb1866
+14,Mr. Geo,curious,What can help?,014_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+15,Mr. Geo,kind,"Let's wash! Scrub, scrub, scrub!",015_MrGeo_kind.mp3,2.52,de12e3e62d5628a1da97
+16,Mr. Geo,happy,All clean! It smells so nice!,016_MrGeo_happy.mp3,2.74,52ec2839a9414b314418
+17,Mr. Geo,kind,Now the rabbit is cold. Brrr!,017_MrGeo_kind.mp3,2.72,3bb0b28d3df31b8d9d4d
+18,Mr. Geo,curious,What can help?,018_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+19,Mr. Geo,kind,Wrap the scarf! Round and round!,019_MrGeo_kind.mp3,2.73,09667846c332dee3f0f7
+20,Mr. Geo,happy,Nice and warm!,020_MrGeo_happy.mp3,1.29,93c4e64f879f052789c7
+21,Mr. Geo,happy,"In the evening, the rabbit hops around.",021_MrGeo_happy.mp3,2.67,38b4e56af122e55e3ca1
+22,Mr. Geo,excited,"Hop with the rabbit! Hop, hop!",022_MrGeo_excited.mp3,2.12,e92658f05c80e47108ef
+23,Mr. Geo,kind,Ouch! The rabbit fell and hurt its knee.,023_MrGeo_kind.mp3,2.99,fe099c996a964d6c700e
+24,Mr. Geo,curious,What can help?,024_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+25,Mr. Geo,kind,"Blow on it gently! Whoosh, all better!",025_MrGeo_kind.mp3,3.2,00854401a0f24ea1ec20
+26,Mr. Geo,happy,All better now!,026_MrGeo_happy.mp3,1.1,98613ca6d5c2f8550681
+27,Mr. Geo,kind,It is night. The rabbit is yawning.,027_MrGeo_kind.mp3,2.96,108fe4b688d9bad2b386
+28,Mr. Geo,curious,What can help?,028_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+29,Mr. Geo,kind,"Rock the rabbit to sleep! Shh, shh!",029_MrGeo_kind.mp3,3.07,096602fe1d048ded4ec9
+30,Mr. Geo,happy,Fast asleep. Sweet dreams!,030_MrGeo_happy.mp3,2.35,d662b7fc82f1a4f34d1c
+31,Mr. Geo,curious,What did the rabbit eat in the morning?,031_MrGeo_curious.mp3,1.87,b17b458fbda95c868f10
+32,Mr. Geo,curious,What did the rabbit sleep on?,032_MrGeo_curious.mp3,1.73,0b559c42cbbc583c4a81
+33,Mr. Geo,cheer,Well done! You cared for the rabbit all day!,033_MrGeo_cheer.mp3,3.53,7f485a1e0e969612c873
+34,Mr. Geo,happy,That's all our helping. You are so kind!,034_MrGeo_happy.mp3,2.99,ab7a9b0bd4060439fd53
+35,Mr. Geo,laugh,It takes a whole team. My neck is so long! Bye-bye!,035_MrGeo_laugh.mp3,5.33,33b14eed3fa9fc5a621e
+36,Kiki,excited,Someone left a basket for us!,036_Kiki_excited.mp3,2.21,f086a8e5076959212f99
+37,Kiki,excited,A little rabbit!,037_Kiki_excited.mp3,1.43,b1c85674b09b7d49420f
+38,Kiki,laugh,"Crunch, crunch! All gone!",038_Kiki_laugh.mp3,2.84,3791a070c118eeb487fe
+39,Fufu,excited,A little rabbit!,039_Fufu_excited.mp3,1.29,a1ab1603c84b7f8663bf
+40,Fufu,excited,The carrot!,040_Fufu_excited.mp3,1.08,6f72f54b0817815fde0f
+41,Fufu,curious,And who takes care of Mr. Geo?,041_Fufu_curious.mp3,1.9,c4fec9aed0e354eada03
+42,Mimi,excited,The soap!,042_Mimi_excited.mp3,0.79,8c9dff3c2f9558679de6
+43,Mimi,laugh,Mimi thinks that is so cute!,043_Mimi_laugh.mp3,2.86,14f90fcd7327d4f731b5
+44,Ollie,laugh,There is a bubble on its nose!,044_Ollie_laugh.mp3,3.01,02b3eafa085682d8d01f
+45,Ollie,excited,The scarf!,045_Ollie_excited.mp3,1.1,72a1782a8832b152d072
+46,Bao Bao,excited,The bandage!,046_BaoBao_excited.mp3,1.21,537a76678483fc41caaa
+47,Bao Bao,laugh,It snores louder than Bao Bao!,047_BaoBao_laugh.mp3,3.31,ab909f4bace76e4ae19f
+48,Bao Bao,excited,The carrot!,048_BaoBao_excited.mp3,1.23,291690158fde1ad602bf
+49,Toby1x,laugh,No more tears! So brave!,049_Toby1x_laugh.mp3,2.7,498e5f3a3aec093d8be7
+50,Toby1x,excited,The pillow!,050_Toby1x_excited.mp3,0.98,c419c36a280f7a2483c0
+51,Toby1x,excited,The pillow!,051_Toby1x_excited.mp3,0.98,c419c36a280f7a2483c0

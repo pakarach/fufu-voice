@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,shy,Who Wants to Be the Wolf?,001_BaoBao_shy.mp3,1.99,6dc8ec1485d3ae7267b4
+2,Bao Bao,scared,Me? The wolf?,002_BaoBao_scared.mp3,1.94,4b4a50da561228ceb5e4
+3,Bao Bao,shy,All right.,003_BaoBao_shy.mp3,1.23,31cbe57cbb31c0f3540c
+4,Bao Bao,shy,Excuse me. I hope I'm not bothering you.,004_BaoBao_shy.mp3,3.46,8cbcf670689dda4549da
+5,Bao Bao,scared,Um. I'll blow your house... nice and cool.,005_BaoBao_scared.mp3,3.85,78e546e44e06802245cf
+6,Bao Bao,neutral,Like this?,006_BaoBao_neutral.mp3,0.9,824ce9a7c5c777437e8a
+7,Bao Bao,sad,I can't do it.,007_BaoBao_sad.mp3,1.55,28703fde1382cab824a2
+8,Bao Bao,sad,"If I'm the bad guy, my friends won't like me.",008_BaoBao_sad.mp3,3.75,afe89ea785c666c7aa25
+9,Bao Bao,sad,Nobody wants to sit next to a wolf.,009_BaoBao_sad.mp3,2.8,da1b5184ad787445ac8b
+10,Bao Bao,surprised,You were the bad guy. And everybody still likes you!,010_BaoBao_surprised.mp3,4.18,8958d34fbaac46aca7b8
+11,Bao Bao,curious,"Then, can I be the pig?",011_BaoBao_curious.mp3,1.84,59a4c57be778b6932755
+12,Bao Bao,neutral,Hmm. Let me think.,012_BaoBao_neutral.mp3,2.12,43a87ad4d20e34acb618
+13,Bao Bao,proud,No. I'll be the wolf. It's my role!,013_BaoBao_proud.mp3,3.08,17bacb5648dbefb51889
+14,Bao Bao,proud,It is I! Bao Bao the hungry wolf!,014_BaoBao_proud.mp3,3.59,c26fae4318f1cc9b16ca
+15,Bao Bao,excited,"I'll huff, and I'll puff, and I'll blow!",015_BaoBao_excited.mp3,3.65,34f4a17181c247377bce
+16,Bao Bao,sorry,Are you hurt? Did I blow too hard?,016_BaoBao_sorry.mp3,2.92,87adf4946cb42ddc5d8c
+17,Bao Bao,shy,But the wolf only has two sides!,017_BaoBao_shy.mp3,2.65,c8d06435f1ef9e0167f4
+18,Bao Bao,laugh,"Come here, Mr. Geo!",018_BaoBao_laugh.mp3,2.77,ebe2c94e885a6aaaa4be
+19,Mr. Geo,happy,Today we'll put on a play. The little pigs and the wolf!,019_MrGeo_happy.mp3,3.84,f30cd9001e233bfc9c41
+20,Mr. Geo,curious,And who will be the wolf?,020_MrGeo_curious.mp3,1.56,172daac9f817f9bd555b
+21,Mr. Geo,kind,Will you give it a try? It's a very big role.,021_MrGeo_kind.mp3,3.06,caf6647858e770946f95
+22,Mr. Geo,happy,Scene one. The wolf knocks on the door.,022_MrGeo_happy.mp3,2.85,c5acb4d78417137902f0
+23,Mr. Geo,kind,Try a scary face.,023_MrGeo_kind.mp3,1.63,4704dfad7d437a48746b
+24,Mr. Geo,curious,"Bao Bao, is something wrong?",024_MrGeo_curious.mp3,1.7,cb4f1c2ea9a091e77bc2
+25,Mr. Geo,surprised,Oh. So that's what you were thinking.,025_MrGeo_surprised.mp3,2.37,7daacb15f9e0ba3b3759
+26,Mr. Geo,kind,Let me show you something.,026_MrGeo_kind.mp3,1.23,1693bc96a2f4cab243d0
+27,Mr. Geo,excited,"Ha, ha, ha! I'm the giant wolf with the longest neck in the world!",027_MrGeo_excited.mp3,4.66,b4cf2a0f9062eea843eb
+28,Mr. Geo,kind,And now?,028_MrGeo_kind.mp3,0.69,54f3264e7add7203e441
+29,Mr. Geo,happy,That's right. Because it's only pretend.,029_MrGeo_happy.mp3,2.76,4a02dcd19596bcbd3736
+30,Mr. Geo,surprised,"Wait, wait. Now we have four wolves. Where did all the pigs go?",030_MrGeo_surprised.mp3,4.04,e7f93c765d8a1facf635
+31,Mr. Geo,excited,Then let's begin! The wolf knocks on the door.,031_MrGeo_excited.mp3,3.23,f7e7be18cccecefa5d04
+32,Mr. Geo,happy,"Well done, everyone!",032_MrGeo_happy.mp3,1.46,fb0245030bf80d4735dc
+33,Mr. Geo,shy,And what about the wolf with the long neck? Will anyone sit with him?,033_MrGeo_shy.mp3,4.06,7e2185f3795c661970e8
+34,Mimi,excited,I'll be a little pig!,034_Mimi_excited.mp3,1.4,7e24323cb83cc9a3e1d4
+35,Mimi,neutral,Not me. The wolf is the bad guy.,035_Mimi_neutral.mp3,2.35,5a9bfdc65b26581f950d
+36,Mimi,scared,"Oh, my! Who can that be?",036_Mimi_scared.mp3,2.07,3d222314df33d9febc37
+37,Mimi,curious,"Bao Bao, a wolf doesn't talk like that.",037_Mimi_curious.mp3,2.44,f2fe1424cccff521828e
+38,Mimi,laugh,That's even cuter!,038_Mimi_laugh.mp3,2.08,9aad2341282eb1466146
+39,Mimi,kind,But you're not really a wolf.,039_Mimi_kind.mp3,1.76,b51e329252f92495c156
+40,Mimi,excited,That looks fun! Let me try the wolf!,040_Mimi_excited.mp3,2.38,61aff3bf34eb5a90900f
+41,Mimi,excited,I am Mimi the wolf! And I am so hungry! Grr!,041_Mimi_excited.mp3,4.29,4a0f3332ea4443472b28
+42,Mimi,curious,Do you want to be the pig?,042_Mimi_curious.mp3,1.26,7a624a34c9cb4fb9e459
+43,Mimi,scared,Who's there?,043_Mimi_scared.mp3,0.82,9c4f2722cb0c086e3184
+44,Mimi,scared,The house is flying!,044_Mimi_scared.mp3,1.64,e4909ed7a63a0488c706
+45,Mimi,happy,"I want to sit next to the wolf, too!",045_Mimi_happy.mp3,2.05,fef2f4117ed4da76d82a
+46,Mimi,laugh,"Come here, Mr. Geo!",046_Mimi_laugh.mp3,2.15,4142f1600bdc467a0d6d
+47,Toby1x,excited,"I'll be a little pig, too!",047_Toby1x_excited.mp3,1.43,d44f7f181749246c8e49
+48,Toby1x,neutral,Not me.,048_Toby1x_neutral.mp3,0.69,4d89cdacf41d0f8f63ee
+49,Toby1x,excited,"You have to say, I'll blow your house down!",049_Toby1x_excited.mp3,2.81,2d19bfeaed099e7d033e
+50,Toby1x,scared,Eek! Mr. Geo is so scary!,050_Toby1x_scared.mp3,2.57,99cb54acdfdfa03912a9
+51,Toby1x,happy,Oh. It's just Mr. Geo again.,051_Toby1x_happy.mp3,2.27,4329b87eb613867f83d4
+52,Toby1x,excited,"Me, too! I'm Toby the wolf! I'll lick your face till it's all wet!",052_Toby1x_excited.mp3,4.0,7ba1ea6b447ae13c3945
+53,Toby1x,scared,"Oh, no! He really is scary!",053_Toby1x_scared.mp3,2.36,6d671372e83b412befa4
+54,Toby1x,scared,The house is flying!,054_Toby1x_scared.mp3,1.54,c7fcf9556051b3d7d30c
+55,Toby1x,happy,I want to sit next to the wolf!,055_Toby1x_happy.mp3,1.36,8df0dd90cafcd10cc637
+56,Toby1x,laugh,"Come here, Mr. Geo!",056_Toby1x_laugh.mp3,1.95,7dafc2bde3bdf9003580
+57,Kiki,excited,"Me, too! Little pig!",057_Kiki_excited.mp3,1.98,de1c85f799cc0365d770
+58,Kiki,happy,That leaves Bao Bao!,058_Kiki_happy.mp3,1.71,0fcc1e244c7f816a3cfd
+59,Kiki,laugh,Nice and cool! Are you a wolf or a fan?,059_Kiki_laugh.mp3,4.13,e2ada4c5d26eee1b41b7
+60,Kiki,scared,Help! What a pretty wolf!,060_Kiki_scared.mp3,2.27,8fdcc6e3bd3a4808a7fc
+61,Kiki,excited,"I'm a wolf, too! Woof! I mean, awoo!",061_Kiki_excited.mp3,3.79,fd8702a6ce8ed582f9dc
+62,Kiki,scared,The house is flying!,062_Kiki_scared.mp3,1.65,05b9c1a3748849da4227
+63,Kiki,laugh,Not at all! It was so much fun! Again!,063_Kiki_laugh.mp3,3.97,853c3bccb232c08343cf
+64,Kiki,laugh,"Come here, Mr. Geo!",064_Kiki_laugh.mp3,2.38,919553a2e6d24c8085a7
+65,Fufu,happy,"Today I learned about only pretend. You can play anyone at all. And when it's over, you are still friends!",065_Fufu_happy.mp3,6.62,d75c8429acbc17b75021
+66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+67,Fufu,curious,"In the story, the wolf makes trouble for the pigs. He's the...?",067_Fufu_curious.mp3,3.67,e9881f8425438f392ac7
+68,Fufu,neutral,Bad guy.,068_Fufu_neutral.mp3,0.84,f7db7806721944bf02c4
+69,Fufu,curious,"One is a pig, and one is a wolf. In a play, everyone has a...?",069_Fufu_curious.mp3,4.38,aa5921c4e6162e9d57df
+70,Fufu,neutral,Role.,070_Fufu_neutral.mp3,0.61,000af3343b9eba9dde17
+71,Fufu,curious,Bao Bao isn't really scary. It's...?,071_Fufu_curious.mp3,2.53,7427fc25f74eef7cfdc1
+72,Fufu,neutral,Only pretend.,072_Fufu_neutral.mp3,1.07,20b413796342bad9971c

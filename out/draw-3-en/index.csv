@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Draw a Garden,001_MrGeo_happy.mp3,1.28,03d83404d38c38183fdf
+2,Mr. Geo,happy,"Today, we're drawing a garden.",002_MrGeo_happy.mp3,1.95,431e62720b4149372501
+3,Mr. Geo,happy,It's called Draw a Garden.,003_MrGeo_happy.mp3,2.01,61a947700da8a27cd29a
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's draw a pretty garden on it!,005_MrGeo_happy.mp3,1.77,6d3eb5642429eb35ff47
+6,Mr. Geo,kind,Finger up! Let's draw!,006_MrGeo_kind.mp3,1.84,0c7da14bdcda943d52ed
+7,Mr. Geo,excited,A big bushy top and a trunk below!,007_MrGeo_excited.mp3,2.73,4a99fc034f4b03ccc8af
+8,Mr. Geo,curious,What did we draw?,008_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+9,Mr. Geo,surprised,The tree jumped off the board!,009_MrGeo_surprised.mp3,1.98,37d64aa51f57fdd69e46
+10,Mr. Geo,kind,"Sway like the tree! Sway, sway!",010_MrGeo_kind.mp3,3.54,800773caa083bf3e94e3
+11,Mr. Geo,kind,Next picture! Finger up!,011_MrGeo_kind.mp3,1.88,3f7e1a3a7e15d5845bd8
+12,Mr. Geo,excited,"Curve, curve, curve! So fluffy!",012_MrGeo_excited.mp3,3.3,3d95fcb4c9a56c3f0161
+13,Mr. Geo,curious,What did we draw?,013_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+14,Mr. Geo,surprised,The cloud jumped off the board!,014_MrGeo_surprised.mp3,1.98,3c372d6812646e201e51
+15,Mr. Geo,kind,"Float like the cloud! Float, float!",015_MrGeo_kind.mp3,3.39,16f4f5e5110d1b58648f
+16,Mr. Geo,happy,So good! Let's draw some more.,016_MrGeo_happy.mp3,2.58,2cefa72aecd5fd1cc0cc
+17,Mr. Geo,kind,One more picture. Ready?,017_MrGeo_kind.mp3,1.63,4993fa6b722a1d063a8b
+18,Mr. Geo,excited,"Petal, petal, petal, all around!",018_MrGeo_excited.mp3,2.24,67320bf48f29543af83f
+19,Mr. Geo,curious,What did we draw?,019_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+20,Mr. Geo,surprised,The flower jumped off the board!,020_MrGeo_surprised.mp3,2.08,d43f47cdececf8e832b9
+21,Mr. Geo,kind,Open up like a flower! Bloom!,021_MrGeo_kind.mp3,2.57,e0d25ad9306ad66ba772
+22,Mr. Geo,kind,This one is so pretty. Finger up!,022_MrGeo_kind.mp3,2.81,6b1cc9a4458a988cfd33
+23,Mr. Geo,excited,A curve on top and a hook below!,023_MrGeo_excited.mp3,2.65,8dbe9c059b1799d968a3
+24,Mr. Geo,curious,What did we draw?,024_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+25,Mr. Geo,surprised,The umbrella jumped off the board!,025_MrGeo_surprised.mp3,2.05,8f10ac08d3b8455d865f
+26,Mr. Geo,kind,Open the umbrella! Whoosh!,026_MrGeo_kind.mp3,2.37,6db72a98124b4217265b
+27,Mr. Geo,excited,Now the guessing game! Look carefully.,027_MrGeo_excited.mp3,2.71,afbe640058180505e7b1
+28,Mr. Geo,curious,Look at this line. What is it?,028_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+29,Mr. Geo,curious,Look at this line. What is it?,029_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+30,Mr. Geo,curious,Look at this line. What is it?,030_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+31,Mr. Geo,curious,Look at this line. What is it?,031_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+32,Mr. Geo,happy,Here are all our pictures!,032_MrGeo_happy.mp3,1.63,9454c15f8f40ca0dec52
+33,Mr. Geo,kind,Which one do you want to draw again?,033_MrGeo_kind.mp3,1.71,235433484826d61bf5cb
+34,Mr. Geo,cheer,Well done! Such beautiful pictures!,034_MrGeo_cheer.mp3,2.89,81519b32dfbad285a731
+35,Mr. Geo,happy,What a garden! May I eat a leaf?,035_MrGeo_happy.mp3,2.69,2da588ec69ca3bb6293d
+36,Mr. Geo,laugh,Just one little bite! Bye-bye!,036_MrGeo_laugh.mp3,3.24,7dd228e6ed4cccb841c4
+37,Fufu,excited,This hill is so empty!,037_Fufu_excited.mp3,1.99,0fb52cd711f9c877f5d4
+38,Fufu,curious,Almost done! What is it?,038_Fufu_curious.mp3,1.59,0733b99dcfdae867a9d0
+39,Fufu,excited,A tree!,039_Fufu_excited.mp3,1.0,544e77cd5ce2f073c8d9
+40,Fufu,excited,A cloud!,040_Fufu_excited.mp3,1.07,c8ae96c1cc4e232710b6
+41,Fufu,laugh,So soft! Will it rain?,041_Fufu_laugh.mp3,2.86,4ab623d0bfaf2a2204bd
+42,Fufu,surprised,No! We just finished drawing it!,042_Fufu_surprised.mp3,2.33,32732d9ca2e728bf3df6
+43,Ollie,excited,A tree!,043_Ollie_excited.mp3,1.06,02ffab4f31bdfa9b452c
+44,Ollie,laugh,Now we have some shade!,044_Ollie_laugh.mp3,2.66,abc71552d9708bc9e89c
+45,Ollie,curious,Hmm! What could it be?,045_Ollie_curious.mp3,1.97,42725fb4dd1f71e83502
+46,Ollie,excited,A cloud!,046_Ollie_excited.mp3,1.11,e207c9fea4d6927b3533
+47,Kiki,curious,"Oh, oh! Do you know it?",047_Kiki_curious.mp3,1.54,bf7826054cbb072774f6
+48,Kiki,excited,A flower!,048_Kiki_excited.mp3,1.16,2ce988ac587507859956
+49,Kiki,excited,An umbrella!,049_Kiki_excited.mp3,1.15,b7291a6c0395ab5e5753
+50,Kiki,laugh,Now we don't mind the rain!,050_Kiki_laugh.mp3,2.43,5a7d6c02d2dc302159e1
+51,Bao Bao,excited,A flower!,051_BaoBao_excited.mp3,1.21,4f919c7e9bbe2989191e
+52,Bao Bao,laugh,It really smells nice!,052_BaoBao_laugh.mp3,2.79,ee80bd1289aa8efd8e36
+53,Bao Bao,curious,Look closely! What is it?,053_BaoBao_curious.mp3,2.09,5b98260d2afb43440768
+54,Bao Bao,excited,An umbrella!,054_BaoBao_excited.mp3,1.27,2bee2f7c1d1ccf67cc93
+55,Toby1x,excited,The tree!,055_Toby1x_excited.mp3,0.93,38db61d3919185f59a6e
+56,Toby1x,excited,The flower!,056_Toby1x_excited.mp3,1.08,f285e2777435c878cbc6
+57,Toby1x,happy,Toby wants to draw a sun!,057_Toby1x_happy.mp3,1.61,7c51c8d5aeaba78fbbb9
+58,Mimi,excited,The cloud!,058_Mimi_excited.mp3,1.01,dc261f144e4098408df6
+59,Mimi,excited,The umbrella!,059_Mimi_excited.mp3,1.05,d8c9bd4ec4d83676b9b8

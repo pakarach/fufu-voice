@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Warm and Cozy,001_MrGeo_happy.mp3,1.55,38557e33f2423dfa4e7f
+2,Mr. Geo,happy,"Today, we're keeping animals warm.",002_MrGeo_happy.mp3,2.29,a92a8c4621c0e903442f
+3,Mr. Geo,happy,It's called Warm and Cozy.,003_MrGeo_happy.mp3,1.98,34dc626b975d490a8579
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals are cold too. Let's help!,005_MrGeo_happy.mp3,2.52,dfac76810f769a6e51ae
+6,Mr. Geo,kind,The rabbit's neck is cold.,006_MrGeo_kind.mp3,1.99,d4b9d23bbbed830bf375
+7,Mr. Geo,curious,What can help?,007_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+8,Mr. Geo,kind,Wrap the scarf! Round and round!,008_MrGeo_kind.mp3,2.73,09667846c332dee3f0f7
+9,Mr. Geo,happy,The rabbit is warm!,009_MrGeo_happy.mp3,1.58,a358b85c37ec649a4b0e
+10,Mr. Geo,kind,The bear's head is cold.,010_MrGeo_kind.mp3,1.8,c5f68706df09a136ab6d
+11,Mr. Geo,curious,What can help?,011_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+12,Mr. Geo,kind,Put on the hat! Pull it down!,012_MrGeo_kind.mp3,2.14,fc6d6aea7fa358851e13
+13,Mr. Geo,happy,The bear is warm!,013_MrGeo_happy.mp3,1.66,038300100295b607b888
+14,Mr. Geo,happy,Great job! Let's help more friends.,014_MrGeo_happy.mp3,2.4,1fbf62a92dd74b72e8e8
+15,Mr. Geo,kind,The squirrel's hands are cold.,015_MrGeo_kind.mp3,1.99,30bf741468865846e2bf
+16,Mr. Geo,curious,What can help?,016_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+17,Mr. Geo,kind,"Mittens on! Now clap, clap, clap!",017_MrGeo_kind.mp3,2.73,8068a0721891383e2dd1
+18,Mr. Geo,happy,The squirrel is warm!,018_MrGeo_happy.mp3,1.76,73727a2a12b59655016a
+19,Mr. Geo,kind,The penguin's feet are so cold.,019_MrGeo_kind.mp3,2.56,18b56abf7b2b4380deb9
+20,Mr. Geo,curious,What can help?,020_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+21,Mr. Geo,kind,"Boots on! Now stomp, stomp, stomp!",021_MrGeo_kind.mp3,3.3,e9e32fc4b5945469e53f
+22,Mr. Geo,happy,The penguin is warm!,022_MrGeo_happy.mp3,1.77,f1ca6d3d57793b95fbe8
+23,Mr. Geo,excited,Do you remember? Let's play!,023_MrGeo_excited.mp3,2.05,556c552c7ea6ac8b0cec
+24,Mr. Geo,curious,What keeps our neck warm?,024_MrGeo_curious.mp3,1.57,1eb54e215e7d772f0402
+25,Mr. Geo,curious,What keeps our head warm?,025_MrGeo_curious.mp3,1.52,777f591a1baac17d9344
+26,Mr. Geo,curious,What keeps our hands warm?,026_MrGeo_curious.mp3,1.56,7e4cdaddeac92946eeae
+27,Mr. Geo,curious,What keeps our feet warm?,027_MrGeo_curious.mp3,1.52,286f527d412313db2732
+28,Mr. Geo,happy,Everyone is warm now!,028_MrGeo_happy.mp3,1.68,14d2af2efa16be48dcb9
+29,Mr. Geo,kind,Give yourself a big hug! You are so kind!,029_MrGeo_kind.mp3,3.24,ab6a63098193df7ec4cc
+30,Mr. Geo,cheer,Well done! You helped everyone!,030_MrGeo_cheer.mp3,2.64,b04dda6c0374f4ac8e11
+31,Mr. Geo,curious,Where is my scarf?,031_MrGeo_curious.mp3,1.34,219aa112e7ca59c46997
+32,Mr. Geo,laugh,"One from each friend, please! Bye-bye!",032_MrGeo_laugh.mp3,3.21,386761e722d549b757cf
+33,Ollie,excited,"It's snowing! Brrr, so cold!",033_Ollie_excited.mp3,3.28,4fa7cd976b4e2b8060db
+34,Ollie,curious,Who is over there?,034_Ollie_curious.mp3,1.11,03b63b439487f8c2345a
+35,Ollie,excited,A rabbit!,035_Ollie_excited.mp3,1.03,4d0bf4122c673b7d6a6f
+36,Ollie,excited,A bear!,036_Ollie_excited.mp3,1.03,7f654887f17e70cd8325
+37,Ollie,excited,The warm hat!,037_Ollie_excited.mp3,1.46,3ac042bb892c6fcc5445
+38,Ollie,laugh,Its ears are peeking out!,038_Ollie_laugh.mp3,2.53,b9d0f6d5042b2bab228b
+39,Kiki,excited,A rabbit!,039_Kiki_excited.mp3,1.15,7b15f7d0c7d2c0f64170
+40,Kiki,excited,The scarf!,040_Kiki_excited.mp3,0.97,fe5eac21b793cd5716d3
+41,Kiki,laugh,Warm and pretty too!,041_Kiki_laugh.mp3,2.29,948054266b92937375e2
+42,Kiki,curious,Another friend is here!,042_Kiki_curious.mp3,1.48,dca45f14694541b63211
+43,Kiki,excited,A bear!,043_Kiki_excited.mp3,1.03,7eeec660688e7af49b49
+44,Kiki,laugh,You need ten scarves for that neck!,044_Kiki_laugh.mp3,2.99,6f85270d62e3a2a2026e
+45,Toby1x,curious,Who else is coming?,045_Toby1x_curious.mp3,0.92,a2916d1cde31f95d7d78
+46,Toby1x,excited,A squirrel!,046_Toby1x_excited.mp3,0.98,fe745fd9f930e946b300
+47,Toby1x,excited,A penguin!,047_Toby1x_excited.mp3,1.06,27dc62a80e2fe09ffd9e
+48,Toby1x,excited,The boots!,048_Toby1x_excited.mp3,0.87,ed3ab35c87daa44c8b7b
+49,Toby1x,laugh,What a cool little walk!,049_Toby1x_laugh.mp3,1.95,33b7ae05a027379b1f23
+50,Fufu,excited,A squirrel!,050_Fufu_excited.mp3,1.07,de92231523eb124aaf0a
+51,Fufu,excited,The mittens!,051_Fufu_excited.mp3,1.13,7657679bba331aaa59a0
+52,Fufu,laugh,Such soft little claps!,052_Fufu_laugh.mp3,2.57,cff9f505141d9a65dcdb
+53,Fufu,curious,Does anyone else need help?,053_Fufu_curious.mp3,1.26,a8c16cf8ebe725886c94
+54,Fufu,excited,A penguin!,054_Fufu_excited.mp3,1.1,88c922553f1dc5fb8e40
+55,Mimi,excited,The scarf!,055_Mimi_excited.mp3,0.98,65d083f53ba11181f3f0
+56,Mimi,excited,The mittens!,056_Mimi_excited.mp3,1.07,810f92824472b07ccb1f
+57,Mimi,happy,Mimi feels warm inside too!,057_Mimi_happy.mp3,2.11,c2c2e30ebf3ef1a4b4ef
+58,Bao Bao,excited,The warm hat!,058_BaoBao_excited.mp3,1.46,105752185212da934c7c
+59,Bao Bao,excited,The boots!,059_BaoBao_excited.mp3,1.1,0641567bc9b451d165be

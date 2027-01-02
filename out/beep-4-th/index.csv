@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ลอยน้ำปู๊นปู๊น,001_MrGeo_happy.mp3,1.69,1173ac75cff25fc417b7
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน เรือในทะเล ครับ,002_MrGeo_happy.mp3,3.0,865527fab7fa9a8102fc
+3,Mr. Geo,ดีใจ,ตอน ลอยน้ำปู๊นปู๊น,003_MrGeo_happy.mp3,2.16,43f6f60fe4c528456fc4
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ใครจะมาที่ท่าเรือนะครับ ฟังเสียงกัน,005_MrGeo_happy.mp3,2.71,a1798fb6140ef92f2707
+6,Mr. Geo,สงสัย,ฟังนะครับ ปู๊น ปู๊น อะไรเอ่ย,006_MrGeo_curious.mp3,2.95,742fcc2c52e26cb28a95
+7,Mr. Geo,ดีใจ,เรือลอยอยู่บนน้ำครับ,007_MrGeo_happy.mp3,1.42,0a4c224e2e81bcfe1e44
+8,Mr. Geo,ตื่นเต้น,โยกซ้าย โยกขวา เหมือนอยู่บนคลื่นครับ,008_MrGeo_excited.mp3,2.96,8bef1328fab6eb379996
+9,Mr. Geo,ดีใจ,บ๊ายบาย เรือ,009_MrGeo_happy.mp3,1.25,fb727c12c5dc71f96763
+10,Mr. Geo,สงสัย,ฟังนะครับ ฟิ้ว ฟิ้ว อะไรเอ่ย,010_MrGeo_curious.mp3,2.79,60b6b09690afba669d28
+11,Mr. Geo,ดีใจ,เรือใบมีลมช่วยพาไปครับ,011_MrGeo_happy.mp3,1.78,5f0d1cef7bed710db959
+12,Mr. Geo,ตื่นเต้น,เป่าลมช่วยเรือใบครับ ฟู่,012_MrGeo_excited.mp3,2.58,f07125f049ab232f076f
+13,Mr. Geo,ดีใจ,บ๊ายบาย เรือใบ,013_MrGeo_happy.mp3,1.49,5606b799fa48f4bf394d
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ บุ๋ง บุ๋ง บุ๋ง อะไรเอ่ย,015_MrGeo_curious.mp3,3.41,8bf2130361976452486e
+16,Mr. Geo,ดีใจ,เรือดำน้ำดำลงไปใต้น้ำครับ,016_MrGeo_happy.mp3,1.93,51a3194db4fef9e3346f
+17,Mr. Geo,ตื่นเต้น,โยกซ้าย โยกขวา เหมือนอยู่บนคลื่นครับ,017_MrGeo_excited.mp3,2.96,8bef1328fab6eb379996
+18,Mr. Geo,ดีใจ,บ๊ายบาย เรือดำน้ำ,018_MrGeo_happy.mp3,1.5,2d33c5fbea40ff8dda15
+19,Mr. Geo,สงสัย,ฟังนะครับ ฟิ้วววว อะไรเอ่ย,019_MrGeo_curious.mp3,2.37,b2859fa09d2de3c2f6f9
+20,Mr. Geo,ดีใจ,เครื่องบินบินบนฟ้าสูงๆครับ,020_MrGeo_happy.mp3,1.94,dbeb1acfa495a3342854
+21,Mr. Geo,ตื่นเต้น,กางแขน บินไปด้วยกันครับ,021_MrGeo_excited.mp3,1.82,e597ab3e84e0327c3cbc
+22,Mr. Geo,ดีใจ,บ๊ายบาย เครื่องบิน,022_MrGeo_happy.mp3,1.44,b25200d7bb4f145f3354
+23,Mr. Geo,สงสัย,อะไรร้อง ฟิ้ว ฟิ้ว เอ่ย,023_MrGeo_curious.mp3,1.73,5b5783bafaaaf6323399
+24,Mr. Geo,สงสัย,อะไรร้อง ฟิ้วววว เอ่ย,024_MrGeo_curious.mp3,1.73,5e4d8bb7b8407b182fdb
+25,Mr. Geo,สงสัย,อะไรร้อง ปู๊น ปู๊น เอ่ย,025_MrGeo_curious.mp3,1.8,b09fc6e6886819eeca4b
+26,Mr. Geo,สงสัย,อะไรร้อง บุ๋ง บุ๋ง บุ๋ง เอ่ย,026_MrGeo_curious.mp3,2.05,55c63daa047837cb0a54
+27,Mr. Geo,สงสัย,อันไหน ลอยอยู่บนน้ำ,027_MrGeo_curious.mp3,1.63,e32cbbe0053f1969af38
+28,Mr. Geo,สงสัย,อันไหน ดำลงไปใต้น้ำ,028_MrGeo_curious.mp3,1.92,3d5ce4197a31a749c4b2
+29,Mr. Geo,ใจดี,เพื่อนๆ อยากนั่งคันไหนครับ,029_MrGeo_kind.mp3,1.5,0036c0bf339cd24c3b8e
+30,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกคันเลย,030_MrGeo_cheer.mp3,2.52,a4d65c39e9b8f6e94aee
+31,Mr. Geo,ภูมิใจ,ครูเป็นกัปตันเรือได้นะครับ,031_MrGeo_proud.mp3,1.68,754cc05a1438541a379c
+32,Mr. Geo,หัวเราะ,ชักใบเรือได้เลยครับ บ๊ายบาย,032_MrGeo_laugh.mp3,3.05,a288a40126c4d9e4f4ed
+33,Kiki,ตื่นเต้น,ท่าเรือ! ได้กลิ่นทะเลเลย,033_Kiki_excited.mp3,2.36,e87627a1c7e34b0730fe
+34,Kiki,สงสัย,ได้ยินเสียงไหม อะไรนะ,034_Kiki_curious.mp3,1.88,2d845f71fcb715d4dc28
+35,Kiki,ตื่นเต้น,เรือ!,035_Kiki_excited.mp3,0.72,42ffea3314dfee334840
+36,Kiki,ตื่นเต้น,เรือใบ!,036_Kiki_excited.mp3,0.93,b6816e57a76b957ea261
+37,Kiki,หัวเราะ,ฟิ้ว ฟิ้ว,037_Kiki_laugh.mp3,1.9,ea4d14c54d0e752b6acf
+38,Kiki,หัวเราะ,ใบเรือเหมือนผ้าห่มตากแดด,038_Kiki_laugh.mp3,2.65,62e44721613a601e47fb
+39,Bao Bao,ตื่นเต้น,เรือ!,039_BaoBao_excited.mp3,0.85,836106624e9d9c1e27be
+40,Bao Bao,หัวเราะ,ปู๊น ปู๊น,040_BaoBao_laugh.mp3,2.2,11526f8f93b6c0523a4e
+41,Bao Bao,หัวเราะ,เรือมีห่วงยางเหมือนโดนัทเลย,041_BaoBao_laugh.mp3,3.27,1fadb2776a9493a34c0b
+42,Bao Bao,สงสัย,มาอีกคันแล้ว,042_BaoBao_curious.mp3,1.23,20bdc2f81add59f28b14
+43,Bao Bao,ตื่นเต้น,เรือใบ!,043_BaoBao_excited.mp3,0.99,df4becf33a1cecb9d42e
+44,Fufu,สงสัย,ประตูขยับแล้ว อะไรนะ,044_Fufu_curious.mp3,1.75,8e02cc5d212294cadff3
+45,Fufu,ตื่นเต้น,เรือดำน้ำ!,045_Fufu_excited.mp3,1.05,ebdcf45af061a61cd5b9
+46,Fufu,ตื่นเต้น,เครื่องบิน!,046_Fufu_excited.mp3,0.97,e3c495b4f98ab103be0c
+47,Fufu,หัวเราะ,ฟิ้วววว,047_Fufu_laugh.mp3,1.52,e1a8d5e7a9a513989f1b
+48,Fufu,หัวเราะ,อ้าว อันนี้บินนี่นา ไม่ใช่เรือ,048_Fufu_laugh.mp3,3.07,032ce7eb29a80d13c25c
+49,Mimi,ตื่นเต้น,เรือดำน้ำ!,049_Mimi_excited.mp3,1.11,d76b3044cdc2a0141e32
+50,Mimi,หัวเราะ,บุ๋ง บุ๋ง บุ๋ง,050_Mimi_laugh.mp3,1.94,c4b86809e61aa2561ea8
+51,Mimi,หัวเราะ,ข้างล่างเจอปลาด้วยแน่เลย,051_Mimi_laugh.mp3,2.56,76508c836127b0fae5a3
+52,Mimi,สงสัย,มีอีกไหมนะ,052_Mimi_curious.mp3,0.89,cdfe14332bcf20ece64e
+53,Mimi,ตื่นเต้น,เครื่องบิน!,053_Mimi_excited.mp3,0.97,abeb2bb9a506623d1d77
+54,Toby1x,ตื่นเต้น,เรือใบ!,054_Toby1x_excited.mp3,0.87,d1f0bb037b255df26f5a
+55,Toby1x,ตื่นเต้น,เครื่องบิน!,055_Toby1x_excited.mp3,0.87,9e7b0a86f3b739389427
+56,Toby1x,ตื่นเต้น,เรือ!,056_Toby1x_excited.mp3,0.71,3c72ce598adb823b90ef
+57,Toby1x,ตื่นเต้น,เรือดำน้ำ!,057_Toby1x_excited.mp3,1.01,d3363e51de1de6512458
+58,Toby1x,ตื่นเต้น,อันนี้ เรือ,058_Toby1x_excited.mp3,1.08,81030fe941f810d14cca
+59,Toby1x,ดีใจ,อยากนั่งทุกคันเลย,059_Toby1x_happy.mp3,1.42,b4276dfa2f7169685699
+60,Ollie,ตื่นเต้น,เรือใบ!,060_Ollie_excited.mp3,0.96,c29cb556d75a905445a5
+61,Ollie,ตื่นเต้น,เครื่องบิน!,061_Ollie_excited.mp3,0.97,3285dccc076031743278
+62,Ollie,ตื่นเต้น,เรือ!,062_Ollie_excited.mp3,0.71,c41aac4b1ca01a5401bb
+63,Ollie,ตื่นเต้น,เรือดำน้ำ!,063_Ollie_excited.mp3,1.14,68798ce8bad47ab22f73
+64,Ollie,ตื่นเต้น,อันนี้ เรือดำน้ำ,064_Ollie_excited.mp3,1.64,bd89671a789460250613
+65,Ollie,ดีใจ,อยากนั่งทุกคันเลย,065_Ollie_happy.mp3,1.58,8fca2e16f15a0cda3101
+66,Ollie,หัวเราะ,ใช้คอครูเป็นเสากระโดงได้เลย,066_Ollie_laugh.mp3,3.25,1bee4aeeee202d5a5646

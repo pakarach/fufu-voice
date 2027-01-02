@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,วาดครูจีโอ้,001_MrGeo_happy.mp3,1.46,320f698dbba6b363163b
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวน จัดงานวาดรูป ครับ,002_MrGeo_happy.mp3,2.96,0df0bb66e32f54ff344d
+3,Mr. Geo,ดีใจ,ตอน วาดครูจีโอ้,003_MrGeo_happy.mp3,1.87,79950e8a42514c9fd77e
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วาดห้ารูป แล้วมีรูปพิเศษตอนท้ายครับ,005_MrGeo_happy.mp3,2.52,bc7e4cb01126b693ea63
+6,Mr. Geo,ใจดี,ยกนิ้วขึ้นมาครับ มาวาดรูปกัน,006_MrGeo_kind.mp3,2.37,1f9f981400bcc10a7e0a
+7,Mr. Geo,ตื่นเต้น,หน้ากลมๆ มีหูแหลมสองข้าง ครับ,007_MrGeo_excited.mp3,2.63,49e2ce0b24a3d0f9ab51
+8,Mr. Geo,สงสัย,รูปอะไรเอ่ย,008_MrGeo_curious.mp3,0.98,cd57fa624b03126d1a41
+9,Mr. Geo,ใจดี,รูปต่อไปครับ ยกนิ้วขึ้นมา,009_MrGeo_kind.mp3,2.38,b4d792ecaf9de4c2874a
+10,Mr. Geo,ตื่นเต้น,กลมข้างบน แหลมข้างล่าง ครับ,010_MrGeo_excited.mp3,1.9,87e7d254565d06abce20
+11,Mr. Geo,สงสัย,รูปอะไรเอ่ย,011_MrGeo_curious.mp3,0.98,cd57fa624b03126d1a41
+12,Mr. Geo,ดีใจ,เปลี่ยนเพื่อนมาวาดบ้างครับ,012_MrGeo_happy.mp3,1.44,75c66273e9b9a09f9b86
+13,Mr. Geo,ใจดี,วาดอีกรูปนะครับ พร้อมไหม,013_MrGeo_kind.mp3,1.86,208015572c22852cf168
+14,Mr. Geo,ตื่นเต้น,กลีบ กลีบ กลีบ วนไปรอบๆ ครับ,014_MrGeo_excited.mp3,2.4,e32101d2d591fd9a306d
+15,Mr. Geo,สงสัย,รูปอะไรเอ่ย,015_MrGeo_curious.mp3,0.98,cd57fa624b03126d1a41
+16,Mr. Geo,ใจดี,รูปนี้สวยมาก ยกนิ้วขึ้นมาครับ,016_MrGeo_kind.mp3,2.55,73bbabc78778da6c0716
+17,Mr. Geo,ตื่นเต้น,ใบเรือแหลมๆ ตัวเรือกว้างๆ ครับ,017_MrGeo_excited.mp3,2.38,bdfb814cc25f395bc702
+18,Mr. Geo,สงสัย,รูปอะไรเอ่ย,018_MrGeo_curious.mp3,0.98,cd57fa624b03126d1a41
+19,Mr. Geo,ใจดี,รูปต่อไปครับ ยกนิ้วขึ้นมา,019_MrGeo_kind.mp3,2.38,b4d792ecaf9de4c2874a
+20,Mr. Geo,ตื่นเต้น,แหลม แหลม แหลม ห้าแฉก ครับ,020_MrGeo_excited.mp3,2.12,85de871f01fc3ea238c7
+21,Mr. Geo,สงสัย,รูปอะไรเอ่ย,021_MrGeo_curious.mp3,0.98,cd57fa624b03126d1a41
+22,Mr. Geo,ตื่นเต้น,รูปพิเศษมาแล้วครับ ยาวมากเลยนะ,022_MrGeo_excited.mp3,2.63,7aea9161a7e9baca423f
+23,Mr. Geo,ใจดี,ยกนิ้วขึ้นสูงๆ ครับ,023_MrGeo_kind.mp3,1.48,d6d1555c94971a121f39
+24,Mr. Geo,ตื่นเต้น,ลากลงมายาวๆ ยาวๆ ยังไม่หมดครับ,024_MrGeo_excited.mp3,2.71,1d827c5f5d040617fc2f
+25,Mr. Geo,สงสัย,นี่รูปใครเอ่ย,025_MrGeo_curious.mp3,1.14,87a3a2be3c9256c6c49e
+26,Mr. Geo,เขิน,หล่อเหมือนตัวจริงเลยครับ,026_MrGeo_shy.mp3,1.57,403cff10687845664c8e
+27,Mr. Geo,ตื่นเต้น,วาดครูอีกทีครับ ยาวๆ เลย,027_MrGeo_excited.mp3,2.23,20e4ec05fcf2b9faf9a5
+28,Mr. Geo,ดีใจ,รูปวันนี้มาครบแล้วครับ พูดพร้อมกัน,028_MrGeo_happy.mp3,2.57,ee37d1b70c348629086b
+29,Mr. Geo,ใจดี,เพื่อนๆ ชอบรูปไหนที่สุดครับ,029_MrGeo_kind.mp3,1.66,d3ade6f68e60f6672d19
+30,Mr. Geo,เชียร์,เก่งมาก! วาดรูปเก่งที่สุดเลย,030_MrGeo_cheer.mp3,2.62,d91c9fcd31b4ffac9540
+31,Mr. Geo,ดีใจ,เรื่องวาดรูปจบแล้วครับ เพื่อนๆ เก่งที่สุด,031_MrGeo_happy.mp3,2.78,80002223224353855c98
+32,Mr. Geo,หัวเราะ,ต่อกระดาษอีกสามแผ่นครับ บ๊ายบาย,032_MrGeo_laugh.mp3,3.27,35fdeb9c64a28c5fdf32
+33,Toby1x,ตื่นเต้น,วันนี้มีงานวาดรูป!,033_Toby1x_excited.mp3,1.35,cef1786c4914de24f74d
+34,Toby1x,ตื่นเต้น,แมว!,034_Toby1x_excited.mp3,0.79,4af9973dd9fed9eaaec3
+35,Toby1x,ตื่นเต้น,ไอติม!,035_Toby1x_excited.mp3,0.85,a5b0e821eefacf8b49a1
+36,Toby1x,หัวเราะ,กินได้จริงไหมนะ,036_Toby1x_laugh.mp3,1.75,a49e2dbe153dc2b14592
+37,Kiki,ตื่นเต้น,แมว!,037_Kiki_excited.mp3,0.78,08d64376cd5523baa811
+38,Kiki,หัวเราะ,เหมียว มานั่งดูด้วยกันนะ,038_Kiki_laugh.mp3,2.43,0c7be9fb82a86aa9406d
+39,Kiki,ตื่นเต้น,ไอติม!,039_Kiki_excited.mp3,1.01,41b22de74a20e80707dc
+40,Kiki,หัวเราะ,กระดาษไม่พอ วาดคอครูจีโอ้ไม่หมด,040_Kiki_laugh.mp3,3.89,1aa03acb76a82fc5b493
+41,Ollie,ตื่นเต้น,ดอกไม้!,041_Ollie_excited.mp3,0.99,19db13bdf23b8993e9c2
+42,Ollie,หัวเราะ,ฮัดชิ้ว! ดมใกล้ไปหน่อย,042_Ollie_laugh.mp3,3.06,b2823fd58c8e874a8966
+43,Ollie,ตื่นเต้น,เรือ!,043_Ollie_excited.mp3,0.71,c41aac4b1ca01a5401bb
+44,Ollie,ตื่นเต้น,ดวงดาว!,044_Ollie_excited.mp3,1.04,7e5bf58d1cedb26911cb
+45,Bao Bao,ตื่นเต้น,ดอกไม้!,045_BaoBao_excited.mp3,1.01,c6449e9acd2b015ec913
+46,Bao Bao,ตื่นเต้น,เรือ!,046_BaoBao_excited.mp3,0.85,836106624e9d9c1e27be
+47,Bao Bao,หัวเราะ,ปู๊น ปู๊น เรือมาแล้ว,047_BaoBao_laugh.mp3,3.14,e3e25cdafbc9214a6d34
+48,Bao Bao,ตื่นเต้น,ดวงดาว!,048_BaoBao_excited.mp3,1.1,592a08dc13636383a5d4
+49,Bao Bao,หัวเราะ,เก็บใส่กระเป๋าได้ไหม,049_BaoBao_laugh.mp3,2.2,92c9b925f5bff193b2d8
+50,Mimi,หัวเราะ,เมื่อยแขนแล้ว ใครคอยาวขนาดนี้,050_Mimi_laugh.mp3,3.56,b8d17ca6a8dea7cf814a
+51,Mimi,ตื่นเต้น,ครูจีโอ้!,051_Mimi_excited.mp3,1.26,0ef3442f31b4fe72f0da
+52,Mimi,ดีใจ,แมว,052_Mimi_happy.mp3,0.71,23f5d9b04dcb6e432e7f
+53,Mimi,ดีใจ,ไอติม,053_Mimi_happy.mp3,0.87,c9f715b58cc15c2302bf
+54,Mimi,ดีใจ,ดอกไม้,054_Mimi_happy.mp3,0.92,42b54e8ea25b6cda71ea
+55,Mimi,ดีใจ,เรือ,055_Mimi_happy.mp3,0.7,638d4040432addef83c8
+56,Mimi,ดีใจ,ดวงดาว,056_Mimi_happy.mp3,1.05,6a09c4179f47fa52a36f
+57,Fufu,ตื่นเต้น,ครูจีโอ้!,057_Fufu_excited.mp3,1.32,e01dcef648847a69e9f7
+58,Fufu,ดีใจ,แมว,058_Fufu_happy.mp3,0.68,4d56392456d0d2f8f1ba
+59,Fufu,ดีใจ,ไอติม,059_Fufu_happy.mp3,0.87,ae99c85b854f9cfb49cf
+60,Fufu,ดีใจ,ดอกไม้,060_Fufu_happy.mp3,0.96,b4e0857e5d55f5f935e1
+61,Fufu,ดีใจ,เรือ,061_Fufu_happy.mp3,0.69,4309e7e683c5775a7372
+62,Fufu,ดีใจ,ดวงดาว,062_Fufu_happy.mp3,0.98,0d69cc14c6157d7c21fd
+63,Fufu,หัวเราะ,ฟูๆ ชอบรูปครูจีโอ้,063_Fufu_laugh.mp3,2.73,488227707959af57970c

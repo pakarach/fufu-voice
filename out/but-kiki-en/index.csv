@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,Kiki Says But,001_Kiki_proud.mp3,1.58,b504d607d44f90ab4c7e
+2,Kiki,neutral,But cars are noisy.,002_Kiki_neutral.mp3,1.61,0a926e6fd2abf2faafa7
+3,Kiki,neutral,But I danced yesterday.,003_Kiki_neutral.mp3,1.62,9a4147763d16c2da97d0
+4,Kiki,neutral,But there's nothing real to eat.,004_Kiki_neutral.mp3,2.02,499345f5e78c73270d39
+5,Kiki,neutral,But sitting is boring.,005_Kiki_neutral.mp3,1.72,328069b3cc8fdb67258b
+6,Kiki,surprised,But it was only five!,006_Kiki_surprised.mp3,1.49,3c2d5d2865a6ce9b52bf
+7,Kiki,curious,Flat? How?,007_Kiki_curious.mp3,1.52,ec3eeeedb503a96ae857
+8,Kiki,sad,I didn't want them to go flat.,008_Kiki_sad.mp3,2.2,22cc64e2afb7abab6163
+9,Kiki,sad,But I always see the problem first.,009_Kiki_sad.mp3,2.51,f4de2414497421e38bdb
+10,Kiki,shy,I don't know.,010_Kiki_shy.mp3,0.99,747a06637f3ffe831441
+11,Kiki,shy,I was afraid you wouldn't like my idea. So I said but.,011_Kiki_shy.mp3,3.87,28491d5c299745b77dce
+12,Kiki,curious,And then? How does it work?,012_Kiki_curious.mp3,1.86,2b72568cc12cb2f72632
+13,Kiki,neutral,But...,013_Kiki_neutral.mp3,0.5,54d0ce17538f6751d569
+14,Kiki,scared,"And then! And then, a bun got in and drove the car!",014_Kiki_scared.mp3,4.06,268effdd2846a8345db7
+15,Kiki,excited,Really? You like it?,015_Kiki_excited.mp3,1.66,cbd9d2c6736ae122c987
+16,Kiki,excited,"And then, a whale opened its mouth. It thought they were a snack!",016_Kiki_excited.mp3,4.5,160bd416eb8c0d3b8aeb
+17,Kiki,proud,"And then, the bun was so hot that the whale sneezed!",017_Kiki_proud.mp3,3.99,7781d947524b23bc3006
+18,Kiki,excited,I'll be the whale! Chomp!,018_Kiki_excited.mp3,1.99,ce9216214dbec89e9edd
+19,Kiki,laugh,"Ah, ah, achoo!",019_Kiki_laugh.mp3,2.49,2de9bceea8e9c93bd0ba
+20,Kiki,happy,My idea didn't go flat at all. It got so big!,020_Kiki_happy.mp3,3.99,51c74ce8419d78f8980a
+21,Kiki,neutral,But...,021_Kiki_neutral.mp3,0.5,54d0ce17538f6751d569
+22,Kiki,laugh,"But tomorrow, I want to be the bun!",022_Kiki_laugh.mp3,3.32,595d87b4e60f2f498892
+23,Toby1x,excited,Welcome to my house! Let's race cars!,023_Toby1x_excited.mp3,2.49,94feb26df7be6c0c1e54
+24,Toby1x,curious,Then let's just sit.,024_Toby1x_curious.mp3,0.96,dd2386f9d451a41f5593
+25,Toby1x,sleepy,"Kiki, that's eight buts already.",025_Toby1x_sleepy.mp3,2.71,098f9f98df8bad5b14ab
+26,Toby1x,sad,"Mine went flat, too. Pfff.",026_Toby1x_sad.mp3,1.9,692a28b54b2cd893f77d
+27,Toby1x,curious,"So, what do you want to play?",027_Toby1x_curious.mp3,1.29,16ae2921b9af3e5dd334
+28,Toby1x,excited,"And then, the car could dance!",028_Toby1x_excited.mp3,2.08,84d4a23cc76db1a82201
+29,Toby1x,happy,"Your turn, Kiki!",029_Toby1x_happy.mp3,1.14,7c54a02a033072318b3b
+30,Toby1x,surprised,Ah!,030_Toby1x_surprised.mp3,0.94,75e647f263002871937d
+31,Toby1x,excited,"Of course! And then, the bun had no legs, so it couldn't stop!",031_Toby1x_excited.mp3,3.97,e738d590aa6350bb9c9f
+32,Toby1x,laugh,Achoo!,032_Toby1x_laugh.mp3,1.44,e06eda39b535d535f5c6
+33,Toby1x,excited,Let's play it! I'll be the car!,033_Toby1x_excited.mp3,1.83,3dd5500ae50198ddb25f
+34,Toby1x,excited,"Vroom, vroom! I can't stop!",034_Toby1x_excited.mp3,2.14,e12c13c8f6dbf96b31b5
+35,Toby1x,curious,Was it mine? Or Bao Bao's?,035_Toby1x_curious.mp3,1.62,2b5fff2f6f00b3485252
+36,Toby1x,happy,Let's play it again tomorrow.,036_Toby1x_happy.mp3,1.42,84e6d95aaa38c610d8b3
+37,Toby1x,surprised,Huh?,037_Toby1x_surprised.mp3,0.46,28c98431a185a2fc6528
+38,Toby1x,excited,"And then, I'll be the whale!",038_Toby1x_excited.mp3,1.88,127938debabff8976172
+39,Mimi,happy,Then let's dance!,039_Mimi_happy.mp3,1.29,398ccdc81d5b2b991db1
+40,Mimi,laugh,And that makes six!,040_Mimi_laugh.mp3,2.14,f173c4e9ff5d8fd392dc
+41,Mimi,sad,And mine. Pfff.,041_Mimi_sad.mp3,1.54,c6eb8fec6d7b6dfc28d6
+42,Mimi,kind,"Let's try a new game. No buts! Say, and then!",042_Mimi_kind.mp3,3.78,73760cdc31dbf230991f
+43,Mimi,happy,"I'll start. Once upon a time, there was a car.",043_Mimi_happy.mp3,3.35,043ab8956269f35fc402
+44,Mimi,surprised,Ah!,044_Mimi_surprised.mp3,0.39,8c12f44fa415699421e8
+45,Mimi,excited,"And then, the car flew into the sea!",045_Mimi_excited.mp3,2.76,28f62f61af4f8c112d55
+46,Mimi,laugh,"And then, they all flew back to Toby's house!",046_Mimi_laugh.mp3,3.64,cd638a47d1d5f6067a83
+47,Mimi,happy,I'll be the sea!,047_Mimi_happy.mp3,1.14,0dae3dd365cf7ba55a9b
+48,Mimi,laugh,That was the best! Whose idea was it?,048_Mimi_laugh.mp3,3.19,8a3f8723daa185ed24e9
+49,Mimi,surprised,Huh?,049_Mimi_surprised.mp3,0.5,a891ef4ba05b3e1aca9f
+50,Bao Bao,happy,How about cooking?,050_BaoBao_happy.mp3,1.27,ae7868f3a9c90ea54a6b
+51,Bao Bao,sad,"When you say but, my idea goes flat.",051_BaoBao_sad.mp3,3.49,fe02302b38d3663124d0
+52,Bao Bao,sad,Like a balloon. Pfff.,052_BaoBao_sad.mp3,1.98,3673178a36ef989acdf0
+53,Bao Bao,excited,"And then, it danced to the bun shop!",053_BaoBao_excited.mp3,2.95,2245705bfea55dc51c67
+54,Bao Bao,surprised,Ah!,054_BaoBao_surprised.mp3,0.5,a91a8f88f220d0b5fe81
+55,Bao Bao,laugh,A bun driving a car! I love it!,055_BaoBao_laugh.mp3,4.24,9d12d1e82061e814410a
+56,Bao Bao,scared,"Oh, no! Is the bun all right?",056_BaoBao_scared.mp3,2.42,9d2718d1c95b3a5e432d
+57,Bao Bao,happy,I'll be the bun. I was born for this!,057_BaoBao_happy.mp3,3.06,c2b96b9b94bee0379cda
+58,Bao Bao,laugh,Help! Buns have no legs!,058_BaoBao_laugh.mp3,3.6,bac90f245440baca92f6
+59,Bao Bao,kind,"It was everyone's. We all built on one idea, bit by bit.",059_BaoBao_kind.mp3,5.29,d0d33cff523b4f243c20
+60,Bao Bao,surprised,Huh?,060_BaoBao_surprised.mp3,0.57,c4c7b1374fd84290efd3
+61,Bao Bao,laugh,That's a good but!,061_BaoBao_laugh.mp3,2.52,d7895cb465e83b56bbf4
+62,Fufu,happy,"Today I learned to build on an idea. When a friend thinks of something, say, and then! It gets more and more fun!",062_Fufu_happy.mp3,7.09,59c1fb6016e0384b1004
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"I want to play outside, hmm, it's raining. The little word in the middle is...?",064_Fufu_curious.mp3,5.27,3e5e466ddbc6039ded35
+65,Fufu,neutral,But.,065_Fufu_neutral.mp3,0.72,ccb2a4c7c8ee1ce26953
+66,Fufu,curious,You want the story to go on and on. So you say...?,066_Fufu_curious.mp3,3.23,40b41f13f58f3714ad4f
+67,Fufu,neutral,And then.,067_Fufu_neutral.mp3,0.78,df67e0b9aa524bd3393c
+68,Fufu,curious,One friend has a little idea. Another friend adds to it. They...?,068_Fufu_curious.mp3,4.16,94a984e79c237bc8d5f1
+69,Fufu,neutral,Build on an idea.,069_Fufu_neutral.mp3,1.3,1a90678de7539bdf176b

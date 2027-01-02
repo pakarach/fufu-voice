@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,proud,Fufu Walks Backwards,001_Fufu_proud.mp3,1.79,6348de8afb010f7ba531
+2,Fufu,proud,"Today, I'm walking backwards!",002_Fufu_proud.mp3,2.41,adb7a1d392145af2f025
+3,Fufu,happy,But I can see where I've been. It's so pretty!,003_Fufu_happy.mp3,2.98,2cbfc3cd2b97e6d11800
+4,Fufu,neutral,"Then will you be my eyes, please?",004_Fufu_neutral.mp3,1.86,b06132443a6cd698121c
+5,Fufu,excited,Ah! A butterfly came out of the bush!,005_Fufu_excited.mp3,2.52,e968960254a34b0bf6e4
+6,Fufu,happy,It waited till we were gone. Then it came out.,006_Fufu_happy.mp3,2.91,37e004c75a503278c14b
+7,Fufu,excited,And the grass Toby stepped on is slowly standing up again!,007_Fufu_excited.mp3,3.51,c43f0a24e3173efecc71
+8,Fufu,curious,Hmm. And what's that? It's black and white.,008_Fufu_curious.mp3,2.84,36781bb89c54ffdc6d4d
+9,Fufu,neutral,It went behind the bamboo.,009_Fufu_neutral.mp3,1.57,7cef61c3c52425d09bec
+10,Fufu,surprised,There it is again! It's waving!,010_Fufu_surprised.mp3,2.14,ffa679c1c42fa2a0a47d
+11,Fufu,curious,It looks so tired.,011_Fufu_curious.mp3,1.57,6fa4acfe08dab1ba137a
+12,Fufu,surprised,Stop! That's Bao Bao!,012_Fufu_surprised.mp3,1.95,937301249b08fd68f1fc
+13,Fufu,curious,Does it always happen?,013_Fufu_curious.mp3,1.29,e64eaf9922d0cc204eab
+14,Fufu,kind,It's because I was walking backwards!,014_Fufu_kind.mp3,2.28,7eea54e1158ea1d9f877
+15,Fufu,happy,"See? It's the same path, but it's full of new things!",015_Fufu_happy.mp3,3.73,dc69ee017c6df92e44e9
+16,Fufu,laugh,Nobody is walking forwards today!,016_Fufu_laugh.mp3,2.8,52d90b8fe7c02fe5a731
+17,Fufu,laugh,"Backwards, backwards!",017_Fufu_laugh.mp3,2.43,83b83274369b72058f7e
+18,Fufu,happy,"Today I learned to look back. When you walk together, don't forget the friend behind you!",018_Fufu_happy.mp3,4.8,afd772742c3e7d6c404c
+19,Fufu,happy,Let's open Fufu's sticker book!,019_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+20,Fufu,curious,You don't walk forwards. You walk the other way. You walk...?,020_Fufu_curious.mp3,3.79,472f919ef498f036f283
+21,Fufu,neutral,Backwards.,021_Fufu_neutral.mp3,0.91,1734dae8654d01e6119c
+22,Fufu,curious,"Your friends go fast, and you go slow. You...?",022_Fufu_curious.mp3,3.56,f2690fdecbf0b0d0ae5e
+23,Fufu,neutral,Can't keep up.,023_Fufu_neutral.mp3,1.01,fa5adc16007a2af7d8c5
+24,Fufu,curious,Is your friend still there? Turn around and...?,024_Fufu_curious.mp3,2.36,aa6868b81a06198da8d1
+25,Fufu,neutral,Look back.,025_Fufu_neutral.mp3,0.8,f8efa55a1a276c33d583
+26,Mimi,happy,Come on! We're almost at the waterfall!,026_Mimi_happy.mp3,2.28,fec6fba92fd27119044b
+27,Mimi,surprised,"Fufu, why are you walking like that?",027_Mimi_surprised.mp3,2.43,28b88ab8c97de303e706
+28,Mimi,neutral,Be careful. You'll fall over!,028_Mimi_neutral.mp3,1.85,0cef8b9a8fbc8bbed9a1
+29,Mimi,happy,All right. Straight on. Straight on. A little to the left.,029_Mimi_happy.mp3,3.84,d6759bc94855fd7519dd
+30,Mimi,surprised,Really? I never knew that.,030_Mimi_surprised.mp3,1.95,d20dc51edb1beaee05d9
+31,Mimi,curious,What is it?,031_Mimi_curious.mp3,0.68,818197569da9ac5721d7
+32,Mimi,scared,"Toby, go faster!",032_Mimi_scared.mp3,1.88,6b5b7c92f5067b08bb25
+33,Mimi,surprised,It's waving?,033_Mimi_surprised.mp3,1.1,7dcbd1c635b2395b8548
+34,Mimi,surprised,Bao Bao!,034_Mimi_surprised.mp3,0.85,d72b50f0c44d97372dec
+35,Mimi,sorry,You were behind us? I thought you were right here.,035_Mimi_sorry.mp3,3.15,df01a277d5b086c781ba
+36,Mimi,sad,I only looked ahead. I never looked behind me.,036_Mimi_sad.mp3,3.23,513502fc445a40722025
+37,Mimi,kind,"Slow is good. Then we can see the butterflies, too.",037_Mimi_kind.mp3,3.34,e025da9e75a3859b4255
+38,Mimi,excited,And a bird's nest over there!,038_Mimi_excited.mp3,1.76,0b13045d444caefd95c7
+39,Mimi,happy,We all got here together!,039_Mimi_happy.mp3,1.73,fe91e5610f89f24ddb2b
+40,Mimi,laugh,Then who will watch where we're going?,040_Mimi_laugh.mp3,2.51,0b737925b8022e0b6c74
+41,Mimi,laugh,"Backwards, backwards!",041_Mimi_laugh.mp3,2.3,a62032c29f9943ec1da2
+42,Toby1x,excited,"I'll lead the way! Quick, quick!",042_Toby1x_excited.mp3,1.64,35076ce302dc92424e77
+43,Toby1x,curious,But then you can't see where you're going.,043_Toby1x_curious.mp3,1.72,d3310407d2ea01d8d3bf
+44,Toby1x,curious,Where? I walked past that bush. I didn't see one.,044_Toby1x_curious.mp3,3.02,43c1e059a46ef477dacc
+45,Toby1x,surprised,"Oh, good. I'm glad.",045_Toby1x_surprised.mp3,1.41,74b9d0038188a61e7410
+46,Toby1x,scared,Something black and white is following us?,046_Toby1x_scared.mp3,2.27,bda0f417cd277dbc7d85
+47,Toby1x,excited,As fast as we can!,047_Toby1x_excited.mp3,1.47,bf276bef0ca248ae167f
+48,Toby1x,curious,Black and white. And tired.,048_Toby1x_curious.mp3,2.02,5532afd68b1c7cffce8c
+49,Toby1x,surprised,Bao Bao!,049_Toby1x_surprised.mp3,0.8,85071427f2cc7604b174
+50,Toby1x,sorry,I didn't know! Why didn't you call us?,050_Toby1x_sorry.mp3,2.65,43980032a5df6ce99497
+51,Toby1x,excited,I have an idea! Let Bao Bao go first!,051_Toby1x_excited.mp3,2.44,a3318f7f65bb90690307
+52,Toby1x,neutral,"This is very slow. But hey, look, a mushroom!",052_Toby1x_neutral.mp3,3.07,2c6e3cb59e5f682bc9a8
+53,Toby1x,excited,"I'll look back every ten steps. One, two, three...",053_Toby1x_excited.mp3,3.85,4bcde6a97d37e7b65d13
+54,Toby1x,happy,It's the first time nobody had to wait.,054_Toby1x_happy.mp3,2.22,2dd3c4c968d69b7469ba
+55,Toby1x,excited,"Me, too!",055_Toby1x_excited.mp3,0.94,e64befc217c0f530d060
+56,Toby1x,laugh,"Backwards, backwards!",056_Toby1x_laugh.mp3,2.14,ca6b8e1e602bab1aa095
+57,Bao Bao,sleepy,"Phew, phew. You stopped. At last.",057_BaoBao_sleepy.mp3,4.73,081866c0c82556291c62
+58,Bao Bao,sad,I can't keep up. My legs are short.,058_BaoBao_sad.mp3,3.54,a937041856c73482463b
+59,Bao Bao,sad,"Every time I get close, you all go on again.",059_BaoBao_sad.mp3,3.99,4366d7d2033d9c98721c
+60,Bao Bao,sad,I did. But I was too tired to be loud.,060_BaoBao_sad.mp3,3.92,54da81e483c3f051a6d8
+61,Bao Bao,shy,Every time. But today I was happy. Somebody saw me.,061_BaoBao_shy.mp3,5.54,7c6bba9711f31c0aeb22
+62,Bao Bao,surprised,Me? But I'm slow.,062_BaoBao_surprised.mp3,2.33,e61cf2917ba4446adc69
+63,Bao Bao,proud,"Then, let's go. Nice and slow.",063_BaoBao_proud.mp3,3.53,68eb8683dc4d4bc71e4f
+64,Bao Bao,happy,"And we should look back at each other, too.",064_BaoBao_happy.mp3,2.26,fe11302d509d26112c89
+65,Bao Bao,excited,Can you hear the water? We're here!,065_BaoBao_excited.mp3,2.4,0073fba31a97d242863f
+66,Bao Bao,happy,"On the way home, I want to walk backwards!",066_BaoBao_happy.mp3,2.91,fb7fb19dc892a0c44284
+67,Bao Bao,laugh,"Backwards, backwards!",067_BaoBao_laugh.mp3,2.8,0655743f8cd35058a012

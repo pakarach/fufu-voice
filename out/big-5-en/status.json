@@ -1,8 +1,8 @@
 {
  "project": "big-5-en",
  "lines": 66,
- "generated": 42,
- "cached": 24,
+ "generated": 0,
+ "cached": 66,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

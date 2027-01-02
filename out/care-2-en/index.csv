@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Animal Bath Time,001_MrGeo_happy.mp3,1.52,7bdff9375c88b2714961
+2,Mr. Geo,happy,"Today, we're washing the animals.",002_MrGeo_happy.mp3,2.08,23a62bb426c6d9dda724
+3,Mr. Geo,happy,It's called Animal Bath Time.,003_MrGeo_happy.mp3,2.0,e3d9bce7733d85eac1da
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals played in the mud!,005_MrGeo_happy.mp3,1.95,c675259b2ca667a16dc1
+6,Mr. Geo,kind,The pig is covered in mud.,006_MrGeo_kind.mp3,1.98,76074e79f17b9b0fc54d
+7,Mr. Geo,curious,What can help?,007_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+8,Mr. Geo,kind,"Let's scrub! Scrub, scrub, scrub!",008_MrGeo_kind.mp3,2.63,30968e57b38e74fb5804
+9,Mr. Geo,happy,The pig is clean!,009_MrGeo_happy.mp3,1.52,7602901c429730399c40
+10,Mr. Geo,kind,The lion has mud on its face and teeth.,010_MrGeo_kind.mp3,2.81,2cd8a6dcdf7f1c72fc2f
+11,Mr. Geo,curious,What can help?,011_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+12,Mr. Geo,kind,"Let's brush! Brush, brush, brush!",012_MrGeo_kind.mp3,2.51,e53f07f0bcc32e479994
+13,Mr. Geo,happy,The lion has a shiny smile!,013_MrGeo_happy.mp3,2.27,5f32f308686107dffc4b
+14,Mr. Geo,happy,Great job! Let's help more friends.,014_MrGeo_happy.mp3,2.4,1fbf62a92dd74b72e8e8
+15,Mr. Geo,kind,The duck wants a nice bath.,015_MrGeo_kind.mp3,2.02,f8e9ba37b1884cae3850
+16,Mr. Geo,curious,What can help?,016_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+17,Mr. Geo,kind,"Let's splash! Splash, splash!",017_MrGeo_kind.mp3,2.55,7899a92e5bd9df24d0d4
+18,Mr. Geo,happy,"The duck is clean! Quack, quack!",018_MrGeo_happy.mp3,2.42,338592db6e2ba19c5c63
+19,Mr. Geo,kind,The sheep is all wet.,019_MrGeo_kind.mp3,1.71,e9265b1bf1a0ec2932af
+20,Mr. Geo,curious,What can help?,020_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+21,Mr. Geo,kind,"Let's dry off! Pat, pat, pat!",021_MrGeo_kind.mp3,2.4,c459c5ee4d7b59aafaeb
+22,Mr. Geo,happy,The sheep is dry and fluffy!,022_MrGeo_happy.mp3,2.27,d5b774d02b7bc439b7fb
+23,Mr. Geo,excited,Do you remember? Let's play!,023_MrGeo_excited.mp3,2.05,556c552c7ea6ac8b0cec
+24,Mr. Geo,curious,We are messy. What do we scrub with?,024_MrGeo_curious.mp3,2.56,a06e18bcbba1a9db5bf2
+25,Mr. Geo,curious,What do we brush our teeth with?,025_MrGeo_curious.mp3,1.66,8b33118ccf292de44125
+26,Mr. Geo,curious,Where do we take a bath?,026_MrGeo_curious.mp3,1.36,418f48c7d65180ef22ef
+27,Mr. Geo,curious,We are wet. What do we dry with?,027_MrGeo_curious.mp3,2.52,6d34495424f5691acfb5
+28,Mr. Geo,happy,Everyone is squeaky clean!,028_MrGeo_happy.mp3,1.9,66db8109e53d0bcb07c8
+29,Mr. Geo,kind,Give yourself a big hug! You are so kind!,029_MrGeo_kind.mp3,3.24,ab6a63098193df7ec4cc
+30,Mr. Geo,cheer,Well done! You helped everyone!,030_MrGeo_cheer.mp3,2.64,b04dda6c0374f4ac8e11
+31,Mr. Geo,proud,I can take a bath by myself!,031_MrGeo_proud.mp3,2.09,24f1dc21a611ff691434
+32,Mr. Geo,laugh,Eleven! Bye-bye!,032_MrGeo_laugh.mp3,2.64,0b800d968e62e27330d0
+33,Toby1x,excited,Who got messy today?,033_Toby1x_excited.mp3,1.5,8dafc42316c0b3581870
+34,Toby1x,curious,Who is over there?,034_Toby1x_curious.mp3,0.94,1684383e03c9f190340c
+35,Toby1x,excited,A pig!,035_Toby1x_excited.mp3,0.83,9518e8aac03d5fa9b9dc
+36,Toby1x,excited,A lion!,036_Toby1x_excited.mp3,1.08,bfff6c12c4316f8084ad
+37,Toby1x,excited,The toothbrush!,037_Toby1x_excited.mp3,1.13,bcab38dbb2f595227e9b
+38,Toby1x,laugh,The best smile in the jungle!,038_Toby1x_laugh.mp3,2.31,ed578ca79e86f780811f
+39,Ollie,excited,A pig!,039_Ollie_excited.mp3,0.98,394e15cf921735f3946c
+40,Ollie,excited,The soap!,040_Ollie_excited.mp3,0.92,fbcb62ce17772ba6800f
+41,Ollie,laugh,It is pink again!,041_Ollie_laugh.mp3,2.34,9f68334111e658954c1b
+42,Ollie,curious,Another friend is here!,042_Ollie_curious.mp3,1.49,28010e8d37dab2414663
+43,Ollie,excited,A lion!,043_Ollie_excited.mp3,1.07,2d23cb008271dab3ed40
+44,Ollie,laugh,But you need ten soaps for your neck!,044_Ollie_laugh.mp3,3.25,373966208564b331cac5
+45,Kiki,curious,Who else is coming?,045_Kiki_curious.mp3,1.21,7d61ff2bfa86f15dabe4
+46,Kiki,excited,A duck!,046_Kiki_excited.mp3,0.92,3630bd92da70f9758859
+47,Kiki,excited,A sheep!,047_Kiki_excited.mp3,0.97,c8bce41623c637be0471
+48,Kiki,excited,The towel!,048_Kiki_excited.mp3,1.06,d10e269ba3b3ac939d6b
+49,Kiki,laugh,It looks like a cloud!,049_Kiki_laugh.mp3,2.17,d629f2ef63b9b1516c60
+50,Mimi,excited,A duck!,050_Mimi_excited.mp3,0.87,b6d50f0857f23c3a9005
+51,Mimi,excited,The bathtub!,051_Mimi_excited.mp3,1.18,af20b88e0bc806025515
+52,Mimi,laugh,It splashed Mimi!,052_Mimi_laugh.mp3,2.24,6e25c809bcb888e8856e
+53,Mimi,curious,Does anyone else need help?,053_Mimi_curious.mp3,1.39,b6c59badada32f72b83f
+54,Mimi,excited,A sheep!,054_Mimi_excited.mp3,0.9,7878e797b0de590fe90b
+55,Bao Bao,excited,The soap!,055_BaoBao_excited.mp3,0.94,bb64de991a90bf4e1d9a
+56,Bao Bao,excited,The bathtub!,056_BaoBao_excited.mp3,1.37,a07e3f240011cfaa9a03
+57,Bao Bao,happy,Bao Bao wants a bath too!,057_BaoBao_happy.mp3,2.0,3a693483c736d0ff33ce
+58,Fufu,excited,The toothbrush!,058_Fufu_excited.mp3,1.14,f7bc829afe6b0d182a70
+59,Fufu,excited,The towel!,059_Fufu_excited.mp3,1.01,fd781397c017a331e85b

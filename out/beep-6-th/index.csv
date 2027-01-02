@@ -1,0 +1,58 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ขบวนพาเหรดรถ,001_MrGeo_happy.mp3,1.25,36e4594a35a866b3290e
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน รถไฟ แล้วมาทายรถกัน ครับ,002_MrGeo_happy.mp3,3.44,5927a99c5a1f3cb62d73
+3,Mr. Geo,ดีใจ,ตอน ขบวนพาเหรดรถ,003_MrGeo_happy.mp3,1.59,bf6c21de14fc38bb67e4
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้รถทุกคันมาร่วมขบวนครับ ฟังเสียงแล้วทายนะ,005_MrGeo_happy.mp3,3.59,335856a57ab7388e84ef
+6,Mr. Geo,สงสัย,ฟังนะครับ ฉึกฉัก ฉึกฉัก ปู๊น ปู๊น อะไรเอ่ย,006_MrGeo_curious.mp3,4.16,da50a0aefc2773a7925c
+7,Mr. Geo,ดีใจ,รถไฟวิ่งอยู่บนรางครับ,007_MrGeo_happy.mp3,1.5,6c9273705af574b32a0e
+8,Mr. Geo,ตื่นเต้น,เป็นรถไฟด้วยกันครับ ฉึกฉัก ฉึกฉัก,008_MrGeo_excited.mp3,2.7,506fbd8d39d4d49c1053
+9,Mr. Geo,ดีใจ,บ๊ายบาย รถไฟ,009_MrGeo_happy.mp3,1.37,35573e1b23accf81c3e6
+10,Mr. Geo,สงสัย,ปี๊น ปี๊น อะไรเอ่ย,010_MrGeo_curious.mp3,1.68,6cb865e42461c0cc0753
+11,Mr. Geo,ดีใจ,รถยนต์ ไปได้!,011_MrGeo_happy.mp3,1.43,6f7d80396f84efcf1d88
+12,Mr. Geo,สงสัย,หวี หว่อ หวี หว่อ อะไรเอ่ย,012_MrGeo_curious.mp3,2.67,afa55e6dc79fe07bb122
+13,Mr. Geo,ดีใจ,รถดับเพลิง ไปได้!,013_MrGeo_happy.mp3,1.76,4e2bd68ff52effd72a4f
+14,Mr. Geo,ดีใจ,มาต่อกันเลยครับ,014_MrGeo_happy.mp3,1.03,cb423b7496692a642b14
+15,Mr. Geo,สงสัย,ฟิ้วววว อะไรเอ่ย,015_MrGeo_curious.mp3,1.46,0e2e01692b5d3ccf4733
+16,Mr. Geo,ดีใจ,เครื่องบิน ไปได้!,016_MrGeo_happy.mp3,1.46,0dd6c05786637a552fd7
+17,Mr. Geo,สงสัย,ปู๊น ปู๊น อะไรเอ่ย,017_MrGeo_curious.mp3,1.65,76e81ba564f9cfaaffbd
+18,Mr. Geo,ดีใจ,เรือ ไปได้!,018_MrGeo_happy.mp3,1.3,38c324c70a0a16ed8ed5
+19,Mr. Geo,สงสัย,กริ๊ง กริ๊ง อะไรเอ่ย,019_MrGeo_curious.mp3,1.82,e1af303eeee4fa16d5cf
+20,Mr. Geo,ดีใจ,จักรยาน ไปได้!,020_MrGeo_happy.mp3,1.44,37d1bfa040617210a1b0
+21,Mr. Geo,สงสัย,ครืด ครืด อะไรเอ่ย,021_MrGeo_curious.mp3,2.36,43b5559c8938cc590030
+22,Mr. Geo,ดีใจ,รถขุด ไปได้!,022_MrGeo_happy.mp3,1.43,1cabf97abb4c660b3188
+23,Mr. Geo,ดีใจ,มาเล่นเกมเลือกกันครับ,023_MrGeo_happy.mp3,1.29,560f160ffa7abd58524f
+24,Mr. Geo,สงสัย,อันไหน บินขึ้นตรงๆ ได้,024_MrGeo_curious.mp3,1.87,3e392c63cd8a9aefbaed
+25,Mr. Geo,สงสัย,อันไหน ดูแลทุกคนให้ปลอดภัย,025_MrGeo_curious.mp3,2.51,51d59cf93cca405393fa
+26,Mr. Geo,สงสัย,อันไหน พาคนเจ็บไปหาหมอ,026_MrGeo_curious.mp3,1.88,368525c57fdd728d5b4e
+27,Mr. Geo,สงสัย,อันไหน บินไปหาดวงดาว,027_MrGeo_curious.mp3,1.87,485e3407fd5b84889f86
+28,Mr. Geo,สงสัย,อันไหน วิ่งอยู่บนราง,028_MrGeo_curious.mp3,1.65,d734a75055671523a89a
+29,Mr. Geo,ตื่นเต้น,ขับรถกลับบ้านกันครับ ปี๊น ปี๊น,029_MrGeo_excited.mp3,2.73,bd5b485939b406f34dc1
+30,Mr. Geo,เชียร์,เก่งมาก! ทายถูกทุกคันเลย,030_MrGeo_cheer.mp3,2.44,38969752b06eac2ffc7e
+31,Mr. Geo,ดีใจ,จบเรื่องรถแล้วครับ เพื่อนๆ เก่งที่สุดเลย,031_MrGeo_happy.mp3,2.85,07cd092171df61483b75
+32,Mr. Geo,หัวเราะ,ครูชมวิวได้ไกลกว่าใครครับ บ๊ายบาย,032_MrGeo_laugh.mp3,3.58,5e62cd38753166a9ee9c
+33,Kiki,ตื่นเต้น,สวนสนุก! มีขบวนพาเหรดด้วย,033_Kiki_excited.mp3,2.83,ae2a44233e6024cbb570
+34,Kiki,สงสัย,ได้ยินเสียงไหม อะไรนะ,034_Kiki_curious.mp3,1.88,2d845f71fcb715d4dc28
+35,Kiki,ตื่นเต้น,รถไฟ!,035_Kiki_excited.mp3,0.93,7dd280baf0c5bcc79f9a
+36,Kiki,หัวเราะ,รถไฟยาวเหมือนหางกิกิเลย,036_Kiki_laugh.mp3,2.92,692395e8d499633b1454
+37,Kiki,ตื่นเต้น,รถยนต์!,037_Kiki_excited.mp3,0.9,05efe8168782ac5f1b9c
+38,Kiki,ตื่นเต้น,รถดับเพลิง!,038_Kiki_excited.mp3,1.27,470b9d439d8a0ff105c3
+39,Ollie,ตื่นเต้น,รถไฟ!,039_Ollie_excited.mp3,0.9,69c238568649b6601919
+40,Ollie,หัวเราะ,ฉึกฉัก ฉึกฉัก ปู๊น ปู๊น,040_Ollie_laugh.mp3,3.08,1948c0f0f885fbfd5b28
+41,Ollie,ตื่นเต้น,รถยนต์!,041_Ollie_excited.mp3,0.92,c5da65c91ca92a936900
+42,Ollie,ตื่นเต้น,รถดับเพลิง!,042_Ollie_excited.mp3,1.26,841309ec7f4efda071d9
+43,Ollie,หัวเราะ,ครูจีโอ้ขึ้นรถไฟ คอโผล่ทะลุหลังคาแน่,043_Ollie_laugh.mp3,4.67,a4f893fe253c6bbb5da0
+44,Fufu,ตื่นเต้น,เครื่องบิน!,044_Fufu_excited.mp3,0.97,e3c495b4f98ab103be0c
+45,Fufu,ตื่นเต้น,เรือ!,045_Fufu_excited.mp3,0.72,258c56616ce52ccf9105
+46,Fufu,ตื่นเต้น,จักรยาน!,046_Fufu_excited.mp3,1.0,39a793206e245c0eee02
+47,Fufu,ตื่นเต้น,รถขุด!,047_Fufu_excited.mp3,0.72,3a1957ebcc7e32293d8f
+48,Toby1x,ตื่นเต้น,เครื่องบิน!,048_Toby1x_excited.mp3,0.87,9e7b0a86f3b739389427
+49,Toby1x,ตื่นเต้น,เรือ!,049_Toby1x_excited.mp3,0.71,3c72ce598adb823b90ef
+50,Toby1x,ตื่นเต้น,จักรยาน!,050_Toby1x_excited.mp3,0.94,91a3bc62dbf71fc2dcb0
+51,Toby1x,ตื่นเต้น,รถขุด!,051_Toby1x_excited.mp3,0.68,d669013d94632fbda44d
+52,Mimi,ตื่นเต้น,อันนี้ เฮลิคอปเตอร์,052_Mimi_excited.mp3,1.48,f0539f68f9a0b603c99f
+53,Mimi,ตื่นเต้น,อันนี้ รถพยาบาล,053_Mimi_excited.mp3,1.62,fc984027fc2dc927f6eb
+54,Mimi,ตื่นเต้น,อันนี้ รถไฟ,054_Mimi_excited.mp3,1.33,e15d9594f27540806e90
+55,Bao Bao,ตื่นเต้น,อันนี้ รถตำรวจ,055_BaoBao_excited.mp3,1.51,a545581d64d650b1fd7c
+56,Bao Bao,ตื่นเต้น,อันนี้ จรวด,056_BaoBao_excited.mp3,1.4,d78286fabb76a355ade8
+57,Bao Bao,หัวเราะ,เปาเปาหลงทาง ขับวนอยู่ที่เดิม,057_BaoBao_laugh.mp3,3.85,4a116930d1f166659456

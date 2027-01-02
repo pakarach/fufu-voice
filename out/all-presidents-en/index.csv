@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,The Club of Presidents,001_BaoBao_happy.mp3,1.83,751bd93e55354cc57565
+2,Bao Bao,happy,Are there any snacks?,002_BaoBao_happy.mp3,1.44,e44a25770c3c09618271
+3,Bao Bao,curious,Then what am I?,003_BaoBao_curious.mp3,1.62,876c3a0ca41d8a77dfe3
+4,Bao Bao,neutral,"No, thank you. I'll be a member.",004_BaoBao_neutral.mp3,2.27,b60ffb5f0f3e9d564a78
+5,Bao Bao,happy,That's all right. A club needs at least one.,005_BaoBao_happy.mp3,2.91,713efbd972b217770878
+6,Bao Bao,happy,I can sweep.,006_BaoBao_happy.mp3,1.1,4de6916af49ea391a1f2
+7,Bao Bao,neutral,"Sweep, sweep, sweep. La, la, la.",007_BaoBao_neutral.mp3,3.28,4c6d43433c84d0cd1b97
+8,Bao Bao,laugh,"All right! Wobble left, wobble right!",008_BaoBao_laugh.mp3,4.23,5175d8e001b45d31fd37
+9,Bao Bao,happy,Members play. And they help each other. And they eat snacks.,009_BaoBao_happy.mp3,4.61,20a5b1e87b54f2fee9c6
+10,Bao Bao,happy,"No. If you want to do something, you say, want to come with me?",010_BaoBao_happy.mp3,4.4,8fbd647ec491ab5b4dda
+11,Bao Bao,kind,"Kiki, want to come with us?",011_BaoBao_kind.mp3,2.0,0aec96b469f453463910
+12,Bao Bao,happy,Of course! There's lots of room.,012_BaoBao_happy.mp3,2.55,21af0438866ff02fcd88
+13,Bao Bao,surprised,Me?,013_BaoBao_surprised.mp3,0.7,0ebafb707cc26e4e7cdf
+14,Bao Bao,proud,Then President Bao Bao orders...,014_BaoBao_proud.mp3,2.42,d0869f0b0b02ec8e98d2
+15,Bao Bao,happy,Snack time!,015_BaoBao_happy.mp3,1.23,b5fbde9aacb43a66e57f
+16,Kiki,excited,Let's start a tree house club!,016_Kiki_excited.mp3,1.93,5ab37696a836d9610f7b
+17,Kiki,surprised,"No, no! It was my idea. I'm the president!",017_Kiki_surprised.mp3,3.52,ce13f79e60301317315e
+18,Kiki,excited,Deal!,018_Kiki_excited.mp3,0.69,9041e1745cb7f78b4638
+19,Kiki,proud,"President Kiki's first order! Everybody, sweep the floor!",019_Kiki_proud.mp3,4.1,5a6103a43fca4d7433a9
+20,Kiki,happy,See? The club is going so well!,020_Kiki_happy.mp3,2.7,06d3bb0fbeb3de54ecba
+21,Kiki,excited,Climb trees!,021_Kiki_excited.mp3,1.3,8bbedcd0984d5c54b2c7
+22,Kiki,proud,"The president says, climb!",022_Kiki_proud.mp3,2.26,12c70893ee9825288a80
+23,Kiki,surprised,Ollie! When did you get here?,023_Kiki_surprised.mp3,2.04,46271b092679de881831
+24,Kiki,scared,Wait! Then I'm the only president left!,024_Kiki_scared.mp3,2.81,ed7842087c80dddbba4b
+25,Kiki,proud,Yay! I'm the one and only president!,025_Kiki_proud.mp3,3.06,007a969d281295550ae1
+26,Kiki,neutral,The president orders...,026_Kiki_neutral.mp3,1.49,005554e8362c5212e86e
+27,Kiki,sad,They all went to play.,027_Kiki_sad.mp3,1.66,2c22a56723aad1c1536f
+28,Kiki,shy,"Can I be a member, too?",028_Kiki_shy.mp3,1.59,b62ea884babb19446132
+29,Kiki,happy,"Yay, Mr. President!",029_Kiki_happy.mp3,1.85,28ea485248cdc3d839e2
+30,Toby1x,excited,Yay! I'll be the president!,030_Toby1x_excited.mp3,1.85,b4d244a7b9ab854cc40a
+31,Toby1x,excited,Then let's all be presidents!,031_Toby1x_excited.mp3,1.77,aad2885374eb127a732f
+32,Toby1x,neutral,"You're a president, too.",032_Toby1x_neutral.mp3,1.39,e45479ac0dd077d434b2
+33,Toby1x,proud,President Toby doesn't sweep. Presidents give orders.,033_Toby1x_proud.mp3,3.35,ef9a8a3459f56975704f
+34,Toby1x,proud,President Toby orders President Fufu to sweep!,034_Toby1x_proud.mp3,2.87,477aebaa7224e6837c8e
+35,Toby1x,excited,Run races!,035_Toby1x_excited.mp3,1.06,75b8311d946f7f9f5ba6
+36,Toby1x,proud,"The president says, run!",036_Toby1x_proud.mp3,1.71,70da44a24f29aaa83ce7
+37,Toby1x,curious,Hey. Who is laughing over there?,037_Toby1x_curious.mp3,1.87,9f90acbb2c45d594d4f7
+38,Toby1x,curious,What do members do?,038_Toby1x_curious.mp3,1.25,d47cb428572401dd124a
+39,Toby1x,excited,"I quit, too! I want to be a member!",039_Toby1x_excited.mp3,2.16,b73dbee2f8ef2beb2d7f
+40,Toby1x,happy,Yes! You win!,040_Toby1x_happy.mp3,1.5,a7f32649bdd4091c0d66
+41,Toby1x,happy,"Yay, Mr. President!",041_Toby1x_happy.mp3,1.43,0d3aa170d50bb8d3dace
+42,Mimi,proud,I'm the neatest. I should be the president.,042_Mimi_proud.mp3,2.72,945d273e725920dc71ef
+43,Mimi,excited,Deal!,043_Mimi_excited.mp3,0.6,4a7629ca417ab22079c0
+44,Mimi,surprised,A member? You'll be the only one!,044_Mimi_surprised.mp3,2.56,b69e2704f8e54d43a697
+45,Mimi,proud,President Mimi orders President Toby to sweep!,045_Mimi_proud.mp3,3.09,42dbb40c1f87f7ccd0e8
+46,Mimi,neutral,What will the club do today?,046_Mimi_neutral.mp3,1.56,6d11660b5ce45f6edc9e
+47,Mimi,excited,Dance!,047_Mimi_excited.mp3,0.84,301c899b7e0d9de1e059
+48,Mimi,sleepy,We've been giving orders for ages. We haven't played anything.,048_Mimi_sleepy.mp3,4.24,3b118dfd49970423af20
+49,Mimi,surprised,They don't give any orders?,049_Mimi_surprised.mp3,1.66,28284253e408b12827c6
+50,Mimi,happy,"Me, too!",050_Mimi_happy.mp3,0.96,79cfbb308245dc63d913
+51,Mimi,excited,Bao Bao goes first!,051_Mimi_excited.mp3,1.43,b7c934c410403ba4bab9
+52,Mimi,happy,"Yay, Mr. President!",052_Mimi_happy.mp3,1.48,015f67514b8f4bd4e186
+53,Fufu,curious,"I want to be the president, too.",053_Fufu_curious.mp3,1.73,8cc70bdb1047b3ae67ff
+54,Fufu,excited,Deal!,054_Fufu_excited.mp3,0.6,2364bb62fed23864e004
+55,Fufu,proud,"President Fufu orders, um. Who is left?",055_Fufu_proud.mp3,3.34,f14aac54d7ceee90631b
+56,Fufu,excited,Explore the woods!,056_Fufu_excited.mp3,1.57,d3e0c057ed2b30d6e281
+57,Fufu,sad,Being the president isn't fun.,057_Fufu_sad.mp3,1.98,b2799b9e0f14b58c7e08
+58,Fufu,shy,May I stop being the president?,058_Fufu_shy.mp3,1.94,5feefa882eb88ffac597
+59,Fufu,happy,We can take turns. One each day!,059_Fufu_happy.mp3,2.33,848973ed35a2c826abb6
+60,Fufu,happy,"Yay, Mr. President!",060_Fufu_happy.mp3,1.57,21ca96e5b79693670fe8
+61,Fufu,happy,Today I learned about being a member. You don't have to be the boss. Just play together and help each other!,061_Fufu_happy.mp3,5.62,215c636ab29b1821a0f8
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,Friends who like the same thing get together. They start a...?,063_Fufu_curious.mp3,3.09,0f1d066dc5b9f960af01
+64,Fufu,neutral,Club.,064_Fufu_neutral.mp3,0.57,b62d62998942decf9015
+65,Fufu,curious,The one who leads the club is the...?,065_Fufu_curious.mp3,2.13,3ec77885772b7387971a
+66,Fufu,neutral,President.,066_Fufu_neutral.mp3,0.76,b39cd471313c00641261
+67,Fufu,curious,Everyone who plays and helps in the club is a...?,067_Fufu_curious.mp3,2.66,c4b9f86a9721ef44be09
+68,Fufu,neutral,Member.,068_Fufu_neutral.mp3,0.69,32642165fd79f3865dd7
+69,Ollie,laugh,"Ha, ha! Bao Bao, let's do it again!",069_Ollie_laugh.mp3,3.77,54ebc0e1fc071a3ba7a8
+70,Ollie,happy,Bao Bao asked me to be a member. It's so much fun!,070_Ollie_happy.mp3,3.39,45e0d243624ba653eedf
+71,Ollie,curious,But who is the president now?,071_Ollie_curious.mp3,1.79,9852cc71b037886350fe
+72,Ollie,happy,"Yay, Mr. President!",072_Ollie_happy.mp3,1.79,4e455170fd51a83da9ca

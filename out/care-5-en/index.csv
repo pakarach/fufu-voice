@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Kind Doctor,001_MrGeo_happy.mp3,1.43,f34bf37d36abd71666c0
+2,Mr. Geo,happy,"Today, we're being kind doctors.",002_MrGeo_happy.mp3,2.3,935cc509e0611e5cae01
+3,Mr. Geo,happy,It's called The Kind Doctor.,003_MrGeo_happy.mp3,2.01,860ddf8408c51f1db76c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Some animals don't feel well. Let's help!,005_MrGeo_happy.mp3,2.6,c0916d0743a38cd50ef4
+6,Mr. Geo,kind,The fox fell down and hurt its knee.,006_MrGeo_kind.mp3,2.31,b125eb0de6f0e3d0afaa
+7,Mr. Geo,curious,What can help?,007_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+8,Mr. Geo,kind,Put on the bandage and blow! Whoosh!,008_MrGeo_kind.mp3,2.94,d68382fd752ccfbfca80
+9,Mr. Geo,happy,The fox feels better!,009_MrGeo_happy.mp3,1.71,a915e28d9bff836e8cab
+10,Mr. Geo,kind,The hedgehog bumped its head on a tree.,010_MrGeo_kind.mp3,2.37,93989931951a88c4b918
+11,Mr. Geo,curious,What can help?,011_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+12,Mr. Geo,kind,Pat your head gently! All better!,012_MrGeo_kind.mp3,2.63,060dad28af99cb77bcde
+13,Mr. Geo,happy,The hedgehog is smiling!,013_MrGeo_happy.mp3,1.79,ef1ffbbb263da7041b5d
+14,Mr. Geo,happy,Great job! Let's help more friends.,014_MrGeo_happy.mp3,2.4,1fbf62a92dd74b72e8e8
+15,Mr. Geo,kind,"The cow has a sore throat. Cough, cough!",015_MrGeo_kind.mp3,3.07,7f1eb1f792c367c58559
+16,Mr. Geo,curious,What can help?,016_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+17,Mr. Geo,kind,"Sip something warm! Sip, sip, sip!",017_MrGeo_kind.mp3,2.72,508746ae153f273c68a9
+18,Mr. Geo,happy,The cow can moo again! Moo!,018_MrGeo_happy.mp3,3.02,98fe854c20d052672574
+19,Mr. Geo,kind,The frog jumped all day. It is so tired.,019_MrGeo_kind.mp3,3.61,b438f193040115900c1c
+20,Mr. Geo,curious,What can help?,020_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+21,Mr. Geo,kind,"Let's rest! Breathe in, breathe out!",021_MrGeo_kind.mp3,3.3,a28432e312e60ac4ef28
+22,Mr. Geo,happy,The frog feels great! Ribbit!,022_MrGeo_happy.mp3,2.47,4c5243381b1f873c9019
+23,Mr. Geo,excited,Do you remember? Let's play!,023_MrGeo_excited.mp3,2.05,556c552c7ea6ac8b0cec
+24,Mr. Geo,curious,What do we put on a hurt knee?,024_MrGeo_curious.mp3,1.66,9f4c04312b229d441076
+25,Mr. Geo,curious,What is nice and cold for a bump?,025_MrGeo_curious.mp3,2.34,e70d7c8a7423306bc9a0
+26,Mr. Geo,curious,What do we drink for a sore throat?,026_MrGeo_curious.mp3,1.72,af45b7fc0b488ef978d1
+27,Mr. Geo,curious,What do we rest on when we are tired?,027_MrGeo_curious.mp3,2.14,dc28a683e590f4037e88
+28,Mr. Geo,happy,Everyone feels better!,028_MrGeo_happy.mp3,1.5,7db5c57c4ef2daca6643
+29,Mr. Geo,kind,Give yourself a big hug! You are so kind!,029_MrGeo_kind.mp3,3.24,ab6a63098193df7ec4cc
+30,Mr. Geo,cheer,Well done! You helped everyone!,030_MrGeo_cheer.mp3,2.64,b04dda6c0374f4ac8e11
+31,Mr. Geo,curious,What if I have a sore throat?,031_MrGeo_curious.mp3,1.52,858c337f3610c4b5d4d1
+32,Mr. Geo,laugh,I'll drink something warm! Bye-bye!,032_MrGeo_laugh.mp3,3.06,70db5e202f34018fd029
+33,Fufu,excited,"Today, Fufu is a doctor!",033_Fufu_excited.mp3,2.36,e3d08eb5aee4043b3f18
+34,Fufu,curious,Who is over there?,034_Fufu_curious.mp3,1.06,510efc836c67f9052fd8
+35,Fufu,excited,A fox!,035_Fufu_excited.mp3,1.04,ca88812969379391b945
+36,Fufu,excited,A hedgehog!,036_Fufu_excited.mp3,1.11,f3bad08a9bd99f5eebb4
+37,Fufu,excited,The ice!,037_Fufu_excited.mp3,0.94,a9ec4db50dc7a49c02be
+38,Fufu,laugh,"Careful, doctor! It is spiky!",038_Fufu_laugh.mp3,3.02,df83bc75d6f7823d5042
+39,Bao Bao,excited,A fox!,039_BaoBao_excited.mp3,1.18,318cb69e9e572f548059
+40,Bao Bao,excited,The bandage!,040_BaoBao_excited.mp3,1.21,537a76678483fc41caaa
+41,Bao Bao,laugh,So brave! No more tears!,041_BaoBao_laugh.mp3,3.77,51158174433e06e30577
+42,Bao Bao,curious,Another friend is here!,042_BaoBao_curious.mp3,1.61,78c9f0deb5661114cb9c
+43,Bao Bao,excited,A hedgehog!,043_BaoBao_excited.mp3,1.21,18edda5a76b9ee5fcae5
+44,Mimi,curious,Who else is coming?,044_Mimi_curious.mp3,1.1,9dbca3cb725bbda67adf
+45,Mimi,excited,A cow!,045_Mimi_excited.mp3,1.03,fd7c7da4f7d65fab1b30
+46,Mimi,excited,A frog!,046_Mimi_excited.mp3,0.97,0a21097f33d471d9c586
+47,Mimi,excited,The pillow!,047_Mimi_excited.mp3,1.03,845714a085468ae31cdc
+48,Mimi,laugh,"One little nap, and it jumps again!",048_Mimi_laugh.mp3,3.09,60f2497233021d5372e9
+49,Toby1x,excited,A cow!,049_Toby1x_excited.mp3,0.99,ec0da9f6517eaedbf545
+50,Toby1x,excited,The warm drink!,050_Toby1x_excited.mp3,1.18,969806ef9368290edb28
+51,Toby1x,laugh,"It can sing again! Moo, moo!",051_Toby1x_laugh.mp3,3.19,a24e6defa8417a063eb0
+52,Toby1x,curious,Does anyone else need help?,052_Toby1x_curious.mp3,1.22,d6759563432c72ba76a8
+53,Toby1x,excited,A frog!,053_Toby1x_excited.mp3,0.93,db72ce6de12e067660ca
+54,Kiki,excited,The bandage!,054_Kiki_excited.mp3,1.18,49a896532c29a331f724
+55,Kiki,excited,The warm drink!,055_Kiki_excited.mp3,1.48,e6389334040e2d5be7d5
+56,Kiki,happy,Kiki wants to be a doctor!,056_Kiki_happy.mp3,1.9,815dc8cc6f7f296141d3
+57,Ollie,excited,The ice!,057_Ollie_excited.mp3,0.94,c9e0aabc10a14d8e88fa
+58,Ollie,excited,The pillow!,058_Ollie_excited.mp3,1.14,3a3c1b137bcfb7e0b875
+59,Ollie,laugh,That's a long one! We need three doctors!,059_Ollie_laugh.mp3,3.95,fb803c4c42e15f40b669

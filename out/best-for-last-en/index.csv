@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Saving the Best for Last,001_BaoBao_happy.mp3,2.12,00b28b93c77d533165d3
+2,Bao Bao,happy,My cake has the biggest strawberry of all!,002_BaoBao_happy.mp3,3.35,c5083b3b9294e32dd91e
+3,Bao Bao,neutral,I'm going to eat the cake first. Nice and slow.,003_BaoBao_neutral.mp3,4.17,d747a6c587d5eb2a7531
+4,Bao Bao,happy,And the strawberry goes right here.,004_BaoBao_happy.mp3,2.44,197e78de80807b592e4b
+5,Bao Bao,happy,"Mmm, so good. I'll go and get some milk.",005_BaoBao_happy.mp3,3.6,6e25a4c72ccaa07d65c5
+6,Bao Bao,happy,Here's my milk. And now it's time for my...,006_BaoBao_happy.mp3,3.08,cb20cd391071808f43cc
+7,Bao Bao,surprised,My strawberry! Where did it go?,007_BaoBao_surprised.mp3,2.66,aab40c1f12d7209a02a5
+8,Bao Bao,sad,You... ate it?,008_BaoBao_sad.mp3,1.86,97e20de7a674f1a93922
+9,Bao Bao,sad,But that was the best part!,009_BaoBao_sad.mp3,2.09,13ba67b22dff24175ea6
+10,Bao Bao,sad,I love them more than anything! So I save it for last.,010_BaoBao_sad.mp3,4.62,17aee1c6af7eae18d6ad
+11,Bao Bao,sad,"But if you eat it first, it's gone first.",011_BaoBao_sad.mp3,3.53,b9089a669581fdea9af0
+12,Bao Bao,sad,I know you didn't mean it. But I'm still sad.,012_BaoBao_sad.mp3,3.8,a4a05df55262c7748bb3
+13,Bao Bao,surprised,For me? But it's your favorite.,013_BaoBao_surprised.mp3,2.76,35bfd2e5974a0c92640d
+14,Bao Bao,happy,"Thank you, Toby. I'm not sad anymore.",014_BaoBao_happy.mp3,3.14,bc494e8eb148b623834c
+15,Bao Bao,kind,Let's each have half.,015_BaoBao_kind.mp3,1.5,28206ef8f91d2e8774de
+16,Bao Bao,happy,No. I want to eat this one with Toby.,016_BaoBao_happy.mp3,3.02,096a8832279fce408295
+17,Bao Bao,excited,Chomp!,017_BaoBao_excited.mp3,0.78,e183bdeb0a395a042fd4
+18,Bao Bao,excited,Wow! This strawberry is even bigger!,018_BaoBao_excited.mp3,3.23,ea795fae3f14e1c88ae8
+19,Bao Bao,laugh,"Ha, ha! I'm saving it. Thank you for asking!",019_BaoBao_laugh.mp3,4.57,426ff73863bd264027ef
+20,Toby1x,excited,"Mine, too! Chomp! All gone!",020_Toby1x_excited.mp3,2.22,a894d1bc22c9493a7caa
+21,Toby1x,whisper,"Kiki, why did he move his strawberry away?",021_Toby1x_whisper.mp3,2.79,3ad9ee94cb335af65dbf
+22,Toby1x,curious,Poor little strawberry. Are you lonely? Nobody wants you.,022_Toby1x_curious.mp3,3.97,8333fe4d731cc8d58311
+23,Toby1x,proud,I'm going to help Bao Bao. I'm so kind!,023_Toby1x_proud.mp3,2.35,1fd5343d304e36fabc10
+24,Toby1x,excited,Chomp!,024_Toby1x_excited.mp3,0.67,bdbb59238b981b28b36e
+25,Toby1x,happy,It's so sweet!,025_Toby1x_happy.mp3,1.36,39955665b4f2b9c937c0
+26,Toby1x,happy,"Don't worry, Bao Bao! I ate it for you!",026_Toby1x_happy.mp3,2.3,d72f872a68ebe4d5cbed
+27,Toby1x,happy,Yes! You don't have to thank me!,027_Toby1x_happy.mp3,1.84,680613de13742b6a24e3
+28,Toby1x,surprised,What? I thought you didn't like strawberries.,028_Toby1x_surprised.mp3,2.58,b3610fde2b9f1cc7c8b3
+29,Toby1x,scared,"If you love it, why would you save it? You eat the best part first!",029_Toby1x_scared.mp3,4.06,86b55bdff8c14d1b4dbb
+30,Toby1x,sad,I thought I was helping. But I ate the thing he loved the most.,030_Toby1x_sad.mp3,4.14,1a911ed0fb5ba52d2281
+31,Toby1x,sorry,"I'm sorry, Bao Bao. I guessed wrong, and I didn't ask.",031_Toby1x_sorry.mp3,3.52,31f03dfe271343279d4d
+32,Toby1x,sad,That's okay. I'll stay with you.,032_Toby1x_sad.mp3,1.99,f49238db9ed6eb0e1cd0
+33,Toby1x,curious,"Kiki, I want to make it up to him. What can I do?",033_Toby1x_curious.mp3,2.69,d7e842690e4dbcb316df
+34,Toby1x,scared,I can't! It's in my tummy!,034_Toby1x_scared.mp3,1.99,12b58d382048191ca46f
+35,Toby1x,sad,I ate Bao Bao's strawberry. The one he was saving.,035_Toby1x_sad.mp3,3.28,db695312e7abd8652670
+36,Toby1x,curious,How did he make it up to you?,036_Toby1x_curious.mp3,1.27,81dd99e9f74dc8f2f9ef
+37,Toby1x,excited,I know! I have one last cookie!,037_Toby1x_excited.mp3,2.12,1086698c9d7a440d773a
+38,Toby1x,neutral,It's my favorite one. But I want Bao Bao to have it.,038_Toby1x_neutral.mp3,2.81,d2882b62cf9ffad67898
+39,Toby1x,kind,"Here's my cookie, Bao Bao. You can have all of it.",039_Toby1x_kind.mp3,2.43,60e412aa349536d5d723
+40,Toby1x,happy,That's why I want to give it to you.,040_Toby1x_happy.mp3,1.46,b909d669c5ceecb1c518
+41,Toby1x,excited,Really?,041_Toby1x_excited.mp3,0.68,c13f5b57e796374754e6
+42,Toby1x,excited,Chomp!,042_Toby1x_excited.mp3,0.67,bdbb59238b981b28b36e
+43,Toby1x,curious,"Bao Bao, do you not like it, or are you saving it?",043_Toby1x_curious.mp3,2.48,8c701cd4f39e1825cb35
+44,Toby1x,laugh,I'll guard it for you. From over here!,044_Toby1x_laugh.mp3,2.5,9e1af65c9a70c7930a8d
+45,Kiki,excited,"Mine, too! One bite, and it's gone!",045_Kiki_excited.mp3,2.99,96be3b34cfe2125bcc6b
+46,Kiki,whisper,Maybe he doesn't like it.,046_Kiki_whisper.mp3,1.76,a278c4d32b76e217c0ce
+47,Kiki,curious,"Toby, what are you doing?",047_Kiki_curious.mp3,1.88,9d0b95e3e296998fd0cd
+48,Kiki,curious,You two eat cake in two different ways.,048_Kiki_curious.mp3,2.62,bd17fb57b7dd4b0764b9
+49,Kiki,shy,"I got it wrong, too. I'm the one who said he didn't like it.",049_Kiki_shy.mp3,3.96,3fa947409e2c6f39f304
+50,Kiki,curious,Spit it out?,050_Kiki_curious.mp3,1.08,033d2d58c20561a80801
+51,Kiki,surprised,Toby is giving away a cookie? This is a big day!,051_Kiki_surprised.mp3,3.78,5b58749a1c71011173f9
+52,Kiki,happy,"Toby will eat it now, and Bao Bao will save it for last. Right?",052_Kiki_happy.mp3,4.23,ed8beb82e0de8e3db862
+53,Mr. Geo,happy,Hello! I came to buy some bread. Why is everyone so quiet?,053_MrGeo_happy.mp3,4.18,1cd35a0787880acdf153
+54,Mr. Geo,kind,"Oh, I see. I save the best for last, too.",054_MrGeo_kind.mp3,3.28,ff1c3033d88d945a5f0a
+55,Mr. Geo,shy,"When I was little, my brother ate all the filling in my pie.",055_MrGeo_shy.mp3,3.64,fa58ad1115128e5a8d46
+56,Mr. Geo,happy,"On every birthday, he gives me half of his. He still does!",056_MrGeo_happy.mp3,3.9,643ea1887530e2bbccc5
+57,Mr. Geo,happy,"Good news, children! There's a new strawberry cake!",057_MrGeo_happy.mp3,3.12,564ea2444275d9055433
+58,Fufu,happy,"Today I learned to make it up to a friend. When we make someone sad, we say sorry, and then we do something kind!",058_Fufu_happy.mp3,6.19,43fa9c470f09126581fd
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"It's the part you love the most, so you wait. You...?",060_Fufu_curious.mp3,3.49,363c1d274b701d0cf6ec
+61,Fufu,neutral,Save it for last.,061_Fufu_neutral.mp3,1.18,042bb0f4b06722322c58
+62,Fufu,curious,"You didn't ask, and it wasn't true. Oops! You...?",062_Fufu_curious.mp3,3.63,436cf1ffc9573c8bf430
+63,Fufu,neutral,Guess wrong.,063_Fufu_neutral.mp3,0.99,a5f875bc0bb3e585a28e
+64,Fufu,curious,"You made a friend sad, so you do something kind. You...?",064_Fufu_curious.mp3,3.66,518ecab6be684a79603d
+65,Fufu,neutral,Make it up.,065_Fufu_neutral.mp3,0.8,85b6faaed5815043d4d5

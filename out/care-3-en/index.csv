@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Sleepy Animals,001_MrGeo_happy.mp3,1.49,1a38c61850a26f14f4f3
+2,Mr. Geo,happy,"Today, we're helping animals go to sleep.",002_MrGeo_happy.mp3,2.64,ffc4ad09fd8d2ddf5b03
+3,Mr. Geo,happy,It's called Sleepy Animals.,003_MrGeo_happy.mp3,1.9,71100e9ca39f188eacb6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,But the animals aren't asleep yet!,005_MrGeo_happy.mp3,1.71,f57399e18c6633140c0f
+6,Mr. Geo,kind,"The sheep is sleepy, but it needs something soft.",006_MrGeo_kind.mp3,3.53,0ee7b3ebcaa8773b1ed9
+7,Mr. Geo,curious,What can help?,007_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+8,Mr. Geo,kind,"Let's sleep together! Zzz, zzz!",008_MrGeo_kind.mp3,2.88,16293cb5da4a5fcc36e0
+9,Mr. Geo,happy,The sheep is asleep.,009_MrGeo_happy.mp3,1.49,42f1db4963256b516974
+10,Mr. Geo,kind,The bear can't sleep. It wants a story.,010_MrGeo_kind.mp3,3.03,0b8864aab0d7c43c512a
+11,Mr. Geo,curious,What can help?,011_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+12,Mr. Geo,kind,Let's read a story! Once upon a time!,012_MrGeo_kind.mp3,3.16,a6770c18cda66b36f6a9
+13,Mr. Geo,happy,The bear is asleep.,013_MrGeo_happy.mp3,1.59,96ed2b258dd22425c482
+14,Mr. Geo,happy,Great job! Let's help more friends.,014_MrGeo_happy.mp3,2.4,1fbf62a92dd74b72e8e8
+15,Mr. Geo,kind,The rabbit is a little scared of the dark.,015_MrGeo_kind.mp3,2.35,598711e02d878b1cd4ff
+16,Mr. Geo,curious,What can help?,016_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+17,Mr. Geo,kind,"Wave to the moon! Good night, moon!",017_MrGeo_kind.mp3,2.59,3185189d6aa3aa7a07fe
+18,Mr. Geo,happy,The rabbit is asleep.,018_MrGeo_happy.mp3,1.63,1218e1f345ecea147e52
+19,Mr. Geo,kind,The little mouse wants someone to hug.,019_MrGeo_kind.mp3,2.19,89a3f9fe4a622cc4a16b
+20,Mr. Geo,curious,What can help?,020_MrGeo_curious.mp3,0.96,71019826a11326b4346b
+21,Mr. Geo,kind,Let's hug tight! So warm!,021_MrGeo_kind.mp3,2.49,36697ce13aa910ebd289
+22,Mr. Geo,happy,The little mouse is asleep.,022_MrGeo_happy.mp3,1.78,e6946ddde0e09da9a212
+23,Mr. Geo,excited,Do you remember? Let's play!,023_MrGeo_excited.mp3,2.05,556c552c7ea6ac8b0cec
+24,Mr. Geo,curious,What do we rest our head on?,024_MrGeo_curious.mp3,1.61,25e1580531ed6d2f4b7f
+25,Mr. Geo,curious,What do we read at bedtime?,025_MrGeo_curious.mp3,1.46,bc62b5d70f85731b77be
+26,Mr. Geo,curious,What is in the sky at night?,026_MrGeo_curious.mp3,1.7,20a08b5f2a4a473223c6
+27,Mr. Geo,curious,What do we hug in bed?,027_MrGeo_curious.mp3,1.34,f187f8837a8e94a71bb9
+28,Mr. Geo,happy,They are all asleep. Shh!,028_MrGeo_happy.mp3,2.24,db9c722c3941ddb77148
+29,Mr. Geo,kind,Give yourself a big hug! You are so kind!,029_MrGeo_kind.mp3,3.24,ab6a63098193df7ec4cc
+30,Mr. Geo,cheer,Well done! You helped everyone!,030_MrGeo_cheer.mp3,2.64,b04dda6c0374f4ac8e11
+31,Mr. Geo,sleepy,I count sheep before bed.,031_MrGeo_sleepy.mp3,1.98,d7f9391e2a61b2671d8d
+32,Mr. Geo,sleepy,Then I'll sleep too! Bye-bye!,032_MrGeo_sleepy.mp3,2.6,b8dc4242f1ccdf5765f7
+33,Mimi,excited,It's dark. Time for bed!,033_Mimi_excited.mp3,1.95,c579b40aadcaa8ad3ad7
+34,Mimi,curious,Who is over there?,034_Mimi_curious.mp3,1.04,da21a876c9bb45b5e1b5
+35,Mimi,excited,A sheep!,035_Mimi_excited.mp3,0.9,7878e797b0de590fe90b
+36,Mimi,excited,A bear!,036_Mimi_excited.mp3,1.03,d09d38b39461c6ed2141
+37,Mimi,excited,The story book!,037_Mimi_excited.mp3,1.21,fa8625516f1dcb218ff5
+38,Mimi,laugh,It fell asleep before the end!,038_Mimi_laugh.mp3,2.37,264720c1e87d780b052c
+39,Fufu,excited,A sheep!,039_Fufu_excited.mp3,0.83,dc8f92a680984a14a687
+40,Fufu,excited,The pillow!,040_Fufu_excited.mp3,1.15,1cbcdcb9041af4a37e62
+41,Fufu,laugh,Shh! Let's whisper!,041_Fufu_laugh.mp3,2.08,4d042ed65712cc41e266
+42,Fufu,curious,Another friend is here!,042_Fufu_curious.mp3,1.33,e6991a3e8fd3a1fb2041
+43,Fufu,excited,A bear!,043_Fufu_excited.mp3,1.04,2cadfb72d81be1de0b5a
+44,Fufu,laugh,But the sheep is already asleep!,044_Fufu_laugh.mp3,2.65,1318e43bc54711c03713
+45,Ollie,curious,Who else is coming?,045_Ollie_curious.mp3,1.11,fe51025b7f996e1dc741
+46,Ollie,excited,A rabbit!,046_Ollie_excited.mp3,1.03,4d0bf4122c673b7d6a6f
+47,Ollie,excited,A mouse!,047_Ollie_excited.mp3,0.98,152bda7e923bdb17963c
+48,Ollie,excited,The teddy bear!,048_Ollie_excited.mp3,1.27,d60e3ccaea79a86586b2
+49,Ollie,laugh,The teddy is bigger than the mouse!,049_Ollie_laugh.mp3,3.09,4b1b5cef5cc10b92df79
+50,Bao Bao,excited,A rabbit!,050_BaoBao_excited.mp3,1.15,6449a11ae4fd2b5fe3b6
+51,Bao Bao,excited,The moon!,051_BaoBao_excited.mp3,1.2,2f7e9344b9884c7476cf
+52,Bao Bao,laugh,What a kind moon!,052_BaoBao_laugh.mp3,2.6,ff0174e66d8bf5ba1390
+53,Bao Bao,curious,Does anyone else need help?,053_BaoBao_curious.mp3,1.79,a18ec1a88684d1edd2b7
+54,Bao Bao,excited,A mouse!,054_BaoBao_excited.mp3,1.01,d8d984779d9fa2e6727f
+55,Toby1x,excited,The pillow!,055_Toby1x_excited.mp3,0.98,c419c36a280f7a2483c0
+56,Toby1x,excited,The moon!,056_Toby1x_excited.mp3,1.01,ddedb8ae4cac18a63f64
+57,Toby1x,happy,Toby is sleepy too. Yawn!,057_Toby1x_happy.mp3,2.33,abcff218d193b71bb26b
+58,Kiki,excited,The story book!,058_Kiki_excited.mp3,1.3,1bb881a82c17ad3bbcff
+59,Kiki,excited,The teddy bear!,059_Kiki_excited.mp3,1.28,7e8e8e4abc018a41895c

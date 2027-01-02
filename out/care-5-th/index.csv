@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,คุณหมอใจดี,001_MrGeo_happy.mp3,1.36,2a5fb6ed9ff4b25477ba
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวน เป็นคุณหมอใจดี ครับ,002_MrGeo_happy.mp3,3.03,96c56235284e926e212b
+3,Mr. Geo,ดีใจ,ตอน คุณหมอใจดี,003_MrGeo_happy.mp3,2.05,82f813e0f5e539b61509
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เพื่อนสัตว์ไม่สบาย มาช่วยดูแลกันครับ,005_MrGeo_happy.mp3,2.36,9acf9faa6828d6d8665b
+6,Mr. Geo,ใจดี,จิ้งจอกหกล้ม เจ็บเข่าครับ,006_MrGeo_kind.mp3,2.31,06ac0a1fbd5db34b7c6d
+7,Mr. Geo,สงสัย,ต้องใช้อะไรดีครับ,007_MrGeo_curious.mp3,1.1,48bd4780614ccb9b9a94
+8,Mr. Geo,ใจดี,ติดพลาสเตอร์ แล้วเป่า เพี้ยง ครับ,008_MrGeo_kind.mp3,2.52,640ed944f4ca8116f161
+9,Mr. Geo,ดีใจ,จิ้งจอกหายเจ็บแล้วครับ,009_MrGeo_happy.mp3,1.43,69c241a3d770ebaa3555
+10,Mr. Geo,ใจดี,เม่นหัวโน ชนต้นไม้มาครับ,010_MrGeo_kind.mp3,2.2,29040956763677e98978
+11,Mr. Geo,สงสัย,ต้องใช้อะไรดีครับ,011_MrGeo_curious.mp3,1.1,48bd4780614ccb9b9a94
+12,Mr. Geo,ใจดี,ลูบหัวเบาๆ ไม่เจ็บแล้วนะ ครับ,012_MrGeo_kind.mp3,3.21,4401a3c5b76cc3c45d77
+13,Mr. Geo,ดีใจ,เม่นยิ้มได้แล้วครับ,013_MrGeo_happy.mp3,1.25,0427da346e4b3c318f1e
+14,Mr. Geo,ดีใจ,เก่งมากครับ มาช่วยเพื่อนกันต่อ,014_MrGeo_happy.mp3,2.2,3b09ddc70abfbf41d8c1
+15,Mr. Geo,ใจดี,วัวเจ็บคอ ไอค่อกแค่กครับ,015_MrGeo_kind.mp3,2.28,9f71011e8ba106e95c8b
+16,Mr. Geo,สงสัย,ต้องใช้อะไรดีครับ,016_MrGeo_curious.mp3,1.1,48bd4780614ccb9b9a94
+17,Mr. Geo,ใจดี,ดื่มน้ำอุ่น อึก อึก อึก ครับ,017_MrGeo_kind.mp3,2.4,eb4ca268dbb17a9532c3
+18,Mr. Geo,ดีใจ,วัวเสียงดีแล้วครับ มอ,018_MrGeo_happy.mp3,1.83,586375df69561fbf91d3
+19,Mr. Geo,ใจดี,กบกระโดดมาทั้งวัน เหนื่อยมากครับ,019_MrGeo_kind.mp3,2.63,60e9047a23288dd1441d
+20,Mr. Geo,สงสัย,ต้องใช้อะไรดีครับ,020_MrGeo_curious.mp3,1.1,48bd4780614ccb9b9a94
+21,Mr. Geo,ใจดี,นอนพักกัน หายใจเข้า หายใจออก ครับ,021_MrGeo_kind.mp3,3.58,5cbc4edc56972cd71edb
+22,Mr. Geo,ดีใจ,กบสดชื่นแล้วครับ อ๊บ อ๊บ,022_MrGeo_happy.mp3,2.12,e15de4f5b753104c972d
+23,Mr. Geo,ตื่นเต้น,จำได้ไหมครับ มาเล่นเกมกัน,023_MrGeo_excited.mp3,1.88,39596a4e690d3cbc0067
+24,Mr. Geo,สงสัย,เข่าเจ็บ ใช้อะไรติดดีครับ,024_MrGeo_curious.mp3,2.0,030f0da4b662954b393b
+25,Mr. Geo,สงสัย,หัวโน ใช้อะไรเย็นๆ ครับ,025_MrGeo_curious.mp3,1.79,d5614b23501846df3cfe
+26,Mr. Geo,สงสัย,เจ็บคอ ดื่มอะไรดีครับ,026_MrGeo_curious.mp3,1.68,c007263725054717e682
+27,Mr. Geo,สงสัย,เหนื่อยแล้ว นอนบนอะไรครับ,027_MrGeo_curious.mp3,1.93,8b6426d6e3defa24c01e
+28,Mr. Geo,ดีใจ,หายดีทุกตัวเลยครับ,028_MrGeo_happy.mp3,1.3,faf6071cae13006447ae
+29,Mr. Geo,ใจดี,กอดตัวเองแน่นๆ ครับ ใจดีมากเลย,029_MrGeo_kind.mp3,2.66,3e71e7c561ed714877b1
+30,Mr. Geo,เชียร์,เก่งมาก! ช่วยเพื่อนครบทุกตัวเลย,030_MrGeo_cheer.mp3,2.72,cd4cf49a5d83761792d2
+31,Mr. Geo,สงสัย,ถ้าครูเจ็บคอ จะทำยังไงครับ,031_MrGeo_curious.mp3,1.88,b489d8e846a65ff6164a
+32,Mr. Geo,หัวเราะ,ดื่มน้ำอุ่นก่อนนะครับ บ๊ายบาย,032_MrGeo_laugh.mp3,2.95,6c053af259fb546c397a
+33,Fufu,ตื่นเต้น,วันนี้ฟูๆ เป็นคุณหมอ!,033_Fufu_excited.mp3,1.91,a7ba0c60f1e691d6595c
+34,Fufu,สงสัย,ใครอยู่ตรงนั้นนะ,034_Fufu_curious.mp3,1.14,562739ca9d343895da3a
+35,Fufu,ตื่นเต้น,จิ้งจอก!,035_Fufu_excited.mp3,0.75,822c9a761205c6816764
+36,Fufu,ตื่นเต้น,เม่น!,036_Fufu_excited.mp3,0.71,4cb799a3d75106163157
+37,Fufu,ตื่นเต้น,น้ำแข็ง!,037_Fufu_excited.mp3,0.89,747b064a9c47adbd4767
+38,Fufu,หัวเราะ,ระวังหนามทิ่มคุณหมอนะ,038_Fufu_laugh.mp3,2.29,666648e98afa588044c9
+39,Bao Bao,ตื่นเต้น,จิ้งจอก!,039_BaoBao_excited.mp3,0.8,c132505727d4fe3fad31
+40,Bao Bao,ตื่นเต้น,พลาสเตอร์!,040_BaoBao_excited.mp3,1.07,7148cf48c78f8239723a
+41,Bao Bao,หัวเราะ,เก่งมาก ไม่ร้องไห้เลย,041_BaoBao_laugh.mp3,3.06,bcf943e1808e023fb0bf
+42,Bao Bao,สงสัย,มีเพื่อนมาอีกแล้ว,042_BaoBao_curious.mp3,1.49,de447860c470a2aace52
+43,Bao Bao,ตื่นเต้น,เม่น!,043_BaoBao_excited.mp3,0.8,9034994760125c6b8516
+44,Mimi,สงสัย,ใครมาหาอีกนะ,044_Mimi_curious.mp3,1.19,ccf81408a50d3c20b7f0
+45,Mimi,ตื่นเต้น,วัว!,045_Mimi_excited.mp3,0.79,95dd8faabfcb6a85a7b3
+46,Mimi,ตื่นเต้น,กบ!,046_Mimi_excited.mp3,0.38,59e5da089d0732c55370
+47,Mimi,ตื่นเต้น,หมอน!,047_Mimi_excited.mp3,0.7,bf1028587ed4dc407048
+48,Mimi,หัวเราะ,พักแป๊บเดียว กระโดดอีกแล้ว,048_Mimi_laugh.mp3,2.52,6d45aeae508b1775290c
+49,Toby1x,ตื่นเต้น,วัว!,049_Toby1x_excited.mp3,0.82,57a619b9d229df69de22
+50,Toby1x,ตื่นเต้น,น้ำอุ่น!,050_Toby1x_excited.mp3,0.83,ed2e1715c0f1d5f9c410
+51,Toby1x,หัวเราะ,ร้องเพลงได้แล้ว มอ มอ,051_Toby1x_laugh.mp3,2.5,f20757ac7d9ecded2f89
+52,Toby1x,สงสัย,มีใครต้องการให้ช่วยอีกไหม,052_Toby1x_curious.mp3,1.46,5a0b2a1d10fb0b08c78a
+53,Toby1x,ตื่นเต้น,กบ!,053_Toby1x_excited.mp3,0.35,76a6758f03f4eb1a88b3
+54,Kiki,ตื่นเต้น,พลาสเตอร์!,054_Kiki_excited.mp3,1.04,b1f39a8bcb051f537a04
+55,Kiki,ตื่นเต้น,น้ำอุ่น!,055_Kiki_excited.mp3,0.91,692fb9b153c85956ecc9
+56,Kiki,ดีใจ,กิกิอยากเป็นคุณหมอแล้ว,056_Kiki_happy.mp3,1.87,a0aea6d0bc398ae77fbe
+57,Ollie,ตื่นเต้น,น้ำแข็ง!,057_Ollie_excited.mp3,0.9,923a64943e1dcad640fc
+58,Ollie,ตื่นเต้น,หมอน!,058_Ollie_excited.mp3,0.78,5d18a04180362c26c068
+59,Ollie,หัวเราะ,เจ็บยาวมาก ต้องใช้หมอสามคน,059_Ollie_laugh.mp3,3.68,bbb74e765e08ec949e87

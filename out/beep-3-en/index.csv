@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Up in the Sky,001_MrGeo_happy.mp3,1.26,710b410aa7e6eac690ee
+2,Mr. Geo,happy,"Today, we're learning about things that fly.",002_MrGeo_happy.mp3,2.63,ee7ff1ce8b4cb19b9b45
+3,Mr. Geo,happy,It's called Up in the Sky.,003_MrGeo_happy.mp3,1.86,df88d15e05eb5d979f38
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's see things that can fly!,005_MrGeo_happy.mp3,1.88,a0a3547628c5e0cda621
+6,Mr. Geo,curious,Listen! Whoosh! What is it?,006_MrGeo_curious.mp3,2.31,5a76b3b434c8650bb340
+7,Mr. Geo,happy,The airplane flies high in the sky.,007_MrGeo_happy.mp3,2.34,8ad84c1062b8b62740e3
+8,Mr. Geo,excited,Open your arms and fly with us!,008_MrGeo_excited.mp3,2.2,b31ea531882e90dec800
+9,Mr. Geo,happy,"Bye-bye, airplane!",009_MrGeo_happy.mp3,1.25,7bc16e47e9b3e7acceeb
+10,Mr. Geo,curious,"Listen! Three, two, one, blast off! What is it?",010_MrGeo_curious.mp3,5.53,6c89b0450a8c5331eede
+11,Mr. Geo,happy,The rocket flies to the stars.,011_MrGeo_happy.mp3,2.29,922de90ac1ee2d6ef3fc
+12,Mr. Geo,excited,Jump up to the stars with us!,012_MrGeo_excited.mp3,1.91,3bc0bb171f693f4f526d
+13,Mr. Geo,happy,"Bye-bye, rocket!",013_MrGeo_happy.mp3,1.0,9f280f6ab4609c7214c1
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,"Listen! Hiss, hiss! What is it?",015_MrGeo_curious.mp3,2.71,e748de9d9993353971ae
+16,Mr. Geo,happy,The hot air balloon floats up slowly.,016_MrGeo_happy.mp3,2.45,6f35e8bb0c4261af8fe2
+17,Mr. Geo,excited,Float your arms up slowly!,017_MrGeo_excited.mp3,1.95,5918a443aac57bddc097
+18,Mr. Geo,happy,"Bye-bye, hot air balloon!",018_MrGeo_happy.mp3,1.75,faa1fcbb620638f39bd5
+19,Mr. Geo,curious,"Listen! Chop, chop, chop! What is it?",019_MrGeo_curious.mp3,2.4,5bf979a7f37ba44937bf
+20,Mr. Geo,happy,The helicopter flies straight up.,020_MrGeo_happy.mp3,2.0,fb82a77f270577fc9f43
+21,Mr. Geo,excited,Spin around like a helicopter!,021_MrGeo_excited.mp3,1.91,e18f50a4dfebcc5b6f40
+22,Mr. Geo,happy,"Bye-bye, helicopter!",022_MrGeo_happy.mp3,1.32,dd5f81b1b7ec7bba48cf
+23,Mr. Geo,curious,"What goes three, two, one, blast off?",023_MrGeo_curious.mp3,3.71,3bc6e6c4597046ff900f
+24,Mr. Geo,curious,"What goes chop, chop, chop?",024_MrGeo_curious.mp3,1.91,9dd10e118defc32d58e1
+25,Mr. Geo,curious,What goes whoosh?,025_MrGeo_curious.mp3,1.43,7fdcef53828a549c80d9
+26,Mr. Geo,curious,"What goes hiss, hiss?",026_MrGeo_curious.mp3,1.8,fde74adc0de4875afcc3
+27,Mr. Geo,curious,Which one flies high in the sky?,027_MrGeo_curious.mp3,2.06,0f0c7deb3aa1650495bc
+28,Mr. Geo,curious,Which one floats up slowly?,028_MrGeo_curious.mp3,1.75,4c58f7480dedcd9071cc
+29,Mr. Geo,kind,Which one do you want to ride?,029_MrGeo_kind.mp3,1.44,9d89147767a7e7f11591
+30,Mr. Geo,cheer,Well done! You know them all!,030_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+31,Mr. Geo,curious,Can I ride on the airplane?,031_MrGeo_curious.mp3,1.47,11f01b620aa471bdc859
+32,Mr. Geo,laugh,"Two seats, please! Bye-bye!",032_MrGeo_laugh.mp3,3.02,047447b6c3badf429f91
+33,Fufu,excited,The airport! What a big plane!,033_Fufu_excited.mp3,2.74,fa699263a2ff98f810cc
+34,Fufu,curious,Did you hear that? What is it?,034_Fufu_curious.mp3,1.84,67b4a5f7d73b1bc0fa73
+35,Fufu,excited,An airplane!,035_Fufu_excited.mp3,1.29,c34be6bd9ffe8b032f43
+36,Fufu,excited,A rocket!,036_Fufu_excited.mp3,1.04,b6fc4cf5cfa9da9bd18a
+37,Fufu,laugh,"Three, two, one, blast off!",037_Fufu_laugh.mp3,3.52,a4bacf7de3c0c9c9a703
+38,Fufu,laugh,Let's take snacks to the moon!,038_Fufu_laugh.mp3,2.57,15d82a23e076b0b22f66
+39,Ollie,excited,An airplane!,039_Ollie_excited.mp3,1.36,bd0b66cdab37275d2fa0
+40,Ollie,laugh,Whoosh!,040_Ollie_laugh.mp3,1.62,52e9faf3ee8d77ccf50f
+41,Ollie,laugh,Can Ollie fly with his ears?,041_Ollie_laugh.mp3,2.89,a42e02197db3cbb6a54e
+42,Ollie,curious,Here comes another one!,042_Ollie_curious.mp3,1.34,9828b29648f737392f7f
+43,Ollie,excited,A rocket!,043_Ollie_excited.mp3,1.1,f72a21dfb48eff04969a
+44,Mimi,curious,The door is moving! What is it?,044_Mimi_curious.mp3,2.16,3c696d9cebe1080031e6
+45,Mimi,excited,A hot air balloon!,045_Mimi_excited.mp3,1.51,ead0c7dc5a437845dc07
+46,Mimi,excited,A helicopter!,046_Mimi_excited.mp3,1.29,2677c7ebf2f621eb1a88
+47,Mimi,laugh,"Chop, chop, chop!",047_Mimi_laugh.mp3,1.65,e9766fdd38c53778e124
+48,Mimi,laugh,It is messing up Mimi's fur!,048_Mimi_laugh.mp3,2.78,78d777b44cddec9f2cfd
+49,Kiki,excited,A hot air balloon!,049_Kiki_excited.mp3,1.63,89ce9c291b4d4a168602
+50,Kiki,laugh,"Hiss, hiss!",050_Kiki_laugh.mp3,1.73,88c402d619855b74cc2c
+51,Kiki,laugh,It is colorful like candy!,051_Kiki_laugh.mp3,2.77,980a5f8d3c126d2fa326
+52,Kiki,curious,Is there one more?,052_Kiki_curious.mp3,1.16,286e51ad1af24fab8274
+53,Kiki,excited,A helicopter!,053_Kiki_excited.mp3,1.43,2258c32d8f97a4fef0ee
+54,Bao Bao,excited,The rocket!,054_BaoBao_excited.mp3,1.16,3b440a7eade979659dfe
+55,Bao Bao,excited,The helicopter!,055_BaoBao_excited.mp3,1.42,b4985cba0d6bead29aaa
+56,Bao Bao,excited,The airplane!,056_BaoBao_excited.mp3,1.37,763fc2525abcbae4dbb3
+57,Bao Bao,excited,The hot air balloon!,057_BaoBao_excited.mp3,1.73,72c4947e4d5c26ca913b
+58,Bao Bao,excited,This one! The airplane!,058_BaoBao_excited.mp3,2.02,8f1dbc7a2d3bde0db961
+59,Bao Bao,happy,We want to ride them all!,059_BaoBao_happy.mp3,1.92,9e2b35aca29611ac9eae
+60,Toby1x,excited,The rocket!,060_Toby1x_excited.mp3,1.01,f3c16568ac5220dadaeb
+61,Toby1x,excited,The helicopter!,061_Toby1x_excited.mp3,1.25,24671dfef60f8169e6ee
+62,Toby1x,excited,The airplane!,062_Toby1x_excited.mp3,1.19,23102e87a1b8dbf19d3e
+63,Toby1x,excited,The hot air balloon!,063_Toby1x_excited.mp3,1.36,583d02ba445bb054b1c5
+64,Toby1x,excited,This one! The hot air balloon!,064_Toby1x_excited.mp3,1.98,94a93dc376ffe87906a7
+65,Toby1x,happy,We want to ride them all!,065_Toby1x_happy.mp3,1.37,94662aab94398a35033e
+66,Toby1x,laugh,You need one more ticket for your neck!,066_Toby1x_laugh.mp3,2.73,8986bcb201fc127f4875

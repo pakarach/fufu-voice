@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Animals Come Alive,001_MrGeo_happy.mp3,1.62,b2d6b770919ec9bf16aa
+2,Mr. Geo,happy,"Today, we're drawing animals.",002_MrGeo_happy.mp3,2.01,8298e94ecb6347f0acdd
+3,Mr. Geo,happy,It's called Animals Come Alive.,003_MrGeo_happy.mp3,2.05,528628b012884a633c6b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This board is magic. What we draw comes alive!,005_MrGeo_happy.mp3,3.85,abfac132144e634c8360
+6,Mr. Geo,kind,Finger up! Let's draw!,006_MrGeo_kind.mp3,1.84,0c7da14bdcda943d52ed
+7,Mr. Geo,excited,A round face and two pointy ears!,007_MrGeo_excited.mp3,2.79,4faea01079c71f057056
+8,Mr. Geo,curious,What did we draw?,008_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+9,Mr. Geo,surprised,The cat jumped off the board!,009_MrGeo_surprised.mp3,1.75,88020fd7af54dbabc1e5
+10,Mr. Geo,kind,"Let's say meow! Meow, meow!",010_MrGeo_kind.mp3,3.0,f156dcc7e22c71f277a3
+11,Mr. Geo,kind,Next picture! Finger up!,011_MrGeo_kind.mp3,1.88,3f7e1a3a7e15d5845bd8
+12,Mr. Geo,excited,"A little face and long, long ears!",012_MrGeo_excited.mp3,2.98,90aad401b8871440a498
+13,Mr. Geo,curious,What did we draw?,013_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+14,Mr. Geo,surprised,The rabbit jumped off the board!,014_MrGeo_surprised.mp3,1.98,b15507e8a2daec37fcce
+15,Mr. Geo,kind,"Hop like a rabbit! Hop, hop!",015_MrGeo_kind.mp3,2.16,74c090805f6981391b87
+16,Mr. Geo,happy,So good! Let's draw some more.,016_MrGeo_happy.mp3,2.58,2cefa72aecd5fd1cc0cc
+17,Mr. Geo,kind,One more picture. Ready?,017_MrGeo_kind.mp3,1.63,4993fa6b722a1d063a8b
+18,Mr. Geo,excited,A long body and a tail at the back!,018_MrGeo_excited.mp3,2.65,3985e734e79e9730204e
+19,Mr. Geo,curious,What did we draw?,019_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+20,Mr. Geo,surprised,The fish jumped off the board!,020_MrGeo_surprised.mp3,1.86,f7b4d22dd7f0d7d40f52
+21,Mr. Geo,kind,"Swim like a fish! Blub, blub!",021_MrGeo_kind.mp3,2.72,77129774c182033bc024
+22,Mr. Geo,kind,This one is so pretty. Finger up!,022_MrGeo_kind.mp3,2.81,6b1cc9a4458a988cfd33
+23,Mr. Geo,excited,A big round face and round ears!,023_MrGeo_excited.mp3,2.8,2ac44387c8bd88f6bf96
+24,Mr. Geo,curious,What did we draw?,024_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+25,Mr. Geo,surprised,The bear jumped off the board!,025_MrGeo_surprised.mp3,1.92,85b925872ddeda22d924
+26,Mr. Geo,kind,Give a big bear hug!,026_MrGeo_kind.mp3,1.8,9675415dfacb8f5b8041
+27,Mr. Geo,excited,Now the guessing game! Look carefully.,027_MrGeo_excited.mp3,2.71,afbe640058180505e7b1
+28,Mr. Geo,curious,Look at this line. What is it?,028_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+29,Mr. Geo,curious,Look at this line. What is it?,029_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+30,Mr. Geo,curious,Look at this line. What is it?,030_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+31,Mr. Geo,curious,Look at this line. What is it?,031_MrGeo_curious.mp3,1.94,cc9fefc8f9a9a1316478
+32,Mr. Geo,happy,Here are all our pictures!,032_MrGeo_happy.mp3,1.63,9454c15f8f40ca0dec52
+33,Mr. Geo,kind,Which one do you want to draw again?,033_MrGeo_kind.mp3,1.71,235433484826d61bf5cb
+34,Mr. Geo,cheer,Well done! Such beautiful pictures!,034_MrGeo_cheer.mp3,2.89,81519b32dfbad285a731
+35,Mr. Geo,curious,How big a board do we need for a giraffe?,035_MrGeo_curious.mp3,2.4,925748200f49e72e5c19
+36,Mr. Geo,laugh,And bring a ladder! Bye-bye!,036_MrGeo_laugh.mp3,2.78,17619a7f9c973cdcf127
+37,Mimi,excited,A big board! Can Mimi draw on it?,037_Mimi_excited.mp3,2.76,49da4003f649f44511ff
+38,Mimi,curious,Almost done! What is it?,038_Mimi_curious.mp3,1.64,ee23090d9ac7d46613eb
+39,Mimi,excited,A cat!,039_Mimi_excited.mp3,0.93,035ecd97a17962127811
+40,Mimi,laugh,Mimi has a new friend! Meow!,040_Mimi_laugh.mp3,2.96,b9f56359690a64c2b990
+41,Mimi,excited,A rabbit!,041_Mimi_excited.mp3,1.03,9276e83065ddd1ce69dd
+42,Bao Bao,excited,A cat!,042_BaoBao_excited.mp3,1.07,b0ca5ea79c07720d33c2
+43,Bao Bao,curious,Hmm! What could it be?,043_BaoBao_curious.mp3,2.15,2fc3cd7a63a55b7fe93b
+44,Bao Bao,excited,A rabbit!,044_BaoBao_excited.mp3,1.15,6449a11ae4fd2b5fe3b6
+45,Bao Bao,laugh,It hopped right over to Bao Bao!,045_BaoBao_laugh.mp3,3.15,24ab42e55cb136362a9a
+46,Toby1x,curious,"Oh, oh! Do you know it?",046_Toby1x_curious.mp3,1.28,d9a1a32f5e1f5ce970bf
+47,Toby1x,excited,A fish!,047_Toby1x_excited.mp3,0.85,3a6132f0299a727b2b07
+48,Toby1x,excited,A bear!,048_Toby1x_excited.mp3,0.91,d676c4ebfd1dbabebb73
+49,Toby1x,laugh,Toby wants a hug!,049_Toby1x_laugh.mp3,1.85,045cf3d39d53a46ed85b
+50,Fufu,excited,A fish!,050_Fufu_excited.mp3,0.96,45fce44b14683d8e1c02
+51,Fufu,laugh,It can swim in the air!,051_Fufu_laugh.mp3,2.28,d9727512083959f29775
+52,Fufu,curious,Look closely! What is it?,052_Fufu_curious.mp3,1.91,137c491d37d87b962406
+53,Fufu,excited,A bear!,053_Fufu_excited.mp3,1.04,2cadfb72d81be1de0b5a
+54,Kiki,excited,The cat!,054_Kiki_excited.mp3,0.99,ffdeb9e3040c5d38a874
+55,Kiki,excited,The fish!,055_Kiki_excited.mp3,1.03,63e4406491dd4c623c81
+56,Kiki,happy,Kiki wants to draw a monkey!,056_Kiki_happy.mp3,2.0,d02bb6410067f6c0e7e4
+57,Ollie,excited,The rabbit!,057_Ollie_excited.mp3,1.08,ddc886798e15679d6766
+58,Ollie,excited,The bear!,058_Ollie_excited.mp3,1.04,d9120f160ad468a76519
+59,Ollie,laugh,All the way up to the roof!,059_Ollie_laugh.mp3,2.45,3203d4de4a37f4b85ab6

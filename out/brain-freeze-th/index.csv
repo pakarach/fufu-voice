@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,กลัว,เย็นจี๊ดขึ้นสมอง,001_Kiki_scared.mp3,1.68,02634f695f1ff7c96b54
+2,Kiki,ตื่นเต้น,กิกิจะกินให้หมดเป็นคนแรก!,002_Kiki_excited.mp3,2.02,0e94b1fe1bba57bda546
+3,Kiki,ตื่นเต้น,งั่ม งั่ม งั่ม งั่ม!,003_Kiki_excited.mp3,1.48,464d0f528a9b54ea9e07
+4,Kiki,กลัว,อ๊ากกก หัวกิกิ!,004_Kiki_scared.mp3,1.76,9afcb1f1fc6d4cd00649
+5,Kiki,กลัว,ในหัวมีพายุหิมะ เย็นจี๊ดไปหมดเลย!,005_Kiki_scared.mp3,3.28,94ff18ee39b40041e3be
+6,Kiki,โกรธ,อย่าพูดคำว่าเย็น!,006_Kiki_angry.mp3,1.47,fb992521ed9da50fba44
+7,Kiki,ปกติ,อึ๊บ แอ๊วแอ๊วไอ,007_Kiki_neutral.mp3,1.61,78a1a90213af042dfe68
+8,Kiki,ดีใจ,หายแล้ว หายจริงๆ ด้วย!,008_Kiki_happy.mp3,2.11,95e7c6c09dea8a8e9386
+9,Kiki,กลัว,อ๊ากกก!,009_Kiki_scared.mp3,0.86,455e76a25eb8f0b79c2d
+10,Kiki,เศร้า,โอ๊ย กิกิกินหมดแล้ว แต่ปวดหัวจัง,010_Kiki_sad.mp3,4.02,05be5911224433045fad
+11,Kiki,สงสัย,กิกิชนะ มั้ง,011_Kiki_curious.mp3,1.26,3688f5efa2e720007451
+12,Kiki,สงสัย,รส เอ่อ รสอะไรนะ,012_Kiki_curious.mp3,1.92,c9f49f4e97e95a1f6f2a
+13,Kiki,เศร้า,ลุงหมู กิกิกินหมดถ้วย แต่จำรสไม่ได้เลย,013_Kiki_sad.mp3,4.85,38ec98cbc5443913d5b4
+14,Kiki,สงสัย,เปาเปา รสเป็นยังไงบ้าง บอกหน่อยสิ,014_Kiki_curious.mp3,2.79,469ea0bd21370762181a
+15,Kiki,เศร้า,กิกิมัวแต่แข่ง เลยพลาดหมดเลย,015_Kiki_sad.mp3,3.06,bf5af37d69e162ced43c
+16,Kiki,หัวเราะ,ลิ้นฟังได้ด้วยเหรอ,016_Kiki_laugh.mp3,2.11,7fb56cfe5f0c6de7aea1
+17,Kiki,เศร้า,แต่กิกิไม่มีเหลือแล้ว,017_Kiki_sad.mp3,2.09,93f136ce0f40507ed7f6
+18,Kiki,ปกติ,ค่อยๆ นะกิกิ ค่อยๆ,018_Kiki_neutral.mp3,2.11,88fc3cd114c9b6ea4fe4
+19,Kiki,ตกใจ,มะม่วง กิกิเจอมะม่วงแล้ว!,019_Kiki_surprised.mp3,2.48,1793acde6a74c164fa16
+20,Kiki,ตื่นเต้น,แล้วก็ทะเล!,020_Kiki_excited.mp3,1.23,2921ab3f00c4db31a38a
+21,Kiki,ดีใจ,ถ้ากินเร็ว วันหยุดก็หมดเร็วสินะ,021_Kiki_happy.mp3,2.58,50e1e82774715f4dd4a2
+22,Kiki,หัวเราะ,ฮ่าๆๆ!,022_Kiki_laugh.mp3,1.3,00e6eab26a503349235a
+23,Uncle Scoop,ดีใจ,ไอศกรีมมาแล้วจ้าเด็กๆ คนละถ้วยเลย!,023_UncleScoop_happy.mp3,2.85,bf183ffebe53d83bb4a7
+24,Uncle Scoop,หัวเราะ,ฮ่าๆ กินเร็วไปล่ะสิ เอาลิ้นดันเพดานปากไว้นะ,024_UncleScoop_laugh.mp3,4.51,69af3c57211ebffd60df
+25,Uncle Scoop,ดีใจ,เดี๋ยวก็อุ่นขึ้นเองจ้ะ หนึ่ง สอง สาม,025_UncleScoop_happy.mp3,3.25,1c23ac6d8cffc2861c64
+26,Uncle Scoop,ตกใจ,เดี๋ยวก่อน!,026_UncleScoop_surprised.mp3,0.63,b040b560db6f490003b2
+27,Uncle Scoop,ดีใจ,แล้วอร่อยไหมล่ะ รสใหม่ของลุงเลยนะ,027_UncleScoop_happy.mp3,2.56,5aa05605ac4fae84b843
+28,Uncle Scoop,เศร้า,โธ่ ลุงคิดสูตรนี้อยู่ตั้งสามเดือน,028_UncleScoop_sad.mp3,3.22,53500edb12b9653f6ed1
+29,Uncle Scoop,เศร้า,เปาเปา ลุงจะร้องไห้แล้ว เข้าใจหมดเลย,029_UncleScoop_sad.mp3,4.03,3fc82b3ec70780041c1c
+30,Uncle Scoop,ตื่นเต้น,ลุงดีใจที่สุดเลย! รสนี้ชื่อว่า วันหยุดที่ชายหาด,030_UncleScoop_excited.mp3,4.43,2181d436a10918234819
+31,Uncle Scoop,กลัว,แข่งอีกแล้วเหรอ,031_UncleScoop_scared.mp3,1.28,4c9c4a94374e6a7c5724
+32,Uncle Scoop,หัวเราะ,ฮ่าๆๆ!,032_UncleScoop_laugh.mp3,2.4,69ebf2f90421d492f9be
+33,Toby1x,ตื่นเต้น,ไม่มีทาง โทบี้เร็วกว่า!,033_Toby1x_excited.mp3,1.65,2820cb08c3f1bba48be4
+34,Toby1x,ตื่นเต้น,งั่ม งั่ม งั่ม!,034_Toby1x_excited.mp3,1.05,09212ad98ae369a9ecc0
+35,Toby1x,กลัว,อ๊ากกก หัวโทบี้ด้วย!,035_Toby1x_scared.mp3,2.13,173f7dffcbeb8f651e57
+36,Toby1x,กลัว,โทบี้จะกลายเป็นน้ำแข็งแล้ว!,036_Toby1x_scared.mp3,1.73,84357407daeb0e9991da
+37,Toby1x,ปกติ,แอ๊วไอ๋แอ๊ว,037_Toby1x_neutral.mp3,1.06,ee05de4e5ba0d397496c
+38,Toby1x,ตื่นเต้น,โทบี้ก็หายแล้ว งั้นแข่งต่อ!,038_Toby1x_excited.mp3,1.88,a3624f49a5f73bdbddd4
+39,Toby1x,กลัว,อ๊ากกก!,039_Toby1x_scared.mp3,0.64,8c706fce517f6195c91d
+40,Toby1x,เศร้า,โทบี้ก็หมดแล้ว ใครชนะนะ,040_Toby1x_sad.mp3,2.5,a18c448ce6836d852a8c
+41,Toby1x,สงสัย,โทบี้ว่า รสเย็น,041_Toby1x_curious.mp3,1.4,3525633edc64669735d7
+42,Toby1x,ตกใจ,หา! เปาเปายังกินไม่ถึงครึ่งเลย,042_Toby1x_surprised.mp3,2.4,c2b6cee4cc761f91051b
+43,Toby1x,ตกใจ,มีทั้งหมดนั่นในถ้วยโทบี้ด้วยเหรอ,043_Toby1x_surprised.mp3,2.0,d907dd4b51530d39e7a8
+44,Toby1x,ตกใจ,ให้จริงเหรอ เปาเปากำลังอร่อยอยู่เลย,044_Toby1x_surprised.mp3,2.36,a97136a21cca6299365d
+45,Toby1x,ตกใจ,ดอกไม้ มีดอกไม้ในปากโทบี้!,045_Toby1x_surprised.mp3,2.47,bd3cfbe0d3fe0c686c91
+46,Toby1x,ตื่นเต้น,แล้วก็ทะเล!,046_Toby1x_excited.mp3,1.12,1e815d0cd6647589c59b
+47,Toby1x,ตื่นเต้น,ลุงหมู ขอแข่งใหม่ได้ไหมครับ!,047_Toby1x_excited.mp3,1.85,178aae12a1bb7fb9f290
+48,Toby1x,ดีใจ,แข่งกินช้าที่สุดครับ!,048_Toby1x_happy.mp3,1.26,598b10e32cf4e45f3224
+49,Toby1x,หัวเราะ,ฮ่าๆๆ!,049_Toby1x_laugh.mp3,1.56,fc2b031c2d5b6c3b8e21
+50,Bao Bao,ดีใจ,เปาเปาไม่แข่งนะ เปาเปากินเฉยๆ,050_BaoBao_happy.mp3,3.15,d1f8891c48dd7a208731
+51,Bao Bao,ตกใจ,เป็นอะไรกัน!,051_BaoBao_surprised.mp3,1.07,84f5493971c4beb5dea5
+52,Bao Bao,ปกติ,ใจเย็นๆ นะ,052_BaoBao_neutral.mp3,1.27,8be7a841b7d61d6ee340
+53,Bao Bao,ขอโทษ,อ๊ะ ขอโทษ งั้น ใจอุ่นๆ นะ,053_BaoBao_sorry.mp3,3.6,fbadab517dd8a3949030
+54,Bao Bao,สงสัย,กิกิพูดว่าอะไรนะ,054_BaoBao_curious.mp3,1.48,1652c5e9a1443f69c07a
+55,Bao Bao,ดีใจ,ของเปาเปายังเหลือเยอะเลยนะ,055_BaoBao_happy.mp3,2.11,2b8b0b487c4a6ec120d6
+56,Bao Bao,ดีใจ,ก็มันอร่อย เปาเปาอยากให้อยู่นานๆ,056_BaoBao_happy.mp3,3.42,d6a11b53f9ec42989aed
+57,Bao Bao,ปกติ,คำแรก หวานเหมือนมะม่วง,057_BaoBao_neutral.mp3,2.43,7137783e065a78763520
+58,Bao Bao,ปกติ,แล้วพอมันละลายบนลิ้น ก็มีกลิ่นดอกไม้,058_BaoBao_neutral.mp3,3.43,b9c7dcc501762032691b
+59,Bao Bao,ใจดี,สุดท้าย มีเกลือนิดเดียว เหมือนลมทะเล,059_BaoBao_kind.mp3,4.3,ea47c55335ae969c962d
+60,Bao Bao,ใจดี,ต้องค่อยๆ กิน ให้ลิ้นมีเวลาฟัง,060_BaoBao_kind.mp3,3.44,af8e02a4d225a6ba8a34
+61,Bao Bao,ดีใจ,ได้สิ ลองดู ลิ้มรสทีละนิด,061_BaoBao_happy.mp3,2.95,ee9d19a05dc27afdc588
+62,Bao Bao,ใจดี,เอาของเปาเปาไปคนละช้อนสิ,062_BaoBao_kind.mp3,2.09,f9694b31b93c297b4bc9
+63,Bao Bao,ดีใจ,อร่อยด้วยกัน ก็ยิ่งอร่อย,063_BaoBao_happy.mp3,2.08,6134487acf6f9cc404d4
+64,Bao Bao,ดีใจ,ใช่แล้ว,064_BaoBao_happy.mp3,0.94,e75df98765c3767060c7
+65,Bao Bao,ง่วง,เปาเปาชนะแน่นอน เปาเปายังกินถ้วยแรกอยู่เลย,065_BaoBao_sleepy.mp3,4.9,9a5830fe67d66e90a7b6
+66,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องลิ้มรส ของอร่อยไม่ต้องรีบ ค่อยๆ กิน จะได้เจอความสุขทุกคำ!,066_Fufu_happy.mp3,6.34,4a0f38ba453a8a114855
+67,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,067_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+68,Fufu,สงสัย,กินของเย็นเร็วเกินไป จนปวดหัวแปลบ เรียกว่า...?,068_Fufu_curious.mp3,3.59,cb3213a4e1c685134b75
+69,Fufu,ปกติ,เย็นจี๊ด,069_Fufu_neutral.mp3,0.9,4764c46ca7352b8fb71f
+70,Fufu,สงสัย,ไม่ต้องรีบ ตักทีละช้อนเล็กๆ เรียกว่า...?,070_Fufu_curious.mp3,3.08,2a3094c1d4bc8a782ec3
+71,Fufu,ปกติ,ค่อยๆ กิน,071_Fufu_neutral.mp3,0.99,391ee885c1f58bc9c014
+72,Fufu,สงสัย,ให้ลิ้นรู้ว่าหวาน ว่าหอม ว่าเค็มนิดๆ เรียกว่า...?,072_Fufu_curious.mp3,4.13,c544b6d6e957437f50be
+73,Fufu,ปกติ,ลิ้มรส,073_Fufu_neutral.mp3,0.69,9a0cafc6e3b0986c339b

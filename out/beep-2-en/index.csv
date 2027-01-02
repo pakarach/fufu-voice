@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Here Come the Helpers,001_MrGeo_happy.mp3,1.42,8e49ef7ae6b3e46004db
+2,Mr. Geo,happy,"Today, we're learning about helper cars.",002_MrGeo_happy.mp3,2.49,0c200836d03e39091e59
+3,Mr. Geo,happy,It's called Here Come the Helpers.,003_MrGeo_happy.mp3,2.09,f5c75e580352a585bbb0
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Today, let's meet the cars that help us!",005_MrGeo_happy.mp3,2.67,97a3df20589cf5e0d3af
+6,Mr. Geo,curious,"Listen! Wee-oo, wee-oo! What is it?",006_MrGeo_curious.mp3,3.21,edf3d18d07810a89a575
+7,Mr. Geo,happy,The fire truck puts out fires.,007_MrGeo_happy.mp3,2.16,5afb56e3c1e46e13d61f
+8,Mr. Geo,excited,Hold the wheel and drive with us!,008_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+9,Mr. Geo,happy,"Bye-bye, fire truck!",009_MrGeo_happy.mp3,1.34,68c86415e1c9dcec1c74
+10,Mr. Geo,curious,"Listen! Nee-nah, nee-nah! What is it?",010_MrGeo_curious.mp3,2.96,6e20b95fdd75b7d04cb8
+11,Mr. Geo,happy,The ambulance takes us to the doctor.,011_MrGeo_happy.mp3,2.05,e08607ad8eae10b74501
+12,Mr. Geo,excited,Hold the wheel and drive with us!,012_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+13,Mr. Geo,happy,"Bye-bye, ambulance!",013_MrGeo_happy.mp3,1.3,4446b06641d37be1e4cd
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,"Listen! Woo, woo, woo! What is it?",015_MrGeo_curious.mp3,2.76,2953a5348a3bf0595a35
+16,Mr. Geo,happy,The police car keeps us safe.,016_MrGeo_happy.mp3,1.92,f0a1aab630292fb8eac1
+17,Mr. Geo,excited,Hold the wheel and drive with us!,017_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+18,Mr. Geo,happy,"Bye-bye, police car!",018_MrGeo_happy.mp3,1.36,196ccef36667fcd51822
+19,Mr. Geo,curious,"Listen! Chop, chop, chop! What is it?",019_MrGeo_curious.mp3,2.4,5bf979a7f37ba44937bf
+20,Mr. Geo,happy,The helicopter flies straight up.,020_MrGeo_happy.mp3,2.0,fb82a77f270577fc9f43
+21,Mr. Geo,excited,Spin around like a helicopter!,021_MrGeo_excited.mp3,1.91,e18f50a4dfebcc5b6f40
+22,Mr. Geo,happy,"Bye-bye, helicopter!",022_MrGeo_happy.mp3,1.32,dd5f81b1b7ec7bba48cf
+23,Mr. Geo,curious,"What goes nee-nah, nee-nah?",023_MrGeo_curious.mp3,1.95,1ec8a79d0066f53acbae
+24,Mr. Geo,curious,"What goes chop, chop, chop?",024_MrGeo_curious.mp3,1.91,9dd10e118defc32d58e1
+25,Mr. Geo,curious,"What goes wee-oo, wee-oo?",025_MrGeo_curious.mp3,2.11,9331213d9d8c90c41a82
+26,Mr. Geo,curious,"What goes woo, woo, woo?",026_MrGeo_curious.mp3,2.27,284755e9a9640fe5c486
+27,Mr. Geo,curious,Which one puts out fires?,027_MrGeo_curious.mp3,1.62,ae65a7f1d5ae22a9da28
+28,Mr. Geo,curious,Which one keeps us safe?,028_MrGeo_curious.mp3,1.56,2cc8b2101105c56fbfdb
+29,Mr. Geo,kind,Which one do you want to ride?,029_MrGeo_kind.mp3,1.44,9d89147767a7e7f11591
+30,Mr. Geo,cheer,Well done! You know them all!,030_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+31,Mr. Geo,kind,"When helper cars come, we let them go first!",031_MrGeo_kind.mp3,2.87,8976adce4e04122ba8b3
+32,Mr. Geo,laugh,"Oh, sorry! Go ahead! Bye-bye!",032_MrGeo_laugh.mp3,3.06,2c6cd735556ab136aede
+33,Bao Bao,excited,The police station! So cool!,033_BaoBao_excited.mp3,2.93,369835e0a3bd20e0aaf7
+34,Bao Bao,curious,Did you hear that? What is it?,034_BaoBao_curious.mp3,2.15,df84185b2b62124ee53e
+35,Bao Bao,excited,A fire truck!,035_BaoBao_excited.mp3,1.43,1a675a122cf8e28e240c
+36,Bao Bao,excited,An ambulance!,036_BaoBao_excited.mp3,1.32,9caa712034b71a8f35aa
+37,Bao Bao,laugh,"Nee-nah, nee-nah!",037_BaoBao_laugh.mp3,2.44,a2311fe6d8d298730d28
+38,Bao Bao,happy,It has a red cross on the side!,038_BaoBao_happy.mp3,2.17,007345c2aa1416b16e01
+39,Mimi,excited,A fire truck!,039_Mimi_excited.mp3,1.28,1f38b1f084f4c26f83f3
+40,Mimi,laugh,"Wee-oo, wee-oo!",040_Mimi_laugh.mp3,2.05,cb0f000cd7b0fc7336cf
+41,Mimi,laugh,There's a long ladder on top!,041_Mimi_laugh.mp3,2.52,64b88d966cffb1e7796b
+42,Mimi,curious,Here comes another one!,042_Mimi_curious.mp3,1.25,496e31a5d3287100c565
+43,Mimi,excited,An ambulance!,043_Mimi_excited.mp3,1.25,c15044f7f47a722b9e0a
+44,Toby1x,curious,The door is moving! What is it?,044_Toby1x_curious.mp3,1.73,338bac47ba6fcfeda33d
+45,Toby1x,excited,A police car!,045_Toby1x_excited.mp3,1.21,49addbdb00ccb29b3a5e
+46,Toby1x,excited,A helicopter!,046_Toby1x_excited.mp3,1.27,c5837e5e2a6ad88c7076
+47,Toby1x,laugh,"Chop, chop, chop!",047_Toby1x_laugh.mp3,1.5,1ab3bee7eddc88b00ae3
+48,Toby1x,laugh,"It is so windy, Toby's hat is spinning!",048_Toby1x_laugh.mp3,3.32,a70ddbc64e72bbbd0266
+49,Fufu,excited,A police car!,049_Fufu_excited.mp3,1.21,c6fe4c87667eebdc198e
+50,Fufu,laugh,"Woo, woo, woo!",050_Fufu_laugh.mp3,1.97,7604f198557918853786
+51,Fufu,laugh,"The lights go blink, blink!",051_Fufu_laugh.mp3,2.41,c8d452240b53f905a1b0
+52,Fufu,curious,Is there one more?,052_Fufu_curious.mp3,1.13,34250bd64aa9a9b5c129
+53,Fufu,excited,A helicopter!,053_Fufu_excited.mp3,1.39,5f88b73f7dae9e175682
+54,Ollie,excited,The ambulance!,054_Ollie_excited.mp3,1.11,3be2224007be0c4b48a2
+55,Ollie,excited,The helicopter!,055_Ollie_excited.mp3,1.22,26d8f37368ecb9b84429
+56,Ollie,excited,The fire truck!,056_Ollie_excited.mp3,1.3,1f4e9bb69ad019660eda
+57,Ollie,excited,The police car!,057_Ollie_excited.mp3,1.26,1f3dda8e402605180478
+58,Ollie,excited,This one! The fire truck!,058_Ollie_excited.mp3,2.07,f35a0a20a775292950d7
+59,Ollie,happy,We want to ride them all!,059_Ollie_happy.mp3,1.82,0b69eb1e381397b3bee3
+60,Kiki,excited,The ambulance!,060_Kiki_excited.mp3,1.33,556d2cf086ccec93b3ff
+61,Kiki,excited,The helicopter!,061_Kiki_excited.mp3,1.39,14542fd7f1d209385f9e
+62,Kiki,excited,The fire truck!,062_Kiki_excited.mp3,1.32,57496f11192aadbf6d8f
+63,Kiki,excited,The police car!,063_Kiki_excited.mp3,1.35,091fd3379d36e7708978
+64,Kiki,excited,This one! The police car!,064_Kiki_excited.mp3,2.07,87245e9b4623f2642749
+65,Kiki,happy,We want to ride them all!,065_Kiki_happy.mp3,1.85,9f6eb4914abdbd314bbc
+66,Kiki,laugh,We moved! But your neck is still in the way!,066_Kiki_laugh.mp3,3.6,61ee702bb5d50d5eea79

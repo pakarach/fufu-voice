@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,May I Borrow a Grandma?,001_Kiki_excited.mp3,1.71,7e958bd389fbcd3acbc0
+2,Kiki,sad,My grandma lives far away. She's on another island.,002_Kiki_sad.mp3,3.86,af3e9c4984ba1b99e269
+3,Kiki,sad,"Yes. Nobody tells me, oh dear, you're much too thin.",003_Kiki_sad.mp3,4.61,79d864ca2e3702c0d704
+4,Kiki,sad,That's not the same.,004_Kiki_sad.mp3,1.43,85e93f60cc5a1dde8752
+5,Kiki,excited,Ah! I've got it! I can borrow one!,005_Kiki_excited.mp3,2.92,86ebd005ac1dd8519601
+6,Kiki,shy,"Granny Koala, may I borrow something?",006_Kiki_shy.mp3,2.74,f4e86ef9895769b7123c
+7,Kiki,shy,Not a book. I'd like to borrow you.,007_Kiki_shy.mp3,2.83,277f173456eae4b03a58
+8,Kiki,happy,To be my grandma. Just for today. I'll bring you back!,008_Kiki_happy.mp3,3.99,8217e93488b67b1ed763
+9,Kiki,proud,"It's easy. First, you say that I'm too thin.",009_Kiki_proud.mp3,3.58,d6ad77b5592d0e4b0e4a
+10,Kiki,shy,Yes! That's just how she says it.,010_Kiki_shy.mp3,2.45,f4ba5b482fe6b65ac4dd
+11,Kiki,excited,Number two. You tell me a story from long ago.,011_Kiki_excited.mp3,3.56,ece31f064f243eb3dfac
+12,Kiki,surprised,Better than me?,012_Kiki_surprised.mp3,1.14,7403cb7b68602e9dc0c6
+13,Kiki,laugh,Asleep in the tree! Did you fall?,013_Kiki_laugh.mp3,3.14,f02c23b6f9cc355d5b21
+14,Kiki,laugh,Again! Tell me again!,014_Kiki_laugh.mp3,2.69,3dcc8e5f33d6e901e46b
+15,Kiki,proud,I borrowed her. Just for one day.,015_Kiki_proud.mp3,2.65,b2940070327cb13d5c9c
+16,Kiki,surprised,Oh. I didn't think of that.,016_Kiki_surprised.mp3,1.75,3bfd7f76d984ae9b6b14
+17,Kiki,curious,"Granny, what about your own grandchildren? Don't they need you?",017_Kiki_curious.mp3,3.71,4ce39d120436aa4cff9d
+18,Kiki,surprised,"Then when I borrowed you, you borrowed me, too!",018_Kiki_surprised.mp3,3.54,f32e269f43dfb2ce371e
+19,Kiki,sad,But it's getting late. I have to give you back now.,019_Kiki_sad.mp3,3.37,ab89c65890a5f6b8d09f
+20,Kiki,excited,"Granny, may I have more time, please?",020_Kiki_excited.mp3,2.47,676b65771ce108250b0f
+21,Kiki,curious,I can visit any day?,021_Kiki_curious.mp3,1.61,555c8a759bedc3bc4a1f
+22,Kiki,happy,And I'll write to my own grandma. I'll tell her I have one more now.,022_Kiki_happy.mp3,4.18,dcbe60d316b0d09ecd95
+23,Kiki,happy,"Granny, tell us about long ago!",023_Kiki_happy.mp3,2.3,951ae9030b0f4410122c
+24,Mimi,happy,Yesterday I went to see my grandma. She tied my bow for me.,024_Mimi_happy.mp3,3.79,94835d48ea01c1859429
+25,Mimi,kind,Do you miss her?,025_Mimi_kind.mp3,0.87,f0516c785e251e13dac8
+26,Mimi,surprised,"Kiki, where did you get a grandma?",026_Mimi_surprised.mp3,2.37,a7c0849253e4e9057fc0
+27,Mimi,sad,Do you miss them?,027_Mimi_sad.mp3,0.99,ad59f907225e7a8ffa7b
+28,Mimi,excited,That's right! So ask for more time with Granny!,028_Mimi_excited.mp3,2.92,a9f5fcef81427e3b128b
+29,Mimi,shy,And me?,029_Mimi_shy.mp3,0.74,1432675cd6a740d127aa
+30,Mimi,happy,"Granny, tell us about long ago!",030_Mimi_happy.mp3,2.44,2ed40f102f602c2b55c1
+31,Toby1x,happy,My grandma tells the best stories.,031_Toby1x_happy.mp3,2.15,6732edd3c76d4e3f4560
+32,Toby1x,curious,"Do you want me to say it? Oh dear, you're much too thin.",032_Toby1x_curious.mp3,3.39,43c2e6bee525b81a1a55
+33,Toby1x,curious,You can do that? Doesn't somebody else need her?,033_Toby1x_curious.mp3,2.6,2f27beae4e7f6de033b7
+34,Toby1x,excited,"Wait! If you borrow a book, you can ask for more time!",034_Toby1x_excited.mp3,3.13,92161194a2fb6128a737
+35,Toby1x,shy,"May I come and visit, too?",035_Toby1x_shy.mp3,1.5,47cdc1b98d9dad14c741
+36,Toby1x,happy,Yes! But I can eat again!,036_Toby1x_happy.mp3,1.73,cbecb9b108683bcdd3d2
+37,Toby1x,happy,"Granny, tell us about long ago!",037_Toby1x_happy.mp3,1.93,d5f1702101393cd61164
+38,Granny Koala,happy,"What a nice, cool breeze today.",038_GrannyKoala_happy.mp3,2.51,67db9a315fb39aa06f8a
+39,Granny Koala,kind,"A book, my dear? I have plenty.",039_GrannyKoala_kind.mp3,2.45,257b7403f5dd6c1482d7
+40,Granny Koala,surprised,"Borrow me? What for, dear?",040_GrannyKoala_surprised.mp3,2.11,6305db54380caaa67dbf
+41,Granny Koala,laugh,"Ha, ha! I've never been borrowed before!",041_GrannyKoala_laugh.mp3,3.93,2b2fc4dbf16c3986a7af
+42,Granny Koala,curious,"So, what do I have to do?",042_GrannyKoala_curious.mp3,1.95,f84fc48c713578fa9c2d
+43,Granny Koala,kind,"Oh, my dear! You're much too thin. Have you eaten?",043_GrannyKoala_kind.mp3,3.67,dc971e2372da17b101fc
+44,Granny Koala,happy,"Long ago, when I was this small, I was the best climber in town.",044_GrannyKoala_happy.mp3,5.38,b3ab2ea7949a29b66972
+45,Granny Koala,proud,"Oh, yes. But when I got to the top, I always fell asleep.",045_GrannyKoala_proud.mp3,4.44,f3ac8f82db8610987978
+46,Granny Koala,laugh,No. But my mother couldn't find me. The whole town was looking!,046_GrannyKoala_laugh.mp3,5.22,0cb0a043e86245e3a1d2
+47,Granny Koala,happy,Long ago...,047_GrannyKoala_happy.mp3,1.25,820ab88c21d0e503187a
+48,Granny Koala,sad,"They're all grown up, dear. They're studying in a city far away.",048_GrannyKoala_sad.mp3,4.59,75c299f4db757b8e9f46
+49,Granny Koala,neutral,So I come here every day and watch the ducks.,049_GrannyKoala_neutral.mp3,2.85,49358b47d20186925843
+50,Granny Koala,kind,I do. Just like Kiki misses her grandma.,050_GrannyKoala_kind.mp3,3.23,1336ad403a7b22e56674
+51,Granny Koala,happy,"That's right, dear. I got a grandchild for a day.",051_GrannyKoala_happy.mp3,3.57,8d27735f6789cdca70c5
+52,Granny Koala,sad,Hmm. I suppose so.,052_GrannyKoala_sad.mp3,1.76,09cb94a815b6149a5718
+53,Granny Koala,kind,Of course. But you don't have to borrow me. Just come and visit.,053_GrannyKoala_kind.mp3,4.14,e44dcdbf97f718209496
+54,Granny Koala,happy,Any day. I'll be right here.,054_GrannyKoala_happy.mp3,2.07,d20f728c7a8efc209bb5
+55,Granny Koala,surprised,"Oh, my! Three grandchildren at once!",055_GrannyKoala_surprised.mp3,3.17,70831a7726e4aa321261
+56,Granny Koala,laugh,And all of you much too thin! Have you eaten?,056_GrannyKoala_laugh.mp3,4.01,a1f34ed5701a190df147
+57,Granny Koala,kind,Tell her she has a lovely granddaughter.,057_GrannyKoala_kind.mp3,2.42,7ac4f1d6a35f17d74dc6
+58,Fufu,happy,Today I learned to come and visit. Someone who is all alone is so happy when you stop by!,058_Fufu_happy.mp3,5.3,204a68d248fba18567b9
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"She is your mommy's mommy. She's kind, and she asks if you have eaten. She's your...?",060_Fufu_curious.mp3,5.12,d21542ede57a3576a035
+61,Fufu,neutral,Grandma.,061_Fufu_neutral.mp3,0.76,41a035afb40f2c6f0459
+62,Fufu,curious,"When Granny was a little girl, that was...?",062_Fufu_curious.mp3,2.47,06bb7605e6192e8663d3
+63,Fufu,neutral,Long ago.,063_Fufu_neutral.mp3,1.0,8d152f1fba68ca9d52f8
+64,Fufu,curious,You go to say hello and sit with them for a while. You...?,064_Fufu_curious.mp3,3.03,795f2edd92d6947402a8
+65,Fufu,neutral,Come and visit.,065_Fufu_neutral.mp3,0.97,3661b2bb70b233e3f185

@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Ollie Holds the Door,001_Ollie_happy.mp3,1.43,a9820c4a5107e1e9ef17
+2,Ollie,happy,"It's story day with Granny Koala, and I'm the first one here!",002_Ollie_happy.mp3,4.09,baa37a4668461243a3e1
+3,Ollie,happy,"After you, Fufu. I'll hold the door.",003_Ollie_happy.mp3,2.36,a85ac5c4ca6e48d1dcc3
+4,Ollie,shy,It's just a little thing.,004_Ollie_shy.mp3,1.65,1563968e395af1d3414b
+5,Ollie,happy,"Come on in, Mimi.",005_Ollie_happy.mp3,1.19,f8fa95e4d3e9a67f0429
+6,Ollie,neutral,And now it's my turn.,006_Ollie_neutral.mp3,1.64,3b25e0300d6a4113aeea
+7,Ollie,neutral,"Oh. After you, Toby.",007_Ollie_neutral.mp3,1.88,23a4d3ae35b3f7289d22
+8,Ollie,happy,Okay. Now I'm really going in.,008_Ollie_happy.mp3,2.73,a888324e308476a59be2
+9,Ollie,sad,Come in.,009_Ollie_sad.mp3,0.97,b5dc0216a66069ffb5e8
+10,Ollie,neutral,That's all right. I can wait.,010_Ollie_neutral.mp3,1.76,41442e880ebb1f74dae8
+11,Ollie,curious,"If I let go, the door will close on somebody.",011_Ollie_curious.mp3,2.94,9cad600478ce75f0bfb4
+12,Ollie,scared,I can't let go!,012_Ollie_scared.mp3,1.57,36bccc85e428ff6193b5
+13,Ollie,scared,"Wait, Granny! I'm still outside!",013_Ollie_scared.mp3,2.53,d370b5503bc673e3979d
+14,Ollie,curious,Found what? I can't hear!,014_Ollie_curious.mp3,1.98,d9261916dd2e4af58231
+15,Ollie,sad,"They're all laughing, and I don't know why.",015_Ollie_sad.mp3,3.03,6d642ace0604556c879f
+16,Ollie,sad,My arm is tired. My legs are tired.,016_Ollie_sad.mp3,3.67,6340ca89366863ec65b4
+17,Ollie,sad,"But if I let go, I'll have bad manners.",017_Ollie_sad.mp3,3.15,d11111afce267feee63b
+18,Ollie,neutral,"Come in, Mr. Geo.",018_Ollie_neutral.mp3,1.36,6553b16024c246749911
+19,Ollie,sad,I can't. I'm the doorstop.,019_Ollie_sad.mp3,2.85,d9d94aa68e8d3fc0b4ff
+20,Ollie,sad,Since before the story started.,020_Ollie_sad.mp3,2.13,924338db7d2842563e53
+21,Ollie,surprised,Who? Who did I forget?,021_Ollie_surprised.mp3,1.82,79ebd7da1b57e0604769
+22,Ollie,surprised,Me?,022_Ollie_surprised.mp3,0.64,b77ae1e9aaa6dd1aeaa3
+23,Ollie,shy,Save some for me? I never thought of that.,023_Ollie_shy.mp3,3.13,a421316640f30635f86a
+24,Ollie,curious,"But if I let go, what about the next person?",024_Ollie_curious.mp3,3.0,dc5d725bae13ab0cb5a3
+25,Ollie,surprised,Oh! They can open it by themselves!,025_Ollie_surprised.mp3,2.57,319ebfaf85ef6cd2e5c1
+26,Ollie,happy,"Thank you, Fufu! I'm in!",026_Ollie_happy.mp3,2.29,e76c81b6555efc9bd640
+27,Ollie,curious,From the beginning?,027_Ollie_curious.mp3,1.1,271a7c5b11835d75dc24
+28,Ollie,surprised,Hey! That bear is just like me!,028_Ollie_surprised.mp3,2.64,d7b5c3522b9620dc96ae
+29,Ollie,curious,So what did the bear do?,029_Ollie_curious.mp3,1.54,1cf5eb9217a494a56c7e
+30,Ollie,happy,I like that ending.,030_Ollie_happy.mp3,1.35,80ff317642ef7fc526cc
+31,Ollie,happy,Wait! I'll get the door!,031_Ollie_happy.mp3,1.54,65292513b4d21a5c9116
+32,Ollie,laugh,I'm joking! Let's all go together!,032_Ollie_laugh.mp3,3.22,a1f33ff6c20eba1a74a7
+33,Fufu,happy,"Ollie, wait for me!",033_Fufu_happy.mp3,1.57,2a65878b15e8cf57b62b
+34,Fufu,happy,Thank you! You have such good manners.,034_Fufu_happy.mp3,2.51,fe3407f2eb39d73332d4
+35,Fufu,curious,Where's Ollie? He was just here.,035_Fufu_curious.mp3,2.0,b55d0147bd0654119b53
+36,Fufu,happy,Ollie! There you are! I've got a place for you!,036_Fufu_happy.mp3,2.86,b8a4f36729ae14af9820
+37,Fufu,kind,Come on. This time I'll hold the door for you.,037_Fufu_kind.mp3,2.56,1b66b5fd639773d6c9f0
+38,Fufu,laugh,Ollie!,038_Fufu_laugh.mp3,1.43,73e973e22386fa6023fa
+39,Fufu,happy,"Today I learned to save some for you. Be kind to your friends, and be kind to yourself, too!",039_Fufu_happy.mp3,5.14,127794c2a4dacde64eb6
+40,Fufu,happy,Let's open Fufu's sticker book!,040_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+41,Fufu,curious,"You say please and thank you, and you hold the door. You have good...?",041_Fufu_curious.mp3,3.86,26320eb499c8c541a3c7
+42,Fufu,neutral,Manners.,042_Fufu_neutral.mp3,0.91,78274f7ac73deed36515
+43,Fufu,curious,"You're holding on, and you have to keep holding on! You...?",043_Fufu_curious.mp3,3.5,b145cf601548a4746c0c
+44,Fufu,neutral,Can't let go.,044_Fufu_neutral.mp3,1.15,de781c6344d61e066d52
+45,Fufu,curious,You give kindness to everyone. And don't forget to...?,045_Fufu_curious.mp3,3.25,0f8c6307336032145646
+46,Fufu,neutral,Save some for you.,046_Fufu_neutral.mp3,1.19,611d9260eab71834bd36
+47,Mimi,happy,"I'm here, too. Thank you, Ollie!",047_Mimi_happy.mp3,2.08,9c6af55d27b66fafd5a1
+48,Mimi,happy,He'll be here soon.,048_Mimi_happy.mp3,1.14,b3cef2f8c7c31bbe44aa
+49,Mimi,laugh,That's why we were laughing!,049_Mimi_laugh.mp3,2.24,9703fd48f1406bed1f97
+50,Mimi,laugh,Ollie!,050_Mimi_laugh.mp3,1.39,393fc6585e78fb287ba7
+51,Toby1x,excited,Wait! Here I come!,051_Toby1x_excited.mp3,1.28,f27d78d0b533a1b99983
+52,Toby1x,laugh,"Ha, ha, ha! That bear is so funny!",052_Toby1x_laugh.mp3,3.23,98da3596cb83089bf53b
+53,Toby1x,excited,It's over! Let's go and play outside!,053_Toby1x_excited.mp3,2.13,4ca0660ae23fb51e06c6
+54,Toby1x,laugh,Ollie!,054_Toby1x_laugh.mp3,1.44,500582081756b942e419
+55,Kiki,excited,Ollie! Keep it open!,055_Kiki_excited.mp3,1.8,5a4f80419925f4577a22
+56,Bao Bao,happy,"Me, too. I'm a little slow today.",056_BaoBao_happy.mp3,3.03,0bd1f88a1aa0a3e1b401
+57,Granny Koala,happy,"Children, the story is about to begin!",057_GrannyKoala_happy.mp3,3.0,8b934561397366cb5b9d
+58,Granny Koala,happy,"Once upon a time, a bear opened a door, and there he found...",058_GrannyKoala_happy.mp3,4.8,a0a38cca6e61cf650b4f
+59,Granny Koala,kind,"You're just in time, Ollie. I'll start again from the beginning.",059_GrannyKoala_kind.mp3,3.45,0bf340236b01f2b2fafa
+60,Granny Koala,happy,This story is no fun without you.,060_GrannyKoala_happy.mp3,2.43,1dae42b559984453bbc4
+61,Granny Koala,happy,"Once upon a time, a bear held the door for everyone and forgot to go inside.",061_GrannyKoala_happy.mp3,5.37,112d0fbf8fa0dd25a6ca
+62,Granny Koala,happy,He went inside and had a nice warm dinner with his friends.,062_GrannyKoala_happy.mp3,3.54,8d98edc849849135ee5f
+63,Mr. Geo,happy,"Hello, Ollie. Thank you for holding the door for me.",063_MrGeo_happy.mp3,2.76,c89b503d0a1845c6c38c
+64,Mr. Geo,curious,Aren't you coming in?,064_MrGeo_curious.mp3,0.97,bab3b58a8a2a8cf2d984
+65,Mr. Geo,curious,Since when?,065_MrGeo_curious.mp3,0.97,66ff06552c5f18fdc933
+66,Mr. Geo,kind,"Ollie, holding the door for your friends is a lovely thing to do.",066_MrGeo_kind.mp3,3.9,0e4b3c25e1d98516f16d
+67,Mr. Geo,kind,But there's one friend you forgot to hold it for.,067_MrGeo_kind.mp3,2.49,2ec939c61ff4db3660d1
+68,Mr. Geo,happy,"You, Ollie.",068_MrGeo_happy.mp3,0.96,f038c52f4db6f4741ea9
+69,Mr. Geo,kind,"You have so much kindness. Give it to your friends, and save some for you.",069_MrGeo_kind.mp3,4.81,f0475122e01aca5254d2
+70,Mr. Geo,happy,They can open it. It's not locked.,070_MrGeo_happy.mp3,1.99,0fa40feb7ee2eea30b88

@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Drawing Mr. Geo,001_MrGeo_happy.mp3,1.63,213dacd757858969935c
+2,Mr. Geo,happy,"Today, we're having a drawing party.",002_MrGeo_happy.mp3,2.08,74a7dc4da05af81d788e
+3,Mr. Geo,happy,It's called Drawing Mr. Geo.,003_MrGeo_happy.mp3,2.24,eacdf282e9c112caed60
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Five pictures, and a special one at the end!",005_MrGeo_happy.mp3,2.8,b339c4a2aedbd5f47e81
+6,Mr. Geo,kind,Finger up! Let's draw!,006_MrGeo_kind.mp3,1.84,0c7da14bdcda943d52ed
+7,Mr. Geo,excited,A round face and two pointy ears!,007_MrGeo_excited.mp3,2.79,4faea01079c71f057056
+8,Mr. Geo,curious,What did we draw?,008_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+9,Mr. Geo,kind,Next picture! Finger up!,009_MrGeo_kind.mp3,1.88,3f7e1a3a7e15d5845bd8
+10,Mr. Geo,excited,"Round on top, pointy at the bottom!",010_MrGeo_excited.mp3,2.51,35fb10fbc2b20a5bff81
+11,Mr. Geo,curious,What did we draw?,011_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+12,Mr. Geo,happy,Time for new friends to draw!,012_MrGeo_happy.mp3,1.65,f17d9bfa928feb4b5394
+13,Mr. Geo,kind,One more picture. Ready?,013_MrGeo_kind.mp3,1.63,4993fa6b722a1d063a8b
+14,Mr. Geo,excited,"Petal, petal, petal, all around!",014_MrGeo_excited.mp3,2.24,67320bf48f29543af83f
+15,Mr. Geo,curious,What did we draw?,015_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+16,Mr. Geo,kind,This one is so pretty. Finger up!,016_MrGeo_kind.mp3,2.81,6b1cc9a4458a988cfd33
+17,Mr. Geo,excited,A pointy sail and a wide boat!,017_MrGeo_excited.mp3,2.5,34f3d4ccb9f8c31b843e
+18,Mr. Geo,curious,What did we draw?,018_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+19,Mr. Geo,kind,Next picture! Finger up!,019_MrGeo_kind.mp3,1.88,3f7e1a3a7e15d5845bd8
+20,Mr. Geo,excited,"Point, point, point! Five points!",020_MrGeo_excited.mp3,2.5,b948e714ccbf0d99118a
+21,Mr. Geo,curious,What did we draw?,021_MrGeo_curious.mp3,1.16,b3baeeea6f13220f2cb6
+22,Mr. Geo,excited,"Now the special one! It's very, very long!",022_MrGeo_excited.mp3,3.93,f33d692884f718f8e790
+23,Mr. Geo,kind,"Finger up, way up high!",023_MrGeo_kind.mp3,2.26,7f7c77d2d9b5ba7ac21c
+24,Mr. Geo,excited,"Down, down, down! Keep going! So long!",024_MrGeo_excited.mp3,3.53,7ca14a59d5a5b3c077f5
+25,Mr. Geo,curious,Who is this?,025_MrGeo_curious.mp3,0.96,459c8aa19dbfaf8025d4
+26,Mr. Geo,shy,It looks just like me!,026_MrGeo_shy.mp3,1.9,f390a7cc7bc74ecb52b4
+27,Mr. Geo,excited,Draw me one more time! Nice and long!,027_MrGeo_excited.mp3,2.99,e39a33bac7be9950c7cf
+28,Mr. Geo,happy,Here are today's pictures! Say them with me!,028_MrGeo_happy.mp3,2.65,42f012b5d4baad3f792c
+29,Mr. Geo,kind,Which picture do you like best?,029_MrGeo_kind.mp3,1.64,aa1c64b4df925f633ccc
+30,Mr. Geo,cheer,Well done! What great artists!,030_MrGeo_cheer.mp3,2.98,1cec3eb9907c725a50d1
+31,Mr. Geo,happy,That's all our drawing. You were amazing!,031_MrGeo_happy.mp3,2.76,9e96fc6083dc459af6ea
+32,Mr. Geo,laugh,Add three more pages! Bye-bye!,032_MrGeo_laugh.mp3,3.02,4de1606b7ee469dc5ef1
+33,Toby1x,excited,It's a drawing party!,033_Toby1x_excited.mp3,1.44,ae12e8b087c57ce0cb0b
+34,Toby1x,excited,A cat!,034_Toby1x_excited.mp3,0.87,b943495db0952c899bad
+35,Toby1x,excited,Ice cream!,035_Toby1x_excited.mp3,1.0,0f3f1242c3fc8fd8d8c8
+36,Toby1x,laugh,Can Toby really eat it?,036_Toby1x_laugh.mp3,2.09,7b3f27b89cdac7768aa2
+37,Kiki,excited,A cat!,037_Kiki_excited.mp3,0.99,9e9a36df087a42898862
+38,Kiki,laugh,Meow! Come and sit with Kiki!,038_Kiki_laugh.mp3,3.02,96f23c7dda89f18cac70
+39,Kiki,excited,Ice cream!,039_Kiki_excited.mp3,1.16,6ef9e28d06fa07909887
+40,Kiki,laugh,We ran out of paper for Mr. Geo's neck!,040_Kiki_laugh.mp3,3.39,150a38514a8c715bf769
+41,Ollie,excited,A flower!,041_Ollie_excited.mp3,1.2,bc5f5c665c22007149a8
+42,Ollie,laugh,Achoo! Ollie got too close!,042_Ollie_laugh.mp3,3.38,9075d80f160ba375a001
+43,Ollie,excited,A boat!,043_Ollie_excited.mp3,1.0,3729c3fa8f55d5f0a926
+44,Ollie,excited,A star!,044_Ollie_excited.mp3,1.19,fd5fcac954df4e7b3287
+45,Bao Bao,excited,A flower!,045_BaoBao_excited.mp3,1.21,4f919c7e9bbe2989191e
+46,Bao Bao,excited,A boat!,046_BaoBao_excited.mp3,1.07,2b224a109edc2a9ec1c4
+47,Bao Bao,laugh,"Toot, toot! All aboard!",047_BaoBao_laugh.mp3,3.3,21488ce1ae782a1707c7
+48,Bao Bao,excited,A star!,048_BaoBao_excited.mp3,1.2,5d6222b5749ff7961098
+49,Bao Bao,laugh,Can Bao Bao keep it?,049_BaoBao_laugh.mp3,2.27,55756983f704db8be9fc
+50,Mimi,laugh,Mimi's arm is tired! Whose neck is this long?,050_Mimi_laugh.mp3,4.23,f68cd1f540872f5e247d
+51,Mimi,excited,Mr. Geo!,051_Mimi_excited.mp3,1.32,2d5edd2f56e236b20c03
+52,Mimi,happy,Cat!,052_Mimi_happy.mp3,0.67,f5882c72adc37d8e712f
+53,Mimi,happy,Ice cream!,053_Mimi_happy.mp3,1.04,d5ee5464b5110c0e0deb
+54,Mimi,happy,Flower!,054_Mimi_happy.mp3,0.86,3d724fa4d14f6fefe39e
+55,Mimi,happy,Boat!,055_Mimi_happy.mp3,0.69,3fd9c0c1a3875f39c603
+56,Mimi,happy,Star!,056_Mimi_happy.mp3,0.86,47decb2510843433b576
+57,Fufu,excited,Mr. Geo!,057_Fufu_excited.mp3,1.46,f05a04825d4b3c171e1d
+58,Fufu,happy,Cat!,058_Fufu_happy.mp3,0.71,9db6747a71c704269755
+59,Fufu,happy,Ice cream!,059_Fufu_happy.mp3,1.11,45783fe400c9da2c9b11
+60,Fufu,happy,Flower!,060_Fufu_happy.mp3,0.97,e768fb8f44fa55eb5ea3
+61,Fufu,happy,Boat!,061_Fufu_happy.mp3,0.7,6128c5c207806b71a7f3
+62,Fufu,happy,Star!,062_Fufu_happy.mp3,0.9,711b66ddc243b1d60806
+63,Fufu,laugh,Fufu likes the one of Mr. Geo!,063_Fufu_laugh.mp3,2.99,9760f3fcf854ef7a22ea

@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,Is the Snowman Cold?,001_Ollie_curious.mp3,1.66,0723d687f0800312457c
+2,Ollie,curious,"Fufu, do you think he's cold?",002_Ollie_curious.mp3,2.11,46738d75bbe1ea8ea1d7
+3,Ollie,sad,"But he's standing out here all alone, and he has no coat.",003_Ollie_sad.mp3,4.09,f3a2a27d5db68f945507
+4,Ollie,sad,You go ahead. I'll stay with him for a bit.,004_Ollie_sad.mp3,3.03,7694eecab4ab316ead46
+5,Ollie,kind,"Hello, snowman. You're cold, aren't you? You feel like ice!",005_Ollie_kind.mp3,4.82,4249e0b7a436b6d6e69f
+6,Ollie,kind,"Here, you can have my scarf.",006_Ollie_kind.mp3,1.87,61d8b43e3f59241b2f49
+7,Ollie,curious,"Is that better? You're smiling, but you still feel cold.",007_Ollie_curious.mp3,3.82,54116a5d7ff61e07c42e
+8,Ollie,excited,A blanket! You need the thickest blanket in the house!,008_Ollie_excited.mp3,3.53,17590a3f977b62152545
+9,Ollie,happy,"It's for the snowman. He's so cold, Mimi!",009_Ollie_happy.mp3,3.51,c9f30044af5e408e7ce0
+10,Ollie,sad,I know! He's snow all over! Poor thing!,010_Ollie_sad.mp3,4.36,c1a1be21ca3ecf880c94
+11,Ollie,excited,"I'll get some hot water, too, to warm his feet!",011_Ollie_excited.mp3,2.4,4e8a02cd3d92ac1002ff
+12,Ollie,surprised,"Mimi, why is he getting shorter?",012_Ollie_surprised.mp3,2.42,b42a288a016ffbc88ac2
+13,Ollie,scared,Is he crying?,013_Ollie_scared.mp3,1.21,87df2d4df5e3b1cb97d2
+14,Ollie,scared,Melting? Because of me?,014_Ollie_scared.mp3,2.24,c040f2614660ff66100f
+15,Ollie,sad,I made the snowman melt. I only wanted to keep him warm.,015_Ollie_sad.mp3,4.64,668ab296b598dc9a0682
+16,Ollie,sad,"I didn't think of that. I only thought, if I were him, I'd be so cold.",016_Ollie_sad.mp3,5.88,f5b01877db6a11c8f2b1
+17,Ollie,curious,What else does he like?,017_Ollie_curious.mp3,1.22,4d1f20db8de24f824ffd
+18,Ollie,curious,"If I were a snowman, I would like... a cold wind!",018_Ollie_curious.mp3,4.46,1915f3f2749ae00ae603
+19,Ollie,happy,I should give him what he needs. Not what I need.,019_Ollie_happy.mp3,2.99,b528ed94ed8f2cda375d
+20,Ollie,kind,"I'm sorry, snowman. Next time, I'll ask you first.",020_Ollie_kind.mp3,4.01,c15afd648a7e0be86743
+21,Ollie,happy,"I'll fan you. Whoosh, whoosh. Is that nice and cool?",021_Ollie_happy.mp3,4.06,9be6095559bcd53bea05
+22,Ollie,sleepy,"I'm fine. My teeth are just, brrr, dancing.",022_Ollie_sleepy.mp3,4.16,3813b511fef877d5181b
+23,Ollie,happy,"Oh, that's so warm. Now this is what I need!",023_Ollie_happy.mp3,3.86,4ef68e6b32b58f2b4208
+24,Ollie,curious,"But if I go inside, he'll be all alone.",024_Ollie_curious.mp3,2.73,d8f9b850faa7dba8449c
+25,Ollie,excited,Now they can be cold together!,025_Ollie_excited.mp3,2.16,d90c486933bb1194120e
+26,Ollie,laugh,Don't give him any!,026_Ollie_laugh.mp3,1.87,0c9564ef0e3d9c96fb58
+27,Fufu,excited,It's done! The cutest snowman in the world!,027_Fufu_excited.mp3,3.17,a66d7f66f97406967408
+28,Fufu,laugh,"Bao Bao, don't eat his nose!",028_Fufu_laugh.mp3,2.78,39e7c979f33769c70b24
+29,Fufu,curious,Cold? I don't know. He didn't say anything.,029_Fufu_curious.mp3,2.81,e8bd6ce0aeada400bbf5
+30,Fufu,surprised,What happened? I heard Ollie!,030_Fufu_surprised.mp3,2.07,740e63b49721bccacaf6
+31,Fufu,kind,"You were being kind, Ollie. Just not his kind of kind.",031_Fufu_kind.mp3,3.41,61db05dbc46073f9f232
+32,Fufu,excited,And some shade! No sunshine!,032_Fufu_excited.mp3,2.53,1d4ff8535ba2cbc6460e
+33,Fufu,happy,Look! He's smiling even more now!,033_Fufu_happy.mp3,2.55,bf1e99ed1acff895bcd5
+34,Fufu,excited,"Quick, the blanket! Wrap him up!",034_Fufu_excited.mp3,1.91,23c2cae97396eb7f8f5f
+35,Fufu,proud,I have an idea! Let's make him a friend!,035_Fufu_proud.mp3,2.71,b43147dc882ccbfbe49d
+36,Fufu,laugh,"Ha, ha! We know!",036_Fufu_laugh.mp3,2.35,e37e8ac661e28a9fc1a6
+37,Fufu,happy,"Today I learned to think about what he needs. When we want to be kind, we ask what our friend would like!",037_Fufu_happy.mp3,5.65,9a2e180aee3db3e85bae
+38,Fufu,happy,Let's open Fufu's sticker book!,038_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+39,Fufu,curious,"Two big balls of snow, and a carrot for a nose. It's a...?",039_Fufu_curious.mp3,4.33,fadc1dc2932c0cf70d54
+40,Fufu,neutral,Snowman.,040_Fufu_neutral.mp3,0.9,a2c10d55205e8f068451
+41,Fufu,curious,"It's big and soft, and it keeps you warm in bed. It's a...?",041_Fufu_curious.mp3,4.21,b26cb8b10c0917e05db6
+42,Fufu,neutral,Blanket.,042_Fufu_neutral.mp3,0.75,79bbc57a1e9f754ed994
+43,Fufu,curious,"Not what I want, but something that's good for him. We think about...?",043_Fufu_curious.mp3,4.09,e70c2b23110e6bcdb2a2
+44,Fufu,neutral,What he needs.,044_Fufu_neutral.mp3,1.13,69030e2e6969e1d2ee34
+45,Bao Bao,happy,What a yummy carrot nose!,045_BaoBao_happy.mp3,2.29,4d336a2850eb2ec1aebe
+46,Bao Bao,happy,Let's go in and have some hot soup.,046_BaoBao_happy.mp3,2.19,3aba03a0b67bf151d8d2
+47,Bao Bao,kind,"For you, warm feels good. But for him, cold feels good.",047_BaoBao_kind.mp3,5.39,183363a2987fb82d2d40
+48,Bao Bao,excited,Let's put some nice cold snow on him!,048_BaoBao_excited.mp3,2.95,fac2ab5ca1784a3ce127
+49,Bao Bao,happy,And ice cream.,049_BaoBao_happy.mp3,1.52,e23f0f59050d3185dcd6
+50,Bao Bao,happy,"You're the one who's cold, Ollie!",050_BaoBao_happy.mp3,2.13,f6f2fc5b7abbdb461318
+51,Bao Bao,excited,A cute little one!,051_BaoBao_excited.mp3,1.66,4e0baa75d5c1c25af0e9
+52,Bao Bao,curious,"Hot soup, anyone?",052_BaoBao_curious.mp3,1.25,2b8f141513ad0a4d0f8b
+53,Bao Bao,laugh,"Ha, ha! We know!",053_BaoBao_laugh.mp3,3.0,8bf9188799b03e9fdb5d
+54,Mimi,curious,"Ollie, who is that blanket for?",054_Mimi_curious.mp3,2.13,aada33bb6705ace1d31c
+55,Mimi,curious,"But he's made of snow, Ollie.",055_Mimi_curious.mp3,1.86,dfb8f69d67f89985fe00
+56,Mimi,scared,"Ollie, wait!",056_Mimi_scared.mp3,1.07,d94c5d390bbf0bfb6b84
+57,Mimi,surprised,Look at the ground! There's water all over!,057_Mimi_surprised.mp3,2.94,4d86637ef2d2984aa7f7
+58,Mimi,scared,No! He's melting!,058_Mimi_scared.mp3,1.83,2ed491caf9e7f285e397
+59,Mimi,excited,"It's not too late! Quick, take off the blanket!",059_Mimi_excited.mp3,2.92,b67f19758efe37a93124
+60,Mimi,happy,Try to think like a snowman.,060_Mimi_happy.mp3,1.68,f883736588763396ece7
+61,Mimi,laugh,"That's what you like, Bao Bao!",061_Mimi_laugh.mp3,2.14,b4870b06adc35d517693
+62,Mimi,curious,"Ollie, what about you? You're shaking!",062_Mimi_curious.mp3,2.58,70823f97b3f31ef75386
+63,Mimi,happy,The blanket found the right friend!,063_Mimi_happy.mp3,2.05,85eaf7188b4cc280f6dc
+64,Mimi,happy,And we can be warm together!,064_Mimi_happy.mp3,1.76,bff0a2d06348e7f0762e
+65,Mimi,laugh,"Ha, ha! We know!",065_Mimi_laugh.mp3,2.41,3da82caba1b4cd7725cb

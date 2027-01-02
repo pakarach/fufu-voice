@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,บินขึ้นฟ้าฟิ้วฟิ้ว,001_MrGeo_happy.mp3,1.84,0f4b5d85460a39363694
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ของที่บินบนฟ้า ครับ,002_MrGeo_happy.mp3,3.12,15b3600638b3bd166c0a
+3,Mr. Geo,ดีใจ,ตอน บินขึ้นฟ้าฟิ้วฟิ้ว,003_MrGeo_happy.mp3,2.45,b48e544c24c84ac5e285
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้มาดูของที่บินได้กันครับ,005_MrGeo_happy.mp3,1.93,7a46fdaac86f8715b692
+6,Mr. Geo,สงสัย,ฟังนะครับ ฟิ้วววว อะไรเอ่ย,006_MrGeo_curious.mp3,2.37,b2859fa09d2de3c2f6f9
+7,Mr. Geo,ดีใจ,เครื่องบินบินบนฟ้าสูงๆครับ,007_MrGeo_happy.mp3,1.94,dbeb1acfa495a3342854
+8,Mr. Geo,ตื่นเต้น,กางแขน บินไปด้วยกันครับ,008_MrGeo_excited.mp3,1.82,e597ab3e84e0327c3cbc
+9,Mr. Geo,ดีใจ,บ๊ายบาย เครื่องบิน,009_MrGeo_happy.mp3,1.44,b25200d7bb4f145f3354
+10,Mr. Geo,สงสัย,ฟังนะครับ สาม สอง หนึ่ง ฟู่ อะไรเอ่ย,010_MrGeo_curious.mp3,5.05,6f70617c10b45f95f750
+11,Mr. Geo,ดีใจ,จรวดบินไปหาดวงดาวครับ,011_MrGeo_happy.mp3,1.73,96473a3d1d1eb02822c3
+12,Mr. Geo,ตื่นเต้น,กระโดดขึ้นฟ้าด้วยกันครับ,012_MrGeo_excited.mp3,1.48,431aeab7e0acfb2269d7
+13,Mr. Geo,ดีใจ,บ๊ายบาย จรวด,013_MrGeo_happy.mp3,1.23,37b442a197d2ec3656e5
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ ฟู่ ฟู่ อะไรเอ่ย,015_MrGeo_curious.mp3,2.8,c661fc4960a87391ddbd
+16,Mr. Geo,ดีใจ,บอลลูนลอยขึ้นช้าๆครับ,016_MrGeo_happy.mp3,1.64,23caf65e49201cf4a464
+17,Mr. Geo,ตื่นเต้น,ยกแขนลอยขึ้นช้าๆ ครับ,017_MrGeo_excited.mp3,1.62,90fa1949c98e9ba54c7b
+18,Mr. Geo,ดีใจ,บ๊ายบาย บอลลูน,018_MrGeo_happy.mp3,1.29,50f861f3d0f06cf6a424
+19,Mr. Geo,สงสัย,ฟังนะครับ พึ่บ พึ่บ พึ่บ อะไรเอ่ย,019_MrGeo_curious.mp3,3.35,a32d385683a2406ba498
+20,Mr. Geo,ดีใจ,เฮลิคอปเตอร์บินขึ้นตรงๆ ได้ครับ,020_MrGeo_happy.mp3,2.08,280baa10e734d3303149
+21,Mr. Geo,ตื่นเต้น,หมุนตัวเหมือนใบพัดครับ,021_MrGeo_excited.mp3,1.47,4d5c64203488cc24ca3f
+22,Mr. Geo,ดีใจ,บ๊ายบาย เฮลิคอปเตอร์,022_MrGeo_happy.mp3,1.54,b7c9db50894613dceee6
+23,Mr. Geo,สงสัย,อะไรร้อง สาม สอง หนึ่ง ฟู่ เอ่ย,023_MrGeo_curious.mp3,4.5,fcc22c6e702931f70f2f
+24,Mr. Geo,สงสัย,อะไรร้อง พึ่บ พึ่บ พึ่บ เอ่ย,024_MrGeo_curious.mp3,2.05,28282da335dfb0e6377c
+25,Mr. Geo,สงสัย,อะไรร้อง ฟิ้วววว เอ่ย,025_MrGeo_curious.mp3,1.73,5e4d8bb7b8407b182fdb
+26,Mr. Geo,สงสัย,อะไรร้อง ฟู่ ฟู่ เอ่ย,026_MrGeo_curious.mp3,1.68,776a963e713596f4dbe0
+27,Mr. Geo,สงสัย,อันไหน บินบนฟ้าสูงๆ,027_MrGeo_curious.mp3,1.95,38c2cee861055c49d825
+28,Mr. Geo,สงสัย,อันไหน ลอยขึ้นช้าๆ,028_MrGeo_curious.mp3,1.8,2fe613a05403e26739ca
+29,Mr. Geo,ใจดี,เพื่อนๆ อยากนั่งคันไหนครับ,029_MrGeo_kind.mp3,1.5,0036c0bf339cd24c3b8e
+30,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบทุกคันเลย,030_MrGeo_cheer.mp3,2.52,a4d65c39e9b8f6e94aee
+31,Mr. Geo,สงสัย,ครูนั่งเครื่องบินได้ไหมครับ,031_MrGeo_curious.mp3,1.43,96c31319f6957d88ad2f
+32,Mr. Geo,หัวเราะ,งั้นขอสองที่นั่งครับ บ๊ายบาย,032_MrGeo_laugh.mp3,3.0,4b0412450be6cc12b753
+33,Fufu,ตื่นเต้น,สนามบิน! เครื่องบินลำใหญ่จัง,033_Fufu_excited.mp3,2.64,f96e4de98800d8ce3994
+34,Fufu,สงสัย,ได้ยินเสียงไหม อะไรนะ,034_Fufu_curious.mp3,1.66,d63537dc1e56c449869f
+35,Fufu,ตื่นเต้น,เครื่องบิน!,035_Fufu_excited.mp3,0.97,e3c495b4f98ab103be0c
+36,Fufu,ตื่นเต้น,จรวด!,036_Fufu_excited.mp3,0.68,f466a1223c68bb7ae717
+37,Fufu,หัวเราะ,สาม สอง หนึ่ง ฟู่,037_Fufu_laugh.mp3,3.24,5ba0c23616195bb68feb
+38,Fufu,หัวเราะ,เอาขนมไปฝากพระจันทร์ด้วย,038_Fufu_laugh.mp3,2.43,a6559730c62e2f8f039c
+39,Ollie,ตื่นเต้น,เครื่องบิน!,039_Ollie_excited.mp3,0.97,3285dccc076031743278
+40,Ollie,หัวเราะ,ฟิ้วววว,040_Ollie_laugh.mp3,1.77,7c9221781bf2e24b7c12
+41,Ollie,หัวเราะ,ออลลี่กางหูบินได้ไหมนะ,041_Ollie_laugh.mp3,2.67,ffe4e6b35290b2bc97ec
+42,Ollie,สงสัย,มาอีกคันแล้ว,042_Ollie_curious.mp3,1.13,74f4e0cadf1ba3870079
+43,Ollie,ตื่นเต้น,จรวด!,043_Ollie_excited.mp3,0.67,222f93f4c7a648003f30
+44,Mimi,สงสัย,ประตูขยับแล้ว อะไรนะ,044_Mimi_curious.mp3,2.01,5e9678b72d5570ed3437
+45,Mimi,ตื่นเต้น,บอลลูน!,045_Mimi_excited.mp3,1.01,406ad6788d5a2857b7b6
+46,Mimi,ตื่นเต้น,เฮลิคอปเตอร์!,046_Mimi_excited.mp3,1.14,b6c149912cea1ed34a18
+47,Mimi,หัวเราะ,พึ่บ พึ่บ พึ่บ,047_Mimi_laugh.mp3,1.77,3b72f1e09f843216efa7
+48,Mimi,หัวเราะ,ขนมีมี่ปลิวหมดแล้ว,048_Mimi_laugh.mp3,2.41,44a3df99eb237c462b0e
+49,Kiki,ตื่นเต้น,บอลลูน!,049_Kiki_excited.mp3,1.04,78a960a71c74c2614062
+50,Kiki,หัวเราะ,ฟู่ ฟู่,050_Kiki_laugh.mp3,1.8,1fb24d3dc771c6f76b6a
+51,Kiki,หัวเราะ,สีสวยเหมือนลูกอมเลย,051_Kiki_laugh.mp3,2.65,460d9267a60f93a0dcf0
+52,Kiki,สงสัย,มีอีกไหมนะ,052_Kiki_curious.mp3,0.97,bdb4f3aa559a59e397b4
+53,Kiki,ตื่นเต้น,เฮลิคอปเตอร์!,053_Kiki_excited.mp3,1.2,f16e00e4afa22860a894
+54,Bao Bao,ตื่นเต้น,จรวด!,054_BaoBao_excited.mp3,0.76,05194a985d8a8466b8f3
+55,Bao Bao,ตื่นเต้น,เฮลิคอปเตอร์!,055_BaoBao_excited.mp3,1.16,14191511d768d65b653a
+56,Bao Bao,ตื่นเต้น,เครื่องบิน!,056_BaoBao_excited.mp3,1.05,d5b0a58250909c708f7e
+57,Bao Bao,ตื่นเต้น,บอลลูน!,057_BaoBao_excited.mp3,1.14,a8df38c51741d738ba26
+58,Bao Bao,ตื่นเต้น,อันนี้ เครื่องบิน,058_BaoBao_excited.mp3,1.57,2b0990727f2cf98c68e9
+59,Bao Bao,ดีใจ,อยากนั่งทุกคันเลย,059_BaoBao_happy.mp3,1.75,bcb700482874aabb045c
+60,Toby1x,ตื่นเต้น,จรวด!,060_Toby1x_excited.mp3,0.63,e68bcfcb512634bea144
+61,Toby1x,ตื่นเต้น,เฮลิคอปเตอร์!,061_Toby1x_excited.mp3,1.07,c5fdeb7ef15997e2ba52
+62,Toby1x,ตื่นเต้น,เครื่องบิน!,062_Toby1x_excited.mp3,0.87,9e7b0a86f3b739389427
+63,Toby1x,ตื่นเต้น,บอลลูน!,063_Toby1x_excited.mp3,1.06,6fd05747a354fdfaef1d
+64,Toby1x,ตื่นเต้น,อันนี้ บอลลูน,064_Toby1x_excited.mp3,1.3,95f269053f538053c5cc
+65,Toby1x,ดีใจ,อยากนั่งทุกคันเลย,065_Toby1x_happy.mp3,1.42,b4276dfa2f7169685699
+66,Toby1x,หัวเราะ,ต้องซื้อตั๋วให้คอครูด้วยอีกใบ,066_Toby1x_laugh.mp3,2.52,1a15f2d791a18beb889d

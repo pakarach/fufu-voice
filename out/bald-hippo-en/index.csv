@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Captain Hippo Needs a Trim,001_Mimi_happy.mp3,1.8,00de964442f9923c9ad7
+2,Mimi,happy,Welcome! Today I'm helping out at the barber shop!,002_Mimi_happy.mp3,3.05,05bb6856e82cd25b75d6
+3,Mimi,curious,What kind of hairdo would you like? Oh. There's nobody here yet.,003_Mimi_curious.mp3,3.79,e6e07e1a8da72f01c8b9
+4,Mimi,happy,"Come in, Captain Hippo! Where shall I cut?",004_Mimi_happy.mp3,2.64,0065b166626e4f32c549
+5,Mimi,whisper,Shh. I can see that.,005_Mimi_whisper.mp3,1.93,4803dd488c58e74f9061
+6,Mimi,shy,"Um, what kind of hairdo would you like, Captain?",006_Mimi_shy.mp3,2.85,752b0a549c6a8a9f33aa
+7,Mimi,curious,You came here yesterday?,007_Mimi_curious.mp3,1.44,006ad91fbf6284a0160e
+8,Mimi,whisper,Let's just play along.,008_Mimi_whisper.mp3,1.5,015a076244e4e9c55c46
+9,Mimi,happy,"Snip, snip, snip. All done!",009_Mimi_happy.mp3,2.23,8047a36e44012ef3bdeb
+10,Mimi,curious,Don't you like it?,010_Mimi_curious.mp3,0.9,4445cbe879bc1131df08
+11,Mimi,curious,And he looks sad. Did I do a bad job?,011_Mimi_curious.mp3,2.96,b58f10f699d25b1be378
+12,Mimi,curious,No ships means no people.,012_Mimi_curious.mp3,1.97,f688e0e16e28d70c2790
+13,Mimi,surprised,I know! He doesn't come here for a trim!,013_Mimi_surprised.mp3,2.62,ff54088756da1f64f2b5
+14,Mimi,kind,He just wants to come by to chat!,014_Mimi_kind.mp3,1.83,df4a4040fa23c27d7f63
+15,Mimi,sad,"Sometimes, when you're lonely, it's hard to tell people.",015_Mimi_sad.mp3,4.04,22fc43e510a45e99478c
+16,Mimi,excited,Captain! Wait! I'm not done yet!,016_Mimi_excited.mp3,2.5,009d1c89ba28f8c43de1
+17,Mimi,happy,We're a very slow barber shop. We have to chat the whole time.,017_Mimi_happy.mp3,4.26,c8151021f52d6e7bedf8
+18,Mimi,laugh,"Ha, ha! Can a storm go to sleep?",018_Mimi_laugh.mp3,3.39,1a6920d72690a34590f6
+19,Mimi,laugh,I know.,019_Mimi_laugh.mp3,1.35,b075055e18b0a9e8498c
+20,Mimi,kind,You can come by to chat every day. You don't need hair for that.,020_Mimi_kind.mp3,3.34,8e1a407f4e42d052247d
+21,Mimi,excited,Coming right up! Close your eyes!,021_Mimi_excited.mp3,2.28,c4dad7f29f174223f099
+22,Mimi,excited,Ta-da! A flower hairdo!,022_Mimi_excited.mp3,2.34,064a01e3f7ef28b0d2bf
+23,Mimi,laugh,You look so handsome!,023_Mimi_laugh.mp3,2.56,2a060b412338270f992b
+24,Mimi,laugh,All right! I'll water it for you!,024_Mimi_laugh.mp3,2.66,24524ee269dac9814be9
+25,Kiki,excited,And I'm the helper! I'll comb anything!,025_Kiki_excited.mp3,2.99,c18980d812c5326c1a33
+26,Kiki,whisper,"Mimi, he doesn't have any hair.",026_Kiki_whisper.mp3,2.52,d7a075019a367697c19f
+27,Kiki,whisper,Every day? But there's nothing to cut! That's so strange.,027_Kiki_whisper.mp3,4.66,7e7192cfe589f41dbd52
+28,Kiki,excited,"I'll brush it for you! Brush, brush, brush! So shiny!",028_Kiki_excited.mp3,4.44,a5348a0e38d81b120445
+29,Kiki,curious,Why is he walking so slowly?,029_Kiki_curious.mp3,2.13,1275daa5a647426ee921
+30,Kiki,laugh,You didn't cut anything!,030_Kiki_laugh.mp3,2.42,987d7105890594e3dc47
+31,Kiki,curious,So that's why he comes here every day?,031_Kiki_curious.mp3,2.27,0362a2a2b799fab1c4f8
+32,Kiki,excited,And today you get a free sea story! But you have to tell it!,032_Kiki_excited.mp3,4.36,b28c3c2113a634f84db6
+33,Kiki,surprised,What did you do?,033_Kiki_surprised.mp3,1.44,3042d7d478f1065bc79b
+34,Kiki,happy,"With all that fur, we'll be chatting all day long!",034_Kiki_happy.mp3,3.43,1b8e1ab98466de165483
+35,Kiki,whisper,"Mimi, what are you going to do?",035_Kiki_whisper.mp3,2.15,b146d0a2997d556f2838
+36,Kiki,laugh,You look so handsome!,036_Kiki_laugh.mp3,2.5,8cbbbcaff49d624e580a
+37,Captain Hippo,happy,"Hello, children. I'm here for a trim.",037_CaptainHippo_happy.mp3,2.79,f198626076b5ba5d484c
+38,Captain Hippo,neutral,Anywhere you like. You're the barber.,038_CaptainHippo_neutral.mp3,2.37,2f4b83cfb9bd522d884a
+39,Captain Hippo,happy,"The same as yesterday, please.",039_CaptainHippo_happy.mp3,1.83,583efd5b5da0f0c67b98
+40,Captain Hippo,neutral,I come every day. I'm a regular.,040_CaptainHippo_neutral.mp3,2.38,4da320b4203ff95a19e2
+41,Captain Hippo,happy,So fast? Won't you cut a little more?,041_CaptainHippo_happy.mp3,2.85,7a1569483a8a5999be22
+42,Captain Hippo,sad,You're done? Then I suppose I have to go.,042_CaptainHippo_sad.mp3,3.16,8b19630ca1bb0cdf7c38
+43,Captain Hippo,neutral,I do. I like it very much. Goodbye.,043_CaptainHippo_neutral.mp3,3.01,b40a4935692cea0951c5
+44,Captain Hippo,surprised,Oh? You're not?,044_CaptainHippo_surprised.mp3,1.36,b950eea14c8c62154b6d
+45,Captain Hippo,shy,Can I really? My stories are very long.,045_CaptainHippo_shy.mp3,3.3,03895fbd71eab8fbcf20
+46,Captain Hippo,happy,"Once, I was in a great big storm. The waves were as high as three houses!",046_CaptainHippo_happy.mp3,6.16,cf503deb9c11225a09a4
+47,Captain Hippo,laugh,I sang a song. I sang until the storm went to sleep!,047_CaptainHippo_laugh.mp3,4.86,b5f72f89d04dee8efb9f
+48,Captain Hippo,shy,"Mimi, I have to tell you the truth.",048_CaptainHippo_shy.mp3,2.99,11cf70864679a0d0cfe7
+49,Captain Hippo,shy,I don't have any hair to cut.,049_CaptainHippo_shy.mp3,2.94,a068c0105e7a880ebf93
+50,Captain Hippo,surprised,You knew? And you still gave me a trim?,050_CaptainHippo_surprised.mp3,2.96,d9b2d631b44e2789cec7
+51,Captain Hippo,kind,Thank you. I'm not lonely at all today.,051_CaptainHippo_kind.mp3,2.87,d1d5e9e93a4cf9e8240c
+52,Captain Hippo,happy,"Then I'd like a new hairdo, please. One that makes me look younger.",052_CaptainHippo_happy.mp3,4.36,e0dab4780d01f8d3e2cf
+53,Captain Hippo,excited,"Oh, my! I have hair!",053_CaptainHippo_excited.mp3,2.35,70fa07d8015acf8227f0
+54,Captain Hippo,happy,I'll be back tomorrow. My hair might grow!,054_CaptainHippo_happy.mp3,2.91,7bff260bfd8176eb7e70
+55,Fufu,happy,Hi! I just saw Captain Hippo outside.,055_Fufu_happy.mp3,2.69,9bf2ceee18b167e2a0ea
+56,Fufu,neutral,"He said there are no ships today, and the harbor is very quiet.",056_Fufu_neutral.mp3,3.52,f8076c1fa4d04ea89284
+57,Fufu,kind,Then why doesn't he say so?,057_Fufu_kind.mp3,1.7,6cf4c6147f6a792474a8
+58,Fufu,excited,"The longer, the better!",058_Fufu_excited.mp3,1.72,0637b50696a61995e07f
+59,Fufu,excited,"Tomorrow I want to be a regular, too!",059_Fufu_excited.mp3,2.29,01da0dc1236b0be62bf9
+60,Fufu,laugh,You look so handsome!,060_Fufu_laugh.mp3,2.37,e053c58c8f2de93bfb79
+61,Fufu,happy,Today I learned to come by to chat. Sometimes people don't need a thing. They just want someone to talk to!,061_Fufu_happy.mp3,5.59,4d550913e9e4c4d919f0
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"Curly or straight, up or down, you choose how your hair looks. It's your...?",063_Fufu_curious.mp3,4.3,7ae17bcd0b3e22d0f4bd
+64,Fufu,neutral,Hairdo.,064_Fufu_neutral.mp3,0.72,df68a490504bdf137f5d
+65,Fufu,curious,"He comes to the shop every day, and everyone knows him. He's a...?",065_Fufu_curious.mp3,3.72,02acabd575478dc1c316
+66,Fufu,neutral,Regular.,066_Fufu_neutral.mp3,0.72,16edc7410275b7cb243b
+67,Fufu,curious,"You were near my house, so you stopped to talk with me. You...?",067_Fufu_curious.mp3,3.43,fe4dc4014d51c52dec5f
+68,Fufu,neutral,Come by to chat.,068_Fufu_neutral.mp3,0.91,dd78f7e65293c3d5001a

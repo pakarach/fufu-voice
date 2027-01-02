@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Big Strong Trucks,001_MrGeo_happy.mp3,1.61,4c4976e163149d08b56d
+2,Mr. Geo,happy,"Today, we're learning about big strong trucks.",002_MrGeo_happy.mp3,3.23,3ef36c97686470f14c1b
+3,Mr. Geo,happy,It's called Big Strong Trucks.,003_MrGeo_happy.mp3,2.24,1ca28f1f836da8a7a239
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Big trucks are here to build our camp!,005_MrGeo_happy.mp3,2.17,cb9ba8ffd97e36804cb7
+6,Mr. Geo,curious,"Listen! Scoop, scoop! What is it?",006_MrGeo_curious.mp3,2.52,1b94db93bfce81cce7dd
+7,Mr. Geo,happy,The digger digs big holes.,007_MrGeo_happy.mp3,2.23,7321f0c3aa53b1fcffff
+8,Mr. Geo,excited,Lift your arms and dig with us!,008_MrGeo_excited.mp3,2.01,c37342c313ab7af35d30
+9,Mr. Geo,happy,"Bye-bye, digger!",009_MrGeo_happy.mp3,1.01,74976976bd9b81a5a243
+10,Mr. Geo,curious,"Listen! Rumble, rumble! What is it?",010_MrGeo_curious.mp3,3.06,9b98ecee257f9e74ea0f
+11,Mr. Geo,happy,The dump truck carries lots of dirt.,011_MrGeo_happy.mp3,2.31,93e84fbc56ee5dbccd87
+12,Mr. Geo,excited,Lift something heavy with us!,012_MrGeo_excited.mp3,1.7,70d0a5015c81098d365b
+13,Mr. Geo,happy,"Bye-bye, dump truck!",013_MrGeo_happy.mp3,1.27,7e35e9d66f87831b1ff8
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,"Listen! Roll, roll, roll! What is it?",015_MrGeo_curious.mp3,3.08,21251d30ed2bffe0fd33
+16,Mr. Geo,happy,The road roller makes the road flat.,016_MrGeo_happy.mp3,2.28,eda1da45397aff41da17
+17,Mr. Geo,excited,Roll left and roll right!,017_MrGeo_excited.mp3,1.92,3e3703d3efd20508bb36
+18,Mr. Geo,happy,"Bye-bye, road roller!",018_MrGeo_happy.mp3,1.52,f7b9a40ecea22b330186
+19,Mr. Geo,curious,"Listen! Chug, chug, chug! What is it?",019_MrGeo_curious.mp3,3.06,7434b955cf3cd5f3ff43
+20,Mr. Geo,happy,The tractor works on the farm.,020_MrGeo_happy.mp3,1.83,cf01016639827d32ce46
+21,Mr. Geo,excited,Hold the wheel and drive with us!,021_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+22,Mr. Geo,happy,"Bye-bye, tractor!",022_MrGeo_happy.mp3,1.16,90e072df20e58c008f3f
+23,Mr. Geo,curious,"What goes rumble, rumble?",023_MrGeo_curious.mp3,1.88,aa4b9abe97153b96802f
+24,Mr. Geo,curious,"What goes chug, chug, chug?",024_MrGeo_curious.mp3,2.02,dfac17d640124f7c7966
+25,Mr. Geo,curious,"What goes scoop, scoop?",025_MrGeo_curious.mp3,1.69,e385682babdc57f9a296
+26,Mr. Geo,curious,"What goes roll, roll, roll?",026_MrGeo_curious.mp3,2.3,73880817ffe1604940cf
+27,Mr. Geo,curious,Which one digs big holes?,027_MrGeo_curious.mp3,1.88,f22ffc124adaa11a24b1
+28,Mr. Geo,curious,Which one makes the road flat?,028_MrGeo_curious.mp3,1.71,ec253c305be00af118b0
+29,Mr. Geo,kind,Which one do you want to ride?,029_MrGeo_kind.mp3,1.44,9d89147767a7e7f11591
+30,Mr. Geo,cheer,Well done! You know them all!,030_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+31,Mr. Geo,curious,How can I help build the camp?,031_MrGeo_curious.mp3,1.57,f3a686b39d2a0fa843cd
+32,Mr. Geo,laugh,"Head up, head down! Bye-bye!",032_MrGeo_laugh.mp3,3.48,fbec5b9e1e82aaf8b532
+33,Toby1x,excited,Toby hears a rumbly noise!,033_Toby1x_excited.mp3,1.72,88e0ee8e9649a857c72a
+34,Toby1x,curious,Did you hear that? What is it?,034_Toby1x_curious.mp3,1.55,f35d239eff5f67958d6a
+35,Toby1x,excited,A digger!,035_Toby1x_excited.mp3,0.99,e59ca6fc05996e9c24d1
+36,Toby1x,excited,A dump truck!,036_Toby1x_excited.mp3,1.15,c2e4828d4642d2adbb4d
+37,Toby1x,laugh,"Rumble, rumble!",037_Toby1x_laugh.mp3,1.73,8bd4de8a149113d5c6d7
+38,Toby1x,laugh,"Bring a pile of cookies for Toby, please!",038_Toby1x_laugh.mp3,2.77,e04150f924b1e729ad65
+39,Kiki,excited,A digger!,039_Kiki_excited.mp3,1.16,0a0a0ce50715d784d498
+40,Kiki,laugh,"Scoop, scoop!",040_Kiki_laugh.mp3,1.78,2139464a4f3f37bd2af1
+41,Kiki,laugh,Will it find a treasure?,041_Kiki_laugh.mp3,2.08,abbe8037c558e72acbcf
+42,Kiki,curious,Here comes another one!,042_Kiki_curious.mp3,1.33,35fc9c56fd374ed713aa
+43,Kiki,excited,A dump truck!,043_Kiki_excited.mp3,1.32,70da0224623842610ec3
+44,Bao Bao,curious,The door is moving! What is it?,044_BaoBao_curious.mp3,2.8,7bc78b4fb488f76c1e95
+45,Bao Bao,excited,A road roller!,045_BaoBao_excited.mp3,1.48,971c65763759f676bf1a
+46,Bao Bao,excited,A tractor!,046_BaoBao_excited.mp3,1.34,c013dba211cd48fd856f
+47,Bao Bao,laugh,"Chug, chug, chug!",047_BaoBao_laugh.mp3,2.57,468b3b720d8fac29d049
+48,Bao Bao,laugh,The back wheel is bigger than Bao Bao!,048_BaoBao_laugh.mp3,3.84,af3a11e124803b395a2d
+49,Fufu,excited,A road roller!,049_Fufu_excited.mp3,1.36,2c6cc8acf09b63ac08f7
+50,Fufu,laugh,"Roll, roll, roll!",050_Fufu_laugh.mp3,2.29,2b8bbc40f7e1064638ca
+51,Fufu,laugh,The front wheel is like a big barrel!,051_Fufu_laugh.mp3,2.98,45f62c3eba557aa54aa4
+52,Fufu,curious,Is there one more?,052_Fufu_curious.mp3,1.13,34250bd64aa9a9b5c129
+53,Fufu,excited,A tractor!,053_Fufu_excited.mp3,1.18,66552e63c8792ca3d678
+54,Mimi,excited,The dump truck!,054_Mimi_excited.mp3,1.22,6a070157fbe38e327245
+55,Mimi,excited,The tractor!,055_Mimi_excited.mp3,1.06,b5b344d9ea6f0825ee22
+56,Mimi,excited,The digger!,056_Mimi_excited.mp3,1.0,3d429bbc6ecb8841af70
+57,Mimi,excited,The road roller!,057_Mimi_excited.mp3,1.39,ce73351e8131648ccb16
+58,Mimi,excited,This one! The digger!,058_Mimi_excited.mp3,1.71,53ff95d34c2788122d64
+59,Mimi,happy,We want to ride them all!,059_Mimi_happy.mp3,1.76,87c92b0a46bced29610e
+60,Mimi,laugh,You can be the crane!,060_Mimi_laugh.mp3,2.15,8023a5ace19d79869dc7
+61,Ollie,excited,The dump truck!,061_Ollie_excited.mp3,1.35,94d952725e9bea49657a
+62,Ollie,excited,The tractor!,062_Ollie_excited.mp3,1.12,c363f357e82ad736b967
+63,Ollie,excited,The digger!,063_Ollie_excited.mp3,1.08,e560fc6168060a208b42
+64,Ollie,excited,The road roller!,064_Ollie_excited.mp3,1.42,f905919d9c63057233f7
+65,Ollie,excited,This one! The road roller!,065_Ollie_excited.mp3,2.19,3942aeb23f9370bcbe2f
+66,Ollie,happy,We want to ride them all!,066_Ollie_happy.mp3,1.82,0b69eb1e381397b3bee3

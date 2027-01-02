@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Mimi Is Almost Ready,001_Mimi_happy.mp3,1.64,740b3cd8a9e6517c1982
+2,Mimi,happy,Almost ready! Just one more minute!,002_Mimi_happy.mp3,2.3,b01c39f762dcf38bb2db
+3,Mimi,neutral,"Choosing my bow! Light pink, or a lighter pink?",003_Mimi_neutral.mp3,3.6,d868005e2e910290fd1d
+4,Mimi,happy,Almost ready!,004_Mimi_happy.mp3,0.96,4d15905646063f29b00e
+5,Mimi,neutral,Almost ready!,005_Mimi_neutral.mp3,0.96,64282f0d4ade14a8e976
+6,Mimi,angry,Don't rush me! It only makes me slower!,006_Mimi_angry.mp3,2.72,71784a75944314386bfe
+7,Mimi,sad,"Fufu, I finished getting dressed a long time ago.",007_Mimi_sad.mp3,3.57,af1f073f8ece113af491
+8,Mimi,shy,"There will be lots of new people there today, right?",008_Mimi_shy.mp3,2.81,b43891670b251c53e1c4
+9,Mimi,sad,I don't know what to say to them. So I just keep saying almost ready.,009_Mimi_sad.mp3,4.33,3fd5a57ddc827d02272b
+10,Mimi,shy,"Well, I was choosing a bow, too.",010_Mimi_shy.mp3,2.44,3dc5d87763ed5fb5b227
+11,Mimi,neutral,Not yet. There's half to go.,011_Mimi_neutral.mp3,1.88,ad8c3d9090dc99ec6e0f
+12,Mimi,curious,Can you borrow that?,012_Mimi_curious.mp3,1.08,cedd5f61d132872a89e8
+13,Mimi,curious,What if I can't think of any words?,013_Mimi_curious.mp3,1.98,23fd89d64abb9dbfd69b
+14,Mimi,happy,Which song do you like? I can remember that.,014_Mimi_happy.mp3,2.48,436db02575bec4d6542e
+15,Mimi,happy,"Fufu, my courage is full now.",015_Mimi_happy.mp3,2.63,6592dad0a9a788524eed
+16,Mimi,excited,I'm ready!,016_Mimi_excited.mp3,0.82,0993c1bea520b0056c66
+17,Mimi,excited,"Everybody, I'm ready! Let's go!",017_Mimi_excited.mp3,2.43,39b151afc04b89a8d275
+18,Mimi,surprised,Toby! Why is your fur so messy?,018_Mimi_surprised.mp3,2.76,6d0be39e48303bf96162
+19,Mimi,laugh,"Ha, ha! Now I'm the one who waits!",019_Mimi_laugh.mp3,3.5,1c82acd8ac3361ab1407
+20,Mimi,kind,It's all right. I won't rush you.,020_Mimi_kind.mp3,1.91,7c2f942ae82831e8eeba
+21,Mimi,happy,Come here. I'll brush your fur. I'm very good at this.,021_Mimi_happy.mp3,3.32,5fe0a642fb55c8bdf781
+22,Mimi,excited,We're ready!,022_Mimi_excited.mp3,0.84,5f444e4c9374d4df8904
+23,Fufu,excited,We're going to the concert in the park! Is everyone ready?,023_Fufu_excited.mp3,2.94,393bf247fc6bea16320f
+24,Fufu,curious,"Mimi, are you ready?",024_Fufu_curious.mp3,1.26,9c263044bf85b1c03967
+25,Fufu,curious,"Mimi, what are you doing in there?",025_Fufu_curious.mp3,1.93,5afe95221bef2555fb7c
+26,Fufu,neutral,We could play while we wait.,026_Fufu_neutral.mp3,1.41,24358307c3519ea39449
+27,Fufu,scared,"Everybody, now we won't be ready!",027_Fufu_scared.mp3,2.36,6815fb5c62956beb33f8
+28,Fufu,curious,That's not a mad voice. I think it's a worried voice.,028_Fufu_curious.mp3,3.36,d37e778b4cc2778576e2
+29,Fufu,neutral,"I'll go and ask, very softly.",029_Fufu_neutral.mp3,2.0,04e0976c4216256de24d
+30,Fufu,kind,"Mimi, it's me. May I come in?",030_Fufu_kind.mp3,2.34,676738f48158eaeddaa2
+31,Fufu,surprised,What? Then why didn't you come out?,031_Fufu_surprised.mp3,2.22,82bf2eb5aab5f8cae6c3
+32,Fufu,neutral,"Yes. Hoppy's friends are coming, too.",032_Fufu_neutral.mp3,2.3,f8d7ea76d549eacc81a8
+33,Fufu,kind,So you weren't choosing a bow. You were getting your courage ready.,033_Fufu_kind.mp3,3.6,28ab12ae192e142c1c88
+34,Fufu,laugh,"Ha, ha! And is your courage almost ready?",034_Fufu_laugh.mp3,3.21,dfca98f21c0ebcd443bd
+35,Fufu,happy,You can borrow the other half from me.,035_Fufu_happy.mp3,1.79,dc06f8a81e5220c5266b
+36,Fufu,kind,"Sure. We'll walk side by side, and I'll say the first hello.",036_Fufu_kind.mp3,3.53,bbbda737f10b5b89b663
+37,Fufu,happy,Just ask which song they like. Anyone can answer that.,037_Fufu_happy.mp3,2.99,f25b07e95cddca155b4c
+38,Fufu,kind,"Breathe in, and smile at the mirror.",038_Fufu_kind.mp3,2.33,7f54cc3aa9225806c331
+39,Fufu,happy,There are two shows. We can go to the evening one.,039_Fufu_happy.mp3,2.72,48bf9d4a3381c168a27d
+40,Fufu,excited,We're ready!,040_Fufu_excited.mp3,0.92,9da95acf91b90dd3d72d
+41,Fufu,happy,Today I learned that some friends need time to get their courage ready. So let's wait for them!,041_Fufu_happy.mp3,4.64,7f2c4456202ede4f6d03
+42,Fufu,happy,Let's open Fufu's sticker book!,042_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+43,Fufu,curious,There's only a little bit left to do. You're...?,043_Fufu_curious.mp3,2.57,46d9a4b410dafc9a6400
+44,Fufu,neutral,Almost ready.,044_Fufu_neutral.mp3,0.94,8081e5df9735176368ce
+45,Fufu,curious,"You need more time, so you tell your friends...?",045_Fufu_curious.mp3,2.55,98353bde0288a7702968
+46,Fufu,neutral,Don't rush me.,046_Fufu_neutral.mp3,1.03,33477ec6c6b3dd200892
+47,Fufu,curious,"Everything is done, and you feel brave. You say...?",047_Fufu_curious.mp3,3.05,d3991d870802bf51de41
+48,Fufu,neutral,I'm ready.,048_Fufu_neutral.mp3,0.72,cebd49e5fdafbec28781
+49,Bao Bao,happy,I'm ready!,049_BaoBao_happy.mp3,0.99,92d3d9b75318ec109951
+50,Bao Bao,neutral,Just one minute. We can wait.,050_BaoBao_neutral.mp3,2.14,3c5bc5f962995ef7d150
+51,Bao Bao,curious,"Mimi, are you done yet?",051_BaoBao_curious.mp3,1.85,c850aef83a05b4e450aa
+52,Bao Bao,shy,All this waiting makes me hungry.,052_BaoBao_shy.mp3,2.45,c2e05349496ef890b97d
+53,Bao Bao,laugh,"Toby, your fur is all messy!",053_BaoBao_laugh.mp3,3.6,41c4cc341f7bf363b619
+54,Bao Bao,whisper,Mimi's voice sounds a little shaky.,054_BaoBao_whisper.mp3,2.42,ecd96f4cfe0834fafd76
+55,Bao Bao,curious,We're only going to a concert. Why would she worry?,055_BaoBao_curious.mp3,3.54,7bd93108a29bd6e06836
+56,Bao Bao,shy,And I have powder all over my face.,056_BaoBao_shy.mp3,3.05,61bb0e107690808fb276
+57,Bao Bao,scared,You're not mad? We'll be late.,057_BaoBao_scared.mp3,2.63,d84b862acec9db24f68c
+58,Bao Bao,excited,We're ready!,058_BaoBao_excited.mp3,1.05,aaad77c5c6e2ebb9ec24
+59,Toby1x,excited,I've been ready since yesterday!,059_Toby1x_excited.mp3,1.88,7908fa399bfcf1eb6179
+60,Toby1x,neutral,That's one minute.,060_Toby1x_neutral.mp3,0.9,6da05542b06ba838f4aa
+61,Toby1x,whisper,What's the difference?,061_Toby1x_whisper.mp3,1.3,e976ff7f4bc03151b02c
+62,Toby1x,sad,"That's the fifth ""almost ready.",062_Toby1x_sad.mp3,2.2,798acf9c4a4e9b290292
+63,Toby1x,excited,Then let's play rolling! Roll this way! Roll that way!,063_Toby1x_excited.mp3,3.3,23a38bfe50fef3054266
+64,Toby1x,laugh,So is yours! And there's powder on your nose!,064_Toby1x_laugh.mp3,3.15,70e27634dfb81706049a
+65,Toby1x,excited,"Mimi! The concert is starting! Hurry, hurry!",065_Toby1x_excited.mp3,2.55,f025b93c958b7e642800
+66,Toby1x,curious,Is she mad?,066_Toby1x_curious.mp3,0.87,061bec5b9364c1e5dd2f
+67,Toby1x,neutral,I can stay quiet.,067_Toby1x_neutral.mp3,1.0,b037deb6197f0f6e88ef
+68,Toby1x,scared,"Um, Mimi, well...",068_Toby1x_scared.mp3,2.0,159832fbf0661941875d
+69,Toby1x,shy,Just one minute. I'm almost ready.,069_Toby1x_shy.mp3,1.73,3d959df3b1e4a8184167
+70,Toby1x,happy,I look great! Now I'm really ready!,070_Toby1x_happy.mp3,2.43,4cf4cdbbc6495ed0e1ba
+71,Toby1x,excited,We're ready!,071_Toby1x_excited.mp3,0.79,e09747fb1c0e425ac6a1

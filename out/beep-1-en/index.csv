@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Beep Beep on the Road,001_MrGeo_happy.mp3,1.44,1d9a7ccfd15a0514a075
+2,Mr. Geo,happy,"Today, we're learning about things that go on the road.",002_MrGeo_happy.mp3,3.05,af6b20c9433de8766a2a
+3,Mr. Geo,happy,It's called Beep Beep on the Road.,003_MrGeo_happy.mp3,2.0,e51b86452b715ec1943c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,It is full of surprises. Listen and guess!,005_MrGeo_happy.mp3,3.27,887597c8c499a4bb64ec
+6,Mr. Geo,curious,"Listen! Beep, beep! What is it?",006_MrGeo_curious.mp3,2.55,3642a0ea0919ea36c6c9
+7,Mr. Geo,happy,The car takes us on a trip.,007_MrGeo_happy.mp3,1.73,ef6c5238e248e65a88cb
+8,Mr. Geo,excited,Hold the wheel and drive with us!,008_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+9,Mr. Geo,happy,"Bye-bye, car!",009_MrGeo_happy.mp3,1.06,518bd251de11dc040ac5
+10,Mr. Geo,curious,"Listen! Honk, honk! What is it?",010_MrGeo_curious.mp3,2.6,bd61f9dc3371d4dff630
+11,Mr. Geo,happy,The bus takes us to school.,011_MrGeo_happy.mp3,1.78,08f5cadb2fd949a36b6c
+12,Mr. Geo,excited,Hold the wheel and drive with us!,012_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+13,Mr. Geo,happy,"Bye-bye, bus!",013_MrGeo_happy.mp3,1.07,c9cfcce62cdeea35191f
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,"Listen! Ring, ring! What is it?",015_MrGeo_curious.mp3,2.63,08ae5573b5521c6efead
+16,Mr. Geo,happy,The bike has two wheels.,016_MrGeo_happy.mp3,1.82,043fb9eb5730237a1fd3
+17,Mr. Geo,excited,Move your legs and ride with us!,017_MrGeo_excited.mp3,1.92,4a0ca20767a626c76ada
+18,Mr. Geo,happy,"Bye-bye, bike!",018_MrGeo_happy.mp3,1.03,d4aea8ae162ef087ffdf
+19,Mr. Geo,curious,"Listen! Vroom, vroom! What is it?",019_MrGeo_curious.mp3,2.93,6aa3483520273d5f3b3e
+20,Mr. Geo,happy,The motorbike goes very fast.,020_MrGeo_happy.mp3,2.21,7b4a23f62266f7d650e9
+21,Mr. Geo,excited,Hold the wheel and drive with us!,021_MrGeo_excited.mp3,2.0,acb8717c36689018b758
+22,Mr. Geo,happy,"Bye-bye, motorbike!",022_MrGeo_happy.mp3,1.27,6a994943d8bc0cb96bf6
+23,Mr. Geo,curious,"What goes honk, honk?",023_MrGeo_curious.mp3,1.61,4eefb255c87040d704b5
+24,Mr. Geo,curious,"What goes vroom, vroom?",024_MrGeo_curious.mp3,1.98,b7714e1553e0b7929639
+25,Mr. Geo,curious,"What goes beep, beep?",025_MrGeo_curious.mp3,1.68,bc63d6c0f27ebbfc661a
+26,Mr. Geo,curious,"What goes ring, ring?",026_MrGeo_curious.mp3,1.85,822aaaa4db4099294ad9
+27,Mr. Geo,curious,Which one takes us on a trip?,027_MrGeo_curious.mp3,1.58,9ca34c06e493e4b28881
+28,Mr. Geo,curious,Which one has two wheels?,028_MrGeo_curious.mp3,1.62,f1febc9db1de1fd9cf98
+29,Mr. Geo,kind,Which one do you want to ride?,029_MrGeo_kind.mp3,1.44,9d89147767a7e7f11591
+30,Mr. Geo,cheer,Well done! You know them all!,030_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+31,Mr. Geo,proud,I ride my bike to school!,031_MrGeo_proud.mp3,1.75,55de1cd34bb2264e1728
+32,Mr. Geo,laugh,I always duck in time! Bye-bye!,032_MrGeo_laugh.mp3,3.42,16c6e6064b79673ad2cd
+33,Fufu,excited,This garage is smiling at us!,033_Fufu_excited.mp3,2.12,f2b2f41b5e557f39a55b
+34,Fufu,curious,Did you hear that? What is it?,034_Fufu_curious.mp3,1.84,67b4a5f7d73b1bc0fa73
+35,Fufu,excited,A car!,035_Fufu_excited.mp3,0.94,43f275a4554786995685
+36,Fufu,excited,A bus!,036_Fufu_excited.mp3,0.96,22a9df854754c2977d11
+37,Fufu,laugh,"Honk, honk!",037_Fufu_laugh.mp3,1.69,40cd833c866ba2ab87bc
+38,Fufu,laugh,The whole class can fit inside!,038_Fufu_laugh.mp3,2.62,c564609b24ac93bb4b95
+39,Toby1x,excited,A car!,039_Toby1x_excited.mp3,0.92,808f5a8ee98786aae3bd
+40,Toby1x,laugh,"Beep, beep!",040_Toby1x_laugh.mp3,1.21,b4b6f2dc798b16dfe3a0
+41,Toby1x,laugh,The car has eyes! It is looking at Toby!,041_Toby1x_laugh.mp3,3.58,d82e2363ca451ee2ae2b
+42,Toby1x,curious,Here comes another one!,042_Toby1x_curious.mp3,1.14,738dc67b4b53401c27ed
+43,Toby1x,excited,A bus!,043_Toby1x_excited.mp3,0.85,633a47c0684a50781334
+44,Kiki,curious,The door is moving! What is it?,044_Kiki_curious.mp3,2.45,8d61c805e8fa6096b2a9
+45,Kiki,excited,A bike!,045_Kiki_excited.mp3,0.98,e3e387f083c32a85b0e0
+46,Kiki,excited,A motorbike!,046_Kiki_excited.mp3,1.3,78bca7c1c28c6c58beb8
+47,Kiki,laugh,"Vroom, vroom!",047_Kiki_laugh.mp3,2.06,aad0f0f2ba0b4a6897ec
+48,Kiki,laugh,Don't forget your helmet!,048_Kiki_laugh.mp3,2.09,fb9e22a592d1db216910
+49,Ollie,excited,A bike!,049_Ollie_excited.mp3,1.0,25595f69481460fd3a6d
+50,Ollie,laugh,"Ring, ring!",050_Ollie_laugh.mp3,2.01,74b0d3cd95b37568651c
+51,Ollie,laugh,"If Ollie sits on it, the wheels go flat!",051_Ollie_laugh.mp3,3.71,4e2c283588d2cc13b97d
+52,Ollie,curious,Is there one more?,052_Ollie_curious.mp3,1.2,96bbbe8b9ba07655e1e5
+53,Ollie,excited,A motorbike!,053_Ollie_excited.mp3,1.3,73d50dfd0ca445b50c28
+54,Mimi,excited,The bus!,054_Mimi_excited.mp3,0.94,b156c6435f3c47ef59a6
+55,Mimi,excited,The motorbike!,055_Mimi_excited.mp3,1.15,1fe5d2b60d9a5a362f12
+56,Mimi,excited,The car!,056_Mimi_excited.mp3,0.96,00bc7284742f13e4599a
+57,Mimi,excited,The bike!,057_Mimi_excited.mp3,0.86,7099e2d428241cb61360
+58,Mimi,excited,This one! The car!,058_Mimi_excited.mp3,1.64,952f5eaa4a8c00a1c1a0
+59,Mimi,happy,We want to ride them all!,059_Mimi_happy.mp3,1.76,87c92b0a46bced29610e
+60,Bao Bao,excited,The bus!,060_BaoBao_excited.mp3,1.05,ae586ad69ea547231b46
+61,Bao Bao,excited,The motorbike!,061_BaoBao_excited.mp3,1.23,386583ea19ddaacdf1a3
+62,Bao Bao,excited,The car!,062_BaoBao_excited.mp3,0.98,344efbd405aa40e8e6ea
+63,Bao Bao,excited,The bike!,063_BaoBao_excited.mp3,1.03,5e48d191faedae133ff2
+64,Bao Bao,excited,This one! The bike!,064_BaoBao_excited.mp3,1.83,117c8933b929daf3018c
+65,Bao Bao,happy,We want to ride them all!,065_BaoBao_happy.mp3,1.92,9e2b35aca29611ac9eae
+66,Bao Bao,laugh,Does your neck bump the bus sign?,066_BaoBao_laugh.mp3,3.05,6cd29b7fe1d4e21bb171
