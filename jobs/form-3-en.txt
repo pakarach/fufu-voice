@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Pointy Triangle
+<happy> Today, we're learning about the triangle.
+<happy> It's called Pointy Triangle.
+<excited> Ready? Let's go and play!
+<happy> Today the machine has a pointy shape!
+<happy> It has three sides and a pointy top!
+<kind> Say it with me! Triangle!
+<excited> Draw a triangle in the air! Three sides!
+<happy> Let's see some triangle things!
+<happy> The pizza slice is a triangle.
+<happy> Bye-bye, pizza slice!
+<happy> The party hat is a triangle.
+<happy> Bye-bye, party hat!
+<happy> The tent is a triangle.
+<happy> Bye-bye, tent!
+<happy> The watermelon slice is a triangle.
+<happy> Bye-bye, watermelon slice!
+<excited> Draw a triangle in the air! Three sides!
+<curious> Which one is a triangle?
+<curious> Which one is a triangle?
+<curious> Which one is a triangle?
+<curious> Which one is a triangle?
+<curious> Look around you. Can you see a triangle?
+<cheer> Well done! Now you know the triangle!
+<proud> Do I look good in a party hat?
+<laugh> Sorry, Toby! Bye-bye!
+
+Toby1x
+<excited> Come and play at Toby's house!
+<excited> A triangle!
+<happy> We did it!
+
+Bao Bao
+<curious> The machine is smiling! Who's inside?
+<excited> A triangle!
+<laugh> It is pointy like a mountain!
+<happy> We did it!
+<laugh> The hat went through the ceiling!
+
+Kiki
+<curious> The machine is shaking! What is it?
+<excited> A pizza slice!
+<excited> A party hat!
+<happy> Triangle!
+<laugh> Whose birthday is it? Let's blow the candles!
+<curious> Is there one more?
+<excited> A tent!
+<excited> A watermelon slice!
+<happy> Triangle!
+<laugh> Watch out for the seeds!
+
+Mimi
+<excited> A pizza slice!
+<happy> Triangle!
+<laugh> Stretchy cheese! Smells so good!
+<curious> Here comes another! What is it?
+<excited> A party hat!
+<excited> A tent!
+<happy> Triangle!
+<laugh> The whole gang can sleep inside!
+<curious> The last one! What is it?
+<excited> A watermelon slice!
+
+Fufu
+<excited> This one! Triangle!
+<excited> This one! Triangle!
+
+Ollie
+<excited> This one! Triangle!
+<excited> This one! Triangle!
+<excited> Ollie sees a triangle roof!

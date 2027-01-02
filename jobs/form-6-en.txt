@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> The Five Shape Party
+<happy> Today, we're guessing all five shapes.
+<happy> It's called The Five Shape Party.
+<excited> Ready? Let's go and play!
+<happy> Guess the shapes, then we'll have a party!
+<curious> What shape is this?
+<happy> Bye-bye, circle!
+<curious> What shape is this?
+<happy> Bye-bye, square!
+<curious> What shape is this?
+<happy> Bye-bye, triangle!
+<happy> Two more shapes!
+<curious> What shape is this?
+<happy> Bye-bye, star!
+<curious> What shape is this?
+<happy> Bye-bye, heart!
+<happy> Let's find the shapes!
+<curious> Which one is a circle?
+<curious> Which one is a square?
+<curious> Which one is a triangle?
+<curious> Which one is a star?
+<curious> Which one is a heart?
+<excited> Draw a circle in the air! Round and round!
+<excited> Draw a heart in the air!
+<excited> All five shapes together!
+<kind> Which shape do you like best?
+<cheer> Well done! You know five shapes!
+<happy> That's all our shapes. You were amazing!
+<laugh> A very, very long shape! Bye-bye!
+
+Kiki
+<excited> An ice cream shop! Yummy!
+<curious> Here comes the first shape!
+<excited> Circle!
+<excited> Square!
+<curious> What shape is next?
+<excited> Triangle!
+<laugh> Your head is a circle, but what shape is your neck?
+
+Toby1x
+<excited> Circle!
+<curious> What shape is next?
+<excited> Square!
+<excited> Triangle!
+
+Mimi
+<curious> What shape is next?
+<excited> Star!
+<excited> Heart!
+
+Bao Bao
+<excited> Star!
+<curious> What shape is next?
+<excited> Heart!
+
+Fufu
+<excited> This one! Circle!
+<excited> This one! Triangle!
+<excited> This one! Heart!
+<happy> Circle!
+<happy> Square!
+<happy> Triangle!
+<happy> Star!
+<happy> Heart!
+
+Ollie
+<excited> This one! Square!
+<excited> This one! Star!
+<happy> Circle!
+<happy> Square!
+<happy> Triangle!
+<happy> Star!
+<happy> Heart!
+<laugh> Ollie likes the ones he can eat!

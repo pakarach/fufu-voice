@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Hello, Square
+<happy> Today, we're learning about the square.
+<happy> It's called Hello, Square.
+<excited> Ready? Let's go and play!
+<happy> The shape machine came to read with us!
+<happy> It has four sides, all the same!
+<kind> Say it with me! Square!
+<excited> Draw a square in the air! Four sides!
+<happy> Let's see some square things!
+<happy> The block is a square.
+<happy> Bye-bye, block!
+<happy> The ice cube is a square.
+<happy> Bye-bye, ice cube!
+<happy> The gift box is a square.
+<happy> Bye-bye, gift box!
+<happy> The cushion is a square.
+<happy> Bye-bye, cushion!
+<excited> Draw a square in the air! Four sides!
+<curious> Which one is a square?
+<curious> Which one is a square?
+<curious> Which one is a square?
+<curious> Which one is a square?
+<curious> Look around you. Can you see a square?
+<cheer> Well done! Now you know the square!
+<happy> I like square toast!
+<laugh> Still yummy! Bye-bye!
+
+Mimi
+<excited> The library! So many books!
+<excited> A square!
+<happy> We did it!
+
+Toby1x
+<curious> The machine is smiling! Who's inside?
+<excited> A square!
+<laugh> It looks like Toby's window!
+<happy> We did it!
+<laugh> One bite, and it is not a square anymore!
+
+Fufu
+<curious> The machine is shaking! What is it?
+<excited> A block!
+<laugh> Fufu can build a house with it!
+<excited> An ice cube!
+<happy> Square!
+<curious> Is there one more?
+<excited> A gift box!
+<laugh> Can Fufu shake it? What is inside?
+<excited> A cushion!
+<happy> Square!
+
+Ollie
+<excited> A block!
+<happy> Square!
+<curious> Here comes another! What is it?
+<excited> An ice cube!
+<laugh> Brrr! So cold! It is melting!
+<excited> A gift box!
+<happy> Square!
+<curious> The last one! What is it?
+<excited> A cushion!
+<laugh> So soft! Can Ollie sit on it?
+
+Kiki
+<excited> This one! Square!
+<excited> This one! Square!
+
+Bao Bao
+<excited> This one! Square!
+<excited> This one! Square!
+<excited> Bao Bao sees a square window!
