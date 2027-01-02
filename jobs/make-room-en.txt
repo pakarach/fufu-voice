@@ -1,0 +1,76 @@
+Fufu
+<happy> Meet Jubjib
+<excited> Ollie, I brought a new friend!
+<proud> Right here! Let me introduce you. This is Jubjib.
+<whisper> You can't see Jubjib. You have to imagine.
+<laugh> Jubjib says, wow, Ollie is so big!
+<happy> About this big. With three ears!
+<scared> Mimi, stop! Don't step on Jubjib!
+<whisper> You have to imagine. Three ears. This big.
+<curious> A skirt? Jubjib, are you wearing a skirt?
+<laugh> Jubjib says, sure, why not?
+<happy> Everybody, make room for Jubjib!
+<neutral> A bit more. Jubjib does big moves.
+<laugh> Jubjib says, oops, sorry!
+<happy> Oh, Toby! How long have you been there?
+<surprised> Toby...
+<sorry> I'm sorry, Toby. I was so busy with Jubjib.
+<curious> Hmm? What's that, Jubjib?
+<kind> Jubjib says, I saw Toby from the very start.
+<kind> And Jubjib says, Toby, come and take my place in the middle.
+<surprised> Oh! Can you hear Jubjib, too?
+<excited> Really? Where?
+<laugh> More room!
+<happy> Today I learned about someone new. When someone new comes, look for them, and make some room!
+<happy> Let's open Fufu's sticker book!
+<curious> Hello, this is Jubjib. You tell people a new friend's name. You...?
+<neutral> Introduce.
+<curious> Your friend has no space, so you move over a little. You...?
+<neutral> Make room.
+<curious> They just got here. They don't know anyone yet. They are...?
+<neutral> Someone new.
+
+Ollie
+<happy> Fufu! Welcome to my house!
+<curious> A new friend? Where?
+<surprised> Here? But I don't see anyone.
+<happy> Oh! Well, hello there, Jubjib.
+<shy> Thank you. How big is Jubjib?
+<kind> Fufu's new friend. Right there by your foot.
+<happy> I moved over. Is that enough, Jubjib?
+<laugh> Jubjib stepped on my foot. It didn't hurt at all!
+<curious> Hey, who is that over there?
+<surprised> That was ages ago! Why didn't you come in?
+<kind> Anywhere. We can make room for everyone.
+<happy> Next time someone new comes, let's look for them first.
+<scared> As big as a house? Everybody, make more room!
+<laugh> More room!
+
+Mimi
+<happy> Ollie! Fufu! I'm here!
+<surprised> Eek! Who is Jubjib?
+<curious> I don't see anybody.
+<excited> Oh, I see! And a pink skirt, too!
+<excited> Let's dance! Jubjib goes in the middle.
+<laugh> Wow! Jubjib spins better than me!
+<neutral> Nobody. Maybe it's Jubjib?
+<sorry> I'm sorry, too.
+<excited> One, two, three, spin!
+<kind> The ones we can see, and the ones we can't.
+<laugh> More room!
+
+Toby1x
+<shy> Um. Hello. It's me. Toby.
+<sad> Since Jubjib put the skirt on.
+<sad> I waved. But nobody saw me.
+<sad> I thought maybe I was invisible, too.
+<sad> You all made room for Jubjib. But there was no room for me.
+<curious> What is Jubjib saying?
+<shy> Really? Jubjib saw me?
+<curious> But then where will Jubjib stand?
+<excited> Then let's dance! Jubjib, hold my paw!
+<laugh> Jubjib says I'm the best dancer of all!
+<happy> Of course! Loud and clear!
+<happy> You know, I brought a friend, too.
+<proud> Right here! This is Tubtub. He's as big as a house!
+<laugh> More room!
