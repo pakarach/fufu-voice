@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Loud and Quiet
+<happy> Today, we're learning loud and quiet.
+<happy> It's called Loud and Quiet.
+<excited> Ready? Let's go and play!
+<happy> Who is loud? Who is quiet? Let's listen!
+<happy> The lion is loud. Loud!
+<excited> Shout it out! Wow!
+<happy> Bye-bye, lion!
+<happy> The mouse is quiet. Quiet!
+<whisper> Whisper. Shh!
+<happy> Bye-bye, mouse!
+<happy> There is more! Let's see.
+<happy> The elephant is loud. Loud!
+<excited> Shout it out! Wow!
+<happy> Bye-bye, elephant!
+<happy> The chick is quiet. Quiet!
+<whisper> Whisper. Shh!
+<happy> Bye-bye, chick!
+<happy> Let's play the finding game!
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<excited> Stand up! Let's do it together!
+<excited> Quick game! Loud!
+<whisper> Quiet!
+<excited> Loud again!
+<whisper> Quiet again!
+<cheer> Well done! You know loud and quiet!
+<whisper> At bedtime, we are quiet.
+<shy> That was just a train! Bye-bye!
+
+Fufu
+<excited> The forest is so quiet. Shh!
+<curious> Who is in there?
+<excited> A lion!
+<surprised> Fufu's fur is standing up!
+<excited> A mouse!
+<happy> Quiet, quiet, quiet!
+
+Bao Bao
+<excited> A lion!
+<happy> Loud, loud, loud!
+<curious> Here's another one! Who is it?
+<excited> A mouse!
+<whisper> You have to listen very carefully!
+
+Ollie
+<curious> It's moving! It's moving!
+<excited> An elephant!
+<laugh> That's Ollie's cousin!
+<excited> A chick!
+<happy> Quiet, quiet, quiet!
+<laugh> Oops! Ollie's whisper is still loud!
+
+Mimi
+<excited> An elephant!
+<happy> Loud, loud, loud!
+<curious> Is there one more?
+<excited> A chick!
+<whisper> Shh! Don't scare the baby!
+
+Kiki
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<laugh> But Mr. Geo snores so loud!
+
+Toby1x
+<excited> This one! Quiet!
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<excited> This one! Loud!

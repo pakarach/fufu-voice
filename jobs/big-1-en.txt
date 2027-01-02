@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Big and Small
+<happy> Today, we're learning big and small.
+<happy> It's called Big and Small.
+<excited> Ready? Let's go and play!
+<happy> Some toys are big, and some are small!
+<happy> This bear is big. Big!
+<excited> Arms out wide! Big, big, big!
+<happy> Bye-bye, big bear!
+<happy> This duck is small. Small!
+<excited> Crouch down! Small, small, small!
+<happy> Bye-bye, small duck!
+<happy> There is more! Let's see.
+<happy> This ball is big. Big!
+<excited> Arms out wide! Big, big, big!
+<happy> Bye-bye, big ball!
+<happy> This car is small. Small!
+<excited> Crouch down! Small, small, small!
+<happy> Bye-bye, small car!
+<happy> Let's play the finding game!
+<curious> Which one is big?
+<curious> And which one is small?
+<curious> Which one is big?
+<curious> And which one is small?
+<curious> Which one is big?
+<curious> And which one is small?
+<curious> Which one is big?
+<curious> And which one is small?
+<excited> Stand up! Let's do it together!
+<excited> Quick game! Big!
+<excited> Small!
+<excited> Big again!
+<excited> Small again!
+<cheer> Well done! You know big and small!
+<curious> Am I big or small?
+<laugh> We are both big! Bye-bye!
+
+Bao Bao
+<excited> A toy shop! So many toys!
+<curious> Who is in there?
+<excited> A teddy bear!
+<laugh> It is bigger than Bao Bao!
+<excited> A little duck!
+<happy> Small, small, small!
+
+Kiki
+<excited> A teddy bear!
+<happy> Big, big, big!
+<curious> Here's another one! Who is it?
+<excited> A little duck!
+<happy> So tiny and so cute!
+
+Toby1x
+<curious> It's moving! It's moving!
+<excited> A ball!
+<laugh> Toby's arms can't go around it!
+<excited> A toy car!
+<happy> Small, small, small!
+<laugh> Toby is as big as a house!
+
+Mimi
+<excited> A ball!
+<happy> Big, big, big!
+<curious> Is there one more?
+<excited> A toy car!
+<laugh> Only one finger can ride it!
+
+Fufu
+<excited> This one! Big!
+<excited> This one! Small!
+<excited> This one! Big!
+<excited> This one! Small!
+
+Ollie
+<excited> This one! Small!
+<excited> This one! Big!
+<excited> This one! Small!
+<excited> This one! Big!
+<laugh> You are tall, but Ollie is bigger!

@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Open, Close, Peekaboo
+<happy> Today, we're learning open and close.
+<happy> It's called Open, Close, Peekaboo.
+<excited> Ready? Let's go and play!
+<happy> Let's open, close and play peekaboo!
+<excited> Open the box! Peekaboo!
+<excited> Arms out! Open!
+<happy> Close the box. Close!
+<excited> Arms in! Close!
+<happy> Bye-bye, box!
+<excited> Open the door! Peekaboo!
+<excited> Arms out! Open!
+<happy> Close the door. Close!
+<excited> Arms in! Close!
+<happy> Bye-bye, door!
+<happy> There is more! Let's see.
+<excited> Open the window! Peekaboo!
+<excited> Arms out! Open!
+<happy> Close the window. Close!
+<excited> Arms in! Close!
+<happy> Bye-bye, window!
+<excited> Open the book! Peekaboo!
+<excited> Arms out! Open!
+<happy> Close the book. Close!
+<excited> Arms in! Close!
+<happy> Bye-bye, book!
+<happy> Let's play the finding game!
+<curious> Which one is open?
+<curious> And which one is closed?
+<curious> Which one is open?
+<curious> And which one is closed?
+<curious> Which one is open?
+<curious> And which one is closed?
+<excited> Stand up! Let's do it together!
+<excited> Quick game! Open!
+<excited> Close!
+<excited> Open again!
+<excited> Close again!
+<cheer> Well done! You know open and close!
+<curious> If you close your eyes, am I gone?
+<laugh> It's so hard to hide! Bye-bye!
+
+Kiki
+<excited> Kiki loves peekaboo!
+<curious> Who is in there?
+<excited> A box!
+<laugh> There is a chick in there!
+<excited> A door!
+<laugh> No! We can still see your neck!
+
+Ollie
+<excited> A box!
+<curious> Here's another one! Who is it?
+<excited> A door!
+<laugh> A little bear was waiting!
+
+Bao Bao
+<curious> It's moving! It's moving!
+<excited> A window!
+<laugh> The sun says hello!
+<excited> A book!
+<laugh> Oops! Bao Bao is too slow!
+
+Fufu
+<excited> A window!
+<curious> Is there one more?
+<excited> A book!
+<laugh> A star jumped out!
+
+Mimi
+<excited> This one! Open!
+<excited> This one! Closed!
+<excited> This one! Open!
+
+Toby1x
+<excited> This one! Closed!
+<excited> This one! Open!
+<excited> This one! Closed!

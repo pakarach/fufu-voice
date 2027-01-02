@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Up and Down
+<happy> Today, we're learning up and down.
+<happy> It's called Up and Down.
+<excited> Ready? Let's go and play!
+<happy> Who can go up? Let's see!
+<excited> The balloon goes up, up, up!
+<excited> Hands up high! Up, up, up!
+<happy> The balloon comes down, down, down.
+<excited> Crouch down low! Down, down, down!
+<happy> Bye-bye, balloon!
+<excited> The bird flies up, up, up!
+<excited> Hands up high! Up, up, up!
+<happy> The bird flies down, down, down.
+<excited> Crouch down low! Down, down, down!
+<happy> Bye-bye, bird!
+<happy> There is more! Let's see.
+<excited> The butterfly goes up, up, up!
+<excited> Hands up high! Up, up, up!
+<happy> The butterfly comes down, down, down.
+<excited> Crouch down low! Down, down, down!
+<happy> Bye-bye, butterfly!
+<excited> The helicopter goes up, up, up!
+<excited> Hands up high! Up, up, up!
+<happy> The helicopter comes down, down, down.
+<excited> Crouch down low! Down, down, down!
+<happy> Bye-bye, helicopter!
+<happy> Let's play the finding game!
+<curious> Who is up high?
+<curious> And who is down low?
+<curious> Who is up high?
+<curious> And who is down low?
+<curious> Who is up high?
+<curious> And who is down low?
+<excited> Stand up! Let's do it together!
+<excited> Quick game! Up!
+<excited> Down!
+<excited> Up again!
+<excited> Down again!
+<cheer> Well done! You know up and down!
+<proud> My head is always up high!
+<laugh> I haven't seen them in years! Bye-bye!
+
+Fufu
+<excited> A slide! Up we go, and down we come!
+<curious> Who is in there?
+<excited> A balloon!
+<laugh> Wait for Fufu!
+<excited> A bird!
+<laugh> And your feet are way down there!
+
+Mimi
+<excited> A balloon!
+<curious> Here's another one! Who is it?
+<excited> A bird!
+<laugh> Mimi wants to fly too!
+
+Kiki
+<curious> It's moving! It's moving!
+<excited> A butterfly!
+<laugh> It almost sat on Kiki's nose!
+<excited> A helicopter!
+<laugh> Up and down! Kiki is dizzy!
+
+Toby1x
+<excited> A butterfly!
+<curious> Is there one more?
+<excited> A helicopter!
+<laugh> So windy! Look at Toby's tail!
+
+Ollie
+<excited> This one! Up high!
+<excited> This one! Down low!
+<excited> This one! Up high!
+
+Bao Bao
+<excited> This one! Down low!
+<excited> This one! Up high!
+<excited> This one! Down low!

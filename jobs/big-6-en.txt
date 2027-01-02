@@ -1,0 +1,66 @@
+Mr. Geo
+<happy> The Opposite Game
+<happy> Today, we're playing the opposite game.
+<happy> It's called The Opposite Game.
+<excited> Ready? Let's go and play!
+<happy> Let's play with all five pairs!
+<curious> Which one is big?
+<curious> And which one is small?
+<excited> Arms out wide! Big, big, big!
+<excited> Crouch down! Small, small, small!
+<curious> Who is up high?
+<curious> And who is down low?
+<excited> Hands up high! Up, up, up!
+<excited> Crouch down low! Down, down, down!
+<happy> Great! Next pair!
+<curious> Which one is open?
+<curious> And which one is closed?
+<excited> Arms out! Open!
+<excited> Arms in! Close!
+<curious> Who goes fast?
+<curious> And who goes slow?
+<excited> Run on the spot! Fast, fast, fast!
+<excited> Walk very slowly. Slow, slow, slow!
+<happy> This is the last pair!
+<curious> Who is loud?
+<curious> And who is quiet?
+<excited> Shout it out! Wow!
+<whisper> Whisper. Shh!
+<excited> I say a word. You say the opposite!
+<curious> Not big. It is...?
+<curious> Not fast. It is...?
+<curious> Not loud. It is...?
+<curious> Not open. It is...?
+<cheer> Well done! You know five pairs!
+<happy> That's all our opposites. You were amazing!
+<laugh> Toby's neck! Bye-bye!
+
+Mimi
+<excited> A tree house! What fun!
+<excited> This one! Big!
+<excited> This one! Down low!
+
+Fufu
+<excited> This one! Small!
+<laugh> Fufu is small, but eats a lot!
+<excited> This one! Up high!
+
+Ollie
+<excited> This one! Open!
+<excited> This one! Slow!
+
+Kiki
+<excited> This one! Closed!
+<laugh> Peekaboo! Kiki is here!
+<excited> This one! Fast!
+
+Bao Bao
+<excited> This one! Loud!
+<excited> Small!
+<excited> Quiet!
+
+Toby1x
+<excited> This one! Quiet!
+<excited> Slow!
+<excited> Close!
+<laugh> What is the opposite of a long neck?
