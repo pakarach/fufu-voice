@@ -1,0 +1,75 @@
+Fufu
+<happy> In a Minute, Fufu!
+<sleepy> In a minute. I'm looking at the sky.
+<neutral> In a minute.
+<happy> Me! I'll get them in a minute.
+<happy> It's only a minute.
+<curious> What are you all whispering about?
+<curious> Oh. In a minute?
+<happy> Kiki, let's go and play on the swings!
+<curious> Then, Ollie, do you want to play hide-and-seek?
+<sad> Mimi, I'm hungry. Is it time for sandwiches?
+<sad> How long is a minute, anyway?
+<surprised> Oh!
+<sad> My minutes are very, very long.
+<shy> It's okay. I didn't know it felt so lonely to wait for a minute.
+<shy> When there are so many things to do, I don't know where to start.
+<sad> So I put it off, and off. And the pile gets higher and higher.
+<neutral> The flower, the cloth, the cups, and the hat I left behind.
+<happy> The flower. It's only three steps away.
+<excited> Do it now! One, two, three! I'm here!
+<surprised> Wow. It's so pretty! There's a little star inside!
+<excited> That's one done! It was so easy! Next!
+<excited> Do it now! All done! That took no time at all!
+<excited> The cups, in a min... I mean, do it now!
+<happy> All four! I feel as light as a feather!
+<happy> In a minute.
+<laugh> First, sandwiches with all of you. Then we'll look at it together!
+<excited> Let's eat now!
+<happy> Today I learned that when I put things off, the pile gets high. Start with the smallest one, and do it now!
+<happy> Let's open Fufu's sticker book!
+<curious> You don't want to do it right now, so you say...?
+<neutral> In a minute.
+<curious> Not today, and not tomorrow. You just...?
+<neutral> Put it off.
+<curious> Get up and start right away! You say...?
+<neutral> Do it now.
+
+Kiki
+<excited> Fufu, come and see! This flower is opening!
+<neutral> But it will be all done in a minute.
+<whisper> Ollie, how many times did Fufu say that today?
+<laugh> Hee-hee! Okay!
+<happy> Yep. In a minute.
+<neutral> In a minute.
+<sorry> Sorry, Fufu. We were only saying it back to you.
+<curious> So what's in the pile now?
+<happy> See? I've been wanting to show you that all day!
+<laugh> There and back already! You're so fast!
+<surprised> What?
+<excited> Let's eat now!
+
+Ollie
+<happy> Fufu, will you help me with the picnic cloth?
+<whisper> Eleven. And none of it is done.
+<neutral> In a minute.
+<neutral> As long as yours.
+<kind> I know that feeling. The higher it gets, the less you want to start.
+<curious> Which one is the smallest?
+<happy> The cloth! You take that corner.
+<curious> Fufu, do you want to look at the sky some more?
+<excited> Let's eat now!
+
+Mimi
+<curious> Fufu, who was going to bring the cups today?
+<neutral> It was in a minute yesterday, too.
+<whisper> I have an idea. Come here.
+<happy> Tell you in a minute.
+<happy> In a minute.
+<curious> But why do you put off everything?
+<happy> That's only four! Take them one at a time.
+<excited> Then do it now!
+<excited> The pile is getting smaller! Only two left!
+<happy> Now we can have our sandwiches.
+<laugh> That's a minute I can wait for!
+<excited> Let's eat now!
