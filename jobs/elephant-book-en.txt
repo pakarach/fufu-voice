@@ -12,14 +12,18 @@ Ollie
 <curious> I was never afraid of bees.
 <scared> Then I have to start now. Eek! A bee!
 <shy> There isn't one. I'm just practicing.
+<neutral> Page four. Elephants eat all day long.
+<happy> That one I can do. No practice needed.
 <sad> Toby's book is right. Mimi's is wrong. What about mine?
 <sad> Am I a real elephant?
 <shy> Big ears. Long trunk.
 <curious> But why am I not like the book?
 <surprised> That's true. He never met me!
+<shy> I don't know. I'd like to read that one.
 <scared> Hup!
 <excited> I can jump! I can!
 <proud> Of course. Yesterday, you said you'd give me a banana.
+<kind> You sang a song to a tree, when the tree was sick.
 <happy> Granny, I want to add one more page.
 <proud> A page about me. This elephant likes to jump, and he is kind.
 <whisper> Shh. Granny is asleep. The book got that one right, too.
@@ -41,10 +45,12 @@ Toby1x
 <excited> Ollie, let's go and jump!
 <curious> But you jumped so high yesterday!
 <surprised> Where? Where's the bee?
+<laugh> The bee in the book is scarier than a real one!
 <scared> Ollie is being an elephant, the way the book says. He can't jump any more.
 <excited> Is there one about dogs?
 <neutral> Dogs like to chase their tails.
 <proud> That one is true!
+<curious> Then who will write about Ollie?
 <excited> Jump, Ollie! One, two, three!
 <curious> And do you really remember everything?
 <scared> The book got that one right!
@@ -58,6 +64,8 @@ Mimi
 <laugh> But I love to play in the water!
 <excited> If you want to know, try it yourself!
 <happy> This elephant can jump. And he isn't afraid of bees!
+<curious> And what about me? What do you remember?
+<shy> You remember that?
 <happy> And a page about a cat who loves water!
 <whisper> Sweet dreams, Granny.
 

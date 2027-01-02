@@ -16,6 +16,7 @@ Mimi
 <scared> Kiki, watch out! Fufu is still at the bottom!
 <sad> Because I've been saying it all day. Right?
 <sad> So the big one got lost in all the little ones.
+<curious> What if I only say it once?
 <shy> Because I care about you. What if I don't say it, and someone gets hurt?
 <shy> Well, yes.
 <curious> And when it doesn't? What do I say?
@@ -31,6 +32,7 @@ Fufu
 <happy> Okay. I'll walk slowly.
 <curious> Mimi, you say watch out a lot.
 <happy> I'm going to have some orange juice.
+<scared> Ollie, breathe!
 <sad> Now I'm afraid to play at all.
 <sad> The water looks lonely, too.
 <whisper> Let's play over there, where Mimi can't see us.
@@ -39,6 +41,7 @@ Fufu
 <curious> Mimi, why do you always say it?
 <happy> Say, have fun!
 <kind> There's nobody at the bottom. I checked.
+<excited> One, two, three!
 <happy> Have fun, Mimi!
 <happy> Today I learned to say, have fun! Say watch out when it really matters, and then go and play!
 <happy> Let's open Fufu's sticker book!
@@ -61,17 +64,21 @@ Kiki
 <scared> Oh! That was close!
 <shy> I almost landed on a very fluffy cushion.
 <sorry> Mimi told me, but I didn't listen.
+<happy> If you say it once, I'll listen. I promise.
 <kind> Oh! So watch out means you love me.
 <excited> Louder!
 <laugh> Have fun, chair with legs!
 <happy> Now it's your turn on the slide, Mimi!
 <happy> Watch out, Mimi! It's going to be fun!
+<excited> One, two, three!
 <happy> Have fun, Mimi!
 
 Ollie
 <happy> I'll just sit in the water.
 <laugh> Well, yes. It's water, Mimi.
 <neutral> I'm going to breathe now.
+<scared> I stopped breathing.
+<neutral> Phew. I'm breathing very carefully.
 <sad> It's a water park, and nobody is in the water.
 <whisper> Go quietly.
 <scared> Wait, Kiki! Fufu really is down there!
@@ -80,4 +87,5 @@ Ollie
 <happy> Then why not save it for when it really matters?
 <happy> That sounds so nice! Now tell the orange juice.
 <kind> We care about you, too.
+<excited> One, two, three!
 <happy> Have fun, Mimi!
