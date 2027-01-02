@@ -19,6 +19,7 @@ Mimi
 <laugh> You couldn't find your bed?
 <shy> So you don't think I'm bad?
 <shy> Oh, Bao Bao.
+<laugh> Me, too. He knows a good sock when he sees one.
 <curious> What game?
 <excited> Tidy, tidy, tidy!
 <shy> You left it here last week, Toby.
@@ -40,8 +41,10 @@ Bao Bao
 <laugh> Phew! I thought I was the only messy one!
 <shy> There's bread under my bed from last month.
 <kind> Not at all. I came to see you. I didn't come to see your room.
+<happy> But I do like the tiger, too.
 <whisper> Hurry! The tiger is moving!
 <curious> That one over there is still a bit crooked.
+<kind> I like it this way. It looks friendly.
 <laugh> Eek! Run! What a pretty tiger!
 <laugh> Roar!
 
@@ -62,6 +65,7 @@ Toby1x
 <excited> Done! And the tiger is still asleep!
 <surprised> Ah! My bone sock!
 <laugh> The tiger gave it back!
+<happy> It isn't perfect, but it looks just like you!
 <happy> What shall we play?
 <laugh> Don't eat my socks!
 <laugh> Roar!
