@@ -1,0 +1,75 @@
+Toby1x
+<excited> Toby and the Fastest Line
+<excited> Race you! Look, there are two checkout lines!
+<proud> I'll take that one. It's faster for sure!
+<excited> I'll get there before Bao Bao, and then I'll wave!
+<curious> Hey, why isn't my line moving?
+<surprised> Bao Bao's line moved! One whole step!
+<excited> Then I'm going to that line!
+<happy> That's fine. This line is fast.
+<surprised> What? Now that line moved! The one in front of me is already paying!
+<excited> I'm going back!
+<scared> Because whatever line I'm in, it's always the slow one!
+<sad> Six times. And I'm still at the very end.
+<surprised> What? You didn't even hurry! How did you get so far?
+<sad> I ran and ran, and I didn't get anywhere.
+<scared> But what if I picked the wrong line?
+<sad> But waiting is so boring.
+<curious> How do you play?
+<excited> She's going to make a honey cake!
+<curious> And up there, someone has ten carrots.
+<excited> Hoppy, the mail carrier!
+<happy> Next one, next one! Soap, and a rubber duck!
+<laugh> Auntie Bear takes a bath with a rubber duck!
+<whisper> Fufu, shh. I'm guessing a basket.
+<sad> What, already? That was so fast! I'm not done guessing!
+<surprised> It's the same line. Why is it fast now?
+<happy> When I'm patient, time goes faster. That's so funny.
+<kind> You go first, ma'am. I'm not in a hurry.
+<laugh> Well, I want to guess what's in her basket, too!
+<excited> Bananas, milk, and ice! It's a smoothie!
+<excited> Next one!
+
+Bao Bao
+<happy> We've got everything. Let's go and pay.
+<neutral> I'll stand in this one, behind Auntie Bear.
+<happy> Okay. I'll be watching.
+<neutral> Toby, you have to go to the back.
+<curious> Toby, why do you switch back and forth?
+<happy> There are only two ahead of me now.
+<neutral> I just stood here.
+<happy> It's not boring. I play Guess the Basket.
+<whisper> Look in Auntie Bear's basket. Flour, eggs, and honey.
+<happy> Who eats that many carrots?
+<laugh> Yes! You're even better at this than me!
+<curious> Who takes a bath with a duck?
+<neutral> Toby, it's your turn.
+<laugh> A minute ago, you said it was slow!
+<surprised> Toby is not in a hurry!
+<excited> Next one!
+
+Auntie Bear
+<kind> No need to hurry, dear. Your turn will come.
+<curious> Toby, dear, how many times have you switched?
+<kind> Every time you switch, you have to start all over again.
+<laugh> I've been standing in lines all my life, and I've never met a wrong one.
+<happy> That's right! Very good!
+<whisper> That one is mine, too, dear. My second basket.
+<shy> Don't tell anyone, all right?
+<kind> Because this time, you can be patient.
+<happy> I'm going to write that on my calendar!
+
+Fufu
+<happy> Toby, Bao Bao, are you still here? I was waiting outside!
+<surprised> Toby is standing still? In a line? Really?
+<curious> Toby, that granny behind you has a heavy basket.
+<laugh> I knew it!
+<excited> Next one!
+<happy> Today I learned to be patient. If we play while we wait, our turn comes in no time!
+<happy> Let's open Fufu's sticker book!
+<curious> You have your shopping, and now you stand and wait to pay. It's the...?
+<neutral> Checkout line.
+<curious> This one, that one, and this one again. You...?
+<neutral> Switch back and forth.
+<curious> You can wait without a fuss and without a hurry. You can...?
+<neutral> Be patient.
