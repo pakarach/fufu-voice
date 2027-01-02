@@ -1,0 +1,84 @@
+Toby1x
+<excited> Toby the Announcer
+<excited> Hello, sports fans! Today I'm your announcer!
+<proud> No problem. A real announcer can call anything!
+<excited> And there it is! Kiki is doing some head scratching! Left side! Right side!
+<excited> What a scratch! Right over the finish line!
+<excited> Look at that spin! One turn! Two turns! The whole crowd is on its feet!
+<excited> Fufu walks onto the field! Big steps! Fluffy tail! Beautiful!
+<excited> And here comes Ollie! The biggest one on the field!
+<excited> Ollie said "um"! Fans, he said "um"!
+<excited> Ollie asks a question! Now he's standing still. Very still!
+<excited> Will it be the left leg or the right leg? Everyone is waiting!
+<excited> Ollie starts to run! Slowly! Thump, thump, thump!
+<surprised> Ollie stops! What happened, fans?
+<excited> His head is down! His ears are down! Even his trunk is down!
+<curious> Huh? Why? It was just getting good.
+<surprised> I was so busy talking, I never looked at his face.
+<curious> But Kiki liked it. Fufu liked it. Why didn't Ollie?
+<laugh> Ha, ha! That's funny.
+<shy> Um, you don't have to say that part.
+<scared> Stop, Kiki! I don't even know where to put my paws!
+<sad> Being watched makes you go all stiff. Now I get it.
+<sorry> Ollie, I'm sorry. I just wouldn't stop talking.
+<surprised> Oh, no. And I called the whole stadium to watch.
+<kind> Then I'll be quiet. You go ahead and run.
+<whisper> Quieter than the grass.
+<whisper> It wants to talk! But I'm holding it in.
+<surprised> I can? What should I say?
+<cheer> Ollie, keep going! I'm right here!
+<happy> Now I know. A few good words can be really loud.
+<excited> Sports fans, this is Ollie, and he's my friend!
+<cheer> Hooray! Cheer them on!
+
+Kiki
+<curious> But nobody is playing anything today.
+<laugh> Ha, ha! Am I that good at scratching?
+<excited> This is fun! Do me again! I'm going to spin!
+<whisper> Fufu, Ollie is as stiff as a board.
+<curious> Then how about I announce you for a while?
+<excited> Toby is standing. Toby blinks. Toby swallows.
+<excited> Toby laughs! There's a gap in his teeth! Everybody can see the gap!
+<excited> Toby's face is red! It's getting redder and redder!
+<whisper> Toby, your mouth is shaking.
+<excited> Just a little more! You can do it!
+<cheer> Hooray! Cheer them on!
+
+Fufu
+<happy> That sounds like fun! What are you doing, Toby?
+<shy> Wow. I only walked in, and I feel so cool.
+<surprised> Toby, stop!
+<neutral> Ollie isn't having fun. Look at his face.
+<kind> That's just how Ollie felt. Like being watched all the time.
+<whisper> There he goes. He's halfway around.
+<happy> That's not announcing anymore. That's how you cheer them on.
+<cheer> Hooray! Cheer them on!
+<happy> Today I learned how to cheer them on. Look at your friend's face first, then say what your friend needs!
+<happy> Let's open Fufu's sticker book!
+<curious> Who tells everyone what is happening in the game? It's the...?
+<neutral> Announcer.
+<curious> Lots of eyes are on you, and you go all stiff. You're...?
+<neutral> Being watched.
+<curious> Your friends are tired, but they're almost there. You...?
+<neutral> Cheer them on.
+
+Ollie
+<neutral> Hi, everyone. I came to practice running a little.
+<shy> Um, hello.
+<surprised> Are you calling everything I do?
+<scared> I was just going to stretch my legs.
+<scared> Oh, no. Now I forgot which one.
+<sad> I don't want to run anymore.
+<sad> I think I'll go and rest over there.
+<sad> I know you weren't being mean.
+<shy> But I'm a slow runner. I wanted to practice when nobody was looking.
+<neutral> I just want to run one lap. Only one.
+<curious> Really quiet?
+<sad> I'm so tired. There's just a little left, but my legs won't go.
+<neutral> You know, it's a little too quiet.
+<shy> Toby, could you say something?
+<kind> Don't say what I'm doing. Just tell me I can keep going.
+<excited> My legs are going! They're going!
+<happy> One whole lap! The first one in my life!
+<laugh> Okay, you can announce me now. Just one sentence.
+<cheer> Hooray! Cheer them on!
