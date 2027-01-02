@@ -1,0 +1,72 @@
+Ollie
+<curious> The Book Says So
+<excited> Elephants! That's a book about me!
+<neutral> Page one. Elephants never forget.
+<happy> That's right! I remember everything.
+<neutral> Page two. Elephants can't jump.
+<surprised> Oh. They can't jump?
+<sad> But I jumped with Toby yesterday.
+<scared> Does that mean I did it wrong?
+<sad> I can't. The book says elephants can't jump.
+<neutral> Page three. Elephants are afraid of bees.
+<curious> I was never afraid of bees.
+<scared> Then I have to start now. Eek! A bee!
+<shy> There isn't one. I'm just practicing.
+<sad> Toby's book is right. Mimi's is wrong. What about mine?
+<sad> Am I a real elephant?
+<shy> Big ears. Long trunk.
+<curious> But why am I not like the book?
+<surprised> That's true. He never met me!
+<scared> Hup!
+<excited> I can jump! I can!
+<proud> Of course. Yesterday, you said you'd give me a banana.
+<happy> Granny, I want to add one more page.
+<proud> A page about me. This elephant likes to jump, and he is kind.
+<whisper> Shh. Granny is asleep. The book got that one right, too.
+<whisper> Sweet dreams, Granny.
+
+Granny Koala
+<whisper> Ollie, dear, I found a book about elephants.
+<kind> Those are facts, dear. Somebody looked at a lot of elephants.
+<happy> There is, dear. The pink one.
+<kind> Look at your ears, dear. Look at your trunk.
+<happy> You're as real as can be!
+<kind> The writer met lots of elephants. But he never met you.
+<surprised> Oh, my! All the shelves are shaking!
+<curious> What page, dear?
+<kind> How lovely. Each of you is one of a kind.
+<sleepy> Well, that one... is not quite true.
+
+Toby1x
+<excited> Ollie, let's go and jump!
+<curious> But you jumped so high yesterday!
+<surprised> Where? Where's the bee?
+<scared> Ollie is being an elephant, the way the book says. He can't jump any more.
+<excited> Is there one about dogs?
+<neutral> Dogs like to chase their tails.
+<proud> That one is true!
+<excited> Jump, Ollie! One, two, three!
+<curious> And do you really remember everything?
+<scared> The book got that one right!
+<excited> You, too, Granny! A koala who doesn't nap all day!
+<whisper> Sweet dreams, Granny.
+
+Mimi
+<curious> What are you two doing?
+<excited> Granny, is there a book about cats, too?
+<neutral> Cats don't like water.
+<laugh> But I love to play in the water!
+<excited> If you want to know, try it yourself!
+<happy> This elephant can jump. And he isn't afraid of bees!
+<happy> And a page about a cat who loves water!
+<whisper> Sweet dreams, Granny.
+
+Fufu
+<happy> Today I learned about one of a kind. Books can tell you a lot, but only you can tell your own story!
+<happy> Let's open Fufu's sticker book!
+<curious> Somebody checked it, and it's true, so they put it in a book. It's a...?
+<neutral> Fact.
+<curious> Can you do it, or not? Don't guess. Go and...?
+<neutral> Try it yourself.
+<curious> There is only one Ollie in the whole wide world. He is...?
+<neutral> One of a kind.
