@@ -1,0 +1,74 @@
+Bao Bao
+<happy> Saving the Best for Last
+<happy> My cake has the biggest strawberry of all!
+<neutral> I'm going to eat the cake first. Nice and slow.
+<happy> And the strawberry goes right here.
+<happy> Mmm, so good. I'll go and get some milk.
+<happy> Here's my milk. And now it's time for my...
+<surprised> My strawberry! Where did it go?
+<sad> You... ate it?
+<sad> But that was the best part!
+<sad> I love them more than anything! So I save it for last.
+<sad> But if you eat it first, it's gone first.
+<sad> I know you didn't mean it. But I'm still sad.
+<surprised> For me? But it's your favorite.
+<happy> Thank you, Toby. I'm not sad anymore.
+<kind> Let's each have half.
+<happy> No. I want to eat this one with Toby.
+<excited> Chomp!
+<excited> Wow! This strawberry is even bigger!
+<laugh> Ha, ha! I'm saving it. Thank you for asking!
+
+Toby1x
+<excited> Mine, too! Chomp! All gone!
+<whisper> Kiki, why did he move his strawberry away?
+<curious> Poor little strawberry. Are you lonely? Nobody wants you.
+<proud> I'm going to help Bao Bao. I'm so kind!
+<excited> Chomp!
+<happy> It's so sweet!
+<happy> Don't worry, Bao Bao! I ate it for you!
+<happy> Yes! You don't have to thank me!
+<surprised> What? I thought you didn't like strawberries.
+<scared> If you love it, why would you save it? You eat the best part first!
+<sad> I thought I was helping. But I ate the thing he loved the most.
+<sorry> I'm sorry, Bao Bao. I guessed wrong, and I didn't ask.
+<sad> That's okay. I'll stay with you.
+<curious> Kiki, I want to make it up to him. What can I do?
+<scared> I can't! It's in my tummy!
+<sad> I ate Bao Bao's strawberry. The one he was saving.
+<curious> How did he make it up to you?
+<excited> I know! I have one last cookie!
+<neutral> It's my favorite one. But I want Bao Bao to have it.
+<kind> Here's my cookie, Bao Bao. You can have all of it.
+<happy> That's why I want to give it to you.
+<excited> Really?
+<excited> Chomp!
+<curious> Bao Bao, do you not like it, or are you saving it?
+<laugh> I'll guard it for you. From over here!
+
+Kiki
+<excited> Mine, too! One bite, and it's gone!
+<whisper> Maybe he doesn't like it.
+<curious> Toby, what are you doing?
+<curious> You two eat cake in two different ways.
+<shy> I got it wrong, too. I'm the one who said he didn't like it.
+<curious> Spit it out?
+<surprised> Toby is giving away a cookie? This is a big day!
+<happy> Toby will eat it now, and Bao Bao will save it for last. Right?
+
+Mr. Geo
+<happy> Hello! I came to buy some bread. Why is everyone so quiet?
+<kind> Oh, I see. I save the best for last, too.
+<shy> When I was little, my brother ate all the filling in my pie.
+<happy> On every birthday, he gives me half of his. He still does!
+<happy> Good news, children! There's a new strawberry cake!
+
+Fufu
+<happy> Today I learned to make it up to a friend. When we make someone sad, we say sorry, and then we do something kind!
+<happy> Let's open Fufu's sticker book!
+<curious> It's the part you love the most, so you wait. You...?
+<neutral> Save it for last.
+<curious> You didn't ask, and it wasn't true. Oops! You...?
+<neutral> Guess wrong.
+<curious> You made a friend sad, so you do something kind. You...?
+<neutral> Make it up.

@@ -1,0 +1,70 @@
+Kiki
+<excited> The Lucky Leaf
+<excited> I found it! A leaf with four points! It's a lucky leaf!
+<proud> I'll put it behind my ear. Then the luck can get in.
+<happy> Watch this. I'll stand on one foot. I always fall over.
+<excited> See? It really is lucky!
+<excited> Now I'll spin around three times!
+<proud> It wasn't me. It was the leaf.
+<happy> I can even do math! Two plus two is four!
+<neutral> I was much slower before.
+<scared> Don't say that, Toby! That's the scariest thing ever.
+<excited> Next, I'll walk along this log. I've never made it to the end.
+<happy> One step. Two steps. This is easy.
+<excited> I made it! I made it all the way! Thank you, leaf!
+<surprised> Huh? The leaf! Where is the leaf?
+<scared> A long time ago? So I did it without any luck?
+<scared> I could have fallen! I could fall down right now!
+<sad> It was just by chance.
+<shy> Well, every day. At bedtime, too.
+<surprised> Skill? My very own?
+<curious> Then I'll try again. With no leaf.
+<scared> My heart is going boom, boom.
+<neutral> One step. Two steps. Three steps.
+<excited> I made it! I did it with my own skill!
+<kind> I still like the leaf, though. It made me brave enough to try.
+<surprised> What? So it was never a lucky leaf at all?
+<laugh> Oh, well! Counting is not my skill yet!
+
+Toby1x
+<surprised> Really? Then you'll be lucky all day long!
+<excited> One, two, three, four, five! You didn't fall!
+<excited> Leaf, leaf, please make the sky blue!
+<surprised> The sky is blue!
+<curious> What happens if you lose the leaf?
+<excited> Go, Kiki! You've got the lucky leaf!
+<whisper> That's Kiki's leaf!
+<whisper> Should we tell Kiki?
+<shy> It's over there. It dropped off a long time ago.
+<happy> That's right! You stood on one foot, and you spun, and you walked on a log!
+<excited> And skill can't drop off! It stays with you!
+<whisper> Just a little more.
+<excited> Hooray for Kiki!
+<surprised> Kiki! Mimi! I just counted. This leaf has five points!
+
+Mimi
+<curious> Does luck go in through your ears?
+<happy> Wow! That was beautiful, Kiki!
+<laugh> Toby, it was already blue.
+<kind> But you could do that before.
+<surprised> Toby, look at the ground.
+<whisper> It must have dropped off when Kiki was spinning.
+<whisper> Wait. Look. Kiki is doing so well.
+<kind> But you didn't fall, Kiki.
+<curious> Once can be by chance. But you did it again and again.
+<curious> Do you practice a lot?
+<happy> Then it isn't luck at all. That's skill!
+<kind> It's okay to be scared. Your feet remember how.
+<excited> Hooray for Kiki!
+<happy> Then keep it as a friend.
+<laugh> Ha, ha! You counted wrong!
+
+Fufu
+<happy> Today I learned about skill. When we practice every day, it stays with us, and it never drops off!
+<happy> Let's open Fufu's sticker book!
+<curious> You carry it, and you think good things will happen. It's...?
+<neutral> Lucky.
+<curious> Nobody planned it. It just happened. It was...?
+<neutral> By chance.
+<curious> You practice and practice, until you can do it well. That's a...?
+<neutral> Skill.

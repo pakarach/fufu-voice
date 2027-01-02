@@ -1,0 +1,68 @@
+Ollie
+<curious> Whose Bag Is It?
+<excited> I'm going to visit my grandma, and I packed my own bag!
+<happy> My pajamas, some cookies for Grandma, and my little pillow.
+<happy> Have a good trip, Hoppy!
+<neutral> While I wait, I'll have just one cookie.
+<surprised> Huh? Why is my bag full of paper?
+<scared> My pajamas turned into letters!
+<scared> Oh, no! It's a mix-up!
+<sad> My little pillow has never flown alone.
+<scared> We're looking for Hoppy! He has a blue bag, just like this one!
+<shy> Oh, dear. Those are mine.
+<shy> The truth is, it's my fault, too.
+<shy> When you picked it up, I thought something was funny. But I didn't say so.
+<sad> He's a grown-up. I thought grown-ups never get mixed up.
+<happy> Okay. I will.
+<happy> How pretty! Now my bag isn't like any other.
+<neutral> Check first. This one has a pink bow. It's mine!
+<surprised> Hoppy, wait! Something looks funny!
+<happy> The plane is that way.
+
+Mimi
+<happy> Good for you! What's in it?
+<surprised> Wow! Your bags look the same!
+<curious> Let me see. Letters, letters, and more letters!
+<laugh> Pajamas can't turn into letters, Ollie.
+<surprised> Ollie, this is Hoppy's bag!
+<scared> Then your bag is getting on the plane!
+<excited> Come on, let's find him!
+<excited> Hoppy! Wait!
+<curious> Why not?
+<happy> And we should all check first.
+<excited> Put a bow on it! I have a pink one!
+
+Hoppy
+<excited> Hello, kids! I'm flying today, too!
+<laugh> Ha, ha! So they do! You have good taste, Ollie.
+<excited> Oh, it's time! I have to go! The mail can't wait!
+<surprised> There you are! I was looking for you, too!
+<laugh> I opened my bag to get a letter, and out came fish pajamas!
+<sorry> I'm sorry, Ollie. I was in a hurry, and I took the wrong bag.
+<laugh> Ha, ha! Grown-ups get mixed up all the time!
+<kind> Yesterday I wore two different socks to work. All day!
+<kind> Next time, if something looks funny, just tell me. It really helps.
+<happy> Can I have one, too? I'd love a bow.
+<shy> Oh! You're right. I'll take a yellow one.
+<proud> Check first. This one has a yellow bow. It's mine!
+<excited> Bye, everyone! The mail can't wait!
+<surprised> What is it, Ollie?
+<laugh> Ha, ha! You see? Grown-ups have to check first, too!
+
+Kiki
+<happy> Ollie! Mimi! Where are you going?
+<happy> I just saw him! He was over there, scratching his head.
+<laugh> He was holding pajamas with fish on them!
+<laugh> They would never fit over your ears!
+<curious> But they look the same. How can you tell?
+<laugh> If you both have a bow, they'll look the same again!
+
+Fufu
+<happy> Today I learned to check first. And when something looks funny, it's good to say so!
+<happy> Let's open Fufu's sticker book!
+<curious> This one and that one. I can't tell them apart! They...?
+<neutral> Look the same.
+<curious> I have your bag, and you have mine! Oh, no! It's a...?
+<neutral> Mix-up.
+<curious> Look for the name. Look for the bow. Before you take it...?
+<neutral> Check first.

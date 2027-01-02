@@ -1,0 +1,76 @@
+Toby1x
+<excited> Ring, Ring! Fire Drill!
+<excited> A real firefighter! Did you bring the red truck?
+<excited> That's so easy! I can do it!
+<excited> I'm number one!
+<surprised> Oops! I forgot!
+<happy> I forgot my teddy! I just have to get my teddy!
+<sad> But my teddy was all alone.
+<neutral> Walk fast. Don't run. Walk fast. Don't run.
+<surprised> Wait! My apple!
+<shy> I was just going to tell it that I'd be back.
+<sad> But I love them. What if I lose them?
+<curious> Did you ever get it back?
+<surprised> Only one Toby?
+<neutral> People first.
+<proud> Can I try one more time? I can really do it now.
+<neutral> Teddy, you wait there. I have to go.
+<neutral> Walk fast. Don't run. Don't go back.
+<excited> I'm at the meeting place! And I didn't take a thing!
+<excited> Teddy! I'm back!
+<happy> Teddy says I did a great job.
+<surprised> The apple is gone!
+<laugh> That's okay. People first!
+
+Daddy Ollie
+<happy> Hello, children! Today we're going to have a fire drill.
+<laugh> Ha, ha! It's outside. But first, we practice.
+<kind> That's right. No fire at all. We practice so that we won't be scared.
+<neutral> Remember three things. One, stop playing right away. Two, walk fast, but don't run.
+<neutral> Three, go to the meeting place. That's the round rug over here.
+<neutral> Ready? Ring, ring, ring!
+<kind> Toby, if you run, you might fall. Just walk fast.
+<happy> Is everyone here? One, two... Oh? Where's Toby?
+<curious> Toby, why did you go back?
+<kind> Toby, in a real fire, we never go back for our things.
+<kind> I understand. Let's try one more time.
+<neutral> Ring, ring, ring!
+<kind> Toby, let me tell you something.
+<neutral> When I was little, I had a hat. I loved it more than anything.
+<neutral> One day it blew into the river. I was so sad.
+<neutral> No, I didn't. But one day I got a new hat.
+<kind> We can always get new things. But there's only one Toby in the whole world.
+<happy> So firefighters always remember. People first!
+<excited> You've got it! Ring, ring, ring!
+<proud> Wonderful! One, two, three! Everyone is here!
+<happy> The drill is over. You can go back to your teddy now.
+<shy> Um... Fire drills make me hungry.
+
+Ollie
+<proud> That's my dad!
+<neutral> I'm right behind you, Mimi.
+<scared> He's going back!
+<surprised> Toby!
+<kind> That's right. I can't get a new Toby.
+<excited> Hooray for Toby!
+
+Mimi
+<curious> So there's no real fire, right?
+<neutral> Stop playing. Walk fast. Don't run.
+<surprised> He was just here!
+<happy> Good job, Toby! You're here!
+<surprised> Toby!
+<curious> Those things can wait for you, Toby.
+<kind> When you went back, we were all so worried.
+<excited> Hooray for Toby!
+<curious> What about the apple?
+
+Fufu
+<happy> Today I learned, people first. When we hear the bell, we walk right out. Our things can wait!
+<happy> Let's open Fufu's sticker book!
+<curious> There's no real fire. We just practice walking out. It's a...?
+<neutral> Fire drill.
+<curious> We all come to the same spot, and count our friends. It's the...?
+<neutral> Meeting place.
+<curious> Toys can wait. Our friends can't. So it's...?
+<neutral> People first.
