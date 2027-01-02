@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Mr. Geo Airways,001_MrGeo_happy.mp3,1.8,f004f7c7d5cfd1885a43
+2,Mr. Geo,kind,What shall we play while we wait?,002_MrGeo_kind.mp3,1.62,525dd7b269dea2fcc901
+3,Mr. Geo,surprised,Me? An airplane?,003_MrGeo_surprised.mp3,1.86,bafa73b053a12e673938
+4,Mr. Geo,excited,Vroom! Mr. Geo Airways is ready for passengers!,004_MrGeo_excited.mp3,4.01,1511cca1b429db9ab430
+5,Mr. Geo,happy,Welcome aboard! I can fly all day today!,005_MrGeo_happy.mp3,3.34,4518111264d38de75d1e
+6,Mr. Geo,curious,"Passengers, what's our destination today?",006_MrGeo_curious.mp3,2.45,af744c5209391d0d4567
+7,Mr. Geo,surprised,Three destinations! But there's only one airplane!,007_MrGeo_surprised.mp3,3.43,eeac749d61677567a5b4
+8,Mr. Geo,excited,"All right! Everyone, line up behind me! Vroom!",008_MrGeo_excited.mp3,3.9,caecf9e760959c97fa3a
+9,Mr. Geo,happy,"Next stop, the sea! Turning left! Vroom!",009_MrGeo_happy.mp3,3.86,b811660e558dd617c828
+10,Mr. Geo,neutral,All right. Turning right. Vroom.,010_MrGeo_neutral.mp3,2.72,1e13c0e0462d6b4141ff
+11,Mr. Geo,sleepy,Vroom. The moon. Yes.,011_MrGeo_sleepy.mp3,3.28,a4a8197b9a3586ef7041
+12,Mr. Geo,sleepy,It's just the wind. A little wind.,012_MrGeo_sleepy.mp3,2.7,93adaaa1499f058cc522
+13,Mr. Geo,scared,"I'm fine. I said I could fly all day, didn't I?",013_MrGeo_scared.mp3,3.09,50c4138bf193d17b3a83
+14,Mr. Geo,shy,Mine? Well...,014_MrGeo_shy.mp3,1.65,ba5ea8f4ce03aa85ffd5
+15,Mr. Geo,shy,That soft rug. Right over there.,015_MrGeo_shy.mp3,2.59,85e21ea56128a9a15c62
+16,Mr. Geo,sleepy,It is. But I never seem to get there.,016_MrGeo_sleepy.mp3,2.91,b01ce03211137971c3fd
+17,Mr. Geo,shy,You were all waiting so long. I didn't want you to be bored.,017_MrGeo_shy.mp3,3.87,bfbb645f00d223cee25a
+18,Mr. Geo,happy,This flight is coming in to land.,018_MrGeo_happy.mp3,1.9,2116df668991f74d50c0
+19,Mr. Geo,happy,Ahh. It feels so good to land.,019_MrGeo_happy.mp3,2.66,2801d8dd651d6a7c9ba5
+20,Mr. Geo,kind,Of course. That's why they stop and fill up.,020_MrGeo_kind.mp3,2.76,15980b7dc0d20e271a86
+21,Mr. Geo,happy,How beautiful. This is the very best seat.,021_MrGeo_happy.mp3,3.61,33c25b3e0f19141e990e
+22,Mr. Geo,laugh,"Oh, no! Toby is the airplane on the next flight!",022_MrGeo_laugh.mp3,4.24,49a31d685ccfaf7ecaaa
+23,Toby1x,sad,The plane has been sitting there forever. When will it fly?,023_Toby1x_sad.mp3,3.89,200eaeca804bdd12c66e
+24,Toby1x,excited,"Mr. Geo, you're tall, and your arms are long. You can be an airplane!",024_Toby1x_excited.mp3,4.54,cbf756803819b935d86d
+25,Toby1x,excited,The moon!,025_Toby1x_excited.mp3,1.01,ddedb8ae4cac18a63f64
+26,Toby1x,excited,The moon first! It's the farthest!,026_Toby1x_excited.mp3,2.29,7f618fa03edb1740dd23
+27,Toby1x,excited,We're on the moon! Hop very lightly!,027_Toby1x_excited.mp3,2.45,8f3175f9bd3c213d66ac
+28,Toby1x,excited,Back to the moon! I forgot to pick up a rock!,028_Toby1x_excited.mp3,2.64,57e47c77be392e61f6a8
+29,Toby1x,excited,Yay! Then let's go to Mars!,029_Toby1x_excited.mp3,2.05,69b99d209751c7a9072e
+30,Toby1x,curious,Ask it what?,030_Toby1x_curious.mp3,0.84,edd7bd5c0ff62202a218
+31,Toby1x,surprised,There? That's a lot closer than the moon!,031_Toby1x_surprised.mp3,2.44,9775115310cf5724c8d9
+32,Toby1x,sorry,Because I asked for the moon three times.,032_Toby1x_sorry.mp3,2.78,dd20ed82ffaa646ba7b9
+33,Toby1x,excited,I'll be the control tower! You can land! The way is clear!,033_Toby1x_excited.mp3,3.35,3ee49047fe1e6d8ecb39
+34,Toby1x,curious,"Mr. Geo, do real airplanes get tired like this?",034_Toby1x_curious.mp3,3.24,49dcb4220c38bbe61116
+35,Toby1x,surprised,Oh! So that one out there isn't being lazy!,035_Toby1x_surprised.mp3,2.63,9379ea11f4182f548808
+36,Toby1x,kind,"Take a good rest, airplane. I can wait.",036_Toby1x_kind.mp3,2.34,843ff0357aa1029a3a1b
+37,Toby1x,excited,Vroom! It's really taking off!,037_Toby1x_excited.mp3,2.08,99b5182eda09249fb7d7
+38,Toby1x,happy,"Mr. Geo Airways! Where do you want to go, Fufu?",038_Toby1x_happy.mp3,2.96,ca55b9c2ec621ae2a5c1
+39,Toby1x,excited,Vroom! Toby Airways! All aboard!,039_Toby1x_excited.mp3,2.71,8edc435fafec0784eff9
+40,Toby1x,excited,To the moon!,040_Toby1x_excited.mp3,1.18,4c29c0b0d5bf9a5148ee
+41,Ollie,neutral,They said we have to wait. The plane is filling up its energy.,041_Ollie_neutral.mp3,3.61,f248ec72a43164a01229
+42,Ollie,excited,"Spread your wings, Mr. Geo!",042_Ollie_excited.mp3,2.44,84ac325c560e6a287a16
+43,Ollie,happy,My grandma's house!,043_Ollie_happy.mp3,1.62,ed745f5aeffe0c207831
+44,Ollie,happy,"Grandma's house, too! She must be making curry for us.",044_Ollie_happy.mp3,3.48,bf5beb0c618b4b7a33d6
+45,Ollie,curious,"Mr. Geo, your wings are shaking.",045_Ollie_curious.mp3,2.51,52ff3361715ded631a29
+46,Ollie,neutral,Wait. Did anyone ask the airplane?,046_Ollie_neutral.mp3,2.62,89b8fbfe4eedb172bd9d
+47,Ollie,kind,Ask where it wants to go.,047_Ollie_kind.mp3,1.58,dbdd1d5ea55841145308
+48,Ollie,kind,You were tired. Why didn't you tell us?,048_Ollie_kind.mp3,2.81,d28c19b4c7578bdb5d2a
+49,Ollie,happy,I'll be the guiding light. Follow me!,049_Ollie_happy.mp3,2.57,75bc109a9ac0e8438391
+50,Ollie,happy,"It's resting, just like Mr. Geo.",050_Ollie_happy.mp3,2.47,8c8b5021a20b3b7fa8a2
+51,Ollie,excited,"It's had a good rest! Go, go!",051_Ollie_excited.mp3,2.62,3afa2e24e5682360ccbb
+52,Ollie,laugh,"Toby, don't forget to land!",052_Ollie_laugh.mp3,2.93,c54012c846b0dae79db5
+53,Ollie,excited,To the moon!,053_Ollie_excited.mp3,1.3,32833f2ef0c1f9f1bfc1
+54,Mimi,happy,"I want to see it go up into the sky, from right here.",054_Mimi_happy.mp3,3.1,2ae62e03856b5c4dafe6
+55,Mimi,excited,"How cute! One ticket for me, please!",055_Mimi_excited.mp3,2.96,4e8b0e66d1be0258d933
+56,Mimi,happy,The sea!,056_Mimi_happy.mp3,1.05,865387d40d7723886d44
+57,Mimi,curious,What about my sea?,057_Mimi_curious.mp3,1.22,0ab9e503dffbee54b74a
+58,Mimi,excited,"The sea is so pretty! One more time, please!",058_Mimi_excited.mp3,3.63,b1ccb4ab20c1fdaa7517
+59,Mimi,curious,Why is the airplane flying lower and lower?,059_Mimi_curious.mp3,2.8,65e7ed389b5f263bfe1f
+60,Mimi,surprised,Oh! All the destinations were ours.,060_Mimi_surprised.mp3,2.77,9942aa1e2dad64950f80
+61,Mimi,curious,"Mr. Geo, what's your destination?",061_Mimi_curious.mp3,2.34,38ebf90c314fd4bb37f9
+62,Mimi,kind,"Airplanes have to land, too, you know.",062_Mimi_kind.mp3,2.05,cc88531a79683336858d
+63,Mimi,whisper,Softly. Slowly. Touchdown!,063_Mimi_whisper.mp3,3.37,85b72d32c77cf553d7f8
+64,Mimi,excited,Look! It's starting to move! It's going to fly!,064_Mimi_excited.mp3,3.52,66775980403bdb3b2d49
+65,Mimi,excited,To the moon!,065_Mimi_excited.mp3,1.22,279209f60670cd575503
+66,Fufu,excited,"Hi, everyone! I'm here! What are you playing?",066_Fufu_excited.mp3,2.77,8754c6ab18a125af9b59
+67,Fufu,happy,To the moon!,067_Fufu_happy.mp3,1.16,712a0567d9957d93af5c
+68,Fufu,excited,To the moon!,068_Fufu_excited.mp3,1.2,17400c599cc9de7e1805
+69,Fufu,happy,"Today I learned that even airplanes have to land. People who play with us need a rest, too!",069_Fufu_happy.mp3,4.96,6072de019bea88bd1829
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"It has wings, and it takes people far across the sky. It's an...?",071_Fufu_curious.mp3,4.39,c942227fce0b25fe49b5
+72,Fufu,neutral,Airplane.,072_Fufu_neutral.mp3,0.79,8c65aa054e9613c1fb0f
+73,Fufu,curious,The place you want to get to is called your...?,073_Fufu_curious.mp3,2.43,038789d4a184a0c76d57
+74,Fufu,neutral,Destination.,074_Fufu_neutral.mp3,1.03,6392025d181a9d7bec97
+75,Fufu,curious,The plane comes down and touches the ground. It's going to...?,075_Fufu_curious.mp3,3.72,fb2becdb8107663ec06f
+76,Fufu,neutral,Land.,076_Fufu_neutral.mp3,0.7,dc4e64feb4890598bcde

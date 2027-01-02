@@ -1,0 +1,49 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Little Drivers,001_MrGeo_happy.mp3,1.2,6f664beeb608156b1d72
+2,Mr. Geo,happy,"Today, we're learning to drive.",002_MrGeo_happy.mp3,2.0,2021681f32c6217d3d1f
+3,Mr. Geo,happy,It's called Little Drivers.,003_MrGeo_happy.mp3,1.77,4213c8d31e6f71ae0d02
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Green means go. Red means stop!,005_MrGeo_happy.mp3,2.7,8ef9879f1288cf492320
+6,Mr. Geo,kind,Sit up and buckle up. Click!,006_MrGeo_kind.mp3,2.63,ad4b908eefce7af263ee
+7,Mr. Geo,kind,Hold your wheel. Are you ready?,007_MrGeo_kind.mp3,1.87,16759f0c0669730987f7
+8,Mr. Geo,excited,"Green light! Go! Vroom, vroom!",008_MrGeo_excited.mp3,2.98,70d9d4db3d6bb4da3b73
+9,Mr. Geo,happy,Red light! Stop!,009_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+10,Mr. Geo,excited,Green light! Drive slowly.,010_MrGeo_excited.mp3,2.26,6a159244a9879b18df1f
+11,Mr. Geo,happy,Red light! Stop!,011_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+12,Mr. Geo,excited,Green light! Drive fast!,012_MrGeo_excited.mp3,2.19,9a40d6c5971be22a6645
+13,Mr. Geo,happy,Red light! Stop!,013_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+14,Mr. Geo,happy,"Honk your horn! Beep, beep!",014_MrGeo_happy.mp3,1.98,67721538257c1774d096
+15,Mr. Geo,happy,Let's have new drivers!,015_MrGeo_happy.mp3,1.65,792a8bccaad688985bf7
+16,Mr. Geo,excited,Green light! Go!,016_MrGeo_excited.mp3,1.52,36eceeba462d9728e52b
+17,Mr. Geo,surprised,"A bumpy road! Bump, bump, bump!",017_MrGeo_surprised.mp3,3.28,9c3775124ddb25ce21a9
+18,Mr. Geo,happy,Red light! Stop!,018_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+19,Mr. Geo,curious,A turtle is crossing. Please wait!,019_MrGeo_curious.mp3,2.16,6f937070aa2d54fe1977
+20,Mr. Geo,excited,Green light! Drive slowly.,020_MrGeo_excited.mp3,2.26,6a159244a9879b18df1f
+21,Mr. Geo,excited,A tunnel! Duck your head!,021_MrGeo_excited.mp3,1.88,3978e8448c61abc5af72
+22,Mr. Geo,excited,Out of the tunnel! Go fast!,022_MrGeo_excited.mp3,2.26,8a379a30ac9f7cee2747
+23,Mr. Geo,happy,Red light! Stop!,023_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+24,Mr. Geo,happy,"Honk your horn! Beep, beep!",024_MrGeo_happy.mp3,1.98,67721538257c1774d096
+25,Mr. Geo,happy,Last ride! Let's drive home.,025_MrGeo_happy.mp3,2.27,6597c192724d1fb48878
+26,Mr. Geo,excited,Green light! Go!,026_MrGeo_excited.mp3,1.52,36eceeba462d9728e52b
+27,Mr. Geo,happy,Wave to your friends!,027_MrGeo_happy.mp3,1.22,c5ffe2abcfe71e6ab125
+28,Mr. Geo,happy,Red light! Stop!,028_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+29,Mr. Geo,excited,"Green light! Fast, fast!",029_MrGeo_excited.mp3,2.06,69824a99a2e01e4997b3
+30,Mr. Geo,happy,Red light! Stop!,030_MrGeo_happy.mp3,1.5,61db7539d6faad03d81f
+31,Mr. Geo,excited,"Green light! Slow, slow.",031_MrGeo_excited.mp3,3.02,dfddd906132b2d4fec36
+32,Mr. Geo,happy,We are home! Stop!,032_MrGeo_happy.mp3,1.88,7e2a779d34d67bca4f3f
+33,Mr. Geo,curious,What do we do at the green light?,033_MrGeo_curious.mp3,1.58,901e89a4a08c92c62fed
+34,Mr. Geo,curious,What do we do at the red light?,034_MrGeo_curious.mp3,1.4,12e31b1022524345b126
+35,Mr. Geo,kind,Unbuckle! Click!,035_MrGeo_kind.mp3,1.64,e40ec83f198e0db6c4e0
+36,Mr. Geo,cheer,Well done! What great drivers!,036_MrGeo_cheer.mp3,2.79,f8aab3ad8f8823ded560
+37,Mr. Geo,proud,I can drive a car too!,037_MrGeo_proud.mp3,1.55,8005673f25f62e172260
+38,Mr. Geo,laugh,The wind feels great! Bye-bye!,038_MrGeo_laugh.mp3,3.56,a1e8e081aed78fe8ec23
+39,Toby1x,excited,Toby wants to drive!,039_Toby1x_excited.mp3,1.47,a7fea8d1b975cef9c01a
+40,Toby1x,excited,Ready!,040_Toby1x_excited.mp3,0.64,ded9174a66169425d8b3
+41,Toby1x,laugh,"Beep, beep! Here comes Toby!",041_Toby1x_laugh.mp3,2.47,f69c39c70752edc27ea6
+42,Mimi,excited,Ready!,042_Mimi_excited.mp3,0.68,4f17b5d42233956c9707
+43,Mimi,laugh,Screech! That was close!,043_Mimi_laugh.mp3,2.86,146548b744ec3c0f427a
+44,Mimi,laugh,You need a hole in the roof for your neck!,044_Mimi_laugh.mp3,2.89,e49d43cdbbcc4b5108e5
+45,Ollie,laugh,Ollie's bottom is bouncing!,045_Ollie_laugh.mp3,2.91,02bdefea5ebf285e405b
+46,Kiki,kind,"Take your time, Mr. Turtle!",046_Kiki_kind.mp3,1.79,eab0d039e75eb9117ef5
+47,Fufu,excited,Go!,047_Fufu_excited.mp3,0.7,763984e94fde6b093962
+48,Bao Bao,excited,Stop!,048_BaoBao_excited.mp3,0.96,f0529a2ff98708c5c14e

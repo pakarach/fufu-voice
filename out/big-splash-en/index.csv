@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,happy,Ollie's Big Splash,001_Ollie_happy.mp3,1.93,d8a2bb627c1f176f489e
+2,Ollie,shy,"I'll, um, stand in the sun for a while.",002_Ollie_shy.mp3,2.95,a7bd7c307445637885cf
+3,Ollie,shy,"Not yet. Um, now I have to count the palm trees.",003_Ollie_shy.mp3,4.09,51a654d71c7da8d6f22e
+4,Ollie,scared,Then I'll count the leaves.,004_Ollie_scared.mp3,1.34,ad060400bb487d85e3ea
+5,Ollie,shy,"No. I just, um, left my ears at home.",005_Ollie_shy.mp3,4.1,10e22aa4838de397113e
+6,Ollie,sad,I'm all out of excuses.,006_Ollie_sad.mp3,1.83,a1fdee6f704aa4ddaa7c
+7,Ollie,sad,"Last time, I jumped in, and it was a really big splash.",007_Ollie_sad.mp3,4.57,6ca45afabf1afff71a89
+8,Ollie,sad,The water went all over everyone. One little kid even cried.,008_Ollie_sad.mp3,5.01,ab9ab461c8250a4d1ee9
+9,Ollie,sad,"I'm too big. Every time I play, the pool ends up empty.",009_Ollie_sad.mp3,4.67,5d58f5ba92d93deee22c
+10,Ollie,neutral,It's all right. Watching you is fun enough.,010_Ollie_neutral.mp3,2.66,2bf981c264b29822a8d4
+11,Ollie,shy,"Well, a little. Just a very little.",011_Ollie_shy.mp3,3.35,d78bccb724e60a68cb9d
+12,Ollie,curious,A soft one? I can try.,012_Ollie_curious.mp3,2.07,fef3d4b548491ec81af2
+13,Ollie,scared,Plop. Is that small enough?,013_Ollie_scared.mp3,2.09,49a6b29bc381512094eb
+14,Ollie,sad,Nobody got wet. But that wasn't any fun.,014_Ollie_sad.mp3,3.54,fce7f65e74343b288136
+15,Ollie,excited,With all my might! The biggest splash in the world!,015_Ollie_excited.mp3,4.26,60d2a1962d81cb8f92fa
+16,Ollie,shy,But I can't. You're all here.,016_Ollie_shy.mp3,2.59,be77457359cba9eb6a6e
+17,Ollie,surprised,Really? Nobody would be mad?,017_Ollie_surprised.mp3,2.35,57e99689c336107edd87
+18,Ollie,curious,"What about you, Mimi? You don't want to get your bow wet.",018_Ollie_curious.mp3,3.07,a516e0a8fa98f7e3bc49
+19,Ollie,happy,"We just ask, and move over a little? That's all?",019_Ollie_happy.mp3,3.27,143d839a332bc7e60a03
+20,Ollie,scared,"One, two. Oh, I'm so nervous.",020_Ollie_scared.mp3,3.54,651c1dd8dfe7ba647051
+21,Ollie,excited,Three!,021_Ollie_excited.mp3,0.76,f39635d65762900c950e
+22,Ollie,surprised,Everyone's laughing. Nobody is crying.,022_Ollie_surprised.mp3,3.16,6aec8459232a9dd39bd0
+23,Ollie,scared,Mimi! I'm sorry! Is your bow wet?,023_Ollie_scared.mp3,2.93,3d76f4361e049daf3805
+24,Ollie,curious,What about your bow?,024_Ollie_curious.mp3,1.21,a6534bfec6282a217e1d
+25,Ollie,laugh,"Ha, ha! So you had an excuse, too!",025_Ollie_laugh.mp3,3.67,e772b54eb89bbbfa48c4
+26,Ollie,excited,"Then get ready! Here I come, with all my might!",026_Ollie_excited.mp3,4.07,356dc11bf89bd9e326d5
+27,Ollie,excited,Splash!,027_Ollie_excited.mp3,1.08,a2a28dcdf678e7d59f93
+28,Kiki,excited,The water park! I'm jumping in first!,028_Kiki_excited.mp3,2.87,c3ebba737d06e6d4df77
+29,Kiki,excited,"Come on, Ollie! The water is so nice and cool!",029_Kiki_excited.mp3,3.49,144480a99b78f022f0ca
+30,Kiki,curious,"Ollie, are you done with the sun?",030_Kiki_curious.mp3,1.93,ffb4f304377421950eab
+31,Kiki,whisper,Did he forget how to swim?,031_Kiki_whisper.mp3,1.82,dc1667e38706306fbe28
+32,Kiki,laugh,Your ears are right there on your head! They're huge!,032_Kiki_laugh.mp3,4.02,eb335c989bcdbf1542f1
+33,Kiki,curious,"Is it, really?",033_Kiki_curious.mp3,1.1,53b10022a276d6e0eccc
+34,Kiki,neutral,Not one drop.,034_Kiki_neutral.mp3,1.37,20cce6922508861c02c5
+35,Kiki,excited,Me! I want it twice!,035_Kiki_excited.mp3,2.04,2926f4bf921e60b4b7c4
+36,Kiki,excited,"Ollie, with all your might!",036_Kiki_excited.mp3,2.08,eb8e9b66a95e82f8f89f
+37,Kiki,laugh,I'm soaked! That was the best! Again!,037_Kiki_laugh.mp3,4.0,524bd7a4caed1b0f7545
+38,Kiki,excited,Splash!,038_Kiki_excited.mp3,1.07,92eb5229c25753b1f684
+39,Fufu,excited,My turn! Here comes a little splash!,039_Fufu_excited.mp3,2.48,7a75ef05986697d03ec2
+40,Fufu,curious,Okay! Come in later!,040_Fufu_curious.mp3,1.49,3f4b3f9f171232354065
+41,Fufu,whisper,And he usually loves the water the most.,041_Fufu_whisper.mp3,2.71,32433af0a2619dd446ec
+42,Fufu,curious,"Ollie, are you feeling sick?",042_Fufu_curious.mp3,1.82,188e89a25deff4251db0
+43,Fufu,sad,So you've been standing here all by yourself?,043_Fufu_sad.mp3,2.69,ac4d209bdaad627a4c15
+44,Fufu,excited,"Me, too! I've been waiting for a big one all morning!",044_Fufu_excited.mp3,3.53,cd150b79060b7aaa1ced
+45,Fufu,happy,"If you want to get wet, stand in front. If you don't, stand back.",045_Fufu_happy.mp3,3.78,c5019e4b53ac4f69b23c
+46,Fufu,excited,Wow! It's raining all over the park!,046_Fufu_excited.mp3,2.74,4f6dce5b5f48adb2c41c
+47,Fufu,happy,"Ollie, that one splash will keep me cool until tomorrow!",047_Fufu_happy.mp3,3.65,0f0f10e0ac5b997b41ee
+48,Fufu,excited,Splash!,048_Fufu_excited.mp3,1.08,9718eb3dc71e97b452ed
+49,Fufu,happy,"Today I learned about playing with all your might. Ask your friends first, and then go for it!",049_Fufu_happy.mp3,5.22,e9baf113f68153a8f990
+50,Fufu,happy,Let's open Fufu's sticker book!,050_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+51,Fufu,curious,"You jump in, and water flies everywhere. It's a...?",051_Fufu_curious.mp3,3.39,1bef706c530aae310c5a
+52,Fufu,neutral,Splash.,052_Fufu_neutral.mp3,0.92,9692fb2f23a192b9b6ee
+53,Fufu,curious,"You don't want to say the real reason, so you say something else. It's an...?",053_Fufu_curious.mp3,4.16,a7f35095e4fe0e9c0591
+54,Fufu,neutral,Excuse.,054_Fufu_neutral.mp3,0.94,298b7bb89eab6b923909
+55,Fufu,curious,You use every bit of strength you have. It's with...?,055_Fufu_curious.mp3,3.14,0d0c2ab4f2aebff85f27
+56,Fufu,neutral,All your might.,056_Fufu_neutral.mp3,1.08,ec925045d714328098fc
+57,Mimi,happy,Just a tiny one for me. I don't want to get my bow wet.,057_Mimi_happy.mp3,3.2,d1668db84dca2773ecf4
+58,Mimi,curious,But there are only a few palm trees.,058_Mimi_curious.mp3,2.15,ec36a803f7491ddb3c28
+59,Mimi,whisper,"Fufu, Ollie is full of excuses today.",059_Mimi_whisper.mp3,3.59,b36bf0eb7e233537fff1
+60,Mimi,neutral,The water here only comes up to our ankles.,060_Mimi_neutral.mp3,2.4,c152eecd1d24902778a2
+61,Mimi,kind,"You can tell me, Ollie.",061_Mimi_kind.mp3,1.3,579ebff424def6c96352
+62,Mimi,curious,Then how about a very soft jump?,062_Mimi_curious.mp3,2.41,be5ad65e5a36dde800f7
+63,Mimi,curious,"Ollie, if nobody were here at all, how would you jump?",063_Mimi_curious.mp3,3.53,b511d88e141f5a002d68
+64,Mimi,neutral,Then I'll ask everyone.,064_Mimi_neutral.mp3,1.34,7e23efd9a0ac69f3783a
+65,Mimi,excited,Who wants to get splashed by Ollie? Raise your hand!,065_Mimi_excited.mp3,3.22,431c40b078bb21db7a27
+66,Mimi,kind,I can stand over there where it's dry. Don't worry about me.,066_Mimi_kind.mp3,3.19,9bdd7d5aff3738328298
+67,Mimi,cheer,"Nobody can splash like you, Ollie!",067_Mimi_cheer.mp3,2.43,e3c6f53cb6aef5488e02
+68,Mimi,surprised,Oh! One drop. It landed right on my nose.,068_Mimi_surprised.mp3,3.25,21a23503bef728da8932
+69,Mimi,curious,It's cool. It feels kind of nice.,069_Mimi_curious.mp3,2.35,9566254c6663a0388076
+70,Mimi,shy,"Ollie, um, may I stand in front this time?",070_Mimi_shy.mp3,2.88,2a2bbc15e561ce955a1c
+71,Mimi,laugh,The bow was my own excuse! I wanted to get splashed all along!,071_Mimi_laugh.mp3,5.09,4fad46e0c1396dd5e55a
+72,Mimi,excited,Splash!,072_Mimi_excited.mp3,1.05,a3a4f4ac6fb834b0f328

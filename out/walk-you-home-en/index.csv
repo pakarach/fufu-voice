@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,happy,I'll Walk You Home,001_Toby1x_happy.mp3,0.94,a5f57aa5f4efc9adb7a0
+2,Toby1x,happy,Already? That was fast.,002_Toby1x_happy.mp3,1.69,e965cd8b4374d46706aa
+3,Toby1x,happy,"Bye-bye, Fufu.",003_Toby1x_happy.mp3,1.2,a57b0a2d13047df4f99a
+4,Toby1x,curious,I'm waiting for you to go in first.,004_Toby1x_curious.mp3,1.63,f17f7c81e5c205273eed
+5,Toby1x,excited,I know! You can walk me home!,005_Toby1x_excited.mp3,1.84,6dcbacf62451c8c6d535
+6,Toby1x,happy,Here's my house. Thank you for walking me home.,006_Toby1x_happy.mp3,2.33,40ef3bee8a3b8157dd76
+7,Toby1x,curious,Wait. Do you have to walk back all alone?,007_Toby1x_curious.mp3,2.21,dad42bad43d5b89338c8
+8,Toby1x,scared,"No, no. That sounds so lonely!",008_Toby1x_scared.mp3,2.44,8e3f6367d1ca1172e445
+9,Toby1x,proud,I'll walk you home!,009_Toby1x_proud.mp3,0.94,20a35da4e7ebf6a35dcd
+10,Toby1x,happy,You're welcome. I'm going home now.,010_Toby1x_happy.mp3,1.79,58a38f9093baf1b77508
+11,Toby1x,surprised,You're right!,011_Toby1x_surprised.mp3,0.93,3834e0eb7886353e2b72
+12,Toby1x,proud,I'll walk you home!,012_Toby1x_proud.mp3,0.94,20a35da4e7ebf6a35dcd
+13,Toby1x,happy,"I'm going home, too.",013_Toby1x_happy.mp3,1.15,682f87fae3d7e154370b
+14,Toby1x,sad,"I don't want it to be you, Fufu.",014_Toby1x_sad.mp3,2.02,5f805b0cb844b7765ee0
+15,Toby1x,curious,Not at all? How do you do it?,015_Toby1x_curious.mp3,1.99,2985b178283af654c137
+16,Toby1x,sad,"But when we say goodbye, it feels like all the fun is over.",016_Toby1x_sad.mp3,3.68,fcdc1658275f104424fd
+17,Toby1x,shy,I'm not really scared to walk alone. I just don't like saying goodbye.,017_Toby1x_shy.mp3,3.82,5e05a43ebda1942621c0
+18,Toby1x,surprised,What? Can we do that?,018_Toby1x_surprised.mp3,1.73,858c0ae3f2fe24fafde8
+19,Toby1x,happy,No more back and forth! The fun isn't over yet!,019_Toby1x_happy.mp3,2.87,067ea31220d03441ebbd
+20,Toby1x,curious,But we still have one more problem.,020_Toby1x_curious.mp3,1.8,d152b7af2b1e288c11b0
+21,Toby1x,curious,Who has to walk who home now?,021_Toby1x_curious.mp3,1.57,8d446f64bb896e731202
+22,Toby1x,excited,"See you tomorrow, Fufu!",022_Toby1x_excited.mp3,1.4,d9ccb214687f7eb8565f
+23,Toby1x,curious,"What about you, Mimi? Do you have to walk home alone?",023_Toby1x_curious.mp3,2.48,bbb49c4e4e40bebab573
+24,Toby1x,excited,We'll walk you home!,024_Toby1x_excited.mp3,1.16,39c4b8ecf332574dbe75
+25,Fufu,happy,"That was so much fun, Toby. Well, here we are at my house.",025_Fufu_happy.mp3,3.81,ad0b3e740903a684d5c5
+26,Fufu,happy,"Bye-bye, Toby.",026_Fufu_happy.mp3,1.06,47fdf2292bec82da9500
+27,Fufu,curious,"Toby, why aren't you walking?",027_Fufu_curious.mp3,1.85,b3304a6c762aca2efe3c
+28,Fufu,curious,And I'm waiting for you to go first.,028_Fufu_curious.mp3,1.88,1709f734bfd9be13f792
+29,Fufu,excited,Okay! Let's go!,029_Fufu_excited.mp3,1.55,3e1fde189a0c297907a5
+30,Fufu,happy,You're welcome. I'll go home now.,030_Fufu_happy.mp3,1.94,161166002c558acf9a81
+31,Fufu,neutral,"Well, yes.",031_Fufu_neutral.mp3,1.16,735716b94c6a4e87062e
+32,Fufu,happy,"You're so kind, Toby.",032_Fufu_happy.mp3,1.68,2a920f7ea640fe0a7de4
+33,Fufu,happy,"Here's my house. Thank you, Toby.",033_Fufu_happy.mp3,2.11,27f28a3deadf87802bd2
+34,Fufu,surprised,Wait! Now you have to walk back alone!,034_Fufu_surprised.mp3,2.64,762a96f52ee5c9f5cbce
+35,Fufu,proud,Then I'll walk you home!,035_Fufu_proud.mp3,1.35,1c693813258ab7405f75
+36,Fufu,proud,"No, I'll walk you home!",036_Fufu_proud.mp3,1.62,e0097f2fd9ed2b1a97e5
+37,Fufu,happy,I'm going home.,037_Fufu_happy.mp3,1.18,ecb58d9c54438f5e7070
+38,Fufu,shy,But one of us always has to walk back alone.,038_Fufu_shy.mp3,2.84,c42bce05af28e80cfacd
+39,Fufu,sad,And I don't want it to be you.,039_Fufu_sad.mp3,2.0,c91775fd68e5c4b7a4ed
+40,Fufu,surprised,"You feel that, too? I thought it was only me.",040_Fufu_surprised.mp3,2.63,e65bb1c704ab1025981d
+41,Fufu,shy,"Me, too.",041_Fufu_shy.mp3,1.04,5a139fab0d43408a28bd
+42,Fufu,surprised,What? Can we do that?,042_Fufu_surprised.mp3,1.8,f16c908bc4a9e0a93224
+43,Fufu,curious,See you tomorrow.,043_Fufu_curious.mp3,0.96,00cb16fa513f2eeb95fc
+44,Fufu,excited,It's just taking a break. We can play more tomorrow!,044_Fufu_excited.mp3,2.84,0d1de31ba999cecb76b2
+45,Fufu,happy,The middle? Then we both walk the same way. That's nice.,045_Fufu_happy.mp3,3.56,699b03d67e46390be96c
+46,Fufu,happy,"Then, see you tomorrow, Toby.",046_Fufu_happy.mp3,1.76,72636a448d77f56f9fed
+47,Fufu,excited,We'll walk you home!,047_Fufu_excited.mp3,1.26,097aa85ca58796a3fba6
+48,Fufu,happy,"Today I learned to say, see you tomorrow. The day may be over, but the fun is still waiting for us!",048_Fufu_happy.mp3,5.57,1e39979da3140d2517fe
+49,Fufu,happy,Let's open Fufu's sticker book!,049_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+50,Fufu,curious,"We go together, all the way to your door. I...?",050_Fufu_curious.mp3,3.16,7a38867525def6be2992
+51,Fufu,neutral,Walk you home.,051_Fufu_neutral.mp3,1.03,86622da61b2f53994f61
+52,Fufu,curious,"We go this way, then that way, then this way again. We go...?",052_Fufu_curious.mp3,4.44,7c9cf43e30b81fdd2349
+53,Fufu,neutral,Back and forth.,053_Fufu_neutral.mp3,1.01,830d2fec9a15bf2f4f8c
+54,Fufu,curious,"We don't want to say goodbye, so we say...?",054_Fufu_curious.mp3,2.42,0c82f4cf8228a0f6b729
+55,Fufu,neutral,See you tomorrow.,055_Fufu_neutral.mp3,1.01,21a00315525f7d17b25b
+56,Mimi,curious,Huh? Didn't Fufu and Toby walk by already?,056_Mimi_curious.mp3,3.07,eac27ae994f24d15c964
+57,Mimi,surprised,There they go again.,057_Mimi_surprised.mp3,1.18,5aa29ddb8fad1c00bdf6
+58,Mimi,laugh,"Ha, ha! Those two went back and forth five times!",058_Mimi_laugh.mp3,4.54,58e8c90d603259ef04ef
+59,Mimi,curious,"Fufu, Toby, what are you doing?",059_Mimi_curious.mp3,2.5,1773650c37da20b0594a
+60,Mimi,laugh,Your legs are shaking! Is that how you go home?,060_Mimi_laugh.mp3,3.63,f2e05350ea876ea740d1
+61,Mimi,curious,I walk home alone all the time. It's not so lonely.,061_Mimi_curious.mp3,3.19,7eaabcf372fc883b3b62
+62,Mimi,happy,"I walk, and I hum, and I think about the fun things we did today.",062_Mimi_happy.mp3,4.18,41252da22a61e109deda
+63,Mimi,kind,Then don't say goodbye.,063_Mimi_kind.mp3,1.33,986969b9ce47f43adc4e
+64,Mimi,happy,"I never say goodbye. I say, see you tomorrow!",064_Mimi_happy.mp3,3.2,add3230e27f16fd4f654
+65,Mimi,curious,What problem?,065_Mimi_curious.mp3,0.92,267175273fff084affdd
+66,Mimi,laugh,Nobody! We're right in the middle. You can split up here.,066_Mimi_laugh.mp3,4.16,8075c080d40c9d90905b
+67,Mimi,happy,Good job! Now start walking.,067_Mimi_happy.mp3,2.11,2c59b123e416aea9d5ed
+68,Mimi,surprised,"Toby, don't tell me...",068_Mimi_surprised.mp3,1.9,7f443919d4d5eb5d2b11
+69,Mimi,laugh,"Oh, no! Here we go again!",069_Mimi_laugh.mp3,2.83,373681038bb3ea5add75

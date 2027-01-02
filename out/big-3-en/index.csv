@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Open, Close, Peekaboo",001_MrGeo_happy.mp3,2.29,39c7ee7b6a9d7bc6192e
+2,Mr. Geo,happy,"Today, we're learning open and close.",002_MrGeo_happy.mp3,2.58,a0d26d81288bdda1d9d1
+3,Mr. Geo,happy,"It's called Open, Close, Peekaboo.",003_MrGeo_happy.mp3,2.56,030929b534aca16a2fd6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Let's open, close and play peekaboo!",005_MrGeo_happy.mp3,2.6,00efb9ae5b3259217ef2
+6,Mr. Geo,excited,Open the box! Peekaboo!,006_MrGeo_excited.mp3,2.16,fc3b3ba771b3099a1547
+7,Mr. Geo,excited,Arms out! Open!,007_MrGeo_excited.mp3,1.62,a1faddba80612f99e3b2
+8,Mr. Geo,happy,Close the box. Close!,008_MrGeo_happy.mp3,1.94,122c1ee9111665f33265
+9,Mr. Geo,excited,Arms in! Close!,009_MrGeo_excited.mp3,1.75,7e206d750ba6ba549eb0
+10,Mr. Geo,happy,"Bye-bye, box!",010_MrGeo_happy.mp3,1.19,2755ae152778ee6ee357
+11,Mr. Geo,excited,Open the door! Peekaboo!,011_MrGeo_excited.mp3,2.22,a71e1f5e8864368fdef2
+12,Mr. Geo,excited,Arms out! Open!,012_MrGeo_excited.mp3,1.62,a1faddba80612f99e3b2
+13,Mr. Geo,happy,Close the door. Close!,013_MrGeo_happy.mp3,1.87,15f01095d16c57e211ae
+14,Mr. Geo,excited,Arms in! Close!,014_MrGeo_excited.mp3,1.75,7e206d750ba6ba549eb0
+15,Mr. Geo,happy,"Bye-bye, door!",015_MrGeo_happy.mp3,1.16,ee4bacafcec6badacf04
+16,Mr. Geo,happy,There is more! Let's see.,016_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+17,Mr. Geo,excited,Open the window! Peekaboo!,017_MrGeo_excited.mp3,2.22,a04a7040aa98f7050bb7
+18,Mr. Geo,excited,Arms out! Open!,018_MrGeo_excited.mp3,1.62,a1faddba80612f99e3b2
+19,Mr. Geo,happy,Close the window. Close!,019_MrGeo_happy.mp3,1.85,3e032c92c9bb63431a60
+20,Mr. Geo,excited,Arms in! Close!,020_MrGeo_excited.mp3,1.75,7e206d750ba6ba549eb0
+21,Mr. Geo,happy,"Bye-bye, window!",021_MrGeo_happy.mp3,1.07,6e1e759106b3fda9f82c
+22,Mr. Geo,excited,Open the book! Peekaboo!,022_MrGeo_excited.mp3,2.11,83845e60d5de3f1f5413
+23,Mr. Geo,excited,Arms out! Open!,023_MrGeo_excited.mp3,1.62,a1faddba80612f99e3b2
+24,Mr. Geo,happy,Close the book. Close!,024_MrGeo_happy.mp3,1.92,1b93b6ea3ecdcddb2f51
+25,Mr. Geo,excited,Arms in! Close!,025_MrGeo_excited.mp3,1.75,7e206d750ba6ba549eb0
+26,Mr. Geo,happy,"Bye-bye, book!",026_MrGeo_happy.mp3,0.97,015787503b6928261bd0
+27,Mr. Geo,happy,Let's play the finding game!,027_MrGeo_happy.mp3,1.77,177043c4bb3e436977be
+28,Mr. Geo,curious,Which one is open?,028_MrGeo_curious.mp3,1.07,1cae75ccdb23c316b8c2
+29,Mr. Geo,curious,And which one is closed?,029_MrGeo_curious.mp3,1.41,463ffe8751b1086af418
+30,Mr. Geo,curious,Which one is open?,030_MrGeo_curious.mp3,1.07,1cae75ccdb23c316b8c2
+31,Mr. Geo,curious,And which one is closed?,031_MrGeo_curious.mp3,1.41,463ffe8751b1086af418
+32,Mr. Geo,curious,Which one is open?,032_MrGeo_curious.mp3,1.07,1cae75ccdb23c316b8c2
+33,Mr. Geo,curious,And which one is closed?,033_MrGeo_curious.mp3,1.41,463ffe8751b1086af418
+34,Mr. Geo,excited,Stand up! Let's do it together!,034_MrGeo_excited.mp3,2.19,a23f0812e75557975b41
+35,Mr. Geo,excited,Quick game! Open!,035_MrGeo_excited.mp3,1.65,99a8282f7b5cbabbc82a
+36,Mr. Geo,excited,Close!,036_MrGeo_excited.mp3,0.78,79e7fe696dec44fc880e
+37,Mr. Geo,excited,Open again!,037_MrGeo_excited.mp3,1.1,b18c450344accec7eb83
+38,Mr. Geo,excited,Close again!,038_MrGeo_excited.mp3,1.22,bfb425f814ebd10c7113
+39,Mr. Geo,cheer,Well done! You know open and close!,039_MrGeo_cheer.mp3,3.03,55e8f245c308c09166b8
+40,Mr. Geo,curious,"If you close your eyes, am I gone?",040_MrGeo_curious.mp3,2.29,5d0f6c2646ed74d48eb6
+41,Mr. Geo,laugh,It's so hard to hide! Bye-bye!,041_MrGeo_laugh.mp3,3.44,ec83496b1258f79f4405
+42,Kiki,excited,Kiki loves peekaboo!,042_Kiki_excited.mp3,1.93,bb8bfd9dfa6ff5d69153
+43,Kiki,curious,Who is in there?,043_Kiki_curious.mp3,1.15,241c95980a49be5e0901
+44,Kiki,excited,A box!,044_Kiki_excited.mp3,1.11,d62f54b5a58c991fae18
+45,Kiki,laugh,There is a chick in there!,045_Kiki_laugh.mp3,2.29,6500092e52fcc70613f0
+46,Kiki,excited,A door!,046_Kiki_excited.mp3,1.03,e6426e228b869987d532
+47,Kiki,laugh,No! We can still see your neck!,047_Kiki_laugh.mp3,3.14,6bca24bcf8919b042871
+48,Ollie,excited,A box!,048_Ollie_excited.mp3,1.05,01ebb3ccd59b3cf59e5d
+49,Ollie,curious,Here's another one! Who is it?,049_Ollie_curious.mp3,1.78,980ad15cca13d62f44b4
+50,Ollie,excited,A door!,050_Ollie_excited.mp3,0.97,a3b0a0186e2308662cbf
+51,Ollie,laugh,A little bear was waiting!,051_Ollie_laugh.mp3,2.55,64093cd35d9f5a8bbd95
+52,Bao Bao,curious,It's moving! It's moving!,052_BaoBao_curious.mp3,2.5,952955fcb38d5fbe8a19
+53,Bao Bao,excited,A window!,053_BaoBao_excited.mp3,1.13,7fa05388b22c54b6c4d2
+54,Bao Bao,laugh,The sun says hello!,054_BaoBao_laugh.mp3,2.49,a8da9ce8ad392e19acf2
+55,Bao Bao,excited,A book!,055_BaoBao_excited.mp3,0.99,37918b45287306026b8e
+56,Bao Bao,laugh,Oops! Bao Bao is too slow!,056_BaoBao_laugh.mp3,3.63,a16c0a080b6b44e98c71
+57,Fufu,excited,A window!,057_Fufu_excited.mp3,1.06,d2e52bec10db4b518500
+58,Fufu,curious,Is there one more?,058_Fufu_curious.mp3,1.13,34250bd64aa9a9b5c129
+59,Fufu,excited,A book!,059_Fufu_excited.mp3,0.91,103156e64b91e5ff9805
+60,Fufu,laugh,A star jumped out!,060_Fufu_laugh.mp3,2.13,9cf0f433ebcd39fbf75b
+61,Mimi,excited,This one! Open!,061_Mimi_excited.mp3,1.5,743b9bdb0f26ea3c43c2
+62,Mimi,excited,This one! Closed!,062_Mimi_excited.mp3,1.56,cfdcd350a99172bce572
+63,Mimi,excited,This one! Open!,063_Mimi_excited.mp3,1.5,743b9bdb0f26ea3c43c2
+64,Toby1x,excited,This one! Closed!,064_Toby1x_excited.mp3,1.4,c31602bda3b041191195
+65,Toby1x,excited,This one! Open!,065_Toby1x_excited.mp3,1.33,3f893db5b588b537fd12
+66,Toby1x,excited,This one! Closed!,066_Toby1x_excited.mp3,1.4,c31602bda3b041191195

@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,proud,Mimi's Perfect Schedule,001_Mimi_proud.mp3,1.85,f66e27b2f963897febf3
+2,Mimi,excited,"We're at the fun park! Now listen, I made a schedule!",002_Mimi_excited.mp3,3.56,c2d56ddb9df37e38beaf
+3,Mimi,proud,"Ten o'clock, look at the wheel. Ten-oh-two, get in line. Ten-oh-five, ride!",003_Mimi_proud.mp3,5.73,f5017d77f532dba80f15
+4,Mimi,proud,"Ten-oh-six, we smile. I gave smiling one whole minute.",004_Mimi_proud.mp3,4.36,01668461eac04ea0acf2
+5,Mimi,happy,That's right. Every minute is full. There isn't one bit of free time.,005_Mimi_happy.mp3,4.67,21f85875c60833b3fe06
+6,Mimi,neutral,We can't. It's not on the schedule. Let's go!,006_Mimi_neutral.mp3,3.19,ea0e1900f1b33fc89e8c
+7,Mimi,surprised,"Toby, there's no time for sniffing on the schedule!",007_Mimi_surprised.mp3,3.17,7d4e78a8c24c42cad95f
+8,Mimi,scared,"That's two minutes gone! We're running late, running late!",008_Mimi_scared.mp3,3.41,d0f21c7b594847d44b86
+9,Mimi,scared,"Now you stopped, too! That makes four minutes!",009_Mimi_scared.mp3,3.38,33c39f8a454d140d5d42
+10,Mimi,neutral,It's all right. I can fix the schedule. We'll skip the big wheel.,010_Mimi_neutral.mp3,3.48,49e7168daffa49835e81
+11,Mimi,proud,Yes! Then we'll get to the carousel right on time.,011_Mimi_proud.mp3,3.21,e2ca3b3c3cd7665980a0
+12,Mimi,excited,"Run! Ten fifteen, carousel!",012_Mimi_excited.mp3,2.73,e852178b8cd56d045323
+13,Mimi,scared,"Tie it fast! One, two, three!",013_Mimi_scared.mp3,3.48,458ad6ce771178d83f6f
+14,Mimi,sad,"We're late again. Then we skip the carousel, too.",014_Mimi_sad.mp3,3.68,4836de3c2d4f106aae27
+15,Mimi,neutral,Going to the bathroom. And walking home.,015_Mimi_neutral.mp3,2.36,d45adc8ed4eafbcc1bed
+16,Mimi,happy,But now we're right on time. Perfect!,016_Mimi_happy.mp3,2.59,95c33dbf265fe66f3f49
+17,Mimi,surprised,Huh?,017_Mimi_surprised.mp3,0.5,a891ef4ba05b3e1aca9f
+18,Mimi,sad,"We're right on time, and we didn't play on a single thing.",018_Mimi_sad.mp3,3.57,84fd09ad1356054aa000
+19,Mimi,shy,"Last time we came, I didn't get to everything. I felt so sorry about it.",019_Mimi_shy.mp3,5.24,f1788907a40830d56480
+20,Mimi,sad,So today I didn't want to miss one single thing.,020_Mimi_sad.mp3,3.41,18b7aebcc4ee45e5cc90
+21,Mimi,curious,Three things? Like what? We didn't ride anything.,021_Mimi_curious.mp3,3.3,52330d1e183f27894202
+22,Mimi,laugh,"Ha, ha! Toby, why didn't you say so?",022_Mimi_laugh.mp3,3.57,0f3be435eca59e506f2e
+23,Mimi,happy,None of those three things were on my schedule.,023_Mimi_happy.mp3,2.52,5005d482336f90457cff
+24,Mimi,curious,The free time? The part I took out?,024_Mimi_curious.mp3,2.19,564b27633290a7bcfca7
+25,Mimi,excited,Then I'll make a new schedule! Right now!,025_Mimi_excited.mp3,2.48,670bd321d7e75696d4e4
+26,Mimi,happy,"Eleven o'clock, free time. And after that, more free time.",026_Mimi_happy.mp3,4.09,ee90757aabdb6f3794aa
+27,Mimi,happy,"I don't know, either. Let's walk and see.",027_Mimi_happy.mp3,2.27,17d2868e16792f37e187
+28,Mimi,surprised,Wow. It's even prettier from here than I thought.,028_Mimi_surprised.mp3,3.43,dbdc0be139f7330b9bb1
+29,Mimi,kind,Let me stand and look a little longer first.,029_Mimi_kind.mp3,2.44,06b4ae121e6e05d20439
+30,Mimi,happy,What time is it now?,030_Mimi_happy.mp3,1.2,7d49bedbd7e9d23c4ef1
+31,Mimi,laugh,"One minute for smiling. No, wait. Let's make it all day.",031_Mimi_laugh.mp3,4.42,54882a92e0edc01bb47c
+32,Mimi,kind,Right now. I can wait. Take your time.,032_Mimi_kind.mp3,2.76,0685cbe7003f2d148e49
+33,Mimi,excited,Off to our free time!,033_Mimi_excited.mp3,1.52,1292adea536c94e7514d
+34,Toby1x,excited,A schedule! So when do we ride the big wheel?,034_Toby1x_excited.mp3,2.49,add1605985db58caf1fc
+35,Toby1x,happy,"Wow, you thought of everything!",035_Toby1x_happy.mp3,1.86,ac2b57b17940c2567477
+36,Toby1x,surprised,Wait! What smells so good? It's popcorn!,036_Toby1x_surprised.mp3,2.94,aa25f964ca28c8e2a4a0
+37,Toby1x,happy,"Just one little sniff. Mmm, butter.",037_Toby1x_happy.mp3,2.58,db7199bdefc7fc17b7d4
+38,Toby1x,sad,What? Skip the whole wheel?,038_Toby1x_sad.mp3,2.14,7e5e1f3d9d968a741c66
+39,Toby1x,surprised,Oh! My shoelace came undone.,039_Toby1x_surprised.mp3,1.85,c3058beb7b5c6e24fcf1
+40,Toby1x,scared,"The more you hurry me, the more it slips!",040_Toby1x_scared.mp3,2.14,dfa71153a2aff6eda337
+41,Toby1x,sad,But I haven't played on anything yet.,041_Toby1x_sad.mp3,1.98,9cc0aef0d2b823604baf
+42,Toby1x,kind,Aw. You did all that for us.,042_Toby1x_kind.mp3,2.34,3665fb1bd16dcc3d8e45
+43,Toby1x,surprised,Oh! You're right! No wonder I walk so funny.,043_Toby1x_surprised.mp3,2.76,272c93612b25692c2c45
+44,Toby1x,happy,There was no time for it on the schedule!,044_Toby1x_happy.mp3,1.94,8901cfeab38d47f21912
+45,Toby1x,scared,"Oh, no. Not again!",045_Toby1x_scared.mp3,1.87,3031b5864d2650179c3b
+46,Toby1x,curious,So what do we do first with our free time?,046_Toby1x_curious.mp3,1.86,b3b5ba7a1830ce6b788a
+47,Toby1x,surprised,"Mimi, look up! The big wheel is coming around to us!",047_Toby1x_surprised.mp3,2.91,abede45a08741b0ae32f
+48,Toby1x,happy,Sure. Nobody's late today.,048_Toby1x_happy.mp3,1.68,7d207ed25380bd6cf7e8
+49,Toby1x,excited,I know! It's smiling time!,049_Toby1x_excited.mp3,2.21,aa95ecf8e6678c2dc9c9
+50,Toby1x,curious,And when do I fix my shoelaces?,050_Toby1x_curious.mp3,1.97,fc75e57607e4701833a2
+51,Toby1x,excited,Off to our free time!,051_Toby1x_excited.mp3,1.47,f8cc273a101e99fa59a7
+52,Fufu,curious,And what about ten-oh-six?,052_Fufu_curious.mp3,1.61,a716837ad751f79f0c71
+53,Fufu,curious,What if we find something fun on the way?,053_Fufu_curious.mp3,2.0,563d56d165960c6378de
+54,Fufu,surprised,Look! That man is walking backward and waving at the balloons!,054_Fufu_surprised.mp3,3.65,2e0f425be17b4478ace6
+55,Fufu,sorry,"Sorry, Mimi. It was just so funny.",055_Fufu_sorry.mp3,2.72,f7f0fb92a70d4d542803
+56,Fufu,curious,"Mimi, if we skip the wheel, and we skip the carousel...",056_Fufu_curious.mp3,3.37,8bf8a2a3a5366b5e71b6
+57,Fufu,curious,What's left on the schedule now?,057_Fufu_curious.mp3,1.63,be1ac7b8abb49de17692
+58,Fufu,kind,"Mimi, why did you fill up every minute?",058_Fufu_kind.mp3,2.84,675206587a1c98afe3fd
+59,Fufu,happy,But I had fun today. Three fun things already!,059_Fufu_happy.mp3,2.95,e8bc8228e318ff560e46
+60,Fufu,happy,"One, the popcorn smell. Two, the man walking backward.",060_Fufu_happy.mp3,4.33,c6cb0c68f8f3cc5016b3
+61,Fufu,laugh,"And three, you counted so fast that Toby tied his shoes together!",061_Fufu_laugh.mp3,4.94,87d2d840d30b955ecb03
+62,Fufu,kind,That's because they popped up in the free time.,062_Fufu_kind.mp3,2.29,8501e76aa820c35612bd
+63,Fufu,excited,That's the best schedule ever!,063_Fufu_excited.mp3,2.08,f30eb266ba3017a34cd2
+64,Fufu,curious,Do you want to ride? There's no line at all.,064_Fufu_curious.mp3,2.27,1c8ddac324a80176b75e
+65,Fufu,laugh,No idea! Nobody is looking at a clock.,065_Fufu_laugh.mp3,3.38,66de6f435549024dcd7b
+66,Fufu,excited,Off to our free time!,066_Fufu_excited.mp3,1.48,46c4e01a305d49593bb5
+67,Fufu,happy,"Today I learned about free time. Plans are good, but leave a little room for surprises!",067_Fufu_happy.mp3,5.11,8d314d19d0530a624272
+68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+69,Fufu,curious,It tells you what to do and when to do it. It's a...?,069_Fufu_curious.mp3,3.23,9a6256d9d343ec932d4b
+70,Fufu,neutral,Schedule.,070_Fufu_neutral.mp3,0.78,9030bb47aeee5b3aee3d
+71,Fufu,curious,"It's time to be there, but you're still on the way. You're...?",071_Fufu_curious.mp3,3.3,7bf432b5abaa6241f181
+72,Fufu,neutral,Running late.,072_Fufu_neutral.mp3,0.92,86428b5c3b6eb0cbe935
+73,Fufu,curious,It's time with no plans in it at all. It's...?,073_Fufu_curious.mp3,3.03,f9d9812674ebcc6af665
+74,Fufu,neutral,Free time.,074_Fufu_neutral.mp3,0.82,1c14fa9191cc3a1d6aea

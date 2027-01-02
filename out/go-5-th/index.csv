@@ -1,0 +1,49 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,คนขับรถตัวจิ๋ว,001_MrGeo_happy.mp3,1.57,0df8bedcafa412093ee7
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน ขับรถ ครับ,002_MrGeo_happy.mp3,2.36,9b5a89249893c270d23f
+3,Mr. Geo,ดีใจ,ตอน คนขับรถตัวจิ๋ว,003_MrGeo_happy.mp3,2.33,d7f65f985c1d3cc781e7
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ไฟเขียวไปได้ ไฟแดงต้องหยุดครับ,005_MrGeo_happy.mp3,2.47,4a762d59fda75ff47173
+6,Mr. Geo,ใจดี,นั่งตัวตรง คาดเข็มขัดครับ คลิก!,006_MrGeo_kind.mp3,2.59,c0ded4d3dd17dae98845
+7,Mr. Geo,ใจดี,จับพวงมาลัยครับ พร้อมไหม,007_MrGeo_kind.mp3,1.97,47d673374e824cbcf830
+8,Mr. Geo,ตื่นเต้น,ไฟเขียว ไปเลย บรื้น บรื้น,008_MrGeo_excited.mp3,2.85,0bef628305e5bfc65e85
+9,Mr. Geo,ดีใจ,ไฟแดง หยุด!,009_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+10,Mr. Geo,ตื่นเต้น,ไฟเขียว ขับช้าๆ ครับ,010_MrGeo_excited.mp3,1.71,8d74dfe45581769e6033
+11,Mr. Geo,ดีใจ,ไฟแดง หยุด!,011_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+12,Mr. Geo,ตื่นเต้น,ไฟเขียว ขับเร็วๆ เลย,012_MrGeo_excited.mp3,1.84,7eed967d3d5684860684
+13,Mr. Geo,ดีใจ,ไฟแดง หยุด!,013_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+14,Mr. Geo,ดีใจ,บีบแตรครับ ปี๊น ปี๊น,014_MrGeo_happy.mp3,2.37,5c394ecc072c5e61f078
+15,Mr. Geo,ดีใจ,เปลี่ยนคนขับบ้างครับ,015_MrGeo_happy.mp3,1.14,f48257c56c47a130d598
+16,Mr. Geo,ตื่นเต้น,ไฟเขียว ไปเลยครับ,016_MrGeo_excited.mp3,1.48,7588104f007463f95811
+17,Mr. Geo,ตกใจ,ถนนขรุขระ เด้งดึ๋ง เด้งดึ๋ง,017_MrGeo_surprised.mp3,2.67,41d1324482e2e488362c
+18,Mr. Geo,ดีใจ,ไฟแดง หยุด!,018_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+19,Mr. Geo,สงสัย,ลุงเต่าข้ามถนนครับ รอก่อนนะ,019_MrGeo_curious.mp3,2.16,ab0ed94f512902651cfc
+20,Mr. Geo,ตื่นเต้น,ไฟเขียวแล้ว ขับช้าๆ ครับ,020_MrGeo_excited.mp3,1.85,89677bfb7fee9e3ce862
+21,Mr. Geo,ตื่นเต้น,เข้าอุโมงค์ ก้มหัวลงครับ,021_MrGeo_excited.mp3,1.76,aee1e9471598ca268ca8
+22,Mr. Geo,ตื่นเต้น,ออกจากอุโมงค์แล้ว ไปเร็วๆ เลย,022_MrGeo_excited.mp3,2.09,f8c945f9362add3fa05e
+23,Mr. Geo,ดีใจ,ไฟแดง หยุด!,023_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+24,Mr. Geo,ดีใจ,บีบแตรครับ ปี๊น ปี๊น,024_MrGeo_happy.mp3,2.37,5c394ecc072c5e61f078
+25,Mr. Geo,ดีใจ,รอบสุดท้ายครับ พาเพื่อนกลับบ้าน,025_MrGeo_happy.mp3,2.4,271fd3a9c4dd330caf76
+26,Mr. Geo,ตื่นเต้น,ไฟเขียว ไปเลยครับ,026_MrGeo_excited.mp3,1.48,7588104f007463f95811
+27,Mr. Geo,ดีใจ,โบกมือให้เพื่อนๆ ครับ,027_MrGeo_happy.mp3,1.2,9b8554a755edf1b2370c
+28,Mr. Geo,ดีใจ,ไฟแดง หยุด!,028_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+29,Mr. Geo,ตื่นเต้น,ไฟเขียว เร็วๆ เลยครับ,029_MrGeo_excited.mp3,1.56,e937e6f1a7c259b1db70
+30,Mr. Geo,ดีใจ,ไฟแดง หยุด!,030_MrGeo_happy.mp3,1.2,b86702600c64b51a4497
+31,Mr. Geo,ตื่นเต้น,ไฟเขียว ช้าๆ ครับ,031_MrGeo_excited.mp3,1.54,ba039b7def8d87a1fc75
+32,Mr. Geo,ดีใจ,ถึงบ้านแล้ว หยุด!,032_MrGeo_happy.mp3,1.63,6bd88f114201ffdb41d1
+33,Mr. Geo,สงสัย,ไฟเขียวต้องทำอะไรครับ,033_MrGeo_curious.mp3,1.35,fee98aab774e26d7cfb9
+34,Mr. Geo,สงสัย,ไฟแดงต้องทำอะไรครับ,034_MrGeo_curious.mp3,1.32,4ef9c5f54e215056e824
+35,Mr. Geo,ใจดี,ปลดเข็มขัดครับ คลิก!,035_MrGeo_kind.mp3,1.66,515482cb1b5e267537e9
+36,Mr. Geo,เชียร์,เก่งมาก! ขับรถเก่งทุกคนเลย,036_MrGeo_cheer.mp3,2.49,2b994a8ce0fcd534cf68
+37,Mr. Geo,ภูมิใจ,ครูก็ขับรถเป็นนะครับ,037_MrGeo_proud.mp3,1.48,906efce0da265588e907
+38,Mr. Geo,หัวเราะ,ลมเย็นดีครับ บ๊ายบาย,038_MrGeo_laugh.mp3,2.76,537c344d4cf0c0aba28b
+39,Toby1x,ตื่นเต้น,โทบี้อยากขับรถ!,039_Toby1x_excited.mp3,1.08,368988756aad0cd49484
+40,Toby1x,ตื่นเต้น,พร้อมแล้ว!,040_Toby1x_excited.mp3,0.68,a8fff250a901bd901909
+41,Toby1x,หัวเราะ,ปี๊น ปี๊น โทบี้มาแล้ว,041_Toby1x_laugh.mp3,2.35,f2f7371497fd8168547d
+42,Mimi,ตื่นเต้น,พร้อมแล้ว!,042_Mimi_excited.mp3,0.78,b89a3cc32165928e797a
+43,Mimi,หัวเราะ,เอี๊ยด! เกือบเลยแล้ว,043_Mimi_laugh.mp3,2.38,8da95c22e6768806026e
+44,Mimi,หัวเราะ,ต้องเปิดหลังคา ให้คอออกไปนะคะ,044_Mimi_laugh.mp3,3.02,82653de0fee2619318ad
+45,Ollie,หัวเราะ,ก้นออลลี่เด้งไปหมด,045_Ollie_laugh.mp3,2.45,99e6c348ffbb3882290f
+46,Kiki,ใจดี,ข้ามดีๆ นะคะ ลุงเต่า,046_Kiki_kind.mp3,2.02,268bb53557c23c0224d0
+47,Fufu,ตื่นเต้น,ไปเลย!,047_Fufu_excited.mp3,0.79,34a535c8ce8d5711bc26
+48,Bao Bao,ตื่นเต้น,หยุดครับ!,048_BaoBao_excited.mp3,0.67,3befaf5dea442ec2d375

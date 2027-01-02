@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,The Toy Called Kiki,001_Kiki_excited.mp3,1.93,eca58b1f1a8ca7ca19e8
+2,Kiki,curious,"Bao Bao, watch. I want to show you something.",002_Kiki_curious.mp3,2.65,5942d02740aaf86830cc
+3,Kiki,neutral,"If I stand like this, do I look like a toy?",003_Kiki_neutral.mp3,2.91,4a768cfc3e9be4a763a4
+4,Kiki,proud,I'm the best in town at standing still.,004_Kiki_proud.mp3,2.64,2a944cd6137e3f59f4d8
+5,Kiki,excited,Then let's play. The first one to move loses!,005_Kiki_excited.mp3,3.46,92823f9da1e2abb72ece
+6,Kiki,whisper,"Don't move, or you'll lose.",006_Kiki_whisper.mp3,1.83,513141e93572163ef9ef
+7,Kiki,whisper,Tee-hee. That tickles.,007_Kiki_whisper.mp3,1.82,13fb9e506d1b2f57f1fd
+8,Kiki,proud,"Really? That means I'm very, very good at this!",008_Kiki_proud.mp3,3.57,11b8b4f249c1df520c05
+9,Kiki,curious,Wait. I want to know how much I cost.,009_Kiki_curious.mp3,2.57,ad4777bb9318690450c9
+10,Kiki,happy,A hundred coins? Or a thousand?,010_Kiki_happy.mp3,2.88,e5c988e3e55195f93f57
+11,Kiki,curious,You can play with the other toys. There are so many!,011_Kiki_curious.mp3,3.24,3b3066db6e19169cc0cd
+12,Kiki,curious,Isn't that good? Nobody steals your snacks?,012_Kiki_curious.mp3,3.1,5c239a8105f52454e492
+13,Kiki,sad,Mm.,013_Kiki_sad.mp3,0.93,0379b0b9c0d5187ca7fc
+14,Kiki,sorry,"Ma'am, I'm not a toy.",014_Kiki_sorry.mp3,2.11,74379aa4230d24b64155
+15,Kiki,sorry,I'm the real one. I was only pretending. I'm so sorry.,015_Kiki_sorry.mp3,4.64,caf0d4c90ba72b1fea3d
+16,Kiki,curious,You're not mad?,016_Kiki_curious.mp3,1.1,118f2af72e37ea1cab5f
+17,Kiki,excited,"Ma'am, you can't buy a toy like me.",017_Kiki_excited.mp3,2.69,0bfebcd9cd638c53e30b
+18,Kiki,happy,But the real one can come over and play. And it's free!,018_Kiki_happy.mp3,3.57,6fae09fdcd18a92487b5
+19,Kiki,curious,What does your grandchild like to play?,019_Kiki_curious.mp3,2.16,2e3ea7693239e7b03546
+20,Kiki,surprised,What? Then we have to play against each other!,020_Kiki_surprised.mp3,2.91,8f833e706897cfa973a5
+21,Kiki,shy,"Aw, Bao Bao.",021_Kiki_shy.mp3,1.48,6e318d8ee3196f7f04ed
+22,Kiki,excited,Then here's a free gift. I'll steal your snacks every single day!,022_Kiki_excited.mp3,4.82,948c32e3bfee97f7fc0b
+23,Kiki,laugh,I did! But I got a brand-new friend.,023_Kiki_laugh.mp3,3.43,dc1bafe050af9e49be03
+24,Kiki,excited,Let's go meet our new friend!,024_Kiki_excited.mp3,1.79,543925b397701c3fd730
+25,Bao Bao,happy,What a big toy shop! Everything in here looks so huggable.,025_BaoBao_happy.mp3,4.71,417401500a0b1ffeb9c6
+26,Bao Bao,surprised,"You do! You look so real, it scared me!",026_BaoBao_surprised.mp3,3.78,14c16238cfd71ddfd7b2
+27,Bao Bao,laugh,You? Standing still? You were climbing chairs this morning!,027_BaoBao_laugh.mp3,5.73,033ed3b027b9bfd8cdaf
+28,Bao Bao,happy,"All right! One, two, don't move a muscle!",028_BaoBao_happy.mp3,4.21,5d435ea0d3067e58ad8a
+29,Bao Bao,whisper,"Kiki, someone's coming.",029_BaoBao_whisper.mp3,2.07,402d492fb84022f56864
+30,Bao Bao,scared,"Um, yes! It makes sounds, ma'am!",030_BaoBao_scared.mp3,2.99,1a4cc1cac15268c33ff8
+31,Bao Bao,surprised,What? This one?,031_BaoBao_surprised.mp3,1.7,554817d3edfb007e87dd
+32,Bao Bao,scared,Kiki! She's going to buy you and take you home!,032_BaoBao_scared.mp3,3.35,257cbe5a902fbef45902
+33,Bao Bao,scared,This is no time to be proud! Go and tell her the truth!,033_BaoBao_scared.mp3,3.86,0fe4871e21053fcb297f
+34,Bao Bao,surprised,Kiki!,034_BaoBao_surprised.mp3,0.92,7ecf7469714474036a3b
+35,Bao Bao,sad,"If she buys you, who am I going to play with?",035_BaoBao_sad.mp3,3.89,dbe3330257b770cb44b0
+36,Bao Bao,sad,The other toys never steal my snacks.,036_BaoBao_sad.mp3,3.12,9fe8ee930a149a66cc1f
+37,Bao Bao,shy,It's not good at all. It's too quiet.,037_BaoBao_shy.mp3,3.75,451b4f9203e107d00dd0
+38,Bao Bao,whisper,She's coming back!,038_BaoBao_whisper.mp3,1.48,a9e9e998332f93d8da2e
+39,Bao Bao,whisper,"Kiki, did you hear that?",039_BaoBao_whisper.mp3,2.02,930aad4fc8ef67ebe10b
+40,Bao Bao,sorry,"I'm sorry, too. I should have told you.",040_BaoBao_sorry.mp3,3.41,77cfba23872e28dfced9
+41,Bao Bao,excited,"I'm coming, too! And I'll bring snacks!",041_BaoBao_excited.mp3,2.71,ee8b8c5af4264b8644ea
+42,Bao Bao,laugh,You did! Kiki almost got sold!,042_BaoBao_laugh.mp3,4.21,1cbacc3cc697247d4c56
+43,Bao Bao,kind,I wouldn't sell Kiki for any price.,043_BaoBao_kind.mp3,2.78,147813596024175f7b8c
+44,Bao Bao,laugh,You can keep that one!,044_BaoBao_laugh.mp3,2.38,c9b85163c832c5dfc746
+45,Bao Bao,excited,Let's go meet our new friend!,045_BaoBao_excited.mp3,1.83,b129e46644edeeff9afe
+46,Granny Koala,kind,My grandchild's birthday is coming. Which toy should I buy?,046_GrannyKoala_kind.mp3,3.79,b9e39fe5a0df43683d42
+47,Granny Koala,surprised,"Oh, my! Look at this cute one! A little monkey with messy hair.",047_GrannyKoala_surprised.mp3,5.07,dcc0f02616f2cc3fc7b5
+48,Granny Koala,happy,Such soft cheeks! They made it look so real.,048_GrannyKoala_happy.mp3,3.78,d1c127a21850cbeb358f
+49,Granny Koala,curious,"Hm? Does this one make sounds, too?",049_GrannyKoala_curious.mp3,2.36,2ddcea9123afd2b014ab
+50,Granny Koala,excited,Wonderful! Then I'll take this one.,050_GrannyKoala_excited.mp3,2.52,3dc6cd1dc0fb9e8e2a39
+51,Granny Koala,happy,I'll go and ask the price. I'll be right back.,051_GrannyKoala_happy.mp3,2.56,18b1d1bb19c9e8320543
+52,Granny Koala,sad,The shopkeeper says they don't have this one. How strange.,052_GrannyKoala_sad.mp3,3.7,c9c001622eff628a6437
+53,Granny Koala,kind,"What a pity. My grandchild is a quiet one, without many friends.",053_GrannyKoala_kind.mp3,4.68,efd3c29b16bdd4fd06c7
+54,Granny Koala,sad,"So I wanted a toy that looks a little naughty, to keep him company.",054_GrannyKoala_sad.mp3,4.26,6bf26f335b4c01174444
+55,Granny Koala,kind,This one smiles as if something fun is about to happen.,055_GrannyKoala_kind.mp3,3.25,60b8e6a5d00e38014be9
+56,Granny Koala,surprised,Oh? Why does this toy have tears in its eyes?,056_GrannyKoala_surprised.mp3,3.27,70b6a5d19268b6c49e40
+57,Granny Koala,surprised,"Oh, my! It talks in whole sentences!",057_GrannyKoala_surprised.mp3,3.12,ba3853e9a4c81f8dfa4a
+58,Granny Koala,laugh,"Ha, ha, ha! I did wonder why a toy had such warm cheeks!",058_GrannyKoala_laugh.mp3,4.95,68bd52fcdd50a0718c94
+59,Granny Koala,kind,"No, dear. But I still don't have a present for my grandchild.",059_GrannyKoala_kind.mp3,4.06,fe05a09648077c9cee67
+60,Granny Koala,happy,"Really? Oh, he will be so happy!",060_GrannyKoala_happy.mp3,3.13,39e30608eabae76c1d7d
+61,Granny Koala,laugh,He likes to stand very still. He's the best in town at it!,061_GrannyKoala_laugh.mp3,4.85,66e23b82b2b77ddbc0ec
+62,Fufu,happy,"Bao Bao, sorry I'm late! Did I miss anything fun?",062_Fufu_happy.mp3,3.08,99e9f459ffc5386f8b09
+63,Fufu,surprised,What? Who would buy such a naughty monkey?,063_Fufu_surprised.mp3,2.85,f85578bc6ee0b7d2f2c6
+64,Fufu,curious,"Hey, so who lost the don't-move-a-muscle game?",064_Fufu_curious.mp3,2.96,edc890834c26f1411266
+65,Fufu,excited,Let's go meet our new friend!,065_Fufu_excited.mp3,1.68,25f7ae1f52009bd016ae
+66,Fufu,happy,"Today I learned about the real one. You can buy a toy, but a friend has to come and play!",066_Fufu_happy.mp3,5.07,57fb7c35084d13710d77
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,"Dolls, little cars, and wooden blocks. Each one is a...?",068_Fufu_curious.mp3,4.07,0424096dcf440a20d487
+69,Fufu,neutral,Toy.,069_Fufu_neutral.mp3,0.63,2f8046c1ec97e45f0137
+70,Fufu,curious,Stay as still as you can. Not even one finger! Just...?,070_Fufu_curious.mp3,3.77,6096d057c60412061837
+71,Fufu,neutral,Don't move a muscle.,071_Fufu_neutral.mp3,1.14,940b30640df57459fd46
+72,Fufu,curious,"It's not pretend, and it's not a copy. It's...?",072_Fufu_curious.mp3,3.19,26b989890e5550c4e8f1
+73,Fufu,neutral,The real one.,073_Fufu_neutral.mp3,1.05,ddd5893249136f094dfc

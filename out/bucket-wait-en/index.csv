@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,The Bucket That Won't Tip,001_Kiki_excited.mp3,1.93,30985749448e1a5313f8
+2,Kiki,excited,Look at that giant bucket! It's going to pour all over me.,002_Kiki_excited.mp3,4.0,6c3f341b9cedb4430baa
+3,Kiki,excited,"Very sure! Come and stand with me, Mr. Geo!",003_Kiki_excited.mp3,3.27,dc3db487ba171392a14b
+4,Kiki,proud,I'm going to stand right here until the water comes down.,004_Kiki_proud.mp3,3.35,dd6b30902d15bbd8adf4
+5,Kiki,curious,Not yet?,005_Kiki_curious.mp3,0.94,d9147dcc4ce5726ef077
+6,Kiki,sad,It's taking so long. Is the bucket asleep?,006_Kiki_sad.mp3,3.63,c78db5de98d86174ba2c
+7,Kiki,happy,"Just one sip. Really, just one.",007_Kiki_happy.mp3,2.79,37f114c3107c456595e6
+8,Kiki,surprised,What? It tipped! It tipped while I was gone!,008_Kiki_surprised.mp3,3.42,89e75185eff6cd37800d
+9,Kiki,proud,You won't trick me this time. I won't even blink.,009_Kiki_proud.mp3,3.25,96e481e11c70c76f31a8
+10,Kiki,neutral,"I can't, Mr. Geo. I'm very busy.",010_Kiki_neutral.mp3,2.98,6112bb48ae8b662ae6f6
+11,Kiki,happy,"Thank you, Mr. Geo. Oh! That tickles! That tickles!",011_Kiki_happy.mp3,4.37,b57acb92d929988e9004
+12,Kiki,laugh,I have to step out and laugh for a second.,012_Kiki_laugh.mp3,3.06,41da8c8b102132ee633c
+13,Kiki,surprised,Mr. Geo is all wet! And I'm still dry!,013_Kiki_surprised.mp3,3.96,81c3d9a1b2d1af48a401
+14,Kiki,sad,But that was my water.,014_Kiki_sad.mp3,1.87,5f82ac9e32c47e3f13a5
+15,Kiki,sad,The bucket must not like me.,015_Kiki_sad.mp3,1.94,7c0aa8625cf4ab76deee
+16,Kiki,angry,Then why does it always wait until I walk away?,016_Kiki_angry.mp3,3.06,eea3d66a91b4165a9027
+17,Kiki,curious,How do you know? You've been sitting there all morning.,017_Kiki_curious.mp3,3.14,5c47ee1cdf1d35f2c6e3
+18,Kiki,surprised,A bell? I never heard a bell!,018_Kiki_surprised.mp3,2.49,f088fd759fb6c148227b
+19,Kiki,shy,Do I really talk that much?,019_Kiki_shy.mp3,1.93,d9ad5b1b4ef6c52d2f3b
+20,Kiki,excited,Then I'll be quiet and listen for the signal!,020_Kiki_excited.mp3,2.57,8b12b28418400c3accdc
+21,Kiki,whisper,I'm being quiet now. Super quiet.,021_Kiki_whisper.mp3,3.07,3bc46b453fa99ebcbce3
+22,Kiki,whisper,"Oh, right.",022_Kiki_whisper.mp3,0.89,57c9d1c45b1cbf448b7a
+23,Kiki,whisper,Two.,023_Kiki_whisper.mp3,0.61,3d7590a7a7319787cd85
+24,Kiki,excited,"Mr. Geo, why run? You're already wet!",024_Kiki_excited.mp3,3.3,61955cfa600259b0367b
+25,Kiki,cheer,Here it comes!,025_Kiki_cheer.mp3,1.19,b76afc82d760509e51ed
+26,Kiki,excited,That was the splashiest splash in the world!,026_Kiki_excited.mp3,3.07,74da26011795d848e53b
+27,Kiki,surprised,What? You said you were here to watch the towels!,027_Kiki_surprised.mp3,3.17,a561ed64f79f6a71c1c1
+28,Kiki,happy,"Thank you for listening for me, Bao Bao.",028_Kiki_happy.mp3,2.12,063f68e8f9321e0c92a9
+29,Kiki,curious,"But don't you want to get splashy, too?",029_Kiki_curious.mp3,2.24,66e9de269e05a7a46401
+30,Kiki,laugh,"Ha, ha! I can hear that signal loud and clear.",030_Kiki_laugh.mp3,3.95,0d459c2e10dad0ba97e4
+31,Kiki,excited,Can we wait for just one more bucket?,031_Kiki_excited.mp3,2.31,99fdaf8c6143916319bf
+32,Mr. Geo,curious,"Are you sure you want to get wet all over, Kiki?",032_MrGeo_curious.mp3,2.7,91f7a547d2f15667d1a4
+33,Mr. Geo,shy,"No, thank you. I just ironed my shirt. I'll watch the towels.",033_MrGeo_shy.mp3,4.72,7561e1c488e0c0f86ed4
+34,Mr. Geo,curious,"Kiki, how about some sunscreen first?",034_MrGeo_curious.mp3,2.42,abf3620c801b5d514293
+35,Mr. Geo,kind,Then I'll bring it over to you.,035_MrGeo_kind.mp3,1.41,8104de662d96abee58c2
+36,Mr. Geo,surprised,Huh? Why is a bell ringing?,036_MrGeo_surprised.mp3,2.2,95a8c72617b8006085da
+37,Mr. Geo,surprised,Aaah! Cold! That is so cold!,037_MrGeo_surprised.mp3,3.1,dad699352e61d4d4a453
+38,Mr. Geo,sad,My nice ironed shirt isn't smooth anymore.,038_MrGeo_sad.mp3,3.02,1f0dda59903f14dfdd45
+39,Mr. Geo,kind,The bucket doesn't know who is standing under it.,039_MrGeo_kind.mp3,2.43,96095f1ccaa85c4e352b
+40,Mr. Geo,happy,"The bell is a signal. It tells us, get ready!",040_MrGeo_happy.mp3,3.3,2ffadac04d3da68279ba
+41,Mr. Geo,whisper,"I can hear the waves, too. I never stopped to listen before.",041_MrGeo_whisper.mp3,4.25,de2535f85a64daefe792
+42,Mr. Geo,surprised,"Three! Excuse me, I have to go!",042_MrGeo_surprised.mp3,2.41,f39e6401b94ef6659e08
+43,Mr. Geo,curious,Hmm. You have a point.,043_MrGeo_curious.mp3,1.71,b06c99cb7c9756edbab7
+44,Mr. Geo,cheer,Here it comes!,044_MrGeo_cheer.mp3,1.16,5b2d84700abb7d803efa
+45,Mr. Geo,laugh,"Ha, ha! So splashy! I've wanted to do this since this morning.",045_MrGeo_laugh.mp3,5.4,36b60404760b8b95f191
+46,Mr. Geo,shy,"I was worried about my shirt. But now it's wet, and everything is fine.",046_MrGeo_shy.mp3,4.71,65b61ecfcf108f1c0c66
+47,Mr. Geo,curious,For what?,047_MrGeo_curious.mp3,0.74,a7a2fe5f122138db2c27
+48,Mr. Geo,happy,Let's go! But wet friends need to dry off first.,048_MrGeo_happy.mp3,3.36,65a67b28b3b70254b15e
+49,Mr. Geo,laugh,Kiki!,049_MrGeo_laugh.mp3,1.64,36c4209caa9b09a0c044
+50,Bao Bao,happy,I'll just sit here and look for a while.,050_BaoBao_happy.mp3,2.2,1398ae3f4542a49ba7fb
+51,Bao Bao,curious,"Do you want to come and have some coconut water, Kiki?",051_BaoBao_curious.mp3,2.57,ac47762129d8db50af54
+52,Bao Bao,neutral,I think I know why.,052_BaoBao_neutral.mp3,1.63,eaacd5f2c364086580b9
+53,Bao Bao,happy,"That's why. When I sit still, I can hear things.",053_BaoBao_happy.mp3,4.1,1342eb8b6f9a9bfe6819
+54,Bao Bao,neutral,"Before it tips, a bell rings three times. Ding, ding, ding.",054_BaoBao_neutral.mp3,4.8,bbedee7f84259d72da18
+55,Bao Bao,kind,That's because you were talking the whole time.,055_BaoBao_kind.mp3,2.6,a45291d72664efbf2bfb
+56,Bao Bao,whisper,"Kiki, you're still talking.",056_BaoBao_whisper.mp3,2.23,55cbaf1e46a273936e48
+57,Bao Bao,whisper,Shh. Here it comes. One.,057_BaoBao_whisper.mp3,3.15,9200ba320200f50caf3b
+58,Bao Bao,happy,A shirt can dry. But fun won't wait.,058_BaoBao_happy.mp3,3.29,098f749170cea6a0ad56
+59,Bao Bao,shy,I just like to sit and listen.,059_BaoBao_shy.mp3,2.34,e1abff00bb7dc5c46162
+60,Bao Bao,neutral,Wait a minute. I'm listening for something.,060_BaoBao_neutral.mp3,2.72,1adaa5a36546e4613395
+61,Bao Bao,happy,"My tummy has a bell, too.",061_BaoBao_happy.mp3,1.98,60576ee599cf4e1d273f
+62,Bao Bao,laugh,"Ding, ding, ding! It's time for lunch.",062_BaoBao_laugh.mp3,3.61,e5762ebf1aac73d0c6d2
+63,Bao Bao,laugh,Kiki!,063_BaoBao_laugh.mp3,1.73,68e0902fd08b7a7da0ce
+64,Fufu,happy,"Today I learned about signals. When we stop and listen, we can tell what's coming!",064_Fufu_happy.mp3,4.67,763a3e50739b368a4a36
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,"It has a handle, and we carry water in it. It's a...?",066_Fufu_curious.mp3,3.39,161b771070ef7817991a
+67,Fufu,neutral,Bucket.,067_Fufu_neutral.mp3,0.71,301121e2016b48be741a
+68,Fufu,curious,A sound or a light that tells us to get ready. It's a...?,068_Fufu_curious.mp3,3.36,4f14cbb8c560a3be691c
+69,Fufu,neutral,Signal.,069_Fufu_neutral.mp3,0.69,ecaefa5ddbd4b17ca509
+70,Fufu,curious,"Water everywhere, all wet and so much fun! It's...?",070_Fufu_curious.mp3,4.03,16c94dcf21cd9ee202d2
+71,Fufu,neutral,Splashy.,071_Fufu_neutral.mp3,0.94,802c100c76e949c9c5bd

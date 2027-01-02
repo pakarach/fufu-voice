@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Up and Down,001_MrGeo_happy.mp3,1.12,36f6a45f1b43abb684d3
+2,Mr. Geo,happy,"Today, we're learning up and down.",002_MrGeo_happy.mp3,2.48,67289a0d8975d64daf70
+3,Mr. Geo,happy,It's called Up and Down.,003_MrGeo_happy.mp3,1.72,9ea07ed97ebd276ea557
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Who can go up? Let's see!,005_MrGeo_happy.mp3,2.11,680451f20ec026ac195d
+6,Mr. Geo,excited,"The balloon goes up, up, up!",006_MrGeo_excited.mp3,2.47,0ab541a1a87449cb70e1
+7,Mr. Geo,excited,"Hands up high! Up, up, up!",007_MrGeo_excited.mp3,2.07,986c46ad9b0f81f02f54
+8,Mr. Geo,happy,"The balloon comes down, down, down.",008_MrGeo_happy.mp3,2.94,33dfa2d3b7ccb49be0a6
+9,Mr. Geo,excited,"Crouch down low! Down, down, down!",009_MrGeo_excited.mp3,2.69,550ae431037b41c793c5
+10,Mr. Geo,happy,"Bye-bye, balloon!",010_MrGeo_happy.mp3,1.19,3bfe43e6c844db1f1eb2
+11,Mr. Geo,excited,"The bird flies up, up, up!",011_MrGeo_excited.mp3,2.62,55d9632cda4809c88d26
+12,Mr. Geo,excited,"Hands up high! Up, up, up!",012_MrGeo_excited.mp3,2.07,986c46ad9b0f81f02f54
+13,Mr. Geo,happy,"The bird flies down, down, down.",013_MrGeo_happy.mp3,2.94,3af0fc02f884730ef506
+14,Mr. Geo,excited,"Crouch down low! Down, down, down!",014_MrGeo_excited.mp3,2.69,550ae431037b41c793c5
+15,Mr. Geo,happy,"Bye-bye, bird!",015_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
+16,Mr. Geo,happy,There is more! Let's see.,016_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+17,Mr. Geo,excited,"The butterfly goes up, up, up!",017_MrGeo_excited.mp3,2.79,739a00ed2c7de6b68dac
+18,Mr. Geo,excited,"Hands up high! Up, up, up!",018_MrGeo_excited.mp3,2.07,986c46ad9b0f81f02f54
+19,Mr. Geo,happy,"The butterfly comes down, down, down.",019_MrGeo_happy.mp3,3.15,9ed7c0159a680ec345fd
+20,Mr. Geo,excited,"Crouch down low! Down, down, down!",020_MrGeo_excited.mp3,2.69,550ae431037b41c793c5
+21,Mr. Geo,happy,"Bye-bye, butterfly!",021_MrGeo_happy.mp3,1.34,6e2b838c03033b827df9
+22,Mr. Geo,excited,"The helicopter goes up, up, up!",022_MrGeo_excited.mp3,2.6,dfe468d736289f6ad9a1
+23,Mr. Geo,excited,"Hands up high! Up, up, up!",023_MrGeo_excited.mp3,2.07,986c46ad9b0f81f02f54
+24,Mr. Geo,happy,"The helicopter comes down, down, down.",024_MrGeo_happy.mp3,3.02,4d7043755d2b579a41ae
+25,Mr. Geo,excited,"Crouch down low! Down, down, down!",025_MrGeo_excited.mp3,2.69,550ae431037b41c793c5
+26,Mr. Geo,happy,"Bye-bye, helicopter!",026_MrGeo_happy.mp3,1.32,dd5f81b1b7ec7bba48cf
+27,Mr. Geo,happy,Let's play the finding game!,027_MrGeo_happy.mp3,1.77,177043c4bb3e436977be
+28,Mr. Geo,curious,Who is up high?,028_MrGeo_curious.mp3,1.11,818c3170df0a1d5cbbc9
+29,Mr. Geo,curious,And who is down low?,029_MrGeo_curious.mp3,1.51,29910d5bb809749158f9
+30,Mr. Geo,curious,Who is up high?,030_MrGeo_curious.mp3,1.11,818c3170df0a1d5cbbc9
+31,Mr. Geo,curious,And who is down low?,031_MrGeo_curious.mp3,1.51,29910d5bb809749158f9
+32,Mr. Geo,curious,Who is up high?,032_MrGeo_curious.mp3,1.11,818c3170df0a1d5cbbc9
+33,Mr. Geo,curious,And who is down low?,033_MrGeo_curious.mp3,1.51,29910d5bb809749158f9
+34,Mr. Geo,excited,Stand up! Let's do it together!,034_MrGeo_excited.mp3,2.19,a23f0812e75557975b41
+35,Mr. Geo,excited,Quick game! Up!,035_MrGeo_excited.mp3,1.46,bcea9d3e75d89d4ef97b
+36,Mr. Geo,excited,Down!,036_MrGeo_excited.mp3,0.76,176d8bbcba20451f95a7
+37,Mr. Geo,excited,Up again!,037_MrGeo_excited.mp3,1.04,f3080b0cbef845847f7f
+38,Mr. Geo,excited,Down again!,038_MrGeo_excited.mp3,1.16,0253308f2e9c9bb3fbe4
+39,Mr. Geo,cheer,Well done! You know up and down!,039_MrGeo_cheer.mp3,3.01,bb25283a51ef4e13baa2
+40,Mr. Geo,proud,My head is always up high!,040_MrGeo_proud.mp3,1.97,04ce0170e0a607d418ab
+41,Mr. Geo,laugh,I haven't seen them in years! Bye-bye!,041_MrGeo_laugh.mp3,3.51,38d51ff20862dd48bd78
+42,Fufu,excited,"A slide! Up we go, and down we come!",042_Fufu_excited.mp3,3.38,3569aa2f8bc84fc0978f
+43,Fufu,curious,Who is in there?,043_Fufu_curious.mp3,1.01,a65b0637ea01e825e8d7
+44,Fufu,excited,A balloon!,044_Fufu_excited.mp3,1.06,cd99f04c02e31033ab40
+45,Fufu,laugh,Wait for Fufu!,045_Fufu_laugh.mp3,1.94,5b33334a455bb8feaa93
+46,Fufu,excited,A bird!,046_Fufu_excited.mp3,0.97,efd76ee1eb0c6730d413
+47,Fufu,laugh,And your feet are way down there!,047_Fufu_laugh.mp3,2.58,d0f33b762619bc4875e6
+48,Mimi,excited,A balloon!,048_Mimi_excited.mp3,1.04,f2db0b911f0ce4127d74
+49,Mimi,curious,Here's another one! Who is it?,049_Mimi_curious.mp3,1.9,7b14cd1707798d214216
+50,Mimi,excited,A bird!,050_Mimi_excited.mp3,0.91,2191ca5a61ed80806b25
+51,Mimi,laugh,Mimi wants to fly too!,051_Mimi_laugh.mp3,2.45,b8d0e65321f648fd041a
+52,Kiki,curious,It's moving! It's moving!,052_Kiki_curious.mp3,1.99,37754d64999fd113eb3f
+53,Kiki,excited,A butterfly!,053_Kiki_excited.mp3,1.34,32615786e9c59fcc9971
+54,Kiki,laugh,It almost sat on Kiki's nose!,054_Kiki_laugh.mp3,2.89,5e82c18e7713a90400fb
+55,Kiki,excited,A helicopter!,055_Kiki_excited.mp3,1.43,2258c32d8f97a4fef0ee
+56,Kiki,laugh,Up and down! Kiki is dizzy!,056_Kiki_laugh.mp3,3.44,e8aee209e1b1a7da4316
+57,Toby1x,excited,A butterfly!,057_Toby1x_excited.mp3,1.25,00746978142837ade44b
+58,Toby1x,curious,Is there one more?,058_Toby1x_curious.mp3,0.93,999b4b3a7b0b66a530d0
+59,Toby1x,excited,A helicopter!,059_Toby1x_excited.mp3,1.27,c5837e5e2a6ad88c7076
+60,Toby1x,laugh,So windy! Look at Toby's tail!,060_Toby1x_laugh.mp3,2.93,bd38dab9fe3188ffc7bc
+61,Ollie,excited,This one! Up high!,061_Ollie_excited.mp3,1.52,1f0537d35b8d66ddef1d
+62,Ollie,excited,This one! Down low!,062_Ollie_excited.mp3,1.65,3ba5b4e7bc4036cf33d4
+63,Ollie,excited,This one! Up high!,063_Ollie_excited.mp3,1.52,1f0537d35b8d66ddef1d
+64,Bao Bao,excited,This one! Down low!,064_BaoBao_excited.mp3,1.84,e4c3d4843eac3c21c165
+65,Bao Bao,excited,This one! Up high!,065_BaoBao_excited.mp3,1.8,af12343ae0294b45522e
+66,Bao Bao,excited,This one! Down low!,066_BaoBao_excited.mp3,1.84,e4c3d4843eac3c21c165

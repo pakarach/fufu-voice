@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Fly and Float,001_MrGeo_happy.mp3,1.48,351d5077a59588cd4e62
+2,Mr. Geo,happy,"Today, we're learning ways to travel.",002_MrGeo_happy.mp3,2.28,b875cf87a7ec3591dd97
+3,Mr. Geo,happy,It's called Fly and Float.,003_MrGeo_happy.mp3,1.97,1cc72d645612f9491650
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,How shall we go? Let's listen!,005_MrGeo_happy.mp3,2.19,07e69e4ea87b7ca0144f
+6,Mr. Geo,curious,"Listen! Zoom, zoom! What is it?",006_MrGeo_curious.mp3,2.95,78a92cd21a871e41e92f
+7,Mr. Geo,happy,"The plane goes, zoom, zoom.",007_MrGeo_happy.mp3,2.19,dd6bee28fd9dd451f335
+8,Mr. Geo,kind,"Now you try! Zoom, zoom!",008_MrGeo_kind.mp3,2.52,d9c3c0b554cf6a7499ce
+9,Mr. Geo,happy,"Off it goes! Bye-bye, plane!",009_MrGeo_happy.mp3,2.27,8ba279292961afb937b9
+10,Mr. Geo,curious,"Listen! Toot, toot! What is it?",010_MrGeo_curious.mp3,2.42,eab6755a8af6d5345ea1
+11,Mr. Geo,happy,"The boat goes, toot, toot.",011_MrGeo_happy.mp3,1.62,6b93a1e1122fbed9c2a1
+12,Mr. Geo,kind,"Now you try! Toot, toot!",012_MrGeo_kind.mp3,2.05,a37d410c6f6c15f489bc
+13,Mr. Geo,happy,"Off it goes! Bye-bye, boat!",013_MrGeo_happy.mp3,2.17,5a6786b3487e0f5dc541
+14,Mr. Geo,happy,There are more! Let's see.,014_MrGeo_happy.mp3,1.8,47309a960f37acb7edb6
+15,Mr. Geo,curious,"Listen! Choo-choo, choo-choo! What is it?",015_MrGeo_curious.mp3,3.3,5b738fe8dd0c9c82b306
+16,Mr. Geo,happy,"The train goes, choo-choo, choo-choo.",016_MrGeo_happy.mp3,2.93,eb4e10a0544efb6779c4
+17,Mr. Geo,kind,"Now you try! Choo-choo, choo-choo!",017_MrGeo_kind.mp3,3.17,bffad9abd9c116663552
+18,Mr. Geo,happy,"Off it goes! Bye-bye, train!",018_MrGeo_happy.mp3,2.36,e2b68a65efb4de27e1f6
+19,Mr. Geo,curious,"Listen! Whoosh, whoosh! What is it?",019_MrGeo_curious.mp3,3.09,0439daffa6ba6530715b
+20,Mr. Geo,happy,"The rocket goes, whoosh, whoosh.",020_MrGeo_happy.mp3,2.58,f0b1b026aa756c567e95
+21,Mr. Geo,kind,"Now you try! Whoosh, whoosh!",021_MrGeo_kind.mp3,2.49,3b74edc0debb1a84def2
+22,Mr. Geo,happy,"Off it goes! Bye-bye, rocket!",022_MrGeo_happy.mp3,2.23,099819830a9015ecf1b3
+23,Mr. Geo,curious,"What goes toot, toot?",023_MrGeo_curious.mp3,1.47,539dc0d5169086cf313a
+24,Mr. Geo,curious,"What goes whoosh, whoosh?",024_MrGeo_curious.mp3,1.95,6d2ff47e35332571e4f8
+25,Mr. Geo,curious,"What goes zoom, zoom?",025_MrGeo_curious.mp3,1.86,aa4428f1b0b25021440b
+26,Mr. Geo,curious,"What goes choo-choo, choo-choo?",026_MrGeo_curious.mp3,2.44,5899cf3e3fca27c6f6e2
+27,Mr. Geo,curious,Which one is the plane?,027_MrGeo_curious.mp3,1.4,a48e0a13e8aca7bc9d08
+28,Mr. Geo,curious,Which one is the train?,028_MrGeo_curious.mp3,1.4,42fa69a29e60faa052c8
+29,Mr. Geo,excited,Now let's be planes!,029_MrGeo_excited.mp3,1.83,56cce85140224ac2d3ca
+30,Mr. Geo,kind,Arms out like wings. Are you ready?,030_MrGeo_kind.mp3,2.43,d5cfa45a6bb6548003b5
+31,Mr. Geo,excited,Let's fly! Zoom!,031_MrGeo_excited.mp3,2.11,07e0732982d27dc3f41f
+32,Mr. Geo,excited,Fly slowly.,032_MrGeo_excited.mp3,1.28,9732896496517d32fd55
+33,Mr. Geo,excited,Now fly fast!,033_MrGeo_excited.mp3,1.49,4e6a6e7299bb176237a9
+34,Mr. Geo,excited,We landed! Stop!,034_MrGeo_excited.mp3,1.78,6b514d0228b1c1d3c09e
+35,Mr. Geo,cheer,Well done! You know all the sounds!,035_MrGeo_cheer.mp3,2.73,cf97d0d54b01c0dd8a6d
+36,Mr. Geo,curious,Where do I sit on the plane?,036_MrGeo_curious.mp3,1.49,906ef07d5c21234dac36
+37,Mr. Geo,laugh,"A window seat, please! Bye-bye!",037_MrGeo_laugh.mp3,3.22,9d2e0537c176c89ea72d
+38,Kiki,excited,Let's go on a trip!,038_Kiki_excited.mp3,1.42,21bdc3e781cf995d19f0
+39,Kiki,curious,Did you hear that?,039_Kiki_curious.mp3,0.97,5f396beab6c400762d71
+40,Kiki,excited,A plane!,040_Kiki_excited.mp3,1.13,3ee06bafe26efcf0afc1
+41,Kiki,excited,A boat!,041_Kiki_excited.mp3,0.94,b239c1a3ac24819d305e
+42,Kiki,laugh,"Toot, toot!",042_Kiki_laugh.mp3,1.76,bdc10fb514af50efc02c
+43,Kiki,laugh,It rocks side to side!,043_Kiki_laugh.mp3,2.56,c3ba304a15f320758988
+44,Ollie,excited,A plane!,044_Ollie_excited.mp3,1.07,462180ee790e215c1b83
+45,Ollie,laugh,"Zoom, zoom!",045_Ollie_laugh.mp3,2.13,7e964598c759b7b98a5d
+46,Ollie,laugh,Can Ollie's ears be wings?,046_Ollie_laugh.mp3,3.03,1138a90b7103fc9b40c5
+47,Ollie,curious,Here comes another one!,047_Ollie_curious.mp3,1.34,9828b29648f737392f7f
+48,Ollie,excited,A boat!,048_Ollie_excited.mp3,1.0,3729c3fa8f55d5f0a926
+49,Ollie,laugh,Ollie landed! Bump!,049_Ollie_laugh.mp3,2.7,109f190e0df82b453fc0
+50,Fufu,curious,That's loud! What is it?,050_Fufu_curious.mp3,1.9,7843bfa79c976e1445e6
+51,Fufu,excited,A train!,051_Fufu_excited.mp3,1.11,11e2e6350c176389ae08
+52,Fufu,excited,A rocket!,052_Fufu_excited.mp3,1.04,b6fc4cf5cfa9da9bd18a
+53,Fufu,laugh,"Whoosh, whoosh!",053_Fufu_laugh.mp3,1.92,e2e340b1b99af29bec35
+54,Fufu,excited,"Three, two, one! To the moon!",054_Fufu_excited.mp3,3.02,58240e095b4ee5d4ea28
+55,Toby1x,excited,A train!,055_Toby1x_excited.mp3,0.94,6bdce96e05d03883cd0b
+56,Toby1x,laugh,"Choo-choo, choo-choo!",056_Toby1x_laugh.mp3,2.28,c9a90a5f5a17ca60a111
+57,Toby1x,laugh,Let's make a train!,057_Toby1x_laugh.mp3,1.78,e9972ee2035eb825baba
+58,Toby1x,curious,Is there one more?,058_Toby1x_curious.mp3,0.93,999b4b3a7b0b66a530d0
+59,Toby1x,excited,A rocket!,059_Toby1x_excited.mp3,1.03,5cd68ec6ae271506b272
+60,Mimi,excited,The boat!,060_Mimi_excited.mp3,0.97,ff6ab50add15fde27985
+61,Mimi,excited,The rocket!,061_Mimi_excited.mp3,1.06,6f925a308e2089148c59
+62,Mimi,excited,The plane!,062_Mimi_excited.mp3,1.01,8078a3749a029af353a7
+63,Mimi,excited,The train!,063_Mimi_excited.mp3,0.97,fd405b81dd767f31df26
+64,Mimi,happy,This one! The plane!,064_Mimi_happy.mp3,1.65,92744cc2a0832dd13546
+65,Mimi,laugh,"In every row, with that long neck!",065_Mimi_laugh.mp3,3.27,b69b47c0272330bb0ae0
+66,Bao Bao,excited,The boat!,066_BaoBao_excited.mp3,0.96,c9d1f5936750ce2183e8
+67,Bao Bao,excited,The rocket!,067_BaoBao_excited.mp3,1.16,3b440a7eade979659dfe
+68,Bao Bao,excited,The plane!,068_BaoBao_excited.mp3,1.21,f9777a4f5e72e294e14e
+69,Bao Bao,excited,The train!,069_BaoBao_excited.mp3,1.12,9fd92ba404872f0291eb
+70,Bao Bao,happy,This one! The train!,070_BaoBao_happy.mp3,2.06,4c77656183aaead4cf1b

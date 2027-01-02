@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Loud and Quiet,001_MrGeo_happy.mp3,1.42,5cd88d011c8014dfc42e
+2,Mr. Geo,happy,"Today, we're learning loud and quiet.",002_MrGeo_happy.mp3,2.58,1a8e8548bb43a2b7e8d9
+3,Mr. Geo,happy,It's called Loud and Quiet.,003_MrGeo_happy.mp3,1.92,9a1868f0ebf82d6c2e70
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Who is loud? Who is quiet? Let's listen!,005_MrGeo_happy.mp3,3.5,50cfb573f7db353a6bae
+6,Mr. Geo,happy,The lion is loud. Loud!,006_MrGeo_happy.mp3,2.63,61232704fd8c8b5c5caf
+7,Mr. Geo,excited,Shout it out! Wow!,007_MrGeo_excited.mp3,1.92,12afe113f2e2b1c2032b
+8,Mr. Geo,happy,"Bye-bye, lion!",008_MrGeo_happy.mp3,1.1,1b5642267f4dadf4a453
+9,Mr. Geo,happy,The mouse is quiet. Quiet!,009_MrGeo_happy.mp3,2.63,cd0481ec5ad530e50bac
+10,Mr. Geo,whisper,Whisper. Shh!,010_MrGeo_whisper.mp3,1.71,6d283c4b3b47819c1358
+11,Mr. Geo,happy,"Bye-bye, mouse!",011_MrGeo_happy.mp3,1.08,8eaf1a98755b53e4d256
+12,Mr. Geo,happy,There is more! Let's see.,012_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+13,Mr. Geo,happy,The elephant is loud. Loud!,013_MrGeo_happy.mp3,2.76,c97f2e007d7631067eba
+14,Mr. Geo,excited,Shout it out! Wow!,014_MrGeo_excited.mp3,1.92,12afe113f2e2b1c2032b
+15,Mr. Geo,happy,"Bye-bye, elephant!",015_MrGeo_happy.mp3,1.14,48af61fd4429edd64b04
+16,Mr. Geo,happy,The chick is quiet. Quiet!,016_MrGeo_happy.mp3,2.51,42e2182bc064042cf177
+17,Mr. Geo,whisper,Whisper. Shh!,017_MrGeo_whisper.mp3,1.71,6d283c4b3b47819c1358
+18,Mr. Geo,happy,"Bye-bye, chick!",018_MrGeo_happy.mp3,1.01,aa79c6e75b58637d8a45
+19,Mr. Geo,happy,Let's play the finding game!,019_MrGeo_happy.mp3,1.77,177043c4bb3e436977be
+20,Mr. Geo,curious,Who is loud?,020_MrGeo_curious.mp3,1.12,18c2fe354ff142525905
+21,Mr. Geo,curious,And who is quiet?,021_MrGeo_curious.mp3,1.3,4fa1714b1a9c53c9cb01
+22,Mr. Geo,curious,Who is loud?,022_MrGeo_curious.mp3,1.12,18c2fe354ff142525905
+23,Mr. Geo,curious,And who is quiet?,023_MrGeo_curious.mp3,1.3,4fa1714b1a9c53c9cb01
+24,Mr. Geo,curious,Who is loud?,024_MrGeo_curious.mp3,1.12,18c2fe354ff142525905
+25,Mr. Geo,curious,And who is quiet?,025_MrGeo_curious.mp3,1.3,4fa1714b1a9c53c9cb01
+26,Mr. Geo,curious,Who is loud?,026_MrGeo_curious.mp3,1.12,18c2fe354ff142525905
+27,Mr. Geo,curious,And who is quiet?,027_MrGeo_curious.mp3,1.3,4fa1714b1a9c53c9cb01
+28,Mr. Geo,excited,Stand up! Let's do it together!,028_MrGeo_excited.mp3,2.19,a23f0812e75557975b41
+29,Mr. Geo,excited,Quick game! Loud!,029_MrGeo_excited.mp3,1.69,4ca24c2dfc342da5e3ad
+30,Mr. Geo,whisper,Quiet!,030_MrGeo_whisper.mp3,0.84,d56d7af3a2e5417f0c89
+31,Mr. Geo,excited,Loud again!,031_MrGeo_excited.mp3,1.13,6c868c539eb851981d28
+32,Mr. Geo,whisper,Quiet again!,032_MrGeo_whisper.mp3,1.19,85f3a94bfe9d7ae9ce75
+33,Mr. Geo,cheer,Well done! You know loud and quiet!,033_MrGeo_cheer.mp3,3.12,3cfbbf0409dc53267f03
+34,Mr. Geo,whisper,"At bedtime, we are quiet.",034_MrGeo_whisper.mp3,2.28,bd2c0c1c9c1860939764
+35,Mr. Geo,shy,That was just a train! Bye-bye!,035_MrGeo_shy.mp3,2.65,876ead44870b04c0ad18
+36,Fufu,excited,The forest is so quiet. Shh!,036_Fufu_excited.mp3,2.7,bfb5b398ca0bf47ae805
+37,Fufu,curious,Who is in there?,037_Fufu_curious.mp3,1.01,a65b0637ea01e825e8d7
+38,Fufu,excited,A lion!,038_Fufu_excited.mp3,1.16,e40ec2cdcbaabcc53b03
+39,Fufu,surprised,Fufu's fur is standing up!,039_Fufu_surprised.mp3,1.82,302fe7e51e8ab66388e1
+40,Fufu,excited,A mouse!,040_Fufu_excited.mp3,0.92,5d9289783d211d7fffbf
+41,Fufu,happy,"Quiet, quiet, quiet!",041_Fufu_happy.mp3,1.86,619aeee537ca8afc8301
+42,Bao Bao,excited,A lion!,042_BaoBao_excited.mp3,1.23,dff8ea5e631bc4405624
+43,Bao Bao,happy,"Loud, loud, loud!",043_BaoBao_happy.mp3,1.92,9c65592a1c8ee40f5fea
+44,Bao Bao,curious,Here's another one! Who is it?,044_BaoBao_curious.mp3,2.14,3f1f54003e506cea0eac
+45,Bao Bao,excited,A mouse!,045_BaoBao_excited.mp3,1.01,d8d984779d9fa2e6727f
+46,Bao Bao,whisper,You have to listen very carefully!,046_BaoBao_whisper.mp3,2.64,51f888ebfc3e647014b4
+47,Ollie,curious,It's moving! It's moving!,047_Ollie_curious.mp3,2.12,3e6b97c84c596d8253b2
+48,Ollie,excited,An elephant!,048_Ollie_excited.mp3,1.26,ec610b2dd882abf84233
+49,Ollie,laugh,That's Ollie's cousin!,049_Ollie_laugh.mp3,2.47,7d461ce752a8d4b54338
+50,Ollie,excited,A chick!,050_Ollie_excited.mp3,0.92,262a161046f56841f2ad
+51,Ollie,happy,"Quiet, quiet, quiet!",051_Ollie_happy.mp3,2.01,00ecb8997b271a566229
+52,Ollie,laugh,Oops! Ollie's whisper is still loud!,052_Ollie_laugh.mp3,3.71,f0c3f41070efd82c6a84
+53,Mimi,excited,An elephant!,053_Mimi_excited.mp3,1.16,d5f1e5b154902b5a6408
+54,Mimi,happy,"Loud, loud, loud!",054_Mimi_happy.mp3,1.69,652d605f0238f4a02ac7
+55,Mimi,curious,Is there one more?,055_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+56,Mimi,excited,A chick!,056_Mimi_excited.mp3,0.87,379678f779286a237dda
+57,Mimi,whisper,Shh! Don't scare the baby!,057_Mimi_whisper.mp3,2.15,db64b1b1caa9c0538bf8
+58,Kiki,excited,This one! Loud!,058_Kiki_excited.mp3,1.72,58a99fc383484cb184cd
+59,Kiki,excited,This one! Quiet!,059_Kiki_excited.mp3,1.68,0a520662242ec9d8f876
+60,Kiki,excited,This one! Loud!,060_Kiki_excited.mp3,1.72,58a99fc383484cb184cd
+61,Kiki,excited,This one! Quiet!,061_Kiki_excited.mp3,1.68,0a520662242ec9d8f876
+62,Kiki,laugh,But Mr. Geo snores so loud!,062_Kiki_laugh.mp3,3.51,dcdc95601a6149276b44
+63,Toby1x,excited,This one! Quiet!,063_Toby1x_excited.mp3,1.42,740a0c5faf2aca317108
+64,Toby1x,excited,This one! Loud!,064_Toby1x_excited.mp3,1.42,5d60868e40539a930d7d
+65,Toby1x,excited,This one! Quiet!,065_Toby1x_excited.mp3,1.42,740a0c5faf2aca317108
+66,Toby1x,excited,This one! Loud!,066_Toby1x_excited.mp3,1.42,5d60868e40539a930d7d

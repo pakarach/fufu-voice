@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ขบวนรถมาแล้ว,001_MrGeo_happy.mp3,1.37,cfba8e5c05ae3ba22915
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะพาไปดู ขบวนรถ ครับ,002_MrGeo_happy.mp3,2.7,9d3e8fbcdc656e3967d6
+3,Mr. Geo,ดีใจ,ตอน ขบวนรถมาแล้ว,003_MrGeo_happy.mp3,1.87,8a96c4a45759c6856dc1
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ใช่แล้วครับ ฟังเสียงแล้วทายนะ,005_MrGeo_happy.mp3,2.29,6f0732f61e04b7c4f590
+6,Mr. Geo,สงสัย,ฟังนะครับ แป๊น แป๊น อะไรจะมา,006_MrGeo_curious.mp3,2.48,7b6358f99c680282efde
+7,Mr. Geo,ใจดี,ร้องด้วยกันครับ แป๊น แป๊น,007_MrGeo_kind.mp3,2.59,b6e877589f5bc14929ec
+8,Mr. Geo,ดีใจ,บ๊ายบาย รถบัส,008_MrGeo_happy.mp3,1.33,f2c8abf677bf21123347
+9,Mr. Geo,สงสัย,ฟังนะครับ ฉึกฉัก ฉึกฉัก อะไรจะมา,009_MrGeo_curious.mp3,3.35,6b58bdb467727619238b
+10,Mr. Geo,ใจดี,ร้องด้วยกันครับ ฉึกฉัก ฉึกฉัก,010_MrGeo_kind.mp3,2.86,4edbe7c27f1013aea855
+11,Mr. Geo,ดีใจ,บ๊ายบาย รถไฟ,011_MrGeo_happy.mp3,1.37,35573e1b23accf81c3e6
+12,Mr. Geo,ดีใจ,มาอีกแล้วครับ,012_MrGeo_happy.mp3,0.94,9a7b1236aaa11c15ab42
+13,Mr. Geo,สงสัย,ฟังนะครับ หวอ หวอ อะไรจะมา,013_MrGeo_curious.mp3,3.01,ee6a595715540c3f4c35
+14,Mr. Geo,ใจดี,ร้องด้วยกันครับ หวอ หวอ,014_MrGeo_kind.mp3,3.02,1c22a39130e6826d0404
+15,Mr. Geo,ดีใจ,บ๊ายบาย รถดับเพลิง,015_MrGeo_happy.mp3,1.7,a0620c0ba42f6ffdac30
+16,Mr. Geo,สงสัย,ฟังนะครับ ฟิ้ว ฟิ้ว อะไรจะมา,016_MrGeo_curious.mp3,2.59,7dc30e816e39c01310b8
+17,Mr. Geo,ใจดี,ร้องด้วยกันครับ ฟิ้ว ฟิ้ว,017_MrGeo_kind.mp3,2.55,932d4b8fd750379d4cbe
+18,Mr. Geo,ดีใจ,บ๊ายบาย เครื่องบิน,018_MrGeo_happy.mp3,1.44,b25200d7bb4f145f3354
+19,Mr. Geo,ดีใจ,ยังไม่หมดครับ อีกสองคัน,019_MrGeo_happy.mp3,2.11,72af45b8ae6874e166f0
+20,Mr. Geo,สงสัย,ฟังนะครับ ครืด ครืด อะไรจะมา,020_MrGeo_curious.mp3,3.23,a0685db1df03f17929d4
+21,Mr. Geo,ใจดี,ร้องด้วยกันครับ ครืด ครืด,021_MrGeo_kind.mp3,2.69,57067a9529f24f528b2d
+22,Mr. Geo,ดีใจ,บ๊ายบาย รถขุด,022_MrGeo_happy.mp3,1.26,eecd2698219a3b5a33e4
+23,Mr. Geo,สงสัย,ฟังนะครับ ปู๊น ปู๊น อะไรจะมา,023_MrGeo_curious.mp3,2.95,95f31ce7ee3979ce2fc5
+24,Mr. Geo,ใจดี,ร้องด้วยกันครับ ปู๊น ปู๊น,024_MrGeo_kind.mp3,2.64,f6bcec38b5ece4f5a07b
+25,Mr. Geo,ดีใจ,บ๊ายบาย เรือ,025_MrGeo_happy.mp3,1.25,fb727c12c5dc71f96763
+26,Mr. Geo,ตื่นเต้น,ขบวนรถกลับมาพร้อมกันแล้วครับ,026_MrGeo_excited.mp3,1.73,e52274bc06922e369b63
+27,Mr. Geo,สงสัย,อะไรร้อง หวอ หวอ เอ่ย,027_MrGeo_curious.mp3,1.77,687722ea590069b5fe35
+28,Mr. Geo,สงสัย,อะไรร้อง แป๊น แป๊น เอ่ย,028_MrGeo_curious.mp3,1.85,5f57394985ac1c76ab02
+29,Mr. Geo,สงสัย,อันไหนคือ เครื่องบิน เอ่ย,029_MrGeo_curious.mp3,1.84,eb255d74a7b133ac01f0
+30,Mr. Geo,สงสัย,อันไหนคือ รถไฟ เอ่ย,030_MrGeo_curious.mp3,1.56,603d8f159f5c0f1547b2
+31,Mr. Geo,สงสัย,อันไหนคือ รถขุด เอ่ย,031_MrGeo_curious.mp3,1.66,ccc2b67f5f43953faa1d
+32,Mr. Geo,สงสัย,อันไหนคือ เรือ เอ่ย,032_MrGeo_curious.mp3,1.73,740c958c5454ace075d3
+33,Mr. Geo,ใจดี,เพื่อนๆ อยากนั่งอะไรที่สุดครับ,033_MrGeo_kind.mp3,1.75,5f90125c7feea6f57f87
+34,Mr. Geo,เชียร์,เก่งมาก! ทายถูกหมดเลย,034_MrGeo_cheer.mp3,2.12,f4225236c4a97a7c28c7
+35,Mr. Geo,ดีใจ,เรื่องรถจบแล้วครับ เพื่อนๆ เก่งที่สุด,035_MrGeo_happy.mp3,2.58,908040bce2cb5084cff7
+36,Mr. Geo,หัวเราะ,ต่อแถวก่อนนะครับ บ๊ายบาย,036_MrGeo_laugh.mp3,2.67,e74d39008f67cb0d2ef4
+37,Bao Bao,ตื่นเต้น,จะมีขบวนรถหรือครับ,037_BaoBao_excited.mp3,1.42,0dfdbac50b672250670a
+38,Bao Bao,ตื่นเต้น,รถบัส!,038_BaoBao_excited.mp3,0.96,9bf9defb081dbfb4fccf
+39,Bao Bao,หัวเราะ,เปาเปาขอขึ้นด้วย,039_BaoBao_laugh.mp3,2.45,b94c29bb4a62fc880be9
+40,Bao Bao,ตื่นเต้น,รถไฟ!,040_BaoBao_excited.mp3,1.0,ed194e203eb94fa51ac9
+41,Bao Bao,ดีใจ,รถบัสร้อง แป๊น แป๊น,041_BaoBao_happy.mp3,1.99,2b3b18d34ec493a28499
+42,Bao Bao,ดีใจ,รถไฟร้อง ฉึกฉัก ฉึกฉัก,042_BaoBao_happy.mp3,2.29,c39de1679801d5a6ce2f
+43,Bao Bao,ดีใจ,รถดับเพลิงร้อง หวอ หวอ,043_BaoBao_happy.mp3,2.71,5a6971c2e034f6785b93
+44,Bao Bao,ดีใจ,รถขุดร้อง ครืด ครืด,044_BaoBao_happy.mp3,2.62,e16d805019de9ed8b9b0
+45,Bao Bao,ตื่นเต้น,รถดับเพลิง!,045_BaoBao_excited.mp3,1.32,a45440c6b9927f68a965
+46,Bao Bao,ตื่นเต้น,รถบัส!,046_BaoBao_excited.mp3,0.96,9bf9defb081dbfb4fccf
+47,Bao Bao,ดีใจ,อันนี้ไง รถไฟ,047_BaoBao_happy.mp3,1.85,df6cd747f229b5cd3ea9
+48,Bao Bao,ดีใจ,อันนี้ไง เรือ,048_BaoBao_happy.mp3,1.61,aa5c126c9a6adfd7d508
+49,Bao Bao,หัวเราะ,เปาเปาอยากนั่งทุกคันเลย,049_BaoBao_laugh.mp3,3.05,0fe007c8fcc8c8bb4fa9
+50,Fufu,ตื่นเต้น,รถบัส!,050_Fufu_excited.mp3,0.93,deb1a4c6bfca76e00d59
+51,Fufu,ตื่นเต้น,รถไฟ!,051_Fufu_excited.mp3,0.93,ebd6f31f6e6b723cc4b7
+52,Fufu,หัวเราะ,ขบวนนี้มีควันด้วย,052_Fufu_laugh.mp3,2.3,65e1157ccfd295edb293
+53,Mimi,ตื่นเต้น,รถดับเพลิง!,053_Mimi_excited.mp3,1.14,7684a7234b799c08ef84
+54,Mimi,หัวเราะ,บันไดยาวกว่าคอครูอีก,054_Mimi_laugh.mp3,2.57,0879dd007867f3674519
+55,Mimi,ตื่นเต้น,เครื่องบิน!,055_Mimi_excited.mp3,0.97,abeb2bb9a506623d1d77
+56,Toby1x,ตื่นเต้น,รถดับเพลิง!,056_Toby1x_excited.mp3,1.11,8d96a1662a9afb7d987d
+57,Toby1x,ตื่นเต้น,เครื่องบิน!,057_Toby1x_excited.mp3,0.87,9e7b0a86f3b739389427
+58,Toby1x,หัวเราะ,โบกมือให้นักบินด้วย,058_Toby1x_laugh.mp3,2.08,4064b328a493741655f9
+59,Toby1x,ดีใจ,รถบัสร้อง แป๊น แป๊น,059_Toby1x_happy.mp3,1.59,1e0a98aa71eaf3768dd0
+60,Toby1x,ดีใจ,รถไฟร้อง ฉึกฉัก ฉึกฉัก,060_Toby1x_happy.mp3,1.99,b8bf542e8f5fc78f3374
+61,Toby1x,ดีใจ,รถดับเพลิงร้อง หวอ หวอ,061_Toby1x_happy.mp3,2.11,7995ba9773594972925a
+62,Toby1x,ดีใจ,รถขุดร้อง ครืด ครืด,062_Toby1x_happy.mp3,1.98,aa2f65c80430fec4300e
+63,Toby1x,ตื่นเต้น,รถดับเพลิง!,063_Toby1x_excited.mp3,1.11,8d96a1662a9afb7d987d
+64,Toby1x,ตื่นเต้น,รถบัส!,064_Toby1x_excited.mp3,0.86,bf03ffdf6bd2bb11d971
+65,Toby1x,ดีใจ,อันนี้ไง เครื่องบิน,065_Toby1x_happy.mp3,1.4,ff4c529f2ab68dd899db
+66,Toby1x,ดีใจ,อันนี้ไง รถขุด,066_Toby1x_happy.mp3,1.14,6f4db9157ff8577eb05e
+67,Kiki,ตื่นเต้น,รถขุด!,067_Kiki_excited.mp3,0.76,1c87d714e231d1feec57
+68,Kiki,หัวเราะ,กิกิขุดหาสมบัติด้วยได้ไหม,068_Kiki_laugh.mp3,2.92,2f1d4fdbca2767e17cef
+69,Kiki,ตื่นเต้น,เรือ!,069_Kiki_excited.mp3,0.72,42ffea3314dfee334840
+70,Kiki,หัวเราะ,ให้ครูจีโอ้เป็นสไลเดอร์ ลงจากคอเลย,070_Kiki_laugh.mp3,3.7,114587ff5fc360140807
+71,Ollie,ตื่นเต้น,รถขุด!,071_Ollie_excited.mp3,0.86,e3e4b69575d5f90281e7
+72,Ollie,ตื่นเต้น,เรือ!,072_Ollie_excited.mp3,0.71,c41aac4b1ca01a5401bb
+73,Ollie,หัวเราะ,เรือมาบนเวทีได้ยังไงนะ,073_Ollie_laugh.mp3,2.83,0f422bd6a3c6b86bf12f

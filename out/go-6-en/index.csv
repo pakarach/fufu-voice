@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Big Parade,001_MrGeo_happy.mp3,1.48,7621f61a61ad5e3e3a04
+2,Mr. Geo,happy,"Today, we're watching a big parade.",002_MrGeo_happy.mp3,2.55,ca9ec5ff0a7d58231c47
+3,Mr. Geo,happy,It's called The Big Parade.,003_MrGeo_happy.mp3,1.91,1863157efa47cc984410
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Yes! Listen to the sound and guess!,005_MrGeo_happy.mp3,2.59,6e2b8d0481a809cd6077
+6,Mr. Geo,curious,"Listen! Honk, honk! What is coming?",006_MrGeo_curious.mp3,2.95,69fda1ee846db99cf5b9
+7,Mr. Geo,kind,"Say it with me! Honk, honk!",007_MrGeo_kind.mp3,2.19,16836de4870d2a2f3c66
+8,Mr. Geo,happy,"Bye-bye, bus!",008_MrGeo_happy.mp3,1.07,c9cfcce62cdeea35191f
+9,Mr. Geo,curious,"Listen! Choo-choo, choo-choo! What is coming?",009_MrGeo_curious.mp3,3.79,2017155599b974cd7272
+10,Mr. Geo,kind,"Say it with me! Choo-choo, choo-choo!",010_MrGeo_kind.mp3,3.34,ddfb05324500e3cddb2f
+11,Mr. Geo,happy,"Bye-bye, train!",011_MrGeo_happy.mp3,1.08,29a5c85e2f784415ab61
+12,Mr. Geo,happy,Here come some more!,012_MrGeo_happy.mp3,1.13,486f24f4e18a1d8a0625
+13,Mr. Geo,curious,"Listen! Wee-oo, wee-oo! What is coming?",013_MrGeo_curious.mp3,3.53,dfb59412e4613a82833d
+14,Mr. Geo,kind,"Say it with me! Wee-oo, wee-oo!",014_MrGeo_kind.mp3,3.09,964704d7de85ef284e44
+15,Mr. Geo,happy,"Bye-bye, fire truck!",015_MrGeo_happy.mp3,1.34,68c86415e1c9dcec1c74
+16,Mr. Geo,curious,"Listen! Zoom, zoom! What is coming?",016_MrGeo_curious.mp3,3.37,f25b49e46caaf9712bef
+17,Mr. Geo,kind,"Say it with me! Zoom, zoom!",017_MrGeo_kind.mp3,2.65,df0c28b10e7028231762
+18,Mr. Geo,happy,"Bye-bye, plane!",018_MrGeo_happy.mp3,1.14,6208a628f9988c439216
+19,Mr. Geo,happy,Not finished yet! Two more!,019_MrGeo_happy.mp3,2.0,6a1a7267a771e153cf71
+20,Mr. Geo,curious,"Listen! Dig, dig! What is coming?",020_MrGeo_curious.mp3,2.93,9b2a9e8944a325ec88db
+21,Mr. Geo,kind,"Say it with me! Dig, dig!",021_MrGeo_kind.mp3,2.42,a26eac7b5b8241c2899b
+22,Mr. Geo,happy,"Bye-bye, digger!",022_MrGeo_happy.mp3,1.01,74976976bd9b81a5a243
+23,Mr. Geo,curious,"Listen! Toot, toot! What is coming?",023_MrGeo_curious.mp3,2.78,b945ab0ad0362839f38a
+24,Mr. Geo,kind,"Say it with me! Toot, toot!",024_MrGeo_kind.mp3,2.26,a5b6c00f5ec2873fbcf7
+25,Mr. Geo,happy,"Bye-bye, boat!",025_MrGeo_happy.mp3,1.01,d79069cb4ffcbc780ffe
+26,Mr. Geo,excited,"The parade is back, all together!",026_MrGeo_excited.mp3,2.38,80eeff0ea22c4681e3a6
+27,Mr. Geo,curious,"What goes wee-oo, wee-oo?",027_MrGeo_curious.mp3,2.11,9331213d9d8c90c41a82
+28,Mr. Geo,curious,"What goes honk, honk?",028_MrGeo_curious.mp3,1.61,4eefb255c87040d704b5
+29,Mr. Geo,curious,Which one is the plane?,029_MrGeo_curious.mp3,1.4,a48e0a13e8aca7bc9d08
+30,Mr. Geo,curious,Which one is the train?,030_MrGeo_curious.mp3,1.4,42fa69a29e60faa052c8
+31,Mr. Geo,curious,Which one is the digger?,031_MrGeo_curious.mp3,1.34,aa713c5f3084e3e2368b
+32,Mr. Geo,curious,Which one is the boat?,032_MrGeo_curious.mp3,1.23,df0f3d856f2fb693ced6
+33,Mr. Geo,kind,Which one do you want to ride?,033_MrGeo_kind.mp3,1.44,9d89147767a7e7f11591
+34,Mr. Geo,cheer,Well done! You guessed them all!,034_MrGeo_cheer.mp3,2.34,4bc0770eeb3e51ded11f
+35,Mr. Geo,happy,That's all our vehicles. You were amazing!,035_MrGeo_happy.mp3,2.86,c3f62a9c9f09cc315b03
+36,Mr. Geo,laugh,"Line up, please! Bye-bye!",036_MrGeo_laugh.mp3,2.87,f81dd1acc40ed33700b5
+37,Bao Bao,excited,Is there going to be a parade?,037_BaoBao_excited.mp3,1.68,b442131be1a306f5fb97
+38,Bao Bao,excited,The bus!,038_BaoBao_excited.mp3,1.05,ae586ad69ea547231b46
+39,Bao Bao,laugh,Bao Bao wants a ride!,039_BaoBao_laugh.mp3,2.69,86564e0fc9b4ef5ee80d
+40,Bao Bao,excited,The train!,040_BaoBao_excited.mp3,1.12,9fd92ba404872f0291eb
+41,Bao Bao,happy,"The bus goes, honk, honk.",041_BaoBao_happy.mp3,1.98,4ffcba024fa4be95384a
+42,Bao Bao,happy,"The train goes, choo-choo, choo-choo.",042_BaoBao_happy.mp3,3.38,a57e419b7c29ae74a74b
+43,Bao Bao,happy,"The fire truck goes, wee-oo, wee-oo.",043_BaoBao_happy.mp3,3.35,cd2c912caf5c3cdde521
+44,Bao Bao,happy,"The digger goes, dig, dig.",044_BaoBao_happy.mp3,2.23,ef494534765af8b564e6
+45,Bao Bao,excited,The fire truck!,045_BaoBao_excited.mp3,1.41,4fe08d693a0dfec8cd09
+46,Bao Bao,excited,The bus!,046_BaoBao_excited.mp3,1.05,ae586ad69ea547231b46
+47,Bao Bao,happy,This one! The train!,047_BaoBao_happy.mp3,2.06,4c77656183aaead4cf1b
+48,Bao Bao,happy,This one! The boat!,048_BaoBao_happy.mp3,1.9,39776206a64de4ca86a4
+49,Bao Bao,laugh,Bao Bao wants to ride them all!,049_BaoBao_laugh.mp3,3.28,4fe4669fae1fc90d82ef
+50,Fufu,excited,The bus!,050_Fufu_excited.mp3,1.0,5029b8d61683c6a45df0
+51,Fufu,excited,The train!,051_Fufu_excited.mp3,0.98,c45ff58369514019dfef
+52,Fufu,laugh,Look at the big chimney!,052_Fufu_laugh.mp3,2.27,9f982653aa71c7985115
+53,Mimi,excited,The fire truck!,053_Mimi_excited.mp3,1.25,d7a83f914d365daddfca
+54,Mimi,laugh,That ladder is longer than Mr. Geo!,054_Mimi_laugh.mp3,3.3,d7e50a6381e387ba4fb7
+55,Mimi,excited,The plane!,055_Mimi_excited.mp3,1.01,8078a3749a029af353a7
+56,Toby1x,excited,The fire truck!,056_Toby1x_excited.mp3,1.13,15927a78330ac73381bb
+57,Toby1x,excited,The plane!,057_Toby1x_excited.mp3,0.94,b632fcc2cca6a390b55b
+58,Toby1x,laugh,Wave to the pilot!,058_Toby1x_laugh.mp3,1.72,c7302a069a3a89039382
+59,Toby1x,happy,"The bus goes, honk, honk.",059_Toby1x_happy.mp3,1.52,7632f4d1a455ebe679c4
+60,Toby1x,happy,"The train goes, choo-choo, choo-choo.",060_Toby1x_happy.mp3,2.64,1693011fe639b81d3e6c
+61,Toby1x,happy,"The fire truck goes, wee-oo, wee-oo.",061_Toby1x_happy.mp3,2.5,adc86e1e3ee7dee522d2
+62,Toby1x,happy,"The digger goes, dig, dig.",062_Toby1x_happy.mp3,1.83,2a758ac54737a804e494
+63,Toby1x,excited,The fire truck!,063_Toby1x_excited.mp3,1.13,15927a78330ac73381bb
+64,Toby1x,excited,The bus!,064_Toby1x_excited.mp3,0.86,9b7f87cfc375515659f6
+65,Toby1x,happy,This one! The plane!,065_Toby1x_happy.mp3,1.54,94e72432b8ef20c4e7ff
+66,Toby1x,happy,This one! The digger!,066_Toby1x_happy.mp3,1.5,153e30fe7764ddb5825c
+67,Kiki,excited,The digger!,067_Kiki_excited.mp3,1.1,28fe7058ea05b468ec9e
+68,Kiki,laugh,Can Kiki dig for treasure too?,068_Kiki_laugh.mp3,2.88,55caab5be5dbbedd7663
+69,Kiki,excited,The boat!,069_Kiki_excited.mp3,0.96,fe83aedca9c6b1ae084b
+70,Kiki,laugh,Mr. Geo's neck is a great slide!,070_Kiki_laugh.mp3,3.35,32579f7bf06ff76bada4
+71,Ollie,excited,The digger!,071_Ollie_excited.mp3,1.08,e560fc6168060a208b42
+72,Ollie,excited,The boat!,072_Ollie_excited.mp3,0.93,17fe9251da2d58d6f215
+73,Ollie,laugh,How did a boat get on the stage?,073_Ollie_laugh.mp3,2.86,85a88aa2ff7b6134fbbc

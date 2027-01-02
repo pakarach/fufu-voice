@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Fast and Slow,001_MrGeo_happy.mp3,1.49,f682236ffd040e5300ef
+2,Mr. Geo,happy,"Today, we're learning fast and slow.",002_MrGeo_happy.mp3,2.65,0fb3c21fd10d2ce368e2
+3,Mr. Geo,happy,It's called Fast and Slow.,003_MrGeo_happy.mp3,2.07,45143ef74b045360b7a3
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Some go fast, and some go slow!",005_MrGeo_happy.mp3,2.69,d9f590d1bb30fa9f5ee7
+6,Mr. Geo,happy,The rabbit is fast. Fast!,006_MrGeo_happy.mp3,2.53,d528a3e570db61865924
+7,Mr. Geo,excited,"Run on the spot! Fast, fast, fast!",007_MrGeo_excited.mp3,2.71,9d9e27e3df0923410882
+8,Mr. Geo,happy,"Bye-bye, rabbit!",008_MrGeo_happy.mp3,0.93,a7fceb0474a8973922a4
+9,Mr. Geo,happy,The turtle is slow. Slow!,009_MrGeo_happy.mp3,2.72,685ed68292bb15082426
+10,Mr. Geo,excited,"Walk very slowly. Slow, slow, slow!",010_MrGeo_excited.mp3,4.62,95dbe14de8eb75b08b10
+11,Mr. Geo,happy,"Bye-bye, turtle!",011_MrGeo_happy.mp3,1.05,aeb2723a6ffdff893ae2
+12,Mr. Geo,happy,There is more! Let's see.,012_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+13,Mr. Geo,happy,The car is fast. Fast!,013_MrGeo_happy.mp3,2.47,6433af2a56f6c57b50e6
+14,Mr. Geo,excited,"Run on the spot! Fast, fast, fast!",014_MrGeo_excited.mp3,2.71,9d9e27e3df0923410882
+15,Mr. Geo,happy,"Bye-bye, car!",015_MrGeo_happy.mp3,1.06,518bd251de11dc040ac5
+16,Mr. Geo,happy,The snail is slow. Slow!,016_MrGeo_happy.mp3,2.81,05f1efd79d58fb3736b2
+17,Mr. Geo,excited,"Walk very slowly. Slow, slow, slow!",017_MrGeo_excited.mp3,4.62,95dbe14de8eb75b08b10
+18,Mr. Geo,happy,"Bye-bye, snail!",018_MrGeo_happy.mp3,1.11,efdf4fff65a59b5e31e3
+19,Mr. Geo,happy,Let's play the finding game!,019_MrGeo_happy.mp3,1.77,177043c4bb3e436977be
+20,Mr. Geo,curious,Who goes fast?,020_MrGeo_curious.mp3,1.27,38b9568251ebf3a7ec2a
+21,Mr. Geo,curious,And who goes slow?,021_MrGeo_curious.mp3,1.28,a1aaf428e94e7f3209df
+22,Mr. Geo,curious,Who goes fast?,022_MrGeo_curious.mp3,1.27,38b9568251ebf3a7ec2a
+23,Mr. Geo,curious,And who goes slow?,023_MrGeo_curious.mp3,1.28,a1aaf428e94e7f3209df
+24,Mr. Geo,curious,Who goes fast?,024_MrGeo_curious.mp3,1.27,38b9568251ebf3a7ec2a
+25,Mr. Geo,curious,And who goes slow?,025_MrGeo_curious.mp3,1.28,a1aaf428e94e7f3209df
+26,Mr. Geo,curious,Who goes fast?,026_MrGeo_curious.mp3,1.27,38b9568251ebf3a7ec2a
+27,Mr. Geo,curious,And who goes slow?,027_MrGeo_curious.mp3,1.28,a1aaf428e94e7f3209df
+28,Mr. Geo,excited,Stand up! Let's do it together!,028_MrGeo_excited.mp3,2.19,a23f0812e75557975b41
+29,Mr. Geo,excited,Quick game! Fast!,029_MrGeo_excited.mp3,1.47,c5feec18add4433fa7e8
+30,Mr. Geo,excited,Slow!,030_MrGeo_excited.mp3,1.04,a119f7e78c4ccc5790cd
+31,Mr. Geo,excited,Fast again!,031_MrGeo_excited.mp3,1.18,946b466b77af70d457a9
+32,Mr. Geo,excited,Slow again!,032_MrGeo_excited.mp3,1.19,3123d117372e6d184373
+33,Mr. Geo,cheer,Well done! You know fast and slow!,033_MrGeo_cheer.mp3,3.36,574ed706211a73ae52b5
+34,Mr. Geo,proud,I will win the race!,034_MrGeo_proud.mp3,1.75,30197eaf89562a1cb572
+35,Mr. Geo,laugh,I win by a neck! Bye-bye!,035_MrGeo_laugh.mp3,3.2,c06d17d648f0a200f1a2
+36,Toby1x,excited,A race track! Who will win?,036_Toby1x_excited.mp3,2.07,1cf85159cc557dba204f
+37,Toby1x,curious,Who is in there?,037_Toby1x_curious.mp3,0.83,406f9e0e12ecef10084a
+38,Toby1x,excited,A rabbit!,038_Toby1x_excited.mp3,1.0,9de2aac0cfc4e27e0d81
+39,Toby1x,laugh,Whoosh! Toby missed it!,039_Toby1x_laugh.mp3,2.41,4a8909dcffd45d742830
+40,Toby1x,excited,A turtle!,040_Toby1x_excited.mp3,0.93,725e8bc31ecb1cba59d7
+41,Toby1x,happy,"Slow, slow, slow!",041_Toby1x_happy.mp3,2.15,11ad165668102792cc33
+42,Toby1x,laugh,Your head gets there before your feet!,042_Toby1x_laugh.mp3,2.48,d7a5f8f82406dab06b33
+43,Kiki,excited,A rabbit!,043_Kiki_excited.mp3,1.15,7b15f7d0c7d2c0f64170
+44,Kiki,happy,"Fast, fast, fast!",044_Kiki_happy.mp3,1.72,8171d519f2cf98d933a2
+45,Kiki,curious,Here's another one! Who is it?,045_Kiki_curious.mp3,1.87,a8004b37a8ec814aa9f4
+46,Kiki,excited,A turtle!,046_Kiki_excited.mp3,1.13,e5bf7eaa92c48cf91d85
+47,Kiki,sleepy,Kiki is getting sleepy. Yawn!,047_Kiki_sleepy.mp3,3.81,c64c5f1c34fd8de271d4
+48,Mimi,curious,It's moving! It's moving!,048_Mimi_curious.mp3,2.0,1ef8c0c5a136a2cd2fa0
+49,Mimi,excited,A car!,049_Mimi_excited.mp3,0.93,e0f126c30f1bd3f1022b
+50,Mimi,laugh,It blew Mimi's ears back!,050_Mimi_laugh.mp3,2.58,45d6925cf88d744fc9f5
+51,Mimi,excited,A snail!,051_Mimi_excited.mp3,1.05,9d2a353affe64108099e
+52,Mimi,happy,"Slow, slow, slow!",052_Mimi_happy.mp3,2.23,d7a3dec59b8975e854ad
+53,Mimi,laugh,Running and walking! Phew!,053_Mimi_laugh.mp3,3.06,e832ce4b0a9d48bfd0f3
+54,Bao Bao,excited,A car!,054_BaoBao_excited.mp3,1.03,8484558fb1ca0709f51d
+55,Bao Bao,happy,"Fast, fast, fast!",055_BaoBao_happy.mp3,1.63,79ec9893bb0c1fd73ef7
+56,Bao Bao,curious,Is there one more?,056_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
+57,Bao Bao,excited,A snail!,057_BaoBao_excited.mp3,1.23,b66747b8a8b8b70e5bd0
+58,Bao Bao,laugh,"It's not in a hurry, just like Bao Bao!",058_BaoBao_laugh.mp3,3.61,c90e7a0bfc08a65111d5
+59,Ollie,excited,This one! Fast!,059_Ollie_excited.mp3,1.47,0793dd5fc191edd0c692
+60,Ollie,excited,This one! Slow!,060_Ollie_excited.mp3,1.61,11c7b388eff71abbd39c
+61,Ollie,excited,This one! Fast!,061_Ollie_excited.mp3,1.47,0793dd5fc191edd0c692
+62,Ollie,excited,This one! Slow!,062_Ollie_excited.mp3,1.61,11c7b388eff71abbd39c
+63,Fufu,excited,This one! Slow!,063_Fufu_excited.mp3,1.62,5318795a923a447703b3
+64,Fufu,excited,This one! Fast!,064_Fufu_excited.mp3,1.47,844a154d8fb94dc2d808
+65,Fufu,excited,This one! Slow!,065_Fufu_excited.mp3,1.62,5318795a923a447703b3
+66,Fufu,excited,This one! Fast!,066_Fufu_excited.mp3,1.47,844a154d8fb94dc2d808

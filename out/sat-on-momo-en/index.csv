@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,surprised,Don't Sit on Momo!,001_Kiki_surprised.mp3,1.37,31d91b8fe25501c9b3c6
+2,Kiki,surprised,Stop! Don't sit on Momo!,002_Kiki_surprised.mp3,2.01,11b23d343534886b42df
+3,Kiki,proud,Momo! My imaginary friend. Right here!,003_Kiki_proud.mp3,3.41,956e2a437413e99e9deb
+4,Kiki,happy,"You have to imagine. Momo is this big, with long ears and boots.",004_Kiki_happy.mp3,5.31,f534bf408fbcac439dc5
+5,Kiki,happy,Momo says it's all right.,005_Kiki_happy.mp3,1.8,ca15814edba1accee3e2
+6,Kiki,surprised,Don't sit on Momo!,006_Kiki_surprised.mp3,1.41,4f358630166f6aceaefe
+7,Kiki,happy,"Momo says, two, please.",007_Kiki_happy.mp3,2.01,5b6d83b15a96fa5939eb
+8,Kiki,shy,"Well, we're friends.",008_Kiki_shy.mp3,1.79,91f02ec0053aa7d2b0b4
+9,Kiki,surprised,No! That's Momo's tail!,009_Kiki_surprised.mp3,2.43,202529ffed721a3dba76
+10,Kiki,neutral,"Momo says, Momo doesn't really want to play.",010_Kiki_neutral.mp3,3.19,d1cccada85bf36a35e6a
+11,Kiki,sad,Momo is scared of not jumping as well as everyone else.,011_Kiki_sad.mp3,3.65,e8364b69b05cb01ffe76
+12,Kiki,curious,"Momo asks, will anybody laugh?",012_Kiki_curious.mp3,2.51,40c9266cd3e8c6360b0e
+13,Kiki,sad,"Momo also asks, if Momo doesn't play, will you still like Momo?",013_Kiki_sad.mp3,5.31,921dabd0b484e5acb302
+14,Kiki,surprised,Really? But you're so big!,014_Kiki_surprised.mp3,2.35,2258097b4ab737812949
+15,Kiki,laugh,"Ha, ha! Did you?",015_Kiki_laugh.mp3,2.0,5fddb2f93e087b995617
+16,Kiki,curious,You'll save a spot? Always?,016_Kiki_curious.mp3,2.4,8d4d7c18f170b1e8369a
+17,Kiki,shy,"Ollie, Bao Bao, Momo wants me to tell you something.",017_Kiki_shy.mp3,3.7,b89e19ab19dcbc481ffc
+18,Kiki,shy,"Momo says, the one who was scared was me.",018_Kiki_shy.mp3,3.43,6d2a398f992e2a93b445
+19,Kiki,happy,I want to try one jump. Just one!,019_Kiki_happy.mp3,2.8,2247b7e9946b6ca72b46
+20,Kiki,excited,That was fun! Again! Again!,020_Kiki_excited.mp3,2.53,39d02ee5e7ff46c72641
+21,Kiki,happy,Momo is resting over there and says I did a great job.,021_Kiki_happy.mp3,3.42,83c96d8279132160206b
+22,Kiki,surprised,Don't sit on Momo!,022_Kiki_surprised.mp3,1.41,4f358630166f6aceaefe
+23,Kiki,laugh,"Ha, ha! Now you can hear Momo, too!",023_Kiki_laugh.mp3,3.29,15713836c9f487d43b70
+24,Ollie,happy,"What a nice day! I'll sit right here, Kiki.",024_Ollie_happy.mp3,3.56,90f5eeceb45127a468d5
+25,Ollie,scared,Who? Who did I sit on?,025_Ollie_scared.mp3,1.94,175d94cc62bba71f9b5a
+26,Ollie,curious,I don't see anybody.,026_Ollie_curious.mp3,1.3,5bf79245f67d3dcb1957
+27,Ollie,sorry,"I'm sorry, Momo. I'll scoot over.",027_Ollie_sorry.mp3,2.52,e1f66bed7d4623504d37
+28,Ollie,happy,Momo is so nice.,028_Ollie_happy.mp3,1.86,359dbf37bddecbab32bd
+29,Ollie,surprised,Don't sit on Momo!,029_Ollie_surprised.mp3,1.44,9d1799e644eaa7b5d3be
+30,Ollie,proud,Kiki's imaginary friend. With long ears and boots.,030_Ollie_proud.mp3,4.36,69263e790db6fb8fca84
+31,Ollie,neutral,"Scoot over a little more, Bao Bao.",031_Ollie_neutral.mp3,1.87,b2b64e7791a542e2787c
+32,Ollie,excited,Let's play frog jump!,032_Ollie_excited.mp3,1.59,6885b34edc1257c1b6f2
+33,Ollie,happy,"Come and play with us, Kiki!",033_Ollie_happy.mp3,1.76,f1153dfbf72d1516b4e7
+34,Ollie,curious,Why not?,034_Ollie_curious.mp3,0.76,0b9595a4eaac758ad221
+35,Ollie,kind,Nobody will laugh at Momo. I promise.,035_Ollie_kind.mp3,2.89,ad081199dce2e4b97ee8
+36,Ollie,whisper,"I think so, too.",036_Ollie_whisper.mp3,1.37,6825e004d31e925037f5
+37,Ollie,kind,"Momo, I'm going to tell you a secret.",037_Ollie_kind.mp3,2.85,c6f0bc7a75829a5835ed
+38,Ollie,shy,"On my first day of school, I was too shy to play with anyone.",038_Ollie_shy.mp3,4.06,077afbc6d12616ec4495
+39,Ollie,shy,"A big friend can have a fast little heart, too.",039_Ollie_shy.mp3,3.29,51d024409fdaaf5d8570
+40,Ollie,kind,You don't have to play today. But we'll always save a spot for you.,040_Ollie_kind.mp3,3.86,3ec7f7ceef57c0da1971
+41,Ollie,happy,Always.,041_Ollie_happy.mp3,0.85,da2fce1d6af2d4a08d75
+42,Ollie,kind,"Thank you for telling us, Momo.",042_Ollie_kind.mp3,1.64,3af4c0894c7df010b38b
+43,Ollie,excited,"Go, Kiki! I'll jump with you!",043_Ollie_excited.mp3,2.43,b6c51f0623b22420fa60
+44,Ollie,curious,"Kiki, where did Momo go?",044_Ollie_curious.mp3,2.01,638ff556486ee93eb3c8
+45,Ollie,surprised,Don't sit on Momo!,045_Ollie_surprised.mp3,1.44,9d1799e644eaa7b5d3be
+46,Bao Bao,happy,"I'm here! Oh, look, an empty spot!",046_BaoBao_happy.mp3,3.32,38f84e18c454865f2318
+47,Bao Bao,scared,Whoa! Who's Momo?,047_BaoBao_scared.mp3,2.24,166a335d53ae48cfe270
+48,Bao Bao,happy,"Oh! Hello, Momo. Do you want a snack?",048_BaoBao_happy.mp3,2.96,6f5cb718e6e0e5a16628
+49,Bao Bao,curious,"Momo eats a lot. Just like you, Kiki.",049_BaoBao_curious.mp3,3.38,00caa832570add5acb76
+50,Bao Bao,curious,"Can I sit over here, then?",050_BaoBao_curious.mp3,1.69,6f18a3b5491ad6b3c1a0
+51,Bao Bao,curious,Is it really that long?,051_BaoBao_curious.mp3,1.8,aa264b8833771098948a
+52,Bao Bao,sad,"If I scoot any more, I'll be back home.",052_BaoBao_sad.mp3,3.38,a6ed23d3e95b66398795
+53,Bao Bao,excited,Yes! I'll play!,053_BaoBao_excited.mp3,1.72,86f8a47b87382aa7d698
+54,Bao Bao,kind,"Don't be scared, Momo. I jump very, very low.",054_BaoBao_kind.mp3,4.4,f070798343634fa7191e
+55,Bao Bao,whisper,"Ollie, I think...",055_BaoBao_whisper.mp3,1.9,bf2186a7486284a6c7e1
+56,Bao Bao,neutral,"Me, too. I used to pretend I was asleep.",056_BaoBao_neutral.mp3,3.45,d60d604c81262680f93d
+57,Bao Bao,happy,"I did. So there's no hurry, Momo.",057_BaoBao_happy.mp3,2.87,0e534886bb3efe1f008b
+58,Bao Bao,happy,Always.,058_BaoBao_happy.mp3,0.93,64665874f0653463ccab
+59,Bao Bao,kind,What does Momo say?,059_BaoBao_kind.mp3,1.52,a613b106c208d2570347
+60,Bao Bao,kind,"And thank you for telling us, Kiki.",060_BaoBao_kind.mp3,2.3,342260f36acaa668386f
+61,Bao Bao,excited,"One, two, three, jump!",061_BaoBao_excited.mp3,2.72,03bb3ab41ff15bd7f590
+62,Bao Bao,laugh,I thought you said just one.,062_BaoBao_laugh.mp3,2.84,fe25b145227ca456ec06
+63,Bao Bao,sleepy,"I'm tired. I want to sit down, too.",063_BaoBao_sleepy.mp3,3.49,a192e3f8b391f28e878e
+64,Bao Bao,surprised,"Sorry, Momo!",064_BaoBao_surprised.mp3,1.29,7ee8dacbd1f2fb2955c7
+65,Bao Bao,happy,Oh! Momo says we can sit together. Momo saved a spot for me.,065_BaoBao_happy.mp3,4.74,b034e0b9cc136559ff46
+66,Fufu,happy,Today I learned to save a spot. Then a shy friend knows that it's always okay to join us!,066_Fufu_happy.mp3,4.94,7f61e919a572f93ecbef
+67,Fufu,happy,Let's open Fufu's sticker book!,067_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+68,Fufu,curious,"We can't see this friend, but we can play together in our minds. An...?",068_Fufu_curious.mp3,4.26,ff8918bf9f6e7a0f0d83
+69,Fufu,neutral,Imaginary friend.,069_Fufu_neutral.mp3,1.41,0b305087a258833ed8c5
+70,Fufu,curious,"Move a little, so a friend can sit down, too. We...?",070_Fufu_curious.mp3,3.36,b67eb9c4f52ea4c8cd9e
+71,Fufu,neutral,Scoot over.,071_Fufu_neutral.mp3,0.91,b533a2e0bb93f4b1e5af
+72,Fufu,curious,"You're not here yet, but your place is waiting. We...?",072_Fufu_curious.mp3,3.17,35eadf7e6f148f3983d6
+73,Fufu,neutral,Save a spot.,073_Fufu_neutral.mp3,0.85,0cff61052833aa920baf

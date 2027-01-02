@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Busy Builders,001_MrGeo_happy.mp3,1.47,5ed01255986dedfc1363
+2,Mr. Geo,happy,"Today, we're learning building trucks.",002_MrGeo_happy.mp3,2.36,b11b1dfdf67d236d6e9e
+3,Mr. Geo,happy,It's called The Busy Builders.,003_MrGeo_happy.mp3,2.01,3d41222168d1a77a8de6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The building trucks will help us!,005_MrGeo_happy.mp3,1.88,582ec0afa1a784a741da
+6,Mr. Geo,curious,"Listen! Dig, dig! What is it?",006_MrGeo_curious.mp3,2.55,67e405146cbec693ef9f
+7,Mr. Geo,happy,"The digger goes, dig, dig.",007_MrGeo_happy.mp3,2.06,0ddee3c350e4e68bf4bd
+8,Mr. Geo,kind,"Now you try! Dig, dig!",008_MrGeo_kind.mp3,2.41,f1d7c44f83f5bad5a00a
+9,Mr. Geo,happy,"Off it goes! Bye-bye, digger!",009_MrGeo_happy.mp3,2.21,e8f928031db2200d0e35
+10,Mr. Geo,curious,"Listen! Crash, crash! What is it?",010_MrGeo_curious.mp3,2.83,d60e9fb8fe3754f99f1b
+11,Mr. Geo,happy,"The dump truck goes, crash, crash.",011_MrGeo_happy.mp3,2.52,326977497fd1d9eeb7b7
+12,Mr. Geo,kind,"Now you try! Crash, crash!",012_MrGeo_kind.mp3,2.52,8e474bd91f485ee171e6
+13,Mr. Geo,happy,"Off it goes! Bye-bye, dump truck!",013_MrGeo_happy.mp3,2.42,96d7ec77131b60ac9a53
+14,Mr. Geo,happy,There are more! Let's see.,014_MrGeo_happy.mp3,1.8,47309a960f37acb7edb6
+15,Mr. Geo,curious,"Listen! Rumble, rumble! What is it?",015_MrGeo_curious.mp3,3.06,9b98ecee257f9e74ea0f
+16,Mr. Geo,happy,"The roller goes, rumble, rumble.",016_MrGeo_happy.mp3,2.47,cca0f7529b0338ec56b9
+17,Mr. Geo,kind,"Now you try! Rumble, rumble!",017_MrGeo_kind.mp3,2.48,6269650dc22617f76800
+18,Mr. Geo,happy,"Off it goes! Bye-bye, roller!",018_MrGeo_happy.mp3,2.4,d7186047ba43ee4a6053
+19,Mr. Geo,curious,"Listen! Brum, brum! What is it?",019_MrGeo_curious.mp3,2.79,26fa89d6040573c70ddc
+20,Mr. Geo,happy,"The truck goes, brum, brum.",020_MrGeo_happy.mp3,2.14,7b13607d9291fb9d9f52
+21,Mr. Geo,kind,"Now you try! Brum, brum!",021_MrGeo_kind.mp3,2.45,2c06bc17456bd14ac8b8
+22,Mr. Geo,happy,"Off it goes! Bye-bye, truck!",022_MrGeo_happy.mp3,2.22,c6f75ffa6ad63f27b151
+23,Mr. Geo,curious,"What goes crash, crash?",023_MrGeo_curious.mp3,2.06,62810dd0e1212118421b
+24,Mr. Geo,curious,"What goes brum, brum?",024_MrGeo_curious.mp3,1.85,976290ad0572858ab7dd
+25,Mr. Geo,curious,"What goes dig, dig?",025_MrGeo_curious.mp3,1.64,96016503b0a1b26c8cef
+26,Mr. Geo,curious,"What goes rumble, rumble?",026_MrGeo_curious.mp3,1.88,aa4b9abe97153b96802f
+27,Mr. Geo,curious,Which one is the digger?,027_MrGeo_curious.mp3,1.34,aa713c5f3084e3e2368b
+28,Mr. Geo,curious,Which one is the roller?,028_MrGeo_curious.mp3,1.34,eddfa28a81d6476cdc79
+29,Mr. Geo,excited,Now let's be diggers!,029_MrGeo_excited.mp3,1.86,fa1b84c95ea079cc4ac2
+30,Mr. Geo,kind,Your arms are a digger. Are you ready?,030_MrGeo_kind.mp3,2.5,b4687fbb0ba8d6a88288
+31,Mr. Geo,excited,"Let's dig! Dig, dig!",031_MrGeo_excited.mp3,2.22,c78458fcc2b2d059a7c6
+32,Mr. Geo,excited,Dig slowly.,032_MrGeo_excited.mp3,1.35,efcaf356958258b406bb
+33,Mr. Geo,excited,Now dig fast!,033_MrGeo_excited.mp3,1.37,f24f05a1940b52117a7b
+34,Mr. Geo,excited,Stop! Time to rest.,034_MrGeo_excited.mp3,1.94,842a7fed86fb48981c16
+35,Mr. Geo,cheer,Well done! You know all the sounds!,035_MrGeo_cheer.mp3,2.73,cf97d0d54b01c0dd8a6d
+36,Mr. Geo,proud,Our castle is as tall as me!,036_MrGeo_proud.mp3,2.26,fc9a1e007e1b7c74ab2b
+37,Mr. Geo,laugh,A talking tower! Bye-bye!,037_MrGeo_laugh.mp3,3.39,1596e0c88f1f4f7b7dbc
+38,Ollie,excited,Let's build a sandcastle!,038_Ollie_excited.mp3,1.92,3a3596e4881d8c456405
+39,Ollie,curious,Did you hear that?,039_Ollie_curious.mp3,0.98,0b664eec6a9c9a64af3a
+40,Ollie,excited,A digger!,040_Ollie_excited.mp3,1.04,797e70432cda2f5bb0a1
+41,Ollie,excited,A dump truck!,041_Ollie_excited.mp3,1.32,48ab9ff09ee78ae28450
+42,Ollie,laugh,"Crash, crash!",042_Ollie_laugh.mp3,2.35,b8347974c051e68019f5
+43,Ollie,laugh,It is strong like Ollie!,043_Ollie_laugh.mp3,2.91,ef3d50526a1310dc980d
+44,Bao Bao,excited,A digger!,044_BaoBao_excited.mp3,1.13,8ed5f3f56840d47ee64a
+45,Bao Bao,laugh,"Dig, dig!",045_BaoBao_laugh.mp3,1.95,f43ec1950877fbf7f923
+46,Bao Bao,laugh,It has a giant spoon!,046_BaoBao_laugh.mp3,2.83,1aa74a7572b0c0c44054
+47,Bao Bao,curious,Here comes another one!,047_BaoBao_curious.mp3,1.37,2cab3b9eb6c0aa0dc357
+48,Bao Bao,excited,A dump truck!,048_BaoBao_excited.mp3,1.42,f7927b40d580e5a978ea
+49,Bao Bao,laugh,There is sand on Bao Bao's feet!,049_BaoBao_laugh.mp3,3.08,3996b54ba46a01129e2e
+50,Mimi,curious,That's loud! What is it?,050_Mimi_curious.mp3,1.84,cb95bcb184995e878c54
+51,Mimi,excited,A roller!,051_Mimi_excited.mp3,1.08,bad694b306263cc60feb
+52,Mimi,excited,A truck!,052_Mimi_excited.mp3,0.91,73b94318492f99961af6
+53,Mimi,laugh,"Brum, brum!",053_Mimi_laugh.mp3,1.76,cf2f6a58b95eae409156
+54,Mimi,curious,Are there any toys inside?,054_Mimi_curious.mp3,1.51,3aaacda26d0d8069cc77
+55,Kiki,excited,A roller!,055_Kiki_excited.mp3,1.13,26cb1d7fb1431a715675
+56,Kiki,laugh,"Rumble, rumble!",056_Kiki_laugh.mp3,2.05,5881106d4046ff329e63
+57,Kiki,laugh,It looks like a big rolling pin!,057_Kiki_laugh.mp3,3.01,96eb79d8f9cc6488803d
+58,Kiki,curious,Is there one more?,058_Kiki_curious.mp3,1.16,286e51ad1af24fab8274
+59,Kiki,excited,A truck!,059_Kiki_excited.mp3,0.93,acc2d57b25d2ce93a0e5
+60,Fufu,excited,The dump truck!,060_Fufu_excited.mp3,1.28,7f962b8c79a16d6cd80c
+61,Fufu,excited,The truck!,061_Fufu_excited.mp3,0.98,b9ec882d93132afba04d
+62,Fufu,excited,The digger!,062_Fufu_excited.mp3,1.04,9be63c428a25f4413da0
+63,Fufu,excited,The roller!,063_Fufu_excited.mp3,1.14,fd85bb0081a715812bcf
+64,Fufu,happy,This one! The digger!,064_Fufu_happy.mp3,1.71,88a7107549faa2cebf55
+65,Fufu,laugh,Then Mr. Geo is the tower!,065_Fufu_laugh.mp3,2.88,0d6b48a0d1626bc1ff75
+66,Toby1x,excited,The dump truck!,066_Toby1x_excited.mp3,1.1,efcad6f3b4901abb00fb
+67,Toby1x,excited,The truck!,067_Toby1x_excited.mp3,0.83,d7afdbb6476c49c30981
+68,Toby1x,excited,The digger!,068_Toby1x_excited.mp3,0.9,90edf743ad03894af9cd
+69,Toby1x,excited,The roller!,069_Toby1x_excited.mp3,1.11,b675c018a7e878df6eac
+70,Toby1x,happy,This one! The roller!,070_Toby1x_happy.mp3,1.57,8fa93b98d07532faa33e

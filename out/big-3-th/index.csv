@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เปิด ปิด จ๊ะเอ๋,001_MrGeo_happy.mp3,1.7,dcc6d13d96f2ce2b46bd
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนคำว่า เปิด กับ ปิด ครับ,002_MrGeo_happy.mp3,3.31,f210c8e00a78d81f081f
+3,Mr. Geo,ดีใจ,ตอน เปิด ปิด จ๊ะเอ๋,003_MrGeo_happy.mp3,2.27,8a26b72b143bc0d103c3
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,งั้นมาเปิด ปิด จ๊ะเอ๋ กันครับ,005_MrGeo_happy.mp3,1.99,f7ae2bb4bd931808c1b1
+6,Mr. Geo,ตื่นเต้น,เปิดกล่อง จ๊ะเอ๋!,006_MrGeo_excited.mp3,1.69,27b355bdd61f73002c25
+7,Mr. Geo,ตื่นเต้น,กางแขนออก เปิด! ครับ,007_MrGeo_excited.mp3,2.16,8da2022f860ab1459ef1
+8,Mr. Geo,ดีใจ,ปิดกล่องครับ ปิด!,008_MrGeo_happy.mp3,1.22,7d8a37f4844072d870b6
+9,Mr. Geo,ตื่นเต้น,หุบแขนเข้ามา ปิด! ครับ,009_MrGeo_excited.mp3,1.94,36192c585060fd298897
+10,Mr. Geo,ดีใจ,บ๊ายบาย กล่อง,010_MrGeo_happy.mp3,1.36,401acaf20fc133dfb945
+11,Mr. Geo,ตื่นเต้น,เปิดประตู จ๊ะเอ๋!,011_MrGeo_excited.mp3,1.62,caf1426aebe55dc8b224
+12,Mr. Geo,ตื่นเต้น,กางแขนออก เปิด! ครับ,012_MrGeo_excited.mp3,2.16,8da2022f860ab1459ef1
+13,Mr. Geo,ดีใจ,ปิดประตูครับ ปิด!,013_MrGeo_happy.mp3,1.46,f4765d83f4741aa67c3d
+14,Mr. Geo,ตื่นเต้น,หุบแขนเข้ามา ปิด! ครับ,014_MrGeo_excited.mp3,1.94,36192c585060fd298897
+15,Mr. Geo,ดีใจ,บ๊ายบาย ประตู,015_MrGeo_happy.mp3,1.37,d9c1383a257d1feea58b
+16,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,016_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+17,Mr. Geo,ตื่นเต้น,เปิดหน้าต่าง จ๊ะเอ๋!,017_MrGeo_excited.mp3,1.79,228967c9a36bb6599e79
+18,Mr. Geo,ตื่นเต้น,กางแขนออก เปิด! ครับ,018_MrGeo_excited.mp3,2.16,8da2022f860ab1459ef1
+19,Mr. Geo,ดีใจ,ปิดหน้าต่างครับ ปิด!,019_MrGeo_happy.mp3,1.4,cf263c729ff8a63a0bd5
+20,Mr. Geo,ตื่นเต้น,หุบแขนเข้ามา ปิด! ครับ,020_MrGeo_excited.mp3,1.94,36192c585060fd298897
+21,Mr. Geo,ดีใจ,บ๊ายบาย หน้าต่าง,021_MrGeo_happy.mp3,1.59,e2ea07ff36066cb70516
+22,Mr. Geo,ตื่นเต้น,เปิดหนังสือ จ๊ะเอ๋!,022_MrGeo_excited.mp3,1.77,f04a8746bc5ab2133180
+23,Mr. Geo,ตื่นเต้น,กางแขนออก เปิด! ครับ,023_MrGeo_excited.mp3,2.16,8da2022f860ab1459ef1
+24,Mr. Geo,ดีใจ,ปิดหนังสือครับ ปิด!,024_MrGeo_happy.mp3,1.29,d4c4b396f594cff2ecff
+25,Mr. Geo,ตื่นเต้น,หุบแขนเข้ามา ปิด! ครับ,025_MrGeo_excited.mp3,1.94,36192c585060fd298897
+26,Mr. Geo,ดีใจ,บ๊ายบาย หนังสือ,026_MrGeo_happy.mp3,1.28,c1a3e4dfc3e40ca7cca9
+27,Mr. Geo,ดีใจ,มาเล่นเกมหากันครับ,027_MrGeo_happy.mp3,1.29,929058cb704fdc81028e
+28,Mr. Geo,สงสัย,อันไหนเปิดอยู่เอ่ย,028_MrGeo_curious.mp3,1.21,16b761e2da2fc1a0816a
+29,Mr. Geo,สงสัย,แล้วอันไหนปิดอยู่ครับ,029_MrGeo_curious.mp3,1.23,b7bf65be1442ed034956
+30,Mr. Geo,สงสัย,อันไหนเปิดอยู่เอ่ย,030_MrGeo_curious.mp3,1.21,16b761e2da2fc1a0816a
+31,Mr. Geo,สงสัย,แล้วอันไหนปิดอยู่ครับ,031_MrGeo_curious.mp3,1.23,b7bf65be1442ed034956
+32,Mr. Geo,สงสัย,อันไหนเปิดอยู่เอ่ย,032_MrGeo_curious.mp3,1.21,16b761e2da2fc1a0816a
+33,Mr. Geo,สงสัย,แล้วอันไหนปิดอยู่ครับ,033_MrGeo_curious.mp3,1.23,b7bf65be1442ed034956
+34,Mr. Geo,ตื่นเต้น,ลุกขึ้นยืน มาทำด้วยกันครับ,034_MrGeo_excited.mp3,1.63,0f539c3f5f92375c25b7
+35,Mr. Geo,ตื่นเต้น,ทำเร็วๆ นะครับ เปิด,035_MrGeo_excited.mp3,1.4,651274ef611694d68763
+36,Mr. Geo,ตื่นเต้น,ปิด,036_MrGeo_excited.mp3,0.35,e57da006f95bbca4671c
+37,Mr. Geo,ตื่นเต้น,เปิด อีกทีครับ,037_MrGeo_excited.mp3,0.94,e45a907f174df1d7c9d1
+38,Mr. Geo,ตื่นเต้น,ปิด อีกทีครับ,038_MrGeo_excited.mp3,1.08,9abde2cdbed51d3241f3
+39,Mr. Geo,เชียร์,เก่งมาก! รู้จัก เปิด กับ ปิด แล้ว,039_MrGeo_cheer.mp3,2.79,e547e3217766ced50240
+40,Mr. Geo,สงสัย,ปิดตาแล้ว ครูหายไปไหมครับ,040_MrGeo_curious.mp3,1.88,c31daff91468a81e642c
+41,Mr. Geo,หัวเราะ,ซ่อนยากจริงๆ ครับ บ๊ายบาย,041_MrGeo_laugh.mp3,3.1,4859af7fa5b0c757d454
+42,Kiki,ตื่นเต้น,ชอบเล่นจ๊ะเอ๋ที่สุด,042_Kiki_excited.mp3,1.61,7afd3d37d5431844b74f
+43,Kiki,สงสัย,ใครอยู่ข้างในนะ,043_Kiki_curious.mp3,1.21,0404752cc322878c9cd5
+44,Kiki,ตื่นเต้น,กล่อง!,044_Kiki_excited.mp3,0.64,dfde710170f7d617bbff
+45,Kiki,หัวเราะ,มีลูกเจี๊ยบอยู่ในนี้ด้วย,045_Kiki_laugh.mp3,2.51,0983b0fb7a4848d06175
+46,Kiki,ตื่นเต้น,ประตู!,046_Kiki_excited.mp3,0.86,0faadac417592963f848
+47,Kiki,หัวเราะ,หายแต่ตัว คอยังโผล่อยู่,047_Kiki_laugh.mp3,2.91,11f0d64404488e9c944c
+48,Ollie,ตื่นเต้น,กล่อง!,048_Ollie_excited.mp3,0.64,c1c28d9a7785e675672c
+49,Ollie,สงสัย,มาอีกแล้ว ใครเอ่ย,049_Ollie_curious.mp3,1.86,700dce68ff892f5ef6db
+50,Ollie,ตื่นเต้น,ประตู!,050_Ollie_excited.mp3,0.82,8f81db9b7f197e1131e6
+51,Ollie,หัวเราะ,น้องหมีรออยู่หน้าบ้าน,051_Ollie_laugh.mp3,2.48,58539341edbf5a5c1fcf
+52,Bao Bao,สงสัย,ขยับแล้ว ขยับแล้ว,052_BaoBao_curious.mp3,1.94,13b7b38a7412cdb939b1
+53,Bao Bao,ตื่นเต้น,หน้าต่าง!,053_BaoBao_excited.mp3,0.92,b14531762ffc50f92e25
+54,Bao Bao,หัวเราะ,พระอาทิตย์มาทักทาย,054_BaoBao_laugh.mp3,2.62,4460592cd95b82faa016
+55,Bao Bao,ตื่นเต้น,หนังสือ!,055_BaoBao_excited.mp3,1.0,eaab12ec81c4974cc6fe
+56,Bao Bao,หัวเราะ,เปาเปาปิดไม่ทันแล้ว,056_BaoBao_laugh.mp3,2.85,d93aef71e576b992c514
+57,Fufu,ตื่นเต้น,หน้าต่าง!,057_Fufu_excited.mp3,0.91,4a3296d9aea9f21bdbc7
+58,Fufu,สงสัย,มีอีกไหมนะ,058_Fufu_curious.mp3,0.87,758cf554aca4f6d863f0
+59,Fufu,ตื่นเต้น,หนังสือ!,059_Fufu_excited.mp3,0.94,1e74b3ddb988f47fee22
+60,Fufu,หัวเราะ,มีดาวกระโดดออกมา,060_Fufu_laugh.mp3,2.12,2774715f7d1ed5d22647
+61,Mimi,ตื่นเต้น,นี่ไง เปิดอยู่!,061_Mimi_excited.mp3,1.4,a602ed755f589be8dc54
+62,Mimi,ตื่นเต้น,นี่ไง ปิดอยู่!,062_Mimi_excited.mp3,1.41,656ac76e567dc5cb400e
+63,Mimi,ตื่นเต้น,นี่ไง เปิดอยู่!,063_Mimi_excited.mp3,1.4,a602ed755f589be8dc54
+64,Toby1x,ตื่นเต้น,นี่ไง ปิดอยู่!,064_Toby1x_excited.mp3,1.25,a3dac6892f6731859b65
+65,Toby1x,ตื่นเต้น,นี่ไง เปิดอยู่!,065_Toby1x_excited.mp3,1.25,251b12e92ed3c0c0951b
+66,Toby1x,ตื่นเต้น,นี่ไง ปิดอยู่!,066_Toby1x_excited.mp3,1.25,a3dac6892f6731859b65

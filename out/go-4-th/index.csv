@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,รถช่างทำงาน,001_MrGeo_happy.mp3,1.39,a564821fd7c270353906
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน รถช่าง ครับ,002_MrGeo_happy.mp3,2.31,e427bc722bf08a017449
+3,Mr. Geo,ดีใจ,ตอน รถช่างทำงาน,003_MrGeo_happy.mp3,2.07,587916e3ac85787a8258
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ให้รถช่างมาช่วยกันครับ,005_MrGeo_happy.mp3,1.39,102f176fa26c2c049ceb
+6,Mr. Geo,สงสัย,ฟังนะครับ ครืด ครืด อะไรเอ่ย,006_MrGeo_curious.mp3,3.21,40174786f6f16f1b366b
+7,Mr. Geo,ดีใจ,รถขุดร้อง ครืด ครืด,007_MrGeo_happy.mp3,2.49,ccefe95985be226868f8
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ครืด ครืด,008_MrGeo_kind.mp3,2.87,4b59099888ec35cdcb01
+9,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถขุด,009_MrGeo_happy.mp3,1.85,55670b30bf3313a48487
+10,Mr. Geo,สงสัย,ฟังนะครับ โครม โครม อะไรเอ่ย,010_MrGeo_curious.mp3,3.72,532bdd200c8b50c9b7fd
+11,Mr. Geo,ดีใจ,รถดัมพ์ร้อง โครม โครม,011_MrGeo_happy.mp3,2.41,ff3d74024a5459ef44d2
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ โครม โครม,012_MrGeo_kind.mp3,2.84,6fab4b50bb8d84a28296
+13,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถดัมพ์,013_MrGeo_happy.mp3,1.85,5bad8bf4b194038e0b8d
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ ครืน ครืน อะไรเอ่ย,015_MrGeo_curious.mp3,3.52,07d67176f1536ff64b90
+16,Mr. Geo,ดีใจ,รถบดร้อง ครืน ครืน,016_MrGeo_happy.mp3,2.62,b01e0bfb8534e3bc39be
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ครืน ครืน,017_MrGeo_kind.mp3,2.95,10f9f8a2f017c051dfe4
+18,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถบด,018_MrGeo_happy.mp3,2.02,17d30ec7b40263d3c7b8
+19,Mr. Geo,สงสัย,ฟังนะครับ ปรื้น ปรื้น อะไรเอ่ย,019_MrGeo_curious.mp3,2.92,cd8af46ad9e5a3f9cb6e
+20,Mr. Geo,ดีใจ,รถบรรทุกร้อง ปรื้น ปรื้น,020_MrGeo_happy.mp3,2.31,0d7b624e8544a661725a
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ปรื้น ปรื้น,021_MrGeo_kind.mp3,2.86,6283c32d9870d5c0fc92
+22,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถบรรทุก,022_MrGeo_happy.mp3,1.85,50c8ea8d52f95c7be394
+23,Mr. Geo,สงสัย,อะไรร้อง โครม โครม เอ่ย,023_MrGeo_curious.mp3,2.16,a6d67ffb9721fb89ed5b
+24,Mr. Geo,สงสัย,อะไรร้อง ปรื้น ปรื้น เอ่ย,024_MrGeo_curious.mp3,1.79,99c13651bc32a362d7b1
+25,Mr. Geo,สงสัย,อะไรร้อง ครืด ครืด เอ่ย,025_MrGeo_curious.mp3,1.98,848682432e168830e212
+26,Mr. Geo,สงสัย,อะไรร้อง ครืน ครืน เอ่ย,026_MrGeo_curious.mp3,1.97,145699bf8f1336edf8f5
+27,Mr. Geo,สงสัย,อันไหนคือ รถขุด เอ่ย,027_MrGeo_curious.mp3,1.66,ccc2b67f5f43953faa1d
+28,Mr. Geo,สงสัย,อันไหนคือ รถบด เอ่ย,028_MrGeo_curious.mp3,1.54,3df78731a24e2fa22c5e
+29,Mr. Geo,ตื่นเต้น,มาเป็นรถขุดกันครับ,029_MrGeo_excited.mp3,1.27,208957164ec8d7cd145e
+30,Mr. Geo,ใจดี,ยกแขนเป็นรถขุดครับ พร้อมไหม,030_MrGeo_kind.mp3,2.4,df483483f8a53decb616
+31,Mr. Geo,ตื่นเต้น,ขุดดินเลย ครืด ครืด,031_MrGeo_excited.mp3,2.5,0da2fcf48fa5f8de4c24
+32,Mr. Geo,ตื่นเต้น,ขุดช้าๆ นะครับ,032_MrGeo_excited.mp3,1.16,d757bfbc3fc3dbb52a42
+33,Mr. Geo,ตื่นเต้น,ขุดเร็วๆ เลยครับ,033_MrGeo_excited.mp3,0.98,7b62ec4bac9888e43745
+34,Mr. Geo,ตื่นเต้น,หยุดพักครับ,034_MrGeo_excited.mp3,0.8,050085c647a68fd97896
+35,Mr. Geo,เชียร์,เก่งมาก! จำเสียงได้ทุกคันเลย,035_MrGeo_cheer.mp3,2.57,0ebe630d2e5b81a25d1f
+36,Mr. Geo,ภูมิใจ,ปราสาทสูงเท่าครูเลยครับ,036_MrGeo_proud.mp3,1.72,bfec876a8b583a855ad3
+37,Mr. Geo,หัวเราะ,หอคอยพูดได้ครับ บ๊ายบาย,037_MrGeo_laugh.mp3,3.02,89917c4c2a4407a535c1
+38,Ollie,ตื่นเต้น,จะสร้างปราสาททราย!,038_Ollie_excited.mp3,1.77,49a136dd8a2e107502b6
+39,Ollie,สงสัย,ได้ยินเสียงอะไรไหม,039_Ollie_curious.mp3,1.22,0fed614e4431ade64e22
+40,Ollie,ตื่นเต้น,รถขุด!,040_Ollie_excited.mp3,0.86,e3e4b69575d5f90281e7
+41,Ollie,ตื่นเต้น,รถดัมพ์!,041_Ollie_excited.mp3,0.92,a69ec0791a7303bfbcdc
+42,Ollie,หัวเราะ,โครม โครม,042_Ollie_laugh.mp3,2.45,cb8e6d71cd8220860b9d
+43,Ollie,หัวเราะ,บรรทุกเก่งเหมือนออลลี่,043_Ollie_laugh.mp3,2.48,ccb82c55ee35d8cd877e
+44,Bao Bao,ตื่นเต้น,รถขุด!,044_BaoBao_excited.mp3,0.78,ddb8c776d1853fc644b2
+45,Bao Bao,หัวเราะ,ครืด ครืด,045_BaoBao_laugh.mp3,1.78,ee2db73b1632b0201200
+46,Bao Bao,หัวเราะ,ช้อนยักษ์ตักทราย,046_BaoBao_laugh.mp3,2.79,a982c613466e43cf464a
+47,Bao Bao,สงสัย,มาอีกคันแล้ว,047_BaoBao_curious.mp3,1.23,20bdc2f81add59f28b14
+48,Bao Bao,ตื่นเต้น,รถดัมพ์!,048_BaoBao_excited.mp3,0.94,db4cf14f9f1012050a0e
+49,Bao Bao,หัวเราะ,ทรายเข้ารองเท้าเปาเปา,049_BaoBao_laugh.mp3,2.81,142e3bca50ecee102168
+50,Mimi,สงสัย,เสียงดังจัง อะไรนะ,050_Mimi_curious.mp3,1.73,704326da51bde93e00df
+51,Mimi,ตื่นเต้น,รถบด!,051_Mimi_excited.mp3,0.74,8ab03525b07a0ee64f05
+52,Mimi,ตื่นเต้น,รถบรรทุก!,052_Mimi_excited.mp3,0.85,5f87557fe048e39011cb
+53,Mimi,หัวเราะ,ปรื้น ปรื้น,053_Mimi_laugh.mp3,1.66,7b98dd548cad448df2f7
+54,Mimi,สงสัย,ข้างในมีของเล่นไหมนะ,054_Mimi_curious.mp3,1.43,af5d1f2c156d01136bfb
+55,Kiki,ตื่นเต้น,รถบด!,055_Kiki_excited.mp3,0.75,8f86fe53f037b5447aa9
+56,Kiki,หัวเราะ,ครืน ครืน,056_Kiki_laugh.mp3,1.91,ee4eddc1d5b540753a07
+57,Kiki,หัวเราะ,ล้อใหญ่เหมือนไม้นวดแป้ง,057_Kiki_laugh.mp3,2.6,0c2bf3e5bffa02012159
+58,Kiki,สงสัย,มีอีกไหมนะ,058_Kiki_curious.mp3,0.97,bdb4f3aa559a59e397b4
+59,Kiki,ตื่นเต้น,รถบรรทุก!,059_Kiki_excited.mp3,0.89,d3b6438f12995ab687c7
+60,Fufu,ตื่นเต้น,รถดัมพ์!,060_Fufu_excited.mp3,0.8,e0a5513b61ff837b8953
+61,Fufu,ตื่นเต้น,รถบรรทุก!,061_Fufu_excited.mp3,0.84,47fb549894c9c830a677
+62,Fufu,ตื่นเต้น,รถขุด!,062_Fufu_excited.mp3,0.72,3a1957ebcc7e32293d8f
+63,Fufu,ตื่นเต้น,รถบด!,063_Fufu_excited.mp3,0.74,8342ac3701163f649b18
+64,Fufu,ดีใจ,อันนี้ไง รถขุด,064_Fufu_happy.mp3,1.43,e3ba2b68b28eccdccd04
+65,Fufu,หัวเราะ,งั้นครูจีโอ้เป็นหอคอย,065_Fufu_laugh.mp3,2.6,e21d76df52a15f32ac18
+66,Toby1x,ตื่นเต้น,รถดัมพ์!,066_Toby1x_excited.mp3,0.79,71d1ca7c8331483e8cfb
+67,Toby1x,ตื่นเต้น,รถบรรทุก!,067_Toby1x_excited.mp3,0.76,de8eb9662d09e49d0b9f
+68,Toby1x,ตื่นเต้น,รถขุด!,068_Toby1x_excited.mp3,0.68,d669013d94632fbda44d
+69,Toby1x,ตื่นเต้น,รถบด!,069_Toby1x_excited.mp3,0.7,521e0b3c33623bb48a55
+70,Toby1x,ดีใจ,อันนี้ไง รถบด,070_Toby1x_happy.mp3,1.23,7d437c28c1caa84f9223

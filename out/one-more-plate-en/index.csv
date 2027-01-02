@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,One More Plate by Mistake,001_Fufu_curious.mp3,1.72,9b0ef036e60c1d72d046
+2,Fufu,happy,It smells so good in here! What is that?,002_Fufu_happy.mp3,2.91,4ac9d0de250b71527be5
+3,Fufu,happy,"Thank you, Mommy Bao Bao!",003_Fufu_happy.mp3,1.46,577b96a47a4c6d8b1b06
+4,Fufu,proud,Don't worry. I have very good manners. My mom taught me.,004_Fufu_proud.mp3,3.38,77bb7bd8f17ec1f7eec3
+5,Fufu,happy,"When you eat at a friend's house, you finish everything on your plate.",005_Fufu_happy.mp3,3.5,be044feb625e25890178
+6,Fufu,excited,"Here I go! Mmm, so soft!",006_Fufu_excited.mp3,3.07,d0fb59d9c211c7192cf4
+7,Fufu,proud,"All done! Look, an empty plate!",007_Fufu_proud.mp3,2.48,355cd02d83c8e9bd9fea
+8,Fufu,surprised,Huh? A second helping?,008_Fufu_surprised.mp3,1.7,ce1973d23a503bab2512
+9,Fufu,neutral,That's all right. I can do it. I'll finish my plate.,009_Fufu_neutral.mp3,2.76,a782624992e1826cb617
+10,Fufu,happy,All done.,010_Fufu_happy.mp3,0.83,7ddbfea9711fede7d38c
+11,Fufu,scared,More?,011_Fufu_scared.mp3,0.72,efe7133b2f2308544d57
+12,Fufu,neutral,"I can't. If I leave any, your mom will be sad.",012_Fufu_neutral.mp3,3.28,8f3782ad1524a8c3faa0
+13,Fufu,sad,"All, done.",013_Fufu_sad.mp3,1.08,b920ead8410b98d12bad
+14,Fufu,scared,A whole tray...,014_Fufu_scared.mp3,1.39,461b627098fdf7b9b4c4
+15,Fufu,sad,"Bao Bao, I can't take any more. The more I finish, the more there is!",015_Fufu_sad.mp3,5.26,5b2bc011c8c64ab3d5b9
+16,Fufu,curious,Do you have magic plates?,016_Fufu_curious.mp3,1.65,85c6e84b81363af1db82
+17,Fufu,surprised,What? It means I want more?,017_Fufu_surprised.mp3,2.13,8b5730ede1eae2167367
+18,Fufu,scared,"Leave it? At my house, we never leave any!",018_Fufu_scared.mp3,2.99,52d1c5eaca59917dbcc5
+19,Fufu,sad,I thought I had good manners. But I asked for more three times!,019_Fufu_sad.mp3,4.42,ea18fee956216c7952fc
+20,Fufu,curious,What happened?,020_Fufu_curious.mp3,0.86,2296146dc6f31105fd08
+21,Fufu,surprised,Oh! The day your face was red all day long?,021_Fufu_surprised.mp3,3.15,eec76ee53524289cb597
+22,Fufu,laugh,"Ha, ha! So we both got it wrong, at each other's house!",022_Fufu_laugh.mp3,4.33,28cc2fda1bdb22c07b09
+23,Fufu,curious,"If every home is different, how do you know what to do?",023_Fufu_curious.mp3,3.16,5acf500c1d7a95a2032a
+24,Fufu,whisper,"Bao Bao, what do I do? I don't want to hurt her feelings.",024_Fufu_whisper.mp3,4.04,4a4626b3408bf8b18ba0
+25,Fufu,shy,"Mommy Bao Bao, it's so yummy, but I'm full.",025_Fufu_shy.mp3,3.77,b876d9c15ab6b05e0635
+26,Fufu,sorry,"My plate was empty because at my house, we finish everything.",026_Fufu_sorry.mp3,3.81,f87cec3504ebba48d20e
+27,Fufu,happy,That's all right. My tummy had a great time!,027_Fufu_happy.mp3,2.87,93badb7197d6351f654c
+28,Fufu,excited,Yay! My mom is going to love them!,028_Fufu_excited.mp3,2.7,3b64f41504169f10eb5c
+29,Fufu,scared,"Oh, wait. What if my mom sends back an empty box?",029_Fufu_scared.mp3,3.29,e5aace4c75cf02fa5ea4
+30,Fufu,laugh,"Oh, no! Our two homes will be eating buns forever!",030_Fufu_laugh.mp3,4.57,36f90160245dcb8a72c4
+31,Fufu,curious,"Bao Bao, what about this last bite on my plate?",031_Fufu_curious.mp3,2.79,20b1fd7845d94ae6af1a
+32,Fufu,laugh,Thank you for the food!,032_Fufu_laugh.mp3,2.05,b83c6c0d0bd51c75ca4a
+33,Fufu,happy,"Today I learned that every home is different. When you're not sure, just ask!",033_Fufu_happy.mp3,4.26,4f51cd290c7daa9363e7
+34,Fufu,happy,Let's open Fufu's sticker book!,034_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+35,Fufu,curious,"You ate every bite, and nothing is left. It's an...?",035_Fufu_curious.mp3,3.8,4b8f7adcfcea4e186bca
+36,Fufu,neutral,Empty plate.,036_Fufu_neutral.mp3,0.93,c18f070a81e6635e21be
+37,Fufu,curious,"You finished, and now you get some more. It's...?",037_Fufu_curious.mp3,2.73,48421ece64b2d00ae968
+38,Fufu,neutral,A second helping.,038_Fufu_neutral.mp3,1.25,4a888e930eba43ec56a4
+39,Fufu,curious,Your home and my home have their own ways. They're different in...?,039_Fufu_curious.mp3,3.96,2964cd5a8f4274d100d1
+40,Fufu,neutral,Every home.,040_Fufu_neutral.mp3,0.93,10c2b26e867e1779ec83
+41,Bao Bao,excited,"Fufu, welcome to my house!",041_BaoBao_excited.mp3,2.63,9f16e53ec80eb94948a4
+42,Bao Bao,proud,My mom's steamed buns. They're the best in the world.,042_BaoBao_proud.mp3,4.15,988db97b6536db2bbc2b
+43,Bao Bao,whisper,"Fufu, there's something I should tell you about the plates.",043_BaoBao_whisper.mp3,3.79,2aac0ef954062ca38ae4
+44,Bao Bao,curious,"Um, hold on.",044_BaoBao_curious.mp3,1.43,9505b79c3d5c2576820a
+45,Bao Bao,scared,"Fufu, don't finish it yet!",045_BaoBao_scared.mp3,2.17,d99e176dc679741ec4c7
+46,Bao Bao,whisper,"Fufu, please listen to me.",046_BaoBao_whisper.mp3,2.65,30ebd3c52228467e6630
+47,Bao Bao,curious,"Fufu, your tummy is rounder than mine.",047_BaoBao_curious.mp3,3.42,2fbbcb8696166441b613
+48,Bao Bao,laugh,No! That's what I've been trying to tell you!,048_BaoBao_laugh.mp3,3.86,424522773106bcf290ca
+49,Bao Bao,neutral,"In my house, an empty plate means you want more.",049_BaoBao_neutral.mp3,3.88,42f9b121aaadf1d1a9cb
+50,Bao Bao,happy,"Yes. When you're full, you leave one bite.",050_BaoBao_happy.mp3,3.45,decb857fd5c755000bb4
+51,Bao Bao,shy,"Don't be embarrassed. It happened to me, too.",051_BaoBao_shy.mp3,3.23,0147b82d959124aab9fc
+52,Bao Bao,shy,"The first time I ate at your house, I left one bite.",052_BaoBao_shy.mp3,4.09,0c0e30ffc475700b49bd
+53,Bao Bao,sad,And your mom looked so sad. She asked if I didn't like it.,053_BaoBao_sad.mp3,4.78,5b17e005ef8cd6684526
+54,Bao Bao,laugh,Yes! I wanted to hide under the table.,054_BaoBao_laugh.mp3,3.78,6e856e930b5e849cf8c7
+55,Bao Bao,kind,Nobody was wrong. Every home is just a little different.,055_BaoBao_kind.mp3,4.42,40ef01837d0f27ce91fa
+56,Bao Bao,happy,"You ask! I tried to tell you, but you chew too fast.",056_BaoBao_happy.mp3,4.62,186b685473f22fe95092
+57,Bao Bao,whisper,Just tell her. My mom is the kindest.,057_BaoBao_whisper.mp3,3.73,2a8d4fbfe91a7b734a85
+58,Bao Bao,curious,"So who's going to eat this tray, Mom?",058_BaoBao_curious.mp3,2.22,1930b1e85554b683cf58
+59,Bao Bao,laugh,Then my mom will fill it right up again!,059_BaoBao_laugh.mp3,3.49,b367a41db72d3c30058e
+60,Bao Bao,happy,That sounds good to me.,060_BaoBao_happy.mp3,1.51,adb88454127bcbfc58e4
+61,Bao Bao,shy,Leave it there. I'll take care of it.,061_BaoBao_shy.mp3,2.47,99c9fd8ba2a31a83409d
+62,Bao Bao,laugh,Thank you for the food!,062_BaoBao_laugh.mp3,2.34,c13ec65d03b2ad3b0e0f
+63,Mommy Bao Bao,kind,"There you are, Fufu! Eat as much as you like, dear.",063_MommyBaoBao_kind.mp3,3.67,7a5405abc89a437821b0
+64,Mommy Bao Bao,happy,"Oh, my! Your plate is empty. Have a second helping!",064_MommyBaoBao_happy.mp3,3.71,d79b7665a2cd328a7011
+65,Mommy Bao Bao,excited,Empty again! You must love it. Here's some more!,065_MommyBaoBao_excited.mp3,3.67,3fa383d160efbb76f9f8
+66,Mommy Bao Bao,happy,Good for you! I've never seen anyone eat so much!,066_MommyBaoBao_happy.mp3,3.6,7df5697553de3bd123b4
+67,Mommy Bao Bao,excited,I'll go and steam another whole tray!,067_MommyBaoBao_excited.mp3,2.36,f00b1921c4030ec58663
+68,Mommy Bao Bao,excited,"Here it comes! A new tray, nice and hot!",068_MommyBaoBao_excited.mp3,3.34,7eb701448f4f2bd5bfc5
+69,Mommy Bao Bao,surprised,"Oh, dear! I thought you were very, very hungry!",069_MommyBaoBao_surprised.mp3,3.43,21eb284c197b4d53bf4a
+70,Mommy Bao Bao,sorry,"I'm sorry, sweetie. I never asked you.",070_MommyBaoBao_sorry.mp3,2.71,665eee66684719355373
+71,Mommy Bao Bao,laugh,"Ha, ha! What a cute, round tummy!",071_MommyBaoBao_laugh.mp3,3.58,087619b85ca756e60fcf
+72,Mommy Bao Bao,kind,We'll pack it up for Fufu to take home.,072_MommyBaoBao_kind.mp3,2.3,239e6afee29e8345f55a
+73,Mommy Bao Bao,laugh,Of course! Right to the top!,073_MommyBaoBao_laugh.mp3,3.09,9af385304ef7b7c52f20

@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Big and Small,001_MrGeo_happy.mp3,1.57,ebed3170347489ec69f4
+2,Mr. Geo,happy,"Today, we're learning big and small.",002_MrGeo_happy.mp3,2.56,401bd5a8afb348f897dd
+3,Mr. Geo,happy,It's called Big and Small.,003_MrGeo_happy.mp3,2.01,829e870073b7428c3f7f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Some toys are big, and some are small!",005_MrGeo_happy.mp3,2.67,ce97db8c3609d821dc76
+6,Mr. Geo,happy,This bear is big. Big!,006_MrGeo_happy.mp3,2.64,57c38c8e6e35e4749598
+7,Mr. Geo,excited,"Arms out wide! Big, big, big!",007_MrGeo_excited.mp3,2.6,f470bc5e7918e38e45c6
+8,Mr. Geo,happy,"Bye-bye, big bear!",008_MrGeo_happy.mp3,1.23,e64e0749455fe52fa32f
+9,Mr. Geo,happy,This duck is small. Small!,009_MrGeo_happy.mp3,2.48,2319db5182a10a6584df
+10,Mr. Geo,excited,"Crouch down! Small, small, small!",010_MrGeo_excited.mp3,2.57,b0899ff2c42d35ef85f3
+11,Mr. Geo,happy,"Bye-bye, small duck!",011_MrGeo_happy.mp3,1.3,ae07d9ac0837a3f23c83
+12,Mr. Geo,happy,There is more! Let's see.,012_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+13,Mr. Geo,happy,This ball is big. Big!,013_MrGeo_happy.mp3,2.59,74993585013edd096d27
+14,Mr. Geo,excited,"Arms out wide! Big, big, big!",014_MrGeo_excited.mp3,2.6,f470bc5e7918e38e45c6
+15,Mr. Geo,happy,"Bye-bye, big ball!",015_MrGeo_happy.mp3,1.33,33b07bdcef05bc619f96
+16,Mr. Geo,happy,This car is small. Small!,016_MrGeo_happy.mp3,2.47,54171092556dd906e81d
+17,Mr. Geo,excited,"Crouch down! Small, small, small!",017_MrGeo_excited.mp3,2.57,b0899ff2c42d35ef85f3
+18,Mr. Geo,happy,"Bye-bye, small car!",018_MrGeo_happy.mp3,1.35,32ab44e9c701abfcaf0f
+19,Mr. Geo,happy,Let's play the finding game!,019_MrGeo_happy.mp3,1.77,177043c4bb3e436977be
+20,Mr. Geo,curious,Which one is big?,020_MrGeo_curious.mp3,1.2,b290e2d095afeb864b4e
+21,Mr. Geo,curious,And which one is small?,021_MrGeo_curious.mp3,1.34,8eb9fb566596584f6cd3
+22,Mr. Geo,curious,Which one is big?,022_MrGeo_curious.mp3,1.2,b290e2d095afeb864b4e
+23,Mr. Geo,curious,And which one is small?,023_MrGeo_curious.mp3,1.34,8eb9fb566596584f6cd3
+24,Mr. Geo,curious,Which one is big?,024_MrGeo_curious.mp3,1.2,b290e2d095afeb864b4e
+25,Mr. Geo,curious,And which one is small?,025_MrGeo_curious.mp3,1.34,8eb9fb566596584f6cd3
+26,Mr. Geo,curious,Which one is big?,026_MrGeo_curious.mp3,1.2,b290e2d095afeb864b4e
+27,Mr. Geo,curious,And which one is small?,027_MrGeo_curious.mp3,1.34,8eb9fb566596584f6cd3
+28,Mr. Geo,excited,Stand up! Let's do it together!,028_MrGeo_excited.mp3,2.19,a23f0812e75557975b41
+29,Mr. Geo,excited,Quick game! Big!,029_MrGeo_excited.mp3,1.64,a5fe63630b5a438a45d7
+30,Mr. Geo,excited,Small!,030_MrGeo_excited.mp3,0.93,a5f28a5baca85069a4c5
+31,Mr. Geo,excited,Big again!,031_MrGeo_excited.mp3,1.21,55db4cf0d5dc27ff6d33
+32,Mr. Geo,excited,Small again!,032_MrGeo_excited.mp3,1.26,08873728f5569d636426
+33,Mr. Geo,cheer,Well done! You know big and small!,033_MrGeo_cheer.mp3,3.31,62776741441465e1295e
+34,Mr. Geo,curious,Am I big or small?,034_MrGeo_curious.mp3,1.66,56b55d900046e9a2c7dd
+35,Mr. Geo,laugh,We are both big! Bye-bye!,035_MrGeo_laugh.mp3,3.21,432056dd10e73acb86bb
+36,Bao Bao,excited,A toy shop! So many toys!,036_BaoBao_excited.mp3,3.29,b6a242e99ad6f6d5790b
+37,Bao Bao,curious,Who is in there?,037_BaoBao_curious.mp3,1.27,a6efec216498fdd0aa1a
+38,Bao Bao,excited,A teddy bear!,038_BaoBao_excited.mp3,1.39,4be05c0255f9f6442cb3
+39,Bao Bao,laugh,It is bigger than Bao Bao!,039_BaoBao_laugh.mp3,3.12,54d40ff199449749cd13
+40,Bao Bao,excited,A little duck!,040_BaoBao_excited.mp3,1.32,a96a9bcf2d7822c27bc6
+41,Bao Bao,happy,"Small, small, small!",041_BaoBao_happy.mp3,2.04,6c744e964188231491fb
+42,Kiki,excited,A teddy bear!,042_Kiki_excited.mp3,1.3,2db87d1e08b07b177673
+43,Kiki,happy,"Big, big, big!",043_Kiki_happy.mp3,1.73,742903b79f8a70ff9766
+44,Kiki,curious,Here's another one! Who is it?,044_Kiki_curious.mp3,1.87,a8004b37a8ec814aa9f4
+45,Kiki,excited,A little duck!,045_Kiki_excited.mp3,1.23,1a31a0a3f610e37845b2
+46,Kiki,happy,So tiny and so cute!,046_Kiki_happy.mp3,2.31,09abd90583f7e986a5b5
+47,Toby1x,curious,It's moving! It's moving!,047_Toby1x_curious.mp3,1.85,49e57f99df4ba02b0f10
+48,Toby1x,excited,A ball!,048_Toby1x_excited.mp3,0.87,ffb4dd97f8ed7672a41a
+49,Toby1x,laugh,Toby's arms can't go around it!,049_Toby1x_laugh.mp3,2.55,a7227225980ce6e82b65
+50,Toby1x,excited,A toy car!,050_Toby1x_excited.mp3,1.21,a1723a96042489bd5c9e
+51,Toby1x,happy,"Small, small, small!",051_Toby1x_happy.mp3,1.44,49d2a28f7f98b9957b4d
+52,Toby1x,laugh,Toby is as big as a house!,052_Toby1x_laugh.mp3,2.57,0c7bd4ea8ba844a1bf28
+53,Mimi,excited,A ball!,053_Mimi_excited.mp3,0.96,9f13f67532a57e344e7b
+54,Mimi,happy,"Big, big, big!",054_Mimi_happy.mp3,1.41,429852734e260c83eb8a
+55,Mimi,curious,Is there one more?,055_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+56,Mimi,excited,A toy car!,056_Mimi_excited.mp3,1.36,396030d932b30fb6b5d0
+57,Mimi,laugh,Only one finger can ride it!,057_Mimi_laugh.mp3,2.67,f3200a12dac699f120f0
+58,Fufu,excited,This one! Big!,058_Fufu_excited.mp3,1.56,bd4578a1ef6ef56ecba2
+59,Fufu,excited,This one! Small!,059_Fufu_excited.mp3,1.62,4d47b352c332fbf1501c
+60,Fufu,excited,This one! Big!,060_Fufu_excited.mp3,1.56,bd4578a1ef6ef56ecba2
+61,Fufu,excited,This one! Small!,061_Fufu_excited.mp3,1.62,4d47b352c332fbf1501c
+62,Ollie,excited,This one! Small!,062_Ollie_excited.mp3,1.65,e99b8a91cf667b0648e2
+63,Ollie,excited,This one! Big!,063_Ollie_excited.mp3,1.62,1ab8d52955edbb000335
+64,Ollie,excited,This one! Small!,064_Ollie_excited.mp3,1.65,e99b8a91cf667b0648e2
+65,Ollie,excited,This one! Big!,065_Ollie_excited.mp3,1.62,1ab8d52955edbb000335
+66,Ollie,laugh,"You are tall, but Ollie is bigger!",066_Ollie_laugh.mp3,3.86,77f98d9377f68ee1750b

@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,scared,Ollie Is Going to Sneeze,001_Ollie_scared.mp3,1.84,47adc8f65441e7801739
+2,Ollie,happy,Let me see. Let me smell it.,002_Ollie_happy.mp3,1.87,8e0b05b4a89b43af56c8
+3,Ollie,surprised,Ah... ah... ah...,003_Ollie_surprised.mp3,2.34,d863a07d49463a31c0bd
+4,Ollie,neutral,It's gone. I don't have to sneeze now.,004_Ollie_neutral.mp3,2.64,ec437fccf4dc0e2df27f
+5,Ollie,shy,I didn't mean to. I just have a very long nose.,005_Ollie_shy.mp3,3.85,dc8f420b2e66b5b67a40
+6,Ollie,surprised,Ah... ah...,006_Ollie_surprised.mp3,1.51,b46e02688ae7f0c764b8
+7,Ollie,neutral,No. It went away again.,007_Ollie_neutral.mp3,1.9,cb53ad18ce7dc59e626e
+8,Ollie,sad,I can't pick! It comes and goes. My nose is so itchy.,008_Ollie_sad.mp3,5.68,a50877d4ab2449b4bb74
+9,Ollie,surprised,Ah... ah... ah... ah...,009_Ollie_surprised.mp3,2.52,c35b13c57392257bd222
+10,Ollie,sad,It's gone again.,010_Ollie_sad.mp3,1.52,15b39a0928be15254beb
+11,Ollie,sad,It feels so stuck. I just want to sneeze and be done.,011_Ollie_sad.mp3,4.62,70d14604f6f7d90a54eb
+12,Ollie,curious,I'm looking. It's pretty. But no sneeze.,012_Ollie_curious.mp3,3.37,c014f71d603f4b7138ca
+13,Ollie,happy,I'm thinking. Now I want fried rice.,013_Ollie_happy.mp3,3.17,dcf3d6a4eacf14eaecd8
+14,Ollie,neutral,Ah. Choo.,014_Ollie_neutral.mp3,1.32,41c8ed3b4742e0dc5626
+15,Ollie,sad,Nothing works. I'll be stuck like this forever.,015_Ollie_sad.mp3,3.93,ee20bf19d3c1c54c1899
+16,Ollie,shy,You saw that?,016_Ollie_shy.mp3,1.27,b0cabd7b640a997f98df
+17,Ollie,sad,"Well, everybody was running away from me.",017_Ollie_sad.mp3,2.93,fcd026746728458b023e
+18,Ollie,sad,"I was scared I'd blow all the flowers away, and nobody would want to be near me.",018_Ollie_sad.mp3,4.65,a4a423101e11034f114a
+19,Ollie,curious,My elbow?,019_Ollie_curious.mp3,0.96,124af5739f152c70ceea
+20,Ollie,happy,"Thank you, everyone. My nose feels better when I don't hold it in.",020_Ollie_happy.mp3,3.89,4a4778b62d3d673da46b
+21,Ollie,surprised,Ah... ah... ah... It's coming! It's really coming!,021_Ollie_surprised.mp3,4.14,89872b229325be11a244
+22,Ollie,neutral,Choo.,022_Ollie_neutral.mp3,0.68,fc716c2442cfec3baba9
+23,Ollie,happy,"Oh, that feels so good!",023_Ollie_happy.mp3,2.17,825c3f3a1747127909bc
+24,Ollie,laugh,"Ha, ha! Fufu, your goggles are crooked!",024_Ollie_laugh.mp3,4.35,8a21d56ef6a6f0985f17
+25,Ollie,excited,Take cover!,025_Ollie_excited.mp3,1.01,7c7d36d8afc35fcbb403
+26,Mimi,excited,The flower shop is so pretty! Everything smells so nice!,026_Mimi_excited.mp3,4.45,2aff0e455ea456c84b65
+27,Mimi,scared,Wait! Are you going to sneeze?,027_Mimi_scared.mp3,2.0,ce5ee6fc10a6ca112d94
+28,Mimi,curious,"The last time you sneezed, Mr. Geo's hat flew all the way to the pond.",028_Mimi_curious.mp3,4.61,1223cd8a1db1e523dd03
+29,Mimi,scared,Take cover!,029_Mimi_scared.mp3,1.0,71601d5636feae721ce7
+30,Mimi,curious,An itchy nose has to come from something.,030_Mimi_curious.mp3,2.48,dcdd554f76aac4f49bb6
+31,Mimi,scared,Take cover!,031_Mimi_scared.mp3,1.0,71601d5636feae721ce7
+32,Mimi,kind,Then shall we help you sneeze?,032_Mimi_kind.mp3,1.64,c5993d0d86f555e24e34
+33,Mimi,happy,Think about pepper. Lots and lots of pepper!,033_Mimi_happy.mp3,3.23,32a370bcf01402b145bd
+34,Mimi,curious,"Ollie, when it was coming, did you cover up your nose?",034_Mimi_curious.mp3,3.28,d7ca703f59e8f0be20f2
+35,Mimi,kind,"You were holding it in, weren't you?",035_Mimi_kind.mp3,1.78,3396c403813be9feded4
+36,Mimi,sorry,"I'm sorry, too. I was never scared of you.",036_Mimi_sorry.mp3,3.1,a77d38cc6940d99934f3
+37,Mimi,proud,No more hiding!,037_Mimi_proud.mp3,1.3,f96875468627337611ae
+38,Mimi,surprised,That's it?,038_Mimi_surprised.mp3,0.82,7c1d4292445895fbdab4
+39,Mimi,surprised,"Do you have an itchy nose, too, Mr. Geo?",039_Mimi_surprised.mp3,2.57,689322da0abae6fc9d7d
+40,Mimi,laugh,"Next time, we should hide from Mr. Geo!",040_Mimi_laugh.mp3,3.37,223bd7be8ba30b507c10
+41,Mimi,excited,Take cover!,041_Mimi_excited.mp3,0.98,404aefdd4ca52dc61c7e
+42,Fufu,happy,"Ollie, smell this one! It's so sweet!",042_Fufu_happy.mp3,3.08,64c45f4a84887a37d096
+43,Fufu,happy,Phew! That was close.,043_Fufu_happy.mp3,1.84,3ee91a90695b3ef421ed
+44,Fufu,scared,Take cover!,044_Fufu_scared.mp3,1.01,c6e8205a96d650791570
+45,Fufu,curious,"Ollie, will you sneeze, or won't you? Pick one!",045_Fufu_curious.mp3,3.17,53826d247d309626caa6
+46,Fufu,surprised,Mr. Geo! When did you get here?,046_Fufu_surprised.mp3,2.31,886d08b59e2646c20a09
+47,Fufu,scared,Take cover!,047_Fufu_scared.mp3,1.01,c6e8205a96d650791570
+48,Fufu,excited,Look up at the sky! That always makes me sneeze.,048_Fufu_excited.mp3,3.21,2f219458d59b74a6542e
+49,Fufu,laugh,You sound like a baby chick!,049_Fufu_laugh.mp3,2.37,500984c952f20c414a9c
+50,Fufu,sorry,"I'm sorry, Ollie. I was only playing.",050_Fufu_sorry.mp3,2.71,a8b5b0ba2b3a4505192f
+51,Fufu,proud,No more hiding!,051_Fufu_proud.mp3,1.27,64f1ad3b8ad1dcbbbaa4
+52,Fufu,scared,Stand still. Stand still. I won't hide.,052_Fufu_scared.mp3,2.79,6c66316fbd78615ebe51
+53,Fufu,laugh,That was so tiny!,053_Fufu_laugh.mp3,2.3,7f405b885d268380abfa
+54,Fufu,scared,And his nose is the highest of all!,054_Fufu_scared.mp3,2.43,357bb149c4ee3046858b
+55,Fufu,excited,Take cover!,055_Fufu_excited.mp3,1.06,79ed3c10a50446b20bf4
+56,Fufu,happy,"Today I learned about an itchy nose. It's okay to sneeze. Just use your elbow, and your friends will stay by you!",056_Fufu_happy.mp3,6.28,62615668d4983ea3b84b
+57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+58,Fufu,curious,"It tickles, and you want to rub it. You have an...?",058_Fufu_curious.mp3,2.95,9f5063b968962222f733
+59,Fufu,neutral,Itchy nose.,059_Fufu_neutral.mp3,1.04,7208f773eedf0deaf836
+60,Fufu,curious,Tiny yellow powder inside a flower. It's...?,060_Fufu_curious.mp3,3.37,a23a76d7ba5cb7866cc5
+61,Fufu,neutral,Pollen.,061_Fufu_neutral.mp3,0.7,aadc80c394c673a4bfca
+62,Fufu,curious,"Something is coming! Quick, go and hide! We say...?",062_Fufu_curious.mp3,3.46,41ed6b8254c9c78ab497
+63,Fufu,neutral,Take cover.,063_Fufu_neutral.mp3,0.85,887929a520527fcf88b1
+64,Mr. Geo,kind,Maybe it's the pollen.,064_MrGeo_kind.mp3,1.33,81956b3d4d1890f952e0
+65,Mr. Geo,happy,I came to buy some flowers. Pollen is the tiny powder inside them.,065_MrGeo_happy.mp3,4.2,bafeabb434ee6a43ea41
+66,Mr. Geo,neutral,"When it gets in your nose, your nose wants to push it out.",066_MrGeo_neutral.mp3,3.22,785608902497f47f44bd
+67,Mr. Geo,scared,"Let me hold on to my hat! I mean, my horns!",067_MrGeo_scared.mp3,3.06,cee06c5b072b9ca3dcc8
+68,Mr. Geo,happy,I hid for nothing.,068_MrGeo_happy.mp3,1.41,be8c403065be082c3d82
+69,Mr. Geo,proud,Try making the sound first. Ah... choo!,069_MrGeo_proud.mp3,3.24,6fea3e743887aacabfb4
+70,Mr. Geo,kind,"Everybody sneezes. Just turn away, and use your elbow.",070_MrGeo_kind.mp3,3.68,90f17da9827e1f2350d1
+71,Mr. Geo,happy,"That's right. And when you sneeze, we'll stay right here.",071_MrGeo_happy.mp3,3.56,262caba76ec31d099ffe
+72,Mr. Geo,surprised,Hmm. But now I think I... ah... ah...,072_MrGeo_surprised.mp3,3.45,175c32ed4a70d38c3ca0
+73,Mr. Geo,excited,Ah... choooo!,073_MrGeo_excited.mp3,1.37,74cab56f6d2f681eb65f
+74,Mr. Geo,shy,Excuse me! I forgot my elbow.,074_MrGeo_shy.mp3,2.41,bcc70a4680a594428112

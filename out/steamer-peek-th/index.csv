@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,ดีใจ,ห้ามเปิดฝา,001_BaoBao_happy.mp3,1.22,4c4e1c5d1479fb7704d9
+2,Bao Bao,ดีใจ,ได้เลยแม่ เปาเปาดูซาลาเปาเก่งที่สุด,002_BaoBao_happy.mp3,3.41,52f29aa868fd96afb45f
+3,Bao Bao,สงสัย,ทำไมเปิดไม่ได้ล่ะ,003_BaoBao_curious.mp3,1.43,efd6cfff83f4abf190a1
+4,Bao Bao,ภูมิใจ,เปาเปาจะไม่ให้ไอน้ำหนีไปสักนิดเลย,004_BaoBao_proud.mp3,3.02,fbb48b1bb1e12ef214e8
+5,Bao Bao,ดีใจ,หอมจัง ซาลาเปาจ๋า เปาเปาเฝ้าอยู่นะ,005_BaoBao_happy.mp3,4.14,4e7132e862e6eab33c4c
+6,Bao Bao,ภูมิใจ,ใช่ แต่ห้ามเปิดฝานะ แม่สั่งไว้,006_BaoBao_proud.mp3,3.16,9f988e9e44744ba6a361
+7,Bao Bao,สงสัย,ไม่รู้สิ มองไม่เห็น,007_BaoBao_curious.mp3,1.97,df348a024c3d3a9bc2c8
+8,Bao Bao,ปกติ,ไม่ได้ เปาเปาสัญญาไว้แล้ว,008_BaoBao_neutral.mp3,2.47,35a1b67f9aacd0eed9c6
+9,Bao Bao,สงสัย,แปดลูกมั้ง หรือว่าเก้าลูกนะ,009_BaoBao_curious.mp3,2.64,eb1c02e5d23f9c1a657e
+10,Bao Bao,สงสัย,เปาเปาชักไม่แน่ใจแล้ว,010_BaoBao_curious.mp3,1.98,dc68f9c5ee13d02dfefa
+11,Bao Bao,กระซิบ,อยู่คนเดียวแล้ว,011_BaoBao_whisper.mp3,1.78,e34af9711e2346a27c4a
+12,Bao Bao,กระซิบ,ซาลาเปาจ๋า สบายดีไหม อยู่ในนั้นมืดหรือเปล่า,012_BaoBao_whisper.mp3,5.1,623ad2787877625da27a
+13,Bao Bao,กลัว,เปาเปาแค่แง้มดูว่าสบายดีไหม แป๊บเดียวจริงๆ,013_BaoBao_scared.mp3,4.03,b13128fb6ca77bccfd43
+14,Bao Bao,ตกใจ,โอ๊ะ ไอน้ำหนีแล้ว กลับมาก่อน!,014_BaoBao_surprised.mp3,2.59,f8795da1ecbf8d8e1566
+15,Bao Bao,กลัว,ปิดแล้ว ปิดแล้ว ไม่มีใครเห็นใช่ไหม,015_BaoBao_scared.mp3,3.1,b5dea008dd0a41925a6e
+16,Bao Bao,กลัว,ไม่มีอะไรเลย เปาเปาไม่ได้แง้มเลย,016_BaoBao_scared.mp3,3.13,3afb7871f3715c4e4265
+17,Bao Bao,เศร้า,โอ๊ย เปาเปาพูดออกมาเองเลย,017_BaoBao_sad.mp3,2.99,080b7bec4ccf7b0660ef
+18,Bao Bao,เศร้า,เปาเปาทำผิดสัญญา ซาลาเปาต้องแบนหมดแน่ๆ,018_BaoBao_sad.mp3,4.75,6c935a144edb1285038a
+19,Bao Bao,ตกใจ,หา กิกิก็แง้มเหรอ!,019_BaoBao_surprised.mp3,2.13,a32607d3f73bf6ba5fcd
+20,Bao Bao,ตกใจ,มีมี่ด้วยเหรอ!,020_BaoBao_surprised.mp3,1.28,b93991608b7fabef4355
+21,Bao Bao,กลัว,แม่ใกล้จะกลับมาแล้ว ทำยังไงดี,021_BaoBao_scared.mp3,2.59,72111ceaa8273413c3db
+22,Bao Bao,ปกติ,แล้วตอนนี้ พวกเราต้องอดใจรอจริงๆ แล้วนะ,022_BaoBao_neutral.mp3,3.36,9564bae3303f355f280e
+23,Bao Bao,ขอโทษ,แม่ เปาเปาขอโทษ เปาเปาแง้มฝาไปหนึ่งที,023_BaoBao_sorry.mp3,5.03,1dbe549167c066f7cbec
+24,Bao Bao,ตกใจ,แม่ก็แง้มเหรอ,024_BaoBao_surprised.mp3,1.37,c380ebb097242a70ff8d
+25,Bao Bao,ตื่นเต้น,อดใจรอ!,025_BaoBao_excited.mp3,1.12,e6cbb950860a4918d17c
+26,Bao Bao,ตื่นเต้น,ฟูสวยทุกลูกเลย!,026_BaoBao_excited.mp3,1.95,c063acfde97bfd057e75
+27,Bao Bao,ดีใจ,ร้อนๆ แบบนี้ ต้องเป่าก่อนนะ,027_BaoBao_happy.mp3,2.38,3bb3966f9624b3482ac0
+28,Mommy Bao Bao,ดีใจ,เปาเปา แม่ฝากดูซาลาเปาหน่อยนะจ๊ะ แม่ไปเก็บผักหลังบ้าน,028_MommyBaoBao_happy.mp3,4.5,d1bb21d46a40bbef0838
+29,Mommy Bao Bao,ใจดี,มีกฎข้อเดียวจ้ะ ห้ามเปิดฝา,029_MommyBaoBao_kind.mp3,2.74,727e27bb57f8725ea265
+30,Mommy Bao Bao,ดีใจ,เพราะซาลาเปาต้องใช้ไอน้ำร้อนๆ ถ้าเปิด ไอน้ำก็หนีไปหมด,030_MommyBaoBao_happy.mp3,4.52,42953f15d42b6d419ea6
+31,Mommy Bao Bao,ดีใจ,แม่กลับมาแล้วจ้า ซาลาเปาเป็นยังไงบ้าง,031_MommyBaoBao_happy.mp3,2.92,c5dadabbe6cec34b9af3
+32,Mommy Bao Bao,สงสัย,สามทีเลยเหรอจ๊ะ,032_MommyBaoBao_curious.mp3,1.39,f4d28391db96800dd564
+33,Mommy Bao Bao,เขิน,แม่มีอะไรจะสารภาพเหมือนกัน เมื่อกี้แม่ก็แง้มจากหน้าต่าง,033_MommyBaoBao_shy.mp3,4.4,b96f10c5c47cada678e5
+34,Mommy Bao Bao,หัวเราะ,ก็แม่อดใจรอไม่ไหวเหมือนกันนี่จ๊ะ,034_MommyBaoBao_laugh.mp3,3.35,6bd44c446c2b1cd92f03
+35,Mommy Bao Bao,ใจดี,ขอบใจที่บอกแม่ตรงๆ นะ ไอน้ำหนีได้ ก็ต้มใหม่ได้,035_MommyBaoBao_kind.mp3,4.76,4e09c631b980e910cf2a
+36,Mommy Bao Bao,ดีใจ,แค่ต้องรอนานขึ้นอีกนิด พร้อมไหมจ๊ะ,036_MommyBaoBao_happy.mp3,2.58,6450df9f3bfb889cc4f8
+37,Mommy Bao Bao,ตื่นเต้น,ได้เวลาแล้ว เปิดฝาได้จ้า!,037_MommyBaoBao_excited.mp3,2.57,73f3ad0e3a6f3b63a74b
+38,Kiki,ตื่นเต้น,เปาเปา! กิกิได้กลิ่นมาตั้งแต่ปากซอย,038_Kiki_excited.mp3,3.15,447e823ecdccecb47416
+39,Kiki,ดีใจ,กิกิไม่เปิดหรอก กิกิแค่ถามว่า สุกหรือยัง,039_Kiki_happy.mp3,3.59,a97aff6b9cadc87e36f1
+40,Kiki,สงสัย,ถ้าไม่เปิด แล้วจะรู้ได้ยังไงว่าสุกแล้ว,040_Kiki_curious.mp3,2.59,6bc635ce30b2ea5c75e7
+41,Kiki,ดีใจ,ขอแง้มนิดเดียว นิดเดียวเท่าขนตา,041_Kiki_happy.mp3,2.72,7c72aefb34b2ebd2b616
+42,Kiki,เศร้า,โธ่ ก็ได้,042_Kiki_sad.mp3,1.43,a42a01b91f79f6e3589d
+43,Kiki,ตื่นเต้น,ร้อยลูก!,043_Kiki_excited.mp3,0.91,f6da5c95040d761e0f01
+44,Kiki,ดีใจ,กิกิขอไปล้างมือรอก่อนนะ,044_Kiki_happy.mp3,1.95,cce945ea4a220dc9af4a
+45,Kiki,สงสัย,เปาเปา ทำไมในครัวมีหมอกล่ะ,045_Kiki_curious.mp3,2.44,0d596321b8b7538eb20f
+46,Kiki,เขิน,ที่จริง กิกิมีอะไรจะบอก,046_Kiki_shy.mp3,2.41,cc2e015c403ff28f4c21
+47,Kiki,ขอโทษ,ตอนเปาเปาหันไปคุยกับมีมี่ กิกิก็แง้มไปแล้วหนึ่งที,047_Kiki_sorry.mp3,4.51,e3e517ecb1097eac94a2
+48,Kiki,กลัว,งั้นไอน้ำก็หนีไปสามรอบแล้วน่ะสิ,048_Kiki_scared.mp3,2.52,cc6216b9d90f2e2f6380
+49,Kiki,กลัว,อดใจรอ กิกิจะนั่งทับมือตัวเองไว้เลย,049_Kiki_scared.mp3,3.15,663d9936d27c43d72ef9
+50,Kiki,ขอโทษ,กิกิก็หนึ่งทีค่ะ,050_Kiki_sorry.mp3,1.62,51f93ce986a4a2daef97
+51,Kiki,ตื่นเต้น,อดใจรอ!,051_Kiki_excited.mp3,1.11,9a34f0e23518250bb0dc
+52,Kiki,หัวเราะ,กิกิทายว่าร้อยลูก เกือบถูกแล้ว!,052_Kiki_laugh.mp3,3.32,3c8dda51c1bf69d521df
+53,Kiki,เศร้า,โธ่ ต้องอดใจรออีกแล้วเหรอ,053_Kiki_sad.mp3,2.59,da5938cee87a4dc60ee7
+54,Mimi,ดีใจ,มีมี่ก็ได้กลิ่น ซาลาเปาใช่ไหม,054_Mimi_happy.mp3,2.07,5c09023c6d240c15b448
+55,Mimi,ปกติ,มีมี่ว่ารอแม่เปาเปากลับมาดีกว่า,055_Mimi_neutral.mp3,2.36,cfb1a750c47a4fd14dec
+56,Mimi,ตื่นเต้น,มาเล่นทายกันดีกว่า ในหม้อมีซาลาเปากี่ลูก,056_Mimi_excited.mp3,3.14,a9d148528ccf7665c797
+57,Mimi,ดีใจ,มีมี่ไปด้วย จะได้พร้อมกิน,057_Mimi_happy.mp3,2.11,70876d38028638b0ab6d
+58,Mimi,ตกใจ,กิกิยังไม่ได้ถามเรื่องแง้มเลยนะ,058_Mimi_surprised.mp3,2.06,f49c599a96adf05f6f5e
+59,Mimi,เขิน,มีมี่ก็ แง้มไปนิดหนึ่งเหมือนกัน,059_Mimi_shy.mp3,2.4,d9062a484b3452eb4821
+60,Mimi,ขอโทษ,ก็มีมี่อยากรู้ว่าแปดลูกหรือเก้าลูก,060_Mimi_sorry.mp3,2.66,3541ed85dca9daa36ec8
+61,Mimi,ใจดี,บอกแม่ตามจริงเถอะ พวกเราจะยืนอยู่ด้วย,061_Mimi_kind.mp3,2.91,f1be0b05ca46275a6367
+62,Mimi,ขอโทษ,มีมี่ก็หนึ่งทีค่ะ,062_Mimi_sorry.mp3,1.58,9b3ebf6963c54cb3f974
+63,Mimi,ตื่นเต้น,อดใจรอ!,063_Mimi_excited.mp3,1.06,484c86cd28c1134276bf
+64,Mimi,ดีใจ,หนึ่ง สอง สาม สี่ ห้า หก เจ็ด แปด เก้า,064_Mimi_happy.mp3,5.87,5930b515b214265af7b5
+65,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องอดใจรอ ของอร่อยต้องใช้เวลา ยิ่งรอด้วยกัน ยิ่งสนุก!,065_Fufu_happy.mp3,5.76,bbee18547a8a9e701ee4
+66,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,066_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+67,Fufu,สงสัย,น้ำร้อนๆ กลายเป็นควันขาวลอยขึ้นมา เรียกว่า...?,067_Fufu_curious.mp3,3.3,8fc9ef95aac7096374e9
+68,Fufu,ปกติ,ไอน้ำ,068_Fufu_neutral.mp3,0.71,4238c8732fa01a644b49
+69,Fufu,สงสัย,เปิดนิดเดียว แล้วแอบดูข้างใน เรียกว่า...?,069_Fufu_curious.mp3,2.83,ce5197884d6ccf379576
+70,Fufu,ปกติ,แง้ม,070_Fufu_neutral.mp3,0.61,11716fef93aacbd975fa
+71,Fufu,สงสัย,อยากได้มากๆ แต่ยังไม่ถึงเวลา ต้อง...?,071_Fufu_curious.mp3,2.77,a85a3365b903e72cfc70
+72,Fufu,ปกติ,อดใจรอ,072_Fufu_neutral.mp3,1.04,cfc1399625709082e4f1

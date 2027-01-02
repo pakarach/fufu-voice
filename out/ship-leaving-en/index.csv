@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,surprised,"Captain, Your Ship!",001_Toby1x_surprised.mp3,1.48,0c499121aa0bd9e8cd9c
+2,Toby1x,proud,And I'm the camera dog. This is the newest invisible camera!,002_Toby1x_proud.mp3,3.71,acd9da88415e32a88a46
+3,Toby1x,whisper,"Mimi, I think he wanted to say more.",003_Toby1x_whisper.mp3,2.33,8f10b87380224fafcaab
+4,Toby1x,surprised,"Mimi, there's smoke coming out of the ship.",004_Toby1x_surprised.mp3,2.13,149916ed029b1d677229
+5,Toby1x,scared,"Mimi, I don't think he's joking.",005_Toby1x_scared.mp3,1.99,d198badef15a1e03ff2f
+6,Toby1x,angry,"Mimi, stop! I have a question, too.",006_Toby1x_angry.mp3,2.5,a490f7589d1db361f718
+7,Toby1x,curious,"Captain Hippo, what do you want to tell us?",007_Toby1x_curious.mp3,1.98,b5e5f6e52f7057268efa
+8,Toby1x,excited,Don't worry! Let's call the ship back!,008_Toby1x_excited.mp3,1.97,a6995c49091e92deef4f
+9,Toby1x,excited,Come back! You forgot your captain!,009_Toby1x_excited.mp3,2.08,63cde695f0bcd31cc348
+10,Toby1x,curious,So the ship isn't leaving you behind?,010_Toby1x_curious.mp3,1.82,c2af97da691c09fd5223
+11,Toby1x,scared,Mimi!,011_Toby1x_scared.mp3,0.72,348dc78d4fc4cc02798f
+12,Toby1x,happy,I got it all on my invisible camera.,012_Toby1x_happy.mp3,2.19,ea46c2d2a38da4213a45
+13,Toby1x,cheer,"Toot, toot, toot!",013_Toby1x_cheer.mp3,1.1,da3e7a80b3f492efbc48
+14,Toby1x,happy,"I have some breaking news, too.",014_Toby1x_happy.mp3,1.62,d021c7ecba2c2c354347
+15,Toby1x,laugh,Mimi! Hear me out first!,015_Toby1x_laugh.mp3,2.37,06d23fffb94075d603f7
+16,Toby1x,happy,"The news is, I forgot to turn the camera on.",016_Toby1x_happy.mp3,2.69,b2b1e94ec5bcfa180c7e
+17,Mimi,proud,"Hello! I'm Mimi the reporter, and I'm at the harbor today!",017_Mimi_proud.mp3,4.02,2721306b3e7eb3ae3ab3
+18,Mimi,happy,Today I'm going to interview Captain Hippo!,018_Mimi_happy.mp3,2.64,8eecd2526d6aa0eca3b2
+19,Mimi,excited,First question! What's your favorite color?,019_Mimi_excited.mp3,2.65,2c90a8ee4e51cb2931c3
+20,Mimi,happy,Orange! Wonderful. Next question!,020_Mimi_happy.mp3,2.89,107f5f85c0613add817a
+21,Mimi,whisper,"Not now, Toby. I have twenty questions ready!",021_Mimi_whisper.mp3,3.24,230e11c4fe6a9e5c5d90
+22,Mimi,curious,What did you eat for breakfast?,022_Mimi_curious.mp3,1.55,d2e5caeaa33639887161
+23,Mimi,excited,Watermelon! A small one or a big one?,023_Mimi_excited.mp3,2.93,c0ed1723dd526eb01be1
+24,Mimi,happy,Your ship? Don't worry. That's question number nineteen!,024_Mimi_happy.mp3,3.88,c632576ee4c557cb072c
+25,Mimi,happy,"Perfect, Toby! Film it. It looks beautiful!",025_Mimi_happy.mp3,3.35,38722bd02725583b864c
+26,Mimi,curious,Question three. What's your best way to swim?,026_Mimi_curious.mp3,2.84,1bcefb936e6ad5db2193
+27,Mimi,laugh,"Ha, ha! You're so funny, Captain!",027_Mimi_laugh.mp3,3.37,c8a3a2ae9eecab552a33
+28,Mimi,curious,"Why do you keep looking behind you, Captain?",028_Mimi_curious.mp3,2.08,17453749e44288ef5ea2
+29,Mimi,happy,Great answer! On to number five!,029_Mimi_happy.mp3,2.4,e84b99058b405c49384d
+30,Mimi,surprised,The camera dog has a question?,030_Mimi_surprised.mp3,1.95,5351ce454fb52284ae99
+31,Mimi,surprised,What? Your ship is leaving?,031_Mimi_surprised.mp3,2.08,3b66afa9e26362cccb6b
+32,Mimi,scared,"Oh, no! You're missing your ship because of me!",032_Mimi_scared.mp3,3.08,8471c681fbd0ee2ee836
+33,Mimi,excited,Wait! The captain is over here!,033_Mimi_excited.mp3,2.13,b712f0f1079a33e52e6b
+34,Mimi,sorry,"Yes, sir. This time I'll hear you out. I won't say a word.",034_Mimi_sorry.mp3,4.1,ce53a8da00af3c9bcfe3
+35,Mimi,sad,"I asked so many questions, and I didn't listen to one answer.",035_Mimi_sad.mp3,4.52,6242894360b5f8864e88
+36,Mimi,sorry,"I'm sorry, Captain. I was scared I would forget my questions.",036_Mimi_sorry.mp3,3.84,c4b27fce739fd838b4e2
+37,Mimi,curious,"Then, may I ask you just one more question?",037_Mimi_curious.mp3,2.77,53f35328af209cbd27da
+38,Mimi,kind,"Captain, is there anything you'd like to tell me?",038_Mimi_kind.mp3,2.74,61ec934890c279cc74bf
+39,Mimi,kind,That's better than all twenty of my questions.,039_Mimi_kind.mp3,2.64,a7b9adee3fe52ebca6a4
+40,Mimi,cheer,"Toot, toot, toot!",040_Mimi_cheer.mp3,1.35,af9ad06c52b960cbe120
+41,Mimi,excited,This is Mimi the reporter. Today I learned to hear people out!,041_Mimi_excited.mp3,4.28,efa7e5baaebf10df2ed1
+42,Mimi,excited,What news? What color? Big or small?,042_Mimi_excited.mp3,3.06,741a3a6975e4ac1c4341
+43,Mimi,shy,Oops. Go ahead.,043_Mimi_shy.mp3,1.72,a91400ea81f9d37c7751
+44,Captain Hippo,happy,"Hello, children. I was just about to...",044_CaptainHippo_happy.mp3,3.21,9762febfcfea59e4efce
+45,Captain Hippo,neutral,"Er, orange. Like that ship over there, which is about to...",045_CaptainHippo_neutral.mp3,4.56,ee11e96baaade5301d84
+46,Captain Hippo,neutral,"Watermelon. I ate it very fast, because I'm in a hurry to...",046_CaptainHippo_neutral.mp3,4.73,fd6548a2c3e73f826655
+47,Captain Hippo,scared,"A big one. But Mimi, dear, my ship...",047_CaptainHippo_scared.mp3,3.95,88f816e97687f20f3063
+48,Captain Hippo,sad,Nineteen? That may be a little late.,048_CaptainHippo_sad.mp3,3.44,d7e4a94a78ec0f5471e9
+49,Captain Hippo,scared,I may have to swim very soon.,049_CaptainHippo_scared.mp3,2.21,1fcc537cf7e2d416030e
+50,Captain Hippo,excited,That's the best question of all! Because...,050_CaptainHippo_excited.mp3,3.01,61420291e01d51608aff
+51,Captain Hippo,sad,But I didn't answer yet.,051_CaptainHippo_sad.mp3,1.71,c0c3ced5b61b43baf706
+52,Captain Hippo,kind,"Thank you, Toby. I want to tell you that my ship is leaving.",052_CaptainHippo_kind.mp3,4.03,3790f89ce09228939275
+53,Captain Hippo,neutral,And it's leaving without its captain.,053_CaptainHippo_neutral.mp3,2.28,9f29a6da8aad2c1cb728
+54,Captain Hippo,neutral,"Children, I know a way. But please, hear me out.",054_CaptainHippo_neutral.mp3,4.22,459e0e214d5be2c9e945
+55,Captain Hippo,happy,This ship can't leave the harbor until I make three toots.,055_CaptainHippo_happy.mp3,3.89,20fe04d1ea9286565b87
+56,Captain Hippo,happy,"If I don't make the toots, the ship will just wait right there.",056_CaptainHippo_happy.mp3,3.63,c167858252d6acab95aa
+57,Captain Hippo,laugh,"No, no. But the passengers have been waiting for a long time.",057_CaptainHippo_laugh.mp3,4.76,8d242d528ea94cdb1ff2
+58,Captain Hippo,kind,"It's all right. I should have said it sooner, too.",058_CaptainHippo_kind.mp3,3.12,736ab32924026e8370f7
+59,Captain Hippo,shy,There is. Today is a very special trip. I'm going to pick up my mother.,059_CaptainHippo_shy.mp3,5.72,afb9b8abc86740206574
+60,Captain Hippo,happy,I haven't seen her for a whole year. She loves watermelon.,060_CaptainHippo_happy.mp3,4.07,502e01930c86ed3d1ca2
+61,Captain Hippo,happy,"I have to go now, children. Will you help me toot?",061_CaptainHippo_happy.mp3,3.1,e6f68f6cf9caf4c30cbb
+62,Captain Hippo,cheer,"Toot, toot, toot!",062_CaptainHippo_cheer.mp3,1.41,896bcfbbd55db873ba88
+63,Fufu,happy,Today I learned to hear people out. Sometimes the most important part comes at the end!,063_Fufu_happy.mp3,4.89,8175442b57230ae84763
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"One asks, and one answers, like on the news. It's an...?",065_Fufu_curious.mp3,3.74,086b907d92f1151d9b2c
+66,Fufu,neutral,Interview.,066_Fufu_neutral.mp3,0.79,abfcc35f5e1bfa1cfde4
+67,Fufu,curious,Ships stop here to pick up people and things. It's a...?,067_Fufu_curious.mp3,3.13,e61fbaa9081e64f116c8
+68,Fufu,neutral,Harbor.,068_Fufu_neutral.mp3,0.64,f56c4a3dd49ea6fd3d19
+69,Fufu,curious,Please don't stop me. Wait until I'm done. Please...?,069_Fufu_curious.mp3,3.16,a80d4b46c4aa40d6fcc4
+70,Fufu,neutral,Hear me out.,070_Fufu_neutral.mp3,0.8,2f10f13d6039991450f8

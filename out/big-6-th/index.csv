@@ -1,0 +1,54 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,เกมตรงข้าม,001_MrGeo_happy.mp3,1.16,6c79b8bc86d408f6e537
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวนเล่น เกมตรงข้าม ครับ,002_MrGeo_happy.mp3,3.07,19e29239ef64e0f8fc73
+3,Mr. Geo,ดีใจ,ตอน เกมตรงข้าม,003_MrGeo_happy.mp3,1.77,e0d82c0ee41d57529b05
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้เล่นคำตรงข้ามครบห้าคู่เลยครับ,005_MrGeo_happy.mp3,2.5,1ad1ae42dbb106a800e9
+6,Mr. Geo,สงสัย,อันไหนใหญ่เอ่ย,006_MrGeo_curious.mp3,1.14,fb2f747335c374d923a8
+7,Mr. Geo,สงสัย,แล้วอันไหนเล็กครับ,007_MrGeo_curious.mp3,1.06,2bbcdb53cb0b5bbb9338
+8,Mr. Geo,ตื่นเต้น,กางแขนกว้างๆ ตัวใหญ่ๆ ครับ,008_MrGeo_excited.mp3,2.05,31f661b0abdf06999b2f
+9,Mr. Geo,ตื่นเต้น,ย่อตัวลง ตัวเล็กๆ ครับ,009_MrGeo_excited.mp3,1.65,e90c214992dcbc3e4884
+10,Mr. Geo,สงสัย,ใครอยู่ข้างบนเอ่ย,010_MrGeo_curious.mp3,1.25,4ad9ed36f6adaf7ada61
+11,Mr. Geo,สงสัย,แล้วใครอยู่ข้างล่างครับ,011_MrGeo_curious.mp3,1.3,e26f6bab028b8aadf7b5
+12,Mr. Geo,ตื่นเต้น,ชูมือขึ้นสูงๆ ขึ้น ขึ้น ขึ้น ครับ,012_MrGeo_excited.mp3,2.55,fb751ec8fb3eb9a16297
+13,Mr. Geo,ตื่นเต้น,ย่อตัวลงต่ำๆ ลง ลง ลง ครับ,013_MrGeo_excited.mp3,2.73,dd27ce68c0e0ffee148b
+14,Mr. Geo,ดีใจ,เก่งมากครับ คู่ต่อไปเลย,014_MrGeo_happy.mp3,2.04,bbcc85d9e4a251c15297
+15,Mr. Geo,สงสัย,อันไหนเปิดอยู่เอ่ย,015_MrGeo_curious.mp3,1.21,16b761e2da2fc1a0816a
+16,Mr. Geo,สงสัย,แล้วอันไหนปิดอยู่ครับ,016_MrGeo_curious.mp3,1.23,b7bf65be1442ed034956
+17,Mr. Geo,ตื่นเต้น,กางแขนออก เปิด! ครับ,017_MrGeo_excited.mp3,2.16,8da2022f860ab1459ef1
+18,Mr. Geo,ตื่นเต้น,หุบแขนเข้ามา ปิด! ครับ,018_MrGeo_excited.mp3,1.94,36192c585060fd298897
+19,Mr. Geo,สงสัย,ใครไปเร็วเอ่ย,019_MrGeo_curious.mp3,1.13,b21476790ef3ee606546
+20,Mr. Geo,สงสัย,แล้วใครไปช้าครับ,020_MrGeo_curious.mp3,1.22,934b9dd74514cdb5fe5b
+21,Mr. Geo,ตื่นเต้น,วิ่งอยู่กับที่ เร็ว เร็ว เร็ว ครับ,021_MrGeo_excited.mp3,2.5,6221a29aa525d24611aa
+22,Mr. Geo,ตื่นเต้น,เดินช้าๆ ช้า ช้า ช้า ครับ,022_MrGeo_excited.mp3,2.85,3709975a98de4f78f0bf
+23,Mr. Geo,ดีใจ,คู่สุดท้ายแล้วครับ,023_MrGeo_happy.mp3,1.04,dad12ce0d4e56135152d
+24,Mr. Geo,สงสัย,ใครเสียงดังเอ่ย,024_MrGeo_curious.mp3,1.23,a9a090908969fa571eb2
+25,Mr. Geo,สงสัย,แล้วใครเสียงเบาครับ,025_MrGeo_curious.mp3,1.34,f796aab100e1e95feeba
+26,Mr. Geo,ตื่นเต้น,ตะโกนดังๆ ว้าว! ครับ,026_MrGeo_excited.mp3,2.62,eec0da6ec706ee5d4844
+27,Mr. Geo,กระซิบ,กระซิบเบาๆ ชู่ว ครับ,027_MrGeo_whisper.mp3,2.74,1af1cbbebff72d1109f8
+28,Mr. Geo,ตื่นเต้น,ครูพูดคำหนึ่ง เพื่อนๆ บอกคำตรงข้ามนะ,028_MrGeo_excited.mp3,2.8,1ebb1df5b8c3e838cfb7
+29,Mr. Geo,สงสัย,ไม่ใหญ่ ก็คือ อะไรเอ่ย,029_MrGeo_curious.mp3,1.95,556aeba69be2fd3b8508
+30,Mr. Geo,สงสัย,ไม่เร็ว ก็คือ อะไรเอ่ย,030_MrGeo_curious.mp3,1.97,42cb9b728bc07008ce64
+31,Mr. Geo,สงสัย,ไม่ดัง ก็คือ อะไรเอ่ย,031_MrGeo_curious.mp3,1.97,2af5c34d7e4b9234bf3f
+32,Mr. Geo,สงสัย,ไม่เปิด ก็คือ อะไรเอ่ย,032_MrGeo_curious.mp3,1.99,4b3716c7a3ab03f893e8
+33,Mr. Geo,เชียร์,เก่งมาก! รู้จักครบห้าคู่แล้ว,033_MrGeo_cheer.mp3,2.56,1d8f214f2239ad5689bc
+34,Mr. Geo,ดีใจ,คำตรงข้ามจบแล้วครับ เพื่อนๆ เก่งที่สุด,034_MrGeo_happy.mp3,2.88,d26b5ccd69a3d8c976ae
+35,Mr. Geo,หัวเราะ,คอโทบี้ครับ บ๊ายบาย,035_MrGeo_laugh.mp3,2.63,ef02769049805f3272cc
+36,Mimi,ตื่นเต้น,บ้านต้นไม้! น่าเล่นจัง,036_Mimi_excited.mp3,2.17,3ba2976498ef1fbac3b6
+37,Mimi,ตื่นเต้น,นี่ไง ใหญ่!,037_Mimi_excited.mp3,1.41,c2eb6420b636e52a46be
+38,Mimi,ตื่นเต้น,นี่ไง อยู่ข้างล่าง!,038_Mimi_excited.mp3,1.39,207836a614c53f712a7d
+39,Fufu,ตื่นเต้น,นี่ไง เล็ก!,039_Fufu_excited.mp3,1.15,ad76ac84ad6ea483418b
+40,Fufu,หัวเราะ,ฟูๆ ตัวเล็ก แต่กินเยอะนะ,040_Fufu_laugh.mp3,3.16,ce12f71dd813ba51f873
+41,Fufu,ตื่นเต้น,นี่ไง อยู่ข้างบน!,041_Fufu_excited.mp3,1.42,36b7ff5bb736b99ad41c
+42,Ollie,ตื่นเต้น,นี่ไง เปิดอยู่!,042_Ollie_excited.mp3,1.48,d8153f1fe0d17bf234b5
+43,Ollie,ตื่นเต้น,นี่ไง ช้า!,043_Ollie_excited.mp3,1.39,a32529c813211991a302
+44,Kiki,ตื่นเต้น,นี่ไง ปิดอยู่!,044_Kiki_excited.mp3,1.54,1d49926966ffc679dc1a
+45,Kiki,หัวเราะ,จ๊ะเอ๋! กิกิอยู่นี่,045_Kiki_laugh.mp3,2.57,675789eafcd75ed29504
+46,Kiki,ตื่นเต้น,นี่ไง เร็ว!,046_Kiki_excited.mp3,1.23,ba91d726a3b0d775428a
+47,Bao Bao,ตื่นเต้น,นี่ไง ดัง!,047_BaoBao_excited.mp3,1.49,01c77f8b7af07f075e41
+48,Bao Bao,ตื่นเต้น,เล็ก!,048_BaoBao_excited.mp3,0.77,3d965b2b2a82e8f3f3f0
+49,Bao Bao,ตื่นเต้น,เบา!,049_BaoBao_excited.mp3,0.86,5a28a01af822289e66db
+50,Toby1x,ตื่นเต้น,นี่ไง เบา!,050_Toby1x_excited.mp3,1.07,5c1e241ce849dc164309
+51,Toby1x,ตื่นเต้น,ช้า!,051_Toby1x_excited.mp3,0.64,46144e14f4a2b11e83ee
+52,Toby1x,ตื่นเต้น,ปิด!,052_Toby1x_excited.mp3,0.33,1995eb55c77337ef29e0
+53,Toby1x,หัวเราะ,คอยาว ตรงข้ามกับอะไรนะ,053_Toby1x_laugh.mp3,2.33,d74ea7d785931e689a68

@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,On the Road,001_MrGeo_happy.mp3,1.0,d3440d2d2d8aa8ba52a0
+2,Mr. Geo,happy,"Today, we're learning cars on the road.",002_MrGeo_happy.mp3,2.37,c0ce1a322fd1d337030e
+3,Mr. Geo,happy,It's called On the Road.,003_MrGeo_happy.mp3,1.75,68ce0fcd44a1468ebbd6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,There are many cars in this garage!,005_MrGeo_happy.mp3,2.16,8930c9c3573fa6639979
+6,Mr. Geo,curious,"Listen! Beep, beep! What is it?",006_MrGeo_curious.mp3,2.55,3642a0ea0919ea36c6c9
+7,Mr. Geo,happy,"The car goes, beep, beep.",007_MrGeo_happy.mp3,1.8,1844624273ed589ac99b
+8,Mr. Geo,kind,"Now you try! Beep, beep!",008_MrGeo_kind.mp3,2.16,1ae6a20e1203971cd7da
+9,Mr. Geo,happy,"Off it goes! Bye-bye, car!",009_MrGeo_happy.mp3,2.27,f0236fcc76b7a1a159e8
+10,Mr. Geo,curious,"Listen! Honk, honk! What is it?",010_MrGeo_curious.mp3,2.6,bd61f9dc3371d4dff630
+11,Mr. Geo,happy,"The bus goes, honk, honk.",011_MrGeo_happy.mp3,1.84,39edca484b7dc659169b
+12,Mr. Geo,kind,"Now you try! Honk, honk!",012_MrGeo_kind.mp3,2.16,f80a078444449d2e9cdf
+13,Mr. Geo,happy,"Off it goes! Bye-bye, bus!",013_MrGeo_happy.mp3,2.15,ea9c3b59153c3cc76322
+14,Mr. Geo,happy,There are more! Let's see.,014_MrGeo_happy.mp3,1.8,47309a960f37acb7edb6
+15,Mr. Geo,curious,"Listen! Vroom, vroom! What is it?",015_MrGeo_curious.mp3,2.93,6aa3483520273d5f3b3e
+16,Mr. Geo,happy,"The motorbike goes, vroom, vroom.",016_MrGeo_happy.mp3,2.64,3c0fffed6dd7cc5956f5
+17,Mr. Geo,kind,"Now you try! Vroom, vroom!",017_MrGeo_kind.mp3,2.51,9d285181d77a0deea1b0
+18,Mr. Geo,happy,"Off it goes! Bye-bye, motorbike!",018_MrGeo_happy.mp3,2.4,2b24e9fffe671e977631
+19,Mr. Geo,curious,"Listen! Ring, ring! What is it?",019_MrGeo_curious.mp3,2.63,08ae5573b5521c6efead
+20,Mr. Geo,happy,"The bicycle goes, ring, ring.",020_MrGeo_happy.mp3,2.26,a54f6af5206ca5709b98
+21,Mr. Geo,kind,"Now you try! Ring, ring!",021_MrGeo_kind.mp3,2.42,c6348ddb1b9a1c129964
+22,Mr. Geo,happy,"Off it goes! Bye-bye, bicycle!",022_MrGeo_happy.mp3,2.45,d4af5754e4a405396979
+23,Mr. Geo,curious,"What goes honk, honk?",023_MrGeo_curious.mp3,1.61,4eefb255c87040d704b5
+24,Mr. Geo,curious,"What goes ring, ring?",024_MrGeo_curious.mp3,1.85,822aaaa4db4099294ad9
+25,Mr. Geo,curious,"What goes beep, beep?",025_MrGeo_curious.mp3,1.68,bc63d6c0f27ebbfc661a
+26,Mr. Geo,curious,"What goes vroom, vroom?",026_MrGeo_curious.mp3,1.98,b7714e1553e0b7929639
+27,Mr. Geo,curious,Which one is the car?,027_MrGeo_curious.mp3,1.33,9ebe49da358661c14753
+28,Mr. Geo,curious,Which one is the motorbike?,028_MrGeo_curious.mp3,1.5,2e0fdf164b179f0e44a8
+29,Mr. Geo,excited,Now let's be drivers!,029_MrGeo_excited.mp3,1.82,2089f68b094671999590
+30,Mr. Geo,kind,Hold your wheel. Are you ready?,030_MrGeo_kind.mp3,1.87,16759f0c0669730987f7
+31,Mr. Geo,excited,"Let's drive! Vroom, vroom!",031_MrGeo_excited.mp3,2.45,305e42fe636533a39aab
+32,Mr. Geo,excited,Drive slowly.,032_MrGeo_excited.mp3,1.27,d0f83be55389a1453621
+33,Mr. Geo,excited,Now drive fast!,033_MrGeo_excited.mp3,1.47,9e58b8f1b88a767e2793
+34,Mr. Geo,excited,Stop! Screech!,034_MrGeo_excited.mp3,1.72,7604344b08440d6f66f4
+35,Mr. Geo,cheer,Well done! You know all the sounds!,035_MrGeo_cheer.mp3,2.73,cf97d0d54b01c0dd8a6d
+36,Mr. Geo,curious,Which car should I ride?,036_MrGeo_curious.mp3,1.41,993469fd04e0b130aa5b
+37,Mr. Geo,laugh,"Legs downstairs, head upstairs! Bye-bye!",037_MrGeo_laugh.mp3,4.1,13d9389d58a88b9b330b
+38,Toby1x,excited,Whose new garage is this?,038_Toby1x_excited.mp3,1.62,c0971f3710918429d563
+39,Toby1x,curious,Did you hear that?,039_Toby1x_curious.mp3,0.83,47b79bb78f1d93c861d6
+40,Toby1x,excited,A car!,040_Toby1x_excited.mp3,0.92,808f5a8ee98786aae3bd
+41,Toby1x,excited,A bus!,041_Toby1x_excited.mp3,0.85,633a47c0684a50781334
+42,Toby1x,laugh,"Honk, honk!",042_Toby1x_laugh.mp3,1.5,bce99808360417418c56
+43,Toby1x,laugh,Our whole class can ride it!,043_Toby1x_laugh.mp3,2.2,8320e921b455b4173c8d
+44,Fufu,excited,A car!,044_Fufu_excited.mp3,0.94,43f275a4554786995685
+45,Fufu,laugh,"Beep, beep!",045_Fufu_laugh.mp3,1.61,2a36e4a9912726d415e0
+46,Fufu,laugh,The wheels go round and round!,046_Fufu_laugh.mp3,2.65,309a888eb992bd32da8f
+47,Fufu,curious,Here comes another one!,047_Fufu_curious.mp3,1.22,e373e5d4ae0ff6d4b63d
+48,Fufu,excited,A bus!,048_Fufu_excited.mp3,0.96,22a9df854754c2977d11
+49,Fufu,laugh,Fufu stopped just in time!,049_Fufu_laugh.mp3,2.63,32ba6b1414ecd783409c
+50,Kiki,curious,That's loud! What is it?,050_Kiki_curious.mp3,1.88,8b78eb77ac1c1384a4e1
+51,Kiki,excited,A motorbike!,051_Kiki_excited.mp3,1.3,78bca7c1c28c6c58beb8
+52,Kiki,excited,A bicycle!,052_Kiki_excited.mp3,1.32,cffd7d9c94df99e78abe
+53,Kiki,laugh,"Ring, ring!",053_Kiki_laugh.mp3,1.8,52ff565f6012430dcd6d
+54,Kiki,laugh,A duck is riding on it!,054_Kiki_laugh.mp3,2.2,80976920bce00e1be276
+55,Mimi,excited,A motorbike!,055_Mimi_excited.mp3,1.16,9ee8e315e6c92e27c583
+56,Mimi,laugh,"Vroom, vroom!",056_Mimi_laugh.mp3,1.98,f6df800b1c1c33ee4307
+57,Mimi,laugh,Don't forget your helmet!,057_Mimi_laugh.mp3,1.9,f5cdb9650b1ad3cbe40b
+58,Mimi,curious,Is there one more?,058_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+59,Mimi,excited,A bicycle!,059_Mimi_excited.mp3,1.15,e49613543741aaf82f0d
+60,Bao Bao,excited,The bus!,060_BaoBao_excited.mp3,1.05,ae586ad69ea547231b46
+61,Bao Bao,excited,The bicycle!,061_BaoBao_excited.mp3,1.2,dd8a1fe462e41e08f834
+62,Bao Bao,excited,The car!,062_BaoBao_excited.mp3,0.98,344efbd405aa40e8e6ea
+63,Bao Bao,excited,The motorbike!,063_BaoBao_excited.mp3,1.23,386583ea19ddaacdf1a3
+64,Bao Bao,happy,This one! The car!,064_BaoBao_happy.mp3,1.83,a1391bb6bfe59b74b36a
+65,Bao Bao,laugh,A bus with two floors!,065_BaoBao_laugh.mp3,3.05,39a941514c8ee870c3aa
+66,Ollie,excited,The bus!,066_Ollie_excited.mp3,0.94,ca3322533a3a36e70e6b
+67,Ollie,excited,The bicycle!,067_Ollie_excited.mp3,1.19,f6dcc73468bc16e66f1e
+68,Ollie,excited,The car!,068_Ollie_excited.mp3,0.93,1a640b7a3e8b7de403f5
+69,Ollie,excited,The motorbike!,069_Ollie_excited.mp3,1.19,8d111ed588ef3b2a1b2d
+70,Ollie,happy,This one! The motorbike!,070_Ollie_happy.mp3,2.02,019e942884c7c1786ba7

@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ขึ้นแล้วลง,001_MrGeo_happy.mp3,1.14,4d40c9027e922e5d22ff
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอนคำว่า ขึ้น กับ ลง ครับ,002_MrGeo_happy.mp3,3.24,b79ef389cdf5354ffee3
+3,Mr. Geo,ดีใจ,ตอน ขึ้นแล้วลง,003_MrGeo_happy.mp3,1.82,69ac36c872a20f14097b
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ใครบินขึ้นได้บ้าง มาดูกันครับ,005_MrGeo_happy.mp3,2.05,6d05bc2905505e42cf17
+6,Mr. Geo,ตื่นเต้น,ลูกโป่งลอยขึ้น ขึ้น ขึ้น!,006_MrGeo_excited.mp3,2.47,e2453ec1daa227ae706f
+7,Mr. Geo,ตื่นเต้น,ชูมือขึ้นสูงๆ ขึ้น ขึ้น ขึ้น ครับ,007_MrGeo_excited.mp3,2.55,fb751ec8fb3eb9a16297
+8,Mr. Geo,ดีใจ,ลูกโป่งลง ลง ลง,008_MrGeo_happy.mp3,2.17,b4a34247072324710e60
+9,Mr. Geo,ตื่นเต้น,ย่อตัวลงต่ำๆ ลง ลง ลง ครับ,009_MrGeo_excited.mp3,2.73,dd27ce68c0e0ffee148b
+10,Mr. Geo,ดีใจ,บ๊ายบาย ลูกโป่ง,010_MrGeo_happy.mp3,1.34,9eff37092d6d15af85f0
+11,Mr. Geo,ตื่นเต้น,นกบินขึ้น ขึ้น ขึ้น!,011_MrGeo_excited.mp3,2.12,39437aec1fb5c16c8372
+12,Mr. Geo,ตื่นเต้น,ชูมือขึ้นสูงๆ ขึ้น ขึ้น ขึ้น ครับ,012_MrGeo_excited.mp3,2.55,fb751ec8fb3eb9a16297
+13,Mr. Geo,ดีใจ,นกบินลง ลง ลง,013_MrGeo_happy.mp3,2.09,f4d54a8464e1bbce0800
+14,Mr. Geo,ตื่นเต้น,ย่อตัวลงต่ำๆ ลง ลง ลง ครับ,014_MrGeo_excited.mp3,2.73,dd27ce68c0e0ffee148b
+15,Mr. Geo,ดีใจ,บ๊ายบาย นก,015_MrGeo_happy.mp3,1.13,61d1850288ff891f92c5
+16,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,016_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+17,Mr. Geo,ตื่นเต้น,ผีเสื้อบินขึ้น ขึ้น ขึ้น!,017_MrGeo_excited.mp3,2.5,d0c53b302857add34414
+18,Mr. Geo,ตื่นเต้น,ชูมือขึ้นสูงๆ ขึ้น ขึ้น ขึ้น ครับ,018_MrGeo_excited.mp3,2.55,fb751ec8fb3eb9a16297
+19,Mr. Geo,ดีใจ,ผีเสื้อบินลง ลง ลง,019_MrGeo_happy.mp3,2.17,b2616f738935a3dc1c4e
+20,Mr. Geo,ตื่นเต้น,ย่อตัวลงต่ำๆ ลง ลง ลง ครับ,020_MrGeo_excited.mp3,2.73,dd27ce68c0e0ffee148b
+21,Mr. Geo,ดีใจ,บ๊ายบาย ผีเสื้อ,021_MrGeo_happy.mp3,1.36,332fcc53639e65c8381f
+22,Mr. Geo,ตื่นเต้น,เฮลิคอปเตอร์ขึ้น ขึ้น ขึ้น!,022_MrGeo_excited.mp3,2.22,54a59602ae01f5369f3a
+23,Mr. Geo,ตื่นเต้น,ชูมือขึ้นสูงๆ ขึ้น ขึ้น ขึ้น ครับ,023_MrGeo_excited.mp3,2.55,fb751ec8fb3eb9a16297
+24,Mr. Geo,ดีใจ,เฮลิคอปเตอร์ลง ลง ลง,024_MrGeo_happy.mp3,2.06,78f376f458bd8f576f26
+25,Mr. Geo,ตื่นเต้น,ย่อตัวลงต่ำๆ ลง ลง ลง ครับ,025_MrGeo_excited.mp3,2.73,dd27ce68c0e0ffee148b
+26,Mr. Geo,ดีใจ,บ๊ายบาย เฮลิคอปเตอร์,026_MrGeo_happy.mp3,1.54,b7c9db50894613dceee6
+27,Mr. Geo,ดีใจ,มาเล่นเกมหากันครับ,027_MrGeo_happy.mp3,1.29,929058cb704fdc81028e
+28,Mr. Geo,สงสัย,ใครอยู่ข้างบนเอ่ย,028_MrGeo_curious.mp3,1.25,4ad9ed36f6adaf7ada61
+29,Mr. Geo,สงสัย,แล้วใครอยู่ข้างล่างครับ,029_MrGeo_curious.mp3,1.3,e26f6bab028b8aadf7b5
+30,Mr. Geo,สงสัย,ใครอยู่ข้างบนเอ่ย,030_MrGeo_curious.mp3,1.25,4ad9ed36f6adaf7ada61
+31,Mr. Geo,สงสัย,แล้วใครอยู่ข้างล่างครับ,031_MrGeo_curious.mp3,1.3,e26f6bab028b8aadf7b5
+32,Mr. Geo,สงสัย,ใครอยู่ข้างบนเอ่ย,032_MrGeo_curious.mp3,1.25,4ad9ed36f6adaf7ada61
+33,Mr. Geo,สงสัย,แล้วใครอยู่ข้างล่างครับ,033_MrGeo_curious.mp3,1.3,e26f6bab028b8aadf7b5
+34,Mr. Geo,ตื่นเต้น,ลุกขึ้นยืน มาทำด้วยกันครับ,034_MrGeo_excited.mp3,1.63,0f539c3f5f92375c25b7
+35,Mr. Geo,ตื่นเต้น,ทำเร็วๆ นะครับ ขึ้น,035_MrGeo_excited.mp3,1.48,5c179f93e43bcae369b5
+36,Mr. Geo,ตื่นเต้น,ลง,036_MrGeo_excited.mp3,0.69,b05a52952373170aa051
+37,Mr. Geo,ตื่นเต้น,ขึ้น อีกทีครับ,037_MrGeo_excited.mp3,0.89,3cabbd38816acabaf047
+38,Mr. Geo,ตื่นเต้น,ลง อีกทีครับ,038_MrGeo_excited.mp3,0.97,c25c80b9a47e2477bbeb
+39,Mr. Geo,เชียร์,เก่งมาก! รู้จัก ขึ้น กับ ลง แล้ว,039_MrGeo_cheer.mp3,2.87,65251cec999bf176857d
+40,Mr. Geo,ภูมิใจ,หัวครูอยู่ข้างบนตลอดเลยครับ,040_MrGeo_proud.mp3,1.85,c822208947ae8369236a
+41,Mr. Geo,หัวเราะ,ไม่ได้เจอกันนานเลยครับ บ๊ายบาย,041_MrGeo_laugh.mp3,2.94,27a507184295c75a1800
+42,Fufu,ตื่นเต้น,สไลเดอร์! ขึ้นไปแล้วลื่นลงมา,042_Fufu_excited.mp3,2.51,9fac03eacfc7b89f14c7
+43,Fufu,สงสัย,ใครอยู่ข้างในนะ,043_Fufu_curious.mp3,1.16,473b6ed30b7c510bb187
+44,Fufu,ตื่นเต้น,ลูกโป่ง!,044_Fufu_excited.mp3,0.93,dedeb06d7f17669a25ef
+45,Fufu,หัวเราะ,รอฟูๆ ด้วย!,045_Fufu_laugh.mp3,1.92,9ce4ee9582ecd87f2807
+46,Fufu,ตื่นเต้น,นก!,046_Fufu_excited.mp3,0.62,4e7be233f955a29f3cca
+47,Fufu,หัวเราะ,แล้วเชือกรองเท้าอยู่ข้างล่าง,047_Fufu_laugh.mp3,2.44,77310574dfae1c5f0ebd
+48,Mimi,ตื่นเต้น,ลูกโป่ง!,048_Mimi_excited.mp3,0.91,a2e22e3f3907a6901034
+49,Mimi,สงสัย,มาอีกแล้ว ใครเอ่ย,049_Mimi_curious.mp3,1.69,28ba0b637ef1e4e7eae7
+50,Mimi,ตื่นเต้น,นก!,050_Mimi_excited.mp3,0.58,47448e9ec7fccaeb0c6c
+51,Mimi,หัวเราะ,มีมี่อยากบินบ้าง,051_Mimi_laugh.mp3,2.2,21038351baf5ca704413
+52,Kiki,สงสัย,ขยับแล้ว ขยับแล้ว,052_Kiki_curious.mp3,1.65,b181edd2b7e127de70ba
+53,Kiki,ตื่นเต้น,ผีเสื้อ!,053_Kiki_excited.mp3,0.93,38cef10a6cef78e737c6
+54,Kiki,หัวเราะ,เกือบเกาะจมูกกิกิแล้ว,054_Kiki_laugh.mp3,2.55,fed97e2ba65c82306bcc
+55,Kiki,ตื่นเต้น,เฮลิคอปเตอร์!,055_Kiki_excited.mp3,1.2,f16e00e4afa22860a894
+56,Kiki,หัวเราะ,ขึ้นๆ ลงๆ เวียนหัวแล้ว,056_Kiki_laugh.mp3,3.06,8c7dbc14cf26280ea4ea
+57,Toby1x,ตื่นเต้น,ผีเสื้อ!,057_Toby1x_excited.mp3,0.87,2f059d0e4d16f5f4e353
+58,Toby1x,สงสัย,มีอีกไหมนะ,058_Toby1x_curious.mp3,0.78,d439be6b1cea8616f367
+59,Toby1x,ตื่นเต้น,เฮลิคอปเตอร์!,059_Toby1x_excited.mp3,1.07,c5fdeb7ef15997e2ba52
+60,Toby1x,หัวเราะ,ลมแรง หางโทบี้ปลิวเลย,060_Toby1x_laugh.mp3,2.91,9f0bf839cd3532d3bfa4
+61,Ollie,ตื่นเต้น,นี่ไง อยู่ข้างบน!,061_Ollie_excited.mp3,1.33,13545602fe72a84ef4cc
+62,Ollie,ตื่นเต้น,นี่ไง อยู่ข้างล่าง!,062_Ollie_excited.mp3,1.35,8f4610300d70a7f37406
+63,Ollie,ตื่นเต้น,นี่ไง อยู่ข้างบน!,063_Ollie_excited.mp3,1.33,13545602fe72a84ef4cc
+64,Bao Bao,ตื่นเต้น,นี่ไง อยู่ข้างล่าง!,064_BaoBao_excited.mp3,1.43,3bc74cb0524d0e465069
+65,Bao Bao,ตื่นเต้น,นี่ไง อยู่ข้างบน!,065_BaoBao_excited.mp3,1.52,48b43b017b174ecc72ae
+66,Bao Bao,ตื่นเต้น,นี่ไง อยู่ข้างล่าง!,066_BaoBao_excited.mp3,1.43,3bc74cb0524d0e465069

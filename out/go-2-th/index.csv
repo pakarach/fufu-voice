@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,รถใจดีช่วยทุกคน,001_MrGeo_happy.mp3,1.72,ff7bf2c84f11174738e2
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน รถที่มาช่วย ครับ,002_MrGeo_happy.mp3,2.67,dccf4de8afb8b359c39c
+3,Mr. Geo,ดีใจ,ตอน รถใจดีช่วยทุกคน,003_MrGeo_happy.mp3,2.4,83ab89a4fe29dafc38c3
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,รถใจดีอยู่ในนี้ครับ ฟังเสียงนะ,005_MrGeo_happy.mp3,2.41,9fda0b67d141d57ac227
+6,Mr. Geo,สงสัย,ฟังนะครับ หวอ หวอ อะไรเอ่ย,006_MrGeo_curious.mp3,2.78,1390be10a11db37b65d4
+7,Mr. Geo,ดีใจ,รถดับเพลิงร้อง หวอ หวอ,007_MrGeo_happy.mp3,2.51,0ae93aa47cf3aa455717
+8,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ หวอ หวอ,008_MrGeo_kind.mp3,3.22,6a1d285e5960f44505af
+9,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถดับเพลิง,009_MrGeo_happy.mp3,2.41,9ad68b707fc216453725
+10,Mr. Geo,สงสัย,ฟังนะครับ ปี๊ป่อ ปี๊ป่อ อะไรเอ่ย,010_MrGeo_curious.mp3,3.06,b5972367a4aff6b62f92
+11,Mr. Geo,ดีใจ,รถพยาบาลร้อง ปี๊ป่อ ปี๊ป่อ,011_MrGeo_happy.mp3,2.59,7b2ac8506761d5345ea7
+12,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ ปี๊ป่อ ปี๊ป่อ,012_MrGeo_kind.mp3,2.96,23228a10a7af7b6c75a7
+13,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถพยาบาล,013_MrGeo_happy.mp3,2.22,a9abea66d940c587822f
+14,Mr. Geo,ดีใจ,ยังมีอีกนะครับ มาดูกัน,014_MrGeo_happy.mp3,1.86,7481da3f33dcc4536a2a
+15,Mr. Geo,สงสัย,ฟังนะครับ วี้หว่อ วี้หว่อ อะไรเอ่ย,015_MrGeo_curious.mp3,3.15,2743c5c38e79c168efab
+16,Mr. Geo,ดีใจ,รถตำรวจร้อง วี้หว่อ วี้หว่อ,016_MrGeo_happy.mp3,2.51,834e33a093a41864e361
+17,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ วี้หว่อ วี้หว่อ,017_MrGeo_kind.mp3,3.14,cf658a9f5d1a72d4a5e2
+18,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย รถตำรวจ,018_MrGeo_happy.mp3,2.05,fd7d466f33b8cd511c34
+19,Mr. Geo,สงสัย,ฟังนะครับ พั่บ พั่บ พั่บ อะไรเอ่ย,019_MrGeo_curious.mp3,3.06,270f88679778fc684a25
+20,Mr. Geo,ดีใจ,เฮลิคอปเตอร์ร้อง พั่บ พั่บ พั่บ,020_MrGeo_happy.mp3,2.38,38a794c2f58a0bdf766f
+21,Mr. Geo,ใจดี,ร้องด้วยกันนะครับ พั่บ พั่บ พั่บ,021_MrGeo_kind.mp3,2.7,8b0c1ad334e885d0e240
+22,Mr. Geo,ดีใจ,ไปแล้วครับ บ๊ายบาย เฮลิคอปเตอร์,022_MrGeo_happy.mp3,2.4,0748d9fc2dcd0b438fbf
+23,Mr. Geo,สงสัย,อะไรร้อง ปี๊ป่อ ปี๊ป่อ เอ่ย,023_MrGeo_curious.mp3,2.12,1b414b1b9f70b85bfb7e
+24,Mr. Geo,สงสัย,อะไรร้อง พั่บ พั่บ พั่บ เอ่ย,024_MrGeo_curious.mp3,1.92,4efbb5436bd6a20f8a6e
+25,Mr. Geo,สงสัย,อะไรร้อง หวอ หวอ เอ่ย,025_MrGeo_curious.mp3,1.77,687722ea590069b5fe35
+26,Mr. Geo,สงสัย,อะไรร้อง วี้หว่อ วี้หว่อ เอ่ย,026_MrGeo_curious.mp3,2.24,1e79e53c4b753ac81e65
+27,Mr. Geo,สงสัย,อันไหนคือ รถดับเพลิง เอ่ย,027_MrGeo_curious.mp3,1.86,cdd44bee490bb8cadbe8
+28,Mr. Geo,สงสัย,อันไหนคือ รถตำรวจ เอ่ย,028_MrGeo_curious.mp3,1.64,80e689837bf12042ee51
+29,Mr. Geo,ตื่นเต้น,มาขับรถไปช่วยเพื่อนกันครับ,029_MrGeo_excited.mp3,1.55,b28a3a84892ff80a8361
+30,Mr. Geo,ใจดี,จับพวงมาลัยครับ พร้อมไหม,030_MrGeo_kind.mp3,1.97,47d673374e824cbcf830
+31,Mr. Geo,ตื่นเต้น,ออกรถเลย บรื้น บรื้น,031_MrGeo_excited.mp3,2.15,dffd391ff02e37ac6e63
+32,Mr. Geo,ตื่นเต้น,ขับช้าๆ นะครับ,032_MrGeo_excited.mp3,1.1,52f2c1f210c0d99ade3d
+33,Mr. Geo,ตื่นเต้น,ขับเร็วๆ เลยครับ,033_MrGeo_excited.mp3,0.96,3613ffc52f95cef24225
+34,Mr. Geo,ตื่นเต้น,หยุดรถครับ เอี๊ยด!,034_MrGeo_excited.mp3,1.56,64b1631bac748eefec9e
+35,Mr. Geo,เชียร์,เก่งมาก! จำเสียงได้ทุกคันเลย,035_MrGeo_cheer.mp3,2.57,0ebe630d2e5b81a25d1f
+36,Mr. Geo,ภูมิใจ,แมวติดบนต้นไม้ ครูช่วยได้ครับ,036_MrGeo_proud.mp3,2.33,f6b4a9d76e992a9a5cac
+37,Mr. Geo,หัวเราะ,คอครูคือบันไดครับ บ๊ายบาย,037_MrGeo_laugh.mp3,3.24,6f054f04fef3afcb25d5
+38,Bao Bao,ตื่นเต้น,ใครช่วยทุกคนเวลามีเรื่อง,038_BaoBao_excited.mp3,2.02,2008a9d442fa56932714
+39,Bao Bao,สงสัย,ได้ยินเสียงอะไรไหม,039_BaoBao_curious.mp3,1.34,23c08bc05093e9341898
+40,Bao Bao,ตื่นเต้น,รถดับเพลิง!,040_BaoBao_excited.mp3,1.32,a45440c6b9927f68a965
+41,Bao Bao,ตื่นเต้น,รถพยาบาล!,041_BaoBao_excited.mp3,1.18,a4979dfcdafffec0f91c
+42,Bao Bao,หัวเราะ,ปี๊ป่อ ปี๊ป่อ,042_BaoBao_laugh.mp3,2.56,db5b9aa3a9d1c93c162d
+43,Bao Bao,ดีใจ,พาคนเจ็บไปหาหมอ,043_BaoBao_happy.mp3,1.64,db2aceb0606cc53ef1ea
+44,Mimi,ตื่นเต้น,รถดับเพลิง!,044_Mimi_excited.mp3,1.14,7684a7234b799c08ef84
+45,Mimi,หัวเราะ,หวอ หวอ,045_Mimi_laugh.mp3,1.76,9c638b6776ea69b92733
+46,Mimi,หัวเราะ,มีบันไดยาวอยู่ข้างบน,046_Mimi_laugh.mp3,2.53,9974bae432053ef29b5a
+47,Mimi,สงสัย,มาอีกคันแล้ว,047_Mimi_curious.mp3,1.06,13d052a0e9a9ed27dd67
+48,Mimi,ตื่นเต้น,รถพยาบาล!,048_Mimi_excited.mp3,1.14,b52d8fd10201f2f3374a
+49,Mimi,หัวเราะ,ถึงแล้ว มีมี่มาช่วยแล้ว,049_Mimi_laugh.mp3,2.85,3e624b1daf34adc1601b
+50,Ollie,สงสัย,เสียงดังจัง อะไรนะ,050_Ollie_curious.mp3,1.87,8804743b0084355bb1fb
+51,Ollie,ตื่นเต้น,รถตำรวจ!,051_Ollie_excited.mp3,0.97,fa90da23d04b2f911218
+52,Ollie,ตื่นเต้น,เฮลิคอปเตอร์!,052_Ollie_excited.mp3,1.18,4f2c4ca29e090e4ffe9d
+53,Ollie,หัวเราะ,พั่บ พั่บ พั่บ,053_Ollie_laugh.mp3,2.17,bcdf66f24dcfcc20c920
+54,Ollie,หัวเราะ,ลมแรงจัง หูออลลี่ปลิวเลย,054_Ollie_laugh.mp3,3.56,6f55401c85f4608a94ba
+55,Fufu,ตื่นเต้น,รถตำรวจ!,055_Fufu_excited.mp3,0.92,f13925540c8fc910cddc
+56,Fufu,หัวเราะ,วี้หว่อ วี้หว่อ,056_Fufu_laugh.mp3,2.17,a7637cc00680aa6a49af
+57,Fufu,หัวเราะ,ไฟกะพริบ วิบวับ วิบวับ,057_Fufu_laugh.mp3,2.65,04ed1e6af7206896d4ca
+58,Fufu,สงสัย,มีอีกไหมนะ,058_Fufu_curious.mp3,0.87,758cf554aca4f6d863f0
+59,Fufu,ตื่นเต้น,เฮลิคอปเตอร์!,059_Fufu_excited.mp3,1.2,4c14a9a4f197f8c5086c
+60,Toby1x,ตื่นเต้น,รถพยาบาล!,060_Toby1x_excited.mp3,1.07,1ca2b4d5f29fd7645957
+61,Toby1x,ตื่นเต้น,เฮลิคอปเตอร์!,061_Toby1x_excited.mp3,1.07,c5fdeb7ef15997e2ba52
+62,Toby1x,ตื่นเต้น,รถดับเพลิง!,062_Toby1x_excited.mp3,1.11,8d96a1662a9afb7d987d
+63,Toby1x,ตื่นเต้น,รถตำรวจ!,063_Toby1x_excited.mp3,0.85,b5a6baaa49fa855031a8
+64,Toby1x,ดีใจ,อันนี้ไง รถดับเพลิง,064_Toby1x_happy.mp3,1.65,6d5c0c86006ff3d64160
+65,Toby1x,หัวเราะ,ไม่ต้องใช้บันไดเลย,065_Toby1x_laugh.mp3,2.07,ebec36d6fee60a3d2810
+66,Kiki,ตื่นเต้น,รถพยาบาล!,066_Kiki_excited.mp3,1.21,f97ff43d5e862b889598
+67,Kiki,ตื่นเต้น,เฮลิคอปเตอร์!,067_Kiki_excited.mp3,1.2,f16e00e4afa22860a894
+68,Kiki,ตื่นเต้น,รถดับเพลิง!,068_Kiki_excited.mp3,1.27,470b9d439d8a0ff105c3
+69,Kiki,ตื่นเต้น,รถตำรวจ!,069_Kiki_excited.mp3,0.99,241c52dfa22875dac906
+70,Kiki,ดีใจ,อันนี้ไง รถตำรวจ,070_Kiki_happy.mp3,1.69,7f98fcd381d0e0f935b0

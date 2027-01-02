@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Don't Lift the Lid,001_BaoBao_happy.mp3,1.39,86907f627f672f125034
+2,Bao Bao,happy,"Yes, Mom! I'm the best at watching buns.",002_BaoBao_happy.mp3,3.31,d493a0dda879255c6879
+3,Bao Bao,curious,Why not?,003_BaoBao_curious.mp3,0.9,5979657bbe4445e7d207
+4,Bao Bao,proud,I won't let any steam get away.,004_BaoBao_proud.mp3,2.4,2fe25060845fe4d8d1e6
+5,Bao Bao,happy,"Mmm, it smells so good. I'm right here, little buns.",005_BaoBao_happy.mp3,4.73,dc238a7f8a7892b9058b
+6,Bao Bao,proud,Yes! But don't lift the lid. Mom said so.,006_BaoBao_proud.mp3,3.38,644e1db79b9ddbf88bc9
+7,Bao Bao,curious,I don't know. I can't see them.,007_BaoBao_curious.mp3,2.42,9065c56bef49031dfc42
+8,Bao Bao,neutral,No. I made a promise.,008_BaoBao_neutral.mp3,2.22,2783608ef3ff9d0f3eb6
+9,Bao Bao,curious,I think there are eight. Or is it nine?,009_BaoBao_curious.mp3,3.17,6441cb2faa20cb6aef22
+10,Bao Bao,curious,Now I'm not so sure.,010_BaoBao_curious.mp3,1.99,ca98866f6553f67e3432
+11,Bao Bao,whisper,Now I'm all alone.,011_BaoBao_whisper.mp3,1.82,af7c96e649e029d30a78
+12,Bao Bao,whisper,"Hello, little buns. Are you okay? Is it dark in there?",012_BaoBao_whisper.mp3,4.71,dfff326bd24e24bab5de
+13,Bao Bao,scared,I'll just peek inside to see if you're okay. Just for a second.,013_BaoBao_scared.mp3,3.93,2c7d508b89847cd7caf6
+14,Bao Bao,surprised,Oh! The steam is getting away! Come back!,014_BaoBao_surprised.mp3,3.2,b530bbf870178873bb54
+15,Bao Bao,scared,"It's closed! It's closed! Nobody saw that, right?",015_BaoBao_scared.mp3,3.89,509a2314d48424fb117d
+16,Bao Bao,scared,No reason! I did not peek inside!,016_BaoBao_scared.mp3,2.67,29e4b69490f3f9b210ba
+17,Bao Bao,sad,"Oh, no. I just told you, didn't I?",017_BaoBao_sad.mp3,3.34,6b5406e21b35f42137b4
+18,Bao Bao,sad,I broke my promise. Now all the buns will be flat.,018_BaoBao_sad.mp3,4.72,3b2947d7300045b62867
+19,Bao Bao,surprised,What? You did?,019_BaoBao_surprised.mp3,1.79,0cfea2e978a1cabecb4a
+20,Bao Bao,surprised,"You, too, Mimi?",020_BaoBao_surprised.mp3,1.42,73f03b1c48c879c57f38
+21,Bao Bao,scared,Mom will be back soon. What do we do?,021_BaoBao_scared.mp3,3.03,2c050508f73174a8d7f0
+22,Bao Bao,neutral,And now we really have to hold on and wait.,022_BaoBao_neutral.mp3,3.28,2079406525fec9f990f1
+23,Bao Bao,sorry,"Mom, I'm sorry. I peeked inside. One time.",023_BaoBao_sorry.mp3,5.16,d23437684303a27a6771
+24,Bao Bao,surprised,"You peeked, too?",024_BaoBao_surprised.mp3,1.44,ab8a1de3f21355a36dc5
+25,Bao Bao,excited,Hold on!,025_BaoBao_excited.mp3,0.82,c157ddd1a04d53c52631
+26,Bao Bao,excited,They're all so puffy!,026_BaoBao_excited.mp3,1.8,ae2f2c3eb3d1b91c2a60
+27,Bao Bao,happy,They're hot. We have to blow on them first.,027_BaoBao_happy.mp3,2.99,dd5000d45c5fd2a737d5
+28,Mommy Bao Bao,happy,"Bao Bao, please watch the buns for me. I'm going to pick some vegetables.",028_MommyBaoBao_happy.mp3,4.31,fa96bca133b50e7aad80
+29,Mommy Bao Bao,kind,There's only one rule. Don't lift the lid.,029_MommyBaoBao_kind.mp3,3.08,5f92c402758ab192ff91
+30,Mommy Bao Bao,happy,"Because buns need hot steam. If you open it, all the steam gets away.",030_MommyBaoBao_happy.mp3,5.19,31333a212d843ae37d1b
+31,Mommy Bao Bao,happy,I'm back! How are the buns?,031_MommyBaoBao_happy.mp3,2.05,3f1eb858867b0fd996cb
+32,Mommy Bao Bao,curious,Three times?,032_MommyBaoBao_curious.mp3,1.2,f494e2a57d41acf8f8d8
+33,Mommy Bao Bao,shy,"Then I have something to say, too. I peeked at you through the window.",033_MommyBaoBao_shy.mp3,4.36,c685c8d88faecb7fb491
+34,Mommy Bao Bao,laugh,"I couldn't hold on, either!",034_MommyBaoBao_laugh.mp3,2.43,da0140ea34e272faabf3
+35,Mommy Bao Bao,kind,"Thank you for telling me the truth. Steam gets away, but we can make more.",035_MommyBaoBao_kind.mp3,4.76,48c2937453fe07d1c49d
+36,Mommy Bao Bao,happy,We just have to wait a little longer. Ready?,036_MommyBaoBao_happy.mp3,2.64,67d3e9eea0bf0cdebd19
+37,Mommy Bao Bao,excited,It's time! You can lift the lid!,037_MommyBaoBao_excited.mp3,2.33,c2ec383c54fd1e832168
+38,Kiki,excited,Bao Bao! I could smell it from down the road!,038_Kiki_excited.mp3,3.19,940c148c7f5c000acf0d
+39,Kiki,happy,"I won't open it. I'm just asking, are they ready yet?",039_Kiki_happy.mp3,3.28,fcebc19def012b4bdf26
+40,Kiki,curious,Then how do we know when they're ready?,040_Kiki_curious.mp3,1.85,1bcf750c6f4cafdef007
+41,Kiki,happy,Just one peek inside. As tiny as an eyelash.,041_Kiki_happy.mp3,3.67,6c44a381d773e371301f
+42,Kiki,sad,Aw. All right.,042_Kiki_sad.mp3,1.91,09a8e43c0df8a482329a
+43,Kiki,excited,A hundred!,043_Kiki_excited.mp3,1.13,2a6da4c5adfabbfe386b
+44,Kiki,happy,I'll go and wash my hands.,044_Kiki_happy.mp3,1.64,dc0f86b2619169bfd391
+45,Kiki,curious,"Bao Bao, why is it so foggy in here?",045_Kiki_curious.mp3,2.83,6078f75598a28c63caf3
+46,Kiki,shy,"Well, I have something to tell you.",046_Kiki_shy.mp3,2.77,61d8a2718cd56f7d76ac
+47,Kiki,sorry,"When you were talking to Mimi, I peeked inside, too. One time.",047_Kiki_sorry.mp3,4.42,e3af40cb8b5558fdd75b
+48,Kiki,scared,Then the steam got away three times!,048_Kiki_scared.mp3,2.62,a3df2c71fa17df0de5cb
+49,Kiki,scared,Hold on. I'll keep my paws behind my back!,049_Kiki_scared.mp3,2.84,a5c49bc2eada3edffcf7
+50,Kiki,sorry,"I did, too.",050_Kiki_sorry.mp3,1.22,8c77d3c949b672c64caf
+51,Kiki,excited,Hold on!,051_Kiki_excited.mp3,0.93,4e4d42639abcef16b8b7
+52,Kiki,laugh,I said a hundred. I was so close!,052_Kiki_laugh.mp3,3.67,43978483f2cd699feeba
+53,Kiki,sad,Aw! We have to hold on again?,053_Kiki_sad.mp3,2.65,e34ca5a4920e938ac9e5
+54,Mimi,happy,"Me, too! Is it buns?",054_Mimi_happy.mp3,2.11,281ed06d87c705896d12
+55,Mimi,neutral,I think we should wait for Bao Bao's mom.,055_Mimi_neutral.mp3,2.05,296a9999a27a8d80fdcf
+56,Mimi,excited,Let's play a guessing game! How many buns are in there?,056_Mimi_excited.mp3,3.15,ebace0a56b6dd9cbeb8d
+57,Mimi,happy,"Me, too! Then I'll be ready to eat.",057_Mimi_happy.mp3,2.53,ccfc1a016a564516a976
+58,Mimi,surprised,Kiki didn't ask you about that.,058_Mimi_surprised.mp3,1.75,b4ceb50d454411f0f7a8
+59,Mimi,shy,"And I may have peeked a little, too.",059_Mimi_shy.mp3,2.5,4c7ad2a5c9dc455278ec
+60,Mimi,sorry,I wanted to know if it was eight or nine.,060_Mimi_sorry.mp3,2.51,f5e93050b05006f1c668
+61,Mimi,kind,Let's tell her the truth. We'll stand with you.,061_Mimi_kind.mp3,2.7,a4ca1f293803dc2c60db
+62,Mimi,sorry,And so did I.,062_Mimi_sorry.mp3,1.18,59df87204bbdc7c96b18
+63,Mimi,excited,Hold on!,063_Mimi_excited.mp3,0.74,deb007aa75d4688189bc
+64,Mimi,happy,"One, two, three, four, five, six, seven, eight, nine!",064_Mimi_happy.mp3,6.95,adbc8c7f86a79d877866
+65,Fufu,happy,"Today I learned to hold on and wait. Good things take time, and waiting is more fun with friends!",065_Fufu_happy.mp3,5.75,79976c5e48f4cd79941d
+66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+67,Fufu,curious,Hot water goes up in the air like a little white cloud. It's...?,067_Fufu_curious.mp3,3.35,143e9bcb161b50623b16
+68,Fufu,neutral,Steam.,068_Fufu_neutral.mp3,0.8,850808c12bb272a5130e
+69,Fufu,curious,"Open it just a little, and take a tiny look. You...?",069_Fufu_curious.mp3,3.64,be3e0d8466ac306b1967
+70,Fufu,neutral,Peek inside.,070_Fufu_neutral.mp3,0.92,0084bca7c7ff693feaa3
+71,Fufu,curious,"You want it so much, but it's not time yet. So you...?",071_Fufu_curious.mp3,3.96,dc1a2d6703f6c251101f
+72,Fufu,neutral,Hold on.,072_Fufu_neutral.mp3,0.64,3a8f26cea045d3c3d25a
