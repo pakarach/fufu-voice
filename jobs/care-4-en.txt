@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Warm and Cozy
+<happy> Today, we're keeping animals warm.
+<happy> It's called Warm and Cozy.
+<excited> Ready? Let's go and play!
+<happy> The animals are cold too. Let's help!
+<kind> The rabbit's neck is cold.
+<curious> What can help?
+<kind> Wrap the scarf! Round and round!
+<happy> The rabbit is warm!
+<kind> The bear's head is cold.
+<curious> What can help?
+<kind> Put on the hat! Pull it down!
+<happy> The bear is warm!
+<happy> Great job! Let's help more friends.
+<kind> The squirrel's hands are cold.
+<curious> What can help?
+<kind> Mittens on! Now clap, clap, clap!
+<happy> The squirrel is warm!
+<kind> The penguin's feet are so cold.
+<curious> What can help?
+<kind> Boots on! Now stomp, stomp, stomp!
+<happy> The penguin is warm!
+<excited> Do you remember? Let's play!
+<curious> What keeps our neck warm?
+<curious> What keeps our head warm?
+<curious> What keeps our hands warm?
+<curious> What keeps our feet warm?
+<happy> Everyone is warm now!
+<kind> Give yourself a big hug! You are so kind!
+<cheer> Well done! You helped everyone!
+<curious> Where is my scarf?
+<laugh> One from each friend, please! Bye-bye!
+
+Ollie
+<excited> It's snowing! Brrr, so cold!
+<curious> Who is over there?
+<excited> A rabbit!
+<excited> A bear!
+<excited> The warm hat!
+<laugh> Its ears are peeking out!
+
+Kiki
+<excited> A rabbit!
+<excited> The scarf!
+<laugh> Warm and pretty too!
+<curious> Another friend is here!
+<excited> A bear!
+<laugh> You need ten scarves for that neck!
+
+Toby1x
+<curious> Who else is coming?
+<excited> A squirrel!
+<excited> A penguin!
+<excited> The boots!
+<laugh> What a cool little walk!
+
+Fufu
+<excited> A squirrel!
+<excited> The mittens!
+<laugh> Such soft little claps!
+<curious> Does anyone else need help?
+<excited> A penguin!
+
+Mimi
+<excited> The scarf!
+<excited> The mittens!
+<happy> Mimi feels warm inside too!
+
+Bao Bao
+<excited> The warm hat!
+<excited> The boots!

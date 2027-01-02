@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> The Kind Doctor
+<happy> Today, we're being kind doctors.
+<happy> It's called The Kind Doctor.
+<excited> Ready? Let's go and play!
+<happy> Some animals don't feel well. Let's help!
+<kind> The fox fell down and hurt its knee.
+<curious> What can help?
+<kind> Put on the bandage and blow! Whoosh!
+<happy> The fox feels better!
+<kind> The hedgehog bumped its head on a tree.
+<curious> What can help?
+<kind> Pat your head gently! All better!
+<happy> The hedgehog is smiling!
+<happy> Great job! Let's help more friends.
+<kind> The cow has a sore throat. Cough, cough!
+<curious> What can help?
+<kind> Sip something warm! Sip, sip, sip!
+<happy> The cow can moo again! Moo!
+<kind> The frog jumped all day. It is so tired.
+<curious> What can help?
+<kind> Let's rest! Breathe in, breathe out!
+<happy> The frog feels great! Ribbit!
+<excited> Do you remember? Let's play!
+<curious> What do we put on a hurt knee?
+<curious> What is nice and cold for a bump?
+<curious> What do we drink for a sore throat?
+<curious> What do we rest on when we are tired?
+<happy> Everyone feels better!
+<kind> Give yourself a big hug! You are so kind!
+<cheer> Well done! You helped everyone!
+<curious> What if I have a sore throat?
+<laugh> I'll drink something warm! Bye-bye!
+
+Fufu
+<excited> Today, Fufu is a doctor!
+<curious> Who is over there?
+<excited> A fox!
+<excited> A hedgehog!
+<excited> The ice!
+<laugh> Careful, doctor! It is spiky!
+
+Bao Bao
+<excited> A fox!
+<excited> The bandage!
+<laugh> So brave! No more tears!
+<curious> Another friend is here!
+<excited> A hedgehog!
+
+Mimi
+<curious> Who else is coming?
+<excited> A cow!
+<excited> A frog!
+<excited> The pillow!
+<laugh> One little nap, and it jumps again!
+
+Toby1x
+<excited> A cow!
+<excited> The warm drink!
+<laugh> It can sing again! Moo, moo!
+<curious> Does anyone else need help?
+<excited> A frog!
+
+Kiki
+<excited> The bandage!
+<excited> The warm drink!
+<happy> Kiki wants to be a doctor!
+
+Ollie
+<excited> The ice!
+<excited> The pillow!
+<laugh> That's a long one! We need three doctors!

@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Animal Bath Time
+<happy> Today, we're washing the animals.
+<happy> It's called Animal Bath Time.
+<excited> Ready? Let's go and play!
+<happy> The animals played in the mud!
+<kind> The pig is covered in mud.
+<curious> What can help?
+<kind> Let's scrub! Scrub, scrub, scrub!
+<happy> The pig is clean!
+<kind> The lion has mud on its face and teeth.
+<curious> What can help?
+<kind> Let's brush! Brush, brush, brush!
+<happy> The lion has a shiny smile!
+<happy> Great job! Let's help more friends.
+<kind> The duck wants a nice bath.
+<curious> What can help?
+<kind> Let's splash! Splash, splash!
+<happy> The duck is clean! Quack, quack!
+<kind> The sheep is all wet.
+<curious> What can help?
+<kind> Let's dry off! Pat, pat, pat!
+<happy> The sheep is dry and fluffy!
+<excited> Do you remember? Let's play!
+<curious> We are messy. What do we scrub with?
+<curious> What do we brush our teeth with?
+<curious> Where do we take a bath?
+<curious> We are wet. What do we dry with?
+<happy> Everyone is squeaky clean!
+<kind> Give yourself a big hug! You are so kind!
+<cheer> Well done! You helped everyone!
+<proud> I can take a bath by myself!
+<laugh> Eleven! Bye-bye!
+
+Toby1x
+<excited> Who got messy today?
+<curious> Who is over there?
+<excited> A pig!
+<excited> A lion!
+<excited> The toothbrush!
+<laugh> The best smile in the jungle!
+
+Ollie
+<excited> A pig!
+<excited> The soap!
+<laugh> It is pink again!
+<curious> Another friend is here!
+<excited> A lion!
+<laugh> But you need ten soaps for your neck!
+
+Kiki
+<curious> Who else is coming?
+<excited> A duck!
+<excited> A sheep!
+<excited> The towel!
+<laugh> It looks like a cloud!
+
+Mimi
+<excited> A duck!
+<excited> The bathtub!
+<laugh> It splashed Mimi!
+<curious> Does anyone else need help?
+<excited> A sheep!
+
+Bao Bao
+<excited> The soap!
+<excited> The bathtub!
+<happy> Bao Bao wants a bath too!
+
+Fufu
+<excited> The toothbrush!
+<excited> The towel!

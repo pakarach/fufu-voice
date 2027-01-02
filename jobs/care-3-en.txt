@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Sleepy Animals
+<happy> Today, we're helping animals go to sleep.
+<happy> It's called Sleepy Animals.
+<excited> Ready? Let's go and play!
+<happy> But the animals aren't asleep yet!
+<kind> The sheep is sleepy, but it needs something soft.
+<curious> What can help?
+<kind> Let's sleep together! Zzz, zzz!
+<happy> The sheep is asleep.
+<kind> The bear can't sleep. It wants a story.
+<curious> What can help?
+<kind> Let's read a story! Once upon a time!
+<happy> The bear is asleep.
+<happy> Great job! Let's help more friends.
+<kind> The rabbit is a little scared of the dark.
+<curious> What can help?
+<kind> Wave to the moon! Good night, moon!
+<happy> The rabbit is asleep.
+<kind> The little mouse wants someone to hug.
+<curious> What can help?
+<kind> Let's hug tight! So warm!
+<happy> The little mouse is asleep.
+<excited> Do you remember? Let's play!
+<curious> What do we rest our head on?
+<curious> What do we read at bedtime?
+<curious> What is in the sky at night?
+<curious> What do we hug in bed?
+<happy> They are all asleep. Shh!
+<kind> Give yourself a big hug! You are so kind!
+<cheer> Well done! You helped everyone!
+<sleepy> I count sheep before bed.
+<sleepy> Then I'll sleep too! Bye-bye!
+
+Mimi
+<excited> It's dark. Time for bed!
+<curious> Who is over there?
+<excited> A sheep!
+<excited> A bear!
+<excited> The story book!
+<laugh> It fell asleep before the end!
+
+Fufu
+<excited> A sheep!
+<excited> The pillow!
+<laugh> Shh! Let's whisper!
+<curious> Another friend is here!
+<excited> A bear!
+<laugh> But the sheep is already asleep!
+
+Ollie
+<curious> Who else is coming?
+<excited> A rabbit!
+<excited> A mouse!
+<excited> The teddy bear!
+<laugh> The teddy is bigger than the mouse!
+
+Bao Bao
+<excited> A rabbit!
+<excited> The moon!
+<laugh> What a kind moon!
+<curious> Does anyone else need help?
+<excited> A mouse!
+
+Toby1x
+<excited> The pillow!
+<excited> The moon!
+<happy> Toby is sleepy too. Yawn!
+
+Kiki
+<excited> The story book!
+<excited> The teddy bear!

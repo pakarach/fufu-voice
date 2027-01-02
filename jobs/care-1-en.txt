@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Feed the Animals
+<happy> Today, we're feeding hungry animals.
+<happy> It's called Feed the Animals.
+<excited> Ready? Let's go and play!
+<happy> The animals haven't had breakfast yet!
+<kind> The rabbit is hungry. Its tummy is rumbling.
+<curious> What can help?
+<kind> Let's eat with the rabbit! Yum, yum!
+<happy> The rabbit is full and happy!
+<kind> The mouse is hungry. Its tummy is rumbling.
+<curious> What can help?
+<kind> Let's eat with the mouse! Yum, yum!
+<happy> The mouse is full and happy!
+<happy> Great job! Let's help more friends.
+<kind> The cow is hungry. Its tummy is rumbling.
+<curious> What can help?
+<kind> Let's eat with the cow! Yum, yum!
+<happy> The cow is full and happy!
+<kind> The chick is hungry. Its tummy is rumbling.
+<curious> What can help?
+<kind> Let's eat with the chick! Yum, yum!
+<happy> The chick is full and happy!
+<excited> Do you remember? Let's play!
+<curious> What does the rabbit love to eat?
+<curious> What does the mouse love to eat?
+<curious> What does the cow love to eat?
+<curious> What does the chick love to eat?
+<happy> Everyone is full now!
+<kind> Give yourself a big hug! You are so kind!
+<cheer> Well done! You helped everyone!
+<curious> How long does food take to reach my tummy?
+<laugh> Then I have to eat early! Bye-bye!
+
+Bao Bao
+<excited> Good morning, farm! Who is hungry?
+<curious> Who is over there?
+<excited> A rabbit!
+<excited> A mouse!
+<excited> The cheese!
+<laugh> So small, but it eats so much!
+<laugh> Breakfast gets there at dinner time!
+
+Kiki
+<excited> A rabbit!
+<excited> The carrot!
+<laugh> Crunch, crunch! So noisy!
+<curious> Another friend is here!
+<excited> A mouse!
+
+Fufu
+<curious> Who else is coming?
+<excited> A cow!
+<excited> A chick!
+<excited> The corn!
+<laugh> Peck, peck, peck!
+
+Toby1x
+<excited> A cow!
+<excited> The grass!
+<laugh> It says thank you! Moo!
+<curious> Does anyone else need help?
+<excited> A chick!
+
+Ollie
+<excited> The carrot!
+<excited> The grass!
+<happy> Now Ollie is hungry too!
+
+Mimi
+<excited> The cheese!
+<excited> The corn!
