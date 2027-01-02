@@ -1,0 +1,74 @@
+Toby1x
+<excited> Toby Herds His Friends
+<excited> The farmer told me my grandpa was a sheepdog! He could herd sheep!
+<proud> You run around and around, and keep all the sheep together, so nobody gets lost.
+<sad> But there isn't one single sheep here today.
+<curious> Hey. Mimi has white fur. Bao Bao has white fur.
+<excited> Get together, everyone! Closer! Woof!
+<excited> A little left! A little right! Don't wander off!
+<excited> No! You'll get lost! Woof, woof!
+<excited> A new sheep! Get in line!
+<proud> One, two, three! Nobody's lost. I'm so good at this!
+<neutral> No. We only go together.
+<scared> No sitting! The flock will break up!
+<scared> Then the whole flock has to go!
+<scared> Don't go! Don't wander off!
+<sad> They're all gone. I'm a terrible sheepdog.
+<sad> The last time we came to the farm, I lost everybody.
+<sad> I couldn't find anyone. I was so scared.
+<sad> Mm-hm. When you're all right here, I feel okay.
+<curious> Um, the farmer said that in the daytime, they can go anywhere.
+<surprised> And when Grandpa barked just once, they all came back by themselves!
+<scared> What if I bark, and nobody comes back?
+<neutral> Trust my friends. Okay. I'll wait right here.
+<scared> Has it been a long time?
+<excited> Here I go! Woof!
+<excited> You came back! All by yourselves!
+<laugh> Really? Show me!
+<sorry> I'm sorry I didn't let you go anywhere.
+<excited> That's great! Last one to the pumpkins is a silly sheep!
+
+Mimi
+<curious> What does that mean?
+<curious> Why are you looking at us like that?
+<surprised> Eek! Toby, why are you running around us?
+<neutral> It's kind of fun. Baa, baa.
+<curious> Toby, may I go and smell that flower over there?
+<angry> Toby, this isn't fun anymore.
+<neutral> I'm not a sheep. I'm going to smell the flower.
+<happy> Coming, coming!
+<kind> I wanted to tell you how good that flower smells.
+<happy> From now on, just bark once, and we'll come.
+<excited> Baa!
+
+Bao Bao
+<happy> That's so cool. You're a good runner, too.
+<curious> I was only going to look at the pumpkins.
+<happy> Baa. I'm a hungry sheep.
+<sad> I want to sit down and rest.
+<neutral> And I'm going to see the pumpkins.
+<happy> I'm coming, too. Baa!
+<happy> And one of the pumpkins looks just like you!
+<laugh> Then we'll all say "baa" to call you back!
+<excited> Baa!
+
+Fufu
+<happy> What are you doing? Can I play, too?
+<surprised> I'm a sheep?
+<curious> What if I need the bathroom?
+<kind> Toby, why does everyone have to stay so close?
+<surprised> Oh. You didn't want to boss us. You were afraid to lose us.
+<curious> But did Grandpa's sheep have to stay close all the time?
+<happy> That means they knew he was waiting for them.
+<kind> You have to trust your friends.
+<laugh> It's been three seconds.
+<curious> And what if you wander off?
+<excited> Baa!
+<happy> Today I learned to trust my friends. We don't have to stay close every minute. Friends come back!
+<happy> Let's open Fufu's sticker book!
+<curious> A dog runs around the sheep to keep them together. Dogs can...?
+<neutral> Herd.
+<curious> You walk away from the group to look at something else. You...?
+<neutral> Wander off.
+<curious> You believe they'll come back, so you don't need to worry. You...?
+<neutral> Trust your friends.
