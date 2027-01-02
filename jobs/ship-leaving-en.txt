@@ -1,0 +1,77 @@
+Toby1x
+<surprised> Captain, Your Ship!
+<proud> And I'm the camera dog. This is the newest invisible camera!
+<whisper> Mimi, I think he wanted to say more.
+<surprised> Mimi, there's smoke coming out of the ship.
+<scared> Mimi, I don't think he's joking.
+<angry> Mimi, stop! I have a question, too.
+<curious> Captain Hippo, what do you want to tell us?
+<excited> Don't worry! Let's call the ship back!
+<excited> Come back! You forgot your captain!
+<curious> So the ship isn't leaving you behind?
+<scared> Mimi!
+<happy> I got it all on my invisible camera.
+<cheer> Toot, toot, toot!
+<happy> I have some breaking news, too.
+<laugh> Mimi! Hear me out first!
+<happy> The news is, I forgot to turn the camera on.
+
+Mimi
+<proud> Hello! I'm Mimi the reporter, and I'm at the harbor today!
+<happy> Today I'm going to interview Captain Hippo!
+<excited> First question! What's your favorite color?
+<happy> Orange! Wonderful. Next question!
+<whisper> Not now, Toby. I have twenty questions ready!
+<curious> What did you eat for breakfast?
+<excited> Watermelon! A small one or a big one?
+<happy> Your ship? Don't worry. That's question number nineteen!
+<happy> Perfect, Toby! Film it. It looks beautiful!
+<curious> Question three. What's your best way to swim?
+<laugh> Ha, ha! You're so funny, Captain!
+<curious> Why do you keep looking behind you, Captain?
+<happy> Great answer! On to number five!
+<surprised> The camera dog has a question?
+<surprised> What? Your ship is leaving?
+<scared> Oh, no! You're missing your ship because of me!
+<excited> Wait! The captain is over here!
+<sorry> Yes, sir. This time I'll hear you out. I won't say a word.
+<sad> I asked so many questions, and I didn't listen to one answer.
+<sorry> I'm sorry, Captain. I was scared I would forget my questions.
+<curious> Then, may I ask you just one more question?
+<kind> Captain, is there anything you'd like to tell me?
+<kind> That's better than all twenty of my questions.
+<cheer> Toot, toot, toot!
+<excited> This is Mimi the reporter. Today I learned to hear people out!
+<excited> What news? What color? Big or small?
+<shy> Oops. Go ahead.
+
+Captain Hippo
+<happy> Hello, children. I was just about to...
+<neutral> Er, orange. Like that ship over there, which is about to...
+<neutral> Watermelon. I ate it very fast, because I'm in a hurry to...
+<scared> A big one. But Mimi, dear, my ship...
+<sad> Nineteen? That may be a little late.
+<scared> I may have to swim very soon.
+<excited> That's the best question of all! Because...
+<sad> But I didn't answer yet.
+<kind> Thank you, Toby. I want to tell you that my ship is leaving.
+<neutral> And it's leaving without its captain.
+<neutral> Children, I know a way. But please, hear me out.
+<happy> This ship can't leave the harbor until I make three toots.
+<happy> If I don't make the toots, the ship will just wait right there.
+<laugh> No, no. But the passengers have been waiting for a long time.
+<kind> It's all right. I should have said it sooner, too.
+<shy> There is. Today is a very special trip. I'm going to pick up my mother.
+<happy> I haven't seen her for a whole year. She loves watermelon.
+<happy> I have to go now, children. Will you help me toot?
+<cheer> Toot, toot, toot!
+
+Fufu
+<happy> Today I learned to hear people out. Sometimes the most important part comes at the end!
+<happy> Let's open Fufu's sticker book!
+<curious> One asks, and one answers, like on the news. It's an...?
+<neutral> Interview.
+<curious> Ships stop here to pick up people and things. It's a...?
+<neutral> Harbor.
+<curious> Please don't stop me. Wait until I'm done. Please...?
+<neutral> Hear me out.
