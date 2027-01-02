@@ -1,0 +1,76 @@
+Mr. Geo
+<happy> Drawing Mr. Geo
+<happy> Today, we're having a drawing party.
+<happy> It's called Drawing Mr. Geo.
+<excited> Ready? Let's go and play!
+<happy> Five pictures, and a special one at the end!
+<kind> Finger up! Let's draw!
+<excited> A round face and two pointy ears!
+<curious> What did we draw?
+<kind> Next picture! Finger up!
+<excited> Round on top, pointy at the bottom!
+<curious> What did we draw?
+<happy> Time for new friends to draw!
+<kind> One more picture. Ready?
+<excited> Petal, petal, petal, all around!
+<curious> What did we draw?
+<kind> This one is so pretty. Finger up!
+<excited> A pointy sail and a wide boat!
+<curious> What did we draw?
+<kind> Next picture! Finger up!
+<excited> Point, point, point! Five points!
+<curious> What did we draw?
+<excited> Now the special one! It's very, very long!
+<kind> Finger up, way up high!
+<excited> Down, down, down! Keep going! So long!
+<curious> Who is this?
+<shy> It looks just like me!
+<excited> Draw me one more time! Nice and long!
+<happy> Here are today's pictures! Say them with me!
+<kind> Which picture do you like best?
+<cheer> Well done! What great artists!
+<happy> That's all our drawing. You were amazing!
+<laugh> Add three more pages! Bye-bye!
+
+Toby1x
+<excited> It's a drawing party!
+<excited> A cat!
+<excited> Ice cream!
+<laugh> Can Toby really eat it?
+
+Kiki
+<excited> A cat!
+<laugh> Meow! Come and sit with Kiki!
+<excited> Ice cream!
+<laugh> We ran out of paper for Mr. Geo's neck!
+
+Ollie
+<excited> A flower!
+<laugh> Achoo! Ollie got too close!
+<excited> A boat!
+<excited> A star!
+
+Bao Bao
+<excited> A flower!
+<excited> A boat!
+<laugh> Toot, toot! All aboard!
+<excited> A star!
+<laugh> Can Bao Bao keep it?
+
+Mimi
+<laugh> Mimi's arm is tired! Whose neck is this long?
+<excited> Mr. Geo!
+<happy> Cat!
+<happy> Ice cream!
+<happy> Flower!
+<happy> Boat!
+<happy> Star!
+
+Fufu
+<excited> Mr. Geo!
+<happy> Cat!
+<happy> Ice cream!
+<happy> Flower!
+<happy> Boat!
+<happy> Star!
+<laugh> Fufu likes the one of Mr. Geo!

@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Draw a Garden
+<happy> Today, we're drawing a garden.
+<happy> It's called Draw a Garden.
+<excited> Ready? Let's go and play!
+<happy> Let's draw a pretty garden on it!
+<kind> Finger up! Let's draw!
+<excited> A big bushy top and a trunk below!
+<curious> What did we draw?
+<surprised> The tree jumped off the board!
+<kind> Sway like the tree! Sway, sway!
+<kind> Next picture! Finger up!
+<excited> Curve, curve, curve! So fluffy!
+<curious> What did we draw?
+<surprised> The cloud jumped off the board!
+<kind> Float like the cloud! Float, float!
+<happy> So good! Let's draw some more.
+<kind> One more picture. Ready?
+<excited> Petal, petal, petal, all around!
+<curious> What did we draw?
+<surprised> The flower jumped off the board!
+<kind> Open up like a flower! Bloom!
+<kind> This one is so pretty. Finger up!
+<excited> A curve on top and a hook below!
+<curious> What did we draw?
+<surprised> The umbrella jumped off the board!
+<kind> Open the umbrella! Whoosh!
+<excited> Now the guessing game! Look carefully.
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<happy> Here are all our pictures!
+<kind> Which one do you want to draw again?
+<cheer> Well done! Such beautiful pictures!
+<happy> What a garden! May I eat a leaf?
+<laugh> Just one little bite! Bye-bye!
+
+Fufu
+<excited> This hill is so empty!
+<curious> Almost done! What is it?
+<excited> A tree!
+<excited> A cloud!
+<laugh> So soft! Will it rain?
+<surprised> No! We just finished drawing it!
+
+Ollie
+<excited> A tree!
+<laugh> Now we have some shade!
+<curious> Hmm! What could it be?
+<excited> A cloud!
+
+Kiki
+<curious> Oh, oh! Do you know it?
+<excited> A flower!
+<excited> An umbrella!
+<laugh> Now we don't mind the rain!
+
+Bao Bao
+<excited> A flower!
+<laugh> It really smells nice!
+<curious> Look closely! What is it?
+<excited> An umbrella!
+
+Toby1x
+<excited> The tree!
+<excited> The flower!
+<happy> Toby wants to draw a sun!
+
+Mimi
+<excited> The cloud!
+<excited> The umbrella!

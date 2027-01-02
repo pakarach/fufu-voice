@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Animals Come Alive
+<happy> Today, we're drawing animals.
+<happy> It's called Animals Come Alive.
+<excited> Ready? Let's go and play!
+<happy> This board is magic. What we draw comes alive!
+<kind> Finger up! Let's draw!
+<excited> A round face and two pointy ears!
+<curious> What did we draw?
+<surprised> The cat jumped off the board!
+<kind> Let's say meow! Meow, meow!
+<kind> Next picture! Finger up!
+<excited> A little face and long, long ears!
+<curious> What did we draw?
+<surprised> The rabbit jumped off the board!
+<kind> Hop like a rabbit! Hop, hop!
+<happy> So good! Let's draw some more.
+<kind> One more picture. Ready?
+<excited> A long body and a tail at the back!
+<curious> What did we draw?
+<surprised> The fish jumped off the board!
+<kind> Swim like a fish! Blub, blub!
+<kind> This one is so pretty. Finger up!
+<excited> A big round face and round ears!
+<curious> What did we draw?
+<surprised> The bear jumped off the board!
+<kind> Give a big bear hug!
+<excited> Now the guessing game! Look carefully.
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<happy> Here are all our pictures!
+<kind> Which one do you want to draw again?
+<cheer> Well done! Such beautiful pictures!
+<curious> How big a board do we need for a giraffe?
+<laugh> And bring a ladder! Bye-bye!
+
+Mimi
+<excited> A big board! Can Mimi draw on it?
+<curious> Almost done! What is it?
+<excited> A cat!
+<laugh> Mimi has a new friend! Meow!
+<excited> A rabbit!
+
+Bao Bao
+<excited> A cat!
+<curious> Hmm! What could it be?
+<excited> A rabbit!
+<laugh> It hopped right over to Bao Bao!
+
+Toby1x
+<curious> Oh, oh! Do you know it?
+<excited> A fish!
+<excited> A bear!
+<laugh> Toby wants a hug!
+
+Fufu
+<excited> A fish!
+<laugh> It can swim in the air!
+<curious> Look closely! What is it?
+<excited> A bear!
+
+Kiki
+<excited> The cat!
+<excited> The fish!
+<happy> Kiki wants to draw a monkey!
+
+Ollie
+<excited> The rabbit!
+<excited> The bear!
+<laugh> All the way up to the roof!

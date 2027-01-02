@@ -1,0 +1,72 @@
+Mr. Geo
+<happy> Yummy Drawings
+<happy> Today, we're drawing yummy food.
+<happy> It's called Yummy Drawings.
+<excited> Ready? Let's go and play!
+<happy> Are you hungry? Let's draw some food!
+<kind> Finger up! Let's draw!
+<excited> Round, with a little dip on top!
+<curious> What did we draw?
+<surprised> The apple jumped off the board!
+<kind> Take a bite of the apple! Crunch!
+<kind> Next picture! Finger up!
+<excited> Round on top, pointy at the bottom!
+<curious> What did we draw?
+<surprised> The ice cream jumped off the board!
+<kind> Lick the ice cream! Lick, lick!
+<happy> So good! Let's draw some more.
+<kind> One more picture. Ready?
+<excited> Leaves on top, then a long point!
+<curious> What did we draw?
+<surprised> The carrot jumped off the board!
+<kind> Pull up the carrot! Heave-ho!
+<kind> This one is so pretty. Finger up!
+<excited> Straight on top, a big curve below!
+<curious> What did we draw?
+<surprised> The watermelon jumped off the board!
+<kind> Eat the watermelon! Yum, yum!
+<excited> Now the guessing game! Look carefully.
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<curious> Look at this line. What is it?
+<happy> Here are all our pictures!
+<kind> Which one do you want to draw again?
+<cheer> Well done! Such beautiful pictures!
+<proud> And I drew a plate!
+<surprised> Come back here! Bye-bye!
+
+Bao Bao
+<excited> It smells so good in the bakery!
+<curious> Almost done! What is it?
+<excited> An apple!
+<excited> Ice cream!
+<laugh> Lick it before it melts!
+
+Toby1x
+<excited> An apple!
+<laugh> So red! It looks so yummy!
+<curious> Hmm! What could it be?
+<excited> Ice cream!
+
+Ollie
+<curious> Oh, oh! Do you know it?
+<excited> A carrot!
+<excited> A watermelon!
+<laugh> Ollie can eat it all!
+
+Kiki
+<excited> A carrot!
+<laugh> Crunch, crunch, crunch!
+<curious> Look closely! What is it?
+<excited> A watermelon!
+
+Fufu
+<excited> The apple!
+<excited> The carrot!
+<happy> Fufu wants to draw a pizza!
+
+Mimi
+<excited> The ice cream!
+<excited> The watermelon!
+<laugh> Oh no! It is a flying saucer!
