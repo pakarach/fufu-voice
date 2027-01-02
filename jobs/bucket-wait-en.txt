@@ -1,0 +1,78 @@
+Kiki
+<excited> The Bucket That Won't Tip
+<excited> Look at that giant bucket! It's going to pour all over me.
+<excited> Very sure! Come and stand with me, Mr. Geo!
+<proud> I'm going to stand right here until the water comes down.
+<curious> Not yet?
+<sad> It's taking so long. Is the bucket asleep?
+<happy> Just one sip. Really, just one.
+<surprised> What? It tipped! It tipped while I was gone!
+<proud> You won't trick me this time. I won't even blink.
+<neutral> I can't, Mr. Geo. I'm very busy.
+<happy> Thank you, Mr. Geo. Oh! That tickles! That tickles!
+<laugh> I have to step out and laugh for a second.
+<surprised> Mr. Geo is all wet! And I'm still dry!
+<sad> But that was my water.
+<sad> The bucket must not like me.
+<angry> Then why does it always wait until I walk away?
+<curious> How do you know? You've been sitting there all morning.
+<surprised> A bell? I never heard a bell!
+<shy> Do I really talk that much?
+<excited> Then I'll be quiet and listen for the signal!
+<whisper> I'm being quiet now. Super quiet.
+<whisper> Oh, right.
+<whisper> Two.
+<excited> Mr. Geo, why run? You're already wet!
+<cheer> Here it comes!
+<excited> That was the splashiest splash in the world!
+<surprised> What? You said you were here to watch the towels!
+<happy> Thank you for listening for me, Bao Bao.
+<curious> But don't you want to get splashy, too?
+<laugh> Ha, ha! I can hear that signal loud and clear.
+<excited> Can we wait for just one more bucket?
+
+Mr. Geo
+<curious> Are you sure you want to get wet all over, Kiki?
+<shy> No, thank you. I just ironed my shirt. I'll watch the towels.
+<curious> Kiki, how about some sunscreen first?
+<kind> Then I'll bring it over to you.
+<surprised> Huh? Why is a bell ringing?
+<surprised> Aaah! Cold! That is so cold!
+<sad> My nice ironed shirt isn't smooth anymore.
+<kind> The bucket doesn't know who is standing under it.
+<happy> The bell is a signal. It tells us, get ready!
+<whisper> I can hear the waves, too. I never stopped to listen before.
+<surprised> Three! Excuse me, I have to go!
+<curious> Hmm. You have a point.
+<cheer> Here it comes!
+<laugh> Ha, ha! So splashy! I've wanted to do this since this morning.
+<shy> I was worried about my shirt. But now it's wet, and everything is fine.
+<curious> For what?
+<happy> Let's go! But wet friends need to dry off first.
+<laugh> Kiki!
+
+Bao Bao
+<happy> I'll just sit here and look for a while.
+<curious> Do you want to come and have some coconut water, Kiki?
+<neutral> I think I know why.
+<happy> That's why. When I sit still, I can hear things.
+<neutral> Before it tips, a bell rings three times. Ding, ding, ding.
+<kind> That's because you were talking the whole time.
+<whisper> Kiki, you're still talking.
+<whisper> Shh. Here it comes. One.
+<happy> A shirt can dry. But fun won't wait.
+<shy> I just like to sit and listen.
+<neutral> Wait a minute. I'm listening for something.
+<happy> My tummy has a bell, too.
+<laugh> Ding, ding, ding! It's time for lunch.
+<laugh> Kiki!
+
+Fufu
+<happy> Today I learned about signals. When we stop and listen, we can tell what's coming!
+<happy> Let's open Fufu's sticker book!
+<curious> It has a handle, and we carry water in it. It's a...?
+<neutral> Bucket.
+<curious> A sound or a light that tells us to get ready. It's a...?
+<neutral> Signal.
+<curious> Water everywhere, all wet and so much fun! It's...?
+<neutral> Splashy.
