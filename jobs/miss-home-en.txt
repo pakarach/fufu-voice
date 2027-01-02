@@ -1,0 +1,77 @@
+Bao Bao
+<happy> First Night at Ollie's House
+<excited> I've been waiting all week!
+<happy> You have a waterfall inside your house! That's so cool.
+<neutral> At my house, there's a bamboo spout. It goes tock, tock.
+<excited> I'm a baby whale! Pfffft!
+<neutral> Oh. Already?
+<neutral> Good night.
+<sad> Ollie, are you asleep?
+<sad> My tummy hurts.
+<neutral> Um, a little higher.
+<sad> Higher.
+<neutral> No, thanks.
+<sad> I'm not hungry.
+<neutral> Ollie, your waterfall goes shhh, shhh. It doesn't go tock, tock.
+<sad> Mm-hm. I fall asleep to it every night.
+<sad> And my mom pulls up my blanket, when she thinks I'm asleep.
+<curious> Then what is it?
+<shy> Homesick? But I'm having fun here.
+<surprised> You did? But you're so big!
+<surprised> That night? I thought you had a cold!
+<kind> Oh, Ollie.
+<curious> I said my tummy hurt. Does that count?
+<happy> It does feel a little lighter now.
+<neutral> Let me think. I want to go, and I want to stay.
+<surprised> You're making my bamboo sound!
+<happy> It does. Just a little slower.
+<sleepy> Ollie, the blanket, too.
+<sleepy> Mm. Thank you.
+<excited> Fufu, I slept over the whole night!
+<laugh> And now I love shhh, shhh!
+<laugh> Another new sound!
+
+Ollie
+<excited> Bao Bao, tonight you get to sleep over at my house!
+<happy> We can play until late. My mom said so!
+<happy> It sings at bedtime, too. Shhh, shhh.
+<excited> Let's play whales!
+<laugh> Ha, ha! You're better at it than me!
+<sleepy> It's late. Time to sleep.
+<sleepy> Good night, Bao Bao.
+<sleepy> Not yet. What is it?
+<surprised> Where? Right here?
+<curious> Here?
+<surprised> That's not your tummy. That's your chest.
+<kind> Should I get you some warm water?
+<curious> Are you hungry?
+<surprised> Bao Bao is not hungry? This is serious!
+<curious> Tock, tock? The sound at your house?
+<kind> Bao Bao, I don't think it's a tummy ache.
+<kind> You're homesick.
+<neutral> You can feel both at the same time. I did.
+<shy> When you're big, you get a big homesick.
+<shy> When I slept over at your house, I cried under the blanket.
+<sad> I was scared to tell anyone. That night felt so long.
+<happy> But you did better. You did tell someone.
+<laugh> It counts! I just had to listen a little longer.
+<curious> Do you want to go home? My mom can take you.
+<kind> Then let's try this first. Tock. Tock. Tock.
+<happy> Does it sound right?
+<neutral> Tock. Tock.
+<kind> There. I'll pretend I think you're asleep.
+<sleepy> Tock. Zzzz.
+<happy> And I fell asleep to tock, tock. I love it.
+<laugh> Another new sound!
+
+Fufu
+<excited> Good morning! I came early to play!
+<curious> Who wants to sleep over at my house next? My dad snores!
+<happy> Today I learned that you can be homesick and have fun at the same time. Tell someone, and your heart feels lighter!
+<happy> Let's open Fufu's sticker book!
+<curious> Tonight you don't go home. You stay at your friend's house. You...?
+<neutral> Sleep over.
+<curious> You're far from home, and you miss all of its sounds. You're...?
+<neutral> Homesick.
+<curious> It's too heavy to keep inside. You can...?
+<neutral> Tell someone.
