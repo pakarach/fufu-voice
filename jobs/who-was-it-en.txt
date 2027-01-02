@@ -1,0 +1,84 @@
+Mimi
+<curious> Who Was Behind the Desk?
+<excited> Welcome to the Kind Paw Police Station! Today I'm the detective!
+<neutral> Take your time. What happened?
+<curious> You saw it with your own eyes? Then you're a witness.
+<neutral> A witness tells just what was really there. What did it look like?
+<curious> Two witnesses, and two different stories.
+<excited> A third witness! What did you see?
+<scared> Stop, everyone! When you all talk at once, my head hurts.
+<sad> I don't know. A detective should know who's right. But I don't.
+<surprised> Where they were standing? Oh! I never asked that.
+<curious> Kiki, where were you when you saw the sticks?
+<curious> And you, Bao Bao?
+<excited> The top, the back, and the bottom! You all saw different parts!
+<proud> Then let's put it together!
+<curious> On top, two little sticks with round ends.
+<excited> I know! But a detective has to prove it.
+<neutral> You behind the desk. You can come out now.
+<curious> Mr. Geo, what were you doing behind the desk?
+<kind> I needed every witness to put it together.
+
+Fufu
+<happy> And I'm the detective's helper!
+<curious> Sticks that wiggle? Is it a robot?
+<whisper> Is one of them wrong?
+<curious> Mimi, they all sound so sure. What do we do?
+<kind> Then keep asking. Ask where each of them was standing.
+<surprised> Different parts! Then nobody is wrong at all!
+<surprised> Bao Bao, you said a tail!
+<surprised> Mr. Geo!
+<curious> Detective, we have a new case! What's that rumbling sound?
+<happy> Today I learned to put it together. We each see different parts, and together we see the whole thing!
+<happy> Let's open Fufu's sticker book!
+<curious> Someone who saw what happened and can tell you about it is a...?
+<neutral> Witness.
+<curious> One saw the top, and one saw the tail. They saw...?
+<neutral> Different parts.
+<curious> You take all the little pieces and make one picture. You...?
+<neutral> Put it together.
+
+Kiki
+<scared> Detective Mimi! Big news!
+<scared> There's something very strange behind the desk!
+<proud> A witness! That sounds so important!
+<surprised> Two sticks with round tops! They popped up and wiggled!
+<excited> Two sticks with round tops, right?
+<neutral> It wasn't a rope. It was sticks!
+<angry> Sticks!
+<sad> You don't believe me?
+<neutral> I jumped up to look over the top. The desk is so tall!
+<surprised> So my sticks go on top.
+<curious> Who is tall, with sticks on the head, a tail, and shoes?
+<surprised> Mr. Geo!
+<laugh> So you only saw one part, too!
+
+Bao Bao
+<scared> Help! I don't know what it was, but it was behind the desk!
+<curious> No. I saw a rope with a fluffy end. It was swinging back and forth.
+<neutral> It was a rope. I saw it clearly.
+<neutral> Rope.
+<sad> I'm not making it up, either.
+<neutral> I was at the side, looking from behind.
+<curious> My rope goes at the back.
+<curious> At the back, a tail, I mean, a rope. With a fluffy end.
+<surprised> Mr. Geo!
+<happy> Thank you, Detective Mimi, for believing all of us.
+<shy> No need to solve that one. It's my tummy.
+
+Toby1x
+<excited> I saw it, too! I peeked under the desk!
+<surprised> Two shoes! They were tapping on the floor. Tap, tap, tap!
+<excited> Shoes!
+<happy> And I was flat on my tummy, looking underneath!
+<curious> And my shoes go at the bottom.
+<neutral> At the bottom, brown shoes.
+<surprised> Mr. Geo!
+<laugh> Mr. Geo, they're on your face!
+
+Mr. Geo
+<shy> Um, hello, everyone.
+<shy> I dropped my glasses. I was down there looking for them.
+<sad> Without my glasses, everything is a blur.
+<surprised> Oh! So they are!
+<laugh> That's right. I only looked down. I never looked up!
