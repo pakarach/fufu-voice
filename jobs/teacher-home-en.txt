@@ -1,0 +1,67 @@
+Fufu
+<surprised> Teachers Have Houses?
+<surprised> Toby! Is that Mr. Geo?
+<happy> Since you did the neck spin.
+<happy> And when we go home, you're still there!
+<curious> I thought you could fold it up.
+<curious> Mr. Geo, you look different today.
+<whisper> Let's test him.
+<neutral> Mr. Geo, what is two plus two?
+<curious> What do you do when you're not teaching?
+<excited> What else do you do?
+<shy> I practice putting my hand up in the mirror. So I can be brave in class.
+<happy> We really got to know each other today!
+<excited> We can be not very good together!
+<laugh> Of course they do!
+<happy> Today I learned to get to know people. Even someone you see every day has fun stories to tell!
+<happy> Let's open Fufu's sticker book!
+<curious> They are soft and comfy, and you wear them to rest at home. They're your...?
+<neutral> Home clothes.
+<curious> Singing, drawing, dancing. You do it for fun when you have time. It's a...?
+<neutral> Hobby.
+<curious> You ask, you listen, you share. That's how you...?
+<neutral> Get to know.
+
+Mr. Geo
+<happy> La, la, la! I love a day off!
+<excited> Nobody's watching. Time to dance!
+<surprised> Oh! Fufu! Toby! How long have you been there?
+<shy> You saw that?
+<happy> It's my house.
+<curious> Of course I do. Where did you think I lived?
+<laugh> Under the blackboard? My neck would never fit!
+<laugh> No, no. Folding makes me sneeze.
+<shy> That's because I'm in my home clothes. In my heart, anyway.
+<happy> It's my day off. Today, it can be five!
+<laugh> It's the real me! The real me, having a rest.
+<happy> I have lots of hobbies.
+<happy> I spin the globe, close my eyes, and point. That's where I go in my dreams.
+<shy> The middle of the sea. I was wet all night!
+<shy> I'm learning to dance. I'm not good yet, so I do it alone.
+<kind> So many! I'm still learning, too.
+<curious> And what about you two? What do you do at home?
+<surprised> Your shoes? I never knew that!
+<kind> Really? I'm always so happy when I see your hand go up.
+<happy> We meet every day, and there's still so much to learn.
+<shy> Are you sure? I'm really not very good.
+<excited> All right! One, two, neck spin!
+<laugh> Then spin all of you!
+<happy> Come in, Mimi! Today, two plus two is five!
+
+Toby1x
+<surprised> What is he doing here?
+<curious> Mr. Geo, whose house is this?
+<surprised> Your house? You have a house?
+<neutral> At school! When we come in the morning, you're always there.
+<curious> I thought you slept under the blackboard.
+<whisper> Fufu, is this the real Mr. Geo?
+<scared> Five? That's not the real Mr. Geo!
+<excited> Wow! Where did you go last night?
+<surprised> There are things you're not good at?
+<happy> I talk to my shoes.
+<excited> Mr. Geo, teach me the neck spin!
+<laugh> I don't have a neck!
+<laugh> Of course they do!
+
+Mimi
+<surprised> Is that Mr. Geo? Teachers have houses?
