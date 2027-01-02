@@ -1,0 +1,72 @@
+Fufu
+<excited> The Best Day Ever
+<excited> This is the best day ever!
+<happy> Yesterday was the best, too.
+<happy> But rain makes puddles!
+<surprised> Really? Then which one is it?
+<excited> Yay! The best!
+<happy> We can look for things to put in it!
+<happy> That cloud looks like a bunny! Look, Kiki!
+<whisper> It tickles! This is the best.
+<surprised> Oh. But I think it's the best.
+<shy> To tell the truth, I'm hungry, too.
+<shy> And I'm sad about the snacks.
+<kind> Every night, Mommy asks me, what was good today?
+<happy> So I save up little things to tell her.
+<happy> This little is okay. One night, I told her about a button.
+<proud> A button that rolled away, and then rolled back!
+<happy> I'll put in one bunny cloud.
+<kind> Just look around.
+<laugh> But you said there can only be one!
+<happy> The best day ever!
+<happy> Today I learned about little things. Look around, and save some to tell your mommy at bedtime!
+<happy> Let's open Fufu's sticker book!
+<curious> It's better than this one, and that one, and all of them. It's...?
+<neutral> The best.
+<curious> It has a handle, and it's full of snacks to eat on the grass. It's a...?
+<neutral> Picnic basket.
+<curious> A bunny cloud. Soft grass. A rolling button. They are all...?
+<neutral> Little things.
+
+Kiki
+<curious> That's what you said yesterday.
+<neutral> You said it the day before. You even said it when it rained!
+<curious> There can only be one best day. Best means number one.
+<proud> I'll help you find it. Let's give today some points!
+<neutral> A picnic. Five points.
+<proud> We're finding the best day. Sunshine, plus one!
+<scared> The basket is empty? Minus ten!
+<sad> Minus five more, because I'm hungry.
+<sad> A cloud over the sun. Minus one.
+<neutral> I can't look. I'm counting.
+<neutral> A butterfly. Plus half a point.
+<sad> Minus nine and a half. This is a very bad day.
+<angry> Why do you only see good things?
+<surprised> You are? Then why do you still say it's the best?
+<curious> Just a button?
+<laugh> Ha, ha! I wish I saw that!
+<happy> Can you do that? Okay!
+<shy> What can I put in? I was too busy counting.
+<surprised> Oh! The grass is so soft under my feet.
+<happy> And I have a friend on each side of me.
+<excited> Plus a hundred! Oops. No more counting.
+<happy> It was the best day ever!
+<happy> There is only one. Today!
+<happy> The best day ever!
+
+Mimi
+<happy> Picnic time! I brought the picnic basket!
+<curious> What are you doing, Kiki?
+<sorry> Um, everybody? I forgot to pack the snacks.
+<happy> There's a butterfly on your ear, Fufu!
+<curious> How many points is it now?
+<curious> How little?
+<excited> Then let's fill the empty basket with little things!
+<happy> I'll put in the sound of the wind. Whoosh!
+<kind> That one isn't little. That one is big.
+<excited> My snacks! Thank you!
+<happy> The best day ever!
+
+Mommy Fufu
+<happy> Children! I found these snacks at Mimi's front door.
+<kind> And how was your day, everyone?

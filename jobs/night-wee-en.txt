@@ -1,0 +1,81 @@
+Ollie
+<whisper> Will You Come With Me?
+<proud> I don't need to go at all.
+<proud> I'm sure.
+<sleepy> Good night.
+<surprised> Oh.
+<whisper> Now I need to go.
+<scared> But it's so dark out there.
+<whisper> It's all right. I can hold it in until morning.
+<sleepy> I'll count sheep. One sheep, two sheep.
+<scared> All the sheep are drinking water!
+<whisper> Think of dry things. Sand. Crackers.
+<scared> Crackers... in milk!
+<shy> Toby. Um. I...
+<shy> Nothing. Go back to sleep.
+<whisper> I can't tell him. He'll think I'm a baby.
+<surprised> You're awake, too?
+<curious> So do I.
+<whisper> I need to go!
+<laugh> All of us!
+<shy> Will you come with me?
+<scared> Oh! What's that? Crunch, crunch.
+<surprised> Mr. Geo! What are you doing here?
+<happy> Then come with us, Mr. Geo! You can walk in the middle.
+<scared> Don't go away, okay?
+<happy> Phew! That's so much better!
+<surprised> Look! The sky is full of stars!
+<kind> Thank you for coming with me.
+<curious> What is it, Bao Bao?
+<laugh> Oh, no!
+
+Mr. Geo
+<happy> Does anybody need the toilet before bed?
+<curious> Are you sure? You had three cups of milk.
+<kind> Then good night, everyone.
+<shy> It's only me.
+<shy> I need to go, too.
+<shy> Well, trees make funny faces at night.
+<happy> Thank you. I feel much better now.
+<neutral> And me.
+<laugh> Oh, no!
+
+Toby1x
+<happy> I already went!
+<sleepy> Good night.
+<sleepy> Ollie, why are you shaking?
+<sleepy> What is it?
+<sleepy> Me, too! I was waiting for someone to say it first.
+<scared> But it's dark out there.
+<happy> And I'll go with both of you!
+<scared> And it's big!
+<excited> Here we are! Ollie, you go first!
+<happy> We're right here. We'll even sing for you!
+<happy> La, la, la, la, la.
+<happy> If we didn't need to go, we'd never have seen this.
+<laugh> Oh, no!
+
+Bao Bao
+<happy> Me, too!
+<sleepy> Good night.
+<whisper> Ollie, are you still awake?
+<shy> I want to tell you something, but I'm too shy.
+<whisper> Then let's say it together. One, two, three.
+<whisper> I need to go!
+<happy> Of course! You go with a friend, and a friend goes with you.
+<scared> Something is walking behind us.
+<laugh> Were you scared to go by yourself?
+<happy> La, la, la, la, la.
+<happy> Me, too.
+<shy> Um, everybody?
+<shy> The stars make me thirsty.
+
+Fufu
+<happy> Today I learned to go with a friend. It's okay to say you're scared. Maybe your friend is, too!
+<happy> Let's open Fufu's sticker book!
+<curious> You need to go, but you don't. You squeeze tight and...?
+<neutral> Hold it in.
+<curious> You need to wee. Where do you go? To the...?
+<neutral> Toilet.
+<curious> Your friend is scared to go alone. So we...?
+<neutral> Go with a friend.

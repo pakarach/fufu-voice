@@ -1,0 +1,70 @@
+Toby1x
+<surprised> Toby Follows the Wrong Coat
+<excited> I can help carry them!
+<happy> I will! I'll follow your tail!
+<curious> Mommy's tail goes left. I go left.
+<surprised> Wow! This melon is bigger than my head!
+<happy> Mommy, look!
+<neutral> Oh, she's walking away. Wait for me!
+<happy> Mommy, I just saw a giant melon!
+<curious> Why are you so quiet today?
+<happy> You're buying fish? You don't even like fish.
+<scared> Yikes! You're not my mommy!
+<shy> I'm sorry. I followed the wrong person.
+<sad> But where is my mommy?
+<scared> I'll run and find her!
+<sad> But I miss her already.
+<shy> Stay put. I'm an anchor.
+<scared> This anchor is a little shaky.
+<curious> Is Mommy looking for me?
+<excited> Mommy! I'm over here!
+<sad> I looked at a melon, and then I followed the wrong person.
+<surprised> You did, too?
+<laugh> Bao Bao! Why didn't you say so?
+<proud> I'll stay put, like an anchor!
+<happy> By the giant melon! It's easy to see.
+<excited> Can we practice?
+<excited> The giant melon!
+<laugh> But you weren't lost, Captain!
+<proud> Come on, follow me! This time, you've got the right person!
+
+Mommy Toby
+<happy> Toby, Mommy needs three things today.
+<kind> Thank you, dear. Stay close to me.
+<scared> Toby! Toby, dear!
+<kind> Oh, my Toby! I looked everywhere!
+<shy> So did I, dear.
+<shy> I held somebody's hand, and talked and talked.
+<neutral> What will we do next time, if we lose each other?
+<laugh> By the snacks? You would never come out!
+<happy> Good thinking! The giant melon is our spot.
+<excited> Oh, no! We're lost! Where do we meet?
+<kind> Let's go. Hold my hand, dear.
+
+Captain Hippo
+<happy> Who says so? I love fish more than anything!
+<laugh> Ha, ha! I'm sure I'm not. I'm a captain!
+<kind> That's all right. I once sailed behind the wrong ship.
+<neutral> Hold on, sailor. When you're lost, don't run.
+<kind> A lost ship drops its anchor. So stay put.
+<happy> I'll stand right here with you. I'm very easy to see!
+<kind> She is, right this minute. Trust me.
+<happy> And pick a meeting spot. Every ship has a harbor.
+<happy> I got here first!
+<shy> To tell the truth, I've been looking for the way out since this morning.
+
+Bao Bao
+<happy> Hello! It was me!
+<happy> She asked me if I wanted a snack. So I said yes!
+<excited> By the snacks!
+<excited> The giant melon!
+
+Fufu
+<happy> Today I learned to stay put. If you lose your mommy, don't run. Wait, and she'll come and find you!
+<happy> Let's open Fufu's sticker book!
+<curious> You thought it was Mommy, but it was the captain! That's the...?
+<neutral> Wrong person.
+<curious> You're lost. Don't run, don't walk. Just...?
+<neutral> Stay put.
+<curious> It's round and green, and red inside. It's bigger than Toby's head! It's a...?
+<neutral> Giant melon.

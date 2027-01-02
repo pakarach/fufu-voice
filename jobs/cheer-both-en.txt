@@ -1,0 +1,78 @@
+Mimi
+<excited> Mimi Cheers for Both
+<happy> Okay! I'll be the cheering crowd!
+<shy> Both.
+<scared> Really? Then let me think.
+<cheer> Go, Toby! Faster!
+<excited> Go, Kiki! Don't give up!
+<excited> Toby! Kiki! Toki! Kiby!
+<scared> But I cheered the same for both!
+<sad> I can't choose.
+<sad> Toby saved my hat. Kiki shared her umbrella.
+<sad> If I cheer for one, the other will be sad.
+<sad> I won't cheer for anyone, then.
+<surprised> Really?
+<excited> Then give me one minute!
+<proud> Like this! Turn left, cheer for red. Turn right, cheer for blue!
+<excited> See? You can do that!
+<excited> Go, red! Go, blue!
+<happy> Then I win, too! I cheered for both!
+<laugh> You need to practice, Mr. Mayor!
+<shy> I'm not even racing. But I love it!
+
+Ollie
+<happy> It's race day! Toby is the red team. Kiki is the blue team.
+<curious> For which team?
+<excited> Round one! Ready, set, go!
+<laugh> Who is Kiby?
+<happy> Toby is first! One point for red!
+<kind> Mimi, come and have a little rest.
+<neutral> Round two. Ready, set, go.
+<neutral> Kiki is first. One point each.
+<happy> Two friends? You can love them the same!
+<surprised> Mr. Mayor! Which team do you cheer for?
+<excited> Last round! Ready, set, go!
+<surprised> They finished together! It's a tie!
+<excited> Go, Mimi!
+
+Toby1x
+<excited> Mimi, cheer for me!
+<surprised> Both?
+<sad> No, you cheered louder for Kiki!
+<neutral> Yes. Choose!
+<sad> It's so quiet. My legs feel heavy.
+<curious> Kiki, I liked it better with Mimi.
+<sorry> Mimi, you don't have to choose.
+<excited> Yay, a tie! That means we both win!
+<happy> Now let's cheer for Mimi!
+<excited> Go, Mimi!
+
+Kiki
+<excited> No, cheer for me!
+<surprised> Both?
+<curious> You can only cheer for one, Mimi.
+<sad> You cheered louder for Toby.
+<neutral> Then you have to choose.
+<sad> It's no fun to run like this.
+<sad> I won. But nobody cheered.
+<shy> Me, too.
+<sorry> You can cheer for both of us.
+<laugh> Won't you get dizzy?
+<happy> It felt like your voice was pushing us!
+<excited> Go, Mimi!
+
+Mayor
+<happy> Hello, children! May I cheer, too?
+<proud> A mayor cheers for everybody!
+<excited> Go, everybody! You, too, trees!
+<sleepy> Oh, my. I'm dizzy. Left, right, left, right.
+
+Fufu
+<happy> Today I learned you can love them the same. You have lots of friends, and you don't have to choose!
+<happy> Let's open Fufu's sticker book!
+<curious> They sit by the track, and shout hooray for the runners. They're the...?
+<neutral> Cheering crowd.
+<curious> You like this one, and you like that one, too. You...?
+<neutral> Can't choose.
+<curious> You love this friend, and that friend, too. Nobody gets more. You...?
+<neutral> Love them the same.
