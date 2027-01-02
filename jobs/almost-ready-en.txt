@@ -1,0 +1,78 @@
+Mimi
+<happy> Mimi Is Almost Ready
+<happy> Almost ready! Just one more minute!
+<neutral> Choosing my bow! Light pink, or a lighter pink?
+<happy> Almost ready!
+<neutral> Almost ready!
+<angry> Don't rush me! It only makes me slower!
+<sad> Fufu, I finished getting dressed a long time ago.
+<shy> There will be lots of new people there today, right?
+<sad> I don't know what to say to them. So I just keep saying almost ready.
+<shy> Well, I was choosing a bow, too.
+<neutral> Not yet. There's half to go.
+<curious> Can you borrow that?
+<curious> What if I can't think of any words?
+<happy> Which song do you like? I can remember that.
+<happy> Fufu, my courage is full now.
+<excited> I'm ready!
+<excited> Everybody, I'm ready! Let's go!
+<surprised> Toby! Why is your fur so messy?
+<laugh> Ha, ha! Now I'm the one who waits!
+<kind> It's all right. I won't rush you.
+<happy> Come here. I'll brush your fur. I'm very good at this.
+<excited> We're ready!
+
+Fufu
+<excited> We're going to the concert in the park! Is everyone ready?
+<curious> Mimi, are you ready?
+<curious> Mimi, what are you doing in there?
+<neutral> We could play while we wait.
+<scared> Everybody, now we won't be ready!
+<curious> That's not a mad voice. I think it's a worried voice.
+<neutral> I'll go and ask, very softly.
+<kind> Mimi, it's me. May I come in?
+<surprised> What? Then why didn't you come out?
+<neutral> Yes. Hoppy's friends are coming, too.
+<kind> So you weren't choosing a bow. You were getting your courage ready.
+<laugh> Ha, ha! And is your courage almost ready?
+<happy> You can borrow the other half from me.
+<kind> Sure. We'll walk side by side, and I'll say the first hello.
+<happy> Just ask which song they like. Anyone can answer that.
+<kind> Breathe in, and smile at the mirror.
+<happy> There are two shows. We can go to the evening one.
+<excited> We're ready!
+<happy> Today I learned that some friends need time to get their courage ready. So let's wait for them!
+<happy> Let's open Fufu's sticker book!
+<curious> There's only a little bit left to do. You're...?
+<neutral> Almost ready.
+<curious> You need more time, so you tell your friends...?
+<neutral> Don't rush me.
+<curious> Everything is done, and you feel brave. You say...?
+<neutral> I'm ready.
+
+Bao Bao
+<happy> I'm ready!
+<neutral> Just one minute. We can wait.
+<curious> Mimi, are you done yet?
+<shy> All this waiting makes me hungry.
+<laugh> Toby, your fur is all messy!
+<whisper> Mimi's voice sounds a little shaky.
+<curious> We're only going to a concert. Why would she worry?
+<shy> And I have powder all over my face.
+<scared> You're not mad? We'll be late.
+<excited> We're ready!
+
+Toby1x
+<excited> I've been ready since yesterday!
+<neutral> That's one minute.
+<whisper> What's the difference?
+<sad> That's the fifth "almost ready."
+<excited> Then let's play rolling! Roll this way! Roll that way!
+<laugh> So is yours! And there's powder on your nose!
+<excited> Mimi! The concert is starting! Hurry, hurry!
+<curious> Is she mad?
+<neutral> I can stay quiet.
+<scared> Um, Mimi, well...
+<shy> Just one minute. I'm almost ready.
+<happy> I look great! Now I'm really ready!
+<excited> We're ready!
