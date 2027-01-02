@@ -1,0 +1,81 @@
+Ollie
+<scared> Ollie Is Going to Sneeze
+<happy> Let me see. Let me smell it.
+<surprised> Ah... ah... ah...
+<neutral> It's gone. I don't have to sneeze now.
+<shy> I didn't mean to. I just have a very long nose.
+<surprised> Ah... ah...
+<neutral> No. It went away again.
+<sad> I can't pick! It comes and goes. My nose is so itchy.
+<surprised> Ah... ah... ah... ah...
+<sad> It's gone again.
+<sad> It feels so stuck. I just want to sneeze and be done.
+<curious> I'm looking. It's pretty. But no sneeze.
+<happy> I'm thinking. Now I want fried rice.
+<neutral> Ah. Choo.
+<sad> Nothing works. I'll be stuck like this forever.
+<shy> You saw that?
+<sad> Well, everybody was running away from me.
+<sad> I was scared I'd blow all the flowers away, and nobody would want to be near me.
+<curious> My elbow?
+<happy> Thank you, everyone. My nose feels better when I don't hold it in.
+<surprised> Ah... ah... ah... It's coming! It's really coming!
+<neutral> Choo.
+<happy> Oh, that feels so good!
+<laugh> Ha, ha! Fufu, your goggles are crooked!
+<excited> Take cover!
+
+Mimi
+<excited> The flower shop is so pretty! Everything smells so nice!
+<scared> Wait! Are you going to sneeze?
+<curious> The last time you sneezed, Mr. Geo's hat flew all the way to the pond.
+<scared> Take cover!
+<curious> An itchy nose has to come from something.
+<scared> Take cover!
+<kind> Then shall we help you sneeze?
+<happy> Think about pepper. Lots and lots of pepper!
+<curious> Ollie, when it was coming, did you cover up your nose?
+<kind> You were holding it in, weren't you?
+<sorry> I'm sorry, too. I was never scared of you.
+<proud> No more hiding!
+<surprised> That's it?
+<surprised> Do you have an itchy nose, too, Mr. Geo?
+<laugh> Next time, we should hide from Mr. Geo!
+<excited> Take cover!
+
+Fufu
+<happy> Ollie, smell this one! It's so sweet!
+<happy> Phew! That was close.
+<scared> Take cover!
+<curious> Ollie, will you sneeze, or won't you? Pick one!
+<surprised> Mr. Geo! When did you get here?
+<scared> Take cover!
+<excited> Look up at the sky! That always makes me sneeze.
+<laugh> You sound like a baby chick!
+<sorry> I'm sorry, Ollie. I was only playing.
+<proud> No more hiding!
+<scared> Stand still. Stand still. I won't hide.
+<laugh> That was so tiny!
+<scared> And his nose is the highest of all!
+<excited> Take cover!
+<happy> Today I learned about an itchy nose. It's okay to sneeze. Just use your elbow, and your friends will stay by you!
+<happy> Let's open Fufu's sticker book!
+<curious> It tickles, and you want to rub it. You have an...?
+<neutral> Itchy nose.
+<curious> Tiny yellow powder inside a flower. It's...?
+<neutral> Pollen.
+<curious> Something is coming! Quick, go and hide! We say...?
+<neutral> Take cover.
+
+Mr. Geo
+<kind> Maybe it's the pollen.
+<happy> I came to buy some flowers. Pollen is the tiny powder inside them.
+<neutral> When it gets in your nose, your nose wants to push it out.
+<scared> Let me hold on to my hat! I mean, my horns!
+<happy> I hid for nothing.
+<proud> Try making the sound first. Ah... choo!
+<kind> Everybody sneezes. Just turn away, and use your elbow.
+<happy> That's right. And when you sneeze, we'll stay right here.
+<surprised> Hmm. But now I think I... ah... ah...
+<excited> Ah... choooo!
+<shy> Excuse me! I forgot my elbow.
