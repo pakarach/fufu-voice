@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> Who Gets to Be the Sun?
+<happy> Children, today we're going to play planets!
+<happy> The sun stays in the middle, and the planets orbit around it.
+<kind> There's only one sun. Shall we take turns?
+<neutral> All right. The sun is in the middle. Mimi and Bao Bao, you orbit around Toby.
+<happy> The sun stays still.
+<laugh> Ha, ha! It's dark everywhere!
+<curious> Bao Bao, is something wrong?
+<kind> Let me tell you something. Every planet has its own path.
+<kind> If even the farthest one were gone, the sky wouldn't be the same.
+<happy> Most of all, a tiny one.
+<happy> This is your place, Bao Bao. Nobody else can take it.
+<excited> This time, I'll be the sun! Everyone, orbit together!
+<happy> How beautiful! Now the sky is complete!
+<laugh> The sun is dizzy, too, from watching you all.
+
+Toby1x
+<excited> I want to be the sun!
+<proud> I'm full of energy, so I should be the sun!
+<excited> Me first!
+<curious> And what do I do?
+<surprised> Stays still?
+<sad> Still. Still. My leg is itchy.
+<scared> I can't stay still! The sun wants to run!
+<excited> Now I'm in orbit! Whoosh! Whoosh!
+<laugh> Ha, ha! I'm the fastest planet of all!
+<curious> Bao Bao, why did you go so far away?
+<sorry> Me, too. I only saw myself.
+<excited> There is now!
+<excited> Planet Toby, at top speed!
+<sleepy> Planet Toby is dizzy, too.
+<curious> So whoever isn't dizzy gets to be the next sun!
+<excited> The Bun Sun!
+
+Mimi
+<excited> I want to be the sun, too!
+<proud> But I'm the one who shines!
+<surprised> Toby! The sun can't run away!
+<proud> Now it's my turn. I can stay still, and look pretty.
+<happy> The sun is shining! Twinkle, twinkle!
+<sorry> I'm sorry, Bao Bao. I only thought about being the sun.
+<happy> So, which planet do you want to be?
+<happy> Planet Mimi, spinning so pretty!
+<surprised> Whoa! Planet Mimi is dizzy!
+<excited> That's Planet Bun!
+<excited> The Bun Sun!
+
+Bao Bao
+<neutral> I can be anything. I just want to play.
+<neutral> Orbit, orbit. I orbit very slowly.
+<scared> The sun is gone! Now what do I orbit around?
+<sad> I'm so far away. I can hardly see the sun.
+<sad> Mr. Geo, does anybody care about the planet that's farthest away?
+<neutral> Well, nobody told me where to go.
+<sad> Toby wanted to be the sun. Mimi wanted to be the sun. Nobody asked about me.
+<curious> Even a tiny one?
+<shy> My place.
+<curious> Is there a bun planet?
+<happy> Planet Bun, slow and warm.
+<happy> Planet Bun isn't dizzy at all. That's because I go slowly!
+<surprised> Me?
+<laugh> Warm, and soft, and ready to eat!
+
+Fufu
+<happy> Today I learned about your place. You don't have to be in the middle to be important to your friends!
+<happy> Let's open Fufu's sticker book!
+<curious> It's big and bright, and it keeps us warm all day. It's the...?
+<neutral> Sun.
+<curious> The planets go around and around the sun. They...?
+<neutral> Orbit.
+<curious> It's just for you, and nobody else can take it. It's...?
+<neutral> Your place.

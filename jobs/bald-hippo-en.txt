@@ -1,0 +1,75 @@
+Mimi
+<happy> Captain Hippo Needs a Trim
+<happy> Welcome! Today I'm helping out at the barber shop!
+<curious> What kind of hairdo would you like? Oh. There's nobody here yet.
+<happy> Come in, Captain Hippo! Where shall I cut?
+<whisper> Shh. I can see that.
+<shy> Um, what kind of hairdo would you like, Captain?
+<curious> You came here yesterday?
+<whisper> Let's just play along.
+<happy> Snip, snip, snip. All done!
+<curious> Don't you like it?
+<curious> And he looks sad. Did I do a bad job?
+<curious> No ships means no people.
+<surprised> I know! He doesn't come here for a trim!
+<kind> He just wants to come by to chat!
+<sad> Sometimes, when you're lonely, it's hard to tell people.
+<excited> Captain! Wait! I'm not done yet!
+<happy> We're a very slow barber shop. We have to chat the whole time.
+<laugh> Ha, ha! Can a storm go to sleep?
+<laugh> I know.
+<kind> You can come by to chat every day. You don't need hair for that.
+<excited> Coming right up! Close your eyes!
+<excited> Ta-da! A flower hairdo!
+<laugh> You look so handsome!
+<laugh> All right! I'll water it for you!
+
+Kiki
+<excited> And I'm the helper! I'll comb anything!
+<whisper> Mimi, he doesn't have any hair.
+<whisper> Every day? But there's nothing to cut! That's so strange.
+<excited> I'll brush it for you! Brush, brush, brush! So shiny!
+<curious> Why is he walking so slowly?
+<laugh> You didn't cut anything!
+<curious> So that's why he comes here every day?
+<excited> And today you get a free sea story! But you have to tell it!
+<surprised> What did you do?
+<happy> With all that fur, we'll be chatting all day long!
+<whisper> Mimi, what are you going to do?
+<laugh> You look so handsome!
+
+Captain Hippo
+<happy> Hello, children. I'm here for a trim.
+<neutral> Anywhere you like. You're the barber.
+<happy> The same as yesterday, please.
+<neutral> I come every day. I'm a regular.
+<happy> So fast? Won't you cut a little more?
+<sad> You're done? Then I suppose I have to go.
+<neutral> I do. I like it very much. Goodbye.
+<surprised> Oh? You're not?
+<shy> Can I really? My stories are very long.
+<happy> Once, I was in a great big storm. The waves were as high as three houses!
+<laugh> I sang a song. I sang until the storm went to sleep!
+<shy> Mimi, I have to tell you the truth.
+<shy> I don't have any hair to cut.
+<surprised> You knew? And you still gave me a trim?
+<kind> Thank you. I'm not lonely at all today.
+<happy> Then I'd like a new hairdo, please. One that makes me look younger.
+<excited> Oh, my! I have hair!
+<happy> I'll be back tomorrow. My hair might grow!
+
+Fufu
+<happy> Hi! I just saw Captain Hippo outside.
+<neutral> He said there are no ships today, and the harbor is very quiet.
+<kind> Then why doesn't he say so?
+<excited> The longer, the better!
+<excited> Tomorrow I want to be a regular, too!
+<laugh> You look so handsome!
+<happy> Today I learned to come by to chat. Sometimes people don't need a thing. They just want someone to talk to!
+<happy> Let's open Fufu's sticker book!
+<curious> Curly or straight, up or down, you choose how your hair looks. It's your...?
+<neutral> Hairdo.
+<curious> He comes to the shop every day, and everyone knows him. He's a...?
+<neutral> Regular.
+<curious> You were near my house, so you stopped to talk with me. You...?
+<neutral> Come by to chat.
