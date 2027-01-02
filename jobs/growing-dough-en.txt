@@ -1,0 +1,73 @@
+Ollie
+<surprised> The Dough That Grew
+<happy> Wow! It's so small and soft and cute!
+<proud> Yes! I won't take my eyes off it.
+<whisper> Hello, dough. My name is Ollie.
+<neutral> Watching, watching, watching.
+<surprised> Huh? It was smaller a minute ago.
+<scared> Dough, why are you getting bigger?
+<scared> I didn't do anything! I only looked!
+<scared> Fufu, it's terrible! I looked at the dough, and it grew!
+<scared> You're right! Close your eyes, quick!
+<neutral> Mine, too.
+<neutral> One, two, three. Open!
+<surprised> It's even bigger!
+<sad> I know. It must have eaten something.
+<sad> I told it, you're so small. So it wants to be big!
+<whisper> Yes. There's no hurry to grow.
+<whisper> Shh. We're talking to the dough.
+<scared> We can't! Auntie Bear said to just watch.
+<scared> Oh, no! It's coming over the top! I ruined Auntie Bear's dough!
+<sorry> Auntie Bear, I'm so sorry. The dough got big all by itself.
+<sad> I really only watched it.
+<surprised> What? It isn't ruined?
+<shy> So I didn't do anything wrong.
+<happy> And it's so soft. Just like when it was little.
+<kind> Come here. I'll teach you. Watching, watching, watching.
+<happy> Watching, watching, watching!
+
+Auntie Bear
+<happy> Ollie, the dough is ready! Soon we'll bake some bread.
+<kind> Will you watch it for me? I'm going to get some butter.
+<happy> You don't have to do a thing. Just watch.
+<happy> I'm back, dears! How is it going?
+<excited> Oh, my! What a beautiful rise!
+<laugh> Not at all, dear. Dough is supposed to rise!
+<kind> Yes. There is yeast in it. It puffs up the dough, a little at a time.
+<happy> Then you'd get bread as hard as a rock!
+<kind> You did it just right. Waiting and watching is the hardest job of all.
+<happy> Here it is! Nice, warm bread!
+<happy> It's still hot. Wait a little more.
+
+Fufu
+<happy> Hi, Ollie! What are you doing?
+<surprised> It grows when you look? Then don't look!
+<neutral> They're closed.
+<curious> Can we open them now?
+<surprised> It's even bigger!
+<scared> It grows when we look. It grows when we don't!
+<curious> Eaten what?
+<whisper> Then tell it something else. Dear dough, small is cute, too.
+<scared> It doesn't say anything. It just keeps growing!
+<surprised> It was meant to grow?
+<excited> It's huge!
+<happy> Watching, watching, watching!
+<happy> Today I learned about being impatient. Some things take time. If you wait, they turn out soft and fluffy!
+<happy> Let's open Fufu's sticker book!
+<curious> It's soft and squishy. You bake it, and it turns into bread. It's...?
+<neutral> Dough.
+<curious> The little dough slowly gets bigger and bigger. Dough can...?
+<neutral> Rise.
+<curious> You want it right now! You just can't wait! You are...?
+<neutral> Impatient.
+
+Kiki
+<excited> Mmm, it smells so good! Is there any bread?
+<laugh> Talking to the dough? What does it say?
+<excited> Then let's bake it right now! I'm hungry!
+<sad> But I'm impatient! And so is my tummy!
+<curious> What if we baked it when it was still small?
+<shy> I'm glad nobody listened to me.
+<excited> Can we eat it now?
+<sad> Wait again?
+<happy> Watching, watching, watching!
