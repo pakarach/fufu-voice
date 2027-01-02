@@ -1,74 +1,74 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Number One,,0,84debb8ea4477f1c351d
-2,Mr. Geo,happy,"Today, we're learning number one.",,0,c08970e5d12a8b073a3f
-3,Mr. Geo,happy,It's called Number One.,,0,324f2f7eeccc021680c7
+1,Mr. Geo,happy,Number One,001_MrGeo_happy.mp3,1.05,84debb8ea4477f1c351d
+2,Mr. Geo,happy,"Today, we're learning number one.",002_MrGeo_happy.mp3,2.11,c08970e5d12a8b073a3f
+3,Mr. Geo,happy,It's called Number One.,003_MrGeo_happy.mp3,1.61,324f2f7eeccc021680c7
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,A number is hiding in the box!,,0,fb4b761d9c028d23afb4
-6,Mr. Geo,happy,This is number one.,,0,1dd2ff51f32ad9dbf919
-7,Mr. Geo,kind,Say it with me! One!,,0,8150021e16b50b91427e
-8,Mr. Geo,happy,Look! Here is a drum.,,0,316494a4894dd5868c08
-9,Mr. Geo,curious,How many drums?,,0,31b286f4d97e3c559ddd
-10,Mr. Geo,happy,Look! Here is a teddy bear.,,0,4ae8fac6541c4e981bf8
-11,Mr. Geo,curious,How many teddy bears?,,0,ca5d9aacac7d1d04a0f3
-12,Mr. Geo,excited,Can you jump one time? Ready!,,0,1b659f518f2d4210c696
+5,Mr. Geo,happy,A number is hiding in the box!,005_MrGeo_happy.mp3,1.99,fb4b761d9c028d23afb4
+6,Mr. Geo,happy,This is number one.,006_MrGeo_happy.mp3,1.56,1dd2ff51f32ad9dbf919
+7,Mr. Geo,kind,Say it with me! One!,007_MrGeo_kind.mp3,2.16,8150021e16b50b91427e
+8,Mr. Geo,happy,Look! Here is a drum.,008_MrGeo_happy.mp3,1.97,316494a4894dd5868c08
+9,Mr. Geo,curious,How many drums?,009_MrGeo_curious.mp3,1.12,31b286f4d97e3c559ddd
+10,Mr. Geo,happy,Look! Here is a teddy bear.,010_MrGeo_happy.mp3,2.02,4ae8fac6541c4e981bf8
+11,Mr. Geo,curious,How many teddy bears?,011_MrGeo_curious.mp3,1.37,ca5d9aacac7d1d04a0f3
+12,Mr. Geo,excited,Can you jump one time? Ready!,012_MrGeo_excited.mp3,2.5,1b659f518f2d4210c696
 13,Mr. Geo,happy,One!,013_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
-14,Mr. Geo,happy,Look! Here is a ball.,,0,6ff2724a3806a7395ae5
-15,Mr. Geo,curious,How many balls?,,0,920800ba6f6455462263
-16,Mr. Geo,happy,Look! Here is a dog.,,0,a66efbb094b29459108b
-17,Mr. Geo,curious,How many dogs?,,0,4bf5489e8686602a5c3f
-18,Mr. Geo,excited,Can you clap one time? Ready!,,0,82690a7cff0fff60d2c4
+14,Mr. Geo,happy,Look! Here is a ball.,014_MrGeo_happy.mp3,1.83,6ff2724a3806a7395ae5
+15,Mr. Geo,curious,How many balls?,015_MrGeo_curious.mp3,0.98,920800ba6f6455462263
+16,Mr. Geo,happy,Look! Here is a dog.,016_MrGeo_happy.mp3,1.92,a66efbb094b29459108b
+17,Mr. Geo,curious,How many dogs?,017_MrGeo_curious.mp3,1.03,4bf5489e8686602a5c3f
+18,Mr. Geo,excited,Can you clap one time? Ready!,018_MrGeo_excited.mp3,2.14,82690a7cff0fff60d2c4
 19,Mr. Geo,happy,One!,019_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
-20,Mr. Geo,happy,Look! Here is a balloon.,,0,d933691b953c962ca851
-21,Mr. Geo,curious,How many balloons?,,0,24b31b0e032d10498d1e
-22,Mr. Geo,excited,Can you stomp one time? Ready!,,0,689e705a2f234aabe226
+20,Mr. Geo,happy,Look! Here is a balloon.,020_MrGeo_happy.mp3,1.98,d933691b953c962ca851
+21,Mr. Geo,curious,How many balloons?,021_MrGeo_curious.mp3,1.21,24b31b0e032d10498d1e
+22,Mr. Geo,excited,Can you stomp one time? Ready!,022_MrGeo_excited.mp3,2.5,689e705a2f234aabe226
 23,Mr. Geo,happy,One!,023_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
-24,Mr. Geo,happy,Let's find one!,,0,5a5149710e8df36e1467
-25,Mr. Geo,curious,Where is one drum?,,0,9eb6e23e5158c340bfee
-26,Mr. Geo,curious,Where is one teddy bear?,,0,06d65a5eaba9987a4d9b
-27,Mr. Geo,curious,Where is one ball?,,0,309916955e6e88dc7108
-28,Mr. Geo,curious,Where is one dog?,,0,76465081a4df8e02d653
-29,Mr. Geo,kind,Number one is back! Say it with us!,,0,f45c1b58c777294b1239
-30,Mr. Geo,cheer,Well done! Now you know number one!,,0,557c4c57bdf5c60ff7f6
-31,Mr. Geo,curious,How many necks do I have?,,0,9e1480e7dc12392a9c26
-32,Mr. Geo,laugh,That's right! Bye-bye!,,0,3ed51d95acb081bfb9c8
-33,Fufu,excited,A toy shop! This will be fun!,,0,6b140478a3ddf27cec22
-34,Fufu,curious,Which number is hiding?,,0,2d444fd3ad58dc041e62
-35,Fufu,excited,Number one!,,0,98d49d221e8c57fc20fc
+24,Mr. Geo,happy,Let's find one!,024_MrGeo_happy.mp3,1.08,5a5149710e8df36e1467
+25,Mr. Geo,curious,Where is one drum?,025_MrGeo_curious.mp3,1.4,9eb6e23e5158c340bfee
+26,Mr. Geo,curious,Where is one teddy bear?,026_MrGeo_curious.mp3,1.68,06d65a5eaba9987a4d9b
+27,Mr. Geo,curious,Where is one ball?,027_MrGeo_curious.mp3,1.43,309916955e6e88dc7108
+28,Mr. Geo,curious,Where is one dog?,028_MrGeo_curious.mp3,1.37,76465081a4df8e02d653
+29,Mr. Geo,kind,Number one is back! Say it with us!,029_MrGeo_kind.mp3,2.65,f45c1b58c777294b1239
+30,Mr. Geo,cheer,Well done! Now you know number one!,030_MrGeo_cheer.mp3,2.84,557c4c57bdf5c60ff7f6
+31,Mr. Geo,curious,How many necks do I have?,031_MrGeo_curious.mp3,1.61,9e1480e7dc12392a9c26
+32,Mr. Geo,laugh,That's right! Bye-bye!,032_MrGeo_laugh.mp3,2.81,3ed51d95acb081bfb9c8
+33,Fufu,excited,A toy shop! This will be fun!,033_Fufu_excited.mp3,2.44,6b140478a3ddf27cec22
+34,Fufu,curious,Which number is hiding?,034_Fufu_curious.mp3,1.37,2d444fd3ad58dc041e62
+35,Fufu,excited,Number one!,035_Fufu_excited.mp3,1.12,98d49d221e8c57fc20fc
 36,Fufu,happy,One!,036_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
-37,Fufu,excited,One drum!,,0,01bc0029593c53927e69
-38,Fufu,laugh,"Boom, boom! So loud!",,0,f0b83cf453facf9ef737
+37,Fufu,excited,One drum!,037_Fufu_excited.mp3,1.22,01bc0029593c53927e69
+38,Fufu,laugh,"Boom, boom! So loud!",038_Fufu_laugh.mp3,2.96,f0b83cf453facf9ef737
 39,Fufu,happy,One!,039_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
-40,Fufu,excited,One teddy bear!,,0,fc0baff1333a1d8c8d7b
-41,Fufu,laugh,We did it!,,0,552656f1dfe7a50ccf08
-42,Toby1x,excited,Number one!,,0,dda40b872101ec5a1fbf
-43,Toby1x,laugh,Number one stands up so straight!,,0,a62a152df69798760fca
+40,Fufu,excited,One teddy bear!,040_Fufu_excited.mp3,1.29,fc0baff1333a1d8c8d7b
+41,Fufu,laugh,We did it!,041_Fufu_laugh.mp3,1.64,552656f1dfe7a50ccf08
+42,Toby1x,excited,Number one!,042_Toby1x_excited.mp3,1.1,dda40b872101ec5a1fbf
+43,Toby1x,laugh,Number one stands up so straight!,043_Toby1x_laugh.mp3,2.86,a62a152df69798760fca
 44,Toby1x,happy,One!,044_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
-45,Toby1x,excited,One drum!,,0,791b0c51506dd007c828
+45,Toby1x,excited,One drum!,045_Toby1x_excited.mp3,1.1,791b0c51506dd007c828
 46,Toby1x,happy,One!,046_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
-47,Toby1x,excited,One teddy bear!,,0,b792e1be084d173b7f2d
-48,Toby1x,happy,One big hug for one teddy!,,0,3eb4f6496bda56a9382a
-49,Toby1x,laugh,We did it!,,0,2a4cc89764dc5e373d33
+47,Toby1x,excited,One teddy bear!,047_Toby1x_excited.mp3,1.35,b792e1be084d173b7f2d
+48,Toby1x,happy,One big hug for one teddy!,048_Toby1x_happy.mp3,2.07,3eb4f6496bda56a9382a
+49,Toby1x,laugh,We did it!,049_Toby1x_laugh.mp3,1.4,2a4cc89764dc5e373d33
 50,Kiki,happy,One!,050_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
-51,Kiki,excited,One ball!,,0,5b6f47cd68d1bd3973c7
+51,Kiki,excited,One ball!,051_Kiki_excited.mp3,1.16,5b6f47cd68d1bd3973c7
 52,Kiki,happy,One!,052_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
-53,Kiki,excited,One dog!,,0,0f34b191a2b88dc06e25
-54,Kiki,laugh,It looks just like Toby!,,0,f62ab1bd76a910cf90eb
-55,Kiki,laugh,We did it!,,0,a9039ff1d250064e54ac
+53,Kiki,excited,One dog!,053_Kiki_excited.mp3,1.16,0f34b191a2b88dc06e25
+54,Kiki,laugh,It looks just like Toby!,054_Kiki_laugh.mp3,2.56,f62ab1bd76a910cf90eb
+55,Kiki,laugh,We did it!,055_Kiki_laugh.mp3,1.77,a9039ff1d250064e54ac
 56,Kiki,happy,One!,056_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
-57,Kiki,excited,One balloon!,,0,5d1779ce1cd46a8f1e9a
-58,Kiki,laugh,We did it!,,0,a9039ff1d250064e54ac
+57,Kiki,excited,One balloon!,057_Kiki_excited.mp3,1.32,5d1779ce1cd46a8f1e9a
+58,Kiki,laugh,We did it!,058_Kiki_laugh.mp3,1.77,a9039ff1d250064e54ac
 59,Mimi,happy,One!,059_Mimi_happy.mp3,0.69,79247152322e53aed7f4
-60,Mimi,excited,One ball!,,0,84a92f1f78363a148dc5
-61,Mimi,laugh,"Boing, boing!",,0,ec0a08244a576e25ece5
+60,Mimi,excited,One ball!,060_Mimi_excited.mp3,1.11,84a92f1f78363a148dc5
+61,Mimi,laugh,"Boing, boing!",061_Mimi_laugh.mp3,1.92,ec0a08244a576e25ece5
 62,Mimi,happy,One!,062_Mimi_happy.mp3,0.69,79247152322e53aed7f4
-63,Mimi,excited,One dog!,,0,6fe49e0e382caae9e9f7
+63,Mimi,excited,One dog!,063_Mimi_excited.mp3,1.1,6fe49e0e382caae9e9f7
 64,Mimi,laugh,We did it!,064_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
 65,Mimi,happy,One!,065_Mimi_happy.mp3,0.69,79247152322e53aed7f4
-66,Mimi,excited,One balloon!,,0,f4cafaddd868861de508
-67,Mimi,laugh,"Hold on, or it will float away!",,0,29fe862c1e0277d2ba33
+66,Mimi,excited,One balloon!,066_Mimi_excited.mp3,1.22,f4cafaddd868861de508
+67,Mimi,laugh,"Hold on, or it will float away!",067_Mimi_laugh.mp3,2.7,29fe862c1e0277d2ba33
 68,Mimi,laugh,We did it!,068_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
-69,Bao Bao,excited,Here! One drum!,,0,4ca056283c20e1be5e46
-70,Bao Bao,excited,Here! One ball!,,0,cbb7474f845e71b8d013
-71,Bao Bao,laugh,One! But it is as long as ten!,,0,91403ffa93448b27cb2d
-72,Ollie,excited,Here! One teddy bear!,,0,65f5d52e413b8ca74ae0
-73,Ollie,excited,Here! One dog!,,0,7e4a73c8f02fa1f44908
+69,Bao Bao,excited,Here! One drum!,069_BaoBao_excited.mp3,1.73,4ca056283c20e1be5e46
+70,Bao Bao,excited,Here! One ball!,070_BaoBao_excited.mp3,1.68,cbb7474f845e71b8d013
+71,Bao Bao,laugh,One! But it is as long as ten!,071_BaoBao_laugh.mp3,3.97,91403ffa93448b27cb2d
+72,Ollie,excited,Here! One teddy bear!,072_Ollie_excited.mp3,2.0,65f5d52e413b8ca74ae0
+73,Ollie,excited,Here! One dog!,073_Ollie_excited.mp3,1.55,7e4a73c8f02fa1f44908

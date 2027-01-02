@@ -1,73 +1,73 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Number Two,,0,8738a4974acc4eaaa4d7
-2,Mr. Geo,happy,"Today, we're learning number two.",,0,e430ff9b98cfbc4de5e8
-3,Mr. Geo,happy,It's called Number Two.,,0,58179a7072eb3e5e8897
+1,Mr. Geo,happy,Number Two,001_MrGeo_happy.mp3,0.99,8738a4974acc4eaaa4d7
+2,Mr. Geo,happy,"Today, we're learning number two.",002_MrGeo_happy.mp3,2.06,e430ff9b98cfbc4de5e8
+3,Mr. Geo,happy,It's called Number Two.,003_MrGeo_happy.mp3,1.59,58179a7072eb3e5e8897
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,A number is hiding in Mimi's chest!,,0,e8de38c05521ab36853d
-6,Mr. Geo,happy,This is number two.,,0,a41202d1d58873117461
-7,Mr. Geo,kind,Say it with me! Two!,,0,9c446616cd55d862ba0c
-8,Mr. Geo,happy,Let's count the cats!,,0,5695fdec98ef605d3aa7
-9,Mr. Geo,curious,How many cats?,,0,144765235f2b1b30525f
-10,Mr. Geo,happy,Let's count the cookies!,,0,59f583d504d4833d411d
-11,Mr. Geo,curious,How many cookies?,,0,3dc2122f78bb2eb2de47
-12,Mr. Geo,excited,Can you jump two times? Ready!,,0,a583e3f5fdb23b380eaa
+5,Mr. Geo,happy,A number is hiding in Mimi's chest!,005_MrGeo_happy.mp3,2.51,e8de38c05521ab36853d
+6,Mr. Geo,happy,This is number two.,006_MrGeo_happy.mp3,1.51,a41202d1d58873117461
+7,Mr. Geo,kind,Say it with me! Two!,007_MrGeo_kind.mp3,2.0,9c446616cd55d862ba0c
+8,Mr. Geo,happy,Let's count the cats!,008_MrGeo_happy.mp3,1.4,5695fdec98ef605d3aa7
+9,Mr. Geo,curious,How many cats?,009_MrGeo_curious.mp3,1.07,144765235f2b1b30525f
+10,Mr. Geo,happy,Let's count the cookies!,010_MrGeo_happy.mp3,1.48,59f583d504d4833d411d
+11,Mr. Geo,curious,How many cookies?,011_MrGeo_curious.mp3,1.07,3dc2122f78bb2eb2de47
+12,Mr. Geo,excited,Can you jump two times? Ready!,012_MrGeo_excited.mp3,2.37,a583e3f5fdb23b380eaa
 13,Mr. Geo,happy,One!,013_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
 14,Mr. Geo,happy,Two!,014_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
-15,Mr. Geo,happy,Let's count the flowers!,,0,37a93178214c94453497
-16,Mr. Geo,curious,How many flowers?,,0,eed3bf47b4e97df63193
-17,Mr. Geo,happy,Let's count the bunnies!,,0,de8502b94732d70fd8b1
-18,Mr. Geo,curious,How many bunnies?,,0,b4bdc2d514ed24c760ac
-19,Mr. Geo,excited,Can you clap two times? Ready!,,0,925b291ab2046305ac3b
+15,Mr. Geo,happy,Let's count the flowers!,015_MrGeo_happy.mp3,1.56,37a93178214c94453497
+16,Mr. Geo,curious,How many flowers?,016_MrGeo_curious.mp3,1.07,eed3bf47b4e97df63193
+17,Mr. Geo,happy,Let's count the bunnies!,017_MrGeo_happy.mp3,1.49,de8502b94732d70fd8b1
+18,Mr. Geo,curious,How many bunnies?,018_MrGeo_curious.mp3,1.0,b4bdc2d514ed24c760ac
+19,Mr. Geo,excited,Can you clap two times? Ready!,019_MrGeo_excited.mp3,2.21,925b291ab2046305ac3b
 20,Mr. Geo,happy,One!,020_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
 21,Mr. Geo,happy,Two!,021_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
-22,Mr. Geo,happy,Let's find two!,,0,073e805cf6b2f01d3ce8
-23,Mr. Geo,curious,Where are two cats?,,0,38df811711199e5efbab
-24,Mr. Geo,curious,Where are two cookies?,,0,d5d16f0564d59a703ffd
-25,Mr. Geo,curious,Where are two flowers?,,0,6e99df4bf5fd9e561ea9
-26,Mr. Geo,curious,Where are two bunnies?,,0,2fdc1c2614d0eb23af94
-27,Mr. Geo,kind,Number two is back! Say it with us!,,0,9b5d985bb5be8b6df74c
-28,Mr. Geo,cheer,Well done! Now you know number two!,,0,9ace90dde9d7cd75966c
-29,Mr. Geo,curious,How many pencils are on my head?,,0,fe72f65338aa88111bf1
-30,Mr. Geo,laugh,Both! Bye-bye!,,0,ce197b093282c9ffc7d8
-31,Mimi,excited,Welcome to Mimi's house!,,0,4455371017507248d69d
-32,Mimi,curious,Which number is hiding?,,0,84258d937c2a35a0f6f0
-33,Mimi,excited,Number two!,,0,be7ae22b19018f2debe0
+22,Mr. Geo,happy,Let's find two!,022_MrGeo_happy.mp3,1.2,073e805cf6b2f01d3ce8
+23,Mr. Geo,curious,Where are two cats?,023_MrGeo_curious.mp3,1.44,38df811711199e5efbab
+24,Mr. Geo,curious,Where are two cookies?,024_MrGeo_curious.mp3,1.4,d5d16f0564d59a703ffd
+25,Mr. Geo,curious,Where are two flowers?,025_MrGeo_curious.mp3,1.5,6e99df4bf5fd9e561ea9
+26,Mr. Geo,curious,Where are two bunnies?,026_MrGeo_curious.mp3,1.37,2fdc1c2614d0eb23af94
+27,Mr. Geo,kind,Number two is back! Say it with us!,027_MrGeo_kind.mp3,2.51,9b5d985bb5be8b6df74c
+28,Mr. Geo,cheer,Well done! Now you know number two!,028_MrGeo_cheer.mp3,2.84,9ace90dde9d7cd75966c
+29,Mr. Geo,curious,How many pencils are on my head?,029_MrGeo_curious.mp3,1.77,fe72f65338aa88111bf1
+30,Mr. Geo,laugh,Both! Bye-bye!,030_MrGeo_laugh.mp3,2.56,ce197b093282c9ffc7d8
+31,Mimi,excited,Welcome to Mimi's house!,031_Mimi_excited.mp3,1.66,4455371017507248d69d
+32,Mimi,curious,Which number is hiding?,032_Mimi_curious.mp3,1.44,84258d937c2a35a0f6f0
+33,Mimi,excited,Number two!,033_Mimi_excited.mp3,1.01,be7ae22b19018f2debe0
 34,Mimi,happy,One!,034_Mimi_happy.mp3,0.69,79247152322e53aed7f4
 35,Mimi,happy,Two!,035_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
-36,Mimi,excited,Two cats!,,0,beaa2a69a16ee1a80b79
-37,Mimi,happy,Two cats! They're Mimi's friends!,,0,f7da6ee1fbd6d516109b
+36,Mimi,excited,Two cats!,036_Mimi_excited.mp3,1.2,beaa2a69a16ee1a80b79
+37,Mimi,happy,Two cats! They're Mimi's friends!,037_Mimi_happy.mp3,2.63,f7da6ee1fbd6d516109b
 38,Mimi,happy,One!,038_Mimi_happy.mp3,0.69,79247152322e53aed7f4
 39,Mimi,happy,Two!,039_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
-40,Mimi,excited,Two cookies!,,0,c2ad9907b66196bc96c1
+40,Mimi,excited,Two cookies!,040_Mimi_excited.mp3,1.29,c2ad9907b66196bc96c1
 41,Mimi,laugh,We did it!,041_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
-42,Bao Bao,excited,Number two!,,0,fd8cfffb2817afa81673
-43,Bao Bao,laugh,Number two bends like a swan!,,0,5b62bb829ffd52ecd562
+42,Bao Bao,excited,Number two!,042_BaoBao_excited.mp3,1.16,fd8cfffb2817afa81673
+43,Bao Bao,laugh,Number two bends like a swan!,043_BaoBao_laugh.mp3,3.58,5b62bb829ffd52ecd562
 44,Bao Bao,happy,One!,044_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
 45,Bao Bao,happy,Two!,045_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
-46,Bao Bao,excited,Two cats!,,0,fa0ff5ae9310735e4cd8
+46,Bao Bao,excited,Two cats!,046_BaoBao_excited.mp3,1.35,fa0ff5ae9310735e4cd8
 47,Bao Bao,happy,One!,047_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
 48,Bao Bao,happy,Two!,048_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
-49,Bao Bao,excited,Two cookies!,,0,9bac3f8ac15de3b5bd9f
-50,Bao Bao,laugh,"Can Bao Bao have both, please?",,0,5ffe8ea7364cf30d8ea8
-51,Bao Bao,laugh,We did it!,,0,16fc4689abe716cccc5c
+49,Bao Bao,excited,Two cookies!,049_BaoBao_excited.mp3,1.39,9bac3f8ac15de3b5bd9f
+50,Bao Bao,laugh,"Can Bao Bao have both, please?",050_BaoBao_laugh.mp3,2.91,5ffe8ea7364cf30d8ea8
+51,Bao Bao,laugh,We did it!,051_BaoBao_laugh.mp3,1.9,16fc4689abe716cccc5c
 52,Toby1x,happy,One!,052_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
 53,Toby1x,happy,Two!,053_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
-54,Toby1x,excited,Two flowers!,,0,e9c839d3bec16aeb3add
+54,Toby1x,excited,Two flowers!,054_Toby1x_excited.mp3,1.29,e9c839d3bec16aeb3add
 55,Toby1x,happy,One!,055_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
 56,Toby1x,happy,Two!,056_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
-57,Toby1x,excited,Two bunnies!,,0,c2f83f92edf30b4dc148
-58,Toby1x,laugh,They hop together!,,0,08f00f458c1c9530ac30
-59,Toby1x,laugh,We did it!,,0,2a4cc89764dc5e373d33
+57,Toby1x,excited,Two bunnies!,057_Toby1x_excited.mp3,1.13,c2f83f92edf30b4dc148
+58,Toby1x,laugh,They hop together!,058_Toby1x_laugh.mp3,1.73,08f00f458c1c9530ac30
+59,Toby1x,laugh,We did it!,059_Toby1x_laugh.mp3,1.4,2a4cc89764dc5e373d33
 60,Ollie,happy,One!,060_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
 61,Ollie,happy,Two!,061_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
-62,Ollie,excited,Two flowers!,,0,391aa93c5f84f0a3d3aa
-63,Ollie,happy,"One for Mimi, one for Mr. Geo!",,0,e8e0d11c7e7e742adc87
+62,Ollie,excited,Two flowers!,062_Ollie_excited.mp3,1.41,391aa93c5f84f0a3d3aa
+63,Ollie,happy,"One for Mimi, one for Mr. Geo!",063_Ollie_happy.mp3,2.71,e8e0d11c7e7e742adc87
 64,Ollie,happy,One!,064_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
 65,Ollie,happy,Two!,065_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
-66,Ollie,excited,Two bunnies!,,0,2dd0fc74863e90427999
+66,Ollie,excited,Two bunnies!,066_Ollie_excited.mp3,1.34,2dd0fc74863e90427999
 67,Ollie,laugh,We did it!,067_Ollie_laugh.mp3,1.94,1d9ec510e08119028c48
-68,Fufu,excited,Here! Two cats!,,0,ac493422ae486ef4d92a
-69,Fufu,excited,Here! Two flowers!,,0,1828b6651d02b195345d
-70,Kiki,excited,Here! Two cookies!,,0,e583eda5583712dc6ef7
-71,Kiki,excited,Here! Two bunnies!,,0,403e9d400dfd1f16e961
-72,Kiki,laugh,"Two! For writing, or for scratching?",,0,b0099d3170cca00d979b
+68,Fufu,excited,Here! Two cats!,068_Fufu_excited.mp3,1.61,ac493422ae486ef4d92a
+69,Fufu,excited,Here! Two flowers!,069_Fufu_excited.mp3,1.71,1828b6651d02b195345d
+70,Kiki,excited,Here! Two cookies!,070_Kiki_excited.mp3,1.69,e583eda5583712dc6ef7
+71,Kiki,excited,Here! Two bunnies!,071_Kiki_excited.mp3,1.79,403e9d400dfd1f16e961
+72,Kiki,laugh,"Two! For writing, or for scratching?",072_Kiki_laugh.mp3,3.52,b0099d3170cca00d979b

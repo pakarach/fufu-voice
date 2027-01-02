@@ -1,70 +1,70 @@
 no,character,emotion,text,file,seconds,hash
-1,Ollie,curious,Ollie Is One Beat Late,,0,7b12500fd941c97f2f13
-2,Ollie,shy,"I'm, um, not much of a dancer.",,0,dde1f753baa2fe84d90c
-3,Ollie,neutral,Up.,,0,284c443df0242aa6fa20
-4,Ollie,scared,Oh. Down.,,0,ba8a8fc7c0ea1fa964db
-5,Ollie,sad,I'm always one beat late.,,0,a8da29b575e87699fd60
-6,Ollie,sad,"Up, down, huh? Is it over?",,0,a81b6337b2b5643b180c
-7,Ollie,sad,My ears hear it. But there's a lot of me to move. I just can't keep up.,,0,4c389aec64070acbda83
-8,Ollie,neutral,You three go ahead. I'll watch from over here.,,0,776f24c3dbdd83cce4aa
-9,Ollie,kind,I can clap for you. I'm good at clapping.,,0,3b8c7cdaca78367a87f6
-10,Ollie,happy,Go on. You'll be late.,,0,5f69c5fca2d73e266eed
-11,Ollie,sad,The lanterns are so pretty. They go up one by one.,,0,c44e32efbf8c74cd8de8
-12,Ollie,neutral,"Fufu, look at the lanterns. They don't go up together.",,0,c034fadfe56d4434000b
-13,Ollie,surprised,Huh? What did you just say?,,0,7abae14eba8301201698
-14,Ollie,excited,"One after another! Fufu, come and help me!",,0,21da67ffd090f0b7a2da
-15,Ollie,excited,Everyone! I have a new dance!,,0,a0deeb0f13f059195056
-16,Ollie,neutral,Mimi goes up first. Then Bao Bao. Then Toby. Then me.,,0,069d9f33f7e566de0b70
-17,Ollie,happy,No. Everyone is one beat behind the friend beside them.,,0,f25f24191bde58ded425
+1,Ollie,curious,Ollie Is One Beat Late,001_Ollie_curious.mp3,2.09,7b12500fd941c97f2f13
+2,Ollie,shy,"I'm, um, not much of a dancer.",002_Ollie_shy.mp3,2.78,dde1f753baa2fe84d90c
+3,Ollie,neutral,Up.,003_Ollie_neutral.mp3,0.48,284c443df0242aa6fa20
+4,Ollie,scared,Oh. Down.,004_Ollie_scared.mp3,1.41,ba8a8fc7c0ea1fa964db
+5,Ollie,sad,I'm always one beat late.,005_Ollie_sad.mp3,2.29,a8da29b575e87699fd60
+6,Ollie,sad,"Up, down, huh? Is it over?",006_Ollie_sad.mp3,3.15,a81b6337b2b5643b180c
+7,Ollie,sad,My ears hear it. But there's a lot of me to move. I just can't keep up.,007_Ollie_sad.mp3,5.65,4c389aec64070acbda83
+8,Ollie,neutral,You three go ahead. I'll watch from over here.,008_Ollie_neutral.mp3,2.51,776f24c3dbdd83cce4aa
+9,Ollie,kind,I can clap for you. I'm good at clapping.,009_Ollie_kind.mp3,2.71,3b8c7cdaca78367a87f6
+10,Ollie,happy,Go on. You'll be late.,010_Ollie_happy.mp3,1.49,5f69c5fca2d73e266eed
+11,Ollie,sad,The lanterns are so pretty. They go up one by one.,011_Ollie_sad.mp3,4.54,c44e32efbf8c74cd8de8
+12,Ollie,neutral,"Fufu, look at the lanterns. They don't go up together.",012_Ollie_neutral.mp3,3.39,c034fadfe56d4434000b
+13,Ollie,surprised,Huh? What did you just say?,013_Ollie_surprised.mp3,1.77,7abae14eba8301201698
+14,Ollie,excited,"One after another! Fufu, come and help me!",014_Ollie_excited.mp3,3.24,21da67ffd090f0b7a2da
+15,Ollie,excited,Everyone! I have a new dance!,015_Ollie_excited.mp3,2.35,a0deeb0f13f059195056
+16,Ollie,neutral,Mimi goes up first. Then Bao Bao. Then Toby. Then me.,016_Ollie_neutral.mp3,4.68,069d9f33f7e566de0b70
+17,Ollie,happy,No. Everyone is one beat behind the friend beside them.,017_Ollie_happy.mp3,3.87,f25f24191bde58ded425
 18,Ollie,excited,Up!,018_Ollie_excited.mp3,0.54,aff90579d4892b70d6a1
-19,Ollie,laugh,I can teach you. I'm an expert at being slow!,,0,70f17cf19fa12c3f0551
-20,Ollie,happy,"I just found out that late can be lovely, too.",,0,534afa70807acb9a416a
-21,Ollie,laugh,I am! I'm just one beat late!,,0,9f4ea32ede809b61113e
-22,Ollie,excited,All aboard!,,0,a37ccf11e91f2e8d3dbc
-23,Mimi,excited,Look at all the lights at the night fair!,,0,828d2816f7b0c826caf3
-24,Mimi,happy,Then let's enter! I'll make up the dance.,,0,58d6922c0fa753e9ae3f
-25,Mimi,kind,"It's easy. Arms up, arms down, and turn around.",,0,a586e6d68f7142f9fca2
-26,Mimi,excited,"Ready? One, two, up!",,0,b4b7d3ec315181ed6136
-27,Mimi,kind,That's all right. Let's try again. Listen to the music.,,0,3691e97ac17f7d2834c7
-28,Mimi,excited,"One, two, up, down, around!",,0,b71d3edbe9a174d33d80
-29,Mimi,scared,"What do we do? If we're not together, we won't win.",,0,48a0f4a9cdd7858f8d42
-30,Mimi,sad,Ollie...,,0,ecb9e7bcf19b739f47bf
-31,Mimi,surprised,Ollie! But it's our turn now!,,0,e344e3f9e0765ceddc7f
-32,Mimi,excited,"Let's try it! One, two, up!",,0,68aa6e45ead43242dd0f
-33,Mimi,excited,It's beautiful! One more time! A bigger wave!,,0,4dd637834b6027801485
-34,Mimi,sorry,"I'm sorry, Ollie. I only wanted us all to match.",,0,e4ce450810eb60a696f8
-35,Mimi,kind,"Without someone slow, there wouldn't be any wave.",,0,5a64ff2733e52f5ac038
-36,Mimi,excited,All aboard!,,0,e269013cc87732a3325a
-37,Toby1x,excited,"There's a dance contest, too! The prize is a free ride on the swinging ship!",,0,70f6a287d5f1b845b05e
-38,Toby1x,excited,"Up, down, around! I've got it!",,0,9b145a7bbca3023ecbb7
-39,Toby1x,laugh,"Ollie, now it's down!",,0,a9aec0256cd1e0395d0c
-40,Toby1x,curious,"Ollie, your legs are so long. Why are you slow?",,0,520c8457cb9d73150989
-41,Toby1x,sad,But the ship has four seats.,,0,cedda23672fcdbf39afc
-42,Toby1x,surprised,One beat late? That's what Ollie always does!,,0,a887837755dd00c6c9bf
-43,Toby1x,excited,Up!,,0,c0254ea27fac3c8dcf36
-44,Toby1x,excited,"I thought this would be easy, but I have to wait! Waiting is so hard!",,0,f2a7f2652f91ca527b31
-45,Toby1x,excited,Hooray! To the ship! Quick!,,0,6ba7733b406b95d1ae5d
-46,Toby1x,excited,All aboard!,,0,c48b26c7e49db704a026
-47,Bao Bao,happy,I've always wanted to ride that ship.,,0,80a90d6f5d31ae875bc1
-48,Bao Bao,neutral,"And now we're turning, Ollie.",,0,ddc83a0ffb65e8a657fa
-49,Bao Bao,whisper,"Mimi, it's almost our turn.",,0,a308e8cd5ad5abddd080
-50,Bao Bao,sad,It looks so empty without Ollie.,,0,c18b3900d01bd1d9dc0e
-51,Bao Bao,curious,We don't have to go together?,,0,0747d0bb2111fb98b4b8
-52,Bao Bao,happy,Up!,,0,47eb807d425667fabca3
-53,Bao Bao,surprised,"Look! Everyone watching is doing it, too!",,0,8c1f9ff4ef9e0ea5d160
-54,Bao Bao,curious,"Ollie, aren't you coming?",,0,a2c5ad4894408b46b07d
-55,Bao Bao,excited,All aboard!,,0,009b38f5c1d08252595b
-56,Fufu,happy,"Ollie, why are you standing here all alone?",,0,e8e31146b28c8e411d57
-57,Fufu,curious,"You're right. This one goes first, and that one goes next.",,0,97c6f59422620832ad05
-58,Fufu,happy,"If they all went up at once, it wouldn't be this pretty.",,0,254b6061faa799558ae5
-59,Fufu,curious,"I said, it's prettier when they go one after another.",,0,bb27238e3505f91c7286
-60,Fufu,excited,Wow! Look at that! You make a wave!,,0,c3d28b678762d42a3e73
-61,Fufu,excited,They called your names! You won the ride!,,0,caa773a27ac92eaa8a08
-62,Fufu,happy,Today I learned that we don't all have to match. Fast and slow together can make a wave!,,0,ccf0e33ae0f1e07ccd54
+19,Ollie,laugh,I can teach you. I'm an expert at being slow!,019_Ollie_laugh.mp3,4.24,70f17cf19fa12c3f0551
+20,Ollie,happy,"I just found out that late can be lovely, too.",020_Ollie_happy.mp3,2.88,534afa70807acb9a416a
+21,Ollie,laugh,I am! I'm just one beat late!,021_Ollie_laugh.mp3,3.45,9f4ea32ede809b61113e
+22,Ollie,excited,All aboard!,022_Ollie_excited.mp3,1.07,a37ccf11e91f2e8d3dbc
+23,Mimi,excited,Look at all the lights at the night fair!,023_Mimi_excited.mp3,2.23,828d2816f7b0c826caf3
+24,Mimi,happy,Then let's enter! I'll make up the dance.,024_Mimi_happy.mp3,2.47,58d6922c0fa753e9ae3f
+25,Mimi,kind,"It's easy. Arms up, arms down, and turn around.",025_Mimi_kind.mp3,4.13,a586e6d68f7142f9fca2
+26,Mimi,excited,"Ready? One, two, up!",026_Mimi_excited.mp3,2.49,b4b7d3ec315181ed6136
+27,Mimi,kind,That's all right. Let's try again. Listen to the music.,027_Mimi_kind.mp3,3.58,3691e97ac17f7d2834c7
+28,Mimi,excited,"One, two, up, down, around!",028_Mimi_excited.mp3,3.27,b71d3edbe9a174d33d80
+29,Mimi,scared,"What do we do? If we're not together, we won't win.",029_Mimi_scared.mp3,3.43,48a0f4a9cdd7858f8d42
+30,Mimi,sad,Ollie...,030_Mimi_sad.mp3,0.94,ecb9e7bcf19b739f47bf
+31,Mimi,surprised,Ollie! But it's our turn now!,031_Mimi_surprised.mp3,2.17,e344e3f9e0765ceddc7f
+32,Mimi,excited,"Let's try it! One, two, up!",032_Mimi_excited.mp3,2.81,68aa6e45ead43242dd0f
+33,Mimi,excited,It's beautiful! One more time! A bigger wave!,033_Mimi_excited.mp3,3.8,4dd637834b6027801485
+34,Mimi,sorry,"I'm sorry, Ollie. I only wanted us all to match.",034_Mimi_sorry.mp3,3.54,e4ce450810eb60a696f8
+35,Mimi,kind,"Without someone slow, there wouldn't be any wave.",035_Mimi_kind.mp3,3.2,5a64ff2733e52f5ac038
+36,Mimi,excited,All aboard!,036_Mimi_excited.mp3,1.11,e269013cc87732a3325a
+37,Toby1x,excited,"There's a dance contest, too! The prize is a free ride on the swinging ship!",037_Toby1x_excited.mp3,4.11,70f6a287d5f1b845b05e
+38,Toby1x,excited,"Up, down, around! I've got it!",038_Toby1x_excited.mp3,2.26,9b145a7bbca3023ecbb7
+39,Toby1x,laugh,"Ollie, now it's down!",039_Toby1x_laugh.mp3,2.07,a9aec0256cd1e0395d0c
+40,Toby1x,curious,"Ollie, your legs are so long. Why are you slow?",040_Toby1x_curious.mp3,2.99,520c8457cb9d73150989
+41,Toby1x,sad,But the ship has four seats.,041_Toby1x_sad.mp3,1.94,cedda23672fcdbf39afc
+42,Toby1x,surprised,One beat late? That's what Ollie always does!,042_Toby1x_surprised.mp3,2.92,a887837755dd00c6c9bf
+43,Toby1x,excited,Up!,043_Toby1x_excited.mp3,0.32,c0254ea27fac3c8dcf36
+44,Toby1x,excited,"I thought this would be easy, but I have to wait! Waiting is so hard!",044_Toby1x_excited.mp3,4.1,f2a7f2652f91ca527b31
+45,Toby1x,excited,Hooray! To the ship! Quick!,045_Toby1x_excited.mp3,2.08,6ba7733b406b95d1ae5d
+46,Toby1x,excited,All aboard!,046_Toby1x_excited.mp3,1.03,c48b26c7e49db704a026
+47,Bao Bao,happy,I've always wanted to ride that ship.,047_BaoBao_happy.mp3,2.48,80a90d6f5d31ae875bc1
+48,Bao Bao,neutral,"And now we're turning, Ollie.",048_BaoBao_neutral.mp3,1.92,ddc83a0ffb65e8a657fa
+49,Bao Bao,whisper,"Mimi, it's almost our turn.",049_BaoBao_whisper.mp3,2.4,a308e8cd5ad5abddd080
+50,Bao Bao,sad,It looks so empty without Ollie.,050_BaoBao_sad.mp3,2.62,c18b3900d01bd1d9dc0e
+51,Bao Bao,curious,We don't have to go together?,051_BaoBao_curious.mp3,1.79,0747d0bb2111fb98b4b8
+52,Bao Bao,happy,Up!,052_BaoBao_happy.mp3,0.53,47eb807d425667fabca3
+53,Bao Bao,surprised,"Look! Everyone watching is doing it, too!",053_BaoBao_surprised.mp3,3.06,8c1f9ff4ef9e0ea5d160
+54,Bao Bao,curious,"Ollie, aren't you coming?",054_BaoBao_curious.mp3,1.58,a2c5ad4894408b46b07d
+55,Bao Bao,excited,All aboard!,055_BaoBao_excited.mp3,1.19,009b38f5c1d08252595b
+56,Fufu,happy,"Ollie, why are you standing here all alone?",056_Fufu_happy.mp3,2.47,e8e31146b28c8e411d57
+57,Fufu,curious,"You're right. This one goes first, and that one goes next.",057_Fufu_curious.mp3,3.37,97c6f59422620832ad05
+58,Fufu,happy,"If they all went up at once, it wouldn't be this pretty.",058_Fufu_happy.mp3,3.1,254b6061faa799558ae5
+59,Fufu,curious,"I said, it's prettier when they go one after another.",059_Fufu_curious.mp3,3.19,bb27238e3505f91c7286
+60,Fufu,excited,Wow! Look at that! You make a wave!,060_Fufu_excited.mp3,2.92,c3d28b678762d42a3e73
+61,Fufu,excited,They called your names! You won the ride!,061_Fufu_excited.mp3,2.71,caa773a27ac92eaa8a08
+62,Fufu,happy,Today I learned that we don't all have to match. Fast and slow together can make a wave!,062_Fufu_happy.mp3,5.14,ccf0e33ae0f1e07ccd54
 63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-64,Fufu,curious,"After dark there are lanterns, candy, and rides. It's the...?",,0,c914eacb0be01b23e4a7
-65,Fufu,neutral,Night fair.,,0,7cbb0acf8e7c48a611e0
-66,Fufu,curious,"You try and try, but the others are always ahead. You...?",,0,1f638945784db5fe696a
+64,Fufu,curious,"After dark there are lanterns, candy, and rides. It's the...?",064_Fufu_curious.mp3,3.84,c914eacb0be01b23e4a7
+65,Fufu,neutral,Night fair.,065_Fufu_neutral.mp3,0.87,7cbb0acf8e7c48a611e0
+66,Fufu,curious,"You try and try, but the others are always ahead. You...?",066_Fufu_curious.mp3,3.61,1f638945784db5fe696a
 67,Fufu,neutral,Can't keep up.,067_Fufu_neutral.mp3,1.01,fa5adc16007a2af7d8c5
-68,Fufu,curious,"Arms go up one friend at a time, all down the line. You...?",,0,fb006df4ac43fce5c5da
-69,Fufu,neutral,Make a wave.,,0,dd1411471112eff4e191
+68,Fufu,curious,"Arms go up one friend at a time, all down the line. You...?",068_Fufu_curious.mp3,3.96,fb006df4ac43fce5c5da
+69,Fufu,neutral,Make a wave.,069_Fufu_neutral.mp3,0.98,dd1411471112eff4e191

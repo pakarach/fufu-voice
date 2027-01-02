@@ -1,66 +1,66 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Who Is Hiding in the Jungle?,,0,66c476e8b80a16d8f7f4
-2,Mr. Geo,happy,"Today, we're playing peekaboo.",,0,8d3dc4dd01cde62ba6aa
-3,Mr. Geo,happy,It's called Who Is Hiding in the Jungle?.,,0,6e536265ceeca12fe21c
+1,Mr. Geo,happy,Who Is Hiding in the Jungle?,001_MrGeo_happy.mp3,1.76,66c476e8b80a16d8f7f4
+2,Mr. Geo,happy,"Today, we're playing peekaboo.",002_MrGeo_happy.mp3,1.91,8d3dc4dd01cde62ba6aa
+3,Mr. Geo,happy,It's called Who Is Hiding in the Jungle?.,003_MrGeo_happy.mp3,2.35,6e536265ceeca12fe21c
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Not so quiet! Someone is hiding!,,0,fb8ef681067eb87a447e
-6,Mr. Geo,curious,"Look! I can see long, long ears. Who is it?",,0,80870fc631b0d4337078
-7,Mr. Geo,happy,Yes! It is a rabbit.,,0,e42966de5d3dd7ae588f
-8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",,0,da2e36385f5686f874cc
+5,Mr. Geo,happy,Not so quiet! Someone is hiding!,005_MrGeo_happy.mp3,2.8,fb8ef681067eb87a447e
+6,Mr. Geo,curious,"Look! I can see long, long ears. Who is it?",006_MrGeo_curious.mp3,3.9,80870fc631b0d4337078
+7,Mr. Geo,happy,Yes! It is a rabbit.,007_MrGeo_happy.mp3,2.09,e42966de5d3dd7ae588f
+8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",008_MrGeo_excited.mp3,3.6,da2e36385f5686f874cc
 9,Mr. Geo,happy,"Bye-bye, rabbit!",009_MrGeo_happy.mp3,0.93,a7fceb0474a8973922a4
-10,Mr. Geo,curious,Look! I can see very big ears. Who is it?,,0,3a4085281138ca384a7a
-11,Mr. Geo,happy,Yes! It is an elephant.,,0,1f41f128fb6cb64f8ff3
-12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,,0,b7505378376315cabf39
+10,Mr. Geo,curious,Look! I can see very big ears. Who is it?,010_MrGeo_curious.mp3,3.51,3a4085281138ca384a7a
+11,Mr. Geo,happy,Yes! It is an elephant.,011_MrGeo_happy.mp3,2.08,1f41f128fb6cb64f8ff3
+12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,012_MrGeo_excited.mp3,3.38,b7505378376315cabf39
 13,Mr. Geo,happy,"Bye-bye, elephant!",013_MrGeo_happy.mp3,1.14,48af61fd4429edd64b04
-14,Mr. Geo,happy,More friends are hiding!,,0,12bb7be8998574f56ea9
-15,Mr. Geo,curious,Look! I can see a brown head and round ears. Who is it?,,0,69a9ced75bea1925635c
-16,Mr. Geo,happy,Yes! It is a monkey.,,0,0a147eb6a399bb890b1d
-17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,,0,f7ce718a213b731918f6
+14,Mr. Geo,happy,More friends are hiding!,014_MrGeo_happy.mp3,1.49,12bb7be8998574f56ea9
+15,Mr. Geo,curious,Look! I can see a brown head and round ears. Who is it?,015_MrGeo_curious.mp3,3.87,69a9ced75bea1925635c
+16,Mr. Geo,happy,Yes! It is a monkey.,016_MrGeo_happy.mp3,2.13,0a147eb6a399bb890b1d
+17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,017_MrGeo_excited.mp3,2.29,f7ce718a213b731918f6
 18,Mr. Geo,happy,"Bye-bye, monkey!",018_MrGeo_happy.mp3,1.1,6d6fefc055486472e4b3
-19,Mr. Geo,curious,Look! I can see a big orange mane. Who is it?,,0,9915de009333a97fde5b
-20,Mr. Geo,happy,Yes! It is a lion.,,0,194e94bf01f6ac46b495
-21,Mr. Geo,excited,One more time! Peekaboo!,,0,8992801cb5013193f1ea
+19,Mr. Geo,curious,Look! I can see a big orange mane. Who is it?,019_MrGeo_curious.mp3,3.5,9915de009333a97fde5b
+20,Mr. Geo,happy,Yes! It is a lion.,020_MrGeo_happy.mp3,2.13,194e94bf01f6ac46b495
+21,Mr. Geo,excited,One more time! Peekaboo!,021_MrGeo_excited.mp3,2.34,8992801cb5013193f1ea
 22,Mr. Geo,happy,"Bye-bye, lion!",022_MrGeo_happy.mp3,1.1,1b5642267f4dadf4a453
-23,Mr. Geo,excited,Now let's open and see!,,0,ee46f6dece9fbba1fa0a
-24,Mr. Geo,curious,"Who is in the book? Knock, knock!",,0,c5704050471a8eb2a3da
+23,Mr. Geo,excited,Now let's open and see!,023_MrGeo_excited.mp3,1.61,ee46f6dece9fbba1fa0a
+24,Mr. Geo,curious,"Who is in the book? Knock, knock!",024_MrGeo_curious.mp3,2.31,c5704050471a8eb2a3da
 25,Mr. Geo,excited,Open the book! Peekaboo!,025_MrGeo_excited.mp3,2.11,83845e60d5de3f1f5413
-26,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-27,Mr. Geo,curious,"Who is in the box? Knock, knock!",,0,81a63983edae1f57d8ef
+26,Mr. Geo,kind,Close it now. Bye-bye!,026_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+27,Mr. Geo,curious,"Who is in the box? Knock, knock!",027_MrGeo_curious.mp3,2.35,81a63983edae1f57d8ef
 28,Mr. Geo,excited,Open the box! Peekaboo!,028_MrGeo_excited.mp3,2.16,fc3b3ba771b3099a1547
-29,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-30,Mr. Geo,excited,Who is missing? Look carefully.,,0,a1323466e107c767a76d
-31,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-32,Mr. Geo,happy,Peekaboo! The elephant is back!,,0,136aabc5e83de05a45da
-33,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-34,Mr. Geo,happy,Peekaboo! The lion is back!,,0,ecaa40fe829b8e188b71
-35,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-36,Mr. Geo,happy,Peekaboo! The rabbit is back!,,0,26636bf39ab3067fe54d
-37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,,0,766812be5f15ae4634d6
-38,Mr. Geo,cheer,Well done! You found everyone!,,0,f6f2f9e2d45c243826d4
-39,Mr. Geo,whisper,"I am standing still, like a bamboo tree.",,0,c3eef0d847316ea60462
-40,Mr. Geo,laugh,You caught me! Bye-bye!,,0,a79673a306878c252b69
-41,Kiki,excited,This jungle is so green and quiet!,,0,f1365d16619200a62087
-42,Kiki,curious,Someone is hiding!,,0,8eb4dc1831c6837b2e7e
-43,Kiki,excited,Peekaboo! A rabbit!,,0,e79638a778e26cdb399d
-44,Kiki,excited,Peekaboo! An elephant!,,0,0488da95c9d6c7723057
-45,Kiki,laugh,Too big to hide!,,0,60e739542b732df13243
-46,Bao Bao,excited,Peekaboo! A rabbit!,,0,d9c10d8f8790f4d15adb
-47,Bao Bao,laugh,"Hop, hop, hop!",,0,7733afe6f0cd59b5cd9e
-48,Bao Bao,curious,Is someone else hiding?,,0,21ac6ca39338b776ea66
-49,Bao Bao,excited,Peekaboo! An elephant!,,0,33630aa382374164c92c
-50,Ollie,curious,I hear someone giggling!,,0,e61f769deb13240be4b2
-51,Ollie,excited,Peekaboo! A monkey!,,0,94362769dcd35365a552
-52,Ollie,excited,Peekaboo! A lion!,,0,92e1bdad8168cbc03cfe
-53,Ollie,laugh,So much hair to brush!,,0,655fb43d0bd6da2c3a12
-54,Toby1x,excited,Peekaboo! A monkey!,,0,cf9d5ceb4df6a0bd0d18
-55,Toby1x,laugh,May Toby have a banana too?,,0,6c2b497128f7f5a2d91d
-56,Toby1x,curious,Who is hiding now?,,0,87099d532b46e4db90a8
-57,Toby1x,excited,Peekaboo! A lion!,,0,a80c73950dfeb00adcd8
-58,Fufu,excited,A star!,,0,dc9b2dbd87b8b233ff28
+29,Mr. Geo,kind,Close it now. Bye-bye!,029_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+30,Mr. Geo,excited,Who is missing? Look carefully.,030_MrGeo_excited.mp3,2.2,a1323466e107c767a76d
+31,Mr. Geo,curious,Who is missing?,031_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+32,Mr. Geo,happy,Peekaboo! The elephant is back!,032_MrGeo_happy.mp3,2.37,136aabc5e83de05a45da
+33,Mr. Geo,curious,Who is missing?,033_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+34,Mr. Geo,happy,Peekaboo! The lion is back!,034_MrGeo_happy.mp3,2.24,ecaa40fe829b8e188b71
+35,Mr. Geo,curious,Who is missing?,035_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+36,Mr. Geo,happy,Peekaboo! The rabbit is back!,036_MrGeo_happy.mp3,2.12,26636bf39ab3067fe54d
+37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,037_MrGeo_kind.mp3,2.59,766812be5f15ae4634d6
+38,Mr. Geo,cheer,Well done! You found everyone!,038_MrGeo_cheer.mp3,2.4,f6f2f9e2d45c243826d4
+39,Mr. Geo,whisper,"I am standing still, like a bamboo tree.",039_MrGeo_whisper.mp3,3.21,c3eef0d847316ea60462
+40,Mr. Geo,laugh,You caught me! Bye-bye!,040_MrGeo_laugh.mp3,2.73,a79673a306878c252b69
+41,Kiki,excited,This jungle is so green and quiet!,041_Kiki_excited.mp3,2.92,f1365d16619200a62087
+42,Kiki,curious,Someone is hiding!,042_Kiki_curious.mp3,1.43,8eb4dc1831c6837b2e7e
+43,Kiki,excited,Peekaboo! A rabbit!,043_Kiki_excited.mp3,1.85,e79638a778e26cdb399d
+44,Kiki,excited,Peekaboo! An elephant!,044_Kiki_excited.mp3,2.08,0488da95c9d6c7723057
+45,Kiki,laugh,Too big to hide!,045_Kiki_laugh.mp3,2.11,60e739542b732df13243
+46,Bao Bao,excited,Peekaboo! A rabbit!,046_BaoBao_excited.mp3,2.0,d9c10d8f8790f4d15adb
+47,Bao Bao,laugh,"Hop, hop, hop!",047_BaoBao_laugh.mp3,2.02,7733afe6f0cd59b5cd9e
+48,Bao Bao,curious,Is someone else hiding?,048_BaoBao_curious.mp3,1.63,21ac6ca39338b776ea66
+49,Bao Bao,excited,Peekaboo! An elephant!,049_BaoBao_excited.mp3,2.26,33630aa382374164c92c
+50,Ollie,curious,I hear someone giggling!,050_Ollie_curious.mp3,1.69,e61f769deb13240be4b2
+51,Ollie,excited,Peekaboo! A monkey!,051_Ollie_excited.mp3,1.85,94362769dcd35365a552
+52,Ollie,excited,Peekaboo! A lion!,052_Ollie_excited.mp3,1.92,92e1bdad8168cbc03cfe
+53,Ollie,laugh,So much hair to brush!,053_Ollie_laugh.mp3,2.65,655fb43d0bd6da2c3a12
+54,Toby1x,excited,Peekaboo! A monkey!,054_Toby1x_excited.mp3,1.71,cf9d5ceb4df6a0bd0d18
+55,Toby1x,laugh,May Toby have a banana too?,055_Toby1x_laugh.mp3,2.04,6c2b497128f7f5a2d91d
+56,Toby1x,curious,Who is hiding now?,056_Toby1x_curious.mp3,1.25,87099d532b46e4db90a8
+57,Toby1x,excited,Peekaboo! A lion!,057_Toby1x_excited.mp3,1.73,a80c73950dfeb00adcd8
+58,Fufu,excited,A star!,058_Fufu_excited.mp3,1.07,dc9b2dbd87b8b233ff28
 59,Fufu,excited,A chick!,059_Fufu_excited.mp3,0.85,52b29a6e27a69aac2de4
-60,Fufu,excited,The elephant!,,0,cb2e1a646c93224da6c4
-61,Fufu,excited,The rabbit!,,0,1101430e72d032527ae8
+60,Fufu,excited,The elephant!,060_Fufu_excited.mp3,1.11,cb2e1a646c93224da6c4
+61,Fufu,excited,The rabbit!,061_Fufu_excited.mp3,1.06,1101430e72d032527ae8
 62,Mimi,excited,A star!,062_Mimi_excited.mp3,1.1,0914ffbc8ad072015577
 63,Mimi,excited,A chick!,063_Mimi_excited.mp3,0.87,379678f779286a237dda
-64,Mimi,excited,The lion!,,0,28d89e804bd18b5dcd81
-65,Mimi,laugh,This bamboo has a mustache!,,0,c4e2004587d61187e95e
+64,Mimi,excited,The lion!,064_Mimi_excited.mp3,1.14,28d89e804bd18b5dcd81
+65,Mimi,laugh,This bamboo has a mustache!,065_Mimi_laugh.mp3,2.65,c4e2004587d61187e95e

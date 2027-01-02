@@ -1,64 +1,64 @@
 no,character,emotion,text,file,seconds,hash
-1,Toby1x,excited,Mom's Day Off,,0,814520d8d6d63500f08f
-2,Toby1x,excited,Mom! Today is Mom's day! You don't have to do anything!,,0,316fe84e4d77184f570d
-3,Toby1x,proud,You sit right here and rest. I'll do all the work!,,0,f4d686e6f961666d7d23
-4,Toby1x,whisper,"Shh, Kiki. Mom is resting. Be quiet.",,0,a6070e8b4fecd217f390
-5,Toby1x,curious,Mom! Where's the broom?,,0,81275331af541ddcb240
-6,Toby1x,curious,Mom! Do I sweep to the left or to the right?,,0,32a0ab1073f557f5ae17
-7,Toby1x,whisper,You're right. I won't call her again.,,0,995f3d489daa2268e0eb
-8,Toby1x,curious,Mom! Do you like resting?,,0,5ae967498f36a391964e
-9,Toby1x,surprised,I do? I didn't even notice!,,0,ec2828aba22ea71f0873
-10,Toby1x,curious,Mom! Do I really call you every two minutes?,,0,add298dadfbd12f671c6
-11,Toby1x,neutral,That's easy. I can do it.,,0,bf7b0cf15c78b5630431
-12,Toby1x,curious,Where's the cloth? Mo... Mo... Monkey!,,0,ee2edebe510cbcd86c77
-13,Toby1x,neutral,"If I were a cloth, where would I be?",,0,d06ba9b8b124549fa1f0
-14,Toby1x,surprised,I found it! It was right here in the basket!,,0,23700c13abbbbbd76c6c
-15,Toby1x,proud,I can find things! Mo... mmph!,,0,3fc41bb9667c3fc2652f
-16,Toby1x,happy,The table is clean. The floor is clean.,,0,e4c600cc26cc6d4616ac
-17,Toby1x,whisper,It's so quiet. She's really asleep.,,0,7734a713e7cdbedfe34e
-18,Toby1x,kind,She must be so tired. I've never seen her just sit.,,0,9bf36a3f630e45011b70
-19,Toby1x,sad,Every two minutes.,,0,128241d8123d6a9fd842
-20,Toby1x,surprised,"I'm right here, Mom! I was just being quiet!",,0,5d856d222ff213374e64
-21,Toby1x,shy,"I wanted you to rest, but I kept calling you.",,0,78184091e1b5185f642a
-22,Toby1x,curious,"Then next time, before I call, I'll tell myself, give Mom a minute.",,0,39d8ed641b6c94badd17
-23,Toby1x,proud,I found the cloth all by myself!,,0,df47d55e90e0ab30bd7e
-24,Toby1x,happy,"Then drink your tea, Mom. I'll wait quietly.",,0,caf485ad059297c95771
-25,Toby1x,whisper,"Kiki, is it a minute yet?",,0,7444d4b5beeda97bb9f1
-26,Toby1x,excited,Mom! Am I good at waiting?,,0,80d1d615f5e463df4304
-27,Mommy Toby,happy,"Really, Toby? That makes me so happy!",,0,eb3d853bb269c008caff
-28,Mommy Toby,kind,"Thank you, dears. Then I'll just close my eyes for a bit.",,0,ee45f66dfce4d79d926f
-29,Mommy Toby,neutral,"It's behind the door, dear.",,0,bf3a39877da57fca0c60
-30,Mommy Toby,neutral,"Either way is fine, honey.",,0,2a8676702fc9b2b1f6fa
-31,Mommy Toby,laugh,"I would, dear. If I could.",,0,b1f7957ea39bbb845ea5
-32,Mommy Toby,sleepy,"Mmm, what a nice nap. Oh? Why is it so quiet?",,0,212a8db2f778b55ff57e
-33,Mommy Toby,scared,Toby! Toby! Where are you?,,0,532bbb1699ee57aa9e4c
-34,Mommy Toby,laugh,"Oh, you scared me! I'm not used to quiet!",,0,bf01e87c115ade66af26
-35,Mommy Toby,kind,I love it when you call me. But sometimes I need a little minute.,,0,5a8445502bfe93ceac7b
-36,Mommy Toby,happy,"It's a deal. And while you wait, you can try it by yourself.",,0,3c9a75125241504cc3ac
-37,Mommy Toby,kind,I'm so proud of you.,,0,cb8abdfcb425e20b2dc3
-38,Mommy Toby,happy,Long enough for a nice cup of warm tea.,,0,2386f220994055a70511
-39,Mommy Toby,laugh,"Ha, ha! Toby!",,0,40f4f965fdb0a5967473
-40,Kiki,happy,"I'm here to help, too!",,0,72512460865005ef9ea8
-41,Kiki,happy,"Sweep over here, sweep over there.",,0,0a98aec5addb3475ea4a
-42,Kiki,whisper,"Toby, your mom is resting.",,0,2ee74758e77b098877ae
-43,Kiki,laugh,"Toby, you call your mom every two minutes!",,0,377c1f86fb3e2a967446
+1,Toby1x,excited,Mom's Day Off,001_Toby1x_excited.mp3,1.19,814520d8d6d63500f08f
+2,Toby1x,excited,Mom! Today is Mom's day! You don't have to do anything!,002_Toby1x_excited.mp3,3.6,316fe84e4d77184f570d
+3,Toby1x,proud,You sit right here and rest. I'll do all the work!,003_Toby1x_proud.mp3,2.74,f4d686e6f961666d7d23
+4,Toby1x,whisper,"Shh, Kiki. Mom is resting. Be quiet.",004_Toby1x_whisper.mp3,3.3,a6070e8b4fecd217f390
+5,Toby1x,curious,Mom! Where's the broom?,005_Toby1x_curious.mp3,1.52,81275331af541ddcb240
+6,Toby1x,curious,Mom! Do I sweep to the left or to the right?,006_Toby1x_curious.mp3,2.53,32a0ab1073f557f5ae17
+7,Toby1x,whisper,You're right. I won't call her again.,007_Toby1x_whisper.mp3,2.21,995f3d489daa2268e0eb
+8,Toby1x,curious,Mom! Do you like resting?,008_Toby1x_curious.mp3,1.66,5ae967498f36a391964e
+9,Toby1x,surprised,I do? I didn't even notice!,009_Toby1x_surprised.mp3,2.14,ec2828aba22ea71f0873
+10,Toby1x,curious,Mom! Do I really call you every two minutes?,010_Toby1x_curious.mp3,3.06,add298dadfbd12f671c6
+11,Toby1x,neutral,That's easy. I can do it.,011_Toby1x_neutral.mp3,1.49,bf7b0cf15c78b5630431
+12,Toby1x,curious,Where's the cloth? Mo... Mo... Monkey!,012_Toby1x_curious.mp3,2.66,ee2edebe510cbcd86c77
+13,Toby1x,neutral,"If I were a cloth, where would I be?",013_Toby1x_neutral.mp3,2.13,d06ba9b8b124549fa1f0
+14,Toby1x,surprised,I found it! It was right here in the basket!,014_Toby1x_surprised.mp3,2.38,23700c13abbbbbd76c6c
+15,Toby1x,proud,I can find things! Mo... mmph!,015_Toby1x_proud.mp3,2.13,3fc41bb9667c3fc2652f
+16,Toby1x,happy,The table is clean. The floor is clean.,016_Toby1x_happy.mp3,2.49,e4c600cc26cc6d4616ac
+17,Toby1x,whisper,It's so quiet. She's really asleep.,017_Toby1x_whisper.mp3,2.81,7734a713e7cdbedfe34e
+18,Toby1x,kind,She must be so tired. I've never seen her just sit.,018_Toby1x_kind.mp3,3.35,9bf36a3f630e45011b70
+19,Toby1x,sad,Every two minutes.,019_Toby1x_sad.mp3,1.64,128241d8123d6a9fd842
+20,Toby1x,surprised,"I'm right here, Mom! I was just being quiet!",020_Toby1x_surprised.mp3,2.5,5d856d222ff213374e64
+21,Toby1x,shy,"I wanted you to rest, but I kept calling you.",021_Toby1x_shy.mp3,2.67,78184091e1b5185f642a
+22,Toby1x,curious,"Then next time, before I call, I'll tell myself, give Mom a minute.",022_Toby1x_curious.mp3,3.63,39d8ed641b6c94badd17
+23,Toby1x,proud,I found the cloth all by myself!,023_Toby1x_proud.mp3,1.93,df47d55e90e0ab30bd7e
+24,Toby1x,happy,"Then drink your tea, Mom. I'll wait quietly.",024_Toby1x_happy.mp3,2.3,caf485ad059297c95771
+25,Toby1x,whisper,"Kiki, is it a minute yet?",025_Toby1x_whisper.mp3,1.78,7444d4b5beeda97bb9f1
+26,Toby1x,excited,Mom! Am I good at waiting?,026_Toby1x_excited.mp3,1.9,80d1d615f5e463df4304
+27,Mommy Toby,happy,"Really, Toby? That makes me so happy!",027_MommyToby_happy.mp3,3.12,eb3d853bb269c008caff
+28,Mommy Toby,kind,"Thank you, dears. Then I'll just close my eyes for a bit.",028_MommyToby_kind.mp3,3.65,ee45f66dfce4d79d926f
+29,Mommy Toby,neutral,"It's behind the door, dear.",029_MommyToby_neutral.mp3,1.46,bf3a39877da57fca0c60
+30,Mommy Toby,neutral,"Either way is fine, honey.",030_MommyToby_neutral.mp3,1.35,2a8676702fc9b2b1f6fa
+31,Mommy Toby,laugh,"I would, dear. If I could.",031_MommyToby_laugh.mp3,2.95,b1f7957ea39bbb845ea5
+32,Mommy Toby,sleepy,"Mmm, what a nice nap. Oh? Why is it so quiet?",032_MommyToby_sleepy.mp3,5.17,212a8db2f778b55ff57e
+33,Mommy Toby,scared,Toby! Toby! Where are you?,033_MommyToby_scared.mp3,2.77,532bbb1699ee57aa9e4c
+34,Mommy Toby,laugh,"Oh, you scared me! I'm not used to quiet!",034_MommyToby_laugh.mp3,4.13,bf01e87c115ade66af26
+35,Mommy Toby,kind,I love it when you call me. But sometimes I need a little minute.,035_MommyToby_kind.mp3,3.84,5a8445502bfe93ceac7b
+36,Mommy Toby,happy,"It's a deal. And while you wait, you can try it by yourself.",036_MommyToby_happy.mp3,3.38,3c9a75125241504cc3ac
+37,Mommy Toby,kind,I'm so proud of you.,037_MommyToby_kind.mp3,1.62,cb8abdfcb425e20b2dc3
+38,Mommy Toby,happy,Long enough for a nice cup of warm tea.,038_MommyToby_happy.mp3,2.57,2386f220994055a70511
+39,Mommy Toby,laugh,"Ha, ha! Toby!",039_MommyToby_laugh.mp3,2.86,40f4f965fdb0a5967473
+40,Kiki,happy,"I'm here to help, too!",040_Kiki_happy.mp3,1.39,72512460865005ef9ea8
+41,Kiki,happy,"Sweep over here, sweep over there.",041_Kiki_happy.mp3,2.4,0a98aec5addb3475ea4a
+42,Kiki,whisper,"Toby, your mom is resting.",042_Kiki_whisper.mp3,2.24,2ee74758e77b098877ae
+43,Kiki,laugh,"Toby, you call your mom every two minutes!",043_Kiki_laugh.mp3,3.95,377c1f86fb3e2a967446
 44,Kiki,laugh,Toby!,044_Kiki_laugh.mp3,1.52,c0a3da67abd3f50de5d3
-45,Kiki,proud,Let's play a game. You can't say the word Mom.,,0,b4188cb0b933f07c97f0
-46,Kiki,laugh,"Ha, ha! That was close!",,0,cb167bc8ec215259082c
-47,Kiki,curious,Try to find it by yourself.,,0,bf95b80ca7387443d2af
-48,Kiki,happy,See? You can find things on your own!,,0,65293d763b45973652a7
-49,Kiki,whisper,Good job. Just swallow it.,,0,1e5c66fb22afc1ecf273
-50,Kiki,happy,"It's been five minutes, and you didn't call her once!",,0,4334dfdac8e460d0c0ad
-51,Kiki,kind,That's because she runs after you all day.,,0,9039afef4746a4753be1
-52,Kiki,happy,So how long is a little minute?,,0,aff322e194d0529a0dcf
+45,Kiki,proud,Let's play a game. You can't say the word Mom.,045_Kiki_proud.mp3,3.1,b4188cb0b933f07c97f0
+46,Kiki,laugh,"Ha, ha! That was close!",046_Kiki_laugh.mp3,2.73,cb167bc8ec215259082c
+47,Kiki,curious,Try to find it by yourself.,047_Kiki_curious.mp3,1.56,bf95b80ca7387443d2af
+48,Kiki,happy,See? You can find things on your own!,048_Kiki_happy.mp3,2.52,65293d763b45973652a7
+49,Kiki,whisper,Good job. Just swallow it.,049_Kiki_whisper.mp3,2.26,1e5c66fb22afc1ecf273
+50,Kiki,happy,"It's been five minutes, and you didn't call her once!",050_Kiki_happy.mp3,3.24,4334dfdac8e460d0c0ad
+51,Kiki,kind,That's because she runs after you all day.,051_Kiki_kind.mp3,2.81,9039afef4746a4753be1
+52,Kiki,happy,So how long is a little minute?,052_Kiki_happy.mp3,1.94,aff322e194d0529a0dcf
 53,Kiki,whisper,"One, two, three, four, five.",053_Kiki_whisper.mp3,3.45,8af8829d7a1191a4dde8
-54,Kiki,whisper,Not yet.,,0,c17958a1479aea666a73
-55,Kiki,laugh,"Ha, ha! Toby!",,0,476d85e68b49cda7a101
-56,Fufu,happy,"Today I learned to give Mom a minute. The people who take care of us every day need a little rest, too!",,0,9118a1966175186d5724
+54,Kiki,whisper,Not yet.,054_Kiki_whisper.mp3,0.96,c17958a1479aea666a73
+55,Kiki,laugh,"Ha, ha! Toby!",055_Kiki_laugh.mp3,2.02,476d85e68b49cda7a101
+56,Fufu,happy,"Today I learned to give Mom a minute. The people who take care of us every day need a little rest, too!",056_Fufu_happy.mp3,5.7,9118a1966175186d5724
 57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-58,Fufu,curious,"Today she gets to rest, and we do the work. It's...?",,0,55d9f8b81d26284c18ce
-59,Fufu,neutral,Mom's day.,,0,6f82b1878a03f691f9e2
-60,Fufu,curious,Mom! Two minutes go by. Mom! Two minutes go by. Mom! You call her...?,,0,7c0924b6de6ae479679e
-61,Fufu,neutral,Every two minutes.,,0,c5f92c48bb5bde606485
-62,Fufu,curious,She wants to sit down and drink her tea. Let's...?,,0,ec18ce3f3e6be7827159
-63,Fufu,neutral,Give Mom a minute.,,0,6b93dbf2f2b99f948270
+58,Fufu,curious,"Today she gets to rest, and we do the work. It's...?",058_Fufu_curious.mp3,3.35,55d9f8b81d26284c18ce
+59,Fufu,neutral,Mom's day.,059_Fufu_neutral.mp3,0.97,6f82b1878a03f691f9e2
+60,Fufu,curious,Mom! Two minutes go by. Mom! Two minutes go by. Mom! You call her...?,060_Fufu_curious.mp3,6.44,7c0924b6de6ae479679e
+61,Fufu,neutral,Every two minutes.,061_Fufu_neutral.mp3,1.3,c5f92c48bb5bde606485
+62,Fufu,curious,She wants to sit down and drink her tea. Let's...?,062_Fufu_curious.mp3,2.77,ec18ce3f3e6be7827159
+63,Fufu,neutral,Give Mom a minute.,063_Fufu_neutral.mp3,1.05,6b93dbf2f2b99f948270

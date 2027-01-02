@@ -1,71 +1,71 @@
 no,character,emotion,text,file,seconds,hash
-1,Ollie,curious,At Kiki's House,,0,8e7f591b167f79e04f59
-2,Ollie,happy,"Hi, Kiki! Today, I'm your guest.",,0,50368c3bd05fd197fb47
-3,Ollie,surprised,Pat my tummy? What for?,,0,9e3f5f88f927f1924378
-4,Ollie,shy,"At my house, we just say hello.",,0,2b510c6ae7fd73de5f39
-5,Ollie,shy,"Bom, bom, bom.",,0,ffef4202a48d9d87cf5e
-6,Ollie,happy,Thank you. Shall we sit at the table?,,0,cb10643ab1c2da445296
-7,Ollie,surprised,On one leg?,,0,c3c175d27729fcca38ac
-8,Ollie,scared,"Whoa, whoa! I'm going to fall!",,0,063d139d29968ad57f16
-9,Ollie,sad,This is hard. I can't do any of it right.,,0,6b982d2a39c770b98fef
-10,Ollie,shy,I'm afraid I'll get it wrong. There's so much I don't know here.,,0,80e01427ec70d5784e08
-11,Ollie,curious,What if I forget to pat my tummy?,,0,92cce6fd10da5b0b73d8
-12,Ollie,laugh,You can do that?,,0,542970e944539655e4cc
-13,Ollie,neutral,"Oh, nothing special. We just spray each other with water before bed.",,0,da8800b51ee3497d0eae
-14,Ollie,curious,Yes. Don't you?,,0,581bbbdcd7aad3fa5ae1
-15,Ollie,surprised,Strange? I thought everybody did it.,,0,b7cdd14b3a85f7052e71
-16,Ollie,happy,"In the morning, Dad plays the trumpet to wake us up. With his nose.",,0,b34e40a59266b961794e
+1,Ollie,curious,At Kiki's House,001_Ollie_curious.mp3,1.3,8e7f591b167f79e04f59
+2,Ollie,happy,"Hi, Kiki! Today, I'm your guest.",002_Ollie_happy.mp3,2.96,50368c3bd05fd197fb47
+3,Ollie,surprised,Pat my tummy? What for?,003_Ollie_surprised.mp3,2.36,9e3f5f88f927f1924378
+4,Ollie,shy,"At my house, we just say hello.",004_Ollie_shy.mp3,2.38,2b510c6ae7fd73de5f39
+5,Ollie,shy,"Bom, bom, bom.",005_Ollie_shy.mp3,1.75,ffef4202a48d9d87cf5e
+6,Ollie,happy,Thank you. Shall we sit at the table?,006_Ollie_happy.mp3,2.23,cb10643ab1c2da445296
+7,Ollie,surprised,On one leg?,007_Ollie_surprised.mp3,1.34,c3c175d27729fcca38ac
+8,Ollie,scared,"Whoa, whoa! I'm going to fall!",008_Ollie_scared.mp3,2.26,063d139d29968ad57f16
+9,Ollie,sad,This is hard. I can't do any of it right.,009_Ollie_sad.mp3,3.72,6b982d2a39c770b98fef
+10,Ollie,shy,I'm afraid I'll get it wrong. There's so much I don't know here.,010_Ollie_shy.mp3,4.01,80e01427ec70d5784e08
+11,Ollie,curious,What if I forget to pat my tummy?,011_Ollie_curious.mp3,2.08,92cce6fd10da5b0b73d8
+12,Ollie,laugh,You can do that?,012_Ollie_laugh.mp3,2.12,542970e944539655e4cc
+13,Ollie,neutral,"Oh, nothing special. We just spray each other with water before bed.",013_Ollie_neutral.mp3,4.13,da8800b51ee3497d0eae
+14,Ollie,curious,Yes. Don't you?,014_Ollie_curious.mp3,1.43,581bbbdcd7aad3fa5ae1
+15,Ollie,surprised,Strange? I thought everybody did it.,015_Ollie_surprised.mp3,2.57,b7cdd14b3a85f7052e71
+16,Ollie,happy,"In the morning, Dad plays the trumpet to wake us up. With his nose.",016_Ollie_happy.mp3,4.62,b34e40a59266b961794e
 17,Ollie,proud,Toot!,017_Ollie_proud.mp3,0.62,5442ea28600f47e9bcc9
-18,Ollie,surprised,Every one?,,0,27ea8cb9ca6b3f792dfb
-19,Ollie,laugh,"By the time you're done, it's morning!",,0,117cc5e5704cb6d4d719
-20,Ollie,laugh,"So my house is strange, too!",,0,0080ed0293a5757b7798
-21,Ollie,happy,How?,,0,409f7ed18ff2b4cc83a8
-22,Ollie,excited,"Bom, bom, bom, toot!",,0,59dbb7d47bed7a8b8975
-23,Ollie,proud,"Welcome, Fufu! First, you pat your tummy!",,0,9bdc5ba894186937677e
-24,Ollie,surprised,You sniff your shoes?,,0,a09e9fd976e7e5fd5d0e
-25,Ollie,laugh,No! But I want to try it!,,0,f714845bd815b37f7c80
-26,Ollie,happy,I'm not afraid to be a guest any more.,,0,1efdba5b201590b046bf
-27,Ollie,happy,"Pum, pum, pum, toot!",,0,5160fd2b2c85013c0a30
-28,Kiki,excited,"Ollie, you're here! Come on in!",,0,1531f4d2bf685a5531cf
-29,Kiki,surprised,"Wait! You can't come in yet. First, pat your tummy!",,0,a39fd9c882af91f542fe
-30,Kiki,proud,"That's how we say hello here. Pum, pum, pum!",,0,ff3f6f79122c710c1dfe
-31,Kiki,happy,Try it! I'm sure your tummy sounds great!,,0,1f696d1773eb0b0d5393
-32,Kiki,laugh,Wow! It's like a big drum!,,0,301e25b7d869af62a6dd
-33,Kiki,happy,Are you hungry? We have lots and lots of bananas!,,0,a6f14aa30247e3e0a126
-34,Kiki,surprised,The table? We eat on one leg!,,0,d3f553683b5262d7b265
-35,Kiki,proud,Mom says it helps the banana go straight down.,,0,d9d5d83a1de2d5aefc82
-36,Kiki,laugh,Put your arms out! Like this!,,0,82743c5b4b525894de44
-37,Kiki,curious,"Ollie, why are you so quiet?",,0,97bf4dff4c6e4e5f98dd
-38,Kiki,curious,Wrong? Nobody gets it wrong.,,0,19c9f6d261e677766b48
-39,Kiki,neutral,That's fine. Grandpa will just pat his twice.,,0,22e5bb9cd1d8bdb0a473
-40,Kiki,happy,Of course! It's just the way we do it. It's not a test.,,0,16213d5951387ecf8d7b
-41,Kiki,curious,What about your house? What do you do there?,,0,ec0504fc9f30a919f489
-42,Kiki,surprised,You spray each other? Before bed?,,0,bea4bb19f54fe614aafd
-43,Kiki,laugh,No! That is so strange!,,0,57aff6ec07f7cc52c09e
-44,Kiki,excited,What else? Tell me more!,,0,fcfa021526b4b93542d5
-45,Kiki,excited,I want to hear it! Can you do it?,,0,111ba95d93b2065a0c55
-46,Kiki,laugh,I'm awake! The whole house is awake!,,0,7529108a81c6cf35f449
-47,Kiki,proud,"And before bed, I say good night to every banana.",,0,349da0b38771b790592c
-48,Kiki,whisper,"Good night, banana one. Good night, banana two. Good night, banana three.",,0,76e79d82a06c1d176b6e
-49,Kiki,happy,Strange but fun!,,0,b4821566f64e367cae94
-50,Kiki,excited,"Let's mix them up! Half your house, and half mine!",,0,1906806f65d047e184dc
-51,Kiki,excited,"Pat your tummy, stand on one leg, and toot!",,0,3786eed56e38c6500ec2
-52,Kiki,excited,"Pum, pum, pum, toot!",,0,32d6c9cfd5323e2ecd03
-53,Kiki,happy,"Then you stand on one leg, and toot!",,0,c685c341c8c51cf83f27
-54,Kiki,surprised,You sniff your shoes?,,0,a44d9ca14fbb95741ee2
-55,Kiki,excited,Let's go to Fufu's house tomorrow!,,0,75ca957948b41dd263a8
-56,Kiki,happy,"Pum, pum, pum, toot!",,0,795dfddb2790e66b3ea4
-57,Fufu,curious,"Hello! Um, what are you two doing?",,0,3d4041985ec1d165553f
-58,Fufu,surprised,Pat my tummy?,,0,b15f607678178070b989
-59,Fufu,excited,What a strange house. I love it!,,0,958415585c0ac88a12f1
-60,Fufu,shy,"You know, at my house, we sniff our shoes before we go in.",,0,4f92ca1631a73012dd66
-61,Fufu,curious,What? Doesn't everybody?,,0,31e5c070f0fbf008fa01
-62,Fufu,happy,"Pum, pum, pum, toot!",,0,77590e3f64b50319126c
-63,Fufu,happy,"Today I learned about strange but fun. Every house is different. Try it their way, and have fun!",,0,1f5de286c66b6665d2af
+18,Ollie,surprised,Every one?,018_Ollie_surprised.mp3,1.15,27ea8cb9ca6b3f792dfb
+19,Ollie,laugh,"By the time you're done, it's morning!",019_Ollie_laugh.mp3,3.12,117cc5e5704cb6d4d719
+20,Ollie,laugh,"So my house is strange, too!",020_Ollie_laugh.mp3,2.96,0080ed0293a5757b7798
+21,Ollie,happy,How?,021_Ollie_happy.mp3,0.62,409f7ed18ff2b4cc83a8
+22,Ollie,excited,"Bom, bom, bom, toot!",022_Ollie_excited.mp3,1.87,59dbb7d47bed7a8b8975
+23,Ollie,proud,"Welcome, Fufu! First, you pat your tummy!",023_Ollie_proud.mp3,3.56,9bdc5ba894186937677e
+24,Ollie,surprised,You sniff your shoes?,024_Ollie_surprised.mp3,1.82,a09e9fd976e7e5fd5d0e
+25,Ollie,laugh,No! But I want to try it!,025_Ollie_laugh.mp3,2.91,f714845bd815b37f7c80
+26,Ollie,happy,I'm not afraid to be a guest any more.,026_Ollie_happy.mp3,2.26,1efdba5b201590b046bf
+27,Ollie,happy,"Pum, pum, pum, toot!",027_Ollie_happy.mp3,1.71,5160fd2b2c85013c0a30
+28,Kiki,excited,"Ollie, you're here! Come on in!",028_Kiki_excited.mp3,2.29,1531f4d2bf685a5531cf
+29,Kiki,surprised,"Wait! You can't come in yet. First, pat your tummy!",029_Kiki_surprised.mp3,3.57,a39fd9c882af91f542fe
+30,Kiki,proud,"That's how we say hello here. Pum, pum, pum!",030_Kiki_proud.mp3,3.37,ff3f6f79122c710c1dfe
+31,Kiki,happy,Try it! I'm sure your tummy sounds great!,031_Kiki_happy.mp3,2.95,1f696d1773eb0b0d5393
+32,Kiki,laugh,Wow! It's like a big drum!,032_Kiki_laugh.mp3,3.23,301e25b7d869af62a6dd
+33,Kiki,happy,Are you hungry? We have lots and lots of bananas!,033_Kiki_happy.mp3,3.73,a6f14aa30247e3e0a126
+34,Kiki,surprised,The table? We eat on one leg!,034_Kiki_surprised.mp3,2.73,d3f553683b5262d7b265
+35,Kiki,proud,Mom says it helps the banana go straight down.,035_Kiki_proud.mp3,2.84,d9d5d83a1de2d5aefc82
+36,Kiki,laugh,Put your arms out! Like this!,036_Kiki_laugh.mp3,2.69,82743c5b4b525894de44
+37,Kiki,curious,"Ollie, why are you so quiet?",037_Kiki_curious.mp3,2.01,97bf4dff4c6e4e5f98dd
+38,Kiki,curious,Wrong? Nobody gets it wrong.,038_Kiki_curious.mp3,2.42,19c9f6d261e677766b48
+39,Kiki,neutral,That's fine. Grandpa will just pat his twice.,039_Kiki_neutral.mp3,2.88,22e5bb9cd1d8bdb0a473
+40,Kiki,happy,Of course! It's just the way we do it. It's not a test.,040_Kiki_happy.mp3,3.99,16213d5951387ecf8d7b
+41,Kiki,curious,What about your house? What do you do there?,041_Kiki_curious.mp3,2.43,ec0504fc9f30a919f489
+42,Kiki,surprised,You spray each other? Before bed?,042_Kiki_surprised.mp3,2.55,bea4bb19f54fe614aafd
+43,Kiki,laugh,No! That is so strange!,043_Kiki_laugh.mp3,3.0,57aff6ec07f7cc52c09e
+44,Kiki,excited,What else? Tell me more!,044_Kiki_excited.mp3,1.9,fcfa021526b4b93542d5
+45,Kiki,excited,I want to hear it! Can you do it?,045_Kiki_excited.mp3,2.0,111ba95d93b2065a0c55
+46,Kiki,laugh,I'm awake! The whole house is awake!,046_Kiki_laugh.mp3,3.16,7529108a81c6cf35f449
+47,Kiki,proud,"And before bed, I say good night to every banana.",047_Kiki_proud.mp3,3.49,349da0b38771b790592c
+48,Kiki,whisper,"Good night, banana one. Good night, banana two. Good night, banana three.",048_Kiki_whisper.mp3,5.27,76e79d82a06c1d176b6e
+49,Kiki,happy,Strange but fun!,049_Kiki_happy.mp3,1.54,b4821566f64e367cae94
+50,Kiki,excited,"Let's mix them up! Half your house, and half mine!",050_Kiki_excited.mp3,3.58,1906806f65d047e184dc
+51,Kiki,excited,"Pat your tummy, stand on one leg, and toot!",051_Kiki_excited.mp3,3.32,3786eed56e38c6500ec2
+52,Kiki,excited,"Pum, pum, pum, toot!",052_Kiki_excited.mp3,1.83,32d6c9cfd5323e2ecd03
+53,Kiki,happy,"Then you stand on one leg, and toot!",053_Kiki_happy.mp3,2.59,c685c341c8c51cf83f27
+54,Kiki,surprised,You sniff your shoes?,054_Kiki_surprised.mp3,1.73,a44d9ca14fbb95741ee2
+55,Kiki,excited,Let's go to Fufu's house tomorrow!,055_Kiki_excited.mp3,2.2,75ca957948b41dd263a8
+56,Kiki,happy,"Pum, pum, pum, toot!",056_Kiki_happy.mp3,1.71,795dfddb2790e66b3ea4
+57,Fufu,curious,"Hello! Um, what are you two doing?",057_Fufu_curious.mp3,2.7,3d4041985ec1d165553f
+58,Fufu,surprised,Pat my tummy?,058_Fufu_surprised.mp3,1.07,b15f607678178070b989
+59,Fufu,excited,What a strange house. I love it!,059_Fufu_excited.mp3,2.57,958415585c0ac88a12f1
+60,Fufu,shy,"You know, at my house, we sniff our shoes before we go in.",060_Fufu_shy.mp3,3.49,4f92ca1631a73012dd66
+61,Fufu,curious,What? Doesn't everybody?,061_Fufu_curious.mp3,1.62,31e5c070f0fbf008fa01
+62,Fufu,happy,"Pum, pum, pum, toot!",062_Fufu_happy.mp3,1.7,77590e3f64b50319126c
+63,Fufu,happy,"Today I learned about strange but fun. Every house is different. Try it their way, and have fun!",063_Fufu_happy.mp3,5.74,1f5de286c66b6665d2af
 64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-65,Fufu,curious,"Someone comes to visit, and we welcome them. They are our...?",,0,dc6104e81a717910e5bc
-66,Fufu,neutral,Guest.,,0,f42d61a0879c5da31943
-67,Fufu,curious,We pat our tummies. They play the trumpet. Every home has its own. It's...?,,0,377c2b9b3ee58b95cce7
-68,Fufu,neutral,The way we do it.,,0,40664b4aa058f2a7bf6b
-69,Fufu,curious,"You never saw it before, but it makes you laugh. It's...?",,0,ef352d3820f526bea8f1
-70,Fufu,neutral,Strange but fun.,,0,af61e58c70374154e8d0
+65,Fufu,curious,"Someone comes to visit, and we welcome them. They are our...?",065_Fufu_curious.mp3,3.5,dc6104e81a717910e5bc
+66,Fufu,neutral,Guest.,066_Fufu_neutral.mp3,0.71,f42d61a0879c5da31943
+67,Fufu,curious,We pat our tummies. They play the trumpet. Every home has its own. It's...?,067_Fufu_curious.mp3,4.51,377c2b9b3ee58b95cce7
+68,Fufu,neutral,The way we do it.,068_Fufu_neutral.mp3,1.16,40664b4aa058f2a7bf6b
+69,Fufu,curious,"You never saw it before, but it makes you laugh. It's...?",069_Fufu_curious.mp3,3.19,ef352d3820f526bea8f1
+70,Fufu,neutral,Strange but fun.,070_Fufu_neutral.mp3,1.33,af61e58c70374154e8d0

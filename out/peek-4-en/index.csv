@@ -1,66 +1,66 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Who Is Hiding at Home?,,0,ad6b9f2b08adc0868ac0
-2,Mr. Geo,happy,"Today, we're playing peekaboo.",,0,8d3dc4dd01cde62ba6aa
-3,Mr. Geo,happy,It's called Who Is Hiding at Home?.,,0,f69e5f9a614db19253c1
+1,Mr. Geo,happy,Who Is Hiding at Home?,001_MrGeo_happy.mp3,1.57,ad6b9f2b08adc0868ac0
+2,Mr. Geo,happy,"Today, we're playing peekaboo.",002_MrGeo_happy.mp3,1.91,8d3dc4dd01cde62ba6aa
+3,Mr. Geo,happy,It's called Who Is Hiding at Home?.,003_MrGeo_happy.mp3,2.11,f69e5f9a614db19253c1
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Shh! Someone is behind the bag!,,0,739bd52b4ca1530e2e46
-6,Mr. Geo,curious,Look! I can see pointy ears and stripes. Who is it?,,0,94ce9df0d486b319ec81
-7,Mr. Geo,happy,Yes! It is a cat.,,0,7b51b182920d961c3360
-8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",,0,da2e36385f5686f874cc
+5,Mr. Geo,happy,Shh! Someone is behind the bag!,005_MrGeo_happy.mp3,2.29,739bd52b4ca1530e2e46
+6,Mr. Geo,curious,Look! I can see pointy ears and stripes. Who is it?,006_MrGeo_curious.mp3,3.77,94ce9df0d486b319ec81
+7,Mr. Geo,happy,Yes! It is a cat.,007_MrGeo_happy.mp3,1.91,7b51b182920d961c3360
+8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",008_MrGeo_excited.mp3,3.6,da2e36385f5686f874cc
 9,Mr. Geo,happy,"Bye-bye, cat!",009_MrGeo_happy.mp3,0.87,96f667685caae51c457e
-10,Mr. Geo,curious,Look! I can see floppy ears. Who is it?,,0,4dd567484865a545371c
-11,Mr. Geo,happy,Yes! It is a dog.,,0,35981e4df1807d0e65ae
-12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,,0,b7505378376315cabf39
+10,Mr. Geo,curious,Look! I can see floppy ears. Who is it?,010_MrGeo_curious.mp3,3.07,4dd567484865a545371c
+11,Mr. Geo,happy,Yes! It is a dog.,011_MrGeo_happy.mp3,1.94,35981e4df1807d0e65ae
+12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,012_MrGeo_excited.mp3,3.38,b7505378376315cabf39
 13,Mr. Geo,happy,"Bye-bye, dog!",013_MrGeo_happy.mp3,0.98,b9de90762e056f768a79
-14,Mr. Geo,happy,More friends are hiding!,,0,12bb7be8998574f56ea9
-15,Mr. Geo,curious,Look! I can see round brown ears. Who is it?,,0,20ef801840b59e0f3fbe
-16,Mr. Geo,happy,Yes! It is a bear.,,0,ecab12ae014bbd99cd7e
-17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,,0,f7ce718a213b731918f6
-18,Mr. Geo,happy,"Bye-bye, bear!",,0,8dadbd84f1a28bc22e64
-19,Mr. Geo,curious,Look! I can see blue feathers on top. Who is it?,,0,da2699377ecc5d5a76d9
-20,Mr. Geo,happy,Yes! It is a bird.,,0,1589d48d01b392d7cb69
-21,Mr. Geo,excited,One more time! Peekaboo!,,0,8992801cb5013193f1ea
+14,Mr. Geo,happy,More friends are hiding!,014_MrGeo_happy.mp3,1.49,12bb7be8998574f56ea9
+15,Mr. Geo,curious,Look! I can see round brown ears. Who is it?,015_MrGeo_curious.mp3,3.67,20ef801840b59e0f3fbe
+16,Mr. Geo,happy,Yes! It is a bear.,016_MrGeo_happy.mp3,2.07,ecab12ae014bbd99cd7e
+17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,017_MrGeo_excited.mp3,2.29,f7ce718a213b731918f6
+18,Mr. Geo,happy,"Bye-bye, bear!",018_MrGeo_happy.mp3,1.0,8dadbd84f1a28bc22e64
+19,Mr. Geo,curious,Look! I can see blue feathers on top. Who is it?,019_MrGeo_curious.mp3,3.42,da2699377ecc5d5a76d9
+20,Mr. Geo,happy,Yes! It is a bird.,020_MrGeo_happy.mp3,2.12,1589d48d01b392d7cb69
+21,Mr. Geo,excited,One more time! Peekaboo!,021_MrGeo_excited.mp3,2.34,8992801cb5013193f1ea
 22,Mr. Geo,happy,"Bye-bye, bird!",022_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
-23,Mr. Geo,excited,Now let's open and see!,,0,ee46f6dece9fbba1fa0a
-24,Mr. Geo,curious,"Who is in the door? Knock, knock!",,0,7fd140ddfa44fa009227
+23,Mr. Geo,excited,Now let's open and see!,023_MrGeo_excited.mp3,1.61,ee46f6dece9fbba1fa0a
+24,Mr. Geo,curious,"Who is in the door? Knock, knock!",024_MrGeo_curious.mp3,2.23,7fd140ddfa44fa009227
 25,Mr. Geo,excited,Open the door! Peekaboo!,025_MrGeo_excited.mp3,2.22,a71e1f5e8864368fdef2
-26,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-27,Mr. Geo,curious,"Who is in the window? Knock, knock!",,0,d58da74a01ebeff359f1
+26,Mr. Geo,kind,Close it now. Bye-bye!,026_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+27,Mr. Geo,curious,"Who is in the window? Knock, knock!",027_MrGeo_curious.mp3,2.4,d58da74a01ebeff359f1
 28,Mr. Geo,excited,Open the window! Peekaboo!,028_MrGeo_excited.mp3,2.22,a04a7040aa98f7050bb7
-29,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-30,Mr. Geo,excited,Who is missing? Look carefully.,,0,a1323466e107c767a76d
-31,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-32,Mr. Geo,happy,Peekaboo! The dog is back!,,0,66ba341c857de4ddb05c
-33,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-34,Mr. Geo,happy,Peekaboo! The bird is back!,,0,2915812c80cfc15b5827
-35,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-36,Mr. Geo,happy,Peekaboo! The cat is back!,,0,eaff858407926f7a62e0
-37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,,0,766812be5f15ae4634d6
-38,Mr. Geo,cheer,Well done! You found everyone!,,0,f6f2f9e2d45c243826d4
-39,Mr. Geo,proud,I can hide under the bed!,,0,5659c0d617bc8eb79147
-40,Mr. Geo,laugh,That bed is too short! Bye-bye!,,0,7ecbb9feb604e5aa4801
-41,Mimi,excited,Who is in Fufu's bedroom?,,0,25ce7f540a66ab69829b
-42,Mimi,curious,Someone is hiding!,,0,83aad1444473f37d3d6c
-43,Mimi,excited,Peekaboo! A cat!,,0,5ac5b442114590643884
-44,Mimi,excited,Peekaboo! A dog!,,0,53473f81f8a48c3bcace
-45,Mimi,laugh,Look at that happy tail!,,0,9f4e096c0c35003d96b3
-46,Ollie,excited,Peekaboo! A cat!,,0,ae55e85d38b1f0d94fee
-47,Ollie,laugh,It looks like Mimi! Meow!,,0,321d30384ad73948eaf1
-48,Ollie,curious,Is someone else hiding?,,0,740a63636a15f8045e86
-49,Ollie,excited,Peekaboo! A dog!,,0,2d81c803717c840ff544
-50,Bao Bao,curious,I hear someone giggling!,,0,4919725f5f25670785b3
-51,Bao Bao,excited,Peekaboo! A bear!,,0,08e641a792c943f0c6db
-52,Bao Bao,excited,Peekaboo! A bird!,,0,dd39f3d101d2ef8f553d
-53,Bao Bao,laugh,It sings every morning!,,0,f6ca3291382540d7adda
-54,Kiki,excited,Peekaboo! A bear!,,0,9d09481af7fa74e2d1be
-55,Kiki,happy,Kiki wants a big bear hug!,,0,ca6c3105e261ce119dde
-56,Kiki,curious,Who is hiding now?,,0,f81c46d24cd4c4c746f8
-57,Kiki,excited,Peekaboo! A bird!,,0,93d14bc2a60f9119d8a2
-58,Fufu,excited,A little bear!,,0,9533d693c8f3eeec179e
-59,Fufu,excited,The sun!,,0,e09777b09b10118e4d3b
-60,Fufu,excited,The dog!,,0,d56adde321c274a81660
-61,Fufu,excited,The cat!,,0,8505ce5375151bf0e9f1
-62,Fufu,laugh,Your legs are on one side and your head is on the other!,,0,2a17ccff663b53d5840a
-63,Toby1x,excited,A little bear!,,0,49f440ee619afffac2f5
-64,Toby1x,excited,The sun!,,0,f442bc6d3c2b9bf1d86b
+29,Mr. Geo,kind,Close it now. Bye-bye!,029_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+30,Mr. Geo,excited,Who is missing? Look carefully.,030_MrGeo_excited.mp3,2.2,a1323466e107c767a76d
+31,Mr. Geo,curious,Who is missing?,031_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+32,Mr. Geo,happy,Peekaboo! The dog is back!,032_MrGeo_happy.mp3,2.13,66ba341c857de4ddb05c
+33,Mr. Geo,curious,Who is missing?,033_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+34,Mr. Geo,happy,Peekaboo! The bird is back!,034_MrGeo_happy.mp3,2.05,2915812c80cfc15b5827
+35,Mr. Geo,curious,Who is missing?,035_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+36,Mr. Geo,happy,Peekaboo! The cat is back!,036_MrGeo_happy.mp3,2.05,eaff858407926f7a62e0
+37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,037_MrGeo_kind.mp3,2.59,766812be5f15ae4634d6
+38,Mr. Geo,cheer,Well done! You found everyone!,038_MrGeo_cheer.mp3,2.4,f6f2f9e2d45c243826d4
+39,Mr. Geo,proud,I can hide under the bed!,039_MrGeo_proud.mp3,1.59,5659c0d617bc8eb79147
+40,Mr. Geo,laugh,That bed is too short! Bye-bye!,040_MrGeo_laugh.mp3,3.34,7ecbb9feb604e5aa4801
+41,Mimi,excited,Who is in Fufu's bedroom?,041_Mimi_excited.mp3,1.8,25ce7f540a66ab69829b
+42,Mimi,curious,Someone is hiding!,042_Mimi_curious.mp3,1.33,83aad1444473f37d3d6c
+43,Mimi,excited,Peekaboo! A cat!,043_Mimi_excited.mp3,1.76,5ac5b442114590643884
+44,Mimi,excited,Peekaboo! A dog!,044_Mimi_excited.mp3,1.64,53473f81f8a48c3bcace
+45,Mimi,laugh,Look at that happy tail!,045_Mimi_laugh.mp3,2.33,9f4e096c0c35003d96b3
+46,Ollie,excited,Peekaboo! A cat!,046_Ollie_excited.mp3,1.71,ae55e85d38b1f0d94fee
+47,Ollie,laugh,It looks like Mimi! Meow!,047_Ollie_laugh.mp3,3.07,321d30384ad73948eaf1
+48,Ollie,curious,Is someone else hiding?,048_Ollie_curious.mp3,1.43,740a63636a15f8045e86
+49,Ollie,excited,Peekaboo! A dog!,049_Ollie_excited.mp3,1.86,2d81c803717c840ff544
+50,Bao Bao,curious,I hear someone giggling!,050_BaoBao_curious.mp3,1.77,4919725f5f25670785b3
+51,Bao Bao,excited,Peekaboo! A bear!,051_BaoBao_excited.mp3,2.01,08e641a792c943f0c6db
+52,Bao Bao,excited,Peekaboo! A bird!,052_BaoBao_excited.mp3,1.91,dd39f3d101d2ef8f553d
+53,Bao Bao,laugh,It sings every morning!,053_BaoBao_laugh.mp3,2.92,f6ca3291382540d7adda
+54,Kiki,excited,Peekaboo! A bear!,054_Kiki_excited.mp3,1.79,9d09481af7fa74e2d1be
+55,Kiki,happy,Kiki wants a big bear hug!,055_Kiki_happy.mp3,2.34,ca6c3105e261ce119dde
+56,Kiki,curious,Who is hiding now?,056_Kiki_curious.mp3,1.44,f81c46d24cd4c4c746f8
+57,Kiki,excited,Peekaboo! A bird!,057_Kiki_excited.mp3,1.66,93d14bc2a60f9119d8a2
+58,Fufu,excited,A little bear!,058_Fufu_excited.mp3,1.23,9533d693c8f3eeec179e
+59,Fufu,excited,The sun!,059_Fufu_excited.mp3,1.12,e09777b09b10118e4d3b
+60,Fufu,excited,The dog!,060_Fufu_excited.mp3,1.04,d56adde321c274a81660
+61,Fufu,excited,The cat!,061_Fufu_excited.mp3,0.85,8505ce5375151bf0e9f1
+62,Fufu,laugh,Your legs are on one side and your head is on the other!,062_Fufu_laugh.mp3,3.71,2a17ccff663b53d5840a
+63,Toby1x,excited,A little bear!,063_Toby1x_excited.mp3,1.22,49f440ee619afffac2f5
+64,Toby1x,excited,The sun!,064_Toby1x_excited.mp3,0.94,f442bc6d3c2b9bf1d86b
 65,Toby1x,excited,The bird!,065_Toby1x_excited.mp3,0.87,774f5bb64531ca991c8b

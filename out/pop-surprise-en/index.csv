@@ -1,71 +1,71 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,surprised,It Gets Me Every Time,,0,5a3f72ea2740ee21078d
-2,Fufu,curious,"Look, Ollie! This box has a little handle.",,0,4b6f66686e593a4c35ef
-3,Fufu,happy,Round and round. What a pretty song! Round and round.,,0,fbcfdfac4e11eb0819f3
+1,Fufu,surprised,It Gets Me Every Time,001_Fufu_surprised.mp3,1.85,5a3f72ea2740ee21078d
+2,Fufu,curious,"Look, Ollie! This box has a little handle.",002_Fufu_curious.mp3,2.64,4b6f66686e593a4c35ef
+3,Fufu,happy,Round and round. What a pretty song! Round and round.,003_Fufu_happy.mp3,4.08,fbcfdfac4e11eb0819f3
 4,Fufu,scared,Aaah!,004_Fufu_scared.mp3,0.92,2b22a5626df9cd810138
-5,Fufu,shy,I wasn't scared. I was just saying hello. Loudly.,,0,0d66164dad26ddbf1a07
-6,Fufu,proud,That's because I didn't know. Now I know. I won't jump again.,,0,5a897eb40c98920d3aaa
-7,Fufu,neutral,I know you're in there.,,0,b28754551506c7b3770b
-8,Fufu,neutral,And I know you're going to pop out. I'm not scared at all.,,0,523b97a6ba8184f6e49e
+5,Fufu,shy,I wasn't scared. I was just saying hello. Loudly.,005_Fufu_shy.mp3,3.84,0d66164dad26ddbf1a07
+6,Fufu,proud,That's because I didn't know. Now I know. I won't jump again.,006_Fufu_proud.mp3,3.96,5a897eb40c98920d3aaa
+7,Fufu,neutral,I know you're in there.,007_Fufu_neutral.mp3,1.23,b28754551506c7b3770b
+8,Fufu,neutral,And I know you're going to pop out. I'm not scared at all.,008_Fufu_neutral.mp3,2.98,523b97a6ba8184f6e49e
 9,Fufu,scared,Aaah!,009_Fufu_scared.mp3,0.92,2b22a5626df9cd810138
-10,Fufu,angry,But why? I knew it was coming!,,0,64780e69d1809f8eb8d7
-11,Fufu,neutral,"Mimi, count for me. Count to three, and then it will pop.",,0,66bb21aebbc8816323fd
-12,Fufu,scared,Aaah! That wasn't three!,,0,cb5f786a5faaf6f7ad2d
-13,Fufu,proud,I'm going to practice until I never jump again.,,0,3e8dfe8d496c23f86069
-14,Fufu,neutral,I'll be a rock. Rocks never jump.,,0,9f33819126f9e9a8a720
+10,Fufu,angry,But why? I knew it was coming!,010_Fufu_angry.mp3,2.48,64780e69d1809f8eb8d7
+11,Fufu,neutral,"Mimi, count for me. Count to three, and then it will pop.",011_Fufu_neutral.mp3,3.2,66bb21aebbc8816323fd
+12,Fufu,scared,Aaah! That wasn't three!,012_Fufu_scared.mp3,1.95,cb5f786a5faaf6f7ad2d
+13,Fufu,proud,I'm going to practice until I never jump again.,013_Fufu_proud.mp3,2.73,3e8dfe8d496c23f86069
+14,Fufu,neutral,I'll be a rock. Rocks never jump.,014_Fufu_neutral.mp3,2.41,9f33819126f9e9a8a720
 15,Fufu,scared,Aaah!,015_Fufu_scared.mp3,0.92,2b22a5626df9cd810138
-16,Fufu,sad,It didn't work. Maybe I'll close my eyes.,,0,a5225c52daade1dbe4bb
-17,Fufu,scared,Aaah! That's how!,,0,7739b32fa406c7c4091c
-18,Fufu,sad,"Why am I the only one? You never jump, Ollie.",,0,06619689ae3eeb4143cd
-19,Fufu,surprised,"What? You're scared, too?",,0,10b66210bd4536bb57d7
-20,Fufu,surprised,So everybody jumps?,,0,ea476f6a7d484a15a9e4
-21,Fufu,curious,So I'm not doing it wrong?,,0,83f0fba886702f6cc976
-22,Fufu,excited,Then let's all jump together!,,0,0704dda4d3b26a438da5
-23,Fufu,kind,There are no robots here. And I'll hold your hand.,,0,2a70c7506ef52c0a92c9
+16,Fufu,sad,It didn't work. Maybe I'll close my eyes.,016_Fufu_sad.mp3,3.15,a5225c52daade1dbe4bb
+17,Fufu,scared,Aaah! That's how!,017_Fufu_scared.mp3,1.59,7739b32fa406c7c4091c
+18,Fufu,sad,"Why am I the only one? You never jump, Ollie.",018_Fufu_sad.mp3,3.61,06619689ae3eeb4143cd
+19,Fufu,surprised,"What? You're scared, too?",019_Fufu_surprised.mp3,1.84,10b66210bd4536bb57d7
+20,Fufu,surprised,So everybody jumps?,020_Fufu_surprised.mp3,1.72,ea476f6a7d484a15a9e4
+21,Fufu,curious,So I'm not doing it wrong?,021_Fufu_curious.mp3,1.69,83f0fba886702f6cc976
+22,Fufu,excited,Then let's all jump together!,022_Fufu_excited.mp3,1.71,0704dda4d3b26a438da5
+23,Fufu,kind,There are no robots here. And I'll hold your hand.,023_Fufu_kind.mp3,3.03,2a70c7506ef52c0a92c9
 24,Fufu,scared,Aaah!,024_Fufu_scared.mp3,0.92,2b22a5626df9cd810138
-25,Fufu,laugh,You can be scared and silly at the same time! My tummy hurts from laughing!,,0,e8fff0a1d40fec8e33bf
-26,Fufu,kind,"I'm sorry I got mad at you, little guy. You just wanted to play.",,0,b4bd5d0822f363acc7d8
-27,Fufu,excited,Yes! This time I'll jump up to the ceiling!,,0,f48230ec17d0332dc86c
-28,Fufu,curious,Is he stuck? Let me take a closer look.,,0,6f12e566b50cb8a2c1ea
+25,Fufu,laugh,You can be scared and silly at the same time! My tummy hurts from laughing!,025_Fufu_laugh.mp3,5.43,e8fff0a1d40fec8e33bf
+26,Fufu,kind,"I'm sorry I got mad at you, little guy. You just wanted to play.",026_Fufu_kind.mp3,3.67,b4bd5d0822f363acc7d8
+27,Fufu,excited,Yes! This time I'll jump up to the ceiling!,027_Fufu_excited.mp3,2.83,f48230ec17d0332dc86c
+28,Fufu,curious,Is he stuck? Let me take a closer look.,028_Fufu_curious.mp3,2.57,6f12e566b50cb8a2c1ea
 29,Fufu,scared,Aaah!,029_Fufu_scared.mp3,0.92,2b22a5626df9cd810138
-30,Fufu,laugh,It gets me every time!,,0,4417303630f5ff65c29c
-31,Fufu,happy,"Today I learned that we can be scared and silly. Everybody jumps sometimes, and it's best when we laugh together!",,0,5f1da7f7f021f66e4bd2
+30,Fufu,laugh,It gets me every time!,030_Fufu_laugh.mp3,2.41,4417303630f5ff65c29c
+31,Fufu,happy,"Today I learned that we can be scared and silly. Everybody jumps sometimes, and it's best when we laugh together!",031_Fufu_happy.mp3,6.73,5f1da7f7f021f66e4bd2
 32,Fufu,happy,Let's open Fufu's sticker book!,032_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-33,Fufu,curious,"Turn the handle, and somebody pops out! It's a...?",,0,62f999660f521f20bc1a
-34,Fufu,neutral,Jack-in-the-box.,,0,9f11b7adbf3204b1c9a2
-35,Fufu,curious,"Something surprises you, and up you go! You...?",,0,0147a8fd2d278c953d8f
-36,Fufu,neutral,Jump.,,0,e2ec8249afb14298be73
-37,Fufu,curious,"First you say aaah, then you laugh. You feel...?",,0,e9e793df1fe900c99701
-38,Fufu,neutral,Scared and silly.,,0,932408e001044b5ac615
-39,Ollie,happy,"Try turning it, Fufu.",,0,a92cdf7ddb0032cab286
-40,Ollie,laugh,"Ha, ha! It's a jack-in-the-box. Somebody pops out of it!",,0,6de46d04342c9e204c9c
-41,Ollie,happy,"I saw you, Fufu. You gave a great big jump!",,0,12804f933aad8d48631a
-42,Ollie,laugh,That jump was even higher!,,0,0c87c786209bd2f9ab9e
-43,Ollie,happy,"I'll turn the handle. Ready, rock?",,0,895d0823624bcc14799e
-44,Ollie,curious,"If you close your eyes, how will you know when it pops?",,0,247227c22917989e2dec
-45,Ollie,shy,Um... well... I...,,0,7bbfeef1cb9fbda09338
-46,Ollie,shy,"The truth is, I cover my eyes with my ears. Every time.",,0,a2ddf82a405ffdc543b8
-47,Ollie,sad,Once I jumped so hard that I sat on a toy robot and broke it.,,0,e65f3dff6efeb9a90ed4
-48,Ollie,sad,So now I'm too scared to jump.,,0,656aadf2f32e1f9276e0
-49,Ollie,happy,You're doing it better than anybody!,,0,4f209aaaf80cf381ff60
-50,Ollie,scared,"Me, too?",,0,ec5b6a09b213acfec9c0
+33,Fufu,curious,"Turn the handle, and somebody pops out! It's a...?",033_Fufu_curious.mp3,3.31,62f999660f521f20bc1a
+34,Fufu,neutral,Jack-in-the-box.,034_Fufu_neutral.mp3,1.11,9f11b7adbf3204b1c9a2
+35,Fufu,curious,"Something surprises you, and up you go! You...?",035_Fufu_curious.mp3,3.28,0147a8fd2d278c953d8f
+36,Fufu,neutral,Jump.,036_Fufu_neutral.mp3,0.54,e2ec8249afb14298be73
+37,Fufu,curious,"First you say aaah, then you laugh. You feel...?",037_Fufu_curious.mp3,3.45,e9e793df1fe900c99701
+38,Fufu,neutral,Scared and silly.,038_Fufu_neutral.mp3,1.43,932408e001044b5ac615
+39,Ollie,happy,"Try turning it, Fufu.",039_Ollie_happy.mp3,1.54,a92cdf7ddb0032cab286
+40,Ollie,laugh,"Ha, ha! It's a jack-in-the-box. Somebody pops out of it!",040_Ollie_laugh.mp3,4.91,6de46d04342c9e204c9c
+41,Ollie,happy,"I saw you, Fufu. You gave a great big jump!",041_Ollie_happy.mp3,3.78,12804f933aad8d48631a
+42,Ollie,laugh,That jump was even higher!,042_Ollie_laugh.mp3,2.69,0c87c786209bd2f9ab9e
+43,Ollie,happy,"I'll turn the handle. Ready, rock?",043_Ollie_happy.mp3,1.94,895d0823624bcc14799e
+44,Ollie,curious,"If you close your eyes, how will you know when it pops?",044_Ollie_curious.mp3,3.28,247227c22917989e2dec
+45,Ollie,shy,Um... well... I...,045_Ollie_shy.mp3,2.16,7bbfeef1cb9fbda09338
+46,Ollie,shy,"The truth is, I cover my eyes with my ears. Every time.",046_Ollie_shy.mp3,5.14,a2ddf82a405ffdc543b8
+47,Ollie,sad,Once I jumped so hard that I sat on a toy robot and broke it.,047_Ollie_sad.mp3,4.5,e65f3dff6efeb9a90ed4
+48,Ollie,sad,So now I'm too scared to jump.,048_Ollie_sad.mp3,2.24,656aadf2f32e1f9276e0
+49,Ollie,happy,You're doing it better than anybody!,049_Ollie_happy.mp3,2.2,4f209aaaf80cf381ff60
+50,Ollie,scared,"Me, too?",050_Ollie_scared.mp3,1.34,ec5b6a09b213acfec9c0
 51,Ollie,scared,Aaah!,051_Ollie_scared.mp3,0.68,0a68745968662772f724
-52,Ollie,laugh,"Ha, ha! I jumped! That was so much fun!",,0,20e117cc2ee64f8e2fe4
-53,Ollie,happy,Shall we go again?,,0,ba719f6f01a091d0352b
-54,Ollie,scared,"Fufu, don't get too close!",,0,340a67ec692aaa272763
-55,Ollie,laugh,It gets me every time!,,0,f9fb081adf259ac16503
-56,Mimi,happy,"Fufu, Ollie, what are you doing? I could hear you from the door!",,0,34781e24bcff04e91587
-57,Mimi,happy,"Okay! One, two...",,0,38fa4bd4a5ff7d6a04cb
-58,Mimi,laugh,"Ha, ha! I don't think he can count.",,0,c9ac97abe3d893c58b52
-59,Mimi,curious,How do you practice that?,,0,829f15ea9b8317f00328
-60,Mimi,laugh,That rock is a good jumper!,,0,094396296df9c8572742
-61,Mimi,curious,"Ollie, why are you standing so far away?",,0,8eceeb982432cddb5af0
-62,Mimi,kind,"I jump, too. But it's all in my tail. Look how puffy it is!",,0,8647967f15eec27dc8aa
-63,Mimi,happy,Of course! That's what the box is for!,,0,e7a5f74484a4f8d1fd92
-64,Mimi,happy,The highest jump wins!,,0,5b488e3d839a3be605f3
-65,Mimi,whisper,I'm turning it. Wait for it. Wait for it...,,0,970b7da69257b0edfb49
-66,Mimi,scared,Aaah!,,0,a8758a5b0a330e075a74
-67,Mimi,happy,"Because it's only for a second, and then you're safe again.",,0,adcb39b707f30cbfa55d
-68,Mimi,whisper,Here we go. Wait for it...,,0,1d992280a6133d987caf
-69,Mimi,curious,Huh? It didn't pop.,,0,287b97ef556cf1a80ce1
-70,Mimi,laugh,It gets me every time!,,0,773656dbdf07e4b58ae5
+52,Ollie,laugh,"Ha, ha! I jumped! That was so much fun!",052_Ollie_laugh.mp3,4.52,20e117cc2ee64f8e2fe4
+53,Ollie,happy,Shall we go again?,053_Ollie_happy.mp3,1.07,ba719f6f01a091d0352b
+54,Ollie,scared,"Fufu, don't get too close!",054_Ollie_scared.mp3,1.97,340a67ec692aaa272763
+55,Ollie,laugh,It gets me every time!,055_Ollie_laugh.mp3,2.87,f9fb081adf259ac16503
+56,Mimi,happy,"Fufu, Ollie, what are you doing? I could hear you from the door!",056_Mimi_happy.mp3,4.01,34781e24bcff04e91587
+57,Mimi,happy,"Okay! One, two...",057_Mimi_happy.mp3,2.4,38fa4bd4a5ff7d6a04cb
+58,Mimi,laugh,"Ha, ha! I don't think he can count.",058_Mimi_laugh.mp3,2.96,c9ac97abe3d893c58b52
+59,Mimi,curious,How do you practice that?,059_Mimi_curious.mp3,1.23,829f15ea9b8317f00328
+60,Mimi,laugh,That rock is a good jumper!,060_Mimi_laugh.mp3,2.64,094396296df9c8572742
+61,Mimi,curious,"Ollie, why are you standing so far away?",061_Mimi_curious.mp3,2.52,8eceeb982432cddb5af0
+62,Mimi,kind,"I jump, too. But it's all in my tail. Look how puffy it is!",062_Mimi_kind.mp3,4.37,8647967f15eec27dc8aa
+63,Mimi,happy,Of course! That's what the box is for!,063_Mimi_happy.mp3,2.49,e7a5f74484a4f8d1fd92
+64,Mimi,happy,The highest jump wins!,064_Mimi_happy.mp3,1.79,5b488e3d839a3be605f3
+65,Mimi,whisper,I'm turning it. Wait for it. Wait for it...,065_Mimi_whisper.mp3,3.66,970b7da69257b0edfb49
+66,Mimi,scared,Aaah!,066_Mimi_scared.mp3,0.7,a8758a5b0a330e075a74
+67,Mimi,happy,"Because it's only for a second, and then you're safe again.",067_Mimi_happy.mp3,3.13,adcb39b707f30cbfa55d
+68,Mimi,whisper,Here we go. Wait for it...,068_Mimi_whisper.mp3,2.2,1d992280a6133d987caf
+69,Mimi,curious,Huh? It didn't pop.,069_Mimi_curious.mp3,1.62,287b97ef556cf1a80ce1
+70,Mimi,laugh,It gets me every time!,070_Mimi_laugh.mp3,2.56,773656dbdf07e4b58ae5

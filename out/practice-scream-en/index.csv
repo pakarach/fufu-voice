@@ -1,67 +1,67 @@
 no,character,emotion,text,file,seconds,hash
-1,Toby1x,excited,Practice Your Scream,,0,d15bddcb1b8e9e894c84
-2,Toby1x,excited,The roller coaster! It's as high as the clouds!,,0,15070a6584b6c22dcb67
-3,Toby1x,proud,Of course! I'm not scared of anything.,,0,77a15e7154d241d04e1e
-4,Toby1x,curious,Do we have to scream?,,0,00e38f110e8555a64ef2
-5,Toby1x,scared,But I don't know how to scream. So I can't ride it yet!,,0,e45f48568743c3698731
-6,Toby1x,neutral,Eek.,,0,901ede7149c071e87511
-7,Toby1x,neutral,Eeeek... woof!,,0,3782ead06413dd45feb2
-8,Toby1x,sad,This is hard. It always turns into a woof.,,0,d7a04a2337ebc17dd01d
-9,Toby1x,scared,"No, no! Let's start again from the breathing.",,0,276d71c1e3ee7d3191a4
-10,Toby1x,scared,Not yet! I didn't practice putting my hands up!,,0,980dcdf3031d793bddd3
-11,Toby1x,scared,Next time I have to practice blinking.,,0,4bb003f4cddfdb5fb64b
-12,Toby1x,scared,"And sitting, and standing, and waiting in line!",,0,d3dbf78a164f29ce2b09
-13,Toby1x,sad,Well...,,0,0456f41858d88ced5969
-14,Toby1x,sad,I said I wasn't scared of anything.,,0,2280e30f7fdbb68b1f89
-15,Toby1x,shy,It's so much higher than I thought.,,0,c8448a29c89ce0eeabe0
-16,Toby1x,surprised,"But you're so tall! Are you scared, too?",,0,1122d8512cd7fdfb0327
-17,Toby1x,curious,What if I'm not ready today?,,0,58f5a6ef6520653c7dea
-18,Toby1x,happy,Phew! I don't have to practice blinking anymore.,,0,77f65d40d8d36e80960d
-19,Toby1x,excited,I know! Let's scream on the merry-go-round!,,0,0a172ed0f508867f7c3c
-20,Toby1x,excited,"Well, I'm ready for the merry-go-round!",,0,52d281d868b0ca4566a7
-21,Toby1x,excited,Eeeek!,,0,440179da31577a0f085f
-22,Toby1x,surprised,I did it! And there was no woof!,,0,76bb94c797a97d2e1242
-23,Toby1x,happy,Maybe I'll be ready for the roller coaster next year.,,0,46b9d589f49ca966c045
-24,Toby1x,laugh,"Ha, ha! A tiny little chick!",,0,268015c10c84a3cf28f4
-25,Mimi,happy,"Are you going to ride it, Toby? You're so brave!",,0,38be5a58a565ff42f317
-26,Mimi,happy,Of course! You scream on a roller coaster. It's the best part!,,0,09296921db57a519d6bf
-27,Mimi,proud,Don't worry. I'll teach you to scream!,,0,e70da13e2e6763d3a704
-28,Mimi,neutral,"Take a deep breath, put your hands up, and... eeeek!",,0,4733fe794554cda98629
-29,Mimi,laugh,"Toby, that was a tiny little chick.",,0,5b9ea40b900ac9d55040
-30,Mimi,curious,Think about the train rushing down. Whoosh!,,0,5bedd275511e6df6c549
-31,Mimi,curious,Why do you need to practice blinking?,,0,1de00b3852b735de228b
-32,Mimi,kind,"Oh. So you kept practicing, so you wouldn't have to ride.",,0,e13bd13e5806ec0b6010
-33,Mimi,curious,But we practiced that scream for so long!,,0,e40c4811096eb02da3e7
-34,Mimi,laugh,The merry-go-round? But it's so slow!,,0,2ed543bc2de7eef3e15e
-35,Mimi,excited,Eeeek!,,0,467f96b03a21a9bc9d6f
-36,Mimi,excited,"That was beautiful, Toby!",,0,073dca2bf17868c4fd11
-37,Mimi,kind,"When you're ready, I'll go with you.",,0,788457c98db723798014
-38,Mimi,laugh,"Ha, ha! A tiny little chick!",,0,bb5521c7895cee40ed8f
-39,Bao Bao,neutral,Everybody up there is screaming really loud.,,0,043616031c3c9b083dff
-40,Bao Bao,surprised,Wow! My ears are ringing!,,0,ca3f038d28af61775e3b
-41,Bao Bao,laugh,"Ha, ha! A bark came out!",,0,951f927a20d94b2d11e3
-42,Bao Bao,whisper,"Mimi, he's practiced breathing ten times now.",,0,f92719d3a0b46287cf0c
-43,Bao Bao,kind,"Toby, can I ask you something?",,0,414856dc76f75070ff19
-44,Bao Bao,kind,"You don't really want to ride it, do you?",,0,036d98aeb903d36b48da
-45,Bao Bao,happy,And I'm ready for popcorn.,,0,2bd74278fd76394bc887
-46,Bao Bao,excited,Deep breath. Hands up.,,0,999eaad1bab94e8a33ed
-47,Bao Bao,excited,Eeeek!,,0,2d9e96ae1fde055cc84b
-48,Bao Bao,laugh,Then we get to scream again!,,0,b5f1d98a88763e3e1cf7
-49,Bao Bao,laugh,"Ha, ha! A tiny little chick!",,0,09610a7e4f144d6c8e41
-50,Mr. Geo,happy,"Hello, children! The next train is about to leave.",,0,dbe4f6fdea268ec02e27
-51,Mr. Geo,happy,Then we can wait for the next one.,,0,64955e9b87b552b15a6e
-52,Mr. Geo,kind,"Toby, do you know what? I've never been on a roller coaster.",,0,58c442357acb428f9fe3
-53,Mr. Geo,laugh,That's why! My head gets very close to the track!,,0,d048b3c2f301b3cf7b45
-54,Mr. Geo,kind,Nobody will make you go. You can go when you're ready.,,0,98b141b76285283de05f
-55,Mr. Geo,happy,"The roller coaster will still be here tomorrow. And next year, too.",,0,f3def9dc94a1242e6c25
-56,Mr. Geo,happy,The ride hasn't started yet!,,0,d33e0891acc4a940bbc4
-57,Mr. Geo,shy,"May I come, too? I'll start practicing today.",,0,11a16dca4f35ce2bf748
-58,Mr. Geo,neutral,Eek.,,0,45f8681cde071bf7150f
-59,Fufu,happy,Today I learned that we can go when we're ready. It's okay if today is not the day!,,0,424f354aa1b53a4203f4
+1,Toby1x,excited,Practice Your Scream,001_Toby1x_excited.mp3,1.35,d15bddcb1b8e9e894c84
+2,Toby1x,excited,The roller coaster! It's as high as the clouds!,002_Toby1x_excited.mp3,3.22,15070a6584b6c22dcb67
+3,Toby1x,proud,Of course! I'm not scared of anything.,003_Toby1x_proud.mp3,2.41,77a15e7154d241d04e1e
+4,Toby1x,curious,Do we have to scream?,004_Toby1x_curious.mp3,1.34,00e38f110e8555a64ef2
+5,Toby1x,scared,But I don't know how to scream. So I can't ride it yet!,005_Toby1x_scared.mp3,3.13,e45f48568743c3698731
+6,Toby1x,neutral,Eek.,006_Toby1x_neutral.mp3,0.5,901ede7149c071e87511
+7,Toby1x,neutral,Eeeek... woof!,007_Toby1x_neutral.mp3,1.1,3782ead06413dd45feb2
+8,Toby1x,sad,This is hard. It always turns into a woof.,008_Toby1x_sad.mp3,3.06,d7a04a2337ebc17dd01d
+9,Toby1x,scared,"No, no! Let's start again from the breathing.",009_Toby1x_scared.mp3,2.43,276d71c1e3ee7d3191a4
+10,Toby1x,scared,Not yet! I didn't practice putting my hands up!,010_Toby1x_scared.mp3,2.64,980dcdf3031d793bddd3
+11,Toby1x,scared,Next time I have to practice blinking.,011_Toby1x_scared.mp3,1.91,4bb003f4cddfdb5fb64b
+12,Toby1x,scared,"And sitting, and standing, and waiting in line!",012_Toby1x_scared.mp3,3.01,d3dbf78a164f29ce2b09
+13,Toby1x,sad,Well...,013_Toby1x_sad.mp3,0.74,0456f41858d88ced5969
+14,Toby1x,sad,I said I wasn't scared of anything.,014_Toby1x_sad.mp3,2.13,2280e30f7fdbb68b1f89
+15,Toby1x,shy,It's so much higher than I thought.,015_Toby1x_shy.mp3,2.05,c8448a29c89ce0eeabe0
+16,Toby1x,surprised,"But you're so tall! Are you scared, too?",016_Toby1x_surprised.mp3,2.64,1122d8512cd7fdfb0327
+17,Toby1x,curious,What if I'm not ready today?,017_Toby1x_curious.mp3,1.5,58f5a6ef6520653c7dea
+18,Toby1x,happy,Phew! I don't have to practice blinking anymore.,018_Toby1x_happy.mp3,2.65,77f65d40d8d36e80960d
+19,Toby1x,excited,I know! Let's scream on the merry-go-round!,019_Toby1x_excited.mp3,2.47,0a172ed0f508867f7c3c
+20,Toby1x,excited,"Well, I'm ready for the merry-go-round!",020_Toby1x_excited.mp3,2.11,52d281d868b0ca4566a7
+21,Toby1x,excited,Eeeek!,021_Toby1x_excited.mp3,0.71,440179da31577a0f085f
+22,Toby1x,surprised,I did it! And there was no woof!,022_Toby1x_surprised.mp3,1.99,76bb94c797a97d2e1242
+23,Toby1x,happy,Maybe I'll be ready for the roller coaster next year.,023_Toby1x_happy.mp3,2.22,46b9d589f49ca966c045
+24,Toby1x,laugh,"Ha, ha! A tiny little chick!",024_Toby1x_laugh.mp3,2.6,268015c10c84a3cf28f4
+25,Mimi,happy,"Are you going to ride it, Toby? You're so brave!",025_Mimi_happy.mp3,3.2,38be5a58a565ff42f317
+26,Mimi,happy,Of course! You scream on a roller coaster. It's the best part!,026_Mimi_happy.mp3,4.6,09296921db57a519d6bf
+27,Mimi,proud,Don't worry. I'll teach you to scream!,027_Mimi_proud.mp3,2.42,e70da13e2e6763d3a704
+28,Mimi,neutral,"Take a deep breath, put your hands up, and... eeeek!",028_Mimi_neutral.mp3,3.96,4733fe794554cda98629
+29,Mimi,laugh,"Toby, that was a tiny little chick.",029_Mimi_laugh.mp3,3.21,5b9ea40b900ac9d55040
+30,Mimi,curious,Think about the train rushing down. Whoosh!,030_Mimi_curious.mp3,3.0,5bedd275511e6df6c549
+31,Mimi,curious,Why do you need to practice blinking?,031_Mimi_curious.mp3,1.87,1de00b3852b735de228b
+32,Mimi,kind,"Oh. So you kept practicing, so you wouldn't have to ride.",032_Mimi_kind.mp3,3.63,e13bd13e5806ec0b6010
+33,Mimi,curious,But we practiced that scream for so long!,033_Mimi_curious.mp3,2.71,e40c4811096eb02da3e7
+34,Mimi,laugh,The merry-go-round? But it's so slow!,034_Mimi_laugh.mp3,3.7,2ed543bc2de7eef3e15e
+35,Mimi,excited,Eeeek!,035_Mimi_excited.mp3,0.77,467f96b03a21a9bc9d6f
+36,Mimi,excited,"That was beautiful, Toby!",036_Mimi_excited.mp3,1.84,073dca2bf17868c4fd11
+37,Mimi,kind,"When you're ready, I'll go with you.",037_Mimi_kind.mp3,1.8,788457c98db723798014
+38,Mimi,laugh,"Ha, ha! A tiny little chick!",038_Mimi_laugh.mp3,3.17,bb5521c7895cee40ed8f
+39,Bao Bao,neutral,Everybody up there is screaming really loud.,039_BaoBao_neutral.mp3,3.08,043616031c3c9b083dff
+40,Bao Bao,surprised,Wow! My ears are ringing!,040_BaoBao_surprised.mp3,2.98,ca3f038d28af61775e3b
+41,Bao Bao,laugh,"Ha, ha! A bark came out!",041_BaoBao_laugh.mp3,3.43,951f927a20d94b2d11e3
+42,Bao Bao,whisper,"Mimi, he's practiced breathing ten times now.",042_BaoBao_whisper.mp3,3.72,f92719d3a0b46287cf0c
+43,Bao Bao,kind,"Toby, can I ask you something?",043_BaoBao_kind.mp3,2.36,414856dc76f75070ff19
+44,Bao Bao,kind,"You don't really want to ride it, do you?",044_BaoBao_kind.mp3,2.57,036d98aeb903d36b48da
+45,Bao Bao,happy,And I'm ready for popcorn.,045_BaoBao_happy.mp3,2.19,2bd74278fd76394bc887
+46,Bao Bao,excited,Deep breath. Hands up.,046_BaoBao_excited.mp3,2.05,999eaad1bab94e8a33ed
+47,Bao Bao,excited,Eeeek!,047_BaoBao_excited.mp3,0.92,2d9e96ae1fde055cc84b
+48,Bao Bao,laugh,Then we get to scream again!,048_BaoBao_laugh.mp3,2.78,b5f1d98a88763e3e1cf7
+49,Bao Bao,laugh,"Ha, ha! A tiny little chick!",049_BaoBao_laugh.mp3,3.74,09610a7e4f144d6c8e41
+50,Mr. Geo,happy,"Hello, children! The next train is about to leave.",050_MrGeo_happy.mp3,3.22,dbe4f6fdea268ec02e27
+51,Mr. Geo,happy,Then we can wait for the next one.,051_MrGeo_happy.mp3,1.65,64955e9b87b552b15a6e
+52,Mr. Geo,kind,"Toby, do you know what? I've never been on a roller coaster.",052_MrGeo_kind.mp3,3.68,58c442357acb428f9fe3
+53,Mr. Geo,laugh,That's why! My head gets very close to the track!,053_MrGeo_laugh.mp3,4.36,d048b3c2f301b3cf7b45
+54,Mr. Geo,kind,Nobody will make you go. You can go when you're ready.,054_MrGeo_kind.mp3,3.19,98b141b76285283de05f
+55,Mr. Geo,happy,"The roller coaster will still be here tomorrow. And next year, too.",055_MrGeo_happy.mp3,3.73,f3def9dc94a1242e6c25
+56,Mr. Geo,happy,The ride hasn't started yet!,056_MrGeo_happy.mp3,1.71,d33e0891acc4a940bbc4
+57,Mr. Geo,shy,"May I come, too? I'll start practicing today.",057_MrGeo_shy.mp3,2.98,11a16dca4f35ce2bf748
+58,Mr. Geo,neutral,Eek.,058_MrGeo_neutral.mp3,0.77,45f8681cde071bf7150f
+59,Fufu,happy,Today I learned that we can go when we're ready. It's okay if today is not the day!,059_Fufu_happy.mp3,4.69,424f354aa1b53a4203f4
 60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-61,Fufu,curious,"It goes up, up, up, and then whoosh, down it goes! It's a...?",,0,a8719808c00775a31b5c
-62,Fufu,neutral,Roller coaster.,,0,25801e0e030cdd460d8d
-63,Fufu,curious,"Open your mouth wide, and make a big, high sound. It's a...?",,0,09807dfca20602a3eba3
-64,Fufu,neutral,Scream.,,0,7b5aa2332fc93444a0fb
-65,Fufu,curious,No hurry. No one will push you. You can go...?,,0,6a7b3bc66b7e77154fed
-66,Fufu,neutral,When you're ready.,,0,f0a70d3fbbad9405d82d
+61,Fufu,curious,"It goes up, up, up, and then whoosh, down it goes! It's a...?",061_Fufu_curious.mp3,4.83,a8719808c00775a31b5c
+62,Fufu,neutral,Roller coaster.,062_Fufu_neutral.mp3,1.07,25801e0e030cdd460d8d
+63,Fufu,curious,"Open your mouth wide, and make a big, high sound. It's a...?",063_Fufu_curious.mp3,3.96,09807dfca20602a3eba3
+64,Fufu,neutral,Scream.,064_Fufu_neutral.mp3,0.79,7b5aa2332fc93444a0fb
+65,Fufu,curious,No hurry. No one will push you. You can go...?,065_Fufu_curious.mp3,2.79,6a7b3bc66b7e77154fed
+66,Fufu,neutral,When you're ready.,066_Fufu_neutral.mp3,0.79,f0a70d3fbbad9405d82d

@@ -1,72 +1,72 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,proud,The Mayor's Statue,,0,3d1f8a825e5cd7df27d0
-2,Mr. Geo,proud,"Hello, everyone! I've finished the statue of our mayor!",,0,dbf8f9356514ff9efd2e
-3,Mr. Geo,happy,I did. It took me seven whole days. Nobody has seen it yet.,,0,3fafef8c5a7e3839fd3b
-4,Mr. Geo,proud,"Ready? One, two, three... ta-da!",,0,dd1144e1c33847f03327
-5,Mr. Geo,happy,So? Does it look like him?,,0,33c34db6f4263f84c14d
+1,Mr. Geo,proud,The Mayor's Statue,001_MrGeo_proud.mp3,1.56,3d1f8a825e5cd7df27d0
+2,Mr. Geo,proud,"Hello, everyone! I've finished the statue of our mayor!",002_MrGeo_proud.mp3,3.39,dbf8f9356514ff9efd2e
+3,Mr. Geo,happy,I did. It took me seven whole days. Nobody has seen it yet.,003_MrGeo_happy.mp3,4.62,3fafef8c5a7e3839fd3b
+4,Mr. Geo,proud,"Ready? One, two, three... ta-da!",004_MrGeo_proud.mp3,4.29,dd1144e1c33847f03327
+5,Mr. Geo,happy,So? Does it look like him?,005_MrGeo_happy.mp3,1.69,33c34db6f4263f84c14d
 6,Mr. Geo,curious,What are you two whispering about?,006_MrGeo_curious.mp3,1.65,b69732c57d5ae86c5c9e
-7,Mr. Geo,happy,Thank you! I used very good clay.,,0,6ad6094ebf7148f31f91
-8,Mr. Geo,proud,That's his mane.,,0,b1552b63c663ea7243b4
-9,Mr. Geo,curious,"Hmm. Now that I look at it, it does look a bit like...",,0,f949d384355ad2da9728
-10,Mr. Geo,sad,A potato.,,0,6d2a7aba412fdcbc8f06
-11,Mr. Geo,sad,"Oh, dear. I worked on it for seven days.",,0,f5857382fe3e02f8d15c
-12,Mr. Geo,scared,"The mayor is on his way! Quick, let's cover it up again!",,0,217dec0ac273016284cb
-13,Mr. Geo,scared,"No, sir! I mean, yes, sir! But it's not ready!",,0,6414ab4bfe2c7a56c5b7
-14,Mr. Geo,scared,"Mr. Mayor, no! Not yet!",,0,a3491c879bf9bbd3c7f6
-15,Mr. Geo,sorry,"I'm so sorry, sir. It looks just like a potato.",,0,8584b949b9a1b4f778a1
-16,Mr. Geo,curious,"You're not upset, sir?",,0,bf6e386cb1d6f7b07426
-17,Mr. Geo,shy,I almost broke it into pieces.,,0,a101ee9707609a06e188
-18,Mr. Geo,happy,"Then I'm proud of it, too.",,0,115a9a053ef5d1fbcd16
-19,Mr. Geo,happy,Thank you. I always want to hear it.,,0,97db0107fc3722045e57
-20,Mr. Geo,excited,I have a great idea! I'll make a statue of everyone in town!,,0,2cc8f5d86b5775a5ec23
+7,Mr. Geo,happy,Thank you! I used very good clay.,007_MrGeo_happy.mp3,2.69,6ad6094ebf7148f31f91
+8,Mr. Geo,proud,That's his mane.,008_MrGeo_proud.mp3,1.35,b1552b63c663ea7243b4
+9,Mr. Geo,curious,"Hmm. Now that I look at it, it does look a bit like...",009_MrGeo_curious.mp3,4.1,f949d384355ad2da9728
+10,Mr. Geo,sad,A potato.,010_MrGeo_sad.mp3,1.15,6d2a7aba412fdcbc8f06
+11,Mr. Geo,sad,"Oh, dear. I worked on it for seven days.",011_MrGeo_sad.mp3,3.6,f5857382fe3e02f8d15c
+12,Mr. Geo,scared,"The mayor is on his way! Quick, let's cover it up again!",012_MrGeo_scared.mp3,3.24,217dec0ac273016284cb
+13,Mr. Geo,scared,"No, sir! I mean, yes, sir! But it's not ready!",013_MrGeo_scared.mp3,3.54,6414ab4bfe2c7a56c5b7
+14,Mr. Geo,scared,"Mr. Mayor, no! Not yet!",014_MrGeo_scared.mp3,2.22,a3491c879bf9bbd3c7f6
+15,Mr. Geo,sorry,"I'm so sorry, sir. It looks just like a potato.",015_MrGeo_sorry.mp3,3.68,8584b949b9a1b4f778a1
+16,Mr. Geo,curious,"You're not upset, sir?",016_MrGeo_curious.mp3,1.26,bf6e386cb1d6f7b07426
+17,Mr. Geo,shy,I almost broke it into pieces.,017_MrGeo_shy.mp3,1.99,a101ee9707609a06e188
+18,Mr. Geo,happy,"Then I'm proud of it, too.",018_MrGeo_happy.mp3,1.52,115a9a053ef5d1fbcd16
+19,Mr. Geo,happy,Thank you. I always want to hear it.,019_MrGeo_happy.mp3,2.01,97db0107fc3722045e57
+20,Mr. Geo,excited,I have a great idea! I'll make a statue of everyone in town!,020_MrGeo_excited.mp3,4.11,2cc8f5d86b5775a5ec23
 21,Mr. Geo,laugh,"Ha, ha, ha!",021_MrGeo_laugh.mp3,1.95,c5bb70ff8272a28caef8
-22,Kiki,excited,Did you make it all by yourself?,,0,dc8ca1698b3930110fb9
-23,Kiki,surprised,Uh...,,0,79ceaaa4861aa49642e9
-24,Kiki,whisper,It looks like a potato!,,0,95599f739398cee2bedd
-25,Kiki,shy,Yes! So round. And what a nice color. Like something from the ground.,,0,cf8ae921c97a895304e7
-26,Kiki,whisper,I thought it was growing roots.,,0,ae3bcf1e4cec9d8e3fcc
-27,Kiki,surprised,The mayor!,,0,901b4301e3519680c9c8
-28,Kiki,sorry,"I'm sorry, Mr. Geo. I didn't want to make you sad.",,0,8df7e39a48e67cbc798f
-29,Kiki,excited,"Should we hide it behind a tree, too?",,0,b6bca83557d5a0a62da0
-30,Kiki,scared,Or the pond! The fish are so pretty!,,0,79c6de2429983972a484
-31,Kiki,surprised,What? It does?,,0,8a41b0a75460c86247a3
-32,Kiki,happy,But I want to hug this one!,,0,c1e2be33565e7abf5fe8
-33,Kiki,curious,"Mr. Mayor, what should we call the statue?",,0,85d972b718834b136129
-34,Kiki,laugh,Mayor Potato!,,0,4a217e0a3fedb95782d5
-35,Kiki,scared,Everyone?,,0,e4a8b5f6fe713240b013
-36,Kiki,laugh,"Can I be a carrot, Mr. Geo?",,0,cb73d12da73e2bd6f491
-37,Mimi,happy,The mayor is going to be so happy!,,0,bd8193506d113e4f8854
-38,Mimi,surprised,Um...,,0,04877e5322948134a70a
-39,Mimi,whisper,"Kiki, it looks like...",,0,48a8351c4bf903af9fe7
-40,Mimi,shy,"I said, it's very... round.",,0,9f31d47dc641134c35f4
-41,Mimi,curious,"What's this part here, Mr. Geo?",,0,cc4b4b8612762632a000
-42,Mimi,surprised,The mayor!,,0,2fc713f7711c4ba2486b
-43,Mimi,sorry,And I was scared to tell you.,,0,45ed70a2ba77900f4fc1
-44,Mimi,scared,"Mr. Mayor, would you like to look at the sky first?",,0,5bb52f4c40822c90e852
-45,Mimi,surprised,What? It does?,,0,690075aa1a04adb9a20e
+22,Kiki,excited,Did you make it all by yourself?,022_Kiki_excited.mp3,1.87,dc8ca1698b3930110fb9
+23,Kiki,surprised,Uh...,023_Kiki_surprised.mp3,0.76,79ceaaa4861aa49642e9
+24,Kiki,whisper,It looks like a potato!,024_Kiki_whisper.mp3,1.92,95599f739398cee2bedd
+25,Kiki,shy,Yes! So round. And what a nice color. Like something from the ground.,025_Kiki_shy.mp3,5.39,cf8ae921c97a895304e7
+26,Kiki,whisper,I thought it was growing roots.,026_Kiki_whisper.mp3,2.01,ae3bcf1e4cec9d8e3fcc
+27,Kiki,surprised,The mayor!,027_Kiki_surprised.mp3,0.99,901b4301e3519680c9c8
+28,Kiki,sorry,"I'm sorry, Mr. Geo. I didn't want to make you sad.",028_Kiki_sorry.mp3,3.6,8df7e39a48e67cbc798f
+29,Kiki,excited,"Should we hide it behind a tree, too?",029_Kiki_excited.mp3,2.12,b6bca83557d5a0a62da0
+30,Kiki,scared,Or the pond! The fish are so pretty!,030_Kiki_scared.mp3,3.06,79c6de2429983972a484
+31,Kiki,surprised,What? It does?,031_Kiki_surprised.mp3,1.64,8a41b0a75460c86247a3
+32,Kiki,happy,But I want to hug this one!,032_Kiki_happy.mp3,1.91,c1e2be33565e7abf5fe8
+33,Kiki,curious,"Mr. Mayor, what should we call the statue?",033_Kiki_curious.mp3,2.78,85d972b718834b136129
+34,Kiki,laugh,Mayor Potato!,034_Kiki_laugh.mp3,2.07,4a217e0a3fedb95782d5
+35,Kiki,scared,Everyone?,035_Kiki_scared.mp3,0.96,e4a8b5f6fe713240b013
+36,Kiki,laugh,"Can I be a carrot, Mr. Geo?",036_Kiki_laugh.mp3,2.65,cb73d12da73e2bd6f491
+37,Mimi,happy,The mayor is going to be so happy!,037_Mimi_happy.mp3,2.28,bd8193506d113e4f8854
+38,Mimi,surprised,Um...,038_Mimi_surprised.mp3,0.65,04877e5322948134a70a
+39,Mimi,whisper,"Kiki, it looks like...",039_Mimi_whisper.mp3,1.85,48a8351c4bf903af9fe7
+40,Mimi,shy,"I said, it's very... round.",040_Mimi_shy.mp3,2.95,9f31d47dc641134c35f4
+41,Mimi,curious,"What's this part here, Mr. Geo?",041_Mimi_curious.mp3,2.02,cc4b4b8612762632a000
+42,Mimi,surprised,The mayor!,042_Mimi_surprised.mp3,0.99,2fc713f7711c4ba2486b
+43,Mimi,sorry,And I was scared to tell you.,043_Mimi_sorry.mp3,1.77,45ed70a2ba77900f4fc1
+44,Mimi,scared,"Mr. Mayor, would you like to look at the sky first?",044_Mimi_scared.mp3,3.12,5bb52f4c40822c90e852
+45,Mimi,surprised,What? It does?,045_Mimi_surprised.mp3,1.69,690075aa1a04adb9a20e
 46,Mimi,happy,"Me, too!",046_Mimi_happy.mp3,0.96,79cfbb308245dc63d913
-47,Mimi,happy,"Next time I'll tell you the truth, Mr. Geo. But in a kind way.",,0,9b1270b4a6eb483d7e9d
-48,Mimi,laugh,Mayor Potato!,,0,4f774b9dbacbd45a3c39
-49,Mimi,whisper,"So, Kiki, which vegetable do you want to be?",,0,14640881302a3236f4b6
-50,Mayor,happy,"Hello, children! Hello, Mr. Geo! I hear there's a statue of me!",,0,ab19874a8cb52757b6f4
-51,Mayor,curious,Is it under that cloth? May I have a look?,,0,74b32bbc9dcf3f3ea89b
-52,Mayor,laugh,"Ha, ha! I can't wait any longer. Here I go!",,0,2dff9f995015f3b2c3bf
-53,Mayor,neutral,Oh.,,0,18514f43392056730f3a
-54,Mayor,curious,A potato?,,0,4a671cd780eae4d423aa
-55,Mayor,laugh,"Ha, ha, ha! It looks exactly like me!",,0,33c8f39cdf9c69540822
-56,Mayor,happy,"When I was little, my mother called me her little potato!",,0,08a1093e11933fe9c0c1
-57,Mayor,kind,I haven't heard that name in such a long time.,,0,7a45abea16b2823c64b0
-58,Mayor,happy,Why would I be? Look! You even made me smile.,,0,feae5cd6114b56932af0
-59,Mayor,neutral,The statues in other towns look so grumpy that children won't go near them.,,0,6b9c431b8e24335ad9f0
-60,Mayor,kind,And that is the kind of statue I've always wanted.,,0,a05bda2d576a22db959b
-61,Mayor,kind,Don't you dare! I'm very proud of this potato.,,0,5fbb63e82efbc1fb9543
-62,Mayor,proud,Mayor Potato!,,0,1254af6d8e6ebb488095
-63,Mayor,laugh,"Ha, ha, ha!",,0,a66cd359a6120fe72eb6
-64,Fufu,happy,Today I learned to be proud. What we make with care doesn't have to be perfect to make someone smile!,,0,07c78ae36a568fb3874b
+47,Mimi,happy,"Next time I'll tell you the truth, Mr. Geo. But in a kind way.",047_Mimi_happy.mp3,3.84,9b1270b4a6eb483d7e9d
+48,Mimi,laugh,Mayor Potato!,048_Mimi_laugh.mp3,1.97,4f774b9dbacbd45a3c39
+49,Mimi,whisper,"So, Kiki, which vegetable do you want to be?",049_Mimi_whisper.mp3,3.03,14640881302a3236f4b6
+50,Mayor,happy,"Hello, children! Hello, Mr. Geo! I hear there's a statue of me!",050_Mayor_happy.mp3,4.94,ab19874a8cb52757b6f4
+51,Mayor,curious,Is it under that cloth? May I have a look?,051_Mayor_curious.mp3,2.57,74b32bbc9dcf3f3ea89b
+52,Mayor,laugh,"Ha, ha! I can't wait any longer. Here I go!",052_Mayor_laugh.mp3,4.3,2dff9f995015f3b2c3bf
+53,Mayor,neutral,Oh.,053_Mayor_neutral.mp3,0.7,18514f43392056730f3a
+54,Mayor,curious,A potato?,054_Mayor_curious.mp3,1.13,4a671cd780eae4d423aa
+55,Mayor,laugh,"Ha, ha, ha! It looks exactly like me!",055_Mayor_laugh.mp3,4.02,33c8f39cdf9c69540822
+56,Mayor,happy,"When I was little, my mother called me her little potato!",056_Mayor_happy.mp3,3.92,08a1093e11933fe9c0c1
+57,Mayor,kind,I haven't heard that name in such a long time.,057_Mayor_kind.mp3,2.84,7a45abea16b2823c64b0
+58,Mayor,happy,Why would I be? Look! You even made me smile.,058_Mayor_happy.mp3,3.84,feae5cd6114b56932af0
+59,Mayor,neutral,The statues in other towns look so grumpy that children won't go near them.,059_Mayor_neutral.mp3,4.49,6b9c431b8e24335ad9f0
+60,Mayor,kind,And that is the kind of statue I've always wanted.,060_Mayor_kind.mp3,3.52,a05bda2d576a22db959b
+61,Mayor,kind,Don't you dare! I'm very proud of this potato.,061_Mayor_kind.mp3,3.66,5fbb63e82efbc1fb9543
+62,Mayor,proud,Mayor Potato!,062_Mayor_proud.mp3,1.83,1254af6d8e6ebb488095
+63,Mayor,laugh,"Ha, ha, ha!",063_Mayor_laugh.mp3,2.05,a66cd359a6120fe72eb6
+64,Fufu,happy,Today I learned to be proud. What we make with care doesn't have to be perfect to make someone smile!,064_Fufu_happy.mp3,5.55,07c78ae36a568fb3874b
 65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-66,Fufu,curious,"It looks like a person, but it's made of clay, and it stands in the park. It's a...?",,0,a294c1fc77ece684e5ec
-67,Fufu,neutral,Statue.,,0,16e2d2480067202bc489
-68,Fufu,curious,"It's round and brown, it grows in the ground, and it makes yummy fries. It's a...?",,0,d71ed280860dc5496151
-69,Fufu,neutral,Potato.,,0,7fff5685debe1620c3d1
-70,Fufu,curious,"You worked hard, and now you stand tall and smile. You feel...?",,0,2c274766e746ca570169
-71,Fufu,neutral,Proud.,,0,0e358f4020c3929d0c5c
+66,Fufu,curious,"It looks like a person, but it's made of clay, and it stands in the park. It's a...?",066_Fufu_curious.mp3,5.46,a294c1fc77ece684e5ec
+67,Fufu,neutral,Statue.,067_Fufu_neutral.mp3,0.87,16e2d2480067202bc489
+68,Fufu,curious,"It's round and brown, it grows in the ground, and it makes yummy fries. It's a...?",068_Fufu_curious.mp3,5.26,d71ed280860dc5496151
+69,Fufu,neutral,Potato.,069_Fufu_neutral.mp3,0.83,7fff5685debe1620c3d1
+70,Fufu,curious,"You worked hard, and now you stand tall and smile. You feel...?",070_Fufu_curious.mp3,4.21,2c274766e746ca570169
+71,Fufu,neutral,Proud.,071_Fufu_neutral.mp3,0.72,0e358f4020c3929d0c5c

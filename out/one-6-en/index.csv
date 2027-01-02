@@ -1,75 +1,75 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,One Two Three Go!,,0,215581d04ca535b22b05
-2,Mr. Geo,happy,"Today, we're counting one, two, three.",,0,fb31339c69a79a4b92a3
-3,Mr. Geo,happy,It's called One Two Three Go!.,,0,81479b9ebbf6997474c7
+1,Mr. Geo,happy,One Two Three Go!,001_MrGeo_happy.mp3,1.88,215581d04ca535b22b05
+2,Mr. Geo,happy,"Today, we're counting one, two, three.",002_MrGeo_happy.mp3,3.15,fb31339c69a79a4b92a3
+3,Mr. Geo,happy,It's called One Two Three Go!.,003_MrGeo_happy.mp3,2.21,81479b9ebbf6997474c7
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Today is counting day! Ready?,,0,9410beefaf6eae1045e2
-6,Mr. Geo,happy,"Count with me! One, two, three!",,0,78629edd911ee56468f2
-7,Mr. Geo,happy,Look! Here is a ball.,,0,6ff2724a3806a7395ae5
-8,Mr. Geo,curious,How many balls?,,0,920800ba6f6455462263
-9,Mr. Geo,happy,Let's count the penguins!,,0,9e2c921c007eab411628
-10,Mr. Geo,curious,How many penguins?,,0,81b52ff33ca3b3f18418
-11,Mr. Geo,happy,Let's count the balloons!,,0,fb8df7c05f8854d5b92f
-12,Mr. Geo,curious,How many balloons?,,0,24b31b0e032d10498d1e
-13,Mr. Geo,happy,Let's count the teddy bears!,,0,107d79b698e782a26745
-14,Mr. Geo,curious,How many teddy bears?,,0,ca5d9aacac7d1d04a0f3
-15,Mr. Geo,happy,Let's count the dogs!,,0,1505958582ecaec381f4
-16,Mr. Geo,curious,How many dogs?,,0,4bf5489e8686602a5c3f
-17,Mr. Geo,excited,Can you stomp three times? Ready!,,0,8c9b2ae04de328103f5f
+5,Mr. Geo,happy,Today is counting day! Ready?,005_MrGeo_happy.mp3,2.26,9410beefaf6eae1045e2
+6,Mr. Geo,happy,"Count with me! One, two, three!",006_MrGeo_happy.mp3,3.23,78629edd911ee56468f2
+7,Mr. Geo,happy,Look! Here is a ball.,007_MrGeo_happy.mp3,1.83,6ff2724a3806a7395ae5
+8,Mr. Geo,curious,How many balls?,008_MrGeo_curious.mp3,0.98,920800ba6f6455462263
+9,Mr. Geo,happy,Let's count the penguins!,009_MrGeo_happy.mp3,1.58,9e2c921c007eab411628
+10,Mr. Geo,curious,How many penguins?,010_MrGeo_curious.mp3,1.11,81b52ff33ca3b3f18418
+11,Mr. Geo,happy,Let's count the balloons!,011_MrGeo_happy.mp3,1.52,fb8df7c05f8854d5b92f
+12,Mr. Geo,curious,How many balloons?,012_MrGeo_curious.mp3,1.21,24b31b0e032d10498d1e
+13,Mr. Geo,happy,Let's count the teddy bears!,013_MrGeo_happy.mp3,1.63,107d79b698e782a26745
+14,Mr. Geo,curious,How many teddy bears?,014_MrGeo_curious.mp3,1.37,ca5d9aacac7d1d04a0f3
+15,Mr. Geo,happy,Let's count the dogs!,015_MrGeo_happy.mp3,1.46,1505958582ecaec381f4
+16,Mr. Geo,curious,How many dogs?,016_MrGeo_curious.mp3,1.03,4bf5489e8686602a5c3f
+17,Mr. Geo,excited,Can you stomp three times? Ready!,017_MrGeo_excited.mp3,2.57,8c9b2ae04de328103f5f
 18,Mr. Geo,happy,One!,018_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
 19,Mr. Geo,happy,Two!,019_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
 20,Mr. Geo,happy,Three!,020_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
-21,Mr. Geo,excited,"Get ready to run! One, two, three, go!",,0,ea2aba93974bdd43d367
-22,Mr. Geo,happy,Let's play the picking game!,,0,86adc9694c958ee7dfcf
-23,Mr. Geo,curious,Where are two balls?,,0,a8c0f46a08b5c4daff12
-24,Mr. Geo,curious,Where are three teddy bears?,,0,92fad3444f830115fc38
-25,Mr. Geo,curious,Where is one dog?,,0,76465081a4df8e02d653
-26,Mr. Geo,curious,Where are three balls?,,0,78369eb6142b1a045b6d
-27,Mr. Geo,kind,"One more time! One, two, three!",,0,1339f7d2c7d0a4b3ed2e
-28,Mr. Geo,cheer,Well done! You can count to three!,,0,413d0c818d7ebbe02b26
-29,Mr. Geo,happy,You are the best counters ever!,,0,27cb035b3d8093ee10c8
-30,Mr. Geo,laugh,I didn't cheat! Bye-bye!,,0,f95c36368f2f1a0bcd2f
-31,Ollie,excited,A stadium! What a big crowd!,,0,833e4f0fae8335ea091e
+21,Mr. Geo,excited,"Get ready to run! One, two, three, go!",021_MrGeo_excited.mp3,4.14,ea2aba93974bdd43d367
+22,Mr. Geo,happy,Let's play the picking game!,022_MrGeo_happy.mp3,1.63,86adc9694c958ee7dfcf
+23,Mr. Geo,curious,Where are two balls?,023_MrGeo_curious.mp3,1.44,a8c0f46a08b5c4daff12
+24,Mr. Geo,curious,Where are three teddy bears?,024_MrGeo_curious.mp3,1.78,92fad3444f830115fc38
+25,Mr. Geo,curious,Where is one dog?,025_MrGeo_curious.mp3,1.37,76465081a4df8e02d653
+26,Mr. Geo,curious,Where are three balls?,026_MrGeo_curious.mp3,1.5,78369eb6142b1a045b6d
+27,Mr. Geo,kind,"One more time! One, two, three!",027_MrGeo_kind.mp3,3.87,1339f7d2c7d0a4b3ed2e
+28,Mr. Geo,cheer,Well done! You can count to three!,028_MrGeo_cheer.mp3,2.6,413d0c818d7ebbe02b26
+29,Mr. Geo,happy,You are the best counters ever!,029_MrGeo_happy.mp3,2.33,27cb035b3d8093ee10c8
+30,Mr. Geo,laugh,I didn't cheat! Bye-bye!,030_MrGeo_laugh.mp3,2.86,f95c36368f2f1a0bcd2f
+31,Ollie,excited,A stadium! What a big crowd!,031_Ollie_excited.mp3,2.84,833e4f0fae8335ea091e
 32,Ollie,happy,One!,032_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
-33,Ollie,excited,One ball!,,0,c87cd4aed40005f0933e
+33,Ollie,excited,One ball!,033_Ollie_excited.mp3,1.29,c87cd4aed40005f0933e
 34,Ollie,happy,One!,034_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
 35,Ollie,happy,Two!,035_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
-36,Ollie,excited,Two penguins!,,0,16757f57a879fc3b8ddf
-37,Ollie,laugh,"The penguins race. Waddle, waddle!",,0,923574f93caa96788f1e
+36,Ollie,excited,Two penguins!,036_Ollie_excited.mp3,1.44,16757f57a879fc3b8ddf
+37,Ollie,laugh,"The penguins race. Waddle, waddle!",037_Ollie_laugh.mp3,3.74,923574f93caa96788f1e
 38,Ollie,happy,One!,038_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
 39,Ollie,happy,Two!,039_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
 40,Ollie,happy,Three!,040_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
-41,Ollie,excited,Three balloons!,,0,bf1c77525c0280e0b383
+41,Ollie,excited,Three balloons!,041_Ollie_excited.mp3,1.41,bf1c77525c0280e0b383
 42,Mimi,happy,One!,042_Mimi_happy.mp3,0.69,79247152322e53aed7f4
-43,Mimi,excited,One ball!,,0,84a92f1f78363a148dc5
-44,Mimi,laugh,Only one ball! Take turns!,,0,1ee4257b904cad05ac28
+43,Mimi,excited,One ball!,043_Mimi_excited.mp3,1.11,84a92f1f78363a148dc5
+44,Mimi,laugh,Only one ball! Take turns!,044_Mimi_laugh.mp3,2.89,1ee4257b904cad05ac28
 45,Mimi,happy,One!,045_Mimi_happy.mp3,0.69,79247152322e53aed7f4
 46,Mimi,happy,Two!,046_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
-47,Mimi,excited,Two penguins!,,0,6d84592a9e3a1242ef0f
+47,Mimi,excited,Two penguins!,047_Mimi_excited.mp3,1.4,6d84592a9e3a1242ef0f
 48,Mimi,happy,One!,048_Mimi_happy.mp3,0.69,79247152322e53aed7f4
 49,Mimi,happy,Two!,049_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
 50,Mimi,happy,Three!,050_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
-51,Mimi,excited,Three balloons!,,0,11972d8365fdf1525f9e
-52,Mimi,laugh,Balloons for the winners!,,0,792dfdb76f4618985f87
+51,Mimi,excited,Three balloons!,051_Mimi_excited.mp3,1.32,11972d8365fdf1525f9e
+52,Mimi,laugh,Balloons for the winners!,052_Mimi_laugh.mp3,2.29,792dfdb76f4618985f87
 53,Kiki,happy,One!,053_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
 54,Kiki,happy,Two!,054_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
 55,Kiki,happy,Three!,055_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
-56,Kiki,excited,Three teddy bears!,,0,725e3c6c6ae7fa0b58d0
-57,Kiki,laugh,Our fluffy cheer team is here!,,0,b754dab74e018c37a06e
+56,Kiki,excited,Three teddy bears!,056_Kiki_excited.mp3,1.62,725e3c6c6ae7fa0b58d0
+57,Kiki,laugh,Our fluffy cheer team is here!,057_Kiki_laugh.mp3,2.74,b754dab74e018c37a06e
 58,Kiki,happy,One!,058_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
 59,Kiki,happy,Two!,059_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
-60,Kiki,excited,Two dogs!,,0,c0c54e3f4ef73d03250b
-61,Kiki,laugh,We did it!,,0,a9039ff1d250064e54ac
+60,Kiki,excited,Two dogs!,060_Kiki_excited.mp3,1.3,c0c54e3f4ef73d03250b
+61,Kiki,laugh,We did it!,061_Kiki_laugh.mp3,1.77,a9039ff1d250064e54ac
 62,Fufu,happy,One!,062_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
 63,Fufu,happy,Two!,063_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
 64,Fufu,happy,Three!,064_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
-65,Fufu,excited,Three teddy bears!,,0,78a67156c53c63d16a7f
+65,Fufu,excited,Three teddy bears!,065_Fufu_excited.mp3,1.43,78a67156c53c63d16a7f
 66,Fufu,happy,One!,066_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
 67,Fufu,happy,Two!,067_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
-68,Fufu,excited,Two dogs!,,0,d2ea2913af1f42d6c51c
-69,Fufu,laugh,We did it!,,0,552656f1dfe7a50ccf08
-70,Toby1x,excited,Here! Two balls!,,0,dd48e7159ac17b1d9edd
-71,Toby1x,excited,Here! One dog!,,0,f21fe7e212089a0531ac
-72,Bao Bao,excited,Here! Three teddy bears!,,0,37f349c0acba7139d1ee
-73,Bao Bao,excited,Here! Three balls!,,0,a62b0db4df9c7c660cf6
-74,Bao Bao,laugh,Mr. Geo wins! His neck got there first!,,0,53252db0bcc1fb0f9c68
+68,Fufu,excited,Two dogs!,068_Fufu_excited.mp3,1.19,d2ea2913af1f42d6c51c
+69,Fufu,laugh,We did it!,069_Fufu_laugh.mp3,1.64,552656f1dfe7a50ccf08
+70,Toby1x,excited,Here! Two balls!,070_Toby1x_excited.mp3,1.35,dd48e7159ac17b1d9edd
+71,Toby1x,excited,Here! One dog!,071_Toby1x_excited.mp3,1.34,f21fe7e212089a0531ac
+72,Bao Bao,excited,Here! Three teddy bears!,072_BaoBao_excited.mp3,2.21,37f349c0acba7139d1ee
+73,Bao Bao,excited,Here! Three balls!,073_BaoBao_excited.mp3,1.87,a62b0db4df9c7c660cf6
+74,Bao Bao,laugh,Mr. Geo wins! His neck got there first!,074_BaoBao_laugh.mp3,4.66,53252db0bcc1fb0f9c68

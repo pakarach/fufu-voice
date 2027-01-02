@@ -1,84 +1,84 @@
 no,character,emotion,text,file,seconds,hash
-1,Ollie,whisper,Will You Come With Me?,,0,a254760e66a668b24253
-2,Ollie,proud,I don't need to go at all.,,0,4cad69c535bcb59ecb08
-3,Ollie,proud,I'm sure.,,0,82026f35c1f464f48ee2
+1,Ollie,whisper,Will You Come With Me?,001_Ollie_whisper.mp3,1.36,a254760e66a668b24253
+2,Ollie,proud,I don't need to go at all.,002_Ollie_proud.mp3,1.51,4cad69c535bcb59ecb08
+3,Ollie,proud,I'm sure.,003_Ollie_proud.mp3,1.13,82026f35c1f464f48ee2
 4,Ollie,sleepy,Good night.,004_Ollie_sleepy.mp3,0.97,aad2c40ab5f7c6d7a4ac
-5,Ollie,surprised,Oh.,,0,f435e4f2549d80d39be3
-6,Ollie,whisper,Now I need to go.,,0,2d23a66c197423820bf3
-7,Ollie,scared,But it's so dark out there.,,0,6aa880e5f2e404a98b94
-8,Ollie,whisper,It's all right. I can hold it in until morning.,,0,3b1d4ec796311b0a069d
-9,Ollie,sleepy,"I'll count sheep. One sheep, two sheep.",,0,40362a0eb6750222bc7b
-10,Ollie,scared,All the sheep are drinking water!,,0,256655166c81ca10fdcc
-11,Ollie,whisper,Think of dry things. Sand. Crackers.,,0,54d42ddff314c571bb9a
-12,Ollie,scared,Crackers... in milk!,,0,149bbe8aa6903708ba21
-13,Ollie,sad,Why is everything so wet tonight?,,0,76ea42129419021323e1
-14,Ollie,shy,Toby. Um. I...,,0,f9610c97ece4f14bb062
-15,Ollie,shy,Nothing. Go back to sleep.,,0,751fd623c54b6c0edc45
-16,Ollie,whisper,I can't tell him. He'll think I'm a baby.,,0,af2912073427d4c6d646
-17,Ollie,surprised,"You're awake, too?",,0,db297e680237b7efdaab
-18,Ollie,curious,So do I.,,0,d228d60670181f7c16e2
-19,Ollie,whisper,I need to go!,,0,beb09b82a1188aaaf6ce
-20,Ollie,laugh,All of us!,,0,8f847bcef1a22055073e
-21,Ollie,shy,Will you come with me?,,0,67751ea6772e111ed188
-22,Ollie,scared,"Oh! What's that? Crunch, crunch.",,0,b55bda446c3d0a1d59b9
-23,Ollie,surprised,Mr. Geo! What are you doing here?,,0,f965fcd54357dba8f2b0
-24,Ollie,happy,"Then come with us, Mr. Geo! You can walk in the middle.",,0,be798327c48b5f84456e
-25,Ollie,scared,"Don't go away, okay?",,0,681878ee2a45babceeae
-26,Ollie,excited,Louder! I can't hear you!,,0,609a0cb472c4f3069e92
-27,Ollie,happy,Phew! That's so much better!,,0,74a4d119fcff7639196e
-28,Ollie,surprised,Look! The sky is full of stars!,,0,2f671365e358e78680d7
-29,Ollie,kind,Thank you for coming with me.,,0,d20697d72f8955654e12
-30,Ollie,curious,"What is it, Bao Bao?",,0,c3dd34fa3603a9362749
-31,Ollie,laugh,"Oh, no!",,0,ac2b6c982605cf4058fd
-32,Mr. Geo,happy,Does anybody need the toilet before bed?,,0,fc929b4a422dfacc5609
-33,Mr. Geo,curious,Are you sure? You had three cups of milk.,,0,d14e5d54055c2579906f
-34,Mr. Geo,kind,"Then good night, everyone.",,0,338a31405973e8ff6b5a
-35,Mr. Geo,shy,It's only me.,,0,3cff44f4e5ffc640515c
-36,Mr. Geo,scared,"You scared me, too! I thought I saw a monster with three heads!",,0,0a9e20b378683a008bc0
-37,Mr. Geo,shy,"I need to go, too.",,0,df23dd62f34de5ac7406
-38,Mr. Geo,shy,"Well, trees make funny faces at night.",,0,cd08457f7502da6e8236
-39,Mr. Geo,happy,Thank you. I feel much better now.,,0,baff3cc2e89c76fbc349
-40,Mr. Geo,happy,"La, la, la!",,0,21e723aa45c2ceae2cad
-41,Mr. Geo,neutral,And me.,,0,bf013a0c979dd5292d3c
-42,Mr. Geo,laugh,"Oh, no!",,0,448d951ac6eb59ec1a36
-43,Toby1x,happy,I already went!,,0,9a85c3fe7356c095a3dd
-44,Toby1x,sleepy,Good night.,,0,062eb40ffbbbee040f9c
-45,Toby1x,sleepy,"Ollie, why are you shaking?",,0,df18c82ab5cec042d19d
-46,Toby1x,sleepy,What is it?,,0,ceb3bb52f528492934cd
-47,Toby1x,sleepy,"Me, too! I was waiting for someone to say it first.",,0,665492380050d9f7d72c
-48,Toby1x,shy,I counted a hundred leaves.,,0,e10f41f1e15396a72790
-49,Toby1x,scared,But it's dark out there.,,0,448ea238d23f054074c8
-50,Toby1x,happy,And I'll go with both of you!,,0,bff12226047a90d4a7d9
-51,Toby1x,scared,And it's big!,,0,aee836a0202309f751ff
-52,Toby1x,excited,"Here we are! Ollie, you go first!",,0,572aaabec71ab5202b8a
-53,Toby1x,happy,We're right here. We'll even sing for you!,,0,cfbfd6a66b06cc6fa19e
-54,Toby1x,happy,"La, la, la, la, la.",,0,6beec7950464c5893fe2
+5,Ollie,surprised,Oh.,005_Ollie_surprised.mp3,0.56,f435e4f2549d80d39be3
+6,Ollie,whisper,Now I need to go.,006_Ollie_whisper.mp3,1.47,2d23a66c197423820bf3
+7,Ollie,scared,But it's so dark out there.,007_Ollie_scared.mp3,1.83,6aa880e5f2e404a98b94
+8,Ollie,whisper,It's all right. I can hold it in until morning.,008_Ollie_whisper.mp3,3.2,3b1d4ec796311b0a069d
+9,Ollie,sleepy,"I'll count sheep. One sheep, two sheep.",009_Ollie_sleepy.mp3,4.37,40362a0eb6750222bc7b
+10,Ollie,scared,All the sheep are drinking water!,010_Ollie_scared.mp3,2.13,256655166c81ca10fdcc
+11,Ollie,whisper,Think of dry things. Sand. Crackers.,011_Ollie_whisper.mp3,4.24,54d42ddff314c571bb9a
+12,Ollie,scared,Crackers... in milk!,012_Ollie_scared.mp3,2.41,149bbe8aa6903708ba21
+13,Ollie,sad,Why is everything so wet tonight?,013_Ollie_sad.mp3,2.37,76ea42129419021323e1
+14,Ollie,shy,Toby. Um. I...,014_Ollie_shy.mp3,2.21,f9610c97ece4f14bb062
+15,Ollie,shy,Nothing. Go back to sleep.,015_Ollie_shy.mp3,2.44,751fd623c54b6c0edc45
+16,Ollie,whisper,I can't tell him. He'll think I'm a baby.,016_Ollie_whisper.mp3,3.01,af2912073427d4c6d646
+17,Ollie,surprised,"You're awake, too?",017_Ollie_surprised.mp3,1.21,db297e680237b7efdaab
+18,Ollie,curious,So do I.,018_Ollie_curious.mp3,1.03,d228d60670181f7c16e2
+19,Ollie,whisper,I need to go!,019_Ollie_whisper.mp3,1.34,beb09b82a1188aaaf6ce
+20,Ollie,laugh,All of us!,020_Ollie_laugh.mp3,1.91,8f847bcef1a22055073e
+21,Ollie,shy,Will you come with me?,021_Ollie_shy.mp3,1.3,67751ea6772e111ed188
+22,Ollie,scared,"Oh! What's that? Crunch, crunch.",022_Ollie_scared.mp3,2.76,b55bda446c3d0a1d59b9
+23,Ollie,surprised,Mr. Geo! What are you doing here?,023_Ollie_surprised.mp3,2.53,f965fcd54357dba8f2b0
+24,Ollie,happy,"Then come with us, Mr. Geo! You can walk in the middle.",024_Ollie_happy.mp3,3.35,be798327c48b5f84456e
+25,Ollie,scared,"Don't go away, okay?",025_Ollie_scared.mp3,1.35,681878ee2a45babceeae
+26,Ollie,excited,Louder! I can't hear you!,026_Ollie_excited.mp3,2.14,609a0cb472c4f3069e92
+27,Ollie,happy,Phew! That's so much better!,027_Ollie_happy.mp3,2.2,74a4d119fcff7639196e
+28,Ollie,surprised,Look! The sky is full of stars!,028_Ollie_surprised.mp3,3.0,2f671365e358e78680d7
+29,Ollie,kind,Thank you for coming with me.,029_Ollie_kind.mp3,1.46,d20697d72f8955654e12
+30,Ollie,curious,"What is it, Bao Bao?",030_Ollie_curious.mp3,1.1,c3dd34fa3603a9362749
+31,Ollie,laugh,"Oh, no!",031_Ollie_laugh.mp3,1.97,ac2b6c982605cf4058fd
+32,Mr. Geo,happy,Does anybody need the toilet before bed?,032_MrGeo_happy.mp3,1.92,fc929b4a422dfacc5609
+33,Mr. Geo,curious,Are you sure? You had three cups of milk.,033_MrGeo_curious.mp3,2.87,d14e5d54055c2579906f
+34,Mr. Geo,kind,"Then good night, everyone.",034_MrGeo_kind.mp3,1.26,338a31405973e8ff6b5a
+35,Mr. Geo,shy,It's only me.,035_MrGeo_shy.mp3,1.15,3cff44f4e5ffc640515c
+36,Mr. Geo,scared,"You scared me, too! I thought I saw a monster with three heads!",036_MrGeo_scared.mp3,4.01,0a9e20b378683a008bc0
+37,Mr. Geo,shy,"I need to go, too.",037_MrGeo_shy.mp3,1.33,df23dd62f34de5ac7406
+38,Mr. Geo,shy,"Well, trees make funny faces at night.",038_MrGeo_shy.mp3,2.69,cd08457f7502da6e8236
+39,Mr. Geo,happy,Thank you. I feel much better now.,039_MrGeo_happy.mp3,2.27,baff3cc2e89c76fbc349
+40,Mr. Geo,happy,"La, la, la!",040_MrGeo_happy.mp3,1.36,21e723aa45c2ceae2cad
+41,Mr. Geo,neutral,And me.,041_MrGeo_neutral.mp3,0.67,bf013a0c979dd5292d3c
+42,Mr. Geo,laugh,"Oh, no!",042_MrGeo_laugh.mp3,2.01,448d951ac6eb59ec1a36
+43,Toby1x,happy,I already went!,043_Toby1x_happy.mp3,0.96,9a85c3fe7356c095a3dd
+44,Toby1x,sleepy,Good night.,044_Toby1x_sleepy.mp3,0.79,062eb40ffbbbee040f9c
+45,Toby1x,sleepy,"Ollie, why are you shaking?",045_Toby1x_sleepy.mp3,2.04,df18c82ab5cec042d19d
+46,Toby1x,sleepy,What is it?,046_Toby1x_sleepy.mp3,0.92,ceb3bb52f528492934cd
+47,Toby1x,sleepy,"Me, too! I was waiting for someone to say it first.",047_Toby1x_sleepy.mp3,3.16,665492380050d9f7d72c
+48,Toby1x,shy,I counted a hundred leaves.,048_Toby1x_shy.mp3,1.92,e10f41f1e15396a72790
+49,Toby1x,scared,But it's dark out there.,049_Toby1x_scared.mp3,1.51,448ea238d23f054074c8
+50,Toby1x,happy,And I'll go with both of you!,050_Toby1x_happy.mp3,1.51,bff12226047a90d4a7d9
+51,Toby1x,scared,And it's big!,051_Toby1x_scared.mp3,1.05,aee836a0202309f751ff
+52,Toby1x,excited,"Here we are! Ollie, you go first!",052_Toby1x_excited.mp3,2.15,572aaabec71ab5202b8a
+53,Toby1x,happy,We're right here. We'll even sing for you!,053_Toby1x_happy.mp3,2.04,cfbfd6a66b06cc6fa19e
+54,Toby1x,happy,"La, la, la, la, la.",054_Toby1x_happy.mp3,1.4,6beec7950464c5893fe2
 55,Toby1x,happy,"La, la, la!",055_Toby1x_happy.mp3,1.18,dd7a6f9673e31684850b
-56,Toby1x,happy,"If we didn't need to go, we'd never have seen this.",,0,bd6cb6f5af75a5413373
-57,Toby1x,laugh,And that one looks like a toilet!,,0,c238cdc7b8be349e8b62
-58,Toby1x,laugh,"Oh, no!",,0,f5230829ad1160b39940
-59,Bao Bao,happy,"Me, too!",,0,48d962a61a11a80f4f0d
+56,Toby1x,happy,"If we didn't need to go, we'd never have seen this.",056_Toby1x_happy.mp3,2.55,bd6cb6f5af75a5413373
+57,Toby1x,laugh,And that one looks like a toilet!,057_Toby1x_laugh.mp3,2.31,c238cdc7b8be349e8b62
+58,Toby1x,laugh,"Oh, no!",058_Toby1x_laugh.mp3,1.66,f5230829ad1160b39940
+59,Bao Bao,happy,"Me, too!",059_BaoBao_happy.mp3,1.2,48d962a61a11a80f4f0d
 60,Bao Bao,sleepy,Good night.,060_BaoBao_sleepy.mp3,1.04,6c8694bed45e55d7f72e
-61,Bao Bao,whisper,"Ollie, are you still awake?",,0,db5deb4a5a2c1b2fd01f
-62,Bao Bao,shy,"I want to tell you something, but I'm too shy.",,0,a7f26542aa7a743d6a6d
-63,Bao Bao,whisper,"Then let's say it together. One, two, three.",,0,730d8efe0b18f43613f6
-64,Bao Bao,whisper,I need to go!,,0,0d8745b779675186667c
-65,Bao Bao,surprised,"So all of us were awake, all this time?",,0,799b98c77867e0af1068
-66,Bao Bao,happy,"Of course! You go with a friend, and a friend goes with you.",,0,742dbfbd764cec93c770
-67,Bao Bao,scared,Something is walking behind us.,,0,67a80bd6391a3794f769
-68,Bao Bao,scared,Mr. Geo! You scared us!,,0,cd36d16945c249bcb317
-69,Bao Bao,laugh,Were you scared to go by yourself?,,0,f52eaa90d03ced24a916
-70,Bao Bao,happy,"La, la, la, la, la.",,0,263b2b51fdf199a10618
+61,Bao Bao,whisper,"Ollie, are you still awake?",061_BaoBao_whisper.mp3,2.29,db5deb4a5a2c1b2fd01f
+62,Bao Bao,shy,"I want to tell you something, but I'm too shy.",062_BaoBao_shy.mp3,3.71,a7f26542aa7a743d6a6d
+63,Bao Bao,whisper,"Then let's say it together. One, two, three.",063_BaoBao_whisper.mp3,4.52,730d8efe0b18f43613f6
+64,Bao Bao,whisper,I need to go!,064_BaoBao_whisper.mp3,1.26,0d8745b779675186667c
+65,Bao Bao,surprised,"So all of us were awake, all this time?",065_BaoBao_surprised.mp3,3.24,799b98c77867e0af1068
+66,Bao Bao,happy,"Of course! You go with a friend, and a friend goes with you.",066_BaoBao_happy.mp3,4.21,742dbfbd764cec93c770
+67,Bao Bao,scared,Something is walking behind us.,067_BaoBao_scared.mp3,2.27,67a80bd6391a3794f769
+68,Bao Bao,scared,Mr. Geo! You scared us!,068_BaoBao_scared.mp3,2.92,cd36d16945c249bcb317
+69,Bao Bao,laugh,Were you scared to go by yourself?,069_BaoBao_laugh.mp3,3.23,f52eaa90d03ced24a916
+70,Bao Bao,happy,"La, la, la, la, la.",070_BaoBao_happy.mp3,1.73,263b2b51fdf199a10618
 71,Bao Bao,happy,"La, la, la!",071_BaoBao_happy.mp3,1.27,04e0b6b8b86ab46dbc48
-72,Bao Bao,happy,"Me, too.",,0,9d71b778e16f8dd8e19f
-73,Bao Bao,happy,That one looks like a steamed bun.,,0,6f1bf9dc9c9c71500cda
-74,Bao Bao,shy,"Um, everybody?",,0,354b57bad5f78eca5a0a
-75,Bao Bao,shy,The stars make me thirsty.,,0,eaebea07a608857997ae
-76,Fufu,happy,"Today I learned to go with a friend. It's okay to say you're scared. Maybe your friend is, too!",,0,d1280d3f24f7b83ead72
+72,Bao Bao,happy,"Me, too.",072_BaoBao_happy.mp3,1.08,9d71b778e16f8dd8e19f
+73,Bao Bao,happy,That one looks like a steamed bun.,073_BaoBao_happy.mp3,2.14,6f1bf9dc9c9c71500cda
+74,Bao Bao,shy,"Um, everybody?",074_BaoBao_shy.mp3,1.78,354b57bad5f78eca5a0a
+75,Bao Bao,shy,The stars make me thirsty.,075_BaoBao_shy.mp3,2.43,eaebea07a608857997ae
+76,Fufu,happy,"Today I learned to go with a friend. It's okay to say you're scared. Maybe your friend is, too!",076_Fufu_happy.mp3,5.0,d1280d3f24f7b83ead72
 77,Fufu,happy,Let's open Fufu's sticker book!,077_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-78,Fufu,curious,"You need to go, but you don't. You squeeze tight and...?",,0,783293d9d0ed0f021a73
-79,Fufu,neutral,Hold it in.,,0,13e46ce07a8e2c91a1e9
-80,Fufu,curious,You need to wee. Where do you go? To the...?,,0,a7cdfa85fe85eaf540ec
-81,Fufu,neutral,Toilet.,,0,93093eb2d4b3e8dff44c
-82,Fufu,curious,Your friend is scared to go alone. So we...?,,0,5e06bfeec28da90b9239
-83,Fufu,neutral,Go with a friend.,,0,f98dbf44436f191b1c9e
+78,Fufu,curious,"You need to go, but you don't. You squeeze tight and...?",078_Fufu_curious.mp3,3.64,783293d9d0ed0f021a73
+79,Fufu,neutral,Hold it in.,079_Fufu_neutral.mp3,0.85,13e46ce07a8e2c91a1e9
+80,Fufu,curious,You need to wee. Where do you go? To the...?,080_Fufu_curious.mp3,2.78,a7cdfa85fe85eaf540ec
+81,Fufu,neutral,Toilet.,081_Fufu_neutral.mp3,0.75,93093eb2d4b3e8dff44c
+82,Fufu,curious,Your friend is scared to go alone. So we...?,082_Fufu_curious.mp3,2.81,5e06bfeec28da90b9239
+83,Fufu,neutral,Go with a friend.,083_Fufu_neutral.mp3,0.98,f98dbf44436f191b1c9e

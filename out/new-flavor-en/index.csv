@@ -1,75 +1,75 @@
 no,character,emotion,text,file,seconds,hash
-1,Bao Bao,curious,The Flavor Nobody Sells,,0,edfd4ad199267367ad38
-2,Bao Bao,curious,"There's one I want, but I don't know what it's called.",,0,1400b0e4d94881feffb4
-3,Bao Bao,neutral,"It's cold, but it makes you feel warm.",,0,78d95af0bf82cf91bd83
-4,Bao Bao,happy,"There is. I had it once, right here in this shop.",,0,4ffddb12e04d34afc5d6
-5,Bao Bao,neutral,It's yummy. But that's not it.,,0,362c40311977103e3e98
-6,Bao Bao,neutral,"That's very yummy, too. But it's not that one.",,0,beb7d468a9ec9c371c5f
-7,Bao Bao,sad,No. I really want to find that flavor.,,0,b275753760760dc190c0
-8,Bao Bao,sorry,"I'm sorry, Uncle Scoop.",,0,540fe0f6685421678607
-9,Bao Bao,curious,Fufu. It was raining so hard that day.,,0,10493207bb5cd1b988ef
-10,Bao Bao,happy,The same one. We only had enough coins for one cup.,,0,5ded1af1057cb697230b
-11,Bao Bao,happy,"And Fufu said, you go first, I'm not cold.",,0,df0a56c6f151ad2ab91d
-12,Bao Bao,laugh,"Shivering so hard that the spoon went clink, clink, clink!",,0,90b4c799a6d71af88378
-13,Bao Bao,kind,"So we sat close together and took turns, bite by bite, until the rain stopped.",,0,be6618348f9adcdec5d0
-14,Bao Bao,curious,Mmm.,,0,dd39a06148728f3a9f4c
-15,Bao Bao,surprised,That's it! That's the flavor!,,0,6eee686489946971999c
-16,Bao Bao,sad,But it's strange. It's not warm like that day.,,0,e05345de280a41f8783e
-17,Bao Bao,surprised,You're right. That flavor had Fufu in it.,,0,398b17c41a2da26d6714
-18,Bao Bao,excited,"Fufu, come over here, quick!",,0,6254123bdf8f7fcc51ed
-19,Bao Bao,happy,"You go first, Fufu. I'm not cold today.",,0,091ffb09bcf9e1110980
-20,Bao Bao,excited,"You remember that day, too!",,0,18c768fa42a6d60c1c5c
-21,Bao Bao,surprised,"It's warm! Fufu, it's warm now!",,0,320cf166128f42e400c3
-22,Bao Bao,shy,"Well, you were late today. I missed you a little.",,0,a2cb6075b8f54647b614
-23,Bao Bao,excited,Remember That Day is the best flavor ever!,,0,9a7fd2ae45f04ea2f55a
-24,Uncle Scoop,happy,"Welcome, kids! I have twelve flavors today!",,0,cee76708aea63fac3b2a
-25,Uncle Scoop,kind,"And you, Bao Bao? What flavor would you like?",,0,d000906eda768e1eecf9
-26,Uncle Scoop,curious,Tell me about it. What color? Sweet or sour?,,0,b8713485593e7341f63b
-27,Uncle Scoop,proud,Then don't you worry. I'll find it for you!,,0,62fefe54801f013a445a
-28,Uncle Scoop,excited,Try this first. Warm caramel!,,0,9330ecd1ba537a951be9
-29,Uncle Scoop,excited,Then how about this? Volcano chocolate!,,0,ec8da2cd81a15553af50
-30,Uncle Scoop,sad,That's all twelve. And it's not any of them?,,0,89214a6a535cf3f719bd
-31,Uncle Scoop,sad,"Then that flavor is not for sale. I've made ice cream all my life, and I don't know it.",,0,735d1431b138196e5b16
-32,Uncle Scoop,surprised,Wait a minute! I remember that day!,,0,fec12a1c37033cbac064
-33,Uncle Scoop,happy,My machine was broken. All I had left was one cup of plain milk.,,0,276a44ea57e0955ec903
-34,Uncle Scoop,kind,"Here, try it. This one is plain milk.",,0,a56c567c7af58c459034
-35,Uncle Scoop,kind,Now I see. Some of the yummy part is something I can't put in.,,0,9c1cc6860a67370436fa
-36,Uncle Scoop,laugh,"Nobody put in a thing. The right friend just walked in, and that's not for sale, either.",,0,5e58756454f4d989018b
-37,Uncle Scoop,happy,I've got it! I'll make a sign for flavor number thirteen!,,0,4359743bfc222999d68f
-38,Uncle Scoop,proud,Remember That Day. You need two people or more.,,0,f098061cf9e1e430b2f9
-39,Uncle Scoop,laugh,"Me, too. It was very cold on my toes!",,0,fa98485d16812b4d4c89
-40,Toby1x,excited,"Banana for me, with lots and lots of sprinkles!",,0,62b25ca18fcc97139b7a
-41,Toby1x,surprised,Cold but warm? Is there such a thing?,,0,759ae70f8bbe6937c205
-42,Toby1x,whisper,"Mimi, that's eight flavors already.",,0,86c21ebebd954729ccc8
-43,Toby1x,curious,And what flavor did Fufu have?,,0,8b05ad03b8d03299bc4b
-44,Toby1x,happy,"Ha, ha! Then what?",,0,ecb9e5c44463f8591556
-45,Toby1x,surprised,Plain milk? That's the plainest one in the whole shop!,,0,2cea9f68e7dc60110c64
-46,Toby1x,excited,I know! The rain! The rain is missing!,,0,562e26781c50a371e4dd
-47,Toby1x,curious,Oh. Fufu is missing.,,0,c226d637d1a7a354a9f9
-48,Toby1x,curious,"Uncle Scoop, did somebody put something in it?",,0,6217f33346282b19c4be
-49,Toby1x,excited,Then Mimi and I can have it! Today I dropped my cone on Uncle Scoop's foot!,,0,7bf97a21aebcddeb1f8c
-50,Toby1x,excited,Remember That Day is the best flavor ever!,,0,af67e0aa90291da41ed5
-51,Mimi,happy,"Strawberry for me, please.",,0,3273c6f90a651eb721f0
-52,Mimi,whisper,Maybe Bao Bao just wants free tastes.,,0,16bd91ea61df1dc948dc
-53,Mimi,curious,"Bao Bao, who was with you when you had that flavor?",,0,450f656c3019049f96b3
-54,Mimi,laugh,"But Fufu was shivering, right?",,0,e0535ac136da8aee520f
-55,Mimi,curious,"The same cup, and the same flavor. So what's missing?",,0,8928a3c0777dede132b8
-56,Mimi,laugh,"Toby, think again.",,0,7edb65b02c3d5076ed36
-57,Mimi,curious,What will you call it?,,0,dc6993c1f95c105c704e
-58,Mimi,laugh,"I'm going to remember that for a long, long time!",,0,a23527c435ee2653aafe
-59,Mimi,excited,Remember That Day is the best flavor ever!,,0,cd3670fe4d82a56fb24f
-60,Fufu,excited,Bao Bao! There you are! I looked everywhere for you!,,0,ac4edc13bfc791cb3f88
-61,Fufu,curious,Plain milk ice cream. Huh? Why does this feel familiar?,,0,f603cd3e82767cba899e
-62,Fufu,surprised,"Oh! The rainy day! When the spoon went clink, clink!",,0,0b56428323b7b1e474de
-63,Fufu,happy,"Every time I taste it, I remember that day. We squeezed up so close, we got warm.",,0,cad0d7bfb4c9250bf8f0
-64,Fufu,curious,"Bao Bao, why did you want this flavor all of a sudden?",,0,790aced2004bd769ac5c
-65,Fufu,kind,"Then let's split the last bite, half and half.",,0,09cb023249de859e10f1
-66,Fufu,excited,Remember That Day is the best flavor ever!,,0,0cf87c5a79d38184ee6e
-67,Fufu,happy,"Today I learned that plain things can taste the best, when they make you remember that day with a friend!",,0,f247ae6d6a4f1943ed6c
+1,Bao Bao,curious,The Flavor Nobody Sells,001_BaoBao_curious.mp3,2.44,edfd4ad199267367ad38
+2,Bao Bao,curious,"There's one I want, but I don't know what it's called.",002_BaoBao_curious.mp3,3.48,1400b0e4d94881feffb4
+3,Bao Bao,neutral,"It's cold, but it makes you feel warm.",003_BaoBao_neutral.mp3,3.06,78d95af0bf82cf91bd83
+4,Bao Bao,happy,"There is. I had it once, right here in this shop.",004_BaoBao_happy.mp3,3.89,4ffddb12e04d34afc5d6
+5,Bao Bao,neutral,It's yummy. But that's not it.,005_BaoBao_neutral.mp3,2.66,362c40311977103e3e98
+6,Bao Bao,neutral,"That's very yummy, too. But it's not that one.",006_BaoBao_neutral.mp3,3.56,beb7d468a9ec9c371c5f
+7,Bao Bao,sad,No. I really want to find that flavor.,007_BaoBao_sad.mp3,3.68,b275753760760dc190c0
+8,Bao Bao,sorry,"I'm sorry, Uncle Scoop.",008_BaoBao_sorry.mp3,1.88,540fe0f6685421678607
+9,Bao Bao,curious,Fufu. It was raining so hard that day.,009_BaoBao_curious.mp3,3.97,10493207bb5cd1b988ef
+10,Bao Bao,happy,The same one. We only had enough coins for one cup.,010_BaoBao_happy.mp3,4.08,5ded1af1057cb697230b
+11,Bao Bao,happy,"And Fufu said, you go first, I'm not cold.",011_BaoBao_happy.mp3,3.51,df0a56c6f151ad2ab91d
+12,Bao Bao,laugh,"Shivering so hard that the spoon went clink, clink, clink!",012_BaoBao_laugh.mp3,4.57,90b4c799a6d71af88378
+13,Bao Bao,kind,"So we sat close together and took turns, bite by bite, until the rain stopped.",013_BaoBao_kind.mp3,5.84,be6618348f9adcdec5d0
+14,Bao Bao,curious,Mmm.,014_BaoBao_curious.mp3,0.98,dd39a06148728f3a9f4c
+15,Bao Bao,surprised,That's it! That's the flavor!,015_BaoBao_surprised.mp3,2.49,6eee686489946971999c
+16,Bao Bao,sad,But it's strange. It's not warm like that day.,016_BaoBao_sad.mp3,3.92,e05345de280a41f8783e
+17,Bao Bao,surprised,You're right. That flavor had Fufu in it.,017_BaoBao_surprised.mp3,3.27,398b17c41a2da26d6714
+18,Bao Bao,excited,"Fufu, come over here, quick!",018_BaoBao_excited.mp3,2.12,6254123bdf8f7fcc51ed
+19,Bao Bao,happy,"You go first, Fufu. I'm not cold today.",019_BaoBao_happy.mp3,2.92,091ffb09bcf9e1110980
+20,Bao Bao,excited,"You remember that day, too!",020_BaoBao_excited.mp3,1.95,18c768fa42a6d60c1c5c
+21,Bao Bao,surprised,"It's warm! Fufu, it's warm now!",021_BaoBao_surprised.mp3,3.77,320cf166128f42e400c3
+22,Bao Bao,shy,"Well, you were late today. I missed you a little.",022_BaoBao_shy.mp3,4.01,a2cb6075b8f54647b614
+23,Bao Bao,excited,Remember That Day is the best flavor ever!,023_BaoBao_excited.mp3,3.43,9a7fd2ae45f04ea2f55a
+24,Uncle Scoop,happy,"Welcome, kids! I have twelve flavors today!",024_UncleScoop_happy.mp3,3.37,cee76708aea63fac3b2a
+25,Uncle Scoop,kind,"And you, Bao Bao? What flavor would you like?",025_UncleScoop_kind.mp3,2.36,d000906eda768e1eecf9
+26,Uncle Scoop,curious,Tell me about it. What color? Sweet or sour?,026_UncleScoop_curious.mp3,2.78,b8713485593e7341f63b
+27,Uncle Scoop,proud,Then don't you worry. I'll find it for you!,027_UncleScoop_proud.mp3,2.84,62fefe54801f013a445a
+28,Uncle Scoop,excited,Try this first. Warm caramel!,028_UncleScoop_excited.mp3,2.69,9330ecd1ba537a951be9
+29,Uncle Scoop,excited,Then how about this? Volcano chocolate!,029_UncleScoop_excited.mp3,2.94,ec8da2cd81a15553af50
+30,Uncle Scoop,sad,That's all twelve. And it's not any of them?,030_UncleScoop_sad.mp3,3.32,89214a6a535cf3f719bd
+31,Uncle Scoop,sad,"Then that flavor is not for sale. I've made ice cream all my life, and I don't know it.",031_UncleScoop_sad.mp3,6.49,735d1431b138196e5b16
+32,Uncle Scoop,surprised,Wait a minute! I remember that day!,032_UncleScoop_surprised.mp3,2.55,fec12a1c37033cbac064
+33,Uncle Scoop,happy,My machine was broken. All I had left was one cup of plain milk.,033_UncleScoop_happy.mp3,4.64,276a44ea57e0955ec903
+34,Uncle Scoop,kind,"Here, try it. This one is plain milk.",034_UncleScoop_kind.mp3,2.5,a56c567c7af58c459034
+35,Uncle Scoop,kind,Now I see. Some of the yummy part is something I can't put in.,035_UncleScoop_kind.mp3,4.28,9c1cc6860a67370436fa
+36,Uncle Scoop,laugh,"Nobody put in a thing. The right friend just walked in, and that's not for sale, either.",036_UncleScoop_laugh.mp3,6.1,5e58756454f4d989018b
+37,Uncle Scoop,happy,I've got it! I'll make a sign for flavor number thirteen!,037_UncleScoop_happy.mp3,3.66,4359743bfc222999d68f
+38,Uncle Scoop,proud,Remember That Day. You need two people or more.,038_UncleScoop_proud.mp3,3.43,f098061cf9e1e430b2f9
+39,Uncle Scoop,laugh,"Me, too. It was very cold on my toes!",039_UncleScoop_laugh.mp3,4.2,fa98485d16812b4d4c89
+40,Toby1x,excited,"Banana for me, with lots and lots of sprinkles!",040_Toby1x_excited.mp3,2.93,62b25ca18fcc97139b7a
+41,Toby1x,surprised,Cold but warm? Is there such a thing?,041_Toby1x_surprised.mp3,2.48,759ae70f8bbe6937c205
+42,Toby1x,whisper,"Mimi, that's eight flavors already.",042_Toby1x_whisper.mp3,2.44,86c21ebebd954729ccc8
+43,Toby1x,curious,And what flavor did Fufu have?,043_Toby1x_curious.mp3,1.61,8b05ad03b8d03299bc4b
+44,Toby1x,happy,"Ha, ha! Then what?",044_Toby1x_happy.mp3,1.13,ecb9e5c44463f8591556
+45,Toby1x,surprised,Plain milk? That's the plainest one in the whole shop!,045_Toby1x_surprised.mp3,3.01,2cea9f68e7dc60110c64
+46,Toby1x,excited,I know! The rain! The rain is missing!,046_Toby1x_excited.mp3,2.81,562e26781c50a371e4dd
+47,Toby1x,curious,Oh. Fufu is missing.,047_Toby1x_curious.mp3,1.75,c226d637d1a7a354a9f9
+48,Toby1x,curious,"Uncle Scoop, did somebody put something in it?",048_Toby1x_curious.mp3,2.4,6217f33346282b19c4be
+49,Toby1x,excited,Then Mimi and I can have it! Today I dropped my cone on Uncle Scoop's foot!,049_Toby1x_excited.mp3,4.02,7bf97a21aebcddeb1f8c
+50,Toby1x,excited,Remember That Day is the best flavor ever!,050_Toby1x_excited.mp3,3.0,af67e0aa90291da41ed5
+51,Mimi,happy,"Strawberry for me, please.",051_Mimi_happy.mp3,1.59,3273c6f90a651eb721f0
+52,Mimi,whisper,Maybe Bao Bao just wants free tastes.,052_Mimi_whisper.mp3,2.63,16bd91ea61df1dc948dc
+53,Mimi,curious,"Bao Bao, who was with you when you had that flavor?",053_Mimi_curious.mp3,2.74,450f656c3019049f96b3
+54,Mimi,laugh,"But Fufu was shivering, right?",054_Mimi_laugh.mp3,2.56,e0535ac136da8aee520f
+55,Mimi,curious,"The same cup, and the same flavor. So what's missing?",055_Mimi_curious.mp3,3.94,8928a3c0777dede132b8
+56,Mimi,laugh,"Toby, think again.",056_Mimi_laugh.mp3,2.34,7edb65b02c3d5076ed36
+57,Mimi,curious,What will you call it?,057_Mimi_curious.mp3,1.01,dc6993c1f95c105c704e
+58,Mimi,laugh,"I'm going to remember that for a long, long time!",058_Mimi_laugh.mp3,4.04,a23527c435ee2653aafe
+59,Mimi,excited,Remember That Day is the best flavor ever!,059_Mimi_excited.mp3,3.15,cd3670fe4d82a56fb24f
+60,Fufu,excited,Bao Bao! There you are! I looked everywhere for you!,060_Fufu_excited.mp3,3.51,ac4edc13bfc791cb3f88
+61,Fufu,curious,Plain milk ice cream. Huh? Why does this feel familiar?,061_Fufu_curious.mp3,3.96,f603cd3e82767cba899e
+62,Fufu,surprised,"Oh! The rainy day! When the spoon went clink, clink!",062_Fufu_surprised.mp3,3.45,0b56428323b7b1e474de
+63,Fufu,happy,"Every time I taste it, I remember that day. We squeezed up so close, we got warm.",063_Fufu_happy.mp3,5.65,cad0d7bfb4c9250bf8f0
+64,Fufu,curious,"Bao Bao, why did you want this flavor all of a sudden?",064_Fufu_curious.mp3,2.94,790aced2004bd769ac5c
+65,Fufu,kind,"Then let's split the last bite, half and half.",065_Fufu_kind.mp3,2.41,09cb023249de859e10f1
+66,Fufu,excited,Remember That Day is the best flavor ever!,066_Fufu_excited.mp3,3.0,0cf87c5a79d38184ee6e
+67,Fufu,happy,"Today I learned that plain things can taste the best, when they make you remember that day with a friend!",067_Fufu_happy.mp3,5.26,f247ae6d6a4f1943ed6c
 68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-69,Fufu,curious,"Sweet, sour, salty, or chocolate. Each one is a...?",,0,f45ee52169e4a178b226
-70,Fufu,neutral,Flavor.,,0,24ad49fd3c21eac0043f
-71,Fufu,curious,"You look in the shop, but you can't buy it. It's...?",,0,16661afda89000fb2e64
-72,Fufu,neutral,Not for sale.,,0,85497a283fe969aba6bc
-73,Fufu,curious,"One little taste, and an old day comes back to you. You...?",,0,9f481c4666a1ffea8c8d
-74,Fufu,neutral,Remember that day.,,0,b6e69c3369fa8afea9fb
+69,Fufu,curious,"Sweet, sour, salty, or chocolate. Each one is a...?",069_Fufu_curious.mp3,3.79,f45ee52169e4a178b226
+70,Fufu,neutral,Flavor.,070_Fufu_neutral.mp3,0.76,24ad49fd3c21eac0043f
+71,Fufu,curious,"You look in the shop, but you can't buy it. It's...?",071_Fufu_curious.mp3,3.17,16661afda89000fb2e64
+72,Fufu,neutral,Not for sale.,072_Fufu_neutral.mp3,1.05,85497a283fe969aba6bc
+73,Fufu,curious,"One little taste, and an old day comes back to you. You...?",073_Fufu_curious.mp3,4.35,9f481c4666a1ffea8c8d
+74,Fufu,neutral,Remember that day.,074_Fufu_neutral.mp3,1.34,b6e69c3369fa8afea9fb

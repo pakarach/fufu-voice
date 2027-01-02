@@ -6,71 +6,71 @@ no,character,emotion,text,file,seconds,hash
 5,Mimi,scared,Wait! Don't come in yet!,005_Mimi_scared.mp3,1.64,a1118c0360c82dd2e8f3
 6,Mimi,scared,Um. Because there's a tiger in here!,006_Mimi_scared.mp3,2.62,e9f2b0606b24f88ebf1b
 7,Mimi,scared,You can't! The tiger is sleeping!,007_Mimi_scared.mp3,2.52,c067671530d704af7a6f
-8,Mimi,shy,Very big. It fills the whole room.,,0,dc0318c3e9bcc077f565
-9,Mimi,shy,It eats... socks.,,0,dc3b1612f8c75c64f955
-10,Mimi,scared,Yes! That's why one is always missing.,,0,729c90d76a69b6ff644a
-11,Mimi,shy,Yes. The left one.,,0,a21dad0cf13944b1081c
-12,Mimi,scared,Um. His name is Messy.,,0,d7ffd56003d9ca0c9fc3
-13,Mimi,scared,No! Don't save me!,,0,2cfcf1a583faf476adce
-14,Mimi,sad,"Oh, dear.",,0,66fe85e9541ee1aa1e19
-15,Mimi,sad,There is no tiger. I made it up.,,0,43c7a29b58414b91213f
-16,Mimi,sad,I was ashamed of the mess. Everyone always says I'm so neat.,,0,5bca25205b90446a1567
-17,Mimi,surprised,"Your room is messy, too?",,0,15ab39d7229e56289629
-18,Mimi,laugh,You couldn't find your bed?,,0,2e7ed9da620452778214
-19,Mimi,shy,So you don't think I'm bad?,,0,a42fc926a79369bb6dce
-20,Mimi,shy,"Oh, Bao Bao.",,0,34d7de55fe406e4dafa9
-21,Mimi,laugh,"Me, too. He knows a good sock when he sees one.",,0,ff907d0feeae124a5b0a
-22,Mimi,curious,What game?,,0,8177e6e3436cc5b72288
-23,Mimi,excited,"Tidy, tidy, tidy!",,0,9d0caa1aba06f5016abb
-24,Mimi,shy,"You left it here last week, Toby.",,0,a0881fb5d5ba620bb1a0
-25,Mimi,happy,Wow! I can see the floor! That was so much faster with you.,,0,73e109621dbeaa620485
-26,Mimi,neutral,Hmm. I always have to make it perfectly straight.,,0,6bb6a7c11587aa72d24e
-27,Mimi,happy,"But today, it doesn't have to be perfect. Let's play!",,0,4334a2f55c0ebb4eef94
-28,Mimi,excited,Let's play the sock tiger! Roar!,,0,42c4d9455ea4c49a4eb3
-29,Mimi,happy,Come right in! But be careful. There's a tiger in here!,,0,cc43d2b20ceeebd98c5d
-30,Bao Bao,happy,Mimi! We're here!,,0,134b814b1d2daab8fdc3
-31,Bao Bao,surprised,A tiger?,,0,42f5e1cdd1c5119119e5
-32,Bao Bao,whisper,Then let's whisper. Is it a big tiger?,,0,1201f9157c71be15283e
-33,Bao Bao,surprised,A tiger that eats socks?,,0,bcfbfbb175a3d4fbb9db
-34,Bao Bao,curious,What's the tiger's name?,,0,54188aabadd1b9a13b4b
-35,Bao Bao,happy,What a cute name!,,0,644992a23d376c6f3044
-36,Bao Bao,proud,We have to save her!,,0,3fc6c1a2f49e799a492a
-37,Bao Bao,curious,Hey. I don't see a tiger.,,0,98178529b32306fe5439
-38,Bao Bao,laugh,Phew! I thought I was the only messy one!,,0,86ab8742f426a6c46ae7
-39,Bao Bao,shy,There's bread under my bed from last month.,,0,3cbf5496394b8aba86ca
-40,Bao Bao,kind,Not at all. I came to see you. I didn't come to see your room.,,0,b2a285743bac37d22fd7
-41,Bao Bao,happy,"But I do like the tiger, too.",,0,85f4ded32d5c945adfd7
-42,Bao Bao,whisper,Hurry! The tiger is moving!,,0,4440114b18ea9d9fed31
-43,Bao Bao,curious,That one over there is still a bit crooked.,,0,3563b86adbb59013819b
-44,Bao Bao,kind,I like it this way. It looks friendly.,,0,d04ed1875faba78f43cd
-45,Bao Bao,laugh,Eek! Run! What a pretty tiger!,,0,45fdaaa3c59af8d5ee16
-46,Bao Bao,laugh,Roar!,,0,b6517da902c7c1d3356b
+8,Mimi,shy,Very big. It fills the whole room.,008_Mimi_shy.mp3,2.92,dc0318c3e9bcc077f565
+9,Mimi,shy,It eats... socks.,009_Mimi_shy.mp3,1.85,dc3b1612f8c75c64f955
+10,Mimi,scared,Yes! That's why one is always missing.,010_Mimi_scared.mp3,2.83,729c90d76a69b6ff644a
+11,Mimi,shy,Yes. The left one.,011_Mimi_shy.mp3,1.77,a21dad0cf13944b1081c
+12,Mimi,scared,Um. His name is Messy.,012_Mimi_scared.mp3,2.17,d7ffd56003d9ca0c9fc3
+13,Mimi,scared,No! Don't save me!,013_Mimi_scared.mp3,1.73,2cfcf1a583faf476adce
+14,Mimi,sad,"Oh, dear.",014_Mimi_sad.mp3,1.16,66fe85e9541ee1aa1e19
+15,Mimi,sad,There is no tiger. I made it up.,015_Mimi_sad.mp3,2.59,43c7a29b58414b91213f
+16,Mimi,sad,I was ashamed of the mess. Everyone always says I'm so neat.,016_Mimi_sad.mp3,4.22,5bca25205b90446a1567
+17,Mimi,surprised,"Your room is messy, too?",017_Mimi_surprised.mp3,1.78,15ab39d7229e56289629
+18,Mimi,laugh,You couldn't find your bed?,018_Mimi_laugh.mp3,2.07,2e7ed9da620452778214
+19,Mimi,shy,So you don't think I'm bad?,019_Mimi_shy.mp3,2.09,a42fc926a79369bb6dce
+20,Mimi,shy,"Oh, Bao Bao.",020_Mimi_shy.mp3,1.33,34d7de55fe406e4dafa9
+21,Mimi,laugh,"Me, too. He knows a good sock when he sees one.",021_Mimi_laugh.mp3,3.74,ff907d0feeae124a5b0a
+22,Mimi,curious,What game?,022_Mimi_curious.mp3,0.72,8177e6e3436cc5b72288
+23,Mimi,excited,"Tidy, tidy, tidy!",023_Mimi_excited.mp3,1.57,9d0caa1aba06f5016abb
+24,Mimi,shy,"You left it here last week, Toby.",024_Mimi_shy.mp3,2.24,a0881fb5d5ba620bb1a0
+25,Mimi,happy,Wow! I can see the floor! That was so much faster with you.,025_Mimi_happy.mp3,4.29,73e109621dbeaa620485
+26,Mimi,neutral,Hmm. I always have to make it perfectly straight.,026_Mimi_neutral.mp3,3.19,6bb6a7c11587aa72d24e
+27,Mimi,happy,"But today, it doesn't have to be perfect. Let's play!",027_Mimi_happy.mp3,3.44,4334a2f55c0ebb4eef94
+28,Mimi,excited,Let's play the sock tiger! Roar!,028_Mimi_excited.mp3,2.88,42c4d9455ea4c49a4eb3
+29,Mimi,happy,Come right in! But be careful. There's a tiger in here!,029_Mimi_happy.mp3,3.74,cc43d2b20ceeebd98c5d
+30,Bao Bao,happy,Mimi! We're here!,030_BaoBao_happy.mp3,1.75,134b814b1d2daab8fdc3
+31,Bao Bao,surprised,A tiger?,031_BaoBao_surprised.mp3,1.14,42f5e1cdd1c5119119e5
+32,Bao Bao,whisper,Then let's whisper. Is it a big tiger?,032_BaoBao_whisper.mp3,3.52,1201f9157c71be15283e
+33,Bao Bao,surprised,A tiger that eats socks?,033_BaoBao_surprised.mp3,2.38,bcfbfbb175a3d4fbb9db
+34,Bao Bao,curious,What's the tiger's name?,034_BaoBao_curious.mp3,1.51,54188aabadd1b9a13b4b
+35,Bao Bao,happy,What a cute name!,035_BaoBao_happy.mp3,1.63,644992a23d376c6f3044
+36,Bao Bao,proud,We have to save her!,036_BaoBao_proud.mp3,1.63,3fc6c1a2f49e799a492a
+37,Bao Bao,curious,Hey. I don't see a tiger.,037_BaoBao_curious.mp3,2.44,98178529b32306fe5439
+38,Bao Bao,laugh,Phew! I thought I was the only messy one!,038_BaoBao_laugh.mp3,4.3,86ab8742f426a6c46ae7
+39,Bao Bao,shy,There's bread under my bed from last month.,039_BaoBao_shy.mp3,3.15,3cbf5496394b8aba86ca
+40,Bao Bao,kind,Not at all. I came to see you. I didn't come to see your room.,040_BaoBao_kind.mp3,4.74,b2a285743bac37d22fd7
+41,Bao Bao,happy,"But I do like the tiger, too.",041_BaoBao_happy.mp3,2.12,85f4ded32d5c945adfd7
+42,Bao Bao,whisper,Hurry! The tiger is moving!,042_BaoBao_whisper.mp3,2.42,4440114b18ea9d9fed31
+43,Bao Bao,curious,That one over there is still a bit crooked.,043_BaoBao_curious.mp3,2.52,3563b86adbb59013819b
+44,Bao Bao,kind,I like it this way. It looks friendly.,044_BaoBao_kind.mp3,2.76,d04ed1875faba78f43cd
+45,Bao Bao,laugh,Eek! Run! What a pretty tiger!,045_BaoBao_laugh.mp3,4.49,45fdaaa3c59af8d5ee16
+46,Bao Bao,laugh,Roar!,046_BaoBao_laugh.mp3,2.14,b6517da902c7c1d3356b
 47,Toby1x,curious,Why not?,047_Toby1x_curious.mp3,0.62,70e8e1a485383e08dd2a
-48,Toby1x,surprised,A tiger?,,0,662f638cd2c5800c7695
-49,Toby1x,excited,I want to see the tiger!,,0,2b505187fdaf4f4dd023
-50,Toby1x,whisper,What does it eat?,,0,627c5341a923004ea600
-51,Toby1x,surprised,So the tiger ate my missing sock?,,0,0996784bf6e004002571
-52,Toby1x,sad,Aww. That one had little bones on it.,,0,64fb5c51160b32e197aa
-53,Toby1x,scared,"Oh, no! Mimi is all alone with a tiger!",,0,5d001f366d5d2f511f02
-54,Toby1x,excited,"One, two, three, charge!",,0,1651e017b7b444360854
-55,Toby1x,surprised,There's just stuff all over the floor.,,0,d39e371732f2e6a82d9a
-56,Toby1x,proud,"Mine is worse! Yesterday, I couldn't find my bed!",,0,c75d8538f6cbb01082a1
-57,Toby1x,happy,I found it in the end. It was under ten blankets!,,0,29e1885af3bd98e3579f
-58,Toby1x,excited,Then let's tidy up together! We can make it a game!,,0,d1d76c997268271ae0bb
-59,Toby1x,excited,Get it all in the box before the tiger wakes up!,,0,8fe7c2047f994085633a
-60,Toby1x,excited,Done! And the tiger is still asleep!,,0,4534a9ff79accd2cad75
-61,Toby1x,surprised,Ah! My bone sock!,,0,7de5b3620f9dd562107e
-62,Toby1x,laugh,The tiger gave it back!,,0,e797f949ca3f5976a60b
-63,Toby1x,happy,"It isn't perfect, but it looks just like you!",,0,d3f3d6bd3e421dc1722e
-64,Toby1x,happy,What shall we play?,,0,5e559797aa45c928b732
-65,Toby1x,laugh,Don't eat my socks!,,0,0c97ca4ae9e0dd346bdf
+48,Toby1x,surprised,A tiger?,048_Toby1x_surprised.mp3,0.99,662f638cd2c5800c7695
+49,Toby1x,excited,I want to see the tiger!,049_Toby1x_excited.mp3,1.42,2b505187fdaf4f4dd023
+50,Toby1x,whisper,What does it eat?,050_Toby1x_whisper.mp3,1.2,627c5341a923004ea600
+51,Toby1x,surprised,So the tiger ate my missing sock?,051_Toby1x_surprised.mp3,2.08,0996784bf6e004002571
+52,Toby1x,sad,Aww. That one had little bones on it.,052_Toby1x_sad.mp3,2.42,64fb5c51160b32e197aa
+53,Toby1x,scared,"Oh, no! Mimi is all alone with a tiger!",053_Toby1x_scared.mp3,2.92,5d001f366d5d2f511f02
+54,Toby1x,excited,"One, two, three, charge!",054_Toby1x_excited.mp3,2.3,1651e017b7b444360854
+55,Toby1x,surprised,There's just stuff all over the floor.,055_Toby1x_surprised.mp3,2.14,d39e371732f2e6a82d9a
+56,Toby1x,proud,"Mine is worse! Yesterday, I couldn't find my bed!",056_Toby1x_proud.mp3,3.32,c75d8538f6cbb01082a1
+57,Toby1x,happy,I found it in the end. It was under ten blankets!,057_Toby1x_happy.mp3,3.0,29e1885af3bd98e3579f
+58,Toby1x,excited,Then let's tidy up together! We can make it a game!,058_Toby1x_excited.mp3,2.69,d1d76c997268271ae0bb
+59,Toby1x,excited,Get it all in the box before the tiger wakes up!,059_Toby1x_excited.mp3,2.2,8fe7c2047f994085633a
+60,Toby1x,excited,Done! And the tiger is still asleep!,060_Toby1x_excited.mp3,2.44,4534a9ff79accd2cad75
+61,Toby1x,surprised,Ah! My bone sock!,061_Toby1x_surprised.mp3,1.52,7de5b3620f9dd562107e
+62,Toby1x,laugh,The tiger gave it back!,062_Toby1x_laugh.mp3,2.2,e797f949ca3f5976a60b
+63,Toby1x,happy,"It isn't perfect, but it looks just like you!",063_Toby1x_happy.mp3,2.55,d3f3d6bd3e421dc1722e
+64,Toby1x,happy,What shall we play?,064_Toby1x_happy.mp3,1.01,5e559797aa45c928b732
+65,Toby1x,laugh,Don't eat my socks!,065_Toby1x_laugh.mp3,1.78,0c97ca4ae9e0dd346bdf
 66,Toby1x,laugh,Roar!,066_Toby1x_laugh.mp3,1.49,6896bbc7eb3f1d35bc36
-67,Fufu,happy,"Mimi, it's me! Can I come in?",,0,14442ad13cadf6fb1f24
-68,Fufu,happy,"Today I learned that it doesn't have to be perfect. Friends come to see you, not your room!",,0,de27e77b175dd9e0d25b
+67,Fufu,happy,"Mimi, it's me! Can I come in?",067_Fufu_happy.mp3,2.2,14442ad13cadf6fb1f24
+68,Fufu,happy,"Today I learned that it doesn't have to be perfect. Friends come to see you, not your room!",068_Fufu_happy.mp3,4.96,de27e77b175dd9e0d25b
 69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-70,Fufu,curious,"Toys on the floor, clothes on the bed. The room is...?",,0,0fdd9acd00555755a242
+70,Fufu,curious,"Toys on the floor, clothes on the bed. The room is...?",070_Fufu_curious.mp3,3.67,0fdd9acd00555755a242
 71,Fufu,neutral,Messy.,071_Fufu_neutral.mp3,0.79,ca504058211f6577633a
-72,Fufu,curious,You put the toys in the box and make it nice. You...?,,0,ad48f8d02382b09f7dc9
-73,Fufu,neutral,Tidy up.,,0,460cfbafee4b55ce6171
-74,Fufu,curious,"It's a little crooked, and that's all right. It...?",,0,577b0a05cd356b419428
-75,Fufu,neutral,Doesn't have to be perfect.,,0,a5496b9c71c75ec1a159
+72,Fufu,curious,You put the toys in the box and make it nice. You...?,072_Fufu_curious.mp3,3.19,ad48f8d02382b09f7dc9
+73,Fufu,neutral,Tidy up.,073_Fufu_neutral.mp3,0.77,460cfbafee4b55ce6171
+74,Fufu,curious,"It's a little crooked, and that's all right. It...?",074_Fufu_curious.mp3,2.71,577b0a05cd356b419428
+75,Fufu,neutral,Doesn't have to be perfect.,075_Fufu_neutral.mp3,1.47,a5496b9c71c75ec1a159

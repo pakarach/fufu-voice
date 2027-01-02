@@ -1,66 +1,66 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Who Is Hiding by the Sea?,,0,c64ed8c0440fbb4cdf51
-2,Mr. Geo,happy,"Today, we're playing peekaboo.",,0,8d3dc4dd01cde62ba6aa
-3,Mr. Geo,happy,It's called Who Is Hiding by the Sea?.,,0,2779ed9d76ceebc4bce9
+1,Mr. Geo,happy,Who Is Hiding by the Sea?,001_MrGeo_happy.mp3,1.85,c64ed8c0440fbb4cdf51
+2,Mr. Geo,happy,"Today, we're playing peekaboo.",002_MrGeo_happy.mp3,1.91,8d3dc4dd01cde62ba6aa
+3,Mr. Geo,happy,It's called Who Is Hiding by the Sea?.,003_MrGeo_happy.mp3,2.34,2779ed9d76ceebc4bce9
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Friends are hiding behind the chest!,,0,e32b42ca56c26cc9f9f3
-6,Mr. Geo,curious,Look! I can see two red claws. Who is it?,,0,d279ff71a015cf421725
-7,Mr. Geo,happy,Yes! It is a crab.,,0,65cef12aa6bf6c9c8e37
-8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",,0,da2e36385f5686f874cc
-9,Mr. Geo,happy,"Bye-bye, crab!",,0,8f9b2ee7c313b6b09bfd
-10,Mr. Geo,curious,Look! I can see a round pink head. Who is it?,,0,505160c5ab6848a5e3b9
-11,Mr. Geo,happy,Yes! It is an octopus.,,0,27d288273390ea634e9d
-12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,,0,b7505378376315cabf39
-13,Mr. Geo,happy,"Bye-bye, octopus!",,0,22b5181c7e5371b9552a
-14,Mr. Geo,happy,More friends are hiding!,,0,12bb7be8998574f56ea9
-15,Mr. Geo,curious,Look! I can see a blue tail. Who is it?,,0,8411d3722deabaa1b75a
-16,Mr. Geo,happy,Yes! It is a whale.,,0,36a5c1f11874be5d627e
-17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,,0,f7ce718a213b731918f6
+5,Mr. Geo,happy,Friends are hiding behind the chest!,005_MrGeo_happy.mp3,2.01,e32b42ca56c26cc9f9f3
+6,Mr. Geo,curious,Look! I can see two red claws. Who is it?,006_MrGeo_curious.mp3,3.38,d279ff71a015cf421725
+7,Mr. Geo,happy,Yes! It is a crab.,007_MrGeo_happy.mp3,1.97,65cef12aa6bf6c9c8e37
+8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",008_MrGeo_excited.mp3,3.6,da2e36385f5686f874cc
+9,Mr. Geo,happy,"Bye-bye, crab!",009_MrGeo_happy.mp3,1.0,8f9b2ee7c313b6b09bfd
+10,Mr. Geo,curious,Look! I can see a round pink head. Who is it?,010_MrGeo_curious.mp3,3.41,505160c5ab6848a5e3b9
+11,Mr. Geo,happy,Yes! It is an octopus.,011_MrGeo_happy.mp3,2.43,27d288273390ea634e9d
+12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,012_MrGeo_excited.mp3,3.38,b7505378376315cabf39
+13,Mr. Geo,happy,"Bye-bye, octopus!",013_MrGeo_happy.mp3,1.28,22b5181c7e5371b9552a
+14,Mr. Geo,happy,More friends are hiding!,014_MrGeo_happy.mp3,1.49,12bb7be8998574f56ea9
+15,Mr. Geo,curious,Look! I can see a blue tail. Who is it?,015_MrGeo_curious.mp3,3.03,8411d3722deabaa1b75a
+16,Mr. Geo,happy,Yes! It is a whale.,016_MrGeo_happy.mp3,2.09,36a5c1f11874be5d627e
+17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,017_MrGeo_excited.mp3,2.29,f7ce718a213b731918f6
 18,Mr. Geo,happy,"Bye-bye, whale!",018_MrGeo_happy.mp3,1.06,bcb82a5130d0cf5b0c9c
-19,Mr. Geo,curious,Look! I can see a dark blue head. Who is it?,,0,ac0d1b4afbfef958f07c
-20,Mr. Geo,happy,Yes! It is a penguin.,,0,cb39745bbfecd1553fbe
-21,Mr. Geo,excited,One more time! Peekaboo!,,0,8992801cb5013193f1ea
+19,Mr. Geo,curious,Look! I can see a dark blue head. Who is it?,019_MrGeo_curious.mp3,3.25,ac0d1b4afbfef958f07c
+20,Mr. Geo,happy,Yes! It is a penguin.,020_MrGeo_happy.mp3,2.13,cb39745bbfecd1553fbe
+21,Mr. Geo,excited,One more time! Peekaboo!,021_MrGeo_excited.mp3,2.34,8992801cb5013193f1ea
 22,Mr. Geo,happy,"Bye-bye, penguin!",022_MrGeo_happy.mp3,1.2,ce0092e8fe051bd2da40
-23,Mr. Geo,excited,Now let's open and see!,,0,ee46f6dece9fbba1fa0a
-24,Mr. Geo,curious,"Who is in the window? Knock, knock!",,0,d58da74a01ebeff359f1
+23,Mr. Geo,excited,Now let's open and see!,023_MrGeo_excited.mp3,1.61,ee46f6dece9fbba1fa0a
+24,Mr. Geo,curious,"Who is in the window? Knock, knock!",024_MrGeo_curious.mp3,2.4,d58da74a01ebeff359f1
 25,Mr. Geo,excited,Open the window! Peekaboo!,025_MrGeo_excited.mp3,2.22,a04a7040aa98f7050bb7
-26,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-27,Mr. Geo,curious,"Who is in the door? Knock, knock!",,0,7fd140ddfa44fa009227
+26,Mr. Geo,kind,Close it now. Bye-bye!,026_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+27,Mr. Geo,curious,"Who is in the door? Knock, knock!",027_MrGeo_curious.mp3,2.23,7fd140ddfa44fa009227
 28,Mr. Geo,excited,Open the door! Peekaboo!,028_MrGeo_excited.mp3,2.22,a71e1f5e8864368fdef2
-29,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-30,Mr. Geo,excited,Who is missing? Look carefully.,,0,a1323466e107c767a76d
-31,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-32,Mr. Geo,happy,Peekaboo! The octopus is back!,,0,d1241db03485fe510844
-33,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-34,Mr. Geo,happy,Peekaboo! The penguin is back!,,0,e5a25f97d514848fce42
-35,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-36,Mr. Geo,happy,Peekaboo! The crab is back!,,0,b1583c4900aa06ae6ec3
-37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,,0,766812be5f15ae4634d6
-38,Mr. Geo,cheer,Well done! You found everyone!,,0,f6f2f9e2d45c243826d4
-39,Mr. Geo,curious,Can I hide under the water?,,0,5d8593c0afca0982ba1e
-40,Mr. Geo,laugh,A friendly shark! Bye-bye!,,0,36fcdf29eca39084aacb
-41,Ollie,excited,A treasure chest! So big!,,0,28727060e4388587d81f
-42,Ollie,curious,Someone is hiding!,,0,ba34a62cda392a6b163e
-43,Ollie,excited,Peekaboo! A crab!,,0,ce3e4da20b13c82abd04
-44,Ollie,excited,Peekaboo! An octopus!,,0,64686bb3c577f0778ffb
-45,Ollie,laugh,Eight arms for eight hugs!,,0,8f2eba18c3e09048f590
-46,Fufu,excited,Peekaboo! A crab!,,0,ad74d6fad24f9167c159
-47,Fufu,laugh,It walks sideways! So funny!,,0,dc22185eedde6dacad26
-48,Fufu,curious,Is someone else hiding?,,0,ebc24cdc42cc7db316a2
-49,Fufu,excited,Peekaboo! An octopus!,,0,dddde1f166ac73ba8aea
-50,Kiki,curious,I hear someone giggling!,,0,d8be970b7e53c9dcc1f4
-51,Kiki,excited,Peekaboo! A whale!,,0,26a781d132494de01112
-52,Kiki,excited,Peekaboo! A penguin!,,0,247661f8176af5be282d
-53,Kiki,laugh,It wears a suit to the beach!,,0,57a1aca96dbec123f399
-54,Mimi,excited,Peekaboo! A whale!,,0,7f3f1fc36828b6146a74
+29,Mr. Geo,kind,Close it now. Bye-bye!,029_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+30,Mr. Geo,excited,Who is missing? Look carefully.,030_MrGeo_excited.mp3,2.2,a1323466e107c767a76d
+31,Mr. Geo,curious,Who is missing?,031_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+32,Mr. Geo,happy,Peekaboo! The octopus is back!,032_MrGeo_happy.mp3,2.36,d1241db03485fe510844
+33,Mr. Geo,curious,Who is missing?,033_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+34,Mr. Geo,happy,Peekaboo! The penguin is back!,034_MrGeo_happy.mp3,2.31,e5a25f97d514848fce42
+35,Mr. Geo,curious,Who is missing?,035_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+36,Mr. Geo,happy,Peekaboo! The crab is back!,036_MrGeo_happy.mp3,2.13,b1583c4900aa06ae6ec3
+37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,037_MrGeo_kind.mp3,2.59,766812be5f15ae4634d6
+38,Mr. Geo,cheer,Well done! You found everyone!,038_MrGeo_cheer.mp3,2.4,f6f2f9e2d45c243826d4
+39,Mr. Geo,curious,Can I hide under the water?,039_MrGeo_curious.mp3,1.48,5d8593c0afca0982ba1e
+40,Mr. Geo,laugh,A friendly shark! Bye-bye!,040_MrGeo_laugh.mp3,3.07,36fcdf29eca39084aacb
+41,Ollie,excited,A treasure chest! So big!,041_Ollie_excited.mp3,2.94,28727060e4388587d81f
+42,Ollie,curious,Someone is hiding!,042_Ollie_curious.mp3,1.51,ba34a62cda392a6b163e
+43,Ollie,excited,Peekaboo! A crab!,043_Ollie_excited.mp3,1.93,ce3e4da20b13c82abd04
+44,Ollie,excited,Peekaboo! An octopus!,044_Ollie_excited.mp3,2.0,64686bb3c577f0778ffb
+45,Ollie,laugh,Eight arms for eight hugs!,045_Ollie_laugh.mp3,3.1,8f2eba18c3e09048f590
+46,Fufu,excited,Peekaboo! A crab!,046_Fufu_excited.mp3,1.71,ad74d6fad24f9167c159
+47,Fufu,laugh,It walks sideways! So funny!,047_Fufu_laugh.mp3,3.21,dc22185eedde6dacad26
+48,Fufu,curious,Is someone else hiding?,048_Fufu_curious.mp3,1.3,ebc24cdc42cc7db316a2
+49,Fufu,excited,Peekaboo! An octopus!,049_Fufu_excited.mp3,2.07,dddde1f166ac73ba8aea
+50,Kiki,curious,I hear someone giggling!,050_Kiki_curious.mp3,1.69,d8be970b7e53c9dcc1f4
+51,Kiki,excited,Peekaboo! A whale!,051_Kiki_excited.mp3,1.9,26a781d132494de01112
+52,Kiki,excited,Peekaboo! A penguin!,052_Kiki_excited.mp3,1.98,247661f8176af5be282d
+53,Kiki,laugh,It wears a suit to the beach!,053_Kiki_laugh.mp3,2.67,57a1aca96dbec123f399
+54,Mimi,excited,Peekaboo! A whale!,054_Mimi_excited.mp3,1.69,7f3f1fc36828b6146a74
 55,Mimi,laugh,It splashed Mimi!,055_Mimi_laugh.mp3,2.24,6e25c809bcb888e8856e
-56,Mimi,curious,Who is hiding now?,,0,bd75046cf2533cd94a59
-57,Mimi,excited,Peekaboo! A penguin!,,0,8d4b560a54a132a051ad
-58,Toby1x,excited,The sun!,,0,f442bc6d3c2b9bf1d86b
-59,Toby1x,excited,A little bear!,,0,49f440ee619afffac2f5
-60,Toby1x,excited,The octopus!,,0,e10f95db86e9c5a1101e
-61,Toby1x,excited,The crab!,,0,63c37fc0c0775157295e
-62,Toby1x,laugh,"Yes, but your horns look like a shark!",,0,7773d8b25fdfd627480e
-63,Bao Bao,excited,The sun!,,0,478327c09bf44c693945
-64,Bao Bao,excited,A little bear!,,0,422b7d9b293b5d4d6e60
-65,Bao Bao,excited,The penguin!,,0,c6b94dec48cc46eae29f
+56,Mimi,curious,Who is hiding now?,056_Mimi_curious.mp3,1.34,bd75046cf2533cd94a59
+57,Mimi,excited,Peekaboo! A penguin!,057_Mimi_excited.mp3,1.83,8d4b560a54a132a051ad
+58,Toby1x,excited,The sun!,058_Toby1x_excited.mp3,0.94,f442bc6d3c2b9bf1d86b
+59,Toby1x,excited,A little bear!,059_Toby1x_excited.mp3,1.22,49f440ee619afffac2f5
+60,Toby1x,excited,The octopus!,060_Toby1x_excited.mp3,1.21,e10f95db86e9c5a1101e
+61,Toby1x,excited,The crab!,061_Toby1x_excited.mp3,1.0,63c37fc0c0775157295e
+62,Toby1x,laugh,"Yes, but your horns look like a shark!",062_Toby1x_laugh.mp3,2.89,7773d8b25fdfd627480e
+63,Bao Bao,excited,The sun!,063_BaoBao_excited.mp3,1.12,478327c09bf44c693945
+64,Bao Bao,excited,A little bear!,064_BaoBao_excited.mp3,1.51,422b7d9b293b5d4d6e60
+65,Bao Bao,excited,The penguin!,065_BaoBao_excited.mp3,1.27,c6b94dec48cc46eae29f

@@ -1,66 +1,66 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Who Is Hiding on the Farm?,,0,983815159e4680bced23
-2,Mr. Geo,happy,"Today, we're playing peekaboo.",,0,8d3dc4dd01cde62ba6aa
-3,Mr. Geo,happy,It's called Who Is Hiding on the Farm?.,,0,86746b84223c680c5d68
+1,Mr. Geo,happy,Who Is Hiding on the Farm?,001_MrGeo_happy.mp3,1.76,983815159e4680bced23
+2,Mr. Geo,happy,"Today, we're playing peekaboo.",002_MrGeo_happy.mp3,1.91,8d3dc4dd01cde62ba6aa
+3,Mr. Geo,happy,It's called Who Is Hiding on the Farm?.,003_MrGeo_happy.mp3,2.27,86746b84223c680c5d68
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,Friends are hiding behind it. Let's play peekaboo!,,0,35547fe7e82e837a49b7
-6,Mr. Geo,curious,Look! I can see a red comb. Who is it?,,0,2f7776080db20694033c
-7,Mr. Geo,happy,Yes! It is a rooster.,,0,d57185455c561e958bb2
-8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",,0,da2e36385f5686f874cc
+5,Mr. Geo,happy,Friends are hiding behind it. Let's play peekaboo!,005_MrGeo_happy.mp3,2.96,35547fe7e82e837a49b7
+6,Mr. Geo,curious,Look! I can see a red comb. Who is it?,006_MrGeo_curious.mp3,3.01,2f7776080db20694033c
+7,Mr. Geo,happy,Yes! It is a rooster.,007_MrGeo_happy.mp3,2.22,d57185455c561e958bb2
+8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",008_MrGeo_excited.mp3,3.6,da2e36385f5686f874cc
 9,Mr. Geo,happy,"Bye-bye, rooster!",009_MrGeo_happy.mp3,1.13,afa7f97e3d9610da0d81
-10,Mr. Geo,curious,Look! I can see two little horns. Who is it?,,0,b5258a92b5581dbcb06f
-11,Mr. Geo,happy,Yes! It is a cow.,,0,98b87ed5db058c1023da
-12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,,0,b7505378376315cabf39
+10,Mr. Geo,curious,Look! I can see two little horns. Who is it?,010_MrGeo_curious.mp3,3.37,b5258a92b5581dbcb06f
+11,Mr. Geo,happy,Yes! It is a cow.,011_MrGeo_happy.mp3,1.85,98b87ed5db058c1023da
+12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,012_MrGeo_excited.mp3,3.38,b7505378376315cabf39
 13,Mr. Geo,happy,"Bye-bye, cow!",013_MrGeo_happy.mp3,1.06,57d4bea06b14c6061a0c
-14,Mr. Geo,happy,More friends are hiding!,,0,12bb7be8998574f56ea9
-15,Mr. Geo,curious,Look! I can see fluffy white wool. Who is it?,,0,0cb7a4678a943a1f5df2
-16,Mr. Geo,happy,Yes! It is a sheep.,,0,8999e65e175a230ae30f
-17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,,0,f7ce718a213b731918f6
+14,Mr. Geo,happy,More friends are hiding!,014_MrGeo_happy.mp3,1.49,12bb7be8998574f56ea9
+15,Mr. Geo,curious,Look! I can see fluffy white wool. Who is it?,015_MrGeo_curious.mp3,3.43,0cb7a4678a943a1f5df2
+16,Mr. Geo,happy,Yes! It is a sheep.,016_MrGeo_happy.mp3,2.12,8999e65e175a230ae30f
+17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,017_MrGeo_excited.mp3,2.29,f7ce718a213b731918f6
 18,Mr. Geo,happy,"Bye-bye, sheep!",018_MrGeo_happy.mp3,0.98,6f26f37c2e38d20d19f7
-19,Mr. Geo,curious,Look! I can see round pink ears. Who is it?,,0,7d14068f6d74a6256da4
-20,Mr. Geo,happy,Yes! It is a mouse.,,0,a640a939a1813d11db36
-21,Mr. Geo,excited,One more time! Peekaboo!,,0,8992801cb5013193f1ea
+19,Mr. Geo,curious,Look! I can see round pink ears. Who is it?,019_MrGeo_curious.mp3,3.65,7d14068f6d74a6256da4
+20,Mr. Geo,happy,Yes! It is a mouse.,020_MrGeo_happy.mp3,2.11,a640a939a1813d11db36
+21,Mr. Geo,excited,One more time! Peekaboo!,021_MrGeo_excited.mp3,2.34,8992801cb5013193f1ea
 22,Mr. Geo,happy,"Bye-bye, mouse!",022_MrGeo_happy.mp3,1.08,8eaf1a98755b53e4d256
-23,Mr. Geo,excited,Now let's open and see!,,0,ee46f6dece9fbba1fa0a
-24,Mr. Geo,curious,"Who is in the box? Knock, knock!",,0,81a63983edae1f57d8ef
+23,Mr. Geo,excited,Now let's open and see!,023_MrGeo_excited.mp3,1.61,ee46f6dece9fbba1fa0a
+24,Mr. Geo,curious,"Who is in the box? Knock, knock!",024_MrGeo_curious.mp3,2.35,81a63983edae1f57d8ef
 25,Mr. Geo,excited,Open the box! Peekaboo!,025_MrGeo_excited.mp3,2.16,fc3b3ba771b3099a1547
-26,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-27,Mr. Geo,curious,"Who is in the door? Knock, knock!",,0,7fd140ddfa44fa009227
+26,Mr. Geo,kind,Close it now. Bye-bye!,026_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+27,Mr. Geo,curious,"Who is in the door? Knock, knock!",027_MrGeo_curious.mp3,2.23,7fd140ddfa44fa009227
 28,Mr. Geo,excited,Open the door! Peekaboo!,028_MrGeo_excited.mp3,2.22,a71e1f5e8864368fdef2
-29,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
-30,Mr. Geo,excited,Who is missing? Look carefully.,,0,a1323466e107c767a76d
-31,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-32,Mr. Geo,happy,Peekaboo! The cow is back!,,0,22f9fc9bac6b20a30ea8
-33,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-34,Mr. Geo,happy,Peekaboo! The mouse is back!,,0,e650673d6d5f78e2c9a1
-35,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
-36,Mr. Geo,happy,Peekaboo! The rooster is back!,,0,34f708a6beb15785ab59
-37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,,0,766812be5f15ae4634d6
-38,Mr. Geo,cheer,Well done! You found everyone!,,0,f6f2f9e2d45c243826d4
-39,Mr. Geo,curious,"If I hide in the hay, can you see me?",,0,c3b1add13b2bf97734b8
-40,Mr. Geo,laugh,I should take them off! Bye-bye!,,0,7f495df8615865135d78
-41,Toby1x,excited,What a big pile of hay!,,0,2b1b5584765b0fd5840a
-42,Toby1x,curious,Someone is hiding!,,0,f04229a8f1048bb226aa
-43,Toby1x,excited,Peekaboo! A rooster!,,0,8034c52a25b6178121c4
-44,Toby1x,excited,Peekaboo! A cow!,,0,f563af9b5489f87aa3c7
-45,Toby1x,laugh,"Munch, munch! It loves grass!",,0,55b41304a99a1b346e13
-46,Fufu,excited,Peekaboo! A rooster!,,0,10513af672c295d1ed18
-47,Fufu,laugh,It wakes up before everyone!,,0,b6f535fd3f27144dead0
-48,Fufu,curious,Is someone else hiding?,,0,ebc24cdc42cc7db316a2
-49,Fufu,excited,Peekaboo! A cow!,,0,384acdc6bb2a75954700
-50,Mimi,curious,I hear someone giggling!,,0,35a7ac4ca35f753039c8
-51,Mimi,excited,Peekaboo! A sheep!,,0,e3b39f1ce9551fce254b
-52,Mimi,excited,Peekaboo! A mouse!,,0,0ad8f0233a71d9ba5de0
-53,Mimi,laugh,Why is it looking at Mimi?,,0,24fce269a6eef20fd8dc
-54,Bao Bao,excited,Peekaboo! A sheep!,,0,613865aca72383532262
-55,Bao Bao,happy,So soft! Bao Bao wants to hug it!,,0,851cab8a3657d0b4a0be
-56,Bao Bao,curious,Who is hiding now?,,0,d115472dd15d604f38ca
-57,Bao Bao,excited,Peekaboo! A mouse!,,0,71c625ae2612e3235ebb
-58,Kiki,excited,A chick!,,0,8b6914ff5b8f9efe53b6
-59,Kiki,excited,A little bear!,,0,979170ff9b2b0d47df01
+29,Mr. Geo,kind,Close it now. Bye-bye!,029_MrGeo_kind.mp3,1.78,6f914bb9a09bbd5c08a1
+30,Mr. Geo,excited,Who is missing? Look carefully.,030_MrGeo_excited.mp3,2.2,a1323466e107c767a76d
+31,Mr. Geo,curious,Who is missing?,031_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+32,Mr. Geo,happy,Peekaboo! The cow is back!,032_MrGeo_happy.mp3,2.23,22f9fc9bac6b20a30ea8
+33,Mr. Geo,curious,Who is missing?,033_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+34,Mr. Geo,happy,Peekaboo! The mouse is back!,034_MrGeo_happy.mp3,2.22,e650673d6d5f78e2c9a1
+35,Mr. Geo,curious,Who is missing?,035_MrGeo_curious.mp3,1.04,da6d5fb65bdd97285e30
+36,Mr. Geo,happy,Peekaboo! The rooster is back!,036_MrGeo_happy.mp3,2.26,34f708a6beb15785ab59
+37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,037_MrGeo_kind.mp3,2.59,766812be5f15ae4634d6
+38,Mr. Geo,cheer,Well done! You found everyone!,038_MrGeo_cheer.mp3,2.4,f6f2f9e2d45c243826d4
+39,Mr. Geo,curious,"If I hide in the hay, can you see me?",039_MrGeo_curious.mp3,2.13,c3b1add13b2bf97734b8
+40,Mr. Geo,laugh,I should take them off! Bye-bye!,040_MrGeo_laugh.mp3,3.0,7f495df8615865135d78
+41,Toby1x,excited,What a big pile of hay!,041_Toby1x_excited.mp3,1.85,2b1b5584765b0fd5840a
+42,Toby1x,curious,Someone is hiding!,042_Toby1x_curious.mp3,1.15,f04229a8f1048bb226aa
+43,Toby1x,excited,Peekaboo! A rooster!,043_Toby1x_excited.mp3,1.69,8034c52a25b6178121c4
+44,Toby1x,excited,Peekaboo! A cow!,044_Toby1x_excited.mp3,1.56,f563af9b5489f87aa3c7
+45,Toby1x,laugh,"Munch, munch! It loves grass!",045_Toby1x_laugh.mp3,2.8,55b41304a99a1b346e13
+46,Fufu,excited,Peekaboo! A rooster!,046_Fufu_excited.mp3,1.84,10513af672c295d1ed18
+47,Fufu,laugh,It wakes up before everyone!,047_Fufu_laugh.mp3,2.55,b6f535fd3f27144dead0
+48,Fufu,curious,Is someone else hiding?,048_Fufu_curious.mp3,1.3,ebc24cdc42cc7db316a2
+49,Fufu,excited,Peekaboo! A cow!,049_Fufu_excited.mp3,1.84,384acdc6bb2a75954700
+50,Mimi,curious,I hear someone giggling!,050_Mimi_curious.mp3,1.57,35a7ac4ca35f753039c8
+51,Mimi,excited,Peekaboo! A sheep!,051_Mimi_excited.mp3,1.56,e3b39f1ce9551fce254b
+52,Mimi,excited,Peekaboo! A mouse!,052_Mimi_excited.mp3,1.59,0ad8f0233a71d9ba5de0
+53,Mimi,laugh,Why is it looking at Mimi?,053_Mimi_laugh.mp3,2.37,24fce269a6eef20fd8dc
+54,Bao Bao,excited,Peekaboo! A sheep!,054_BaoBao_excited.mp3,1.85,613865aca72383532262
+55,Bao Bao,happy,So soft! Bao Bao wants to hug it!,055_BaoBao_happy.mp3,3.54,851cab8a3657d0b4a0be
+56,Bao Bao,curious,Who is hiding now?,056_BaoBao_curious.mp3,1.63,d115472dd15d604f38ca
+57,Bao Bao,excited,Peekaboo! A mouse!,057_BaoBao_excited.mp3,1.91,71c625ae2612e3235ebb
+58,Kiki,excited,A chick!,058_Kiki_excited.mp3,0.9,8b6914ff5b8f9efe53b6
+59,Kiki,excited,A little bear!,059_Kiki_excited.mp3,1.34,979170ff9b2b0d47df01
 60,Kiki,excited,The cow!,060_Kiki_excited.mp3,1.03,328615224924ad8ddb14
-61,Kiki,excited,The rooster!,,0,e53035cb0639cbc279e0
+61,Kiki,excited,The rooster!,061_Kiki_excited.mp3,1.3,e53035cb0639cbc279e0
 62,Ollie,excited,A chick!,062_Ollie_excited.mp3,0.92,262a161046f56841f2ad
-63,Ollie,excited,A little bear!,,0,d66ba0bf9b9fb578f549
-64,Ollie,excited,The mouse!,,0,07cc0a9bbeae0fa6f8d5
-65,Ollie,laugh,Yes! The hay is wearing glasses!,,0,986f83d0159f9350bfa7
+63,Ollie,excited,A little bear!,063_Ollie_excited.mp3,1.32,d66ba0bf9b9fb578f549
+64,Ollie,excited,The mouse!,064_Ollie_excited.mp3,1.01,07cc0a9bbeae0fa6f8d5
+65,Ollie,laugh,Yes! The hay is wearing glasses!,065_Ollie_laugh.mp3,3.61,986f83d0159f9350bfa7
