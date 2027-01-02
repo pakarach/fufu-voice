@@ -1,0 +1,74 @@
+Kiki
+<excited> May I Borrow a Grandma?
+<sad> My grandma lives far away. She's on another island.
+<sad> Yes. Nobody tells me, oh dear, you're much too thin.
+<sad> That's not the same.
+<excited> Ah! I've got it! I can borrow one!
+<shy> Granny Koala, may I borrow something?
+<shy> Not a book. I'd like to borrow you.
+<happy> To be my grandma. Just for today. I'll bring you back!
+<proud> It's easy. First, you say that I'm too thin.
+<shy> Yes! That's just how she says it.
+<excited> Number two. You tell me a story from long ago.
+<surprised> Better than me?
+<laugh> Asleep in the tree! Did you fall?
+<laugh> Again! Tell me again!
+<proud> I borrowed her. Just for one day.
+<surprised> Oh. I didn't think of that.
+<curious> Granny, what about your own grandchildren? Don't they need you?
+<surprised> Then when I borrowed you, you borrowed me, too!
+<sad> But it's getting late. I have to give you back now.
+<excited> Granny, may I have more time, please?
+<curious> I can visit any day?
+<happy> And I'll write to my own grandma. I'll tell her I have one more now.
+<happy> Granny, tell us about long ago!
+
+Mimi
+<happy> Yesterday I went to see my grandma. She tied my bow for me.
+<kind> Do you miss her?
+<surprised> Kiki, where did you get a grandma?
+<sad> Do you miss them?
+<excited> That's right! So ask for more time with Granny!
+<shy> And me?
+<happy> Granny, tell us about long ago!
+
+Toby1x
+<happy> My grandma tells the best stories.
+<curious> Do you want me to say it? Oh dear, you're much too thin.
+<curious> You can do that? Doesn't somebody else need her?
+<excited> Wait! If you borrow a book, you can ask for more time!
+<shy> May I come and visit, too?
+<happy> Yes! But I can eat again!
+<happy> Granny, tell us about long ago!
+
+Granny Koala
+<happy> What a nice, cool breeze today.
+<kind> A book, my dear? I have plenty.
+<surprised> Borrow me? What for, dear?
+<laugh> Ha, ha! I've never been borrowed before!
+<curious> So, what do I have to do?
+<kind> Oh, my dear! You're much too thin. Have you eaten?
+<happy> Long ago, when I was this small, I was the best climber in town.
+<proud> Oh, yes. But when I got to the top, I always fell asleep.
+<laugh> No. But my mother couldn't find me. The whole town was looking!
+<happy> Long ago...
+<sad> They're all grown up, dear. They're studying in a city far away.
+<neutral> So I come here every day and watch the ducks.
+<kind> I do. Just like Kiki misses her grandma.
+<happy> That's right, dear. I got a grandchild for a day.
+<sad> Hmm. I suppose so.
+<kind> Of course. But you don't have to borrow me. Just come and visit.
+<happy> Any day. I'll be right here.
+<surprised> Oh, my! Three grandchildren at once!
+<laugh> And all of you much too thin! Have you eaten?
+<kind> Tell her she has a lovely granddaughter.
+
+Fufu
+<happy> Today I learned to come and visit. Someone who is all alone is so happy when you stop by!
+<happy> Let's open Fufu's sticker book!
+<curious> She is your mommy's mommy. She's kind, and she asks if you have eaten. She's your...?
+<neutral> Grandma.
+<curious> When Granny was a little girl, that was...?
+<neutral> Long ago.
+<curious> You go to say hello and sit with them for a while. You...?
+<neutral> Come and visit.
