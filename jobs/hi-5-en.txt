@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> I Love You, Good Night
+<happy> Today, we're learning to say, I love you and good night.
+<happy> It's called I Love You, Good Night.
+<excited> Ready? Let's go and play!
+<happy> Before bed, we say, I love you!
+<happy> Give a hug and say, I love you!
+<kind> Hug yourself and say, I love you!
+<happy> Time for bed! We say, good night!
+<kind> Rest your head and say, good night!
+<happy> Give a hug and say, I love you!
+<kind> Hug yourself and say, I love you!
+<happy> Time for bed! We say, good night!
+<kind> Rest your head and say, good night!
+<happy> Well done! Let's try again.
+<happy> Give a hug and say, I love you!
+<kind> Hug yourself and say, I love you!
+<happy> Time for bed! We say, good night!
+<kind> Rest your head and say, good night!
+<happy> Give a hug and say, I love you!
+<kind> Hug yourself and say, I love you!
+<happy> Time for bed! We say, good night!
+<kind> Rest your head and say, good night!
+<happy> Time to guess! What do we say?
+<curious> We hug Mommy. What do we say?
+<happy> Yes! I love you!
+<curious> Lights off! What do we say?
+<happy> Yes! Good night!
+<curious> We hug Daddy. What do we say?
+<happy> Yes! I love you!
+<whisper> Say it softly. I love you.
+<excited> Now say it loud! I love you!
+<whisper> Say it softly. Good night.
+<excited> Now say it loud! Good night!
+<kind> Say it to Munchy! I love you!
+<kind> One more! Good night!
+<cheer> Well done! What kind words!
+<sleepy> I'm sleepy too. Yawn!
+<happy> I love you all! Good night! Bye-bye!
+
+Bao Bao
+<excited> A sleepover at Mr. Geo's house!
+<curious> Who wants a bedtime hug?
+<excited> A teddy bear!
+<happy> I love you, teddy bear!
+<excited> A heart pillow!
+<laugh> The pillow goes thump, thump!
+<happy> Good night, heart pillow!
+
+Toby1x
+<excited> A teddy bear!
+<happy> So soft! Toby will hug it all night!
+<happy> Good night, teddy bear!
+<curious> Who wants a bedtime hug?
+<excited> A heart pillow!
+<happy> I love you, heart pillow!
+
+Kiki
+<curious> Who wants a bedtime hug?
+<excited> A bunny!
+<happy> I love you, bunny!
+<excited> The moon!
+<sleepy> The moon is sleepy too. Yawn!
+<happy> Good night, the moon!
+
+Fufu
+<excited> A bunny!
+<laugh> The bunny uses its ears as a blanket!
+<happy> Good night, bunny!
+<curious> Who wants a bedtime hug?
+<excited> The moon!
+<happy> I love you, the moon!
+
+Ollie
+<excited> I love you!
+<excited> Good night!
+<excited> I love you!
+<laugh> Is one pillow enough for that neck?
+
+Mimi
+<excited> I love you!
+<excited> Good night!
+<excited> I love you!
+<laugh> Mimi said I love you so many times, she forgot to sleep!

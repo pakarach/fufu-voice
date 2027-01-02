@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Please and Thank You
+<happy> Today, we're learning to say, please and thank you.
+<happy> It's called Please and Thank You.
+<excited> Ready? Let's go and play!
+<happy> Munchy has treats for us. Use your kind words!
+<happy> When we want something, we say, please!
+<kind> Hold out your hands and say, please!
+<happy> Now we say, thank you!
+<kind> Put your hands together and say, thank you!
+<happy> When we want something, we say, please!
+<kind> Hold out your hands and say, please!
+<happy> Now we say, thank you!
+<kind> Put your hands together and say, thank you!
+<happy> Well done! Let's try again.
+<happy> When we want something, we say, please!
+<kind> Hold out your hands and say, please!
+<happy> Now we say, thank you!
+<kind> Put your hands together and say, thank you!
+<happy> When we want something, we say, please!
+<kind> Hold out your hands and say, please!
+<happy> Now we say, thank you!
+<kind> Put your hands together and say, thank you!
+<happy> Time to guess! What do we say?
+<curious> We want some water. What do we say?
+<happy> Yes! Please!
+<curious> Mommy gives us a snack. What do we say?
+<happy> Yes! Thank you!
+<curious> We want a toy. What do we say?
+<happy> Yes! Please!
+<whisper> Say it softly. Please.
+<excited> Now say it loud! Please!
+<whisper> Say it softly. Thank you.
+<excited> Now say it loud! Thank you!
+<kind> Say it to Munchy! Please!
+<kind> One more! Thank you!
+<cheer> Well done! What kind words!
+<kind> May I have some bread, please?
+<laugh> Thank you! Bye-bye!
+
+Mimi
+<excited> A bakery! It smells so good!
+<curious> What does Munchy have?
+<excited> Bread!
+<happy> Bread, please!
+<excited> A cookie!
+<laugh> It has spots like a ladybug!
+<happy> Thank you, Munchy!
+<laugh> Yes! But you have to bend down for it!
+
+Ollie
+<excited> Bread!
+<laugh> It is soft like a pillow!
+<happy> Thank you, Munchy!
+<curious> What does Munchy have?
+<excited> A cookie!
+<happy> A cookie, please!
+
+Toby1x
+<curious> What does Munchy have?
+<excited> Milk!
+<happy> Milk, please!
+<excited> A donut!
+<laugh> Look through the hole. Peekaboo!
+<happy> Thank you, Munchy!
+
+Kiki
+<excited> Milk!
+<laugh> Milk gives you a white mustache!
+<happy> Thank you, Munchy!
+<curious> What does Munchy have?
+<excited> A donut!
+<happy> A donut, please!
+
+Fufu
+<excited> Please!
+<excited> Thank you!
+<excited> Please!
+
+Bao Bao
+<excited> Please!
+<excited> Thank you!
+<excited> Please!
+<laugh> Bao Bao said thank you, but he has no snack yet!

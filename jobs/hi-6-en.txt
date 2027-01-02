@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Kind Words Party
+<happy> Today, we're playing with our kind words.
+<happy> It's called The Kind Words Party.
+<excited> Ready? Let's go and play!
+<happy> Munchy wants to hear kind words. Help us say them!
+<curious> We meet a friend. What do we say?
+<kind> Wave and say, hello!
+<happy> Munchy loves that!
+<curious> We want some cake. What do we say?
+<kind> Hold out your hands and say, please!
+<happy> Munchy loves that!
+<curious> We got a present. What do we say?
+<kind> Put your hands together and say, thank you!
+<happy> Munchy loves that!
+<happy> Well done! Let's keep going.
+<curious> Oops! The ball bumped a friend. What do we say?
+<kind> Put your hands together and say, sorry!
+<happy> Munchy loves that!
+<curious> A friend wants some too. What do we say?
+<kind> Hold out your hands and say, let's share!
+<happy> Munchy loves that!
+<happy> Just two more!
+<curious> We hug someone we love. What do we say?
+<kind> Hug yourself and say, I love you!
+<happy> Munchy loves that!
+<curious> It's bedtime. What do we say?
+<kind> Rest your head and say, good night!
+<happy> Munchy loves that!
+<whisper> Say it softly. Hello.
+<excited> Now say it loud! Hello!
+<whisper> Say it softly. Thank you.
+<excited> Now say it loud! Thank you!
+<kind> The party is over. Wave, bye-bye!
+<cheer> Well done! You know all the kind words!
+<happy> Use your kind words every day. You were amazing!
+<laugh> Thank you! Bye-bye!
+
+Bao Bao
+<excited> There's a party at Bao Bao's house!
+<excited> Teddy is here!
+<excited> Hello!
+<excited> Please!
+<excited> A present!
+<excited> Thank you!
+<laugh> Mr. Geo's kind words travel up that long neck!
+
+Mimi
+<excited> Hello!
+<excited> A cake!
+<excited> Please!
+<excited> Thank you!
+
+Fufu
+<excited> A ball!
+<excited> Sorry!
+<excited> Let's share!
+
+Toby1x
+<excited> Sorry!
+<excited> A cookie!
+<excited> Let's share!
+
+Kiki
+<excited> A heart pillow!
+<excited> I love you!
+<excited> Good night!
+<sleepy> Kiki is really falling asleep. Yawn!
+
+Ollie
+<excited> I love you!
+<excited> The moon!
+<excited> Good night!

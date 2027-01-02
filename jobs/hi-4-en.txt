@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Let's Share, Your Turn
+<happy> Today, we're learning to say, let's share and your turn.
+<happy> It's called Let's Share, Your Turn.
+<excited> Ready? Let's go and play!
+<happy> Just one toy? We can still play together!
+<happy> Friends want to play too. We say, let's share!
+<kind> Hold out your hands and say, let's share!
+<happy> All done! We say, your turn!
+<kind> Point to a friend and say, your turn!
+<happy> Friends want to play too. We say, let's share!
+<kind> Hold out your hands and say, let's share!
+<happy> All done! We say, your turn!
+<kind> Point to a friend and say, your turn!
+<happy> Well done! Let's try again.
+<happy> Friends want to play too. We say, let's share!
+<kind> Hold out your hands and say, let's share!
+<happy> All done! We say, your turn!
+<kind> Point to a friend and say, your turn!
+<happy> Friends want to play too. We say, let's share!
+<kind> Hold out your hands and say, let's share!
+<happy> All done! We say, your turn!
+<kind> Point to a friend and say, your turn!
+<happy> Time to guess! What do we say?
+<curious> A friend wants to play too. What do we say?
+<happy> Yes! Let's share!
+<curious> We finished on the slide. What do we say?
+<happy> Yes! Your turn!
+<curious> We have a bag of snacks. What do we say?
+<happy> Yes! Let's share!
+<whisper> Say it softly. Let's share.
+<excited> Now say it loud! Let's share!
+<whisper> Say it softly. Your turn.
+<excited> Now say it loud! Your turn!
+<kind> Say it to Munchy! Let's share!
+<kind> One more! Your turn!
+<cheer> Well done! What kind words!
+<kind> I can share the pencils on my head!
+<laugh> Just my fluffy hair! Bye-bye!
+
+Toby1x
+<excited> A night fair! So many toys!
+<curious> Something fun is here! What is it?
+<excited> A drum!
+<happy> Let's share!
+<excited> A toy car!
+<laugh> Beep, beep! Toby had one ride!
+<happy> Your turn, Munchy!
+<laugh> Then what will be on your head?
+
+Mimi
+<excited> A drum!
+<laugh> Boom, boom! Let's take turns!
+<happy> Your turn, Munchy!
+<curious> Something fun is here! What is it?
+<excited> A toy car!
+<happy> Let's share!
+
+Fufu
+<curious> Something fun is here! What is it?
+<excited> Ice cream!
+<happy> Let's share!
+<excited> A magic wand!
+<laugh> Can we magic up one more?
+<happy> Your turn, Munchy!
+
+Ollie
+<excited> Ice cream!
+<laugh> One bite each! So cold! Brrr!
+<happy> Your turn, Munchy!
+<curious> Something fun is here! What is it?
+<excited> A magic wand!
+<happy> Let's share!
+
+Kiki
+<excited> Let's share!
+<excited> Your turn!
+<excited> Let's share!
+
+Bao Bao
+<excited> Let's share!
+<excited> Your turn!
+<excited> Let's share!
+<laugh> Bao Bao will share, after just one tiny taste!

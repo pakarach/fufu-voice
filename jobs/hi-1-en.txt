@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Hello, Munchy!
+<happy> Today, we're learning to say, hello and bye-bye.
+<happy> It's called Hello, Munchy!.
+<excited> Ready? Let's go and play!
+<happy> This is Munchy. Let's say hello!
+<happy> When we meet a friend, we say, hello!
+<kind> Wave and say, hello!
+<happy> Time to go! We say, bye-bye!
+<kind> Wave and say, bye-bye!
+<happy> When we meet a friend, we say, hello!
+<kind> Wave and say, hello!
+<happy> Time to go! We say, bye-bye!
+<kind> Wave and say, bye-bye!
+<happy> Well done! Let's try again.
+<happy> When we meet a friend, we say, hello!
+<kind> Wave and say, hello!
+<happy> Time to go! We say, bye-bye!
+<kind> Wave and say, bye-bye!
+<happy> When we meet a friend, we say, hello!
+<kind> Wave and say, hello!
+<happy> Time to go! We say, bye-bye!
+<kind> Wave and say, bye-bye!
+<happy> Time to guess! What do we say?
+<curious> We see a friend in the morning. What do we say?
+<happy> Yes! Hello!
+<curious> We're going home. What do we say?
+<happy> Yes! Bye-bye!
+<curious> We meet our teacher. What do we say?
+<happy> Yes! Hello!
+<whisper> Say it softly. Hello.
+<excited> Now say it loud! Hello!
+<whisper> Say it softly. Bye-bye.
+<excited> Now say it loud! Bye-bye!
+<kind> Say it to Munchy! Hello!
+<kind> One more! Bye-bye!
+<cheer> Well done! What kind words!
+<curious> I can say hello from far, far away!
+<laugh> Then I'll wave my neck! Bye-bye!
+
+Fufu
+<excited> Who is that fluffy friend?
+<curious> Knock, knock! Who's there?
+<excited> A bear!
+<happy> Hello, bear!
+<excited> A bunny!
+<laugh> It can wave with its long ears!
+<happy> Bye-bye, bunny!
+
+Bao Bao
+<excited> A bear!
+<laugh> The bear is round like Bao Bao!
+<happy> Bye-bye, bear!
+<curious> Knock, knock! Who's there?
+<excited> A bunny!
+<happy> Hello, bunny!
+
+Mimi
+<curious> Knock, knock! Who's there?
+<excited> A penguin!
+<happy> Hello, penguin!
+<excited> A cat!
+<laugh> In cat words, meow means hello!
+<happy> Bye-bye, cat!
+
+Toby1x
+<excited> A penguin!
+<laugh> It waddled here to buy some fish!
+<happy> Bye-bye, penguin!
+<curious> Knock, knock! Who's there?
+<excited> A cat!
+<happy> Hello, cat!
+
+Kiki
+<excited> Hello!
+<excited> Bye-bye!
+<excited> Hello!
+
+Ollie
+<excited> Hello!
+<excited> Bye-bye!
+<excited> Hello!
+<laugh> Ollie said hello to a banana! It didn't answer!
+<laugh> Your neck gets there before you do!
