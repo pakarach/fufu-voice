@@ -1,0 +1,76 @@
+Kiki
+<excited> The Story That Kept Growing
+<excited> Toby! I just met a great big worm!
+<proud> As big as my arm!
+<neutral> Oh, I forgot to say. That worm was wearing shoes.
+<excited> And my worm can drive a train!
+<shy> Um, it uses its hat.
+<excited> My worm took me there before you!
+<laugh> Great one! Your turn, Ollie! Tell us a tall tale!
+<excited> Seven! Now that's a tall tale, Ollie!
+<laugh> And were they wearing shoes?
+<happy> Oh, come on. Let's keep playing. Once I... huh?
+<scared> A wasp! There's a wasp on Toby's hat!
+<scared> I'm not making it up! It's really there!
+<scared> Toby, please believe me! Don't move!
+<sad> I told you three times, and you didn't believe me.
+<surprised> Oh. I told so many tall tales that my true story got lost in them.
+<sorry> But we didn't believe him about the birds. I'm sorry, Ollie.
+<whisper> Birds! One, two, three...
+<whisper> It's better than my tall tales, because it's real.
+<shy> As big as my little finger. And it wasn't wearing shoes.
+<excited> This one is a tall tale! Tomorrow I'll ride a worm to the moon!
+
+Toby1x
+<curious> How big?
+<proud> That's nothing. Yesterday I met a butterfly as big as me!
+<excited> Well, my butterfly can sing!
+<excited> My butterfly flew me to the sun!
+<happy> Tall tales are fun! Want to try, Fufu?
+<laugh> Ollie, that one is just true!
+<laugh> I don't believe it. It's too good to be true!
+<laugh> Were they driving a train?
+<laugh> Ha, ha! Is it wearing shoes?
+<laugh> And it came by train, right?
+<scared> Ollie said it. Then it's really there!
+<happy> Phew. Thank you, Ollie.
+<sorry> Well, you just told me that a worm can drive a train.
+<sorry> I'm sorry I laughed at you.
+<whisper> Four, five, six, seven! All seven!
+<curious> Kiki, how big was that worm, really?
+<shy> And my butterfly was only a leaf.
+<laugh> Take us with you!
+
+Ollie
+<surprised> As big as you?
+<curious> But worms don't have hands. How does it drive?
+<neutral> Kiki and Toby are having a story contest. The stories keep growing.
+<shy> I, um, had two plates of rice today.
+<neutral> Oh, and this morning, seven birds sat on my head.
+<neutral> No. It really happened.
+<sad> It did. They were all in a row.
+<sad> Nobody believes me.
+<neutral> Toby, don't move. There is a wasp.
+<happy> It's gone. It flew off to that tree.
+<kind> That's all right. I was surprised, too. Seven birds!
+<whisper> See? I told you.
+<laugh> We can still play tall tales. Just say first that it's a tall tale!
+<laugh> Take us with you!
+
+Fufu
+<happy> What are you playing? I could hear you all the way from the rope bridge!
+<laugh> Ha, ha! You two tell tall tales!
+<happy> I eat clouds for breakfast!
+<neutral> Ollie never makes things up. I've never heard him do it.
+<whisper> Stay very still. It will go away by itself.
+<kind> Ollie only tells true stories. He said it once, and we all believed him.
+<whisper> Everybody, don't move. Look at Ollie's head.
+<laugh> Take us with you!
+<happy> Today I learned that tall tales are fun, but a true story needs friends who can trust you!
+<happy> Let's open Fufu's sticker book!
+<curious> You make a little story bigger and bigger, just for fun. You...?
+<neutral> Tell tall tales.
+<curious> It sounds so amazing that you can't believe it. It's...?
+<neutral> Too good to be true.
+<curious> It really happened, and nobody made it up. It's a...?
+<neutral> True story.
