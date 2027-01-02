@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Here Come the Helpers
+<happy> Today, we're learning about helper cars.
+<happy> It's called Here Come the Helpers.
+<excited> Ready? Let's go and play!
+<happy> Today, let's meet the cars that help us!
+<curious> Listen! Wee-oo, wee-oo! What is it?
+<happy> The fire truck puts out fires.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, fire truck!
+<curious> Listen! Nee-nah, nee-nah! What is it?
+<happy> The ambulance takes us to the doctor.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, ambulance!
+<happy> There is more! Let's see.
+<curious> Listen! Woo, woo, woo! What is it?
+<happy> The police car keeps us safe.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, police car!
+<curious> Listen! Chop, chop, chop! What is it?
+<happy> The helicopter flies straight up.
+<excited> Spin around like a helicopter!
+<happy> Bye-bye, helicopter!
+<curious> What goes nee-nah, nee-nah?
+<curious> What goes chop, chop, chop?
+<curious> What goes wee-oo, wee-oo?
+<curious> What goes woo, woo, woo?
+<curious> Which one puts out fires?
+<curious> Which one keeps us safe?
+<kind> Which one do you want to ride?
+<cheer> Well done! You know them all!
+<kind> When helper cars come, we let them go first!
+<laugh> Oh, sorry! Go ahead! Bye-bye!
+
+Bao Bao
+<excited> The police station! So cool!
+<curious> Did you hear that? What is it?
+<excited> A fire truck!
+<excited> An ambulance!
+<laugh> Nee-nah, nee-nah!
+<happy> It has a red cross on the side!
+
+Mimi
+<excited> A fire truck!
+<laugh> Wee-oo, wee-oo!
+<laugh> There's a long ladder on top!
+<curious> Here comes another one!
+<excited> An ambulance!
+
+Toby1x
+<curious> The door is moving! What is it?
+<excited> A police car!
+<excited> A helicopter!
+<laugh> Chop, chop, chop!
+<laugh> It is so windy, Toby's hat is spinning!
+
+Fufu
+<excited> A police car!
+<laugh> Woo, woo, woo!
+<laugh> The lights go blink, blink!
+<curious> Is there one more?
+<excited> A helicopter!
+
+Ollie
+<excited> The ambulance!
+<excited> The helicopter!
+<excited> The fire truck!
+<excited> The police car!
+<excited> This one! The fire truck!
+<happy> We want to ride them all!
+
+Kiki
+<excited> The ambulance!
+<excited> The helicopter!
+<excited> The fire truck!
+<excited> The police car!
+<excited> This one! The police car!
+<happy> We want to ride them all!
+<laugh> We moved! But your neck is still in the way!

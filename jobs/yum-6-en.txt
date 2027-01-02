@@ -1,4 +1,5 @@
 Mr. Geo
+<<<<<<< HEAD
 <happy> Hungry Animals
 <happy> Today, we're feeding hungry animals.
 <happy> It's called Hungry Animals.
@@ -73,3 +74,76 @@ Bao Bao
 <excited> Honey!
 <curious> Whose tummy is rumbling?
 <excited> The chick!
+=======
+<happy> Munchy's Big Party
+<happy> Today, we're guessing our yummy foods.
+<happy> It's called Munchy's Big Party.
+<excited> Ready? Let's go and play!
+<happy> It's Munchy's party. Let's guess the foods!
+<curious> It is big and green with stripes. What is it?
+<curious> It has lots of yellow bits. What is it?
+<curious> It is red with tiny seeds. What is it?
+<curious> It is white and comes in a bowl. What is it?
+<happy> Munchy can eat more! Keep going!
+<curious> They are long and we slurp them. What is it?
+<curious> It is orange and rabbits love it. What is it?
+<curious> It is white and we drink it. What is it?
+<curious> We eat it on a birthday. What is it?
+<happy> Now, pick the right one!
+<curious> Munchy wants the banana. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the pizza. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the tomato. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the ice cream. Which one?
+<excited> That's right! Aaah!
+<kind> Rub your tummy. We're so full!
+<cheer> Well done! You know so many foods!
+<happy> We learned so many foods. You were amazing!
+<laugh> Me! My long neck holds a lot. Bye-bye!
+
+Fufu
+<excited> A night fair! So much food!
+<excited> Watermelon!
+<excited> Aaah!
+<excited> Corn!
+<excited> Strawberry!
+<excited> Aaah!
+<excited> Rice!
+<laugh> Munchy's tummy is getting round!
+
+Toby1x
+<excited> Watermelon!
+<excited> Corn!
+<excited> Aaah!
+<excited> Strawberry!
+<excited> Rice!
+<excited> Aaah!
+<laugh> Who eats more, Munchy or Mr. Geo?
+
+Mimi
+<excited> Noodles!
+<excited> Aaah!
+<excited> Carrot!
+<excited> Milk!
+<excited> Aaah!
+<excited> Cake!
+
+Ollie
+<excited> Noodles!
+<excited> Carrot!
+<excited> Aaah!
+<excited> Milk!
+<excited> Cake!
+<excited> Aaah!
+
+Kiki
+<excited> This one! Banana!
+<excited> This one! Tomato!
+
+Bao Bao
+<excited> This one! Pizza!
+<excited> This one! Ice cream!
+<laugh> Bao Bao is too full to stand up!
+>>>>>>> f7d1605 (jobs: yum)

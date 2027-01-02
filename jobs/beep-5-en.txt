@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Big Strong Trucks
+<happy> Today, we're learning about big strong trucks.
+<happy> It's called Big Strong Trucks.
+<excited> Ready? Let's go and play!
+<happy> Big trucks are here to build our camp!
+<curious> Listen! Scoop, scoop! What is it?
+<happy> The digger digs big holes.
+<excited> Lift your arms and dig with us!
+<happy> Bye-bye, digger!
+<curious> Listen! Rumble, rumble! What is it?
+<happy> The dump truck carries lots of dirt.
+<excited> Lift something heavy with us!
+<happy> Bye-bye, dump truck!
+<happy> There is more! Let's see.
+<curious> Listen! Roll, roll, roll! What is it?
+<happy> The road roller makes the road flat.
+<excited> Roll left and roll right!
+<happy> Bye-bye, road roller!
+<curious> Listen! Chug, chug, chug! What is it?
+<happy> The tractor works on the farm.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, tractor!
+<curious> What goes rumble, rumble?
+<curious> What goes chug, chug, chug?
+<curious> What goes scoop, scoop?
+<curious> What goes roll, roll, roll?
+<curious> Which one digs big holes?
+<curious> Which one makes the road flat?
+<kind> Which one do you want to ride?
+<cheer> Well done! You know them all!
+<curious> How can I help build the camp?
+<laugh> Head up, head down! Bye-bye!
+
+Toby1x
+<excited> Toby hears a rumbly noise!
+<curious> Did you hear that? What is it?
+<excited> A digger!
+<excited> A dump truck!
+<laugh> Rumble, rumble!
+<laugh> Bring a pile of cookies for Toby, please!
+
+Kiki
+<excited> A digger!
+<laugh> Scoop, scoop!
+<laugh> Will it find a treasure?
+<curious> Here comes another one!
+<excited> A dump truck!
+
+Bao Bao
+<curious> The door is moving! What is it?
+<excited> A road roller!
+<excited> A tractor!
+<laugh> Chug, chug, chug!
+<laugh> The back wheel is bigger than Bao Bao!
+
+Fufu
+<excited> A road roller!
+<laugh> Roll, roll, roll!
+<laugh> The front wheel is like a big barrel!
+<curious> Is there one more?
+<excited> A tractor!
+
+Mimi
+<excited> The dump truck!
+<excited> The tractor!
+<excited> The digger!
+<excited> The road roller!
+<excited> This one! The digger!
+<happy> We want to ride them all!
+<laugh> You can be the crane!
+
+Ollie
+<excited> The dump truck!
+<excited> The tractor!
+<excited> The digger!
+<excited> The road roller!
+<excited> This one! The road roller!
+<happy> We want to ride them all!

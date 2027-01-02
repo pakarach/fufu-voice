@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Toot Toot on the Water
+<happy> Today, we're learning about boats on the sea.
+<happy> It's called Toot Toot on the Water.
+<excited> Ready? Let's go and play!
+<happy> Who is coming to the harbor? Listen!
+<curious> Listen! Toot, toot! What is it?
+<happy> The boat floats on the water.
+<excited> Rock left and right on the waves!
+<happy> Bye-bye, boat!
+<curious> Listen! Swish, swish! What is it?
+<happy> The sailboat goes with the wind.
+<excited> Blow the sail! Whoosh!
+<happy> Bye-bye, sailboat!
+<happy> There is more! Let's see.
+<curious> Listen! Blub, blub, blub! What is it?
+<happy> The submarine goes under the water.
+<excited> Rock left and right on the waves!
+<happy> Bye-bye, submarine!
+<curious> Listen! Whoosh! What is it?
+<happy> The airplane flies high in the sky.
+<excited> Open your arms and fly with us!
+<happy> Bye-bye, airplane!
+<curious> What goes swish, swish?
+<curious> What goes whoosh?
+<curious> What goes toot, toot?
+<curious> What goes blub, blub, blub?
+<curious> Which one floats on the water?
+<curious> Which one goes under the water?
+<kind> Which one do you want to ride?
+<cheer> Well done! You know them all!
+<proud> I can be the captain!
+<laugh> Raise the sail! Bye-bye!
+
+Kiki
+<excited> The harbor! Kiki can smell the sea!
+<curious> Did you hear that? What is it?
+<excited> A boat!
+<excited> A sailboat!
+<laugh> Swish, swish!
+<laugh> The sail is like a blanket in the wind!
+
+Bao Bao
+<excited> A boat!
+<laugh> Toot, toot!
+<laugh> The boat has a ring like a donut!
+<curious> Here comes another one!
+<excited> A sailboat!
+
+Fufu
+<curious> The door is moving! What is it?
+<excited> A submarine!
+<excited> An airplane!
+<laugh> Whoosh!
+<laugh> Wait! This one flies. It's not a boat!
+
+Mimi
+<excited> A submarine!
+<laugh> Blub, blub, blub!
+<laugh> It can say hello to the fish!
+<curious> Is there one more?
+<excited> An airplane!
+
+Toby1x
+<excited> The sailboat!
+<excited> The airplane!
+<excited> The boat!
+<excited> The submarine!
+<excited> This one! The boat!
+<happy> We want to ride them all!
+
+Ollie
+<excited> The sailboat!
+<excited> The airplane!
+<excited> The boat!
+<excited> The submarine!
+<excited> This one! The submarine!
+<happy> We want to ride them all!
+<laugh> Your neck can be the mast!

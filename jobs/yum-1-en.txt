@@ -1,4 +1,5 @@
 Mr. Geo
+<<<<<<< HEAD
 <happy> Yummy Fruit
 <happy> Today, we're learning yummy fruit.
 <happy> It's called Yummy Fruit.
@@ -82,3 +83,80 @@ Ollie
 <happy> Orange!
 <happy> Strawberry!
 <laugh> Ollie's trunk can reach it too!
+=======
+<happy> Munchy's Fruit
+<happy> Today, we're learning fruit names.
+<happy> It's called Munchy's Fruit.
+<excited> Ready? Let's go and play!
+<happy> This is Munchy. Munchy is very hungry!
+<curious> It is round and red. What is it?
+<happy> The apple is crunchy. Yum!
+<kind> Say it with me! Apple!
+<happy> Chew with us! Munch, munch, munch!
+<curious> It is long and yellow. What is it?
+<happy> The banana is sweet. Yum!
+<kind> Say it with me! Banana!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Munchy is still hungry!
+<curious> It is round and orange. What is it?
+<happy> The orange is juicy. Yum!
+<kind> Say it with me! Orange!
+<happy> Chew with us! Munch, munch, munch!
+<curious> They are small and round. What is it?
+<happy> The grapes are sweet. Yum!
+<kind> Say it with me! Grapes!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Let's pick food for Munchy!
+<curious> Munchy wants the apple. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the grapes. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the orange. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the banana. Which one?
+<excited> That's right! Aaah!
+<kind> What do you like to eat?
+<cheer> Well done! Munchy is full!
+<curious> I like fruit from the tall trees.
+<laugh> So easy! Bye-bye!
+
+Fufu
+<excited> Who is that fluffy friend?
+<curious> Rumble, rumble! Munchy is hungry!
+<excited> Apple!
+<excited> Open wide! Aaah!
+<excited> Banana!
+<laugh> The banana is smiling at Fufu!
+
+Bao Bao
+<excited> Apple!
+<laugh> It has red cheeks like Fufu!
+<curious> What did Munchy find?
+<excited> Banana!
+<excited> Eat up, Munchy! Aaah!
+
+Mimi
+<curious> Rumble, rumble! Hungry again!
+<excited> Orange!
+<excited> Here you go! Aaah!
+<excited> Grapes!
+<laugh> So many grapes! Mimi lost count!
+
+Toby1x
+<excited> Orange!
+<laugh> It is round like a ball!
+<curious> Is there more to eat?
+<excited> Grapes!
+<excited> A big, big bite! Aaah!
+
+Kiki
+<excited> This one! Apple!
+<excited> This one! Orange!
+<happy> We like them all!
+
+Ollie
+<excited> This one! Grapes!
+<excited> This one! Banana!
+<happy> We like them all!
+<laugh> You don't need to climb. Just stretch your neck!
+>>>>>>> f7d1605 (jobs: yum)

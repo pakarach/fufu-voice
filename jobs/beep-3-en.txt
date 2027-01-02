@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Up in the Sky
+<happy> Today, we're learning about things that fly.
+<happy> It's called Up in the Sky.
+<excited> Ready? Let's go and play!
+<happy> Let's see things that can fly!
+<curious> Listen! Whoosh! What is it?
+<happy> The airplane flies high in the sky.
+<excited> Open your arms and fly with us!
+<happy> Bye-bye, airplane!
+<curious> Listen! Three, two, one, blast off! What is it?
+<happy> The rocket flies to the stars.
+<excited> Jump up to the stars with us!
+<happy> Bye-bye, rocket!
+<happy> There is more! Let's see.
+<curious> Listen! Hiss, hiss! What is it?
+<happy> The hot air balloon floats up slowly.
+<excited> Float your arms up slowly!
+<happy> Bye-bye, hot air balloon!
+<curious> Listen! Chop, chop, chop! What is it?
+<happy> The helicopter flies straight up.
+<excited> Spin around like a helicopter!
+<happy> Bye-bye, helicopter!
+<curious> What goes three, two, one, blast off?
+<curious> What goes chop, chop, chop?
+<curious> What goes whoosh?
+<curious> What goes hiss, hiss?
+<curious> Which one flies high in the sky?
+<curious> Which one floats up slowly?
+<kind> Which one do you want to ride?
+<cheer> Well done! You know them all!
+<curious> Can I ride on the airplane?
+<laugh> Two seats, please! Bye-bye!
+
+Fufu
+<excited> The airport! What a big plane!
+<curious> Did you hear that? What is it?
+<excited> An airplane!
+<excited> A rocket!
+<laugh> Three, two, one, blast off!
+<laugh> Let's take snacks to the moon!
+
+Ollie
+<excited> An airplane!
+<laugh> Whoosh!
+<laugh> Can Ollie fly with his ears?
+<curious> Here comes another one!
+<excited> A rocket!
+
+Mimi
+<curious> The door is moving! What is it?
+<excited> A hot air balloon!
+<excited> A helicopter!
+<laugh> Chop, chop, chop!
+<laugh> It is messing up Mimi's fur!
+
+Kiki
+<excited> A hot air balloon!
+<laugh> Hiss, hiss!
+<laugh> It is colorful like candy!
+<curious> Is there one more?
+<excited> A helicopter!
+
+Bao Bao
+<excited> The rocket!
+<excited> The helicopter!
+<excited> The airplane!
+<excited> The hot air balloon!
+<excited> This one! The airplane!
+<happy> We want to ride them all!
+
+Toby1x
+<excited> The rocket!
+<excited> The helicopter!
+<excited> The airplane!
+<excited> The hot air balloon!
+<excited> This one! The hot air balloon!
+<happy> We want to ride them all!
+<laugh> You need one more ticket for your neck!

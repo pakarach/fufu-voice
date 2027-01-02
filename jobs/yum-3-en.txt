@@ -1,4 +1,5 @@
 Mr. Geo
+<<<<<<< HEAD
 <happy> Lunch Time
 <happy> Today, we're learning lunch food.
 <happy> It's called Lunch Time.
@@ -82,3 +83,80 @@ Bao Bao
 <happy> Corn!
 <happy> Carrot!
 <sleepy> Take a nap! Zzz!
+=======
+<happy> Crunchy Veggies
+<happy> Today, we're learning veggie names.
+<happy> It's called Crunchy Veggies.
+<excited> Ready? Let's go and play!
+<happy> Munchy wants to try some veggies!
+<curious> It is orange and rabbits love it. What is it?
+<happy> The carrot is crunchy. Yum!
+<kind> Say it with me! Carrot!
+<happy> Chew with us! Munch, munch, munch!
+<curious> It has lots of yellow bits. What is it?
+<happy> The corn is sweet. Yum!
+<kind> Say it with me! Corn!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Munchy is still hungry!
+<curious> It is green like a tiny tree. What is it?
+<happy> The broccoli is soft. Yum!
+<kind> Say it with me! Broccoli!
+<happy> Chew with us! Munch, munch, munch!
+<curious> It is red with a green top. What is it?
+<happy> The tomato is juicy. Yum!
+<kind> Say it with me! Tomato!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Let's pick food for Munchy!
+<curious> Munchy wants the carrot. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the tomato. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the broccoli. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the corn. Which one?
+<excited> That's right! Aaah!
+<kind> What do you like to eat?
+<cheer> Well done! Munchy is full!
+<proud> Veggies made me grow so tall!
+<laugh> I will watch my head! Bye-bye!
+
+Toby1x
+<excited> What a big farm! Look at the veggies!
+<curious> Rumble, rumble! Munchy is hungry!
+<excited> Carrot!
+<excited> Open wide! Aaah!
+<excited> Corn!
+<laugh> The corn has so many teeth!
+<laugh> Any taller and you will bump the clouds!
+
+Kiki
+<excited> Carrot!
+<laugh> Will our ears grow long like a rabbit?
+<curious> What did Munchy find?
+<excited> Corn!
+<excited> Eat up, Munchy! Aaah!
+
+Ollie
+<curious> Rumble, rumble! Hungry again!
+<excited> Broccoli!
+<excited> Here you go! Aaah!
+<excited> Tomato!
+<laugh> Such round, red cheeks!
+
+Bao Bao
+<excited> Broccoli!
+<laugh> Bao Bao can eat a whole forest!
+<curious> Is there more to eat?
+<excited> Tomato!
+<excited> A big, big bite! Aaah!
+
+Fufu
+<excited> This one! Carrot!
+<excited> This one! Broccoli!
+<happy> We like them all!
+
+Mimi
+<excited> This one! Tomato!
+<excited> This one! Corn!
+<happy> We like them all!
+>>>>>>> f7d1605 (jobs: yum)

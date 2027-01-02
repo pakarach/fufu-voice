@@ -1,4 +1,5 @@
 Mr. Geo
+<<<<<<< HEAD
 <happy> The Party Treats
 <happy> Today, we're learning party food.
 <happy> It's called The Party Treats.
@@ -82,3 +83,80 @@ Toby1x
 <happy> Ice cream!
 <happy> Cookie!
 <happy> Juice!
+=======
+<happy> Slurpy Lunch Time
+<happy> Today, we're learning lunch words.
+<happy> It's called Slurpy Lunch Time.
+<excited> Ready? Let's go and play!
+<happy> Munchy is hungry too. Let's have a picnic!
+<curious> They are long and we slurp them. What is it?
+<happy> The noodles are hot. Yum!
+<kind> Say it with me! Noodles!
+<happy> Chew with us! Munch, munch, munch!
+<curious> It is a triangle with stretchy cheese. What is it?
+<happy> The pizza is cheesy. Yum!
+<kind> Say it with me! Pizza!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Munchy is still hungry!
+<curious> It is warm and we use a spoon. What is it?
+<happy> The soup is hot. Yum!
+<kind> Say it with me! Soup!
+<happy> Chew with us! Munch, munch, munch!
+<curious> It is big and green with stripes. What is it?
+<happy> The watermelon is juicy. Yum!
+<kind> Say it with me! Watermelon!
+<happy> Chew with us! Crunch, crunch, crunch!
+<happy> Let's pick food for Munchy!
+<curious> Munchy wants the noodles. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the watermelon. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the soup. Which one?
+<excited> That's right! Aaah!
+<curious> Munchy wants the pizza. Which one?
+<excited> That's right! Aaah!
+<kind> What do you like to eat?
+<cheer> Well done! Munchy is full!
+<curious> I can slurp one noodle all at once!
+<laugh> Almost there! Bye-bye!
+
+Mimi
+<excited> It's lunch time! Mimi is hungry!
+<curious> Rumble, rumble! Munchy is hungry!
+<excited> Noodles!
+<excited> Open wide! Aaah!
+<excited> Pizza!
+<laugh> The cheese goes stretch, stretch, stretch!
+
+Ollie
+<excited> Noodles!
+<laugh> The noodles are as long as Ollie's trunk!
+<curious> What did Munchy find?
+<excited> Pizza!
+<excited> Eat up, Munchy! Aaah!
+
+Toby1x
+<curious> Rumble, rumble! Hungry again!
+<excited> Soup!
+<excited> Here you go! Aaah!
+<excited> Watermelon!
+<laugh> It is bigger than Toby's head!
+
+Bao Bao
+<excited> Soup!
+<happy> It's hot! Blow on it first. Whoo, whoo!
+<curious> Is there more to eat?
+<excited> Watermelon!
+<excited> A big, big bite! Aaah!
+
+Fufu
+<excited> This one! Noodles!
+<excited> This one! Soup!
+<happy> We like them all!
+
+Kiki
+<excited> This one! Watermelon!
+<excited> This one! Pizza!
+<happy> We like them all!
+<laugh> It's still going down your long neck!
+>>>>>>> f7d1605 (jobs: yum)

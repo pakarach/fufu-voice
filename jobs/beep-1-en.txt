@@ -1,0 +1,79 @@
+Mr. Geo
+<happy> Beep Beep on the Road
+<happy> Today, we're learning about things that go on the road.
+<happy> It's called Beep Beep on the Road.
+<excited> Ready? Let's go and play!
+<happy> It is full of surprises. Listen and guess!
+<curious> Listen! Beep, beep! What is it?
+<happy> The car takes us on a trip.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, car!
+<curious> Listen! Honk, honk! What is it?
+<happy> The bus takes us to school.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, bus!
+<happy> There is more! Let's see.
+<curious> Listen! Ring, ring! What is it?
+<happy> The bike has two wheels.
+<excited> Move your legs and ride with us!
+<happy> Bye-bye, bike!
+<curious> Listen! Vroom, vroom! What is it?
+<happy> The motorbike goes very fast.
+<excited> Hold the wheel and drive with us!
+<happy> Bye-bye, motorbike!
+<curious> What goes honk, honk?
+<curious> What goes vroom, vroom?
+<curious> What goes beep, beep?
+<curious> What goes ring, ring?
+<curious> Which one takes us on a trip?
+<curious> Which one has two wheels?
+<kind> Which one do you want to ride?
+<cheer> Well done! You know them all!
+<proud> I ride my bike to school!
+<laugh> I always duck in time! Bye-bye!
+
+Fufu
+<excited> This garage is smiling at us!
+<curious> Did you hear that? What is it?
+<excited> A car!
+<excited> A bus!
+<laugh> Honk, honk!
+<laugh> The whole class can fit inside!
+
+Toby1x
+<excited> A car!
+<laugh> Beep, beep!
+<laugh> The car has eyes! It is looking at Toby!
+<curious> Here comes another one!
+<excited> A bus!
+
+Kiki
+<curious> The door is moving! What is it?
+<excited> A bike!
+<excited> A motorbike!
+<laugh> Vroom, vroom!
+<laugh> Don't forget your helmet!
+
+Ollie
+<excited> A bike!
+<laugh> Ring, ring!
+<laugh> If Ollie sits on it, the wheels go flat!
+<curious> Is there one more?
+<excited> A motorbike!
+
+Mimi
+<excited> The bus!
+<excited> The motorbike!
+<excited> The car!
+<excited> The bike!
+<excited> This one! The car!
+<happy> We want to ride them all!
+
+Bao Bao
+<excited> The bus!
+<excited> The motorbike!
+<excited> The car!
+<excited> The bike!
+<excited> This one! The bike!
+<happy> We want to ride them all!
+<laugh> Does your neck bump the bus sign?

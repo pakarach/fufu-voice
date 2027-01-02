@@ -1,0 +1,70 @@
+Mr. Geo
+<happy> The Big Beep Parade
+<happy> Today, we're learning about the train and guessing them all.
+<happy> It's called The Big Beep Parade.
+<excited> Ready? Let's go and play!
+<happy> All our vehicles are here. Listen and guess!
+<curious> Listen! Choo-choo! What is it?
+<happy> The train runs on the track.
+<excited> Be a train with us! Choo-choo!
+<happy> Bye-bye, train!
+<curious> Beep, beep! What is it?
+<happy> Go, car, go!
+<curious> Wee-oo, wee-oo! What is it?
+<happy> Go, fire truck, go!
+<happy> The parade goes on!
+<curious> Whoosh! What is it?
+<happy> Go, airplane, go!
+<curious> Toot, toot! What is it?
+<happy> Go, boat, go!
+<curious> Ring, ring! What is it?
+<happy> Go, bike, go!
+<curious> Scoop, scoop! What is it?
+<happy> Go, digger, go!
+<happy> Now, let's pick one!
+<curious> Which one flies straight up?
+<curious> Which one keeps us safe?
+<curious> Which one takes us to the doctor?
+<curious> Which one flies to the stars?
+<curious> Which one runs on the track?
+<excited> Let's drive home! Beep, beep!
+<cheer> Well done! You guessed them all!
+<happy> That's all our vehicles. You were amazing!
+<laugh> I get the best view! Bye-bye!
+
+Kiki
+<excited> A fun park! And a parade!
+<curious> Did you hear that? What is it?
+<excited> A train!
+<laugh> The train is long like Kiki's tail!
+<excited> A car!
+<excited> A fire truck!
+
+Ollie
+<excited> A train!
+<laugh> Choo-choo!
+<excited> A car!
+<excited> A fire truck!
+<laugh> On the train, your neck will poke out the roof!
+
+Fufu
+<excited> An airplane!
+<excited> A boat!
+<excited> A bike!
+<excited> A digger!
+
+Toby1x
+<excited> An airplane!
+<excited> A boat!
+<excited> A bike!
+<excited> A digger!
+
+Mimi
+<excited> This one! The helicopter!
+<excited> This one! The ambulance!
+<excited> This one! The train!
+
+Bao Bao
+<excited> This one! The police car!
+<excited> This one! The rocket!
+<laugh> Oops! Bao Bao is driving in circles!
