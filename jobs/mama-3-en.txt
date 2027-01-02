@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> Jungle Families
+<happy> Today, we're learning about mommies and babies.
+<happy> It's called Jungle Families.
+<excited> Ready? Let's go and play!
+<happy> The jungle babies lost their mommies. Let's help!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, toot, toot. The baby says, toot, toot.
+<kind> Say it with us! Toot, toot!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, roar. The baby says, roar.
+<kind> Say it with us! Roar!
+<kind> They found each other! Give a big hug!
+<happy> There are more babies!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, ooh ooh, ah ah. The baby says, ooh ooh, ah ah.
+<kind> Say it with us! Ooh ooh, ah ah!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, roar, roar. The baby says, roar, roar.
+<kind> Say it with us! Roar, roar!
+<kind> They found each other! Give a big hug!
+<happy> Let's help the babies find Mommy!
+<curious> Who is the baby elephant's mommy?
+<curious> Who is the tiger cub's mommy?
+<curious> Which one is the lion cub?
+<curious> Which one is the baby monkey?
+<cheer> Well done! Every baby found Mommy!
+<proud> My mommy and I have matching spots!
+<laugh> That's from my daddy! Bye-bye!
+
+Ollie
+<excited> A tree house! We can see the whole jungle!
+<curious> A tiny voice is calling for Mommy!
+<excited> A baby elephant!
+<excited> A lion cub!
+<excited> Here comes Mommy Lion!
+<happy> Big lions give gentle hugs!
+
+Fufu
+<excited> A baby elephant!
+<excited> Here comes Mommy Elephant!
+<laugh> It looks like baby Ollie!
+<curious> Here comes another baby! Who is it?
+<excited> A lion cub!
+
+Kiki
+<curious> Who's that little one hiding there?
+<excited> A baby monkey!
+<excited> A tiger cub!
+<excited> Here comes Mommy Tiger!
+<laugh> They wear matching stripes!
+
+Mimi
+<excited> A baby monkey!
+<excited> Here comes Mommy Monkey!
+<laugh> It holds on tight to Mommy!
+<curious> One more baby is looking for Mommy!
+<excited> A tiger cub!
+
+Toby1x
+<excited> Mommy Elephant!
+<excited> Mommy Tiger!
+<excited> This one! The lion cub!
+
+Bao Bao
+<excited> Mommy Elephant!
+<excited> Mommy Tiger!
+<excited> This one! The baby monkey!
+<laugh> But she has no mustache!

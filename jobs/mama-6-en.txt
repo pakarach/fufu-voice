@@ -1,0 +1,65 @@
+Mr. Geo
+<happy> Mommy and Baby Party
+<happy> Today, we're matching mommies and babies.
+<happy> It's called Mommy and Baby Party.
+<excited> Ready? Let's go and play!
+<happy> Playtime is over. Let's help them find Mommy!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, sniff, sniff. The baby says, sniff, sniff.
+<kind> Say it with us! Sniff, sniff!
+<kind> They found each other! Give a big hug!
+<curious> Who is the puppy's mommy?
+<curious> Who is the duckling's mommy?
+<happy> There are more babies to help!
+<curious> Who is the piglet's mommy?
+<curious> Which one is the baby monkey?
+<curious> Who is the bear cub's mommy?
+<curious> Which one is the whale calf?
+<happy> Last round!
+<curious> Who is the baby elephant's mommy?
+<curious> Which one is the baby bunny?
+<curious> Who is the tiger cub's mommy?
+<curious> Which one is the baby fish?
+<kind> Hug yourself tight, just like a mommy hug!
+<cheer> Well done! You matched them all!
+<kind> Give your mommy and daddy a big hug. You were amazing!
+<laugh> When we hug, our necks get all tangled! Bye-bye!
+
+Fufu
+<excited> The playground is full of babies!
+<curious> A tiny voice is calling for Mommy!
+<excited> A fox cub!
+<excited> Mommy Dog!
+<excited> Mommy Duck!
+<laugh> Mr. Geo's mommy must have an even longer neck!
+
+Ollie
+<excited> A fox cub!
+<excited> Here comes Mommy Fox!
+<laugh> It has a fluffy tail, just like Fufu!
+<excited> Mommy Dog!
+<excited> Mommy Duck!
+
+Toby1x
+<excited> Mommy Pig!
+<excited> Mommy Bear!
+
+Kiki
+<excited> Mommy Pig!
+<excited> This one! The baby monkey!
+<excited> Mommy Bear!
+<excited> This one! The whale calf!
+<laugh> The baby monkey looks like baby Kiki!
+
+Bao Bao
+<excited> Mommy Elephant!
+<excited> Mommy Tiger!
+<excited> This one! The baby fish!
+<happy> So warm!
+
+Mimi
+<excited> Mommy Elephant!
+<excited> This one! The baby bunny!
+<excited> Mommy Tiger!
+<happy> So warm!

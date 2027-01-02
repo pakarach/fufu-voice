@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> Mommy, Where Are You?
+<happy> Today, we're learning about mommies and babies.
+<happy> It's called Mommy, Where Are You?.
+<excited> Ready? Let's go and play!
+<happy> Little babies in the basket are looking for Mommy!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, woof, woof. The baby says, woof, woof.
+<kind> Say it with us! Woof, woof!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, meow, meow. The baby says, meow, meow.
+<kind> Say it with us! Meow, meow!
+<kind> They found each other! Give a big hug!
+<happy> There are more babies!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, quack, quack. The baby says, quack, quack.
+<kind> Say it with us! Quack, quack!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, tweet, tweet. The baby says, tweet, tweet.
+<kind> Say it with us! Tweet, tweet!
+<kind> They found each other! Give a big hug!
+<happy> Let's help the babies find Mommy!
+<curious> Who is the puppy's mommy?
+<curious> Who is the baby bird's mommy?
+<curious> Which one is the kitten?
+<curious> Which one is the duckling?
+<cheer> Well done! Every baby found Mommy!
+<kind> When I was little, I got lost too!
+<laugh> Long necks are so handy! Bye-bye!
+
+Toby1x
+<excited> What a pretty park! And a big basket!
+<curious> A tiny voice is calling for Mommy!
+<excited> A puppy!
+<excited> A kitten!
+<excited> Here comes Mommy Cat!
+<laugh> Mommy gives lots of wet kisses!
+
+Fufu
+<excited> A puppy!
+<excited> Here comes Mommy Dog!
+<laugh> They wag their tails the same way!
+<curious> Here comes another baby! Who is it?
+<excited> A kitten!
+
+Mimi
+<curious> Who's that little one hiding there?
+<excited> A duckling!
+<excited> A baby bird!
+<excited> Here comes Mommy Bird!
+<happy> Mommy Bird has a warm hug!
+
+Bao Bao
+<excited> A duckling!
+<excited> Here comes Mommy Duck!
+<laugh> Waddle, waddle, right behind Mommy!
+<curious> One more baby is looking for Mommy!
+<excited> A baby bird!
+
+Kiki
+<excited> Mommy Dog!
+<excited> Mommy Bird!
+<excited> This one! The kitten!
+
+Ollie
+<excited> Mommy Dog!
+<excited> Mommy Bird!
+<excited> This one! The duckling!
+<laugh> Your mommy just looked over the trees!

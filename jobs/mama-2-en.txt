@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> Farm Families
+<happy> Today, we're learning about mommies and babies.
+<happy> It's called Farm Families.
+<excited> Ready? Let's go and play!
+<happy> The babies are hiding in the hay!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, moo, moo. The baby says, moo, moo.
+<kind> Say it with us! Moo, moo!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, oink, oink. The baby says, oink, oink.
+<kind> Say it with us! Oink, oink!
+<kind> They found each other! Give a big hug!
+<happy> There are more babies!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, baa, baa. The baby says, baa, baa.
+<kind> Say it with us! Baa, baa!
+<kind> They found each other! Give a big hug!
+<kind> It can't find Mommy! Call with us. Mommy!
+<happy> Mommy is big. The baby is little.
+<happy> Mommy says, neigh, neigh. The baby says, neigh, neigh.
+<kind> Say it with us! Neigh, neigh!
+<kind> They found each other! Give a big hug!
+<happy> Let's help the babies find Mommy!
+<curious> Who is the calf's mommy?
+<curious> Who is the foal's mommy?
+<curious> Which one is the piglet?
+<curious> Which one is the lamb?
+<cheer> Well done! Every baby found Mommy!
+<curious> What do you call a baby giraffe?
+<laugh> That's so cute! Bye-bye!
+
+Kiki
+<excited> What a big farm!
+<curious> A tiny voice is calling for Mommy!
+<excited> A calf!
+<excited> A piglet!
+<excited> Here comes Mommy Pig!
+<laugh> They have the same round nose!
+<laugh> A tiny little Mr. Geo!
+
+Bao Bao
+<excited> A calf!
+<excited> Here comes Mommy Cow!
+<laugh> The calf loves its milk!
+<curious> Here comes another baby! Who is it?
+<excited> A piglet!
+
+Fufu
+<curious> Who's that little one hiding there?
+<excited> A lamb!
+<excited> A foal!
+<excited> Here comes Mommy Horse!
+<laugh> Clip-clop, clip-clop, right behind Mommy!
+
+Toby1x
+<excited> A lamb!
+<excited> Here comes Mommy Sheep!
+<happy> They look like two soft clouds!
+<curious> One more baby is looking for Mommy!
+<excited> A foal!
+
+Ollie
+<excited> Mommy Cow!
+<excited> Mommy Horse!
+<excited> This one! The piglet!
+
+Mimi
+<excited> Mommy Cow!
+<excited> Mommy Horse!
+<excited> This one! The lamb!
