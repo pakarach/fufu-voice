@@ -1,0 +1,78 @@
+Toby1x
+<scared> Mom Used My Full Name
+<happy> Want to run again? I'll give you a head start!
+<scared> Gulp!
+<scared> That's me. That's my full name.
+<scared> When Mom uses my full name, it means I'm in big trouble!
+<sad> I don't know. I heard it, and my heart sank.
+<scared> Maybe it's about Mom's shoe. I buried it in the garden.
+<shy> It just looked like it needed burying.
+<scared> Or maybe it's the vase. Or the curtains!
+<sad> The more I think, the more there are.
+<scared> That's the second time! I'm in really, really big trouble!
+<scared> I'll go and live somewhere else. I'll live at Kiki's house!
+<scared> Then I'll hide! Don't tell her I'm here!
+<scared> It's shaking all by itself! I can't stop it!
+<neutral> No. But I just know it's something bad.
+<curious> I do?
+<sad> But what if it really is something bad?
+<scared> Okay. I'll go and tell her first. I'll tell her everything.
+<sorry> Mom, your shoe is in the garden. I buried it.
+<sorry> The vase was me. The curtains were me. I'm sorry, Mom.
+<surprised> Oh. You didn't know?
+<curious> Then why did you call me, Mom?
+<surprised> A letter? It's not something bad?
+<shy> I made the whole thing up in my head.
+<curious> Mom, why is my name so long?
+<happy> Really? So my full name means a whole lot of love?
+<shy> Yes, Mom.
+<excited> This time, my heart didn't sink. It's all puffed up!
+<laugh> Let's start digging!
+
+Kiki
+<excited> Toby, the race track in your house is the best!
+<curious> Who was that? What a long name!
+<surprised> What did you do?
+<laugh> Toby, how many things are there?
+<neutral> But my mom uses full names, too, you know.
+<curious> How do you know? You didn't ask her.
+<kind> Then I'll go with you.
+<whisper> Toby, you told her everything. She didn't know any of it!
+<laugh> That's wonderful news! And you wanted to run away from home!
+<excited> Toby Tobias Quickpaw Waggletail! Come and race!
+<laugh> Let's start digging!
+
+Fufu
+<happy> I'll count! One, two...
+<curious> Then why did your face go so pale?
+<surprised> Why did you bury it?
+<curious> Toby, you're hiding behind me, but your tail is sticking out.
+<curious> Toby, did your mom say why she's calling?
+<kind> Maybe you jump to conclusions, Toby.
+<neutral> Your mom only said your name. You made up all the rest.
+<kind> Me, too. Right beside you.
+<laugh> And you confessed to three extra things for free!
+<happy> And after the race, let's go and dig up that shoe.
+<laugh> Let's start digging!
+<happy> Today I learned not to jump to conclusions. Go and ask first. It might be something good!
+<happy> Let's open Fufu's sticker book!
+<curious> It's not the short one. It's every part of your name. It's your...?
+<neutral> Full name.
+<curious> You got such a fright that your heart dropped to your toes. You say...?
+<neutral> My heart sank.
+<curious> You didn't ask anyone, but you're already sure. You...?
+<neutral> Jump to conclusions.
+
+Mommy Toby
+<neutral> Toby Tobias Quickpaw Waggletail!
+<neutral> Toby Tobias Quickpaw Waggletail! I'm waiting!
+<happy> Oh, there you are, sweetie!
+<surprised> What? My shoe is in the garden?
+<surprised> The curtains? What happened to the curtains?
+<happy> I wanted to tell you that a letter came for you.
+<kind> It had your full name on it. So I read it out loud.
+<happy> It's from Grandpa. He says he misses you very, very much.
+<laugh> Ha, ha! So that's where my other shoe went!
+<kind> Grandpa picked it on the day you were born. He couldn't choose just one.
+<happy> He loved you so much that he put them all in.
+<kind> Yes, it does. But we'll still talk about the curtains.
