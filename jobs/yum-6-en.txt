@@ -1,0 +1,75 @@
+Mr. Geo
+<happy> Hungry Animals
+<happy> Today, we're feeding hungry animals.
+<happy> It's called Hungry Animals.
+<excited> Ready? Let's go and play!
+<happy> The animals are hungry. Let's feed them!
+<curious> What does the monkey want to eat?
+<happy> The monkey eats a banana. Yum, yum!
+<curious> What does the rabbit want to eat?
+<happy> The rabbit eats a carrot. Yum, yum!
+<happy> More animals are hungry!
+<curious> What does the mouse want to eat?
+<happy> The mouse eats cheese. Yum, yum!
+<curious> What does the cow want to eat?
+<happy> The cow eats grass. Yum, yum!
+<happy> Two more animals!
+<curious> What does the bear want to eat?
+<happy> The bear eats honey. Yum, yum!
+<curious> What does the chick want to eat?
+<happy> The chick eats corn. Yum, yum!
+<excited> Everyone is full! Do you remember?
+<curious> Who loves bananas?
+<curious> Who loves carrots?
+<curious> Who loves honey?
+<curious> Who loves cheese?
+<curious> Who loves grass?
+<curious> Who loves corn?
+<kind> Rub your tummy! We are full!
+<cheer> Well done! You fed all the animals!
+<happy> That's all our food. You were amazing!
+<laugh> My lunch takes all day to reach my tummy! Bye-bye!
+
+Kiki
+<excited> We are at the farm today!
+<curious> Who is hungry?
+<excited> The monkey!
+<excited> The rabbit!
+<excited> Carrot!
+<excited> The rabbit!
+<excited> The mouse!
+<excited> The chick!
+
+Toby1x
+<excited> The monkey!
+<excited> Banana!
+<curious> Is anyone else hungry?
+<excited> The rabbit!
+<excited> The monkey!
+<excited> The bear!
+<excited> The cow!
+
+Mimi
+<curious> Whose tummy is rumbling?
+<excited> The mouse!
+<excited> The cow!
+<excited> Grass!
+<curious> And what do you eat, Mr. Geo?
+
+Ollie
+<excited> The mouse!
+<excited> Cheese!
+<curious> Is anyone else hungry?
+<excited> The cow!
+
+Fufu
+<curious> Who is hungry?
+<excited> The bear!
+<excited> The chick!
+<excited> Corn!
+
+Bao Bao
+<excited> The bear!
+<excited> Honey!
+<curious> Whose tummy is rumbling?
+<excited> The chick!

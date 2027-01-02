@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> The Party Treats
+<happy> Today, we're learning party food.
+<happy> It's called The Party Treats.
+<excited> Ready? Let's go and play!
+<happy> There are treats in this gift box. Ready?
+<curious> It has pink cream. We eat it on birthdays. What is it?
+<happy> Yes! This is cake.
+<kind> Say it with me! Cake!
+<excited> Open wide! Let's eat together. Aaah!
+<curious> It is cold and sweet, and it melts. What is it?
+<happy> Yes! This is ice cream.
+<kind> Say it with me! Ice cream!
+<excited> Let's eat! Aaah!
+<happy> Still hungry? Let's have some more!
+<curious> It is round and crunchy, with chocolate. What is it?
+<happy> Yes! This is a cookie.
+<kind> Say it with me! Cookie!
+<excited> Open wide again! Aaah!
+<curious> It is orange, in a glass, and we drink it. What is it?
+<happy> Yes! This is juice.
+<kind> Say it with me! Juice!
+<excited> Let's drink! Gulp, gulp, gulp!
+<excited> Let's play: can we eat it?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<happy> Here is all our yummy food. Say it with me!
+<kind> What do you like best?
+<cheer> Well done! You know all the yummy food!
+<kind> Just a little bit of sweet food, okay?
+<laugh> As long as my neck! Oops, as small as my thumb! Bye-bye!
+
+Kiki
+<excited> We are having a party!
+<curious> Mmm, it smells so good! What is it?
+<excited> Cake!
+<excited> Ice cream!
+<laugh> Eat fast before it melts!
+<happy> Yum, yum! All gone!
+<curious> How little is a little, Mr. Geo?
+
+Fufu
+<excited> Cake!
+<laugh> A cherry is sitting on top!
+<happy> Yum, yum! All gone!
+<curious> Mmm! Here comes another one!
+<excited> Ice cream!
+
+Bao Bao
+<curious> My tummy is rumbling!
+<excited> A cookie!
+<excited> Juice!
+<laugh> Cheers! Clink!
+<happy> All gone!
+
+Mimi
+<excited> A cookie!
+<laugh> It has spots like a ladybug!
+<happy> Yum, yum! All gone!
+<curious> Is there one more?
+<excited> Juice!
+
+Ollie
+<excited> Cake! Yum, yum!
+<laugh> Not the sock!
+<excited> Cookie! Yum, yum!
+<laugh> Not the soap!
+<happy> Cake!
+<happy> Ice cream!
+<happy> Cookie!
+<happy> Juice!
+<laugh> Ollie loves juice!
+
+Toby1x
+<laugh> Not the book!
+<excited> Ice cream! Yum, yum!
+<laugh> Not the ball!
+<excited> Juice! Yum, yum!
+<happy> Cake!
+<happy> Ice cream!
+<happy> Cookie!
+<happy> Juice!

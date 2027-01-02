@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Breakfast Time
+<happy> Today, we're learning breakfast food.
+<happy> It's called Breakfast Time.
+<excited> Ready? Let's go and play!
+<happy> The cloud brought us breakfast!
+<curious> It is white, with yellow in the middle. What is it?
+<happy> Yes! This is an egg.
+<kind> Say it with me! Egg!
+<excited> Open wide! Let's eat together. Aaah!
+<curious> It is soft and comes from the oven. What is it?
+<happy> Yes! This is bread.
+<kind> Say it with me! Bread!
+<excited> Let's eat! Aaah!
+<happy> Still hungry? Let's have some more!
+<curious> It is white and we drink it. It comes from cows. What is it?
+<happy> Yes! This is milk.
+<kind> Say it with me! Milk!
+<excited> Let's drink! Gulp, gulp, gulp!
+<curious> It is yellow and full of holes. What is it?
+<happy> Yes! This is cheese.
+<kind> Say it with me! Cheese!
+<excited> One last time! Aaah!
+<excited> Let's play: can we eat it?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<happy> Here is all our yummy food. Say it with me!
+<kind> What do you like best?
+<cheer> Well done! You know all the yummy food!
+<sleepy> I forgot my hat this morning.
+<laugh> A hat I can eat! Bye-bye!
+
+Bao Bao
+<excited> Yawn! Bao Bao is awake and hungry!
+<curious> Mmm, it smells so good! What is it?
+<excited> An egg!
+<excited> Bread!
+<laugh> It is as soft as a pillow!
+<happy> Yum, yum! All gone!
+
+Kiki
+<excited> An egg!
+<laugh> It looks like the sun on a cloud!
+<happy> Yum, yum! All gone!
+<curious> Mmm! Here comes another one!
+<excited> Bread!
+
+Ollie
+<curious> My tummy is rumbling!
+<excited> Milk!
+<excited> Cheese!
+<laugh> Who ate all these little holes?
+<happy> Yum, yum! All gone!
+
+Mimi
+<excited> Milk!
+<laugh> It gives you a white mustache!
+<happy> All gone!
+<curious> Is there one more?
+<excited> Cheese!
+
+Toby1x
+<excited> Egg! Yum, yum!
+<laugh> Not the pillow!
+<excited> Milk! Yum, yum!
+<laugh> Not the towel!
+<happy> Egg!
+<happy> Bread!
+<happy> Milk!
+<happy> Cheese!
+<laugh> Toby loves everything!
+
+Fufu
+<laugh> Not the clock!
+<excited> Bread! Yum, yum!
+<laugh> Not the toothbrush!
+<excited> Cheese! Yum, yum!
+<happy> Egg!
+<happy> Bread!
+<happy> Milk!
+<happy> Cheese!
+<laugh> You can wear the bread instead!

@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Lunch Time
+<happy> Today, we're learning lunch food.
+<happy> It's called Lunch Time.
+<excited> Ready? Let's go and play!
+<happy> Hands are clean. Let's see what's for lunch!
+<curious> It is white and soft, in a bowl. What is it?
+<happy> Yes! This is rice.
+<kind> Say it with me! Rice!
+<excited> Open wide! Let's eat together. Aaah!
+<curious> It is brown, with a bone to hold. What is it?
+<happy> Yes! This is chicken.
+<kind> Say it with me! Chicken!
+<excited> Let's eat! Aaah!
+<happy> Still hungry? Let's have some more!
+<curious> It is yellow, with lots of little bits. What is it?
+<happy> Yes! This is corn.
+<kind> Say it with me! Corn!
+<excited> Open wide again! Aaah!
+<curious> It is long and orange. Rabbits love it. What is it?
+<happy> Yes! This is a carrot.
+<kind> Say it with me! Carrot!
+<excited> One last time! Aaah!
+<excited> Let's play: can we eat it?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<happy> Here is all our yummy food. Say it with me!
+<kind> What do you like best?
+<cheer> Well done! You know all the yummy food!
+<happy> What do we do after lunch?
+<laugh> Brush your teeth first! Bye-bye!
+
+Toby1x
+<excited> Lunch on the hill!
+<curious> Mmm, it smells so good! What is it?
+<excited> Rice!
+<excited> Chicken!
+<laugh> Hold the bone. So easy!
+<happy> Yum, yum! All gone!
+
+Ollie
+<excited> Rice!
+<laugh> There is rice on Ollie's trunk!
+<happy> Yum, yum! All gone!
+<curious> Mmm! Here comes another one!
+<excited> Chicken!
+
+Fufu
+<curious> My tummy is rumbling!
+<excited> Corn!
+<excited> A carrot!
+<laugh> Crunch, crunch! So noisy!
+<happy> Yum, yum! All gone!
+
+Kiki
+<excited> Corn!
+<laugh> It looks like playing music!
+<happy> Yum, yum! All gone!
+<curious> Is there one more?
+<excited> A carrot!
+
+Mimi
+<excited> Rice! Yum, yum!
+<laugh> Not the bell!
+<excited> Corn! Yum, yum!
+<laugh> Not the lamp!
+<happy> Rice!
+<happy> Chicken!
+<happy> Corn!
+<happy> Carrot!
+<laugh> Mimi loves corn!
+
+Bao Bao
+<laugh> Not the umbrella!
+<excited> Chicken! Yum, yum!
+<laugh> Not the hat!
+<excited> Carrot! Yum, yum!
+<happy> Rice!
+<happy> Chicken!
+<happy> Corn!
+<happy> Carrot!
+<sleepy> Take a nap! Zzz!

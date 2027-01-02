@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Beach Fruit
+<happy> Today, we're learning summer fruit.
+<happy> It's called Beach Fruit.
+<excited> Ready? Let's go and play!
+<happy> This chest is full of cool fruit!
+<curious> It is green outside and red inside. What is it?
+<happy> Yes! This is watermelon.
+<kind> Say it with me! Watermelon!
+<excited> Open wide! Let's eat together. Aaah!
+<curious> It is yellow, sweet and juicy. What is it?
+<happy> Yes! This is a mango.
+<kind> Say it with me! Mango!
+<excited> Let's eat! Aaah!
+<happy> Still hungry? Let's have some more!
+<curious> It is spiky, with green leaves on top. What is it?
+<happy> Yes! This is a pineapple.
+<kind> Say it with me! Pineapple!
+<excited> Open wide again! Aaah!
+<curious> It is yellow and very, very sour. What is it?
+<happy> Yes! This is a lemon.
+<kind> Say it with me! Lemon!
+<excited> One last time! Aaah!
+<excited> Let's play: can we eat it?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<happy> Here is all our yummy food. Say it with me!
+<kind> What do you like best?
+<cheer> Well done! You know all the yummy food!
+<curious> Where did the watermelon seeds go?
+<laugh> Those are giraffe spots! Bye-bye!
+
+Mimi
+<excited> It's so hot! Something cool, please!
+<curious> Mmm, it smells so good! What is it?
+<excited> Watermelon!
+<excited> A mango!
+<laugh> So sweet! Mimi closes her eyes!
+<happy> Yum, yum! All gone!
+
+Toby1x
+<excited> Watermelon!
+<laugh> It looks like a big, red smile!
+<happy> Yum, yum! All gone!
+<curious> Mmm! Here comes another one!
+<excited> A mango!
+
+Kiki
+<curious> My tummy is rumbling!
+<excited> A pineapple!
+<excited> A lemon!
+<surprised> So sour! Look at my face!
+<happy> Yum, yum! All gone!
+
+Bao Bao
+<excited> A pineapple!
+<laugh> It is wearing a green crown!
+<happy> Yum, yum! All gone!
+<curious> Is there one more?
+<excited> A lemon!
+
+Fufu
+<excited> Watermelon! Yum, yum!
+<laugh> Not the towel!
+<excited> Pineapple! Yum, yum!
+<laugh> Not the shoe!
+<happy> Watermelon!
+<happy> Mango!
+<happy> Pineapple!
+<happy> Lemon!
+<laugh> Fufu loves watermelon!
+
+Ollie
+<laugh> Not the key!
+<excited> Mango! Yum, yum!
+<laugh> Not the hat!
+<excited> Lemon! Yum, yum!
+<happy> Watermelon!
+<happy> Mango!
+<happy> Pineapple!
+<happy> Lemon!
+<laugh> They are all over you, like your spots!

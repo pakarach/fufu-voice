@@ -1,0 +1,84 @@
+Mr. Geo
+<happy> Yummy Fruit
+<happy> Today, we're learning yummy fruit.
+<happy> It's called Yummy Fruit.
+<excited> Ready? Let's go and play!
+<happy> There is fruit in the basket. Let's guess!
+<curious> It is round, red and crunchy. What is it?
+<happy> Yes! This is an apple.
+<kind> Say it with me! Apple!
+<excited> Open wide! Let's eat together. Aaah!
+<curious> It is long and yellow. Monkeys love it. What is it?
+<happy> Yes! This is a banana.
+<kind> Say it with me! Banana!
+<excited> Let's eat! Aaah!
+<happy> Still hungry? Let's have some more!
+<curious> It is round, orange and juicy. What is it?
+<happy> Yes! This is an orange.
+<kind> Say it with me! Orange!
+<excited> Open wide again! Aaah!
+<curious> It is small, red and sweet. What is it?
+<happy> Yes! This is a strawberry.
+<kind> Say it with me! Strawberry!
+<excited> One last time! Aaah!
+<excited> Let's play: can we eat it?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<curious> Which one can we eat?
+<happy> Here is all our yummy food. Say it with me!
+<kind> What do you like best?
+<cheer> Well done! You know all the yummy food!
+<proud> I can reach the fruit on the top shelf!
+<laugh> Let's have a race! Bye-bye!
+
+Fufu
+<excited> This shop is full of fruit!
+<curious> Mmm, it smells so good! What is it?
+<excited> An apple!
+<excited> A banana!
+<laugh> Hello, hello! A banana phone!
+<happy> Yum, yum! All gone!
+
+Mimi
+<excited> An apple!
+<laugh> It is as red as Fufu's cheeks!
+<happy> Yum, yum! All gone!
+<curious> Mmm! Here comes another one!
+<excited> A banana!
+
+Toby1x
+<curious> My tummy is rumbling!
+<excited> An orange!
+<excited> A strawberry!
+<laugh> It is wearing a green leaf hat!
+<happy> Yum, yum! All gone!
+
+Bao Bao
+<excited> An orange!
+<laugh> It is round like Bao Bao's tummy!
+<happy> Yum, yum! All gone!
+<curious> Is there one more?
+<excited> A strawberry!
+
+Kiki
+<excited> Apple! Yum, yum!
+<laugh> Not the ball!
+<excited> Orange! Yum, yum!
+<laugh> Not the key!
+<happy> Apple!
+<happy> Banana!
+<happy> Orange!
+<happy> Strawberry!
+<laugh> Kiki loves bananas!
+
+Ollie
+<laugh> Not the shoe!
+<excited> Banana! Yum, yum!
+<laugh> Not the sock!
+<excited> Strawberry! Yum, yum!
+<happy> Apple!
+<happy> Banana!
+<happy> Orange!
+<happy> Strawberry!
+<laugh> Ollie's trunk can reach it too!
