@@ -1,0 +1,74 @@
+Fufu
+<excited> Reporter Fufu Has a Question
+<excited> Today I'm a reporter! I'm going to interview all my friends!
+<neutral> First question. What's your favorite food?
+<excited> Great! Next question! What's your favorite color?
+<excited> Wonderful! Thank you! The interview is over!
+<proud> One news story, all done. I'm so good at this!
+<excited> Kiki! Reporter Fufu here! What did you do today?
+<excited> Amazing! Next question! What's your favorite day?
+<excited> Thank you! Next!
+<excited> Great! Ollie, how heavy are you?
+<excited> Next question! Are those big ears hot?
+<proud> It's time for the news! Come and listen, everyone!
+<excited> Our first story! Bao Bao likes mushroom soup when...
+<curious> When what?
+<scared> Our second story! Kiki found a nest, and inside there was... um...
+<scared> A shoe?
+<sad> All my stories are only half a story.
+<shy> While you were answering, I was busy thinking of what to ask next.
+<sad> So I never heard what you said.
+<curious> Only one? Is that enough for the news?
+<neutral> Bao Bao, what's your favorite food?
+<surprised> Wow. That's so much better than I thought.
+<curious> Kiki, what was in the nest?
+<laugh> Ha, ha! You helped build a house and didn't even know it!
+<kind> Ollie, I'm sorry. What did you want to tell me?
+<whisper> I'm listening. No hurry.
+<surprised> One whole year?
+<shy> And did I wait for the answer?
+<excited> This is the biggest news of the day!
+<happy> I don't know yet. I'll have to wait and listen.
+<excited> That's the news!
+<happy> Today I learned that one question is enough, if you listen to the answer. The best part comes at the end!
+<happy> Let's open Fufu's sticker book!
+<curious> A reporter asks, and someone answers. It's an...?
+<neutral> Interview.
+<curious> This one is done, and here comes another one. It's the...?
+<neutral> Next question.
+<curious> After you ask, don't talk yet. Be quiet, and...?
+<neutral> Listen to the answer.
+
+Bao Bao
+<happy> Great! I want to be on the news!
+<happy> I love the mushroom soup my mom makes when...
+<curious> Um, green. Because it looks like...
+<surprised> What? It's over?
+<neutral> You didn't listen.
+<curious> Fufu, why do you always rush to the next question?
+<kind> Try again. Just one question.
+<happy> It is, if you listen to the answer.
+<happy> The mushroom soup my mom makes when I'm sick.
+<kind> She blows on every spoonful. That's why I love it the most.
+<excited> That's the news!
+
+Kiki
+<excited> I climbed a tree and found a nest! And inside the nest, there was...
+<surprised> Wait. I didn't tell you what was inside.
+<angry> What kind of reporter is that?
+<neutral> Go on, reporter. What was in there?
+<laugh> No!
+<neutral> I do that, too, when I'm waiting to talk about me.
+<excited> Three eggs, and some of my own hair! The bird used it to make the nest!
+<excited> Reporter Fufu, what's the news for tomorrow?
+<excited> That's the news!
+
+Ollie
+<neutral> Fufu, I have some news. It's something important.
+<shy> Um, that's not what I wanted to tell you.
+<sad> Never mind.
+<shy> I wanted to tell you that today...
+<happy> Today is one whole year since I met you.
+<happy> That day, you asked me just one question. Do you want to play?
+<kind> You did. You waited a long time, because I was slow to answer.
+<excited> That's the news!
