@@ -1,0 +1,75 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,"One Toby, Please",001_BaoBao_happy.mp3,1.54,b0e93485f2818879430f
+2,Bao Bao,excited,"Mimi, my shop has a brand-new bun today!",002_BaoBao_excited.mp3,3.56,e6914adfcc45965c4e57
+3,Bao Bao,whisper,It's called... the Toby.,003_BaoBao_whisper.mp3,2.21,d63232425886f3713b12
+4,Bao Bao,shy,Yes. I named it after him. But I haven't told him yet.,004_BaoBao_shy.mp3,5.12,333941e1d375210752d2
+5,Bao Bao,happy,I even wrote it on the menu!,005_BaoBao_happy.mp3,1.99,dfbbaa9166163128bbba
+6,Bao Bao,cheer,Coming up! One hot Toby!,006_BaoBao_cheer.mp3,2.72,1e6b99734b57be1c7a5e
+7,Bao Bao,neutral,You're right. And this Toby is a bit flat.,007_BaoBao_neutral.mp3,3.48,f3d59e3cb36f80064a2d
+8,Bao Bao,sorry,"Sorry, Kiki. Toby is sold out.",008_BaoBao_sorry.mp3,3.25,ff62e8827310dedaf4c4
+9,Bao Bao,curious,"Toby, why are your cheeks so puffy?",009_BaoBao_curious.mp3,3.15,651cc19cf83ab07b2b20
+10,Bao Bao,surprised,"Oh! Not you, Toby. Toby the bun!",010_BaoBao_surprised.mp3,3.54,92bb11d5c8ca71a2f301
+11,Bao Bao,shy,Because everything you love is inside it.,011_BaoBao_shy.mp3,3.06,4c44a2079e27947b3cf8
+12,Bao Bao,shy,And it makes people smile. Just like you do.,012_BaoBao_shy.mp3,3.84,062f5d487022db7ea126
+13,Bao Bao,sorry,I'm sorry. I should have told you first.,013_BaoBao_sorry.mp3,3.1,b0f7f74565bd57e2ae35
+14,Bao Bao,happy,Let's make it together tomorrow. Toby makes a Toby!,014_BaoBao_happy.mp3,3.86,0b0a818dd212fdd14a16
+15,Bao Bao,shy,No. Nobody ever made one.,015_BaoBao_shy.mp3,2.78,1d200798a04747205bad
+16,Bao Bao,laugh,Try saying that three times fast!,016_BaoBao_laugh.mp3,3.19,da69014acc8c1b68f76a
+17,Bao Bao,laugh,There's no Fufu bun!,017_BaoBao_laugh.mp3,2.8,3e6ba729bee5936247f0
+18,Mimi,excited,Ooh! What is it called?,018_Mimi_excited.mp3,1.82,b1fbde1966761eef1b88
+19,Mimi,surprised,The Toby! Like our friend Toby!,019_Mimi_surprised.mp3,2.44,bbb4991f52f6b801ca32
+20,Mimi,happy,"Then I'll have one Toby, please!",020_Mimi_happy.mp3,1.87,7866d8c6bd307afbfcb5
+21,Mimi,neutral,Mmm. This Toby is very soft.,021_Mimi_neutral.mp3,2.74,9d4ead3128d7a4e4ecfa
+22,Mimi,neutral,But this Toby is a little too salty.,022_Mimi_neutral.mp3,2.63,d24e219150cb473949b8
+23,Mimi,kind,That's all right. You can make a new Toby tomorrow.,023_Mimi_kind.mp3,2.94,f478408efae5b2f0952e
+24,Mimi,surprised,Who said you were salty?,024_Mimi_surprised.mp3,1.51,9c3163451f178e0c30e1
+25,Mimi,laugh,You only heard half of it! You need the whole story.,025_Mimi_laugh.mp3,3.79,b886b8c27b852eee4161
+26,Mimi,happy,Yes. But still a little too salty.,026_Mimi_happy.mp3,2.69,f7cd0edf32a636e1f2d9
+27,Mimi,laugh,There's no Fufu bun!,027_Mimi_laugh.mp3,2.28,065ec7fc0048520f9cde
+28,Toby1x,happy,"La, la, la. I'm so hungry. I'll go to Bao Bao's shop.",028_Toby1x_happy.mp3,3.12,a2cc06e37c7cb5870cf2
+29,Toby1x,surprised,Huh? Is Mimi talking about me?,029_Toby1x_surprised.mp3,2.04,8d480d40f3b5e7a98867
+30,Toby1x,surprised,Salty? I'm salty?,030_Toby1x_surprised.mp3,1.92,77fa16939f7ff2f581ad
+31,Toby1x,sad,"I'm flat, too?",031_Toby1x_sad.mp3,1.36,2835c2b88db93670822c
+32,Toby1x,scared,A new Toby? What about the old one?,032_Toby1x_scared.mp3,2.62,ad096e01680cf10a0a10
+33,Toby1x,surprised,Two? But there's only one of me!,033_Toby1x_surprised.mp3,2.08,6d19e8ca197e87a1d8b8
+34,Toby1x,scared,Sold out? Who bought me?,034_Toby1x_scared.mp3,1.9,7f961152fe89abdb49ae
+35,Toby1x,scared,"A bite? No, no, no!",035_Toby1x_scared.mp3,1.56,ba04f00879ad86cdc2db
+36,Toby1x,sad,They don't need a Toby?,036_Toby1x_sad.mp3,1.5,0439b706e0520c709984
+37,Toby1x,whisper,"Fufu, am I salty? Tell me the truth.",037_Toby1x_whisper.mp3,3.09,4d7f18582c085d502d25
+38,Toby1x,sad,Everyone says I'm salty. And flat.,038_Toby1x_sad.mp3,2.83,4ae1342509a50793ad94
+39,Toby1x,proud,So I'll be a new Toby. I'll be sweet. And round!,039_Toby1x_proud.mp3,3.49,fcb4168e3e45536f8536
+40,Toby1x,excited,"You take a big, big breath. Like this!",040_Toby1x_excited.mp3,2.57,6b6adf100be1f579c7f1
+41,Toby1x,kind,"Hello, sweet Fufu. You look as pretty as a flower today.",041_Toby1x_kind.mp3,3.66,23d682c39366dba83727
+42,Toby1x,kind,"Hello, dear friends. The new Toby is here.",042_Toby1x_kind.mp3,2.74,89f789fc7ee3a84cead2
+43,Toby1x,kind,I'm not salty now. I'm sweet.,043_Toby1x_kind.mp3,2.06,70abff2b8e1b2ca2b4ed
+44,Toby1x,sad,"You did, Mimi. And Bao Bao said I was flat.",044_Toby1x_sad.mp3,3.42,e9c1f94b9c22fc248b1c
+45,Toby1x,sad,"And you wanted to bite me, Kiki!",045_Toby1x_sad.mp3,1.95,7d906fc2217fd8e8ff46
+46,Toby1x,surprised,Toby... the bun?,046_Toby1x_surprised.mp3,1.61,1310f2a611609c882866
+47,Toby1x,curious,But why does a bun have my name?,047_Toby1x_curious.mp3,1.94,caf395d806abfc54d8e3
+48,Toby1x,shy,Really? You made it for me?,048_Toby1x_shy.mp3,2.31,76bc93c2c41433dea8cc
+49,Toby1x,sorry,"I'm sorry, too. I should have come and asked.",049_Toby1x_sorry.mp3,2.56,2b8d31da979b62f25d91
+50,Toby1x,proud,So I'm the yummiest bun in town?,050_Toby1x_proud.mp3,2.19,68d7933b805020c8bc4a
+51,Toby1x,excited,"Then, Bao Bao, put some more honey in Toby!",051_Toby1x_excited.mp3,2.81,1e33d53fd8fd92429461
+52,Toby1x,curious,And is there a bun called the Bao Bao?,052_Toby1x_curious.mp3,1.91,19e64bf24052bda9f4f4
+53,Toby1x,kind,Then I'll name one. The Bao Bao Bun!,053_Toby1x_kind.mp3,2.31,936bb0899fc992bafc58
+54,Toby1x,laugh,There's no Fufu bun!,054_Toby1x_laugh.mp3,2.11,038c357cbadca5b9f581
+55,Kiki,excited,"Bao Bao! I'll have two Tobys, please!",055_Kiki_excited.mp3,3.0,a956a39653750e8dd1d2
+56,Kiki,sad,Aww. I just wanted one bite of Toby.,056_Kiki_sad.mp3,3.32,45f3239af36b942fa6c9
+57,Kiki,happy,"I'll have something else, then. I don't need a Toby.",057_Kiki_happy.mp3,2.73,cabd48a3e8a2b170cb39
+58,Kiki,curious,Wait a minute. Which Toby?,058_Kiki_curious.mp3,2.11,db247247b518dc4c99fd
+59,Kiki,happy,And Toby really is sold out. Everybody loves it!,059_Kiki_happy.mp3,3.81,f434de421d36b141a478
+60,Kiki,laugh,There's no Fufu bun!,060_Kiki_laugh.mp3,2.41,f8cfe41b7a4383bb43ef
+61,Fufu,happy,"Oh, Toby. Why are you standing here all alone?",061_Fufu_happy.mp3,3.06,b081e253b6a2cb592ba6
+62,Fufu,curious,"Salty? Well, I've never tasted you.",062_Fufu_curious.mp3,2.85,e0ef77ad21132b0b90e5
+63,Fufu,curious,Round? How do you do that?,063_Fufu_curious.mp3,1.78,60776dba34bba9bfa26a
+64,Fufu,laugh,You're round! You're so round!,064_Fufu_laugh.mp3,3.12,09228a28905a9935ca16
+65,Fufu,scared,"Toby, you sound so strange.",065_Fufu_scared.mp3,2.66,dfe3b57f1a62e1b09db9
+66,Fufu,happy,"One Bao Bao, please. And one Fufu, too!",066_Fufu_happy.mp3,2.87,338306b009d7134efd05
+67,Fufu,happy,"Today I learned to get the whole story. If something you hear makes you sad, go and ask your friend first!",067_Fufu_happy.mp3,6.01,ce5cfe2e9a9ae184626a
+68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+69,Fufu,curious,You are at a shop. You want to see what there is to eat. You look at the...?,069_Fufu_curious.mp3,4.09,d253ea15e6ba1c1b3f45
+70,Fufu,neutral,Menu.,070_Fufu_neutral.mp3,0.7,3ed28cad2b42b068111d
+71,Fufu,curious,The buns were so good that there are none left. They are...?,071_Fufu_curious.mp3,3.58,19a1b595c9dd16fb4028
+72,Fufu,neutral,Sold out.,072_Fufu_neutral.mp3,0.92,f6d29da65c04a1fdb25c
+73,Fufu,curious,You only heard half of it? Don't be sad yet. Ask for...?,073_Fufu_curious.mp3,3.67,b1765b6f6ce02a1b47b4
+74,Fufu,neutral,The whole story.,074_Fufu_neutral.mp3,1.26,263dd0e07f7cf68f36b4
