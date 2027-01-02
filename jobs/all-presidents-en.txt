@@ -1,0 +1,83 @@
+Bao Bao
+<happy> The Club of Presidents
+<happy> Are there any snacks?
+<curious> Then what am I?
+<neutral> No, thank you. I'll be a member.
+<happy> That's all right. A club needs at least one.
+<happy> I can sweep.
+<neutral> Sweep, sweep, sweep. La, la, la.
+<laugh> All right! Wobble left, wobble right!
+<happy> Members play. And they help each other. And they eat snacks.
+<happy> No. If you want to do something, you say, want to come with me?
+<kind> Kiki, want to come with us?
+<happy> Of course! There's lots of room.
+<surprised> Me?
+<proud> Then President Bao Bao orders...
+<happy> Snack time!
+
+Kiki
+<excited> Let's start a tree house club!
+<surprised> No, no! It was my idea. I'm the president!
+<excited> Deal!
+<proud> President Kiki's first order! Everybody, sweep the floor!
+<happy> See? The club is going so well!
+<excited> Climb trees!
+<proud> The president says, climb!
+<surprised> Ollie! When did you get here?
+<scared> Wait! Then I'm the only president left!
+<proud> Yay! I'm the one and only president!
+<neutral> The president orders...
+<sad> They all went to play.
+<shy> Can I be a member, too?
+<happy> Yay, Mr. President!
+
+Toby1x
+<excited> Yay! I'll be the president!
+<excited> Then let's all be presidents!
+<neutral> You're a president, too.
+<proud> President Toby doesn't sweep. Presidents give orders.
+<proud> President Toby orders President Fufu to sweep!
+<excited> Run races!
+<proud> The president says, run!
+<curious> Hey. Who is laughing over there?
+<curious> What do members do?
+<excited> I quit, too! I want to be a member!
+<happy> Yes! You win!
+<happy> Yay, Mr. President!
+
+Mimi
+<proud> I'm the neatest. I should be the president.
+<excited> Deal!
+<surprised> A member? You'll be the only one!
+<proud> President Mimi orders President Toby to sweep!
+<neutral> What will the club do today?
+<excited> Dance!
+<sleepy> We've been giving orders for ages. We haven't played anything.
+<surprised> They don't give any orders?
+<happy> Me, too!
+<excited> Bao Bao goes first!
+<happy> Yay, Mr. President!
+
+Fufu
+<curious> I want to be the president, too.
+<excited> Deal!
+<proud> President Fufu orders, um. Who is left?
+<excited> Explore the woods!
+<sad> Being the president isn't fun.
+<shy> May I stop being the president?
+<happy> We can take turns. One each day!
+<happy> Yay, Mr. President!
+<happy> Today I learned about being a member. You don't have to be the boss. Just play together and help each other!
+<happy> Let's open Fufu's sticker book!
+<curious> Friends who like the same thing get together. They start a...?
+<neutral> Club.
+<curious> The one who leads the club is the...?
+<neutral> President.
+<curious> Everyone who plays and helps in the club is a...?
+<neutral> Member.
+
+Ollie
+<laugh> Ha, ha! Bao Bao, let's do it again!
+<happy> Bao Bao asked me to be a member. It's so much fun!
+<curious> But who is the president now?
+<happy> Yay, Mr. President!
