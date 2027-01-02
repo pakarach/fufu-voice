@@ -21,14 +21,17 @@ Kiki
 <excited> Deal!
 <proud> President Kiki's first order! Everybody, sweep the floor!
 <happy> See? The club is going so well!
+<surprised> There can't be two rule number ones!
 <excited> Climb trees!
 <proud> The president says, climb!
+<curious> What does that mean?
 <surprised> Ollie! When did you get here?
 <scared> Wait! Then I'm the only president left!
 <proud> Yay! I'm the one and only president!
 <neutral> The president orders...
 <sad> They all went to play.
 <shy> Can I be a member, too?
+<laugh> Wobble left, wobble right! This is better than giving orders!
 <happy> Yay, Mr. President!
 
 Toby1x
@@ -37,6 +40,7 @@ Toby1x
 <neutral> You're a president, too.
 <proud> President Toby doesn't sweep. Presidents give orders.
 <proud> President Toby orders President Fufu to sweep!
+<proud> Rule number one! You have to run up!
 <excited> Run races!
 <proud> The president says, run!
 <curious> Hey. Who is laughing over there?
@@ -50,6 +54,7 @@ Mimi
 <excited> Deal!
 <surprised> A member? You'll be the only one!
 <proud> President Mimi orders President Toby to sweep!
+<proud> Rule number one! Nobody goes up the stairs before me.
 <neutral> What will the club do today?
 <excited> Dance!
 <sleepy> We've been giving orders for ages. We haven't played anything.
@@ -63,6 +68,8 @@ Fufu
 <excited> Deal!
 <proud> President Fufu orders, um. Who is left?
 <excited> Explore the woods!
+<proud> Then we'll run to climb, and dance to explore!
+<shy> I don't know. I'm the president. I don't have to know.
 <sad> Being the president isn't fun.
 <shy> May I stop being the president?
 <happy> We can take turns. One each day!
@@ -79,5 +86,6 @@ Fufu
 Ollie
 <laugh> Ha, ha! Bao Bao, let's do it again!
 <happy> Bao Bao asked me to be a member. It's so much fun!
+<happy> Come here, Kiki! It's your turn to wobble!
 <curious> But who is the president now?
 <happy> Yay, Mr. President!

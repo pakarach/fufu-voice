@@ -9,6 +9,8 @@ Mimi
 <shy> Very big. It fills the whole room.
 <shy> It eats... socks.
 <scared> Yes! That's why one is always missing.
+<shy> Yes. The left one.
+<scared> Um. His name is Messy.
 <scared> No! Don't save me!
 <sad> Oh, dear.
 <sad> There is no tiger. I made it up.
@@ -19,6 +21,7 @@ Mimi
 <shy> Oh, Bao Bao.
 <curious> What game?
 <excited> Tidy, tidy, tidy!
+<shy> You left it here last week, Toby.
 <happy> Wow! I can see the floor! That was so much faster with you.
 <neutral> Hmm. I always have to make it perfectly straight.
 <happy> But today, it doesn't have to be perfect. Let's play!
@@ -30,6 +33,8 @@ Bao Bao
 <surprised> A tiger?
 <whisper> Then let's whisper. Is it a big tiger?
 <surprised> A tiger that eats socks?
+<curious> What's the tiger's name?
+<happy> What a cute name!
 <proud> We have to save her!
 <curious> Hey. I don't see a tiger.
 <laugh> Phew! I thought I was the only messy one!
@@ -45,6 +50,8 @@ Toby1x
 <surprised> A tiger?
 <excited> I want to see the tiger!
 <whisper> What does it eat?
+<surprised> So the tiger ate my missing sock?
+<sad> Aww. That one had little bones on it.
 <scared> Oh, no! Mimi is all alone with a tiger!
 <excited> One, two, three, charge!
 <surprised> There's just stuff all over the floor.
@@ -53,6 +60,8 @@ Toby1x
 <excited> Then let's tidy up together! We can make it a game!
 <excited> Get it all in the box before the tiger wakes up!
 <excited> Done! And the tiger is still asleep!
+<surprised> Ah! My bone sock!
+<laugh> The tiger gave it back!
 <happy> What shall we play?
 <laugh> Don't eat my socks!
 <laugh> Roar!

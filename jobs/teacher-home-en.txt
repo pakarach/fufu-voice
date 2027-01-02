@@ -8,6 +8,7 @@ Fufu
 <whisper> Let's test him.
 <neutral> Mr. Geo, what is two plus two?
 <curious> What do you do when you're not teaching?
+<curious> And who do you eat dinner with?
 <excited> What else do you do?
 <shy> I practice putting my hand up in the mirror. So I can be brave in class.
 <happy> We really got to know each other today!
@@ -37,6 +38,8 @@ Mr. Geo
 <happy> I have lots of hobbies.
 <happy> I spin the globe, close my eyes, and point. That's where I go in my dreams.
 <shy> The middle of the sea. I was wet all night!
+<happy> With my plant. His name is Mister Green.
+<shy> Not much. But he's a very good listener.
 <shy> I'm learning to dance. I'm not good yet, so I do it alone.
 <kind> So many! I'm still learning, too.
 <curious> And what about you two? What do you do at home?
@@ -57,6 +60,7 @@ Toby1x
 <whisper> Fufu, is this the real Mr. Geo?
 <scared> Five? That's not the real Mr. Geo!
 <excited> Wow! Where did you go last night?
+<curious> Does he talk?
 <surprised> There are things you're not good at?
 <happy> I talk to my shoes.
 <excited> Mr. Geo, teach me the neck spin!

@@ -16,9 +16,12 @@ Kiki
 <excited> Really? You like it?
 <excited> And then, a whale opened its mouth. It thought they were a snack!
 <proud> And then, the bun was so hot that the whale sneezed!
+<excited> And then, Toby's mom opened the door. She saw a wet car and a wet bun!
+<sad> It's over? But I've got lots more and thens!
 <excited> I'll be the whale! Chomp!
 <laugh> Ah, ah, achoo!
 <happy> My idea didn't go flat at all. It got so big!
+<sorry> I'm sorry I made your ideas go flat.
 <neutral> But...
 <laugh> But tomorrow, I want to be the bun!
 
@@ -33,6 +36,7 @@ Toby1x
 <surprised> Ah!
 <excited> Of course! And then, the bun had no legs, so it couldn't stop!
 <laugh> Achoo!
+<scared> And then she said, Toby, wipe the floor!
 <excited> Let's play it! I'll be the car!
 <excited> Vroom, vroom! I can't stop!
 <curious> Was it mine? Or Bao Bao's?
@@ -49,8 +53,10 @@ Mimi
 <surprised> Ah!
 <excited> And then, the car flew into the sea!
 <laugh> And then, they all flew back to Toby's house!
+<laugh> The end!
 <happy> I'll be the sea!
 <laugh> That was the best! Whose idea was it?
+<kind> That's all right. We can always blow them up again.
 <surprised> Huh?
 
 Bao Bao
@@ -61,9 +67,11 @@ Bao Bao
 <surprised> Ah!
 <laugh> A bun driving a car! I love it!
 <scared> Oh, no! Is the bun all right?
+<laugh> And then, the bun helped. It was as soft as a sponge!
 <happy> I'll be the bun. I was born for this!
 <laugh> Help! Buns have no legs!
 <kind> It was everyone's. We all built on one idea, bit by bit.
+<happy> Mine is nice and round again, too!
 <surprised> Huh?
 <laugh> That's a good but!
 

@@ -12,6 +12,7 @@ Fufu
 <shy> I would.
 <shy> Because I get seasick, too. I was too shy to say it.
 <happy> Because I like the sea more than I hate feeling dizzy.
+<curious> And swimming?
 <kind> Nobody is good at everything, Captain.
 <happy> Hey, that's better! Let's try rocking again.
 <excited> You're not green any more!
@@ -34,6 +35,7 @@ Captain Hippo
 <scared> Today? Um. The waves are too big today.
 <scared> Then it's too windy.
 <scared> Then, um, the fish aren't up yet.
+<scared> They're, um, jumping in their sleep.
 <scared> Rock left, rock... Oh, dear. I can't!
 <sad> So do I.
 <sad> Yes. I get seasick every single time.
@@ -43,17 +45,20 @@ Captain Hippo
 <happy> That's just like me!
 <proud> The best in town!
 <proud> I can do it with my eyes closed.
+<shy> Um. I'm good at floating. I float like a log.
 <happy> Thank you. I feel so much lighter now.
 <neutral> Look far, far away.
 <happy> Rock left, rock right, rock left.
 <cheer> Then get ready to sail!
 <shy> But slowly, please. Very, very slowly.
+<happy> Then I'll say so. I won't close my eyes all alone any more.
 <happy> Look far away!
 
 Kiki
 <excited> Captain, tell us about your trips at sea!
 <curious> You sailed with your eyes closed?
 <curious> But the water is as flat as a mirror.
+<curious> But they're jumping, right over there!
 <whisper> Fufu, the Captain is acting funny.
 <curious> You what?
 <excited> Then let's play boats right here! Rock left, rock right!
@@ -62,8 +67,10 @@ Kiki
 <curious> Why didn't you ever tell anyone?
 <happy> Captain, are you good at reading the stars?
 <happy> And tying knots?
+<laugh> Floating counts!
 <kind> So you only get seasick. That's no big deal!
 <proud> I never get seasick. I'll look after you both!
 <happy> When you feel dizzy, look far, far away. Look where the sky meets the sea.
 <excited> Yay! Let's go!
+<curious> And what if you feel dizzy again?
 <happy> Look far away!

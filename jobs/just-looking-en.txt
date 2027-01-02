@@ -17,6 +17,7 @@ Bao Bao
 <surprised> Three years! Doesn't it make you sad?
 <curious> You can take the smile home?
 <excited> Then I'll look the way you do!
+<shy> You're so kind.
 <happy> Hello, robot. My name is Bao Bao.
 <happy> You have pretty eyes. And your arms can move. You're so clever!
 <happy> Hey! The wiggly feeling is gone.
@@ -35,6 +36,7 @@ Kiki
 <whisper> What is it saying?
 <curious> Why don't you ask your mom?
 <curious> What do you want in there?
+<curious> What if one day the merry-go-round is gone?
 <laugh> You're telling it your name?
 <excited> Me, too! Hello, big bear. Here's a hug from over here!
 <curious> You don't want it any more?
@@ -51,6 +53,7 @@ Hoppy
 <shy> That merry-go-round. I've been looking at it for three years.
 <happy> Not at all. Looking makes me happy. I walk away still smiling.
 <kind> Of course. And it doesn't cost a thing.
+<kind> Then some child, somewhere, is smiling with it.
 <happy> Hello, merry-go-round. You're as pretty as ever.
 <kind> Well done, Bao Bao. Some grown-ups can't do that!
 <happy> See you again, everyone!

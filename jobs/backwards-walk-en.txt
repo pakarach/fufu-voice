@@ -3,6 +3,8 @@ Fufu
 <proud> Today, I'm walking backwards!
 <happy> But I can see where I've been. It's so pretty!
 <neutral> Then will you be my eyes, please?
+<curious> What's up ahead?
+<proud> I'm over it! You make very good eyes.
 <excited> Ah! A butterfly came out of the bush!
 <happy> It waited till we were gone. Then it came out.
 <excited> And the grass Toby stepped on is slowly standing up again!
@@ -30,6 +32,7 @@ Mimi
 <surprised> Fufu, why are you walking like that?
 <neutral> Be careful. You'll fall over!
 <happy> All right. Straight on. Straight on. A little to the left.
+<happy> There's a rock. Lift your feet up high!
 <surprised> Really? I never knew that.
 <curious> What is it?
 <scared> Toby, go faster!

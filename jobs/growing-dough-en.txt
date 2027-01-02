@@ -15,6 +15,7 @@ Ollie
 <sad> I know. It must have eaten something.
 <sad> I told it, you're so small. So it wants to be big!
 <whisper> Yes. There's no hurry to grow.
+<whisper> Go to sleep, little dough. Go to sleep.
 <whisper> Shh. We're talking to the dough.
 <scared> We can't! Auntie Bear said to just watch.
 <scared> Oh, no! It's coming over the top! I ruined Auntie Bear's dough!
@@ -48,6 +49,8 @@ Fufu
 <scared> It grows when we look. It grows when we don't!
 <curious> Eaten what?
 <whisper> Then tell it something else. Dear dough, small is cute, too.
+<happy> Let's sing it to sleep. Then it might stop growing.
+<surprised> Wait! Babies grow when they sleep!
 <scared> It doesn't say anything. It just keeps growing!
 <surprised> It was meant to grow?
 <excited> It's huge!

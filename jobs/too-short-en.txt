@@ -12,6 +12,7 @@ Toby1x
 <sad> You're so lucky. You're tall enough.
 <surprised> Me? How?
 <kind> I'm short, but I'm not scared at all.
+<laugh> You've got both!
 <excited> Ah! Then let's make our own Ferris wheel!
 <happy> We stand in a circle, and we all go round and round!
 <excited> I'm at the top! I can see Bao Bao's house! It's so tiny!
@@ -28,6 +29,7 @@ Mimi
 <laugh> Only your arms got longer!
 <neutral> Your ears are floppy. They don't go up.
 <surprised> Oh! Are you afraid of high places?
+<curious> What about me? I'm too short, and a little scared, too.
 <excited> How?
 <happy> Whoever is at the back is at the top. Tell us what you see!
 <laugh> I can see my mom waving!
