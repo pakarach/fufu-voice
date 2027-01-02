@@ -1,0 +1,79 @@
+Ollie
+<happy> Ollie's Big Splash
+<shy> I'll, um, stand in the sun for a while.
+<shy> Not yet. Um, now I have to count the palm trees.
+<scared> Then I'll count the leaves.
+<shy> No. I just, um, left my ears at home.
+<sad> I'm all out of excuses.
+<sad> Last time, I jumped in, and it was a really big splash.
+<sad> The water went all over everyone. One little kid even cried.
+<sad> I'm too big. Every time I play, the pool ends up empty.
+<neutral> It's all right. Watching you is fun enough.
+<shy> Well, a little. Just a very little.
+<curious> A soft one? I can try.
+<scared> Plop. Is that small enough?
+<sad> Nobody got wet. But that wasn't any fun.
+<excited> With all my might! The biggest splash in the world!
+<shy> But I can't. You're all here.
+<surprised> Really? Nobody would be mad?
+<curious> What about you, Mimi? You don't want to get your bow wet.
+<happy> We just ask, and move over a little? That's all?
+<scared> One, two. Oh, I'm so nervous.
+<excited> Three!
+<surprised> Everyone's laughing. Nobody is crying.
+<scared> Mimi! I'm sorry! Is your bow wet?
+<curious> What about your bow?
+<laugh> Ha, ha! So you had an excuse, too!
+<excited> Then get ready! Here I come, with all my might!
+<excited> Splash!
+
+Kiki
+<excited> The water park! I'm jumping in first!
+<excited> Come on, Ollie! The water is so nice and cool!
+<curious> Ollie, are you done with the sun?
+<whisper> Did he forget how to swim?
+<laugh> Your ears are right there on your head! They're huge!
+<curious> Is it, really?
+<neutral> Not one drop.
+<excited> Me! I want it twice!
+<excited> Ollie, with all your might!
+<laugh> I'm soaked! That was the best! Again!
+<excited> Splash!
+
+Fufu
+<excited> My turn! Here comes a little splash!
+<curious> Okay! Come in later!
+<whisper> And he usually loves the water the most.
+<curious> Ollie, are you feeling sick?
+<sad> So you've been standing here all by yourself?
+<excited> Me, too! I've been waiting for a big one all morning!
+<happy> If you want to get wet, stand in front. If you don't, stand back.
+<excited> Wow! It's raining all over the park!
+<happy> Ollie, that one splash will keep me cool until tomorrow!
+<excited> Splash!
+<happy> Today I learned about playing with all your might. Ask your friends first, and then go for it!
+<happy> Let's open Fufu's sticker book!
+<curious> You jump in, and water flies everywhere. It's a...?
+<neutral> Splash.
+<curious> You don't want to say the real reason, so you say something else. It's an...?
+<neutral> Excuse.
+<curious> You use every bit of strength you have. It's with...?
+<neutral> All your might.
+
+Mimi
+<happy> Just a tiny one for me. I don't want to get my bow wet.
+<curious> But there are only a few palm trees.
+<whisper> Fufu, Ollie is full of excuses today.
+<neutral> The water here only comes up to our ankles.
+<kind> You can tell me, Ollie.
+<curious> Then how about a very soft jump?
+<curious> Ollie, if nobody were here at all, how would you jump?
+<neutral> Then I'll ask everyone.
+<excited> Who wants to get splashed by Ollie? Raise your hand!
+<kind> I can stand over there where it's dry. Don't worry about me.
+<cheer> Nobody can splash like you, Ollie!
+<surprised> Oh! One drop. It landed right on my nose.
+<curious> It's cool. It feels kind of nice.
+<shy> Ollie, um, may I stand in front this time?
+<laugh> The bow was my own excuse! I wanted to get splashed all along!
+<excited> Splash!
