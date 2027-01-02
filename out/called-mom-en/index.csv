@@ -1,0 +1,78 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,shy,Did You Just Call Him Mommy?,001_BaoBao_shy.mp3,2.16,91ddb30a3560acdff975
+2,Bao Bao,excited,"Me, me! I had five pancakes this morning!",002_BaoBao_excited.mp3,3.85,8ef8e66af73bf0e1bfe6
+3,Bao Bao,happy,"Yes! They were so yummy, Mommy!",003_BaoBao_happy.mp3,3.03,cb30f8a81bdbaa9314fa
+4,Bao Bao,scared,No! I didn't say that.,004_BaoBao_scared.mp3,2.11,e5b05316b86d26e03f85
+5,Bao Bao,shy,I just said the wrong name.,005_BaoBao_shy.mp3,2.05,c975e801ba7b4ccb95f1
+6,Bao Bao,shy,"No, it's not. Pandas don't blush!",006_BaoBao_shy.mp3,3.25,0029feeeee08a42e1458
+7,Bao Bao,sad,I want to disappear.,007_BaoBao_sad.mp3,1.92,5d9882417ea64893688b
+8,Bao Bao,whisper,I'm never going to talk again. Not all day.,008_BaoBao_whisper.mp3,3.84,a28629a65ab9c1d19b46
+9,Bao Bao,sad,I was just yawning.,009_BaoBao_sad.mp3,1.85,8c2bd5239e82d035d79a
+10,Bao Bao,scared,Oops. I forgot.,010_BaoBao_scared.mp3,1.95,4fa819bea5150768b52c
+11,Bao Bao,sad,"Well, everybody laughed at me.",011_BaoBao_sad.mp3,2.67,86f38229eec077613c6d
+12,Bao Bao,surprised,You called Mr. Geo Mommy?,012_BaoBao_surprised.mp3,2.51,9d59ec333afcaf79105b
+13,Bao Bao,laugh,You've all done it?,013_BaoBao_laugh.mp3,2.29,7b303c9cdba33cdc19a3
+14,Bao Bao,curious,"What about you, Mr. Geo? Did you ever get a name wrong?",014_BaoBao_curious.mp3,3.68,8441ae31b7c1adb0cb2f
+15,Bao Bao,laugh,You called the Mayor Mommy!,015_BaoBao_laugh.mp3,3.02,a3431c3393cae0ebe546
+16,Bao Bao,curious,What did the Mayor say?,016_BaoBao_curious.mp3,1.37,8defdee5372a67fbba5b
+17,Bao Bao,laugh,The Mayor is so nice!,017_BaoBao_laugh.mp3,3.09,e12f12edc762b187cc3e
+18,Bao Bao,curious,Happy? Why?,018_BaoBao_curious.mp3,1.86,41d259f688cdb4afa1ac
+19,Bao Bao,shy,I do feel safe with you.,019_BaoBao_shy.mp3,2.08,4f83da291722b933bbc6
+20,Bao Bao,happy,"Goodbye, Mr. Geo! Mr. Geo! I got it right!",020_BaoBao_happy.mp3,3.96,520936e686ac7ff3a3cd
+21,Bao Bao,laugh,"Yes, Mommy!",021_BaoBao_laugh.mp3,2.09,7080123277c3e4d2e46f
+22,Mr. Geo,happy,Who wants to tell us about their morning?,022_MrGeo_happy.mp3,1.78,9d580452536e23b76d73
+23,Mr. Geo,surprised,Wow! Five pancakes?,023_MrGeo_surprised.mp3,2.33,73e69b5cfd6a9d9bbc13
+24,Mr. Geo,kind,"That's all right, Bao Bao.",024_MrGeo_kind.mp3,1.42,96ba182a6149f859fc4c
+25,Mr. Geo,happy,"All right, everyone. Let's sing a song.",025_MrGeo_happy.mp3,2.57,e3e23acc5053788ba033
+26,Mr. Geo,curious,"Bao Bao, which song would you like?",026_MrGeo_curious.mp3,1.86,8050358cb29e271d8da5
+27,Mr. Geo,curious,"Would you like some water, Bao Bao?",027_MrGeo_curious.mp3,1.5,9d4de65675fcc730e3a5
+28,Mr. Geo,shy,"Um. Me? Oh, no. Never.",028_MrGeo_shy.mp3,2.55,7528cec2cf36d61024da
+29,Mr. Geo,shy,"All right, all right. I'll tell you.",029_MrGeo_shy.mp3,2.42,b21eb4f29e500eeb87c7
+30,Mr. Geo,shy,"On my very first day here, I was so nervous.",030_MrGeo_shy.mp3,3.59,9b2d5cbd2679f6d86c95
+31,Mr. Geo,sorry,"I walked up to the Mayor and I said, good morning, Mommy.",031_MrGeo_sorry.mp3,3.48,c77ecdbd23dc01c93c0b
+32,Mr. Geo,happy,"He said, good morning, my dear. Did you eat your breakfast?",032_MrGeo_happy.mp3,3.31,34416062eb9bda9bf7d9
+33,Mr. Geo,kind,"To tell the truth, I was happy when you called me Mommy.",033_MrGeo_kind.mp3,3.29,9599a585224d5a384c22
+34,Mr. Geo,kind,You love your mommy so much. That word slips out when you feel safe.,034_MrGeo_kind.mp3,4.75,dc89dfe53d5b1310a354
+35,Mr. Geo,happy,"Time to go home, children. See you tomorrow!",035_MrGeo_happy.mp3,2.43,2830bdc3af36153a75b5
+36,Mr. Geo,happy,"Goodbye, my dears. Did you eat your breakfast?",036_MrGeo_happy.mp3,2.51,c195b8397a403cfb7f98
+37,Toby1x,curious,Huh?,037_Toby1x_curious.mp3,0.41,30c077b15ff1d92c9b3d
+38,Toby1x,happy,"Yes, you did. I heard you. It was very clear!",038_Toby1x_happy.mp3,2.86,98fdf7dd93a80fc47c40
+39,Toby1x,curious,He's shaking his head. He really isn't talking!,039_Toby1x_curious.mp3,2.77,982ec421ae3602752bef
+40,Toby1x,excited,I know! He wants to fly!,040_Toby1x_excited.mp3,2.02,fdc4917f47de08c47fa7
+41,Toby1x,excited,He talked! Bao Bao talked!,041_Toby1x_excited.mp3,2.08,fedf94e2b3e5eb61896a
+42,Toby1x,laugh,A tree! What did the tree say?,042_Toby1x_laugh.mp3,2.64,08d5f45ea7a536e7033a
+43,Toby1x,shy,I once hugged a lamp post. I thought it was my uncle.,043_Toby1x_shy.mp3,3.14,30f5f866ab2304cd2b31
+44,Toby1x,laugh,You called the Mayor Mommy!,044_Toby1x_laugh.mp3,2.26,e7050694299fcb14fa7e
+45,Toby1x,happy,"Bye, Mommy!",045_Toby1x_happy.mp3,0.78,a7d76cbe95275c949193
+46,Toby1x,surprised,Oops.,046_Toby1x_surprised.mp3,0.53,49fb14bf9ba398d16623
+47,Toby1x,laugh,"Yes, Mommy!",047_Toby1x_laugh.mp3,1.68,aedc8efffae100d2f241
+48,Mimi,surprised,Wait. What did Bao Bao just call Mr. Geo?,048_Mimi_surprised.mp3,3.1,3e79eb777316ca0a37e5
+49,Mimi,curious,"Bao Bao, you are starting to blush!",049_Mimi_curious.mp3,2.49,733803a8fa2c59f15ad5
+50,Mimi,sad,It's so quiet without Bao Bao.,050_Mimi_sad.mp3,2.22,264b22673eeecdf98b3d
+51,Mimi,neutral,No. He wants a hug.,051_Mimi_neutral.mp3,1.64,98c597627e5b3b901108
+52,Mimi,kind,"Are you still feeling shy, Bao Bao?",052_Mimi_kind.mp3,1.95,6a6c4e3e32b2ab4045eb
+53,Mimi,shy,And I waved hello to someone nice in a mirror.,053_Mimi_shy.mp3,2.62,d3045c6d1c56bd43e28e
+54,Mimi,shy,It was me.,054_Mimi_shy.mp3,1.06,14749467d32c8a0c0dba
+55,Mimi,kind,Yes. It happens to everyone.,055_Mimi_kind.mp3,2.16,d3f6809c0c845f108f65
+56,Mimi,laugh,You called the Mayor Mommy!,056_Mimi_laugh.mp3,2.67,08f370834a0bcc69c6f7
+57,Mimi,laugh,Now Toby is blushing!,057_Mimi_laugh.mp3,2.34,500b8cc17609c16f3a12
+58,Mimi,laugh,"Yes, Mommy!",058_Mimi_laugh.mp3,1.66,60c295c0a39f30b99f26
+59,Kiki,laugh,Mommy! He called Mr. Geo Mommy!,059_Kiki_laugh.mp3,3.89,9f2d6580bbe64b23b097
+60,Kiki,happy,"Yes, you do. You're as red as a tomato!",060_Kiki_happy.mp3,3.16,6037ba90bafb21bc9a40
+61,Kiki,curious,He put up two hands. What does that mean?,061_Kiki_curious.mp3,2.78,66f7ec450b0d0164639c
+62,Kiki,happy,No. He's a tree!,062_Kiki_happy.mp3,1.8,4d9e9f9d6384ec176549
+63,Kiki,sorry,I'm sorry. I laughed the loudest.,063_Kiki_sorry.mp3,2.59,8f11ec46790fe6fdb022
+64,Kiki,shy,"But, um, I did it once, too.",064_Kiki_shy.mp3,2.8,1bb8d31d5cf4e30bf53b
+65,Kiki,shy,No. I called a tree Daddy.,065_Kiki_shy.mp3,3.01,5ba06f0513a88766db09
+66,Kiki,laugh,Nothing. So I was cross with the tree!,066_Kiki_laugh.mp3,3.32,727ef6ebb0524daf2dcd
+67,Kiki,curious,"Mr. Geo, you're blushing!",067_Kiki_curious.mp3,2.36,2c22735444265fd52070
+68,Kiki,laugh,You called the Mayor Mommy!,068_Kiki_laugh.mp3,2.5,197806ef27b33f9657c3
+69,Kiki,laugh,"Yes, Mommy!",069_Kiki_laugh.mp3,1.83,e7cf13f87b1a36f6a099
+70,Fufu,happy,"Today I learned that it happens to everyone. If you slip up and feel shy, it's okay. Your friends have done it, too!",070_Fufu_happy.mp3,6.66,2cc795f249e77001f81a
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,Bao Bao called Mr. Geo Mommy. Oops! He used the...?,072_Fufu_curious.mp3,3.89,30254786d8bcc491f4f1
+73,Fufu,neutral,Wrong name.,073_Fufu_neutral.mp3,0.89,f5b7faf847e7a31b45aa
+74,Fufu,curious,"When you feel shy, your cheeks get warm and red. You...?",074_Fufu_curious.mp3,4.04,cc1006a420883cf38f08
+75,Fufu,neutral,Blush.,075_Fufu_neutral.mp3,0.69,5cd4154bca3d6b17b76c
+76,Fufu,curious,Kiki did it. Toby did it. Even Mr. Geo did it. It...?,076_Fufu_curious.mp3,4.28,dcfaf2d6cd8d04ad0847
+77,Fufu,neutral,Happens to everyone.,077_Fufu_neutral.mp3,1.34,4a40d61e7007ed9d13ee

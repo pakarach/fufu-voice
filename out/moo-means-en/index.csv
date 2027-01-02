@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,curious,What Does Moo Mean?,001_Mimi_curious.mp3,1.3,b6a3cce3a886b20cb75f
+2,Mimi,happy,"Hello, Uncle Scoop. The cow keeps saying moo!",002_Mimi_happy.mp3,3.23,93272f1aba8783067b2f
+3,Mimi,proud,Don't worry. I'll be your interpreter!,003_Mimi_proud.mp3,2.13,0a6d3f919c51ab7b6637
+4,Mimi,proud,It's a lot like cat.,004_Mimi_proud.mp3,1.43,d74e8e126f9822604169
+5,Mimi,neutral,"Excuse me, cow. What did you say?",005_Mimi_neutral.mp3,2.21,c2f16e96fdb7787fd668
+6,Mimi,proud,"That moo means, please dance for me, Mimi!",006_Mimi_proud.mp3,2.99,894f2304880949bca9f1
+7,Mimi,excited,"All right! Spin left, spin right, and bow!",007_Mimi_excited.mp3,3.66,9f45c283cd03cc6e2d30
+8,Mimi,curious,"You can do it, too?",008_Mimi_curious.mp3,1.15,ab1f9fbb1823f7e1171c
+9,Mimi,laugh,You ran off all alone! She didn't move.,009_Mimi_laugh.mp3,3.68,bd79f7b6f5bd34008a56
+10,Mimi,neutral,"Or are you just hungry, Bao Bao?",010_Mimi_neutral.mp3,1.86,8e3181ad8525512cd3ab
+11,Mimi,excited,It means a dance!,011_Mimi_excited.mp3,1.44,fe598eae0e722c2a3507
+12,Mimi,sorry,"Oops. Sorry, cow.",012_Mimi_sorry.mp3,1.68,a9f7e9ff4f9d0f872a36
+13,Mimi,surprised,You're right! I didn't see that.,013_Mimi_surprised.mp3,2.17,b2d98ebd729a3c5f7550
+14,Mimi,excited,Why do you rub your back?,014_Mimi_excited.mp3,1.55,bd50394c042199e01d27
+15,Mimi,surprised,An itch! She has an itchy back!,015_Mimi_surprised.mp3,2.52,ffaa04c9a16ed6060d24
+16,Mimi,shy,I got it all wrong. I was the one who wanted to dance.,016_Mimi_shy.mp3,3.84,e6f52eb8d9af1de273e5
+17,Mimi,curious,"This time, I'll watch closely first.",017_Mimi_curious.mp3,2.44,15af2aad0da7b35f30a3
+18,Mimi,neutral,Happy eyes. Swishy tail. And she's looking over here.,018_Mimi_neutral.mp3,3.67,46410705695cbbe09770
+19,Mimi,happy,"That moo means, thank you.",019_Mimi_happy.mp3,1.99,24db916216fb67cfb0c5
+20,Mimi,laugh,"That was Bao Bao's tummy! It means, I'm hungry!",020_Mimi_laugh.mp3,4.49,7d857f080d210ac9144a
+21,Mimi,laugh,Moo!,021_Mimi_laugh.mp3,1.64,5f359be787243576d353
+22,Uncle Scoop,happy,"Hello, children! I'm looking after the cow today.",022_UncleScoop_happy.mp3,3.31,e4777a555277c9e0709c
+23,Uncle Scoop,sad,"I know. Moo, moo, all morning. I can't understand her.",023_UncleScoop_sad.mp3,4.93,b18bfc9b0c8621618874
+24,Uncle Scoop,curious,"She's still mooing, you know.",024_UncleScoop_curious.mp3,1.54,24cde5809fa93bb058f5
+25,Uncle Scoop,sad,I don't think she wants to race.,025_UncleScoop_sad.mp3,1.79,377132388bba388c63db
+26,Uncle Scoop,neutral,I gave her lots of hay. She didn't take one bite.,026_UncleScoop_neutral.mp3,3.6,db12bbd24f8a3556f6ae
+27,Uncle Scoop,scared,"Oh, dear! You're all talking at once. Now I'm more mixed up!",027_UncleScoop_scared.mp3,3.81,2a03357946002582c4dc
+28,Uncle Scoop,curious,Hmm. I lean like that when I rub my back on a tree.,028_UncleScoop_curious.mp3,3.13,adca4e69dfb04fba6fce
+29,Uncle Scoop,happy,Because it itches!,029_UncleScoop_happy.mp3,1.54,4338e76d79b3252e98a0
+30,Uncle Scoop,kind,Is it here? Or here?,030_UncleScoop_kind.mp3,1.79,720b423ca52dc38fe63a
+31,Uncle Scoop,happy,"Well, well! She was itchy all morning. I'm sorry, cow.",031_UncleScoop_happy.mp3,4.57,5ac6c71940860af83df1
+32,Uncle Scoop,laugh,Even I understood that one!,032_UncleScoop_laugh.mp3,2.64,ce6350ec956d11b649ea
+33,Toby1x,surprised,You know how to speak cow?,033_Toby1x_surprised.mp3,1.48,304c07f139fefee952ea
+34,Toby1x,happy,Wow! She wants to see a dance!,034_Toby1x_happy.mp3,2.12,ebddb0cfe5e37ba437ff
+35,Toby1x,excited,I think you got it wrong. I'll be the interpreter!,035_Toby1x_excited.mp3,2.4,794669250ed133832aeb
+36,Toby1x,proud,"Moo means, let's have a race!",036_Toby1x_proud.mp3,2.0,698d7e8ab60ebf6ce5b3
+37,Toby1x,excited,"Come on, cow! One, two, three!",037_Toby1x_excited.mp3,2.86,46e21fab445c08ebc203
+38,Toby1x,sleepy,"Phew, phew. Cow, why didn't you run?",038_Toby1x_sleepy.mp3,4.01,8e478636dbcea7c3cd90
+39,Toby1x,excited,What does it mean?,039_Toby1x_excited.mp3,1.04,e57404473ef2962f14fa
+40,Toby1x,excited,It means a race!,040_Toby1x_excited.mp3,1.21,bb1a393c8c237aeadc7b
+41,Toby1x,curious,Doing what?,041_Toby1x_curious.mp3,0.68,759ddd630fb4bfe639c9
+42,Toby1x,excited,And she can't reach it!,042_Toby1x_excited.mp3,1.3,e7e7366f0940c255385c
+43,Toby1x,happy,She's eating now! She's eating a lot!,043_Toby1x_happy.mp3,2.26,1eb7b6ebb0e05b9a699e
+44,Toby1x,shy,And I was the one who wanted to race.,044_Toby1x_shy.mp3,2.15,29784bdae74f1b42fe2e
+45,Toby1x,laugh,Moo!,045_Toby1x_laugh.mp3,1.51,338cde7a79dfc098ecb9
+46,Bao Bao,happy,"Hi, everyone! That moo? I know what it means.",046_BaoBao_happy.mp3,3.79,d133be66c195a1c7a6e1
+47,Bao Bao,happy,"It means, time for lunch!",047_BaoBao_happy.mp3,2.06,e6ce673c4b49a80cc603
+48,Bao Bao,shy,"I am hungry. But she's hungry, too!",048_BaoBao_shy.mp3,3.78,6254aba4e2e74ec912f2
+49,Bao Bao,surprised,She didn't eat? This is serious!,049_BaoBao_surprised.mp3,2.94,0c536c257d90b14ee039
+50,Bao Bao,excited,It means a different lunch!,050_BaoBao_excited.mp3,2.0,64ddae28ab7f616f75d5
+51,Bao Bao,curious,She leans on the fence. What does that mean?,051_BaoBao_curious.mp3,3.08,ea674355340fa117d350
+52,Bao Bao,excited,Look! She closed her eyes. She loves it!,052_BaoBao_excited.mp3,3.58,c41fe3de2d5a1f56d3f3
+53,Bao Bao,proud,See? I told you she was hungry.,053_BaoBao_proud.mp3,2.66,8dd8fab1b1e7ec882cfc
+54,Bao Bao,curious,"And what does grumble, grumble mean?",054_BaoBao_curious.mp3,2.74,3698f0bd593d0ee5409a
+55,Bao Bao,shy,That one is exactly right.,055_BaoBao_shy.mp3,2.36,dcdb0db923b6fae6e307
+56,Ollie,kind,"Everyone, could you be a little quieter? She's scared.",056_Ollie_kind.mp3,3.54,74c91d0a62f51b6926f4
+57,Ollie,curious,I've been watching her for a while. She keeps doing this.,057_Ollie_curious.mp3,3.41,76832c35846abd71a2ee
+58,Ollie,neutral,"Every time she moos, she leans toward the fence.",058_Ollie_neutral.mp3,3.21,cb5edcf61b9c97763cac
+59,Ollie,shy,I don't know what moo means. So I have to watch closely.,059_Ollie_shy.mp3,3.9,abd31934952c036800b1
+60,Ollie,kind,"Uncle Scoop, could you give her a scratch?",060_Ollie_kind.mp3,2.53,8c844b9f413efad3d718
+61,Ollie,happy,She's saying something again.,061_Ollie_happy.mp3,1.73,a8f68fcbf8953820f03f
+62,Ollie,curious,That wasn't the cow. Who was that?,062_Ollie_curious.mp3,2.55,1b1849e6600e00e0a2f0
+63,Ollie,laugh,Moo!,063_Ollie_laugh.mp3,1.76,c9f4e8186321ec7d8f18
+64,Fufu,happy,"Today I learned to watch closely. When someone can't tell us, we can still look and see!",064_Fufu_happy.mp3,5.1,e2c8104bc073ba2d6957
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,Someone who listens in one language and tells us in another is an...?,066_Fufu_curious.mp3,3.77,ad50fced9d79627a32d8
+67,Fufu,neutral,Interpreter.,067_Fufu_neutral.mp3,0.86,97ee0fd39132ef4c9895
+68,Fufu,curious,"Your back feels tickly, and you want a scratch. You have an...?",068_Fufu_curious.mp3,3.65,69c9b21289585833dfb8
+69,Fufu,neutral,Itch.,069_Fufu_neutral.mp3,0.62,087e4339c1bb977482e3
+70,Fufu,curious,"Don't guess too fast. Look at the face, look at the tail. You...?",070_Fufu_curious.mp3,4.06,201ce76fb04c21331bc4
+71,Fufu,neutral,Watch closely.,071_Fufu_neutral.mp3,1.11,7b791c1489368102ce8b

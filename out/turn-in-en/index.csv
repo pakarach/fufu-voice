@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,sad,Ollie Turns Himself In,001_Ollie_sad.mp3,1.83,701634e1993cf6e77887
+2,Ollie,sad,"Hello, Mayor.",002_Ollie_sad.mp3,1.21,9915623f406bebce9eff
+3,Ollie,sorry,I came to turn myself in. I did something bad.,003_Ollie_sorry.mp3,3.97,f1326ee6a1ff21d4bce5
+4,Ollie,sad,I stepped on a flower.,004_Ollie_sad.mp3,1.78,388887acadd2ee35c6ad
+5,Ollie,sad,Just one. A little yellow one.,005_Ollie_sad.mp3,2.79,a4de43375303df4466fa
+6,Ollie,sad,You should make me stand over there.,006_Ollie_sad.mp3,2.08,9e832da384f6fab8a296
+7,Ollie,sad,But I'm so big. My feet are so big. It must have hurt.,007_Ollie_sad.mp3,5.55,4e1ad8919ac788dd451f
+8,Ollie,sad,No. I was stepping around a snail.,008_Ollie_sad.mp3,3.3,024e7252c274b7ae7f6e
+9,Ollie,sad,Yes. I didn't look on the other side.,009_Ollie_sad.mp3,3.25,300729080525a9777ba1
+10,Ollie,surprised,You laughed?,010_Ollie_surprised.mp3,1.12,9f0eac45f917b9cd9817
+11,Ollie,kind,I know how you feel. My legs were shaking all the way here.,011_Ollie_kind.mp3,4.17,d8ad821563fdd77a956d
+12,Ollie,neutral,"It felt so heavy inside. When I said it, it got lighter.",012_Ollie_neutral.mp3,4.58,a7d881b802b88ce0f554
+13,Ollie,scared,Will the flower forgive me?,013_Ollie_scared.mp3,1.72,91f49a8f68b8b5d7d5cc
+14,Ollie,surprised,Here it is. This one. Oh!,014_Ollie_surprised.mp3,2.5,59506dddc2926b541c0c
+15,Ollie,sorry,"I'm sorry, flower. Next time, I'll look on both sides.",015_Ollie_sorry.mp3,4.28,fe682b5775988e559b02
+16,Ollie,shy,Does that mean it forgives me?,016_Ollie_shy.mp3,1.64,41ddbb2e64a855ff2eb7
+17,Ollie,happy,"Your turn, Mayor. We'll come with you.",017_Ollie_happy.mp3,2.2,4bc198aba4502bf344eb
+18,Ollie,kind,"That's all right. Walk slowly, and...",018_Ollie_kind.mp3,2.81,7d0252f90d10d4b9e2bc
+19,Ollie,happy,Look on both sides!,019_Ollie_happy.mp3,1.59,661bd346ced705ee4e07
+20,Mayor,happy,The police officer is at lunch. So I'm minding the police station!,020_Mayor_happy.mp3,4.17,320f7b675feba196bb14
+21,Mayor,proud,It's an easy job. Nothing ever happens here.,021_Mayor_proud.mp3,3.52,4466c6c5799e06b2f093
+22,Mayor,happy,"Oh, Ollie! Did you come to visit?",022_Mayor_happy.mp3,2.42,1015442d7596e137ad70
+23,Mayor,surprised,Turn yourself in? What did you do?,023_Mayor_surprised.mp3,2.72,1980dda53fd91fc7596a
+24,Mayor,curious,A flower. How many?,024_Mayor_curious.mp3,1.87,7166e051dfa27c4a242f
+25,Mayor,whisper,Um. What do I do now? The officer never told me.,025_Mayor_whisper.mp3,3.79,187c0bc9762ee3e637ef
+26,Mayor,scared,"Oh, no. I don't want to do that.",026_Mayor_scared.mp3,2.73,d4c7368e84dd046a5b70
+27,Mayor,kind,Did you step on it on purpose?,027_Mayor_kind.mp3,1.86,f8430c7400248a6e89f5
+28,Mayor,surprised,"You missed the snail, and you got the flower.",028_Mayor_surprised.mp3,3.03,486110b0cb5394cf3a77
+29,Mayor,curious,"My, my. This is a tricky one.",029_Mayor_curious.mp3,3.1,3645b883c9ff018bec74
+30,Mayor,surprised,Another one?,030_Mayor_surprised.mp3,1.08,1aa759827587e9bf01d9
+31,Mayor,scared,"Wait, wait! One at a time, please!",031_Mayor_scared.mp3,2.4,2171dc922c3201148685
+32,Mayor,sleepy,"Did you come to turn yourself in, too?",032_Mayor_sleepy.mp3,2.57,0160c7b6b00b7defaed7
+33,Mayor,laugh,"Ha, ha! Today everyone wants to tell the truth!",033_Mayor_laugh.mp3,4.68,15718ac277fd36b85f57
+34,Mayor,shy,"Then I'll tell the truth, too.",034_Mayor_shy.mp3,2.02,6154f1cb9550ec918c10
+35,Mayor,sorry,I sat on the police officer's hat. Now it's flat.,035_Mayor_sorry.mp3,3.87,ec49dad94df588d1382f
+36,Mayor,sad,I was afraid he would be cross. So I didn't say anything.,036_Mayor_sad.mp3,3.82,bee9afd047aa9176f732
+37,Mayor,curious,But you still came. Why?,037_Mayor_curious.mp3,2.24,4479bbb150f047263cbc
+38,Mayor,happy,Now I know what to do!,038_Mayor_happy.mp3,1.83,a61929d3770ad33d31db
+39,Mayor,kind,"Let's go and see that flower. And after that, the officer.",039_Mayor_kind.mp3,3.75,e089914bf3ea5d2b256a
+40,Mayor,kind,"Yes. And now you can forgive yourself, too.",040_Mayor_kind.mp3,3.27,657fc23b82dbc6b21689
+41,Mayor,shy,My legs are shaking.,041_Mayor_shy.mp3,1.85,b657c053b6438fdab84c
+42,Toby1x,scared,"Mayor! I'm turning myself in, too!",042_Toby1x_scared.mp3,2.23,774ca5dba31fd720e4ab
+43,Toby1x,sorry,I saw Ollie step on the flower. And I laughed.,043_Toby1x_sorry.mp3,3.13,db443359a37c32f55f72
+44,Toby1x,sad,I thought you were dancing with the snail.,044_Toby1x_sad.mp3,2.16,d1155c8c41c8c83d3a9f
+45,Toby1x,surprised,That was you? Fufu looked for it for so long!,045_Toby1x_surprised.mp3,3.34,a7684ad5f9a0c407d7f5
+46,Toby1x,curious,"What did you do, Mayor?",046_Toby1x_curious.mp3,1.29,12a2e47e41b3727e0ceb
+47,Toby1x,surprised,You sat on the hat!,047_Toby1x_surprised.mp3,1.28,6f96c0b2f98809c06e60
+48,Toby1x,excited,It's standing up again!,048_Toby1x_excited.mp3,1.39,298fdf1ea515c31a11ef
+49,Toby1x,happy,Look on both sides!,049_Toby1x_happy.mp3,1.26,ed45750c9c1f16b08ed3
+50,Kiki,scared,Out of my way! I'm turning myself in first!,050_Kiki_scared.mp3,2.92,389d7622d09dfdb2359e
+51,Kiki,sorry,"Last year, I ate Fufu's banana.",051_Kiki_sorry.mp3,2.89,34efe8be7bbfa3c352d2
+52,Kiki,surprised,That banana?,052_Kiki_surprised.mp3,1.11,b39f69455c26f9dc9e67
+53,Kiki,surprised,You sat on the hat!,053_Kiki_surprised.mp3,1.56,495a6cb67cce9c9c6694
+54,Kiki,happy,It's a little crooked. But it's still pretty.,054_Kiki_happy.mp3,2.7,b9c7abcaeb1affdb87ae
+55,Kiki,happy,Look on both sides!,055_Kiki_happy.mp3,1.54,48e76181003931dbe299
+56,Fufu,happy,Has anyone seen Ollie? Oh! Why is everyone here?,056_Fufu_happy.mp3,3.41,7bb9c95c4b2b196e7075
+57,Fufu,curious,"No. But, can I?",057_Fufu_curious.mp3,1.99,1f0932082b0fbc7b53db
+58,Fufu,shy,Then I'll turn myself in about the banana.,058_Fufu_shy.mp3,2.51,4762e7b6994d29ebca82
+59,Fufu,shy,"To tell the truth, it was Bao Bao's banana.",059_Fufu_shy.mp3,3.09,2f80dcd8b3ad3eb08c5f
+60,Fufu,surprised,You sat on the hat!,060_Fufu_surprised.mp3,1.48,3833f2879b277063a98c
+61,Fufu,kind,Let's go together.,061_Fufu_kind.mp3,1.15,97693069437481a181c3
+62,Fufu,happy,Look! It's nodding!,062_Fufu_happy.mp3,1.71,18d1a809850617b7f03e
+63,Fufu,happy,Look on both sides!,063_Fufu_happy.mp3,1.51,58b300eccd44f3dac146
+64,Fufu,happy,"Today I learned to forgive. Tell the truth, say sorry, and forgive yourself, too!",064_Fufu_happy.mp3,4.87,4d008723a787029e14cb
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,"The officer works here, and you can always ask for help. It's the...?",066_Fufu_curious.mp3,3.78,7cef59e36bf140cda5e6
+67,Fufu,neutral,Police station.,067_Fufu_neutral.mp3,1.03,a4f881984196cc205c1c
+68,Fufu,curious,"Ollie made a mistake, and he went and said so. You...?",068_Fufu_curious.mp3,3.45,52746f66f23ea20f0c5b
+69,Fufu,neutral,Tell the truth.,069_Fufu_neutral.mp3,0.78,e2c6f66161dc4ff2f749
+70,Fufu,curious,"They said sorry, and you're not cross any more. You...?",070_Fufu_curious.mp3,3.31,85cbb39c3cecf23d70e0
+71,Fufu,neutral,Forgive.,071_Fufu_neutral.mp3,0.74,c7ce27e522043c0698e9

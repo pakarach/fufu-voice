@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,proud,"Attention, Please!",001_Kiki_proud.mp3,1.39,5c3efb22a0998f760754
+2,Kiki,curious,"Fufu, what was that big voice we heard just now?",002_Kiki_curious.mp3,3.12,a03acedb4022d0b060d8
+3,Kiki,excited,"I can do that! Ding, dong! Attention, please!",003_Kiki_excited.mp3,3.45,85a29f2faff5b0e44adc
+4,Kiki,proud,"The passenger with the fluffy tail, please smile.",004_Kiki_proud.mp3,3.06,72b6b0802ffb5cab356f
+5,Kiki,excited,"Ding, dong! The passenger with the big ears, please wiggle them.",005_Kiki_excited.mp3,4.14,1991580c01420ddc8911
+6,Kiki,proud,Everybody does what my voice says!,006_Kiki_proud.mp3,2.51,a484059481239858c93e
+7,Kiki,excited,"Ding, dong! All passengers, take three steps back.",007_Kiki_excited.mp3,3.72,84823ded2df4f3abb5fa
+8,Kiki,happy,"Ding, dong! All passengers, go left. Oops! I mean, right.",008_Kiki_happy.mp3,4.81,26dc532232bbef513ec9
+9,Kiki,laugh,I don't know! I'm just saying things.,009_Kiki_laugh.mp3,2.78,3be44d7dd8a752884524
+10,Kiki,curious,A walk? In the airport?,010_Kiki_curious.mp3,2.16,77160e0e3b7113d7a051
+11,Kiki,whisper,I'll help him with an announcement.,011_Kiki_whisper.mp3,1.97,1ec1af49fb0f8a915082
+12,Kiki,excited,"Ding, dong! The passenger with the white hat, please go right.",012_Kiki_excited.mp3,3.79,6b838caba267a946239a
+13,Kiki,neutral,I don't know.,013_Kiki_neutral.mp3,0.85,e58185a498d455dfdcc7
+14,Kiki,excited,"Then, ding, dong! Please go left.",014_Kiki_excited.mp3,2.98,3908c2da39fbd4e02be6
+15,Kiki,scared,"I don't know that, either.",015_Kiki_scared.mp3,1.55,72ad0edb2c8aab56a0d4
+16,Kiki,surprised,Your plane? You have to catch a plane?,016_Kiki_surprised.mp3,2.81,c71a237d19804154f0bc
+17,Kiki,sorry,"I'm sorry, Captain. My announcements were only pretend. I don't know the way.",017_Kiki_sorry.mp3,5.21,c880c60e96f4d608bd5d
+18,Kiki,sad,You went to the bathroom two times because of me.,018_Kiki_sad.mp3,3.29,2d97a07f998b1eb1d657
+19,Kiki,curious,"But if nobody knows the way, what do we do?",019_Kiki_curious.mp3,2.94,f6c17b77577366dd036d
+20,Kiki,kind,I'll ask with you. Let's say it together.,020_Kiki_kind.mp3,2.51,2be190b16d2a139b9c49
+21,Kiki,happy,Excuse me! Which way to gate three?,021_Kiki_happy.mp3,2.51,35aef6269ffb38dcc834
+22,Kiki,proud,"Ding, dong! The passenger with the white hat, gate three is behind you.",022_Kiki_proud.mp3,4.37,d4e763e7f6fd9cff897d
+23,Kiki,laugh,I don't know. Let's ask the way!,023_Kiki_laugh.mp3,2.8,089010bc4d4f200449b6
+24,Fufu,excited,The airport is so big! I can see a plane!,024_Fufu_excited.mp3,3.24,91b3d3fbefade293c96c
+25,Fufu,happy,That's an announcement. It tells people where to go.,025_Fufu_happy.mp3,2.73,2d2bff06dccad80202cb
+26,Fufu,laugh,The passenger is smiling!,026_Fufu_laugh.mp3,2.42,2199a2f9cd907452b68c
+27,Fufu,laugh,He really did it!,027_Fufu_laugh.mp3,1.93,db01ae97e5fe14006a7d
+28,Fufu,happy,We stepped back. Now what?,028_Fufu_happy.mp3,1.98,f06195213972d096a244
+29,Fufu,curious,"Kiki, look. Someone is walking round and round.",029_Fufu_curious.mp3,3.13,a82c1a15b93132d578c3
+30,Fufu,happy,"Hello, Captain! Where are you going?",030_Fufu_happy.mp3,2.16,c5ddc94fbc684b03b160
+31,Fufu,curious,"What's on the right, Kiki?",031_Fufu_curious.mp3,1.4,c95eb58b5e921002bcb5
+32,Fufu,scared,"Kiki, what's on the left?",032_Fufu_scared.mp3,1.87,cb8901c008111e725de8
+33,Fufu,kind,Why didn't you tell anyone?,033_Fufu_kind.mp3,1.63,b32ed61b7db3bd2a2986
+34,Fufu,excited,They're pointing there. Gate three is right behind you!,034_Fufu_excited.mp3,2.92,11058ba7f08f4cd9b427
+35,Fufu,happy,And what about us? Which way is out?,035_Fufu_happy.mp3,2.22,3edae208c40e38b62188
+36,Fufu,happy,"Today I learned to ask the way. If you don't know, just ask. Even grown-ups do!",036_Fufu_happy.mp3,5.0,90995e1d5a6e7c761c51
+37,Fufu,happy,Let's open Fufu's sticker book!,037_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+38,Fufu,curious,"Ding, dong! A big voice tells everyone at the airport. It's an...?",038_Fufu_curious.mp3,4.22,2291c3e2be395b7c82d9
+39,Fufu,neutral,Announcement.,039_Fufu_neutral.mp3,0.87,bc658e7a6d4f576a60bd
+40,Fufu,curious,Someone who rides on a plane is a...?,040_Fufu_curious.mp3,2.28,d9d4159e08ac90676be3
+41,Fufu,neutral,Passenger.,041_Fufu_neutral.mp3,0.83,c39be541edb6b12a494a
+42,Fufu,curious,You don't know where to go. So you...?,042_Fufu_curious.mp3,2.3,a516ad68e1fa10fea1ec
+43,Fufu,neutral,Ask the way.,043_Fufu_neutral.mp3,0.93,77c4454c198a6c2077fd
+44,Ollie,surprised,"Big ears? Is that me? All right, then.",044_Ollie_surprised.mp3,3.42,f58d95ec146a53010ddd
+45,Ollie,happy,"One, two, three.",045_Ollie_happy.mp3,2.24,92a5df871d45dc3a0b58
+46,Ollie,curious,Left or right?,046_Ollie_curious.mp3,1.08,6163def76ae1ca9a2d71
+47,Ollie,surprised,That's Captain Hippo!,047_Ollie_surprised.mp3,1.51,3adb72d68633525dc03b
+48,Ollie,whisper,"Kiki, the Captain looks tired.",048_Ollie_whisper.mp3,2.57,8b3bbffd07481d00654b
+49,Ollie,surprised,Oh! Then why did you tell him that?,049_Ollie_surprised.mp3,2.43,eab8aa29c30d1e109047
+50,Ollie,surprised,Captains can get lost?,050_Ollie_surprised.mp3,1.87,514711ed83645e0e185a
+51,Ollie,kind,We ask the way.,051_Ollie_kind.mp3,1.16,08a4a3bd00562c2e62a5
+52,Ollie,happy,"We asked, and now we know!",052_Ollie_happy.mp3,2.15,aa974c644fe48bafe80e
+53,Captain Hippo,neutral,"Go left. Oops, right. Hmm. Or was it left?",053_CaptainHippo_neutral.mp3,4.09,44dd67cca5c570041829
+54,Captain Hippo,proud,"Ah! I'm, um, going for a walk. For my health.",054_CaptainHippo_proud.mp3,4.06,8039cc3c9c3eb2676aef
+55,Captain Hippo,shy,"Yes, yes. Five times round, so far.",055_CaptainHippo_shy.mp3,3.43,8c387d4c9e13cda81d55
+56,Captain Hippo,happy,"Go right! Thank you, airport voice!",056_CaptainHippo_happy.mp3,2.55,90f6cd0a1246405ea276
+57,Captain Hippo,sad,That was the bathroom. I'm back again.,057_CaptainHippo_sad.mp3,3.01,c5e654994808a2cda110
+58,Captain Hippo,happy,Go left! Off I go!,058_CaptainHippo_happy.mp3,2.04,62b35db2ea0145acb4ae
+59,Captain Hippo,sleepy,That was another bathroom.,059_CaptainHippo_sleepy.mp3,2.12,8549f57a91d865060a26
+60,Captain Hippo,sad,Oh dear. Will I ever catch my plane?,060_CaptainHippo_sad.mp3,3.23,478f9345d2e066fb587a
+61,Captain Hippo,shy,"The truth is, I'm lost.",061_CaptainHippo_shy.mp3,2.76,7e13e3ad0d51f1191114
+62,Captain Hippo,sad,"At sea, I never get lost. But in an airport, I always do.",062_CaptainHippo_sad.mp3,5.94,7e5460577c883f0ade16
+63,Captain Hippo,shy,"Well, I'm a captain. I was embarrassed.",063_CaptainHippo_shy.mp3,3.93,5eca5e17800c02e9af8a
+64,Captain Hippo,surprised,Oh! That voice was you?,064_CaptainHippo_surprised.mp3,2.01,5397c4614b1121765af3
+65,Captain Hippo,laugh,"That's all right. The second time, I really had to go!",065_CaptainHippo_laugh.mp3,4.45,857352048be8843f7775
+66,Captain Hippo,scared,Ask the way? I'm too shy.,066_CaptainHippo_scared.mp3,2.93,5c005821506e38ea5da7
+67,Captain Hippo,happy,Excuse me! Which way to gate three?,067_CaptainHippo_happy.mp3,2.74,68d43b476612d06cf90b
+68,Captain Hippo,surprised,Behind me? It was here all the time?,068_CaptainHippo_surprised.mp3,2.98,9c7795119ddd2f043eeb
+69,Captain Hippo,happy,"Thank you, children. I can catch my plane!",069_CaptainHippo_happy.mp3,2.99,706da088e971556da204
+70,Captain Hippo,curious,"Kiki, would you do one more announcement for me? A real one.",070_CaptainHippo_curious.mp3,4.06,5015c63716e1033a6fdd
+71,Captain Hippo,cheer,"Goodbye, everyone!",071_CaptainHippo_cheer.mp3,1.4,e895d0180481a3799a73

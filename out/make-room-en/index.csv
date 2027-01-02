@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,happy,Meet Jubjib,001_Fufu_happy.mp3,1.3,820cad0ec357ec7be9f2
+2,Fufu,excited,"Ollie, I brought a new friend!",002_Fufu_excited.mp3,1.93,20f4cd62032624d17b14
+3,Fufu,proud,Right here! Let me introduce you. This is Jubjib.,003_Fufu_proud.mp3,3.89,6b388a7440dfdd5ef97c
+4,Fufu,whisper,You can't see Jubjib. You have to imagine.,004_Fufu_whisper.mp3,3.23,44d399e42710d1e7efda
+5,Fufu,laugh,"Jubjib says, wow, Ollie is so big!",005_Fufu_laugh.mp3,4.06,24d7d5eb83a99e06e3fc
+6,Fufu,happy,About this big. With three ears!,006_Fufu_happy.mp3,2.7,9dd060acfd9ee8808760
+7,Fufu,scared,"Mimi, stop! Don't step on Jubjib!",007_Fufu_scared.mp3,2.52,515bf69cadfe2f31afda
+8,Fufu,whisper,You have to imagine. Three ears. This big.,008_Fufu_whisper.mp3,4.13,8164aab42139ccbe73a3
+9,Fufu,curious,"A skirt? Jubjib, are you wearing a skirt?",009_Fufu_curious.mp3,3.22,dbb6ecc88a9a91496853
+10,Fufu,laugh,"Jubjib says, sure, why not?",010_Fufu_laugh.mp3,2.95,e126f906263f77a7a506
+11,Fufu,happy,"Everybody, make room for Jubjib!",011_Fufu_happy.mp3,2.35,583ffd48e308c1f65140
+12,Fufu,neutral,A bit more. Jubjib does big moves.,012_Fufu_neutral.mp3,2.93,cdfc0ecec58ae3090c60
+13,Fufu,laugh,"Jubjib says, oops, sorry!",013_Fufu_laugh.mp3,3.0,9584441c1313c25ab555
+14,Fufu,happy,"Oh, Toby! How long have you been there?",014_Fufu_happy.mp3,2.36,8e2e045f2333369b5535
+15,Fufu,surprised,Toby...,015_Fufu_surprised.mp3,0.92,6a50571d4aaf66d2b59d
+16,Fufu,sorry,"I'm sorry, Toby. I was so busy with Jubjib.",016_Fufu_sorry.mp3,3.48,549bd04e1a59fbb111fa
+17,Fufu,curious,"Hmm? What's that, Jubjib?",017_Fufu_curious.mp3,1.68,1fa88b848bc24dd293ec
+18,Fufu,kind,"Jubjib says, I saw Toby from the very start.",018_Fufu_kind.mp3,3.32,b401d7b361cd054b72ce
+19,Fufu,kind,"And Jubjib says, Toby, come and take my place in the middle.",019_Fufu_kind.mp3,3.92,e8b8e740ea62059bfee6
+20,Fufu,surprised,"Oh! Can you hear Jubjib, too?",020_Fufu_surprised.mp3,2.02,b543711ff9c7151c36bd
+21,Fufu,excited,Really? Where?,021_Fufu_excited.mp3,1.37,ccb8c92c2592e48e1a9e
+22,Fufu,laugh,More room!,022_Fufu_laugh.mp3,1.66,d3c4d3bfb2287df6b7c4
+23,Fufu,happy,"Today I learned about someone new. When someone new comes, look for them, and make some room!",023_Fufu_happy.mp3,5.25,5ba3eeffaa7ad5ad025c
+24,Fufu,happy,Let's open Fufu's sticker book!,024_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+25,Fufu,curious,"Hello, this is Jubjib. You tell people a new friend's name. You...?",025_Fufu_curious.mp3,4.33,95eb8589eaa913169b30
+26,Fufu,neutral,Introduce.,026_Fufu_neutral.mp3,0.94,65f4195b24d82cba63cb
+27,Fufu,curious,"Your friend has no space, so you move over a little. You...?",027_Fufu_curious.mp3,3.66,f3d988523ac33d6856e8
+28,Fufu,neutral,Make room.,028_Fufu_neutral.mp3,0.86,7e5d10d3ecdc136204d7
+29,Fufu,curious,They just got here. They don't know anyone yet. They are...?,029_Fufu_curious.mp3,3.43,cd5b44c330570ad42178
+30,Fufu,neutral,Someone new.,030_Fufu_neutral.mp3,1.01,a0977c6522c8279136a9
+31,Ollie,happy,Fufu! Welcome to my house!,031_Ollie_happy.mp3,2.41,398d14163dda17423a49
+32,Ollie,curious,A new friend? Where?,032_Ollie_curious.mp3,1.79,b0209a9f2240d8651dbb
+33,Ollie,surprised,Here? But I don't see anyone.,033_Ollie_surprised.mp3,2.58,4894666d7df93b2d9245
+34,Ollie,happy,"Oh! Well, hello there, Jubjib.",034_Ollie_happy.mp3,2.16,fe2109b5962fe0cf7698
+35,Ollie,shy,Thank you. How big is Jubjib?,035_Ollie_shy.mp3,3.37,ec637c8a86592d89adf7
+36,Ollie,kind,Fufu's new friend. Right there by your foot.,036_Ollie_kind.mp3,3.03,bfad874c26edb26d7edf
+37,Ollie,happy,"I moved over. Is that enough, Jubjib?",037_Ollie_happy.mp3,2.29,03571370e0c53a2f2468
+38,Ollie,laugh,Jubjib stepped on my foot. It didn't hurt at all!,038_Ollie_laugh.mp3,4.13,96141d61030724d9331c
+39,Ollie,curious,"Hey, who is that over there?",039_Ollie_curious.mp3,1.77,8f7c9c5877a7d6b6dbf8
+40,Ollie,surprised,That was ages ago! Why didn't you come in?,040_Ollie_surprised.mp3,2.95,54bdc20aa94456c11cba
+41,Ollie,kind,Anywhere. We can make room for everyone.,041_Ollie_kind.mp3,3.06,f702f7e9a1a35e9df1be
+42,Ollie,happy,"Next time someone new comes, let's look for them first.",042_Ollie_happy.mp3,3.36,a5103a9b05c2011eedc3
+43,Ollie,scared,"As big as a house? Everybody, make more room!",043_Ollie_scared.mp3,3.72,f1055f05cbead7d08c1c
+44,Ollie,laugh,More room!,044_Ollie_laugh.mp3,1.95,fe6462e265ee6691a40b
+45,Mimi,happy,Ollie! Fufu! I'm here!,045_Mimi_happy.mp3,2.17,27827287f0efc49faff7
+46,Mimi,surprised,Eek! Who is Jubjib?,046_Mimi_surprised.mp3,1.92,34f030027c5c62f767c1
+47,Mimi,curious,I don't see anybody.,047_Mimi_curious.mp3,1.3,dae5b83334772f7c0195
+48,Mimi,excited,"Oh, I see! And a pink skirt, too!",048_Mimi_excited.mp3,2.86,fe059041e70a318c44ed
+49,Mimi,excited,Let's dance! Jubjib goes in the middle.,049_Mimi_excited.mp3,2.74,ad53bab82f481b3d3d93
+50,Mimi,laugh,Wow! Jubjib spins better than me!,050_Mimi_laugh.mp3,3.32,df3381ec576d9cb747d9
+51,Mimi,neutral,Nobody. Maybe it's Jubjib?,051_Mimi_neutral.mp3,2.28,b23dc8093b919ba16280
+52,Mimi,sorry,"I'm sorry, too.",052_Mimi_sorry.mp3,1.25,a6622cd8ea9c90fdcf01
+53,Mimi,excited,"One, two, three, spin!",053_Mimi_excited.mp3,2.63,cb4edea13ac75e6df302
+54,Mimi,kind,"The ones we can see, and the ones we can't.",054_Mimi_kind.mp3,2.79,b59b8ff0373ca2f0901e
+55,Mimi,laugh,More room!,055_Mimi_laugh.mp3,1.75,9fc99a8e94eb018dd804
+56,Toby1x,shy,Um. Hello. It's me. Toby.,056_Toby1x_shy.mp3,3.23,bf0d8635321dab0b42a4
+57,Toby1x,sad,Since Jubjib put the skirt on.,057_Toby1x_sad.mp3,2.2,dee217cceedb5eb88635
+58,Toby1x,sad,I waved. But nobody saw me.,058_Toby1x_sad.mp3,2.22,ac153b3ac81b90150252
+59,Toby1x,sad,"I thought maybe I was invisible, too.",059_Toby1x_sad.mp3,2.11,a7c5da1cf194173106f6
+60,Toby1x,sad,You all made room for Jubjib. But there was no room for me.,060_Toby1x_sad.mp3,3.79,8734a3846ded937814e1
+61,Toby1x,curious,What is Jubjib saying?,061_Toby1x_curious.mp3,1.47,1cab751a304d9e78e549
+62,Toby1x,shy,Really? Jubjib saw me?,062_Toby1x_shy.mp3,2.12,246c9993ceec968b7802
+63,Toby1x,curious,But then where will Jubjib stand?,063_Toby1x_curious.mp3,1.9,add683a0feb5009a606b
+64,Toby1x,excited,"Then let's dance! Jubjib, hold my paw!",064_Toby1x_excited.mp3,2.64,6878a4db5cadda678843
+65,Toby1x,laugh,Jubjib says I'm the best dancer of all!,065_Toby1x_laugh.mp3,3.13,2a3d46433f91c3021a64
+66,Toby1x,happy,Of course! Loud and clear!,066_Toby1x_happy.mp3,1.88,30c46426e32b8cc606ff
+67,Toby1x,happy,"You know, I brought a friend, too.",067_Toby1x_happy.mp3,1.62,a87788c7c9ec69879d17
+68,Toby1x,proud,Right here! This is Tubtub. He's as big as a house!,068_Toby1x_proud.mp3,3.92,1d7f7ffc10ec7703acbc
+69,Toby1x,laugh,More room!,069_Toby1x_laugh.mp3,1.66,6c0f5de5a4e06d0706a0
