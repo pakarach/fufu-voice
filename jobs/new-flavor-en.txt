@@ -1,0 +1,83 @@
+Bao Bao
+<curious> The Flavor Nobody Sells
+<curious> There's one I want, but I don't know what it's called.
+<neutral> It's cold, but it makes you feel warm.
+<happy> There is. I had it once, right here in this shop.
+<neutral> It's yummy. But that's not it.
+<neutral> That's very yummy, too. But it's not that one.
+<sad> No. I really want to find that flavor.
+<sorry> I'm sorry, Uncle Scoop.
+<curious> Fufu. It was raining so hard that day.
+<happy> The same one. We only had enough coins for one cup.
+<happy> And Fufu said, you go first, I'm not cold.
+<laugh> Shivering so hard that the spoon went clink, clink, clink!
+<kind> So we sat close together and took turns, bite by bite, until the rain stopped.
+<curious> Mmm.
+<surprised> That's it! That's the flavor!
+<sad> But it's strange. It's not warm like that day.
+<surprised> You're right. That flavor had Fufu in it.
+<excited> Fufu, come over here, quick!
+<happy> You go first, Fufu. I'm not cold today.
+<excited> You remember that day, too!
+<surprised> It's warm! Fufu, it's warm now!
+<shy> Well, you were late today. I missed you a little.
+<excited> Remember That Day is the best flavor ever!
+
+Uncle Scoop
+<happy> Welcome, kids! I have twelve flavors today!
+<kind> And you, Bao Bao? What flavor would you like?
+<curious> Tell me about it. What color? Sweet or sour?
+<proud> Then don't you worry. I'll find it for you!
+<excited> Try this first. Warm caramel!
+<excited> Then how about this? Volcano chocolate!
+<sad> That's all twelve. And it's not any of them?
+<sad> Then that flavor is not for sale. I've made ice cream all my life, and I don't know it.
+<surprised> Wait a minute! I remember that day!
+<happy> My machine was broken. All I had left was one cup of plain milk.
+<kind> Here, try it. This one is plain milk.
+<kind> Now I see. Some of the yummy part is something I can't put in.
+<laugh> Nobody put in a thing. The right friend just walked in, and that's not for sale, either.
+<happy> I've got it! I'll make a sign for flavor number thirteen!
+<proud> Remember That Day. You need two people or more.
+<laugh> Me, too. It was very cold on my toes!
+
+Toby1x
+<excited> Banana for me, with lots and lots of sprinkles!
+<surprised> Cold but warm? Is there such a thing?
+<whisper> Mimi, that's eight flavors already.
+<curious> And what flavor did Fufu have?
+<happy> Ha, ha! Then what?
+<surprised> Plain milk? That's the plainest one in the whole shop!
+<excited> I know! The rain! The rain is missing!
+<curious> Oh. Fufu is missing.
+<curious> Uncle Scoop, did somebody put something in it?
+<excited> Then Mimi and I can have it! Today I dropped my cone on Uncle Scoop's foot!
+<excited> Remember That Day is the best flavor ever!
+
+Mimi
+<happy> Strawberry for me, please.
+<whisper> Maybe Bao Bao just wants free tastes.
+<curious> Bao Bao, who was with you when you had that flavor?
+<laugh> But Fufu was shivering, right?
+<curious> The same cup, and the same flavor. So what's missing?
+<laugh> Toby, think again.
+<curious> What will you call it?
+<laugh> I'm going to remember that for a long, long time!
+<excited> Remember That Day is the best flavor ever!
+
+Fufu
+<excited> Bao Bao! There you are! I looked everywhere for you!
+<curious> Plain milk ice cream. Huh? Why does this feel familiar?
+<surprised> Oh! The rainy day! When the spoon went clink, clink!
+<happy> Every time I taste it, I remember that day. We squeezed up so close, we got warm.
+<curious> Bao Bao, why did you want this flavor all of a sudden?
+<kind> Then let's split the last bite, half and half.
+<excited> Remember That Day is the best flavor ever!
+<happy> Today I learned that plain things can taste the best, when they make you remember that day with a friend!
+<happy> Let's open Fufu's sticker book!
+<curious> Sweet, sour, salty, or chocolate. Each one is a...?
+<neutral> Flavor.
+<curious> You look in the shop, but you can't buy it. It's...?
+<neutral> Not for sale.
+<curious> One little taste, and an old day comes back to you. You...?
+<neutral> Remember that day.
