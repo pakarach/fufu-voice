@@ -1,0 +1,81 @@
+Bao Bao
+<happy> Don't Lift the Lid
+<happy> Yes, Mom! I'm the best at watching buns.
+<curious> Why not?
+<proud> I won't let any steam get away.
+<happy> Mmm, it smells so good. I'm right here, little buns.
+<proud> Yes! But don't lift the lid. Mom said so.
+<curious> I don't know. I can't see them.
+<neutral> No. I made a promise.
+<curious> I think there are eight. Or is it nine?
+<curious> Now I'm not so sure.
+<whisper> Now I'm all alone.
+<whisper> Hello, little buns. Are you okay? Is it dark in there?
+<scared> I'll just peek inside to see if you're okay. Just for a second.
+<surprised> Oh! The steam is getting away! Come back!
+<scared> It's closed! It's closed! Nobody saw that, right?
+<scared> No reason! I did not peek inside!
+<sad> Oh, no. I just told you, didn't I?
+<sad> I broke my promise. Now all the buns will be flat.
+<surprised> What? You did?
+<surprised> You, too, Mimi?
+<scared> Mom will be back soon. What do we do?
+<neutral> And now we really have to hold on and wait.
+<sorry> Mom, I'm sorry. I peeked inside. One time.
+<surprised> You peeked, too?
+<excited> Hold on!
+<excited> They're all so puffy!
+<happy> They're hot. We have to blow on them first.
+
+Mommy Bao Bao
+<happy> Bao Bao, please watch the buns for me. I'm going to pick some vegetables.
+<kind> There's only one rule. Don't lift the lid.
+<happy> Because buns need hot steam. If you open it, all the steam gets away.
+<happy> I'm back! How are the buns?
+<curious> Three times?
+<shy> Then I have something to say, too. I peeked at you through the window.
+<laugh> I couldn't hold on, either!
+<kind> Thank you for telling me the truth. Steam gets away, but we can make more.
+<happy> We just have to wait a little longer. Ready?
+<excited> It's time! You can lift the lid!
+
+Kiki
+<excited> Bao Bao! I could smell it from down the road!
+<happy> I won't open it. I'm just asking, are they ready yet?
+<curious> Then how do we know when they're ready?
+<happy> Just one peek inside. As tiny as an eyelash.
+<sad> Aw. All right.
+<excited> A hundred!
+<happy> I'll go and wash my hands.
+<curious> Bao Bao, why is it so foggy in here?
+<shy> Well, I have something to tell you.
+<sorry> When you were talking to Mimi, I peeked inside, too. One time.
+<scared> Then the steam got away three times!
+<scared> Hold on. I'll keep my paws behind my back!
+<sorry> I did, too.
+<excited> Hold on!
+<laugh> I said a hundred. I was so close!
+<sad> Aw! We have to hold on again?
+
+Mimi
+<happy> Me, too! Is it buns?
+<neutral> I think we should wait for Bao Bao's mom.
+<excited> Let's play a guessing game! How many buns are in there?
+<happy> Me, too! Then I'll be ready to eat.
+<surprised> Kiki didn't ask you about that.
+<shy> And I may have peeked a little, too.
+<sorry> I wanted to know if it was eight or nine.
+<kind> Let's tell her the truth. We'll stand with you.
+<sorry> And so did I.
+<excited> Hold on!
+<happy> One, two, three, four, five, six, seven, eight, nine!
+
+Fufu
+<happy> Today I learned to hold on and wait. Good things take time, and waiting is more fun with friends!
+<happy> Let's open Fufu's sticker book!
+<curious> Hot water goes up in the air like a little white cloud. It's...?
+<neutral> Steam.
+<curious> Open it just a little, and take a tiny look. You...?
+<neutral> Peek inside.
+<curious> You want it so much, but it's not time yet. So you...?
+<neutral> Hold on.
