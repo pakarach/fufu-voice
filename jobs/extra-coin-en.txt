@@ -1,0 +1,72 @@
+Toby1x
+<curious> One Coin Too Many
+<excited> Auntie Bear, I'd like to buy one apple, please!
+<proud> I have five coins. I saved them all by myself!
+<happy> Thank you, Auntie Bear!
+<happy> An apple! And I got change. One, two, three, four.
+<curious> Funny how?
+<curious> Let me count again. One, two, three, four. It's still four!
+<excited> Maybe my coins had a baby!
+<excited> So I got a free coin?
+<happy> What should I buy? Candy? Stickers? A balloon?
+<curious> What about her?
+<neutral> But she doesn't know that.
+<sad> Why does this coin feel heavier and heavier?
+<sad> It's not heavy in my hand. It's heavy in here.
+<shy> I'm going to give it back. Will she be mad at me?
+<neutral> Auntie Bear, um...
+<sorry> Auntie Bear, I have it. You gave me one coin too many.
+<shy> I almost spent it on a balloon.
+<curious> Do I have to be honest even when nobody knows?
+<happy> It's light in here now! It's not heavy anymore!
+<surprised> Oh, no! Then I'll have too much again!
+<curious> Then do I have to give something back?
+<laugh> Okay! You did help me count.
+<excited> Hooray! I got a present, too.
+<proud> No. I found out that I'm an honest dog!
+<surprised> Oh! I forgot to take it!
+<laugh> We have to count again!
+
+Auntie Bear
+<happy> Here you are, dear. One apple is two coins.
+<happy> Good for you! Here's your change. Oh, I have another customer!
+<neutral> Just a minute, dear. I'm looking for something. Where did it go?
+<sad> I've counted three times, and there's always one coin missing.
+<sad> I was saving up to buy a birthday present for my little niece.
+<surprised> Oh, my! It was my mistake?
+<kind> But you brought it back. Do you know what that is? That's being honest.
+<happy> Most of all when nobody knows.
+<happy> Thank you so much. Please, take another apple.
+<laugh> Ha, ha! This one is not a mistake. It's a gift.
+<happy> Let me count again, just for fun. One, two, three...
+<happy> It's all here! My niece will get her present.
+<kind> The most honest dog in the whole market.
+<laugh> Ha, ha! And I forgot to give it to you!
+
+Bao Bao
+<happy> What did you buy, Toby?
+<curious> Four coins? That sounds a little funny to me.
+<neutral> You had five, and you paid two. You should have three.
+<laugh> Ha, ha! Coins can't have babies.
+<neutral> Auntie Bear gave you one coin too many.
+<curious> Toby, what about Auntie Bear?
+<neutral> Now Auntie Bear has one coin missing.
+<neutral> That's right. She doesn't know. But you do.
+<curious> It weighs the same as before.
+<kind> You didn't do anything wrong. I'll go with you.
+<whisper> Toby, she must be looking for the coin.
+<happy> But I knew!
+<happy> You can give half of it to me!
+<curious> What? The apple?
+<curious> Toby, where's your first apple?
+<laugh> We have to count again!
+
+Fufu
+<happy> Today I learned to be honest. When we do the right thing, even if nobody sees, our hearts feel light!
+<happy> Let's open Fufu's sticker book!
+<curious> You paid too much, so the seller gives some coins back. That's your...?
+<neutral> Change.
+<curious> We're not sure how many there are. One, two, three... let's...?
+<neutral> Count again.
+<curious> You tell the truth, and you give back what isn't yours. You are...?
+<neutral> Honest.

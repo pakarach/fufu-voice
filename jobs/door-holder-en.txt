@@ -1,0 +1,85 @@
+Ollie
+<happy> Ollie Holds the Door
+<happy> It's story day with Granny Koala, and I'm the first one here!
+<happy> After you, Fufu. I'll hold the door.
+<shy> It's just a little thing.
+<happy> Come on in, Mimi.
+<neutral> And now it's my turn.
+<neutral> Oh. After you, Toby.
+<happy> Okay. Now I'm really going in.
+<sad> Come in.
+<neutral> That's all right. I can wait.
+<curious> If I let go, the door will close on somebody.
+<scared> I can't let go!
+<scared> Wait, Granny! I'm still outside!
+<curious> Found what? I can't hear!
+<sad> They're all laughing, and I don't know why.
+<sad> My arm is tired. My legs are tired.
+<sad> But if I let go, I'll have bad manners.
+<neutral> Come in, Mr. Geo.
+<sad> I can't. I'm the doorstop.
+<sad> Since before the story started.
+<surprised> Who? Who did I forget?
+<surprised> Me?
+<shy> Save some for me? I never thought of that.
+<curious> But if I let go, what about the next person?
+<surprised> Oh! They can open it by themselves!
+<happy> Thank you, Fufu! I'm in!
+<curious> From the beginning?
+<surprised> Hey! That bear is just like me!
+<curious> So what did the bear do?
+<happy> I like that ending.
+<happy> Wait! I'll get the door!
+<laugh> I'm joking! Let's all go together!
+
+Fufu
+<happy> Ollie, wait for me!
+<happy> Thank you! You have such good manners.
+<curious> Where's Ollie? He was just here.
+<happy> Ollie! There you are! I've got a place for you!
+<kind> Come on. This time I'll hold the door for you.
+<laugh> Ollie!
+<happy> Today I learned to save some for you. Be kind to your friends, and be kind to yourself, too!
+<happy> Let's open Fufu's sticker book!
+<curious> You say please and thank you, and you hold the door. You have good...?
+<neutral> Manners.
+<curious> You're holding on, and you have to keep holding on! You...?
+<neutral> Can't let go.
+<curious> You give kindness to everyone. And don't forget to...?
+<neutral> Save some for you.
+
+Mimi
+<happy> I'm here, too. Thank you, Ollie!
+<happy> He'll be here soon.
+<laugh> That's why we were laughing!
+<laugh> Ollie!
+
+Toby1x
+<excited> Wait! Here I come!
+<laugh> Ha, ha, ha! That bear is so funny!
+<excited> It's over! Let's go and play outside!
+<laugh> Ollie!
+
+Kiki
+<excited> Ollie! Keep it open!
+
+Bao Bao
+<happy> Me, too. I'm a little slow today.
+
+Granny Koala
+<happy> Children, the story is about to begin!
+<happy> Once upon a time, a bear opened a door, and there he found...
+<kind> You're just in time, Ollie. I'll start again from the beginning.
+<happy> This story is no fun without you.
+<happy> Once upon a time, a bear held the door for everyone and forgot to go inside.
+<happy> He went inside and had a nice warm dinner with his friends.
+
+Mr. Geo
+<happy> Hello, Ollie. Thank you for holding the door for me.
+<curious> Aren't you coming in?
+<curious> Since when?
+<kind> Ollie, holding the door for your friends is a lovely thing to do.
+<kind> But there's one friend you forgot to hold it for.
+<happy> You, Ollie.
+<kind> You have so much kindness. Give it to your friends, and save some for you.
+<happy> They can open it. It's not locked.

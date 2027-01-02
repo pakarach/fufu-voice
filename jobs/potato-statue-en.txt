@@ -1,0 +1,80 @@
+Mr. Geo
+<proud> The Mayor's Statue
+<proud> Hello, everyone! I've finished the statue of our mayor!
+<happy> I did. It took me seven whole days. Nobody has seen it yet.
+<proud> Ready? One, two, three... ta-da!
+<happy> So? Does it look like him?
+<curious> What are you two whispering about?
+<happy> Thank you! I used very good clay.
+<proud> That's his mane.
+<curious> Hmm. Now that I look at it, it does look a bit like...
+<sad> A potato.
+<sad> Oh, dear. I worked on it for seven days.
+<scared> The mayor is on his way! Quick, let's cover it up again!
+<scared> No, sir! I mean, yes, sir! But it's not ready!
+<scared> Mr. Mayor, no! Not yet!
+<sorry> I'm so sorry, sir. It looks just like a potato.
+<curious> You're not upset, sir?
+<shy> I almost broke it into pieces.
+<happy> Then I'm proud of it, too.
+<happy> Thank you. I always want to hear it.
+<excited> I have a great idea! I'll make a statue of everyone in town!
+<laugh> Ha, ha, ha!
+
+Kiki
+<excited> Did you make it all by yourself?
+<surprised> Uh...
+<whisper> It looks like a potato!
+<shy> Yes! So round. And what a nice color. Like something from the ground.
+<whisper> I thought it was growing roots.
+<surprised> The mayor!
+<sorry> I'm sorry, Mr. Geo. I didn't want to make you sad.
+<excited> Should we hide it behind a tree, too?
+<scared> Or the pond! The fish are so pretty!
+<surprised> What? It does?
+<happy> But I want to hug this one!
+<curious> Mr. Mayor, what should we call the statue?
+<laugh> Mayor Potato!
+<scared> Everyone?
+<laugh> Can I be a carrot, Mr. Geo?
+
+Mimi
+<happy> The mayor is going to be so happy!
+<surprised> Um...
+<whisper> Kiki, it looks like...
+<shy> I said, it's very... round.
+<curious> What's this part here, Mr. Geo?
+<surprised> The mayor!
+<sorry> And I was scared to tell you.
+<scared> Mr. Mayor, would you like to look at the sky first?
+<surprised> What? It does?
+<happy> Me, too!
+<happy> Next time I'll tell you the truth, Mr. Geo. But in a kind way.
+<laugh> Mayor Potato!
+<whisper> So, Kiki, which vegetable do you want to be?
+
+Mayor
+<happy> Hello, children! Hello, Mr. Geo! I hear there's a statue of me!
+<curious> Is it under that cloth? May I have a look?
+<laugh> Ha, ha! I can't wait any longer. Here I go!
+<neutral> Oh.
+<curious> A potato?
+<laugh> Ha, ha, ha! It looks exactly like me!
+<happy> When I was little, my mother called me her little potato!
+<kind> I haven't heard that name in such a long time.
+<happy> Why would I be? Look! You even made me smile.
+<neutral> The statues in other towns look so grumpy that children won't go near them.
+<kind> And that is the kind of statue I've always wanted.
+<kind> Don't you dare! I'm very proud of this potato.
+<proud> Mayor Potato!
+<laugh> Ha, ha, ha!
+
+Fufu
+<happy> Today I learned to be proud. What we make with care doesn't have to be perfect to make someone smile!
+<happy> Let's open Fufu's sticker book!
+<curious> It looks like a person, but it's made of clay, and it stands in the park. It's a...?
+<neutral> Statue.
+<curious> It's round and brown, it grows in the ground, and it makes yummy fries. It's a...?
+<neutral> Potato.
+<curious> You worked hard, and now you stand tall and smile. You feel...?
+<neutral> Proud.
