@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,The Lucky Leaf,001_Kiki_excited.mp3,1.25,224cf3aba8635d9000cb
+2,Kiki,excited,I found it! A leaf with four points! It's a lucky leaf!,002_Kiki_excited.mp3,4.21,2122211ac18d43f242ac
+3,Kiki,proud,I'll put it behind my ear. Then the luck can get in.,003_Kiki_proud.mp3,3.35,b743918915cc1e448864
+4,Kiki,happy,Watch this. I'll stand on one foot. I always fall over.,004_Kiki_happy.mp3,4.36,bb5435f5122f1aa204d9
+5,Kiki,excited,See? It really is lucky!,005_Kiki_excited.mp3,2.35,0caf89d183c2a759b589
+6,Kiki,excited,Now I'll spin around three times!,006_Kiki_excited.mp3,2.43,7cd8df295c1a8c0ba47b
+7,Kiki,proud,It wasn't me. It was the leaf.,007_Kiki_proud.mp3,2.33,56b61d86c2d0c7a70363
+8,Kiki,happy,I can even do math! Two plus two is four!,008_Kiki_happy.mp3,3.6,bba9dfb09c65a928feed
+9,Kiki,neutral,I was much slower before.,009_Kiki_neutral.mp3,1.91,0ec43cacd6d749c047a9
+10,Kiki,scared,"Don't say that, Toby! That's the scariest thing ever.",010_Kiki_scared.mp3,3.52,a819c9acb98502231b49
+11,Kiki,excited,"Next, I'll walk along this log. I've never made it to the end.",011_Kiki_excited.mp3,4.37,9f94fe2fc630c6f63029
+12,Kiki,happy,One step. Two steps. This is easy.,012_Kiki_happy.mp3,3.35,fe64fba2143fdcc3153f
+13,Kiki,excited,"I made it! I made it all the way! Thank you, leaf!",013_Kiki_excited.mp3,3.75,697d9491438748a92f67
+14,Kiki,surprised,Huh? The leaf! Where is the leaf?,014_Kiki_surprised.mp3,2.63,082ed1c322b62d8ff222
+15,Kiki,scared,A long time ago? So I did it without any luck?,015_Kiki_scared.mp3,3.95,03480e6880144ef18ccc
+16,Kiki,scared,I could have fallen! I could fall down right now!,016_Kiki_scared.mp3,3.56,fd3228c91bc1fad40b81
+17,Kiki,sad,It was just by chance.,017_Kiki_sad.mp3,1.91,98f108322629df873c16
+18,Kiki,shy,"Well, every day. At bedtime, too.",018_Kiki_shy.mp3,3.06,8e9c3dbed6b2cab67802
+19,Kiki,surprised,Skill? My very own?,019_Kiki_surprised.mp3,2.24,11073cda6f4579b5b452
+20,Kiki,curious,Then I'll try again. With no leaf.,020_Kiki_curious.mp3,2.36,31152175b937ec5a4c5d
+21,Kiki,scared,"My heart is going boom, boom.",021_Kiki_scared.mp3,2.35,063d8e5fd2dc53cc11f3
+22,Kiki,neutral,One step. Two steps. Three steps.,022_Kiki_neutral.mp3,3.45,108e851b89e6fbf8edb3
+23,Kiki,excited,I made it! I did it with my own skill!,023_Kiki_excited.mp3,3.21,0bf11d974aafff46b0a5
+24,Kiki,kind,"I still like the leaf, though. It made me brave enough to try.",024_Kiki_kind.mp3,3.68,30906a4fb505571cdf66
+25,Kiki,surprised,What? So it was never a lucky leaf at all?,025_Kiki_surprised.mp3,3.17,28697fa904f0a6866dfc
+26,Kiki,laugh,"Oh, well! Counting is not my skill yet!",026_Kiki_laugh.mp3,3.48,ca3d10ac269ae612749f
+27,Toby1x,surprised,Really? Then you'll be lucky all day long!,027_Toby1x_surprised.mp3,2.76,7647b77e8b5a3b4a70de
+28,Toby1x,excited,"One, two, three, four, five! You didn't fall!",028_Toby1x_excited.mp3,3.44,5c0146bf9c223576e59c
+29,Toby1x,excited,"Leaf, leaf, please make the sky blue!",029_Toby1x_excited.mp3,2.76,4d298a2ef8d70e72a99b
+30,Toby1x,surprised,The sky is blue!,030_Toby1x_surprised.mp3,1.54,093e31f27f9d8155b04b
+31,Toby1x,curious,What happens if you lose the leaf?,031_Toby1x_curious.mp3,1.76,2fc0af44a4db3eb5284a
+32,Toby1x,excited,"Go, Kiki! You've got the lucky leaf!",032_Toby1x_excited.mp3,2.23,79674a27cbbb6bf8085e
+33,Toby1x,whisper,That's Kiki's leaf!,033_Toby1x_whisper.mp3,1.55,8e3b09d480cf1b775a7d
+34,Toby1x,whisper,Should we tell Kiki?,034_Toby1x_whisper.mp3,1.4,e5972c4d11ebcd98f4ec
+35,Toby1x,shy,It's over there. It dropped off a long time ago.,035_Toby1x_shy.mp3,2.83,217ffc86a77715fed2eb
+36,Toby1x,happy,"That's right! You stood on one foot, and you spun, and you walked on a log!",036_Toby1x_happy.mp3,4.59,c9a561557be6d07bd6a2
+37,Toby1x,excited,And skill can't drop off! It stays with you!,037_Toby1x_excited.mp3,2.73,b9d27e0d889ff7391c42
+38,Toby1x,whisper,Just a little more.,038_Toby1x_whisper.mp3,1.37,c81a544c83a580975125
+39,Toby1x,excited,Hooray for Kiki!,039_Toby1x_excited.mp3,1.48,e5dbb9f7fc684d043a63
+40,Toby1x,surprised,Kiki! Mimi! I just counted. This leaf has five points!,040_Toby1x_surprised.mp3,3.93,5d9868b6129819f77ede
+41,Mimi,curious,Does luck go in through your ears?,041_Mimi_curious.mp3,1.99,dba034316b10bd2d713b
+42,Mimi,happy,"Wow! That was beautiful, Kiki!",042_Mimi_happy.mp3,2.76,1358031be8216974fd6a
+43,Mimi,laugh,"Toby, it was already blue.",043_Mimi_laugh.mp3,3.0,1925d6ce3d023090ed4d
+44,Mimi,kind,But you could do that before.,044_Mimi_kind.mp3,1.62,abaa38eb09386802d41e
+45,Mimi,surprised,"Toby, look at the ground.",045_Mimi_surprised.mp3,1.92,5d63e88ce2fc3fd2a97b
+46,Mimi,whisper,It must have dropped off when Kiki was spinning.,046_Mimi_whisper.mp3,2.98,5c26b429c54e13c0f647
+47,Mimi,whisper,Wait. Look. Kiki is doing so well.,047_Mimi_whisper.mp3,3.41,653b78856088cbf27323
+48,Mimi,kind,"But you didn't fall, Kiki.",048_Mimi_kind.mp3,1.66,eab376df2dfb45c489d4
+49,Mimi,curious,Once can be by chance. But you did it again and again.,049_Mimi_curious.mp3,3.92,5a3c80d5756de21c4530
+50,Mimi,curious,Do you practice a lot?,050_Mimi_curious.mp3,1.21,cfc3ba7dc95ca4b6ef6e
+51,Mimi,happy,Then it isn't luck at all. That's skill!,051_Mimi_happy.mp3,2.73,297babd3e9442f0c7b89
+52,Mimi,kind,It's okay to be scared. Your feet remember how.,052_Mimi_kind.mp3,3.1,6e91d7935b5c591de50b
+53,Mimi,excited,Hooray for Kiki!,053_Mimi_excited.mp3,1.55,10a55fb161527df8d01d
+54,Mimi,happy,Then keep it as a friend.,054_Mimi_happy.mp3,1.48,b941638d7754a5983f5e
+55,Mimi,laugh,"Ha, ha! You counted wrong!",055_Mimi_laugh.mp3,2.63,ce9db7960bb5e1bccab5
+56,Fufu,happy,"Today I learned about skill. When we practice every day, it stays with us, and it never drops off!",056_Fufu_happy.mp3,5.69,ea6d4ceb7bdd96a79a84
+57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+58,Fufu,curious,"You carry it, and you think good things will happen. It's...?",058_Fufu_curious.mp3,3.32,fd18e15051b8d1adfef5
+59,Fufu,neutral,Lucky.,059_Fufu_neutral.mp3,0.78,68e3823fba65475194e6
+60,Fufu,curious,Nobody planned it. It just happened. It was...?,060_Fufu_curious.mp3,3.28,000d80ab9be7760914a7
+61,Fufu,neutral,By chance.,061_Fufu_neutral.mp3,0.99,54c98d24e27742279d82
+62,Fufu,curious,"You practice and practice, until you can do it well. That's a...?",062_Fufu_curious.mp3,4.08,b84588e106430ff46df3
+63,Fufu,neutral,Skill.,063_Fufu_neutral.mp3,0.7,f66850894ccabde2ffb2

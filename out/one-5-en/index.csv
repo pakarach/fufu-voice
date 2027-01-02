@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Count the Snacks,,0,6cbc396c04cbb68a355c
+2,Mr. Geo,happy,"Today, we're counting one, two, three.",,0,fb31339c69a79a4b92a3
+3,Mr. Geo,happy,It's called Count the Snacks.,,0,76ee83714f67a07767ed
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's count before we eat!,,0,1fc87bd55606d154b819
+6,Mr. Geo,happy,"Count with me! One, two, three!",,0,78629edd911ee56468f2
+7,Mr. Geo,happy,Look! Here is a donut.,,0,c9f80b4588251f7caaae
+8,Mr. Geo,curious,How many donuts?,,0,ce7cdfb348a1a60fc5f3
+9,Mr. Geo,happy,Let's count the bananas!,,0,2236d0026ae9e602b5da
+10,Mr. Geo,curious,How many bananas?,,0,03b9fd7af82307f48c2e
+11,Mr. Geo,happy,Let's count the strawberries!,,0,d7c7f52667d747de3a2b
+12,Mr. Geo,curious,How many strawberries?,,0,7cc736b3341c6c817529
+13,Mr. Geo,happy,Let's count the cookies!,,0,59f583d504d4833d411d
+14,Mr. Geo,curious,How many cookies?,,0,3dc2122f78bb2eb2de47
+15,Mr. Geo,happy,Let's count the apples!,,0,4fbf77d0b57ddd3efbcf
+16,Mr. Geo,curious,How many apples?,,0,4b15bc307e5702c02d89
+17,Mr. Geo,excited,Can you clap three times? Ready!,,0,a5953e59ab2971881754
+18,Mr. Geo,happy,One!,018_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+19,Mr. Geo,happy,Two!,019_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+20,Mr. Geo,happy,Three!,020_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+21,Mr. Geo,happy,Let's play the picking game!,,0,86adc9694c958ee7dfcf
+22,Mr. Geo,curious,Where are two apples?,,0,3387fe09e80a778c85c9
+23,Mr. Geo,curious,Where are three bananas?,,0,363fcf25aeaa7012aa84
+24,Mr. Geo,curious,Where is one donut?,,0,eaf1336a634e44822c94
+25,Mr. Geo,curious,Where are three apples?,,0,a582d2f15590724b64fe
+26,Mr. Geo,kind,"One more time! One, two, three!",,0,1339f7d2c7d0a4b3ed2e
+27,Mr. Geo,cheer,Well done! You can count to three!,,0,413d0c818d7ebbe02b26
+28,Mr. Geo,surprised,Oh! One snack is missing!,,0,c1d907d95d8befd09eb8
+29,Mr. Geo,shy,Oops! It was yummy! Bye-bye!,,0,767c97a2c0248c057b57
+30,Kiki,excited,Come to Kiki's house! There are snacks!,,0,3e763afe56d81d7ee1e1
+31,Kiki,happy,One!,031_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+32,Kiki,excited,One donut!,,0,8bb406cc0f8cbfef9596
+33,Kiki,happy,One!,033_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+34,Kiki,happy,Two!,034_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+35,Kiki,excited,Two bananas!,035_Kiki_excited.mp3,1.32,ef17a9ca92a41ea3e370
+36,Kiki,laugh,Kiki's bananas! Don't let them go!,,0,6a9ce0cd22b194659ad7
+37,Kiki,happy,One!,037_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+38,Kiki,happy,Two!,038_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+39,Kiki,happy,Three!,039_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+40,Kiki,excited,Three strawberries!,,0,23d001b0f9ad659ec967
+41,Kiki,happy,All three are red and sweet!,,0,d7e71d9ed368bc5945ed
+42,Kiki,laugh,There are crumbs on your mustache!,,0,942d34889a3a08df6bbd
+43,Toby1x,happy,One!,043_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+44,Toby1x,excited,One donut!,,0,9fbd4cc0c004e90545c9
+45,Toby1x,laugh,Just one! Let's share it!,,0,e44fe0c750c118083058
+46,Toby1x,happy,One!,046_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+47,Toby1x,happy,Two!,047_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+48,Toby1x,excited,Two bananas!,,0,1d9045ee569e641cf445
+49,Toby1x,happy,One!,049_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+50,Toby1x,happy,Two!,050_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+51,Toby1x,happy,Three!,051_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+52,Toby1x,excited,Three strawberries!,,0,796e7053b7f0147c520f
+53,Ollie,happy,One!,053_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+54,Ollie,happy,Two!,054_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+55,Ollie,happy,Three!,055_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+56,Ollie,excited,Three cookies!,,0,ba984bf4de580cad50c8
+57,Ollie,happy,One!,057_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+58,Ollie,happy,Two!,058_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+59,Ollie,excited,Two apples!,,0,4a781d154d96912ee43d
+60,Ollie,laugh,We did it!,060_Ollie_laugh.mp3,1.94,1d9ec510e08119028c48
+61,Fufu,happy,One!,061_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+62,Fufu,happy,Two!,062_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+63,Fufu,happy,Three!,063_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+64,Fufu,excited,Three cookies!,,0,0b4d36c34ac19e9b10c2
+65,Fufu,laugh,"For Fufu, for Ollie, and for Mr. Geo!",,0,2353f660ef483b12239f
+66,Fufu,happy,One!,066_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+67,Fufu,happy,Two!,067_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+68,Fufu,excited,Two apples!,,0,47d2196ac78f462ccb28
+69,Fufu,laugh,We did it!,,0,552656f1dfe7a50ccf08
+70,Mimi,excited,Here! Two apples!,,0,dc8ec0d1305a74ebbb31
+71,Mimi,excited,Here! One donut!,,0,df50fef2df74092d5696
+72,Bao Bao,excited,Here! Three bananas!,,0,a826f8298f8e6b32c957
+73,Bao Bao,excited,Here! Three apples!,,0,255360df7631f6075712

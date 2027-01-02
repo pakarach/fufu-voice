@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Drip Drop Rain,,0,951a81781d5578e2f165
+2,Mr. Geo,happy,"Today, we're learning about rainy days.",,0,607a2b327b17cc4b2a1d
+3,Mr. Geo,happy,It's called Drip Drop Rain.,,0,4b5e35c78b2d1a962fd4
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Rainy days are fun too!,,0,4ef55a6faf865c01f0e8
+6,Mr. Geo,curious,"It falls from the cloud. Drip, drop. What is it?",,0,e8badcf494799fdc8402
+7,Mr. Geo,happy,Yes! It is the rain.,,0,f18b4ba8a4b34852f676
+8,Mr. Geo,excited,"Make rain with your fingers! Drip, drop!",,0,e479522ee830bd694906
+9,Mr. Geo,happy,"Bye-bye, rain!",,0,79601f14e5743514ec02
+10,Mr. Geo,curious,"It is green, it jumps and it loves rain. What is it?",,0,a3a921610d3cfca5d105
+11,Mr. Geo,happy,Yes! It is a frog.,,0,2308cf366ad8c7c7a8f2
+12,Mr. Geo,excited,"Jump like a frog! Ribbit, ribbit!",,0,2922cf412e39c1c40ae2
+13,Mr. Geo,happy,"Bye-bye, frog!",013_MrGeo_happy.mp3,1.01,29a68c868f56008089c3
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,It keeps us dry in the rain. What is it?,,0,7211421b3d44fb05d76e
+16,Mr. Geo,happy,Yes! It is an umbrella.,,0,8f9da7c7ca839166bdb7
+17,Mr. Geo,excited,Open your umbrella! Whoosh!,,0,b30454b161b4dbbc4451
+18,Mr. Geo,happy,"Bye-bye, umbrella!",018_MrGeo_happy.mp3,1.22,557b9cc26a5f764941a1
+19,Mr. Geo,curious,We wear them to splash in puddles. What is it?,,0,a20ea413f1ab01f46507
+20,Mr. Geo,happy,Yes! They are boots.,,0,5f5548d0898c09c6e200
+21,Mr. Geo,excited,"Splash in the puddles! Splash, splash!",,0,ba731ce2b3e8566d53c9
+22,Mr. Geo,happy,"Bye-bye, boots!",,0,1a5f772802e981bf946e
+23,Mr. Geo,curious,"What goes drip, drop?",,0,d83fd88c02e04322a1c5
+24,Mr. Geo,curious,Who loves to jump?,,0,c6fba3faed3899405e89
+25,Mr. Geo,curious,What keeps us dry?,,0,c0c9d68bb5d4e10e8c75
+26,Mr. Geo,curious,What do we wear on our feet?,,0,33e0792c48ac57df455c
+27,Mr. Geo,excited,Now the missing game! Look carefully.,027_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+28,Mr. Geo,curious,What's missing?,028_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+29,Mr. Geo,happy,That's right! The frog!,,0,a73dcd01b8fdaf754d51
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! Boots!,,0,b4f854d55a8b2e69b5df
+32,Mr. Geo,happy,Stand up! Let's play the moving game!,,0,cfdf9bb4237835675d9e
+33,Mr. Geo,excited,Show me the umbrella!,,0,64e2fb6a6bab9624da14
+34,Mr. Geo,excited,"Next, show me the rain!",,0,8ffcafc488ef97f00016
+35,Mr. Geo,excited,Now be the boots!,,0,1de2698ed7ab0759b436
+36,Mr. Geo,excited,Last one! Show me the frog!,,0,b1b9897c9050ac4d719c
+37,Mr. Geo,cheer,Well done! You know them all!,037_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+38,Mr. Geo,curious,How big should my umbrella be?,,0,4ad0a82490484fa2ea71
+39,Mr. Geo,laugh,I'll wear a raincoat! Bye-bye!,,0,d860465204551907a10d
+40,Bao Bao,excited,A cloud! Is it going to rain?,,0,ea2729ea8333c46ad03b
+41,Bao Bao,curious,Who is coming?,,0,d99f234e7d12833c5c87
+42,Bao Bao,excited,Rain!,,0,16f7488613188da853f5
+43,Bao Bao,excited,A frog!,,0,fc4aedf9cd82ad04dbb8
+44,Bao Bao,laugh,The frog is dancing in the rain!,,0,01479647d335470a789d
+45,Ollie,excited,Rain!,,0,2bfed8ff21d699c33062
+46,Ollie,laugh,A free shower for Ollie!,,0,de53a8fa09788335a608
+47,Ollie,curious,Here comes another one!,047_Ollie_curious.mp3,1.34,9828b29648f737392f7f
+48,Ollie,excited,A frog!,048_Ollie_excited.mp3,1.1,148bb38bbca828518fa5
+49,Ollie,laugh,Oops! Ollie splashed too hard!,,0,84b1a2a0320321355564
+50,Kiki,curious,It moved! What is it?,,0,d55d290a181aee7d0917
+51,Kiki,excited,An umbrella!,051_Kiki_excited.mp3,1.15,b7291a6c0395ab5e5753
+52,Kiki,excited,Boots!,,0,b0c986bd82a9bd100e0e
+53,Kiki,laugh,"Splish, splash! Water everywhere!",,0,7a2f535f8cc5fbf8fb24
+54,Toby1x,excited,An umbrella!,054_Toby1x_excited.mp3,1.04,36f7628a397e3f39aaa8
+55,Toby1x,laugh,Come under here with Toby!,,0,6448125f07b972aaeda4
+56,Toby1x,curious,Is there one more?,056_Toby1x_curious.mp3,0.93,999b4b3a7b0b66a530d0
+57,Toby1x,excited,Boots!,,0,6fcbaf5ed4a555420e55
+58,Mimi,excited,Rain!,058_Mimi_excited.mp3,0.89,5e701c47fc071042d6e2
+59,Mimi,excited,The frog!,059_Mimi_excited.mp3,0.99,e3c848b76ff332005993
+60,Mimi,excited,The umbrella!,060_Mimi_excited.mp3,1.05,d8c9bd4ec4d83676b9b8
+61,Mimi,excited,Boots!,,0,44c13511b971a5b7a07b
+62,Mimi,excited,The frog!,062_Mimi_excited.mp3,0.99,e3c848b76ff332005993
+63,Mimi,laugh,"Two! One for your head, and one for your body!",,0,1ac00289d11cfed3d8bc
+64,Fufu,excited,Rain!,,0,5218ac9f4a5d98b5720f
+65,Fufu,excited,The frog!,,0,70ff690c231962a62c33
+66,Fufu,excited,The umbrella!,,0,709d0fbe07c15c8da353
+67,Fufu,excited,Boots!,,0,a0e075d1d11f9bfb56c9
+68,Fufu,excited,Boots!,,0,a0e075d1d11f9bfb56c9

@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,Whose Bag Is It?,,0,91968b17f29e68964c1a
+2,Ollie,excited,"I'm going to visit my grandma, and I packed my own bag!",,0,aa17bbae968cf053ce24
+3,Ollie,happy,"My pajamas, some cookies for Grandma, and my little pillow.",,0,91d3cd034f79c22fe78b
+4,Ollie,happy,"Have a good trip, Hoppy!",,0,c9b7a1c14c5f211fdb9c
+5,Ollie,neutral,"While I wait, I'll have just one cookie.",,0,a974cacc1ce740d6d40d
+6,Ollie,surprised,Huh? Why is my bag full of paper?,,0,7987827e8b9d7ca0e45c
+7,Ollie,scared,My pajamas turned into letters!,,0,d17cb97ccab7677a95ff
+8,Ollie,scared,"Oh, no! It's a mix-up!",,0,cb5cb8149e20c4cf28f8
+9,Ollie,sad,My little pillow has never flown alone.,,0,5900c3b4581c4eab1470
+10,Ollie,scared,"We're looking for Hoppy! He has a blue bag, just like this one!",,0,41ff48eb95ef5c575b87
+11,Ollie,shy,"Oh, dear. Those are mine.",,0,efd7621f3e1345aef55a
+12,Ollie,shy,"The truth is, it's my fault, too.",,0,08c1e6262a37bda9d258
+13,Ollie,shy,"When you picked it up, I thought something was funny. But I didn't say so.",,0,b991afa9187f45bc18db
+14,Ollie,sad,He's a grown-up. I thought grown-ups never get mixed up.,,0,64b18853301d8eeddcff
+15,Ollie,happy,Okay. I will.,,0,448c26f2c8691e5d216e
+16,Ollie,happy,How pretty! Now my bag isn't like any other.,,0,5dd39719dc1303756be7
+17,Ollie,neutral,Check first. This one has a pink bow. It's mine!,,0,606bd3069a9e95525378
+18,Ollie,surprised,"Hoppy, wait! Something looks funny!",,0,ed595fcbb1227dcbc15e
+19,Ollie,happy,The plane is that way.,,0,62ea80b25b95c1987bf8
+20,Mimi,happy,Good for you! What's in it?,,0,1c1b882ddabdbda1fed6
+21,Mimi,surprised,Wow! Your bags look the same!,,0,639942f6499b6babc30d
+22,Mimi,curious,"Let me see. Letters, letters, and more letters!",,0,55fe52c5ae0ab48b543a
+23,Mimi,laugh,"Pajamas can't turn into letters, Ollie.",,0,e5a611883aa0c229d445
+24,Mimi,surprised,"Ollie, this is Hoppy's bag!",,0,ac9105c1c244f37e6bfb
+25,Mimi,scared,Then your bag is getting on the plane!,,0,bcf9ee4d491b458329e6
+26,Mimi,excited,"Come on, let's find him!",,0,33e2b6e72bbbd135d92c
+27,Mimi,excited,Hoppy! Wait!,,0,683e82fa3d050ad8c2f7
+28,Mimi,curious,Why not?,028_Mimi_curious.mp3,0.8,28a5de8387ccd02a8fe2
+29,Mimi,happy,And we should all check first.,,0,b5c30d9b85a2acce5ca3
+30,Mimi,excited,Put a bow on it! I have a pink one!,,0,aebcdb9ca7efdfb2e31d
+31,Hoppy,excited,"Hello, kids! I'm flying today, too!",,0,a3a68b92390b0a61575c
+32,Hoppy,laugh,"Ha, ha! So they do! You have good taste, Ollie.",,0,21639f0ed76eaf9b2ce9
+33,Hoppy,excited,"Oh, it's time! I have to go! The mail can't wait!",,0,7d7a67e53d25a9bd5db9
+34,Hoppy,surprised,"There you are! I was looking for you, too!",,0,1abc7acfb6ebe9fbad23
+35,Hoppy,laugh,"I opened my bag to get a letter, and out came fish pajamas!",,0,e4c912f1e1504934775f
+36,Hoppy,sorry,"I'm sorry, Ollie. I was in a hurry, and I took the wrong bag.",,0,34500000c205edfe6c21
+37,Hoppy,laugh,"Ha, ha! Grown-ups get mixed up all the time!",,0,251b598cd204f15f2118
+38,Hoppy,kind,Yesterday I wore two different socks to work. All day!,,0,a6f5e2306b28d8f082ca
+39,Hoppy,kind,"Next time, if something looks funny, just tell me. It really helps.",,0,9023dd1762e1d5595f65
+40,Hoppy,happy,"Can I have one, too? I'd love a bow.",,0,8b2f1ec76f0a03b6a85d
+41,Hoppy,shy,Oh! You're right. I'll take a yellow one.,,0,be6b03d72d1721cdd8f2
+42,Hoppy,proud,Check first. This one has a yellow bow. It's mine!,,0,699fbff5aa48059baa13
+43,Hoppy,excited,"Bye, everyone! The mail can't wait!",,0,1a08be849ed04eb27763
+44,Hoppy,surprised,"What is it, Ollie?",,0,5c7cedd0128aa8f949ed
+45,Hoppy,laugh,"Ha, ha! You see? Grown-ups have to check first, too!",,0,fde0171ec125987ec7da
+46,Kiki,happy,Ollie! Mimi! Where are you going?,,0,63e1a2038fbc917ea302
+47,Kiki,happy,"I just saw him! He was over there, scratching his head.",,0,dccaa2157ebc97a3bcf3
+48,Kiki,laugh,He was holding pajamas with fish on them!,,0,06e6c8e516d4462a71d5
+49,Kiki,laugh,They would never fit over your ears!,,0,019c95fda15eb209d6dc
+50,Kiki,curious,But they look the same. How can you tell?,,0,ab2c50b777ea6f0a8e11
+51,Kiki,laugh,"If you both have a bow, they'll look the same again!",,0,cc7f4184b0d8ee362836
+52,Fufu,happy,"Today I learned to check first. And when something looks funny, it's good to say so!",,0,79cba7ec2c67030899b3
+53,Fufu,happy,Let's open Fufu's sticker book!,053_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+54,Fufu,curious,This one and that one. I can't tell them apart! They...?,,0,82780d0b296413da1831
+55,Fufu,neutral,Look the same.,,0,39cecefcda8a1e8f885c
+56,Fufu,curious,"I have your bag, and you have mine! Oh, no! It's a...?",,0,6b7a0ca973d269634d45
+57,Fufu,neutral,Mix-up.,,0,8ac8d6b0a1a7bb732dfe
+58,Fufu,curious,Look for the name. Look for the bow. Before you take it...?,,0,299e2b2456364021d0cc
+59,Fufu,neutral,Check first.,,0,c57641b9626550265ffe

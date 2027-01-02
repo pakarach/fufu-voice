@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Let's Share, Your Turn",001_MrGeo_happy.mp3,1.7,bd89bb1f4aa3529c6054
+2,Mr. Geo,happy,"Today, we're learning to say, let's share and your turn.",002_MrGeo_happy.mp3,3.75,be02ba774bcd75b1fbd8
+3,Mr. Geo,happy,"It's called Let's Share, Your Turn.",003_MrGeo_happy.mp3,2.48,a9dd94f9691628a8249b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Just one toy? We can still play together!,005_MrGeo_happy.mp3,2.94,4dd9534445bde788d894
+6,Mr. Geo,happy,"Friends want to play too. We say, let's share!",006_MrGeo_happy.mp3,3.39,072d2b234e6c21f18a72
+7,Mr. Geo,kind,"Hold out your hands and say, let's share!",007_MrGeo_kind.mp3,2.76,8b3a6e209f953e818518
+8,Mr. Geo,happy,"All done! We say, your turn!",008_MrGeo_happy.mp3,2.37,e3e173b16dc76a7ab81a
+9,Mr. Geo,kind,"Point to a friend and say, your turn!",009_MrGeo_kind.mp3,2.45,ffd7df78ca346d31380b
+10,Mr. Geo,happy,"Friends want to play too. We say, let's share!",010_MrGeo_happy.mp3,3.39,072d2b234e6c21f18a72
+11,Mr. Geo,kind,"Hold out your hands and say, let's share!",011_MrGeo_kind.mp3,2.76,8b3a6e209f953e818518
+12,Mr. Geo,happy,"All done! We say, your turn!",012_MrGeo_happy.mp3,2.37,e3e173b16dc76a7ab81a
+13,Mr. Geo,kind,"Point to a friend and say, your turn!",013_MrGeo_kind.mp3,2.45,ffd7df78ca346d31380b
+14,Mr. Geo,happy,Well done! Let's try again.,014_MrGeo_happy.mp3,2.12,b8e92c6cfbb737ec4669
+15,Mr. Geo,happy,"Friends want to play too. We say, let's share!",015_MrGeo_happy.mp3,3.39,072d2b234e6c21f18a72
+16,Mr. Geo,kind,"Hold out your hands and say, let's share!",016_MrGeo_kind.mp3,2.76,8b3a6e209f953e818518
+17,Mr. Geo,happy,"All done! We say, your turn!",017_MrGeo_happy.mp3,2.37,e3e173b16dc76a7ab81a
+18,Mr. Geo,kind,"Point to a friend and say, your turn!",018_MrGeo_kind.mp3,2.45,ffd7df78ca346d31380b
+19,Mr. Geo,happy,"Friends want to play too. We say, let's share!",019_MrGeo_happy.mp3,3.39,072d2b234e6c21f18a72
+20,Mr. Geo,kind,"Hold out your hands and say, let's share!",020_MrGeo_kind.mp3,2.76,8b3a6e209f953e818518
+21,Mr. Geo,happy,"All done! We say, your turn!",021_MrGeo_happy.mp3,2.37,e3e173b16dc76a7ab81a
+22,Mr. Geo,kind,"Point to a friend and say, your turn!",022_MrGeo_kind.mp3,2.45,ffd7df78ca346d31380b
+23,Mr. Geo,happy,Time to guess! What do we say?,023_MrGeo_happy.mp3,2.06,d785e6d157980d072d44
+24,Mr. Geo,curious,A friend wants to play too. What do we say?,024_MrGeo_curious.mp3,2.58,42fcf79b9a94eeb66716
+25,Mr. Geo,happy,Yes! Let's share!,025_MrGeo_happy.mp3,1.83,3ebbbf7acdcfdeff86fa
+26,Mr. Geo,curious,We finished on the slide. What do we say?,026_MrGeo_curious.mp3,2.4,9f23b0d0a95e96d60423
+27,Mr. Geo,happy,Yes! Your turn!,027_MrGeo_happy.mp3,1.51,61cf9730e1c9ca2fdc76
+28,Mr. Geo,curious,We have a bag of snacks. What do we say?,028_MrGeo_curious.mp3,2.44,c3d641b88dede5f5712d
+29,Mr. Geo,happy,Yes! Let's share!,029_MrGeo_happy.mp3,1.83,3ebbbf7acdcfdeff86fa
+30,Mr. Geo,whisper,Say it softly. Let's share.,030_MrGeo_whisper.mp3,2.45,fb87afe38f295477b499
+31,Mr. Geo,excited,Now say it loud! Let's share!,031_MrGeo_excited.mp3,2.37,7abbb4b27c1899df0ee1
+32,Mr. Geo,whisper,Say it softly. Your turn.,032_MrGeo_whisper.mp3,2.41,4e823dc3c834a9912fc5
+33,Mr. Geo,excited,Now say it loud! Your turn!,033_MrGeo_excited.mp3,2.15,77aa37e36da788182c8e
+34,Mr. Geo,kind,Say it to Munchy! Let's share!,034_MrGeo_kind.mp3,2.29,3a7d859ee38caad9660f
+35,Mr. Geo,kind,One more! Your turn!,035_MrGeo_kind.mp3,1.65,e1e48bc716a4f5d33c48
+36,Mr. Geo,cheer,Well done! What kind words!,036_MrGeo_cheer.mp3,2.77,544d900e745cbcae22a1
+37,Mr. Geo,kind,I can share the pencils on my head!,037_MrGeo_kind.mp3,2.0,745ba04ce58b3205e390
+38,Mr. Geo,laugh,Just my fluffy hair! Bye-bye!,038_MrGeo_laugh.mp3,3.21,926404ed1b90366eb376
+39,Toby1x,excited,A night fair! So many toys!,039_Toby1x_excited.mp3,2.49,3c9e3e7067d29884fa1a
+40,Toby1x,curious,Something fun is here! What is it?,040_Toby1x_curious.mp3,1.88,16d59038526f49befc66
+41,Toby1x,excited,A drum!,041_Toby1x_excited.mp3,0.98,82fc72d332de32c45e51
+42,Toby1x,happy,Let's share!,042_Toby1x_happy.mp3,0.97,0a08338e2754f50cba01
+43,Toby1x,excited,A toy car!,043_Toby1x_excited.mp3,1.21,a1723a96042489bd5c9e
+44,Toby1x,laugh,"Beep, beep! Toby had one ride!",044_Toby1x_laugh.mp3,2.95,4561c5139d5fe639e303
+45,Toby1x,happy,"Your turn, Munchy!",045_Toby1x_happy.mp3,1.1,065feb80fc8a12619e03
+46,Toby1x,laugh,Then what will be on your head?,046_Toby1x_laugh.mp3,2.05,907069f132dc22d0c653
+47,Mimi,excited,A drum!,047_Mimi_excited.mp3,0.97,f99ae15e6c1466e5e63d
+48,Mimi,laugh,"Boom, boom! Let's take turns!",048_Mimi_laugh.mp3,3.06,ab6c004ece635e35a9cd
+49,Mimi,happy,"Your turn, Munchy!",049_Mimi_happy.mp3,1.19,bd4aa8219f56619e8113
+50,Mimi,curious,Something fun is here! What is it?,050_Mimi_curious.mp3,2.4,e6b26a4238f4047958dc
+51,Mimi,excited,A toy car!,051_Mimi_excited.mp3,1.36,396030d932b30fb6b5d0
+52,Mimi,happy,Let's share!,052_Mimi_happy.mp3,1.04,40919d01625a75b18f6c
+53,Fufu,curious,Something fun is here! What is it?,053_Fufu_curious.mp3,2.21,7f480bf95723d1cba2fe
+54,Fufu,excited,Ice cream!,054_Fufu_excited.mp3,1.08,1be38671a14df1c3c683
+55,Fufu,happy,Let's share!,055_Fufu_happy.mp3,1.04,50dc68094f8a5108b92c
+56,Fufu,excited,A magic wand!,056_Fufu_excited.mp3,1.51,146e4cdeffdf3f4ef673
+57,Fufu,laugh,Can we magic up one more?,057_Fufu_laugh.mp3,2.26,6c1683b8e25485cc04d2
+58,Fufu,happy,"Your turn, Munchy!",058_Fufu_happy.mp3,1.19,662a677ed25edafbed50
+59,Ollie,excited,Ice cream!,059_Ollie_excited.mp3,1.22,8ce1b77a440f9126ff55
+60,Ollie,laugh,One bite each! So cold! Brrr!,060_Ollie_laugh.mp3,4.21,6c6c68eceb1f78c34ec5
+61,Ollie,happy,"Your turn, Munchy!",061_Ollie_happy.mp3,1.22,25fd8a1d0d3bae918047
+62,Ollie,curious,Something fun is here! What is it?,062_Ollie_curious.mp3,2.37,acd528d2971a26404c8e
+63,Ollie,excited,A magic wand!,063_Ollie_excited.mp3,1.61,066a9daeb6c41fb56e4a
+64,Ollie,happy,Let's share!,064_Ollie_happy.mp3,1.1,daba4d22d252d36c8b54
+65,Kiki,excited,Let's share!,065_Kiki_excited.mp3,1.18,baeae18483522dbb4cb0
+66,Kiki,excited,Your turn!,066_Kiki_excited.mp3,0.94,e2a9a8c50f0a15637633
+67,Kiki,excited,Let's share!,067_Kiki_excited.mp3,1.18,baeae18483522dbb4cb0
+68,Bao Bao,excited,Let's share!,068_BaoBao_excited.mp3,1.16,12c77514bd9702499549
+69,Bao Bao,excited,Your turn!,069_BaoBao_excited.mp3,1.03,83d1554def11aabd1c3c
+70,Bao Bao,excited,Let's share!,070_BaoBao_excited.mp3,1.16,12c77514bd9702499549
+71,Bao Bao,laugh,"Bao Bao will share, after just one tiny taste!",071_BaoBao_laugh.mp3,4.69,6cc13f89168b87803f64

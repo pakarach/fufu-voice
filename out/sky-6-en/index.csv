@@ -1,0 +1,64 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Little Seed,,0,89a6df3e10a19b137d87
+2,Mr. Geo,happy,"Today, we're growing a plant.",,0,bc2169de1182a2529ce2
+3,Mr. Geo,happy,It's called The Little Seed.,,0,419318d55f77efec4127
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's grow something today!,,0,844eb3ab46d5a5b087d7
+6,Mr. Geo,happy,This is a seed. It lives in the soil.,,0,b5973b55db50a050fe6a
+7,Mr. Geo,kind,"Curl up small, like a seed!",,0,91d606d3d7f82128b5e8
+8,Mr. Geo,kind,"Let's give it water! Sprinkle, sprinkle!",,0,279798488dd419138bcf
+9,Mr. Geo,kind,Let's call the sun to help!,,0,535074b1d07608fddaee
+10,Mr. Geo,happy,This is a sprout. It has two leaves.,,0,8ba64612c13b67fba508
+11,Mr. Geo,excited,Hold up your two little leaves!,,0,bbdabef2ad3e6915c2de
+12,Mr. Geo,kind,"More water! Sprinkle, sprinkle!",,0,c8d00175c96585e979bd
+13,Mr. Geo,happy,This is a bud. It is not open yet.,,0,da46509935f1fa46d782
+14,Mr. Geo,kind,Just a little more water!,,0,b0cb7c9ebe1a098ca9ee
+15,Mr. Geo,kind,Let's call the sun to help!,,0,535074b1d07608fddaee
+16,Mr. Geo,excited,"Count with me! One, two, three!",,0,d0c5db38c7978931589e
+17,Mr. Geo,happy,What a beautiful flower!,,0,74c31f2d9b58e8315fbb
+18,Mr. Geo,excited,"Smell the flower! Mmm, so nice!",,0,d5e24be820ced9de4480
+19,Mr. Geo,happy,Let's grow together! Start very small.,,0,5648c086bc8daad808f8
+20,Mr. Geo,kind,You are a tiny seed.,,0,6d89296cc7dbab6671eb
+21,Mr. Geo,happy,"Up you come, with little leaves!",,0,62ac0ae2b409bc08ff37
+22,Mr. Geo,excited,"Taller, taller! Now you are a big tree!",,0,76d1a47ce4d528dcdd81
+23,Mr. Geo,kind,"Let's give it water! Sprinkle, sprinkle!",,0,279798488dd419138bcf
+24,Mr. Geo,kind,"More water! Sprinkle, sprinkle!",,0,c8d00175c96585e979bd
+25,Mr. Geo,happy,"It is a big tree, with apples on it!",,0,e9f615819e5489555e9c
+26,Mr. Geo,happy,Do you remember? Let's play!,,0,fa6ce68ff96dbb603aa4
+27,Mr. Geo,curious,Which one is the seed?,,0,a7b76c7a0f9a2d903f78
+28,Mr. Geo,curious,Which one is the flower?,,0,21dd639ae7436235f834
+29,Mr. Geo,curious,Which one is the sprout?,,0,421971a65ef47cc37a87
+30,Mr. Geo,happy,"Seed, sprout, bud, flower!",,0,9454923c41d0dbf48d7d
+31,Mr. Geo,curious,What do plants like?,,0,3d0cbc5c554887289c98
+32,Mr. Geo,cheer,Well done! You can grow a plant!,,0,12f53d3772da503458c2
+33,Mr. Geo,happy,That's all about nature. You were amazing!,,0,4125a2f89dfd110864de
+34,Mr. Geo,laugh,That's how I got so tall! Bye-bye!,,0,d54d58524e053efaf329
+35,Bao Bao,excited,There is a garden at Fufu's house!,,0,6f0190529118eba651a6
+36,Bao Bao,curious,What's in the bag?,,0,0738b0b4f81440d876fc
+37,Bao Bao,excited,A little seed!,,0,537f4bc1735e898d6050
+38,Bao Bao,excited,It's growing!,,0,469fcc7bcff06cbc9981
+39,Bao Bao,laugh,Such tiny leaves! So cute!,,0,adf651778ba2f5310ab2
+40,Bao Bao,excited,It's getting tall!,,0,1f9016d082a6c42bcaf9
+41,Bao Bao,excited,It's open! A flower!,,0,b1c82446eda6fdaf7f1f
+42,Bao Bao,laugh,Someone must water Mr. Geo every day!,,0,512d56d70ad0b3f33ce5
+43,Fufu,excited,A little seed!,,0,0ed00d31b00c78257947
+44,Fufu,whisper,Shh! The little seed is sleeping!,,0,b433660bd42c4c8f3263
+45,Fufu,excited,It's growing!,,0,05908e8bc26c9aac6d66
+46,Fufu,excited,It's getting tall!,,0,791e6891fde59adc3728
+47,Fufu,curious,What color is inside?,,0,4be023ee444f7480a7ce
+48,Fufu,excited,It's open! A flower!,,0,fd47d073390fc5d031d2
+49,Fufu,laugh,Achoo! It tickles!,,0,106b68ec902bc3546982
+50,Kiki,laugh,Kiki is a banana tree!,,0,17b3b9027f25141b19b0
+51,Kiki,excited,Another seed!,,0,3b25940a0c4b1dda44b9
+52,Kiki,excited,It's growing!,,0,f9af80c0c62784b66362
+53,Kiki,excited,Wow! A tree!,,0,086cfb0bde29dbc93bd0
+54,Toby1x,curious,Is there another seed in the bag?,,0,df1dd9d168dc9130d34d
+55,Toby1x,excited,Another seed!,,0,388f490eaaa4e9d23a80
+56,Toby1x,excited,It's growing!,,0,1a66e966d2fdafcc68f1
+57,Toby1x,excited,Wow! A tree!,,0,d1ea078f6ebc4028666e
+58,Toby1x,laugh,"Save one for Toby, please!",,0,d124bc9f324abf0f4f0b
+59,Ollie,excited,This one! The seed!,,0,e8cac3928e88e67d1a50
+60,Ollie,excited,This one! The sprout!,,0,6ba9dee215e16a835c86
+61,Ollie,excited,Water and sun!,,0,38d256e103ae658c79df
+62,Mimi,excited,This one! The flower!,,0,01cbb897a41de21370d5
+63,Mimi,excited,Water and sun!,,0,4c89358098f24d91cd14

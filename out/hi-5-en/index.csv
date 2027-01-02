@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"I Love You, Good Night",001_MrGeo_happy.mp3,1.62,b4c5ab4ac883b5d9b993
+2,Mr. Geo,happy,"Today, we're learning to say, I love you and good night.",002_MrGeo_happy.mp3,3.48,53c230b606c1f282b26a
+3,Mr. Geo,happy,"It's called I Love You, Good Night.",003_MrGeo_happy.mp3,2.07,6c8e5e22da8acd2b1a1c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Before bed, we say, I love you!",005_MrGeo_happy.mp3,2.23,bd0cfdee33b43274e0f8
+6,Mr. Geo,happy,"Give a hug and say, I love you!",006_MrGeo_happy.mp3,2.11,e04bec1ab43fb9a4e6f0
+7,Mr. Geo,kind,"Hug yourself and say, I love you!",007_MrGeo_kind.mp3,2.72,6b0b6b5eac3ac92aceae
+8,Mr. Geo,happy,"Time for bed! We say, good night!",008_MrGeo_happy.mp3,2.53,362ae611417c7afeb141
+9,Mr. Geo,kind,"Rest your head and say, good night!",009_MrGeo_kind.mp3,2.5,b4d1f647bc0e1027fc8b
+10,Mr. Geo,happy,"Give a hug and say, I love you!",010_MrGeo_happy.mp3,2.11,e04bec1ab43fb9a4e6f0
+11,Mr. Geo,kind,"Hug yourself and say, I love you!",011_MrGeo_kind.mp3,2.72,6b0b6b5eac3ac92aceae
+12,Mr. Geo,happy,"Time for bed! We say, good night!",012_MrGeo_happy.mp3,2.53,362ae611417c7afeb141
+13,Mr. Geo,kind,"Rest your head and say, good night!",013_MrGeo_kind.mp3,2.5,b4d1f647bc0e1027fc8b
+14,Mr. Geo,happy,Well done! Let's try again.,014_MrGeo_happy.mp3,2.12,b8e92c6cfbb737ec4669
+15,Mr. Geo,happy,"Give a hug and say, I love you!",015_MrGeo_happy.mp3,2.11,e04bec1ab43fb9a4e6f0
+16,Mr. Geo,kind,"Hug yourself and say, I love you!",016_MrGeo_kind.mp3,2.72,6b0b6b5eac3ac92aceae
+17,Mr. Geo,happy,"Time for bed! We say, good night!",017_MrGeo_happy.mp3,2.53,362ae611417c7afeb141
+18,Mr. Geo,kind,"Rest your head and say, good night!",018_MrGeo_kind.mp3,2.5,b4d1f647bc0e1027fc8b
+19,Mr. Geo,happy,"Give a hug and say, I love you!",019_MrGeo_happy.mp3,2.11,e04bec1ab43fb9a4e6f0
+20,Mr. Geo,kind,"Hug yourself and say, I love you!",020_MrGeo_kind.mp3,2.72,6b0b6b5eac3ac92aceae
+21,Mr. Geo,happy,"Time for bed! We say, good night!",021_MrGeo_happy.mp3,2.53,362ae611417c7afeb141
+22,Mr. Geo,kind,"Rest your head and say, good night!",022_MrGeo_kind.mp3,2.5,b4d1f647bc0e1027fc8b
+23,Mr. Geo,happy,Time to guess! What do we say?,023_MrGeo_happy.mp3,2.06,d785e6d157980d072d44
+24,Mr. Geo,curious,We hug Mommy. What do we say?,024_MrGeo_curious.mp3,2.05,6a13de78157b56cae530
+25,Mr. Geo,happy,Yes! I love you!,025_MrGeo_happy.mp3,1.91,dac3c377e4a94e178640
+26,Mr. Geo,curious,Lights off! What do we say?,026_MrGeo_curious.mp3,1.83,28473c04a7b16c317d24
+27,Mr. Geo,happy,Yes! Good night!,027_MrGeo_happy.mp3,1.49,e43e6a6ec1b80a1ca953
+28,Mr. Geo,curious,We hug Daddy. What do we say?,028_MrGeo_curious.mp3,2.04,91ddf6dabcae1cfc910f
+29,Mr. Geo,happy,Yes! I love you!,029_MrGeo_happy.mp3,1.91,dac3c377e4a94e178640
+30,Mr. Geo,whisper,Say it softly. I love you.,030_MrGeo_whisper.mp3,2.62,32cb3e4c538c2ed9b313
+31,Mr. Geo,excited,Now say it loud! I love you!,031_MrGeo_excited.mp3,2.83,28dc8c3fe224266b79d0
+32,Mr. Geo,whisper,Say it softly. Good night.,032_MrGeo_whisper.mp3,2.38,1fc4ea2bed2eaf36ccef
+33,Mr. Geo,excited,Now say it loud! Good night!,033_MrGeo_excited.mp3,2.43,65ce1713c98691cb5dce
+34,Mr. Geo,kind,Say it to Munchy! I love you!,034_MrGeo_kind.mp3,2.47,4033601bdbc7aa6251b6
+35,Mr. Geo,kind,One more! Good night!,035_MrGeo_kind.mp3,1.83,dd301e55e80a90490344
+36,Mr. Geo,cheer,Well done! What kind words!,036_MrGeo_cheer.mp3,2.77,544d900e745cbcae22a1
+37,Mr. Geo,sleepy,I'm sleepy too. Yawn!,037_MrGeo_sleepy.mp3,2.76,5ef9d034ae7bc9d8e99b
+38,Mr. Geo,happy,I love you all! Good night! Bye-bye!,038_MrGeo_happy.mp3,2.59,7225e312f47530cf2daf
+39,Bao Bao,excited,A sleepover at Mr. Geo's house!,039_BaoBao_excited.mp3,2.77,6a952e9032e91214311e
+40,Bao Bao,curious,Who wants a bedtime hug?,040_BaoBao_curious.mp3,1.93,047943f5244a198c8384
+41,Bao Bao,excited,A teddy bear!,041_BaoBao_excited.mp3,1.39,4be05c0255f9f6442cb3
+42,Bao Bao,happy,"I love you, teddy bear!",042_BaoBao_happy.mp3,1.84,b08dd3ff70cb2ff37c45
+43,Bao Bao,excited,A heart pillow!,043_BaoBao_excited.mp3,1.41,48740f487c3c7401927a
+44,Bao Bao,laugh,"The pillow goes thump, thump!",044_BaoBao_laugh.mp3,3.14,414787b6f7a3e1f13346
+45,Bao Bao,happy,"Good night, heart pillow!",045_BaoBao_happy.mp3,1.48,50a25497eeddcee88fec
+46,Toby1x,excited,A teddy bear!,046_Toby1x_excited.mp3,1.2,1963814852fe60a3b906
+47,Toby1x,happy,So soft! Toby will hug it all night!,047_Toby1x_happy.mp3,3.06,49bf5c9eda2c257dfa8a
+48,Toby1x,happy,"Good night, teddy bear!",048_Toby1x_happy.mp3,1.15,917d094a314d872bcc17
+49,Toby1x,curious,Who wants a bedtime hug?,049_Toby1x_curious.mp3,1.3,4372b11b32b88723dfd7
+50,Toby1x,excited,A heart pillow!,050_Toby1x_excited.mp3,1.23,211d889945cdd392808e
+51,Toby1x,happy,"I love you, heart pillow!",051_Toby1x_happy.mp3,1.57,6f0d122781407d686463
+52,Kiki,curious,Who wants a bedtime hug?,052_Kiki_curious.mp3,1.64,137fbb9c89b87517093a
+53,Kiki,excited,A bunny!,053_Kiki_excited.mp3,1.11,80a58db5aebebebd8860
+54,Kiki,happy,"I love you, bunny!",054_Kiki_happy.mp3,1.43,c02ff35937d765deda84
+55,Kiki,excited,The moon!,055_Kiki_excited.mp3,1.14,1a1ac8918e77752dfa79
+56,Kiki,sleepy,The moon is sleepy too. Yawn!,056_Kiki_sleepy.mp3,4.09,80cb168a45ba781b33d8
+57,Kiki,happy,"Good night, the moon!",057_Kiki_happy.mp3,1.21,60ee6fd908fa46ffff0e
+58,Fufu,excited,A bunny!,058_Fufu_excited.mp3,1.01,02f1c3966bcdf78d121b
+59,Fufu,laugh,The bunny uses its ears as a blanket!,059_Fufu_laugh.mp3,3.1,9ab391091d0fb73261e3
+60,Fufu,happy,"Good night, bunny!",060_Fufu_happy.mp3,0.96,d9e1394f6930e602202e
+61,Fufu,curious,Who wants a bedtime hug?,061_Fufu_curious.mp3,1.55,f8ef7cdf5231a24e5cff
+62,Fufu,excited,The moon!,062_Fufu_excited.mp3,1.03,48fad95c67372a36e849
+63,Fufu,happy,"I love you, the moon!",063_Fufu_happy.mp3,1.57,792b6bca356cbbd50fdc
+64,Ollie,excited,I love you!,064_Ollie_excited.mp3,1.18,f2411bd147593553273e
+65,Ollie,excited,Good night!,065_Ollie_excited.mp3,0.75,c8b6ac3e4067d1adca7b
+66,Ollie,excited,I love you!,066_Ollie_excited.mp3,1.18,f2411bd147593553273e
+67,Ollie,laugh,Is one pillow enough for that neck?,067_Ollie_laugh.mp3,3.05,e8e78ab69edf4e4ca429
+68,Mimi,excited,I love you!,068_Mimi_excited.mp3,1.13,9302f0a873bd9afb3f60
+69,Mimi,excited,Good night!,069_Mimi_excited.mp3,0.62,59f8705e2910670286c5
+70,Mimi,excited,I love you!,070_Mimi_excited.mp3,1.13,9302f0a873bd9afb3f60
+71,Mimi,laugh,"Mimi said I love you so many times, she forgot to sleep!",071_Mimi_laugh.mp3,4.42,1109e3636c37b3a8c766

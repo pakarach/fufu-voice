@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Peekaboo Party,,0,8b3adf94dd68c16e8b8e
+2,Mr. Geo,happy,"Today, we're playing peekaboo.",,0,8d3dc4dd01cde62ba6aa
+3,Mr. Geo,happy,It's called The Peekaboo Party.,,0,a8bf0679056dbdb2afba
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,A peekaboo party! Friends are hiding!,,0,7b54047015d2c7080db4
+6,Mr. Geo,curious,Look! I can see a brown head and round ears. Who is it?,,0,69a9ced75bea1925635c
+7,Mr. Geo,happy,Yes! It is a monkey.,,0,0a147eb6a399bb890b1d
+8,Mr. Geo,excited,"Cover your eyes! One, two, peekaboo!",,0,da2e36385f5686f874cc
+9,Mr. Geo,happy,"Bye-bye, monkey!",009_MrGeo_happy.mp3,1.1,6d6fefc055486472e4b3
+10,Mr. Geo,curious,Look! I can see a dark blue head. Who is it?,,0,ac0d1b4afbfef958f07c
+11,Mr. Geo,happy,Yes! It is a penguin.,,0,cb39745bbfecd1553fbe
+12,Mr. Geo,excited,Let's play! Cover your eyes. Peekaboo!,,0,b7505378376315cabf39
+13,Mr. Geo,happy,"Bye-bye, penguin!",013_MrGeo_happy.mp3,1.2,ce0092e8fe051bd2da40
+14,Mr. Geo,happy,More friends are hiding!,,0,12bb7be8998574f56ea9
+15,Mr. Geo,curious,Look! I can see floppy ears. Who is it?,,0,4dd567484865a545371c
+16,Mr. Geo,happy,Yes! It is a dog.,,0,35981e4df1807d0e65ae
+17,Mr. Geo,excited,Cover your eyes again. Peekaboo!,,0,f7ce718a213b731918f6
+18,Mr. Geo,happy,"Bye-bye, dog!",018_MrGeo_happy.mp3,0.98,b9de90762e056f768a79
+19,Mr. Geo,curious,Look! I can see very big ears. Who is it?,,0,3a4085281138ca384a7a
+20,Mr. Geo,happy,Yes! It is an elephant.,,0,1f41f128fb6cb64f8ff3
+21,Mr. Geo,excited,One more time! Peekaboo!,,0,8992801cb5013193f1ea
+22,Mr. Geo,happy,"Bye-bye, elephant!",022_MrGeo_happy.mp3,1.14,48af61fd4429edd64b04
+23,Mr. Geo,excited,Now let's open and see!,,0,ee46f6dece9fbba1fa0a
+24,Mr. Geo,curious,"Who is in the window? Knock, knock!",,0,d58da74a01ebeff359f1
+25,Mr. Geo,excited,Open the window! Peekaboo!,025_MrGeo_excited.mp3,2.22,a04a7040aa98f7050bb7
+26,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
+27,Mr. Geo,curious,"Who is in the book? Knock, knock!",,0,c5704050471a8eb2a3da
+28,Mr. Geo,excited,Open the book! Peekaboo!,028_MrGeo_excited.mp3,2.11,83845e60d5de3f1f5413
+29,Mr. Geo,kind,Close it now. Bye-bye!,,0,6f914bb9a09bbd5c08a1
+30,Mr. Geo,excited,Who is missing? Look carefully.,,0,a1323466e107c767a76d
+31,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
+32,Mr. Geo,happy,Peekaboo! The penguin is back!,,0,e5a25f97d514848fce42
+33,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
+34,Mr. Geo,happy,Peekaboo! The elephant is back!,,0,136aabc5e83de05a45da
+35,Mr. Geo,curious,Who is missing?,,0,da6d5fb65bdd97285e30
+36,Mr. Geo,happy,Peekaboo! The monkey is back!,,0,8987e12842bea49f23b8
+37,Mr. Geo,kind,One last peekaboo! Cover your eyes!,,0,766812be5f15ae4634d6
+38,Mr. Geo,cheer,Well done! You found everyone!,,0,f6f2f9e2d45c243826d4
+39,Mr. Geo,happy,That's all our peekaboo. You were amazing!,,0,5fcd2e2408be64d348a3
+40,Mr. Geo,laugh,I never win this game! Bye-bye!,,0,161d7b0b56ed1edabfc7
+41,Fufu,excited,The fun park! Who is having a party?,,0,87f6598db3a7e5c59567
+42,Fufu,curious,Someone is hiding!,,0,eaf465ed974e8769996b
+43,Fufu,excited,Peekaboo! A monkey!,,0,14c0a826dfa6f3c0bc96
+44,Fufu,laugh,Those ears look like Kiki!,,0,25af6960f0e2161bcb9e
+45,Fufu,excited,Peekaboo! A penguin!,,0,c0c77b8bda20c8573f45
+46,Fufu,laugh,"Mr. Geo hid behind a tree, but we saw your neck!",,0,820c530ed6d4012e4fba
+47,Mimi,excited,Peekaboo! A monkey!,,0,df84eaebcb0d34dba52a
+48,Mimi,curious,Is someone else hiding?,,0,302da69fac3bab8952fe
+49,Mimi,excited,Peekaboo! A penguin!,,0,8d4b560a54a132a051ad
+50,Mimi,laugh,It waddles! So cute!,,0,a61a3dc2b5607261c395
+51,Kiki,curious,I hear someone giggling!,,0,d8be970b7e53c9dcc1f4
+52,Kiki,excited,Peekaboo! A dog!,,0,db1be71662134f38d673
+53,Kiki,excited,Peekaboo! An elephant!,,0,0488da95c9d6c7723057
+54,Kiki,laugh,"Big ears, just like Ollie!",,0,5888dc5e5ecfc294ef93
+55,Toby1x,excited,Peekaboo! A dog!,,0,89c372afee5b6985fa2d
+56,Toby1x,laugh,Is it Toby's cousin?,,0,25e5b2fb1b52c35c226c
+57,Toby1x,curious,Who is hiding now?,,0,87099d532b46e4db90a8
+58,Toby1x,excited,Peekaboo! An elephant!,,0,056f3de5ae8875ee87c5
+59,Ollie,excited,The sun!,,0,04ff5b4267aba38568c1
+60,Ollie,excited,A star!,060_Ollie_excited.mp3,1.19,fd5fcac954df4e7b3287
+61,Ollie,excited,The penguin!,,0,6854325867ef6aa408e4
+62,Ollie,excited,The monkey!,062_Ollie_excited.mp3,1.14,cbe1b939ff81278f4cfb
+63,Bao Bao,excited,The sun!,,0,478327c09bf44c693945
+64,Bao Bao,excited,A star!,064_BaoBao_excited.mp3,1.2,5d6222b5749ff7961098
+65,Bao Bao,excited,The elephant!,,0,9583863e3cf5a7aa10e3

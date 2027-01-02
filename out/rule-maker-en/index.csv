@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby Changes the Rules,,0,c01c14aec5aaaab2f5d8
+2,Toby1x,excited,Yes! What are the rules?,,0,84a93926d6467c638fc0
+3,Toby1x,proud,"Easy! Me first! Hup, hup, hup!",,0,ab20ed51fe15d0532c8f
+4,Toby1x,surprised,Um. New rule! You can step on one line.,,0,1b25032080769aebffff
+5,Toby1x,scared,Um. New rule! You have to say meow at the end.,,0,2248bc4035e24429038f
+6,Toby1x,sad,"Oh, you're too good at this.",,0,7d0da41cd64a29301fc1
+7,Toby1x,excited,"New rule! If you have a short tail, you get two points!",,0,9465aae845dfb6e0ded9
+8,Toby1x,happy,What a surprise!,,0,d1a1cc1e358c5d853f45
+9,Toby1x,excited,New rule! The last to come must hop backwards!,,0,4f7d15bb24d347cb1fef
+10,Toby1x,scared,New rule! You can't get to the end!,,0,49695a9608d0eb134d10
+11,Toby1x,excited,Yay! They all stopped! I win!,,0,674bbb64c4100adcd503
+12,Toby1x,happy,I'm the winner! Yay!,,0,d32b235a525a1b94c95a
+13,Toby1x,neutral,Yay.,,0,03702a7d75108bfe1a4a
+14,Toby1x,sad,Why is winning so quiet?,,0,72520e301a97ae28ffe0
+15,Toby1x,excited,"New rule! If you're all alone, you get a hundred points!",,0,855d5ca8b5a0c95e4cb7
+16,Toby1x,sad,A hundred points. And nobody saw.,,0,6e8db53d85d9d9ad9721
+17,Toby1x,sad,I won a hundred points. But it isn't any fun.,,0,8a0b09f18e11a0ce807c
+18,Toby1x,shy,"When I'm about to lose, my tummy goes all funny.",,0,ebf1ec9d867571313883
+19,Toby1x,sad,"When I change the rules, it stops. But only for a bit.",,0,6769171a2f0d8a89d625
+20,Toby1x,surprised,Really? What do you do?,,0,8ad252adea2d9c583575
+21,Toby1x,curious,That's all?,,0,7ff60ca6362f79f6a988
+22,Toby1x,sorry,"Mimi, Bao Bao, I'm sorry.",,0,a2e69ac5283a546b7254
+23,Toby1x,sorry,I changed the rules because I was afraid to lose.,,0,d241fe7c210d00a0e43a
+24,Toby1x,laugh,Can we start again? I won't change a thing.,,0,6559bca05ab9af4632f5
+25,Toby1x,happy,Two. Say meow at the end. That one was fun!,,0,2a6122585f73e88d375b
+26,Toby1x,excited,"Here I go! Hup, hup. Oops! I stepped on a line.",,0,92f4d7a9201fc0961ef2
+27,Toby1x,scared,New ru...,,0,cfdcb6d2f3a1caf3896d
+28,Toby1x,neutral,No. Same old rules. I'm out.,,0,acd3061e42eb4aeca16c
+29,Toby1x,surprised,Wow! Losing is louder than winning!,,0,0bb719cf45110f4d7db0
+30,Toby1x,excited,"One more time, please!",,0,885a245c04d35dd368f7
+31,Mimi,excited,"Toby, let's play hopscotch!",,0,6eecfea81afce5377471
+32,Mimi,happy,"Hop to the end. Don't step on a line. If you do, you're out.",,0,e6840441799ecf141b17
+33,Mimi,happy,"Toby, you stepped on a line.",,0,e88b3c5333f7cc0326af
+34,Mimi,curious,A new rule? All right. My turn.,,0,a950a43eb03fb23f6458
+35,Mimi,happy,"Hup, hup, hup! I made it!",,0,8b11a0644832e95527de
+36,Mimi,surprised,Meow!,,0,452e2a263a0c741f0111
+37,Mimi,curious,But only you have a short tail.,,0,49c70778917b2a926215
+38,Mimi,sleepy,"Hopscotch. But now, I'm not so sure.",,0,c561aecccba7a18bb4d0
+39,Mimi,sad,I'm done. I'm tired of all these rules.,,0,388cf4a555074888e086
+40,Mimi,kind,"I'm afraid to lose, too. That's why I practice every day.",,0,4a4018de8c900d291843
+41,Mimi,happy,Of course! But let's agree first.,,0,1b9281dd11a5f2e0df30
+42,Mimi,neutral,One. Don't step on a line.,,0,bfd49a2433db2b6a29f5
+43,Mimi,cheer,"Yay, Toby!",,0,40058641fae904684e38
+44,Bao Bao,happy,"What are you playing? Can I play, too?",,0,1a37abf8a9bdb61fb3ad
+45,Bao Bao,curious,Backwards? All right.,,0,2224485cdb0899dacee0
+46,Bao Bao,happy,"Hup, hup. Oh, I made it!",,0,b6d6e9c7f0f7c90423c4
+47,Bao Bao,laugh,You can't? Then where do we hop to?,,0,0de466c09d9df0cef184
+48,Bao Bao,neutral,I'm all mixed up. I'd rather have a snack.,,0,d533211ec8a4fd316e88
+49,Bao Bao,happy,I'm not afraid to lose. I'm afraid we'll run out of snacks.,,0,147baaa84b8c37a7f687
+50,Bao Bao,happy,Three. I can only remember three.,,0,2d686b81f4d87439347e
+51,Bao Bao,cheer,"Yay, Toby!",,0,fad2878107f3dd6b5f66
+52,Ollie,kind,"Toby, what are you doing here all alone?",,0,b72523c3b3ffc581d8c4
+53,Ollie,curious,Why do you keep changing the rules?,,0,d820e69dccb7b6edc1ce
+54,Ollie,kind,"I get that, too. My heart goes thump, thump, thump.",,0,4ee56499929b83bb1630
+55,Ollie,happy,"I say, one more time, please!",,0,85c0228ba33b964ede6c
+56,Ollie,happy,"Yes. If you lose, you can still play. If your friends all go, you can't.",,0,1e5a5bf178e1da520d25
+57,Ollie,happy,How many rules shall we have?,,0,497a082918e8acf3a9ee
+58,Ollie,kind,"Three. If you lose, everybody claps for you.",,0,9bb03eb363823564daa1
+59,Ollie,cheer,"Yay, Toby!",,0,40f8db3a694345ded4a1
+60,Fufu,happy,"Today I learned to agree first. When everybody knows the rules, it's fun to win or lose!",,0,40b5b66b23fbe2f2c470
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"Draw squares on the ground. Then hop, hop, hop! This game is...?",,0,caf294b3052284fa0def
+63,Fufu,neutral,Hopscotch.,,0,be35c6f5252621c8cd57
+64,Fufu,curious,The one who comes first in a game is the...?,,0,9646dc255cd8e950bf79
+65,Fufu,neutral,Winner.,,0,28976e6de4e5cdb868f9
+66,Fufu,curious,"Before we play, we all talk about the rules. We...?",,0,6212430a4d675afb4fb5
+67,Fufu,neutral,Agree first.,,0,d3fa8cdabb875e34026e

@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Just Looking Today,001_BaoBao_happy.mp3,1.25,98f9c65221eb84500f51
+2,Bao Bao,proud,"Kiki, I'm just looking today. My mom said so.",002_BaoBao_proud.mp3,3.72,5622ac95b04cdfc38163
+3,Bao Bao,proud,"Yes. No buying, no asking. Just looking. Easy!",003_BaoBao_proud.mp3,4.98,397e2082d89d672d6706
+4,Bao Bao,neutral,"No, thank you. Just looking.",004_BaoBao_neutral.mp3,2.06,ce216acd0d623ae7739f
+5,Bao Bao,proud,I'm sure.,005_BaoBao_proud.mp3,1.16,2ec39f532a8d39ead2a7
+6,Bao Bao,surprised,"Oh, wow.",006_BaoBao_surprised.mp3,1.37,662290bf3e8cccd73e63
+7,Bao Bao,scared,Oops! That wasn't me. It went by itself!,007_BaoBao_scared.mp3,3.35,37e2cfb1a5bb35687471
+8,Bao Bao,neutral,"Good idea. Paws, stay there. Don't go anywhere.",008_BaoBao_neutral.mp3,3.81,756fade9eda0d7c48ef9
+9,Bao Bao,scared,Feet! Come back here!,009_BaoBao_scared.mp3,1.98,f14523fac1efe0f476cb
+10,Bao Bao,whisper,"Kiki, I think the robot is calling my name.",010_BaoBao_whisper.mp3,3.72,2b4e008c33b314acf572
+11,Bao Bao,whisper,"It says, Bao Bao, take me home with you.",011_BaoBao_whisper.mp3,3.77,28b965f918eaec2c5609
+12,Bao Bao,scared,"I can't! Any closer, and I'll melt!",012_BaoBao_scared.mp3,3.44,146b4620f437322bfd5b
+13,Bao Bao,sad,I promised her. No asking today.,013_BaoBao_sad.mp3,3.37,1674442d192547541037
+14,Bao Bao,sad,But I feel all wiggly in here.,014_BaoBao_sad.mp3,2.45,560f9c1171e15f068d72
+15,Bao Bao,surprised,You do?,015_BaoBao_surprised.mp3,0.98,42e61e53de1dead04ea0
+16,Bao Bao,surprised,Three years! Doesn't it make you sad?,016_BaoBao_surprised.mp3,3.15,a1a2e5d825f734fc508f
+17,Bao Bao,curious,You can take the smile home?,017_BaoBao_curious.mp3,1.88,0322be10ea42701bfb34
+18,Bao Bao,excited,Then I'll look the way you do!,018_BaoBao_excited.mp3,1.88,1371d38207b78f7c1c81
+19,Bao Bao,shy,You're so kind.,019_BaoBao_shy.mp3,1.66,7e7b66dc8c848ec55628
+20,Bao Bao,happy,"Hello, robot. My name is Bao Bao.",020_BaoBao_happy.mp3,2.69,12d72e2f5cb559b8eb2c
+21,Bao Bao,happy,You have pretty eyes. And your arms can move. You're so clever!,021_BaoBao_happy.mp3,5.44,411358f4feb2ec5e8d22
+22,Bao Bao,happy,Hey! The wiggly feeling is gone.,022_BaoBao_happy.mp3,2.77,3c52bc7923e49d831a92
+23,Bao Bao,kind,"I still like it. But I looked, and it's enough.",023_BaoBao_kind.mp3,3.68,ac3e6a15be3db72c3993
+24,Bao Bao,proud,Nothing! We were just looking.,024_BaoBao_proud.mp3,2.24,ce911252e497a9458e72
+25,Bao Bao,happy,I'm taking the smile home with me.,025_BaoBao_happy.mp3,2.12,0cc1b10de41274c8c6e3
+26,Bao Bao,happy,"Paws behind your back. Then say, hello, doll.",026_BaoBao_happy.mp3,3.74,0df343cfe2e5e847c6f4
+27,Bao Bao,happy,"Bye-bye, toys!",027_BaoBao_happy.mp3,1.48,f5594a7daa5346faea2e
+28,Kiki,surprised,Just looking? In a toy shop?,028_Kiki_surprised.mp3,2.55,58dfe26bef3765ac1bde
+29,Kiki,excited,"Bao Bao, look at that robot! Its eyes light up!",029_Kiki_excited.mp3,3.61,5e10cc6440342d071515
+30,Kiki,happy,"Bao Bao, your paw is moving.",030_Kiki_happy.mp3,2.27,f9cb75f3e0272a36e3d8
+31,Kiki,laugh,Then put your paws behind your back.,031_Kiki_laugh.mp3,2.84,a8011810dc4b6f857d89
+32,Kiki,curious,"What about your feet? They're walking away, too!",032_Kiki_curious.mp3,2.92,2d3a598288a493386e0b
+33,Kiki,whisper,What is it saying?,033_Kiki_whisper.mp3,1.36,eee2fe607f9d7d161a98
+34,Kiki,curious,Why don't you ask your mom?,034_Kiki_curious.mp3,1.49,1671e72bc1b3dfd44254
+35,Kiki,curious,What do you want in there?,035_Kiki_curious.mp3,1.41,4cdfc1fb57fbabef036d
+36,Kiki,curious,What if one day the merry-go-round is gone?,036_Kiki_curious.mp3,2.71,cc511d6ef88feaf15450
+37,Kiki,laugh,You're telling it your name?,037_Kiki_laugh.mp3,2.29,e08cd602aca47d5cd774
+38,Kiki,excited,"Me, too! Hello, big bear. Here's a hug from over here!",038_Kiki_excited.mp3,4.18,ae2b62e01e7b757e9354
+39,Kiki,curious,You don't want it any more?,039_Kiki_curious.mp3,1.41,174010150d9c3cc0f282
+40,Kiki,laugh,"Mimi, your paw is moving!",040_Kiki_laugh.mp3,2.67,4658d9a9a4c5036fe2a0
+41,Kiki,happy,"Bye-bye, toys!",041_Kiki_happy.mp3,1.33,d7a1afdd38517445bbe0
+42,Hoppy,happy,"Hello, children! Welcome to the toy shop!",042_Hoppy_happy.mp3,2.64,60e0501cca55d40fae97
+43,Hoppy,happy,I'm minding the shop for a friend. Tell me if you want anything!,043_Hoppy_happy.mp3,3.12,688b0f233c7544a52cda
+44,Hoppy,curious,Are you sure?,044_Hoppy_curious.mp3,0.84,3b73093b1367d9b33a60
+45,Hoppy,curious,Would you like a closer look?,045_Hoppy_curious.mp3,1.19,54102280b7b5dfe40bad
+46,Hoppy,kind,I know that feeling. I get it every day.,046_Hoppy_kind.mp3,2.72,64c0bfdea336cf962f9b
+47,Hoppy,shy,I bring the mail past this shop every morning. And I always stop at the window.,047_Hoppy_shy.mp3,4.54,a5c33e226dfa7195c6d9
+48,Hoppy,shy,That merry-go-round. I've been looking at it for three years.,048_Hoppy_shy.mp3,4.04,cb231ca103e1cde794fd
+49,Hoppy,happy,Not at all. Looking makes me happy. I walk away still smiling.,049_Hoppy_happy.mp3,4.52,ae0ad35d02d660768f92
+50,Hoppy,kind,Of course. And it doesn't cost a thing.,050_Hoppy_kind.mp3,2.5,66f21a745f323b95ba92
+51,Hoppy,kind,"Then some child, somewhere, is smiling with it.",051_Hoppy_kind.mp3,3.13,405851ddd9ed58e0e0a9
+52,Hoppy,happy,"Hello, merry-go-round. You're as pretty as ever.",052_Hoppy_happy.mp3,3.19,514e5bb703c8411cc888
+53,Hoppy,kind,"Well done, Bao Bao. Some grown-ups can't do that!",053_Hoppy_kind.mp3,3.3,648d744052ce123c67ca
+54,Hoppy,happy,"See you again, everyone!",054_Hoppy_happy.mp3,1.4,ca56c685cc5266767b08
+55,Mimi,happy,Bao Bao! Kiki! What did you buy?,055_Mimi_happy.mp3,2.55,118fdc8d53cc81bd2f62
+56,Mimi,surprised,Just looking? Then why such a big smile?,056_Mimi_surprised.mp3,2.94,a91c4c36c353023bea77
+57,Mimi,excited,Wow! Look at that doll! I want it!,057_Mimi_excited.mp3,3.13,ab195821018b397caad9
+58,Mimi,scared,Oops! It went by itself!,058_Mimi_scared.mp3,2.0,421e5216d9436662d409
+59,Mimi,shy,"Hello, doll. What a pretty dress.",059_Mimi_shy.mp3,2.84,8d6c73be8d93f480d592
+60,Mimi,happy,"Bye-bye, toys!",060_Mimi_happy.mp3,1.22,7fdcce2468621dca1951
+61,Fufu,happy,Today I learned about enough. Sometimes just looking can make you happy!,061_Fufu_happy.mp3,4.11,4827aa9c3abaa16f0090
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"No buying, no asking. You only use your eyes. You are...?",063_Fufu_curious.mp3,4.42,90e5aa7f9bb60779980b
+64,Fufu,neutral,Just looking.,064_Fufu_neutral.mp3,0.83,5b5b3c6bf9a096fb7b37
+65,Fufu,curious,"A robot, a doll, a ball. You play with it. It's a...?",065_Fufu_curious.mp3,4.24,7be45ff41cb35f07911a
+66,Fufu,neutral,Toy.,066_Fufu_neutral.mp3,0.63,2f8046c1ec97e45f0137
+67,Fufu,curious,You feel happy and full. You don't need any more. It's...?,067_Fufu_curious.mp3,3.42,1dd06a5b1a1652428786
+68,Fufu,neutral,Enough.,068_Fufu_neutral.mp3,0.72,322a8707a0d5f77aa720

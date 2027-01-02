@@ -1,0 +1,83 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Number Three,,0,eb3e8e578742f9a59235
+2,Mr. Geo,happy,"Today, we're learning number three.",,0,489ef666c7bdaa3f66c8
+3,Mr. Geo,happy,It's called Number Three.,,0,2280826613124231e351
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,There is a number inside this egg!,,0,ff6021c0e913f169f41c
+6,Mr. Geo,happy,This is number three.,,0,9e5ae2ba9818db0d1fb7
+7,Mr. Geo,kind,Say it with me! Three!,,0,fea303249a32419f010a
+8,Mr. Geo,happy,Let's count the fish!,,0,a842f962b34ea6e95ef7
+9,Mr. Geo,curious,How many fish?,,0,be298834d0529825a995
+10,Mr. Geo,happy,Let's count the penguins!,,0,9e2c921c007eab411628
+11,Mr. Geo,curious,How many penguins?,,0,81b52ff33ca3b3f18418
+12,Mr. Geo,excited,Can you jump three times? Ready!,,0,60e5b7213ed9369f7c6c
+13,Mr. Geo,happy,One!,013_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+14,Mr. Geo,happy,Two!,014_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+15,Mr. Geo,happy,Three!,015_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+16,Mr. Geo,happy,Let's count the crabs!,,0,66556e59d59b20b1ee5f
+17,Mr. Geo,curious,How many crabs?,,0,64286103cbbc8b51f476
+18,Mr. Geo,happy,Let's count the ducks!,,0,0bd4e84a49a937228fac
+19,Mr. Geo,curious,How many ducks?,,0,808cc0de9f2a5c55e839
+20,Mr. Geo,excited,Can you clap three times? Ready!,,0,a5953e59ab2971881754
+21,Mr. Geo,happy,One!,021_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+22,Mr. Geo,happy,Two!,022_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+23,Mr. Geo,happy,Three!,023_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+24,Mr. Geo,happy,Let's find three!,,0,d565016c96f2cd4a2efb
+25,Mr. Geo,curious,Where are three fish?,,0,24939f282629a414f387
+26,Mr. Geo,curious,Where are three penguins?,,0,c0c9b00d385038c05965
+27,Mr. Geo,curious,Where are three crabs?,,0,212bd3b63b19d2515382
+28,Mr. Geo,curious,Where are three ducks?,,0,b89f4ae1e9ec3e10fe51
+29,Mr. Geo,kind,Number three is back! Say it with us!,,0,df0df76dea5d96555722
+30,Mr. Geo,cheer,Well done! Now you know number three!,,0,fb90d7dc335798ce9917
+31,Mr. Geo,proud,I can hold my breath for three seconds!,,0,5800e9e8c1cad1511387
+32,Mr. Geo,laugh,So close! Bye-bye!,,0,53c606ae9719d02ddf86
+33,Ollie,excited,Wow! So many fish!,,0,8f3a23d3092656b27c42
+34,Ollie,curious,Which number is hiding?,,0,91c8e8f73f42b1fd00f4
+35,Ollie,excited,Number three!,,0,baa7a9e30bbfb87e438b
+36,Ollie,happy,One!,036_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+37,Ollie,happy,Two!,037_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+38,Ollie,happy,Three!,038_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+39,Ollie,excited,Three fish!,,0,a9ff39990ffe885f6660
+40,Ollie,laugh,The fish play hide-and-seek with Ollie!,,0,9be0db8573af526614a1
+41,Ollie,happy,One!,041_Ollie_happy.mp3,0.74,c5f6b3154bc0a1a9c058
+42,Ollie,happy,Two!,042_Ollie_happy.mp3,0.68,321366ff53d241a36ed8
+43,Ollie,happy,Three!,043_Ollie_happy.mp3,0.68,9950834ea2098c49f88d
+44,Ollie,excited,Three penguins!,,0,8bcda7c3136eebda9c81
+45,Ollie,laugh,We did it!,045_Ollie_laugh.mp3,1.94,1d9ec510e08119028c48
+46,Kiki,excited,Number three!,,0,e1ab484b677a2477626d
+47,Kiki,laugh,Number three has two round tummies!,,0,cdb51142853f9185274b
+48,Kiki,happy,One!,048_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+49,Kiki,happy,Two!,049_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+50,Kiki,happy,Three!,050_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+51,Kiki,excited,Three fish!,,0,9cedbd4df635f44d98e5
+52,Kiki,happy,One!,052_Kiki_happy.mp3,0.8,8770647ec4f4f06df6b0
+53,Kiki,happy,Two!,053_Kiki_happy.mp3,0.74,19c04332de3e7fe9c787
+54,Kiki,happy,Three!,054_Kiki_happy.mp3,0.71,8a7d1d2a2e252227edd7
+55,Kiki,excited,Three penguins!,,0,d84a7d861fe5d1a98c4b
+56,Kiki,laugh,"Waddle, waddle, waddle!",,0,119ac37b4f78fb9cbaa9
+57,Kiki,laugh,We did it!,,0,a9039ff1d250064e54ac
+58,Fufu,happy,One!,058_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+59,Fufu,happy,Two!,059_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+60,Fufu,happy,Three!,060_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+61,Fufu,excited,Three crabs!,,0,8ca8bd2217cc403fb5dc
+62,Fufu,laugh,Crabs walk sideways!,,0,de586caf865d19954874
+63,Fufu,happy,One!,063_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+64,Fufu,happy,Two!,064_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+65,Fufu,happy,Three!,065_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+66,Fufu,excited,Three ducks!,,0,da62629398dbd4f174dc
+67,Fufu,laugh,We did it!,,0,552656f1dfe7a50ccf08
+68,Mimi,happy,One!,068_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+69,Mimi,happy,Two!,069_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+70,Mimi,happy,Three!,070_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+71,Mimi,excited,Three crabs!,,0,53c65f8c19832dc3a2bd
+72,Mimi,happy,One!,072_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+73,Mimi,happy,Two!,073_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+74,Mimi,happy,Three!,074_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+75,Mimi,excited,Three ducks!,,0,9dc2705ffd279ac931b5
+76,Mimi,laugh,"Quack, quack, quack! Three quacks!",,0,10c6238482b45560e719
+77,Mimi,laugh,We did it!,077_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
+78,Bao Bao,excited,Here! Three fish!,,0,0cba8f69e4aa14344647
+79,Bao Bao,excited,Here! Three crabs!,,0,0424e7b647c6414caf04
+80,Toby1x,excited,Here! Three penguins!,,0,a1d62cc2247c73567033
+81,Toby1x,excited,Here! Three ducks!,,0,03a156ab15aaa5937d09
+82,Toby1x,laugh,"One, two... Oh! You breathed!",,0,6e9124459a3975668d06

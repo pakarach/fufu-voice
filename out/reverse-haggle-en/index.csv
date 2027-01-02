@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,Kiki Haggles the Wrong Way,,0,a44b87b8b75610a00dca
+2,Kiki,excited,Today I'm going to learn to haggle at the market!,,0,76eeaf53dd9ee76571e6
+3,Kiki,proud,"The seller says a price, I say another price, and we talk until we agree.",,0,be922a9e0958e882985f
+4,Kiki,neutral,No. But I'm good at talking.,,0,6743bd4ec78471a7fd37
+5,Kiki,excited,What a pretty hat! How much is this one?,,0,5306012e81c9c528656d
+6,Kiki,proud,That's too much! I'll give you six!,,0,d7726e0e6416bc39fb47
+7,Kiki,whisper,Shh. I'm haggling.,,0,35af0a1cf91b9e7a99b5
+8,Kiki,excited,Four? No way! Seven!,,0,12cab1bfedb19920655e
+9,Kiki,excited,Eight!,,0,259a198a0f9a70b53a01
+10,Kiki,proud,See? I'm so good at this!,,0,245ede5ae893e49d7098
+11,Kiki,surprised,What? Really?,,0,4f798aa90df0cf856a96
+12,Kiki,curious,"Then why didn't you take the eight coins, Uncle Scoop?",,0,ca79f69436bc1475fe16
+13,Kiki,surprised,You haggled for me!,,0,0d4b117ff78b265c997f
+14,Kiki,sad,And I said it was too much.,,0,213e0d6255337f5179f6
+15,Kiki,sad,I only have six coins.,,0,e9b3c870059abfa37c01
+16,Kiki,curious,"Uncle Scoop, are you happy with five?",,0,f8f157d0a117ecfb3081
+17,Kiki,happy,"I'm happy, too! I get a hat, and I have one coin left.",,0,2943aba109fac5bb1715
+18,Kiki,excited,Five coins! It's a deal!,,0,654d6b21c23c95fa6615
+19,Kiki,curious,"I have one coin left. Can I buy your smile, Uncle Scoop?",,0,bd403926992c88574301
+20,Kiki,excited,Free? No way! I'll give you two coins!,,0,5986ecf093c8b93ca4f7
+21,Kiki,laugh,It's a deal!,,0,d03c97f416e759fe9583
+22,Bao Bao,curious,What does that mean?,,0,798ef806e74f1689ff0c
+23,Bao Bao,whisper,"Kiki, six is more than five.",,0,22130251c5d0699e0e98
+24,Bao Bao,curious,"Kiki keeps wanting to pay more, and Uncle Scoop keeps wanting less.",,0,a0ae4d511df2c5e4727a
+25,Bao Bao,laugh,"Kiki wants to pay eight, and Uncle Scoop wants only two.",,0,76e66a6ebe247b9d92c5
+26,Bao Bao,curious,"And if Kiki pays eight, will Kiki be sad?",,0,8a445259c9dea98244c6
+27,Bao Bao,happy,Five! That's what he said in the first place.,,0,943b6e7a744049d31609
+28,Bao Bao,laugh,"Kiki, you're doing it the wrong way again!",,0,0eb437236bff29202751
+29,Bao Bao,laugh,It's a deal!,,0,ead88fdbf2ca7680854e
+30,Mimi,curious,Have you ever done it?,,0,8b40f2682a09e82e015c
+31,Mimi,surprised,What kind of haggling is this?,,0,b9f59a50ed6619e57048
+32,Mimi,neutral,"Kiki, when you haggle, you ask for a lower price. Not a higher one.",,0,7064375503f9914deebf
+33,Mimi,surprised,Two whole days?,,0,0b270630410775c660ff
+34,Mimi,surprised,Kiki!,,0,20f2104cd9c35fd013a1
+35,Mimi,curious,Two is too little. Eight is too much.,,0,9bb0dc6faff39835791a
+36,Mimi,happy,That hat looks so cute on you!,,0,8c93f284f0e0cbc9b409
+37,Mimi,laugh,It's a deal!,,0,8b9aec97344e5d6e2ba5
+38,Uncle Scoop,happy,"Hello, kids! Today I'm selling straw hats. I made them myself!",,0,9eda15795935c17e150e
+39,Uncle Scoop,happy,Five coins.,,0,bc0c35fb76f70c140487
+40,Uncle Scoop,curious,Six?,,0,129a77adda848e34d8f8
+41,Uncle Scoop,kind,"You don't need to do that. Um, four coins is enough.",,0,49167742c312856aca2d
+42,Uncle Scoop,surprised,Seven? Then I only want three!,,0,cbf67352ca7ec1f9153b
+43,Uncle Scoop,excited,Two!,,0,028bef707a5b8c57a516
+44,Uncle Scoop,shy,"Well, I could see you had it mixed up. So I haggled for you.",,0,28da85909bdc11107ad2
+45,Uncle Scoop,neutral,It takes me two days to make one hat.,,0,4c02f5ec7807f52d0cc6
+46,Uncle Scoop,happy,"One day to pick the straw, and one day to weave it. My fingers get sore, but I love it.",,0,bd1c098fcd33772b89fc
+47,Uncle Scoop,laugh,That's all right. Then you asked to pay more!,,0,80e8150144befcb41d45
+48,Uncle Scoop,shy,"Well, a little bit.",,0,8d1d64ad43ceba895e90
+49,Uncle Scoop,happy,Yes! Then I can get more straw for a new hat.,,0,0fd78b2e5f100b6fe7c9
+50,Uncle Scoop,laugh,It's a deal! Five coins!,,0,69d06cb6dc0c2b0149ca
+51,Uncle Scoop,laugh,"Oh, that one is free!",,0,b0a32a5c19c9f200c326
+52,Uncle Scoop,laugh,Then I'll give you two smiles for free!,,0,8f55b81196d58817e0fe
+53,Fufu,happy,What's going on? It sounds so fun over here!,,0,ff7b280cf4ff448ce8b9
+54,Fufu,curious,So how much should the hat really be?,,0,e6f755c0e5410e85e1f8
+55,Fufu,curious,"If you sell it for two coins, will you be sad?",,0,836fd423288cabe65c32
+56,Fufu,happy,Then let's find a price that makes nobody sad.,,0,685693d2c20e0164e9ff
+57,Fufu,happy,And that's a fair price!,,0,ec5e51d28a63f0347565
+58,Fufu,laugh,"Quick, Uncle Scoop, haggle back!",,0,a28871c37bfcb128f99e
+59,Fufu,laugh,It's a deal!,,0,d2905b01330dcdd4b835
+60,Fufu,happy,"Today I learned about a fair price. The one who buys is smiling, and the one who sells is smiling, too!",,0,7ee69074c23de427d65b
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,"The seller says five, and you say four, and you talk until you agree. You...?",,0,b9db644e25d620936360
+63,Fufu,neutral,Haggle.,,0,6219242e13ea58223d54
+64,Fufu,curious,The price is so high that your coins won't reach. It's...?,,0,c888edc81de5f4ac00d2
+65,Fufu,neutral,Too much.,,0,b35b9bc47ab1fcb25131
+66,Fufu,curious,"The seller smiles, and the buyer smiles. Nobody is sad. It's...?",,0,b5840c91016b83b3e750
+67,Fufu,neutral,A fair price.,,0,46873c1d9d7bbbebabc1

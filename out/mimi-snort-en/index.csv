@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,happy,Mimi's Secret Laugh,,0,478062ca16f396d9bd86
+2,Mimi,curious,What duck?,,0,43aa705c0b15505e0993
+3,Mimi,happy,"Tee, hee.",,0,7d4a83f35b699f3037f7
+4,Mimi,proud,Yes. I practice my laugh in the mirror every day.,,0,72dae3edbb4703808199
+5,Mimi,shy,"Well, yes. So it sounds pretty.",,0,3aa9ed35889b67492fbc
+6,Mimi,scared,Mmf!,,0,d2aa7d95741e07d03aeb
+7,Mimi,scared,"It's nothing! I, um, I have to go and look at the lotus!",,0,1e3c05fc29d7aefe1f14
+8,Mimi,whisper,That was close. It almost slipped out.,,0,fabd9bb4c1029bde1816
+9,Mimi,surprised,Fufu! How long have you been there?,,0,aae8d2ae07431e1268e0
+10,Mimi,shy,"Fufu, you can't tell anyone.",,0,1b450338669ad08f66f9
+11,Mimi,sad,My real laugh isn't pretty.,,0,ecd27cfbc7ba644a7fe3
+12,Mimi,sad,It has a pig sound in it.,,0,17aaf97822226bf16115
+13,Mimi,scared,Shh! Not so loud!,,0,336e55eeb4f3caa2cbb6
+14,Mimi,scared,No! I'm neat and pretty. I can't have a pig sound!,,0,9031745f795651564d07
+15,Mimi,sad,It is. That's why I'm afraid of funny jokes.,,0,224d376fadfcc1b17dca
+16,Mimi,sorry,"No, Toby! They're funny. They're too funny!",,0,397d7864789c967c57da
+17,Mimi,scared,Mmf! Mmf!,,0,3fa1da12a1a749fd2330
+18,Mimi,laugh,"Ha, ha, ha! Snort! Ha, ha! Snort, snort!",,0,6c097641627cc616b158
+19,Mimi,scared,"Oh, no! It slipped out!",,0,e7085028c8c4c1213dc3
+20,Mimi,sad,"It was me. It's an ugly pig sound, isn't it?",,0,da5829261680cef71631
+21,Mimi,surprised,What? What's good about it?,,0,98b936e764daea4c7487
+22,Mimi,curious,Nobody thinks it's ugly?,,0,31fdf7945816598f331e
+23,Mimi,happy,So everybody has their own kind of laugh.,,0,c730b361cc24629b8630
+24,Mimi,proud,Then I'll laugh my own way. No more hiding!,,0,a6db11bdef0c2c30643c
+25,Mimi,laugh,"Snort! Toby, you didn't even tell me the answer!",,0,6150773348cdcb891600
+26,Mimi,happy,I have my own choir now!,,0,a33b46cdc2abf681efce
+27,Mimi,laugh,"Ha, ha, ha! Snort!",,0,684da59dfda1bbe6727b
+28,Toby1x,excited,"Mimi, listen to this one! What duck forgets everything?",,0,536d8d962a50594bc991
+29,Toby1x,laugh,"It's the, um, the duck that, um... I forgot!",,0,b26e02739a8a2f6a48bb
+30,Toby1x,curious,"You laugh so softly, Mimi. Like a tiny bell.",,0,20310e7da12a8a61b036
+31,Toby1x,excited,Then here's another joke!,,0,d5837665bd897eaf1e7c
+32,Toby1x,excited,"A frog bumps into a rock, and it says sorry to the rock!",,0,4cd0a30e6492ba09005e
+33,Toby1x,sad,Wasn't it funny?,,0,de27024b1b3353011079
+34,Toby1x,neutral,"Mimi, I'm sorry my jokes aren't funny.",,0,c59f0831fcf2d3debc83
+35,Toby1x,curious,Too funny? Then I'll... whoa!,,0,d26b3bf50d7c0f047cd9
+36,Toby1x,sorry,"Sorry, foot.",,0,db4fac0f7393d0333453
+37,Toby1x,excited,Mimi! That's the best laugh I ever heard!,,0,e3b050516c02b51d1d12
+38,Toby1x,happy,"I've told jokes all year, and nobody ever snorted before!",,0,ad617231e1ff4cf2a5a5
+39,Toby1x,laugh,I fall over when I laugh!,,0,0096dd6185f7a29782c7
+40,Toby1x,excited,Then try this one! What pig sounds like a cat?,,0,2a555bea241643652a84
+41,Toby1x,excited,It's the frogs! They laugh just like Mimi!,,0,143f1a84710689186a58
+42,Toby1x,laugh,"Ha, ha, ha! Snort!",,0,a7b8520dc39b8bd3ff7e
+43,Bao Bao,laugh,"Ha, ha, ha! Toby forgot his own joke!",,0,ed880da78c3944b54558
+44,Bao Bao,curious,You have to practice laughing?,,0,3f4cdfc152ef8e3ea68f
+45,Bao Bao,curious,"Mimi, why are you covering your mouth?",,0,1e07950c92d87c8316dc
+46,Bao Bao,neutral,It was. I liked it.,,0,245c9bda099b9b293c8e
+47,Bao Bao,surprised,"Toby tripped over his own foot, and said sorry to it!",,0,6bab98ebd27ba4077cba
+48,Bao Bao,surprised,What was that sound?,,0,59688ab2c55514a49a7c
+49,Bao Bao,happy,"I like it, too. It makes me want to laugh with you.",,0,061dac105239183196c5
+50,Bao Bao,shy,"My tummy bounces when I laugh, and nobody minds.",,0,8d341371e451c9ccfca5
+51,Bao Bao,laugh,"Ha, ha! Look at my tummy go!",,0,4bd01036bfabcde680ca
+52,Bao Bao,laugh,"Ha, ha, ha! Snort!",,0,29a8bedc5cc16c95d169
+53,Fufu,curious,"What almost slipped out, Mimi?",,0,1c085de6a3f66dd6c5bb
+54,Fufu,kind,I won't. What's wrong?,,0,3063f5e507792e2f02f4
+55,Fufu,surprised,A pig sound?,,0,6059df2bb5db66631b07
+56,Fufu,curious,Can I hear it?,,0,a5f83fc499bff4cd55d8
+57,Fufu,kind,"It must be so tiring, holding it in every time something is funny.",,0,26e44fd0c42a8b0e722f
+58,Fufu,happy,"Tee-hee is pretty. But snort, snort is real.",,0,e0b0f73b0f705d042bb6
+59,Fufu,laugh,My tail puffs up like a ball!,,0,7300e5847f3bf122b857
+60,Fufu,surprised,Listen! Something in the pond is snorting back!,,0,1dbb1025423223e6e76d
+61,Fufu,laugh,"Ha, ha, ha! Snort!",,0,695e7fc01f24591f2e4b
+62,Fufu,happy,"Today I learned that a laugh doesn't have to be pretty. Laugh your own way, and laugh together!",,0,b050fe64c67438036bcb
+63,Fufu,happy,Let's open Fufu's sticker book!,063_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+64,Fufu,curious,"You hear something funny, and out comes ""ha, ha!"" It's a...?",,0,538a4e98534415408e67
+65,Fufu,neutral,Laugh.,065_Fufu_neutral.mp3,0.71,144d5c0884e5ca7d06e3
+66,Fufu,curious,"You tried to hold it in, but it came out by itself. It can...?",,0,7a2c7cae1eed24438dae
+67,Fufu,neutral,Slip out.,,0,bda78ae83288c4f2753f
+68,Fufu,curious,"You don't copy anyone, and you don't hide. You do it...?",,0,4a327ca3bc581f04807e
+69,Fufu,neutral,My own way.,,0,dd945dab7a4458d97877

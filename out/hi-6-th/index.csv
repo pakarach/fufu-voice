@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ปาร์ตี้คำน่ารัก,001_MrGeo_happy.mp3,1.48,ea01cbe72b4676127795
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวน ทายคำน่ารัก ครับ,002_MrGeo_happy.mp3,2.77,2f158dd3f504ee865f1b
+3,Mr. Geo,ดีใจ,ตอน ปาร์ตี้คำน่ารัก,003_MrGeo_happy.mp3,1.78,6f62b4c806f858f47848
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,น้องหม่ำอยากฟังคำน่ารักครับ มาช่วยกันพูดนะ,005_MrGeo_happy.mp3,3.07,7313cd64721802745e2e
+6,Mr. Geo,สงสัย,เจอเพื่อน พูดว่าอะไรเอ่ย,006_MrGeo_curious.mp3,1.97,33180e1d5918739db3f8
+7,Mr. Geo,ใจดี,โบกมือ แล้วพูดว่า สวัสดี,007_MrGeo_kind.mp3,2.79,2da8d7ae588ef953011c
+8,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,008_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+9,Mr. Geo,สงสัย,อยากกินเค้ก พูดว่าอะไรเอ่ย,009_MrGeo_curious.mp3,2.12,4d637199f792f7a74346
+10,Mr. Geo,ใจดี,แบมือ แล้วพูดว่า ขอหน่อยนะ,010_MrGeo_kind.mp3,2.96,06dd62043322aab1c2b1
+11,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,011_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+12,Mr. Geo,สงสัย,ได้ของขวัญ พูดว่าอะไรเอ่ย,012_MrGeo_curious.mp3,2.06,2e7155f4cfa67d99be6b
+13,Mr. Geo,ใจดี,พนมมือ แล้วพูดว่า ขอบคุณ,013_MrGeo_kind.mp3,3.02,4666c4cf3fc83559f56c
+14,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,014_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+15,Mr. Geo,ดีใจ,เก่งมากครับ มาต่อกันเลย,015_MrGeo_happy.mp3,1.92,7a2e5c2022e286435bf4
+16,Mr. Geo,สงสัย,ลูกบอลโดนเพื่อน พูดว่าอะไรเอ่ย,016_MrGeo_curious.mp3,2.28,ae784418163107ad2d26
+17,Mr. Geo,ใจดี,พนมมือ แล้วพูดว่า ขอโทษนะ,017_MrGeo_kind.mp3,3.08,7e15d3797620f226d746
+18,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,018_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+19,Mr. Geo,สงสัย,เพื่อนก็อยากกิน พูดว่าอะไรเอ่ย,019_MrGeo_curious.mp3,2.28,4ca0790cda5ef43a4627
+20,Mr. Geo,ใจดี,ยื่นมือให้เพื่อน พูดว่า แบ่งกันนะ,020_MrGeo_kind.mp3,3.1,e03e924fcbeaf479e40e
+21,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,021_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+22,Mr. Geo,ดีใจ,อีกสองคำสุดท้ายครับ,022_MrGeo_happy.mp3,1.29,b871512060d6e0109497
+23,Mr. Geo,สงสัย,กอดคนที่รัก พูดว่าอะไรเอ่ย,023_MrGeo_curious.mp3,2.22,f1ffcf4706d137e3a271
+24,Mr. Geo,ใจดี,กอดตัวเอง แล้วพูดว่า รักนะ,024_MrGeo_kind.mp3,2.89,43176ff20afc74e26f7c
+25,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,025_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+26,Mr. Geo,สงสัย,จะเข้านอนแล้ว พูดว่าอะไรเอ่ย,026_MrGeo_curious.mp3,2.13,ebaa1829dae09af762f5
+27,Mr. Geo,ใจดี,เอามือหนุนแก้ม พูดว่า ฝันดีนะ,027_MrGeo_kind.mp3,3.24,5178fd3064a3dd706854
+28,Mr. Geo,ดีใจ,น้องหม่ำชอบมากเลยครับ,028_MrGeo_happy.mp3,1.57,e38f9a428363994edebb
+29,Mr. Geo,กระซิบ,พูดเบาๆ ก่อนครับ สวัสดี,029_MrGeo_whisper.mp3,2.3,2d49cc4d418bfc9e5b54
+30,Mr. Geo,ตื่นเต้น,คราวนี้พูดดังๆ เลย สวัสดี,030_MrGeo_excited.mp3,2.29,882ab913957df24980e5
+31,Mr. Geo,กระซิบ,พูดเบาๆ ก่อนครับ ขอบคุณ,031_MrGeo_whisper.mp3,2.17,8b7d2bf321926fb61b90
+32,Mr. Geo,ตื่นเต้น,คราวนี้พูดดังๆ เลย ขอบคุณ,032_MrGeo_excited.mp3,2.22,ca84a6426b7e927747e8
+33,Mr. Geo,ใจดี,ปาร์ตี้จบแล้ว โบกมือนะครับ บ๊ายบาย,033_MrGeo_kind.mp3,3.3,dfbb532672c2d2a5c57e
+34,Mr. Geo,เชียร์,เก่งมาก! พูดเพราะทุกคำเลย,034_MrGeo_cheer.mp3,2.52,9a6eb00fe3762f367339
+35,Mr. Geo,ดีใจ,พูดคำน่ารักทุกวันนะครับ เพื่อนๆ เก่งที่สุดเลย,035_MrGeo_happy.mp3,3.38,1dc1de8b1e94d2c382b2
+36,Mr. Geo,หัวเราะ,ขอบคุณครับ บ๊ายบาย,036_MrGeo_laugh.mp3,2.38,8583a63f9695ac8df834
+37,Bao Bao,ตื่นเต้น,วันนี้มีปาร์ตี้ที่บ้านเปาเปา,037_BaoBao_excited.mp3,2.38,31904799cfff15a8e888
+38,Bao Bao,ตื่นเต้น,พี่หมีมาแล้ว!,038_BaoBao_excited.mp3,1.48,9469fd504b3e7c3aaae6
+39,Bao Bao,ตื่นเต้น,สวัสดี!,039_BaoBao_excited.mp3,1.06,143d70b591cfeeeb5009
+40,Bao Bao,ตื่นเต้น,ขอหน่อยนะ!,040_BaoBao_excited.mp3,1.18,e78b89502e151b41260a
+41,Bao Bao,ตื่นเต้น,ของขวัญ!,041_BaoBao_excited.mp3,0.98,726dbab040247f256359
+42,Bao Bao,ตื่นเต้น,ขอบคุณ!,042_BaoBao_excited.mp3,0.97,ea0d24a691aaeefeda81
+43,Bao Bao,หัวเราะ,ครูจีโอ้พูดเพราะ เพราะเสียงเดินทางไกล,043_BaoBao_laugh.mp3,4.18,1fbe41f3098503f71c9e
+44,Mimi,ตื่นเต้น,สวัสดี!,044_Mimi_excited.mp3,0.93,5f338e13684bc14f4e7b
+45,Mimi,ตื่นเต้น,เค้ก!,045_Mimi_excited.mp3,0.82,027fd68917623b6869f8
+46,Mimi,ตื่นเต้น,ขอหน่อยนะ!,046_Mimi_excited.mp3,0.97,e34309a08e0c71a75b0d
+47,Mimi,ตื่นเต้น,ขอบคุณ!,047_Mimi_excited.mp3,0.87,e473d918ab10ba17ef28
+48,Fufu,ตื่นเต้น,ลูกบอล!,048_Fufu_excited.mp3,0.93,1c9fbd65476f9239bd00
+49,Fufu,ตื่นเต้น,ขอโทษนะ!,049_Fufu_excited.mp3,0.91,a102f4b31fdc6b2adc6e
+50,Fufu,ตื่นเต้น,แบ่งกันนะ!,050_Fufu_excited.mp3,0.8,a332c2e3e439ee9b098c
+51,Toby1x,ตื่นเต้น,ขอโทษนะ!,051_Toby1x_excited.mp3,0.82,cf54fea280508f978d6b
+52,Toby1x,ตื่นเต้น,คุกกี้!,052_Toby1x_excited.mp3,0.85,2409a4d95d60fc1239e2
+53,Toby1x,ตื่นเต้น,แบ่งกันนะ!,053_Toby1x_excited.mp3,0.75,2fc9ebbb48a20f4c1138
+54,Kiki,ตื่นเต้น,หมอนหัวใจ!,054_Kiki_excited.mp3,1.26,9c7fd39ef7c2895ad63a
+55,Kiki,ตื่นเต้น,รักนะ!,055_Kiki_excited.mp3,0.78,633db180cd648aaffda5
+56,Kiki,ตื่นเต้น,ฝันดีนะ!,056_Kiki_excited.mp3,0.87,bc55f40d20f86cd1ef35
+57,Kiki,ง่วง,กิกิเผลอหลับจริงๆ เลย หาว,057_Kiki_sleepy.mp3,3.0,95fbb804236f20d72e2f
+58,Ollie,ตื่นเต้น,รักนะ!,058_Ollie_excited.mp3,0.78,5962ac49f84a5d233ecd
+59,Ollie,ตื่นเต้น,พระจันทร์!,059_Ollie_excited.mp3,0.86,f09c96da771f52b98c00
+60,Ollie,ตื่นเต้น,ฝันดีนะ!,060_Ollie_excited.mp3,0.91,8ffc28c8e81038b1f304

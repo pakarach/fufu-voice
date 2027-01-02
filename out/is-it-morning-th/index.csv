@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,กระซิบ,เช้าหรือยัง,001_Toby1x_whisper.mp3,0.94,9a62e67908929da80bc8
+2,Toby1x,ตื่นเต้น,ทะเล! โทบี้รอไม่ไหวแล้ว,002_Toby1x_excited.mp3,1.99,a8bd41bba21b2d8e4ea1
+3,Toby1x,ดีใจ,ฝันดีนะ,003_Toby1x_happy.mp3,0.74,023a1f3f215b578def2a
+4,Toby1x,กระซิบ,มีมี่ เช้าหรือยัง,004_Toby1x_whisper.mp3,1.66,d8108df81a1ee282cbb2
+5,Toby1x,กระซิบ,ตอนนี้ล่ะ,005_Toby1x_whisper.mp3,0.8,5e44471e15e70adbe8cb
+6,Toby1x,กระซิบ,แต่มันรู้สึกเหมือนเช้านิดหน่อย,006_Toby1x_whisper.mp3,2.01,fc6bc6860bdfe86d739f
+7,Toby1x,กระซิบ,ฟูฟู เช้าหรือยัง,007_Toby1x_whisper.mp3,1.84,5d8e528d228bb475862b
+8,Toby1x,กระซิบ,โทบี้จะหลับตา แล้วลืมตา ก็เช้าเลย,008_Toby1x_whisper.mp3,3.43,beb4b6ea6793c821aaf9
+9,Toby1x,ตกใจ,อ้าว ยังมืดอยู่,009_Toby1x_surprised.mp3,1.21,1452634705be63a3345d
+10,Toby1x,สงสัย,พวกเราเรียกดีไหม,010_Toby1x_curious.mp3,1.0,83e314778f2f97014a49
+11,Toby1x,ตื่นเต้น,โทบี้รู้แล้ว! ต้องช่วยให้เช้ามาเร็วๆ,011_Toby1x_excited.mp3,2.44,d2a930c0937c1802e01f
+12,Toby1x,ภูมิใจ,ไก่ขันแล้วก็เช้า งั้นโทบี้จะขันเอง,012_Toby1x_proud.mp3,2.81,f811215d13336ccdf34a
+13,Toby1x,ตื่นเต้น,เอ้กอี๊เอ้กเอ้ก!,013_Toby1x_excited.mp3,1.3,54ad345c8b2aafee32a2
+14,Toby1x,เขิน,โทบี้เองครับ,014_Toby1x_shy.mp3,0.92,a8a15496896311df0b66
+15,Toby1x,ง่วง,ครับแม่ กุ๊กๆ,015_Toby1x_sleepy.mp3,1.87,8b0b3300488ef6cb22c2
+16,Toby1x,เศร้า,ถ้าโทบี้หลับ แล้วทุกคนไปทะเลกันหมดล่ะครับ,016_Toby1x_sad.mp3,2.74,d204ec8a570821b8b24d
+17,Toby1x,หัวเราะ,จริงนะ,017_Toby1x_laugh.mp3,1.29,58440013d33991beeb59
+18,Toby1x,ดีใจ,ทะเลก็นอนเหมือนกันเหรอครับ,018_Toby1x_happy.mp3,1.4,00bd5d0a9974b2481f16
+19,Toby1x,ง่วง,ซู่ ซ่า ซู่ ซ่า,019_Toby1x_sleepy.mp3,2.81,b8782587703df51bee28
+20,Toby1x,ง่วง,อีกห้านาที,020_Toby1x_sleepy.mp3,1.58,a058459daa8b540dfaa1
+21,Toby1x,สงสัย,โทบี้เหรอ จำไม่ได้เลย,021_Toby1x_curious.mp3,1.75,9702bde3ca3ac8a23ac9
+22,Toby1x,ตื่นเต้น,ตื่นแล้ว ไปทะเล!,022_Toby1x_excited.mp3,1.43,72b97b3530c32e5343de
+23,Toby1x,ตื่นเต้น,แม่ครับ ทะเลรอแม่อยู่นะ!,023_Toby1x_excited.mp3,2.08,831710ead62f3b4961ae
+24,Toby1x,หัวเราะ,คุณแม่!,024_Toby1x_laugh.mp3,1.4,f4ba0ba9c0ae3da322b2
+25,Mommy Toby,ใจดี,ฝันดีนะโทบี้ พรุ่งนี้ไปทะเลกัน,025_MommyToby_kind.mp3,2.55,5619524eba37c8e64f6c
+26,Mommy Toby,ใจดี,เด็กๆ พักผ่อนกันนะจ๊ะ พรุ่งนี้จะได้มีแรง,026_MommyToby_kind.mp3,3.75,ab84850b1625a8d550c8
+27,Mommy Toby,กระซิบ,ฝันดีจ้ะ,027_MommyToby_whisper.mp3,0.99,4758080ff095e22686dc
+28,Mommy Toby,ง่วง,ใครเลี้ยงไก่ในห้องนอนจ๊ะ,028_MommyToby_sleepy.mp3,2.53,b4247d6b35f072c13677
+29,Mommy Toby,ใจดี,ไก่ตัวนี้ต้องนอนแล้วจ้ะ,029_MommyToby_kind.mp3,1.58,8b54b6a580acabc06f70
+30,Mommy Toby,สงสัย,โทบี้ ทำไมยังไม่นอนล่ะลูก,030_MommyToby_curious.mp3,2.07,0ed73dca07f12b14fff8
+31,Mommy Toby,ตกใจ,โธ่ลูก พวกเราไม่ทิ้งกันหรอก,031_MommyToby_surprised.mp3,2.42,ce94f85556e634f897a2
+32,Mommy Toby,ใจดี,ทะเลรอโทบี้อยู่ ไม่หนีไปไหนหรอกจ้ะ,032_MommyToby_kind.mp3,2.87,b56c496f1f9032edfe49
+33,Mommy Toby,กระซิบ,นอนสิลูก ได้ยินไหม ซู่ ซ่า ซู่ ซ่า,033_MommyToby_whisper.mp3,5.04,37cd88c234e9fd06e443
+34,Mommy Toby,กระซิบ,หลับแล้ว น่ารักจริงๆ,034_MommyToby_whisper.mp3,2.31,362b8f2410bec3fc93fa
+35,Mommy Toby,ดีใจ,พรุ่งนี้ไปทะเลเหรอ แม่ก็รอไม่ไหวเหมือนกัน,035_MommyToby_happy.mp3,3.17,4ffe919f780225ad71ed
+36,Mommy Toby,กระซิบ,เช้าหรือยังนะ,036_MommyToby_whisper.mp3,1.33,75baebe35e7a97fc3147
+37,Mommy Toby,เขิน,อุ๊ย แม่ขอโทษจ้ะ ฝันดีนะ,037_MommyToby_shy.mp3,2.93,d6949ddf10e00ffaecc3
+38,Mommy Toby,ง่วง,อีกห้านาทีนะลูก,038_MommyToby_sleepy.mp3,1.91,c0459a661fa5eb652280
+39,Mimi,ดีใจ,มีมี่จัดกระเป๋าเสร็จแล้วค่ะ,039_Mimi_happy.mp3,1.64,10a21771bafcd859a7b2
+40,Mimi,ดีใจ,ฝันดีนะ,040_Mimi_happy.mp3,0.85,58adcc213b423ac637ce
+41,Mimi,ง่วง,ยัง เพิ่งปิดไฟเอง,041_Mimi_sleepy.mp3,2.21,f67b4c6c106988597627
+42,Mimi,ง่วง,ยัง,042_Mimi_sleepy.mp3,0.85,56fc2c7e6c7be84fc4e5
+43,Mimi,ง่วง,มันรู้สึกเหมือนดึกมากต่างหาก,043_Mimi_sleepy.mp3,2.35,8374c098d8710f0320c7
+44,Mimi,ง่วง,ยังไม่เช้า ฟูๆ นอน,044_Mimi_sleepy.mp3,2.7,62794238602479713a52
+45,Mimi,กระซิบ,จุ๊ๆ!,045_Mimi_whisper.mp3,0.76,f195bb529ea6ca0bb7f0
+46,Mimi,กลัว,อย่านะโทบี้,046_Mimi_scared.mp3,1.13,c0b025a212039ebd1760
+47,Mimi,ง่วง,โอ๊ย ยังไม่เช้า,047_Mimi_sleepy.mp3,1.95,b8417cefeed80f9110f2
+48,Mimi,ใจดี,มีมี่ก็จะปลุกโทบี้คนแรกเลย,048_Mimi_kind.mp3,2.4,d4d37e176e093f7ef85b
+49,Mimi,ง่วง,ในที่สุด,049_Mimi_sleepy.mp3,1.46,e8787c13085090848f97
+50,Mimi,ง่วง,ยังค่ะคุณแม่,050_Mimi_sleepy.mp3,1.36,754bfd1c1f0d7bf66e40
+51,Mimi,ดีใจ,โทบี้ ตื่นเร็ว เช้าแล้ว,051_Mimi_happy.mp3,2.07,d5e01d83841a36a00fe1
+52,Mimi,ตกใจ,อะไรนะ!,052_Mimi_surprised.mp3,0.75,ea7246b676394c1f6458
+53,Mimi,ตื่นเต้น,งั้นมีมี่ขันเอง เอ้กอี๊เอ้กเอ้ก!,053_Mimi_excited.mp3,2.77,9b719a123a2ef8b1b7d6
+54,Mimi,หัวเราะ,คุณแม่!,054_Mimi_laugh.mp3,1.55,945e5247742ac18c7658
+55,Fufu,ดีใจ,ฟูๆ จะนอนลืมตาข้างหนึ่ง จะได้พร้อม,055_Fufu_happy.mp3,3.02,64de62dd556b24c52550
+56,Fufu,ดีใจ,ฝันดีนะ,056_Fufu_happy.mp3,0.84,7826dc84e7153f810038
+57,Fufu,ง่วง,หือ เช้าแล้วเหรอ ไปทะเล!,057_Fufu_sleepy.mp3,2.88,1648224467ae16ca55b5
+58,Fufu,ง่วง,อ้าว,058_Fufu_sleepy.mp3,0.86,165f8cdfef65fa38279d
+59,Fufu,สงสัย,พระอาทิตย์หลงทางหรือเปล่า,059_Fufu_curious.mp3,1.63,ae8217b1b605a2598eb9
+60,Fufu,ตื่นเต้น,พระอาทิตย์ ทางนี้!,060_Fufu_excited.mp3,1.34,79279b86db99e5151ff0
+61,Fufu,สงสัย,ช่วยยังไง,061_Fufu_curious.mp3,0.91,2abb1e41fce5a0e668fb
+62,Fufu,ตื่นเต้น,เช้าแล้ว ไปทะเล!,062_Fufu_excited.mp3,1.68,18c5e40e10d9d0c62aee
+63,Fufu,ใจดี,ฟูๆ จะเลียแก้มปลุก,063_Fufu_kind.mp3,1.93,2e9c1b26ffe907a41e56
+64,Fufu,กระซิบ,ฟูๆ ก็ได้ยินแล้ว,064_Fufu_whisper.mp3,2.11,71a6e2c69103f87bf63e
+65,Fufu,ง่วง,ซู่,065_Fufu_sleepy.mp3,1.04,8d1cd3f888c4e5450e11
+66,Fufu,ตื่นเต้น,เช้าแล้ว! คราวนี้เช้าจริงด้วย,066_Fufu_excited.mp3,2.35,6e7903345770e4b40b2f
+67,Fufu,หัวเราะ,เมื่อคืนถามทั้งคืนเลยนะ,067_Fufu_laugh.mp3,2.4,53a00ea756dc020721b6
+68,Fufu,หัวเราะ,คุณแม่!,068_Fufu_laugh.mp3,1.56,af1abda4ff037bbf07ec
+69,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องไม่ทิ้งกัน หลับได้เลย ไม่ต้องกลัว ตื่นมาทุกคนก็ยังอยู่ตรงนี้!,069_Fufu_happy.mp3,6.06,e0142b7bc245354675a4
+70,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,070_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+71,Fufu,สงสัย,พรุ่งนี้มีเรื่องสนุก อยากให้ถึงเร็วๆ เรียกว่า...?,071_Fufu_curious.mp3,3.36,9ab69b056cbafbd26f1d
+72,Fufu,ปกติ,รอไม่ไหว,072_Fufu_neutral.mp3,1.03,53a96cf86ea3ba553b2f
+73,Fufu,สงสัย,เอ้กอี๊เอ้กเอ้ก ตอนเช้าบนรั้ว นั่นคือเสียง...?,073_Fufu_curious.mp3,3.77,b8be38ae8ffb4636317b
+74,Fufu,ปกติ,ไก่ขัน,074_Fufu_neutral.mp3,0.84,6aa9eb94465569998968
+75,Fufu,สงสัย,จะไปไหน ก็รอกัน ไปด้วยกันทุกคน เรียกว่า...?,075_Fufu_curious.mp3,3.44,54e368667520ecc01582
+76,Fufu,ปกติ,ไม่ทิ้งกัน,076_Fufu_neutral.mp3,1.03,b26658034fe768b2a26f

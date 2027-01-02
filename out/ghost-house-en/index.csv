@@ -6,62 +6,73 @@ no,character,emotion,text,file,seconds,hash
 5,Mimi,scared,"No, no. After you, Kiki.",005_Mimi_scared.mp3,2.16,89409ac0a22205d7238c
 6,Mimi,proud,I'm just waiting for the ghosts to get ready.,006_Mimi_proud.mp3,2.2,cb51ea4943034731b574
 7,Mimi,scared,It sounds like someone crying.,007_Mimi_scared.mp3,1.99,7da61832951ac0a1b13a
-8,Mimi,surprised,"Uncle Scoop, why are you crying?",008_Mimi_surprised.mp3,2.36,47265ca3f2053f014894
-9,Mimi,sad,But nobody has ever looked inside.,009_Mimi_sad.mp3,2.3,544bc3adcbb8d705c5a0
-10,Mimi,kind,I'll go in. I'll give it a chance.,010_Mimi_kind.mp3,2.11,854574357760438b9379
-11,Mimi,shy,"To tell the truth, I'm very scared. But I want to see it.",011_Mimi_shy.mp3,4.6,89c9f73b5f07a1a15f9f
-12,Mimi,scared,"One, two, three. Open your eyes!",012_Mimi_scared.mp3,3.35,9db6f35b65b8fcfb54e0
-13,Mimi,surprised,Oh!,013_Mimi_surprised.mp3,0.45,c7a8d1ad1b779342c21c
-14,Mimi,happy,It's not scary at all. It's so cute!,014_Mimi_happy.mp3,2.95,ff891c446b95d741f2e8
-15,Mimi,excited,Then let's change the sign! The Friendly Ghost House!,015_Mimi_excited.mp3,3.42,1c0c5d4d49743dc2fb7a
-16,Mimi,kind,"I was scared, too. But give it a chance.",016_Mimi_kind.mp3,2.78,cc3dc259cd11d1803bd1
-17,Mimi,happy,Of course. Come on!,017_Mimi_happy.mp3,1.63,7a47a2cd6638ec30c64a
-18,Mimi,happy,Boo!,018_Mimi_happy.mp3,0.56,f71be11fa59651ba085b
-19,Kiki,excited,Wow! There's a haunted house at the fair tonight!,019_Kiki_excited.mp3,3.29,cb296068f10b55849474
-20,Kiki,laugh,"Are you scared, Bao Bao? I'm not scared at all!",020_Kiki_laugh.mp3,4.03,40cca5fa0c037bc578dc
-21,Kiki,scared,Eek!,021_Kiki_scared.mp3,0.71,29b9c968da8eb491a8d6
-22,Kiki,shy,And I was just keeping her company.,022_Kiki_shy.mp3,2.23,1e40224d4574d0b1ad36
-23,Kiki,scared,"You go first, Mimi. You're braver than me.",023_Kiki_scared.mp3,2.86,753cc7301c912fc0de9c
-24,Kiki,scared,Hey. Did you hear that?,024_Kiki_scared.mp3,1.68,07ee92511ae8819ea4dd
-25,Kiki,curious,Wait. That's not a ghost. It's Uncle Scoop!,025_Kiki_curious.mp3,3.3,214ee04c98a967cb6cc6
-26,Kiki,shy,We got scared before we looked.,026_Kiki_shy.mp3,2.08,8c4990ef4694416fd3f5
-27,Kiki,surprised,"Really, Mimi?",027_Kiki_surprised.mp3,1.11,60e2e4a7f48ae21c8e59
-28,Kiki,shy,And I'll hold Bao Bao's.,028_Kiki_shy.mp3,1.69,23e35fbe142628f4de26
-29,Kiki,surprised,The little ghost has a bow on!,029_Kiki_surprised.mp3,2.17,80bec2e7ed3f76e5b5dc
-30,Kiki,laugh,This ghost has the sweetest smile.,030_Kiki_laugh.mp3,3.09,a84b7584dbdb6506b064
-31,Kiki,excited,I'll call everyone! The Friendly Ghost House! It's not scary at all!,031_Kiki_excited.mp3,4.95,e94abea8aff91f3aa2fc
-32,Kiki,happy,Boo!,032_Kiki_happy.mp3,0.68,5093386527cf0bbdb9a9
-33,Bao Bao,scared,I think I'll go and get a snack.,033_BaoBao_scared.mp3,1.9,3e331c3a0141451fceef
-34,Bao Bao,scared,Eek!,034_BaoBao_scared.mp3,0.77,d8a9dcc96e6540a5ea80
-35,Bao Bao,neutral,Nobody is going in.,035_BaoBao_neutral.mp3,1.78,19e203e286bb3e9ab132
-36,Bao Bao,happy,That's called putting on a brave face.,036_BaoBao_happy.mp3,2.48,7c543a981db61be2da83
-37,Bao Bao,scared,A crying ghost!,037_BaoBao_scared.mp3,1.8,874af5ff2dc70354b30e
-38,Bao Bao,curious,You made them? But you sell ice cream.,038_BaoBao_curious.mp3,3.12,5f21072fbd726f9ebeec
-39,Bao Bao,shy,Then I'll hold your hand.,039_BaoBao_shy.mp3,2.09,fc55a32bb99ab47b0430
-40,Bao Bao,laugh,This spider is knitting a scarf!,040_BaoBao_laugh.mp3,3.39,5968aa23f979c5e1864d
-41,Bao Bao,happy,"Just like you, Uncle Scoop!",041_BaoBao_happy.mp3,1.92,214113c76004a3a992fd
-42,Bao Bao,happy,Do the ghosts have snacks?,042_BaoBao_happy.mp3,1.88,1943fe4653fc5b120fd7
-43,Bao Bao,happy,Boo!,043_BaoBao_happy.mp3,0.69,0dae8f54b2ef0a74db85
-44,Uncle Scoop,sad,Haunted house! Would anybody like to come in?,044_UncleScoop_sad.mp3,3.31,e4055d0e8869739b98b2
-45,Uncle Scoop,sorry,"Oh, sorry! It's only me. Uncle Scoop.",045_UncleScoop_sorry.mp3,3.0,2bb38ce1fce336eb7b6c
-46,Uncle Scoop,happy,Then come on in! You're the first tonight.,046_UncleScoop_happy.mp3,2.52,73341115a2015d329cca
-47,Uncle Scoop,sad,Nobody comes to my haunted house. It's been three nights.,047_UncleScoop_sad.mp3,4.32,cbd37f9b3fa0ccec4d6b
-48,Uncle Scoop,sad,"I made it all by myself. The little ghosts, the spiders, the bats.",048_UncleScoop_sad.mp3,5.59,6b6465f8c2d9d087d37b
-49,Uncle Scoop,shy,I wanted to try something new. But I think it's too scary.,049_UncleScoop_shy.mp3,4.07,9a1abb2737758bd4ebea
-50,Uncle Scoop,surprised,Cute? But I tried so hard to make it scary!,050_UncleScoop_surprised.mp3,3.21,52266b87b2f4e6a05b22
-51,Uncle Scoop,shy,I can't make a mean one. They always come out smiling.,051_UncleScoop_shy.mp3,3.5,54eb817d47e57cf1d1e6
-52,Uncle Scoop,excited,The Friendly Ghost House! I love it!,052_UncleScoop_excited.mp3,2.98,14b784cd498d7575924a
-53,Uncle Scoop,happy,There's ice cream for everyone who comes in!,053_UncleScoop_happy.mp3,2.76,35e24f7c5cdbd58b5075
-54,Uncle Scoop,laugh,I smiled so much that my cheeks hurt!,054_UncleScoop_laugh.mp3,3.42,6459955841df312f37dc
-55,Toby1x,scared,I don't dare. It's a ghost house!,055_Toby1x_scared.mp3,2.49,6b6e25eda3aa54dce909
-56,Toby1x,shy,Will you hold my hand?,056_Toby1x_shy.mp3,1.29,846bdc440f1931561e22
-57,Toby1x,laugh,Wow! A ghost with a bow! I want to go again!,057_Toby1x_laugh.mp3,3.65,9b47edd13ed684d22057
-58,Toby1x,happy,Boo!,058_Toby1x_happy.mp3,0.64,ecb790543f8eaa5aea0a
-59,Fufu,happy,Today I learned to give it a chance. Don't be scared before you look. Open the door and see!,059_Fufu_happy.mp3,5.27,8a65ab8fe8d0df7d3bd2
-60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-61,Fufu,curious,"It's dark inside, and little ghosts pop out. Boo! It's the...?",061_Fufu_curious.mp3,4.54,c83e8df0d02ab6d8a73b
-62,Fufu,neutral,Haunted house.,062_Fufu_neutral.mp3,1.15,4e1bbb965bb55673e584
-63,Fufu,curious,"You're scared inside, but you smile anyway. You...?",063_Fufu_curious.mp3,3.54,5535d1d6e768f1c54119
-64,Fufu,neutral,Put on a brave face.,064_Fufu_neutral.mp3,1.42,29cb1ef5e742a8be2717
-65,Fufu,curious,"You never tried it, so don't say no yet. You...?",065_Fufu_curious.mp3,3.24,ddecae03372d8d33c0d8
-66,Fufu,neutral,Give it a chance.,066_Fufu_neutral.mp3,1.07,fce06089bb2323ee8586
+8,Mimi,scared,My feet won't move!,008_Mimi_scared.mp3,1.48,76a6fc58696a0ebcc398
+9,Mimi,surprised,"Uncle Scoop, why are you crying?",009_Mimi_surprised.mp3,2.36,47265ca3f2053f014894
+10,Mimi,sad,But nobody has ever looked inside.,010_Mimi_sad.mp3,2.3,544bc3adcbb8d705c5a0
+11,Mimi,kind,I'll go in. I'll give it a chance.,011_Mimi_kind.mp3,2.11,854574357760438b9379
+12,Mimi,shy,"To tell the truth, I'm very scared. But I want to see it.",012_Mimi_shy.mp3,4.6,89c9f73b5f07a1a15f9f
+13,Mimi,scared,"One, two, three. Open your eyes!",013_Mimi_scared.mp3,3.35,9db6f35b65b8fcfb54e0
+14,Mimi,surprised,Oh!,014_Mimi_surprised.mp3,0.45,c7a8d1ad1b779342c21c
+15,Mimi,happy,It's not scary at all. It's so cute!,015_Mimi_happy.mp3,2.95,ff891c446b95d741f2e8
+16,Mimi,excited,Then let's change the sign! The Friendly Ghost House!,016_Mimi_excited.mp3,3.42,1c0c5d4d49743dc2fb7a
+17,Mimi,surprised,Bao Bao!,017_Mimi_surprised.mp3,0.85,d72b50f0c44d97372dec
+18,Mimi,kind,"I was scared, too. But give it a chance.",018_Mimi_kind.mp3,2.78,cc3dc259cd11d1803bd1
+19,Mimi,happy,Of course. Come on!,019_Mimi_happy.mp3,1.63,7a47a2cd6638ec30c64a
+20,Mimi,happy,Boo!,020_Mimi_happy.mp3,0.56,f71be11fa59651ba085b
+21,Kiki,excited,Wow! There's a haunted house at the fair tonight!,021_Kiki_excited.mp3,3.29,cb296068f10b55849474
+22,Kiki,laugh,"Are you scared, Bao Bao? I'm not scared at all!",022_Kiki_laugh.mp3,4.03,40cca5fa0c037bc578dc
+23,Kiki,scared,Eek!,023_Kiki_scared.mp3,0.71,29b9c968da8eb491a8d6
+24,Kiki,shy,And I was just keeping her company.,024_Kiki_shy.mp3,2.23,1e40224d4574d0b1ad36
+25,Kiki,scared,"You go first, Mimi. You're braver than me.",025_Kiki_scared.mp3,2.86,753cc7301c912fc0de9c
+26,Kiki,scared,Hey. Did you hear that?,026_Kiki_scared.mp3,1.68,07ee92511ae8819ea4dd
+27,Kiki,scared,Let's run!,027_Kiki_scared.mp3,1.07,36c685fc2d18d78ab63e
+28,Kiki,curious,Wait. That's not a ghost. It's Uncle Scoop!,028_Kiki_curious.mp3,3.3,214ee04c98a967cb6cc6
+29,Kiki,shy,We got scared before we looked.,029_Kiki_shy.mp3,2.08,8c4990ef4694416fd3f5
+30,Kiki,surprised,"Really, Mimi?",030_Kiki_surprised.mp3,1.11,60e2e4a7f48ae21c8e59
+31,Kiki,shy,And I'll hold Bao Bao's.,031_Kiki_shy.mp3,1.69,23e35fbe142628f4de26
+32,Kiki,surprised,The little ghost has a bow on!,032_Kiki_surprised.mp3,2.17,80bec2e7ed3f76e5b5dc
+33,Kiki,happy,"Hello, little bats! There are three of them!",033_Kiki_happy.mp3,2.84,cada319028d61e7f0b0c
+34,Kiki,laugh,This ghost has the sweetest smile.,034_Kiki_laugh.mp3,3.09,a84b7584dbdb6506b064
+35,Kiki,excited,I'll call everyone! The Friendly Ghost House! It's not scary at all!,035_Kiki_excited.mp3,4.95,e94abea8aff91f3aa2fc
+36,Kiki,happy,Boo!,036_Kiki_happy.mp3,0.68,5093386527cf0bbdb9a9
+37,Bao Bao,scared,I think I'll go and get a snack.,037_BaoBao_scared.mp3,1.9,3e331c3a0141451fceef
+38,Bao Bao,scared,Eek!,038_BaoBao_scared.mp3,0.77,d8a9dcc96e6540a5ea80
+39,Bao Bao,shy,And I was keeping my snack company.,039_BaoBao_shy.mp3,2.85,d7f7fd5d77be510fe23a
+40,Bao Bao,neutral,Nobody is going in.,040_BaoBao_neutral.mp3,1.78,19e203e286bb3e9ab132
+41,Bao Bao,happy,That's called putting on a brave face.,041_BaoBao_happy.mp3,2.48,7c543a981db61be2da83
+42,Bao Bao,scared,A crying ghost!,042_BaoBao_scared.mp3,1.8,874af5ff2dc70354b30e
+43,Bao Bao,scared,"Mine are moving, but the wrong way!",043_BaoBao_scared.mp3,2.86,d39988b36f66dc94b22a
+44,Bao Bao,curious,You made them? But you sell ice cream.,044_BaoBao_curious.mp3,3.12,5f21072fbd726f9ebeec
+45,Bao Bao,shy,Then I'll hold your hand.,045_BaoBao_shy.mp3,2.09,fc55a32bb99ab47b0430
+46,Bao Bao,laugh,This spider is knitting a scarf!,046_BaoBao_laugh.mp3,3.39,5968aa23f979c5e1864d
+47,Bao Bao,whisper,They're shy. They don't say a word.,047_BaoBao_whisper.mp3,3.06,2e786a0aecde53ccedba
+48,Bao Bao,happy,"Just like you, Uncle Scoop!",048_BaoBao_happy.mp3,1.92,214113c76004a3a992fd
+49,Bao Bao,happy,Do the ghosts have snacks?,049_BaoBao_happy.mp3,1.88,1943fe4653fc5b120fd7
+50,Bao Bao,excited,Then I'll go in ten times!,050_BaoBao_excited.mp3,2.09,30103b57293b2db58ae4
+51,Bao Bao,proud,I'm giving the ice cream a chance!,051_BaoBao_proud.mp3,2.41,c02be9f12aa2fc289d38
+52,Bao Bao,happy,Boo!,052_BaoBao_happy.mp3,0.69,0dae8f54b2ef0a74db85
+53,Uncle Scoop,sad,Haunted house! Would anybody like to come in?,053_UncleScoop_sad.mp3,3.31,e4055d0e8869739b98b2
+54,Uncle Scoop,sorry,"Oh, sorry! It's only me. Uncle Scoop.",054_UncleScoop_sorry.mp3,3.0,2bb38ce1fce336eb7b6c
+55,Uncle Scoop,happy,Then come on in! You're the first tonight.,055_UncleScoop_happy.mp3,2.52,73341115a2015d329cca
+56,Uncle Scoop,sad,Nobody comes to my haunted house. It's been three nights.,056_UncleScoop_sad.mp3,4.32,cbd37f9b3fa0ccec4d6b
+57,Uncle Scoop,sad,"I made it all by myself. The little ghosts, the spiders, the bats.",057_UncleScoop_sad.mp3,5.59,6b6465f8c2d9d087d37b
+58,Uncle Scoop,shy,I wanted to try something new. But I think it's too scary.,058_UncleScoop_shy.mp3,4.07,9a1abb2737758bd4ebea
+59,Uncle Scoop,surprised,Cute? But I tried so hard to make it scary!,059_UncleScoop_surprised.mp3,3.21,52266b87b2f4e6a05b22
+60,Uncle Scoop,shy,I can't make a mean one. They always come out smiling.,060_UncleScoop_shy.mp3,3.5,54eb817d47e57cf1d1e6
+61,Uncle Scoop,excited,The Friendly Ghost House! I love it!,061_UncleScoop_excited.mp3,2.98,14b784cd498d7575924a
+62,Uncle Scoop,happy,There's ice cream for everyone who comes in!,062_UncleScoop_happy.mp3,2.76,35e24f7c5cdbd58b5075
+63,Uncle Scoop,laugh,I smiled so much that my cheeks hurt!,063_UncleScoop_laugh.mp3,3.42,6459955841df312f37dc
+64,Uncle Scoop,happy,Every night! The little ghosts will be waiting.,064_UncleScoop_happy.mp3,3.3,fc50f74932532e9db0c0
+65,Toby1x,scared,I don't dare. It's a ghost house!,065_Toby1x_scared.mp3,2.49,6b6e25eda3aa54dce909
+66,Toby1x,shy,Will you hold my hand?,066_Toby1x_shy.mp3,1.29,846bdc440f1931561e22
+67,Toby1x,laugh,Wow! A ghost with a bow! I want to go again!,067_Toby1x_laugh.mp3,3.65,9b47edd13ed684d22057
+68,Toby1x,excited,Can we come back tomorrow?,068_Toby1x_excited.mp3,1.33,86dae7981a71dcf2a538
+69,Toby1x,happy,Boo!,069_Toby1x_happy.mp3,0.64,ecb790543f8eaa5aea0a
+70,Fufu,happy,Today I learned to give it a chance. Don't be scared before you look. Open the door and see!,070_Fufu_happy.mp3,5.27,8a65ab8fe8d0df7d3bd2
+71,Fufu,happy,Let's open Fufu's sticker book!,071_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+72,Fufu,curious,"It's dark inside, and little ghosts pop out. Boo! It's the...?",072_Fufu_curious.mp3,4.54,c83e8df0d02ab6d8a73b
+73,Fufu,neutral,Haunted house.,073_Fufu_neutral.mp3,1.15,4e1bbb965bb55673e584
+74,Fufu,curious,"You're scared inside, but you smile anyway. You...?",074_Fufu_curious.mp3,3.54,5535d1d6e768f1c54119
+75,Fufu,neutral,Put on a brave face.,075_Fufu_neutral.mp3,1.42,29cb1ef5e742a8be2717
+76,Fufu,curious,"You never tried it, so don't say no yet. You...?",076_Fufu_curious.mp3,3.24,ddecae03372d8d33c0d8
+77,Fufu,neutral,Give it a chance.,077_Fufu_neutral.mp3,1.07,fce06089bb2323ee8586

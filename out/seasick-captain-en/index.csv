@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,curious,The Seasick Captain,,0,5dc95357d7ea37936558
+2,Fufu,excited,"You're so cool, Captain! What a big boat!",,0,84105accd80b095c73b5
+3,Fufu,surprised,Wow! What did you do?,,0,d9efe78580003083dbd7
+4,Fufu,excited,I want to go on the boat! Can we sail around the bay?,,0,e3078b7bbfdd832b19b9
+5,Fufu,neutral,There's no wind at all.,,0,315ffccbe26c7ff3bb31
+6,Fufu,whisper,"That's all right. To tell the truth, I...",,0,4087c5feb3b8721fbe06
+7,Fufu,shy,Nothing. Never mind.,,0,8588a6ce8e51673d22a2
+8,Fufu,scared,"Rock left, rock right. Ooh.",,0,26c6231e5c8315f90920
+9,Fufu,sad,I feel dizzy.,,0,93fc0c0a03c3a6526964
+10,Fufu,surprised,Every time?,,0,00049ff2a4a77fb52416
+11,Fufu,shy,I would.,,0,e27ca77ff1c572624740
+12,Fufu,shy,"Because I get seasick, too. I was too shy to say it.",,0,d2d295e94c28ed2e32b8
+13,Fufu,happy,Because I like the sea more than I hate feeling dizzy.,,0,11e2551625c5daf3ac69
+14,Fufu,curious,And swimming?,,0,34738098caa9f167636e
+15,Fufu,kind,"Nobody is good at everything, Captain.",,0,13d0690294660f01ebc2
+16,Fufu,happy,"Hey, that's better! Let's try rocking again.",,0,d04d3370764a646ef2df
+17,Fufu,excited,You're not green any more!,,0,4609c8764c98d181942d
+18,Fufu,laugh,As slow as a turtle!,,0,c21c01b0c7d1adc154de
+19,Fufu,happy,Look far away!,,0,7776932c21986371019b
+20,Fufu,happy,Today I learned that nobody is good at everything. Even clever grown-ups find some things hard!,,0,6031f75c2eb94d1c59cc
+21,Fufu,happy,Let's open Fufu's sticker book!,021_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+22,Fufu,curious,Big boats and small boats all stop here. It's the...?,,0,7d5a87c1de45f696d43c
+23,Fufu,neutral,Harbor.,023_Fufu_neutral.mp3,0.64,f56c4a3dd49ea6fd3d19
+24,Fufu,curious,"The boat rocks and rocks, and you feel dizzy. You are...?",,0,01cfb7bcaa1207027eea
+25,Fufu,neutral,Seasick.,,0,16f0094ac9b1e3111265
+26,Fufu,curious,"You're good at this, but not so good at that. That's all right, because...?",,0,2d24d06edc997ab54adf
+27,Fufu,neutral,Nobody is good at everything.,,0,1bbc6f41785df0cf1523
+28,Captain Hippo,happy,Welcome to my harbor!,,0,98f298dde0eb9850b10d
+29,Captain Hippo,proud,"Of course! One day, the waves were as tall as mountains.",,0,51c3c3fb3c3cf3f9ec87
+30,Captain Hippo,shy,"I, um, stood very still. I closed my eyes, and I counted.",,0,bb7664421858557a5c5a
+31,Captain Hippo,shy,Um. Let's go and look at the boat!,,0,975d4fd45b0a0852df44
+32,Captain Hippo,scared,Today? Um. The waves are too big today.,,0,f2acf0c479e4b93f60a9
+33,Captain Hippo,scared,Then it's too windy.,,0,c699940f5c2c2b8d5ddc
+34,Captain Hippo,scared,"Then, um, the fish aren't up yet.",,0,d36b488a2933ab04ec91
+35,Captain Hippo,scared,"They're, um, jumping in their sleep.",,0,3ac533500cfe89ef1e05
+36,Captain Hippo,scared,"Rock left, rock... Oh, dear. I can't!",,0,104c815bc9123a20a1b7
+37,Captain Hippo,sad,So do I.,,0,e70bb0621b3de473e05a
+38,Captain Hippo,sad,Yes. I get seasick every single time.,,0,6fc512fd999c181de5b2
+39,Captain Hippo,shy,From my first day until now. That's why I close my eyes and count.,,0,1745a92871df9de66e20
+40,Captain Hippo,sad,Who would sail with a captain who gets seasick?,,0,afe478d2e9c0b822373e
+41,Captain Hippo,surprised,Really? Then why did you want to go?,,0,1d2df3ba432f965dd6e5
+42,Captain Hippo,happy,That's just like me!,,0,65008018f16b492dfa25
+43,Captain Hippo,proud,The best in town!,,0,0a7c865c5e66cd3960e0
+44,Captain Hippo,proud,I can do it with my eyes closed.,,0,bfb91c3d9099d1e24a0b
+45,Captain Hippo,shy,Um. I'm good at floating. I float like a log.,,0,e4737f868d3b334e4797
+46,Captain Hippo,happy,Thank you. I feel so much lighter now.,,0,c268be26575f0a6a6206
+47,Captain Hippo,neutral,"Look far, far away.",,0,cc1458ef04f0d1a16c5f
+48,Captain Hippo,happy,"Rock left, rock right, rock left.",,0,6159409f7b67cd051651
+49,Captain Hippo,cheer,Then get ready to sail!,,0,630ab58b03ee26159282
+50,Captain Hippo,shy,"But slowly, please. Very, very slowly.",,0,7f9ec9869358bb1de76b
+51,Captain Hippo,happy,Then I'll say so. I won't close my eyes all alone any more.,,0,4805aa20f750dafc75f5
+52,Captain Hippo,happy,Look far away!,,0,a456ff6ac436dac813b8
+53,Kiki,excited,"Captain, tell us about your trips at sea!",,0,53d09ba90b7a131847d3
+54,Kiki,curious,You sailed with your eyes closed?,,0,09cdf2e0e0ffa10249ee
+55,Kiki,curious,But the water is as flat as a mirror.,,0,c0609de12bf59ab4bef7
+56,Kiki,curious,"But they're jumping, right over there!",,0,46a0afa4ac046ef66932
+57,Kiki,whisper,"Fufu, the Captain is acting funny.",,0,ad2cb5a67fda939c5b88
+58,Kiki,curious,You what?,,0,b53c15c22788cc406575
+59,Kiki,excited,"Then let's play boats right here! Rock left, rock right!",,0,ac19dcdbc146158ecd2c
+60,Kiki,surprised,Oh! Why are you both turning green?,,0,242255233b44a71f5823
+61,Kiki,surprised,"Wait. Captain, are you seasick? We haven't even left yet!",,0,428badd90d64ea14d3a6
+62,Kiki,curious,Why didn't you ever tell anyone?,,0,68d4b1aacb671ea19df7
+63,Kiki,happy,"Captain, are you good at reading the stars?",,0,8b6e04fc6af7b2d49d8a
+64,Kiki,happy,And tying knots?,,0,0003ec4c75d4bae4791c
+65,Kiki,laugh,Floating counts!,,0,252fba9fe69169baa796
+66,Kiki,kind,So you only get seasick. That's no big deal!,,0,48b9d1ccb38b5b19d1f9
+67,Kiki,proud,I never get seasick. I'll look after you both!,,0,9d5e8056fd215a38d383
+68,Kiki,happy,"When you feel dizzy, look far, far away. Look where the sky meets the sea.",,0,29511a99e12a3ea90d19
+69,Kiki,excited,Yay! Let's go!,,0,84d63169eca31de9379f
+70,Kiki,curious,And what if you feel dizzy again?,,0,d1b5d62bb883044c0ffd
+71,Kiki,happy,Look far away!,,0,2f00c725016d5efdb8b3

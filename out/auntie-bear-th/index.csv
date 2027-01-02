@@ -5,63 +5,77 @@ no,character,emotion,text,file,seconds,hash
 4,Fufu,ดีใจ,ได้ครับ พี่หมี พี่หมี ฟูๆ จำได้แล้ว,004_Fufu_happy.mp3,3.1,7c5082168729df56c2dc
 5,Fufu,กระซิบ,จุ๊ๆ เปาเปา ต้องเรียกว่าพี่หมี,005_Fufu_whisper.mp3,3.27,621add94fb2fdc2dbd0f
 6,Fufu,ปกติ,มันยากเพราะพวกเราชินปากแล้ว,006_Fufu_neutral.mp3,2.07,8131e70b4fd8a15a2015
-7,Fufu,กระซิบ,กิกิ เมื่อกี้ป้าหมีเรียกตัวเองว่าป้า,007_Fufu_whisper.mp3,3.02,dfaee13d421449e43b49
-8,Fufu,สงสัย,พี่หมีครับ ทำไมไม่อยากให้เรียกว่าป้าล่ะครับ,008_Fufu_curious.mp3,2.57,1af64c12c0e8d82ece56
-9,Fufu,หัวเราะ,เขาเรียกเสาว่าอะไรครับ,009_Fufu_laugh.mp3,2.02,ad739192264368a4a0b6
-10,Fufu,ใจดี,ฟูๆ ว่าคำว่าป้า ไม่ได้แปลว่าแก่นะครับ,010_Fufu_kind.mp3,3.14,b006100a74894b884b56
-11,Fufu,ใจดี,แปลว่า คนที่ฟูๆ อยากเจอทุกวันครับ,011_Fufu_kind.mp3,2.98,8bdd9e231b2706284d97
-12,Fufu,ดีใจ,ป้าหมี!,012_Fufu_happy.mp3,0.72,c4383c6ec4ac306d4ea4
-13,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องคำที่มีแต่รัก ชื่อที่เพื่อนเรียกด้วยความรัก ฟังแล้วอุ่นใจจังเลย!,013_Fufu_happy.mp3,6.23,f46c78e9926870052c78
-14,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,014_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
-15,Fufu,สงสัย,ทำแบบเดิมมานาน จนไม่ต้องคิดเลย เรียกว่า...?,015_Fufu_curious.mp3,3.06,1aebfff5b268ad7431c3
-16,Fufu,ปกติ,ชิน,016_Fufu_neutral.mp3,0.64,9d70474f4091a5fbd2a3
-17,Fufu,สงสัย,แม่ของคุณยาย อายุมากกว่าใครในบ้านเลย คือ...?,017_Fufu_curious.mp3,3.32,20eb261a7323b03446c8
-18,Fufu,ปกติ,คุณทวด,018_Fufu_neutral.mp3,0.72,81fb00a405a1fa8edda9
-19,Fufu,สงสัย,ป้า แม่ เพื่อน พูดแล้วอุ่นในใจ เป็น...?,019_Fufu_curious.mp3,3.8,0d5168346fdb34c29ab2
-20,Fufu,ปกติ,คำที่มีแต่รัก,020_Fufu_neutral.mp3,1.13,581c5f0f448b75162028
-21,Auntie Bear,ภูมิใจ,อุ๊ยตาย ไม่ใช่ป้าแล้วจ้ะ วันนี้เรียกว่าพี่หมีนะ,021_AuntieBear_proud.mp3,3.74,306902b5104146fc6d6b
-22,Auntie Bear,ดีใจ,ก็พี่ยังสาวอยู่เลย ดูสิ หมุนตัวได้ด้วย,022_AuntieBear_happy.mp3,3.54,4985a623bf2957e44b44
-23,Auntie Bear,เศร้า,พี่จ้ะ พี่,023_AuntieBear_sad.mp3,1.54,64568c76ac9a7f7662e0
-24,Auntie Bear,ง่วง,พี่ได้ยินนะ,024_AuntieBear_sleepy.mp3,1.2,4914c548f12e75b56686
-25,Auntie Bear,หัวเราะ,พี่ป้าหมี! เอ้า ก็ใกล้แล้ว,025_AuntieBear_laugh.mp3,3.13,d3e96a20171c525bb156
-26,Auntie Bear,ดีใจ,พี่อยู่นี่จ้ะ เรียกพี่หมีนะ,026_AuntieBear_happy.mp3,2.08,9589f08eee3c74b9b072
-27,Auntie Bear,ตกใจ,แล้วหาป้าไปทำไมจ๊ะ,027_AuntieBear_surprised.mp3,1.5,de29dbaecbf9e2ceb7ea
-28,Auntie Bear,ใจดี,โธ่ มานี่มาลูก ป้าเป่าให้ เพี้ยง,028_AuntieBear_kind.mp3,3.25,714f7d1450b369534122
-29,Auntie Bear,เขิน,เมื่อเช้ามีลูกค้าตัวเล็กๆ คนหนึ่ง เรียกว่าคุณทวด,029_AuntieBear_shy.mp3,3.49,da677d52031a82407449
-30,Auntie Bear,เศร้า,ป้าเลยกลัวว่า ป้าแก่แล้วเหรอ,030_AuntieBear_sad.mp3,2.58,21e881e06679c6530bd3
-31,Auntie Bear,ปกติ,ตัวเท่านี้เอง มองไม่ค่อยเห็นด้วย เดินชนเสาอยู่เลย,031_AuntieBear_neutral.mp3,3.97,d6c196beb583a573176d
-32,Auntie Bear,หัวเราะ,เรียกว่าคุณลุง!,032_AuntieBear_laugh.mp3,2.12,0dc193c195576f73cbf0
-33,Auntie Bear,สงสัย,แล้วแปลว่าอะไรล่ะลูก,033_AuntieBear_curious.mp3,1.41,9bc470cc8df9f4c22fcd
-34,Auntie Bear,เขิน,โอ๊ย เด็กๆ ตาป้าเปียกหมดแล้ว,034_AuntieBear_shy.mp3,3.1,a9f5624b27e41dfd3689
-35,Auntie Bear,ใจดี,คำว่าป้า ที่แท้เป็นคำที่มีแต่รักนี่เอง,035_AuntieBear_kind.mp3,3.46,dfc04f9c7a0e6fdbe38e
-36,Auntie Bear,ดีใจ,เรียกป้าเหมือนเดิมเลยจ้ะ เรียกดังๆ ด้วย,036_AuntieBear_happy.mp3,2.69,5414bb1778be6db7ef77
-37,Auntie Bear,หัวเราะ,จ้า ป้าอยู่นี่จ้า,037_AuntieBear_laugh.mp3,2.4,6ffb0fa5040d73c8597c
-38,Auntie Bear,ใจดี,ได้จ้ะ แถมให้อีกหนึ่งลูกด้วย,038_AuntieBear_kind.mp3,2.31,1123cc0d50eab48de252
-39,Auntie Bear,ตื่นเต้น,ได้สิ ป้าหมุนสวยกว่าพี่อีกนะ!,039_AuntieBear_excited.mp3,2.66,5e0fe6d2fe016c9e7690
-40,Kiki,สงสัย,ทำไมล่ะคะป้า เอ้ย พี่,040_Kiki_curious.mp3,2.01,19b9f101a3d84a0173d4
-41,Kiki,หัวเราะ,หมุนสวยจังเลยค่ะป้าหมี,041_Kiki_laugh.mp3,2.52,2e39ad5a974984c23bca
-42,Kiki,ดีใจ,ต่อไปกิกิจะเรียกชื่อใหม่ทุกครั้งเลยค่ะ,042_Kiki_happy.mp3,2.84,ef3d50cd19b8b26496f5
-43,Kiki,กระซิบ,ก็ป้าหมีไง,043_Kiki_whisper.mp3,1.33,a0ed113107ef6fb9e39f
-44,Kiki,ดีใจ,ต้องซ้อม พี่หมี พี่หมี พี่หมี,044_Kiki_happy.mp3,2.72,5a56fe383bd0b73a1a01
-45,Kiki,กระซิบ,จริงด้วย,045_Kiki_whisper.mp3,0.94,c1a563a2168b9c82af61
-46,Kiki,สงสัย,ตัวเล็กแค่ไหนคะ,046_Kiki_curious.mp3,1.25,6601421f9eaf436ed8fd
-47,Kiki,หัวเราะ,ฮ่าๆ งั้นเขาก็เรียกผิดหมดเลย,047_Kiki_laugh.mp3,3.1,fa1ed2a7f09ee15b06c1
-48,Kiki,ดีใจ,แปลว่า คนที่ดุแล้วก็กอด,048_Kiki_happy.mp3,2.16,f5190a9bdbb4722df98c
-49,Kiki,สงสัย,งั้นให้เรียกอะไรดีคะ,049_Kiki_curious.mp3,1.51,1b43e6180ea90cfbe39a
-50,Kiki,ดีใจ,ป้าหมี!,050_Kiki_happy.mp3,0.79,91e479274782e8f87720
-51,Kiki,ดีใจ,เห็นไหม ป้าหมีตัวจริง,051_Kiki_happy.mp3,2.09,52b7c742df2469ea4300
-52,Bao Bao,ดีใจ,ป้าหมีครับ วันนี้มีแอปเปิลไหมครับ,052_BaoBao_happy.mp3,2.45,92848b2cccab57b25e67
-53,Bao Bao,สงสัย,ใครคือพี่หมี,053_BaoBao_curious.mp3,1.28,e27fdd75ef904b7edeb4
-54,Bao Bao,ปกติ,งั้น พี่ป้าหมีครับ,054_BaoBao_neutral.mp3,1.63,ef65d7a73ecaf69ee6c3
-55,Bao Bao,ดีใจ,พี่หมี พี่หมี ป้าหมี อุ๊ย,055_BaoBao_happy.mp3,2.66,ec0f87c51e54f98a92d5
-56,Bao Bao,ตกใจ,คุณทวด!,056_BaoBao_surprised.mp3,0.87,c758360105d4252357cd
-57,Bao Bao,ดีใจ,แปลว่า คนที่แถมส้มให้หนึ่งลูกทุกที,057_BaoBao_happy.mp3,3.14,a98fa635bc263e2cefb3
-58,Bao Bao,ดีใจ,ป้าหมี!,058_BaoBao_happy.mp3,0.87,9b059432c6bf417c4ca9
-59,Bao Bao,ดีใจ,ป้าหมีครับ ขอแอปเปิลหนึ่งลูกครับ,059_BaoBao_happy.mp3,2.57,68610c5c6435c167580a
-60,Ollie,กลัว,ช่วยด้วยครับ! มีใครเห็นป้าหมีไหม,060_Ollie_scared.mp3,2.66,7e2064245760e53fe934
-61,Ollie,เศร้า,ไม่ใช่ครับ ออลลี่หาป้าหมี ไม่ได้หาพี่หมี,061_Ollie_sad.mp3,4.26,d10258ce9fdccb408ae0
-62,Ollie,เศร้า,ออลลี่หกล้ม เจ็บเข่า ป้าหมีเป่าแล้วหายทุกที,062_Ollie_sad.mp3,5.22,5e354ca7a00f06e01368
-63,Ollie,ดีใจ,หายแล้วครับ! ป้าหมีจริงๆ ด้วย,063_Ollie_happy.mp3,2.19,ae67b5d1259de80b1e75
-64,Ollie,ดีใจ,แปลว่า คนที่เป่าเข่าแล้วหาย,064_Ollie_happy.mp3,2.58,2895fd84e5919b6d529b
-65,Ollie,ดีใจ,ป้าหมี!,065_Ollie_happy.mp3,0.79,c5c741a58c0120464312
-66,Ollie,ดีใจ,แล้วป้าหมียังหมุนตัวได้อยู่ไหมครับ,066_Ollie_happy.mp3,1.99,167779b3fa684a60d99b
+7,Fufu,สงสัย,นักเรียนที่ขายผักหรือเปล่าครับ,007_Fufu_curious.mp3,1.66,1830fda6c93486e7581e
+8,Fufu,กระซิบ,กิกิ เมื่อกี้ป้าหมีเรียกตัวเองว่าป้า,008_Fufu_whisper.mp3,3.02,dfaee13d421449e43b49
+9,Fufu,กระซิบ,ยังก่อน ดูสิ ป้ายิ้มอยู่เลย,009_Fufu_whisper.mp3,3.07,9c7d8d750be55e11caa8
+10,Fufu,สงสัย,พี่หมีครับ ทำไมไม่อยากให้เรียกว่าป้าล่ะครับ,010_Fufu_curious.mp3,2.57,1af64c12c0e8d82ece56
+11,Fufu,หัวเราะ,เขาเรียกเสาว่าอะไรครับ,011_Fufu_laugh.mp3,2.02,ad739192264368a4a0b6
+12,Fufu,ใจดี,ฟูๆ ว่าคำว่าป้า ไม่ได้แปลว่าแก่นะครับ,012_Fufu_kind.mp3,3.14,b006100a74894b884b56
+13,Fufu,ใจดี,แปลว่า คนที่ฟูๆ อยากเจอทุกวันครับ,013_Fufu_kind.mp3,2.98,8bdd9e231b2706284d97
+14,Fufu,ดีใจ,ป้าหมี!,014_Fufu_happy.mp3,0.72,c4383c6ec4ac306d4ea4
+15,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องคำที่มีแต่รัก ชื่อที่เพื่อนเรียกด้วยความรัก ฟังแล้วอุ่นใจจังเลย!,015_Fufu_happy.mp3,6.23,f46c78e9926870052c78
+16,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,016_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+17,Fufu,สงสัย,ทำแบบเดิมมานาน จนไม่ต้องคิดเลย เรียกว่า...?,017_Fufu_curious.mp3,3.06,1aebfff5b268ad7431c3
+18,Fufu,ปกติ,ชิน,018_Fufu_neutral.mp3,0.64,9d70474f4091a5fbd2a3
+19,Fufu,สงสัย,แม่ของคุณยาย อายุมากกว่าใครในบ้านเลย คือ...?,019_Fufu_curious.mp3,3.32,20eb261a7323b03446c8
+20,Fufu,ปกติ,คุณทวด,020_Fufu_neutral.mp3,0.72,81fb00a405a1fa8edda9
+21,Fufu,สงสัย,ป้า แม่ เพื่อน พูดแล้วอุ่นในใจ เป็น...?,021_Fufu_curious.mp3,3.8,0d5168346fdb34c29ab2
+22,Fufu,ปกติ,คำที่มีแต่รัก,022_Fufu_neutral.mp3,1.13,581c5f0f448b75162028
+23,Auntie Bear,ภูมิใจ,อุ๊ยตาย ไม่ใช่ป้าแล้วจ้ะ วันนี้เรียกว่าพี่หมีนะ,023_AuntieBear_proud.mp3,3.74,306902b5104146fc6d6b
+24,Auntie Bear,ดีใจ,ก็พี่ยังสาวอยู่เลย ดูสิ หมุนตัวได้ด้วย,024_AuntieBear_happy.mp3,3.54,4985a623bf2957e44b44
+25,Auntie Bear,เศร้า,พี่จ้ะ พี่,025_AuntieBear_sad.mp3,1.54,64568c76ac9a7f7662e0
+26,Auntie Bear,ง่วง,พี่ได้ยินนะ,026_AuntieBear_sleepy.mp3,1.2,4914c548f12e75b56686
+27,Auntie Bear,หัวเราะ,พี่ป้าหมี! เอ้า ก็ใกล้แล้ว,027_AuntieBear_laugh.mp3,3.13,d3e96a20171c525bb156
+28,Auntie Bear,ใจดี,เอางี้ เวลาเรียกพี่ ให้นึกถึงอะไรที่ยังเด็กๆ,028_AuntieBear_kind.mp3,3.71,1e86d50d02889239d2b1
+29,Auntie Bear,ตกใจ,โตกว่านั้นหน่อยสิจ๊ะ,029_AuntieBear_surprised.mp3,1.36,73e96ac72b47ceb5d662
+30,Auntie Bear,ภูมิใจ,ใช่เลยจ้ะ!,030_AuntieBear_proud.mp3,0.9,fd8073b9d72d615c9305
+31,Auntie Bear,ดีใจ,พี่อยู่นี่จ้ะ เรียกพี่หมีนะ,031_AuntieBear_happy.mp3,2.08,9589f08eee3c74b9b072
+32,Auntie Bear,ตกใจ,แล้วหาป้าไปทำไมจ๊ะ,032_AuntieBear_surprised.mp3,1.5,de29dbaecbf9e2ceb7ea
+33,Auntie Bear,ใจดี,โธ่ มานี่มาลูก ป้าเป่าให้ เพี้ยง,033_AuntieBear_kind.mp3,3.25,714f7d1450b369534122
+34,Auntie Bear,เขิน,เมื่อเช้ามีลูกค้าตัวเล็กๆ คนหนึ่ง เรียกว่าคุณทวด,034_AuntieBear_shy.mp3,3.49,da677d52031a82407449
+35,Auntie Bear,เศร้า,ป้าเลยกลัวว่า ป้าแก่แล้วเหรอ,035_AuntieBear_sad.mp3,2.58,21e881e06679c6530bd3
+36,Auntie Bear,ปกติ,ตัวเท่านี้เอง มองไม่ค่อยเห็นด้วย เดินชนเสาอยู่เลย,036_AuntieBear_neutral.mp3,3.97,d6c196beb583a573176d
+37,Auntie Bear,หัวเราะ,เรียกว่าคุณลุง!,037_AuntieBear_laugh.mp3,2.12,0dc193c195576f73cbf0
+38,Auntie Bear,หัวเราะ,ไม่จ้ะ แต่เขาหอมแก้มฟักทองก่อนกลับ,038_AuntieBear_laugh.mp3,3.67,11e48684481df8cf48f3
+39,Auntie Bear,สงสัย,แล้วแปลว่าอะไรล่ะลูก,039_AuntieBear_curious.mp3,1.41,9bc470cc8df9f4c22fcd
+40,Auntie Bear,เขิน,โอ๊ย เด็กๆ ตาป้าเปียกหมดแล้ว,040_AuntieBear_shy.mp3,3.1,a9f5624b27e41dfd3689
+41,Auntie Bear,ใจดี,คำว่าป้า ที่แท้เป็นคำที่มีแต่รักนี่เอง,041_AuntieBear_kind.mp3,3.46,dfc04f9c7a0e6fdbe38e
+42,Auntie Bear,ดีใจ,เรียกป้าเหมือนเดิมเลยจ้ะ เรียกดังๆ ด้วย,042_AuntieBear_happy.mp3,2.69,5414bb1778be6db7ef77
+43,Auntie Bear,หัวเราะ,จ้า ป้าอยู่นี่จ้า,043_AuntieBear_laugh.mp3,2.4,6ffb0fa5040d73c8597c
+44,Auntie Bear,ดีใจ,ขอฟังอีกทีได้ไหม,044_AuntieBear_happy.mp3,1.41,ce16e9a04473ed0e4682
+45,Auntie Bear,หัวเราะ,โอ๊ย เพราะยิ่งกว่าเพลงอีก,045_AuntieBear_laugh.mp3,2.81,ce162ee94c323d17a059
+46,Auntie Bear,ใจดี,ได้จ้ะ แถมให้อีกหนึ่งลูกด้วย,046_AuntieBear_kind.mp3,2.31,1123cc0d50eab48de252
+47,Auntie Bear,ตื่นเต้น,ได้สิ ป้าหมุนสวยกว่าพี่อีกนะ!,047_AuntieBear_excited.mp3,2.66,5e0fe6d2fe016c9e7690
+48,Kiki,สงสัย,ทำไมล่ะคะป้า เอ้ย พี่,048_Kiki_curious.mp3,2.01,19b9f101a3d84a0173d4
+49,Kiki,หัวเราะ,หมุนสวยจังเลยค่ะป้าหมี,049_Kiki_laugh.mp3,2.52,2e39ad5a974984c23bca
+50,Kiki,ดีใจ,ต่อไปกิกิจะเรียกชื่อใหม่ทุกครั้งเลยค่ะ,050_Kiki_happy.mp3,2.84,ef3d50cd19b8b26496f5
+51,Kiki,กระซิบ,ก็ป้าหมีไง,051_Kiki_whisper.mp3,1.33,a0ed113107ef6fb9e39f
+52,Kiki,ดีใจ,ต้องซ้อม พี่หมี พี่หมี พี่หมี,052_Kiki_happy.mp3,2.72,5a56fe383bd0b73a1a01
+53,Kiki,กระซิบ,จริงด้วย,053_Kiki_whisper.mp3,0.94,c1a563a2168b9c82af61
+54,Kiki,กระซิบ,บอกป้าหมีดีไหม,054_Kiki_whisper.mp3,1.43,2b44835c601f9e681791
+55,Kiki,สงสัย,ตัวเล็กแค่ไหนคะ,055_Kiki_curious.mp3,1.25,6601421f9eaf436ed8fd
+56,Kiki,หัวเราะ,ฮ่าๆ งั้นเขาก็เรียกผิดหมดเลย,056_Kiki_laugh.mp3,3.1,fa1ed2a7f09ee15b06c1
+57,Kiki,ดีใจ,แปลว่า คนที่ดุแล้วก็กอด,057_Kiki_happy.mp3,2.16,f5190a9bdbb4722df98c
+58,Kiki,สงสัย,งั้นให้เรียกอะไรดีคะ,058_Kiki_curious.mp3,1.51,1b43e6180ea90cfbe39a
+59,Kiki,ดีใจ,ป้าหมี!,059_Kiki_happy.mp3,0.79,91e479274782e8f87720
+60,Kiki,ดีใจ,เห็นไหม ป้าหมีตัวจริง,060_Kiki_happy.mp3,2.09,52b7c742df2469ea4300
+61,Bao Bao,ดีใจ,ป้าหมีครับ วันนี้มีแอปเปิลไหมครับ,061_BaoBao_happy.mp3,2.45,92848b2cccab57b25e67
+62,Bao Bao,สงสัย,ใครคือพี่หมี,062_BaoBao_curious.mp3,1.28,e27fdd75ef904b7edeb4
+63,Bao Bao,ปกติ,งั้น พี่ป้าหมีครับ,063_BaoBao_neutral.mp3,1.63,ef65d7a73ecaf69ee6c3
+64,Bao Bao,ดีใจ,พี่หมี พี่หมี ป้าหมี อุ๊ย,064_BaoBao_happy.mp3,2.66,ec0f87c51e54f98a92d5
+65,Bao Bao,สงสัย,เด็กทารกเหรอครับ,065_BaoBao_curious.mp3,1.35,4b040dee213012523c3b
+66,Bao Bao,ตกใจ,คุณทวด!,066_BaoBao_surprised.mp3,0.87,c758360105d4252357cd
+67,Bao Bao,สงสัย,เขาเรียกกะหล่ำปลีว่าแม่ไหมครับ,067_BaoBao_curious.mp3,2.12,b04aa1cb67b09624c7a4
+68,Bao Bao,ดีใจ,แปลว่า คนที่แถมส้มให้หนึ่งลูกทุกที,068_BaoBao_happy.mp3,3.14,a98fa635bc263e2cefb3
+69,Bao Bao,ดีใจ,นุ่มกว่าซาลาเปาอีก!,069_BaoBao_happy.mp3,1.8,bf46540dc0bb754e8aab
+70,Bao Bao,ดีใจ,ป้าหมี!,070_BaoBao_happy.mp3,0.87,9b059432c6bf417c4ca9
+71,Bao Bao,ดีใจ,ป้าหมี!,071_BaoBao_happy.mp3,0.87,9b059432c6bf417c4ca9
+72,Bao Bao,ดีใจ,ป้าหมีครับ ขอแอปเปิลหนึ่งลูกครับ,072_BaoBao_happy.mp3,2.57,68610c5c6435c167580a
+73,Ollie,กลัว,ช่วยด้วยครับ! มีใครเห็นป้าหมีไหม,073_Ollie_scared.mp3,2.66,7e2064245760e53fe934
+74,Ollie,เศร้า,ไม่ใช่ครับ ออลลี่หาป้าหมี ไม่ได้หาพี่หมี,074_Ollie_sad.mp3,4.26,d10258ce9fdccb408ae0
+75,Ollie,เศร้า,ออลลี่หกล้ม เจ็บเข่า ป้าหมีเป่าแล้วหายทุกที,075_Ollie_sad.mp3,5.22,5e354ca7a00f06e01368
+76,Ollie,ดีใจ,หายแล้วครับ! ป้าหมีจริงๆ ด้วย,076_Ollie_happy.mp3,2.19,ae67b5d1259de80b1e75
+77,Ollie,ดีใจ,แปลว่า คนที่เป่าเข่าแล้วหาย,077_Ollie_happy.mp3,2.58,2895fd84e5919b6d529b
+78,Ollie,ใจดี,แล้วก็กอดอุ่นที่สุดในเมืองด้วยครับ,078_Ollie_kind.mp3,2.35,12181f771dfb6c18e4a3
+79,Ollie,ดีใจ,ป้าหมี!,079_Ollie_happy.mp3,0.79,c5c741a58c0120464312
+80,Ollie,ดีใจ,แล้วป้าหมียังหมุนตัวได้อยู่ไหมครับ,080_Ollie_happy.mp3,1.99,167779b3fa684a60d99b

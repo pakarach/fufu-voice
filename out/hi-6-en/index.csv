@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Kind Words Party,001_MrGeo_happy.mp3,1.62,4a5e38738c4a81d4301f
+2,Mr. Geo,happy,"Today, we're playing with our kind words.",002_MrGeo_happy.mp3,2.51,fd809708448ba56c3308
+3,Mr. Geo,happy,It's called The Kind Words Party.,003_MrGeo_happy.mp3,2.21,e03f5d00a1a84b4644f1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Munchy wants to hear kind words. Help us say them!,005_MrGeo_happy.mp3,3.32,cf6ef6edb64c8f8761e5
+6,Mr. Geo,curious,We meet a friend. What do we say?,006_MrGeo_curious.mp3,2.04,3b2e1d5ae9e323aaa6b7
+7,Mr. Geo,kind,"Wave and say, hello!",007_MrGeo_kind.mp3,1.73,771f0b433406a1d2a231
+8,Mr. Geo,happy,Munchy loves that!,008_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+9,Mr. Geo,curious,We want some cake. What do we say?,009_MrGeo_curious.mp3,2.2,492843b7bb710bb5c0cd
+10,Mr. Geo,kind,"Hold out your hands and say, please!",010_MrGeo_kind.mp3,2.5,cf2451074653c3110e09
+11,Mr. Geo,happy,Munchy loves that!,011_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+12,Mr. Geo,curious,We got a present. What do we say?,012_MrGeo_curious.mp3,2.17,a955874e10709c1bdb90
+13,Mr. Geo,kind,"Put your hands together and say, thank you!",013_MrGeo_kind.mp3,3.02,95e92153f4a3adf767d2
+14,Mr. Geo,happy,Munchy loves that!,014_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+15,Mr. Geo,happy,Well done! Let's keep going.,015_MrGeo_happy.mp3,2.07,fc1515c15d3743259e14
+16,Mr. Geo,curious,Oops! The ball bumped a friend. What do we say?,016_MrGeo_curious.mp3,3.27,309f98c504802f489c99
+17,Mr. Geo,kind,"Put your hands together and say, sorry!",017_MrGeo_kind.mp3,2.79,c5b4bf562ce66a7a51fd
+18,Mr. Geo,happy,Munchy loves that!,018_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+19,Mr. Geo,curious,A friend wants some too. What do we say?,019_MrGeo_curious.mp3,2.49,776b9c8823c5d72f0d9a
+20,Mr. Geo,kind,"Hold out your hands and say, let's share!",020_MrGeo_kind.mp3,2.76,8b3a6e209f953e818518
+21,Mr. Geo,happy,Munchy loves that!,021_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+22,Mr. Geo,happy,Just two more!,022_MrGeo_happy.mp3,1.26,4ac8d2847bd2a022494d
+23,Mr. Geo,curious,We hug someone we love. What do we say?,023_MrGeo_curious.mp3,2.62,acb82c75dfac9fa72865
+24,Mr. Geo,kind,"Hug yourself and say, I love you!",024_MrGeo_kind.mp3,2.72,6b0b6b5eac3ac92aceae
+25,Mr. Geo,happy,Munchy loves that!,025_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+26,Mr. Geo,curious,It's bedtime. What do we say?,026_MrGeo_curious.mp3,1.99,670e0fa0486979fc0839
+27,Mr. Geo,kind,"Rest your head and say, good night!",027_MrGeo_kind.mp3,2.5,b4d1f647bc0e1027fc8b
+28,Mr. Geo,happy,Munchy loves that!,028_MrGeo_happy.mp3,1.51,8a33c5dfc8c8bb69df7f
+29,Mr. Geo,whisper,Say it softly. Hello.,029_MrGeo_whisper.mp3,2.58,1ac2ea731dab7931e27e
+30,Mr. Geo,excited,Now say it loud! Hello!,030_MrGeo_excited.mp3,2.52,748f3ceaa60f941731f7
+31,Mr. Geo,whisper,Say it softly. Thank you.,031_MrGeo_whisper.mp3,2.58,c1ee03d7eb0c162944f5
+32,Mr. Geo,excited,Now say it loud! Thank you!,032_MrGeo_excited.mp3,2.55,246918a58923b2e80ea7
+33,Mr. Geo,kind,"The party is over. Wave, bye-bye!",033_MrGeo_kind.mp3,2.86,ad1f1a2564a4d38228b5
+34,Mr. Geo,cheer,Well done! You know all the kind words!,034_MrGeo_cheer.mp3,3.17,2c62f0cfa18c890fd266
+35,Mr. Geo,happy,Use your kind words every day. You were amazing!,035_MrGeo_happy.mp3,3.81,2331bf848e55346a557b
+36,Mr. Geo,laugh,Thank you! Bye-bye!,036_MrGeo_laugh.mp3,2.38,99e14507bea332ee8772
+37,Bao Bao,excited,There's a party at Bao Bao's house!,037_BaoBao_excited.mp3,2.3,5e16d157545792d5a4a2
+38,Bao Bao,excited,Teddy is here!,038_BaoBao_excited.mp3,1.27,d5127f5060d322c469ce
+39,Bao Bao,excited,Hello!,039_BaoBao_excited.mp3,0.9,1c6bbc8ff9b9dd00ee7f
+40,Bao Bao,excited,Please!,040_BaoBao_excited.mp3,0.96,244731abe2cfec689020
+41,Bao Bao,excited,A present!,041_BaoBao_excited.mp3,1.13,cb9d506ec90535d7637e
+42,Bao Bao,excited,Thank you!,042_BaoBao_excited.mp3,1.05,70029796d1ed7cf2cfa6
+43,Bao Bao,laugh,Mr. Geo's kind words travel up that long neck!,043_BaoBao_laugh.mp3,4.88,0ee02db402951236ff5b
+44,Mimi,excited,Hello!,044_Mimi_excited.mp3,0.78,100af3769d70ba90dd90
+45,Mimi,excited,A cake!,045_Mimi_excited.mp3,0.9,9502bca49b425dfd2390
+46,Mimi,excited,Please!,046_Mimi_excited.mp3,1.06,60794b6281e4a655bb3e
+47,Mimi,excited,Thank you!,047_Mimi_excited.mp3,0.9,2495db9bc0feff3baedf
+48,Fufu,excited,A ball!,048_Fufu_excited.mp3,0.96,03c3b157685b0a0653a1
+49,Fufu,excited,Sorry!,049_Fufu_excited.mp3,0.8,019b0f33170bd9032f35
+50,Fufu,excited,Let's share!,050_Fufu_excited.mp3,1.06,5005bc8ce00a6865916e
+51,Toby1x,excited,Sorry!,051_Toby1x_excited.mp3,0.72,c734d75aade6a232f272
+52,Toby1x,excited,A cookie!,052_Toby1x_excited.mp3,0.98,5cdcd5e2134e5c5dae6c
+53,Toby1x,excited,Let's share!,053_Toby1x_excited.mp3,0.97,cca9bd4959736f109292
+54,Kiki,excited,A heart pillow!,054_Kiki_excited.mp3,1.36,d740ee4582b7c489ccb6
+55,Kiki,excited,I love you!,055_Kiki_excited.mp3,1.26,f7f105de78141f82588e
+56,Kiki,excited,Good night!,056_Kiki_excited.mp3,0.7,9e489fd772d4fd2f84d4
+57,Kiki,sleepy,Kiki is really falling asleep. Yawn!,057_Kiki_sleepy.mp3,3.95,1c3951d677df3656ed7c
+58,Ollie,excited,I love you!,058_Ollie_excited.mp3,1.18,f2411bd147593553273e
+59,Ollie,excited,The moon!,059_Ollie_excited.mp3,1.14,01857e85936c4d1542ea
+60,Ollie,excited,Good night!,060_Ollie_excited.mp3,0.75,c8b6ac3e4067d1adca7b

@@ -12,53 +12,61 @@ no,character,emotion,text,file,seconds,hash
 11,Ollie,curious,I was never afraid of bees.,011_Ollie_curious.mp3,1.85,6ad6c962567ae2b1ffa8
 12,Ollie,scared,Then I have to start now. Eek! A bee!,012_Ollie_scared.mp3,3.14,b9ed24cd2769d6348aa8
 13,Ollie,shy,There isn't one. I'm just practicing.,013_Ollie_shy.mp3,2.65,198b76ae5012fbf62906
-14,Ollie,sad,Toby's book is right. Mimi's is wrong. What about mine?,014_Ollie_sad.mp3,5.51,cb404ece1c1fefa8cc42
-15,Ollie,sad,Am I a real elephant?,015_Ollie_sad.mp3,1.86,0262bb92ebd9f6cafed9
-16,Ollie,shy,Big ears. Long trunk.,016_Ollie_shy.mp3,2.62,c11cb9e5418816bee721
-17,Ollie,curious,But why am I not like the book?,017_Ollie_curious.mp3,1.97,468eb05093e527ca2f2e
-18,Ollie,surprised,That's true. He never met me!,018_Ollie_surprised.mp3,2.31,c9a1ba0cc4f4cfaf6a74
-19,Ollie,scared,Hup!,019_Ollie_scared.mp3,0.4,662377c31920e01a5b03
-20,Ollie,excited,I can jump! I can!,020_Ollie_excited.mp3,2.07,a3ae0e25fbda91480e2d
-21,Ollie,proud,"Of course. Yesterday, you said you'd give me a banana.",021_Ollie_proud.mp3,3.65,67c512680ad4f9511ea4
-22,Ollie,happy,"Granny, I want to add one more page.",022_Ollie_happy.mp3,2.53,ff028e8c242d98639789
-23,Ollie,proud,"A page about me. This elephant likes to jump, and he is kind.",023_Ollie_proud.mp3,5.11,67529f88321fc64a979f
-24,Ollie,whisper,"Shh. Granny is asleep. The book got that one right, too.",024_Ollie_whisper.mp3,4.33,cefa3f4746a747cb67bd
-25,Ollie,whisper,"Sweet dreams, Granny.",025_Ollie_whisper.mp3,1.7,9da76e50702352732b57
-26,Granny Koala,whisper,"Ollie, dear, I found a book about elephants.",026_GrannyKoala_whisper.mp3,3.61,6987d4c2a48a113680ae
-27,Granny Koala,kind,"Those are facts, dear. Somebody looked at a lot of elephants.",027_GrannyKoala_kind.mp3,4.07,ad943eb9ab5e9605f7ab
-28,Granny Koala,happy,"There is, dear. The pink one.",028_GrannyKoala_happy.mp3,2.35,bb0e7207e03e90fb0fd5
-29,Granny Koala,kind,"Look at your ears, dear. Look at your trunk.",029_GrannyKoala_kind.mp3,2.95,b399ebbe020dea270e80
-30,Granny Koala,happy,You're as real as can be!,030_GrannyKoala_happy.mp3,1.99,3ded1ecd1fd307281a20
-31,Granny Koala,kind,The writer met lots of elephants. But he never met you.,031_GrannyKoala_kind.mp3,4.0,0bbcc03e64a0dd78524f
-32,Granny Koala,surprised,"Oh, my! All the shelves are shaking!",032_GrannyKoala_surprised.mp3,2.65,1d4091ab251ac56c983b
-33,Granny Koala,curious,"What page, dear?",033_GrannyKoala_curious.mp3,1.19,cad35d194d8fdf935860
-34,Granny Koala,kind,How lovely. Each of you is one of a kind.,034_GrannyKoala_kind.mp3,3.58,3a6f2ba050eb5fd172c0
-35,Granny Koala,sleepy,"Well, that one... is not quite true.",035_GrannyKoala_sleepy.mp3,3.42,5af23e4473c4a3a63b92
-36,Toby1x,excited,"Ollie, let's go and jump!",036_Toby1x_excited.mp3,1.49,4249962f7f06e8177386
-37,Toby1x,curious,But you jumped so high yesterday!,037_Toby1x_curious.mp3,1.97,62286a966559a4810720
-38,Toby1x,surprised,Where? Where's the bee?,038_Toby1x_surprised.mp3,1.37,b17a237d3fa138022415
-39,Toby1x,scared,"Ollie is being an elephant, the way the book says. He can't jump any more.",039_Toby1x_scared.mp3,4.15,3b11e4b27e92ff2f9817
-40,Toby1x,excited,Is there one about dogs?,040_Toby1x_excited.mp3,1.36,5c7dbb3e6f6eab82b373
-41,Toby1x,neutral,Dogs like to chase their tails.,041_Toby1x_neutral.mp3,1.63,4d7aee628b059da892eb
-42,Toby1x,proud,That one is true!,042_Toby1x_proud.mp3,1.12,10c5b81283bb2e945c79
-43,Toby1x,excited,"Jump, Ollie! One, two, three!",043_Toby1x_excited.mp3,2.78,76b4503d051c9b8a5598
-44,Toby1x,curious,And do you really remember everything?,044_Toby1x_curious.mp3,2.07,96f84b7bcfb6c98be405
-45,Toby1x,scared,The book got that one right!,045_Toby1x_scared.mp3,1.47,a21f96af104cd11a8ba3
-46,Toby1x,excited,"You, too, Granny! A koala who doesn't nap all day!",046_Toby1x_excited.mp3,3.23,9ae3bc72b2e257365bae
-47,Toby1x,whisper,"Sweet dreams, Granny.",047_Toby1x_whisper.mp3,1.5,7201b0d29c0ad481681c
-48,Mimi,curious,What are you two doing?,048_Mimi_curious.mp3,1.29,15b5e0b92006e5eb0a5e
-49,Mimi,excited,"Granny, is there a book about cats, too?",049_Mimi_excited.mp3,2.72,2db5ee1b99cc46fc260a
-50,Mimi,neutral,Cats don't like water.,050_Mimi_neutral.mp3,1.32,4f651b47c0cd04efe008
-51,Mimi,laugh,But I love to play in the water!,051_Mimi_laugh.mp3,2.56,58a6925c7557b722328b
-52,Mimi,excited,"If you want to know, try it yourself!",052_Mimi_excited.mp3,2.22,f1c0c876de289ab3f791
-53,Mimi,happy,This elephant can jump. And he isn't afraid of bees!,053_Mimi_happy.mp3,3.6,3f0584477a369f3917fa
-54,Mimi,happy,And a page about a cat who loves water!,054_Mimi_happy.mp3,2.78,9fbfde1775f0561f8706
-55,Mimi,whisper,"Sweet dreams, Granny.",055_Mimi_whisper.mp3,1.51,d9616f41e3c5f89d93c7
-56,Fufu,happy,"Today I learned about one of a kind. Books can tell you a lot, but only you can tell your own story!",056_Fufu_happy.mp3,6.23,c2136800e7e9b8d9c930
-57,Fufu,happy,Let's open Fufu's sticker book!,057_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-58,Fufu,curious,"Somebody checked it, and it's true, so they put it in a book. It's a...?",058_Fufu_curious.mp3,4.07,934b0a70618caf0f1eb2
-59,Fufu,neutral,Fact.,059_Fufu_neutral.mp3,0.67,2b252958e09319e21b40
-60,Fufu,curious,"Can you do it, or not? Don't guess. Go and...?",060_Fufu_curious.mp3,3.1,0da8d7fc8820a0524d0b
-61,Fufu,neutral,Try it yourself.,061_Fufu_neutral.mp3,1.07,997702ef7cd8c204c82c
-62,Fufu,curious,There is only one Ollie in the whole wide world. He is...?,062_Fufu_curious.mp3,4.16,799e94dc1a9404d1c6cc
-63,Fufu,neutral,One of a kind.,063_Fufu_neutral.mp3,1.07,20e567f4551c49382d2e
+14,Ollie,neutral,Page four. Elephants eat all day long.,014_Ollie_neutral.mp3,3.64,31fb6e47c831ba807112
+15,Ollie,happy,That one I can do. No practice needed.,015_Ollie_happy.mp3,2.64,e8250938042a4b26b0d0
+16,Ollie,sad,Toby's book is right. Mimi's is wrong. What about mine?,016_Ollie_sad.mp3,5.51,cb404ece1c1fefa8cc42
+17,Ollie,sad,Am I a real elephant?,017_Ollie_sad.mp3,1.86,0262bb92ebd9f6cafed9
+18,Ollie,shy,Big ears. Long trunk.,018_Ollie_shy.mp3,2.62,c11cb9e5418816bee721
+19,Ollie,curious,But why am I not like the book?,019_Ollie_curious.mp3,1.97,468eb05093e527ca2f2e
+20,Ollie,surprised,That's true. He never met me!,020_Ollie_surprised.mp3,2.31,c9a1ba0cc4f4cfaf6a74
+21,Ollie,shy,I don't know. I'd like to read that one.,021_Ollie_shy.mp3,2.42,93c810f84f6c9bb851f9
+22,Ollie,scared,Hup!,022_Ollie_scared.mp3,0.4,662377c31920e01a5b03
+23,Ollie,excited,I can jump! I can!,023_Ollie_excited.mp3,2.07,a3ae0e25fbda91480e2d
+24,Ollie,proud,"Of course. Yesterday, you said you'd give me a banana.",024_Ollie_proud.mp3,3.65,67c512680ad4f9511ea4
+25,Ollie,kind,"You sang a song to a tree, when the tree was sick.",025_Ollie_kind.mp3,3.37,3788c689765d1655630d
+26,Ollie,happy,"Granny, I want to add one more page.",026_Ollie_happy.mp3,2.53,ff028e8c242d98639789
+27,Ollie,proud,"A page about me. This elephant likes to jump, and he is kind.",027_Ollie_proud.mp3,5.11,67529f88321fc64a979f
+28,Ollie,whisper,"Shh. Granny is asleep. The book got that one right, too.",028_Ollie_whisper.mp3,4.33,cefa3f4746a747cb67bd
+29,Ollie,whisper,"Sweet dreams, Granny.",029_Ollie_whisper.mp3,1.7,9da76e50702352732b57
+30,Granny Koala,whisper,"Ollie, dear, I found a book about elephants.",030_GrannyKoala_whisper.mp3,3.61,6987d4c2a48a113680ae
+31,Granny Koala,kind,"Those are facts, dear. Somebody looked at a lot of elephants.",031_GrannyKoala_kind.mp3,4.07,ad943eb9ab5e9605f7ab
+32,Granny Koala,happy,"There is, dear. The pink one.",032_GrannyKoala_happy.mp3,2.35,bb0e7207e03e90fb0fd5
+33,Granny Koala,kind,"Look at your ears, dear. Look at your trunk.",033_GrannyKoala_kind.mp3,2.95,b399ebbe020dea270e80
+34,Granny Koala,happy,You're as real as can be!,034_GrannyKoala_happy.mp3,1.99,3ded1ecd1fd307281a20
+35,Granny Koala,kind,The writer met lots of elephants. But he never met you.,035_GrannyKoala_kind.mp3,4.0,0bbcc03e64a0dd78524f
+36,Granny Koala,surprised,"Oh, my! All the shelves are shaking!",036_GrannyKoala_surprised.mp3,2.65,1d4091ab251ac56c983b
+37,Granny Koala,curious,"What page, dear?",037_GrannyKoala_curious.mp3,1.19,cad35d194d8fdf935860
+38,Granny Koala,kind,How lovely. Each of you is one of a kind.,038_GrannyKoala_kind.mp3,3.58,3a6f2ba050eb5fd172c0
+39,Granny Koala,sleepy,"Well, that one... is not quite true.",039_GrannyKoala_sleepy.mp3,3.42,5af23e4473c4a3a63b92
+40,Toby1x,excited,"Ollie, let's go and jump!",040_Toby1x_excited.mp3,1.49,4249962f7f06e8177386
+41,Toby1x,curious,But you jumped so high yesterday!,041_Toby1x_curious.mp3,1.97,62286a966559a4810720
+42,Toby1x,surprised,Where? Where's the bee?,042_Toby1x_surprised.mp3,1.37,b17a237d3fa138022415
+43,Toby1x,laugh,The bee in the book is scarier than a real one!,043_Toby1x_laugh.mp3,3.25,f80080d2c1536629b63d
+44,Toby1x,scared,"Ollie is being an elephant, the way the book says. He can't jump any more.",044_Toby1x_scared.mp3,4.15,3b11e4b27e92ff2f9817
+45,Toby1x,excited,Is there one about dogs?,045_Toby1x_excited.mp3,1.36,5c7dbb3e6f6eab82b373
+46,Toby1x,neutral,Dogs like to chase their tails.,046_Toby1x_neutral.mp3,1.63,4d7aee628b059da892eb
+47,Toby1x,proud,That one is true!,047_Toby1x_proud.mp3,1.12,10c5b81283bb2e945c79
+48,Toby1x,curious,Then who will write about Ollie?,048_Toby1x_curious.mp3,1.52,4eb81f1cd79620fb2171
+49,Toby1x,excited,"Jump, Ollie! One, two, three!",049_Toby1x_excited.mp3,2.78,76b4503d051c9b8a5598
+50,Toby1x,curious,And do you really remember everything?,050_Toby1x_curious.mp3,2.07,96f84b7bcfb6c98be405
+51,Toby1x,scared,The book got that one right!,051_Toby1x_scared.mp3,1.47,a21f96af104cd11a8ba3
+52,Toby1x,excited,"You, too, Granny! A koala who doesn't nap all day!",052_Toby1x_excited.mp3,3.23,9ae3bc72b2e257365bae
+53,Toby1x,whisper,"Sweet dreams, Granny.",053_Toby1x_whisper.mp3,1.5,7201b0d29c0ad481681c
+54,Mimi,curious,What are you two doing?,054_Mimi_curious.mp3,1.29,15b5e0b92006e5eb0a5e
+55,Mimi,excited,"Granny, is there a book about cats, too?",055_Mimi_excited.mp3,2.72,2db5ee1b99cc46fc260a
+56,Mimi,neutral,Cats don't like water.,056_Mimi_neutral.mp3,1.32,4f651b47c0cd04efe008
+57,Mimi,laugh,But I love to play in the water!,057_Mimi_laugh.mp3,2.56,58a6925c7557b722328b
+58,Mimi,excited,"If you want to know, try it yourself!",058_Mimi_excited.mp3,2.22,f1c0c876de289ab3f791
+59,Mimi,happy,This elephant can jump. And he isn't afraid of bees!,059_Mimi_happy.mp3,3.6,3f0584477a369f3917fa
+60,Mimi,curious,And what about me? What do you remember?,060_Mimi_curious.mp3,2.3,1b49ecf7cf6bebcf5a91
+61,Mimi,shy,You remember that?,061_Mimi_shy.mp3,1.19,343c5a4b5f6fd9c432a3
+62,Mimi,happy,And a page about a cat who loves water!,062_Mimi_happy.mp3,2.78,9fbfde1775f0561f8706
+63,Mimi,whisper,"Sweet dreams, Granny.",063_Mimi_whisper.mp3,1.51,d9616f41e3c5f89d93c7
+64,Fufu,happy,"Today I learned about one of a kind. Books can tell you a lot, but only you can tell your own story!",064_Fufu_happy.mp3,6.23,c2136800e7e9b8d9c930
+65,Fufu,happy,Let's open Fufu's sticker book!,065_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+66,Fufu,curious,"Somebody checked it, and it's true, so they put it in a book. It's a...?",066_Fufu_curious.mp3,4.07,934b0a70618caf0f1eb2
+67,Fufu,neutral,Fact.,067_Fufu_neutral.mp3,0.67,2b252958e09319e21b40
+68,Fufu,curious,"Can you do it, or not? Don't guess. Go and...?",068_Fufu_curious.mp3,3.1,0da8d7fc8820a0524d0b
+69,Fufu,neutral,Try it yourself.,069_Fufu_neutral.mp3,1.07,997702ef7cd8c204c82c
+70,Fufu,curious,There is only one Ollie in the whole wide world. He is...?,070_Fufu_curious.mp3,4.16,799e94dc1a9404d1c6cc
+71,Fufu,neutral,One of a kind.,071_Fufu_neutral.mp3,1.07,20e567f4551c49382d2e

@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Splashy Sea,,0,42cf2963c52823feb29a
+2,Mr. Geo,happy,"Today, we're learning about the sea.",,0,483954417b4d3c96af40
+3,Mr. Geo,happy,It's called Splashy Sea.,,0,aba4430c0ded4bfe7fea
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Who lives by the sea? Let's see!,,0,9ac1d0e4af172b574aed
+6,Mr. Geo,curious,It has big claws and walks sideways. What is it?,,0,e809114993db57dc723e
+7,Mr. Geo,happy,Yes! It is a crab.,,0,65cef12aa6bf6c9c8e37
+8,Mr. Geo,excited,"Pinch like a crab! Snap, snap!",,0,af956fb134ec05bf7780
+9,Mr. Geo,happy,"Bye-bye, crab!",,0,8f9b2ee7c313b6b09bfd
+10,Mr. Geo,curious,It swims and blows bubbles. What is it?,,0,97506486d5fe59e4608b
+11,Mr. Geo,happy,Yes! It is a fish.,,0,28f730c4e188ad1ab859
+12,Mr. Geo,excited,"Swim like a fish! Blub, blub!",,0,0dd38ac516317b41dc2e
+13,Mr. Geo,happy,"Bye-bye, fish!",013_MrGeo_happy.mp3,1.08,1949be858851a0704039
+14,Mr. Geo,happy,There is more! Let's see.,014_MrGeo_happy.mp3,1.88,37a8431d94705f187355
+15,Mr. Geo,curious,It is pretty and sits on the sand. What is it?,,0,816931cb5b63d8af119f
+16,Mr. Geo,happy,Yes! It is a seashell.,,0,5cda2c2bc9ec6199972d
+17,Mr. Geo,excited,"Hold a shell to your ear! Shhh, shhh!",,0,a8bbb61a5f41e36f8c33
+18,Mr. Geo,happy,"Bye-bye, seashell!",,0,f9036732af67a80aa9bd
+19,Mr. Geo,curious,"It is blue and rolls in. Whoosh, whoosh. What is it?",,0,692bbe66bae94287cb3d
+20,Mr. Geo,happy,Yes! It is a wave.,,0,68f25709923065923401
+21,Mr. Geo,excited,"Roll like a wave! Whoosh, whoosh!",,0,eeec9e2b0bf6377cb4f7
+22,Mr. Geo,happy,"Bye-bye, wave!",,0,2f4e9547e85381192f88
+23,Mr. Geo,curious,Who has big claws?,,0,5ed94ed07d886ac4dd45
+24,Mr. Geo,curious,Who blows bubbles?,,0,398e95b33e8d8fc309d5
+25,Mr. Geo,curious,What is pretty and sits on the sand?,,0,8781f8e2017d939b38c0
+26,Mr. Geo,curious,"What goes whoosh, whoosh?",026_MrGeo_curious.mp3,1.95,6d2ff47e35332571e4f8
+27,Mr. Geo,excited,Now the missing game! Look carefully.,027_MrGeo_excited.mp3,2.67,80bde4f119ddc75f8ca8
+28,Mr. Geo,curious,What's missing?,028_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+29,Mr. Geo,happy,That's right! The fish!,,0,0b4e91e1669971657fc8
+30,Mr. Geo,curious,What's missing?,030_MrGeo_curious.mp3,0.99,a4c80fdc3077793bf215
+31,Mr. Geo,happy,That's right! The wave!,,0,83edb5603bfb0e6c7a54
+32,Mr. Geo,happy,Stand up! Let's play the moving game!,,0,cfdf9bb4237835675d9e
+33,Mr. Geo,excited,Show me the seashell!,,0,12481452bc35c41d78ae
+34,Mr. Geo,excited,"Next, show me the crab!",,0,eb9f0bddb540b73984df
+35,Mr. Geo,excited,Now be the wave!,,0,410a2e713c727ae7e061
+36,Mr. Geo,excited,Last one! Show me the fish!,,0,3d538e27745bfc588da6
+37,Mr. Geo,cheer,Well done! You know them all!,037_MrGeo_cheer.mp3,2.33,61df554560afef7ca579
+38,Mr. Geo,proud,Deep water? My head stays dry!,,0,d7564d1764f0cdefe330
+39,Mr. Geo,laugh,But the sea is too salty! Bye-bye!,,0,0de8f0432549a13045d9
+40,Toby1x,excited,"The sea! Run, run!",,0,b83031edf1a087568e2a
+41,Toby1x,curious,Who is coming?,,0,df91ed8fa75c0dbe51ab
+42,Toby1x,excited,A crab!,,0,19c3d7dcc0b651c800fd
+43,Toby1x,excited,A fish!,043_Toby1x_excited.mp3,0.85,3a6132f0299a727b2b07
+44,Toby1x,laugh,It blew a bubble on Toby's nose!,,0,ba126b7bd4a1ca713567
+45,Mimi,excited,A crab!,,0,34a0b770f70f9a2e713d
+46,Mimi,laugh,Please don't pinch Mimi's tail!,,0,e5e72b351e6822c9f53b
+47,Mimi,curious,Here comes another one!,047_Mimi_curious.mp3,1.25,496e31a5d3287100c565
+48,Mimi,excited,A fish!,048_Mimi_excited.mp3,0.94,e2bd2a9195d3dc0ab0b4
+49,Mimi,laugh,We can swim on the sand too!,,0,56c10ad3b8212ebc7e6d
+50,Fufu,curious,It moved! What is it?,,0,3d6149c08edcaa6be3d5
+51,Fufu,excited,A seashell!,,0,f37c67cb4d74d352f2d8
+52,Fufu,excited,A wave!,,0,56ed81fd338ec7a24043
+53,Fufu,laugh,Run! The wave is coming!,,0,473d272734fed1109688
+54,Bao Bao,excited,A seashell!,,0,397e9210b287e72b5b5f
+55,Bao Bao,laugh,You can hear the sea inside!,,0,7c5b72955490b19b9735
+56,Bao Bao,curious,Is there one more?,056_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
+57,Bao Bao,excited,A wave!,,0,e77dfa7204d650fef1ce
+58,Ollie,excited,The crab!,,0,c57c647a6a75a6acf783
+59,Ollie,excited,The fish!,,0,b45a08a797f037a3e087
+60,Ollie,excited,The seashell!,,0,9034faacd03ed5e3382e
+61,Ollie,excited,The wave!,,0,85090f0b93a822112e60
+62,Ollie,excited,The fish!,,0,b45a08a797f037a3e087
+63,Kiki,excited,The crab!,,0,d6bd75118023c4961231
+64,Kiki,excited,The fish!,064_Kiki_excited.mp3,1.03,63e4406491dd4c623c81
+65,Kiki,excited,The seashell!,,0,3fa45694f237bf238e22
+66,Kiki,excited,The wave!,,0,6c435c7f3a6693c68b8c
+67,Kiki,excited,The wave!,,0,6c435c7f3a6693c68b8c
+68,Kiki,laugh,Your neck is like a long straw!,,0,703483d211c9dd8d6a67

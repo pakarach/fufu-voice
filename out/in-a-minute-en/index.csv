@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,happy,"In a Minute, Fufu!",001_Fufu_happy.mp3,1.3,a44ac38c71ba9be09caa
+2,Fufu,sleepy,In a minute. I'm looking at the sky.,002_Fufu_sleepy.mp3,2.66,5c80ef758cdbb866154a
+3,Fufu,neutral,In a minute.,003_Fufu_neutral.mp3,0.75,3b183f0732ec35c1181d
+4,Fufu,happy,Me! I'll get them in a minute.,004_Fufu_happy.mp3,1.68,96682fdcf18b3bbbc376
+5,Fufu,happy,It's only a minute.,005_Fufu_happy.mp3,1.2,a569d42e67773da6923d
+6,Fufu,curious,What are you all whispering about?,006_Fufu_curious.mp3,1.7,82ae606a2f3a597548ee
+7,Fufu,curious,Oh. In a minute?,007_Fufu_curious.mp3,1.2,aa1034ca6fed03ee01c1
+8,Fufu,happy,"Kiki, let's go and play on the swings!",008_Fufu_happy.mp3,2.31,a93a771f082857b4fda6
+9,Fufu,curious,"Then, Ollie, do you want to play hide-and-seek?",009_Fufu_curious.mp3,2.49,35c4ab5ed04e573e2de0
+10,Fufu,sad,"Mimi, I'm hungry. Is it time for sandwiches?",010_Fufu_sad.mp3,3.79,1cd7be09d3bff463853a
+11,Fufu,sad,"How long is a minute, anyway?",011_Fufu_sad.mp3,2.01,57c8b2d353eb03fb22e8
+12,Fufu,surprised,Oh!,012_Fufu_surprised.mp3,0.55,4c0ef6336e81f9cd6745
+13,Fufu,sad,"My minutes are very, very long.",013_Fufu_sad.mp3,2.71,de604b16edf1e8744e84
+14,Fufu,shy,It's okay. I didn't know it felt so lonely to wait for a minute.,014_Fufu_shy.mp3,4.28,f9b79777df50f9213de7
+15,Fufu,shy,"When there are so many things to do, I don't know where to start.",015_Fufu_shy.mp3,3.61,acf5a592619523dd9bbb
+16,Fufu,sad,"So I put it off, and off. And the pile gets higher and higher.",016_Fufu_sad.mp3,4.75,959309c6cc49877a4d84
+17,Fufu,neutral,"The flower, the cloth, the cups, and the hat I left behind.",017_Fufu_neutral.mp3,3.74,2de7e258198f192a8256
+18,Fufu,happy,The flower. It's only three steps away.,018_Fufu_happy.mp3,2.77,5536e4af3c53f2978fc2
+19,Fufu,excited,"Do it now! One, two, three! I'm here!",019_Fufu_excited.mp3,3.49,d248274f6adf41395739
+20,Fufu,surprised,Wow. It's so pretty! There's a little star inside!,020_Fufu_surprised.mp3,4.09,073eb148ebb5bd1c9aff
+21,Fufu,excited,That's one done! It was so easy! Next!,021_Fufu_excited.mp3,3.54,20033418e541202e82fc
+22,Fufu,excited,Do it now! All done! That took no time at all!,022_Fufu_excited.mp3,3.34,f31fc09317b35c779e14
+23,Fufu,excited,"The cups, in a min... I mean, do it now!",023_Fufu_excited.mp3,2.91,e56de79e1f194c8ef888
+24,Fufu,happy,All four! I feel as light as a feather!,024_Fufu_happy.mp3,2.91,13ae29e9be971189060f
+25,Fufu,happy,In a minute.,025_Fufu_happy.mp3,0.78,9727ef3a956730a5a2cb
+26,Fufu,laugh,"First, sandwiches with all of you. Then we'll look at it together!",026_Fufu_laugh.mp3,4.29,df2ba3cf4ec1d239977b
+27,Fufu,excited,Let's eat now!,027_Fufu_excited.mp3,1.2,0f5f5a9d4cb08a7b845b
+28,Fufu,happy,"Today I learned that when I put things off, the pile gets high. Start with the smallest one, and do it now!",028_Fufu_happy.mp3,6.22,cd8cff6b415101b877df
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,"You don't want to do it right now, so you say...?",030_Fufu_curious.mp3,2.6,3ea3eb7779e27aea6ecb
+31,Fufu,neutral,In a minute.,031_Fufu_neutral.mp3,0.75,3b183f0732ec35c1181d
+32,Fufu,curious,"Not today, and not tomorrow. You just...?",032_Fufu_curious.mp3,2.86,128751e1b70a5b65a4aa
+33,Fufu,neutral,Put it off.,033_Fufu_neutral.mp3,0.76,1e580dd8429168a86fc5
+34,Fufu,curious,Get up and start right away! You say...?,034_Fufu_curious.mp3,2.6,4afe6a052a4fb285d377
+35,Fufu,neutral,Do it now.,035_Fufu_neutral.mp3,0.85,0a05b01f0676882bb845
+36,Kiki,excited,"Fufu, come and see! This flower is opening!",036_Kiki_excited.mp3,3.46,8b8692417e317d7b5447
+37,Kiki,neutral,But it will be all done in a minute.,037_Kiki_neutral.mp3,1.94,cc39f77d57b0d3c28be1
+38,Kiki,whisper,"Ollie, how many times did Fufu say that today?",038_Kiki_whisper.mp3,3.14,60b8b2e193dbfa6e4515
+39,Kiki,laugh,Hee-hee! Okay!,039_Kiki_laugh.mp3,1.9,4f20122a70735d385d0f
+40,Kiki,happy,Yep. In a minute.,040_Kiki_happy.mp3,1.29,d20592bb99929672b5b1
+41,Kiki,neutral,In a minute.,041_Kiki_neutral.mp3,0.82,095fc286a14747a2067e
+42,Kiki,sorry,"Sorry, Fufu. We were only saying it back to you.",042_Kiki_sorry.mp3,3.44,b33d111c4f67a12e339a
+43,Kiki,curious,So what's in the pile now?,043_Kiki_curious.mp3,1.8,3fb068871e709670eff4
+44,Kiki,happy,See? I've been wanting to show you that all day!,044_Kiki_happy.mp3,3.14,9dffa7c4591b1429b83f
+45,Kiki,laugh,There and back already! You're so fast!,045_Kiki_laugh.mp3,3.75,9a9aaecdf7c663c39032
+46,Kiki,surprised,What?,046_Kiki_surprised.mp3,0.76,e176d094ff30d2ebf1f9
+47,Kiki,excited,Let's eat now!,047_Kiki_excited.mp3,1.27,36d2dd1a194efa1e098c
+48,Ollie,happy,"Fufu, will you help me with the picnic cloth?",048_Ollie_happy.mp3,2.41,76172d8be0dea3044844
+49,Ollie,whisper,Eleven. And none of it is done.,049_Ollie_whisper.mp3,3.1,376e62ba32a6d7b2b587
+50,Ollie,neutral,In a minute.,050_Ollie_neutral.mp3,0.79,a495f27599921573d99c
+51,Ollie,neutral,As long as yours.,051_Ollie_neutral.mp3,1.25,64bba9853ba603f3686f
+52,Ollie,kind,"I know that feeling. The higher it gets, the less you want to start.",052_Ollie_kind.mp3,4.45,a87ef52cf9bf51b77a60
+53,Ollie,curious,Which one is the smallest?,053_Ollie_curious.mp3,1.64,d45415762d1e0c272621
+54,Ollie,happy,The cloth! You take that corner.,054_Ollie_happy.mp3,2.16,123f04c334d2e5b21a92
+55,Ollie,curious,"Fufu, do you want to look at the sky some more?",055_Ollie_curious.mp3,2.56,a9bb912401a5ae6e9f16
+56,Ollie,excited,Let's eat now!,056_Ollie_excited.mp3,1.27,8dde78a57f4b94b73a7e
+57,Mimi,curious,"Fufu, who was going to bring the cups today?",057_Mimi_curious.mp3,2.55,2bbb6c399d82acfa189d
+58,Mimi,neutral,"It was in a minute yesterday, too.",058_Mimi_neutral.mp3,1.88,aa598be8f4ed8c0010f9
+59,Mimi,whisper,I have an idea. Come here.,059_Mimi_whisper.mp3,2.04,c8190359bccf76cb8fcd
+60,Mimi,happy,Tell you in a minute.,060_Mimi_happy.mp3,1.0,f5bcfcc7e6f328cd54d6
+61,Mimi,happy,In a minute.,061_Mimi_happy.mp3,0.71,96180f02df2a549b1e7a
+62,Mimi,curious,But why do you put off everything?,062_Mimi_curious.mp3,1.9,dfeb9e7e2aaa985a3dc2
+63,Mimi,happy,That's only four! Take them one at a time.,063_Mimi_happy.mp3,2.81,76d29c415ccd75ef526d
+64,Mimi,excited,Then do it now!,064_Mimi_excited.mp3,1.19,88f016c0089335aa0a63
+65,Mimi,excited,The pile is getting smaller! Only two left!,065_Mimi_excited.mp3,3.23,803adcda36127d7c30b7
+66,Mimi,happy,Now we can have our sandwiches.,066_Mimi_happy.mp3,1.87,b767c96331b5861a2212
+67,Mimi,laugh,That's a minute I can wait for!,067_Mimi_laugh.mp3,2.43,66003f6681ae04c2f07b
+68,Mimi,excited,Let's eat now!,068_Mimi_excited.mp3,1.18,30c4bb21a1fa030bd6e1

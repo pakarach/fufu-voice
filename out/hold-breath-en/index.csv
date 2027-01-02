@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,surprised,Bao Bao Under the Sea,001_BaoBao_surprised.mp3,1.98,a8e82e9f3bd223ad792e
+2,Bao Bao,surprised,Under the sea...,002_BaoBao_surprised.mp3,1.49,129b5d76e23da9b72dfb
+3,Bao Bao,surprised,"Pfffff! Haah, haah.",003_BaoBao_surprised.mp3,2.41,6505a10c1f5390dff30b
+4,Bao Bao,scared,"Oh, no! I took a breath! The water will go up my nose!",004_BaoBao_scared.mp3,4.35,8eb6dc370d5d72521761
+5,Bao Bao,scared,Mr. Geo said we're all under the sea!,005_BaoBao_scared.mp3,2.88,2b6471b2388ec309f17e
+6,Bao Bao,curious,There isn't?,006_BaoBao_curious.mp3,0.89,fe43f180a9863b6a5046
+7,Bao Bao,happy,Haah. I can breathe! That's so nice.,007_BaoBao_happy.mp3,4.02,fa37c7339bcbfdb3d1e7
+8,Bao Bao,shy,I thought you were all so good at it. Talking and holding your breath!,008_BaoBao_shy.mp3,4.98,be006642fb76b8a69cf1
+9,Bao Bao,neutral,"If I open my mouth to ask, the water gets in!",009_BaoBao_neutral.mp3,3.54,6572d9de912deacf9b79
+10,Bao Bao,shy,And I was afraid that everybody knew except me.,010_BaoBao_shy.mp3,3.42,7493d5f16bded099b211
+11,Bao Bao,surprised,So everybody has things they don't know?,011_BaoBao_surprised.mp3,2.86,3ee0166f764b1e4a7000
+12,Bao Bao,happy,Oh! So fish are breathing all the time!,012_BaoBao_happy.mp3,3.32,e2c37726697e4a81a438
+13,Bao Bao,laugh,"Kiki, your eyes are shut tight.",013_BaoBao_laugh.mp3,3.52,3d25784b7b1ec0280f23
+14,Bao Bao,curious,"Mr. Geo, what don't you know?",014_BaoBao_curious.mp3,2.83,7af890e2e14e94698ddf
+15,Bao Bao,proud,Ask me! The sign is right over there.,015_BaoBao_proud.mp3,2.8,556f55dc2f1b2239a2ba
+16,Bao Bao,happy,"Next time, I'll ask before my cheeks pop.",016_BaoBao_happy.mp3,2.85,f82fa33afdcbc63ea5ec
+17,Bao Bao,laugh,"Sure! But this time, I'll breathe through my nose.",017_BaoBao_laugh.mp3,4.5,8325585e680a2aaf0acd
+18,Bao Bao,laugh,Pffff!,018_BaoBao_laugh.mp3,1.51,887b862cae8420065bb4
+19,Mr. Geo,happy,Here we are at the aquarium! Right in front of us is the world under the sea.,019_MrGeo_happy.mp3,4.88,003d892e6f01d4d3d8a4
+20,Mr. Geo,happy,That's right. Now we're all under the sea!,020_MrGeo_happy.mp3,3.07,368ce58428de57ad8c7a
+21,Mr. Geo,curious,"Bao Bao, your face is turning red.",021_MrGeo_curious.mp3,2.35,a0fa5cc2705db7ae01b3
+22,Mr. Geo,scared,"Wait a minute. Bao Bao, did you hold your breath?",022_MrGeo_scared.mp3,3.41,d92b794122962191b9fa
+23,Mr. Geo,sorry,"I'm sorry, Bao Bao. I wasn't clear at all.",023_MrGeo_sorry.mp3,2.83,001599784726e8e5c3dc
+24,Mr. Geo,kind,Everybody does. Even me.,024_MrGeo_kind.mp3,2.16,f7826557c081f5f9bcdf
+25,Mr. Geo,happy,"Fish have gills, right here on their cheeks. They open and close.",025_MrGeo_happy.mp3,4.08,1d574ca144b04ce93613
+26,Mr. Geo,neutral,Gills pull the air right out of the water.,026_MrGeo_neutral.mp3,2.53,abb649876cd132cc364d
+27,Mr. Geo,happy,"They do, but they sleep with their eyes wide open.",027_MrGeo_happy.mp3,3.51,e7355c84ccb797c8fd5c
+28,Mr. Geo,shy,I don't know where the way out is.,028_MrGeo_shy.mp3,1.8,3a3294b2b6a0675b7591
+29,Mr. Geo,laugh,All of us! Puffer fish under the sea!,029_MrGeo_laugh.mp3,3.84,6065243c29c064715928
+30,Fufu,excited,Wow! Fish everywhere!,030_Fufu_excited.mp3,2.08,f5d24c411495bcfa35ca
+31,Fufu,curious,"Bao Bao, look at the orange fish! Isn't it cute?",031_Fufu_curious.mp3,3.45,a842d1f4e30e7bf05f1e
+32,Fufu,laugh,Are you hiding a snack in there?,032_Fufu_laugh.mp3,2.4,bf7d7bf51740d5b27cd0
+33,Fufu,curious,He's pointing at the water. Now he's pointing at his nose.,033_Fufu_curious.mp3,3.48,2d74bb50033d70d2ba30
+34,Fufu,excited,That's so good! You look just like one!,034_Fufu_excited.mp3,3.05,3d73fc3b3e5186ea49d0
+35,Fufu,happy,"I'm a seahorse! Boing, boing!",035_Fufu_happy.mp3,2.28,abdc0b44bbd7edeabd99
+36,Fufu,curious,Huh? Now he's waving and waving.,036_Fufu_curious.mp3,2.45,9b776a177973d7e025fc
+37,Fufu,surprised,Water? What water?,037_Fufu_surprised.mp3,1.76,3fe59546b907da25a956
+38,Fufu,happy,"There's glass in between. Go on, breathe!",038_Fufu_happy.mp3,2.84,399f1d66c7169690fc6d
+39,Fufu,laugh,That's true! You really couldn't ask!,039_Fufu_laugh.mp3,3.12,6528341126c3be894ac2
+40,Fufu,shy,"Actually, there's something I don't know, too. I was scared to ask.",040_Fufu_shy.mp3,4.36,401d30d63f57100c10b2
+41,Fufu,shy,Why don't fish have to hold their breath?,041_Fufu_shy.mp3,2.33,fd734091c6d04a5692d4
+42,Fufu,happy,I'm glad I asked. I wondered about that all year!,042_Fufu_happy.mp3,3.36,57a848cf965d19aa96ed
+43,Fufu,curious,One more question! Do fish sleep?,043_Fufu_curious.mp3,2.44,880d9423df1f1746aded
+44,Fufu,happy,"Good one, Bao Bao! When you ask a friend, you find out fast.",044_Fufu_happy.mp3,3.9,463a042b95e460cdc9e4
+45,Fufu,laugh,Pffff!,045_Fufu_laugh.mp3,1.19,4cf64858528ad874e71b
+46,Fufu,happy,Today I learned to ask a friend when I don't understand. Everybody has things they don't know!,046_Fufu_happy.mp3,4.79,9dd4819e0f4abb4c875a
+47,Fufu,happy,Let's open Fufu's sticker book!,047_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+48,Fufu,curious,"Fish and turtles live down there, below the waves. It's...?",048_Fufu_curious.mp3,3.25,b97344e9bbc15a4c8e50
+49,Fufu,neutral,Under the sea.,049_Fufu_neutral.mp3,1.06,698e95f05325f862c358
+50,Fufu,curious,Close your mouth and don't let any air out. You...?,050_Fufu_curious.mp3,3.29,f8242367a7aa4b87f305
+51,Fufu,neutral,Hold your breath.,051_Fufu_neutral.mp3,0.92,976040365f8746de5dbd
+52,Fufu,curious,There's something you don't understand. Don't keep it in. You can...?,052_Fufu_curious.mp3,3.74,5c90f7cbffcde9faa4bc
+53,Fufu,neutral,Ask a friend.,053_Fufu_neutral.mp3,0.94,f3cdc354b2e01b699554
+54,Kiki,excited,That turtle is swimming right over my head!,054_Kiki_excited.mp3,2.6,9a874a934683de89cac4
+55,Kiki,curious,"Bao Bao, why are your cheeks so puffy?",055_Kiki_curious.mp3,2.76,08210cfdc8530225391a
+56,Kiki,curious,That's a no.,056_Kiki_curious.mp3,1.1,37e683673b273fe1146c
+57,Kiki,excited,I know! He's being a puffer fish!,057_Kiki_excited.mp3,2.55,7104077f5848bec2e47f
+58,Kiki,happy,"I'll be a crab! Snip, snip!",058_Kiki_happy.mp3,2.35,bf357c62d0fa8dabcb34
+59,Kiki,surprised,A puffer fish that changes color! Amazing!,059_Kiki_surprised.mp3,3.61,59479bab17ceb8ebfed0
+60,Kiki,laugh,"Ha, ha! Bao Bao, there's no water here!",060_Kiki_laugh.mp3,3.7,0ef3dc27dcc587707465
+61,Kiki,curious,But why didn't you ask?,061_Kiki_curious.mp3,1.59,1286bb6920917ad25062
+62,Kiki,curious,What is it?,062_Kiki_curious.mp3,0.75,a60365dd5ce0cefb06bb
+63,Kiki,surprised,"Huh! I don't know, either!",063_Kiki_surprised.mp3,1.77,1232b1df37a22da23a56
+64,Kiki,excited,"That one's doing it! Open, close, open, close!",064_Kiki_excited.mp3,3.95,1ba86d61460d6fdfac8b
+65,Kiki,excited,With their eyes open? Let me try. Zzzz.,065_Kiki_excited.mp3,3.3,b0acce0ed512f267233c
+66,Kiki,laugh,"Ha, ha! Then you have to ask a friend!",066_Kiki_laugh.mp3,3.09,02bf2faa0e561430748d
+67,Kiki,curious,"Bao Bao, do the puffer fish again! It was so good!",067_Kiki_curious.mp3,3.53,84c835db3692e7ad6273
+68,Kiki,laugh,Pffff!,068_Kiki_laugh.mp3,1.26,6bf7ab3534dbd681f53f

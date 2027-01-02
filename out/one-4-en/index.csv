@@ -1,0 +1,74 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Count the Pond Friends,,0,6e9fce021832f8a44245
+2,Mr. Geo,happy,"Today, we're counting one, two, three.",,0,fb31339c69a79a4b92a3
+3,Mr. Geo,happy,It's called Count the Pond Friends.,,0,254732bb37654836159b
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's count our friends!,,0,8281164adac5c384557c
+6,Mr. Geo,happy,"Count with me! One, two, three!",,0,78629edd911ee56468f2
+7,Mr. Geo,happy,Look! Here is a frog.,,0,eb7429fa99b7b272f5c4
+8,Mr. Geo,curious,How many frogs?,,0,68e9daf5a196f83c1707
+9,Mr. Geo,happy,Let's count the chicks!,,0,e7f1e08cb1f5f78d0de6
+10,Mr. Geo,curious,How many chicks?,,0,77d619c80416fe3e752d
+11,Mr. Geo,happy,Let's count the bees!,,0,9104a42a209f00326ff1
+12,Mr. Geo,curious,How many bees?,,0,04ea2e9cb32038828f0a
+13,Mr. Geo,happy,Let's count the ducks!,,0,0bd4e84a49a937228fac
+14,Mr. Geo,curious,How many ducks?,,0,808cc0de9f2a5c55e839
+15,Mr. Geo,happy,Let's count the bunnies!,,0,de8502b94732d70fd8b1
+16,Mr. Geo,curious,How many bunnies?,,0,b4bdc2d514ed24c760ac
+17,Mr. Geo,excited,Can you jump three times? Ready!,,0,60e5b7213ed9369f7c6c
+18,Mr. Geo,happy,One!,018_MrGeo_happy.mp3,0.74,cf9060d93dd18579279e
+19,Mr. Geo,happy,Two!,019_MrGeo_happy.mp3,0.69,d70fb17270b09ecefc7b
+20,Mr. Geo,happy,Three!,020_MrGeo_happy.mp3,0.75,c6a77dbbf3df4882c6f0
+21,Mr. Geo,happy,Let's play the picking game!,,0,86adc9694c958ee7dfcf
+22,Mr. Geo,curious,Where are two frogs?,,0,b3e7ca26005dc8672916
+23,Mr. Geo,curious,Where are three ducks?,,0,b89f4ae1e9ec3e10fe51
+24,Mr. Geo,curious,Where is one bee?,,0,f77109ac9a71db416169
+25,Mr. Geo,curious,Where are three frogs?,,0,d818a15e99e16f9f4337
+26,Mr. Geo,kind,"One more time! One, two, three!",,0,1339f7d2c7d0a4b3ed2e
+27,Mr. Geo,cheer,Well done! You can count to three!,,0,413d0c818d7ebbe02b26
+28,Mr. Geo,curious,"If I jump in, how many will there be?",,0,b8d3b8a6007bbe0efca8
+29,Mr. Geo,laugh,Then I'll just watch! Bye-bye!,,0,2b31dae60cf9d3202b27
+30,Toby1x,excited,So many friends by the pond!,,0,a4a33ee585f11114dcbe
+31,Toby1x,happy,One!,031_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+32,Toby1x,excited,One frog!,,0,c6bcfca8b226d20b640e
+33,Toby1x,happy,One!,033_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+34,Toby1x,happy,Two!,034_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+35,Toby1x,excited,Two chicks!,,0,44d42045e5b922a54606
+36,Toby1x,laugh,They are round like little balls!,,0,1ca4f3132049e22f5904
+37,Toby1x,happy,One!,037_Toby1x_happy.mp3,0.74,b6c1e7e21b77de5fbc79
+38,Toby1x,happy,Two!,038_Toby1x_happy.mp3,0.67,963ab8e8220d3f323161
+39,Toby1x,happy,Three!,039_Toby1x_happy.mp3,0.71,37cce61a8ec7064280da
+40,Toby1x,excited,Three bees!,,0,c9b258c2279e13e3dab4
+41,Toby1x,laugh,"Buzz, buzz! They fly around Toby!",,0,1f9dbe3481d193178569
+42,Fufu,happy,One!,042_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+43,Fufu,excited,One frog!,,0,9da2fd254291f1f2618e
+44,Fufu,laugh,"One frog, one big ribbit!",,0,9435e92addccf0b9340c
+45,Fufu,happy,One!,045_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+46,Fufu,happy,Two!,046_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+47,Fufu,excited,Two chicks!,047_Fufu_excited.mp3,1.16,2c5ac96311714a95285f
+48,Fufu,happy,One!,048_Fufu_happy.mp3,0.76,eea218fe6d5d5bec44f4
+49,Fufu,happy,Two!,049_Fufu_happy.mp3,0.69,2dc40f1d13cdedd729e9
+50,Fufu,happy,Three!,050_Fufu_happy.mp3,0.7,550fa49243c2c46a5bee
+51,Fufu,excited,Three bees!,,0,abb610a33a4c741ff808
+52,Bao Bao,happy,One!,052_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+53,Bao Bao,happy,Two!,053_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+54,Bao Bao,happy,Three!,054_BaoBao_happy.mp3,0.79,b46ea891371ff557bff4
+55,Bao Bao,excited,Three ducks!,,0,1264db818c6edd0073ee
+56,Bao Bao,laugh,They line up for a swim!,,0,772db6b457153770d4ae
+57,Bao Bao,happy,One!,057_BaoBao_happy.mp3,0.85,11dbd7783bfbb29c444a
+58,Bao Bao,happy,Two!,058_BaoBao_happy.mp3,0.77,01a487491e6257d99d06
+59,Bao Bao,excited,Two bunnies!,,0,23231bca63826940a83c
+60,Bao Bao,laugh,We did it!,,0,16fc4689abe716cccc5c
+61,Mimi,happy,One!,061_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+62,Mimi,happy,Two!,062_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+63,Mimi,happy,Three!,063_Mimi_happy.mp3,0.62,80e3ae2bb505fc5c9650
+64,Mimi,excited,Three ducks!,,0,9dc2705ffd279ac931b5
+65,Mimi,happy,One!,065_Mimi_happy.mp3,0.69,79247152322e53aed7f4
+66,Mimi,happy,Two!,066_Mimi_happy.mp3,0.72,cd1e23712cd0658fe37b
+67,Mimi,excited,Two bunnies!,,0,3a70eaf3ad6eb4ea8c26
+68,Mimi,laugh,We did it!,068_Mimi_laugh.mp3,1.68,8d9bde6dbed314ece86a
+69,Kiki,excited,Here! Two frogs!,,0,873e7bc973b4cc9e7c45
+70,Kiki,excited,Here! One bee!,,0,b96fbf55020b5724e9e2
+71,Ollie,excited,Here! Three ducks!,,0,938699c268a6bf4056f4
+72,Ollie,excited,Here! Three frogs!,,0,0d29fde0391e11ac3f18
+73,Ollie,laugh,None! You will splash all the water out!,,0,550e751747354f5d39ac

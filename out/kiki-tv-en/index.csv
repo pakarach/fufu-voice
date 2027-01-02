@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,The Kiki Channel,001_Kiki_excited.mp3,1.48,22f6df8b5552f0409d42
+2,Kiki,excited,Don't worry! I'll be the television!,002_Kiki_excited.mp3,2.29,e4900aa40029c18c42b6
+3,Kiki,neutral,"Press a button on your paw, and say ""beep.",003_Kiki_neutral.mp3,2.57,10b4f0c539bb04c8541d
+4,Kiki,excited,"Good evening! This is the Kiki News! Today, one banana is missing!",004_Kiki_excited.mp3,5.47,894b347abbda680307da
+5,Kiki,shy,We think it was the news reporter.,005_Kiki_shy.mp3,2.11,c786f08d5400d45fabbe
+6,Kiki,happy,"Today I'm making sock soup! Stir it, stir it, and sniff!",006_Kiki_happy.mp3,4.56,3091e2774d9002398a8c
+7,Kiki,scared,Eww! One sock is enough!,007_Kiki_scared.mp3,2.36,96c1504aa76d04586456
+8,Kiki,excited,"Spin left, spin right, and take a pretty bow!",008_Kiki_excited.mp3,3.53,25635ae3bcc1d93c6a1f
+9,Kiki,whisper,"Shh. Here we see a rare elephant, watching TV.",009_Kiki_whisper.mp3,4.51,80adebfa933e940d8719
+10,Kiki,scared,"Wait, wait! I can't change that fast!",010_Kiki_scared.mp3,2.79,85003927492e94c6cf8b
+11,Kiki,sleepy,Hello. Soup. Princess. Beep.,011_Kiki_sleepy.mp3,3.58,682768afc87b30ffae10
+12,Kiki,sleepy,Hello...,012_Kiki_sleepy.mp3,1.07,8eb1710a3216226776b2
+13,Kiki,sad,Kshhh. Kshhh.,013_Kiki_sad.mp3,1.43,17ed2272aab7d781f12d
+14,Kiki,sleepy,I didn't want to stop. I was afraid you'd get bored and go home.,014_Kiki_sleepy.mp3,4.17,2624cd218703619f484f
+15,Kiki,curious,Even with a dark screen?,015_Kiki_curious.mp3,1.68,5444933492dbd74e2cc7
+16,Kiki,happy,"There is! You press ""take a break.",016_Kiki_happy.mp3,2.65,e71c985d8fb349a5a4ba
+17,Kiki,happy,Ahh. It feels so good to sit down.,017_Kiki_happy.mp3,2.79,a03b780ebd5d97a1021a
+18,Kiki,laugh,I'll take two!,018_Kiki_laugh.mp3,1.85,b6d098f7d66f31a6666f
+19,Kiki,happy,So nice and cool. This is the best channel ever.,019_Kiki_happy.mp3,3.88,78593defca09a10107dd
+20,Kiki,excited,I'm not tired anymore! Do you want to come on TV with me?,020_Kiki_excited.mp3,3.49,f01d8e59e07e0eebc420
+21,Kiki,excited,"This is the Friends Channel, on every single day!",021_Kiki_excited.mp3,3.59,dd4b2815632f5d755aa0
+22,Kiki,laugh,Beep. Turn it off! Our channel is better!,022_Kiki_laugh.mp3,3.74,0af7ec93ac536652a8a5
+23,Kiki,excited,Beep!,023_Kiki_excited.mp3,0.53,e9bfe659f84e220cfe2d
+24,Ollie,sad,"The TV at your house won't turn on, Kiki.",024_Ollie_sad.mp3,3.02,9f0c4b964def43d403e0
+25,Ollie,laugh,"Ha, ha! Who took it?",025_Ollie_laugh.mp3,2.81,bafa52aa5d655969b12f
+26,Ollie,happy,Beep. The animal show.,026_Ollie_happy.mp3,1.82,a7bb4663f918f880c05c
+27,Ollie,laugh,That's me!,027_Ollie_laugh.mp3,1.76,07ee6fe0fd1f610ecc35
+28,Ollie,excited,Beep! A robot!,028_Ollie_excited.mp3,1.7,0594ec6299d30b2ca8c1
+29,Ollie,curious,Huh? Why is the picture so slow?,029_Ollie_curious.mp3,2.55,3dd81bf215248ee87f00
+30,Ollie,neutral,Try one more channel. It'll get better.,030_Ollie_neutral.mp3,2.28,438c98e900d380da212b
+31,Ollie,surprised,You're right! That's not a TV! That's Kiki!,031_Ollie_surprised.mp3,3.79,f7773435303bc0cf8e5b
+32,Ollie,kind,I'd stay even if there was nothing on.,032_Ollie_kind.mp3,2.26,966f7ba37f492c6859c6
+33,Ollie,happy,Sure. I like a dark screen. It's nice and quiet.,033_Ollie_happy.mp3,3.45,afec7f535cba040d469b
+34,Ollie,happy,Can I do the weather?,034_Ollie_happy.mp3,1.11,ebb7e24e1a47fdd87b79
+35,Ollie,neutral,"Today will be windy, with a soft breeze from my ears.",035_Ollie_neutral.mp3,3.79,87325c13c61a5a30bf93
+36,Ollie,curious,But then who will watch?,036_Ollie_curious.mp3,1.49,d127cdbe4f53ae2bbc49
+37,Ollie,laugh,Sorry! I've got big-screen ears!,037_Ollie_laugh.mp3,3.58,9e713eb519f916adaf52
+38,Ollie,excited,Beep!,038_Ollie_excited.mp3,0.54,01a5389a87ad88bda91f
+39,Fufu,curious,Did you just get behind that wooden frame?,039_Fufu_curious.mp3,2.17,e2f8e1db7847cd8fe4c2
+40,Fufu,laugh,This is fun! Can we change the channel?,040_Fufu_laugh.mp3,3.22,6dc36406b592ed4e9d64
+41,Fufu,excited,Beep! The cooking show!,041_Fufu_excited.mp3,1.73,13c9a94a1d46a474a080
+42,Fufu,excited,"Beep, the funny show! Beep, the singing show! Beep, more dancing!",042_Fufu_excited.mp3,4.93,bcd6292d696e42c5f284
+43,Fufu,excited,Beep! A robot princess making soup!,043_Fufu_excited.mp3,2.73,68c522f52193fe2b428d
+44,Fufu,curious,Is the TV broken?,044_Fufu_curious.mp3,1.25,8fbd1d31f80f53179918
+45,Fufu,sorry,"Oh, no. I just kept on changing the channel.",045_Fufu_sorry.mp3,3.1,0226b861221d6e5c9e44
+46,Fufu,curious,Is there a button for resting?,046_Fufu_curious.mp3,1.66,5369a4fbb8026ed19410
+47,Fufu,happy,Beep! Take a break!,047_Fufu_happy.mp3,1.42,02a04612100f5963b2d1
+48,Fufu,excited,"My turn! A very sad drama! Oh, no! Who ate my cookie?",048_Fufu_excited.mp3,5.24,6f70a886e1c57c9dce28
+49,Fufu,excited,"Everybody squeeze in! Ollie, your ears are in the way!",049_Fufu_excited.mp3,3.27,e2b94417c75b56c3dcf8
+50,Fufu,curious,"Hey, the real TV is working now!",050_Fufu_curious.mp3,2.34,4ee1ece7c9980836e573
+51,Fufu,excited,Beep!,051_Fufu_excited.mp3,0.61,43acaf725332bd84eb5e
+52,Fufu,happy,"Today I learned that a friend isn't a TV. When we play for a while, we should take a break!",052_Fufu_happy.mp3,4.86,4c7b3476840d1537af54
+53,Fufu,happy,Let's open Fufu's sticker book!,053_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+54,Fufu,curious,"It has a screen, with pictures and sound. It's a...?",054_Fufu_curious.mp3,3.59,6fc9c49883fca82c5f6a
+55,Fufu,neutral,Television.,055_Fufu_neutral.mp3,0.89,cb755ae8e2bea645f063
+56,Fufu,curious,"You want to see another show, so you press a button. You...?",056_Fufu_curious.mp3,3.35,40b0119c1441b07b1f89
+57,Fufu,neutral,Change the channel.,057_Fufu_neutral.mp3,1.06,d37ee6b87f78f57b3258
+58,Fufu,curious,"You're tired, so you stop for a little while. You...?",058_Fufu_curious.mp3,3.17,0db2cef2b5728d3fc0f4
+59,Fufu,neutral,Take a break.,059_Fufu_neutral.mp3,0.83,5b6e926c0d135ae6758b
+60,Mimi,happy,Beep!,060_Mimi_happy.mp3,0.55,7da0b26e00b3340643aa
+61,Mimi,excited,Beep! The dance show!,061_Mimi_excited.mp3,1.71,69ee3a652f8796734c8a
+62,Mimi,excited,Beep! A princess!,062_Mimi_excited.mp3,1.68,e0098d983af38568ad4b
+63,Mimi,curious,"The sound is low, too. Turn it up! Beep!",063_Mimi_curious.mp3,3.14,d83dee45d123a3e8fd69
+64,Mimi,surprised,"Kiki, your face is all sweaty!",064_Mimi_surprised.mp3,2.4,abcf669647e8cf2a3bd2
+65,Mimi,kind,"Oh, Kiki. I came to see you, not the TV.",065_Mimi_kind.mp3,3.58,26a6b416d78ab2b2f7b4
+66,Mimi,happy,"While you rest, I'll be the commercial!",066_Mimi_happy.mp3,2.21,27b17f2a502911dd9068
+67,Mimi,excited,"Mimi's Bows! Tie one on, and smile! Tie one on, and spin!",067_Mimi_excited.mp3,5.33,44641021f06f7117513a
+68,Mimi,happy,Nobody has to. It's more fun to play together.,068_Mimi_happy.mp3,3.03,04438d8ac79dfc691a40
+69,Mimi,excited,Beep!,069_Mimi_excited.mp3,0.61,58f33e56f782ddf6132f

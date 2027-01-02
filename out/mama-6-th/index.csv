@@ -1,0 +1,53 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ปาร์ตี้แม่ลูก,001_MrGeo_happy.mp3,1.27,576f5540b2ab8b51be49
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะชวน จับคู่แม่กับลูก ครับ,002_MrGeo_happy.mp3,3.19,8c50801d9145127058ad
+3,Mr. Geo,ดีใจ,ตอน ปาร์ตี้แม่ลูก,003_MrGeo_happy.mp3,1.72,b8f8af3b7e2622fb9238
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,เล่นเสร็จแล้ว ต้องหาแม่ให้เจอครับ มาช่วยกัน,005_MrGeo_happy.mp3,2.99,91c829982a4f4e8f0d45
+6,Mr. Geo,ใจดี,ลูกจิ้งจอกหาแม่ไม่เจอ เรียกด้วยกันครับ แม่จ๋า,006_MrGeo_kind.mp3,4.3,1e684658e61edc08a9be
+7,Mr. Geo,ดีใจ,แม่จิ้งจอกตัวใหญ่ ลูกจิ้งจอกตัวเล็ก,007_MrGeo_happy.mp3,2.93,1aa400e6831424b92fc9
+8,Mr. Geo,ดีใจ,แม่ร้อง ฟุดฟิด ฟุดฟิด ลูกก็ร้อง ฟุดฟิด ฟุดฟิด,008_MrGeo_happy.mp3,3.92,64da5089ab707984610b
+9,Mr. Geo,ใจดี,ร้องด้วยกันครับ ฟุดฟิด ฟุดฟิด,009_MrGeo_kind.mp3,2.6,be0a265690cdda6762db
+10,Mr. Geo,ใจดี,เจอแม่แล้ว กอดแน่นๆ ครับ,010_MrGeo_kind.mp3,2.27,cfdede41783b13e66f00
+11,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกหมาเอ่ย,011_MrGeo_curious.mp3,1.64,f58c6ac3ece0c8db36f3
+12,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกเป็ดเอ่ย,012_MrGeo_curious.mp3,1.65,0c1c0113766a6367eaf0
+13,Mr. Geo,ดีใจ,ยังเหลืออีกหลายตัวครับ,013_MrGeo_happy.mp3,1.4,bc382a3ada3ae0041c92
+14,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกหมูเอ่ย,014_MrGeo_curious.mp3,1.64,d463937780d4dc99c489
+15,Mr. Geo,สงสัย,ตัวไหนคือลูกลิงเอ่ย,015_MrGeo_curious.mp3,1.58,8e08f79af9add5b62206
+16,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกหมีเอ่ย,016_MrGeo_curious.mp3,1.71,2ea720cac8511a947d26
+17,Mr. Geo,สงสัย,ตัวไหนคือลูกวาฬเอ่ย,017_MrGeo_curious.mp3,1.56,821a9a2887b5d67260c6
+18,Mr. Geo,ดีใจ,รอบสุดท้ายแล้วครับ,018_MrGeo_happy.mp3,1.08,ef4ca86a9fd591994995
+19,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกช้างเอ่ย,019_MrGeo_curious.mp3,1.73,0f079181bc2c300a5cc1
+20,Mr. Geo,สงสัย,ตัวไหนคือลูกกระต่ายเอ่ย,020_MrGeo_curious.mp3,1.61,e0976f466e3343f5f47c
+21,Mr. Geo,สงสัย,ใครเป็นแม่ของลูกเสือเอ่ย,021_MrGeo_curious.mp3,1.72,9ed92312f47c231a5296
+22,Mr. Geo,สงสัย,ตัวไหนคือลูกปลาเอ่ย,022_MrGeo_curious.mp3,1.5,8a795790090d5ba9cdff
+23,Mr. Geo,ใจดี,กอดตัวเองแน่นๆ เหมือนแม่กอดครับ,023_MrGeo_kind.mp3,2.31,c4552f6bdada2f609e4f
+24,Mr. Geo,เชียร์,เก่งมาก! จับคู่ถูกทุกตัวเลย,024_MrGeo_cheer.mp3,2.6,841efa7ab535f36fcfde
+25,Mr. Geo,ใจดี,คืนนี้กอดคุณแม่คุณพ่อแน่นๆ นะครับ เพื่อนๆ เก่งที่สุดเลย,025_MrGeo_kind.mp3,4.11,44fb64ed3115fddb18bb
+26,Mr. Geo,หัวเราะ,กอดทีไร พันกันทุกทีครับ บ๊ายบาย,026_MrGeo_laugh.mp3,3.71,31544ead3d0ca3e242b8
+27,Fufu,ตื่นเต้น,สนามเด็กเล่น มีลูกสัตว์เต็มเลย,027_Fufu_excited.mp3,2.63,4a56e2bd22a8fff6ce7c
+28,Fufu,สงสัย,มีเสียงเล็กๆ เรียกหาแม่,028_Fufu_curious.mp3,1.95,6201cbddf08c4c05b28e
+29,Fufu,ตื่นเต้น,ลูกจิ้งจอก!,029_Fufu_excited.mp3,1.11,2d11d4fdeca1a4db0cad
+30,Fufu,ตื่นเต้น,แม่หมา!,030_Fufu_excited.mp3,0.89,390c13efbd97e5e7905d
+31,Fufu,ตื่นเต้น,แม่เป็ด!,031_Fufu_excited.mp3,0.68,d52ca6766f761386927d
+32,Fufu,หัวเราะ,แม่ครูจีโอ้ต้องคอยาวกว่านี้อีกแน่เลย,032_Fufu_laugh.mp3,3.36,5a04db3ec9ce9b41931e
+33,Ollie,ตื่นเต้น,ลูกจิ้งจอก!,033_Ollie_excited.mp3,1.08,23ebe474ba68c65c06f2
+34,Ollie,ตื่นเต้น,แม่จิ้งจอกมาแล้ว!,034_Ollie_excited.mp3,1.78,afbbd8e01bc01da44b41
+35,Ollie,หัวเราะ,หางฟูเหมือนฟูๆ เลย,035_Ollie_laugh.mp3,2.66,0e9c5357b8bd8642c2b3
+36,Ollie,ตื่นเต้น,แม่หมา!,036_Ollie_excited.mp3,0.82,b8813df3800a954d081f
+37,Ollie,ตื่นเต้น,แม่เป็ด!,037_Ollie_excited.mp3,0.8,d4ed597a581da0789c53
+38,Toby1x,ตื่นเต้น,แม่หมู!,038_Toby1x_excited.mp3,0.75,f7b130512ed838f8f287
+39,Toby1x,ตื่นเต้น,แม่หมี!,039_Toby1x_excited.mp3,0.75,8f0d9d8d6cce15901716
+40,Kiki,ตื่นเต้น,แม่หมู!,040_Kiki_excited.mp3,0.9,4552477dbdea4d591a4d
+41,Kiki,ตื่นเต้น,ตัวนี้ ลูกลิง,041_Kiki_excited.mp3,1.5,a34b60bb62aeda17e469
+42,Kiki,ตื่นเต้น,แม่หมี!,042_Kiki_excited.mp3,0.86,17a1d173c177328f6852
+43,Kiki,ตื่นเต้น,ตัวนี้ ลูกวาฬ,043_Kiki_excited.mp3,1.66,77764eea583058ce5aef
+44,Kiki,หัวเราะ,ลูกลิงหน้าเหมือนกิกิตอนเด็กเลย,044_Kiki_laugh.mp3,3.1,941fc3f6b3e253f4bb74
+45,Bao Bao,ตื่นเต้น,แม่ช้าง!,045_BaoBao_excited.mp3,0.99,7a549917b4c89207107e
+46,Bao Bao,ตื่นเต้น,แม่เสือ!,046_BaoBao_excited.mp3,1.07,0add34ac8bece90dec32
+47,Bao Bao,ตื่นเต้น,ตัวนี้ ลูกปลา,047_BaoBao_excited.mp3,1.55,b3ef7f87dccca91dcd14
+48,Bao Bao,ดีใจ,อุ่นจังเลย,048_BaoBao_happy.mp3,1.23,45d514f8115b56ef54ed
+49,Mimi,ตื่นเต้น,แม่ช้าง!,049_Mimi_excited.mp3,0.87,f51500dc9f29fbb04780
+50,Mimi,ตื่นเต้น,ตัวนี้ ลูกกระต่าย,050_Mimi_excited.mp3,1.48,2302abce3033c07ce3db
+51,Mimi,ตื่นเต้น,แม่เสือ!,051_Mimi_excited.mp3,0.91,5ba1d63a2a0a6497b7f1
+52,Mimi,ดีใจ,อุ่นจังเลย,052_Mimi_happy.mp3,1.19,32385eadbe8126c1f840

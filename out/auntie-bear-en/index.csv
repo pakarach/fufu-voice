@@ -5,63 +5,77 @@ no,character,emotion,text,file,seconds,hash
 4,Fufu,happy,"All right. Miss Bear, Miss Bear. I've got it!",004_Fufu_happy.mp3,2.93,4b76f7a165e7fa0d9326
 5,Fufu,whisper,"Shh! Bao Bao, you have to say Miss Bear.",005_Fufu_whisper.mp3,3.57,2b7d61c673bd3213d0ac
 6,Fufu,neutral,It's hard. We're so used to the old name.,006_Fufu_neutral.mp3,2.71,63f2f8f594adfaf057de
-7,Fufu,whisper,"Kiki, did you hear? She called herself Auntie!",007_Fufu_whisper.mp3,3.46,22ba631a44d31e7f4f65
-8,Fufu,curious,"Miss Bear, why don't you want to be called Auntie?",008_Fufu_curious.mp3,2.71,9819ea8c1784399575f3
-9,Fufu,laugh,What did he call the pole?,009_Fufu_laugh.mp3,2.05,ca6ea7c521dd81f82a7c
-10,Fufu,kind,I don't think Auntie means old.,010_Fufu_kind.mp3,1.94,c4b447f755b38b16270d
-11,Fufu,kind,"It means, someone I want to see every day.",011_Fufu_kind.mp3,3.01,f0df7009da375260dbe1
-12,Fufu,happy,Auntie Bear!,012_Fufu_happy.mp3,1.18,04b985f4ebca197ab2d0
-13,Fufu,happy,"Today I learned about a word full of love. When someone calls you with love, it feels so warm!",013_Fufu_happy.mp3,6.05,2e8a551f403db01a96cc
-14,Fufu,happy,Let's open Fufu's sticker book!,014_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-15,Fufu,curious,You did it the same way for so long that you don't even think. You are...?,015_Fufu_curious.mp3,4.3,de21cdaef809e1f5c5b5
-16,Fufu,neutral,Used to it.,016_Fufu_neutral.mp3,0.89,6cad946c6a74a0fbee9a
-17,Fufu,curious,She is your granny's mommy. She's the oldest one in the family. She's your...?,017_Fufu_curious.mp3,4.31,1f67f6108b3d33b150d6
-18,Fufu,neutral,Great-granny.,018_Fufu_neutral.mp3,0.94,19a98f302c56c43d0b00
-19,Fufu,curious,Auntie. Mommy. Friend. It feels warm when you say it. It's...?,019_Fufu_curious.mp3,4.9,8b40ed05fb90fbfe9afa
-20,Fufu,neutral,A word full of love.,020_Fufu_neutral.mp3,1.72,ccdc4b56e918795cbf26
-21,Auntie Bear,proud,"Oh, no, no! Not Auntie. From today, call me Miss Bear!",021_AuntieBear_proud.mp3,5.33,0c4795b5535dd7fd152a
-22,Auntie Bear,happy,"Because I'm still so young! Look, I can spin!",022_AuntieBear_happy.mp3,3.64,85d6def3fde85f3466d2
-23,Auntie Bear,sad,"Miss, dear. Miss.",023_AuntieBear_sad.mp3,2.0,5bfbe169193a9be1fbf0
-24,Auntie Bear,sleepy,I can hear you.,024_AuntieBear_sleepy.mp3,1.18,aa8d00b075bf3e9c7af2
-25,Auntie Bear,laugh,"Miss Auntie Bear! Well, that's a little closer.",025_AuntieBear_laugh.mp3,3.94,45fb8128fda67703657d
-26,Auntie Bear,happy,I'm right here! Call me Miss Bear.,026_AuntieBear_happy.mp3,2.49,526280bf538c53947674
-27,Auntie Bear,surprised,What do you need Auntie for?,027_AuntieBear_surprised.mp3,1.49,5e0a0fc5d3975d26fa0e
-28,Auntie Bear,kind,"Oh, my dear. Come here. Auntie will make it better. Poof!",028_AuntieBear_kind.mp3,4.26,73369125cf987afdb0b1
-29,Auntie Bear,shy,"This morning, a little customer called me... Great-Granny.",029_AuntieBear_shy.mp3,4.13,f3ea198b354d7aee4392
-30,Auntie Bear,sad,So I started to think. Am I really that old?,030_AuntieBear_sad.mp3,3.63,ae42313f2fe00248da03
-31,Auntie Bear,neutral,About this small. He couldn't see well. He had just walked into a pole.,031_AuntieBear_neutral.mp3,4.69,c1a1ef6315b517515f45
-32,Auntie Bear,laugh,He called it Uncle!,032_AuntieBear_laugh.mp3,2.12,59314b311ed90f6a8994
-33,Auntie Bear,curious,"Then what does it mean, dear?",033_AuntieBear_curious.mp3,1.52,6c6e7699c57eeb09142b
-34,Auntie Bear,shy,"Oh, children. Now my eyes are all wet.",034_AuntieBear_shy.mp3,3.24,a611090325f0f951c0fa
-35,Auntie Bear,kind,So Auntie is a word full of love.,035_AuntieBear_kind.mp3,2.51,c11eeb14a79dd0599805
-36,Auntie Bear,happy,"Call me Auntie, just like before. And say it loud!",036_AuntieBear_happy.mp3,3.42,15533120749b86f1e4e6
-37,Auntie Bear,laugh,"Yes, dears! Here I am!",037_AuntieBear_laugh.mp3,2.86,dbbfa753a8394c504479
-38,Auntie Bear,kind,Here you are. And one extra!,038_AuntieBear_kind.mp3,2.24,f3bf6f9377d213a4f4df
-39,Auntie Bear,excited,Of course! Auntie spins even better than Miss Bear!,039_AuntieBear_excited.mp3,3.65,fb4676361d8e82ddc888
-40,Kiki,curious,"Why, Auntie? Oops! I mean, Miss.",040_Kiki_curious.mp3,2.72,d0900921184dc6c0aa82
-41,Kiki,laugh,"That was a lovely spin, Auntie Bear!",041_Kiki_laugh.mp3,2.99,532d8a18e817edb24551
-42,Kiki,happy,I'll call you that every time!,042_Kiki_happy.mp3,1.98,f0eb496c3b70ccbbf46c
-43,Kiki,whisper,It's Auntie Bear!,043_Kiki_whisper.mp3,1.51,657932a19555b04b093b
-44,Kiki,happy,"We need to practice. Miss Bear, Miss Bear, Miss Bear!",044_Kiki_happy.mp3,3.51,a1995f544af906d40cdc
-45,Kiki,whisper,You're right!,045_Kiki_whisper.mp3,0.99,c7c5c4db22e55077ac7c
-46,Kiki,curious,How little was he?,046_Kiki_curious.mp3,1.3,d1f81c223dc8301b6a86
-47,Kiki,laugh,"Ha, ha! Then he got everybody wrong!",047_Kiki_laugh.mp3,3.39,2e5a9168c6db6f6b8c5e
-48,Kiki,happy,"It means, someone who tells you off, and then hugs you.",048_Kiki_happy.mp3,3.6,0452f28cb777baa9d667
-49,Kiki,curious,"So, what should we call you?",049_Kiki_curious.mp3,1.8,dfa51023de3fd32412e3
-50,Kiki,happy,Auntie Bear!,050_Kiki_happy.mp3,1.32,19f4b371a3f68f07c72d
-51,Kiki,happy,See? That's our real Auntie Bear!,051_Kiki_happy.mp3,2.47,0fb465911c23b0f3b459
-52,Bao Bao,happy,"Auntie Bear, do you have any apples today?",052_BaoBao_happy.mp3,2.74,3ce57c171cea2884419f
-53,Bao Bao,curious,Who is Miss Bear?,053_BaoBao_curious.mp3,1.61,7e410b43948911f0eb28
-54,Bao Bao,neutral,"Then, um, Miss Auntie Bear?",054_BaoBao_neutral.mp3,2.7,86edb623bf52cc5c06c8
-55,Bao Bao,happy,"Miss Bear, Miss Bear, Auntie Bear. Oops!",055_BaoBao_happy.mp3,3.79,fe751e1b3036512e529f
-56,Bao Bao,surprised,Great-Granny!,056_BaoBao_surprised.mp3,1.44,1a9100a5e686bf783156
-57,Bao Bao,happy,"It means, someone who always gives you one extra orange.",057_BaoBao_happy.mp3,4.31,8fcb745c1e2e44ab2d68
-58,Bao Bao,happy,Auntie Bear!,058_BaoBao_happy.mp3,1.34,139d49f35adc0fa786e9
-59,Bao Bao,happy,"Auntie Bear, one apple, please.",059_BaoBao_happy.mp3,2.52,838fa20beffc157b8abc
-60,Ollie,scared,"Help, please! Has anyone seen Auntie Bear?",060_Ollie_scared.mp3,3.08,dba0bbde3e6ee1bc8cce
-61,Ollie,sad,"No, I need Auntie Bear. I don't know any Miss Bear.",061_Ollie_sad.mp3,4.47,e2adda0b84bfc09912c2
-62,Ollie,sad,"I fell down and hurt my knee. When Auntie blows on it, it always gets better.",062_Ollie_sad.mp3,5.63,f82ce134ec41f0555f84
-63,Ollie,happy,"It's all better! It really is you, Auntie Bear!",063_Ollie_happy.mp3,3.78,9c6d4439b5a5b0268297
-64,Ollie,happy,"It means, someone who makes your knee better.",064_Ollie_happy.mp3,2.81,5ca42ce2d43e583d9734
-65,Ollie,happy,Auntie Bear!,065_Ollie_happy.mp3,1.26,64d506501b417cc1c344
-66,Ollie,happy,"Can you still spin, Auntie?",066_Ollie_happy.mp3,1.56,9b31af2afb3a6664cfdc
+7,Fufu,curious,A schoolgirl who sells vegetables?,007_Fufu_curious.mp3,2.2,6dc79df0fa0752c402dc
+8,Fufu,whisper,"Kiki, did you hear? She called herself Auntie!",008_Fufu_whisper.mp3,3.46,22ba631a44d31e7f4f65
+9,Fufu,whisper,Not yet. Look how happy she is.,009_Fufu_whisper.mp3,2.76,59ee3efd8f3fbfbf3d63
+10,Fufu,curious,"Miss Bear, why don't you want to be called Auntie?",010_Fufu_curious.mp3,2.71,9819ea8c1784399575f3
+11,Fufu,laugh,What did he call the pole?,011_Fufu_laugh.mp3,2.05,ca6ea7c521dd81f82a7c
+12,Fufu,kind,I don't think Auntie means old.,012_Fufu_kind.mp3,1.94,c4b447f755b38b16270d
+13,Fufu,kind,"It means, someone I want to see every day.",013_Fufu_kind.mp3,3.01,f0df7009da375260dbe1
+14,Fufu,happy,Auntie Bear!,014_Fufu_happy.mp3,1.18,04b985f4ebca197ab2d0
+15,Fufu,happy,"Today I learned about a word full of love. When someone calls you with love, it feels so warm!",015_Fufu_happy.mp3,6.05,2e8a551f403db01a96cc
+16,Fufu,happy,Let's open Fufu's sticker book!,016_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+17,Fufu,curious,You did it the same way for so long that you don't even think. You are...?,017_Fufu_curious.mp3,4.3,de21cdaef809e1f5c5b5
+18,Fufu,neutral,Used to it.,018_Fufu_neutral.mp3,0.89,6cad946c6a74a0fbee9a
+19,Fufu,curious,She is your granny's mommy. She's the oldest one in the family. She's your...?,019_Fufu_curious.mp3,4.31,1f67f6108b3d33b150d6
+20,Fufu,neutral,Great-granny.,020_Fufu_neutral.mp3,0.94,19a98f302c56c43d0b00
+21,Fufu,curious,Auntie. Mommy. Friend. It feels warm when you say it. It's...?,021_Fufu_curious.mp3,4.9,8b40ed05fb90fbfe9afa
+22,Fufu,neutral,A word full of love.,022_Fufu_neutral.mp3,1.72,ccdc4b56e918795cbf26
+23,Auntie Bear,proud,"Oh, no, no! Not Auntie. From today, call me Miss Bear!",023_AuntieBear_proud.mp3,5.33,0c4795b5535dd7fd152a
+24,Auntie Bear,happy,"Because I'm still so young! Look, I can spin!",024_AuntieBear_happy.mp3,3.64,85d6def3fde85f3466d2
+25,Auntie Bear,sad,"Miss, dear. Miss.",025_AuntieBear_sad.mp3,2.0,5bfbe169193a9be1fbf0
+26,Auntie Bear,sleepy,I can hear you.,026_AuntieBear_sleepy.mp3,1.18,aa8d00b075bf3e9c7af2
+27,Auntie Bear,laugh,"Miss Auntie Bear! Well, that's a little closer.",027_AuntieBear_laugh.mp3,3.94,45fb8128fda67703657d
+28,Auntie Bear,kind,"Try this. When you call me, think of something very young.",028_AuntieBear_kind.mp3,4.15,56fe1f5eedd94c315869
+29,Auntie Bear,surprised,A little older than that!,029_AuntieBear_surprised.mp3,1.55,b33d189288d7686dbb2c
+30,Auntie Bear,proud,That's the one!,030_AuntieBear_proud.mp3,1.1,e4a0cf8d102eaf61a2cd
+31,Auntie Bear,happy,I'm right here! Call me Miss Bear.,031_AuntieBear_happy.mp3,2.49,526280bf538c53947674
+32,Auntie Bear,surprised,What do you need Auntie for?,032_AuntieBear_surprised.mp3,1.49,5e0a0fc5d3975d26fa0e
+33,Auntie Bear,kind,"Oh, my dear. Come here. Auntie will make it better. Poof!",033_AuntieBear_kind.mp3,4.26,73369125cf987afdb0b1
+34,Auntie Bear,shy,"This morning, a little customer called me... Great-Granny.",034_AuntieBear_shy.mp3,4.13,f3ea198b354d7aee4392
+35,Auntie Bear,sad,So I started to think. Am I really that old?,035_AuntieBear_sad.mp3,3.63,ae42313f2fe00248da03
+36,Auntie Bear,neutral,About this small. He couldn't see well. He had just walked into a pole.,036_AuntieBear_neutral.mp3,4.69,c1a1ef6315b517515f45
+37,Auntie Bear,laugh,He called it Uncle!,037_AuntieBear_laugh.mp3,2.12,59314b311ed90f6a8994
+38,Auntie Bear,laugh,"No, but he kissed a pumpkin goodbye!",038_AuntieBear_laugh.mp3,3.44,59e79b0c0fa8c3fff066
+39,Auntie Bear,curious,"Then what does it mean, dear?",039_AuntieBear_curious.mp3,1.52,6c6e7699c57eeb09142b
+40,Auntie Bear,shy,"Oh, children. Now my eyes are all wet.",040_AuntieBear_shy.mp3,3.24,a611090325f0f951c0fa
+41,Auntie Bear,kind,So Auntie is a word full of love.,041_AuntieBear_kind.mp3,2.51,c11eeb14a79dd0599805
+42,Auntie Bear,happy,"Call me Auntie, just like before. And say it loud!",042_AuntieBear_happy.mp3,3.42,15533120749b86f1e4e6
+43,Auntie Bear,laugh,"Yes, dears! Here I am!",043_AuntieBear_laugh.mp3,2.86,dbbfa753a8394c504479
+44,Auntie Bear,happy,Say it one more time for me?,044_AuntieBear_happy.mp3,1.58,bb17a2e5edb4c271e96e
+45,Auntie Bear,laugh,"Oh, that's better than music!",045_AuntieBear_laugh.mp3,2.73,ed6f6d174b1ed75adf02
+46,Auntie Bear,kind,Here you are. And one extra!,046_AuntieBear_kind.mp3,2.24,f3bf6f9377d213a4f4df
+47,Auntie Bear,excited,Of course! Auntie spins even better than Miss Bear!,047_AuntieBear_excited.mp3,3.65,fb4676361d8e82ddc888
+48,Kiki,curious,"Why, Auntie? Oops! I mean, Miss.",048_Kiki_curious.mp3,2.72,d0900921184dc6c0aa82
+49,Kiki,laugh,"That was a lovely spin, Auntie Bear!",049_Kiki_laugh.mp3,2.99,532d8a18e817edb24551
+50,Kiki,happy,I'll call you that every time!,050_Kiki_happy.mp3,1.98,f0eb496c3b70ccbbf46c
+51,Kiki,whisper,It's Auntie Bear!,051_Kiki_whisper.mp3,1.51,657932a19555b04b093b
+52,Kiki,happy,"We need to practice. Miss Bear, Miss Bear, Miss Bear!",052_Kiki_happy.mp3,3.51,a1995f544af906d40cdc
+53,Kiki,whisper,You're right!,053_Kiki_whisper.mp3,0.99,c7c5c4db22e55077ac7c
+54,Kiki,whisper,Should we tell her?,054_Kiki_whisper.mp3,1.22,4d553d2d1327c6e12097
+55,Kiki,curious,How little was he?,055_Kiki_curious.mp3,1.3,d1f81c223dc8301b6a86
+56,Kiki,laugh,"Ha, ha! Then he got everybody wrong!",056_Kiki_laugh.mp3,3.39,2e5a9168c6db6f6b8c5e
+57,Kiki,happy,"It means, someone who tells you off, and then hugs you.",057_Kiki_happy.mp3,3.6,0452f28cb777baa9d667
+58,Kiki,curious,"So, what should we call you?",058_Kiki_curious.mp3,1.8,dfa51023de3fd32412e3
+59,Kiki,happy,Auntie Bear!,059_Kiki_happy.mp3,1.32,19f4b371a3f68f07c72d
+60,Kiki,happy,See? That's our real Auntie Bear!,060_Kiki_happy.mp3,2.47,0fb465911c23b0f3b459
+61,Bao Bao,happy,"Auntie Bear, do you have any apples today?",061_BaoBao_happy.mp3,2.74,3ce57c171cea2884419f
+62,Bao Bao,curious,Who is Miss Bear?,062_BaoBao_curious.mp3,1.61,7e410b43948911f0eb28
+63,Bao Bao,neutral,"Then, um, Miss Auntie Bear?",063_BaoBao_neutral.mp3,2.7,86edb623bf52cc5c06c8
+64,Bao Bao,happy,"Miss Bear, Miss Bear, Auntie Bear. Oops!",064_BaoBao_happy.mp3,3.79,fe751e1b3036512e529f
+65,Bao Bao,curious,A baby?,065_BaoBao_curious.mp3,1.04,5a5a46f146766e586f6c
+66,Bao Bao,surprised,Great-Granny!,066_BaoBao_surprised.mp3,1.44,1a9100a5e686bf783156
+67,Bao Bao,curious,Did he call a cabbage Mommy?,067_BaoBao_curious.mp3,2.07,2c133c8a038c04aa1152
+68,Bao Bao,happy,"It means, someone who always gives you one extra orange.",068_BaoBao_happy.mp3,4.31,8fcb745c1e2e44ab2d68
+69,Bao Bao,happy,Softer than a steamed bun!,069_BaoBao_happy.mp3,2.28,cca9f35fe47a52f98eb1
+70,Bao Bao,happy,Auntie Bear!,070_BaoBao_happy.mp3,1.34,139d49f35adc0fa786e9
+71,Bao Bao,happy,Auntie Bear!,071_BaoBao_happy.mp3,1.34,139d49f35adc0fa786e9
+72,Bao Bao,happy,"Auntie Bear, one apple, please.",072_BaoBao_happy.mp3,2.52,838fa20beffc157b8abc
+73,Ollie,scared,"Help, please! Has anyone seen Auntie Bear?",073_Ollie_scared.mp3,3.08,dba0bbde3e6ee1bc8cce
+74,Ollie,sad,"No, I need Auntie Bear. I don't know any Miss Bear.",074_Ollie_sad.mp3,4.47,e2adda0b84bfc09912c2
+75,Ollie,sad,"I fell down and hurt my knee. When Auntie blows on it, it always gets better.",075_Ollie_sad.mp3,5.63,f82ce134ec41f0555f84
+76,Ollie,happy,"It's all better! It really is you, Auntie Bear!",076_Ollie_happy.mp3,3.78,9c6d4439b5a5b0268297
+77,Ollie,happy,"It means, someone who makes your knee better.",077_Ollie_happy.mp3,2.81,5ca42ce2d43e583d9734
+78,Ollie,kind,And the warmest hugs in town!,078_Ollie_kind.mp3,2.16,b1f2855e06e3957a27d2
+79,Ollie,happy,Auntie Bear!,079_Ollie_happy.mp3,1.26,64d506501b417cc1c344
+80,Ollie,happy,"Can you still spin, Auntie?",080_Ollie_happy.mp3,1.56,9b31af2afb3a6664cfdc

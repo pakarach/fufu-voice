@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Jungle Families,001_MrGeo_happy.mp3,1.3,820f0cb502c8e044720e
+2,Mr. Geo,happy,"Today, we're learning about mommies and babies.",002_MrGeo_happy.mp3,2.83,73d873361a8de23373aa
+3,Mr. Geo,happy,It's called Jungle Families.,003_MrGeo_happy.mp3,1.83,01c6034c818feb7a2973
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The jungle babies lost their mommies. Let's help!,005_MrGeo_happy.mp3,3.2,64adfe2f9c0d3f92a90c
+6,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,006_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+7,Mr. Geo,happy,Mommy is big. The baby is little.,007_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+8,Mr. Geo,happy,"Mommy says, toot, toot. The baby says, toot, toot.",008_MrGeo_happy.mp3,3.42,72716b30d89403f9b16f
+9,Mr. Geo,kind,"Say it with us! Toot, toot!",009_MrGeo_kind.mp3,2.26,c2b74849150a88cacef2
+10,Mr. Geo,kind,They found each other! Give a big hug!,010_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+11,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,011_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+12,Mr. Geo,happy,Mommy is big. The baby is little.,012_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+13,Mr. Geo,happy,"Mommy says, roar. The baby says, roar.",013_MrGeo_happy.mp3,3.6,01407ec69bd2273ba6cc
+14,Mr. Geo,kind,Say it with us! Roar!,014_MrGeo_kind.mp3,2.31,8e5cb8265f0782ba61ae
+15,Mr. Geo,kind,They found each other! Give a big hug!,015_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+16,Mr. Geo,happy,There are more babies!,016_MrGeo_happy.mp3,1.63,dcfb3f111a35ce900efe
+17,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,017_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+18,Mr. Geo,happy,Mommy is big. The baby is little.,018_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+19,Mr. Geo,happy,"Mommy says, ooh ooh, ah ah. The baby says, ooh ooh, ah ah.",019_MrGeo_happy.mp3,5.44,c83a81e62a9cf74a36cc
+20,Mr. Geo,kind,"Say it with us! Ooh ooh, ah ah!",020_MrGeo_kind.mp3,2.91,f3dc798d54d2aced8bc7
+21,Mr. Geo,kind,They found each other! Give a big hug!,021_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+22,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,022_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+23,Mr. Geo,happy,Mommy is big. The baby is little.,023_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+24,Mr. Geo,happy,"Mommy says, roar, roar. The baby says, roar, roar.",024_MrGeo_happy.mp3,5.04,fd406413bb0d4e6f2bdf
+25,Mr. Geo,kind,"Say it with us! Roar, roar!",025_MrGeo_kind.mp3,2.85,2f557156fcc7f9c54219
+26,Mr. Geo,kind,They found each other! Give a big hug!,026_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+27,Mr. Geo,happy,Let's help the babies find Mommy!,027_MrGeo_happy.mp3,2.01,8c026f231762a95dac31
+28,Mr. Geo,curious,Who is the baby elephant's mommy?,028_MrGeo_curious.mp3,1.9,3fd3737a4825670c79f6
+29,Mr. Geo,curious,Who is the tiger cub's mommy?,029_MrGeo_curious.mp3,1.79,6ade944f9d8c077807de
+30,Mr. Geo,curious,Which one is the lion cub?,030_MrGeo_curious.mp3,1.61,e66aebb281222f945a53
+31,Mr. Geo,curious,Which one is the baby monkey?,031_MrGeo_curious.mp3,1.64,56a90bc3350ba7ebaa30
+32,Mr. Geo,cheer,Well done! Every baby found Mommy!,032_MrGeo_cheer.mp3,3.13,e9196e777914b6e067da
+33,Mr. Geo,proud,My mommy and I have matching spots!,033_MrGeo_proud.mp3,2.42,617822d1d829ff38ac50
+34,Mr. Geo,laugh,That's from my daddy! Bye-bye!,034_MrGeo_laugh.mp3,3.05,32e26dd4767f04c73238
+35,Ollie,excited,A tree house! We can see the whole jungle!,035_Ollie_excited.mp3,3.31,bc6904b98e361fffe043
+36,Ollie,curious,A tiny voice is calling for Mommy!,036_Ollie_curious.mp3,2.49,887aa11008c499f24871
+37,Ollie,excited,A baby elephant!,037_Ollie_excited.mp3,1.75,b50858666016865bc79f
+38,Ollie,excited,A lion cub!,038_Ollie_excited.mp3,1.41,299d46a7889f5f450530
+39,Ollie,excited,Here comes Mommy Lion!,039_Ollie_excited.mp3,1.88,bb31fd1645da391e76d0
+40,Ollie,happy,Big lions give gentle hugs!,040_Ollie_happy.mp3,2.49,bb1763c02969bda01917
+41,Fufu,excited,A baby elephant!,041_Fufu_excited.mp3,1.57,4e5d66a8563f9b0c78af
+42,Fufu,excited,Here comes Mommy Elephant!,042_Fufu_excited.mp3,1.65,b31122aea5171241c722
+43,Fufu,laugh,It looks like baby Ollie!,043_Fufu_laugh.mp3,2.4,0a90c42e43da2c6cf590
+44,Fufu,curious,Here comes another baby! Who is it?,044_Fufu_curious.mp3,2.26,dcf0993367276315e65c
+45,Fufu,excited,A lion cub!,045_Fufu_excited.mp3,1.29,247ee07c0f751a505f46
+46,Kiki,curious,Who's that little one hiding there?,046_Kiki_curious.mp3,1.84,3b94ed2b79a28b4cfe65
+47,Kiki,excited,A baby monkey!,047_Kiki_excited.mp3,1.63,edc084f20029ffe3ae6f
+48,Kiki,excited,A tiger cub!,048_Kiki_excited.mp3,1.39,d580c4b45a785ef5bb8b
+49,Kiki,excited,Here comes Mommy Tiger!,049_Kiki_excited.mp3,1.78,fac41bf16950c09bcc91
+50,Kiki,laugh,They wear matching stripes!,050_Kiki_laugh.mp3,2.4,93f257a14b9e1834458f
+51,Mimi,excited,A baby monkey!,051_Mimi_excited.mp3,1.46,84fec34fce4d3674206d
+52,Mimi,excited,Here comes Mommy Monkey!,052_Mimi_excited.mp3,1.59,f3905c277a1141d3e74b
+53,Mimi,laugh,It holds on tight to Mommy!,053_Mimi_laugh.mp3,2.5,b7bfdf7dfcc9afd8bab5
+54,Mimi,curious,One more baby is looking for Mommy!,054_Mimi_curious.mp3,2.24,957bd1d4a339649df9b1
+55,Mimi,excited,A tiger cub!,055_Mimi_excited.mp3,1.34,5b4510d273f33ceaaea4
+56,Toby1x,excited,Mommy Elephant!,056_Toby1x_excited.mp3,1.19,f757cbba779f5e517acd
+57,Toby1x,excited,Mommy Tiger!,057_Toby1x_excited.mp3,1.19,2cb5fe66c6e019378280
+58,Toby1x,excited,This one! The lion cub!,058_Toby1x_excited.mp3,1.78,fe082ee95a1b2fa9b7d0
+59,Bao Bao,excited,Mommy Elephant!,059_BaoBao_excited.mp3,1.5,1835216ec4faac7884f1
+60,Bao Bao,excited,Mommy Tiger!,060_BaoBao_excited.mp3,1.61,41babe9d3ffa9d969756
+61,Bao Bao,excited,This one! The baby monkey!,061_BaoBao_excited.mp3,2.48,e54343ebc381c8285b64
+62,Bao Bao,laugh,But she has no mustache!,062_BaoBao_laugh.mp3,2.99,2869540a2844c1c39331

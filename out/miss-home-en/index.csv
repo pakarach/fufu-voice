@@ -1,0 +1,73 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,First Night at Ollie's House,,0,590754a13505d0cc2384
+2,Bao Bao,excited,I've been waiting all week!,,0,0734f0cc90380b4986d4
+3,Bao Bao,happy,You have a waterfall inside your house! That's so cool.,,0,381496e250b8164b6880
+4,Bao Bao,neutral,"At my house, there's a bamboo spout. It goes tock, tock.",,0,d669eb6a4c183d2a4ab4
+5,Bao Bao,excited,I'm a baby whale! Pfffft!,,0,bc5d0c0e0f2ef2cd6896
+6,Bao Bao,neutral,Oh. Already?,,0,62642aebd45979464182
+7,Bao Bao,neutral,Good night.,,0,57e0df544ae277b97882
+8,Bao Bao,sad,"Ollie, are you asleep?",,0,86ac7b2d6b093821bc1c
+9,Bao Bao,sad,My tummy hurts.,,0,1459403cf19779128b5a
+10,Bao Bao,neutral,"Um, a little higher.",,0,8b3e5d4fa68192b5b383
+11,Bao Bao,sad,Higher.,,0,b124bad0db0a585a7d2f
+12,Bao Bao,neutral,"No, thanks.",,0,ab6bfe7cc431efcfbdda
+13,Bao Bao,sad,I'm not hungry.,,0,3533a947d538ca0037f5
+14,Bao Bao,neutral,"Ollie, your waterfall goes shhh, shhh. It doesn't go tock, tock.",,0,66e40b81af60758b65d7
+15,Bao Bao,sad,Mm-hm. I fall asleep to it every night.,,0,51037e15b1c6bfd01452
+16,Bao Bao,sad,"And my mom pulls up my blanket, when she thinks I'm asleep.",,0,f7641dfab9142109d0d1
+17,Bao Bao,curious,Then what is it?,,0,d9a81adda13f1b0b652e
+18,Bao Bao,shy,Homesick? But I'm having fun here.,,0,575766e2b69b8e6ea68e
+19,Bao Bao,surprised,You did? But you're so big!,,0,eea2c61aa7cb3dda118a
+20,Bao Bao,surprised,That night? I thought you had a cold!,,0,01f77e33994589891792
+21,Bao Bao,kind,"Oh, Ollie.",,0,45b6dbcdc647a6d5553a
+22,Bao Bao,curious,I said my tummy hurt. Does that count?,,0,6e2a09bddf87e64570cc
+23,Bao Bao,happy,It does feel a little lighter now.,,0,6356d03f926a4595c5a4
+24,Bao Bao,neutral,"Let me think. I want to go, and I want to stay.",,0,52b2facdf17960d9ca04
+25,Bao Bao,surprised,You're making my bamboo sound!,,0,0d25815d1ebff222a33f
+26,Bao Bao,happy,It does. Just a little slower.,,0,deddf994c495fd5ceaf1
+27,Bao Bao,sleepy,"Ollie, the blanket, too.",,0,03941831bf9f9a5169b6
+28,Bao Bao,sleepy,Mm. Thank you.,,0,7bba455ddddee780ff75
+29,Bao Bao,excited,"Fufu, I slept over the whole night!",,0,013e965f0e6d22b511bc
+30,Bao Bao,laugh,"And now I love shhh, shhh!",,0,ad51d7f7df984a59b26e
+31,Bao Bao,laugh,Another new sound!,,0,4dc6e1158de2011c08ff
+32,Ollie,excited,"Bao Bao, tonight you get to sleep over at my house!",,0,abebf21b42aa031829ee
+33,Ollie,happy,We can play until late. My mom said so!,,0,420a86e6bd0190fa9a4e
+34,Ollie,happy,"It sings at bedtime, too. Shhh, shhh.",,0,b32533c5bd9bb4fd0e44
+35,Ollie,excited,Let's play whales!,,0,c2a68e86ad88f6ea8775
+36,Ollie,laugh,"Ha, ha! You're better at it than me!",,0,1cd4feab9c851babd775
+37,Ollie,sleepy,It's late. Time to sleep.,,0,4926524698850e17125f
+38,Ollie,sleepy,"Good night, Bao Bao.",,0,b79b8f678708a03559f5
+39,Ollie,sleepy,Not yet. What is it?,,0,6878032ab87d6d5a642d
+40,Ollie,surprised,Where? Right here?,,0,1aeb2df089e3e00e5b16
+41,Ollie,curious,Here?,,0,14702bb7557065e01ceb
+42,Ollie,surprised,That's not your tummy. That's your chest.,,0,8bb30726b66b3320bf96
+43,Ollie,kind,Should I get you some warm water?,,0,e983fff01cf5193b0488
+44,Ollie,curious,Are you hungry?,,0,77091077ebd54b71f881
+45,Ollie,surprised,Bao Bao is not hungry? This is serious!,,0,d4d105ad36825049f47c
+46,Ollie,curious,"Tock, tock? The sound at your house?",,0,425455f1aa75c46ae449
+47,Ollie,kind,"Bao Bao, I don't think it's a tummy ache.",,0,e5f65950aaa4fde3eb06
+48,Ollie,kind,You're homesick.,,0,3fa326d166ea454abf25
+49,Ollie,neutral,You can feel both at the same time. I did.,,0,b876353c33ce49214c6b
+50,Ollie,shy,"When you're big, you get a big homesick.",,0,eb5272eb6d0cf3b4b840
+51,Ollie,shy,"When I slept over at your house, I cried under the blanket.",,0,57f8290dae42ca69177c
+52,Ollie,sad,I was scared to tell anyone. That night felt so long.,,0,ee908f00954b25e82d63
+53,Ollie,happy,But you did better. You did tell someone.,,0,4cd9dbdaf84b0284d0ae
+54,Ollie,laugh,It counts! I just had to listen a little longer.,,0,c301dc0dbcc6de29368a
+55,Ollie,curious,Do you want to go home? My mom can take you.,,0,14b1671688429a793f1f
+56,Ollie,kind,Then let's try this first. Tock. Tock. Tock.,,0,02b0429b29332a9beed2
+57,Ollie,happy,Does it sound right?,,0,8ffcbc16535b0787ffce
+58,Ollie,neutral,Tock. Tock.,,0,c9600d80f7cb66ca3c7c
+59,Ollie,kind,There. I'll pretend I think you're asleep.,,0,684ef3c583c56549e22e
+60,Ollie,sleepy,Tock. Zzzz.,,0,671c48911026fa383312
+61,Ollie,happy,"And I fell asleep to tock, tock. I love it.",,0,14aa7a07cafa6a089e25
+62,Ollie,laugh,Another new sound!,,0,f55a7e6470ce2a34311d
+63,Fufu,excited,Good morning! I came early to play!,,0,2458dbaf2d2b0e8bc08c
+64,Fufu,curious,Who wants to sleep over at my house next? My dad snores!,,0,ba864854a76b077a5f7d
+65,Fufu,happy,"Today I learned that you can be homesick and have fun at the same time. Tell someone, and your heart feels lighter!",,0,69ae41c4d03ac23173e4
+66,Fufu,happy,Let's open Fufu's sticker book!,066_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+67,Fufu,curious,Tonight you don't go home. You stay at your friend's house. You...?,,0,96a39f29663823cd3695
+68,Fufu,neutral,Sleep over.,,0,6fdd5b9abc6dcc8fe2c3
+69,Fufu,curious,"You're far from home, and you miss all of its sounds. You're...?",,0,3db4d8d237d2aa5831f8
+70,Fufu,neutral,Homesick.,,0,8e267492cd7d3b6e0654
+71,Fufu,curious,It's too heavy to keep inside. You can...?,,0,caa764670a54311f8996
+72,Fufu,neutral,Tell someone.,,0,2f294eaf011fde06e851

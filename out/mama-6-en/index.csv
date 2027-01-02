@@ -1,0 +1,53 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Mommy and Baby Party,001_MrGeo_happy.mp3,1.68,e749775a74a94f13062a
+2,Mr. Geo,happy,"Today, we're matching mommies and babies.",002_MrGeo_happy.mp3,2.55,7eb468dacdc923678aae
+3,Mr. Geo,happy,It's called Mommy and Baby Party.,003_MrGeo_happy.mp3,2.16,dbf47c9952512fae7bb1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Playtime is over. Let's help them find Mommy!,005_MrGeo_happy.mp3,2.89,50c9394ffcd2fa979706
+6,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,006_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+7,Mr. Geo,happy,Mommy is big. The baby is little.,007_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+8,Mr. Geo,happy,"Mommy says, sniff, sniff. The baby says, sniff, sniff.",008_MrGeo_happy.mp3,4.39,901a6a5082545e53c4f1
+9,Mr. Geo,kind,"Say it with us! Sniff, sniff!",009_MrGeo_kind.mp3,2.37,30ca01be1304a5868745
+10,Mr. Geo,kind,They found each other! Give a big hug!,010_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+11,Mr. Geo,curious,Who is the puppy's mommy?,011_MrGeo_curious.mp3,1.5,c6f5664d5cc1d29514df
+12,Mr. Geo,curious,Who is the duckling's mommy?,012_MrGeo_curious.mp3,1.55,28f748fafbac333f178a
+13,Mr. Geo,happy,There are more babies to help!,013_MrGeo_happy.mp3,1.83,d54889d40b1f60fdd36c
+14,Mr. Geo,curious,Who is the piglet's mommy?,014_MrGeo_curious.mp3,1.57,9cb43e128b2a5db8398f
+15,Mr. Geo,curious,Which one is the baby monkey?,015_MrGeo_curious.mp3,1.64,56a90bc3350ba7ebaa30
+16,Mr. Geo,curious,Who is the bear cub's mommy?,016_MrGeo_curious.mp3,1.72,41dda4f8902b3684e35a
+17,Mr. Geo,curious,Which one is the whale calf?,017_MrGeo_curious.mp3,1.72,46355665ab484a0436c8
+18,Mr. Geo,happy,Last round!,018_MrGeo_happy.mp3,1.03,d5b63bf5f055c6b36f38
+19,Mr. Geo,curious,Who is the baby elephant's mommy?,019_MrGeo_curious.mp3,1.9,3fd3737a4825670c79f6
+20,Mr. Geo,curious,Which one is the baby bunny?,020_MrGeo_curious.mp3,1.61,fd4ce2d79dfe66a6d8f5
+21,Mr. Geo,curious,Who is the tiger cub's mommy?,021_MrGeo_curious.mp3,1.79,6ade944f9d8c077807de
+22,Mr. Geo,curious,Which one is the baby fish?,022_MrGeo_curious.mp3,1.65,aba899dafcc1ec380c47
+23,Mr. Geo,kind,"Hug yourself tight, just like a mommy hug!",023_MrGeo_kind.mp3,2.85,756fcdededb565338608
+24,Mr. Geo,cheer,Well done! You matched them all!,024_MrGeo_cheer.mp3,2.48,4fccdd6d803a3bda278c
+25,Mr. Geo,kind,Give your mommy and daddy a big hug. You were amazing!,025_MrGeo_kind.mp3,3.97,ffaac93ebe0b643ac6df
+26,Mr. Geo,laugh,"When we hug, our necks get all tangled! Bye-bye!",026_MrGeo_laugh.mp3,4.32,75d6f6cbc50b3dfffdf2
+27,Fufu,excited,The playground is full of babies!,027_Fufu_excited.mp3,2.17,018bf8947e11537efe4f
+28,Fufu,curious,A tiny voice is calling for Mommy!,028_Fufu_curious.mp3,2.13,d51abd108a9cfdaefb40
+29,Fufu,excited,A fox cub!,029_Fufu_excited.mp3,1.28,7633b646d3baf1e07d13
+30,Fufu,excited,Mommy Dog!,030_Fufu_excited.mp3,1.13,2fdc37b5488505509175
+31,Fufu,excited,Mommy Duck!,031_Fufu_excited.mp3,1.11,46cb2248be4994f965f6
+32,Fufu,laugh,Mr. Geo's mommy must have an even longer neck!,032_Fufu_laugh.mp3,3.85,85cec986f7c5c6f4fa37
+33,Ollie,excited,A fox cub!,033_Ollie_excited.mp3,1.35,359736e972cbfb3637f5
+34,Ollie,excited,Here comes Mommy Fox!,034_Ollie_excited.mp3,1.78,56ff997c7748f88608a8
+35,Ollie,laugh,"It has a fluffy tail, just like Fufu!",035_Ollie_laugh.mp3,3.65,47e5362d3dc5e18e534f
+36,Ollie,excited,Mommy Dog!,036_Ollie_excited.mp3,1.39,a503de259372c203a4c8
+37,Ollie,excited,Mommy Duck!,037_Ollie_excited.mp3,1.28,e96e9e16e0fde49ef4fd
+38,Toby1x,excited,Mommy Pig!,038_Toby1x_excited.mp3,1.05,51648c0dd978b78572b4
+39,Toby1x,excited,Mommy Bear!,039_Toby1x_excited.mp3,1.13,c9df89175556811571ec
+40,Kiki,excited,Mommy Pig!,040_Kiki_excited.mp3,1.2,1ab851486b8e5aad68f5
+41,Kiki,excited,This one! The baby monkey!,041_Kiki_excited.mp3,2.2,84e5f541cacadfb91183
+42,Kiki,excited,Mommy Bear!,042_Kiki_excited.mp3,1.3,98089c5a2b41d9159d65
+43,Kiki,excited,This one! The whale calf!,043_Kiki_excited.mp3,2.12,eecd5937b321b98431dd
+44,Kiki,laugh,The baby monkey looks like baby Kiki!,044_Kiki_laugh.mp3,3.32,70962f5b83c6f9cc392e
+45,Bao Bao,excited,Mommy Elephant!,045_BaoBao_excited.mp3,1.5,1835216ec4faac7884f1
+46,Bao Bao,excited,Mommy Tiger!,046_BaoBao_excited.mp3,1.61,41babe9d3ffa9d969756
+47,Bao Bao,excited,This one! The baby fish!,047_BaoBao_excited.mp3,2.36,fec44d91c7a4ca5eb4d6
+48,Bao Bao,happy,So warm!,048_BaoBao_happy.mp3,1.63,d146a125d58768991005
+49,Mimi,excited,Mommy Elephant!,049_Mimi_excited.mp3,1.35,9ab61ef4c6a05e1af011
+50,Mimi,excited,This one! The baby bunny!,050_Mimi_excited.mp3,2.13,abd4b97b0efddb8d314c
+51,Mimi,excited,Mommy Tiger!,051_Mimi_excited.mp3,1.4,8d37fcaec6b342c99d26
+52,Mimi,happy,So warm!,052_Mimi_happy.mp3,1.34,c9fa17512eecce0ed6ed

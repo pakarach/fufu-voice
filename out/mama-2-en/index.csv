@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Farm Families,001_MrGeo_happy.mp3,1.28,6067180d39cfdc89f71e
+2,Mr. Geo,happy,"Today, we're learning about mommies and babies.",002_MrGeo_happy.mp3,2.83,73d873361a8de23373aa
+3,Mr. Geo,happy,It's called Farm Families.,003_MrGeo_happy.mp3,1.77,54b6f4395be402afad6d
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The babies are hiding in the hay!,005_MrGeo_happy.mp3,2.0,1a61cea599d2e6498d26
+6,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,006_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+7,Mr. Geo,happy,Mommy is big. The baby is little.,007_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+8,Mr. Geo,happy,"Mommy says, moo, moo. The baby says, moo, moo.",008_MrGeo_happy.mp3,4.29,588d2701ffcdfdf8c1db
+9,Mr. Geo,kind,"Say it with us! Moo, moo!",009_MrGeo_kind.mp3,2.81,406f496d2767c02f9f9f
+10,Mr. Geo,kind,They found each other! Give a big hug!,010_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+11,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,011_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+12,Mr. Geo,happy,Mommy is big. The baby is little.,012_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+13,Mr. Geo,happy,"Mommy says, oink, oink. The baby says, oink, oink.",013_MrGeo_happy.mp3,4.52,5aa52e38d802f9f26ea0
+14,Mr. Geo,kind,"Say it with us! Oink, oink!",014_MrGeo_kind.mp3,2.43,f3093a5a155dceb652e4
+15,Mr. Geo,kind,They found each other! Give a big hug!,015_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+16,Mr. Geo,happy,There are more babies!,016_MrGeo_happy.mp3,1.63,dcfb3f111a35ce900efe
+17,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,017_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+18,Mr. Geo,happy,Mommy is big. The baby is little.,018_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+19,Mr. Geo,happy,"Mommy says, baa, baa. The baby says, baa, baa.",019_MrGeo_happy.mp3,4.37,b5b62874f1a08be566d7
+20,Mr. Geo,kind,"Say it with us! Baa, baa!",020_MrGeo_kind.mp3,2.74,a0164b29c842e30f4d1e
+21,Mr. Geo,kind,They found each other! Give a big hug!,021_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+22,Mr. Geo,kind,It can't find Mommy! Call with us. Mommy!,022_MrGeo_kind.mp3,3.84,88955cddb1881864d653
+23,Mr. Geo,happy,Mommy is big. The baby is little.,023_MrGeo_happy.mp3,2.8,ee8863e32f8b1f4184d2
+24,Mr. Geo,happy,"Mommy says, neigh, neigh. The baby says, neigh, neigh.",024_MrGeo_happy.mp3,4.24,83580979b094ada9e566
+25,Mr. Geo,kind,"Say it with us! Neigh, neigh!",025_MrGeo_kind.mp3,2.89,7d4f7807d2d7a50d747d
+26,Mr. Geo,kind,They found each other! Give a big hug!,026_MrGeo_kind.mp3,2.85,15dd8e26470ffefc892d
+27,Mr. Geo,happy,Let's help the babies find Mommy!,027_MrGeo_happy.mp3,2.01,8c026f231762a95dac31
+28,Mr. Geo,curious,Who is the calf's mommy?,028_MrGeo_curious.mp3,1.49,38248292ae170b08893d
+29,Mr. Geo,curious,Who is the foal's mommy?,029_MrGeo_curious.mp3,1.48,37d9d5d298bcbdf47209
+30,Mr. Geo,curious,Which one is the piglet?,030_MrGeo_curious.mp3,1.34,812b18b86fdd3fa1b41b
+31,Mr. Geo,curious,Which one is the lamb?,031_MrGeo_curious.mp3,1.36,36f837031e719b413f8b
+32,Mr. Geo,cheer,Well done! Every baby found Mommy!,032_MrGeo_cheer.mp3,3.13,e9196e777914b6e067da
+33,Mr. Geo,curious,What do you call a baby giraffe?,033_MrGeo_curious.mp3,1.86,e7c307b604bd6ac40556
+34,Mr. Geo,laugh,That's so cute! Bye-bye!,034_MrGeo_laugh.mp3,3.24,3838514321fcb0044355
+35,Kiki,excited,What a big farm!,035_Kiki_excited.mp3,1.73,2e59a9b570bafca0b8ed
+36,Kiki,curious,A tiny voice is calling for Mommy!,036_Kiki_curious.mp3,2.4,988ee2fc82256d2a7030
+37,Kiki,excited,A calf!,037_Kiki_excited.mp3,1.05,f2d5beb195f59eb01826
+38,Kiki,excited,A piglet!,038_Kiki_excited.mp3,1.19,da82ef0c03ce7e87d7d5
+39,Kiki,excited,Here comes Mommy Pig!,039_Kiki_excited.mp3,1.75,356aa1e2fade011caef3
+40,Kiki,laugh,They have the same round nose!,040_Kiki_laugh.mp3,2.74,198041a82f01c0377352
+41,Kiki,laugh,A tiny little Mr. Geo!,041_Kiki_laugh.mp3,3.01,849ef3e4cd8b550f9ef5
+42,Bao Bao,excited,A calf!,042_BaoBao_excited.mp3,1.11,4a7e406887c900718403
+43,Bao Bao,excited,Here comes Mommy Cow!,043_BaoBao_excited.mp3,1.8,c48e75d1331d2f90941e
+44,Bao Bao,laugh,The calf loves its milk!,044_BaoBao_laugh.mp3,3.02,49ea8a353ecfae986533
+45,Bao Bao,curious,Here comes another baby! Who is it?,045_BaoBao_curious.mp3,2.67,baa7dc0d96df64d9a527
+46,Bao Bao,excited,A piglet!,046_BaoBao_excited.mp3,1.2,036b339a6bd1c6c1f0a2
+47,Fufu,curious,Who's that little one hiding there?,047_Fufu_curious.mp3,1.66,04a14825b3943bbb1511
+48,Fufu,excited,A lamb!,048_Fufu_excited.mp3,1.05,e7cf844acb527ed970e8
+49,Fufu,excited,A foal!,049_Fufu_excited.mp3,1.07,791ee90ec5fbaf383931
+50,Fufu,excited,Here comes Mommy Horse!,050_Fufu_excited.mp3,1.65,30c28193d196ceb7bc2a
+51,Fufu,laugh,"Clip-clop, clip-clop, right behind Mommy!",051_Fufu_laugh.mp3,3.19,48acf928fab2258f26a2
+52,Toby1x,excited,A lamb!,052_Toby1x_excited.mp3,0.94,017cdee60e2bdd7b5bce
+53,Toby1x,excited,Here comes Mommy Sheep!,053_Toby1x_excited.mp3,1.26,d4cdd3ad5fe287b642be
+54,Toby1x,happy,They look like two soft clouds!,054_Toby1x_happy.mp3,2.12,149c332b1fd36f7b6e91
+55,Toby1x,curious,One more baby is looking for Mommy!,055_Toby1x_curious.mp3,2.02,50a9328b581c3e85c412
+56,Toby1x,excited,A foal!,056_Toby1x_excited.mp3,0.98,79d37aad2932c769c438
+57,Ollie,excited,Mommy Cow!,057_Ollie_excited.mp3,1.39,9c1a39b0211914ac65e7
+58,Ollie,excited,Mommy Horse!,058_Ollie_excited.mp3,1.41,9141becef8c5ac195a98
+59,Ollie,excited,This one! The piglet!,059_Ollie_excited.mp3,1.92,e1dc41ee228842e687d2
+60,Mimi,excited,Mommy Cow!,060_Mimi_excited.mp3,1.12,4fa25a70eb9224d08289
+61,Mimi,excited,Mommy Horse!,061_Mimi_excited.mp3,1.26,b46e706bf81cfce4940b
+62,Mimi,excited,This one! The lamb!,062_Mimi_excited.mp3,1.64,a81829ac970a8cec0d56

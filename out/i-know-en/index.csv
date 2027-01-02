@@ -1,0 +1,89 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,excited,I Know! I Know!,001_Kiki_excited.mp3,1.37,de5110ee01cb6af01984
+2,Kiki,excited,I know!,002_Kiki_excited.mp3,0.78,5c788038ab018302a3c3
+3,Kiki,proud,I just like to be ready.,003_Kiki_proud.mp3,1.47,1ebee61cd4a666898ee5
+4,Kiki,excited,A duck! It's a duck!,004_Kiki_excited.mp3,1.98,2fac5e2e47860140f377
+5,Kiki,excited,A towel!,005_Kiki_excited.mp3,1.07,9df1eeebb147388ca637
+6,Kiki,laugh,"Pop, pop, pop!",006_Kiki_laugh.mp3,1.95,c5bcd1a7f86baa7f2815
+7,Kiki,excited,"A comb! A comb, a comb!",007_Kiki_excited.mp3,2.24,7c956eac2f03f41670fb
+8,Kiki,shy,Oops. It just popped out.,008_Kiki_shy.mp3,1.87,cf208f13d1ae7eab4756
+9,Kiki,proud,All right! I'll keep my mouth shut.,009_Kiki_proud.mp3,2.58,dc21a1150edc2db9e1ec
+10,Kiki,proud,"Watch me. One, two, three, shut!",010_Kiki_proud.mp3,3.79,88fd2e2d1f41af1a0ae0
+11,Kiki,whisper,Mmm! Mmm! Mmm!,011_Kiki_whisper.mp3,2.09,77eb1ea2b4df8e3efb2a
+12,Kiki,excited,A snail! Phew! That feels better.,012_Kiki_excited.mp3,2.96,85234cf5a8418efddddd
+13,Kiki,sad,Did I make Ollie sad?,013_Kiki_sad.mp3,1.72,cd6c48dbba4393397500
+14,Kiki,excited,I know! Cake!,014_Kiki_excited.mp3,1.56,07efe2f2e2f6c1e42ff9
+15,Kiki,curious,Then balloons! Bananas! Blankets!,015_Kiki_curious.mp3,3.2,ef579ef78902a76aeb2f
+16,Kiki,sad,I don't know. Nothing is popping out!,016_Kiki_sad.mp3,2.95,d747f65301227a22adc9
+17,Kiki,curious,Is it mud?,017_Kiki_curious.mp3,0.98,2d6589a020be70b844a3
+18,Kiki,proud,Something nice? Then it's me!,018_Kiki_proud.mp3,2.27,84762c64c144fa0b8a30
+19,Kiki,curious,"Ollie, you're so quiet. Are you thinking?",019_Kiki_curious.mp3,2.83,3c8f068176340a28c78f
+20,Kiki,whisper,I won't talk. I'll wait.,020_Kiki_whisper.mp3,1.95,63626e514c113dd6d36a
+21,Kiki,whisper,I can almost hear him thinking.,021_Kiki_whisper.mp3,2.33,135577bbb8ebded4867f
+22,Kiki,excited,"Wow! Ollie, that was amazing!",022_Kiki_excited.mp3,2.92,8a8f4c7171e45f1b2066
+23,Kiki,laugh,And now Mr. Geo is smiling!,023_Kiki_laugh.mp3,3.02,88510ac91ef7bf7ea4b2
+24,Kiki,happy,"Your answer was slow, but it was so lovely.",024_Kiki_happy.mp3,3.2,89079989b9ef5dd4bd22
+25,Kiki,curious,Hmm. Give me some time to think.,025_Kiki_curious.mp3,2.21,a4e53cc478448b3724ba
+26,Kiki,excited,It's me!,026_Kiki_excited.mp3,0.96,8383e31d43c47aa96310
+27,Kiki,whisper,"Mmm! Mmm! Ollie, you say it!",027_Kiki_whisper.mp3,2.45,c37379af5e28e01b2b08
+28,Kiki,laugh,It's Fufu!,028_Kiki_laugh.mp3,1.9,51688c4ad27f61fc68e8
+29,Mr. Geo,happy,"Today, let's play a guessing game!",029_MrGeo_happy.mp3,2.14,df4367fdbf13574e0478
+30,Mr. Geo,surprised,But I didn't ask anything yet.,030_MrGeo_surprised.mp3,1.82,d9c22e6407e9889e4181
+31,Mr. Geo,happy,"Number one. What is yellow, and loves to swim?",031_MrGeo_happy.mp3,3.82,82d87dc0ba77e2db549f
+32,Mr. Geo,happy,That's right!,032_MrGeo_happy.mp3,0.92,f0225c1e62919208f4f8
+33,Mr. Geo,happy,"Number two. What gets wetter, the more it dries?",033_MrGeo_happy.mp3,3.68,d361c41d9971f491ee04
+34,Mr. Geo,happy,Right again! That was fast.,034_MrGeo_happy.mp3,2.08,28d0d0dfe7fd72992284
+35,Mr. Geo,happy,Number three. This one is for Ollie.,035_MrGeo_happy.mp3,2.55,178f96340b6129ef0ae2
+36,Mr. Geo,neutral,"What has lots of teeth, but can't bite?",036_MrGeo_neutral.mp3,2.7,7d122d9825b30faf012c
+37,Mr. Geo,kind,"You're so clever, Kiki. But can you try not to blurt it out?",037_MrGeo_kind.mp3,4.16,e8795bdab21d5734551b
+38,Mr. Geo,happy,"Number four, for Ollie. What takes its house everywhere it goes?",038_MrGeo_happy.mp3,4.73,9ac2d7570d9bb2fc5622
+39,Mr. Geo,kind,Ollie...,039_MrGeo_kind.mp3,0.86,808ce74bcfddd0d649cd
+40,Mr. Geo,happy,Then here's a hard one. Who knows this?,040_MrGeo_happy.mp3,2.48,dbc4f3d162dfa6ce1375
+41,Mr. Geo,curious,"What is it? The more you share it, the more you have.",041_MrGeo_curious.mp3,3.28,1a288b34ed43d2580624
+42,Mr. Geo,happy,"If you share cake, it's all gone.",042_MrGeo_happy.mp3,2.27,fbaa50855bb010f4f9e2
+43,Mr. Geo,kind,Not yet.,043_MrGeo_kind.mp3,0.74,0297b86a7e1a8107d44e
+44,Mr. Geo,neutral,"If you share mud, all you get is a muddy friend.",044_MrGeo_neutral.mp3,3.14,43b0d95b38c69a6f3591
+45,Mr. Geo,laugh,"Ha, ha! So close! But this is something nice.",045_MrGeo_laugh.mp3,4.61,797115e6cf8cc0a90646
+46,Mr. Geo,kind,"You are very nice, Kiki. But there's only one of you.",046_MrGeo_kind.mp3,3.57,dd48b2103cea157996f2
+47,Mr. Geo,kind,Good. Let's give him time to think.,047_MrGeo_kind.mp3,2.21,f648b23e5d2049ef7e4e
+48,Mr. Geo,excited,"That's right! The more you share, the more you have!",048_MrGeo_excited.mp3,3.25,c736d73b099fc0acc40f
+49,Mr. Geo,happy,The whole class has one now!,049_MrGeo_happy.mp3,1.8,7bda9642e378ebd64f7b
+50,Mr. Geo,happy,We have fast ones and slow ones. How lucky we are!,050_MrGeo_happy.mp3,3.75,d274b2f9510eb516cd1c
+51,Mr. Geo,laugh,It's Fufu!,051_MrGeo_laugh.mp3,2.07,88c4ef05655b9919b2ce
+52,Ollie,curious,Hmm.,052_Ollie_curious.mp3,0.77,df8b636c82e22984d296
+53,Ollie,neutral,I was just about to say that.,053_Ollie_neutral.mp3,1.83,cbc9864c81f30efc39b5
+54,Ollie,curious,The more it dries...,054_Ollie_curious.mp3,1.59,5527dfeab8059f47df31
+55,Ollie,shy,Yes. But it walks slowly. It didn't get to my mouth yet.,055_Ollie_shy.mp3,4.64,3965cbdced4b98dea87b
+56,Ollie,neutral,"It has teeth, but it can't bite...",056_Ollie_neutral.mp3,2.43,79fb44849bf690524eaa
+57,Ollie,sad,It's all right.,057_Ollie_sad.mp3,1.08,cf059890d808a475ff86
+58,Ollie,curious,Hmm. It takes its house...,058_Ollie_curious.mp3,2.29,c1daa694bdfd37388c7d
+59,Ollie,sad,I don't want to play any more. I'm too slow.,059_Ollie_sad.mp3,3.36,d95402b0c0cea966d592
+60,Ollie,neutral,Mm-hmm. The answer is on its way.,060_Ollie_neutral.mp3,2.26,b647379e5df00b4e3996
+61,Ollie,surprised,Ah! It's here!,061_Ollie_surprised.mp3,1.18,58679a3850db201fb400
+62,Ollie,proud,It's a smile.,062_Ollie_proud.mp3,1.22,b3b8376792f59fdf6518
+63,Ollie,shy,"Thank you for waiting, Kiki.",063_Ollie_shy.mp3,1.98,a27bee12ea3940f4bd20
+64,Ollie,kind,And yours are fast. Just like a rocket!,064_Ollie_kind.mp3,3.2,c5b6da783663aaa2b02c
+65,Ollie,happy,"Now I have one for Kiki. What is small, and brown, and very, very fast?",065_Ollie_happy.mp3,6.37,aca28cd467c6df35c9f4
+66,Ollie,kind,Take your time. I can wait.,066_Ollie_kind.mp3,1.92,c533c608b7648d7dd6e2
+67,Ollie,laugh,A very old carrot!,067_Ollie_laugh.mp3,2.78,f844d5e5eb1d49f08c6d
+68,Ollie,laugh,It's Fufu!,068_Ollie_laugh.mp3,2.07,9350490db4bdb40dd6a9
+69,Fufu,laugh,"Kiki, you're just like a popcorn machine!",069_Fufu_laugh.mp3,3.32,76fd7d9b5b1001815b03
+70,Fufu,curious,"Ollie, did you know the answer?",070_Fufu_curious.mp3,1.7,525cfb429a49f9bc02a2
+71,Fufu,surprised,"Kiki, that one was for Ollie.",071_Fufu_surprised.mp3,2.05,01d23a7515b58d2772cb
+72,Fufu,curious,Can you really do it?,072_Fufu_curious.mp3,1.25,d91bf762dfbc3168a87b
+73,Fufu,scared,"Kiki, your face is puffing up!",073_Fufu_scared.mp3,2.27,5ea57e4c8ee7e3233e1e
+74,Fufu,kind,Yes. He wants to find the answer himself.,074_Fufu_kind.mp3,2.74,09aa5807c739a281681d
+75,Fufu,curious,"It's so hard. I don't know, either.",075_Fufu_curious.mp3,2.72,8c56c369a8a1cb8bccf3
+76,Fufu,curious,Is it a cold?,076_Fufu_curious.mp3,0.97,69678324e902b111cd2d
+77,Fufu,whisper,It's so quiet.,077_Fufu_whisper.mp3,1.49,87506f9a15223bd7d6e3
+78,Fufu,excited,"Look! I smile at Kiki, and Kiki smiles, too!",078_Fufu_excited.mp3,3.79,985224eef49be905b5fc
+79,Fufu,happy,"My turn! What is orange, and fluffy, and the cutest of all?",079_Fufu_happy.mp3,4.68,373437823962349b4969
+80,Fufu,surprised,No!,080_Fufu_surprised.mp3,0.86,0df8184c2ad770e7a2a7
+81,Fufu,happy,"Today I learned to give time to think. Some answers come slowly. Wait a little, and you'll hear something lovely!",081_Fufu_happy.mp3,6.26,9b4a36fe22c0f4ace7b6
+82,Fufu,happy,Let's open Fufu's sticker book!,082_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+83,Fufu,curious,"It isn't your turn, but you shout it out anyway. You...?",083_Fufu_curious.mp3,3.52,63c01aaa8cdc49147eed
+84,Fufu,neutral,Blurt it out.,084_Fufu_neutral.mp3,0.92,ac56dcafd1c1933bf792
+85,Fufu,curious,Your friend is still thinking. Don't rush. You...?,085_Fufu_curious.mp3,3.25,cd9511f15e0403a694fb
+86,Fufu,neutral,Give time to think.,086_Fufu_neutral.mp3,1.23,9d97b9d9550f8e1ca24f
+87,Fufu,curious,The teacher asks a question. What you say back is the...?,087_Fufu_curious.mp3,3.53,d06b6d7cdf0be7c96fb7
+88,Fufu,neutral,Answer.,088_Fufu_neutral.mp3,0.64,4cda000f57f2c4e1b3ef

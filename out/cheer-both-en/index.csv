@@ -7,62 +7,70 @@ no,character,emotion,text,file,seconds,hash
 6,Mimi,excited,"Go, Kiki! Don't give up!",006_Mimi_excited.mp3,1.94,892ebf77c887d1d42e22
 7,Mimi,excited,Toby! Kiki! Toki! Kiby!,007_Mimi_excited.mp3,2.98,69ed3d6c17c45a6324e1
 8,Mimi,scared,But I cheered the same for both!,008_Mimi_scared.mp3,2.01,5ff5d2728ebc7cf6a52c
-9,Mimi,sad,I can't choose.,009_Mimi_sad.mp3,1.4,619562fc827f9feb547e
-10,Mimi,sad,Toby saved my hat. Kiki shared her umbrella.,010_Mimi_sad.mp3,3.65,152bab79686237cab2d6
-11,Mimi,sad,"If I cheer for one, the other will be sad.",011_Mimi_sad.mp3,2.93,c690de4b6e3597c9a1f0
-12,Mimi,sad,"I won't cheer for anyone, then.",012_Mimi_sad.mp3,1.98,287a0b41380d551421ac
-13,Mimi,surprised,Really?,013_Mimi_surprised.mp3,0.7,1b3bb42fece8efaa3adf
-14,Mimi,excited,Then give me one minute!,014_Mimi_excited.mp3,1.47,ad2ed7b9b2f785525836
-15,Mimi,proud,"Like this! Turn left, cheer for red. Turn right, cheer for blue!",015_Mimi_proud.mp3,5.07,1a74582e3117a297221d
-16,Mimi,excited,See? You can do that!,016_Mimi_excited.mp3,1.76,09f1218f7b4bd721983d
-17,Mimi,excited,"Go, red! Go, blue!",017_Mimi_excited.mp3,1.9,28e598aee18050e1aaeb
-18,Mimi,happy,"Then I win, too! I cheered for both!",018_Mimi_happy.mp3,2.48,e7710af143815678be92
-19,Mimi,laugh,"You need to practice, Mr. Mayor!",019_Mimi_laugh.mp3,2.72,0bc16d65269522cbb3c0
-20,Mimi,shy,I'm not even racing. But I love it!,020_Mimi_shy.mp3,2.85,a11d2916f1f9d607a847
-21,Ollie,happy,It's race day! Toby is the red team. Kiki is the blue team.,021_Ollie_happy.mp3,4.73,c30f3fa2a43f834e37c0
-22,Ollie,curious,For which team?,022_Ollie_curious.mp3,0.98,a507fccdaf26b8425763
-23,Ollie,excited,"Round one! Ready, set, go!",023_Ollie_excited.mp3,3.49,78bb1f38e79985d4b5bc
-24,Ollie,laugh,Who is Kiby?,024_Ollie_laugh.mp3,2.08,dc687ef4f00ffc5d4c5c
-25,Ollie,happy,Toby is first! One point for red!,025_Ollie_happy.mp3,2.88,ed0996ef332498e7fb7f
-26,Ollie,kind,"Mimi, come and have a little rest.",026_Ollie_kind.mp3,2.26,2491dfeaa0b0aa3e1e64
-27,Ollie,neutral,"Round two. Ready, set, go.",027_Ollie_neutral.mp3,3.15,aedcbfc7a05fd1bc3d7e
-28,Ollie,neutral,Kiki is first. One point each.,028_Ollie_neutral.mp3,2.56,5feeb0183551311f8b4a
-29,Ollie,happy,Two friends? You can love them the same!,029_Ollie_happy.mp3,2.94,b0b005c0267b8fd02afc
-30,Ollie,surprised,Mr. Mayor! Which team do you cheer for?,030_Ollie_surprised.mp3,2.79,c77feab53e8b357187f8
-31,Ollie,excited,"Last round! Ready, set, go!",031_Ollie_excited.mp3,3.28,3611219e05c8000977a7
-32,Ollie,surprised,They finished together! It's a tie!,032_Ollie_surprised.mp3,2.6,ff23411f33095e548192
-33,Ollie,excited,"Go, Mimi!",033_Ollie_excited.mp3,1.11,7076055deac111132a0d
-34,Toby1x,excited,"Mimi, cheer for me!",034_Toby1x_excited.mp3,1.36,d1a92808207f19646c3c
-35,Toby1x,surprised,Both?,035_Toby1x_surprised.mp3,0.5,5665bc7550da981ddb73
-36,Toby1x,sad,"No, you cheered louder for Kiki!",036_Toby1x_sad.mp3,2.92,fbc8172476d2a2641784
-37,Toby1x,neutral,Yes. Choose!,037_Toby1x_neutral.mp3,1.18,43738ad0f30b5e5a1699
-38,Toby1x,sad,It's so quiet. My legs feel heavy.,038_Toby1x_sad.mp3,2.94,961f6c06b38ce0e31435
-39,Toby1x,curious,"Kiki, I liked it better with Mimi.",039_Toby1x_curious.mp3,2.0,467e176851a968fadefd
-40,Toby1x,sorry,"Mimi, you don't have to choose.",040_Toby1x_sorry.mp3,2.16,832c1526e6f17e7547a3
-41,Toby1x,excited,"Yay, a tie! That means we both win!",041_Toby1x_excited.mp3,2.69,4ccd84429915383da82d
-42,Toby1x,happy,Now let's cheer for Mimi!,042_Toby1x_happy.mp3,1.61,4830457f211db2c04b4a
-43,Toby1x,excited,"Go, Mimi!",043_Toby1x_excited.mp3,1.0,b614ff2230aaf99adb99
-44,Kiki,excited,"No, cheer for me!",044_Kiki_excited.mp3,1.78,801dcedb5b77b6329f62
-45,Kiki,surprised,Both?,045_Kiki_surprised.mp3,0.8,51d4382ab551980c361b
-46,Kiki,curious,"You can only cheer for one, Mimi.",046_Kiki_curious.mp3,2.26,4093468b43d7c0972f44
-47,Kiki,sad,You cheered louder for Toby.,047_Kiki_sad.mp3,2.12,08454503da28fa5ac0da
-48,Kiki,neutral,Then you have to choose.,048_Kiki_neutral.mp3,1.52,46d11e6cbd8b68298391
-49,Kiki,sad,It's no fun to run like this.,049_Kiki_sad.mp3,2.31,0a151c436fc505b9e242
-50,Kiki,sad,I won. But nobody cheered.,050_Kiki_sad.mp3,2.74,56105602934dac95fc2c
-51,Kiki,shy,"Me, too.",051_Kiki_shy.mp3,1.14,adf9bdfdb73196c211e0
-52,Kiki,sorry,You can cheer for both of us.,052_Kiki_sorry.mp3,1.98,96494a54aaee838961b7
-53,Kiki,laugh,Won't you get dizzy?,053_Kiki_laugh.mp3,2.01,a55f01d8ca6cefd3556e
-54,Kiki,happy,It felt like your voice was pushing us!,054_Kiki_happy.mp3,2.53,35568887d45ca5ac9f52
-55,Kiki,excited,"Go, Mimi!",055_Kiki_excited.mp3,1.2,b23f2615efc5f1ab000d
-56,Mayor,happy,"Hello, children! May I cheer, too?",056_Mayor_happy.mp3,2.72,d38a1a490245394e10a9
-57,Mayor,proud,A mayor cheers for everybody!,057_Mayor_proud.mp3,2.49,15a1f56674ea8ede1be8
-58,Mayor,excited,"Go, everybody! You, too, trees!",058_Mayor_excited.mp3,2.66,ab091bf0a29de460b4d5
-59,Mayor,sleepy,"Oh, my. I'm dizzy. Left, right, left, right.",059_Mayor_sleepy.mp3,6.85,f9496a18869ed27a5050
-60,Fufu,happy,"Today I learned you can love them the same. You have lots of friends, and you don't have to choose!",060_Fufu_happy.mp3,5.36,154d57055051cab27352
-61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-62,Fufu,curious,"They sit by the track, and shout hooray for the runners. They're the...?",062_Fufu_curious.mp3,4.01,45e9826cb7b58d41f7c8
-63,Fufu,neutral,Cheering crowd.,063_Fufu_neutral.mp3,1.14,d26440913c8315b63f1f
-64,Fufu,curious,"You like this one, and you like that one, too. You...?",064_Fufu_curious.mp3,3.68,dccccc0816b7bab0c1c8
-65,Fufu,neutral,Can't choose.,065_Fufu_neutral.mp3,0.99,dd4802b6ac08a8efa7cc
-66,Fufu,curious,"You love this friend, and that friend, too. Nobody gets more. You...?",066_Fufu_curious.mp3,4.67,e2256c4b056becd314af
-67,Fufu,neutral,Love them the same.,067_Fufu_neutral.mp3,1.2,ec12176c72964dbdb692
+9,Mimi,curious,How do you measure a cheer?,009_Mimi_curious.mp3,1.52,b135f4707035516f0bcb
+10,Mimi,sad,I can't choose.,010_Mimi_sad.mp3,1.4,619562fc827f9feb547e
+11,Mimi,sad,Toby saved my hat. Kiki shared her umbrella.,011_Mimi_sad.mp3,3.65,152bab79686237cab2d6
+12,Mimi,sad,"If I cheer for one, the other will be sad.",012_Mimi_sad.mp3,2.93,c690de4b6e3597c9a1f0
+13,Mimi,sad,"I won't cheer for anyone, then.",013_Mimi_sad.mp3,1.98,287a0b41380d551421ac
+14,Mimi,surprised,Really?,014_Mimi_surprised.mp3,0.7,1b3bb42fece8efaa3adf
+15,Mimi,excited,Then give me one minute!,015_Mimi_excited.mp3,1.47,ad2ed7b9b2f785525836
+16,Mimi,proud,"Like this! Turn left, cheer for red. Turn right, cheer for blue!",016_Mimi_proud.mp3,5.07,1a74582e3117a297221d
+17,Mimi,scared,"Red, blue, red, blue. Whoa!",017_Mimi_scared.mp3,3.52,d64839b0fa1a2fd27634
+18,Mimi,excited,See? You can do that!,018_Mimi_excited.mp3,1.76,09f1218f7b4bd721983d
+19,Mimi,excited,"Go, red! Go, blue!",019_Mimi_excited.mp3,1.9,28e598aee18050e1aaeb
+20,Mimi,happy,"Then I win, too! I cheered for both!",020_Mimi_happy.mp3,2.48,e7710af143815678be92
+21,Mimi,laugh,"You need to practice, Mr. Mayor!",021_Mimi_laugh.mp3,2.72,0bc16d65269522cbb3c0
+22,Mimi,shy,I'm not even racing. But I love it!,022_Mimi_shy.mp3,2.85,a11d2916f1f9d607a847
+23,Ollie,happy,It's race day! Toby is the red team. Kiki is the blue team.,023_Ollie_happy.mp3,4.73,c30f3fa2a43f834e37c0
+24,Ollie,curious,For which team?,024_Ollie_curious.mp3,0.98,a507fccdaf26b8425763
+25,Ollie,happy,Take your time. But the race starts now!,025_Ollie_happy.mp3,3.06,dedeedb9c9ed8cd72b0c
+26,Ollie,excited,"Round one! Ready, set, go!",026_Ollie_excited.mp3,3.49,78bb1f38e79985d4b5bc
+27,Ollie,laugh,Who is Kiby?,027_Ollie_laugh.mp3,2.08,dc687ef4f00ffc5d4c5c
+28,Ollie,happy,Toby is first! One point for red!,028_Ollie_happy.mp3,2.88,ed0996ef332498e7fb7f
+29,Ollie,kind,"Mimi, come and have a little rest.",029_Ollie_kind.mp3,2.26,2491dfeaa0b0aa3e1e64
+30,Ollie,neutral,"Round two. Ready, set, go.",030_Ollie_neutral.mp3,3.15,aedcbfc7a05fd1bc3d7e
+31,Ollie,neutral,Kiki is first. One point each.,031_Ollie_neutral.mp3,2.56,5feeb0183551311f8b4a
+32,Ollie,shy,"I can cheer, if you like. Hooray.",032_Ollie_shy.mp3,3.39,0db26ec82fc7f4c0402b
+33,Ollie,happy,Two friends? You can love them the same!,033_Ollie_happy.mp3,2.94,b0b005c0267b8fd02afc
+34,Ollie,surprised,Mr. Mayor! Which team do you cheer for?,034_Ollie_surprised.mp3,2.79,c77feab53e8b357187f8
+35,Ollie,excited,"Last round! Ready, set, go!",035_Ollie_excited.mp3,3.28,3611219e05c8000977a7
+36,Ollie,laugh,You're cheering for the trees?,036_Ollie_laugh.mp3,2.58,bca8bf47bc3a8a59543c
+37,Ollie,surprised,They finished together! It's a tie!,037_Ollie_surprised.mp3,2.6,ff23411f33095e548192
+38,Ollie,excited,"Go, Mimi!",038_Ollie_excited.mp3,1.11,7076055deac111132a0d
+39,Toby1x,excited,"Mimi, cheer for me!",039_Toby1x_excited.mp3,1.36,d1a92808207f19646c3c
+40,Toby1x,surprised,Both?,040_Toby1x_surprised.mp3,0.5,5665bc7550da981ddb73
+41,Toby1x,sad,"No, you cheered louder for Kiki!",041_Toby1x_sad.mp3,2.92,fbc8172476d2a2641784
+42,Toby1x,neutral,Yes. Choose!,042_Toby1x_neutral.mp3,1.18,43738ad0f30b5e5a1699
+43,Toby1x,sad,It's so quiet. My legs feel heavy.,043_Toby1x_sad.mp3,2.94,961f6c06b38ce0e31435
+44,Toby1x,sad,"Thank you, Ollie. That was very quiet.",044_Toby1x_sad.mp3,2.62,60bee5cfbe9efbbdcfa0
+45,Toby1x,curious,"Kiki, I liked it better with Mimi.",045_Toby1x_curious.mp3,2.0,467e176851a968fadefd
+46,Toby1x,sorry,"Mimi, you don't have to choose.",046_Toby1x_sorry.mp3,2.16,832c1526e6f17e7547a3
+47,Toby1x,excited,"Yay, a tie! That means we both win!",047_Toby1x_excited.mp3,2.69,4ccd84429915383da82d
+48,Toby1x,happy,Now let's cheer for Mimi!,048_Toby1x_happy.mp3,1.61,4830457f211db2c04b4a
+49,Toby1x,excited,"Go, Mimi!",049_Toby1x_excited.mp3,1.0,b614ff2230aaf99adb99
+50,Kiki,excited,"No, cheer for me!",050_Kiki_excited.mp3,1.78,801dcedb5b77b6329f62
+51,Kiki,surprised,Both?,051_Kiki_surprised.mp3,0.8,51d4382ab551980c361b
+52,Kiki,curious,"You can only cheer for one, Mimi.",052_Kiki_curious.mp3,2.26,4093468b43d7c0972f44
+53,Kiki,sad,You cheered louder for Toby.,053_Kiki_sad.mp3,2.12,08454503da28fa5ac0da
+54,Kiki,neutral,Then let's measure it with a ruler.,054_Kiki_neutral.mp3,2.02,e8fab4528866fbb642bf
+55,Kiki,neutral,Then you have to choose.,055_Kiki_neutral.mp3,1.52,46d11e6cbd8b68298391
+56,Kiki,sad,It's no fun to run like this.,056_Kiki_sad.mp3,2.31,0a151c436fc505b9e242
+57,Kiki,sad,I won. But nobody cheered.,057_Kiki_sad.mp3,2.74,56105602934dac95fc2c
+58,Kiki,shy,"Me, too.",058_Kiki_shy.mp3,1.14,adf9bdfdb73196c211e0
+59,Kiki,sorry,You can cheer for both of us.,059_Kiki_sorry.mp3,1.98,96494a54aaee838961b7
+60,Kiki,laugh,Won't you get dizzy?,060_Kiki_laugh.mp3,2.01,a55f01d8ca6cefd3556e
+61,Kiki,happy,It felt like your voice was pushing us!,061_Kiki_happy.mp3,2.53,35568887d45ca5ac9f52
+62,Kiki,excited,"Go, Mimi!",062_Kiki_excited.mp3,1.2,b23f2615efc5f1ab000d
+63,Mayor,happy,"Hello, children! May I cheer, too?",063_Mayor_happy.mp3,2.72,d38a1a490245394e10a9
+64,Mayor,proud,A mayor cheers for everybody!,064_Mayor_proud.mp3,2.49,15a1f56674ea8ede1be8
+65,Mayor,excited,"Go, everybody! You, too, trees!",065_Mayor_excited.mp3,2.66,ab091bf0a29de460b4d5
+66,Mayor,proud,"Well, they've been standing there all day!",066_Mayor_proud.mp3,2.78,866567b802e2e95f9248
+67,Mayor,sleepy,"Oh, my. I'm dizzy. Left, right, left, right.",067_Mayor_sleepy.mp3,6.85,f9496a18869ed27a5050
+68,Fufu,happy,"Today I learned you can love them the same. You have lots of friends, and you don't have to choose!",068_Fufu_happy.mp3,5.36,154d57055051cab27352
+69,Fufu,happy,Let's open Fufu's sticker book!,069_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+70,Fufu,curious,"They sit by the track, and shout hooray for the runners. They're the...?",070_Fufu_curious.mp3,4.01,45e9826cb7b58d41f7c8
+71,Fufu,neutral,Cheering crowd.,071_Fufu_neutral.mp3,1.14,d26440913c8315b63f1f
+72,Fufu,curious,"You like this one, and you like that one, too. You...?",072_Fufu_curious.mp3,3.68,dccccc0816b7bab0c1c8
+73,Fufu,neutral,Can't choose.,073_Fufu_neutral.mp3,0.99,dd4802b6ac08a8efa7cc
+74,Fufu,curious,"You love this friend, and that friend, too. Nobody gets more. You...?",074_Fufu_curious.mp3,4.67,e2256c4b056becd314af
+75,Fufu,neutral,Love them the same.,075_Fufu_neutral.mp3,1.2,ec12176c72964dbdb692

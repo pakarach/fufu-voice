@@ -1,0 +1,77 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,whisper,Is It Morning Yet?,001_Toby1x_whisper.mp3,1.25,90053eb0877273fb94dd
+2,Toby1x,excited,The sea! I can't wait!,002_Toby1x_excited.mp3,1.98,1dcfc50ca3dc95b06e3b
+3,Toby1x,happy,Good night.,003_Toby1x_happy.mp3,0.61,29d72e900e1ad4877cb2
+4,Toby1x,whisper,"Mimi, is it morning yet?",004_Toby1x_whisper.mp3,1.85,417162f073e74f39a09d
+5,Toby1x,whisper,How about now?,005_Toby1x_whisper.mp3,1.15,b5f60f019595e3449ac0
+6,Toby1x,whisper,But it feels a little bit like morning.,006_Toby1x_whisper.mp3,2.22,711898f6df15f795a773
+7,Toby1x,whisper,"Fufu, is it morning yet?",007_Toby1x_whisper.mp3,1.92,5e7b5c72b5e002b4df75
+8,Toby1x,whisper,"I'll close my eyes, and when I open them, it'll be morning.",008_Toby1x_whisper.mp3,3.59,fa2375c4f119eed52849
+9,Toby1x,surprised,Oh. It's still dark.,009_Toby1x_surprised.mp3,1.56,1b76206e3a1dd583d838
+10,Toby1x,curious,Should we call it?,010_Toby1x_curious.mp3,0.74,bbf8368c88d1032eb576
+11,Toby1x,excited,I know! We have to help the morning come faster!,011_Toby1x_excited.mp3,2.77,852107d205c3ec53a30c
+12,Toby1x,proud,"When the rooster crows, it's morning. So I'll crow!",012_Toby1x_proud.mp3,3.08,501acd45b652a71ec3c7
+13,Toby1x,excited,Cock-a-doodle-doo!,013_Toby1x_excited.mp3,1.47,bc5479da6eb57d3bb7d6
+14,Toby1x,shy,"It was me, Mommy.",014_Toby1x_shy.mp3,1.49,2affda6c953461df1ee8
+15,Toby1x,sleepy,"Yes, Mommy. Cluck, cluck.",015_Toby1x_sleepy.mp3,2.21,e37f25c5c0e683071f01
+16,Toby1x,sad,"What if I fall asleep, and everybody goes without me?",016_Toby1x_sad.mp3,3.12,81aa7fbb48c5d121bec6
+17,Toby1x,laugh,Promise?,017_Toby1x_laugh.mp3,1.32,e1ccfd7e9e5b8a289659
+18,Toby1x,happy,"Does the sea sleep, too?",018_Toby1x_happy.mp3,1.42,c14d0f5689ccd1aa76c3
+19,Toby1x,sleepy,"Shh, shaa. Shh, shaa.",019_Toby1x_sleepy.mp3,3.19,8b1223bd8923cdce1046
+20,Toby1x,sleepy,Five more minutes.,020_Toby1x_sleepy.mp3,1.43,f85992c9b53912b8638e
+21,Toby1x,curious,Did I? I don't remember.,021_Toby1x_curious.mp3,1.58,a476e690016c2d01cf11
+22,Toby1x,excited,I'm up! To the sea!,022_Toby1x_excited.mp3,1.52,b9f3513a99c44ecb772a
+23,Toby1x,excited,"But Mommy, the sea is waiting for you!",023_Toby1x_excited.mp3,2.42,3ee8ea181392bfc8daa1
+24,Toby1x,laugh,Mommy Toby!,024_Toby1x_laugh.mp3,1.76,4f04b8b6ae7f1c829dcf
+25,Mommy Toby,kind,"Good night, Toby. Tomorrow, we're going to the sea!",025_MommyToby_kind.mp3,3.13,4826a15937152d444637
+26,Mommy Toby,kind,"Now get some rest, children. You'll need it tomorrow.",026_MommyToby_kind.mp3,2.85,9a4185b0960b6afdd7b1
+27,Mommy Toby,whisper,Sweet dreams.,027_MommyToby_whisper.mp3,1.22,a1847ef73fe6bcf7c28a
+28,Mommy Toby,sleepy,Who is keeping a rooster in the bedroom?,028_MommyToby_sleepy.mp3,3.06,a16c87be5351f1112130
+29,Mommy Toby,kind,This rooster needs to go to sleep.,029_MommyToby_kind.mp3,2.0,e80dcaf9a375e3c27f82
+30,Mommy Toby,curious,"Toby, why can't you sleep?",030_MommyToby_curious.mp3,2.04,2f96212257768286fa44
+31,Mommy Toby,surprised,"Oh, sweetie. We would never leave you!",031_MommyToby_surprised.mp3,3.08,5bd3624fdbe85835b76c
+32,Mommy Toby,kind,The sea will wait for you. It isn't going anywhere.,032_MommyToby_kind.mp3,2.95,ce06cd2e9ab2aabf6dad
+33,Mommy Toby,whisper,"Of course. Can you hear it? Shh, shaa. Shh, shaa.",033_MommyToby_whisper.mp3,5.3,1b5d5fc4001777fc7eef
+34,Mommy Toby,whisper,They're asleep. So sweet.,034_MommyToby_whisper.mp3,2.52,f990df7e53326b6ab37e
+35,Mommy Toby,happy,"The sea! Oh, I can't wait, either!",035_MommyToby_happy.mp3,2.99,e36c65fdbcbcfb2851cd
+36,Mommy Toby,whisper,Is it morning yet?,036_MommyToby_whisper.mp3,1.4,95b818416cb1795344b5
+37,Mommy Toby,shy,"Oops! Sorry, dear. Good night.",037_MommyToby_shy.mp3,2.41,5c6830f427f6d7b29c8d
+38,Mommy Toby,sleepy,"Five more minutes, dear.",038_MommyToby_sleepy.mp3,1.84,2e8d07a41533b4d2b44c
+39,Mimi,happy,My bag is all packed.,039_Mimi_happy.mp3,1.57,d511cd411728f31f2f82
+40,Mimi,happy,Good night.,040_Mimi_happy.mp3,0.7,5f47292b8dceeb5b15c7
+41,Mimi,sleepy,No. We just turned off the light.,041_Mimi_sleepy.mp3,2.3,89653b8f81462486a341
+42,Mimi,sleepy,No.,042_Mimi_sleepy.mp3,0.97,e9109fb4a73f4c25ef37
+43,Mimi,sleepy,It feels a lot like night.,043_Mimi_sleepy.mp3,2.02,eb09797505130999e510
+44,Mimi,sleepy,"It's not morning. Go to sleep, Fufu.",044_Mimi_sleepy.mp3,3.17,0e47639b595c29902e4d
+45,Mimi,whisper,Shh!,045_Mimi_whisper.mp3,0.79,a641ded0922526f4b736
+46,Mimi,scared,"Toby, don't!",046_Mimi_scared.mp3,1.23,7c73293bc89d45bd4e53
+47,Mimi,sleepy,"Oh, no. It is not morning!",047_Mimi_sleepy.mp3,2.78,badaef4514d2e91efc57
+48,Mimi,kind,I'll wake you up before anyone else.,048_Mimi_kind.mp3,1.98,4ac59b471e7ddee3e1ac
+49,Mimi,sleepy,Finally.,049_Mimi_sleepy.mp3,1.03,48fb577a6c2d47e7a0e8
+50,Mimi,sleepy,"Not yet, Mommy Toby.",050_Mimi_sleepy.mp3,1.71,458ae9d282578303ff97
+51,Mimi,happy,"Toby, wake up! It's morning!",051_Mimi_happy.mp3,2.26,fcadc1a7b2839bbbbaff
+52,Mimi,surprised,What?,052_Mimi_surprised.mp3,0.71,8ee3b190b77ebe82ee05
+53,Mimi,excited,Then I'll do it! Cock-a-doodle-doo!,053_Mimi_excited.mp3,2.7,6704d0e260785195f8cc
+54,Mimi,laugh,Mommy Toby!,054_Mimi_laugh.mp3,1.85,d1c8e49fdd20a1434f6d
+55,Fufu,happy,"I'll sleep with one eye open, so I'm ready!",055_Fufu_happy.mp3,2.34,9ff0c30500b157a693b5
+56,Fufu,happy,Good night.,056_Fufu_happy.mp3,0.65,e76f0d413ce449639cf3
+57,Fufu,sleepy,Huh? Is it morning? To the sea!,057_Fufu_sleepy.mp3,2.85,1d32f57ba6b9799f7e5d
+58,Fufu,sleepy,Oh.,058_Fufu_sleepy.mp3,0.92,4be66e81e2bb34d63545
+59,Fufu,curious,Maybe the sun is lost.,059_Fufu_curious.mp3,1.61,226326b6a0c5787dbbad
+60,Fufu,excited,Mr. Sun! Over here!,060_Fufu_excited.mp3,1.92,752fd0dc7e3faa6dea2a
+61,Fufu,curious,How?,061_Fufu_curious.mp3,0.69,3fbef4320ee356e3e50b
+62,Fufu,excited,It's morning! To the sea!,062_Fufu_excited.mp3,2.06,a8dca27146e265490249
+63,Fufu,kind,I'll tickle your nose to wake you up!,063_Fufu_kind.mp3,1.8,78ed35c1618b90647e88
+64,Fufu,whisper,"I can hear it, too.",064_Fufu_whisper.mp3,1.35,0efda2f5da8e4b6d1324
+65,Fufu,sleepy,Shh.,065_Fufu_sleepy.mp3,1.01,42f93f389f717122035f
+66,Fufu,excited,It's morning! It really is this time!,066_Fufu_excited.mp3,2.78,4370d9d61f8d79e866a8
+67,Fufu,laugh,You asked us all night long!,067_Fufu_laugh.mp3,2.78,37890f1c1511ad2c5311
+68,Fufu,laugh,Mommy Toby!,068_Fufu_laugh.mp3,1.87,067f4538460e46d47885
+69,Fufu,happy,"Today I learned that we never leave you. So sleep well! When you wake up, we'll all be here!",069_Fufu_happy.mp3,5.54,bd5eb2b3efa77a9c44be
+70,Fufu,happy,Let's open Fufu's sticker book!,070_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+71,Fufu,curious,"Something fun is coming tomorrow! Your heart goes thump, thump. You...?",071_Fufu_curious.mp3,4.74,7b9e3829f8fd1209b93f
+72,Fufu,neutral,Can't wait.,072_Fufu_neutral.mp3,0.89,a399feb97207a4e37996
+73,Fufu,curious,"Cock-a-doodle-doo! In the morning, you hear the...?",073_Fufu_curious.mp3,3.08,1c13b05c3321ad95e125
+74,Fufu,neutral,Rooster crow.,074_Fufu_neutral.mp3,1.11,c3cff82cba25cfefd12a
+75,Fufu,curious,"We wait for you. We go together, every time. We...?",075_Fufu_curious.mp3,3.71,4fcd0f5f4ce183b9578f
+76,Fufu,neutral,Never leave you.,076_Fufu_neutral.mp3,1.13,b49a0bceaff355711dce

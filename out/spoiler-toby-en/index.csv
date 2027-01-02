@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,surprised,"Toby, Don't Tell the Ending!",,0,d2d3d664e2631ceeedeb
+2,Mimi,excited,Today we get to see The Rabbit and the Magic Door!,,0,4680d8104258c7498633
+3,Mimi,scared,"Don't answer that, Toby!",,0,fff1af9412762894a1b0
+4,Mimi,scared,A wolf? There's a wolf?,,0,7c619623a13665b20f6b
+5,Mimi,whisper,The rabbit is going into the woods.,,0,5e8bb3bdad75349f1b39
+6,Mimi,angry,Toby!,,0,9943f6614b543631f6e8
+7,Mimi,sad,"I can't be surprised, and I can't laugh. I know everything before it happens.",,0,5faf8b90347c19f70d1a
+8,Mimi,sad,Toby!,,0,626769f92282c9d43bf4
+9,Mimi,sad,I wanted to worry. Worrying is the fun part!,,0,15bce94df2871af629ee
+10,Mimi,excited,It's a field of glowing carrots!,,0,ee205c15869143dcb267
+11,Mimi,laugh,Then the ending you told us was your own dream!,,0,aea98bebbe75003a74fb
+12,Mimi,happy,"See? It's fun when you don't know, right?",,0,f1687ffd208492b3eb62
+13,Mimi,happy,That was the best ending ever!,,0,bff84725c7381ee0fa66
+14,Mimi,laugh,Don't fall asleep!,,0,c5ff620c917d5188c9ba
+15,Toby1x,proud,I've seen it before! I saw it yesterday! It's so good!,,0,a6dcf3ffda54d319cc42
+16,Toby1x,neutral,I won't tell. I can keep it in.,,0,834242bdb3ce242b9ae0
+17,Toby1x,excited,There is! They eat pie when the wolf... mmf!,,0,ab24dbb599a98b26677a
+18,Toby1x,scared,"No! I mean, yes! I mean, forget I said it!",,0,d1c534c02484dfb98768
+19,Toby1x,whisper,Watch this. There's going to be a big noise.,,0,08dff74a54be00aa9073
+20,Toby1x,whisper,I didn't say what noise!,,0,c0e9d70d204edf843112
+21,Toby1x,whisper,"In three seconds, you're all going to laugh.",,0,d901dee6dee30099a734
+22,Toby1x,excited,"Don't worry! It's the mommy rabbit inside, and they hug! The end!",,0,ebe52d0918f27ed73de8
+23,Toby1x,surprised,But I didn't want you to worry about the rabbit.,,0,e436a6845d17b0a4cfca
+24,Toby1x,sad,I spoiled the movie for everyone.,,0,4a1bbc4b6fc5fcfdf6c4
+25,Toby1x,surprised,What? It wasn't like that yesterday!,,0,e0a4388321831b633aa5
+26,Toby1x,shy,"I did! I saw it from the start, all the way to... um...",,0,1d620990221d27d9cef1
+27,Toby1x,shy,To the part where I fell asleep.,,0,2c3bbcdf56f9795cbd8a
+28,Toby1x,surprised,"Oh! I dreamed that Mom came to wake me up, and she hugged me!",,0,4b969a11346b8d231b39
+29,Toby1x,excited,"So I don't know the ending, either!",,0,8b5e47bc5ebc48a0769e
+30,Toby1x,scared,Who's behind that carrot? Somebody tell me!,,0,d451e332cb1c83d50240
+31,Toby1x,scared,"Oh, I can't stand it! Should I cover my eyes?",,0,c3ac5117789b328d8648
+32,Toby1x,excited,"So much fun! My heart is going thump, thump!",,0,6731f9750a61240bbfa0
+33,Toby1x,happy,"Aw, a nice wolf. I never knew that.",,0,62205177731636d3d765
+34,Toby1x,excited,"The ending? In the end, the... mmf!",,0,52f3ae593352245b7db3
+35,Toby1x,happy,The ending? You have to find out for yourself!,,0,9f4a05e2944909b7d866
+36,Toby1x,happy,I'll tell you just one thing. Don't fall asleep!,,0,017ecf7cabddab1f5127
+37,Toby1x,laugh,Don't fall asleep!,,0,ee791e755d77e4c06689
+38,Fufu,curious,Does the rabbit open the door?,,0,cb054e1a19bf06bbab91
+39,Fufu,whisper,The lights are down. It's starting.,,0,ebd72297dce3a1a6eff7
+40,Fufu,neutral,"Um. Now that you told us, it isn't funny.",,0,4a9e1f0ed810618609b6
+41,Fufu,scared,I'm so excited that my tail is all puffy!,,0,2d82a32e30aedc291a68
+42,Fufu,sad,Did you just give away the ending?,,0,5bf693f1e403a187515f
+43,Fufu,surprised,"The door opened, but it's not the mommy!",,0,08cffcc978a2382fd6e1
+44,Fufu,curious,To where?,,0,8778c043ebf695eb56de
+45,Fufu,happy,We can't tell you. You have to find out for yourself!,,0,3ae8416b9492d2b10877
+46,Fufu,whisper,Toby is fighting his own mouth.,,0,018dd2a8ac0e45b1f1b7
+47,Fufu,laugh,Don't fall asleep!,,0,c74135ccb0d0297da047
+48,Fufu,happy,Today I learned that an ending is the most fun when you don't know it. Let your friends find out for themselves!,,0,0e65314c6e7163fcff21
+49,Fufu,happy,Let's open Fufu's sticker book!,049_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+50,Fufu,curious,You already watched this movie yesterday. You've...?,,0,d3f3b7963a4d6ad83d24
+51,Fufu,neutral,Seen it before.,,0,b09ab24de698e5ebe5b4
+52,Fufu,curious,"Your friend is still watching, and you say how it ends. You...?",,0,0ab930ecad6142475729
+53,Fufu,neutral,Give away the ending.,,0,42164ea3b981a553992f
+54,Fufu,curious,Nobody tells you. You watch until you know. You...?,,0,2140f53a90a643a24b0b
+55,Fufu,neutral,Find out for yourself.,,0,29abe8aac927ae4f9a51
+56,Bao Bao,happy,I only want to know if there's an eating part.,,0,7d474fe62b32d7b72e3c
+57,Bao Bao,scared,Crash! Oh! It really was loud!,,0,6450dd7552ab4161197b
+58,Bao Bao,scared,The rabbit is at the door. Will it open?,,0,dbde8607a10086483997
+59,Bao Bao,surprised,Huh? Wait. Look at the screen.,,0,54d17c455fcb07cea487
+60,Bao Bao,curious,"Toby, did you really see it?",,0,ace552bf9fef1a6dcc51
+61,Bao Bao,whisper,Shh. There's more. It isn't over.,,0,249101a6061f7b7bcb7b
+62,Bao Bao,surprised,It's the wolf! The wolf brought a pie for the rabbit!,,0,e86c940504d1928ec834
+63,Bao Bao,happy,"Good job, Toby!",,0,15fde98f64fdf10073b3
+64,Bao Bao,laugh,Don't fall asleep!,,0,21f2be7dfd88e492871f
+65,Kiki,excited,"Hi, everyone! I'm going to the next show! Is it good? How does it end?",,0,412990cb3b6c682148d5
