@@ -1,0 +1,27 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,ปกติ,เอี๊ยด!,001_Fufu_neutral.mp3,0.56,98983e1702fbcfa97177
+2,Fufu,ตื่นเต้น,เอี๊ยด!,002_Fufu_excited.mp3,0.65,1d4977c704c8aaa5fa8d
+3,Fufu,ปกติ,เอี๊ยด เอี๊ยด,003_Fufu_neutral.mp3,0.91,4e41b106721c81300cc7
+4,Fufu,ปกติ,เอี๊ยดดด,004_Fufu_neutral.mp3,0.6,d8c33e465e21875ead11
+5,Fufu,ตกใจ,เอี๊ยด,005_Fufu_surprised.mp3,0.67,f64cbc42bc8f9b7221fc
+6,Fufu,ตื่นเต้น,วันนี้ฟูๆ ได้เรียนรู้เรื่อง เสียงเอี๊ยด! เรื่องที่เคยอาย อาจช่วยเพื่อนได้นะ,006_Fufu_excited.mp3,4.85,047b10e7b2c34c8af1d2
+7,Fufu,ตกใจ,ฟูๆ ติดมาจากครูนี่เอง!,007_Fufu_surprised.mp3,2.09,4a21062a8ec0815f6f72
+8,Fufu,ตกใจ,ฟูๆ... ติดมาจากครูนี่เอง!,008_Fufu_surprised.mp3,2.31,6fc7ee8bf6da05817d2e
+9,Fufu,ตกใจ,อ้าว หยุดไม่ได้,009_Fufu_surprised.mp3,1.28,84a4c92093cb866e3b42
+10,Fufu,ใจดี,ฝันดีนะ,010_Fufu_kind.mp3,0.84,50407fa3269ed0ad4d56
+11,Kiki,หัวเราะ,เอี๊ยด! เอี๊ยด!,011_Kiki_laugh.mp3,1.59,6f9064b680e4a65bc824
+12,Kiki,ตื่นเต้น,เอี๊ยด! เอี๊ยด!,012_Kiki_excited.mp3,1.07,f2b20dcf604fb49b9e4a
+13,Kiki,ตื่นเต้น,เอี๊ยด เอี๊ยด!,013_Kiki_excited.mp3,0.93,f182c24ed738af731541
+14,Kiki,ตกใจ,เอี๊ยด! เอี๊ยด!,014_Kiki_surprised.mp3,0.98,37cc9ea47c96c8cf847c
+15,Kiki,ตื่นเต้น,ทำไมมันสนุกอย่างนี้,015_Kiki_excited.mp3,1.76,ec430785bc69edfa2e99
+16,Kiki,ง่วง,ใครฮัมเพลง,016_Kiki_sleepy.mp3,1.49,e8a2704853d403a44c3f
+17,Kiki,สงสัย,เอ๊ะ,017_Kiki_curious.mp3,0.42,be9940cd853c8a6d8161
+18,Kiki,ภูมิใจ,ตู้ม!,018_Kiki_proud.mp3,0.7,ca178dd5f96a7391a588
+19,Mimi,กลัว,โทบี้กับกิกิ อยู่ในนั้นนะ,019_Mimi_scared.mp3,2.14,c80661ad95e8ba821585
+20,Mimi,กลัว,โทบี้ กับกิกิ อยู่ในนั้นนะ,020_Mimi_scared.mp3,2.12,47cbd53302889ce8caca
+21,Mimi,กลัว,โทบี้กับกิ กิ อยู่ในนั้นนะ,021_Mimi_scared.mp3,2.51,77ab50f9c1a872625d1e
+22,Mimi,กลัว,โทบี้กับกิๆ อยู่ในนั้นนะ,022_Mimi_scared.mp3,1.95,d0bdb36d3497a9207c08
+23,Mimi,ตกใจ,โทบี้กับกิกิ อยู่ในนั้นนะ,023_Mimi_surprised.mp3,1.94,17af3aea396be1c4bf6d
+24,Bao Bao,สงสัย,พอถึงโลกใบโต ก็วนกลับไปใหม่,024_BaoBao_curious.mp3,2.96,2e9fac2ee5db3ca5a727
+25,Bao Bao,ดีใจ,คิดถึงซาลาเปา,025_BaoBao_happy.mp3,1.49,371202aae7afa1228ca4
+26,Bao Bao,ภูมิใจ,หม่ำ,026_BaoBao_proud.mp3,0.65,0884fe4c7b88f15f5e28
