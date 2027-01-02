@@ -1,0 +1,74 @@
+Toby1x
+<excited> Toby, Hit the Brakes!
+<excited> Yay! I'm the fastest runner!
+<proud> Easy!
+<scared> I can't stop! I can't stop!
+<sleepy> Phew, phew. My legs won't listen to me!
+<excited> Here I go!
+<scared> Whoa! No brakes!
+<sad> I've gone back to the start five times.
+<sad> I'm the fastest, but I never get there.
+<curious> How are you so good at stopping?
+<surprised> Breathe in? I always forget to breathe!
+<proud> Don't think! Just lean, and your legs will follow.
+<excited> Yes! You teach me to brake. I'll teach you to start.
+<neutral> Walk, walk, walk.
+<surprised> Hup! I stopped! I really stopped!
+<excited> Your turn. Lean forward!
+<excited> That's it! Go, go, go!
+<happy> We're ready! But this time, we go together.
+<cheer> Ollie, lean!
+<excited> We made it!
+<laugh> Ollie was my brakes!
+<excited> Now you play, Kiki! I'll be the caller!
+<excited> Green light!
+<laugh> I forgot to say red light!
+<cheer> Kiki! Red light!
+
+Kiki
+<excited> Let's play red light, green light! I'll be the caller!
+<happy> Remember, green means go, and red means stop. If you move on red, you go back!
+<excited> Ready? Green light! Red light!
+<laugh> You ran past the finish line! But it was a red light. Go back!
+<surprised> Ollie, you didn't even move!
+<excited> Let's try again. Green light!
+<happy> Red light!
+<laugh> Toby, go back to the start.
+<laugh> That's because you never started!
+<curious> What are you two up to? Are you ready?
+<happy> All right! Green light!
+<excited> Red light!
+<surprised> You both stopped! That was perfect!
+<excited> Green light! Red light. Green light!
+<happy> Well done! You crossed the line together!
+<happy> I'd say you make a good team!
+<proud> No problem. I can run, and I can brake.
+
+Ollie
+<shy> I'm not very fast. But I'll try.
+<surprised> Oh! Did we start?
+<shy> I was getting ready to get ready.
+<happy> I can stop! I'm very good at stopping!
+<sad> Me neither. The red light always comes before I go.
+<neutral> I listen first. Then I breathe in, and my body stops.
+<curious> And how do you start so fast?
+<kind> Shall we teach each other?
+<neutral> Walk slowly first. When I say red, breathe in.
+<happy> Red!
+<scared> I'm leaning. I'm leaning. I'm going to fall!
+<surprised> Oh, my! I'm running! The wind is in my ears!
+<cheer> Toby, breathe!
+<excited> We made it!
+<laugh> And Toby was my engine!
+<surprised> Where is she going?
+<cheer> Kiki! Red light!
+
+Fufu
+<happy> Today I learned to make a good team. We are good at different things, so we can help each other get there!
+<happy> Let's open Fufu's sticker book!
+<curious> Green means go. Red means stop. This game is called...?
+<neutral> Red light, green light.
+<curious> You are going very fast, and you want to stop. You...?
+<neutral> Brake.
+<curious> One helps you go. One helps you stop. Together, they...?
+<neutral> Make a good team.
