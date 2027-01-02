@@ -1,0 +1,77 @@
+Ollie
+<neutral> Ollie Needs Some Alone Time
+<neutral> That was so much fun. But now I'd like to be alone for a while.
+<kind> Mm-hm. Just for a little bit. I'll be back.
+<happy> What a nice breeze.
+<curious> Huh? Does this bamboo have ears?
+<neutral> I must be seeing things.
+<surprised> The bamboo sneezed!
+<neutral> Kiki, Toby, Fufu. You can come out.
+<curious> Mad about what?
+<surprised> That's not it at all! I love it.
+<neutral> Hmm. How can I explain?
+<curious> Toby, how do you feel when you play with lots of friends?
+<neutral> For me, it's fun, but my energy goes down, little by little.
+<shy> When it's almost gone, I need some quiet to recharge.
+<happy> Yes. A flashlight isn't mad at anyone. It only needs to recharge.
+<happy> That's it! You said it better than I did.
+<kind> Right at the start of the path. I like knowing you're there.
+<neutral> About as long as three bird songs.
+<excited> Everybody! I'm all full again!
+<excited> Twelve, thirteen, and fourteen, too!
+<happy> Sure. We can sit side by side and not say a word.
+<excited> All charged up!
+
+Toby1x
+<excited> Ollie, let's play game number twelve!
+<surprised> Alone?
+<whisper> Or sad. When you're sad, you want to be alone.
+<excited> Then we have to sneak after him!
+<whisper> Everybody, walk softly. Be a bamboo.
+<whisper> He's talking to himself! Oh, no!
+<whisper> My nose is so itchy.
+<surprised> Ah, ah, achoo!
+<sorry> Ollie, you're mad at me, aren't you? I'm sorry!
+<sad> I don't know. I'm just sorry to be safe!
+<excited> Full of energy! I want to play more!
+<neutral> Then I won't sneak after you anymore.
+<curious> But where should I wait? Can I be close by?
+<whisper> When it's this quiet, I can hear the wind, too.
+<whisper> Fufu, I think I'm recharging, too.
+<excited> Yay! Game number twelve?
+<excited> All charged up!
+
+Kiki
+<excited> And then game number thirteen!
+<whisper> Toby, is he mad at us?
+<scared> That's the most worrying kind of smile!
+<whisper> I'm a stripy bamboo.
+<whisper> Don't move!
+<shy> Um, the bamboo has a cold.
+<sad> Or don't you like playing with us anymore?
+<surprised> Just like a flashlight!
+<curious> How long does it take to recharge?
+<happy> Okay! I'll count the songs!
+<whisper> I never knew that bamboo could sing.
+<curious> Ollie, next time, can I come and recharge, too?
+<excited> All charged up!
+
+Fufu
+<curious> But he was smiling.
+<whisper> I'm a fluffy bamboo.
+<whisper> That was close.
+<curious> Then why do you want to be alone?
+<happy> Oh! You're not leaving us. You're filling up, so you can play with us again!
+<whisper> That's one.
+<whisper> That's two.
+<whisper> And that's three.
+<happy> That's being alone together!
+<excited> All charged up!
+<happy> Today I learned that some friends need quiet time to recharge. It doesn't mean they're mad at us!
+<happy> Let's open Fufu's sticker book!
+<curious> Nobody else is near, and it's nice and quiet. You want to...?
+<neutral> Be alone.
+<curious> You tiptoe behind a friend and try not to be seen. You...?
+<neutral> Sneak after.
+<curious> Your energy is low, so you rest until you're full again. You...?
+<neutral> Recharge.
