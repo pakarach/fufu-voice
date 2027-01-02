@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Up in the Plane,,0,d7c46033e429dff6b33a
+2,Mr. Geo,happy,"Today, we're flying in a plane.",,0,ff398a32b10b731843f5
+3,Mr. Geo,happy,It's called Up in the Plane.,,0,eae174d3f8158e12fd91
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's fly up and see the sky!,,0,8ff3992b8b5e501c5102
+6,Mr. Geo,curious,"Listen! Zoom, zoom! What will we ride?",,0,6fdc4cdbc36338123d2a
+7,Mr. Geo,kind,Sit down and buckle up! Click!,,0,e28fcdd4406880e9e50f
+8,Mr. Geo,excited,"Run, run, and up we go! Zoom!",,0,8037d75360162fa1c44b
+9,Mr. Geo,curious,It is white and floats beside us. What is it?,,0,d02cdb6e5f8b89ce1734
+10,Mr. Geo,kind,"Blow the cloud! Whoosh, whoosh!",,0,e0e8f0c4593274b31f1e
+11,Mr. Geo,happy,"Bye-bye, cloud!",,0,ac03e355e878d15f0eaa
+12,Mr. Geo,excited,Lean this way! Lean that way!,,0,a2ad574c1e9ce4895fab
+13,Mr. Geo,curious,It has wings just like a plane. What is it?,,0,e95df4a1d284826505c4
+14,Mr. Geo,kind,Flap your wings at the bird!,,0,b885db26a972732c3a28
+15,Mr. Geo,happy,"Bye-bye, bird!",015_MrGeo_happy.mp3,1.06,e647785a881304dee5dc
+16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
+17,Mr. Geo,excited,"The wind is strong! Shake, shake!",,0,44cf6e97d8d18e750d6c
+18,Mr. Geo,curious,It is a big curve with many colors. What is it?,,0,fc49624d87b3186ee3be
+19,Mr. Geo,kind,Draw the rainbow! Whoosh!,,0,37b11195e32a3c9b61bb
+20,Mr. Geo,happy,"Bye-bye, rainbow!",,0,a8f2d550703b258507ee
+21,Mr. Geo,excited,Higher! Higher! Higher!,,0,6b6954a27dc27813f95d
+22,Mr. Geo,curious,It is round and floats up to the sky. What is it?,,0,b79f3f8b8d3c41b678c4
+23,Mr. Geo,kind,Wave to the balloon!,,0,0da1f9f8a148279be23b
+24,Mr. Geo,happy,"Bye-bye, balloon!",024_MrGeo_happy.mp3,1.19,3bfe43e6c844db1f1eb2
+25,Mr. Geo,excited,We landed safely!,,0,61fc461485174b37d3e6
+26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a cloud. Which one is it?,,0,a7f664cd07c4244ebc8f
+28,Mr. Geo,curious,We saw a bird. Which one is it?,,0,1e4b71d6ee98403228bf
+29,Mr. Geo,curious,We saw a rainbow. Which one is it?,,0,cf7094b76f522e386d6d
+30,Mr. Geo,curious,We saw a balloon. Which one is it?,,0,ef6b3edc4d20271938f6
+31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
+33,Mr. Geo,proud,I can see the clouds without a plane!,,0,29ce0416263e95c59cd6
+34,Mr. Geo,laugh,All planes may land now! Bye-bye!,,0,dcc9af8567512b14513b
+35,Ollie,excited,The airport! Ollie is going to fly!,,0,afe43877b69f25c6796e
+36,Ollie,excited,A plane!,036_Ollie_excited.mp3,1.07,462180ee790e215c1b83
+37,Ollie,curious,Stop! What is that?,,0,0bcb1abf2dfc5e79d12e
+38,Ollie,excited,A cloud!,038_Ollie_excited.mp3,1.11,e207c9fea4d6927b3533
+39,Ollie,excited,A bird!,039_Ollie_excited.mp3,0.99,b16e4ea72ffc1d981616
+40,Ollie,laugh,It flies better than Ollie!,,0,7aa4215c40a24d92c617
+41,Bao Bao,excited,A plane!,,0,87ba731f7daaa788d8f8
+42,Bao Bao,excited,A cloud!,,0,e4bb53c9fef7c46c56b8
+43,Bao Bao,laugh,Bao Bao wants to sit on it!,,0,427d5846a7ccf9503021
+44,Bao Bao,curious,Look over there! What is it?,,0,ef0d7aad738510d0b94b
+45,Bao Bao,excited,A bird!,,0,262d894db4da5cf6ee9a
+46,Mimi,curious,"Stop, stop! Something else!",,0,ae6c9d06f9fed8aa2ff3
+47,Mimi,excited,A rainbow!,,0,c8b7287d02ecbf3673f4
+48,Mimi,excited,A balloon!,048_Mimi_excited.mp3,1.04,f2db0b911f0ce4127d74
+49,Mimi,laugh,Who let go of it?,,0,feebdaaa24964e1ffc04
+50,Toby1x,excited,A rainbow!,,0,dcf4391ef5f1b9b2b65e
+51,Toby1x,laugh,Let's slide all the way home!,,0,705c4f7b59fc954f83b6
+52,Toby1x,curious,Look! Something is in our way!,,0,f080dacfb6a45c23442c
+53,Toby1x,excited,A balloon!,,0,a8e027deda97fbe45aaa
+54,Kiki,excited,Hooray! We made it!,,0,9cf690dcf485c2f5575e
+55,Kiki,excited,Here! The cloud!,,0,57b5e4f468b887052665
+56,Kiki,excited,Here! The rainbow!,,0,5d6f6c03e491c9401e54
+57,Fufu,excited,Hooray! We made it!,,0,4978746487dda0ce026c
+58,Fufu,excited,Here! The bird!,,0,83617df9fa0d196469c2
+59,Fufu,excited,Here! The balloon!,,0,7890d2bf6bd2115061a8
+60,Fufu,laugh,Mr. Geo is the airport tower!,,0,c3c91e47a8043c826377

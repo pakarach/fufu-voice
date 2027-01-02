@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Train to the Mountain,,0,831a27f71561619b9497
+2,Mr. Geo,happy,"Today, we're riding the train to the mountain.",,0,b157096fe7305bb3cd53
+3,Mr. Geo,happy,It's called The Train to the Mountain.,,0,278d2b870ee02a87cfc1
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's go to the mountain. Here comes the train!,,0,6e4852dbb447981e60bd
+6,Mr. Geo,curious,"Listen! Choo-choo, choo-choo! What will we ride?",,0,908a22a15e4550f3f8ec
+7,Mr. Geo,kind,All aboard! Sit down safely!,,0,b568c87831aef8ef7e37
+8,Mr. Geo,excited,Make train wheels with your arms! Choo-choo!,,0,8fe98cd7281951c119b5
+9,Mr. Geo,curious,It is fluffy like a cloud. What is it?,,0,8ccb5653eedfccd424e7
+10,Mr. Geo,kind,"Say hello to the sheep! Baa, baa!",,0,c6a729039d116d1c23c1
+11,Mr. Geo,happy,"Bye-bye, sheep!",011_MrGeo_happy.mp3,0.98,6f26f37c2e38d20d19f7
+12,Mr. Geo,excited,Into the tunnel! Duck your head!,,0,8b24866c034f59018f18
+13,Mr. Geo,curious,It is much slower than a train. What is it?,,0,58c5a53070c3ccbe330e
+14,Mr. Geo,kind,"Go slow, like the snail!",,0,e3002887d1a3e90df514
+15,Mr. Geo,happy,"Bye-bye, snail!",015_MrGeo_happy.mp3,1.11,efdf4fff65a59b5e31e3
+16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
+17,Mr. Geo,excited,Up the mountain. Choo... choo... slowly!,,0,9b2966bf1c0c19ad8c5f
+18,Mr. Geo,curious,It lives in the forest and has round ears. What is it?,,0,5fc0eb8cda6a9ea9e23d
+19,Mr. Geo,kind,Give the bear a big air hug!,,0,94b2ba0358096b606e0e
+20,Mr. Geo,happy,"Bye-bye, bear!",,0,8dadbd84f1a28bc22e64
+21,Mr. Geo,excited,"Down we go! Choo-choo, fast!",,0,5dabd65b09bb9eb257a8
+22,Mr. Geo,curious,It tells us when the train comes. What is it?,,0,c03dbaaf66cf7989bbe4
+23,Mr. Geo,kind,"Swing like a clock! Tick, tock!",,0,399a28f6182beb62327b
+24,Mr. Geo,happy,"Bye-bye, clock!",024_MrGeo_happy.mp3,0.99,aff222532229bf60d5a4
+25,Mr. Geo,excited,We are on the mountain!,,0,ee02be99f7fb8465f107
+26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a sheep. Which one is it?,,0,edeef28f7df257bfaf85
+28,Mr. Geo,curious,We saw a snail. Which one is it?,,0,9f916b011eab41ddd506
+29,Mr. Geo,curious,We saw a bear. Which one is it?,,0,c573d11570c86d2016fe
+30,Mr. Geo,curious,We saw a clock. Which one is it?,,0,efae2b98ba2153b01a70
+31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
+33,Mr. Geo,surprised,I bumped my head in the tunnel!,,0,c231ae5f188b9d4128fd
+34,Mr. Geo,laugh,I'll fold it three times! Bye-bye!,,0,a28c35c10b1bf93f3281
+35,Toby1x,excited,A train station! So exciting!,,0,bda70a33988b397fee7d
+36,Toby1x,excited,A train!,036_Toby1x_excited.mp3,0.94,6bdce96e05d03883cd0b
+37,Toby1x,curious,Stop! What is that?,,0,ae22d2b49312e8166871
+38,Toby1x,excited,A sheep!,,0,498405f46ccbf66b0992
+39,Toby1x,excited,A snail!,,0,2b2dd8274ff5d61c6236
+40,Toby1x,laugh,Toby fell asleep waiting!,,0,cc6ce8ae5483c37884ed
+41,Bao Bao,excited,A train!,,0,3a16454499785cf30cb5
+42,Bao Bao,excited,A sheep!,042_BaoBao_excited.mp3,0.98,156cada6b45b48117126
+43,Bao Bao,laugh,Be careful near the train tracks!,,0,7af9f8f2192a0c280dc9
+44,Bao Bao,curious,Look over there! What is it?,,0,ef0d7aad738510d0b94b
+45,Bao Bao,excited,A snail!,045_BaoBao_excited.mp3,1.23,b66747b8a8b8b70e5bd0
+46,Fufu,curious,"Stop, stop! Something else!",,0,d26a97a6f2ec1db81593
+47,Fufu,excited,A bear!,047_Fufu_excited.mp3,1.04,2cadfb72d81be1de0b5a
+48,Fufu,laugh,It came to say goodbye to us!,,0,dcc4b34bc01b0f2bdc45
+49,Fufu,excited,A clock!,049_Fufu_excited.mp3,0.92,7f06f79860d0082339d6
+50,Kiki,excited,A bear!,050_Kiki_excited.mp3,1.03,7eeec660688e7af49b49
+51,Kiki,curious,Look! Something is in our way!,,0,c4dc46d5de49ff769e2e
+52,Kiki,excited,A clock!,,0,9813b22c75a138b46ad3
+53,Kiki,laugh,Tick-tock! Right on time!,,0,25558dc1829962fba056
+54,Ollie,excited,Hooray! We made it!,,0,b51dd861d773e32d7dfd
+55,Ollie,excited,Here! The sheep!,,0,372f00938b2b1c778ea7
+56,Ollie,excited,Here! The bear!,,0,a5f1cdafddcfe9b44daf
+57,Mimi,excited,Hooray! We made it!,,0,8fa9069903a935089fcb
+58,Mimi,excited,Here! The snail!,,0,5098dc6ffc2d762e0543
+59,Mimi,excited,Here! The clock!,,0,c25afb8d41e15fb2b90b
+60,Mimi,laugh,You have to fold your neck first!,,0,b10badad079c3b0aed55

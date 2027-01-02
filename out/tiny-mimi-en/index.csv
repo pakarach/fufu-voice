@@ -1,0 +1,62 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,surprised,Ollie's Great Big House,,0,e0772d78b20d51421881
+2,Mimi,surprised,Wow! It's so big! Everything is so big!,,0,fc964bc715add7eb4ab4
+3,Mimi,happy,That cup is as big as my bathtub!,,0,47cdd8201831b28c22cc
+4,Mimi,laugh,I feel as tiny as an ant!,,0,274d663674d3e7438298
+5,Mimi,happy,"No, no. It's fun!",,0,47f44888592a34a5f225
+6,Mimi,neutral,I'd like to look at that book. Hup!,,0,39ae334088625a33929d
+7,Mimi,neutral,Hup! Hup! It's out of reach.,,0,7bdffecc1bec72f40fec
+8,Mimi,shy,"Um, yes. It's new.",,0,5e2dcbdee1fbf1285e11
+9,Mimi,scared,I'd better stand. That sofa is as high as a wall!,,0,40b805b8313b18b73e93
+10,Mimi,surprised,That's a cup? I thought it was a fire bucket!,,0,63169463490cd810fe17
+11,Mimi,shy,I'm not very thirsty.,,0,b185c1644fd4bccd63ee
+12,Mimi,happy,I love it!,,0,eeee524662367c0a3459
+13,Mimi,shy,Because I can't reach! Everything is too high!,,0,c99a84887e62944587db
+14,Mimi,shy,Mm-hm. I was shy about being so small.,,0,0f485c254f11a040803f
+15,Mimi,surprised,Really? You never told me!,,0,7e8ada8d0cdc78ccf068
+16,Mimi,laugh,"We're just the same, Ollie!",,0,f00ef7adb1bd9e019cb4
+17,Mimi,happy,Oh! It's just right!,,0,717b61f353022cb626da
+18,Mimi,excited,"I can hold this one! May I have some water? I'm really, really thirsty!",,0,90b33697a982caa722fc
+19,Mimi,kind,"Thank you, Ollie. I'll find you a big, strong chair for my house, too.",,0,22c815a4604058774a3a
+20,Mimi,excited,"My turn! I want to slide, too!",,0,b017218ff2e14cefc72f
+21,Ollie,happy,Welcome to my house!,,0,a782ed302d8123542a25
+22,Ollie,happy,"Well, everyone here is an elephant.",,0,aad14c694d2fda5ffcbf
+23,Ollie,curious,Is that bad?,,0,8a6d7e9c29c0c19f664d
+24,Ollie,happy,"Then please, make yourself at home!",,0,7a92b5a612ec8aeea2f9
+25,Ollie,happy,"Is that a new dance, Mimi? How cute!",,0,19e7125f366422439f2a
+26,Ollie,happy,Have a seat on the sofa. It's so soft!,,0,02be71ccdcf34b37cb68
+27,Ollie,curious,Are you thirsty? I got you some water.,,0,9585ca6822d1a9d57b3a
+28,Ollie,sad,Don't you want any?,,0,8a55cdfa61127ebf99d9
+29,Ollie,sad,She won't sit. She won't drink. She won't touch a thing.,,0,beac185b4806eca6f8fe
+30,Ollie,sad,I think she doesn't like my house.,,0,31df5ad2543545b53738
+31,Ollie,sad,My house is too big. My friends can't feel at home here.,,0,23d20f70f04da0a58296
+32,Ollie,sad,No. But she said no to everything.,,0,b5935ce2701d2edff1c5
+33,Ollie,surprised,Oh?,,0,c9e8c6e256d9e7ab5767
+34,Ollie,curious,"Then why didn't you sit down, or drink some water?",,0,f7756f22f362d6a32490
+35,Ollie,surprised,So that dance was you trying to reach?,,0,b7e218fc4e8e224b0d57
+36,Ollie,kind,"Oh, Mimi. I didn't think of it. I've always been big.",,0,1c6cdb411a06972245ad
+37,Ollie,shy,"When I go to your house, I'm always scared I'll break a chair.",,0,083cc46a017edcf83a73
+38,Ollie,shy,I was shy about being so big.,,0,7dacda98793086d4ba3b
+39,Ollie,excited,Wait right here! I have an idea!,,0,cdd88fcb1f11c6216fe2
+40,Ollie,happy,"This is my cushion from when I was a baby. Try it, Mimi.",,0,da9f81bfdf79de72d65c
+41,Ollie,happy,And this was my baby cup.,,0,f317708055b2902be76c
+42,Ollie,kind,This cushion is yours now. You'll always have a place that's just right.,,0,ec1792bc990eb606a8d0
+43,Ollie,happy,The sofa! It's just right for sliding!,,0,d2d1f83ba40ea3607e64
+44,Ollie,laugh,"Me, too! Hold on, the house is going to shake!",,0,7c8d77a39b13f3c9ecc2
+45,Fufu,happy,"Hello! I came to play, too!",,0,91bb131514d84adb9963
+46,Fufu,excited,"Wow! I'm climbing the sofa! Hup! Oh, I slid down!",,0,b19f71e80e9ae9562191
+47,Fufu,curious,"Ollie, why do you look so sad?",047_Fufu_curious.mp3,2.16,84da2b473059721c43f1
+48,Fufu,curious,Did Mimi say that?,,0,7cb1d3e64d00de8b4005
+49,Fufu,happy,Then let's ask her! Mimi! Do you like Ollie's house?,,0,785ac8097378dd4c0f2d
+50,Fufu,laugh,"Ha, ha! One is shy about being small, and one is shy about being big!",,0,5d9e67c82aa6fb04bcfc
+51,Fufu,laugh,You said you weren't thirsty!,,0,d6cb6200bc84320b5ab0
+52,Fufu,curious,What about me? What's just right for me?,,0,6a9d0c893fe4f82dc0ae
+53,Fufu,excited,That's right! Hup! Whee!,,0,2c4e9e04303297289a49
+54,Fufu,happy,"Today I learned what it means to be just right. We're all different sizes, and when we tell each other, we can find a place that fits!",,0,a4f01777db1afab8915e
+55,Fufu,happy,Let's open Fufu's sticker book!,055_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+56,Fufu,curious,"It's very, very small, just like an ant. It's...?",,0,b171b82813f22166224b
+57,Fufu,neutral,Tiny.,,0,1b28889fd30f1dd3a885
+58,Fufu,curious,"You stretch and stretch, but you can't get it. It's...?",,0,1cfeaec635cfc4be0073
+59,Fufu,neutral,Out of reach.,,0,27b708617edd6858fe71
+60,Fufu,curious,"It's not too big, and it's not too small. It's...?",,0,c96f240b4210ab1ee4f7
+61,Fufu,neutral,Just right.,061_Fufu_neutral.mp3,0.96,147c3ded8074117bdc09

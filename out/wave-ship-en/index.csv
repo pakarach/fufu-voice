@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,sad,The Ship That Never Waves Back,,0,88a5b0e5527066ce730f
+2,Kiki,excited,We made it to the harbor just in time! The ship is leaving!,,0,86e07aa42ae92d3c9fa9
+3,Kiki,happy,"Not to see it. To wave at it! Hello, ship! Bye-bye, ship!",,0,4136da766437c5735e4c
+4,Kiki,sad,It didn't wave back. Again.,,0,2ac558d1ff074c11561e
+5,Kiki,neutral,Nine. I come here every single morning.,,0,6b46e794fa0ab9f46028
+6,Kiki,sad,"Not once. Up on the ship, nobody noticed me.",,0,72b160a9fc893115487f
+7,Kiki,excited,"Then we need a bigger wave! Fufu, Ollie, help me!",,0,956e992b7e0018e79ca9
+8,Kiki,excited,"One, two, three, wave!",,0,5b800580c763b10c1df3
+9,Kiki,curious,Did they see us? Did they see us?,,0,1e7da31941891ebe0e10
+10,Kiki,angry,That's it. I'm done waving. That ship has no manners!,,0,3097fd90dc27addcbbce
+11,Kiki,neutral,No. I'm just going to stand here like this.,,0,dceeea00205cb8504102
+12,Kiki,angry,I'm not looking at the ship. I'm looking at the birds.,,0,a6ebc85cf8dd7cfcc457
+13,Kiki,curious,Is it broken?,,0,d451357750b69504686d
+14,Kiki,shy,"That's me. Captain, you saw me?",,0,9ccc2f0ee0f1054b7f74
+15,Kiki,curious,You did? Then why didn't you wave back?,,0,69df4994ebc035a76fbc
+16,Kiki,surprised,Oh!,016_Kiki_surprised.mp3,0.55,0eef9a4f6593d2ec906d
+17,Kiki,sad,I heard it every day. But I didn't know it was my answer.,,0,4078bb583bff1c4afbe9
+18,Kiki,shy,Does it really mean that much?,,0,a7633c300c56a4e9bbf6
+19,Kiki,excited,"Then get back on your ship, Captain! I'll give you my biggest wave ever!",,0,c31f6f813bdb359a905a
+20,Kiki,excited,"Bye-bye, Captain! Have a good trip!",,0,8859375b9b7b5c2b5aed
+21,Kiki,laugh,It waved back! The ship waved back at me!,,0,e174c01a9ccf07bb42fc
+22,Kiki,happy,I have one more question. Who is the lighthouse winking at?,,0,c1428b09d35543143141
+23,Kiki,excited,"Hello, lighthouse!",,0,d3d16a9631d0d83678e5
+24,Ollie,curious,You ran all this way to see the ship?,,0,828eaadd22b2f9b4319d
+25,Ollie,curious,Again? How many days have you come?,,0,86924e70255e0d3d5fbc
+26,Ollie,kind,Maybe you're so small that they can't see you.,,0,67835d6d8b4eb3840cf2
+27,Ollie,happy,And I'll wave my trunk and my ears!,,0,4859cc96a5f35cee1ab6
+28,Ollie,surprised,Oops! I almost blew my own hat off!,,0,3cb34cd0457820fc40ff
+29,Ollie,whisper,"Fufu, Kiki says no more waving, but still came to the harbor.",,0,56776e2b758398a5c912
+30,Ollie,curious,That's funny. The ship isn't leaving today.,,0,0af0cfb94ec0092037a5
+31,Ollie,surprised,Someone is coming down from the ship! He looks so worried!,,0,a7852f3508ae81a9010c
+32,Ollie,whisper,"Kiki, he means you!",,0,b223c5453fef82d3628c
+33,Ollie,surprised,The ship's horn! I thought the ship just did that!,,0,c957dce08e0aebde4515
+34,Ollie,excited,Listen! Listen!,,0,5e304f3bafcf47a696b8
+35,Ollie,laugh,"Oh, Kiki! Tomorrow we'll have to wave at the lighthouse, too!",,0,a16ecd19bc1d17f6f8b8
+36,Ollie,excited,"Hello, lighthouse!",,0,402c61e2e792f9416839
+37,Fufu,happy,"Wow, you wave with both hands!",,0,d822aaa562998e82230d
+38,Fufu,surprised,"Nine days! And nobody waved back, not even once?",,0,6fe48201ab251dfc7a4f
+39,Fufu,excited,"I'll wave my tail, too!",,0,5b9b69a1263fcb82648e
+40,Fufu,happy,"Your ears are making a big wind, Ollie!",,0,7365294fdd0a9b994147
+41,Fufu,sad,The ship is far away now. Nobody waved.,,0,16c1cb8edf0a7238d1f2
+42,Fufu,curious,It's a new morning. Aren't you going to your spot?,,0,f4886903f0c4b48c95a5
+43,Fufu,whisper,"Mm-hm. And is peeking at the ship, too.",,0,ac34806dd20f7785a864
+44,Fufu,curious,It's always gone by now.,,0,ac951ac8cb0717f73213
+45,Fufu,surprised,Huh? Every morning?,,0,3f867a3208a75e9c1ad1
+46,Fufu,curious,What way?,,0,7bfb65d96537abc6ace6
+47,Fufu,happy,"Kiki, the ship is leaving. Get ready!",,0,9c4bc431a38de3ebcd2f
+48,Fufu,happy,It's been waving back for ten whole days.,,0,2aa282baead73930f1cd
+49,Fufu,excited,"Hello, lighthouse!",,0,4d4e127c21779f41caa1
+50,Fufu,happy,Today I learned that a little wave can mean a lot. And some friends answer in their own way!,,0,38c7f267ef3daeb7c795
+51,Fufu,happy,Let's open Fufu's sticker book!,051_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+52,Fufu,curious,"Ships come to stop here, and there's a lighthouse. It's a...?",,0,63ed7257e697512691fc
+53,Fufu,neutral,Harbor.,053_Fufu_neutral.mp3,0.64,f56c4a3dd49ea6fd3d19
+54,Fufu,curious,"You did it again and again, but no one turned to look. You feel like...?",,0,2eac11f3fe96fa339102
+55,Fufu,neutral,Nobody noticed.,,0,0f43248e578485460691
+56,Fufu,curious,"It's a small thing, but it keeps you warm all day. It can...?",,0,fff1f90bec655fe5c3d0
+57,Fufu,neutral,Mean a lot.,,0,be501398a83c2c248eac
+58,Captain Hippo,sad,"Kids, did you see a little friend who waves here every morning?",,0,540e6f5e5e80f36ae8e0
+59,Captain Hippo,sad,"Right over there, with both hands. But not today. I'm so worried.",,0,30069003828f8a24f07e
+60,Captain Hippo,happy,There you are! Of course I saw you! Every single day!,,0,e14bcca8bf5f07a9bb70
+61,Captain Hippo,sorry,"Oh, dear. When we leave the harbor, I need both hands on the wheel.",,0,4bedc55d6ef4e4618011
+62,Captain Hippo,sorry,I can't let go. We would bump into the lighthouse!,,0,b209bb1a81be7cab2066
+63,Captain Hippo,kind,"But I did answer you every day, in my own way.",,0,f72907e5cbd1daa5cca5
+64,Captain Hippo,happy,"Toot, toot! Two times!",,0,b64d84763f859bab6abd
+65,Captain Hippo,kind,That horn was just for Kiki.,,0,40b81f905d8c5a6ba10d
+66,Captain Hippo,kind,"I'm out at sea all day long, all alone. It gets lonely.",,0,3d80cba0b9c8b45a05f5
+67,Captain Hippo,happy,"When somebody waves at me, it can mean a lot.",,0,c647364f62c839929094
+68,Captain Hippo,kind,So much that I couldn't sail until I saw you.,,0,679932d55c399689afed
+69,Captain Hippo,happy,"Aye, aye! Captain Hippo is ready to sail!",,0,a8f5332dc350dc608cd3
+70,Captain Hippo,happy,"Toot, toot!",,0,ee0ecb325791971ce692

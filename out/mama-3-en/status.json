@@ -1,8 +1,8 @@
 {
  "project": "mama-3-en",
  "lines": 62,
- "generated": 44,
- "cached": 18,
+ "generated": 0,
+ "cached": 62,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

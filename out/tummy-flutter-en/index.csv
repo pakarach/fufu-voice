@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,scared,Something Is Flying in Ollie's Tummy,,0,aac4e634ff305f3439fb
+2,Ollie,scared,"Mimi, something is flying around in my tummy.",,0,7aca301c5c8352824678
+3,Ollie,scared,It's all fluttery. Like a whole lot of butterflies!,,0,a652ce26a7eac09abef3
+4,Ollie,scared,I didn't! I only had rice this morning!,,0,ec239ef6b7deca4e7d2f
+5,Ollie,scared,What do I do? I don't want to sing anymore.,,0,a55c0c66051f8df91193
+6,Ollie,scared,"Thump, thump, thump!",,0,f6ce462bae2cb5e12fc9
+7,Ollie,sad,They won't come out. They're flying even faster.,,0,fd80911414d7a72cd083
+8,Ollie,neutral,Ahh.,,0,9c58348047396404fd45
+9,Ollie,curious,Really? How did you get them out?,,0,565b30be26512637f745
+10,Ollie,sad,But what if they don't go? It's almost my turn.,,0,b8d9b157e0bd5032e81a
+11,Ollie,surprised,You have butterflies? But you've been on stage so many times!,,0,18da9d3363d10bc50e9c
+12,Ollie,curious,Everybody has them? I thought I was sick.,,0,275761df56554d5b0d56
+13,Ollie,shy,It does. I made this song for my grandma.,,0,a6b1b84e7b9a975e74a1
+14,Ollie,curious,So I don't have to chase them away?,,0,fc537de7b5131c005872
+15,Ollie,curious,Bring them along? How?,,0,107d5d77dca0162c790e
+16,Ollie,neutral,"Butterflies, hold on tight. I'm going to walk now.",,0,21694245d0937c8c457b
+17,Ollie,surprised,"Oh. They're still flying, but now they're flying in a line.",,0,1b2677fd653385645efa
+18,Ollie,scared,Hello. This song is called Grandma.,,0,5ef8ae0d7c6cafc1aa3d
+19,Ollie,neutral,Grandma likes to grow cucumbers.,,0,6bb4b226fef1883beb8d
+20,Ollie,happy,I like to eat cucumbers.,,0,28a736a5a7961b6478c5
+21,Ollie,happy,"I ate the whole garden, and Grandma didn't mind!",,0,90eace7b3e452270a918
+22,Ollie,scared,"Oh, no. I forgot the next part.",,0,4c43b4e5191762556f9c
+23,Ollie,neutral,Every single one. Then I can go on.,,0,5413e73342ca3ef2ccdf
+24,Ollie,happy,"So Grandma grew some more, with one row just for me!",,0,6023db77bb4d5f1dd084
+25,Ollie,excited,"Thank you! And my butterflies thank you, too!",,0,1ffa6abf4d98e34b86fd
+26,Ollie,surprised,"Mimi, the butterflies are gone.",,0,e790bb7af841118490fd
+27,Ollie,shy,I kind of miss them.,,0,17814c8eb03b9d939778
+28,Ollie,kind,"Bring them along, Kiki! Hold on tight, frogs!",,0,a589253b8360ce80319b
+29,Ollie,cheer,"Go, Kiki!",,0,68113f6a6378abaf3a57
+30,Mimi,excited,"Ollie, it's your turn after the next two!",,0,860d4cbcfc1917f15e47
+31,Mimi,curious,Flying? Flying how?,,0,8fad71dfcc6906495a30
+32,Mimi,neutral,Don't worry. I'll help you get them out.,,0,cfefc1a05331e1b22661
+33,Mimi,happy,"Butterflies like flowers! Open your mouth, and I'll be a flower!",,0,9febdd4093cc1f9c9b93
+34,Mimi,shy,"Ollie, to tell the truth, I have them, too.",,0,a070dff57b902fa35fc1
+35,Mimi,neutral,"They come every time. Right before the show, there they are.",,0,97811861905b1cf330b2
+36,Mimi,kind,See? That's why they came. They want to watch.,,0,cd10530094ac73b9753b
+37,Mimi,happy,I never do. I just bring them along.,,0,f75752ddd2d43f9df54e
+38,Mimi,neutral,"Breathe in slowly, and tell them, hold on tight.",,0,d81fcb231f008677c766
+39,Mimi,whisper,"Ollie, are the butterflies still holding on?",,0,0f3adc1e4a205b915835
+40,Mimi,laugh,That's so sweet!,,0,e827cf5be1bf9a791a5f
+41,Mimi,happy,"The show is over, so they flew home.",,0,fd1f92bec1dc8f3993f6
+42,Mimi,cheer,"Go, Kiki!",,0,12d5bd2c94d17177c09b
+43,Kiki,excited,Butterflies in your tummy! Did you eat them?,,0,af78db8445a126740fd6
+44,Kiki,curious,Maybe they were hiding in the rice.,,0,61a82ead51dbd233de4d
+45,Kiki,excited,"Jump, Ollie! Scare them out!",,0,843dbed5e4da869b74df
+46,Kiki,whisper,I'm looking in there. I only see a tongue.,,0,869cb623c4293f933257
+47,Kiki,neutral,We're chasing butterflies. They're in Ollie's tummy.,,0,872e1b23c50ddfae55d4
+48,Kiki,shy,"Mine are frogs. They go boing, boing.",,0,168a278b97ed1fe29fed
+49,Kiki,excited,"I'll tell my frogs, too! Hold on, frogs!",,0,c205e9ee1a43e9570224
+50,Kiki,excited,"I know it now! Cucumbers, cucumbers!",,0,fff15600d7091194521e
+51,Kiki,scared,Oh! My frogs are here! Is it my turn now?,,0,04d788bb7c507a583187
+52,Kiki,excited,The frogs are ready! I'm ready!,,0,d5f8c2ccdd87d6460296
+53,Fufu,curious,What are you doing? Does Ollie have a toothache?,,0,de949397936a0acbc285
+54,Fufu,surprised,I had those once! On my first day of school!,,0,cf4fa866ccf389d7bde1
+55,Fufu,neutral,I didn't. They went away by themselves.,,0,eb3ad0cb50e6647b0573
+56,Fufu,kind,You're not sick. Your tummy just knows that this matters to you.,,0,0223947c718a6c7f2079
+57,Fufu,excited,"Ollie, it's your turn!",,0,65cea20c4f0384d93bfd
+58,Fufu,happy,They'll come back when something matters to you.,,0,7b0389a54ae07eca9f2f
+59,Fufu,cheer,"Go, Kiki!",,0,047a678c4653102efba9
+60,Fufu,happy,"Today I learned that we don't have to chase butterflies away. They come when something matters, so bring them along!",,0,93475a91d644bf6eae85
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,You're so nervous that something flutters inside. You have...?,,0,762395bb3696f78ac7e7
+63,Fufu,neutral,Butterflies.,,0,8224f6da95c8598c745e
+64,Fufu,curious,"You're behind the curtain, and it's almost your turn. It's...?",,0,8526e2aa5e34bc806599
+65,Fufu,neutral,Before the show.,,0,d996615cfc526699c5a3
+66,Fufu,curious,Don't chase them away. Let them come with you. You...?,,0,9854c060b62303d6cb15
+67,Fufu,neutral,Bring them along.,,0,935ae76f93cd340f19f8

@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,curious,What Will Ollie Be?,,0,ed6e21d482fc1586183a
+2,Ollie,shy,"Um, I, well...",,0,c69419f027ea0cc63b56
+3,Ollie,sad,Everybody knows except me.,,0,51cd052b6745c67d304d
+4,Ollie,neutral,Okay. What do I do?,,0,5da61a1e73f231d31389
+5,Ollie,sad,Thump. I can't float.,,0,9a60f2e15b1e5a311322
+6,Ollie,scared,Turn... oh! I'm so dizzy.,,0,c1a33568046708db3db2
+7,Ollie,sad,I'm tired. None of them are me.,,0,56068059d3782d6fdc06
+8,Ollie,sad,I don't know. My head is like a blank page.,,0,77616fab90bf926f3743
+9,Ollie,kind,I'll help you. Lift your left leg first.,,0,a3372ecf7d8096a517b7
+10,Ollie,happy,"Hands up, and smile. I was watching, so I remember.",,0,3075b9823f646c9447a8
+11,Ollie,excited,Here comes my trunk! Whoosh! It's out!,,0,f66088c1d46246589ca0
+12,Ollie,neutral,That's not a job. I was only helping.,,0,3b57538be3491991abe4
+13,Ollie,shy,"Mr. Geo, I can't think of anything. Is something wrong with me?",,0,d04fe225c97a5f9e7127
+14,Ollie,curious,What secret?,,0,73fe86c445c577b1d26f
+15,Ollie,surprised,So it's okay not to know now?,,0,2a197c3d2a696777bac2
+16,Ollie,happy,That sounds fun. Now I'm curious about what I'll be.,,0,76d4bae56984e9897f80
+17,Ollie,happy,No. A blank page is nice. I can draw anything on it.,,0,ad1de17450b1e71f21fa
+18,Ollie,proud,I don't know yet!,,0,bcc4eb3be73aea93a5ac
+19,Ollie,happy,But I do know one thing. Today I want to help clean up the room.,,0,ef937056170bc1d9dcec
+20,Ollie,laugh,Mr. Geo!,020_Ollie_laugh.mp3,2.3,3284d9d4548535ee99aa
+21,Mr. Geo,happy,I have a question today. What do you want to be when you grow up?,,0,7b53e833a8b0521073a0
+22,Mr. Geo,happy,"Wonderful! And you, Ollie?",,0,a966fc81b450bcc014df
+23,Mr. Geo,kind,"Take your time. If you know, act it out, and we'll guess!",,0,f8d220d05dcc1bc88041
+24,Mr. Geo,kind,Not at all. May I tell you a secret?,,0,f3dd7739eb3decdff1cc
+25,Mr. Geo,shy,"When I was your age, I wanted to be a streetlight.",,0,b2ee57fb72141c26b5f2
+26,Mr. Geo,laugh,"Well, it's tall, and it's nice and bright!",,0,d3d52f5d0ad93a2dd79b
+27,Mr. Geo,kind,I found out little by little. It took me years and years.,,0,3b6dbecdb329744ced9f
+28,Mr. Geo,kind,"Of course. ""I don't know yet"" is a good answer, too.",,0,69d31819b777ce0f4fde
+29,Mr. Geo,happy,"You can. You can change your mind, or be many things.",,0,aef5da9f2ec2e53f5787
+30,Mr. Geo,happy,"Let me ask one more time. Ollie, what do you want to be when you grow up?",,0,c86d4784d4a3ee9fecd0
+31,Mr. Geo,laugh,"I'll take that answer, please!",,0,4e393d750b186bfa1a04
+32,Mr. Geo,shy,"A streetlight. Still, just a little bit.",,0,13c3fd15b165950e3b5b
+33,Kiki,excited,I want to be an astronaut!,,0,d12ebcf776cb3ceb9315
+34,Kiki,curious,"You don't know, Ollie? Come and try being an astronaut with me!",,0,853fda9d3c9d01f7be33
+35,Kiki,excited,"Float, as if you don't weigh anything!",,0,f29fc14a123385143d33
+36,Kiki,scared,Ow! I floated too much! My legs are all tangled up!,,0,0d9067d8231b66df0a46
+37,Kiki,happy,I'm free! Thanks!,,0,041009b6d024d38d3e77
+38,Kiki,laugh,A streetlight?,,0,5412774ae60a93c97b2a
+39,Kiki,curious,"You know, I want to sell ice cream, too.",,0,2542f177790fbd165d7f
+40,Kiki,curious,"Mr. Geo, do you still want to be something else?",,0,c89b7130b3953ccbfe17
+41,Kiki,laugh,Mr. Geo!,041_Kiki_laugh.mp3,2.12,2b54fc876f96f0bf3a34
+42,Mimi,happy,I want to be a dancer.,,0,a223e531263c5cfb8a59
+43,Mimi,happy,"Then try being a dancer with me! Turn around, nice and light.",,0,2022fcfc3b55fb95e84c
+44,Mimi,sad,"Ollie, I forgot my next dance step.",,0,013170b0d039d1bd8b35
+45,Mimi,curious,Then how did you become a teacher?,,0,6adff9b476b7bd089f07
+46,Mimi,shy,And sometimes I want to be a cat doctor.,,0,c22f8826ac0d377e4901
+47,Mimi,kind,You're not worried anymore?,,0,1f68ebaeb6d4cc759226
+48,Mimi,laugh,Mr. Geo!,048_Mimi_laugh.mp3,1.92,fe6a120d8e295ea74689
+49,Toby1x,excited,"I'm going to be a firefighter! Wee-oo, wee-oo!",,0,e378d180755a756c2d16
+50,Toby1x,excited,Try a firefighter! Run as fast as you can!,,0,b722a06064387131059b
+51,Toby1x,curious,Huh. Then what can you be?,,0,4ac94636a360c8140609
+52,Toby1x,sad,"Ollie, my pretend fire is too big!",,0,4bdcfec6ccd3ba83f8fe
+53,Toby1x,excited,Amazing! You put it all out in one go!,,0,1435e474d8c6782e8d57
+54,Toby1x,surprised,Wait. You can be two things?,,0,c9f6e44b7493738dc180
+55,Toby1x,excited,Then I'll be a singing firefighter who sells snacks!,,0,ed94515343daf16d8225
+56,Toby1x,excited,That's so cool!,,0,0a6080bcef4a252058d9
+57,Toby1x,laugh,Mr. Geo!,057_Toby1x_laugh.mp3,1.9,f9752aa8994f2d856337
+58,Fufu,curious,"Ollie, you helped everybody. Did you notice?",,0,17439426d1e771fff885
+59,Fufu,laugh,I want to buy snacks from that firefighter!,,0,2111c42515e257634e15
+60,Fufu,laugh,Mr. Geo!,060_Fufu_laugh.mp3,2.06,6acdd7af25e92abbe3e6
+61,Fufu,happy,"Today I learned it's okay to say ""I don't know yet."" We can try things and find out, little by little!",,0,085f67baa1a9b4d07c9a
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"One day I'll be tall, and I'll have a job. That's...?",,0,18de35d75a783c6b2055
+64,Fufu,neutral,When I grow up.,,0,d9fdc5c5d50153520833
+65,Fufu,curious,Nobody wrote or drew on this paper. It's a...?,,0,0c543245febb2c3ac857
+66,Fufu,neutral,Blank page.,,0,ddd0fdd6abfd3fe804f7
+67,Fufu,curious,"Someone asks you, but you're still finding out. You say...?",,0,ca96bccc6c14cb570490
+68,Fufu,neutral,I don't know yet.,,0,a6c01c3f5a6e026a8540

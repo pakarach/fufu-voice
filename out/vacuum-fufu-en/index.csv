@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,scared,The Very Loud Machine,,0,e7940c02ec0ebf441050
+2,Fufu,happy,"Yes, Dad! I'll clean the table.",,0,bc2442e7e78bd30718d1
+3,Fufu,scared,The... the vacuum cleaner?,,0,eec82a766d585ee1cab3
+4,Fufu,scared,Aaah! Here it comes!,,0,a50d7d2b626ad9e00c51
+5,Fufu,shy,I'm... I'm cleaning behind the chair.,,0,38901d54379e654440ef
+6,Fufu,whisper,"Mimi, that thing eats everything!",,0,0a60c11ab67ee9e18812
+7,Fufu,scared,Yesterday it ate half of my sock!,,0,53e09af0a937b8b2794c
+8,Fufu,scared,"If it can eat a sock, it can eat my tail!",,0,6eaeaaf08e8c521651da
+9,Fufu,neutral,"Nothing, Dad. I just like it back here.",,0,503edcf817318dca8789
+10,Fufu,scared,"Cover my ears, cover my ears, cover my ears!",,0,c70663c3f0ae1b33b919
+11,Fufu,shy,"I'm a big boy. I shouldn't be scared of it, should I?",,0,af08c106f1c0219be426
+12,Fufu,curious,"Really? You're scared of noisy things, too?",,0,54a1ff6c6993647337a0
+13,Fufu,curious,By yourself? Did that help?,,0,a247d9cad257613f3e4b
+14,Fufu,shy,"Dad, I have something to tell you.",,0,650844f458d03afe9e22
+15,Fufu,sad,"I'm scared of the vacuum cleaner. It's loud, and it comes without telling me.",,0,032bf65eb2d8ee58c9d9
+16,Fufu,surprised,My sock! It didn't eat it! It kept it for me!,,0,9996b2abb78dedfd37eb
+17,Fufu,curious,I can tell it what to do?,,0,9be3322a9a5a906b3460
+18,Fufu,scared,"Okay, I'll try. Mimi, cover your ears.",,0,172b865c3619d53f54c2
+19,Fufu,neutral,"One, two, three... on!",,0,1910ace243c8d4062763
+20,Fufu,excited,Off!,,0,8eef58c9473467025d58
+21,Fufu,surprised,It stopped! It listened to me!,,0,d6bd171e4d37a29f3b45
+22,Fufu,excited,On! Off! On! Off!,,0,1b866cd5d34ef1cd2bf7
+23,Fufu,kind,You're not mean at all. You're just a little noisy.,,0,db4a30b899c87c5687b1
+24,Fufu,laugh,"Ha, ha! That's true!",,0,5f0dd18222f8aca1e99c
+25,Fufu,proud,Okay! But we always have to say it first.,,0,328ac62e4e616a37d1c0
+26,Fufu,happy,I'm ready!,,0,fad9852b972d620d9a9b
+27,Fufu,laugh,Dad! You forgot to plug it in!,,0,7d9f7e5af187820c772d
+28,Fufu,happy,"Today I learned about a switch. When we know how a scary thing works, it isn't so scary anymore!",,0,82aa0b60c08a68f51fc9
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,Vrooom! It eats all the dust on the floor. It's a...?,,0,733c9e2cf341e71a491a
+31,Fufu,neutral,Vacuum cleaner.,,0,9658c054e3fa5270e8d9
+32,Fufu,curious,It's so loud that you cover your ears. It's...?,,0,1fbcbce663b87559e0ac
+33,Fufu,neutral,Noisy.,,0,28b612319cc0fa08186c
+34,Fufu,curious,"Press it, and it's on. Press it again, and it's off. It's a...?",,0,7bd87d0ef1bfdac49f4c
+35,Fufu,neutral,Switch.,035_Fufu_neutral.mp3,0.69,20549f3fe9f304ad54b0
+36,Daddy Fufu,happy,"Today is cleaning day! Will you help me, Fufu?",,0,d2cd6c5daffa37a815b4
+37,Daddy Fufu,happy,Great! Then I'll get the vacuum cleaner.,,0,9a471aeb18c2a812e174
+38,Daddy Fufu,neutral,Vrooom!,,0,e5967def29938b79c4ba
+39,Daddy Fufu,curious,"Fufu, what's the matter? You look so pale.",,0,2c79a7acd8d1b1f97d9a
+40,Daddy Fufu,neutral,Then I'll keep going. Vrooom!,,0,6979060db008cf547763
+41,Daddy Fufu,kind,What is it? I turned it off. I'm listening.,,0,2c50b2ea71a3c77150d7
+42,Daddy Fufu,sorry,"I'm sorry, Fufu. I should have told you first.",,0,31366d52cde5da22d5de
+43,Daddy Fufu,kind,Thank you for telling me. Come. Let me show you how it works.,,0,cce9babf213bfa703aa3
+44,Daddy Fufu,happy,This is its mouth. It can only eat dust and crumbs.,,0,98561e6f3a950621191d
+45,Daddy Fufu,happy,"This is its tummy. The dust goes in here, and then I empty it.",,0,344a0f55f36166ff1fb1
+46,Daddy Fufu,happy,And this is the most important part. It's called the switch.,,0,efc5e0d6bd445a98d400
+47,Daddy Fufu,kind,Whoever has the switch tells it what to do.,,0,a314b71c6e6505c2610f
+48,Daddy Fufu,happy,That's right. On or off. You're the boss.,,0,ed2dbc5a06f8dc61b48e
+49,Daddy Fufu,happy,Vrooom!,,0,c20d2c9b7711458179d2
+50,Daddy Fufu,laugh,"Ha, ha! You're making it dizzy!",,0,d667e49f23ab4c669fd6
+51,Daddy Fufu,happy,"Then let's do the rug, boss.",,0,c26eb7fb9b7ec9c87e86
+52,Daddy Fufu,happy,I promise. Here it comes!,,0,e1b207e60c063662c80c
+53,Mimi,happy,"Hello! I came to help, too!",,0,23d579fef904fc527ec2
+54,Mimi,curious,"Fufu, why are you behind the chair?",,0,f900bf1cd7e786a2e50e
+55,Mimi,curious,It only eats dust.,,0,4b92ab57c82cd8984cfd
+56,Mimi,kind,Your tail is much bigger than its mouth.,,0,d4cb131c278a789d1e1b
+57,Mimi,sad,"You're scared of the vacuum cleaner, aren't you?",,0,70431d3cb1707fb67080
+58,Mimi,shy,"Well, I'm scared of the hair dryer. It sounds like a storm.",,0,e9e8ed2797775dccea56
+59,Mimi,happy,I am! It's so noisy that my ears hurt!,,0,33617d908508b61291ee
+60,Mimi,kind,"But when I told my mom, she let me turn it on by myself.",,0,352906fea6f3b1a717dd
+61,Mimi,happy,It's just as loud. But now I know when it's coming.,,0,70eb42934e2aad6f2f2e
+62,Mimi,surprised,Oh! There's your sock!,,0,172e258842a82e821998
+63,Mimi,excited,"You did it, Fufu!",,0,8b8569b15dcd34f230de
+64,Mimi,happy,Just like Toby!,,0,71ec63608a75bfa4d2e9
+65,Mimi,curious,Huh? Why isn't it working?,,0,fb42809a134fe5afc3a9

@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,proud,Mimi's New Shoes,,0,9f6aa66123bde4f81a7a
+2,Mimi,proud,"Look, everyone! I have new shoes! They're so shiny!",,0,65f60a313f5da931df75
+3,Mimi,happy,I've been waiting so long to wear them.,,0,ddcfeaaeb3f0e192b1ea
+4,Mimi,neutral,Yes! Ow...,,0,81a722a2836dab1e4d85
+5,Mimi,happy,It's nothing. I'm fine!,,0,c82471f9fed8e0b8310c
+6,Mimi,shy,It's how they walk in the big city.,,0,49af08a2c67318f52441
+7,Mimi,neutral,I'll just stand here and look pretty.,,0,84474c4f1025923ad7fa
+8,Mimi,sad,I don't feel like it today.,,0,1469c48cb235e807eb4c
+9,Mimi,whisper,"Ow, ow, ow.",,0,ffe3cf3040c7841df230
+10,Mimi,whisper,"Come on, Mimi. They're such pretty shoes.",,0,68719f592324d4639ec6
+11,Mimi,happy,"Thank you, Mr. Geo!",,0,829c0815e8375e606afb
+12,Mimi,sad,Dance?,,0,4b6f0591914e37418f07
+13,Mimi,neutral,Okay. I can dance.,,0,8d757d014d510f4a74a8
+14,Mimi,scared,"One, oh! Two, ow! Three, owww!",,0,91f5aec2de367128e6fa
+15,Mimi,sad,No. Not at all.,,0,1ad9d6815d01dec62b43
+16,Mimi,sad,They pinch! My shoes pinch me with every step!,,0,85ed0fe9cdaa5c8b3b73
+17,Mimi,sad,Since the very first step.,,0,1410cfc63d930732b716
+18,Mimi,sad,"Everyone said they were pretty. I thought, if I said they hurt, they wouldn't be pretty anymore.",,0,eefa494c9f0700b93f55
+19,Mimi,shy,Then I'm going to say it really loud.,,0,c8f4d4f7aab3b665c403
+20,Mimi,excited,Ouch! They hurt! They hurt so much!,,0,5e91a67df58811524de7
+21,Mimi,happy,"Oh, that feels so good! The grass is cool and soft.",,0,d2efe7aa92014d6dd22d
+22,Mimi,excited,I can jump again!,,0,2ef22e0bd2e85302f34b
+23,Mimi,curious,But what about my shoes? I still love them.,,0,1da0ea4aa83b26ec1c55
+24,Mimi,happy,"One, two, three! No more ouch!",,0,59a409eb5a3d0d87c6e2
+25,Mimi,surprised,"What's wrong, Mr. Geo?",,0,c0d201fefa8c772dc883
+26,Mimi,laugh,That's right!,,0,970c5d871c892100d79e
+27,Fufu,happy,"Wow! They're beautiful, Mimi!",,0,4aada3c7f4205b69bf81
+28,Fufu,excited,Then let's go and run after the butterflies!,,0,7e3cf963529e51e7f1a6
+29,Fufu,curious,"Are you okay, Mimi?",,0,4701f4cd0a58a6002250
+30,Fufu,happy,"Let me try! Quack, quack!",,0,ef52115a8abe5ea4812a
+31,Fufu,excited,"Mimi, let's jump over the rocks!",,0,96cc96d90464ad34ffdf
+32,Fufu,whisper,"Bao Bao, something's funny about Mimi.",,0,9e3af8fbd6575a165602
+33,Fufu,excited,Mimi loves to dance! Go on!,,0,53a98ebb4dd5f9996f53
+34,Fufu,surprised,What? Your shoes have teeth?,,0,51aa19a8e68639dd7a78
+35,Fufu,curious,Why didn't you tell us?,035_Fufu_curious.mp3,1.43,1d680c543ba9f3911022
+36,Fufu,kind,"Me, too. I like you when you jump!",,0,31b336f30566471799c9
+37,Fufu,excited,Mimi is back!,,0,5a55d271d6c8f4b85e9c
+38,Fufu,excited,Bare feet! Bare feet!,,0,20757377b11366b82ae6
+39,Fufu,laugh,That's right!,,0,8a45b481eb79ec6d86c5
+40,Fufu,happy,Today I learned to say ouch. We don't have to smile when it hurts. Our friends are ready to help!,,0,a84193ad7e3914e18017
+41,Fufu,happy,Let's open Fufu's sticker book!,041_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+42,Fufu,curious,"The shoes are too tight, and they hurt your toes. They...?",,0,b60a695892cabc6dbdc7
+43,Fufu,neutral,Pinch.,,0,19b3e543704185381bcd
+44,Fufu,curious,"It hurts, but you don't tell anyone. You just...?",,0,5e86c3295e79734ebde9
+45,Fufu,neutral,Put up with it.,,0,21315f00046c8d8cee20
+46,Fufu,curious,Don't keep it inside. Tell a friend. Just...?,,0,2779a1465e0fd7d57fc5
+47,Fufu,neutral,Say ouch.,,0,c3f7a6b55d29a0b0e57d
+48,Bao Bao,happy,They shine like cherries on a cake.,,0,3cdce16364b611244ade
+49,Bao Bao,curious,"Mimi, why are you walking like a duck?",,0,f680fe00f230b4e1b10b
+50,Bao Bao,curious,But you love jumping more than anything.,,0,1077d494b7ab44eec109
+51,Bao Bao,whisper,"Yes. She's smiling, but look at her sweat.",,0,af29a408f73a87eee805
+52,Bao Bao,kind,"Mimi, you're crying.",,0,341de6ace7bfabcc4550
+53,Bao Bao,kind,"You can say ouch, Mimi. I don't like you because of your shoes.",,0,983d338cf3a08244b25b
+54,Bao Bao,happy,"And for now, the shoes can sit and watch us dance.",,0,0635d356b00114aac0c0
+55,Bao Bao,laugh,That's right!,,0,dc2a06d630fca9f7804b
+56,Mr. Geo,happy,"Hello, children! What lovely shoes, Mimi!",,0,c2490a3a4b86d9dced58
+57,Mr. Geo,excited,"I have a new song to dance to. Will you dance with me, Mimi?",,0,c62c4050f3ab48dc4a5e
+58,Mr. Geo,surprised,"Mimi, stop! Do your feet hurt?",,0,8c6f40ece486c0ec521c
+59,Mr. Geo,kind,"It means they're too tight, Fufu. So they hurt her feet.",,0,75ae616ee3c11a1db121
+60,Mr. Geo,curious,How long have they hurt?,,0,93ddf3f83f9c5f20a1bd
+61,Mr. Geo,kind,So you put up with it all this time?,,0,bce714870b56329f2f4c
+62,Mr. Geo,happy,"Well done. Now, shall we take them off?",,0,4bb04671bc682143a07a
+63,Mr. Geo,kind,Your mom can help you get a bigger pair.,,0,4c21d1dcaf8fa22b914a
+64,Mr. Geo,excited,"Come on, let's all dance! Shoes off, everyone!",,0,80341c5e84c4f40e616d
+65,Mr. Geo,surprised,Ouch!,,0,dc358ca4b455ad8e4162
+66,Mr. Geo,shy,"I stepped on a pebble. When it hurts, say ouch, right?",,0,666b4934b1cfdcf95009

@@ -1,0 +1,85 @@
+no,character,emotion,text,file,seconds,hash
+1,Mimi,scared,Watch Out! Says Mimi,,0,99f4d5a606d5ca23dcde
+2,Mimi,scared,"Watch out! The floor is wet, Fufu!",,0,9be868993329fd70d987
+3,Mimi,scared,"Watch out! The sun is strong, too!",,0,54df99bac3d16f7b1f94
+4,Mimi,scared,"Watch out! It's high, Kiki!",,0,7e0c379cbe015a2b21e8
+5,Mimi,scared,"Watch out! The water is, um, wet!",,0,7ed27b119a751a303d9d
+6,Mimi,scared,"Do I? Then watch out for that, too!",,0,ed50e0737c3ac813e549
+7,Mimi,scared,Watch out! You could choke!,,0,aa43dee147e85118d316
+8,Mimi,scared,Watch out! That chair has... legs!,,0,0955f584181ef8d38b81
+9,Mimi,scared,"Watch out for those, too!",,0,63309176fc3be8aa7951
+10,Mimi,scared,Watch out!,,0,9fa3cb303ca94d3482ff
+11,Mimi,proud,See? Everybody is safe!,,0,24466975247473a81928
+12,Mimi,scared,Oh! Where did everybody go?,,0,6e2b2bfcb4b6f7d29c94
+13,Mimi,sad,I just don't want anyone to get hurt.,,0,1d25736ba79bce7fddb0
+14,Mimi,sad,Why does my tummy feel so heavy?,,0,8b63faee4f8f535eedb1
+15,Mimi,scared,"Kiki, watch out! Fufu is still at the bottom!",,0,7f41f311fd1ae987d6b9
+16,Mimi,sad,Because I've been saying it all day. Right?,,0,8f5d651fb4bac8c03b46
+17,Mimi,sad,So the big one got lost in all the little ones.,,0,cdf41a16e9bb95a84841
+18,Mimi,curious,What if I only say it once?,,0,7308eeda1b4be2a8e74a
+19,Mimi,shy,"Because I care about you. What if I don't say it, and someone gets hurt?",,0,b50838473e9090cb7409
+20,Mimi,shy,"Well, yes.",,0,ee072f8539c685e55e5c
+21,Mimi,curious,And when it doesn't? What do I say?,,0,0e5d4a3d3df01f80ccbf
+22,Mimi,shy,Have fun.,,0,ae9ecd30381ed83a0fce
+23,Mimi,excited,Have fun!,,0,2de40be705729616c7f8
+24,Mimi,excited,"Have fun, orange juice!",,0,5c8985541a9c776d954d
+25,Mimi,scared,Me? Um. It's high.,,0,59098e4046dfc611d2d0
+26,Mimi,excited,Then here I go!,,0,f84f3f635b25386e5ae5
+27,Mimi,laugh,"That was so much fun! Again, again!",,0,9dd4eabbb920c80219f5
+28,Fufu,excited,The water park! I want to try everything!,,0,6286d05a87e488ddddff
+29,Fufu,happy,Okay. I'll walk slowly.,,0,be41dd4784c3501665df
+30,Fufu,curious,"Mimi, you say watch out a lot.",,0,ea14293c697b71f1ae48
+31,Fufu,happy,I'm going to have some orange juice.,,0,975a8df033d14bd08b44
+32,Fufu,scared,"Ollie, breathe!",,0,670d694cdab1d14eed09
+33,Fufu,sad,Now I'm afraid to play at all.,,0,d21deff1448476608b8c
+34,Fufu,sad,"The water looks lonely, too.",,0,66a8116532d883842971
+35,Fufu,whisper,"Let's play over there, where Mimi can't see us.",,0,7cb05df79e1cbc4040fc
+36,Fufu,surprised,I didn't know you were coming!,,0,17aedc132c65fb0c351c
+37,Fufu,scared,My tail was right there!,,0,aedee9caf6d410ff959e
+38,Fufu,curious,"Mimi, why do you always say it?",,0,20e1da1c99870b35c42a
+39,Fufu,happy,"Say, have fun!",,0,0f02cc1ff88f03c39720
+40,Fufu,kind,There's nobody at the bottom. I checked.,,0,20a8e35b1dfa594acd81
+41,Fufu,excited,"One, two, three!",041_Fufu_excited.mp3,2.02,3ed9a6ff1f91576e7f24
+42,Fufu,happy,"Have fun, Mimi!",,0,95e0c21c3661c384a937
+43,Fufu,happy,"Today I learned to say, have fun! Say watch out when it really matters, and then go and play!",,0,108cc27abbbd3869fa54
+44,Fufu,happy,Let's open Fufu's sticker book!,044_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+45,Fufu,curious,"There's danger ahead! Quick, tell your friend to...?",,0,51a105fd5e32f2dd3afb
+46,Fufu,neutral,Watch out.,,0,c3ef028a26038dcfd0fb
+47,Fufu,curious,"Climb up high, slide down fast, and splash! It's a...?",,0,6f5e3f6aeecc3def6ade
+48,Fufu,neutral,Water slide.,,0,5bb43e2e8945b0ef1bc1
+49,Fufu,curious,Your friend is going to play. You want her to smile a lot. You say...?,,0,3b4f470c2f5c5f955174
+50,Fufu,neutral,Have fun.,,0,ba0f69535d9ce8edc6d3
+51,Kiki,excited,I'm going on the water slide!,,0,d87a2a292314ddfa60ea
+52,Kiki,happy,I'm going to sit here.,,0,92ecbf759cd142a9edd9
+53,Kiki,curious,"I have legs, too.",,0,5d564f221e9ccc1a1cea
+54,Kiki,sad,"Me, too. I'll just sit still.",,0,43e1548a3c580acc8542
+55,Kiki,sad,That slide looks lonely.,,0,3ad7d09f36c1e9ee29a3
+56,Kiki,whisper,But it's no fun.,,0,304970c0f4ded28802bf
+57,Kiki,excited,I'm going down the slide!,,0,57013cc6a891de53751e
+58,Kiki,neutral,There she goes again.,,0,3fafe3575ac0aa3c85fa
+59,Kiki,scared,Oh! That was close!,,0,67479911a83ae9b5bf00
+60,Kiki,shy,I almost landed on a very fluffy cushion.,,0,e391a56a8449711c3062
+61,Kiki,sorry,"Mimi told me, but I didn't listen.",,0,f9ff9d1c5f2949aae031
+62,Kiki,happy,"If you say it once, I'll listen. I promise.",,0,f111aefb82f8a24d4df7
+63,Kiki,kind,Oh! So watch out means you love me.,,0,73f58f704fd47158d370
+64,Kiki,excited,Louder!,,0,aa02c4c7bac6d76b1411
+65,Kiki,laugh,"Have fun, chair with legs!",,0,5b58ff0b21d8450562e7
+66,Kiki,happy,"Now it's your turn on the slide, Mimi!",,0,52756ad9bd9da1675edf
+67,Kiki,happy,"Watch out, Mimi! It's going to be fun!",,0,56228de0580cb8c6dd49
+68,Kiki,excited,"One, two, three!",068_Kiki_excited.mp3,2.11,dc97120336a40fa63b3b
+69,Kiki,happy,"Have fun, Mimi!",,0,aeb65cb01e36709b6d86
+70,Ollie,happy,I'll just sit in the water.,,0,51091a83e8891b0845ae
+71,Ollie,laugh,"Well, yes. It's water, Mimi.",,0,042a241670fb0489a41c
+72,Ollie,neutral,I'm going to breathe now.,,0,acd058b99dcc261c200f
+73,Ollie,scared,I stopped breathing.,,0,4eedd0cdb0e671d7663c
+74,Ollie,neutral,Phew. I'm breathing very carefully.,,0,2ccb2a45f5af600b1a47
+75,Ollie,sad,"It's a water park, and nobody is in the water.",,0,3c584d259647fe5073f4
+76,Ollie,whisper,Go quietly.,,0,7a766b0105d28cf96162
+77,Ollie,scared,"Wait, Kiki! Fufu really is down there!",,0,bafe4b6ab4c2e6dca944
+78,Ollie,kind,"When you hear it every minute, your ears close up.",,0,129e956d5663720c70c0
+79,Ollie,kind,That's right.,079_Ollie_kind.mp3,0.93,15fd7157cd6b10205182
+80,Ollie,happy,Then why not save it for when it really matters?,,0,62ab9ebb47294eabe6a9
+81,Ollie,happy,That sounds so nice! Now tell the orange juice.,,0,cc8256001005497bb45c
+82,Ollie,kind,"We care about you, too.",,0,4facdd5bcae87aac7b31
+83,Ollie,excited,"One, two, three!",,0,d5e8bcb8de5ae1bce39d
+84,Ollie,happy,"Have fun, Mimi!",,0,03942201d4f0f7a92a8e

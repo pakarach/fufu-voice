@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Breakfast Time,,0,541ae45b3d5b4dee1e67
+2,Mr. Geo,happy,"Today, we're learning breakfast food.",,0,729aa4f2ad6382cff37e
+3,Mr. Geo,happy,It's called Breakfast Time.,,0,bcc4f19ccf70933f8d09
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The cloud brought us breakfast!,,0,57aa35d0de0b2aaaf996
+6,Mr. Geo,curious,"It is white, with yellow in the middle. What is it?",,0,6459ba7a36c013f1c144
+7,Mr. Geo,happy,Yes! This is an egg.,,0,4301df2803702983b277
+8,Mr. Geo,kind,Say it with me! Egg!,,0,ddd8e88650bd7e156f35
+9,Mr. Geo,excited,Open wide! Let's eat together. Aaah!,009_MrGeo_excited.mp3,3.38,f2137c827587650d573a
+10,Mr. Geo,curious,It is soft and comes from the oven. What is it?,,0,5513383b29089599ed4b
+11,Mr. Geo,happy,Yes! This is bread.,,0,871a199dd4cab75ac5b0
+12,Mr. Geo,kind,Say it with me! Bread!,,0,059f1d72cfd528ef64b1
+13,Mr. Geo,excited,Let's eat! Aaah!,013_MrGeo_excited.mp3,2.27,7734fac0f36a5ed3a16a
+14,Mr. Geo,happy,Still hungry? Let's have some more!,014_MrGeo_happy.mp3,2.17,aaecd9104a296a04f985
+15,Mr. Geo,curious,It is white and we drink it. It comes from cows. What is it?,,0,79add34dee6b715a93df
+16,Mr. Geo,happy,Yes! This is milk.,,0,a43bcc8d9384b4495fc8
+17,Mr. Geo,kind,Say it with me! Milk!,,0,516b41b54f8378c2cc22
+18,Mr. Geo,excited,"Let's drink! Gulp, gulp, gulp!",,0,cea76a445816aa46174a
+19,Mr. Geo,curious,It is yellow and full of holes. What is it?,,0,73c3a945a687cc8637b1
+20,Mr. Geo,happy,Yes! This is cheese.,,0,89a0fe35c798df2ea6f2
+21,Mr. Geo,kind,Say it with me! Cheese!,,0,dbc82f5d2484fc2ae019
+22,Mr. Geo,excited,One last time! Aaah!,,0,b48e3f88dc583bb336bd
+23,Mr. Geo,excited,Let's play: can we eat it?,,0,0e148f7e402f1a62e4c8
+24,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+25,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+26,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+27,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+28,Mr. Geo,happy,Here is all our yummy food. Say it with me!,,0,f5b8ef95b51336f7ec66
+29,Mr. Geo,kind,What do you like best?,,0,2f02ec7a83e5df81589d
+30,Mr. Geo,cheer,Well done! You know all the yummy food!,,0,4ad81b837bca4010d7d1
+31,Mr. Geo,sleepy,I forgot my hat this morning.,,0,e06a99fd9eb49bed14b7
+32,Mr. Geo,laugh,A hat I can eat! Bye-bye!,,0,4b2c9677daf3129070ff
+33,Bao Bao,excited,Yawn! Bao Bao is awake and hungry!,,0,9c3f7e0f54535c5c57b1
+34,Bao Bao,curious,"Mmm, it smells so good! What is it?",,0,d6b2bf450968addcd5d5
+35,Bao Bao,excited,An egg!,,0,dd9e1a5064c77cba2e52
+36,Bao Bao,excited,Bread!,,0,c60a441105415998bf42
+37,Bao Bao,laugh,It is as soft as a pillow!,,0,6275356db1b995142750
+38,Bao Bao,happy,"Yum, yum! All gone!",,0,3dd48ffa0789728e8564
+39,Kiki,excited,An egg!,,0,fe69e65b1de72dca6b18
+40,Kiki,laugh,It looks like the sun on a cloud!,,0,0ac2f7d36bc13a889845
+41,Kiki,happy,"Yum, yum! All gone!",,0,f28a44d9bca2ab2f4877
+42,Kiki,curious,Mmm! Here comes another one!,,0,a465dde7aac88d1fec79
+43,Kiki,excited,Bread!,043_Kiki_excited.mp3,0.8,2c6359e0de5a329f4d5a
+44,Ollie,curious,My tummy is rumbling!,,0,e9ca2d6e996ed03aceef
+45,Ollie,excited,Milk!,,0,a87f10e4b39ba0849b81
+46,Ollie,excited,Cheese!,,0,770f7d959408cdce00e4
+47,Ollie,laugh,Who ate all these little holes?,,0,7ecfb6c66e8466405f72
+48,Ollie,happy,"Yum, yum! All gone!",,0,780140760883147d3f58
+49,Mimi,excited,Milk!,,0,b359ac2de83a3bc4df7a
+50,Mimi,laugh,It gives you a white mustache!,,0,a88a50eff77662a244a1
+51,Mimi,happy,All gone!,,0,2031c238407e5902ab3d
+52,Mimi,curious,Is there one more?,052_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
+53,Mimi,excited,Cheese!,,0,2d04777a829170ca0079
+54,Toby1x,excited,"Egg! Yum, yum!",,0,0651a3f3c0194e531fb2
+55,Toby1x,laugh,Not the pillow!,,0,38e4af6bbaa3b9a552e4
+56,Toby1x,excited,"Milk! Yum, yum!",,0,afaf40c9b5cd40f51598
+57,Toby1x,laugh,Not the towel!,,0,cfb2017d46e1b9d5ff3c
+58,Toby1x,happy,Egg!,,0,900dc2454017bedee052
+59,Toby1x,happy,Bread!,,0,74a3a66d38fc324b5f99
+60,Toby1x,happy,Milk!,,0,8c8769c6a4a2d954235a
+61,Toby1x,happy,Cheese!,,0,2811ed97b097c7381821
+62,Toby1x,laugh,Toby loves everything!,,0,321f9f532c215e7042fa
+63,Fufu,laugh,Not the clock!,,0,4e7c27c753b1a77f8d6e
+64,Fufu,excited,"Bread! Yum, yum!",,0,58eba8a6dd9e768166ac
+65,Fufu,laugh,Not the toothbrush!,,0,004238c6f8970a7293fe
+66,Fufu,excited,"Cheese! Yum, yum!",,0,659aa33d1542877316d0
+67,Fufu,happy,Egg!,,0,349b61575197b4274e31
+68,Fufu,happy,Bread!,,0,868a7397db3fba31c520
+69,Fufu,happy,Milk!,,0,77b7fd0c935192636d91
+70,Fufu,happy,Cheese!,,0,2f571a379138047354a4
+71,Fufu,laugh,You can wear the bread instead!,,0,03fe81bc08ee583a9fa6

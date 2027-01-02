@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Drive Home,,0,267f16aa8bdf90caa9f1
+2,Mr. Geo,happy,"Today, we're driving back home.",,0,8a29dfbfbb930b87c721
+3,Mr. Geo,happy,It's called The Drive Home.,,0,a09808436057ca74d031
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's drive home!,,0,8f3c8aa3ee36afbada3a
+6,Mr. Geo,curious,"Listen! Beep, beep! What will we ride?",,0,b31db13f0e8620d7f74f
+7,Mr. Geo,kind,Get in and buckle up! Click!,,0,ffda4dda29e6617cd137
+8,Mr. Geo,excited,"Start the car! Vroom, vroom!",,0,8abdbc556b068af5b2e5
+9,Mr. Geo,curious,It has a red light and a green light. What is it?,,0,e2d82a0d22cc08c7a950
+10,Mr. Geo,kind,Red light! Freeze!,,0,e8db4d99f4cb3f6d59eb
+11,Mr. Geo,happy,"Bye-bye, traffic light!",,0,86bcf423b20857b3b691
+12,Mr. Geo,excited,"Honk the horn! Beep, beep!",,0,d611949190d53c7cebbc
+13,Mr. Geo,curious,"It wags its tail and says woof, woof. What is it?",,0,8d4d7ddb8bb1b22f02b7
+14,Mr. Geo,kind,Pat the dog gently!,,0,edd6fb42e56cd43b61fd
+15,Mr. Geo,happy,"Bye-bye, dog!",015_MrGeo_happy.mp3,0.98,b9de90762e056f768a79
+16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
+17,Mr. Geo,excited,Drive slowly. People are crossing.,,0,7c450b59ff9ed602a3ba
+18,Mr. Geo,curious,It is cold and sweet. What is it?,,0,94ae803923b0d009ea2b
+19,Mr. Geo,kind,"Lick, lick! So yummy!",,0,adcb01db3d12393734d0
+20,Mr. Geo,happy,"Bye-bye, ice cream!",,0,fec3889162647f420eff
+21,Mr. Geo,excited,"Almost home! Go, go!",,0,841b3ae90ab97768472a
+22,Mr. Geo,curious,"It has a roof and a door, and we live in it. What is it?",,0,d95cd1b4236996bd2520
+23,Mr. Geo,kind,"Knock on the door! Knock, knock!",023_MrGeo_kind.mp3,2.27,df353b325368946fcf62
+24,Mr. Geo,happy,"Bye-bye, house!",,0,d2c0d52538d358691898
+25,Mr. Geo,excited,We are home!,,0,045ba037aedfe04a8a36
+26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a traffic light. Which one is it?,,0,1a26a16720d20a6305c6
+28,Mr. Geo,curious,We saw a dog. Which one is it?,,0,1af101ef8317d3065808
+29,Mr. Geo,curious,We saw ice cream. Which one is it?,,0,24f037a2e37b033b7494
+30,Mr. Geo,curious,We saw a house. Which one is it?,,0,a00d4bd1787d233cb1a6
+31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
+33,Mr. Geo,happy,That's the end of our trips. You were amazing!,,0,043ddf8d8241359588ef
+34,Mr. Geo,laugh,A bug flew up my nose! Bye-bye!,,0,edb49ea131700033dd2c
+35,Bao Bao,excited,We went everywhere! Now Bao Bao misses home.,,0,feb6b9a0d121ae95e193
+36,Bao Bao,excited,A car!,036_BaoBao_excited.mp3,1.03,8484558fb1ca0709f51d
+37,Bao Bao,curious,Stop! What is that?,,0,01e615dfd9ca13fd1009
+38,Bao Bao,excited,A traffic light!,,0,1360652fe31bcceabda1
+39,Bao Bao,excited,A dog!,039_BaoBao_excited.mp3,1.14,f68a3fe5d7d8a7410a9d
+40,Bao Bao,laugh,It came to meet Bao Bao!,,0,6242fd58c267d116c987
+41,Ollie,excited,A car!,041_Ollie_excited.mp3,0.93,d115ef092a2a7e6eeb6e
+42,Ollie,excited,A traffic light!,,0,b0775f8d2a7c19816335
+43,Ollie,laugh,Red means stop! Green means go!,,0,f2a9b7167710eec6a0ad
+44,Ollie,curious,Look over there! What is it?,,0,26a932993caecefdaa07
+45,Ollie,excited,A dog!,,0,b3e83a4d6fdf72100c86
+46,Kiki,curious,"Stop, stop! Something else!",,0,b55207b6ec93751f8b61
+47,Kiki,excited,Ice cream!,047_Kiki_excited.mp3,1.16,6ef9e28d06fa07909887
+48,Kiki,excited,A house!,,0,61058c7dbbed5e6bda16
+49,Kiki,laugh,There is no place like home!,,0,d69a7b11c546293fa671
+50,Mimi,excited,Ice cream!,,0,f5561760b9f2eafb8193
+51,Mimi,laugh,Just one little stop!,,0,600c2e33d8af81c32c61
+52,Mimi,curious,Look! Something is in our way!,,0,a09dfbb059ea0a220fee
+53,Mimi,excited,A house!,,0,d859286f16c635832645
+54,Toby1x,excited,Hooray! We made it!,,0,801c3aa8c4ab2f18a72f
+55,Toby1x,excited,Here! The traffic light!,,0,12c73907286f303551e1
+56,Toby1x,excited,Here! The ice cream!,,0,dcd46bf1f6699bc30799
+57,Fufu,excited,Hooray! We made it!,,0,4978746487dda0ce026c
+58,Fufu,excited,Here! The dog!,,0,ddb11e535dd2f91a7aef
+59,Fufu,excited,Here! The house!,,0,3b8ba4602745a8d59289
+60,Fufu,laugh,Mr. Geo's head was out of the roof the whole time!,,0,2d937e1afb996dd7a4a8

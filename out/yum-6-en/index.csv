@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Hungry Animals,,0,e82a24f4a80d0d3f9c5b
+2,Mr. Geo,happy,"Today, we're feeding hungry animals.",002_MrGeo_happy.mp3,2.51,dc038695777f447b544b
+3,Mr. Geo,happy,It's called Hungry Animals.,,0,cbc6e048708699e6abcd
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The animals are hungry. Let's feed them!,,0,a5fbb0fbc475767b39c3
+6,Mr. Geo,curious,What does the monkey want to eat?,,0,12485519f8bf58c397e2
+7,Mr. Geo,happy,"The monkey eats a banana. Yum, yum!",,0,53b318e4d26a9389ae0e
+8,Mr. Geo,curious,What does the rabbit want to eat?,,0,799e5bddeb3c5d03bec3
+9,Mr. Geo,happy,"The rabbit eats a carrot. Yum, yum!",,0,3b44234f9c7452a0e03e
+10,Mr. Geo,happy,More animals are hungry!,,0,ff9aca24f962cf714213
+11,Mr. Geo,curious,What does the mouse want to eat?,,0,8c3dfb369bc23c7f66f0
+12,Mr. Geo,happy,"The mouse eats cheese. Yum, yum!",,0,c9fa17de48e20eb85407
+13,Mr. Geo,curious,What does the cow want to eat?,,0,b370e0ed023dfce7944c
+14,Mr. Geo,happy,"The cow eats grass. Yum, yum!",,0,c348de657877dfe2f2b2
+15,Mr. Geo,happy,Two more animals!,,0,b328417d6ed683a2374f
+16,Mr. Geo,curious,What does the bear want to eat?,,0,30b494126d282f17d950
+17,Mr. Geo,happy,"The bear eats honey. Yum, yum!",,0,ca961d322b336bb544c9
+18,Mr. Geo,curious,What does the chick want to eat?,,0,54ea85c581b61c031352
+19,Mr. Geo,happy,"The chick eats corn. Yum, yum!",,0,a29307ee673ae5d6cfb4
+20,Mr. Geo,excited,Everyone is full! Do you remember?,,0,97fe3e9c6f3c2bedaecb
+21,Mr. Geo,curious,Who loves bananas?,,0,705c3776856f925279e4
+22,Mr. Geo,curious,Who loves carrots?,,0,2903a45df46b00fd3fb6
+23,Mr. Geo,curious,Who loves honey?,,0,85eb281f1072ad1719ec
+24,Mr. Geo,curious,Who loves cheese?,,0,1df1eee8e360a7e001b4
+25,Mr. Geo,curious,Who loves grass?,,0,b440c11de477a368ba76
+26,Mr. Geo,curious,Who loves corn?,,0,647092d5abd2dc77ab9b
+27,Mr. Geo,kind,Rub your tummy! We are full!,,0,26c89e8b4d761637f8f0
+28,Mr. Geo,cheer,Well done! You fed all the animals!,,0,0a45af92c834baa6fb9e
+29,Mr. Geo,happy,That's all our food. You were amazing!,,0,d309e4a6f95f11f385b2
+30,Mr. Geo,laugh,My lunch takes all day to reach my tummy! Bye-bye!,,0,b79e4e62c3e801369bce
+31,Kiki,excited,We are at the farm today!,,0,d024ed3fba8800ec120a
+32,Kiki,curious,Who is hungry?,,0,346db5c881a157125583
+33,Kiki,excited,The monkey!,033_Kiki_excited.mp3,1.18,c68e760be5bb1018cc78
+34,Kiki,excited,The rabbit!,,0,d65017b3c4938de1018e
+35,Kiki,excited,Carrot!,,0,fb121ef41da326a345d6
+36,Kiki,excited,The rabbit!,,0,d65017b3c4938de1018e
+37,Kiki,excited,The mouse!,037_Kiki_excited.mp3,1.03,9bd0ddecd8f81ac6211e
+38,Kiki,excited,The chick!,,0,1ead35eb47d597e905e9
+39,Toby1x,excited,The monkey!,,0,ceabd3245d57f4ee7d24
+40,Toby1x,excited,Banana!,040_Toby1x_excited.mp3,0.9,3d51ee0d5a7d5b4eef57
+41,Toby1x,curious,Is anyone else hungry?,,0,31219488c37a6087a0c9
+42,Toby1x,excited,The rabbit!,,0,a7c75497f26f4abe6325
+43,Toby1x,excited,The monkey!,,0,ceabd3245d57f4ee7d24
+44,Toby1x,excited,The bear!,,0,8be900c9ce5ff2b5ada9
+45,Toby1x,excited,The cow!,045_Toby1x_excited.mp3,0.96,a286c369222914536739
+46,Mimi,curious,Whose tummy is rumbling?,,0,b5e15d7920d706e6defe
+47,Mimi,excited,The mouse!,047_Mimi_excited.mp3,1.0,62b1683169cc0c5b3e27
+48,Mimi,excited,The cow!,048_Mimi_excited.mp3,0.92,0dc18b2d240fb3a544bc
+49,Mimi,excited,Grass!,,0,5e7ae2313a048971d4ab
+50,Mimi,curious,"And what do you eat, Mr. Geo?",,0,39f330607c3a8e251fd0
+51,Ollie,excited,The mouse!,,0,07cc0a9bbeae0fa6f8d5
+52,Ollie,excited,Cheese!,,0,770f7d959408cdce00e4
+53,Ollie,curious,Is anyone else hungry?,,0,0c9dfd00fbe436781f9c
+54,Ollie,excited,The cow!,054_Ollie_excited.mp3,1.12,59396c2da819fdeeb430
+55,Fufu,curious,Who is hungry?,,0,f6667e2ab3cd173e0243
+56,Fufu,excited,The bear!,,0,5d35f8e1480ae78ee3c2
+57,Fufu,excited,The chick!,,0,848034f7c061d7f81b16
+58,Fufu,excited,Corn!,,0,e39cb9525f62b1c7f29e
+59,Bao Bao,excited,The bear!,,0,2c2adabc4a45f03dc23e
+60,Bao Bao,excited,Honey!,,0,1c41c3a117e7ff9fbbfe
+61,Bao Bao,curious,Whose tummy is rumbling?,,0,5fd4568d6dedd4dbd64f
+62,Bao Bao,excited,The chick!,,0,b1c026b8602d5444801c

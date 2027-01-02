@@ -1,8 +1,8 @@
 {
  "project": "hi-3-en",
  "lines": 71,
- "generated": 52,
- "cached": 19,
+ "generated": 0,
+ "cached": 71,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

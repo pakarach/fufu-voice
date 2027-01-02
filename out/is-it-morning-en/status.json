@@ -1,8 +1,8 @@
 {
  "project": "is-it-morning-en",
  "lines": 76,
- "generated": 69,
- "cached": 7,
+ "generated": 0,
+ "cached": 76,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

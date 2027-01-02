@@ -1,8 +1,8 @@
 {
  "project": "in-a-minute-th",
  "lines": 68,
- "generated": 64,
- "cached": 4,
+ "generated": 0,
+ "cached": 68,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Lunch Time,,0,c15b0ae1317a372d687c
+2,Mr. Geo,happy,"Today, we're learning lunch food.",,0,aa23d629135ca76c27e8
+3,Mr. Geo,happy,It's called Lunch Time.,,0,699e1610496484cf8fb5
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Hands are clean. Let's see what's for lunch!,,0,d1fd069a34ee02949387
+6,Mr. Geo,curious,"It is white and soft, in a bowl. What is it?",,0,5e47e7f7f3c1297678b0
+7,Mr. Geo,happy,Yes! This is rice.,,0,b1b6f156bf19421923ab
+8,Mr. Geo,kind,Say it with me! Rice!,,0,1e199a37cbbba5189395
+9,Mr. Geo,excited,Open wide! Let's eat together. Aaah!,009_MrGeo_excited.mp3,3.38,f2137c827587650d573a
+10,Mr. Geo,curious,"It is brown, with a bone to hold. What is it?",,0,59dc14a25aaf23fc0ae9
+11,Mr. Geo,happy,Yes! This is chicken.,,0,133d6cafbea9ea4d0ca4
+12,Mr. Geo,kind,Say it with me! Chicken!,,0,4b03ad541939b3b847f3
+13,Mr. Geo,excited,Let's eat! Aaah!,013_MrGeo_excited.mp3,2.27,7734fac0f36a5ed3a16a
+14,Mr. Geo,happy,Still hungry? Let's have some more!,014_MrGeo_happy.mp3,2.17,aaecd9104a296a04f985
+15,Mr. Geo,curious,"It is yellow, with lots of little bits. What is it?",,0,173fda0768ce1764517f
+16,Mr. Geo,happy,Yes! This is corn.,,0,7474d2c4ecf14ee78773
+17,Mr. Geo,kind,Say it with me! Corn!,,0,9df5465cc4df376832a5
+18,Mr. Geo,excited,Open wide again! Aaah!,,0,9474bdd2332d6debf911
+19,Mr. Geo,curious,It is long and orange. Rabbits love it. What is it?,,0,076f397ca32a0a74db96
+20,Mr. Geo,happy,Yes! This is a carrot.,,0,d05ef3e52af182dea917
+21,Mr. Geo,kind,Say it with me! Carrot!,,0,d14bd3cc8d70eb20ce4f
+22,Mr. Geo,excited,One last time! Aaah!,,0,b48e3f88dc583bb336bd
+23,Mr. Geo,excited,Let's play: can we eat it?,,0,0e148f7e402f1a62e4c8
+24,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+25,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+26,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+27,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+28,Mr. Geo,happy,Here is all our yummy food. Say it with me!,,0,f5b8ef95b51336f7ec66
+29,Mr. Geo,kind,What do you like best?,,0,2f02ec7a83e5df81589d
+30,Mr. Geo,cheer,Well done! You know all the yummy food!,,0,4ad81b837bca4010d7d1
+31,Mr. Geo,happy,What do we do after lunch?,,0,eec514edff73430fe451
+32,Mr. Geo,laugh,Brush your teeth first! Bye-bye!,,0,76298e3419b4ef9627e5
+33,Toby1x,excited,Lunch on the hill!,,0,8fa5978becc5a79ea903
+34,Toby1x,curious,"Mmm, it smells so good! What is it?",,0,6e0e1d368f09b4114a81
+35,Toby1x,excited,Rice!,,0,cf77763a07f44f76686a
+36,Toby1x,excited,Chicken!,,0,c247404af81af643db5c
+37,Toby1x,laugh,Hold the bone. So easy!,,0,dad6257a0f59e2794f40
+38,Toby1x,happy,"Yum, yum! All gone!",,0,5e7cc3fb9b34a4edb150
+39,Ollie,excited,Rice!,,0,7b1c17bcdee912386e3d
+40,Ollie,laugh,There is rice on Ollie's trunk!,,0,d5423bad0630fe32fecd
+41,Ollie,happy,"Yum, yum! All gone!",,0,780140760883147d3f58
+42,Ollie,curious,Mmm! Here comes another one!,,0,9c0bb95545412cbe56b9
+43,Ollie,excited,Chicken!,,0,2d721c84387d5a510d22
+44,Fufu,curious,My tummy is rumbling!,,0,d5745fdffb89034241ea
+45,Fufu,excited,Corn!,,0,e39cb9525f62b1c7f29e
+46,Fufu,excited,A carrot!,,0,2888b1a632201598996c
+47,Fufu,laugh,"Crunch, crunch! So noisy!",,0,a0da38b955cba98377d9
+48,Fufu,happy,"Yum, yum! All gone!",,0,f4f3a2208bbb2667e1ae
+49,Kiki,excited,Corn!,,0,4b768d7dc407a5f13b32
+50,Kiki,laugh,It looks like playing music!,,0,017c13d3bc5bcc27c058
+51,Kiki,happy,"Yum, yum! All gone!",,0,f28a44d9bca2ab2f4877
+52,Kiki,curious,Is there one more?,052_Kiki_curious.mp3,1.16,286e51ad1af24fab8274
+53,Kiki,excited,A carrot!,053_Kiki_excited.mp3,1.12,718005e300d1c3013696
+54,Mimi,excited,"Rice! Yum, yum!",,0,ea6fd0b0d43a515a40d5
+55,Mimi,laugh,Not the bell!,,0,e0357af43860d1fe792c
+56,Mimi,excited,"Corn! Yum, yum!",,0,5631e77ba39620bea88a
+57,Mimi,laugh,Not the lamp!,,0,185f90c82e08fc5555f8
+58,Mimi,happy,Rice!,,0,aa879c9fd2bd46923ef9
+59,Mimi,happy,Chicken!,,0,b642a70bef04a207b037
+60,Mimi,happy,Corn!,,0,12c0a9c43a92e70d6bc6
+61,Mimi,happy,Carrot!,,0,a86fdd0b915baf86ab5c
+62,Mimi,laugh,Mimi loves corn!,,0,81619ee05b66faf45c35
+63,Bao Bao,laugh,Not the umbrella!,,0,9a0283bcd0b0967796d0
+64,Bao Bao,excited,"Chicken! Yum, yum!",,0,4fedd7b4562a03f181ca
+65,Bao Bao,laugh,Not the hat!,,0,657e6fd5860df3c1f528
+66,Bao Bao,excited,"Carrot! Yum, yum!",,0,858c41cee96266be89b0
+67,Bao Bao,happy,Rice!,,0,5ef7e5396ce78f8581e6
+68,Bao Bao,happy,Chicken!,,0,d247daaf48f5600d54b7
+69,Bao Bao,happy,Corn!,069_BaoBao_happy.mp3,0.99,99221952cdbb923fa57a
+70,Bao Bao,happy,Carrot!,,0,2f35c31e8097da9d6423
+71,Bao Bao,sleepy,Take a nap! Zzz!,,0,c60b1693c5169202c244

@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Beach Fruit,,0,36a5f646021d5f5722f3
+2,Mr. Geo,happy,"Today, we're learning summer fruit.",,0,25e211cabbbfc8611ec0
+3,Mr. Geo,happy,It's called Beach Fruit.,,0,50ebc78f46eb59e18d9f
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This chest is full of cool fruit!,,0,7e65cd9a0ddc25033b56
+6,Mr. Geo,curious,It is green outside and red inside. What is it?,,0,4a4a2f22aa1b1386f1e6
+7,Mr. Geo,happy,Yes! This is watermelon.,,0,1a7765829b9967c45d93
+8,Mr. Geo,kind,Say it with me! Watermelon!,,0,b4b027e729b6fa73d973
+9,Mr. Geo,excited,Open wide! Let's eat together. Aaah!,009_MrGeo_excited.mp3,3.38,f2137c827587650d573a
+10,Mr. Geo,curious,"It is yellow, sweet and juicy. What is it?",,0,f610deb22692572929e7
+11,Mr. Geo,happy,Yes! This is a mango.,,0,d5adc1be6fa57d8af3c9
+12,Mr. Geo,kind,Say it with me! Mango!,,0,27769e4b36d02fa05ad9
+13,Mr. Geo,excited,Let's eat! Aaah!,013_MrGeo_excited.mp3,2.27,7734fac0f36a5ed3a16a
+14,Mr. Geo,happy,Still hungry? Let's have some more!,014_MrGeo_happy.mp3,2.17,aaecd9104a296a04f985
+15,Mr. Geo,curious,"It is spiky, with green leaves on top. What is it?",,0,4152ce38d5e236d81658
+16,Mr. Geo,happy,Yes! This is a pineapple.,,0,a8a1bcb1c214d214ab77
+17,Mr. Geo,kind,Say it with me! Pineapple!,,0,4ddbdab160edb9999560
+18,Mr. Geo,excited,Open wide again! Aaah!,,0,9474bdd2332d6debf911
+19,Mr. Geo,curious,"It is yellow and very, very sour. What is it?",,0,5f19dce55348424c0ece
+20,Mr. Geo,happy,Yes! This is a lemon.,,0,47c77c21fff0524bfcdb
+21,Mr. Geo,kind,Say it with me! Lemon!,,0,07609848a6f0f8a5e129
+22,Mr. Geo,excited,One last time! Aaah!,,0,b48e3f88dc583bb336bd
+23,Mr. Geo,excited,Let's play: can we eat it?,,0,0e148f7e402f1a62e4c8
+24,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+25,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+26,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+27,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
+28,Mr. Geo,happy,Here is all our yummy food. Say it with me!,,0,f5b8ef95b51336f7ec66
+29,Mr. Geo,kind,What do you like best?,,0,2f02ec7a83e5df81589d
+30,Mr. Geo,cheer,Well done! You know all the yummy food!,,0,4ad81b837bca4010d7d1
+31,Mr. Geo,curious,Where did the watermelon seeds go?,,0,e6fcd57031cd16f1f5bb
+32,Mr. Geo,laugh,Those are giraffe spots! Bye-bye!,,0,17bdd6cc6b530f3259de
+33,Mimi,excited,"It's so hot! Something cool, please!",,0,56d1e8f82c79ae5ebf13
+34,Mimi,curious,"Mmm, it smells so good! What is it?",,0,c6334fd90f2b46aa2a5a
+35,Mimi,excited,Watermelon!,035_Mimi_excited.mp3,1.25,a1529ca57d2a6fc8a185
+36,Mimi,excited,A mango!,,0,a38a5d9efe372586b0b7
+37,Mimi,laugh,So sweet! Mimi closes her eyes!,,0,d975d28e995d199771e2
+38,Mimi,happy,"Yum, yum! All gone!",,0,acd64ea9184487de7eda
+39,Toby1x,excited,Watermelon!,,0,513cc3450eca0f20d744
+40,Toby1x,laugh,"It looks like a big, red smile!",,0,5cae537b28e7a0c7c91f
+41,Toby1x,happy,"Yum, yum! All gone!",,0,5e7cc3fb9b34a4edb150
+42,Toby1x,curious,Mmm! Here comes another one!,,0,1996421f3c34c1fd0c99
+43,Toby1x,excited,A mango!,,0,c3a688cbfa5d52029c51
+44,Kiki,curious,My tummy is rumbling!,,0,e46bd4ed9142e7e43f7b
+45,Kiki,excited,A pineapple!,,0,8fba011e697ebad8910f
+46,Kiki,excited,A lemon!,,0,8ba701c100f60fd2b581
+47,Kiki,surprised,So sour! Look at my face!,,0,5804b3990b6c61c01fdb
+48,Kiki,happy,"Yum, yum! All gone!",,0,f28a44d9bca2ab2f4877
+49,Bao Bao,excited,A pineapple!,,0,1fc361a86f00bb500ecc
+50,Bao Bao,laugh,It is wearing a green crown!,,0,875494cd9f0dccd63396
+51,Bao Bao,happy,"Yum, yum! All gone!",,0,3dd48ffa0789728e8564
+52,Bao Bao,curious,Is there one more?,052_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
+53,Bao Bao,excited,A lemon!,,0,6f3377d1d55516e7b083
+54,Fufu,excited,"Watermelon! Yum, yum!",,0,2765d8485e5b2e83ac5d
+55,Fufu,laugh,Not the towel!,,0,b615f5ae7e14ab0483c2
+56,Fufu,excited,"Pineapple! Yum, yum!",,0,959fd91f68d8c967379b
+57,Fufu,laugh,Not the shoe!,,0,b535a2f0244d5d1c8cf4
+58,Fufu,happy,Watermelon!,058_Fufu_happy.mp3,1.08,d0ffc1e6af1bc14746dd
+59,Fufu,happy,Mango!,059_Fufu_happy.mp3,1.05,d142574c91a33304afe7
+60,Fufu,happy,Pineapple!,,0,46ea55d04b59d73d70ba
+61,Fufu,happy,Lemon!,,0,a5044dcf6dc0bb87ea32
+62,Fufu,laugh,Fufu loves watermelon!,,0,23dbcda9bbdaaf265485
+63,Ollie,laugh,Not the key!,,0,9419e0cde645dd52d744
+64,Ollie,excited,"Mango! Yum, yum!",,0,2c01478f874c6ddf1594
+65,Ollie,laugh,Not the hat!,,0,62aeadaa371f4403a3df
+66,Ollie,excited,"Lemon! Yum, yum!",,0,38f7631022db65bd9d84
+67,Ollie,happy,Watermelon!,067_Ollie_happy.mp3,1.16,23934e0dba29eb3f4606
+68,Ollie,happy,Mango!,,0,2ba3fbce484e82b19c32
+69,Ollie,happy,Pineapple!,,0,8dd1dda66cab3bb8803b
+70,Ollie,happy,Lemon!,,0,0f67776de5b3af484ade
+71,Ollie,laugh,"They are all over you, like your spots!",,0,c61a3ebf84c4ddbda109

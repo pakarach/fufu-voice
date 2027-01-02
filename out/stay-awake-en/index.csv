@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,proud,Fufu Is Not Sleepy,,0,0bae7ded0b425c794b82
+2,Fufu,excited,I've been waiting all year!,,0,245359ba29a6fdd6f1e8
+3,Fufu,proud,I'm not sleepy at all! I'm wide awake!,,0,76d5f34515057e7936b8
+4,Fufu,neutral,That wasn't a yawn. I was just tasting the air.,,0,dec8d13454262f628cfd
+5,Fufu,surprised,Ten whole minutes?,,0,dc57f56b67eca55d0c75
+6,Fufu,neutral,"I'm not going to sit down. If I sit, I'll fall asleep.",,0,a6de1760b48f583f3d9d
+7,Fufu,sleepy,Walk... walk... walk...,,0,9ef954a25018e0d8b4e6
+8,Fufu,surprised,I know! I was just saying hello to it.,,0,6ce96d629f25f4bbccbf
+9,Fufu,proud,Next idea! I'll sing a loud song!,,0,3e3149d66e635d01f441
+10,Fufu,sleepy,"Sky lantern, sky lantern, up... up...",,0,2ffac48bf62526ac1a32
+11,Fufu,surprised,I'm awake! I'm awake!,,0,b46af0fe17d3cf0a80fa
+12,Fufu,sad,"No! Last year I fell asleep, and I missed the whole thing!",,0,16e5311c32b8a5010b09
+13,Fufu,sad,"When I woke up, everyone said it was so beautiful. And I didn't know what they meant.",,0,8a6bf7f6a4c0b8e3eb5b
+14,Fufu,surprised,You saw me? Why didn't you wake me up?,,0,6093182165fc173d1e32
+15,Fufu,curious,What should I say?,,0,fbca7fc66ccffd8b9c90
+16,Fufu,happy,"If I fall asleep, please wake me up.",,0,43e5645775e273d93673
+17,Fufu,sleepy,Then I'll just... rest my eyes... for a second...,,0,58ff7a3d69a801d143bd
+18,Fufu,sleepy,Mmm. Five more minutes.,,0,682ab0cefd35a2b65499
+19,Fufu,sleepy,Sky bacon...,,0,aff1db51156bf0ab17ae
+20,Fufu,excited,Adventure? Where?,,0,0e95566be7c7ae804eef
+21,Fufu,surprised,Wow.,,0,4999ac5582aad40f19c7
+22,Fufu,happy,It's going up! It looks like a tiny sun.,,0,8e6a44660cf07f765604
+23,Fufu,kind,I can see it. I can really see it.,,0,bfaa9d9ba225774a5b92
+24,Fufu,kind,"Ollie, Mimi, thank you for waking me up.",,0,af7700591338bc91fad1
+25,Fufu,proud,But I'm not sleepy at all.,,0,2d4a2615df579f0b08a4
+26,Fufu,laugh,He's asleep! He's sleeping standing up!,,0,edb7d84b1d74535b2a3b
+27,Fufu,whisper,Ollie. Bread.,,0,a12793d565824b13919a
+28,Fufu,happy,"Today I learned to say, wake me up. When we tell our friends what we want, they know how to help!",,0,5f7655443e9f4220c0b1
+29,Fufu,happy,Let's open Fufu's sticker book!,029_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+30,Fufu,curious,"It has a little light inside, and it floats up into the night. It's a...?",,0,0c60f8d5304198e71f07
+31,Fufu,neutral,Sky lantern.,,0,e533fa07350d2fadff04
+32,Fufu,curious,"Your eyes are closing, and you yawn and yawn. You are...?",,0,ccb412880bbbbd6a992f
+33,Fufu,neutral,Sleepy.,,0,19eba597706a9d5fb891
+34,Fufu,curious,"You might fall asleep, but you don't want to miss the fun. You say, please...?",,0,504f182734b0f3e47c6d
+35,Fufu,neutral,Wake me up.,,0,ae5b93d13d47dd765355
+36,Mayor,happy,"Welcome to the lantern fair! Soon, we will send up the biggest sky lantern of all!",,0,01c116d02312132dce26
+37,Mayor,happy,"Ten more minutes, children!",,0,b3c4f860c50acaceb47d
+38,Mayor,whisper,"Oh, is he asleep? There's only one minute left!",,0,0e4c393deb409e98ccc4
+39,Mayor,whisper,Good for you. A friend like that is hard to find.,,0,0162011a546bdae0a3bd
+40,Mayor,excited,"Three, two, one... let it go!",,0,997ceb2cd2a44748e29f
+41,Mayor,happy,"It's late, children. Time to go home to bed!",,0,7523bab094079d042c7c
+42,Ollie,happy,"It's getting late, Fufu. Aren't you sleepy?",,0,0df12a18d47b105bb613
+43,Ollie,happy,"Shall we walk around, then?",,0,1f21b7ad8362fbd0c35c
+44,Ollie,whisper,It's getting quieter and quieter.,,0,9319caa4ac25e71f792a
+45,Ollie,kind,"It's okay to be sleepy, Fufu.",,0,5da7da4bac4caff5fea1
+46,Ollie,sad,I'm sorry. You looked so cozy last year that I didn't want to wake you.,,0,b14b515cd7d371b7ddbf
+47,Ollie,curious,"Well, you never told me you wanted me to.",,0,3f1a237830aed01d2e4c
+48,Ollie,happy,I will. I promise.,,0,2b742aba8c29a98fbf51
+49,Ollie,whisper,He's asleep.,,0,32d7939db898a552b060
+50,Ollie,whisper,I promised to wake him up.,,0,51d5437fd3f304af150d
+51,Ollie,kind,Fufu. Fufu. It's time.,,0,10b3694ec343921bb00f
+52,Ollie,whisper,He won't wake up. What do we do?,,0,505aea9bfbd6f752b15b
+53,Ollie,whisper,Adventure.,,0,a29061c4483c78fb0898
+54,Ollie,happy,"I promised, didn't I?",,0,317f6edd4b0c0ef67820
+55,Ollie,excited,Bread? Where?,,0,e8f7db36f73ecade031e
+56,Mimi,curious,But you just yawned.,,0,9593411be74bfcacbc72
+57,Mimi,laugh,"Fufu, that's a lamp post! That's not Ollie!",,0,85bb82c714fda1f4457a
+58,Mimi,whisper,It sounds like a lullaby.,,0,d9f91084294a3f0c3dca
+59,Mimi,sad,Oh. So that's why.,,0,a2914a47a99266b1fa7b
+60,Mimi,kind,Then tell us this time!,,0,b965a6f32466648d72ae
+61,Mimi,happy,"Just say, if I fall asleep, please wake me up.",,0,2bae1d889cef2fdae4b6
+62,Mimi,happy,"I promise, too.",,0,d9a3b2e237961868dc82
+63,Mimi,whisper,That was fast.,,0,7d5eee456ba2016d82a7
+64,Mimi,kind,"Fufu, the sky lantern is going up!",,0,cee2160048547dd9b4ab
+65,Mimi,whisper,Whisper his favorite word.,,0,3f734d3d1fe133cc83bc
+66,Mimi,happy,It's even prettier than last year.,,0,1eed5eb5443ef47c063d
+67,Mimi,curious,Ollie? Why are you so quiet?,,0,ad7e9254b918a29047a1
+68,Mimi,laugh,So who's going to wake him up?,,0,4470529bff620db4aa40

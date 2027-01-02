@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Rocket to the Moon,,0,ad79698dc17142ad7035
+2,Mr. Geo,happy,"Today, we're flying a rocket to the moon.",,0,511cfad9771d810445fa
+3,Mr. Geo,happy,It's called The Rocket to the Moon.,,0,dd2c67b0969fee365ba5
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Space suits on! Let's go!,,0,78ddb9649fc828033b35
+6,Mr. Geo,curious,"Listen! Whoosh, whoosh! What will we ride?",,0,2ddcdd226f90536513a5
+7,Mr. Geo,kind,Put on your space helmet! Pop!,,0,6539a3267cf24506122e
+8,Mr. Geo,excited,"Count down! Three, two, one, blast off!",,0,31118a8f4cb643123f42
+9,Mr. Geo,curious,"It goes twinkle, twinkle. What is it?",,0,f5ad2ecb2c7567590f6a
+10,Mr. Geo,kind,"Twinkle like a star! Twinkle, twinkle!",010_MrGeo_kind.mp3,3.32,381e956d0ddaf89a8bab
+11,Mr. Geo,happy,"Bye-bye, star!",011_MrGeo_happy.mp3,1.1,01a939472bfd699a9c30
+12,Mr. Geo,excited,"We are floating in space! Float, float!",,0,ec181092008b46080dd5
+13,Mr. Geo,curious,"It walks clink-clank and says beep, boop. What is it?",,0,765aa428b5b8ac10ae99
+14,Mr. Geo,kind,"Move like a robot! Beep, boop!",,0,dbe97543ec04c7df0017
+15,Mr. Geo,happy,"Bye-bye, robot!",015_MrGeo_happy.mp3,0.99,a0fab0ee96d3e0f1fab0
+16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
+17,Mr. Geo,excited,"Look out! Space rocks! Left, right!",,0,66db851a21279eeeb581
+18,Mr. Geo,curious,"It is big, hot and very bright. What is it?",,0,ae62bf71be768f261452
+19,Mr. Geo,kind,Cover up! It is so bright!,,0,ce2d4e46adef196da07d
+20,Mr. Geo,happy,"Bye-bye, sun!",020_MrGeo_happy.mp3,1.06,099f86f6fbc76e5d39bc
+21,Mr. Geo,excited,Super fast! Whoosh!,,0,5e3514b723d743bca7c1
+22,Mr. Geo,curious,It is yellow and curvy. What is it?,,0,5587bb0096be42a47454
+23,Mr. Geo,kind,"Hello, moon!",,0,474387e3aa2e71704fcd
+24,Mr. Geo,happy,"Bye-bye, moon!",,0,a928c845c009c556a961
+25,Mr. Geo,excited,We are on the moon!,,0,a135817ba13b083961f0
+26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a star. Which one is it?,,0,9279d2971203305c23ab
+28,Mr. Geo,curious,We saw a robot. Which one is it?,,0,72facecc4f5c3a2b9770
+29,Mr. Geo,curious,We saw the sun. Which one is it?,,0,cd36e3d1ac0b1505793d
+30,Mr. Geo,curious,We saw the moon. Which one is it?,,0,f2ea89d9ea9930f36ecc
+31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
+33,Mr. Geo,curious,Is there a space helmet for me?,,0,904743cff33f1152e80c
+34,Mr. Geo,laugh,Do I look cool? Bye-bye!,,0,73fbb9a13c56b642453c
+35,Fufu,excited,Fufu wants to go to the moon!,,0,88aba19451fce4ef4d20
+36,Fufu,excited,A rocket!,036_Fufu_excited.mp3,1.04,b6fc4cf5cfa9da9bd18a
+37,Fufu,curious,Stop! What is that?,,0,63daf678c2fa5fe9facf
+38,Fufu,excited,A star!,,0,dc9b2dbd87b8b233ff28
+39,Fufu,excited,A robot!,,0,e4490639ec796e686ffa
+40,Fufu,laugh,"Beep, boop! What did it say?",,0,dbc05404bba7ec907701
+41,Toby1x,excited,A rocket!,041_Toby1x_excited.mp3,1.03,5cd68ec6ae271506b272
+42,Toby1x,excited,A star!,,0,ab1b71cd95a8e2ee1dac
+43,Toby1x,laugh,It is winking at Toby!,,0,da71e901479121521867
+44,Toby1x,curious,Look over there! What is it?,,0,b8c32f9c929adac2ba13
+45,Toby1x,excited,A robot!,045_Toby1x_excited.mp3,1.16,6ce16d2688a788ee33ef
+46,Kiki,curious,"Stop, stop! Something else!",,0,b55207b6ec93751f8b61
+47,Kiki,excited,The sun!,,0,8b43af251cc50830e728
+48,Kiki,excited,The moon!,048_Kiki_excited.mp3,1.14,1a1ac8918e77752dfa79
+49,Kiki,laugh,It looks like a swing!,,0,c533d40fd5a6b18f33e2
+50,Ollie,excited,The sun!,,0,04ff5b4267aba38568c1
+51,Ollie,laugh,So hot! Let's back up!,,0,bfad2246151ce765e17f
+52,Ollie,curious,Look! Something is in our way!,,0,2cc9e6a26bc4c1245913
+53,Ollie,excited,The moon!,053_Ollie_excited.mp3,1.14,01857e85936c4d1542ea
+54,Bao Bao,excited,Hooray! We made it!,,0,262f8814d75501785de4
+55,Bao Bao,excited,Here! The star!,,0,a944a8113ad2fc43be31
+56,Bao Bao,excited,Here! The sun!,,0,9b95426db8d0e8afe8ed
+57,Bao Bao,laugh,Yes! It is as long as a straw!,,0,02a35a8fbace5a125a96
+58,Mimi,excited,Hooray! We made it!,,0,8fa9069903a935089fcb
+59,Mimi,excited,Here! The robot!,,0,41c4aca82234b6232de5
+60,Mimi,excited,Here! The moon!,,0,688718d4c46c0da6187e

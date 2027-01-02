@@ -1,0 +1,61 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Boat to the Island,,0,5a35e438644380a81d0f
+2,Mr. Geo,happy,"Today, we're sailing to an island.",,0,a2f2c05f2662c86b71fb
+3,Mr. Geo,happy,It's called The Boat to the Island.,,0,2a1079cd78ce274d6fb6
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Let's go! Life jackets on first!,,0,44e69df8d3ef5b864139
+6,Mr. Geo,curious,"Listen! Toot, toot! What will we ride?",,0,9c4d3c4fa6927e25f382
+7,Mr. Geo,kind,"Life jackets on, nice and tight! Click!",,0,a853cd316be70826670e
+8,Mr. Geo,excited,"Let's row! Row, row, row!",,0,fbe942033993cd25ca9a
+9,Mr. Geo,curious,It is very big and sprays water. What is it?,,0,06bf8f0ea9b70e036c7c
+10,Mr. Geo,kind,Wave to the whale!,,0,a73a66f5c97c516bf675
+11,Mr. Geo,happy,"Bye-bye, whale!",011_MrGeo_happy.mp3,1.06,bcb82a5130d0cf5b0c9c
+12,Mr. Geo,excited,Here come the waves! Side to side!,,0,e27d5b075dc4067e74cb
+13,Mr. Geo,curious,It has a shell and swims slowly. What is it?,,0,ed6238e8d6e49d50aa97
+14,Mr. Geo,kind,Swim like a turtle! Nice and slow!,,0,5d8004862dfbbfa2e5f7
+15,Mr. Geo,happy,"Bye-bye, turtle!",015_MrGeo_happy.mp3,1.05,aeb2723a6ffdff893ae2
+16,Mr. Geo,happy,Time for new friends to ride!,,0,967a5664a5422dac0ee4
+17,Mr. Geo,excited,Row slowly and quietly.,,0,85fe4c7b2b1e732923a7
+18,Mr. Geo,curious,It has eight wiggly arms. What is it?,,0,bc8970883a5da7cfcc41
+19,Mr. Geo,kind,Wiggle your arms like an octopus!,,0,fe40e50d93e82fa53037
+20,Mr. Geo,happy,"Bye-bye, octopus!",,0,22b5181c7e5371b9552a
+21,Mr. Geo,excited,Row fast! We are almost there!,,0,f5427efbdafe6249c5fc
+22,Mr. Geo,curious,"It is gold and goes ding, dong. What is it?",,0,24be8ab3c8dac2032e0d
+23,Mr. Geo,kind,"Ring the bell! Ding, dong!",,0,a4c9903bc384d6db8dc1
+24,Mr. Geo,happy,"Bye-bye, bell!",,0,0683f7950ee6b7178b9b
+25,Mr. Geo,excited,We are on the island!,,0,a86cd241a4769dcd83a6
+26,Mr. Geo,happy,What did we see today? Do you remember?,,0,9719041041b13ba89d68
+27,Mr. Geo,curious,We saw a whale. Which one is it?,,0,882535160263cf324b5b
+28,Mr. Geo,curious,We saw a turtle. Which one is it?,,0,b30e5dc337630c9d5a66
+29,Mr. Geo,curious,We saw an octopus. Which one is it?,,0,2c48e0a0042819a82049
+30,Mr. Geo,curious,We saw a bell. Which one is it?,,0,08f11bd01ef2164be3fb
+31,Mr. Geo,happy,That is everything we saw!,,0,5259913f03000dc8e4c6
+32,Mr. Geo,cheer,Well done! What a great trip!,,0,6b43a063dee12841ba94
+33,Mr. Geo,proud,My neck can be the mast!,,0,90564b11caca140b531a
+34,Mr. Geo,laugh,"Hee-hee, the wind tickles! Bye-bye!",,0,13cf2b79bd72dc18027c
+35,Mimi,excited,"The sea is so big! Look, an island!",,0,18b302055d4bd535d111
+36,Mimi,excited,A boat!,,0,233997bbed2a38d13448
+37,Mimi,curious,Stop! What is that?,,0,9609b419a24d399b04ea
+38,Mimi,excited,A whale!,,0,ca35ffc8bd1cd5637b4a
+39,Mimi,excited,A turtle!,,0,d0d3befb0164e31217a9
+40,Mimi,laugh,No need to hurry!,,0,0f03be4bf22ebb0d538c
+41,Fufu,excited,A boat!,041_Fufu_excited.mp3,0.91,1df6130b59feea449337
+42,Fufu,excited,A whale!,042_Fufu_excited.mp3,1.07,552c6260a105dca2f9c4
+43,Fufu,laugh,It is bigger than our boat!,,0,7e93b5e9b564d0af9f2b
+44,Fufu,curious,Look over there! What is it?,,0,6f12af45d6af6f26f664
+45,Fufu,excited,A turtle!,,0,4ab675c136b3400c3b94
+46,Toby1x,curious,"Stop, stop! Something else!",,0,175d9e2e19751a6c3eee
+47,Toby1x,excited,An octopus!,047_Toby1x_excited.mp3,1.18,a938b7ca5a4a713b7991
+48,Toby1x,laugh,It can hold eight hands at once!,,0,f69cda03bb6082ea8ea9
+49,Toby1x,excited,A bell!,,0,e5b51b959177659a2a33
+50,Ollie,excited,An octopus!,,0,278f3a9f8d0ac058399d
+51,Ollie,curious,Look! Something is in our way!,,0,2cc9e6a26bc4c1245913
+52,Ollie,excited,A bell!,052_Ollie_excited.mp3,0.93,d9595ca5a2cecfbd0806
+53,Ollie,laugh,Captain Ollie is here!,,0,1119bb379ab56d2e80e0
+54,Kiki,excited,Hooray! We made it!,,0,9cf690dcf485c2f5575e
+55,Kiki,excited,Here! The whale!,,0,3f8caab7abb30290c475
+56,Kiki,excited,Here! The octopus!,,0,cd1289bc41e2d11d7f6d
+57,Kiki,laugh,Let's tie a flag on your horns!,,0,678afa8944cc50b4321c
+58,Bao Bao,excited,Hooray! We made it!,,0,262f8814d75501785de4
+59,Bao Bao,excited,Here! The turtle!,,0,8365d9180cbf937701e0
+60,Bao Bao,excited,Here! The bell!,,0,02c670a73c983fd14b51
