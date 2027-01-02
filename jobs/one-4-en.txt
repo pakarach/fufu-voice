@@ -1,0 +1,86 @@
+Mr. Geo
+<happy> Count the Pond Friends
+<happy> Today, we're counting one, two, three.
+<happy> It's called Count the Pond Friends.
+<excited> Ready? Let's go and play!
+<happy> Let's count our friends!
+<happy> Count with me! One, two, three!
+<happy> Look! Here is a frog.
+<curious> How many frogs?
+<happy> Let's count the chicks!
+<curious> How many chicks?
+<happy> Let's count the bees!
+<curious> How many bees?
+<happy> Let's count the ducks!
+<curious> How many ducks?
+<happy> Let's count the bunnies!
+<curious> How many bunnies?
+<excited> Can you jump three times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Let's play the picking game!
+<curious> Where are two frogs?
+<curious> Where are three ducks?
+<curious> Where is one bee?
+<curious> Where are three frogs?
+<kind> One more time! One, two, three!
+<cheer> Well done! You can count to three!
+<curious> If I jump in, how many will there be?
+<laugh> Then I'll just watch! Bye-bye!
+
+Toby1x
+<excited> So many friends by the pond!
+<happy> One!
+<excited> One frog!
+<happy> One!
+<happy> Two!
+<excited> Two chicks!
+<laugh> They are round like little balls!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three bees!
+<laugh> Buzz, buzz! They fly around Toby!
+
+Fufu
+<happy> One!
+<excited> One frog!
+<laugh> One frog, one big ribbit!
+<happy> One!
+<happy> Two!
+<excited> Two chicks!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three bees!
+
+Bao Bao
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three ducks!
+<laugh> They line up for a swim!
+<happy> One!
+<happy> Two!
+<excited> Two bunnies!
+<laugh> We did it!
+
+Mimi
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three ducks!
+<happy> One!
+<happy> Two!
+<excited> Two bunnies!
+<laugh> We did it!
+
+Kiki
+<excited> Here! Two frogs!
+<excited> Here! One bee!
+
+Ollie
+<excited> Here! Three ducks!
+<excited> Here! Three frogs!
+<laugh> None! You will splash all the water out!

@@ -1,0 +1,95 @@
+Mr. Geo
+<happy> Number Three
+<happy> Today, we're learning number three.
+<happy> It's called Number Three.
+<excited> Ready? Let's go and play!
+<happy> There is a number inside this egg!
+<happy> This is number three.
+<kind> Say it with me! Three!
+<happy> Let's count the fish!
+<curious> How many fish?
+<happy> Let's count the penguins!
+<curious> How many penguins?
+<excited> Can you jump three times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Let's count the crabs!
+<curious> How many crabs?
+<happy> Let's count the ducks!
+<curious> How many ducks?
+<excited> Can you clap three times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Let's find three!
+<curious> Where are three fish?
+<curious> Where are three penguins?
+<curious> Where are three crabs?
+<curious> Where are three ducks?
+<kind> Number three is back! Say it with us!
+<cheer> Well done! Now you know number three!
+<proud> I can hold my breath for three seconds!
+<laugh> So close! Bye-bye!
+
+Ollie
+<excited> Wow! So many fish!
+<curious> Which number is hiding?
+<excited> Number three!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three fish!
+<laugh> The fish play hide-and-seek with Ollie!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three penguins!
+<laugh> We did it!
+
+Kiki
+<excited> Number three!
+<laugh> Number three has two round tummies!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three fish!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three penguins!
+<laugh> Waddle, waddle, waddle!
+<laugh> We did it!
+
+Fufu
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three crabs!
+<laugh> Crabs walk sideways!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three ducks!
+<laugh> We did it!
+
+Mimi
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three crabs!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three ducks!
+<laugh> Quack, quack, quack! Three quacks!
+<laugh> We did it!
+
+Bao Bao
+<excited> Here! Three fish!
+<excited> Here! Three crabs!
+
+Toby1x
+<excited> Here! Three penguins!
+<excited> Here! Three ducks!
+<laugh> One, two... Oh! You breathed!

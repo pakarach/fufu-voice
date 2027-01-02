@@ -1,0 +1,86 @@
+Mr. Geo
+<happy> Number One
+<happy> Today, we're learning number one.
+<happy> It's called Number One.
+<excited> Ready? Let's go and play!
+<happy> A number is hiding in the box!
+<happy> This is number one.
+<kind> Say it with me! One!
+<happy> Look! Here is a drum.
+<curious> How many drums?
+<happy> Look! Here is a teddy bear.
+<curious> How many teddy bears?
+<excited> Can you jump one time? Ready!
+<happy> One!
+<happy> Look! Here is a ball.
+<curious> How many balls?
+<happy> Look! Here is a dog.
+<curious> How many dogs?
+<excited> Can you clap one time? Ready!
+<happy> One!
+<happy> Look! Here is a balloon.
+<curious> How many balloons?
+<excited> Can you stomp one time? Ready!
+<happy> One!
+<happy> Let's find one!
+<curious> Where is one drum?
+<curious> Where is one teddy bear?
+<curious> Where is one ball?
+<curious> Where is one dog?
+<kind> Number one is back! Say it with us!
+<cheer> Well done! Now you know number one!
+<curious> How many necks do I have?
+<laugh> That's right! Bye-bye!
+
+Fufu
+<excited> A toy shop! This will be fun!
+<curious> Which number is hiding?
+<excited> Number one!
+<happy> One!
+<excited> One drum!
+<laugh> Boom, boom! So loud!
+<happy> One!
+<excited> One teddy bear!
+<laugh> We did it!
+
+Toby1x
+<excited> Number one!
+<laugh> Number one stands up so straight!
+<happy> One!
+<excited> One drum!
+<happy> One!
+<excited> One teddy bear!
+<happy> One big hug for one teddy!
+<laugh> We did it!
+
+Kiki
+<happy> One!
+<excited> One ball!
+<happy> One!
+<excited> One dog!
+<laugh> It looks just like Toby!
+<laugh> We did it!
+<happy> One!
+<excited> One balloon!
+<laugh> We did it!
+
+Mimi
+<happy> One!
+<excited> One ball!
+<laugh> Boing, boing!
+<happy> One!
+<excited> One dog!
+<laugh> We did it!
+<happy> One!
+<excited> One balloon!
+<laugh> Hold on, or it will float away!
+<laugh> We did it!
+
+Bao Bao
+<excited> Here! One drum!
+<excited> Here! One ball!
+<laugh> One! But it is as long as ten!
+
+Ollie
+<excited> Here! One teddy bear!
+<excited> Here! One dog!

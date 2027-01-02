@@ -1,0 +1,86 @@
+Mr. Geo
+<happy> Count the Snacks
+<happy> Today, we're counting one, two, three.
+<happy> It's called Count the Snacks.
+<excited> Ready? Let's go and play!
+<happy> Let's count before we eat!
+<happy> Count with me! One, two, three!
+<happy> Look! Here is a donut.
+<curious> How many donuts?
+<happy> Let's count the bananas!
+<curious> How many bananas?
+<happy> Let's count the strawberries!
+<curious> How many strawberries?
+<happy> Let's count the cookies!
+<curious> How many cookies?
+<happy> Let's count the apples!
+<curious> How many apples?
+<excited> Can you clap three times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<happy> Let's play the picking game!
+<curious> Where are two apples?
+<curious> Where are three bananas?
+<curious> Where is one donut?
+<curious> Where are three apples?
+<kind> One more time! One, two, three!
+<cheer> Well done! You can count to three!
+<surprised> Oh! One snack is missing!
+<shy> Oops! It was yummy! Bye-bye!
+
+Kiki
+<excited> Come to Kiki's house! There are snacks!
+<happy> One!
+<excited> One donut!
+<happy> One!
+<happy> Two!
+<excited> Two bananas!
+<laugh> Kiki's bananas! Don't let them go!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three strawberries!
+<happy> All three are red and sweet!
+<laugh> There are crumbs on your mustache!
+
+Toby1x
+<happy> One!
+<excited> One donut!
+<laugh> Just one! Let's share it!
+<happy> One!
+<happy> Two!
+<excited> Two bananas!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three strawberries!
+
+Ollie
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three cookies!
+<happy> One!
+<happy> Two!
+<excited> Two apples!
+<laugh> We did it!
+
+Fufu
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three cookies!
+<laugh> For Fufu, for Ollie, and for Mr. Geo!
+<happy> One!
+<happy> Two!
+<excited> Two apples!
+<laugh> We did it!
+
+Mimi
+<excited> Here! Two apples!
+<excited> Here! One donut!
+
+Bao Bao
+<excited> Here! Three bananas!
+<excited> Here! Three apples!

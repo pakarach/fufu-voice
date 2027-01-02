@@ -1,0 +1,85 @@
+Mr. Geo
+<happy> Number Two
+<happy> Today, we're learning number two.
+<happy> It's called Number Two.
+<excited> Ready? Let's go and play!
+<happy> A number is hiding in Mimi's chest!
+<happy> This is number two.
+<kind> Say it with me! Two!
+<happy> Let's count the cats!
+<curious> How many cats?
+<happy> Let's count the cookies!
+<curious> How many cookies?
+<excited> Can you jump two times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Let's count the flowers!
+<curious> How many flowers?
+<happy> Let's count the bunnies!
+<curious> How many bunnies?
+<excited> Can you clap two times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Let's find two!
+<curious> Where are two cats?
+<curious> Where are two cookies?
+<curious> Where are two flowers?
+<curious> Where are two bunnies?
+<kind> Number two is back! Say it with us!
+<cheer> Well done! Now you know number two!
+<curious> How many pencils are on my head?
+<laugh> Both! Bye-bye!
+
+Mimi
+<excited> Welcome to Mimi's house!
+<curious> Which number is hiding?
+<excited> Number two!
+<happy> One!
+<happy> Two!
+<excited> Two cats!
+<happy> Two cats! They're Mimi's friends!
+<happy> One!
+<happy> Two!
+<excited> Two cookies!
+<laugh> We did it!
+
+Bao Bao
+<excited> Number two!
+<laugh> Number two bends like a swan!
+<happy> One!
+<happy> Two!
+<excited> Two cats!
+<happy> One!
+<happy> Two!
+<excited> Two cookies!
+<laugh> Can Bao Bao have both, please?
+<laugh> We did it!
+
+Toby1x
+<happy> One!
+<happy> Two!
+<excited> Two flowers!
+<happy> One!
+<happy> Two!
+<excited> Two bunnies!
+<laugh> They hop together!
+<laugh> We did it!
+
+Ollie
+<happy> One!
+<happy> Two!
+<excited> Two flowers!
+<happy> One for Mimi, one for Mr. Geo!
+<happy> One!
+<happy> Two!
+<excited> Two bunnies!
+<laugh> We did it!
+
+Fufu
+<excited> Here! Two cats!
+<excited> Here! Two flowers!
+
+Kiki
+<excited> Here! Two cookies!
+<excited> Here! Two bunnies!
+<laugh> Two! For writing, or for scratching?

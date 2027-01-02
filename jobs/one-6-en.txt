@@ -1,0 +1,87 @@
+Mr. Geo
+<happy> One Two Three Go!
+<happy> Today, we're counting one, two, three.
+<happy> It's called One Two Three Go!.
+<excited> Ready? Let's go and play!
+<happy> Today is counting day! Ready?
+<happy> Count with me! One, two, three!
+<happy> Look! Here is a ball.
+<curious> How many balls?
+<happy> Let's count the penguins!
+<curious> How many penguins?
+<happy> Let's count the balloons!
+<curious> How many balloons?
+<happy> Let's count the teddy bears!
+<curious> How many teddy bears?
+<happy> Let's count the dogs!
+<curious> How many dogs?
+<excited> Can you stomp three times? Ready!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Get ready to run! One, two, three, go!
+<happy> Let's play the picking game!
+<curious> Where are two balls?
+<curious> Where are three teddy bears?
+<curious> Where is one dog?
+<curious> Where are three balls?
+<kind> One more time! One, two, three!
+<cheer> Well done! You can count to three!
+<happy> You are the best counters ever!
+<laugh> I didn't cheat! Bye-bye!
+
+Ollie
+<excited> A stadium! What a big crowd!
+<happy> One!
+<excited> One ball!
+<happy> One!
+<happy> Two!
+<excited> Two penguins!
+<laugh> The penguins race. Waddle, waddle!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three balloons!
+
+Mimi
+<happy> One!
+<excited> One ball!
+<laugh> Only one ball! Take turns!
+<happy> One!
+<happy> Two!
+<excited> Two penguins!
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three balloons!
+<laugh> Balloons for the winners!
+
+Kiki
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three teddy bears!
+<laugh> Our fluffy cheer team is here!
+<happy> One!
+<happy> Two!
+<excited> Two dogs!
+<laugh> We did it!
+
+Fufu
+<happy> One!
+<happy> Two!
+<happy> Three!
+<excited> Three teddy bears!
+<happy> One!
+<happy> Two!
+<excited> Two dogs!
+<laugh> We did it!
+
+Toby1x
+<excited> Here! Two balls!
+<excited> Here! One dog!
+
+Bao Bao
+<excited> Here! Three teddy bears!
+<excited> Here! Three balls!
+<laugh> Mr. Geo wins! His neck got there first!
