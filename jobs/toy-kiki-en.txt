@@ -1,0 +1,80 @@
+Kiki
+<excited> The Toy Called Kiki
+<curious> Bao Bao, watch. I want to show you something.
+<neutral> If I stand like this, do I look like a toy?
+<proud> I'm the best in town at standing still.
+<excited> Then let's play. The first one to move loses!
+<whisper> Don't move, or you'll lose.
+<whisper> Tee-hee. That tickles.
+<proud> Really? That means I'm very, very good at this!
+<curious> Wait. I want to know how much I cost.
+<happy> A hundred coins? Or a thousand?
+<curious> You can play with the other toys. There are so many!
+<curious> Isn't that good? Nobody steals your snacks?
+<sad> Mm.
+<sorry> Ma'am, I'm not a toy.
+<sorry> I'm the real one. I was only pretending. I'm so sorry.
+<curious> You're not mad?
+<excited> Ma'am, you can't buy a toy like me.
+<happy> But the real one can come over and play. And it's free!
+<curious> What does your grandchild like to play?
+<surprised> What? Then we have to play against each other!
+<shy> Aw, Bao Bao.
+<excited> Then here's a free gift. I'll steal your snacks every single day!
+<laugh> I did! But I got a brand-new friend.
+<excited> Let's go meet our new friend!
+
+Bao Bao
+<happy> What a big toy shop! Everything in here looks so huggable.
+<surprised> You do! You look so real, it scared me!
+<laugh> You? Standing still? You were climbing chairs this morning!
+<happy> All right! One, two, don't move a muscle!
+<whisper> Kiki, someone's coming.
+<scared> Um, yes! It makes sounds, ma'am!
+<surprised> What? This one?
+<scared> Kiki! She's going to buy you and take you home!
+<scared> This is no time to be proud! Go and tell her the truth!
+<surprised> Kiki!
+<sad> If she buys you, who am I going to play with?
+<sad> The other toys never steal my snacks.
+<shy> It's not good at all. It's too quiet.
+<whisper> She's coming back!
+<whisper> Kiki, did you hear that?
+<sorry> I'm sorry, too. I should have told you.
+<excited> I'm coming, too! And I'll bring snacks!
+<laugh> You did! Kiki almost got sold!
+<kind> I wouldn't sell Kiki for any price.
+<laugh> You can keep that one!
+<excited> Let's go meet our new friend!
+
+Granny Koala
+<kind> My grandchild's birthday is coming. Which toy should I buy?
+<surprised> Oh, my! Look at this cute one! A little monkey with messy hair.
+<happy> Such soft cheeks! They made it look so real.
+<curious> Hm? Does this one make sounds, too?
+<excited> Wonderful! Then I'll take this one.
+<happy> I'll go and ask the price. I'll be right back.
+<sad> The shopkeeper says they don't have this one. How strange.
+<kind> What a pity. My grandchild is a quiet one, without many friends.
+<sad> So I wanted a toy that looks a little naughty, to keep him company.
+<kind> This one smiles as if something fun is about to happen.
+<surprised> Oh? Why does this toy have tears in its eyes?
+<surprised> Oh, my! It talks in whole sentences!
+<laugh> Ha, ha, ha! I did wonder why a toy had such warm cheeks!
+<kind> No, dear. But I still don't have a present for my grandchild.
+<happy> Really? Oh, he will be so happy!
+<laugh> He likes to stand very still. He's the best in town at it!
+
+Fufu
+<happy> Bao Bao, sorry I'm late! Did I miss anything fun?
+<surprised> What? Who would buy such a naughty monkey?
+<curious> Hey, so who lost the don't-move-a-muscle game?
+<excited> Let's go meet our new friend!
+<happy> Today I learned about the real one. You can buy a toy, but a friend has to come and play!
+<happy> Let's open Fufu's sticker book!
+<curious> Dolls, little cars, and wooden blocks. Each one is a...?
+<neutral> Toy.
+<curious> Stay as still as you can. Not even one finger! Just...?
+<neutral> Don't move a muscle.
+<curious> It's not pretend, and it's not a copy. It's...?
+<neutral> The real one.
