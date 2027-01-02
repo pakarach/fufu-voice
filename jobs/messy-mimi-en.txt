@@ -1,0 +1,69 @@
+Mimi
+<scared> Don't Come In Yet!
+<happy> My friends are coming over today! I'm so excited!
+<surprised> Oh, no! My room is so messy!
+<scared> If they see this, they'll think I'm not neat at all!
+<scared> Wait! Don't come in yet!
+<scared> Um. Because there's a tiger in here!
+<scared> You can't! The tiger is sleeping!
+<shy> Very big. It fills the whole room.
+<shy> It eats... socks.
+<scared> Yes! That's why one is always missing.
+<scared> No! Don't save me!
+<sad> Oh, dear.
+<sad> There is no tiger. I made it up.
+<sad> I was ashamed of the mess. Everyone always says I'm so neat.
+<surprised> Your room is messy, too?
+<laugh> You couldn't find your bed?
+<shy> So you don't think I'm bad?
+<shy> Oh, Bao Bao.
+<curious> What game?
+<excited> Tidy, tidy, tidy!
+<happy> Wow! I can see the floor! That was so much faster with you.
+<neutral> Hmm. I always have to make it perfectly straight.
+<happy> But today, it doesn't have to be perfect. Let's play!
+<excited> Let's play the sock tiger! Roar!
+<happy> Come right in! But be careful. There's a tiger in here!
+
+Bao Bao
+<happy> Mimi! We're here!
+<surprised> A tiger?
+<whisper> Then let's whisper. Is it a big tiger?
+<surprised> A tiger that eats socks?
+<proud> We have to save her!
+<curious> Hey. I don't see a tiger.
+<laugh> Phew! I thought I was the only messy one!
+<shy> There's bread under my bed from last month.
+<kind> Not at all. I came to see you. I didn't come to see your room.
+<whisper> Hurry! The tiger is moving!
+<curious> That one over there is still a bit crooked.
+<laugh> Eek! Run! What a pretty tiger!
+<laugh> Roar!
+
+Toby1x
+<curious> Why not?
+<surprised> A tiger?
+<excited> I want to see the tiger!
+<whisper> What does it eat?
+<scared> Oh, no! Mimi is all alone with a tiger!
+<excited> One, two, three, charge!
+<surprised> There's just stuff all over the floor.
+<proud> Mine is worse! Yesterday, I couldn't find my bed!
+<happy> I found it in the end. It was under ten blankets!
+<excited> Then let's tidy up together! We can make it a game!
+<excited> Get it all in the box before the tiger wakes up!
+<excited> Done! And the tiger is still asleep!
+<happy> What shall we play?
+<laugh> Don't eat my socks!
+<laugh> Roar!
+
+Fufu
+<happy> Mimi, it's me! Can I come in?
+<happy> Today I learned that it doesn't have to be perfect. Friends come to see you, not your room!
+<happy> Let's open Fufu's sticker book!
+<curious> Toys on the floor, clothes on the bed. The room is...?
+<neutral> Messy.
+<curious> You put the toys in the box and make it nice. You...?
+<neutral> Tidy up.
+<curious> It's a little crooked, and that's all right. It...?
+<neutral> Doesn't have to be perfect.
