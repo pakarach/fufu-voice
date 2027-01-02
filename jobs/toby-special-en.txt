@@ -1,0 +1,83 @@
+Bao Bao
+<happy> One Toby, Please
+<excited> Mimi, my shop has a brand-new bun today!
+<whisper> It's called... the Toby.
+<shy> Yes. I named it after him. But I haven't told him yet.
+<happy> I even wrote it on the menu!
+<cheer> Coming up! One hot Toby!
+<neutral> You're right. And this Toby is a bit flat.
+<sorry> Sorry, Kiki. Toby is sold out.
+<curious> Toby, why are your cheeks so puffy?
+<surprised> Oh! Not you, Toby. Toby the bun!
+<shy> Because everything you love is inside it.
+<shy> And it makes people smile. Just like you do.
+<sorry> I'm sorry. I should have told you first.
+<happy> Let's make it together tomorrow. Toby makes a Toby!
+<shy> No. Nobody ever made one.
+<laugh> Try saying that three times fast!
+<laugh> There's no Fufu bun!
+
+Mimi
+<excited> Ooh! What is it called?
+<surprised> The Toby! Like our friend Toby!
+<happy> Then I'll have one Toby, please!
+<neutral> Mmm. This Toby is very soft.
+<neutral> But this Toby is a little too salty.
+<kind> That's all right. You can make a new Toby tomorrow.
+<surprised> Who said you were salty?
+<laugh> You only heard half of it! You need the whole story.
+<happy> Yes. But still a little too salty.
+<laugh> There's no Fufu bun!
+
+Toby1x
+<happy> La, la, la. I'm so hungry. I'll go to Bao Bao's shop.
+<surprised> Huh? Is Mimi talking about me?
+<surprised> Salty? I'm salty?
+<sad> I'm flat, too?
+<scared> A new Toby? What about the old one?
+<surprised> Two? But there's only one of me!
+<scared> Sold out? Who bought me?
+<scared> A bite? No, no, no!
+<sad> They don't need a Toby?
+<whisper> Fufu, am I salty? Tell me the truth.
+<sad> Everyone says I'm salty. And flat.
+<proud> So I'll be a new Toby. I'll be sweet. And round!
+<excited> You take a big, big breath. Like this!
+<kind> Hello, sweet Fufu. You look as pretty as a flower today.
+<kind> Hello, dear friends. The new Toby is here.
+<kind> I'm not salty now. I'm sweet.
+<sad> You did, Mimi. And Bao Bao said I was flat.
+<sad> And you wanted to bite me, Kiki!
+<surprised> Toby... the bun?
+<curious> But why does a bun have my name?
+<shy> Really? You made it for me?
+<sorry> I'm sorry, too. I should have come and asked.
+<proud> So I'm the yummiest bun in town?
+<excited> Then, Bao Bao, put some more honey in Toby!
+<curious> And is there a bun called the Bao Bao?
+<kind> Then I'll name one. The Bao Bao Bun!
+<laugh> There's no Fufu bun!
+
+Kiki
+<excited> Bao Bao! I'll have two Tobys, please!
+<sad> Aww. I just wanted one bite of Toby.
+<happy> I'll have something else, then. I don't need a Toby.
+<curious> Wait a minute. Which Toby?
+<happy> And Toby really is sold out. Everybody loves it!
+<laugh> There's no Fufu bun!
+
+Fufu
+<happy> Oh, Toby. Why are you standing here all alone?
+<curious> Salty? Well, I've never tasted you.
+<curious> Round? How do you do that?
+<laugh> You're round! You're so round!
+<scared> Toby, you sound so strange.
+<happy> One Bao Bao, please. And one Fufu, too!
+<happy> Today I learned to get the whole story. If something you hear makes you sad, go and ask your friend first!
+<happy> Let's open Fufu's sticker book!
+<curious> You are at a shop. You want to see what there is to eat. You look at the...?
+<neutral> Menu.
+<curious> The buns were so good that there are none left. They are...?
+<neutral> Sold out.
+<curious> You only heard half of it? Don't be sad yet. Ask for...?
+<neutral> The whole story.
