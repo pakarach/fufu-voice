@@ -1,5 +1,4 @@
 Mr. Geo
-<<<<<<< HEAD
 <happy> Breakfast Time
 <happy> Today, we're learning breakfast food.
 <happy> It's called Breakfast Time.
@@ -83,80 +82,3 @@ Fufu
 <happy> Milk!
 <happy> Cheese!
 <laugh> You can wear the bread instead!
-=======
-<happy> Good Morning Breakfast
-<happy> Today, we're learning breakfast words.
-<happy> It's called Good Morning Breakfast.
-<excited> Ready? Let's go and play!
-<happy> Munchy is already awake and waiting!
-<curious> It is yellow in the middle. What is it?
-<happy> The egg is soft. Yum!
-<kind> Say it with me! Egg!
-<happy> Chew with us! Munch, munch, munch!
-<curious> It is soft and comes in slices. What is it?
-<happy> The bread is soft. Yum!
-<kind> Say it with me! Bread!
-<happy> Chew with us! Crunch, crunch, crunch!
-<happy> Munchy is still hungry!
-<curious> It is white and we drink it. What is it?
-<happy> The milk is warm. Yum!
-<kind> Say it with me! Milk!
-<happy> Chew with us! Munch, munch, munch!
-<curious> It is white and comes in a bowl. What is it?
-<happy> The rice is hot. Yum!
-<kind> Say it with me! Rice!
-<happy> Chew with us! Crunch, crunch, crunch!
-<happy> Let's pick food for Munchy!
-<curious> Munchy wants the egg. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the rice. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the milk. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the bread. Which one?
-<excited> That's right! Aaah!
-<kind> What do you like to eat?
-<cheer> Well done! Munchy is full!
-<happy> I drink milk every morning too!
-<laugh> Let me wipe that off. Bye-bye!
-
-Bao Bao
-<excited> Good morning! Come and eat at Bao Bao's house!
-<curious> Rumble, rumble! Munchy is hungry!
-<excited> Egg!
-<excited> Open wide! Aaah!
-<excited> Bread!
-<laugh> The bread is soft like a pillow!
-
-Kiki
-<excited> Egg!
-<laugh> It looks like the sun on a cloud!
-<curious> What did Munchy find?
-<excited> Bread!
-<excited> Eat up, Munchy! Aaah!
-
-Fufu
-<curious> Rumble, rumble! Hungry again!
-<excited> Milk!
-<excited> Here you go! Aaah!
-<excited> Rice!
-<happy> Warm rice smells so good!
-
-Ollie
-<excited> Milk!
-<laugh> Milk gives you a white mustache!
-<curious> Is there more to eat?
-<excited> Rice!
-<excited> A big, big bite! Aaah!
-
-Toby1x
-<excited> This one! Egg!
-<excited> This one! Milk!
-<happy> We like them all!
-
-Mimi
-<excited> This one! Rice!
-<excited> This one! Bread!
-<happy> We like them all!
-<laugh> Your mustache turned white!
->>>>>>> f7d1605 (jobs: yum)

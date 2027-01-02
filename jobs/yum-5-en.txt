@@ -1,5 +1,4 @@
 Mr. Geo
-<<<<<<< HEAD
 <happy> Beach Fruit
 <happy> Today, we're learning summer fruit.
 <happy> It's called Beach Fruit.
@@ -83,80 +82,3 @@ Ollie
 <happy> Pineapple!
 <happy> Lemon!
 <laugh> They are all over you, like your spots!
-=======
-<happy> Munchy's Birthday Treats
-<happy> Today, we're learning treat names.
-<happy> It's called Munchy's Birthday Treats.
-<excited> Ready? Let's go and play!
-<happy> It's Munchy's birthday. Time for treats!
-<curious> We eat it on a birthday. What is it?
-<happy> The cake is sweet. Yum!
-<kind> Say it with me! Cake!
-<happy> Chew with us! Munch, munch, munch!
-<curious> It is round with chocolate chips. What is it?
-<happy> The cookie is crunchy. Yum!
-<kind> Say it with me! Cookie!
-<happy> Chew with us! Crunch, crunch, crunch!
-<happy> Munchy is still hungry!
-<curious> It is round with a hole. What is it?
-<happy> The donut is sweet. Yum!
-<kind> Say it with me! Donut!
-<happy> Chew with us! Munch, munch, munch!
-<curious> It is cold and sits on a cone. What is it?
-<happy> The ice cream is cold. Yum!
-<kind> Say it with me! Ice cream!
-<happy> Chew with us! Crunch, crunch, crunch!
-<happy> Let's pick food for Munchy!
-<curious> Munchy wants the cake. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the ice cream. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the donut. Which one?
-<excited> That's right! Aaah!
-<curious> Munchy wants the cookie. Which one?
-<excited> That's right! Aaah!
-<kind> What do you like to eat?
-<cheer> Well done! Munchy is full!
-<kind> After treats, don't forget to brush your teeth!
-<laugh> That will be very quick! Bye-bye!
-
-Fufu
-<excited> A bakery! It smells so good!
-<curious> Rumble, rumble! Munchy is hungry!
-<excited> Cake!
-<excited> Open wide! Aaah!
-<excited> Cookie!
-<laugh> It has spots like a ladybug!
-
-Mimi
-<excited> Cake!
-<happy> There's a cherry on top!
-<curious> What did Munchy find?
-<excited> Cookie!
-<excited> Eat up, Munchy! Aaah!
-
-Kiki
-<curious> Rumble, rumble! Hungry again!
-<excited> Donut!
-<excited> Here you go! Aaah!
-<excited> Ice cream!
-<laugh> So cold! Brrr!
-
-Bao Bao
-<excited> Donut!
-<laugh> Look through the hole. Peekaboo!
-<curious> Is there more to eat?
-<excited> Ice cream!
-<excited> A big, big bite! Aaah!
-
-Ollie
-<excited> This one! Cake!
-<excited> This one! Donut!
-<happy> We like them all!
-
-Toby1x
-<excited> This one! Ice cream!
-<excited> This one! Cookie!
-<happy> We like them all!
-<laugh> Munchy only has two teeth!
->>>>>>> f7d1605 (jobs: yum)

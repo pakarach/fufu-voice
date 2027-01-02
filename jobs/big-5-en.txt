@@ -1,71 +1,79 @@
 Mr. Geo
-<happy> Hot and Cold
-<happy> Today, we're learning hot and cold.
-<happy> It's called Hot and Cold.
+<happy> Loud and Quiet
+<happy> Today, we're learning loud and quiet.
+<happy> It's called Loud and Quiet.
 <excited> Ready? Let's go and play!
-<happy> The magic door has hot things and cold things!
-<happy> The soup is hot.
-<kind> Say it with me! Hot!
-<excited> Blow on it! Whoo, whoo!
-<happy> Bye-bye, soup!
-<happy> The ice cream is cold.
-<kind> Say it with me! Cold!
-<excited> So cold! Shiver! Brrr!
-<happy> Bye-bye, ice cream!
-<happy> Let's open the door again!
-<happy> The cocoa is hot.
-<kind> Say it with me! Hot!
-<excited> Blow on it! Whoo, whoo!
-<happy> Bye-bye, cocoa!
-<happy> The snowman is cold.
-<kind> Say it with me! Cold!
-<excited> So cold! Shiver! Brrr!
-<happy> Bye-bye, snowman!
-<happy> Let's play the picking game!
-<curious> Which one is hot?
-<curious> Which one is cold?
-<curious> Which one is cold?
-<curious> Which one is hot?
-<excited> Now move with me!
-<excited> Hot, hot!
-<excited> Cold, cold!
-<excited> Hot, hot!
-<excited> Cold, cold!
-<cheer> Well done! Now you know hot and cold!
-<happy> When it is cold, I need a scarf!
-<laugh> Please help me knit them! Bye-bye!
-
-Bao Bao
-<excited> Snow! It is so cold!
-<curious> The door is moving! Who is it?
-<excited> Some soup!
-<excited> An ice cream!
-<laugh> It is cold all the way to Bao Bao's ears!
-
-Toby1x
-<excited> Some soup!
-<laugh> Look at the steam! Let's wait a bit!
-<curious> Who's coming next?
-<excited> An ice cream!
+<happy> Who is loud? Who is quiet? Let's listen!
+<happy> The lion is loud. Loud!
+<excited> Shout it out! Wow!
+<happy> Bye-bye, lion!
+<happy> The mouse is quiet. Quiet!
+<whisper> Whisper. Shh!
+<happy> Bye-bye, mouse!
+<happy> There is more! Let's see.
+<happy> The elephant is loud. Loud!
+<excited> Shout it out! Wow!
+<happy> Bye-bye, elephant!
+<happy> The chick is quiet. Quiet!
+<whisper> Whisper. Shh!
+<happy> Bye-bye, chick!
+<happy> Let's play the finding game!
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<curious> Who is loud?
+<curious> And who is quiet?
+<excited> Stand up! Let's do it together!
+<excited> Quick game! Loud!
+<whisper> Quiet!
+<excited> Loud again!
+<whisper> Quiet again!
+<cheer> Well done! You know loud and quiet!
+<whisper> At bedtime, we are quiet.
+<shy> That was just a train! Bye-bye!
 
 Fufu
-<curious> Knock, knock! Here comes another!
-<excited> Some cocoa!
-<excited> A snowman!
-<laugh> His nose is a carrot!
+<excited> The forest is so quiet. Shh!
+<curious> Who is in there?
+<excited> A lion!
+<surprised> Fufu's fur is standing up!
+<excited> A mouse!
+<happy> Quiet, quiet, quiet!
 
-Mimi
-<excited> Some cocoa!
-<happy> Hot things! Ask a grown-up to help!
-<curious> The door is opening again!
-<excited> A snowman!
-
-Kiki
-<excited> This one! Hot!
-<excited> This one! Cold!
-<laugh> Your neck needs ten scarves!
+Bao Bao
+<excited> A lion!
+<happy> Loud, loud, loud!
+<curious> Here's another one! Who is it?
+<excited> A mouse!
+<whisper> You have to listen very carefully!
 
 Ollie
-<excited> This one! Cold!
-<excited> This one! Hot!
-<laugh> Oops! Ollie blew all the snow away!
+<curious> It's moving! It's moving!
+<excited> An elephant!
+<laugh> That's Ollie's cousin!
+<excited> A chick!
+<happy> Quiet, quiet, quiet!
+<laugh> Oops! Ollie's whisper is still loud!
+
+Mimi
+<excited> An elephant!
+<happy> Loud, loud, loud!
+<curious> Is there one more?
+<excited> A chick!
+<whisper> Shh! Don't scare the baby!
+
+Kiki
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<laugh> But Mr. Geo snores so loud!
+
+Toby1x
+<excited> This one! Quiet!
+<excited> This one! Loud!
+<excited> This one! Quiet!
+<excited> This one! Loud!
