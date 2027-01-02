@@ -16,6 +16,8 @@ Ollie
 <surprised> Strange? I thought everybody did it.
 <happy> In the morning, Dad plays the trumpet to wake us up. With his nose.
 <proud> Toot!
+<surprised> Every one?
+<laugh> By the time you're done, it's morning!
 <laugh> So my house is strange, too!
 <happy> How?
 <excited> Bom, bom, bom, toot!
@@ -45,6 +47,8 @@ Kiki
 <excited> What else? Tell me more!
 <excited> I want to hear it! Can you do it?
 <laugh> I'm awake! The whole house is awake!
+<proud> And before bed, I say good night to every banana.
+<whisper> Good night, banana one. Good night, banana two. Good night, banana three.
 <happy> Strange but fun!
 <excited> Let's mix them up! Half your house, and half mine!
 <excited> Pat your tummy, stand on one leg, and toot!
