@@ -1,0 +1,81 @@
+Mr. Geo
+<happy> Drip Drop Rain
+<happy> Today, we're learning about rainy days.
+<happy> It's called Drip Drop Rain.
+<excited> Ready? Let's go and play!
+<happy> Rainy days are fun too!
+<curious> It falls from the cloud. Drip, drop. What is it?
+<happy> Yes! It is the rain.
+<excited> Make rain with your fingers! Drip, drop!
+<happy> Bye-bye, rain!
+<curious> It is green, it jumps and it loves rain. What is it?
+<happy> Yes! It is a frog.
+<excited> Jump like a frog! Ribbit, ribbit!
+<happy> Bye-bye, frog!
+<happy> There is more! Let's see.
+<curious> It keeps us dry in the rain. What is it?
+<happy> Yes! It is an umbrella.
+<excited> Open your umbrella! Whoosh!
+<happy> Bye-bye, umbrella!
+<curious> We wear them to splash in puddles. What is it?
+<happy> Yes! They are boots.
+<excited> Splash in the puddles! Splash, splash!
+<happy> Bye-bye, boots!
+<curious> What goes drip, drop?
+<curious> Who loves to jump?
+<curious> What keeps us dry?
+<curious> What do we wear on our feet?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The frog!
+<curious> What's missing?
+<happy> That's right! Boots!
+<happy> Stand up! Let's play the moving game!
+<excited> Show me the umbrella!
+<excited> Next, show me the rain!
+<excited> Now be the boots!
+<excited> Last one! Show me the frog!
+<cheer> Well done! You know them all!
+<curious> How big should my umbrella be?
+<laugh> I'll wear a raincoat! Bye-bye!
+
+Bao Bao
+<excited> A cloud! Is it going to rain?
+<curious> Who is coming?
+<excited> Rain!
+<excited> A frog!
+<laugh> The frog is dancing in the rain!
+
+Ollie
+<excited> Rain!
+<laugh> A free shower for Ollie!
+<curious> Here comes another one!
+<excited> A frog!
+<laugh> Oops! Ollie splashed too hard!
+
+Kiki
+<curious> It moved! What is it?
+<excited> An umbrella!
+<excited> Boots!
+<laugh> Splish, splash! Water everywhere!
+
+Toby1x
+<excited> An umbrella!
+<laugh> Come under here with Toby!
+<curious> Is there one more?
+<excited> Boots!
+
+Mimi
+<excited> Rain!
+<excited> The frog!
+<excited> The umbrella!
+<excited> Boots!
+<excited> The frog!
+<laugh> Two! One for your head, and one for your body!
+
+Fufu
+<excited> Rain!
+<excited> The frog!
+<excited> The umbrella!
+<excited> Boots!
+<excited> Boots!

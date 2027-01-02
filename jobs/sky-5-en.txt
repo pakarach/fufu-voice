@@ -1,0 +1,81 @@
+Mr. Geo
+<happy> Splashy Sea
+<happy> Today, we're learning about the sea.
+<happy> It's called Splashy Sea.
+<excited> Ready? Let's go and play!
+<happy> Who lives by the sea? Let's see!
+<curious> It has big claws and walks sideways. What is it?
+<happy> Yes! It is a crab.
+<excited> Pinch like a crab! Snap, snap!
+<happy> Bye-bye, crab!
+<curious> It swims and blows bubbles. What is it?
+<happy> Yes! It is a fish.
+<excited> Swim like a fish! Blub, blub!
+<happy> Bye-bye, fish!
+<happy> There is more! Let's see.
+<curious> It is pretty and sits on the sand. What is it?
+<happy> Yes! It is a seashell.
+<excited> Hold a shell to your ear! Shhh, shhh!
+<happy> Bye-bye, seashell!
+<curious> It is blue and rolls in. Whoosh, whoosh. What is it?
+<happy> Yes! It is a wave.
+<excited> Roll like a wave! Whoosh, whoosh!
+<happy> Bye-bye, wave!
+<curious> Who has big claws?
+<curious> Who blows bubbles?
+<curious> What is pretty and sits on the sand?
+<curious> What goes whoosh, whoosh?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The fish!
+<curious> What's missing?
+<happy> That's right! The wave!
+<happy> Stand up! Let's play the moving game!
+<excited> Show me the seashell!
+<excited> Next, show me the crab!
+<excited> Now be the wave!
+<excited> Last one! Show me the fish!
+<cheer> Well done! You know them all!
+<proud> Deep water? My head stays dry!
+<laugh> But the sea is too salty! Bye-bye!
+
+Toby1x
+<excited> The sea! Run, run!
+<curious> Who is coming?
+<excited> A crab!
+<excited> A fish!
+<laugh> It blew a bubble on Toby's nose!
+
+Mimi
+<excited> A crab!
+<laugh> Please don't pinch Mimi's tail!
+<curious> Here comes another one!
+<excited> A fish!
+<laugh> We can swim on the sand too!
+
+Fufu
+<curious> It moved! What is it?
+<excited> A seashell!
+<excited> A wave!
+<laugh> Run! The wave is coming!
+
+Bao Bao
+<excited> A seashell!
+<laugh> You can hear the sea inside!
+<curious> Is there one more?
+<excited> A wave!
+
+Ollie
+<excited> The crab!
+<excited> The fish!
+<excited> The seashell!
+<excited> The wave!
+<excited> The fish!
+
+Kiki
+<excited> The crab!
+<excited> The fish!
+<excited> The seashell!
+<excited> The wave!
+<excited> The wave!
+<laugh> Your neck is like a long straw!

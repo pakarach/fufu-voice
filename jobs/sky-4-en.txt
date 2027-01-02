@@ -1,0 +1,81 @@
+Mr. Geo
+<happy> In the Garden
+<happy> Today, we're learning about the garden.
+<happy> It's called In the Garden.
+<excited> Ready? Let's go and play!
+<happy> There are many friends in the garden!
+<curious> It is pretty and smells so nice. What is it?
+<happy> Yes! It is a flower.
+<excited> Open up like a flower! Bloom!
+<happy> Bye-bye, flower!
+<curious> It has pretty wings and loves flowers. What is it?
+<happy> Yes! It is a butterfly.
+<excited> Flutter like a butterfly! Flutter, flutter!
+<happy> Bye-bye, butterfly!
+<happy> There is more! Let's see.
+<curious> It is tall and full of leaves. What is it?
+<happy> Yes! It is a tree.
+<excited> Stand tall like a tree! Sway, sway!
+<happy> Bye-bye, tree!
+<curious> It carries its house and moves very slowly. What is it?
+<happy> Yes! It is a snail.
+<excited> Walk slowly like a snail! Slow, slow!
+<happy> Bye-bye, snail!
+<curious> What smells nice?
+<curious> Who has pretty wings?
+<curious> What is full of leaves?
+<curious> Who walks very slowly?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The butterfly!
+<curious> What's missing?
+<happy> That's right! The snail!
+<happy> Stand up! Let's play the moving game!
+<excited> Show me the tree!
+<excited> Next, show me the flower!
+<excited> Now be the snail!
+<excited> Last one! Show me the butterfly!
+<cheer> Well done! You know them all!
+<happy> Birds love to sit on my neck!
+<laugh> A tree with glasses! Bye-bye!
+
+Fufu
+<excited> What a pretty garden!
+<curious> Who is coming?
+<excited> A flower!
+<excited> A butterfly!
+<laugh> It looks like a pretty new dress!
+
+Ollie
+<excited> A flower!
+<laugh> Ollie's trunk can smell it from here!
+<curious> Here comes another one!
+<excited> A butterfly!
+<laugh> Ollie is the biggest tree here!
+
+Mimi
+<curious> It moved! What is it?
+<excited> A tree!
+<excited> A snail!
+<laugh> It never gets lost. It brings its house!
+
+Kiki
+<excited> A tree!
+<laugh> Can Kiki climb it?
+<curious> Is there one more?
+<excited> A snail!
+
+Bao Bao
+<excited> The flower!
+<excited> The butterfly!
+<excited> The tree!
+<excited> The snail!
+<excited> The butterfly!
+<laugh> They think you are a tree!
+
+Toby1x
+<excited> The flower!
+<excited> The butterfly!
+<excited> The tree!
+<excited> The snail!
+<excited> The snail!

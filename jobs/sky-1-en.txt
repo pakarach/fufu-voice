@@ -1,0 +1,81 @@
+Mr. Geo
+<happy> Up in the Sky
+<happy> Today, we're learning about the sky.
+<happy> It's called Up in the Sky.
+<excited> Ready? Let's go and play!
+<happy> What is up in the sky? Let's guess!
+<curious> It is round and bright in the morning sky. What is it?
+<happy> Yes! It is the sun.
+<excited> Make a big sun over your head! Shine, shine!
+<happy> Bye-bye, sun!
+<curious> It is white and fluffy, and it floats. What is it?
+<happy> Yes! It is a cloud.
+<excited> Float side to side like a cloud! Float, float!
+<happy> Bye-bye, cloud!
+<happy> There is more! Let's see.
+<curious> It has many colors and comes after the rain. What is it?
+<happy> Yes! It is a rainbow.
+<excited> Draw a big rainbow! Whoosh!
+<happy> Bye-bye, rainbow!
+<curious> It has wings and it goes tweet, tweet. What is it?
+<happy> Yes! It is a bird.
+<excited> Flap your wings! Flap, flap!
+<happy> Bye-bye, bird!
+<curious> What is bright and warm?
+<curious> What is white and fluffy?
+<curious> What has many colors?
+<curious> Who has wings?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The cloud!
+<curious> What's missing?
+<happy> That's right! The bird!
+<happy> Stand up! Let's play the moving game!
+<excited> Show me the rainbow!
+<excited> Next, show me the sun!
+<excited> Now be the bird!
+<excited> Last one! Show me the cloud!
+<cheer> Well done! You know them all!
+<proud> I am the closest to the sky!
+<laugh> Only my ears are cold! Bye-bye!
+
+Kiki
+<excited> Let's look at the sky!
+<curious> Who is coming?
+<excited> The sun!
+<excited> A cloud!
+<laugh> It looks like cotton candy!
+
+Fufu
+<excited> The sun!
+<laugh> So warm! Fufu's fur is fluffy!
+<curious> Here comes another one!
+<excited> A cloud!
+<laugh> Oops! Fufu bumped into a cloud!
+
+Bao Bao
+<curious> It moved! What is it?
+<excited> A rainbow!
+<excited> A bird!
+<laugh> It wants to sit on Bao Bao's head!
+
+Mimi
+<excited> A rainbow!
+<laugh> Mimi wants to slide down it!
+<curious> Is there one more?
+<excited> A bird!
+
+Toby1x
+<excited> The sun!
+<excited> The cloud!
+<excited> The rainbow!
+<excited> The bird!
+<excited> The cloud!
+<curious> Is it cold up there?
+
+Ollie
+<excited> The sun!
+<excited> The cloud!
+<excited> The rainbow!
+<excited> The bird!
+<excited> The bird!

@@ -1,0 +1,76 @@
+Mr. Geo
+<happy> The Little Seed
+<happy> Today, we're growing a plant.
+<happy> It's called The Little Seed.
+<excited> Ready? Let's go and play!
+<happy> Let's grow something today!
+<happy> This is a seed. It lives in the soil.
+<kind> Curl up small, like a seed!
+<kind> Let's give it water! Sprinkle, sprinkle!
+<kind> Let's call the sun to help!
+<happy> This is a sprout. It has two leaves.
+<excited> Hold up your two little leaves!
+<kind> More water! Sprinkle, sprinkle!
+<happy> This is a bud. It is not open yet.
+<kind> Just a little more water!
+<kind> Let's call the sun to help!
+<excited> Count with me! One, two, three!
+<happy> What a beautiful flower!
+<excited> Smell the flower! Mmm, so nice!
+<happy> Let's grow together! Start very small.
+<kind> You are a tiny seed.
+<happy> Up you come, with little leaves!
+<excited> Taller, taller! Now you are a big tree!
+<kind> Let's give it water! Sprinkle, sprinkle!
+<kind> More water! Sprinkle, sprinkle!
+<happy> It is a big tree, with apples on it!
+<happy> Do you remember? Let's play!
+<curious> Which one is the seed?
+<curious> Which one is the flower?
+<curious> Which one is the sprout?
+<happy> Seed, sprout, bud, flower!
+<curious> What do plants like?
+<cheer> Well done! You can grow a plant!
+<happy> That's all about nature. You were amazing!
+<laugh> That's how I got so tall! Bye-bye!
+
+Bao Bao
+<excited> There is a garden at Fufu's house!
+<curious> What's in the bag?
+<excited> A little seed!
+<excited> It's growing!
+<laugh> Such tiny leaves! So cute!
+<excited> It's getting tall!
+<excited> It's open! A flower!
+<laugh> Someone must water Mr. Geo every day!
+
+Fufu
+<excited> A little seed!
+<whisper> Shh! The little seed is sleeping!
+<excited> It's growing!
+<excited> It's getting tall!
+<curious> What color is inside?
+<excited> It's open! A flower!
+<laugh> Achoo! It tickles!
+
+Kiki
+<laugh> Kiki is a banana tree!
+<excited> Another seed!
+<excited> It's growing!
+<excited> Wow! A tree!
+
+Toby1x
+<curious> Is there another seed in the bag?
+<excited> Another seed!
+<excited> It's growing!
+<excited> Wow! A tree!
+<laugh> Save one for Toby, please!
+
+Ollie
+<excited> This one! The seed!
+<excited> This one! The sprout!
+<excited> Water and sun!
+
+Mimi
+<excited> This one! The flower!
+<excited> Water and sun!

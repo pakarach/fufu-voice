@@ -1,0 +1,81 @@
+Mr. Geo
+<happy> The Pretty Night
+<happy> Today, we're learning about the night.
+<happy> It's called The Pretty Night.
+<excited> Ready? Let's go and play!
+<happy> The night is full of pretty things!
+<curious> It comes out at night. What is it?
+<happy> Yes! It is the moon.
+<excited> The moon is here. Close your eyes and sleep!
+<happy> Bye-bye, moon!
+<curious> It is tiny and goes twinkle, twinkle. What is it?
+<happy> Yes! It is a star.
+<excited> Twinkle your hands like a star! Twinkle, twinkle!
+<happy> Bye-bye, star!
+<happy> There is more! Let's see.
+<curious> It is a tiny bug with a little light. What is it?
+<happy> Yes! It is a firefly.
+<excited> Light on, light off! Blink, blink!
+<happy> Bye-bye, firefly!
+<curious> It has big eyes and says hoo, hoo. What is it?
+<happy> Yes! It is an owl.
+<excited> Make big owl eyes! Hoo, hoo!
+<happy> Bye-bye, owl!
+<curious> What is yellow and curvy?
+<curious> What goes twinkle, twinkle?
+<curious> Who has a light on its bottom?
+<curious> Who says hoo, hoo?
+<excited> Now the missing game! Look carefully.
+<curious> What's missing?
+<happy> That's right! The star!
+<curious> What's missing?
+<happy> That's right! The owl!
+<happy> Stand up! Let's play the moving game!
+<excited> Show me the firefly!
+<excited> Next, show me the moon!
+<excited> Now be the owl!
+<excited> Last one! Show me the star!
+<cheer> Well done! You know them all!
+<sleepy> I'm sleepy now. Yawn!
+<sleepy> Sweet dreams! Bye-bye!
+
+Mimi
+<excited> It's dark, but it's not scary!
+<curious> Who is coming?
+<excited> The moon!
+<excited> A star!
+<happy> Mimi wishes you sweet dreams!
+
+Toby1x
+<excited> The moon!
+<laugh> It looks like a flying banana!
+<curious> Here comes another one!
+<excited> A star!
+<laugh> Toby almost fell asleep!
+
+Ollie
+<curious> It moved! What is it?
+<excited> A firefly!
+<excited> An owl!
+<laugh> It can turn its head around. Cool!
+
+Bao Bao
+<excited> A firefly!
+<laugh> It has a flashlight on its bottom!
+<curious> Is there one more?
+<excited> An owl!
+
+Fufu
+<excited> The moon!
+<excited> The star!
+<excited> The firefly!
+<excited> The owl!
+<excited> The star!
+<laugh> That yawn was as long as your neck!
+
+Kiki
+<excited> The moon!
+<excited> The star!
+<excited> The firefly!
+<excited> The owl!
+<excited> The owl!
