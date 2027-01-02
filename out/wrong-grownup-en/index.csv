@@ -1,75 +1,75 @@
 no,character,emotion,text,file,seconds,hash
-1,Toby1x,surprised,Toby Follows the Wrong Person,,0,f914b53f499ec5f0b3c2
-2,Toby1x,excited,I can help carry them!,,0,347303d83e2904e3aa9d
-3,Toby1x,happy,I will! I'll follow your tail!,,0,f78db1c3ca99252b4545
-4,Toby1x,curious,Mommy's tail goes left. I go left.,,0,e0ade1f2c06c7fe68e5c
-5,Toby1x,happy,"Now it goes right. I go right, too!",,0,a92befae445789a55fa5
-6,Toby1x,laugh,It stops. So I stop!,,0,0691b592e5a26d850183
-7,Toby1x,surprised,Wow! This melon is bigger than my head!,,0,de518cd129481aa6aad0
-8,Toby1x,happy,"Mommy, look!",,0,78ce6e2defa09e46988e
-9,Toby1x,neutral,"Oh, she's walking away. Wait for me!",,0,4ad3ff3bdb6c2486e655
-10,Toby1x,happy,"Mommy, I just saw a giant melon!",,0,59396e630d9e02166397
-11,Toby1x,curious,Why are you so quiet today?,,0,065951b32dc0089b1466
-12,Toby1x,happy,You're buying fish? You don't even like fish.,,0,f549a7336f2f95c8921c
-13,Toby1x,scared,Yikes! You're not my mommy!,,0,2704cc8ed6e5d64184ba
-14,Toby1x,shy,I'm sorry. I followed the wrong person.,,0,ae754069f4e6c69bd876
-15,Toby1x,sad,But where is my mommy?,,0,27ce5eb3084645db3833
-16,Toby1x,sad,My mommy is not a fish!,,0,abdac51ba7fd3afb1edb
-17,Toby1x,scared,I'll run and find her!,,0,37fafe56b5224caf3392
-18,Toby1x,sad,But I miss her already.,,0,c139e4cbf97ae9661968
-19,Toby1x,shy,Stay put. I'm an anchor.,,0,0f2039d3767f36647c1c
-20,Toby1x,scared,This anchor is a little shaky.,,0,51059178d542742ff8bd
-21,Toby1x,neutral,In. And out. The anchor feels better.,,0,b6cfaa31b0b3e3b700a2
-22,Toby1x,curious,Is Mommy looking for me?,,0,25c733e0d7a553701c86
-23,Toby1x,sad,What if she forgets me?,,0,3604785b1d8651df740c
-24,Toby1x,excited,Mommy! I'm over here!,,0,8de369250d4cb60a2b35
-25,Toby1x,sad,"I looked at a melon, and then I followed the wrong person.",,0,b3c8b28eab8099adb2bd
-26,Toby1x,surprised,"You did, too?",,0,91fa4b9e3d91cc564f88
-27,Toby1x,laugh,Bao Bao! Why didn't you say so?,,0,4c72f56dca9eaabaaff6
-28,Toby1x,proud,"I'll stay put, like an anchor!",,0,34ea333d6e0cb0dba6bf
-29,Toby1x,happy,By the giant melon! It's easy to see.,,0,a0b8a3f1dd90b597d09f
-30,Toby1x,excited,Can we practice?,,0,6ca44acf23eaaffca5da
-31,Toby1x,excited,The giant melon!,,0,9d358ffbd98b6eb62407
-32,Toby1x,laugh,"But you weren't lost, Captain!",,0,dffc19f962fbb17ca253
-33,Toby1x,proud,"Come on, follow me! This time, you've got the right person!",,0,b4517a2eff98214f603f
-34,Mommy Toby,happy,"Toby, Mommy needs three things today.",,0,41bec53b01a1273896bb
-35,Mommy Toby,kind,"Thank you, dear. Stay close to me.",,0,1e25dcf3671e42220a59
-36,Mommy Toby,scared,"Toby! Toby, dear!",,0,ba83009adf1974be2b26
-37,Mommy Toby,kind,"Oh, my Toby! I looked everywhere!",,0,07dd0e2ed23ef4cd658e
-38,Mommy Toby,shy,"So did I, dear.",,0,4f2483e09f8b0ba026f8
-39,Mommy Toby,shy,"I held somebody's hand, and talked and talked.",,0,738fa43a42c4d9629ec1
-40,Mommy Toby,shy,I even asked him about his homework.,,0,20f709274097b6866b97
-41,Mommy Toby,neutral,"What will we do next time, if we lose each other?",,0,ca66a0824dca5f093a88
-42,Mommy Toby,laugh,By the snacks? You would never come out!,,0,18743e1e248861a53462
-43,Mommy Toby,happy,Good thinking! The giant melon is our spot.,,0,480f8400d568455120c6
-44,Mommy Toby,excited,"Oh, no! We're lost! Where do we meet?",,0,c753b06eb6c23f6ef3e6
-45,Mommy Toby,surprised,"All day long, Captain?",,0,e2f08bc8d53aff4845d5
-46,Mommy Toby,kind,"Let's go. Hold my hand, dear.",,0,f6e7202b85072d10707a
-47,Captain Hippo,happy,Who says so? I love fish more than anything!,,0,ada22dcdec43389537c9
-48,Captain Hippo,laugh,"Ha, ha! I'm sure I'm not. I'm a captain!",,0,1bb970a315318719b9b4
-49,Captain Hippo,kind,That's all right. I once sailed behind the wrong ship.,,0,916f1093c3ab25f824f5
-50,Captain Hippo,curious,Hmm. I don't see a mommy in the fish.,,0,b4a647aa551a45319096
-51,Captain Hippo,neutral,"Hold on, sailor. When you're lost, don't run.",,0,ed1835653f1ffcd471ce
-52,Captain Hippo,kind,A lost ship drops its anchor. So stay put.,,0,3c383adb4ec9ff28d1ad
-53,Captain Hippo,kind,Then let's breathe like the sea. In. And out.,,0,865d2e90bdadd1197653
-54,Captain Hippo,happy,I'll stand right here with you. I'm very easy to see!,,0,52cb5ee622cc0391a075
-55,Captain Hippo,kind,"She is, right this minute. Trust me.",,0,5c8d81b94b587fb10986
-56,Captain Hippo,kind,Mommies never forget their little sailors.,,0,06987d1f18219024d87c
-57,Captain Hippo,happy,And pick a meeting spot. Every ship has a harbor.,,0,9a2c45bb4f1c9cd45f6c
-58,Captain Hippo,happy,I got here first!,,0,76a164ac0def9364a4f8
-59,Captain Hippo,shy,"To tell the truth, I've been looking for the way out since this morning.",,0,f6b909fd4af1294a67a3
-60,Captain Hippo,shy,I just kept following the fish.,,0,370a2250585d5179bd49
-61,Bao Bao,happy,Hello! It was me!,,0,42b1c37a81cb0d0a64c1
-62,Bao Bao,happy,She asked me if I wanted a snack. So I said yes!,,0,f855758376d76708de54
-63,Bao Bao,happy,And I said it was delicious!,,0,0967f435047b66cbf465
-64,Bao Bao,excited,By the snacks!,,0,581cff1ecb09d658d828
-65,Bao Bao,excited,The giant melon!,,0,491e995ddbd4acba5052
-66,Bao Bao,happy,I'm second! I stopped for a little snack.,,0,f44b76f843018fecc9f0
-67,Fufu,happy,"Today I learned to stay put. If you lose your mommy, don't run. Wait, and she'll come and find you!",,0,896254c029c373d10b3d
+1,Toby1x,surprised,Toby Follows the Wrong Person,001_Toby1x_surprised.mp3,1.91,f914b53f499ec5f0b3c2
+2,Toby1x,excited,I can help carry them!,002_Toby1x_excited.mp3,1.28,347303d83e2904e3aa9d
+3,Toby1x,happy,I will! I'll follow your tail!,003_Toby1x_happy.mp3,1.85,f78db1c3ca99252b4545
+4,Toby1x,curious,Mommy's tail goes left. I go left.,004_Toby1x_curious.mp3,2.38,e0ade1f2c06c7fe68e5c
+5,Toby1x,happy,"Now it goes right. I go right, too!",005_Toby1x_happy.mp3,2.16,a92befae445789a55fa5
+6,Toby1x,laugh,It stops. So I stop!,006_Toby1x_laugh.mp3,2.3,0691b592e5a26d850183
+7,Toby1x,surprised,Wow! This melon is bigger than my head!,007_Toby1x_surprised.mp3,2.63,de518cd129481aa6aad0
+8,Toby1x,happy,"Mommy, look!",008_Toby1x_happy.mp3,1.03,78ce6e2defa09e46988e
+9,Toby1x,neutral,"Oh, she's walking away. Wait for me!",009_Toby1x_neutral.mp3,1.92,4ad3ff3bdb6c2486e655
+10,Toby1x,happy,"Mommy, I just saw a giant melon!",010_Toby1x_happy.mp3,2.58,59396e630d9e02166397
+11,Toby1x,curious,Why are you so quiet today?,011_Toby1x_curious.mp3,1.49,065951b32dc0089b1466
+12,Toby1x,happy,You're buying fish? You don't even like fish.,012_Toby1x_happy.mp3,2.76,f549a7336f2f95c8921c
+13,Toby1x,scared,Yikes! You're not my mommy!,013_Toby1x_scared.mp3,1.78,2704cc8ed6e5d64184ba
+14,Toby1x,shy,I'm sorry. I followed the wrong person.,014_Toby1x_shy.mp3,2.6,ae754069f4e6c69bd876
+15,Toby1x,sad,But where is my mommy?,015_Toby1x_sad.mp3,1.47,27ce5eb3084645db3833
+16,Toby1x,sad,My mommy is not a fish!,016_Toby1x_sad.mp3,1.84,abdac51ba7fd3afb1edb
+17,Toby1x,scared,I'll run and find her!,017_Toby1x_scared.mp3,1.25,37fafe56b5224caf3392
+18,Toby1x,sad,But I miss her already.,018_Toby1x_sad.mp3,1.48,c139e4cbf97ae9661968
+19,Toby1x,shy,Stay put. I'm an anchor.,019_Toby1x_shy.mp3,2.13,0f2039d3767f36647c1c
+20,Toby1x,scared,This anchor is a little shaky.,020_Toby1x_scared.mp3,1.76,51059178d542742ff8bd
+21,Toby1x,neutral,In. And out. The anchor feels better.,021_Toby1x_neutral.mp3,2.8,b6cfaa31b0b3e3b700a2
+22,Toby1x,curious,Is Mommy looking for me?,022_Toby1x_curious.mp3,1.21,25c733e0d7a553701c86
+23,Toby1x,sad,What if she forgets me?,023_Toby1x_sad.mp3,1.55,3604785b1d8651df740c
+24,Toby1x,excited,Mommy! I'm over here!,024_Toby1x_excited.mp3,1.56,8de369250d4cb60a2b35
+25,Toby1x,sad,"I looked at a melon, and then I followed the wrong person.",025_Toby1x_sad.mp3,3.28,b3c8b28eab8099adb2bd
+26,Toby1x,surprised,"You did, too?",026_Toby1x_surprised.mp3,1.15,91fa4b9e3d91cc564f88
+27,Toby1x,laugh,Bao Bao! Why didn't you say so?,027_Toby1x_laugh.mp3,2.86,4c72f56dca9eaabaaff6
+28,Toby1x,proud,"I'll stay put, like an anchor!",028_Toby1x_proud.mp3,1.73,34ea333d6e0cb0dba6bf
+29,Toby1x,happy,By the giant melon! It's easy to see.,029_Toby1x_happy.mp3,2.64,a0b8a3f1dd90b597d09f
+30,Toby1x,excited,Can we practice?,030_Toby1x_excited.mp3,1.03,6ca44acf23eaaffca5da
+31,Toby1x,excited,The giant melon!,031_Toby1x_excited.mp3,1.49,9d358ffbd98b6eb62407
+32,Toby1x,laugh,"But you weren't lost, Captain!",032_Toby1x_laugh.mp3,2.34,dffc19f962fbb17ca253
+33,Toby1x,proud,"Come on, follow me! This time, you've got the right person!",033_Toby1x_proud.mp3,3.27,b4517a2eff98214f603f
+34,Mommy Toby,happy,"Toby, Mommy needs three things today.",034_MommyToby_happy.mp3,2.87,41bec53b01a1273896bb
+35,Mommy Toby,kind,"Thank you, dear. Stay close to me.",035_MommyToby_kind.mp3,2.28,1e25dcf3671e42220a59
+36,Mommy Toby,scared,"Toby! Toby, dear!",036_MommyToby_scared.mp3,2.05,ba83009adf1974be2b26
+37,Mommy Toby,kind,"Oh, my Toby! I looked everywhere!",037_MommyToby_kind.mp3,3.2,07dd0e2ed23ef4cd658e
+38,Mommy Toby,shy,"So did I, dear.",038_MommyToby_shy.mp3,1.34,4f2483e09f8b0ba026f8
+39,Mommy Toby,shy,"I held somebody's hand, and talked and talked.",039_MommyToby_shy.mp3,3.78,738fa43a42c4d9629ec1
+40,Mommy Toby,shy,I even asked him about his homework.,040_MommyToby_shy.mp3,2.3,20f709274097b6866b97
+41,Mommy Toby,neutral,"What will we do next time, if we lose each other?",041_MommyToby_neutral.mp3,2.79,ca66a0824dca5f093a88
+42,Mommy Toby,laugh,By the snacks? You would never come out!,042_MommyToby_laugh.mp3,3.74,18743e1e248861a53462
+43,Mommy Toby,happy,Good thinking! The giant melon is our spot.,043_MommyToby_happy.mp3,3.2,480f8400d568455120c6
+44,Mommy Toby,excited,"Oh, no! We're lost! Where do we meet?",044_MommyToby_excited.mp3,3.24,c753b06eb6c23f6ef3e6
+45,Mommy Toby,surprised,"All day long, Captain?",045_MommyToby_surprised.mp3,1.69,e2f08bc8d53aff4845d5
+46,Mommy Toby,kind,"Let's go. Hold my hand, dear.",046_MommyToby_kind.mp3,1.97,f6e7202b85072d10707a
+47,Captain Hippo,happy,Who says so? I love fish more than anything!,047_CaptainHippo_happy.mp3,3.71,ada22dcdec43389537c9
+48,Captain Hippo,laugh,"Ha, ha! I'm sure I'm not. I'm a captain!",048_CaptainHippo_laugh.mp3,4.39,1bb970a315318719b9b4
+49,Captain Hippo,kind,That's all right. I once sailed behind the wrong ship.,049_CaptainHippo_kind.mp3,3.61,916f1093c3ab25f824f5
+50,Captain Hippo,curious,Hmm. I don't see a mommy in the fish.,050_CaptainHippo_curious.mp3,3.27,b4a647aa551a45319096
+51,Captain Hippo,neutral,"Hold on, sailor. When you're lost, don't run.",051_CaptainHippo_neutral.mp3,3.41,ed1835653f1ffcd471ce
+52,Captain Hippo,kind,A lost ship drops its anchor. So stay put.,052_CaptainHippo_kind.mp3,3.72,3c383adb4ec9ff28d1ad
+53,Captain Hippo,kind,Then let's breathe like the sea. In. And out.,053_CaptainHippo_kind.mp3,5.7,865d2e90bdadd1197653
+54,Captain Hippo,happy,I'll stand right here with you. I'm very easy to see!,054_CaptainHippo_happy.mp3,3.56,52cb5ee622cc0391a075
+55,Captain Hippo,kind,"She is, right this minute. Trust me.",055_CaptainHippo_kind.mp3,2.83,5c8d81b94b587fb10986
+56,Captain Hippo,kind,Mommies never forget their little sailors.,056_CaptainHippo_kind.mp3,2.79,06987d1f18219024d87c
+57,Captain Hippo,happy,And pick a meeting spot. Every ship has a harbor.,057_CaptainHippo_happy.mp3,3.48,9a2c45bb4f1c9cd45f6c
+58,Captain Hippo,happy,I got here first!,058_CaptainHippo_happy.mp3,1.43,76a164ac0def9364a4f8
+59,Captain Hippo,shy,"To tell the truth, I've been looking for the way out since this morning.",059_CaptainHippo_shy.mp3,4.46,f6b909fd4af1294a67a3
+60,Captain Hippo,shy,I just kept following the fish.,060_CaptainHippo_shy.mp3,2.28,370a2250585d5179bd49
+61,Bao Bao,happy,Hello! It was me!,061_BaoBao_happy.mp3,2.02,42b1c37a81cb0d0a64c1
+62,Bao Bao,happy,She asked me if I wanted a snack. So I said yes!,062_BaoBao_happy.mp3,3.36,f855758376d76708de54
+63,Bao Bao,happy,And I said it was delicious!,063_BaoBao_happy.mp3,2.6,0967f435047b66cbf465
+64,Bao Bao,excited,By the snacks!,064_BaoBao_excited.mp3,1.36,581cff1ecb09d658d828
+65,Bao Bao,excited,The giant melon!,065_BaoBao_excited.mp3,1.88,491e995ddbd4acba5052
+66,Bao Bao,happy,I'm second! I stopped for a little snack.,066_BaoBao_happy.mp3,2.93,f44b76f843018fecc9f0
+67,Fufu,happy,"Today I learned to stay put. If you lose your mommy, don't run. Wait, and she'll come and find you!",067_Fufu_happy.mp3,6.02,896254c029c373d10b3d
 68,Fufu,happy,Let's open Fufu's sticker book!,068_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-69,Fufu,curious,"You thought it was Mommy, but it was the captain! That's the...?",,0,821fa69e9c4f9f88445c
-70,Fufu,neutral,Wrong person.,,0,490356cdc8a3fe6a9e11
-71,Fufu,curious,"You're lost. Don't run, don't walk. Just...?",,0,95cbb8fa582a09a5818e
-72,Fufu,neutral,Stay put.,,0,87b9ab6fee3339b2def1
-73,Fufu,curious,"It's round and green, and red inside. It's bigger than Toby's head! It's a...?",,0,0bae1f2cd3e3551c211f
-74,Fufu,neutral,Giant melon.,,0,5bd62b6a76eaaf42374f
+69,Fufu,curious,"You thought it was Mommy, but it was the captain! That's the...?",069_Fufu_curious.mp3,3.56,821fa69e9c4f9f88445c
+70,Fufu,neutral,Wrong person.,070_Fufu_neutral.mp3,1.04,490356cdc8a3fe6a9e11
+71,Fufu,curious,"You're lost. Don't run, don't walk. Just...?",071_Fufu_curious.mp3,3.19,95cbb8fa582a09a5818e
+72,Fufu,neutral,Stay put.,072_Fufu_neutral.mp3,0.86,87b9ab6fee3339b2def1
+73,Fufu,curious,"It's round and green, and red inside. It's bigger than Toby's head! It's a...?",073_Fufu_curious.mp3,5.27,0bae1f2cd3e3551c211f
+74,Fufu,neutral,Giant melon.,074_Fufu_neutral.mp3,1.25,5bd62b6a76eaaf42374f

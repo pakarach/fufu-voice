@@ -1,74 +1,74 @@
 no,character,emotion,text,file,seconds,hash
-1,Mimi,curious,Who Was Behind the Desk?,,0,fc75f5f41a0f21e23168
-2,Mimi,excited,Welcome to the Kind Paw Police Station! Today I'm the detective!,,0,4520123a0b99304ee521
-3,Mimi,neutral,Take your time. What happened?,,0,cd2878c03e880a91edf6
-4,Mimi,curious,You saw it with your own eyes? Then you're a witness.,,0,ae64b88977d763fa376c
-5,Mimi,neutral,A witness tells just what was really there. What did it look like?,,0,101e788d976481e6dea0
-6,Mimi,curious,"Two witnesses, and two different stories.",,0,23d50346a6ea4e6c1d57
-7,Mimi,excited,A third witness! What did you see?,,0,10d100e75f4a8f4b4582
-8,Mimi,scared,"Stop, everyone! When you all talk at once, my head hurts.",,0,1e3cc2adc12d2be9ffc0
-9,Mimi,sad,I don't know. A detective should know who's right. But I don't.,,0,74f906160080ed3ca93f
-10,Mimi,surprised,Where they were standing? Oh! I never asked that.,,0,d42c23a415802c7ce136
-11,Mimi,curious,"Kiki, where were you when you saw the sticks?",,0,b87124f4a3cebcb419d3
-12,Mimi,curious,"And you, Bao Bao?",,0,a644fe331ac1fa818fe7
-13,Mimi,excited,"The top, the back, and the bottom! You all saw different parts!",,0,0f7b52d0d4713bdfdce9
-14,Mimi,proud,Then let's put it together!,,0,8c32804069c58da007d7
-15,Mimi,curious,"On top, two little sticks with round ends.",,0,ca20174535150c6183c5
-16,Mimi,excited,I know! But a detective has to prove it.,,0,66f36d36ea0c4bfac6f0
-17,Mimi,neutral,You behind the desk. You can come out now.,,0,1176c32dae9a7fe7f3d9
-18,Mimi,curious,"Mr. Geo, what were you doing behind the desk?",,0,611cdfca4ea3f95254ec
-19,Mimi,kind,I needed every witness to put it together.,,0,e83e0b10f282fd75ac2c
-20,Fufu,happy,And I'm the detective's helper!,,0,6e1802aa22e3d58defb8
-21,Fufu,curious,Sticks that wiggle? Is it a robot?,,0,a091164ee30abf6479ce
-22,Fufu,whisper,Is one of them wrong?,,0,c9f6c1f78a7b1384ca7e
-23,Fufu,curious,"Mimi, they all sound so sure. What do we do?",,0,9b1b520179f0ee9ff9ac
-24,Fufu,kind,Then keep asking. Ask where each of them was standing.,,0,40e0692fede9fc9e50b9
-25,Fufu,surprised,Different parts! Then nobody is wrong at all!,,0,eec2d8a2834a9c4071aa
-26,Fufu,surprised,"Bao Bao, you said a tail!",,0,87adbf8a9eddc3f8ab2f
+1,Mimi,curious,Who Was Behind the Desk?,001_Mimi_curious.mp3,1.47,fc75f5f41a0f21e23168
+2,Mimi,excited,Welcome to the Kind Paw Police Station! Today I'm the detective!,002_Mimi_excited.mp3,4.43,4520123a0b99304ee521
+3,Mimi,neutral,Take your time. What happened?,003_Mimi_neutral.mp3,1.8,cd2878c03e880a91edf6
+4,Mimi,curious,You saw it with your own eyes? Then you're a witness.,004_Mimi_curious.mp3,3.56,ae64b88977d763fa376c
+5,Mimi,neutral,A witness tells just what was really there. What did it look like?,005_Mimi_neutral.mp3,4.06,101e788d976481e6dea0
+6,Mimi,curious,"Two witnesses, and two different stories.",006_Mimi_curious.mp3,2.91,23d50346a6ea4e6c1d57
+7,Mimi,excited,A third witness! What did you see?,007_Mimi_excited.mp3,2.58,10d100e75f4a8f4b4582
+8,Mimi,scared,"Stop, everyone! When you all talk at once, my head hurts.",008_Mimi_scared.mp3,4.09,1e3cc2adc12d2be9ffc0
+9,Mimi,sad,I don't know. A detective should know who's right. But I don't.,009_Mimi_sad.mp3,4.36,74f906160080ed3ca93f
+10,Mimi,surprised,Where they were standing? Oh! I never asked that.,010_Mimi_surprised.mp3,3.68,d42c23a415802c7ce136
+11,Mimi,curious,"Kiki, where were you when you saw the sticks?",011_Mimi_curious.mp3,2.76,b87124f4a3cebcb419d3
+12,Mimi,curious,"And you, Bao Bao?",012_Mimi_curious.mp3,1.04,a644fe331ac1fa818fe7
+13,Mimi,excited,"The top, the back, and the bottom! You all saw different parts!",013_Mimi_excited.mp3,4.39,0f7b52d0d4713bdfdce9
+14,Mimi,proud,Then let's put it together!,014_Mimi_proud.mp3,1.48,8c32804069c58da007d7
+15,Mimi,curious,"On top, two little sticks with round ends.",015_Mimi_curious.mp3,3.01,ca20174535150c6183c5
+16,Mimi,excited,I know! But a detective has to prove it.,016_Mimi_excited.mp3,3.09,66f36d36ea0c4bfac6f0
+17,Mimi,neutral,You behind the desk. You can come out now.,017_Mimi_neutral.mp3,2.34,1176c32dae9a7fe7f3d9
+18,Mimi,curious,"Mr. Geo, what were you doing behind the desk?",018_Mimi_curious.mp3,3.13,611cdfca4ea3f95254ec
+19,Mimi,kind,I needed every witness to put it together.,019_Mimi_kind.mp3,2.49,e83e0b10f282fd75ac2c
+20,Fufu,happy,And I'm the detective's helper!,020_Fufu_happy.mp3,1.85,6e1802aa22e3d58defb8
+21,Fufu,curious,Sticks that wiggle? Is it a robot?,021_Fufu_curious.mp3,2.56,a091164ee30abf6479ce
+22,Fufu,whisper,Is one of them wrong?,022_Fufu_whisper.mp3,1.47,c9f6c1f78a7b1384ca7e
+23,Fufu,curious,"Mimi, they all sound so sure. What do we do?",023_Fufu_curious.mp3,3.46,9b1b520179f0ee9ff9ac
+24,Fufu,kind,Then keep asking. Ask where each of them was standing.,024_Fufu_kind.mp3,3.28,40e0692fede9fc9e50b9
+25,Fufu,surprised,Different parts! Then nobody is wrong at all!,025_Fufu_surprised.mp3,2.93,eec2d8a2834a9c4071aa
+26,Fufu,surprised,"Bao Bao, you said a tail!",026_Fufu_surprised.mp3,1.94,87adbf8a9eddc3f8ab2f
 27,Fufu,surprised,Mr. Geo!,027_Fufu_surprised.mp3,1.28,b77b27464e245c9a39f5
-28,Fufu,curious,"Detective, we have a new case! What's that rumbling sound?",,0,813438e0f495188f0aa1
-29,Fufu,happy,"Today I learned to put it together. We each see different parts, and together we see the whole thing!",,0,bb350781edfa62e2875b
+28,Fufu,curious,"Detective, we have a new case! What's that rumbling sound?",028_Fufu_curious.mp3,3.59,813438e0f495188f0aa1
+29,Fufu,happy,"Today I learned to put it together. We each see different parts, and together we see the whole thing!",029_Fufu_happy.mp3,5.55,bb350781edfa62e2875b
 30,Fufu,happy,Let's open Fufu's sticker book!,030_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-31,Fufu,curious,Someone who saw what happened and can tell you about it is a...?,,0,9cfa63b56c2b717dbafd
-32,Fufu,neutral,Witness.,,0,b1b89ffdb0d5489b847a
-33,Fufu,curious,"One saw the top, and one saw the tail. They saw...?",,0,aa47fc2404f253c98e18
-34,Fufu,neutral,Different parts.,,0,d6c8906afe65cf581ee2
-35,Fufu,curious,You take all the little pieces and make one picture. You...?,,0,09ae56330cb374ae7afb
-36,Fufu,neutral,Put it together.,,0,584bdb2d509420f9b11b
-37,Kiki,scared,Detective Mimi! Big news!,,0,e16cf5b7fb8d2abed439
-38,Kiki,scared,There's something very strange behind the desk!,,0,4113bed59e18a02a1f41
-39,Kiki,proud,A witness! That sounds so important!,,0,e92d45e26ab8c493ef3c
-40,Kiki,surprised,Two sticks with round tops! They popped up and wiggled!,,0,19dc7ded6991e1c792d6
-41,Kiki,excited,"Two sticks with round tops, right?",,0,270b9df87278b9dab65f
-42,Kiki,neutral,It wasn't a rope. It was sticks!,,0,36e0124d815ecfac6dc9
-43,Kiki,angry,Sticks!,,0,a3e9e3baa20fc91b9f99
-44,Kiki,sad,You don't believe me?,,0,78bdb309fd62f2e88f7d
-45,Kiki,neutral,I jumped up to look over the top. The desk is so tall!,,0,167a6d9eb6dc1c22d04d
-46,Kiki,surprised,So my sticks go on top.,,0,b9e3d8b7e5181cd1d8a2
-47,Kiki,curious,"Who is tall, with sticks on the head, a tail, and shoes?",,0,b8640c803a05823905fb
+31,Fufu,curious,Someone who saw what happened and can tell you about it is a...?,031_Fufu_curious.mp3,3.34,9cfa63b56c2b717dbafd
+32,Fufu,neutral,Witness.,032_Fufu_neutral.mp3,0.82,b1b89ffdb0d5489b847a
+33,Fufu,curious,"One saw the top, and one saw the tail. They saw...?",033_Fufu_curious.mp3,3.71,aa47fc2404f253c98e18
+34,Fufu,neutral,Different parts.,034_Fufu_neutral.mp3,1.06,d6c8906afe65cf581ee2
+35,Fufu,curious,You take all the little pieces and make one picture. You...?,035_Fufu_curious.mp3,3.65,09ae56330cb374ae7afb
+36,Fufu,neutral,Put it together.,036_Fufu_neutral.mp3,0.87,584bdb2d509420f9b11b
+37,Kiki,scared,Detective Mimi! Big news!,037_Kiki_scared.mp3,2.36,e16cf5b7fb8d2abed439
+38,Kiki,scared,There's something very strange behind the desk!,038_Kiki_scared.mp3,2.71,4113bed59e18a02a1f41
+39,Kiki,proud,A witness! That sounds so important!,039_Kiki_proud.mp3,2.99,e92d45e26ab8c493ef3c
+40,Kiki,surprised,Two sticks with round tops! They popped up and wiggled!,040_Kiki_surprised.mp3,3.74,19dc7ded6991e1c792d6
+41,Kiki,excited,"Two sticks with round tops, right?",041_Kiki_excited.mp3,2.16,270b9df87278b9dab65f
+42,Kiki,neutral,It wasn't a rope. It was sticks!,042_Kiki_neutral.mp3,2.55,36e0124d815ecfac6dc9
+43,Kiki,angry,Sticks!,043_Kiki_angry.mp3,0.94,a3e9e3baa20fc91b9f99
+44,Kiki,sad,You don't believe me?,044_Kiki_sad.mp3,1.42,78bdb309fd62f2e88f7d
+45,Kiki,neutral,I jumped up to look over the top. The desk is so tall!,045_Kiki_neutral.mp3,4.0,167a6d9eb6dc1c22d04d
+46,Kiki,surprised,So my sticks go on top.,046_Kiki_surprised.mp3,1.84,b9e3d8b7e5181cd1d8a2
+47,Kiki,curious,"Who is tall, with sticks on the head, a tail, and shoes?",047_Kiki_curious.mp3,4.33,b8640c803a05823905fb
 48,Kiki,surprised,Mr. Geo!,048_Kiki_surprised.mp3,1.32,9122c5f9772eb56e3bc7
-49,Kiki,laugh,"So you only saw one part, too!",,0,116a8867827bbe35e602
-50,Bao Bao,scared,"Help! I don't know what it was, but it was behind the desk!",,0,9e4e6bcc574efea364f4
-51,Bao Bao,curious,No. I saw a rope with a fluffy end. It was swinging back and forth.,,0,bd1c1636f0d283860ee2
-52,Bao Bao,neutral,It was a rope. I saw it clearly.,,0,e831525633d37a443384
-53,Bao Bao,neutral,Rope.,,0,5246b7a35cf53914a923
-54,Bao Bao,sad,"I'm not making it up, either.",,0,701ce82bb29ee181cbd3
-55,Bao Bao,neutral,"I was at the side, looking from behind.",,0,7de33969aa6f875aae7e
-56,Bao Bao,curious,My rope goes at the back.,,0,70b59752856eef6d90d8
-57,Bao Bao,curious,"At the back, a tail, I mean, a rope. With a fluffy end.",,0,06a2439a992748eb7801
+49,Kiki,laugh,"So you only saw one part, too!",049_Kiki_laugh.mp3,2.89,116a8867827bbe35e602
+50,Bao Bao,scared,"Help! I don't know what it was, but it was behind the desk!",050_BaoBao_scared.mp3,4.01,9e4e6bcc574efea364f4
+51,Bao Bao,curious,No. I saw a rope with a fluffy end. It was swinging back and forth.,051_BaoBao_curious.mp3,5.83,bd1c1636f0d283860ee2
+52,Bao Bao,neutral,It was a rope. I saw it clearly.,052_BaoBao_neutral.mp3,2.73,e831525633d37a443384
+53,Bao Bao,neutral,Rope.,053_BaoBao_neutral.mp3,0.75,5246b7a35cf53914a923
+54,Bao Bao,sad,"I'm not making it up, either.",054_BaoBao_sad.mp3,2.08,701ce82bb29ee181cbd3
+55,Bao Bao,neutral,"I was at the side, looking from behind.",055_BaoBao_neutral.mp3,2.48,7de33969aa6f875aae7e
+56,Bao Bao,curious,My rope goes at the back.,056_BaoBao_curious.mp3,1.85,70b59752856eef6d90d8
+57,Bao Bao,curious,"At the back, a tail, I mean, a rope. With a fluffy end.",057_BaoBao_curious.mp3,4.95,06a2439a992748eb7801
 58,Bao Bao,surprised,Mr. Geo!,058_BaoBao_surprised.mp3,1.46,51568cf414e189e7d827
-59,Bao Bao,happy,"Thank you, Detective Mimi, for believing all of us.",,0,0da4b0fb57c2c7022bff
-60,Bao Bao,shy,No need to solve that one. It's my tummy.,,0,4fa96189393dbb5a254b
-61,Toby1x,excited,"I saw it, too! I peeked under the desk!",,0,ba351e6b3f291ca39036
-62,Toby1x,surprised,"Two shoes! They were tapping on the floor. Tap, tap, tap!",,0,69527bc5cd917fcab7c6
-63,Toby1x,excited,Shoes!,,0,065037f390fea50f8162
-64,Toby1x,happy,"And I was flat on my tummy, looking underneath!",,0,e412b56eda2d5c736a55
-65,Toby1x,curious,And my shoes go at the bottom.,,0,50db54922ab12d6a68d6
-66,Toby1x,neutral,"At the bottom, brown shoes.",,0,467e0c70dc39304c6d64
+59,Bao Bao,happy,"Thank you, Detective Mimi, for believing all of us.",059_BaoBao_happy.mp3,3.23,0da4b0fb57c2c7022bff
+60,Bao Bao,shy,No need to solve that one. It's my tummy.,060_BaoBao_shy.mp3,3.44,4fa96189393dbb5a254b
+61,Toby1x,excited,"I saw it, too! I peeked under the desk!",061_Toby1x_excited.mp3,2.26,ba351e6b3f291ca39036
+62,Toby1x,surprised,"Two shoes! They were tapping on the floor. Tap, tap, tap!",062_Toby1x_surprised.mp3,3.68,69527bc5cd917fcab7c6
+63,Toby1x,excited,Shoes!,063_Toby1x_excited.mp3,0.89,065037f390fea50f8162
+64,Toby1x,happy,"And I was flat on my tummy, looking underneath!",064_Toby1x_happy.mp3,2.35,e412b56eda2d5c736a55
+65,Toby1x,curious,And my shoes go at the bottom.,065_Toby1x_curious.mp3,1.52,50db54922ab12d6a68d6
+66,Toby1x,neutral,"At the bottom, brown shoes.",066_Toby1x_neutral.mp3,1.64,467e0c70dc39304c6d64
 67,Toby1x,surprised,Mr. Geo!,067_Toby1x_surprised.mp3,1.13,8c90c37cd23015a615ce
-68,Toby1x,laugh,"Mr. Geo, they're on your face!",,0,693f0c8ed5cce07691ef
-69,Mr. Geo,shy,"Um, hello, everyone.",,0,e0f70aa7135a3acdb99c
-70,Mr. Geo,shy,I dropped my glasses. I was down there looking for them.,,0,280ec13ea1590fa30038
-71,Mr. Geo,sad,"Without my glasses, everything is a blur.",,0,11227a16d0e3636a256f
-72,Mr. Geo,surprised,Oh! So they are!,,0,13cb2422cb3f38f34a89
-73,Mr. Geo,laugh,That's right. I only looked down. I never looked up!,,0,1f1c035dbae593271657
+68,Toby1x,laugh,"Mr. Geo, they're on your face!",068_Toby1x_laugh.mp3,2.42,693f0c8ed5cce07691ef
+69,Mr. Geo,shy,"Um, hello, everyone.",069_MrGeo_shy.mp3,1.64,e0f70aa7135a3acdb99c
+70,Mr. Geo,shy,I dropped my glasses. I was down there looking for them.,070_MrGeo_shy.mp3,3.13,280ec13ea1590fa30038
+71,Mr. Geo,sad,"Without my glasses, everything is a blur.",071_MrGeo_sad.mp3,3.02,11227a16d0e3636a256f
+72,Mr. Geo,surprised,Oh! So they are!,072_MrGeo_surprised.mp3,1.48,13cb2422cb3f38f34a89
+73,Mr. Geo,laugh,That's right. I only looked down. I never looked up!,073_MrGeo_laugh.mp3,4.46,1f1c035dbae593271657

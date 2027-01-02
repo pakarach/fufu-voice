@@ -1,67 +1,67 @@
 no,character,emotion,text,file,seconds,hash
-1,Fufu,curious,What Did You Say?,,0,26f28f9500033ccc40af
-2,Fufu,happy,"Wow, it's so windy today! My fur is all over the place!",,0,f294f338bd907bf9e10f
-3,Fufu,curious,What? You smell a camel?,,0,67c804d7ae5305950745
-4,Fufu,surprised,Oh! Spill the tadpoles!,,0,414685b6bc5d0f7e3472
-5,Fufu,happy,"Oh, a castle! Sure!",,0,f01298a0987d9f7924d8
-6,Fufu,happy,Okay! Toby! We need a pail and a spade!,,0,06af7a9f13c4a72d5993
-7,Fufu,excited,"Yes, yes! Hurry up!",,0,0480914faaaffde17186
-8,Fufu,surprised,Go what?,,0,d4da5b66f41e70e2d237
-9,Fufu,neutral,"I never said that! I told Toby, a pail and a spade.",,0,c679c450f418aab851dd
-10,Fufu,shy,"When Toby asked me, I didn't even listen. I just said yes.",,0,3b13ff77472086aa798b
-11,Fufu,curious,So how can we not hear it wrong again?,,0,a586d204753c26f6a20a
-12,Fufu,curious,Let me say it back! The castle needs a wet bag?,,0,0c23bed20ff62d55839e
-13,Fufu,excited,I'll say it back! A red flag!,,0,3e75a380e9f3d2a97199
-14,Fufu,excited,"It's done! It's a castle, not a camel!",,0,bfef2d376f58eb93c1d0
-15,Fufu,kind,I like you all so much.,,0,511eb29a6f37e0f0afa0
-16,Fufu,laugh,Toby! You're doing that on purpose!,,0,67edbef794714a36d21a
-17,Fufu,excited,We'll say it back! It's time to eat!,,0,a86c07e7c8763bd7632e
-18,Fufu,happy,"Today I learned to say it back. When we repeat what we heard, we know we got it right!",,0,195a18606bae6bbed8b8
+1,Fufu,curious,What Did You Say?,001_Fufu_curious.mp3,0.92,26f28f9500033ccc40af
+2,Fufu,happy,"Wow, it's so windy today! My fur is all over the place!",002_Fufu_happy.mp3,4.17,f294f338bd907bf9e10f
+3,Fufu,curious,What? You smell a camel?,003_Fufu_curious.mp3,1.91,67c804d7ae5305950745
+4,Fufu,surprised,Oh! Spill the tadpoles!,004_Fufu_surprised.mp3,1.94,414685b6bc5d0f7e3472
+5,Fufu,happy,"Oh, a castle! Sure!",005_Fufu_happy.mp3,1.91,f01298a0987d9f7924d8
+6,Fufu,happy,Okay! Toby! We need a pail and a spade!,006_Fufu_happy.mp3,3.13,06af7a9f13c4a72d5993
+7,Fufu,excited,"Yes, yes! Hurry up!",007_Fufu_excited.mp3,1.65,0480914faaaffde17186
+8,Fufu,surprised,Go what?,008_Fufu_surprised.mp3,0.84,d4da5b66f41e70e2d237
+9,Fufu,neutral,"I never said that! I told Toby, a pail and a spade.",009_Fufu_neutral.mp3,3.75,c679c450f418aab851dd
+10,Fufu,shy,"When Toby asked me, I didn't even listen. I just said yes.",010_Fufu_shy.mp3,4.52,3b13ff77472086aa798b
+11,Fufu,curious,So how can we not hear it wrong again?,011_Fufu_curious.mp3,2.2,a586d204753c26f6a20a
+12,Fufu,curious,Let me say it back! The castle needs a wet bag?,012_Fufu_curious.mp3,3.22,0c23bed20ff62d55839e
+13,Fufu,excited,I'll say it back! A red flag!,013_Fufu_excited.mp3,2.37,3e75a380e9f3d2a97199
+14,Fufu,excited,"It's done! It's a castle, not a camel!",014_Fufu_excited.mp3,2.95,bfef2d376f58eb93c1d0
+15,Fufu,kind,I like you all so much.,015_Fufu_kind.mp3,1.94,511eb29a6f37e0f0afa0
+16,Fufu,laugh,Toby! You're doing that on purpose!,016_Fufu_laugh.mp3,3.08,67edbef794714a36d21a
+17,Fufu,excited,We'll say it back! It's time to eat!,017_Fufu_excited.mp3,2.41,a86c07e7c8763bd7632e
+18,Fufu,happy,"Today I learned to say it back. When we repeat what we heard, we know we got it right!",018_Fufu_happy.mp3,4.69,195a18606bae6bbed8b8
 19,Fufu,happy,Let's open Fufu's sticker book!,019_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-20,Fufu,curious,"Leaves fly, hats fly, and your fur flies, too! Today it's...?",,0,f847c8a45a52149747bf
-21,Fufu,neutral,Windy.,,0,f7c9f8fc0e8dc6258faa
-22,Fufu,curious,"Your friend said one thing, but your ears caught something else. You...?",,0,70c1f0f702d24545b4ee
-23,Fufu,neutral,Hear it wrong.,,0,f0dc7d3678cabb950897
-24,Fufu,curious,"Your friend tells you something, and you repeat it. You...?",,0,00e7d1d3d709148b1578
-25,Fufu,neutral,Say it back.,,0,e020c5828d1648991b8f
-26,Ollie,excited,Fufu! Let's build a castle!,,0,b71943d89bff85723a9d
-27,Ollie,curious,No! Build a castle!,,0,0fa943dbf9d650f3497a
-28,Ollie,laugh,"Ha, ha! What are you hearing?",,0,ea0fd9509f3283b32e0e
-29,Ollie,neutral,It's too windy. I have to get closer.,,0,d2134d60919caad3e9e1
-30,Ollie,happy,"I said, build. A. Castle.",,0,a81e8a568bbcf289b28b
-31,Ollie,neutral,"Fufu, please ask Toby for a pail and a spade.",,0,222c93a6f00c364fde8b
-32,Ollie,curious,"Kiki, where's the pail and the spade?",,0,27691298dc8f27dfec83
-33,Ollie,laugh,"Ha, ha! Well, I'm big enough to be the whale!",,0,2482c1b5c78b46dd6584
-34,Ollie,neutral,It's nobody's fault. We all just heard it wrong.,,0,b623b48094c211a7ed50
-35,Ollie,happy,"My dad is a firefighter. He says, when you hear something, say it back.",,0,9af787655a980d6d6fde
-36,Ollie,happy,"I say, please find three shells. Then you say it back to me.",,0,14c8505254345a4ec47e
-37,Ollie,happy,That's it! Now we know you heard me right.,,0,a6d1a90d6d673e957e7c
-38,Ollie,happy,We have the pail. We have the spade.,,0,a7e0ae20b65abfebb333
-39,Ollie,laugh,"Ha, ha! But I like that word. Let's name it Camel Castle!",,0,105ea6ae35af9c5d6f5b
-40,Ollie,happy,It's time to eat! Let's go home!,,0,dbe5d0c948894c83878e
-41,Ollie,laugh,Funny. Nobody heard that one wrong.,,0,04d9a9a3551108c47efa
-42,Toby1x,curious,You need what? A whale and a parade?,,0,63c858285b207b69805e
-43,Toby1x,surprised,A whale and a parade? Where will I find those?,,0,97d97733dbb41ca0b467
-44,Toby1x,excited,Kiki! Fufu needs a whale and a parade!,,0,fd9f0600dfcb1fc8ae61
-45,Toby1x,happy,"That's right! Quick, Kiki!",,0,076396a82f9b19a17cad
-46,Toby1x,surprised,What? Not a whale and a parade?,,0,703a93205aa80e6eeba2
-47,Toby1x,shy,I thought it was funny. But I didn't ask again.,,0,ec70093531239b5fa570
-48,Toby1x,excited,That's fun! Let me try! I'll go far away!,,0,5629f0df47542d7b0c23
-49,Toby1x,excited,Fufu! The castle needs a red flag!,,0,d89fb5a1ba0e9a9dbf11
-50,Toby1x,laugh,No! A red flag!,,0,e98cc92c9de992c2e92c
+20,Fufu,curious,"Leaves fly, hats fly, and your fur flies, too! Today it's...?",020_Fufu_curious.mp3,4.49,f847c8a45a52149747bf
+21,Fufu,neutral,Windy.,021_Fufu_neutral.mp3,0.7,f7c9f8fc0e8dc6258faa
+22,Fufu,curious,"Your friend said one thing, but your ears caught something else. You...?",022_Fufu_curious.mp3,4.57,70c1f0f702d24545b4ee
+23,Fufu,neutral,Hear it wrong.,023_Fufu_neutral.mp3,0.93,f0dc7d3678cabb950897
+24,Fufu,curious,"Your friend tells you something, and you repeat it. You...?",024_Fufu_curious.mp3,3.16,00e7d1d3d709148b1578
+25,Fufu,neutral,Say it back.,025_Fufu_neutral.mp3,0.84,e020c5828d1648991b8f
+26,Ollie,excited,Fufu! Let's build a castle!,026_Ollie_excited.mp3,2.36,b71943d89bff85723a9d
+27,Ollie,curious,No! Build a castle!,027_Ollie_curious.mp3,1.85,0fa943dbf9d650f3497a
+28,Ollie,laugh,"Ha, ha! What are you hearing?",028_Ollie_laugh.mp3,2.96,ea0fd9509f3283b32e0e
+29,Ollie,neutral,It's too windy. I have to get closer.,029_Ollie_neutral.mp3,2.66,d2134d60919caad3e9e1
+30,Ollie,happy,"I said, build. A. Castle.",030_Ollie_happy.mp3,2.83,a81e8a568bbcf289b28b
+31,Ollie,neutral,"Fufu, please ask Toby for a pail and a spade.",031_Ollie_neutral.mp3,3.34,222c93a6f00c364fde8b
+32,Ollie,curious,"Kiki, where's the pail and the spade?",032_Ollie_curious.mp3,2.3,27691298dc8f27dfec83
+33,Ollie,laugh,"Ha, ha! Well, I'm big enough to be the whale!",033_Ollie_laugh.mp3,4.0,2482c1b5c78b46dd6584
+34,Ollie,neutral,It's nobody's fault. We all just heard it wrong.,034_Ollie_neutral.mp3,3.05,b623b48094c211a7ed50
+35,Ollie,happy,"My dad is a firefighter. He says, when you hear something, say it back.",035_Ollie_happy.mp3,5.04,9af787655a980d6d6fde
+36,Ollie,happy,"I say, please find three shells. Then you say it back to me.",036_Ollie_happy.mp3,4.26,14c8505254345a4ec47e
+37,Ollie,happy,That's it! Now we know you heard me right.,037_Ollie_happy.mp3,2.99,a6d1a90d6d673e957e7c
+38,Ollie,happy,We have the pail. We have the spade.,038_Ollie_happy.mp3,2.49,a7e0ae20b65abfebb333
+39,Ollie,laugh,"Ha, ha! But I like that word. Let's name it Camel Castle!",039_Ollie_laugh.mp3,5.57,105ea6ae35af9c5d6f5b
+40,Ollie,happy,It's time to eat! Let's go home!,040_Ollie_happy.mp3,2.29,dbe5d0c948894c83878e
+41,Ollie,laugh,Funny. Nobody heard that one wrong.,041_Ollie_laugh.mp3,3.19,04d9a9a3551108c47efa
+42,Toby1x,curious,You need what? A whale and a parade?,042_Toby1x_curious.mp3,2.69,63c858285b207b69805e
+43,Toby1x,surprised,A whale and a parade? Where will I find those?,043_Toby1x_surprised.mp3,3.05,97d97733dbb41ca0b467
+44,Toby1x,excited,Kiki! Fufu needs a whale and a parade!,044_Toby1x_excited.mp3,2.69,fd9f0600dfcb1fc8ae61
+45,Toby1x,happy,"That's right! Quick, Kiki!",045_Toby1x_happy.mp3,1.55,076396a82f9b19a17cad
+46,Toby1x,surprised,What? Not a whale and a parade?,046_Toby1x_surprised.mp3,2.31,703a93205aa80e6eeba2
+47,Toby1x,shy,I thought it was funny. But I didn't ask again.,047_Toby1x_shy.mp3,3.07,ec70093531239b5fa570
+48,Toby1x,excited,That's fun! Let me try! I'll go far away!,048_Toby1x_excited.mp3,2.86,5629f0df47542d7b0c23
+49,Toby1x,excited,Fufu! The castle needs a red flag!,049_Toby1x_excited.mp3,2.53,d89fb5a1ba0e9a9dbf11
+50,Toby1x,laugh,No! A red flag!,050_Toby1x_laugh.mp3,2.28,e98cc92c9de992c2e92c
 51,Toby1x,excited,Yes!,051_Toby1x_excited.mp3,0.74,96c646c821d21cb444f3
 52,Toby1x,laugh,Yes!,052_Toby1x_laugh.mp3,1.33,2c4268ee60f62cff9a79
-53,Toby1x,curious,Let me say it back. You like us all for lunch?,,0,22913cc9a1282657c3df
-54,Toby1x,laugh,"Ha, ha! You got me!",,0,2c54b01f23b6d45c7b20
-55,Toby1x,excited,We'll say it back! It's time to eat!,,0,b1f6750bb225846edc60
-56,Kiki,curious,What? Fufu wants to sail with lemonade?,,0,1151d08cebd3f1d9ac0e
-57,Kiki,laugh,Fufu is so silly. But okay!,,0,f78b55857a3548e75602
-58,Kiki,proud,"Fufu, I'm here! Let's go sailing with lemonade!",,0,0763f912f4c9d0b11987
-59,Kiki,curious,"Nobody told me about a pail. I heard, sail with lemonade.",,0,3fdca45d89c7c4368555
-60,Kiki,shy,"I thought so, too. But I just thought Fufu was being silly.",,0,016835f05fbed0019a7c
-61,Kiki,curious,Say it back? How?,,0,e681bcb28014cb989b41
-62,Kiki,happy,Please find three shells.,,0,6a9b7f3e13b69bacaa05
-63,Kiki,proud,And three shells! I didn't bring three snails!,,0,759ef6118255e96e0bcc
-64,Kiki,laugh,Yes!,,0,1e68c6bab94ff723039c
-65,Kiki,kind,"Even when it's windy, I can hear you all when we stand close.",,0,8ec2ef0d29c8d7f76ca8
-66,Kiki,excited,We'll say it back! It's time to eat!,,0,162542c7482af8568b7b
+53,Toby1x,curious,Let me say it back. You like us all for lunch?,053_Toby1x_curious.mp3,2.96,22913cc9a1282657c3df
+54,Toby1x,laugh,"Ha, ha! You got me!",054_Toby1x_laugh.mp3,2.28,2c54b01f23b6d45c7b20
+55,Toby1x,excited,We'll say it back! It's time to eat!,055_Toby1x_excited.mp3,2.23,b1f6750bb225846edc60
+56,Kiki,curious,What? Fufu wants to sail with lemonade?,056_Kiki_curious.mp3,3.01,1151d08cebd3f1d9ac0e
+57,Kiki,laugh,Fufu is so silly. But okay!,057_Kiki_laugh.mp3,3.27,f78b55857a3548e75602
+58,Kiki,proud,"Fufu, I'm here! Let's go sailing with lemonade!",058_Kiki_proud.mp3,3.52,0763f912f4c9d0b11987
+59,Kiki,curious,"Nobody told me about a pail. I heard, sail with lemonade.",059_Kiki_curious.mp3,4.4,3fdca45d89c7c4368555
+60,Kiki,shy,"I thought so, too. But I just thought Fufu was being silly.",060_Kiki_shy.mp3,3.88,016835f05fbed0019a7c
+61,Kiki,curious,Say it back? How?,061_Kiki_curious.mp3,1.77,e681bcb28014cb989b41
+62,Kiki,happy,Please find three shells.,062_Kiki_happy.mp3,1.78,6a9b7f3e13b69bacaa05
+63,Kiki,proud,And three shells! I didn't bring three snails!,063_Kiki_proud.mp3,3.44,759ef6118255e96e0bcc
+64,Kiki,laugh,Yes!,064_Kiki_laugh.mp3,1.46,1e68c6bab94ff723039c
+65,Kiki,kind,"Even when it's windy, I can hear you all when we stand close.",065_Kiki_kind.mp3,3.86,8ec2ef0d29c8d7f76ca8
+66,Kiki,excited,We'll say it back! It's time to eat!,066_Kiki_excited.mp3,2.66,162542c7482af8568b7b

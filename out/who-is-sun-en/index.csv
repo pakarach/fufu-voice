@@ -1,65 +1,65 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,Who Gets to Be the Sun?,,0,5a6970ec813561aa5b1a
-2,Mr. Geo,happy,"Children, today we're going to play planets!",,0,6ded0c54f7649c33ba84
-3,Mr. Geo,happy,"The sun stays in the middle, and the planets orbit around it.",,0,1bfb7bf00d1c8eecd7eb
-4,Mr. Geo,kind,There's only one sun. Shall we take turns?,,0,556fc0e9aa216d7cf713
-5,Mr. Geo,neutral,"All right. The sun is in the middle. Mimi and Bao Bao, you orbit around Toby.",,0,26913ddc0bb3eb9a0cda
-6,Mr. Geo,happy,The sun stays still.,,0,dcddcdd558bd05c6fa41
-7,Mr. Geo,laugh,"Ha, ha! It's dark everywhere!",,0,45e6070d2d35210f8265
+1,Mr. Geo,happy,Who Gets to Be the Sun?,001_MrGeo_happy.mp3,1.37,5a6970ec813561aa5b1a
+2,Mr. Geo,happy,"Children, today we're going to play planets!",002_MrGeo_happy.mp3,2.95,6ded0c54f7649c33ba84
+3,Mr. Geo,happy,"The sun stays in the middle, and the planets orbit around it.",003_MrGeo_happy.mp3,3.35,1bfb7bf00d1c8eecd7eb
+4,Mr. Geo,kind,There's only one sun. Shall we take turns?,004_MrGeo_kind.mp3,2.83,556fc0e9aa216d7cf713
+5,Mr. Geo,neutral,"All right. The sun is in the middle. Mimi and Bao Bao, you orbit around Toby.",005_MrGeo_neutral.mp3,5.12,26913ddc0bb3eb9a0cda
+6,Mr. Geo,happy,The sun stays still.,006_MrGeo_happy.mp3,1.68,dcddcdd558bd05c6fa41
+7,Mr. Geo,laugh,"Ha, ha! It's dark everywhere!",007_MrGeo_laugh.mp3,3.35,45e6070d2d35210f8265
 8,Mr. Geo,curious,"Bao Bao, is something wrong?",008_MrGeo_curious.mp3,1.7,cb4f1c2ea9a091e77bc2
-9,Mr. Geo,kind,Let me tell you something. Every planet has its own path.,,0,5355284687109ade50dc
-10,Mr. Geo,kind,"If even the farthest one were gone, the sky wouldn't be the same.",,0,851eee7111db6cb3aa20
-11,Mr. Geo,happy,"Most of all, a tiny one.",,0,7482e52e0062eeee5384
-12,Mr. Geo,happy,"This is your place, Bao Bao. Nobody else can take it.",,0,856f6cf462012f1e6520
-13,Mr. Geo,excited,"This time, I'll be the sun! Everyone, orbit together!",,0,a6115687745dc8df76d7
-14,Mr. Geo,happy,How beautiful! Now the sky is complete!,,0,f5851bfbf5afe2f6ad9c
-15,Mr. Geo,laugh,"The sun is dizzy, too, from watching you all.",,0,eef2524d784e63931c95
-16,Toby1x,excited,I want to be the sun!,,0,8321cb2267452748bb52
-17,Toby1x,proud,"I'm full of energy, so I should be the sun!",,0,1ec5ce0541d22a334d1d
+9,Mr. Geo,kind,Let me tell you something. Every planet has its own path.,009_MrGeo_kind.mp3,3.9,5355284687109ade50dc
+10,Mr. Geo,kind,"If even the farthest one were gone, the sky wouldn't be the same.",010_MrGeo_kind.mp3,4.03,851eee7111db6cb3aa20
+11,Mr. Geo,happy,"Most of all, a tiny one.",011_MrGeo_happy.mp3,1.93,7482e52e0062eeee5384
+12,Mr. Geo,happy,"This is your place, Bao Bao. Nobody else can take it.",012_MrGeo_happy.mp3,3.57,856f6cf462012f1e6520
+13,Mr. Geo,excited,"This time, I'll be the sun! Everyone, orbit together!",013_MrGeo_excited.mp3,4.25,a6115687745dc8df76d7
+14,Mr. Geo,happy,How beautiful! Now the sky is complete!,014_MrGeo_happy.mp3,3.43,f5851bfbf5afe2f6ad9c
+15,Mr. Geo,laugh,"The sun is dizzy, too, from watching you all.",015_MrGeo_laugh.mp3,3.57,eef2524d784e63931c95
+16,Toby1x,excited,I want to be the sun!,016_Toby1x_excited.mp3,1.26,8321cb2267452748bb52
+17,Toby1x,proud,"I'm full of energy, so I should be the sun!",017_Toby1x_proud.mp3,2.44,1ec5ce0541d22a334d1d
 18,Toby1x,excited,Me first!,018_Toby1x_excited.mp3,0.83,2447f1debc317488be64
-19,Toby1x,curious,And what do I do?,,0,051030c16cd6a06fe457
-20,Toby1x,surprised,Stays still?,,0,9e318fe602362ee09ba1
-21,Toby1x,sad,Still. Still. My leg is itchy.,,0,7a679953f4cc933172a9
-22,Toby1x,scared,I can't stay still! The sun wants to run!,,0,19453830b03613fd3ed4
-23,Toby1x,excited,Now I'm in orbit! Whoosh! Whoosh!,,0,0b4e3977942ef1f9e1ec
-24,Toby1x,laugh,"Ha, ha! I'm the fastest planet of all!",,0,1e6dd18baf188a2149ab
-25,Toby1x,curious,"Bao Bao, why did you go so far away?",,0,287e2537cbda79ec7793
-26,Toby1x,sorry,"Me, too. I only saw myself.",,0,3b0675a7471f18a606e1
-27,Toby1x,excited,There is now!,,0,2d132439270fdc91d9ff
-28,Toby1x,excited,"Planet Toby, at top speed!",,0,9e98bef1bd2a295e5dc6
-29,Toby1x,sleepy,"Planet Toby is dizzy, too.",,0,e7b60818a3e8ee59701f
-30,Toby1x,curious,So whoever isn't dizzy gets to be the next sun!,,0,4c565546d61c7f35bc94
-31,Toby1x,excited,The Bun Sun!,,0,ae410dd36deedcac56bb
-32,Mimi,excited,"I want to be the sun, too!",,0,1688c4d5d973f946ce47
-33,Mimi,proud,But I'm the one who shines!,,0,078783464a3daa7a7f21
-34,Mimi,surprised,Toby! The sun can't run away!,,0,8469cfce60f8458d259c
-35,Mimi,proud,"Now it's my turn. I can stay still, and look pretty.",,0,fbda8a3c40b6389370e8
-36,Mimi,happy,"The sun is shining! Twinkle, twinkle!",,0,72a608f1a0e290065d0b
-37,Mimi,sorry,"I'm sorry, Bao Bao. I only thought about being the sun.",,0,487e837d351d3c15bc07
-38,Mimi,happy,"So, which planet do you want to be?",,0,6b950049ac5d145af851
-39,Mimi,happy,"Planet Mimi, spinning so pretty!",,0,eb9fe5f8d155e20aedee
-40,Mimi,surprised,Whoa! Planet Mimi is dizzy!,,0,16005f0fbcc34c4a47a2
-41,Mimi,excited,That's Planet Bun!,,0,0ed67fcedc3b79ce5366
-42,Mimi,excited,The Bun Sun!,,0,bf3ea0761cbf2aee68cd
-43,Bao Bao,neutral,I can be anything. I just want to play.,,0,a739297e261b4a6c3877
-44,Bao Bao,neutral,"Orbit, orbit. I orbit very slowly.",,0,31e3013b049e076170d5
-45,Bao Bao,scared,The sun is gone! Now what do I orbit around?,,0,6248996ddcc102bd1781
-46,Bao Bao,sad,I'm so far away. I can hardly see the sun.,,0,81341139fdca7d0b9c89
-47,Bao Bao,sad,"Mr. Geo, does anybody care about the planet that's farthest away?",,0,555445a09a166a47ed80
-48,Bao Bao,neutral,"Well, nobody told me where to go.",,0,4cf4258713a16266662a
-49,Bao Bao,sad,Toby wanted to be the sun. Mimi wanted to be the sun. Nobody asked about me.,,0,20acec925ad33a506da9
-50,Bao Bao,curious,Even a tiny one?,,0,0838ea739459e796855c
-51,Bao Bao,shy,My place.,,0,20b30f19235edef8b9fc
-52,Bao Bao,curious,Is there a bun planet?,,0,12e3165daf461c010562
-53,Bao Bao,happy,"Planet Bun, slow and warm.",,0,b00b4bf669f66ad57f34
-54,Bao Bao,happy,Planet Bun isn't dizzy at all. That's because I go slowly!,,0,d9da178ed26d73515491
+19,Toby1x,curious,And what do I do?,019_Toby1x_curious.mp3,1.15,051030c16cd6a06fe457
+20,Toby1x,surprised,Stays still?,020_Toby1x_surprised.mp3,1.08,9e318fe602362ee09ba1
+21,Toby1x,sad,Still. Still. My leg is itchy.,021_Toby1x_sad.mp3,3.5,7a679953f4cc933172a9
+22,Toby1x,scared,I can't stay still! The sun wants to run!,022_Toby1x_scared.mp3,2.59,19453830b03613fd3ed4
+23,Toby1x,excited,Now I'm in orbit! Whoosh! Whoosh!,023_Toby1x_excited.mp3,2.58,0b4e3977942ef1f9e1ec
+24,Toby1x,laugh,"Ha, ha! I'm the fastest planet of all!",024_Toby1x_laugh.mp3,3.22,1e6dd18baf188a2149ab
+25,Toby1x,curious,"Bao Bao, why did you go so far away?",025_Toby1x_curious.mp3,2.4,287e2537cbda79ec7793
+26,Toby1x,sorry,"Me, too. I only saw myself.",026_Toby1x_sorry.mp3,2.5,3b0675a7471f18a606e1
+27,Toby1x,excited,There is now!,027_Toby1x_excited.mp3,1.01,2d132439270fdc91d9ff
+28,Toby1x,excited,"Planet Toby, at top speed!",028_Toby1x_excited.mp3,2.19,9e98bef1bd2a295e5dc6
+29,Toby1x,sleepy,"Planet Toby is dizzy, too.",029_Toby1x_sleepy.mp3,2.31,e7b60818a3e8ee59701f
+30,Toby1x,curious,So whoever isn't dizzy gets to be the next sun!,030_Toby1x_curious.mp3,2.64,4c565546d61c7f35bc94
+31,Toby1x,excited,The Bun Sun!,031_Toby1x_excited.mp3,1.27,ae410dd36deedcac56bb
+32,Mimi,excited,"I want to be the sun, too!",032_Mimi_excited.mp3,1.64,1688c4d5d973f946ce47
+33,Mimi,proud,But I'm the one who shines!,033_Mimi_proud.mp3,1.79,078783464a3daa7a7f21
+34,Mimi,surprised,Toby! The sun can't run away!,034_Mimi_surprised.mp3,2.45,8469cfce60f8458d259c
+35,Mimi,proud,"Now it's my turn. I can stay still, and look pretty.",035_Mimi_proud.mp3,3.58,fbda8a3c40b6389370e8
+36,Mimi,happy,"The sun is shining! Twinkle, twinkle!",036_Mimi_happy.mp3,2.73,72a608f1a0e290065d0b
+37,Mimi,sorry,"I'm sorry, Bao Bao. I only thought about being the sun.",037_Mimi_sorry.mp3,3.63,487e837d351d3c15bc07
+38,Mimi,happy,"So, which planet do you want to be?",038_Mimi_happy.mp3,2.08,6b950049ac5d145af851
+39,Mimi,happy,"Planet Mimi, spinning so pretty!",039_Mimi_happy.mp3,2.65,eb9fe5f8d155e20aedee
+40,Mimi,surprised,Whoa! Planet Mimi is dizzy!,040_Mimi_surprised.mp3,2.62,16005f0fbcc34c4a47a2
+41,Mimi,excited,That's Planet Bun!,041_Mimi_excited.mp3,1.52,0ed67fcedc3b79ce5366
+42,Mimi,excited,The Bun Sun!,042_Mimi_excited.mp3,1.35,bf3ea0761cbf2aee68cd
+43,Bao Bao,neutral,I can be anything. I just want to play.,043_BaoBao_neutral.mp3,3.21,a739297e261b4a6c3877
+44,Bao Bao,neutral,"Orbit, orbit. I orbit very slowly.",044_BaoBao_neutral.mp3,4.5,31e3013b049e076170d5
+45,Bao Bao,scared,The sun is gone! Now what do I orbit around?,045_BaoBao_scared.mp3,3.77,6248996ddcc102bd1781
+46,Bao Bao,sad,I'm so far away. I can hardly see the sun.,046_BaoBao_sad.mp3,4.28,81341139fdca7d0b9c89
+47,Bao Bao,sad,"Mr. Geo, does anybody care about the planet that's farthest away?",047_BaoBao_sad.mp3,5.67,555445a09a166a47ed80
+48,Bao Bao,neutral,"Well, nobody told me where to go.",048_BaoBao_neutral.mp3,2.69,4cf4258713a16266662a
+49,Bao Bao,sad,Toby wanted to be the sun. Mimi wanted to be the sun. Nobody asked about me.,049_BaoBao_sad.mp3,6.77,20acec925ad33a506da9
+50,Bao Bao,curious,Even a tiny one?,050_BaoBao_curious.mp3,1.46,0838ea739459e796855c
+51,Bao Bao,shy,My place.,051_BaoBao_shy.mp3,1.28,20b30f19235edef8b9fc
+52,Bao Bao,curious,Is there a bun planet?,052_BaoBao_curious.mp3,1.84,12e3165daf461c010562
+53,Bao Bao,happy,"Planet Bun, slow and warm.",053_BaoBao_happy.mp3,3.05,b00b4bf669f66ad57f34
+54,Bao Bao,happy,Planet Bun isn't dizzy at all. That's because I go slowly!,054_BaoBao_happy.mp3,4.96,d9da178ed26d73515491
 55,Bao Bao,surprised,Me?,055_BaoBao_surprised.mp3,0.7,0ebafb707cc26e4e7cdf
-56,Bao Bao,laugh,"Warm, and soft, and ready to eat!",,0,98dd7cc791b35e7385f7
-57,Fufu,happy,Today I learned about your place. You don't have to be in the middle to be important to your friends!,,0,803cc3b5e222e4f2ff24
+56,Bao Bao,laugh,"Warm, and soft, and ready to eat!",056_BaoBao_laugh.mp3,4.54,98dd7cc791b35e7385f7
+57,Fufu,happy,Today I learned about your place. You don't have to be in the middle to be important to your friends!,057_Fufu_happy.mp3,4.97,803cc3b5e222e4f2ff24
 58,Fufu,happy,Let's open Fufu's sticker book!,058_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
-59,Fufu,curious,"It's big and bright, and it keeps us warm all day. It's the...?",,0,7de01262ae03fbf65160
-60,Fufu,neutral,Sun.,,0,90c395072e8d6269c4fe
-61,Fufu,curious,The planets go around and around the sun. They...?,,0,10c13266b4c71e3debed
-62,Fufu,neutral,Orbit.,,0,c6404b0d25feaf1de385
-63,Fufu,curious,"It's just for you, and nobody else can take it. It's...?",,0,3b72dbbc62420d734e76
-64,Fufu,neutral,Your place.,,0,d0caec0394dc58adee68
+59,Fufu,curious,"It's big and bright, and it keeps us warm all day. It's the...?",059_Fufu_curious.mp3,3.88,7de01262ae03fbf65160
+60,Fufu,neutral,Sun.,060_Fufu_neutral.mp3,0.69,90c395072e8d6269c4fe
+61,Fufu,curious,The planets go around and around the sun. They...?,061_Fufu_curious.mp3,3.3,10c13266b4c71e3debed
+62,Fufu,neutral,Orbit.,062_Fufu_neutral.mp3,0.69,c6404b0d25feaf1de385
+63,Fufu,curious,"It's just for you, and nobody else can take it. It's...?",063_Fufu_curious.mp3,3.68,3b72dbbc62420d734e76
+64,Fufu,neutral,Your place.,064_Fufu_neutral.mp3,0.92,d0caec0394dc58adee68

@@ -1,8 +1,8 @@
 {
  "project": "trip-2-en",
  "lines": 60,
- "generated": 48,
- "cached": 12,
+ "generated": 0,
+ "cached": 60,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

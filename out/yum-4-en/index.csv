@@ -1,72 +1,72 @@
 no,character,emotion,text,file,seconds,hash
-1,Mr. Geo,happy,The Party Treats,,0,e679f8af7be023c3829c
-2,Mr. Geo,happy,"Today, we're learning party food.",,0,40cdc4fda7069d9edcf5
-3,Mr. Geo,happy,It's called The Party Treats.,,0,dccb91d808870250ce40
+1,Mr. Geo,happy,The Party Treats,001_MrGeo_happy.mp3,1.41,e679f8af7be023c3829c
+2,Mr. Geo,happy,"Today, we're learning party food.",002_MrGeo_happy.mp3,2.17,40cdc4fda7069d9edcf5
+3,Mr. Geo,happy,It's called The Party Treats.,003_MrGeo_happy.mp3,1.93,dccb91d808870250ce40
 4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
-5,Mr. Geo,happy,There are treats in this gift box. Ready?,,0,251e1561d99e81893794
-6,Mr. Geo,curious,It has pink cream. We eat it on birthdays. What is it?,,0,a854a7c33e51318c2c8b
-7,Mr. Geo,happy,Yes! This is cake.,,0,7239b79e81cd65082b43
-8,Mr. Geo,kind,Say it with me! Cake!,,0,3b6b7ac0399826d393dc
+5,Mr. Geo,happy,There are treats in this gift box. Ready?,005_MrGeo_happy.mp3,2.55,251e1561d99e81893794
+6,Mr. Geo,curious,It has pink cream. We eat it on birthdays. What is it?,006_MrGeo_curious.mp3,4.01,a854a7c33e51318c2c8b
+7,Mr. Geo,happy,Yes! This is cake.,007_MrGeo_happy.mp3,2.05,7239b79e81cd65082b43
+8,Mr. Geo,kind,Say it with me! Cake!,008_MrGeo_kind.mp3,2.0,3b6b7ac0399826d393dc
 9,Mr. Geo,excited,Open wide! Let's eat together. Aaah!,009_MrGeo_excited.mp3,3.38,f2137c827587650d573a
-10,Mr. Geo,curious,"It is cold and sweet, and it melts. What is it?",,0,1b3934d2510ea8574101
-11,Mr. Geo,happy,Yes! This is ice cream.,,0,1f563446ba39f213088c
-12,Mr. Geo,kind,Say it with me! Ice cream!,,0,5042afad0fd0ff290509
+10,Mr. Geo,curious,"It is cold and sweet, and it melts. What is it?",010_MrGeo_curious.mp3,3.73,1b3934d2510ea8574101
+11,Mr. Geo,happy,Yes! This is ice cream.,011_MrGeo_happy.mp3,2.43,1f563446ba39f213088c
+12,Mr. Geo,kind,Say it with me! Ice cream!,012_MrGeo_kind.mp3,2.6,5042afad0fd0ff290509
 13,Mr. Geo,excited,Let's eat! Aaah!,013_MrGeo_excited.mp3,2.27,7734fac0f36a5ed3a16a
 14,Mr. Geo,happy,Still hungry? Let's have some more!,014_MrGeo_happy.mp3,2.17,aaecd9104a296a04f985
-15,Mr. Geo,curious,"It is round and crunchy, with chocolate. What is it?",,0,03c8e6522c482bdcff5c
-16,Mr. Geo,happy,Yes! This is a cookie.,,0,71d9a68a47be81362c3c
-17,Mr. Geo,kind,Say it with me! Cookie!,,0,61b0a0d2c8ad7338bbd5
-18,Mr. Geo,excited,Open wide again! Aaah!,,0,9474bdd2332d6debf911
-19,Mr. Geo,curious,"It is orange, in a glass, and we drink it. What is it?",,0,723f1c5dcaba931f0200
-20,Mr. Geo,happy,Yes! This is juice.,,0,fdd0b406bb804c738eca
-21,Mr. Geo,kind,Say it with me! Juice!,,0,298a6d4c637ae1f2a8bd
-22,Mr. Geo,excited,"Let's drink! Gulp, gulp, gulp!",,0,cea76a445816aa46174a
-23,Mr. Geo,excited,Let's play: can we eat it?,,0,0e148f7e402f1a62e4c8
-24,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
-25,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
-26,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
-27,Mr. Geo,curious,Which one can we eat?,,0,50258d3952ee7764b237
-28,Mr. Geo,happy,Here is all our yummy food. Say it with me!,,0,f5b8ef95b51336f7ec66
-29,Mr. Geo,kind,What do you like best?,,0,2f02ec7a83e5df81589d
-30,Mr. Geo,cheer,Well done! You know all the yummy food!,,0,4ad81b837bca4010d7d1
-31,Mr. Geo,kind,"Just a little bit of sweet food, okay?",,0,7029348013474b62bc77
-32,Mr. Geo,laugh,"As long as my neck! Oops, as small as my thumb! Bye-bye!",,0,091cb89aea580db62a01
-33,Kiki,excited,We are having a party!,,0,d79576a3e151675fa6b0
-34,Kiki,curious,"Mmm, it smells so good! What is it?",,0,33ff75c444f8f655f8f1
-35,Kiki,excited,Cake!,,0,c6ee6e645dd7a6c32a81
+15,Mr. Geo,curious,"It is round and crunchy, with chocolate. What is it?",015_MrGeo_curious.mp3,3.79,03c8e6522c482bdcff5c
+16,Mr. Geo,happy,Yes! This is a cookie.,016_MrGeo_happy.mp3,2.19,71d9a68a47be81362c3c
+17,Mr. Geo,kind,Say it with me! Cookie!,017_MrGeo_kind.mp3,2.16,61b0a0d2c8ad7338bbd5
+18,Mr. Geo,excited,Open wide again! Aaah!,018_MrGeo_excited.mp3,2.55,9474bdd2332d6debf911
+19,Mr. Geo,curious,"It is orange, in a glass, and we drink it. What is it?",019_MrGeo_curious.mp3,3.85,723f1c5dcaba931f0200
+20,Mr. Geo,happy,Yes! This is juice.,020_MrGeo_happy.mp3,2.15,fdd0b406bb804c738eca
+21,Mr. Geo,kind,Say it with me! Juice!,021_MrGeo_kind.mp3,2.09,298a6d4c637ae1f2a8bd
+22,Mr. Geo,excited,"Let's drink! Gulp, gulp, gulp!",022_MrGeo_excited.mp3,2.71,cea76a445816aa46174a
+23,Mr. Geo,excited,Let's play: can we eat it?,023_MrGeo_excited.mp3,2.02,0e148f7e402f1a62e4c8
+24,Mr. Geo,curious,Which one can we eat?,024_MrGeo_curious.mp3,1.27,50258d3952ee7764b237
+25,Mr. Geo,curious,Which one can we eat?,025_MrGeo_curious.mp3,1.27,50258d3952ee7764b237
+26,Mr. Geo,curious,Which one can we eat?,026_MrGeo_curious.mp3,1.27,50258d3952ee7764b237
+27,Mr. Geo,curious,Which one can we eat?,027_MrGeo_curious.mp3,1.27,50258d3952ee7764b237
+28,Mr. Geo,happy,Here is all our yummy food. Say it with me!,028_MrGeo_happy.mp3,3.14,f5b8ef95b51336f7ec66
+29,Mr. Geo,kind,What do you like best?,029_MrGeo_kind.mp3,1.26,2f02ec7a83e5df81589d
+30,Mr. Geo,cheer,Well done! You know all the yummy food!,030_MrGeo_cheer.mp3,3.21,4ad81b837bca4010d7d1
+31,Mr. Geo,kind,"Just a little bit of sweet food, okay?",031_MrGeo_kind.mp3,2.16,7029348013474b62bc77
+32,Mr. Geo,laugh,"As long as my neck! Oops, as small as my thumb! Bye-bye!",032_MrGeo_laugh.mp3,5.38,091cb89aea580db62a01
+33,Kiki,excited,We are having a party!,033_Kiki_excited.mp3,1.76,d79576a3e151675fa6b0
+34,Kiki,curious,"Mmm, it smells so good! What is it?",034_Kiki_curious.mp3,3.06,33ff75c444f8f655f8f1
+35,Kiki,excited,Cake!,035_Kiki_excited.mp3,0.77,c6ee6e645dd7a6c32a81
 36,Kiki,excited,Ice cream!,036_Kiki_excited.mp3,1.16,6ef9e28d06fa07909887
-37,Kiki,laugh,Eat fast before it melts!,,0,b3e4814bb662db8558da
-38,Kiki,happy,"Yum, yum! All gone!",,0,f28a44d9bca2ab2f4877
-39,Kiki,curious,"How little is a little, Mr. Geo?",,0,9e0f7cb1ddf11273f788
-40,Fufu,excited,Cake!,,0,76960a76557b22d9c08e
-41,Fufu,laugh,A cherry is sitting on top!,,0,147f373ecdee230f185a
-42,Fufu,happy,"Yum, yum! All gone!",,0,f4f3a2208bbb2667e1ae
-43,Fufu,curious,Mmm! Here comes another one!,,0,2297f4a5b768c46674d1
+37,Kiki,laugh,Eat fast before it melts!,037_Kiki_laugh.mp3,2.52,b3e4814bb662db8558da
+38,Kiki,happy,"Yum, yum! All gone!",038_Kiki_happy.mp3,2.15,f28a44d9bca2ab2f4877
+39,Kiki,curious,"How little is a little, Mr. Geo?",039_Kiki_curious.mp3,2.4,9e0f7cb1ddf11273f788
+40,Fufu,excited,Cake!,040_Fufu_excited.mp3,0.74,76960a76557b22d9c08e
+41,Fufu,laugh,A cherry is sitting on top!,041_Fufu_laugh.mp3,2.31,147f373ecdee230f185a
+42,Fufu,happy,"Yum, yum! All gone!",042_Fufu_happy.mp3,1.86,f4f3a2208bbb2667e1ae
+43,Fufu,curious,Mmm! Here comes another one!,043_Fufu_curious.mp3,1.8,2297f4a5b768c46674d1
 44,Fufu,excited,Ice cream!,044_Fufu_excited.mp3,1.08,1be38671a14df1c3c683
-45,Bao Bao,curious,My tummy is rumbling!,,0,24ef068c6e197f8eb443
+45,Bao Bao,curious,My tummy is rumbling!,045_BaoBao_curious.mp3,2.12,24ef068c6e197f8eb443
 46,Bao Bao,excited,A cookie!,046_BaoBao_excited.mp3,1.1,f2f5552df5fda12d4165
-47,Bao Bao,excited,Juice!,,0,cd46b6dba3b320fe8b9c
-48,Bao Bao,laugh,Cheers! Clink!,,0,249e25de8afbaa67ca05
-49,Bao Bao,happy,All gone!,,0,302e1d47c8cc35539ce9
+47,Bao Bao,excited,Juice!,047_BaoBao_excited.mp3,0.86,cd46b6dba3b320fe8b9c
+48,Bao Bao,laugh,Cheers! Clink!,048_BaoBao_laugh.mp3,2.43,249e25de8afbaa67ca05
+49,Bao Bao,happy,All gone!,049_BaoBao_happy.mp3,1.04,302e1d47c8cc35539ce9
 50,Mimi,excited,A cookie!,050_Mimi_excited.mp3,0.99,44680289ecb1dc611d6a
 51,Mimi,laugh,It has spots like a ladybug!,051_Mimi_laugh.mp3,2.5,6fd8430a8b07dac248f9
-52,Mimi,happy,"Yum, yum! All gone!",,0,acd64ea9184487de7eda
+52,Mimi,happy,"Yum, yum! All gone!",052_Mimi_happy.mp3,1.91,acd64ea9184487de7eda
 53,Mimi,curious,Is there one more?,053_Mimi_curious.mp3,1.07,fb63d1a524810b1b35a0
-54,Mimi,excited,Juice!,,0,2005ed047ae24c74fb33
-55,Ollie,excited,"Cake! Yum, yum!",,0,6ce6baafe0a7624b6fe8
-56,Ollie,laugh,Not the sock!,,0,0899bc1e3d2f0a0ba4a3
-57,Ollie,excited,"Cookie! Yum, yum!",,0,9a121b3db84f5c1af008
-58,Ollie,laugh,Not the soap!,,0,01821f71585af1f5b57d
-59,Ollie,happy,Cake!,,0,00a5013579979bdbb7e1
-60,Ollie,happy,Ice cream!,,0,5c7396875610b5a75ff2
-61,Ollie,happy,Cookie!,,0,fa311287147a01c22b15
-62,Ollie,happy,Juice!,,0,95884444882c798c67fe
-63,Ollie,laugh,Ollie loves juice!,,0,0ee76700d1b45e49b799
-64,Toby1x,laugh,Not the book!,,0,4139e6874d622fe87169
-65,Toby1x,excited,"Ice cream! Yum, yum!",,0,1f87831ac20caad8dfb1
-66,Toby1x,laugh,Not the ball!,,0,93dfb654f33220bb00bb
-67,Toby1x,excited,"Juice! Yum, yum!",,0,4fe98968f8432494e136
-68,Toby1x,happy,Cake!,,0,6c22d28cf7f11bd320ad
-69,Toby1x,happy,Ice cream!,,0,4cecfcffb73ee063e410
-70,Toby1x,happy,Cookie!,,0,6a7422716c98c28164a7
-71,Toby1x,happy,Juice!,,0,a2229f312bd37ad599ed
+54,Mimi,excited,Juice!,054_Mimi_excited.mp3,0.8,2005ed047ae24c74fb33
+55,Ollie,excited,"Cake! Yum, yum!",055_Ollie_excited.mp3,2.16,6ce6baafe0a7624b6fe8
+56,Ollie,laugh,Not the sock!,056_Ollie_laugh.mp3,2.13,0899bc1e3d2f0a0ba4a3
+57,Ollie,excited,"Cookie! Yum, yum!",057_Ollie_excited.mp3,2.2,9a121b3db84f5c1af008
+58,Ollie,laugh,Not the soap!,058_Ollie_laugh.mp3,1.91,01821f71585af1f5b57d
+59,Ollie,happy,Cake!,059_Ollie_happy.mp3,0.78,00a5013579979bdbb7e1
+60,Ollie,happy,Ice cream!,060_Ollie_happy.mp3,1.19,5c7396875610b5a75ff2
+61,Ollie,happy,Cookie!,061_Ollie_happy.mp3,0.9,fa311287147a01c22b15
+62,Ollie,happy,Juice!,062_Ollie_happy.mp3,0.77,95884444882c798c67fe
+63,Ollie,laugh,Ollie loves juice!,063_Ollie_laugh.mp3,2.56,0ee76700d1b45e49b799
+64,Toby1x,laugh,Not the book!,064_Toby1x_laugh.mp3,1.62,4139e6874d622fe87169
+65,Toby1x,excited,"Ice cream! Yum, yum!",065_Toby1x_excited.mp3,1.91,1f87831ac20caad8dfb1
+66,Toby1x,laugh,Not the ball!,066_Toby1x_laugh.mp3,1.58,93dfb654f33220bb00bb
+67,Toby1x,excited,"Juice! Yum, yum!",067_Toby1x_excited.mp3,1.75,4fe98968f8432494e136
+68,Toby1x,happy,Cake!,068_Toby1x_happy.mp3,0.65,6c22d28cf7f11bd320ad
+69,Toby1x,happy,Ice cream!,069_Toby1x_happy.mp3,1.01,4cecfcffb73ee063e410
+70,Toby1x,happy,Cookie!,070_Toby1x_happy.mp3,0.85,6a7422716c98c28164a7
+71,Toby1x,happy,Juice!,071_Toby1x_happy.mp3,0.77,a2229f312bd37ad599ed

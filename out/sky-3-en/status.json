@@ -1,8 +1,8 @@
 {
  "project": "sky-3-en",
  "lines": 68,
- "generated": 48,
- "cached": 20,
+ "generated": 0,
+ "cached": 68,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"
