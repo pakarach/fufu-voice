@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Helper Cars
+<happy> Today, we're learning cars that help us.
+<happy> It's called The Helper Cars.
+<excited> Ready? Let's go and play!
+<happy> Helper cars are in here. Listen!
+<curious> Listen! Wee-oo, wee-oo! What is it?
+<happy> The fire truck goes, wee-oo, wee-oo.
+<kind> Now you try! Wee-oo, wee-oo!
+<happy> Off it goes! Bye-bye, fire truck!
+<curious> Listen! Nee-naw, nee-naw! What is it?
+<happy> The ambulance goes, nee-naw, nee-naw.
+<kind> Now you try! Nee-naw, nee-naw!
+<happy> Off it goes! Bye-bye, ambulance!
+<happy> There are more! Let's see.
+<curious> Listen! Woop, woop! What is it?
+<happy> The police car goes, woop, woop.
+<kind> Now you try! Woop, woop!
+<happy> Off it goes! Bye-bye, police car!
+<curious> Listen! Chop, chop, chop! What is it?
+<happy> The helicopter goes, chop, chop, chop.
+<kind> Now you try! Chop, chop, chop!
+<happy> Off it goes! Bye-bye, helicopter!
+<curious> What goes nee-naw, nee-naw?
+<curious> What goes chop, chop, chop?
+<curious> What goes wee-oo, wee-oo?
+<curious> What goes woop, woop?
+<curious> Which one is the fire truck?
+<curious> Which one is the police car?
+<excited> Let's drive and help our friends!
+<kind> Hold your wheel. Are you ready?
+<excited> Let's drive! Vroom, vroom!
+<excited> Drive slowly.
+<excited> Now drive fast!
+<excited> Stop! Screech!
+<cheer> Well done! You know all the sounds!
+<proud> A cat is up in a tree? I can help!
+<laugh> My neck is the ladder! Bye-bye!
+
+Bao Bao
+<excited> Who comes to help us?
+<curious> Did you hear that?
+<excited> A fire truck!
+<excited> An ambulance!
+<laugh> Nee-naw, nee-naw!
+<happy> It takes sick people to the doctor!
+
+Mimi
+<excited> A fire truck!
+<laugh> Wee-oo, wee-oo!
+<laugh> It has a long ladder on top!
+<curious> Here comes another one!
+<excited> An ambulance!
+<laugh> Here we are! Mimi is here to help!
+
+Ollie
+<curious> That's loud! What is it?
+<excited> A police car!
+<excited> A helicopter!
+<laugh> Chop, chop, chop!
+<laugh> So windy! Ollie's ears are flying!
+
+Fufu
+<excited> A police car!
+<laugh> Woop, woop!
+<laugh> The lights go blink, blink!
+<curious> Is there one more?
+<excited> A helicopter!
+
+Toby1x
+<excited> The ambulance!
+<excited> The helicopter!
+<excited> The fire truck!
+<excited> The police car!
+<happy> This one! The fire truck!
+<laugh> You don't even need a ladder!
+
+Kiki
+<excited> The ambulance!
+<excited> The helicopter!
+<excited> The fire truck!
+<excited> The police car!
+<happy> This one! The police car!

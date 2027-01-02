@@ -1,0 +1,61 @@
+Mr. Geo
+<happy> Little Drivers
+<happy> Today, we're learning to drive.
+<happy> It's called Little Drivers.
+<excited> Ready? Let's go and play!
+<happy> Green means go. Red means stop!
+<kind> Sit up and buckle up. Click!
+<kind> Hold your wheel. Are you ready?
+<excited> Green light! Go! Vroom, vroom!
+<happy> Red light! Stop!
+<excited> Green light! Drive slowly.
+<happy> Red light! Stop!
+<excited> Green light! Drive fast!
+<happy> Red light! Stop!
+<happy> Honk your horn! Beep, beep!
+<happy> Let's have new drivers!
+<excited> Green light! Go!
+<surprised> A bumpy road! Bump, bump, bump!
+<happy> Red light! Stop!
+<curious> A turtle is crossing. Please wait!
+<excited> Green light! Drive slowly.
+<excited> A tunnel! Duck your head!
+<excited> Out of the tunnel! Go fast!
+<happy> Red light! Stop!
+<happy> Honk your horn! Beep, beep!
+<happy> Last ride! Let's drive home.
+<excited> Green light! Go!
+<happy> Wave to your friends!
+<happy> Red light! Stop!
+<excited> Green light! Fast, fast!
+<happy> Red light! Stop!
+<excited> Green light! Slow, slow.
+<happy> We are home! Stop!
+<curious> What do we do at the green light?
+<curious> What do we do at the red light?
+<kind> Unbuckle! Click!
+<cheer> Well done! What great drivers!
+<proud> I can drive a car too!
+<laugh> The wind feels great! Bye-bye!
+
+Toby1x
+<excited> Toby wants to drive!
+<excited> Ready!
+<laugh> Beep, beep! Here comes Toby!
+
+Mimi
+<excited> Ready!
+<laugh> Screech! That was close!
+<laugh> You need a hole in the roof for your neck!
+
+Ollie
+<laugh> Ollie's bottom is bouncing!
+
+Kiki
+<kind> Take your time, Mr. Turtle!
+
+Fufu
+<excited> Go!
+
+Bao Bao
+<excited> Stop!

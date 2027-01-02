@@ -1,0 +1,83 @@
+Mr. Geo
+<happy> The Busy Builders
+<happy> Today, we're learning building trucks.
+<happy> It's called The Busy Builders.
+<excited> Ready? Let's go and play!
+<happy> The building trucks will help us!
+<curious> Listen! Dig, dig! What is it?
+<happy> The digger goes, dig, dig.
+<kind> Now you try! Dig, dig!
+<happy> Off it goes! Bye-bye, digger!
+<curious> Listen! Crash, crash! What is it?
+<happy> The dump truck goes, crash, crash.
+<kind> Now you try! Crash, crash!
+<happy> Off it goes! Bye-bye, dump truck!
+<happy> There are more! Let's see.
+<curious> Listen! Rumble, rumble! What is it?
+<happy> The roller goes, rumble, rumble.
+<kind> Now you try! Rumble, rumble!
+<happy> Off it goes! Bye-bye, roller!
+<curious> Listen! Brum, brum! What is it?
+<happy> The truck goes, brum, brum.
+<kind> Now you try! Brum, brum!
+<happy> Off it goes! Bye-bye, truck!
+<curious> What goes crash, crash?
+<curious> What goes brum, brum?
+<curious> What goes dig, dig?
+<curious> What goes rumble, rumble?
+<curious> Which one is the digger?
+<curious> Which one is the roller?
+<excited> Now let's be diggers!
+<kind> Your arms are a digger. Are you ready?
+<excited> Let's dig! Dig, dig!
+<excited> Dig slowly.
+<excited> Now dig fast!
+<excited> Stop! Time to rest.
+<cheer> Well done! You know all the sounds!
+<proud> Our castle is as tall as me!
+<laugh> A talking tower! Bye-bye!
+
+Ollie
+<excited> Let's build a sandcastle!
+<curious> Did you hear that?
+<excited> A digger!
+<excited> A dump truck!
+<laugh> Crash, crash!
+<laugh> It is strong like Ollie!
+
+Bao Bao
+<excited> A digger!
+<laugh> Dig, dig!
+<laugh> It has a giant spoon!
+<curious> Here comes another one!
+<excited> A dump truck!
+<laugh> There is sand on Bao Bao's feet!
+
+Mimi
+<curious> That's loud! What is it?
+<excited> A roller!
+<excited> A truck!
+<laugh> Brum, brum!
+<curious> Are there any toys inside?
+
+Kiki
+<excited> A roller!
+<laugh> Rumble, rumble!
+<laugh> It looks like a big rolling pin!
+<curious> Is there one more?
+<excited> A truck!
+
+Fufu
+<excited> The dump truck!
+<excited> The truck!
+<excited> The digger!
+<excited> The roller!
+<happy> This one! The digger!
+<laugh> Then Mr. Geo is the tower!
+
+Toby1x
+<excited> The dump truck!
+<excited> The truck!
+<excited> The digger!
+<excited> The roller!
+<happy> This one! The roller!
