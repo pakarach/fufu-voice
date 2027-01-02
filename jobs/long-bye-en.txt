@@ -1,0 +1,75 @@
+Fufu
+<happy> The Longest Goodbye
+<sad> You're right. Today was so much fun.
+<happy> Bye-bye, Mimi. Bye-bye, Ollie.
+<excited> Bye! Oh, wait!
+<happy> I forgot to say, your bow is pretty.
+<excited> Wait, wait! I forgot one more thing!
+<neutral> I didn't say goodbye to the bamboo.
+<happy> Bye-bye, bamboo. Bye-bye, rock. Bye-bye, butterfly.
+<happy> Now it's really goodbye.
+<excited> Oh! I didn't show you my new goodbye!
+<excited> Watch! This is the spinning goodbye!
+<excited> And this is the bunny goodbye!
+<shy> No, no. I just keep forgetting things.
+<sad> Hmm. You're right. It was an excuse.
+<sad> If I say goodbye, then today is over.
+<sad> What if tomorrow isn't this much fun?
+<surprised> What? So nobody wanted to go?
+<curious> What about you? Why did you come back?
+<laugh> You, too!
+<sad> How do we say goodbye without feeling sad?
+<curious> See you tomorrow.
+<happy> Hey! When I say that, it feels like today isn't over.
+<excited> Now I can't wait for tomorrow!
+<happy> See you tomorrow!
+<happy> They all went home. Now it's my turn.
+<excited> Oh! I forgot!
+<happy> I forgot to hop all the way home!
+<happy> Today I learned to say, see you tomorrow. It's all right when today is over. Tomorrow is waiting for us!
+<happy> Let's open Fufu's sticker book!
+<curious> You did it nine times. And now one more. This is the...?
+<neutral> Tenth time.
+<curious> He said he forgot something, but he just didn't want to go. That's an...?
+<neutral> Excuse.
+<curious> Don't be sad. You'll play again soon. You say...?
+<neutral> See you tomorrow.
+
+Mimi
+<happy> It's getting late. Time to go home!
+<happy> Bye-bye, Fufu.
+<curious> Did you forget something?
+<shy> Thank you. Well, bye-bye.
+<laugh> The butterfly went home ages ago!
+<curious> Fufu, how many times is that?
+<laugh> That's nine!
+<kind> That sounds like an excuse.
+<shy> Can I tell you something?
+<shy> I kept waving for a long time, too. I didn't want to go, either.
+<laugh> Nobody!
+<laugh> You, too!
+<excited> I know! Don't say goodbye. Say, see you tomorrow!
+<happy> Then for the tenth time, all together!
+<happy> See you tomorrow!
+<happy> Bye. Oops! See you tomorrow!
+
+Ollie
+<happy> Well, bye-bye, everyone.
+<curious> What is it now?
+<surprised> The bamboo?
+<happy> Bye, Fufu. Take care!
+<neutral> I've been counting. That's eight.
+<curious> Fufu, you don't want to go home, do you?
+<shy> And I was counting very slowly. So we could stay a bit longer.
+<laugh> You, too!
+<scared> But the sky is turning orange. We really have to go now.
+<happy> Tomorrow I'll show you a bird's nest!
+<happy> See you tomorrow!
+<happy> See you tomorrow, Fufu!
+
+Bao Bao
+<happy> Oh, are you still here? I thought you all went home.
+<shy> I forgot to say goodbye to the bamboo.
+<happy> Tomorrow I'll bring buns!
+<happy> See you tomorrow!
+<happy> See you tomorrow, bamboo!
