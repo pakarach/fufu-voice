@@ -3,77 +3,69 @@ Mr. Geo
 <happy> Today, we're learning big and small.
 <happy> It's called Big and Small.
 <excited> Ready? Let's go and play!
-<happy> Some toys are big, and some are small!
-<happy> This bear is big. Big!
-<excited> Arms out wide! Big, big, big!
-<happy> Bye-bye, big bear!
-<happy> This duck is small. Small!
-<excited> Crouch down! Small, small, small!
-<happy> Bye-bye, small duck!
-<happy> There is more! Let's see.
-<happy> This ball is big. Big!
-<excited> Arms out wide! Big, big, big!
-<happy> Bye-bye, big ball!
-<happy> This car is small. Small!
-<excited> Crouch down! Small, small, small!
-<happy> Bye-bye, small car!
-<happy> Let's play the finding game!
+<happy> Look, a magic door! Let's open it!
+<happy> The dog is big.
+<kind> Say it with me! Big!
+<excited> Open your arms wide! Big, big, big!
+<happy> Bye-bye, dog!
+<happy> The puppy is small.
+<kind> Say it with me! Small!
+<excited> Make yourself tiny! Small, small!
+<happy> Bye-bye, puppy!
+<happy> Let's open the door again!
+<happy> The ball is big.
+<kind> Say it with me! Big!
+<excited> Open your arms wide! Big, big, big!
+<happy> Bye-bye, ball!
+<happy> The little ball is small.
+<kind> Say it with me! Small!
+<excited> Make yourself tiny! Small, small!
+<happy> Bye-bye, little ball!
+<happy> Let's play the picking game!
 <curious> Which one is big?
-<curious> And which one is small?
+<curious> Which one is small?
+<curious> Which one is small?
 <curious> Which one is big?
-<curious> And which one is small?
-<curious> Which one is big?
-<curious> And which one is small?
-<curious> Which one is big?
-<curious> And which one is small?
-<excited> Stand up! Let's do it together!
-<excited> Quick game! Big!
-<excited> Small!
-<excited> Big again!
-<excited> Small again!
-<cheer> Well done! You know big and small!
+<excited> Now move with me!
+<excited> Big, big!
+<excited> Small, small!
+<excited> Big, big!
+<excited> Small, small!
+<cheer> Well done! Now you know big and small!
 <curious> Am I big or small?
-<laugh> We are both big! Bye-bye!
-
-Bao Bao
-<excited> A toy shop! So many toys!
-<curious> Who is in there?
-<excited> A teddy bear!
-<laugh> It is bigger than Bao Bao!
-<excited> A little duck!
-<happy> Small, small, small!
-
-Kiki
-<excited> A teddy bear!
-<happy> Big, big, big!
-<curious> Here's another one! Who is it?
-<excited> A little duck!
-<happy> So tiny and so cute!
-
-Toby1x
-<curious> It's moving! It's moving!
-<excited> A ball!
-<laugh> Toby's arms can't go around it!
-<excited> A toy car!
-<happy> Small, small, small!
-<laugh> Toby is as big as a house!
-
-Mimi
-<excited> A ball!
-<happy> Big, big, big!
-<curious> Is there one more?
-<excited> A toy car!
-<laugh> Only one finger can ride it!
-
-Fufu
-<excited> This one! Big!
-<excited> This one! Small!
-<excited> This one! Big!
-<excited> This one! Small!
+<laugh> I am both! Bye-bye!
 
 Ollie
-<excited> This one! Small!
+<excited> Welcome to Ollie's house!
+<curious> The door is moving! Who is it?
+<excited> A dog!
+<excited> A puppy!
+<happy> So tiny and so cute!
+<laugh> A big long neck, but tiny ears!
+
+Mimi
+<excited> A dog!
+<laugh> It is bigger than Mimi!
+<curious> Who's coming next?
+<excited> A puppy!
+
+Fufu
+<curious> Knock, knock! Here comes another!
+<excited> A ball!
+<excited> A little ball!
+<laugh> It is as small as Fufu's nose!
+
+Toby1x
+<excited> A ball!
+<laugh> Toby's arms can't go around it!
+<curious> The door is opening again!
+<excited> A little ball!
+
+Bao Bao
 <excited> This one! Big!
 <excited> This one! Small!
+
+Kiki
+<excited> This one! Small!
 <excited> This one! Big!
-<laugh> You are tall, but Ollie is bigger!
+<laugh> Kiki tries to be big, but she is still small!

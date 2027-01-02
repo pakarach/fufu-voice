@@ -1,79 +1,78 @@
 Mr. Geo
-<happy> Open, Close, Peekaboo
-<happy> Today, we're learning open and close.
-<happy> It's called Open, Close, Peekaboo.
+<happy> Up, Up, Down, Down
+<happy> Today, we're learning up and down.
+<happy> It's called Up, Up, Down, Down.
 <excited> Ready? Let's go and play!
-<happy> Let's open, close and play peekaboo!
-<excited> Open the box! Peekaboo!
-<excited> Arms out! Open!
-<happy> Close the box. Close!
-<excited> Arms in! Close!
-<happy> Bye-bye, box!
-<excited> Open the door! Peekaboo!
-<excited> Arms out! Open!
-<happy> Close the door. Close!
-<excited> Arms in! Close!
-<happy> Bye-bye, door!
-<happy> There is more! Let's see.
-<excited> Open the window! Peekaboo!
-<excited> Arms out! Open!
-<happy> Close the window. Close!
-<excited> Arms in! Close!
-<happy> Bye-bye, window!
-<excited> Open the book! Peekaboo!
-<excited> Arms out! Open!
-<happy> Close the book. Close!
-<excited> Arms in! Close!
-<happy> Bye-bye, book!
-<happy> Let's play the finding game!
-<curious> Which one is open?
-<curious> And which one is closed?
-<curious> Which one is open?
-<curious> And which one is closed?
-<curious> Which one is open?
-<curious> And which one is closed?
-<excited> Stand up! Let's do it together!
-<excited> Quick game! Open!
-<excited> Close!
-<excited> Open again!
-<excited> Close again!
-<cheer> Well done! You know open and close!
-<curious> If you close your eyes, am I gone?
-<laugh> It's so hard to hide! Bye-bye!
+<happy> We go up the slide and down the slide!
+<excited> Up, up, up!
+<excited> Arms up! Up, up, up!
+<excited> Down, down, down!
+<excited> Hands down! Down, down, down!
+<curious> Look! Is it going up or down?
+<curious> And now?
+<happy> Bye-bye, balloon!
+<happy> Another friend is here!
+<excited> Up, up, up!
+<excited> Arms up! Up, up, up!
+<excited> Down, down, down!
+<excited> Hands down! Down, down, down!
+<curious> Look! Is it going up or down?
+<curious> And now?
+<happy> Bye-bye, butterfly!
+<happy> Here comes the last one!
+<excited> Up, up, up!
+<excited> Arms up! Up, up, up!
+<excited> Down, down, down!
+<excited> Hands down! Down, down, down!
+<curious> Look! Is it going up or down?
+<curious> And now?
+<happy> Bye-bye, kite!
+<excited> Now move with me!
+<excited> Up, up!
+<excited> Down, down!
+<excited> Up, up!
+<excited> Down, down!
+<excited> Up, up!
+<excited> Down, down!
+<cheer> Well done! Now you know up and down!
+<proud> My head can go down and up too!
+<laugh> Long necks take time! Bye-bye!
 
 Kiki
-<excited> Kiki loves peekaboo!
-<curious> Who is in there?
-<excited> A box!
-<laugh> There is a chick in there!
-<excited> A door!
-<laugh> No! We can still see your neck!
-
-Ollie
-<excited> A box!
-<curious> Here's another one! Who is it?
-<excited> A door!
-<laugh> A little bear was waiting!
-
-Bao Bao
-<curious> It's moving! It's moving!
-<excited> A window!
-<laugh> The sun says hello!
-<excited> A book!
-<laugh> Oops! Bao Bao is too slow!
-
-Fufu
-<excited> A window!
-<curious> Is there one more?
-<excited> A book!
-<laugh> A star jumped out!
-
-Mimi
-<excited> This one! Open!
-<excited> This one! Closed!
-<excited> This one! Open!
+<excited> A water park! Kiki wants to play!
+<curious> The door is moving! Who is it?
+<excited> A balloon!
+<excited> Up!
+<excited> Down!
+<laugh> It takes so long, Kiki fell asleep!
 
 Toby1x
-<excited> This one! Closed!
-<excited> This one! Open!
-<excited> This one! Closed!
+<excited> A balloon!
+<excited> Up!
+<excited> Down!
+<laugh> Toby's neck is tired from looking up!
+
+Fufu
+<curious> Who's coming next?
+<excited> A butterfly!
+<excited> Up!
+<excited> Down!
+
+Bao Bao
+<excited> A butterfly!
+<excited> Up!
+<excited> Down!
+<laugh> It almost landed on Bao Bao's sprout!
+
+Mimi
+<curious> Knock, knock! Here comes another!
+<excited> A kite!
+<excited> Up!
+<excited> Down!
+
+Ollie
+<excited> A kite!
+<excited> Up!
+<excited> Down!
+<laugh> It has more bows than Mimi!
+<laugh> Ollie's trunk goes up too!

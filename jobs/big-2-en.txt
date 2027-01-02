@@ -1,79 +1,71 @@
 Mr. Geo
-<happy> Up and Down
-<happy> Today, we're learning up and down.
-<happy> It's called Up and Down.
+<happy> Tall and Short
+<happy> Today, we're learning tall and short.
+<happy> It's called Tall and Short.
 <excited> Ready? Let's go and play!
-<happy> Who can go up? Let's see!
-<excited> The balloon goes up, up, up!
-<excited> Hands up high! Up, up, up!
-<happy> The balloon comes down, down, down.
-<excited> Crouch down low! Down, down, down!
-<happy> Bye-bye, balloon!
-<excited> The bird flies up, up, up!
-<excited> Hands up high! Up, up, up!
-<happy> The bird flies down, down, down.
-<excited> Crouch down low! Down, down, down!
-<happy> Bye-bye, bird!
-<happy> There is more! Let's see.
-<excited> The butterfly goes up, up, up!
-<excited> Hands up high! Up, up, up!
-<happy> The butterfly comes down, down, down.
-<excited> Crouch down low! Down, down, down!
-<happy> Bye-bye, butterfly!
-<excited> The helicopter goes up, up, up!
-<excited> Hands up high! Up, up, up!
-<happy> The helicopter comes down, down, down.
-<excited> Crouch down low! Down, down, down!
-<happy> Bye-bye, helicopter!
-<happy> Let's play the finding game!
-<curious> Who is up high?
-<curious> And who is down low?
-<curious> Who is up high?
-<curious> And who is down low?
-<curious> Who is up high?
-<curious> And who is down low?
-<excited> Stand up! Let's do it together!
-<excited> Quick game! Up!
-<excited> Down!
-<excited> Up again!
-<excited> Down again!
-<cheer> Well done! You know up and down!
-<proud> My head is always up high!
-<laugh> I haven't seen them in years! Bye-bye!
-
-Fufu
-<excited> A slide! Up we go, and down we come!
-<curious> Who is in there?
-<excited> A balloon!
-<laugh> Wait for Fufu!
-<excited> A bird!
-<laugh> And your feet are way down there!
-
-Mimi
-<excited> A balloon!
-<curious> Here's another one! Who is it?
-<excited> A bird!
-<laugh> Mimi wants to fly too!
+<happy> Today the door has tall things and short things!
+<happy> The block tower is tall.
+<kind> Say it with me! Tall!
+<excited> Stretch up high! Tall, tall, tall!
+<happy> Bye-bye, block tower!
+<happy> The little tower is short.
+<kind> Say it with me! Short!
+<excited> Bend down low! Short, short!
+<happy> Bye-bye, little tower!
+<happy> Let's open the door again!
+<happy> The flower is tall.
+<kind> Say it with me! Tall!
+<excited> Stretch up high! Tall, tall, tall!
+<happy> Bye-bye, flower!
+<happy> The baby flower is short.
+<kind> Say it with me! Short!
+<excited> Bend down low! Short, short!
+<happy> Bye-bye, baby flower!
+<happy> Let's play the picking game!
+<curious> Which one is tall?
+<curious> Which one is short?
+<curious> Which one is short?
+<curious> Which one is tall?
+<excited> Now move with me!
+<excited> Tall, tall!
+<excited> Short, short!
+<excited> Tall, tall!
+<excited> Short, short!
+<cheer> Well done! Now you know tall and short!
+<proud> Who is the tallest one here?
+<laugh> Two bumps today already! Bye-bye!
 
 Kiki
-<curious> It's moving! It's moving!
-<excited> A butterfly!
-<laugh> It almost sat on Kiki's nose!
-<excited> A helicopter!
-<laugh> Up and down! Kiki is dizzy!
-
-Toby1x
-<excited> A butterfly!
-<curious> Is there one more?
-<excited> A helicopter!
-<laugh> So windy! Look at Toby's tail!
-
-Ollie
-<excited> This one! Up high!
-<excited> This one! Down low!
-<excited> This one! Up high!
+<excited> A tree house! It is so tall!
+<curious> The door is moving! Who is it?
+<excited> A block tower!
+<excited> A little tower!
+<laugh> Just two blocks! All done!
 
 Bao Bao
-<excited> This one! Down low!
-<excited> This one! Up high!
-<excited> This one! Down low!
+<excited> A block tower!
+<laugh> Don't sneeze, or it will fall!
+<curious> Who's coming next?
+<excited> A little tower!
+
+Ollie
+<curious> Knock, knock! Here comes another!
+<excited> A flower!
+<excited> A baby flower!
+<happy> Drink lots of water and grow!
+
+Fufu
+<excited> A flower!
+<laugh> It is taller than Fufu!
+<curious> The door is opening again!
+<excited> A baby flower!
+
+Toby1x
+<excited> This one! Tall!
+<excited> This one! Short!
+<laugh> You! But you bump the tree every day!
+
+Mimi
+<excited> This one! Short!
+<excited> This one! Tall!
+<laugh> Mimi stands on her toes. Just a little taller!

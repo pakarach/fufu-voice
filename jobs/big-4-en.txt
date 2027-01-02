@@ -3,77 +3,69 @@ Mr. Geo
 <happy> Today, we're learning fast and slow.
 <happy> It's called Fast and Slow.
 <excited> Ready? Let's go and play!
-<happy> Some go fast, and some go slow!
-<happy> The rabbit is fast. Fast!
-<excited> Run on the spot! Fast, fast, fast!
+<happy> Let's see who is fast and who is slow!
+<happy> The rabbit is fast.
+<kind> Say it with me! Fast!
+<excited> Run fast! Go, go, go!
 <happy> Bye-bye, rabbit!
-<happy> The turtle is slow. Slow!
-<excited> Walk very slowly. Slow, slow, slow!
+<happy> The turtle is slow.
+<kind> Say it with me! Slow!
+<excited> Walk slowly. Step, step, step.
 <happy> Bye-bye, turtle!
-<happy> There is more! Let's see.
-<happy> The car is fast. Fast!
-<excited> Run on the spot! Fast, fast, fast!
-<happy> Bye-bye, car!
-<happy> The snail is slow. Slow!
-<excited> Walk very slowly. Slow, slow, slow!
+<happy> Let's open the door again!
+<happy> The race car is fast.
+<kind> Say it with me! Fast!
+<excited> Run fast! Go, go, go!
+<happy> Bye-bye, race car!
+<happy> The snail is slow.
+<kind> Say it with me! Slow!
+<excited> Walk slowly. Step, step, step.
 <happy> Bye-bye, snail!
-<happy> Let's play the finding game!
-<curious> Who goes fast?
-<curious> And who goes slow?
-<curious> Who goes fast?
-<curious> And who goes slow?
-<curious> Who goes fast?
-<curious> And who goes slow?
-<curious> Who goes fast?
-<curious> And who goes slow?
-<excited> Stand up! Let's do it together!
-<excited> Quick game! Fast!
-<excited> Slow!
-<excited> Fast again!
-<excited> Slow again!
-<cheer> Well done! You know fast and slow!
-<proud> I will win the race!
-<laugh> I win by a neck! Bye-bye!
+<happy> Let's play the picking game!
+<curious> Which one is fast?
+<curious> Which one is slow?
+<curious> Which one is slow?
+<curious> Which one is fast?
+<excited> Now move with me!
+<excited> Fast, fast!
+<excited> Slow, slow!
+<excited> Fast, fast!
+<excited> Slow, slow!
+<cheer> Well done! Now you know fast and slow!
+<curious> Do I eat fast or slow?
+<laugh> Slow is good for my tummy! Bye-bye!
 
 Toby1x
-<excited> A race track! Who will win?
-<curious> Who is in there?
+<excited> Toby is the fastest today!
+<curious> The door is moving! Who is it?
 <excited> A rabbit!
-<laugh> Whoosh! Toby missed it!
 <excited> A turtle!
-<happy> Slow, slow, slow!
-<laugh> Your head gets there before your feet!
-
-Kiki
-<excited> A rabbit!
-<happy> Fast, fast, fast!
-<curious> Here's another one! Who is it?
-<excited> A turtle!
-<sleepy> Kiki is getting sleepy. Yawn!
-
-Mimi
-<curious> It's moving! It's moving!
-<excited> A car!
-<laugh> It blew Mimi's ears back!
-<excited> A snail!
-<happy> Slow, slow, slow!
-<laugh> Running and walking! Phew!
-
-Bao Bao
-<excited> A car!
-<happy> Fast, fast, fast!
-<curious> Is there one more?
-<excited> A snail!
-<laugh> It's not in a hurry, just like Bao Bao!
+<laugh> Hurry up, turtle! Toby is waiting!
 
 Ollie
-<excited> This one! Fast!
-<excited> This one! Slow!
-<excited> This one! Fast!
-<excited> This one! Slow!
+<excited> A rabbit!
+<laugh> Hop, hop, hop! Too fast to see!
+<curious> Who's coming next?
+<excited> A turtle!
+
+Mimi
+<curious> Knock, knock! Here comes another!
+<excited> A race car!
+<excited> A snail!
+<laugh> It will be dark when he gets home!
+
+Kiki
+<excited> A race car!
+<laugh> Zoom! There it goes!
+<curious> The door is opening again!
+<excited> A snail!
 
 Fufu
-<excited> This one! Slow!
 <excited> This one! Fast!
 <excited> This one! Slow!
+<laugh> Slow! Food has to go down your long neck!
+
+Bao Bao
+<excited> This one! Slow!
 <excited> This one! Fast!
+<laugh> Bao Bao is running fast, but he is still slow!
