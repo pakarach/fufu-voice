@@ -1,0 +1,82 @@
+Kiki
+<scared> Brain Freeze!
+<excited> I'm going to finish first!
+<excited> Chomp, chomp, chomp, chomp!
+<scared> Aaah! My head!
+<scared> There's a snowstorm in my head! It's a brain freeze!
+<angry> Don't say cool!
+<neutral> Ike ish?
+<happy> It's gone! It really worked!
+<scared> Aaah!
+<sad> Ow. I finished. But my head hurts.
+<curious> I did. I think.
+<curious> It was, um... what flavor was it?
+<sad> Uncle Scoop, I ate the whole cup, and I don't know how it tasted.
+<curious> Bao Bao, what does it taste like? Please tell me.
+<sad> I was so busy racing that I missed it all.
+<laugh> Can a tongue listen?
+<sad> But I don't have any left.
+<neutral> Slowly, Kiki. Slowly.
+<surprised> Mango! I found the mango!
+<excited> And the sea!
+<happy> So if I eat it fast, my day at the beach is over fast!
+<laugh> Ha, ha, ha!
+
+Uncle Scoop
+<happy> Here's your ice cream, kids! One cup each!
+<laugh> Ha, ha! You ate too fast! Push your tongue up to the top of your mouth.
+<happy> It warms up all by itself. One, two, three.
+<surprised> Wait a second!
+<happy> So, was it good? It's my brand-new flavor.
+<sad> Oh, dear. I worked on that recipe for three months.
+<sad> Bao Bao, I'm going to cry. You tasted everything!
+<excited> I'm so happy! I call this flavor, A Day at the Beach!
+<scared> Again?
+<laugh> Ha, ha, ha!
+
+Toby1x
+<excited> No way! I'm faster!
+<excited> Chomp, chomp, chomp!
+<scared> Aaah! My head, too!
+<scared> I'm turning into ice!
+<neutral> Ish ogay ow.
+<excited> Mine, too! Let's race again!
+<scared> Aaah!
+<sad> Me, too. So who won?
+<curious> I think it was... cold flavor.
+<surprised> What? You didn't even eat half of it!
+<surprised> All of that was in my cup, too?
+<surprised> Really? But you were enjoying it so much!
+<surprised> Flowers! There are flowers in my mouth!
+<excited> And the sea!
+<excited> Uncle Scoop, can we race again?
+<happy> The slowest one wins!
+<laugh> Ha, ha, ha!
+
+Bao Bao
+<happy> I'm not racing. I'm just eating.
+<surprised> What's wrong?
+<neutral> Stay cool, guys.
+<sorry> Oops, sorry. Then, stay warm!
+<curious> What did Kiki say?
+<happy> I still have a lot left.
+<happy> It's so good. I want it to last.
+<neutral> The first bite is sweet, like a mango.
+<neutral> And when it melts on your tongue, it smells like flowers.
+<kind> And at the very end, there's a little salt, like the wind from the sea.
+<kind> You have to slow down. Give your tongue some time to listen.
+<happy> Sure it can. Enjoy every bite. Just a little at a time.
+<kind> You can each have a spoon of mine.
+<happy> It tastes even better when we share.
+<happy> That's right.
+<sleepy> I'm going to win. I'm still eating my first cup!
+
+Fufu
+<happy> Today I learned to enjoy every bite. Good things are not a race, and there's something nice in every bite!
+<happy> Let's open Fufu's sticker book!
+<curious> You eat something cold too fast, and ouch, your head! It's a...?
+<neutral> Brain freeze.
+<curious> Don't hurry. Take one tiny spoon at a time. Just...?
+<neutral> Slow down.
+<curious> Is it sweet? Is it salty? Take your time and...?
+<neutral> Enjoy every bite.

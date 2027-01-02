@@ -1,0 +1,70 @@
+Toby1x
+<excited> Mom's Day Off
+<excited> Mom! Today is Mom's day! You don't have to do anything!
+<proud> You sit right here and rest. I'll do all the work!
+<whisper> Shh, Kiki. Mom is resting. Be quiet.
+<curious> Mom! Where's the broom?
+<curious> Mom! Do I sweep to the left or to the right?
+<whisper> You're right. I won't call her again.
+<curious> Mom! Do you like resting?
+<surprised> I do? I didn't even notice!
+<curious> Mom! Do I really call you every two minutes?
+<neutral> That's easy. I can do it.
+<curious> Where's the cloth? Mo... Mo... Monkey!
+<neutral> If I were a cloth, where would I be?
+<surprised> I found it! It was right here in the basket!
+<proud> I can find things! Mo... mmph!
+<happy> The table is clean. The floor is clean.
+<whisper> It's so quiet. She's really asleep.
+<kind> She must be so tired. I've never seen her just sit.
+<sad> Every two minutes.
+<surprised> I'm right here, Mom! I was just being quiet!
+<shy> I wanted you to rest, but I kept calling you.
+<curious> Then next time, before I call, I'll tell myself, give Mom a minute.
+<proud> I found the cloth all by myself!
+<happy> Then drink your tea, Mom. I'll wait quietly.
+<whisper> Kiki, is it a minute yet?
+<excited> Mom! Am I good at waiting?
+
+Mommy Toby
+<happy> Really, Toby? That makes me so happy!
+<kind> Thank you, dears. Then I'll just close my eyes for a bit.
+<neutral> It's behind the door, dear.
+<neutral> Either way is fine, honey.
+<laugh> I would, dear. If I could.
+<sleepy> Mmm, what a nice nap. Oh? Why is it so quiet?
+<scared> Toby! Toby! Where are you?
+<laugh> Oh, you scared me! I'm not used to quiet!
+<kind> I love it when you call me. But sometimes I need a little minute.
+<happy> It's a deal. And while you wait, you can try it by yourself.
+<kind> I'm so proud of you.
+<happy> Long enough for a nice cup of warm tea.
+<laugh> Ha, ha! Toby!
+
+Kiki
+<happy> I'm here to help, too!
+<happy> Sweep over here, sweep over there.
+<whisper> Toby, your mom is resting.
+<laugh> Toby, you call your mom every two minutes!
+<laugh> Toby!
+<proud> Let's play a game. You can't say the word Mom.
+<laugh> Ha, ha! That was close!
+<curious> Try to find it by yourself.
+<happy> See? You can find things on your own!
+<whisper> Good job. Just swallow it.
+<happy> It's been five minutes, and you didn't call her once!
+<kind> That's because she runs after you all day.
+<happy> So how long is a little minute?
+<whisper> One, two, three, four, five.
+<whisper> Not yet.
+<laugh> Ha, ha! Toby!
+
+Fufu
+<happy> Today I learned to give Mom a minute. The people who take care of us every day need a little rest, too!
+<happy> Let's open Fufu's sticker book!
+<curious> Today she gets to rest, and we do the work. It's...?
+<neutral> Mom's day.
+<curious> Mom! Two minutes go by. Mom! Two minutes go by. Mom! You call her...?
+<neutral> Every two minutes.
+<curious> She wants to sit down and drink her tea. Let's...?
+<neutral> Give Mom a minute.

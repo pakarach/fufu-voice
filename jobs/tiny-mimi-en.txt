@@ -1,0 +1,66 @@
+Mimi
+<surprised> Ollie's Great Big House
+<surprised> Wow! It's so big! Everything is so big!
+<happy> That cup is as big as my bathtub!
+<laugh> I feel as tiny as an ant!
+<happy> No, no. It's fun!
+<neutral> I'd like to look at that book. Hup!
+<neutral> Hup! Hup! It's out of reach.
+<shy> Um, yes. It's new.
+<scared> I'd better stand. That sofa is as high as a wall!
+<surprised> That's a cup? I thought it was a fire bucket!
+<shy> I'm not very thirsty.
+<happy> I love it!
+<shy> Because I can't reach! Everything is too high!
+<shy> Mm-hm. I was shy about being so small.
+<surprised> Really? You never told me!
+<laugh> We're just the same, Ollie!
+<happy> Oh! It's just right!
+<excited> I can hold this one! May I have some water? I'm really, really thirsty!
+<kind> Thank you, Ollie. I'll find you a big, strong chair for my house, too.
+<excited> My turn! I want to slide, too!
+
+Ollie
+<happy> Welcome to my house!
+<happy> Well, everyone here is an elephant.
+<curious> Is that bad?
+<happy> Then please, make yourself at home!
+<happy> Is that a new dance, Mimi? How cute!
+<happy> Have a seat on the sofa. It's so soft!
+<curious> Are you thirsty? I got you some water.
+<sad> Don't you want any?
+<sad> She won't sit. She won't drink. She won't touch a thing.
+<sad> I think she doesn't like my house.
+<sad> My house is too big. My friends can't feel at home here.
+<sad> No. But she said no to everything.
+<surprised> Oh?
+<curious> Then why didn't you sit down, or drink some water?
+<surprised> So that dance was you trying to reach?
+<kind> Oh, Mimi. I didn't think of it. I've always been big.
+<shy> When I go to your house, I'm always scared I'll break a chair.
+<shy> I was shy about being so big.
+<excited> Wait right here! I have an idea!
+<happy> This is my cushion from when I was a baby. Try it, Mimi.
+<happy> And this was my baby cup.
+<kind> This cushion is yours now. You'll always have a place that's just right.
+<happy> The sofa! It's just right for sliding!
+<laugh> Me, too! Hold on, the house is going to shake!
+
+Fufu
+<happy> Hello! I came to play, too!
+<excited> Wow! I'm climbing the sofa! Hup! Oh, I slid down!
+<curious> Ollie, why do you look so sad?
+<curious> Did Mimi say that?
+<happy> Then let's ask her! Mimi! Do you like Ollie's house?
+<laugh> Ha, ha! One is shy about being small, and one is shy about being big!
+<laugh> You said you weren't thirsty!
+<curious> What about me? What's just right for me?
+<excited> That's right! Hup! Whee!
+<happy> Today I learned what it means to be just right. We're all different sizes, and when we tell each other, we can find a place that fits!
+<happy> Let's open Fufu's sticker book!
+<curious> It's very, very small, just like an ant. It's...?
+<neutral> Tiny.
+<curious> You stretch and stretch, but you can't get it. It's...?
+<neutral> Out of reach.
+<curious> It's not too big, and it's not too small. It's...?
+<neutral> Just right.
