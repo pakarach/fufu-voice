@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Drive Home
+<happy> Today, we're driving back home.
+<happy> It's called The Drive Home.
+<excited> Ready? Let's go and play!
+<happy> Let's drive home!
+<curious> Listen! Beep, beep! What will we ride?
+<kind> Get in and buckle up! Click!
+<excited> Start the car! Vroom, vroom!
+<curious> It has a red light and a green light. What is it?
+<kind> Red light! Freeze!
+<happy> Bye-bye, traffic light!
+<excited> Honk the horn! Beep, beep!
+<curious> It wags its tail and says woof, woof. What is it?
+<kind> Pat the dog gently!
+<happy> Bye-bye, dog!
+<happy> Time for new friends to ride!
+<excited> Drive slowly. People are crossing.
+<curious> It is cold and sweet. What is it?
+<kind> Lick, lick! So yummy!
+<happy> Bye-bye, ice cream!
+<excited> Almost home! Go, go!
+<curious> It has a roof and a door, and we live in it. What is it?
+<kind> Knock on the door! Knock, knock!
+<happy> Bye-bye, house!
+<excited> We are home!
+<happy> What did we see today? Do you remember?
+<curious> We saw a traffic light. Which one is it?
+<curious> We saw a dog. Which one is it?
+<curious> We saw ice cream. Which one is it?
+<curious> We saw a house. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<happy> That's the end of our trips. You were amazing!
+<laugh> A bug flew up my nose! Bye-bye!
+
+Bao Bao
+<excited> We went everywhere! Now Bao Bao misses home.
+<excited> A car!
+<curious> Stop! What is that?
+<excited> A traffic light!
+<excited> A dog!
+<laugh> It came to meet Bao Bao!
+
+Ollie
+<excited> A car!
+<excited> A traffic light!
+<laugh> Red means stop! Green means go!
+<curious> Look over there! What is it?
+<excited> A dog!
+
+Kiki
+<curious> Stop, stop! Something else!
+<excited> Ice cream!
+<excited> A house!
+<laugh> There is no place like home!
+
+Mimi
+<excited> Ice cream!
+<laugh> Just one little stop!
+<curious> Look! Something is in our way!
+<excited> A house!
+
+Toby1x
+<excited> Hooray! We made it!
+<excited> Here! The traffic light!
+<excited> Here! The ice cream!
+
+Fufu
+<excited> Hooray! We made it!
+<excited> Here! The dog!
+<excited> Here! The house!
+<laugh> Mr. Geo's head was out of the roof the whole time!

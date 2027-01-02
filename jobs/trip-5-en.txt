@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Rocket to the Moon
+<happy> Today, we're flying a rocket to the moon.
+<happy> It's called The Rocket to the Moon.
+<excited> Ready? Let's go and play!
+<happy> Space suits on! Let's go!
+<curious> Listen! Whoosh, whoosh! What will we ride?
+<kind> Put on your space helmet! Pop!
+<excited> Count down! Three, two, one, blast off!
+<curious> It goes twinkle, twinkle. What is it?
+<kind> Twinkle like a star! Twinkle, twinkle!
+<happy> Bye-bye, star!
+<excited> We are floating in space! Float, float!
+<curious> It walks clink-clank and says beep, boop. What is it?
+<kind> Move like a robot! Beep, boop!
+<happy> Bye-bye, robot!
+<happy> Time for new friends to ride!
+<excited> Look out! Space rocks! Left, right!
+<curious> It is big, hot and very bright. What is it?
+<kind> Cover up! It is so bright!
+<happy> Bye-bye, sun!
+<excited> Super fast! Whoosh!
+<curious> It is yellow and curvy. What is it?
+<kind> Hello, moon!
+<happy> Bye-bye, moon!
+<excited> We are on the moon!
+<happy> What did we see today? Do you remember?
+<curious> We saw a star. Which one is it?
+<curious> We saw a robot. Which one is it?
+<curious> We saw the sun. Which one is it?
+<curious> We saw the moon. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<curious> Is there a space helmet for me?
+<laugh> Do I look cool? Bye-bye!
+
+Fufu
+<excited> Fufu wants to go to the moon!
+<excited> A rocket!
+<curious> Stop! What is that?
+<excited> A star!
+<excited> A robot!
+<laugh> Beep, boop! What did it say?
+
+Toby1x
+<excited> A rocket!
+<excited> A star!
+<laugh> It is winking at Toby!
+<curious> Look over there! What is it?
+<excited> A robot!
+
+Kiki
+<curious> Stop, stop! Something else!
+<excited> The sun!
+<excited> The moon!
+<laugh> It looks like a swing!
+
+Ollie
+<excited> The sun!
+<laugh> So hot! Let's back up!
+<curious> Look! Something is in our way!
+<excited> The moon!
+
+Bao Bao
+<excited> Hooray! We made it!
+<excited> Here! The star!
+<excited> Here! The sun!
+<laugh> Yes! It is as long as a straw!
+
+Mimi
+<excited> Hooray! We made it!
+<excited> Here! The robot!
+<excited> Here! The moon!

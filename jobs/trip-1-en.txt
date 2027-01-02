@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Bus to the Farm
+<happy> Today, we're going to the farm.
+<happy> It's called The Bus to the Farm.
+<excited> Ready? Let's go and play!
+<happy> Let's go to the farm! Come with us!
+<curious> Listen! Honk, honk! What will we ride?
+<kind> Get in, sit down, buckle up! Click!
+<excited> Off we go! Hold the wheel!
+<curious> It has spots and says moo, moo. What is it?
+<kind> Say hello to the cow! Moo, moo!
+<happy> Bye-bye, cow!
+<excited> A bumpy road! Bump, bump, bump!
+<curious> It is tall and full of leaves. What is it?
+<kind> Sway like the tree! Sway, sway!
+<happy> Bye-bye, tree!
+<happy> Time for new friends to ride!
+<excited> Up the hill, slowly, slowly!
+<curious> It runs fast. Clip-clop, clip-clop. What is it?
+<kind> Gallop like a horse! Clip-clop!
+<happy> Bye-bye, horse!
+<excited> Down the hill! Fast, fast!
+<curious> It is pretty and smells so nice. What is it?
+<kind> Smell the flower! Mmm!
+<happy> Bye-bye, flower!
+<excited> We are at the farm!
+<happy> What did we see today? Do you remember?
+<curious> We saw a cow. Which one is it?
+<curious> We saw a tree. Which one is it?
+<curious> We saw a horse. Which one is it?
+<curious> We saw a flower. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<curious> Can I sit in the back on the way home?
+<laugh> I need the whole bus! Bye-bye!
+
+Kiki
+<excited> Where are we going today?
+<excited> A bus!
+<curious> Stop! What is that?
+<excited> A cow!
+<laugh> It won't stop chewing!
+<excited> A tree!
+
+Toby1x
+<excited> A bus!
+<excited> A cow!
+<curious> Look over there! What is it?
+<excited> A tree!
+<laugh> It is nice and cool under it!
+
+Bao Bao
+<curious> Stop, stop! Something else!
+<excited> A horse!
+<laugh> Do you want to race the bus?
+<excited> A flower!
+
+Mimi
+<excited> A horse!
+<curious> Look! Something is in our way!
+<excited> A flower!
+<laugh> Can Mimi take one home to Mommy?
+
+Fufu
+<excited> Hooray! We made it!
+<excited> Here! The cow!
+<excited> Here! The horse!
+
+Ollie
+<excited> Hooray! We made it!
+<excited> Here! The tree!
+<excited> Here! The flower!
+<laugh> Sure, but your head will still be in front!

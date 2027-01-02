@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Train to the Mountain
+<happy> Today, we're riding the train to the mountain.
+<happy> It's called The Train to the Mountain.
+<excited> Ready? Let's go and play!
+<happy> Let's go to the mountain. Here comes the train!
+<curious> Listen! Choo-choo, choo-choo! What will we ride?
+<kind> All aboard! Sit down safely!
+<excited> Make train wheels with your arms! Choo-choo!
+<curious> It is fluffy like a cloud. What is it?
+<kind> Say hello to the sheep! Baa, baa!
+<happy> Bye-bye, sheep!
+<excited> Into the tunnel! Duck your head!
+<curious> It is much slower than a train. What is it?
+<kind> Go slow, like the snail!
+<happy> Bye-bye, snail!
+<happy> Time for new friends to ride!
+<excited> Up the mountain. Choo... choo... slowly!
+<curious> It lives in the forest and has round ears. What is it?
+<kind> Give the bear a big air hug!
+<happy> Bye-bye, bear!
+<excited> Down we go! Choo-choo, fast!
+<curious> It tells us when the train comes. What is it?
+<kind> Swing like a clock! Tick, tock!
+<happy> Bye-bye, clock!
+<excited> We are on the mountain!
+<happy> What did we see today? Do you remember?
+<curious> We saw a sheep. Which one is it?
+<curious> We saw a snail. Which one is it?
+<curious> We saw a bear. Which one is it?
+<curious> We saw a clock. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<surprised> I bumped my head in the tunnel!
+<laugh> I'll fold it three times! Bye-bye!
+
+Toby1x
+<excited> A train station! So exciting!
+<excited> A train!
+<curious> Stop! What is that?
+<excited> A sheep!
+<excited> A snail!
+<laugh> Toby fell asleep waiting!
+
+Bao Bao
+<excited> A train!
+<excited> A sheep!
+<laugh> Be careful near the train tracks!
+<curious> Look over there! What is it?
+<excited> A snail!
+
+Fufu
+<curious> Stop, stop! Something else!
+<excited> A bear!
+<laugh> It came to say goodbye to us!
+<excited> A clock!
+
+Kiki
+<excited> A bear!
+<curious> Look! Something is in our way!
+<excited> A clock!
+<laugh> Tick-tock! Right on time!
+
+Ollie
+<excited> Hooray! We made it!
+<excited> Here! The sheep!
+<excited> Here! The bear!
+
+Mimi
+<excited> Hooray! We made it!
+<excited> Here! The snail!
+<excited> Here! The clock!
+<laugh> You have to fold your neck first!

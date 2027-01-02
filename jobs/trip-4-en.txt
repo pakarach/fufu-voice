@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> Up in the Plane
+<happy> Today, we're flying in a plane.
+<happy> It's called Up in the Plane.
+<excited> Ready? Let's go and play!
+<happy> Let's fly up and see the sky!
+<curious> Listen! Zoom, zoom! What will we ride?
+<kind> Sit down and buckle up! Click!
+<excited> Run, run, and up we go! Zoom!
+<curious> It is white and floats beside us. What is it?
+<kind> Blow the cloud! Whoosh, whoosh!
+<happy> Bye-bye, cloud!
+<excited> Lean this way! Lean that way!
+<curious> It has wings just like a plane. What is it?
+<kind> Flap your wings at the bird!
+<happy> Bye-bye, bird!
+<happy> Time for new friends to ride!
+<excited> The wind is strong! Shake, shake!
+<curious> It is a big curve with many colors. What is it?
+<kind> Draw the rainbow! Whoosh!
+<happy> Bye-bye, rainbow!
+<excited> Higher! Higher! Higher!
+<curious> It is round and floats up to the sky. What is it?
+<kind> Wave to the balloon!
+<happy> Bye-bye, balloon!
+<excited> We landed safely!
+<happy> What did we see today? Do you remember?
+<curious> We saw a cloud. Which one is it?
+<curious> We saw a bird. Which one is it?
+<curious> We saw a rainbow. Which one is it?
+<curious> We saw a balloon. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<proud> I can see the clouds without a plane!
+<laugh> All planes may land now! Bye-bye!
+
+Ollie
+<excited> The airport! Ollie is going to fly!
+<excited> A plane!
+<curious> Stop! What is that?
+<excited> A cloud!
+<excited> A bird!
+<laugh> It flies better than Ollie!
+
+Bao Bao
+<excited> A plane!
+<excited> A cloud!
+<laugh> Bao Bao wants to sit on it!
+<curious> Look over there! What is it?
+<excited> A bird!
+
+Mimi
+<curious> Stop, stop! Something else!
+<excited> A rainbow!
+<excited> A balloon!
+<laugh> Who let go of it?
+
+Toby1x
+<excited> A rainbow!
+<laugh> Let's slide all the way home!
+<curious> Look! Something is in our way!
+<excited> A balloon!
+
+Kiki
+<excited> Hooray! We made it!
+<excited> Here! The cloud!
+<excited> Here! The rainbow!
+
+Fufu
+<excited> Hooray! We made it!
+<excited> Here! The bird!
+<excited> Here! The balloon!
+<laugh> Mr. Geo is the airport tower!

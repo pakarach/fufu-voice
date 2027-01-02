@@ -1,0 +1,73 @@
+Mr. Geo
+<happy> The Boat to the Island
+<happy> Today, we're sailing to an island.
+<happy> It's called The Boat to the Island.
+<excited> Ready? Let's go and play!
+<happy> Let's go! Life jackets on first!
+<curious> Listen! Toot, toot! What will we ride?
+<kind> Life jackets on, nice and tight! Click!
+<excited> Let's row! Row, row, row!
+<curious> It is very big and sprays water. What is it?
+<kind> Wave to the whale!
+<happy> Bye-bye, whale!
+<excited> Here come the waves! Side to side!
+<curious> It has a shell and swims slowly. What is it?
+<kind> Swim like a turtle! Nice and slow!
+<happy> Bye-bye, turtle!
+<happy> Time for new friends to ride!
+<excited> Row slowly and quietly.
+<curious> It has eight wiggly arms. What is it?
+<kind> Wiggle your arms like an octopus!
+<happy> Bye-bye, octopus!
+<excited> Row fast! We are almost there!
+<curious> It is gold and goes ding, dong. What is it?
+<kind> Ring the bell! Ding, dong!
+<happy> Bye-bye, bell!
+<excited> We are on the island!
+<happy> What did we see today? Do you remember?
+<curious> We saw a whale. Which one is it?
+<curious> We saw a turtle. Which one is it?
+<curious> We saw an octopus. Which one is it?
+<curious> We saw a bell. Which one is it?
+<happy> That is everything we saw!
+<cheer> Well done! What a great trip!
+<proud> My neck can be the mast!
+<laugh> Hee-hee, the wind tickles! Bye-bye!
+
+Mimi
+<excited> The sea is so big! Look, an island!
+<excited> A boat!
+<curious> Stop! What is that?
+<excited> A whale!
+<excited> A turtle!
+<laugh> No need to hurry!
+
+Fufu
+<excited> A boat!
+<excited> A whale!
+<laugh> It is bigger than our boat!
+<curious> Look over there! What is it?
+<excited> A turtle!
+
+Toby1x
+<curious> Stop, stop! Something else!
+<excited> An octopus!
+<laugh> It can hold eight hands at once!
+<excited> A bell!
+
+Ollie
+<excited> An octopus!
+<curious> Look! Something is in our way!
+<excited> A bell!
+<laugh> Captain Ollie is here!
+
+Kiki
+<excited> Hooray! We made it!
+<excited> Here! The whale!
+<excited> Here! The octopus!
+<laugh> Let's tie a flag on your horns!
+
+Bao Bao
+<excited> Hooray! We made it!
+<excited> Here! The turtle!
+<excited> Here! The bell!
