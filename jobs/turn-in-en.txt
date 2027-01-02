@@ -1,0 +1,80 @@
+Ollie
+<sad> Ollie Turns Himself In
+<sad> Hello, Mayor.
+<sorry> I came to turn myself in. I did something bad.
+<sad> I stepped on a flower.
+<sad> Just one. A little yellow one.
+<sad> You should make me stand over there.
+<sad> But I'm so big. My feet are so big. It must have hurt.
+<sad> No. I was stepping around a snail.
+<sad> Yes. I didn't look on the other side.
+<surprised> You laughed?
+<kind> I know how you feel. My legs were shaking all the way here.
+<neutral> It felt so heavy inside. When I said it, it got lighter.
+<scared> Will the flower forgive me?
+<surprised> Here it is. This one. Oh!
+<sorry> I'm sorry, flower. Next time, I'll look on both sides.
+<shy> Does that mean it forgives me?
+<happy> Your turn, Mayor. We'll come with you.
+<kind> That's all right. Walk slowly, and...
+<happy> Look on both sides!
+
+Mayor
+<happy> The police officer is at lunch. So I'm minding the police station!
+<proud> It's an easy job. Nothing ever happens here.
+<happy> Oh, Ollie! Did you come to visit?
+<surprised> Turn yourself in? What did you do?
+<curious> A flower. How many?
+<whisper> Um. What do I do now? The officer never told me.
+<scared> Oh, no. I don't want to do that.
+<kind> Did you step on it on purpose?
+<surprised> You missed the snail, and you got the flower.
+<curious> My, my. This is a tricky one.
+<surprised> Another one?
+<scared> Wait, wait! One at a time, please!
+<sleepy> Did you come to turn yourself in, too?
+<laugh> Ha, ha! Today everyone wants to tell the truth!
+<shy> Then I'll tell the truth, too.
+<sorry> I sat on the police officer's hat. Now it's flat.
+<sad> I was afraid he would be cross. So I didn't say anything.
+<curious> But you still came. Why?
+<happy> Now I know what to do!
+<kind> Let's go and see that flower. And after that, the officer.
+<kind> Yes. And now you can forgive yourself, too.
+<shy> My legs are shaking.
+
+Toby1x
+<scared> Mayor! I'm turning myself in, too!
+<sorry> I saw Ollie step on the flower. And I laughed.
+<sad> I thought you were dancing with the snail.
+<surprised> That was you? Fufu looked for it for so long!
+<curious> What did you do, Mayor?
+<surprised> You sat on the hat!
+<excited> It's standing up again!
+<happy> Look on both sides!
+
+Kiki
+<scared> Out of my way! I'm turning myself in first!
+<sorry> Last year, I ate Fufu's banana.
+<surprised> That banana?
+<surprised> You sat on the hat!
+<happy> It's a little crooked. But it's still pretty.
+<happy> Look on both sides!
+
+Fufu
+<happy> Has anyone seen Ollie? Oh! Why is everyone here?
+<curious> No. But, can I?
+<shy> Then I'll turn myself in about the banana.
+<shy> To tell the truth, it was Bao Bao's banana.
+<surprised> You sat on the hat!
+<kind> Let's go together.
+<happy> Look! It's nodding!
+<happy> Look on both sides!
+<happy> Today I learned to forgive. Tell the truth, say sorry, and forgive yourself, too!
+<happy> Let's open Fufu's sticker book!
+<curious> The officer works here, and you can always ask for help. It's the...?
+<neutral> Police station.
+<curious> Ollie made a mistake, and he went and said so. You...?
+<neutral> Tell the truth.
+<curious> They said sorry, and you're not cross any more. You...?
+<neutral> Forgive.
