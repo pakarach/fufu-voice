@@ -1,0 +1,71 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,neutral,Ollie Needs Some Alone Time,001_Ollie_neutral.mp3,1.86,79110e63695d425996b4
+2,Ollie,neutral,That was so much fun. But now I'd like to be alone for a while.,002_Ollie_neutral.mp3,4.11,583be07d23e1515e5aec
+3,Ollie,kind,Mm-hm. Just for a little bit. I'll be back.,003_Ollie_kind.mp3,2.84,ee3f0fd7285678bb1d8c
+4,Ollie,happy,What a nice breeze.,004_Ollie_happy.mp3,1.72,f0309c4601c604f91dee
+5,Ollie,curious,Huh? Does this bamboo have ears?,005_Ollie_curious.mp3,2.73,0c47aa4cd74c6816d67e
+6,Ollie,neutral,I must be seeing things.,006_Ollie_neutral.mp3,1.7,ef5ddc6144267ec813e5
+7,Ollie,surprised,The bamboo sneezed!,007_Ollie_surprised.mp3,1.72,9f3163e2853191d9d1ad
+8,Ollie,neutral,"Kiki, Toby, Fufu. You can come out.",008_Ollie_neutral.mp3,3.03,1457352140505d9adb31
+9,Ollie,curious,Mad about what?,009_Ollie_curious.mp3,1.18,46f3a731c6973d813a9e
+10,Ollie,surprised,That's not it at all! I love it.,010_Ollie_surprised.mp3,2.45,3e4efe7e65a7db675045
+11,Ollie,neutral,Hmm. How can I explain?,011_Ollie_neutral.mp3,2.06,4545351e9af257da0d46
+12,Ollie,curious,"Toby, how do you feel when you play with lots of friends?",012_Ollie_curious.mp3,3.57,2cb55653cb88573dc7cc
+13,Ollie,neutral,"For me, it's fun, but my energy goes down, little by little.",013_Ollie_neutral.mp3,4.28,1567a97384c021adb227
+14,Ollie,shy,"When it's almost gone, I need some quiet to recharge.",014_Ollie_shy.mp3,3.77,64b119a9ae52f8125f91
+15,Ollie,happy,Yes. A flashlight isn't mad at anyone. It only needs to recharge.,015_Ollie_happy.mp3,4.82,16d7327b930efbfe9223
+16,Ollie,happy,That's it! You said it better than I did.,016_Ollie_happy.mp3,2.81,17900257477dea26f591
+17,Ollie,kind,Right at the start of the path. I like knowing you're there.,017_Ollie_kind.mp3,3.5,bf9272caaefd34e2de85
+18,Ollie,neutral,About as long as three bird songs.,018_Ollie_neutral.mp3,2.37,552eec2a2689dccf41fd
+19,Ollie,excited,Everybody! I'm all full again!,019_Ollie_excited.mp3,2.42,60cf7f546db48d1afb1b
+20,Ollie,excited,"Twelve, thirteen, and fourteen, too!",020_Ollie_excited.mp3,3.16,4ee0c96a2897a9a261a8
+21,Ollie,happy,Sure. We can sit side by side and not say a word.,021_Ollie_happy.mp3,3.61,5846d89ebacf263d4ddb
+22,Ollie,excited,All charged up!,022_Ollie_excited.mp3,1.29,39de511b7e3a0ba07acd
+23,Toby1x,excited,"Ollie, let's play game number twelve!",023_Toby1x_excited.mp3,2.08,dfa69aabe2572e2de62e
+24,Toby1x,surprised,Alone?,024_Toby1x_surprised.mp3,0.82,4650b81c6d7854ce1de0
+25,Toby1x,whisper,"Or sad. When you're sad, you want to be alone.",025_Toby1x_whisper.mp3,3.0,f937a26321b4e594cbf7
+26,Toby1x,excited,Then we have to sneak after him!,026_Toby1x_excited.mp3,1.63,81df1f55d298c9314ff8
+27,Toby1x,whisper,"Everybody, walk softly. Be a bamboo.",027_Toby1x_whisper.mp3,3.32,ff16ccc60bef37b8b6e3
+28,Toby1x,whisper,"He's talking to himself! Oh, no!",028_Toby1x_whisper.mp3,2.57,2f4f30f01b5df6795c61
+29,Toby1x,whisper,My nose is so itchy.,029_Toby1x_whisper.mp3,1.66,9a0a1bae52c36b7eb545
+30,Toby1x,surprised,"Ah, ah, achoo!",030_Toby1x_surprised.mp3,1.39,043ef17d9403a54c1e0b
+31,Toby1x,sorry,"Ollie, you're mad at me, aren't you? I'm sorry!",031_Toby1x_sorry.mp3,3.49,37ca91726a183ec7b882
+32,Toby1x,sad,I don't know. I'm just sorry to be safe!,032_Toby1x_sad.mp3,2.43,5025b57cb899265ec2f6
+33,Toby1x,excited,Full of energy! I want to play more!,033_Toby1x_excited.mp3,2.29,60470d51c83cf9c215e5
+34,Toby1x,neutral,Then I won't sneak after you anymore.,034_Toby1x_neutral.mp3,1.69,3c9e7fd7c56fe21bfceb
+35,Toby1x,curious,But where should I wait? Can I be close by?,035_Toby1x_curious.mp3,2.31,eac4caa22d8e325dfdbd
+36,Toby1x,whisper,"When it's this quiet, I can hear the wind, too.",036_Toby1x_whisper.mp3,3.39,94d105b6620d23a1e8b8
+37,Toby1x,whisper,"Fufu, I think I'm recharging, too.",037_Toby1x_whisper.mp3,2.63,3e6ed35e1995e282a2dd
+38,Toby1x,excited,Yay! Game number twelve?,038_Toby1x_excited.mp3,1.7,3e6016c33924712f30c7
+39,Toby1x,excited,All charged up!,039_Toby1x_excited.mp3,1.01,968de6adbae3857facad
+40,Kiki,excited,And then game number thirteen!,040_Kiki_excited.mp3,2.5,5860ab45a0056f54db81
+41,Kiki,whisper,"Toby, is he mad at us?",041_Kiki_whisper.mp3,2.05,94fc7e92dd25a118af85
+42,Kiki,scared,That's the most worrying kind of smile!,042_Kiki_scared.mp3,2.66,233b4b28ce008aa4543e
+43,Kiki,whisper,I'm a stripy bamboo.,043_Kiki_whisper.mp3,1.86,676aeb21d272bb3cf9e7
+44,Kiki,whisper,Don't move!,044_Kiki_whisper.mp3,0.93,2d2227c1c4292b0d81d4
+45,Kiki,shy,"Um, the bamboo has a cold.",045_Kiki_shy.mp3,2.56,7dee58728e8b7d7ce019
+46,Kiki,sad,Or don't you like playing with us anymore?,046_Kiki_sad.mp3,2.36,9fb8f6d0275c8ea83169
+47,Kiki,surprised,Just like a flashlight!,047_Kiki_surprised.mp3,1.65,4f96f43f181c6e84e398
+48,Kiki,curious,How long does it take to recharge?,048_Kiki_curious.mp3,2.06,6987c9339878c540872f
+49,Kiki,happy,Okay! I'll count the songs!,049_Kiki_happy.mp3,2.01,110d661e3535843b389f
+50,Kiki,whisper,I never knew that bamboo could sing.,050_Kiki_whisper.mp3,2.51,73864d7de59fbdd85ec7
+51,Kiki,curious,"Ollie, next time, can I come and recharge, too?",051_Kiki_curious.mp3,3.09,256cc8bcc20045e9bd1f
+52,Kiki,excited,All charged up!,052_Kiki_excited.mp3,1.34,1bd4e34727b4ce93a7e9
+53,Fufu,curious,But he was smiling.,053_Fufu_curious.mp3,1.29,fc670fad1f5aca9585b9
+54,Fufu,whisper,I'm a fluffy bamboo.,054_Fufu_whisper.mp3,1.72,b39c374fd03c6ccbfa3c
+55,Fufu,whisper,That was close.,055_Fufu_whisper.mp3,1.2,042a9c0bb20ba3037fd4
+56,Fufu,curious,Then why do you want to be alone?,056_Fufu_curious.mp3,1.66,2cd509c9fe661977b15c
+57,Fufu,happy,"Oh! You're not leaving us. You're filling up, so you can play with us again!",057_Fufu_happy.mp3,4.15,3f132abe8210d5fb07da
+58,Fufu,whisper,That's one.,058_Fufu_whisper.mp3,0.99,59f310f784558e387da0
+59,Fufu,whisper,That's two.,059_Fufu_whisper.mp3,0.99,f3ae30889361916cc7a7
+60,Fufu,whisper,And that's three.,060_Fufu_whisper.mp3,1.25,556ef69fa83c3e3e458e
+61,Fufu,happy,That's being alone together!,061_Fufu_happy.mp3,1.79,74834898eba4918450ef
+62,Fufu,excited,All charged up!,062_Fufu_excited.mp3,1.11,01f53c8d998f8d56a08a
+63,Fufu,happy,Today I learned that some friends need quiet time to recharge. It doesn't mean they're mad at us!,063_Fufu_happy.mp3,5.27,fa3c37342690084df7b5
+64,Fufu,happy,Let's open Fufu's sticker book!,064_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+65,Fufu,curious,"Nobody else is near, and it's nice and quiet. You want to...?",065_Fufu_curious.mp3,4.11,4eb98aa1fcc30b3c6749
+66,Fufu,neutral,Be alone.,066_Fufu_neutral.mp3,0.91,398af4f04d3eaf2ec89e
+67,Fufu,curious,You tiptoe behind a friend and try not to be seen. You...?,067_Fufu_curious.mp3,4.0,f4ecf8b07fada429854d
+68,Fufu,neutral,Sneak after.,068_Fufu_neutral.mp3,0.97,cc879d882182b01eab39
+69,Fufu,curious,"Your energy is low, so you rest until you're full again. You...?",069_Fufu_curious.mp3,4.03,22a5fc5af44e44d1d6a4
+70,Fufu,neutral,Recharge.,070_Fufu_neutral.mp3,1.03,6e2759f4decb7569be20

@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,ตื่นเต้น,กริ๊งๆ ซ้อมหนีไฟ,001_Toby1x_excited.mp3,1.61,7fefcf03ccdd7dbcdf6c
+2,Toby1x,ตื่นเต้น,นักดับเพลิงตัวจริง! มีรถแดงด้วยไหมครับ,002_Toby1x_excited.mp3,2.55,708c0ef73deec41679c9
+3,Toby1x,ตื่นเต้น,ง่ายมาก โทบี้ทำได้แน่นอน!,003_Toby1x_excited.mp3,1.99,e15ec5648a37d250dd59
+4,Toby1x,ตื่นเต้น,โทบี้ที่หนึ่ง!,004_Toby1x_excited.mp3,1.15,e0b5ce2f0d083500f74f
+5,Toby1x,ตกใจ,อุ๊ย ลืมไป!,005_Toby1x_surprised.mp3,1.06,ddd01beeb99482b5e68a
+6,Toby1x,ดีใจ,โทบี้ลืมเจ้าหมีครับ โทบี้ไปเอาเจ้าหมีก่อน!,006_Toby1x_happy.mp3,2.87,c53d56bb6f754dce4d60
+7,Toby1x,เศร้า,แต่เจ้าหมีอยู่คนเดียวนะครับ,007_Toby1x_sad.mp3,1.61,e872c9f3060a421789b4
+8,Toby1x,ปกติ,เดินเร็ว ไม่วิ่ง เดินเร็ว ไม่วิ่ง,008_Toby1x_neutral.mp3,2.49,496a7639abe199fe2afa
+9,Toby1x,ตกใจ,เดี๋ยวนะ แอปเปิลของโทบี้!,009_Toby1x_surprised.mp3,1.87,4e5e2d8b1e6723957f90
+10,Toby1x,เขิน,โทบี้แค่จะไปบอกมันว่า เดี๋ยวกลับมา,010_Toby1x_shy.mp3,2.22,e75f3a9fff476049e252
+11,Toby1x,เศร้า,แต่โทบี้รักมันนี่นา ถ้ามันหายไปล่ะ,011_Toby1x_sad.mp3,3.17,38a021cf6ec85afb54c8
+12,Toby1x,สงสัย,แล้วลุงได้คืนไหมครับ,012_Toby1x_curious.mp3,1.19,04a2d88d70f0fe6c7abe
+13,Toby1x,ตกใจ,มีโทบี้แค่คนเดียวเลยเหรอ,013_Toby1x_surprised.mp3,1.72,fabac4f2bb21e5554758
+14,Toby1x,ปกติ,คนสำคัญกว่าของ,014_Toby1x_neutral.mp3,1.29,9fab49f506c4205930bc
+15,Toby1x,ภูมิใจ,ลุงครับ โทบี้ขอลองอีกรอบ คราวนี้โทบี้ทำได้จริงๆ,015_Toby1x_proud.mp3,3.75,475a2b7b38f855b8d431
+16,Toby1x,ปกติ,เจ้าหมี รออยู่ตรงนั้นนะ โทบี้ไปก่อน,016_Toby1x_neutral.mp3,2.49,56a8840f517dff0756ff
+17,Toby1x,ปกติ,เดินเร็ว ไม่วิ่ง ไม่กลับไปเอาของ,017_Toby1x_neutral.mp3,2.06,838b2474bac7729e0fd7
+18,Toby1x,ตื่นเต้น,ถึงจุดรวมพลแล้ว ตัวเปล่าเลย!,018_Toby1x_excited.mp3,2.22,1c244abef40512e8bcc6
+19,Toby1x,ตื่นเต้น,เจ้าหมี โทบี้กลับมาแล้ว!,019_Toby1x_excited.mp3,1.86,23c8f60e76640b477c48
+20,Toby1x,ดีใจ,เจ้าหมีบอกว่า ภูมิใจในตัวโทบี้มากเลย,020_Toby1x_happy.mp3,2.81,9792061760e60b5a21a8
+21,Toby1x,ตกใจ,แอปเปิลหายไปแล้ว!,021_Toby1x_surprised.mp3,1.25,083e12f77f104895bbbc
+22,Toby1x,หัวเราะ,ไม่เป็นไรครับ คนสำคัญกว่าของ!,022_Toby1x_laugh.mp3,2.6,c8b73ba5f3e868b71a02
+23,Daddy Ollie,ดีใจ,สวัสดีครับเด็กๆ วันนี้ลุงมาสอนซ้อมหนีไฟครับ,023_DaddyOllie_happy.mp3,3.58,560e36933a5dcb476b6b
+24,Daddy Ollie,หัวเราะ,ฮ่าๆ จอดอยู่ข้างนอกครับ แต่ต้องซ้อมก่อนนะ,024_DaddyOllie_laugh.mp3,3.97,370a085ae04af4b2bb77
+25,Daddy Ollie,ใจดี,ใช่ครับ ไม่มีไฟเลย แค่ลองทำ จะได้ไม่ตกใจ,025_DaddyOllie_kind.mp3,4.21,beb23e6030923dd58d30
+26,Daddy Ollie,ปกติ,จำไว้สามข้อ หนึ่ง หยุดเล่นทันที สอง เดินเร็วๆ ไม่ต้องวิ่ง,026_DaddyOllie_neutral.mp3,6.23,3f36b1fa69a6cdcf43cf
+27,Daddy Ollie,ปกติ,สาม ไปเจอกันที่จุดรวมพล ตรงพรมวงกลมครับ,027_DaddyOllie_neutral.mp3,3.94,d1f4f7f5e55ee478d1d1
+28,Daddy Ollie,ปกติ,พร้อมนะครับ กริ๊งๆๆ!,028_DaddyOllie_neutral.mp3,2.11,c66013aed128aaf8eaf5
+29,Daddy Ollie,ใจดี,โทบี้ครับ วิ่งแล้วจะล้มนะ เดินเร็วๆ พอครับ,029_DaddyOllie_kind.mp3,3.51,60ce009649f04c2c956e
+30,Daddy Ollie,ดีใจ,มาครบแล้วใช่ไหม หนึ่ง สอง อ้าว โทบี้ล่ะ,030_DaddyOllie_happy.mp3,4.35,e841c57d69a3de841e26
+31,Daddy Ollie,สงสัย,โทบี้ครับ กลับไปทำไม,031_DaddyOllie_curious.mp3,1.86,b3e4aa316da3beb07adb
+32,Daddy Ollie,ใจดี,โทบี้ ถ้ามีไฟจริงๆ ห้ามกลับไปเอาของเด็ดขาดเลยนะ,032_DaddyOllie_kind.mp3,4.53,d25d6195dc3f8635932c
+33,Daddy Ollie,ใจดี,ลุงเข้าใจครับ มาลองใหม่อีกรอบนะ,033_DaddyOllie_kind.mp3,2.7,f34551d917fce700fa0f
+34,Daddy Ollie,ปกติ,กริ๊งๆๆ!,034_DaddyOllie_neutral.mp3,1.22,f591412b159e24ef1d4d
+35,Daddy Ollie,ใจดี,โทบี้ครับ ลุงจะเล่าอะไรให้ฟัง,035_DaddyOllie_kind.mp3,2.7,00285984730bd0774734
+36,Daddy Ollie,ปกติ,ตอนลุงเด็กๆ ลุงมีหมวกใบหนึ่ง ลุงรักมากที่สุด,036_DaddyOllie_neutral.mp3,4.16,9c8cb1376aff8bc5d343
+37,Daddy Ollie,ปกติ,วันหนึ่งหมวกปลิวลงแม่น้ำ ลุงเสียใจมาก,037_DaddyOllie_neutral.mp3,3.66,4bc7e48430d44a1955f5
+38,Daddy Ollie,ปกติ,ไม่ได้คืนครับ แต่ลุงได้หมวกใบใหม่,038_DaddyOllie_neutral.mp3,2.81,b3be04fe1c193baf5d01
+39,Daddy Ollie,ใจดี,ของหายไป ยังหาใหม่ได้ แต่โทบี้มีแค่คนเดียวในโลกนะ,039_DaddyOllie_kind.mp3,5.24,2f5725d240664da74760
+40,Daddy Ollie,ดีใจ,นักดับเพลิงเลยจำไว้ว่า คนสำคัญกว่าของ เสมอ,040_DaddyOllie_happy.mp3,4.17,eb0c9b3438001532b405
+41,Daddy Ollie,ตื่นเต้น,ได้เลย กริ๊งๆๆ!,041_DaddyOllie_excited.mp3,1.97,a272701c8ec307288579
+42,Daddy Ollie,ภูมิใจ,ยอดเยี่ยมครับ หนึ่ง สอง สาม ครบทุกคน!,042_DaddyOllie_proud.mp3,4.22,f879a089ce9207ba98b5
+43,Daddy Ollie,ดีใจ,ซ้อมเสร็จแล้ว กลับไปหาเจ้าหมีได้แล้วครับ,043_DaddyOllie_happy.mp3,2.78,2ca0725812d670c667d9
+44,Daddy Ollie,เขิน,เอ่อ ซ้อมเสร็จแล้วลุงหิวน่ะครับ,044_DaddyOllie_shy.mp3,2.55,2b9940f375b35014e451
+45,Ollie,ภูมิใจ,นั่นพ่อของออลลี่เองนะ!,045_Ollie_proud.mp3,1.73,7f64f17ccd421ff691ab
+46,Ollie,ปกติ,ตามมีมี่ไปเลย,046_Ollie_neutral.mp3,1.15,aca55921ddb716c89931
+47,Ollie,กลัว,โทบี้เดินกลับไปแล้ว!,047_Ollie_scared.mp3,1.59,1787b57101497a61460a
+48,Ollie,ตกใจ,โทบี้!,048_Ollie_surprised.mp3,0.87,63467fd79051a4e79c81
+49,Ollie,ใจดี,ใช่ ออลลี่หาโทบี้ใหม่ไม่ได้ด้วยนะ,049_Ollie_kind.mp3,3.29,a2dce78e2a79ffaece1b
+50,Ollie,ตื่นเต้น,ไชโย โทบี้!,050_Ollie_excited.mp3,1.77,63468909c6255f86aa66
+51,Mimi,สงสัย,ซ้อมแปลว่าไม่มีไฟจริงๆ ใช่ไหมคะ,051_Mimi_curious.mp3,2.28,d80745d84b40f23e1612
+52,Mimi,ปกติ,หยุดเล่น เดินเร็วๆ ไม่วิ่ง,052_Mimi_neutral.mp3,2.07,82f379f723d15fc50432
+53,Mimi,ตกใจ,เมื่อกี้ยังอยู่เลย,053_Mimi_surprised.mp3,1.34,d26b56335ac2fd4f700f
+54,Mimi,ดีใจ,โทบี้เก่งมาก มาถึงแล้ว,054_Mimi_happy.mp3,1.94,ca46244f86be36f81306
+55,Mimi,ตกใจ,โทบี้!,055_Mimi_surprised.mp3,0.86,a3ff4b3d8548bcbf066a
+56,Mimi,สงสัย,โทบี้ ของพวกนั้นรอได้นะ,056_Mimi_curious.mp3,2.28,ca9174b9d882aebb024e
+57,Mimi,ใจดี,ถ้าโทบี้กลับไป ทุกคนก็เป็นห่วงมากๆ เลย,057_Mimi_kind.mp3,3.36,a03de10057fb7f50a543
+58,Mimi,ตื่นเต้น,ไชโย โทบี้!,058_Mimi_excited.mp3,1.65,655e574a2ada81dc5f75
+59,Mimi,สงสัย,แล้วแอปเปิลล่ะ,059_Mimi_curious.mp3,0.98,fb46f0b443f7544118e0
+60,Fufu,ดีใจ,วันนี้ฟูๆ ได้เรียนรู้เรื่องคนสำคัญกว่าของ ได้ยินสัญญาณแล้วเดินออกไปเลย ของรอได้!,060_Fufu_happy.mp3,5.76,5b4f83794d58790d0f6b
+61,Fufu,ดีใจ,มาเปิดสมุดสติกเกอร์ของฟูๆ กันเลย,061_Fufu_happy.mp3,2.43,27f013f8e18229b4ffee
+62,Fufu,สงสัย,ไม่มีไฟจริงๆ แต่ลองเดินออกไปให้ชิน เรียกว่า...?,062_Fufu_curious.mp3,3.59,4c8715f92cb6af14c848
+63,Fufu,ปกติ,ซ้อมหนีไฟ,063_Fufu_neutral.mp3,1.15,f77642d437cabda0ae45
+64,Fufu,สงสัย,ทุกคนเดินมาเจอกันที่นี่ จะได้นับว่าครบ เรียกว่า...?,064_Fufu_curious.mp3,3.52,2c3e3866cf71879516cc
+65,Fufu,ปกติ,จุดรวมพล,065_Fufu_neutral.mp3,1.1,b15d268ba4691d39f697
+66,Fufu,สงสัย,ของเล่นเอาไว้ทีหลัง เพื่อนต้องมาก่อน เรียกว่า...?,066_Fufu_curious.mp3,3.45,a777bddb5122683b480a
+67,Fufu,ปกติ,คนสำคัญกว่าของ,067_Fufu_neutral.mp3,1.39,95e43548a848a861abda

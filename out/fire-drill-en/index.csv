@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,"Ring, Ring! Fire Drill!",001_Toby1x_excited.mp3,1.83,2194f1b5e1616437ccff
+2,Toby1x,excited,A real firefighter! Did you bring the red truck?,002_Toby1x_excited.mp3,2.8,790769ed01add3af2330
+3,Toby1x,excited,That's so easy! I can do it!,003_Toby1x_excited.mp3,2.04,ec9c88b3bdc4a62c3eba
+4,Toby1x,excited,I'm number one!,004_Toby1x_excited.mp3,1.27,de5360b55b4b21d06cb8
+5,Toby1x,surprised,Oops! I forgot!,005_Toby1x_surprised.mp3,1.14,73140193b58aaba3c9a0
+6,Toby1x,happy,I forgot my teddy! I just have to get my teddy!,006_Toby1x_happy.mp3,2.64,8b269ab3ffccb8214c8c
+7,Toby1x,sad,But my teddy was all alone.,007_Toby1x_sad.mp3,1.87,30af88858a99cbf618cb
+8,Toby1x,neutral,Walk fast. Don't run. Walk fast. Don't run.,008_Toby1x_neutral.mp3,2.77,fdfd5513a4b0df364325
+9,Toby1x,surprised,Wait! My apple!,009_Toby1x_surprised.mp3,1.26,c96a94408195fcfef513
+10,Toby1x,shy,I was just going to tell it that I'd be back.,010_Toby1x_shy.mp3,2.06,010686944fa4298187f6
+11,Toby1x,sad,But I love them. What if I lose them?,011_Toby1x_sad.mp3,2.8,719e023e18c5fb8a076f
+12,Toby1x,curious,Did you ever get it back?,012_Toby1x_curious.mp3,1.23,7e1c871ea7ab067861de
+13,Toby1x,surprised,Only one Toby?,013_Toby1x_surprised.mp3,1.33,8316c143fea9dede74e7
+14,Toby1x,neutral,People first.,014_Toby1x_neutral.mp3,0.91,6a7d8a5ba8012dcc68e0
+15,Toby1x,proud,Can I try one more time? I can really do it now.,015_Toby1x_proud.mp3,2.84,fcf2973d32024224f8e2
+16,Toby1x,neutral,"Teddy, you wait there. I have to go.",016_Toby1x_neutral.mp3,1.85,393b570e0b52c2150e17
+17,Toby1x,neutral,Walk fast. Don't run. Don't go back.,017_Toby1x_neutral.mp3,2.26,bb8ba0f4d0aeaf45556b
+18,Toby1x,excited,I'm at the meeting place! And I didn't take a thing!,018_Toby1x_excited.mp3,2.69,dfba136adce2d9c6f7f2
+19,Toby1x,excited,Teddy! I'm back!,019_Toby1x_excited.mp3,1.21,329a276437979ea6d2a0
+20,Toby1x,happy,Teddy says I did a great job.,020_Toby1x_happy.mp3,1.78,6ed44f24a98f1cf264dc
+21,Toby1x,surprised,The apple is gone!,021_Toby1x_surprised.mp3,1.46,e98f65b0cfc12f1b52b9
+22,Toby1x,laugh,That's okay. People first!,022_Toby1x_laugh.mp3,2.41,506a1b5698004f985c84
+23,Daddy Ollie,happy,"Hello, children! Today we're going to have a fire drill.",023_DaddyOllie_happy.mp3,3.59,69906efe1fde3909081b
+24,Daddy Ollie,laugh,"Ha, ha! It's outside. But first, we practice.",024_DaddyOllie_laugh.mp3,5.18,b26b2d61e03cdeebb978
+25,Daddy Ollie,kind,That's right. No fire at all. We practice so that we won't be scared.,025_DaddyOllie_kind.mp3,5.08,e7c32ceeaeeb4110555b
+26,Daddy Ollie,neutral,"Remember three things. One, stop playing right away. Two, walk fast, but don't run.",026_DaddyOllie_neutral.mp3,7.67,8e620d4f7ba7d9d38828
+27,Daddy Ollie,neutral,"Three, go to the meeting place. That's the round rug over here.",027_DaddyOllie_neutral.mp3,4.13,d9a9e8798f1cf9af25cc
+28,Daddy Ollie,neutral,"Ready? Ring, ring, ring!",028_DaddyOllie_neutral.mp3,2.14,b132eac6a3f46f969475
+29,Daddy Ollie,kind,"Toby, if you run, you might fall. Just walk fast.",029_DaddyOllie_kind.mp3,4.13,2242b526a06b3a4b0df8
+30,Daddy Ollie,happy,"Is everyone here? One, two... Oh? Where's Toby?",030_DaddyOllie_happy.mp3,5.14,185658590fa25f6093d2
+31,Daddy Ollie,curious,"Toby, why did you go back?",031_DaddyOllie_curious.mp3,2.3,d59542b7fce928441b76
+32,Daddy Ollie,kind,"Toby, in a real fire, we never go back for our things.",032_DaddyOllie_kind.mp3,4.5,4d26c7a54208a5392185
+33,Daddy Ollie,kind,I understand. Let's try one more time.,033_DaddyOllie_kind.mp3,3.05,7a09633f36be329620b4
+34,Daddy Ollie,neutral,"Ring, ring, ring!",034_DaddyOllie_neutral.mp3,1.42,07b2803984ac77bf68c7
+35,Daddy Ollie,kind,"Toby, let me tell you something.",035_DaddyOllie_kind.mp3,2.12,a85967d17aef45ccec76
+36,Daddy Ollie,neutral,"When I was little, I had a hat. I loved it more than anything.",036_DaddyOllie_neutral.mp3,4.8,b10071f17b5dfb3523c1
+37,Daddy Ollie,neutral,One day it blew into the river. I was so sad.,037_DaddyOllie_neutral.mp3,4.08,737a5be21d7b61e78d3c
+38,Daddy Ollie,neutral,"No, I didn't. But one day I got a new hat.",038_DaddyOllie_neutral.mp3,3.67,c4c0ea378e46cc867533
+39,Daddy Ollie,kind,We can always get new things. But there's only one Toby in the whole world.,039_DaddyOllie_kind.mp3,5.53,2d752e39f27234d68f93
+40,Daddy Ollie,happy,So firefighters always remember. People first!,040_DaddyOllie_happy.mp3,3.95,8dd11a56ac53f358e425
+41,Daddy Ollie,excited,"You've got it! Ring, ring, ring!",041_DaddyOllie_excited.mp3,2.23,aaeb8c612c78349d2963
+42,Daddy Ollie,proud,"Wonderful! One, two, three! Everyone is here!",042_DaddyOllie_proud.mp3,4.87,49105b91ccd8aacbcfb2
+43,Daddy Ollie,happy,The drill is over. You can go back to your teddy now.,043_DaddyOllie_happy.mp3,3.09,65b863798b3fec43e045
+44,Daddy Ollie,shy,Um... Fire drills make me hungry.,044_DaddyOllie_shy.mp3,2.94,1f784a839ef892f68344
+45,Ollie,proud,That's my dad!,045_Ollie_proud.mp3,1.35,e79fe8018a02e6587b9d
+46,Ollie,neutral,"I'm right behind you, Mimi.",046_Ollie_neutral.mp3,1.56,9f8958711dabee214f79
+47,Ollie,scared,He's going back!,047_Ollie_scared.mp3,1.21,6f4b9d787f6e36946cac
+48,Ollie,surprised,Toby!,048_Ollie_surprised.mp3,0.83,ab69471787978d3d76d2
+49,Ollie,kind,That's right. I can't get a new Toby.,049_Ollie_kind.mp3,2.7,d6800a6d62f8b997b3a3
+50,Ollie,excited,Hooray for Toby!,050_Ollie_excited.mp3,1.7,c14d059e57f34b616a37
+51,Mimi,curious,"So there's no real fire, right?",051_Mimi_curious.mp3,1.9,d93717abc08e33520c73
+52,Mimi,neutral,Stop playing. Walk fast. Don't run.,052_Mimi_neutral.mp3,2.71,fedb347f63e436e9e98a
+53,Mimi,surprised,He was just here!,053_Mimi_surprised.mp3,1.3,11992a0788bfc200c92f
+54,Mimi,happy,"Good job, Toby! You're here!",054_Mimi_happy.mp3,2.11,5c5c95cc62595e91907b
+55,Mimi,surprised,Toby!,055_Mimi_surprised.mp3,0.84,0b8c161bba245a7dab26
+56,Mimi,curious,"Those things can wait for you, Toby.",056_Mimi_curious.mp3,1.88,3ff959c494663e2a5e56
+57,Mimi,kind,"When you went back, we were all so worried.",057_Mimi_kind.mp3,2.77,b05783c106975c78df48
+58,Mimi,excited,Hooray for Toby!,058_Mimi_excited.mp3,1.47,90904272dbd9bb649d0a
+59,Mimi,curious,What about the apple?,059_Mimi_curious.mp3,1.21,b0cd8bd565bc766402e8
+60,Fufu,happy,"Today I learned, people first. When we hear the bell, we walk right out. Our things can wait!",060_Fufu_happy.mp3,5.77,1a9f43583aa658fdbb87
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,There's no real fire. We just practice walking out. It's a...?,062_Fufu_curious.mp3,3.97,c9d18ac39eb7e8f114e0
+63,Fufu,neutral,Fire drill.,063_Fufu_neutral.mp3,0.84,3945bd96e9dd3556ef41
+64,Fufu,curious,"We all come to the same spot, and count our friends. It's the...?",064_Fufu_curious.mp3,3.73,5e6c34eca0b1d76ca70a
+65,Fufu,neutral,Meeting place.,065_Fufu_neutral.mp3,1.01,3b79d91ba028b9f31438
+66,Fufu,curious,Toys can wait. Our friends can't. So it's...?,066_Fufu_curious.mp3,2.99,89bedca72b2d368c47e6
+67,Fufu,neutral,People first.,067_Fufu_neutral.mp3,0.99,1c5e5795c41c35bb3a5f

@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Hello, Square",001_MrGeo_happy.mp3,1.08,ff1d18693f0e02dae7a8
+2,Mr. Geo,happy,"Today, we're learning about the square.",002_MrGeo_happy.mp3,2.27,652885dbeadfd8f67cdb
+3,Mr. Geo,happy,"It's called Hello, Square.",003_MrGeo_happy.mp3,1.78,88956635b9153288279c
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The shape machine came to read with us!,005_MrGeo_happy.mp3,2.27,58b19562adaed03cbc4a
+6,Mr. Geo,happy,"It has four sides, all the same!",006_MrGeo_happy.mp3,2.55,82637f0b5901bb613032
+7,Mr. Geo,kind,Say it with me! Square!,007_MrGeo_kind.mp3,2.21,13fcab58b77a5b071404
+8,Mr. Geo,excited,Draw a square in the air! Four sides!,008_MrGeo_excited.mp3,2.95,c506d653f2897bc9ba83
+9,Mr. Geo,happy,Let's see some square things!,009_MrGeo_happy.mp3,1.77,beeeab3d79c8a37121e7
+10,Mr. Geo,happy,The block is a square.,010_MrGeo_happy.mp3,1.75,ddbd4a6842c1f83f27d0
+11,Mr. Geo,happy,"Bye-bye, block!",011_MrGeo_happy.mp3,1.06,d20ea4a1f4599f93707e
+12,Mr. Geo,happy,The ice cube is a square.,012_MrGeo_happy.mp3,1.97,8306550b9627eb0327da
+13,Mr. Geo,happy,"Bye-bye, ice cube!",013_MrGeo_happy.mp3,1.33,a20029a272ce05fa1c41
+14,Mr. Geo,happy,The gift box is a square.,014_MrGeo_happy.mp3,1.92,c5b454f8e3180004c016
+15,Mr. Geo,happy,"Bye-bye, gift box!",015_MrGeo_happy.mp3,1.42,8f98ad0ab4748c301e3e
+16,Mr. Geo,happy,The cushion is a square.,016_MrGeo_happy.mp3,1.65,ea9993e572d81b6bb254
+17,Mr. Geo,happy,"Bye-bye, cushion!",017_MrGeo_happy.mp3,1.11,881f0e7e25095ed413b7
+18,Mr. Geo,excited,Draw a square in the air! Four sides!,018_MrGeo_excited.mp3,2.95,c506d653f2897bc9ba83
+19,Mr. Geo,curious,Which one is a square?,019_MrGeo_curious.mp3,1.44,fae58cc6897a2183390a
+20,Mr. Geo,curious,Which one is a square?,020_MrGeo_curious.mp3,1.44,fae58cc6897a2183390a
+21,Mr. Geo,curious,Which one is a square?,021_MrGeo_curious.mp3,1.44,fae58cc6897a2183390a
+22,Mr. Geo,curious,Which one is a square?,022_MrGeo_curious.mp3,1.44,fae58cc6897a2183390a
+23,Mr. Geo,curious,Look around you. Can you see a square?,023_MrGeo_curious.mp3,2.31,579320cc760bbb0f20ce
+24,Mr. Geo,cheer,Well done! Now you know the square!,024_MrGeo_cheer.mp3,2.67,e1ab0f153a8068df25c5
+25,Mr. Geo,happy,I like square toast!,025_MrGeo_happy.mp3,1.62,d7131152339ee674c762
+26,Mr. Geo,laugh,Still yummy! Bye-bye!,026_MrGeo_laugh.mp3,2.77,1bcfb3916761c27ece0e
+27,Mimi,excited,The library! So many books!,027_Mimi_excited.mp3,2.86,8f50fd842345e38884c8
+28,Mimi,excited,A square!,028_Mimi_excited.mp3,1.11,eea4057a5756e2247de5
+29,Mimi,happy,We did it!,029_Mimi_happy.mp3,1.0,593f3e7d49172dd2a2b2
+30,Toby1x,curious,The machine is smiling! Who's inside?,030_Toby1x_curious.mp3,2.42,4b97387d25dad6ca2337
+31,Toby1x,excited,A square!,031_Toby1x_excited.mp3,0.98,a566c50bf952731a8b35
+32,Toby1x,laugh,It looks like Toby's window!,032_Toby1x_laugh.mp3,2.21,d4eced3056a958849ce6
+33,Toby1x,happy,We did it!,033_Toby1x_happy.mp3,1.06,9e648d1f5d62a4caf6f1
+34,Toby1x,laugh,"One bite, and it is not a square anymore!",034_Toby1x_laugh.mp3,2.94,d0cfc1e9786388a84b5e
+35,Fufu,curious,The machine is shaking! What is it?,035_Fufu_curious.mp3,2.09,3188b53ae245f1495670
+36,Fufu,excited,A block!,036_Fufu_excited.mp3,0.94,163bb657cd031467e8af
+37,Fufu,laugh,Fufu can build a house with it!,037_Fufu_laugh.mp3,2.53,95f272754f2fa93e76fb
+38,Fufu,excited,An ice cube!,038_Fufu_excited.mp3,1.2,22e57ecacee89e59d6a0
+39,Fufu,happy,Square!,039_Fufu_happy.mp3,0.93,302f5bf8ba53d3b18a35
+40,Fufu,curious,Is there one more?,040_Fufu_curious.mp3,1.13,34250bd64aa9a9b5c129
+41,Fufu,excited,A gift box!,041_Fufu_excited.mp3,1.29,4e9dc91b797c140f28a5
+42,Fufu,laugh,Can Fufu shake it? What is inside?,042_Fufu_laugh.mp3,3.22,c5990cfc152bd175d632
+43,Fufu,excited,A cushion!,043_Fufu_excited.mp3,1.03,33cb0b9fc6483ae7d5b6
+44,Fufu,happy,Square!,044_Fufu_happy.mp3,0.93,302f5bf8ba53d3b18a35
+45,Ollie,excited,A block!,045_Ollie_excited.mp3,0.99,e5a7fa610fe97ef0b75a
+46,Ollie,happy,Square!,046_Ollie_happy.mp3,1.03,e984b2a9e376bc847e38
+47,Ollie,curious,Here comes another! What is it?,047_Ollie_curious.mp3,2.05,8db3f87ebabd20118446
+48,Ollie,excited,An ice cube!,048_Ollie_excited.mp3,1.27,b72594157ec487b0678b
+49,Ollie,laugh,Brrr! So cold! It is melting!,049_Ollie_laugh.mp3,4.32,4b307fa47a2b27727939
+50,Ollie,excited,A gift box!,050_Ollie_excited.mp3,1.3,18a91bfb0a7892f555f0
+51,Ollie,happy,Square!,051_Ollie_happy.mp3,1.03,e984b2a9e376bc847e38
+52,Ollie,curious,The last one! What is it?,052_Ollie_curious.mp3,1.83,79b4d01c09a339c739d3
+53,Ollie,excited,A cushion!,053_Ollie_excited.mp3,1.0,72631fe415cd40ab7fd8
+54,Ollie,laugh,So soft! Can Ollie sit on it?,054_Ollie_laugh.mp3,3.67,c83cab02781c2e82207a
+55,Kiki,excited,This one! Square!,055_Kiki_excited.mp3,1.8,6dde3faabd50a9d5e507
+56,Kiki,excited,This one! Square!,056_Kiki_excited.mp3,1.8,6dde3faabd50a9d5e507
+57,Bao Bao,excited,This one! Square!,057_BaoBao_excited.mp3,1.66,fdafc389e9cb2d5756c0
+58,Bao Bao,excited,This one! Square!,058_BaoBao_excited.mp3,1.66,fdafc389e9cb2d5756c0
+59,Bao Bao,excited,Bao Bao sees a square window!,059_BaoBao_excited.mp3,2.36,41fe562ff2d43309d9ea

@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,"Hello, Munchy!",001_MrGeo_happy.mp3,1.07,35cbb6855b7ad294afa6
+2,Mr. Geo,happy,"Today, we're learning to say, hello and bye-bye.",002_MrGeo_happy.mp3,3.31,737a46474e9665a77b0f
+3,Mr. Geo,happy,"It's called Hello, Munchy!.",003_MrGeo_happy.mp3,1.77,bbe0f59cd82253ba9059
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,This is Munchy. Let's say hello!,005_MrGeo_happy.mp3,2.16,f49ed32a58dc0f829e29
+6,Mr. Geo,happy,"When we meet a friend, we say, hello!",006_MrGeo_happy.mp3,2.53,fd2121896f6fbdaa43aa
+7,Mr. Geo,kind,"Wave and say, hello!",007_MrGeo_kind.mp3,1.73,771f0b433406a1d2a231
+8,Mr. Geo,happy,"Time to go! We say, bye-bye!",008_MrGeo_happy.mp3,2.37,13b814a98138548521d1
+9,Mr. Geo,kind,"Wave and say, bye-bye!",009_MrGeo_kind.mp3,1.79,0dac456d83399034b6f7
+10,Mr. Geo,happy,"When we meet a friend, we say, hello!",010_MrGeo_happy.mp3,2.53,fd2121896f6fbdaa43aa
+11,Mr. Geo,kind,"Wave and say, hello!",011_MrGeo_kind.mp3,1.73,771f0b433406a1d2a231
+12,Mr. Geo,happy,"Time to go! We say, bye-bye!",012_MrGeo_happy.mp3,2.37,13b814a98138548521d1
+13,Mr. Geo,kind,"Wave and say, bye-bye!",013_MrGeo_kind.mp3,1.79,0dac456d83399034b6f7
+14,Mr. Geo,happy,Well done! Let's try again.,014_MrGeo_happy.mp3,2.12,b8e92c6cfbb737ec4669
+15,Mr. Geo,happy,"When we meet a friend, we say, hello!",015_MrGeo_happy.mp3,2.53,fd2121896f6fbdaa43aa
+16,Mr. Geo,kind,"Wave and say, hello!",016_MrGeo_kind.mp3,1.73,771f0b433406a1d2a231
+17,Mr. Geo,happy,"Time to go! We say, bye-bye!",017_MrGeo_happy.mp3,2.37,13b814a98138548521d1
+18,Mr. Geo,kind,"Wave and say, bye-bye!",018_MrGeo_kind.mp3,1.79,0dac456d83399034b6f7
+19,Mr. Geo,happy,"When we meet a friend, we say, hello!",019_MrGeo_happy.mp3,2.53,fd2121896f6fbdaa43aa
+20,Mr. Geo,kind,"Wave and say, hello!",020_MrGeo_kind.mp3,1.73,771f0b433406a1d2a231
+21,Mr. Geo,happy,"Time to go! We say, bye-bye!",021_MrGeo_happy.mp3,2.37,13b814a98138548521d1
+22,Mr. Geo,kind,"Wave and say, bye-bye!",022_MrGeo_kind.mp3,1.79,0dac456d83399034b6f7
+23,Mr. Geo,happy,Time to guess! What do we say?,023_MrGeo_happy.mp3,2.06,d785e6d157980d072d44
+24,Mr. Geo,curious,We see a friend in the morning. What do we say?,024_MrGeo_curious.mp3,2.51,3ff4e70ef1514f4e6509
+25,Mr. Geo,happy,Yes! Hello!,025_MrGeo_happy.mp3,1.33,8fa68c3ee07c493f0642
+26,Mr. Geo,curious,We're going home. What do we say?,026_MrGeo_curious.mp3,2.08,f35fb6c6424611a8adbc
+27,Mr. Geo,happy,Yes! Bye-bye!,027_MrGeo_happy.mp3,1.64,8770cd669ecc42bc0df7
+28,Mr. Geo,curious,We meet our teacher. What do we say?,028_MrGeo_curious.mp3,2.2,72c42d5ec416fd798aa5
+29,Mr. Geo,happy,Yes! Hello!,029_MrGeo_happy.mp3,1.33,8fa68c3ee07c493f0642
+30,Mr. Geo,whisper,Say it softly. Hello.,030_MrGeo_whisper.mp3,2.58,1ac2ea731dab7931e27e
+31,Mr. Geo,excited,Now say it loud! Hello!,031_MrGeo_excited.mp3,2.52,748f3ceaa60f941731f7
+32,Mr. Geo,whisper,Say it softly. Bye-bye.,032_MrGeo_whisper.mp3,2.28,2797397708547f440329
+33,Mr. Geo,excited,Now say it loud! Bye-bye!,033_MrGeo_excited.mp3,2.56,eba6a6b759a6699b8e33
+34,Mr. Geo,kind,Say it to Munchy! Hello!,034_MrGeo_kind.mp3,2.07,b2448359b868107323c8
+35,Mr. Geo,kind,One more! Bye-bye!,035_MrGeo_kind.mp3,1.76,2156dde9d5e2e191fe7f
+36,Mr. Geo,cheer,Well done! What kind words!,036_MrGeo_cheer.mp3,2.77,544d900e745cbcae22a1
+37,Mr. Geo,curious,"I can say hello from far, far away!",037_MrGeo_curious.mp3,2.66,25b642174f2d6ab58e32
+38,Mr. Geo,laugh,Then I'll wave my neck! Bye-bye!,038_MrGeo_laugh.mp3,3.19,4765369c35dba809ab3c
+39,Fufu,excited,Who is that fluffy friend?,039_Fufu_excited.mp3,1.75,6a16d1b346ef28e97f43
+40,Fufu,curious,"Knock, knock! Who's there?",040_Fufu_curious.mp3,1.84,956e849872fa61fbcd4a
+41,Fufu,excited,A bear!,041_Fufu_excited.mp3,1.04,2cadfb72d81be1de0b5a
+42,Fufu,happy,"Hello, bear!",042_Fufu_happy.mp3,1.07,3f0e01531fa9b3c2daa3
+43,Fufu,excited,A bunny!,043_Fufu_excited.mp3,1.01,02f1c3966bcdf78d121b
+44,Fufu,laugh,It can wave with its long ears!,044_Fufu_laugh.mp3,2.88,3abfeee1517514de281c
+45,Fufu,happy,"Bye-bye, bunny!",045_Fufu_happy.mp3,1.11,244690c6968362611ebe
+46,Bao Bao,excited,A bear!,046_BaoBao_excited.mp3,1.14,8fe980f3c9f57938a76d
+47,Bao Bao,laugh,The bear is round like Bao Bao!,047_BaoBao_laugh.mp3,3.37,25a48835c820420c855e
+48,Bao Bao,happy,"Bye-bye, bear!",048_BaoBao_happy.mp3,1.15,1c3ae3a5b5e3310c5a71
+49,Bao Bao,curious,"Knock, knock! Who's there?",049_BaoBao_curious.mp3,2.17,43ae3327a847bde60a71
+50,Bao Bao,excited,A bunny!,050_BaoBao_excited.mp3,1.13,fd61454dbe6114ae4d26
+51,Bao Bao,happy,"Hello, bunny!",051_BaoBao_happy.mp3,1.42,762014e418fe3e7b5f5a
+52,Mimi,curious,"Knock, knock! Who's there?",052_Mimi_curious.mp3,1.93,cc5939c127abea748dbc
+53,Mimi,excited,A penguin!,053_Mimi_excited.mp3,1.13,f3b329869e6254edbbe2
+54,Mimi,happy,"Hello, penguin!",054_Mimi_happy.mp3,1.11,be9ec790a0ea6fc79a86
+55,Mimi,excited,A cat!,055_Mimi_excited.mp3,0.93,035ecd97a17962127811
+56,Mimi,laugh,"In cat words, meow means hello!",056_Mimi_laugh.mp3,3.12,6f0f47a04971c834e899
+57,Mimi,happy,"Bye-bye, cat!",057_Mimi_happy.mp3,0.89,af98f1f21d38e1d52ea9
+58,Toby1x,excited,A penguin!,058_Toby1x_excited.mp3,1.06,27dc62a80e2fe09ffd9e
+59,Toby1x,laugh,It waddled here to buy some fish!,059_Toby1x_laugh.mp3,2.4,e3f7d68930b373aa5f0f
+60,Toby1x,happy,"Bye-bye, penguin!",060_Toby1x_happy.mp3,1.06,92ef1c465213beb65efe
+61,Toby1x,curious,"Knock, knock! Who's there?",061_Toby1x_curious.mp3,1.68,9ae0649238d9b0344cd2
+62,Toby1x,excited,A cat!,062_Toby1x_excited.mp3,0.87,b943495db0952c899bad
+63,Toby1x,happy,"Hello, cat!",063_Toby1x_happy.mp3,0.77,0612e9a41af10725a74c
+64,Kiki,excited,Hello!,064_Kiki_excited.mp3,0.94,547e096fa0f5c8ec4e7b
+65,Kiki,excited,Bye-bye!,065_Kiki_excited.mp3,0.89,a09434fced01824c17e9
+66,Kiki,excited,Hello!,066_Kiki_excited.mp3,0.94,547e096fa0f5c8ec4e7b
+67,Ollie,excited,Hello!,067_Ollie_excited.mp3,0.92,083c670f6517a6b83e31
+68,Ollie,excited,Bye-bye!,068_Ollie_excited.mp3,0.87,f1c8de12fa63a25e354a
+69,Ollie,excited,Hello!,069_Ollie_excited.mp3,0.92,083c670f6517a6b83e31
+70,Ollie,laugh,Ollie said hello to a banana! It didn't answer!,070_Ollie_laugh.mp3,4.29,a25a1d6adc90e050cf02
+71,Ollie,laugh,Your neck gets there before you do!,071_Ollie_laugh.mp3,2.94,f10b1d77fe9fd4143f5b

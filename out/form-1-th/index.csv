@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,วงกลมกลิ้งกลุก,001_MrGeo_happy.mp3,1.44,4c0b77d778c68da8f47c
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน รูปวงกลม ครับ,002_MrGeo_happy.mp3,2.44,be4db0b77f4fdd56ea9a
+3,Mr. Geo,ดีใจ,ตอน วงกลมกลิ้งกลุก,003_MrGeo_happy.mp3,2.21,93ee44ac9afe41d3d678
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,วันนี้มีตู้รูปทรงมาโชว์ครับ,005_MrGeo_happy.mp3,1.91,800da57457e3cc27f26a
+6,Mr. Geo,ดีใจ,กลมๆ ไม่มีมุมเลย,006_MrGeo_happy.mp3,1.75,ff68f2fdde56d9d9dc13
+7,Mr. Geo,ใจดี,พูดด้วยกันนะครับ วงกลม,007_MrGeo_kind.mp3,2.09,5fe8a0402e9b357854df
+8,Mr. Geo,ตื่นเต้น,วาดวงกลมในอากาศครับ วนไปรอบๆ,008_MrGeo_excited.mp3,2.83,7b5040c24ef21b434641
+9,Mr. Geo,ดีใจ,มาดูของรูปวงกลมกันครับ,009_MrGeo_happy.mp3,1.54,7700f3286f9fc09520d2
+10,Mr. Geo,ดีใจ,ลูกบอล เป็นรูปวงกลมครับ,010_MrGeo_happy.mp3,1.88,80fb3229ea1d1b234d8b
+11,Mr. Geo,ดีใจ,บ๊ายบาย ลูกบอล,011_MrGeo_happy.mp3,1.32,438e96511cc8d923f9f8
+12,Mr. Geo,ดีใจ,คุกกี้ เป็นรูปวงกลมครับ,012_MrGeo_happy.mp3,1.78,bd98ba59468461bae80a
+13,Mr. Geo,ดีใจ,บ๊ายบาย คุกกี้,013_MrGeo_happy.mp3,1.28,4d29d169ed6f7d33de32
+14,Mr. Geo,ดีใจ,นาฬิกา เป็นรูปวงกลมครับ,014_MrGeo_happy.mp3,1.97,b8a5225af74b20489715
+15,Mr. Geo,ดีใจ,บ๊ายบาย นาฬิกา,015_MrGeo_happy.mp3,1.57,7a08ae21cdbae07bc328
+16,Mr. Geo,ดีใจ,ส้ม เป็นรูปวงกลมครับ,016_MrGeo_happy.mp3,1.82,28ae6056f984ce05f615
+17,Mr. Geo,ดีใจ,บ๊ายบาย ส้ม,017_MrGeo_happy.mp3,1.21,b9c9ee0019a6cee6505f
+18,Mr. Geo,ตื่นเต้น,วาดวงกลมในอากาศครับ วนไปรอบๆ,018_MrGeo_excited.mp3,2.83,7b5040c24ef21b434641
+19,Mr. Geo,สงสัย,อันไหนรูปวงกลมเอ่ย,019_MrGeo_curious.mp3,1.46,5702d9dd0f01a476cb08
+20,Mr. Geo,สงสัย,อันไหนรูปวงกลมเอ่ย,020_MrGeo_curious.mp3,1.46,5702d9dd0f01a476cb08
+21,Mr. Geo,สงสัย,อันไหนรูปวงกลมเอ่ย,021_MrGeo_curious.mp3,1.46,5702d9dd0f01a476cb08
+22,Mr. Geo,สงสัย,อันไหนรูปวงกลมเอ่ย,022_MrGeo_curious.mp3,1.46,5702d9dd0f01a476cb08
+23,Mr. Geo,สงสัย,มองรอบๆ ตัวครับ มีอะไรเป็นรูปวงกลมบ้าง,023_MrGeo_curious.mp3,3.02,4ceb46071f4ad76bb1fd
+24,Mr. Geo,เชียร์,เก่งมาก! รู้จักรูปวงกลมแล้ว,024_MrGeo_cheer.mp3,2.44,2f7d81bb418500e30f2e
+25,Mr. Geo,สงสัย,แว่นครูเป็นรูปอะไรครับ,025_MrGeo_curious.mp3,1.42,4ee676d0b46ff07c17d4
+26,Mr. Geo,หัวเราะ,รู้ความลับครูอีกแล้ว บ๊ายบาย,026_MrGeo_laugh.mp3,3.25,df1d84d331f9603c5de0
+27,Fufu,ตื่นเต้น,โรงหนัง! วันนี้ฉายเรื่องอะไรนะ,027_Fufu_excited.mp3,2.3,fa1794a3ea5ea53359bd
+28,Fufu,ตื่นเต้น,วงกลม!,028_Fufu_excited.mp3,0.97,7cca48d828670fcdabaa
+29,Fufu,ดีใจ,วาดได้แล้ว!,029_Fufu_happy.mp3,1.07,7e1bd78e78ccea0aea3d
+30,Fufu,หัวเราะ,วงกลมสองวง เอาไว้ส่องขนม,030_Fufu_laugh.mp3,3.06,fc5c8621343fe1cbc9d7
+31,Kiki,สงสัย,ตู้ยิ้มด้วย ใครจะออกมานะ,031_Kiki_curious.mp3,2.17,0375ef1777bc964e3b56
+32,Kiki,ตื่นเต้น,วงกลม!,032_Kiki_excited.mp3,0.97,2328280f7c18b5de084c
+33,Kiki,หัวเราะ,กลมเหมือนพุงเปาเปาเลย,033_Kiki_laugh.mp3,2.64,0cf28ba45a3636d2398a
+34,Kiki,ดีใจ,วาดได้แล้ว!,034_Kiki_happy.mp3,1.15,69d46aa392aa7521a098
+35,Bao Bao,สงสัย,ตู้สั่นแล้ว อะไรจะออกมานะ,035_BaoBao_curious.mp3,2.5,fc001bcf37393b2b26cf
+36,Bao Bao,ตื่นเต้น,ลูกบอล!,036_BaoBao_excited.mp3,0.94,7ac07fa643eab3a6e515
+37,Bao Bao,ตื่นเต้น,คุกกี้!,037_BaoBao_excited.mp3,0.98,4de390e1de5f1840203f
+38,Bao Bao,ดีใจ,วงกลม!,038_BaoBao_happy.mp3,1.11,fab61c9126284eb3135d
+39,Bao Bao,หัวเราะ,วงกลมอันนี้กินได้ด้วย,039_BaoBao_laugh.mp3,2.89,0ba9c2dd50618009614e
+40,Bao Bao,สงสัย,มีอีกไหมนะ,040_BaoBao_curious.mp3,1.08,67d44acfc9b2f1a480eb
+41,Bao Bao,ตื่นเต้น,นาฬิกา!,041_BaoBao_excited.mp3,1.03,2c64babe3b812c188758
+42,Bao Bao,ตื่นเต้น,ส้ม!,042_BaoBao_excited.mp3,0.82,ce36bf4d58b7cd13d8c3
+43,Bao Bao,ดีใจ,วงกลม!,043_BaoBao_happy.mp3,1.11,fab61c9126284eb3135d
+44,Bao Bao,ดีใจ,หอมเปรี้ยวๆ น้ำลายไหลเลย,044_BaoBao_happy.mp3,2.67,52966d396dee805a2109
+45,Mimi,ตื่นเต้น,ลูกบอล!,045_Mimi_excited.mp3,0.9,2d945081b9a7a28e003e
+46,Mimi,ดีใจ,วงกลม!,046_Mimi_happy.mp3,1.01,8e00657eadd73f4a1637
+47,Mimi,หัวเราะ,กลิ้งไปแล้ว จับไว้เร็ว,047_Mimi_laugh.mp3,2.4,b2d0d2eae1d5c3442444
+48,Mimi,สงสัย,มาอีกแล้ว อะไรเอ่ย,048_Mimi_curious.mp3,1.64,2ed1a05d282cd798d6d7
+49,Mimi,ตื่นเต้น,คุกกี้!,049_Mimi_excited.mp3,0.9,6b94fe2e12a6e4ce16ff
+50,Mimi,ตื่นเต้น,นาฬิกา!,050_Mimi_excited.mp3,0.98,e2a1f1e42a9f290f3669
+51,Mimi,ดีใจ,วงกลม!,051_Mimi_happy.mp3,1.01,8e00657eadd73f4a1637
+52,Mimi,หัวเราะ,กริ๊ง กริ๊ง หนังจะเริ่มแล้ว,052_Mimi_laugh.mp3,2.73,e4857c3d475c7301c835
+53,Mimi,สงสัย,อันสุดท้ายแล้ว อะไรนะ,053_Mimi_curious.mp3,1.73,0203946ec2679a2c273c
+54,Mimi,ตื่นเต้น,ส้ม!,054_Mimi_excited.mp3,0.7,e1f82105779d9158d545
+55,Toby1x,ตื่นเต้น,อันนี้ วงกลม,055_Toby1x_excited.mp3,1.12,08a7f6fed88d62f3535f
+56,Toby1x,ตื่นเต้น,อันนี้ วงกลม,056_Toby1x_excited.mp3,1.12,08a7f6fed88d62f3535f
+57,Ollie,ตื่นเต้น,อันนี้ วงกลม,057_Ollie_excited.mp3,1.52,c0af74cbdb063b7e64f4
+58,Ollie,ตื่นเต้น,อันนี้ วงกลม,058_Ollie_excited.mp3,1.52,c0af74cbdb063b7e64f4
+59,Ollie,ตื่นเต้น,ออลลี่เห็นล้อรถเป็นวงกลม,059_Ollie_excited.mp3,2.22,78973c351be5fa26a8f1

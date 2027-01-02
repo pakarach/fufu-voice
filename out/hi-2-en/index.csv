@@ -1,0 +1,72 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Please and Thank You,001_MrGeo_happy.mp3,1.41,f6c3fd1ebf1bdf5d0c3e
+2,Mr. Geo,happy,"Today, we're learning to say, please and thank you.",002_MrGeo_happy.mp3,3.17,d08466a803975c981269
+3,Mr. Geo,happy,It's called Please and Thank You.,003_MrGeo_happy.mp3,1.98,8d6984ee13491524df33
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Munchy has treats for us. Use your kind words!,005_MrGeo_happy.mp3,3.28,2a767187157aa92d5684
+6,Mr. Geo,happy,"When we want something, we say, please!",006_MrGeo_happy.mp3,2.65,8280ccde4b36a4630432
+7,Mr. Geo,kind,"Hold out your hands and say, please!",007_MrGeo_kind.mp3,2.5,cf2451074653c3110e09
+8,Mr. Geo,happy,"Now we say, thank you!",008_MrGeo_happy.mp3,1.84,8e6a5957443062bdaf25
+9,Mr. Geo,kind,"Put your hands together and say, thank you!",009_MrGeo_kind.mp3,3.02,95e92153f4a3adf767d2
+10,Mr. Geo,happy,"When we want something, we say, please!",010_MrGeo_happy.mp3,2.65,8280ccde4b36a4630432
+11,Mr. Geo,kind,"Hold out your hands and say, please!",011_MrGeo_kind.mp3,2.5,cf2451074653c3110e09
+12,Mr. Geo,happy,"Now we say, thank you!",012_MrGeo_happy.mp3,1.84,8e6a5957443062bdaf25
+13,Mr. Geo,kind,"Put your hands together and say, thank you!",013_MrGeo_kind.mp3,3.02,95e92153f4a3adf767d2
+14,Mr. Geo,happy,Well done! Let's try again.,014_MrGeo_happy.mp3,2.12,b8e92c6cfbb737ec4669
+15,Mr. Geo,happy,"When we want something, we say, please!",015_MrGeo_happy.mp3,2.65,8280ccde4b36a4630432
+16,Mr. Geo,kind,"Hold out your hands and say, please!",016_MrGeo_kind.mp3,2.5,cf2451074653c3110e09
+17,Mr. Geo,happy,"Now we say, thank you!",017_MrGeo_happy.mp3,1.84,8e6a5957443062bdaf25
+18,Mr. Geo,kind,"Put your hands together and say, thank you!",018_MrGeo_kind.mp3,3.02,95e92153f4a3adf767d2
+19,Mr. Geo,happy,"When we want something, we say, please!",019_MrGeo_happy.mp3,2.65,8280ccde4b36a4630432
+20,Mr. Geo,kind,"Hold out your hands and say, please!",020_MrGeo_kind.mp3,2.5,cf2451074653c3110e09
+21,Mr. Geo,happy,"Now we say, thank you!",021_MrGeo_happy.mp3,1.84,8e6a5957443062bdaf25
+22,Mr. Geo,kind,"Put your hands together and say, thank you!",022_MrGeo_kind.mp3,3.02,95e92153f4a3adf767d2
+23,Mr. Geo,happy,Time to guess! What do we say?,023_MrGeo_happy.mp3,2.06,d785e6d157980d072d44
+24,Mr. Geo,curious,We want some water. What do we say?,024_MrGeo_curious.mp3,2.16,2f6e667c3577e176aa57
+25,Mr. Geo,happy,Yes! Please!,025_MrGeo_happy.mp3,1.51,f451301bee77976a4b16
+26,Mr. Geo,curious,Mommy gives us a snack. What do we say?,026_MrGeo_curious.mp3,2.47,af7da49b3e7a3b4ec95f
+27,Mr. Geo,happy,Yes! Thank you!,027_MrGeo_happy.mp3,1.55,6f64a43e2c628c67c130
+28,Mr. Geo,curious,We want a toy. What do we say?,028_MrGeo_curious.mp3,2.17,3414b3a6db04ee8fb3cb
+29,Mr. Geo,happy,Yes! Please!,029_MrGeo_happy.mp3,1.51,f451301bee77976a4b16
+30,Mr. Geo,whisper,Say it softly. Please.,030_MrGeo_whisper.mp3,2.12,f20c8d0fb187b72a33ba
+31,Mr. Geo,excited,Now say it loud! Please!,031_MrGeo_excited.mp3,2.34,999bb510d372f843727b
+32,Mr. Geo,whisper,Say it softly. Thank you.,032_MrGeo_whisper.mp3,2.58,c1ee03d7eb0c162944f5
+33,Mr. Geo,excited,Now say it loud! Thank you!,033_MrGeo_excited.mp3,2.55,246918a58923b2e80ea7
+34,Mr. Geo,kind,Say it to Munchy! Please!,034_MrGeo_kind.mp3,2.13,cd96896acb31549612a2
+35,Mr. Geo,kind,One more! Thank you!,035_MrGeo_kind.mp3,1.79,caa923f43b08077c9884
+36,Mr. Geo,cheer,Well done! What kind words!,036_MrGeo_cheer.mp3,2.77,544d900e745cbcae22a1
+37,Mr. Geo,kind,"May I have some bread, please?",037_MrGeo_kind.mp3,1.55,61eca81019aa7f58d6d7
+38,Mr. Geo,laugh,Thank you! Bye-bye!,038_MrGeo_laugh.mp3,2.38,99e14507bea332ee8772
+39,Mimi,excited,A bakery! It smells so good!,039_Mimi_excited.mp3,3.06,69ef1691918f282911c3
+40,Mimi,curious,What does Munchy have?,040_Mimi_curious.mp3,1.36,4d23d23519f8db1ff643
+41,Mimi,excited,Bread!,041_Mimi_excited.mp3,0.69,33c448f8aedc63d11a91
+42,Mimi,happy,"Bread, please!",042_Mimi_happy.mp3,1.0,8babb3aca1fca547c979
+43,Mimi,excited,A cookie!,043_Mimi_excited.mp3,0.99,44680289ecb1dc611d6a
+44,Mimi,laugh,It has spots like a ladybug!,044_Mimi_laugh.mp3,2.5,6fd8430a8b07dac248f9
+45,Mimi,happy,"Thank you, Munchy!",045_Mimi_happy.mp3,1.13,5b804de22eb782fe075b
+46,Mimi,laugh,Yes! But you have to bend down for it!,046_Mimi_laugh.mp3,3.23,e6b044a63ff03f929622
+47,Ollie,excited,Bread!,047_Ollie_excited.mp3,0.84,122733b6182293f07865
+48,Ollie,laugh,It is soft like a pillow!,048_Ollie_laugh.mp3,2.87,85dbf95f86a5a36da66d
+49,Ollie,happy,"Thank you, Munchy!",049_Ollie_happy.mp3,1.26,1200c9c6a20e423c9aa4
+50,Ollie,curious,What does Munchy have?,050_Ollie_curious.mp3,1.61,dacab612ff5946cef145
+51,Ollie,excited,A cookie!,051_Ollie_excited.mp3,1.05,cd651436c39eb1130f8a
+52,Ollie,happy,"A cookie, please!",052_Ollie_happy.mp3,1.23,d6fc40e609de2782c7c4
+53,Toby1x,curious,What does Munchy have?,053_Toby1x_curious.mp3,1.15,67d32034711945848752
+54,Toby1x,excited,Milk!,054_Toby1x_excited.mp3,0.71,0fb4d097d50f593ea1c3
+55,Toby1x,happy,"Milk, please!",055_Toby1x_happy.mp3,1.01,f594188687ad2bd41c5c
+56,Toby1x,excited,A donut!,056_Toby1x_excited.mp3,1.01,516a668b0288a494844a
+57,Toby1x,laugh,Look through the hole. Peekaboo!,057_Toby1x_laugh.mp3,2.14,e01641ece5d83fe1bf76
+58,Toby1x,happy,"Thank you, Munchy!",058_Toby1x_happy.mp3,1.03,2399d18574633e8d782b
+59,Kiki,excited,Milk!,059_Kiki_excited.mp3,0.82,b2a042566ff366ea79f2
+60,Kiki,laugh,Milk gives you a white mustache!,060_Kiki_laugh.mp3,3.12,615193028fbb5d58d48b
+61,Kiki,happy,"Thank you, Munchy!",061_Kiki_happy.mp3,1.19,7d28e0bb28d5c709ed25
+62,Kiki,curious,What does Munchy have?,062_Kiki_curious.mp3,1.47,cb37cdf96b068d83966e
+63,Kiki,excited,A donut!,063_Kiki_excited.mp3,1.2,581a78c68ae44b3a1e04
+64,Kiki,happy,"A donut, please!",064_Kiki_happy.mp3,1.34,c46045e72180c7e74a82
+65,Fufu,excited,Please!,065_Fufu_excited.mp3,0.96,2363c11c826c3da9f3f7
+66,Fufu,excited,Thank you!,066_Fufu_excited.mp3,0.92,d0b8564a3b5ecd871bfd
+67,Fufu,excited,Please!,067_Fufu_excited.mp3,0.96,2363c11c826c3da9f3f7
+68,Bao Bao,excited,Please!,068_BaoBao_excited.mp3,0.96,244731abe2cfec689020
+69,Bao Bao,excited,Thank you!,069_BaoBao_excited.mp3,1.05,70029796d1ed7cf2cfa6
+70,Bao Bao,excited,Please!,070_BaoBao_excited.mp3,0.96,244731abe2cfec689020
+71,Bao Bao,laugh,"Bao Bao said thank you, but he has no snack yet!",071_BaoBao_laugh.mp3,4.75,5b4333ce6e5d58dcb048

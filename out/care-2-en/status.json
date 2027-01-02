@@ -1,8 +1,8 @@
 {
  "project": "care-2-en",
  "lines": 59,
- "generated": 43,
- "cached": 16,
+ "generated": 0,
+ "cached": 59,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

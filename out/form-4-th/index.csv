@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,ดีใจ,ดาววิบวับ,001_MrGeo_happy.mp3,1.03,b59ac65d4edece8325ca
+2,Mr. Geo,ดีใจ,วันนี้ครูจีโอ้จะสอน รูปดาว ครับ,002_MrGeo_happy.mp3,2.35,62b1388207f01805c814
+3,Mr. Geo,ดีใจ,ตอน ดาววิบวับ,003_MrGeo_happy.mp3,1.85,957a761e806bc3a8e930
+4,Mr. Geo,ตื่นเต้น,พร้อมแล้ว ไปเล่นกันเลย!,004_MrGeo_excited.mp3,1.7,ca9efeaeb94079db61ed
+5,Mr. Geo,ดีใจ,ตู้รูปทรงก็มีดาวครับ มาดูกัน,005_MrGeo_happy.mp3,2.49,63cedf082821c30cf98e
+6,Mr. Geo,ดีใจ,มีห้าแฉก วิบวับ วิบวับ,006_MrGeo_happy.mp3,2.08,c811231ee9cd8de6a675
+7,Mr. Geo,ใจดี,พูดด้วยกันนะครับ ดาว,007_MrGeo_kind.mp3,1.84,e227e3844708516e7f1f
+8,Mr. Geo,ตื่นเต้น,วาดดาวในอากาศครับ วิบวับ,008_MrGeo_excited.mp3,2.04,8aed4dcde328857c4d1a
+9,Mr. Geo,ดีใจ,มาดูของรูปดาวกันครับ,009_MrGeo_happy.mp3,1.4,69a08f66e37d51f9eaff
+10,Mr. Geo,ดีใจ,ปลาดาว เป็นรูปดาวครับ,010_MrGeo_happy.mp3,1.76,5652d3d9aa700b01e88f
+11,Mr. Geo,ดีใจ,บ๊ายบาย ปลาดาว,011_MrGeo_happy.mp3,1.48,d0b9436814bc5226389c
+12,Mr. Geo,ดีใจ,คุกกี้ดาว เป็นรูปดาวครับ,012_MrGeo_happy.mp3,1.87,53275d0a9950e5a2eaad
+13,Mr. Geo,ดีใจ,บ๊ายบาย คุกกี้ดาว,013_MrGeo_happy.mp3,1.47,d511c001b806ef6006ab
+14,Mr. Geo,ดีใจ,ไม้กายสิทธิ์ เป็นรูปดาวครับ,014_MrGeo_happy.mp3,2.02,da525d4854d09f7d61bc
+15,Mr. Geo,ดีใจ,บ๊ายบาย ไม้กายสิทธิ์,015_MrGeo_happy.mp3,1.56,694150efb614243aee0e
+16,Mr. Geo,ดีใจ,หมอนดาว เป็นรูปดาวครับ,016_MrGeo_happy.mp3,1.77,f3eadb1b65a61831e562
+17,Mr. Geo,ดีใจ,บ๊ายบาย หมอนดาว,017_MrGeo_happy.mp3,1.36,8f832044274116eed090
+18,Mr. Geo,ตื่นเต้น,วาดดาวในอากาศครับ วิบวับ,018_MrGeo_excited.mp3,2.04,8aed4dcde328857c4d1a
+19,Mr. Geo,สงสัย,อันไหนรูปดาวเอ่ย,019_MrGeo_curious.mp3,1.32,8f7bf74bc5ae6f675c99
+20,Mr. Geo,สงสัย,อันไหนรูปดาวเอ่ย,020_MrGeo_curious.mp3,1.32,8f7bf74bc5ae6f675c99
+21,Mr. Geo,สงสัย,อันไหนรูปดาวเอ่ย,021_MrGeo_curious.mp3,1.32,8f7bf74bc5ae6f675c99
+22,Mr. Geo,สงสัย,อันไหนรูปดาวเอ่ย,022_MrGeo_curious.mp3,1.32,8f7bf74bc5ae6f675c99
+23,Mr. Geo,สงสัย,มองรอบๆ ตัวครับ มีอะไรเป็นรูปดาวบ้าง,023_MrGeo_curious.mp3,2.8,19b2daa4ca6358cfed99
+24,Mr. Geo,เชียร์,เก่งมาก! รู้จักรูปดาวแล้ว,024_MrGeo_cheer.mp3,2.27,9ddee49131b2d0136c2e
+25,Mr. Geo,สงสัย,ครูเอื้อมถึงดาวไหมครับ,025_MrGeo_curious.mp3,1.35,5ce187ec3d34e9146add
+26,Mr. Geo,หัวเราะ,ฝากบอกดาวว่า บ๊ายบาย,026_MrGeo_laugh.mp3,2.67,9cd73f0f340132ae1d28
+27,Ollie,ตื่นเต้น,หอดูดาว! เห็นดาวเต็มฟ้าเลย,027_Ollie_excited.mp3,2.87,7532ebf45be2f661beaa
+28,Ollie,ตื่นเต้น,ดาว!,028_Ollie_excited.mp3,0.83,0980331b0571105caebb
+29,Ollie,ดีใจ,วาดได้แล้ว!,029_Ollie_happy.mp3,1.22,9fbd89f429946cba8221
+30,Ollie,หัวเราะ,ยืดคออีกนิดเดียวก็ถึงแล้ว,030_Ollie_laugh.mp3,2.92,2b3d097c6dacc65d1b07
+31,Bao Bao,สงสัย,ตู้ยิ้มด้วย ใครจะออกมานะ,031_BaoBao_curious.mp3,2.57,bab13e7f80fc4868a40d
+32,Bao Bao,ตื่นเต้น,ดาว!,032_BaoBao_excited.mp3,0.93,5a093757b03ca2aab3cd
+33,Bao Bao,หัวเราะ,ดาวตกลงมายิ้มให้เปาเปา,033_BaoBao_laugh.mp3,3.08,19b973de2fc044ade18c
+34,Bao Bao,ดีใจ,วาดได้แล้ว!,034_BaoBao_happy.mp3,1.19,8fea2b2afa064d9dd7a8
+35,Toby1x,สงสัย,ตู้สั่นแล้ว อะไรจะออกมานะ,035_Toby1x_curious.mp3,1.73,4cf86ba3eb9c4d0d54b2
+36,Toby1x,ตื่นเต้น,ปลาดาว!,036_Toby1x_excited.mp3,0.82,dbb90cb5d93adf975eed
+37,Toby1x,ตื่นเต้น,คุกกี้ดาว!,037_Toby1x_excited.mp3,1.11,44f578fff8390b10a794
+38,Toby1x,ดีใจ,ดาว!,038_Toby1x_happy.mp3,0.83,e3283cc4501b5a68949b
+39,Toby1x,หัวเราะ,ดาวหวานๆ งั่ม หมดแล้ว,039_Toby1x_laugh.mp3,2.27,81a558db498553c9a638
+40,Toby1x,สงสัย,มีอีกไหมนะ,040_Toby1x_curious.mp3,0.78,d439be6b1cea8616f367
+41,Toby1x,ตื่นเต้น,ไม้กายสิทธิ์!,041_Toby1x_excited.mp3,0.96,83b4f0984263f638fd61
+42,Toby1x,ตื่นเต้น,หมอนดาว!,042_Toby1x_excited.mp3,0.96,75a33968ffd7c3cf4acc
+43,Toby1x,ดีใจ,ดาว!,043_Toby1x_happy.mp3,0.83,e3283cc4501b5a68949b
+44,Toby1x,ง่วง,หนุนดาวนอน ฝันดีแน่เลย,044_Toby1x_sleepy.mp3,2.56,cdbfd1bbf457bbe04035
+45,Mimi,ตื่นเต้น,ปลาดาว!,045_Mimi_excited.mp3,0.92,330a073f120ea4abffd5
+46,Mimi,ดีใจ,ดาว!,046_Mimi_happy.mp3,0.89,b4b565566f7717b672ea
+47,Mimi,หัวเราะ,ดาวดวงนี้อยู่ในทะเล,047_Mimi_laugh.mp3,2.48,01a493247f4e3829b561
+48,Mimi,สงสัย,มาอีกแล้ว อะไรเอ่ย,048_Mimi_curious.mp3,1.64,2ed1a05d282cd798d6d7
+49,Mimi,ตื่นเต้น,คุกกี้ดาว!,049_Mimi_excited.mp3,1.16,cfa6f231ee34cdbdad6f
+50,Mimi,ตื่นเต้น,ไม้กายสิทธิ์!,050_Mimi_excited.mp3,1.0,7c1cce45fff6e544f430
+51,Mimi,ดีใจ,ดาว!,051_Mimi_happy.mp3,0.89,b4b565566f7717b672ea
+52,Mimi,ดีใจ,เสกให้ทุกคนมีความสุข วิ้ง,052_Mimi_happy.mp3,2.36,63933f86d0abdc031f86
+53,Mimi,สงสัย,อันสุดท้ายแล้ว อะไรนะ,053_Mimi_curious.mp3,1.73,0203946ec2679a2c273c
+54,Mimi,ตื่นเต้น,หมอนดาว!,054_Mimi_excited.mp3,1.01,ebce82f712efee5fa85c
+55,Kiki,ตื่นเต้น,อันนี้ ดาว,055_Kiki_excited.mp3,1.42,14ccc432e5e09ac2304b
+56,Kiki,ตื่นเต้น,อันนี้ ดาว,056_Kiki_excited.mp3,1.42,14ccc432e5e09ac2304b
+57,Fufu,ตื่นเต้น,อันนี้ ดาว,057_Fufu_excited.mp3,1.42,bb94423a39a1bd4c7525
+58,Fufu,ตื่นเต้น,อันนี้ ดาว,058_Fufu_excited.mp3,1.42,bb94423a39a1bd4c7525
+59,Fufu,ตื่นเต้น,ฟูๆ เห็นดาวบนเสื้อ,059_Fufu_excited.mp3,1.84,3310b5132180ead4fff3

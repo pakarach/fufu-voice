@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Twinkly Star,001_MrGeo_happy.mp3,1.3,5d4dac944ed6a8c159ed
+2,Mr. Geo,happy,"Today, we're learning about the star.",002_MrGeo_happy.mp3,2.29,0c53c338349b9dd9b177
+3,Mr. Geo,happy,It's called Twinkly Star.,003_MrGeo_happy.mp3,1.82,391afe4cb2a8c0969c53
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,The shape machine has a star too. Let's see!,005_MrGeo_happy.mp3,3.05,f563e9be0a5759a7febc
+6,Mr. Geo,happy,"It has five points. Twinkle, twinkle!",006_MrGeo_happy.mp3,3.05,51b9fdb964229788a831
+7,Mr. Geo,kind,Say it with me! Star!,007_MrGeo_kind.mp3,2.07,ff4ffeeb272fd391aa49
+8,Mr. Geo,excited,"Draw a star in the air! Twinkle, twinkle!",008_MrGeo_excited.mp3,3.27,c036bafd7cbeffb4e445
+9,Mr. Geo,happy,Let's see some star things!,009_MrGeo_happy.mp3,1.76,5dba61ec6717f77cbd4c
+10,Mr. Geo,happy,The starfish is a star.,010_MrGeo_happy.mp3,1.9,9d9adf10f250fb3e710d
+11,Mr. Geo,happy,"Bye-bye, starfish!",011_MrGeo_happy.mp3,1.29,96758f813166878024c2
+12,Mr. Geo,happy,The star cookie is a star.,012_MrGeo_happy.mp3,2.27,eda14e04d105b651b28c
+13,Mr. Geo,happy,"Bye-bye, star cookie!",013_MrGeo_happy.mp3,1.42,3ef38ea0aee75d47d124
+14,Mr. Geo,happy,The magic wand is a star.,014_MrGeo_happy.mp3,2.27,d512b4025573955587d0
+15,Mr. Geo,happy,"Bye-bye, magic wand!",015_MrGeo_happy.mp3,1.42,af88528e9698a03ecf28
+16,Mr. Geo,happy,The star pillow is a star.,016_MrGeo_happy.mp3,2.09,221b09c29c5ba089a6a5
+17,Mr. Geo,happy,"Bye-bye, star pillow!",017_MrGeo_happy.mp3,1.42,9f64b03b2f61f3f889c9
+18,Mr. Geo,excited,"Draw a star in the air! Twinkle, twinkle!",018_MrGeo_excited.mp3,3.27,c036bafd7cbeffb4e445
+19,Mr. Geo,curious,Which one is a star?,019_MrGeo_curious.mp3,1.39,2413541efeb64fc3fef4
+20,Mr. Geo,curious,Which one is a star?,020_MrGeo_curious.mp3,1.39,2413541efeb64fc3fef4
+21,Mr. Geo,curious,Which one is a star?,021_MrGeo_curious.mp3,1.39,2413541efeb64fc3fef4
+22,Mr. Geo,curious,Which one is a star?,022_MrGeo_curious.mp3,1.39,2413541efeb64fc3fef4
+23,Mr. Geo,curious,Look around you. Can you see a star?,023_MrGeo_curious.mp3,2.35,cc5849310654274808d1
+24,Mr. Geo,cheer,Well done! Now you know the star!,024_MrGeo_cheer.mp3,2.72,a9c2b8d016bb46a398df
+25,Mr. Geo,curious,Can I reach the stars?,025_MrGeo_curious.mp3,1.61,504568868200b9ff0545
+26,Mr. Geo,laugh,Say bye-bye to the stars!,026_MrGeo_laugh.mp3,3.02,6a1664a4996a6e4afaaf
+27,Ollie,excited,An observatory! So many stars!,027_Ollie_excited.mp3,3.42,a099fbd5a4b2513fa770
+28,Ollie,excited,A star!,028_Ollie_excited.mp3,1.19,fd5fcac954df4e7b3287
+29,Ollie,happy,We did it!,029_Ollie_happy.mp3,1.0,70bd5b37c09d2b8cfcdf
+30,Ollie,laugh,Stretch your neck a little more!,030_Ollie_laugh.mp3,2.59,4a1fd128771e39e3b71f
+31,Bao Bao,curious,The machine is smiling! Who's inside?,031_BaoBao_curious.mp3,3.23,a6f08fc272753c2219fa
+32,Bao Bao,excited,A star!,032_BaoBao_excited.mp3,1.2,5d6222b5749ff7961098
+33,Bao Bao,laugh,A star came down to smile at Bao Bao!,033_BaoBao_laugh.mp3,3.81,fd41402caa41335d6cc7
+34,Bao Bao,happy,We did it!,034_BaoBao_happy.mp3,1.15,a1beb98685cf33d51699
+35,Toby1x,curious,The machine is shaking! What is it?,035_Toby1x_curious.mp3,1.98,70bceaad8f2eecad0446
+36,Toby1x,excited,A starfish!,036_Toby1x_excited.mp3,1.25,8e7eb935be15b03a07d0
+37,Toby1x,excited,A star cookie!,037_Toby1x_excited.mp3,1.39,77d43884352eeb2c9138
+38,Toby1x,happy,Star!,038_Toby1x_happy.mp3,0.86,54307eab4312e0f259d0
+39,Toby1x,laugh,A sweet star! Yum! All gone!,039_Toby1x_laugh.mp3,3.16,9de3d2d9158e31df9a22
+40,Toby1x,curious,Is there one more?,040_Toby1x_curious.mp3,0.93,999b4b3a7b0b66a530d0
+41,Toby1x,excited,A magic wand!,041_Toby1x_excited.mp3,1.35,a6082dc0e5b7e4ff2669
+42,Toby1x,excited,A star pillow!,042_Toby1x_excited.mp3,1.35,426a89a25d625084ac1d
+43,Toby1x,happy,Star!,043_Toby1x_happy.mp3,0.86,54307eab4312e0f259d0
+44,Toby1x,sleepy,Sweet dreams on a star pillow!,044_Toby1x_sleepy.mp3,2.17,f086e42ffa09e67fd2d4
+45,Mimi,excited,A starfish!,045_Mimi_excited.mp3,1.27,68334bff298493ee9dfb
+46,Mimi,happy,Star!,046_Mimi_happy.mp3,0.86,47decb2510843433b576
+47,Mimi,laugh,This star lives in the sea!,047_Mimi_laugh.mp3,2.42,83f743170e7e2d1bd49c
+48,Mimi,curious,Here comes another! What is it?,048_Mimi_curious.mp3,1.8,cc28ac3a167d96db173b
+49,Mimi,excited,A star cookie!,049_Mimi_excited.mp3,1.43,4449630e41d2c32cd443
+50,Mimi,excited,A magic wand!,050_Mimi_excited.mp3,1.5,64bf80e1f0b73b461e87
+51,Mimi,happy,Star!,051_Mimi_happy.mp3,0.86,47decb2510843433b576
+52,Mimi,happy,Magic! Make everyone happy! Ting!,052_Mimi_happy.mp3,3.22,14de7901433efd3e1174
+53,Mimi,curious,The last one! What is it?,053_Mimi_curious.mp3,1.76,e1bcb7fb59c2827b660b
+54,Mimi,excited,A star pillow!,054_Mimi_excited.mp3,1.39,057312bde51871cd28cc
+55,Kiki,excited,This one! Star!,055_Kiki_excited.mp3,1.8,e22ba578294085f90cda
+56,Kiki,excited,This one! Star!,056_Kiki_excited.mp3,1.8,e22ba578294085f90cda
+57,Fufu,excited,This one! Star!,057_Fufu_excited.mp3,1.59,5bfa66a214805d07a498
+58,Fufu,excited,This one! Star!,058_Fufu_excited.mp3,1.59,5bfa66a214805d07a498
+59,Fufu,excited,Fufu sees a star on a shirt!,059_Fufu_excited.mp3,2.08,44a762f1ae3f9478e479

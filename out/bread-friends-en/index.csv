@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Bread with Friendly Faces,001_BaoBao_happy.mp3,2.13,29582da7f8b85b22463a
+2,Bao Bao,excited,"Today I get to make my own bread, right here in the bakery!",002_BaoBao_excited.mp3,4.38,d6e70db7190666466d6a
+3,Bao Bao,proud,I shape the dough. I'm making all my friends' faces!,003_BaoBao_proud.mp3,4.01,d91c9ba2941a63490880
+4,Bao Bao,happy,"Of course! There's Fufu, and Mimi, and Toby, and me.",004_BaoBao_happy.mp3,5.25,1128c708be595ad1f503
+5,Bao Bao,neutral,Be patient. They have to bake first.,005_BaoBao_neutral.mp3,2.72,839bb36ddd1ec2a1dca7
+6,Bao Bao,excited,They're done! Here comes the friend bread!,006_BaoBao_excited.mp3,3.06,98e903de46926c0d05af
+7,Bao Bao,happy,"Go on, eat them while they're warm!",007_BaoBao_happy.mp3,2.24,727ce79651e04f0ab634
+8,Bao Bao,surprised,Forever?,008_BaoBao_surprised.mp3,1.01,6ff1fa4269c759585757
+9,Bao Bao,sad,But I made them to be eaten.,009_BaoBao_sad.mp3,2.15,e911100d73d78c31e9e4
+10,Bao Bao,shy,It's nothing.,010_BaoBao_shy.mp3,1.28,a12ff458aa26df09dfbe
+11,Bao Bao,neutral,Bread is only warm for a little while. That's why it's so yummy.,011_BaoBao_neutral.mp3,4.2,3d1b9152d9a73be595b6
+12,Bao Bao,sad,Yes. I wanted to see you all chew and smile while it was warm.,012_BaoBao_sad.mp3,5.47,aa40be45b2a8ef6a4acc
+13,Bao Bao,surprised,Wait a minute! There's still some dough!,013_BaoBao_surprised.mp3,2.71,5a30e4b80bdc9144bc59
+14,Bao Bao,excited,We can make more! As many times as we like!,014_BaoBao_excited.mp3,3.58,4c9631c449fd9983b9f0
+15,Bao Bao,happy,"Let's all do it! Press, press, and roll!",015_BaoBao_happy.mp3,3.64,625d334762ca6efdc8ea
+16,Bao Bao,laugh,Crooked tastes just as good.,016_BaoBao_laugh.mp3,3.31,87e678c7358678424ff5
+17,Bao Bao,shy,Really?,017_BaoBao_shy.mp3,0.9,5943ddb404962ab26fa0
+18,Bao Bao,happy,"All of you, chewing and smiling. That's what I want to keep.",018_BaoBao_happy.mp3,4.33,cc86f20ca3421bddc0b0
+19,Bao Bao,laugh,Or French toast! I know how to make that!,019_BaoBao_laugh.mp3,3.78,b0ecd98ff1e4340923ec
+20,Bao Bao,excited,Let's make more!,020_BaoBao_excited.mp3,1.41,58e72c668cdb20c913ec
+21,Fufu,curious,What are you making? It doesn't look like a round bun.,021_Fufu_curious.mp3,2.96,930df489cd57ca2d10bf
+22,Fufu,surprised,"Wow! Look at that! It's me, with my goggles!",022_Fufu_surprised.mp3,3.53,2aeba7b13411ac0caa0e
+23,Fufu,excited,Here I go! Oh...,023_Fufu_excited.mp3,1.73,242558e4b7078ca5a5ae
+24,Fufu,sad,It's looking at me.,024_Fufu_sad.mp3,1.46,93c9feeab4c13188b064
+25,Fufu,curious,So nobody is eating anybody?,025_Fufu_curious.mp3,1.85,e6ea539b4a26b1dbaec2
+26,Fufu,happy,I'll take mine to the beach.,026_Fufu_happy.mp3,1.43,54e2330aa1dd38f8c645
+27,Fufu,sad,"Mine is hard, too. And one ear broke off.",027_Fufu_sad.mp3,3.61,425442451f435a94666c
+28,Fufu,curious,You knew that?,028_Fufu_curious.mp3,1.03,48d88fb09d0aeeaa2c90
+29,Fufu,happy,You're right! You know all our faces by heart!,029_Fufu_happy.mp3,3.0,bd58b84ca809d41f1c4b
+30,Fufu,laugh,My face came out all crooked!,030_Fufu_laugh.mp3,2.52,03a5f93df96ab1a9334c
+31,Fufu,excited,No!,031_Fufu_excited.mp3,0.9,79dc1c0272c5d214a40b
+32,Fufu,neutral,"Bao Bao bread, thank you. Now I'm going to eat you.",032_Fufu_neutral.mp3,3.39,0dca371cf253cb0feed4
+33,Fufu,surprised,"Mmm! Warm, soft, and a little sweet. Just like Bao Bao!",033_Fufu_surprised.mp3,4.6,74afb6e8c6bdb4c1fdb2
+34,Fufu,excited,Let's crumble them up for the soup!,034_Fufu_excited.mp3,1.82,fcf7a3b0aec2e1e89eb1
+35,Fufu,excited,Let's make more!,035_Fufu_excited.mp3,1.28,a2ad6ae19d7e98a2bd34
+36,Fufu,happy,"Today I learned that we don't have to keep everything forever. Enjoy it warm, and then make more!",036_Fufu_happy.mp3,5.3,9ef45c660bf411d36411
+37,Fufu,happy,Let's open Fufu's sticker book!,037_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+38,Fufu,curious,"Press it, roll it, and make a face out of it. You...?",038_Fufu_curious.mp3,3.5,30db77ec48f5ccbc9580
+39,Fufu,neutral,Shape the dough.,039_Fufu_neutral.mp3,0.99,0ba78fd585454528bb26
+40,Fufu,curious,It's so cute that you don't want to take a bite. You...?,040_Fufu_curious.mp3,3.39,8924fe08c66dc06fdfdb
+41,Fufu,neutral,Can't bear to eat it.,041_Fufu_neutral.mp3,1.54,408df27bdbe719562ff6
+42,Fufu,curious,"It's all gone, but that's okay. We can...?",042_Fufu_curious.mp3,2.64,998f5329ba0d23d6355a
+43,Fufu,neutral,Make more.,043_Fufu_neutral.mp3,0.91,b832879c54367dd2a585
+44,Mimi,excited,Really? Is there one of me?,044_Mimi_excited.mp3,2.04,cce4bb7af16bf7b46c03
+45,Mimi,happy,It smells so good. It smells like a warm hug.,045_Mimi_happy.mp3,3.82,a79094be79f66ac5dd7a
+46,Mimi,happy,My crown is so tiny! It's the cutest thing ever!,046_Mimi_happy.mp3,4.03,1ede8e15bbb4d368dba2
+47,Mimi,sad,"I can't bear to eat it, either. It's smiling at me.",047_Mimi_sad.mp3,3.8,97d18d6d973c87619882
+48,Mimi,scared,No! Don't eat my face!,048_Mimi_scared.mp3,1.92,798e9e9045a6c1992d69
+49,Mimi,happy,Let's keep them forever and ever.,049_Mimi_happy.mp3,2.27,7555808ec7cd8a784b3b
+50,Mimi,curious,"Bao Bao, why do you look sad?",050_Mimi_curious.mp3,2.06,9914d5fd60ea920471d6
+51,Mimi,scared,"Oh, no. So we can't keep them forever?",051_Mimi_scared.mp3,3.03,45b89e62b25aa999e469
+52,Mimi,sorry,"Oh, Bao Bao. We were so busy keeping them that we never tasted them.",052_Mimi_sorry.mp3,4.53,bf9988689e4a894d92ee
+53,Mimi,curious,"Then this time, may I shape one of you?",053_Mimi_curious.mp3,2.36,7476204694172b9f3a8c
+54,Mimi,happy,They're baked! Is anyone keeping one this time?,054_Mimi_happy.mp3,2.74,dae910ccc8f1fece3b51
+55,Mimi,laugh,That's fine. We can make a new one tomorrow!,055_Mimi_laugh.mp3,3.3,fb3571cbbcafd9662bf0
+56,Mimi,excited,Let's make more!,056_Mimi_excited.mp3,1.2,e167bccebeca4f968bb0
+57,Toby1x,excited,My ears have to be nice and floppy!,057_Toby1x_excited.mp3,2.15,b0ccdf86a478b589e67b
+58,Toby1x,excited,"Mine is smiling, and it even has my gap tooth!",058_Toby1x_excited.mp3,2.67,c9099be02a0510ecb0d9
+59,Toby1x,excited,Then I'll eat Mimi's face!,059_Toby1x_excited.mp3,1.57,f230d6336dd9441e3f21
+60,Toby1x,scared,"Then Fufu can eat my face. I mean, no, you can't!",060_Toby1x_scared.mp3,3.1,e651065a25f17bde42a1
+61,Toby1x,excited,"I'll put mine by my bed! Good night, bread!",061_Toby1x_excited.mp3,2.41,e80dfa92612babaac8c8
+62,Toby1x,surprised,"Hey, why am I so hard? I go knock, knock!",062_Toby1x_surprised.mp3,2.92,69f3ad5734b5dcb08412
+63,Toby1x,sad,Now I can't even bite it.,063_Toby1x_sad.mp3,1.64,351830fa66e20bb1d5d5
+64,Toby1x,excited,"Me, too! I'll make a great big Mimi!",064_Toby1x_excited.mp3,2.76,61b7317d0663830ccfc6
+65,Toby1x,excited,No!,065_Toby1x_excited.mp3,0.78,bdaf7dde41040bb51a7b
+66,Toby1x,happy,So yummy! I already ate Mimi's ear!,066_Toby1x_happy.mp3,2.69,fb22933b4a8f4d38bfc5
+67,Toby1x,curious,What about the hard ones?,067_Toby1x_curious.mp3,1.33,a0eaea1cc4107cde94cc
+68,Toby1x,excited,Let's make more!,068_Toby1x_excited.mp3,1.11,528719782b5bf3752e24

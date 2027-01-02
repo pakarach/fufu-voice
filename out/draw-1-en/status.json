@@ -1,8 +1,8 @@
 {
  "project": "draw-1-en",
  "lines": 59,
- "generated": 45,
- "cached": 14,
+ "generated": 0,
+ "cached": 59,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

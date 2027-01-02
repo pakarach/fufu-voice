@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Lovely Heart,001_MrGeo_happy.mp3,1.16,bd6971525a53144823ab
+2,Mr. Geo,happy,"Today, we're learning about the heart.",002_MrGeo_happy.mp3,2.14,aac08351bed7107ef8d6
+3,Mr. Geo,happy,It's called Lovely Heart.,003_MrGeo_happy.mp3,1.7,509c53a8904165faa8c4
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Today the machine has the shape of love!,005_MrGeo_happy.mp3,2.64,070bc267db40c2359216
+6,Mr. Geo,happy,It is curvy on top and pointy below!,006_MrGeo_happy.mp3,2.93,7e93855399d4e6152d55
+7,Mr. Geo,kind,Say it with me! Heart!,007_MrGeo_kind.mp3,1.95,f091fea36e7698b7148b
+8,Mr. Geo,excited,Draw a heart in the air!,008_MrGeo_excited.mp3,1.63,51d2a6c55888de7d318c
+9,Mr. Geo,happy,Let's see some heart things!,009_MrGeo_happy.mp3,1.55,80c57cbaf8242171f12b
+10,Mr. Geo,happy,The heart balloon is a heart.,010_MrGeo_happy.mp3,2.01,af974db37e5cb6ee47a8
+11,Mr. Geo,happy,"Bye-bye, heart balloon!",011_MrGeo_happy.mp3,1.36,bafdceabc5fefc7bb7b7
+12,Mr. Geo,happy,The heart cookie is a heart.,012_MrGeo_happy.mp3,1.85,0c0bef6302610d6174b5
+13,Mr. Geo,happy,"Bye-bye, heart cookie!",013_MrGeo_happy.mp3,1.32,4d5ddd4b44b31eec409a
+14,Mr. Geo,happy,The heart pillow is a heart.,014_MrGeo_happy.mp3,1.76,a14ce25c09a2737b165e
+15,Mr. Geo,happy,"Bye-bye, heart pillow!",015_MrGeo_happy.mp3,1.54,6b05b6d465038778f249
+16,Mr. Geo,happy,The heart lollipop is a heart.,016_MrGeo_happy.mp3,2.09,b0e51bd09945b9b2dbb6
+17,Mr. Geo,happy,"Bye-bye, heart lollipop!",017_MrGeo_happy.mp3,1.76,6fff544647712226060c
+18,Mr. Geo,excited,Draw a heart in the air!,018_MrGeo_excited.mp3,1.63,51d2a6c55888de7d318c
+19,Mr. Geo,curious,Which one is a heart?,019_MrGeo_curious.mp3,1.22,74d2b2cf73b2de20a23e
+20,Mr. Geo,curious,Which one is a heart?,020_MrGeo_curious.mp3,1.22,74d2b2cf73b2de20a23e
+21,Mr. Geo,curious,Which one is a heart?,021_MrGeo_curious.mp3,1.22,74d2b2cf73b2de20a23e
+22,Mr. Geo,curious,Which one is a heart?,022_MrGeo_curious.mp3,1.22,74d2b2cf73b2de20a23e
+23,Mr. Geo,curious,Look around you. Can you see a heart?,023_MrGeo_curious.mp3,2.29,12f58bd0f0a511e60a98
+24,Mr. Geo,cheer,Well done! Now you know the heart!,024_MrGeo_cheer.mp3,2.57,3eec9c13d76fe0137dee
+25,Mr. Geo,kind,I love every one of you!,025_MrGeo_kind.mp3,1.88,9f0fa920bf62406d462e
+26,Mr. Geo,laugh,But my love always gets there! Bye-bye!,026_MrGeo_laugh.mp3,3.85,06e642e6ea4a52aea639
+27,Mimi,excited,A flower shop! So pretty!,027_Mimi_excited.mp3,2.77,99e9de150959328f3747
+28,Mimi,excited,A heart!,028_Mimi_excited.mp3,0.92,f258879703c18d9a1aa2
+29,Mimi,happy,We did it!,029_Mimi_happy.mp3,1.0,593f3e7d49172dd2a2b2
+30,Mimi,laugh,Your heart is so far from your head!,030_Mimi_laugh.mp3,2.92,ad447277901bce44019a
+31,Kiki,curious,The machine is smiling! Who's inside?,031_Kiki_curious.mp3,2.76,925176a419888b425adf
+32,Kiki,excited,A heart!,032_Kiki_excited.mp3,0.97,5be304e25a409c077c8b
+33,Kiki,laugh,"This heart goes thump, thump!",033_Kiki_laugh.mp3,2.87,7921dd2272e085e538d6
+34,Kiki,happy,We did it!,034_Kiki_happy.mp3,1.12,954ed640ca5403cddc8b
+35,Bao Bao,curious,The machine is shaking! What is it?,035_BaoBao_curious.mp3,2.72,f48d7da853d2db27f347
+36,Bao Bao,excited,A heart balloon!,036_BaoBao_excited.mp3,1.49,27336a7dcd08ab466784
+37,Bao Bao,excited,A heart cookie!,037_BaoBao_excited.mp3,1.4,f6713f875da73340d5ac
+38,Bao Bao,happy,Heart!,038_BaoBao_happy.mp3,0.8,cb4afd7d71baf44895a5
+39,Bao Bao,laugh,"A heart cookie! So, so sweet!",039_BaoBao_laugh.mp3,4.53,e656f7ccca02db052178
+40,Bao Bao,curious,Is there one more?,040_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
+41,Bao Bao,excited,A heart pillow!,041_BaoBao_excited.mp3,1.41,48740f487c3c7401927a
+42,Bao Bao,excited,A heart lollipop!,042_BaoBao_excited.mp3,1.83,f337dbc085016b4c0342
+43,Bao Bao,happy,Heart!,043_BaoBao_happy.mp3,0.8,cb4afd7d71baf44895a5
+44,Bao Bao,laugh,A lollipop on a stick! Let's share!,044_BaoBao_laugh.mp3,4.02,24e45fae55ecd7c4a7c3
+45,Toby1x,excited,A heart balloon!,045_Toby1x_excited.mp3,1.25,8f6b09849d519a19ca36
+46,Toby1x,happy,Heart!,046_Toby1x_happy.mp3,0.62,520634bace30db3aa1f5
+47,Toby1x,laugh,"Fly to Toby's mommy, please!",047_Toby1x_laugh.mp3,2.29,f8822d52e0ad2723f71a
+48,Toby1x,curious,Here comes another! What is it?,048_Toby1x_curious.mp3,1.57,91a355e5ff4138f27e57
+49,Toby1x,excited,A heart cookie!,049_Toby1x_excited.mp3,1.16,6a6c1ca932fc107644af
+50,Toby1x,excited,A heart pillow!,050_Toby1x_excited.mp3,1.23,211d889945cdd392808e
+51,Toby1x,happy,Heart!,051_Toby1x_happy.mp3,0.62,520634bace30db3aa1f5
+52,Toby1x,happy,So soft to hug!,052_Toby1x_happy.mp3,1.55,f6dafeba9ebb352d9b8f
+53,Toby1x,curious,The last one! What is it?,053_Toby1x_curious.mp3,1.51,57b67217ef5026db4f95
+54,Toby1x,excited,A heart lollipop!,054_Toby1x_excited.mp3,1.5,09d9041eb48c442a905d
+55,Ollie,excited,This one! Heart!,055_Ollie_excited.mp3,1.51,feb452ac955ce1ce8411
+56,Ollie,excited,This one! Heart!,056_Ollie_excited.mp3,1.51,feb452ac955ce1ce8411
+57,Fufu,excited,This one! Heart!,057_Fufu_excited.mp3,1.52,fbbb2a262e4aa6c1f344
+58,Fufu,excited,This one! Heart!,058_Fufu_excited.mp3,1.52,fbbb2a262e4aa6c1f344
+59,Fufu,excited,Fufu is sending you a heart!,059_Fufu_excited.mp3,1.79,6cd0f30ffee1431dbd4e

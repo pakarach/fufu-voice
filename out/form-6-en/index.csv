@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,The Five Shape Party,001_MrGeo_happy.mp3,1.64,f237561ba60827ad5e47
+2,Mr. Geo,happy,"Today, we're guessing all five shapes.",002_MrGeo_happy.mp3,2.58,d18b1ce5e0430a6b2314
+3,Mr. Geo,happy,It's called The Five Shape Party.,003_MrGeo_happy.mp3,2.01,7e7990d287668d609d37
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,"Guess the shapes, then we'll have a party!",005_MrGeo_happy.mp3,2.36,572975b2c2c4efd89e35
+6,Mr. Geo,curious,What shape is this?,006_MrGeo_curious.mp3,1.37,c43b7e5b3dd223b4c45f
+7,Mr. Geo,happy,"Bye-bye, circle!",007_MrGeo_happy.mp3,1.06,2ed4390db60b0375025a
+8,Mr. Geo,curious,What shape is this?,008_MrGeo_curious.mp3,1.37,c43b7e5b3dd223b4c45f
+9,Mr. Geo,happy,"Bye-bye, square!",009_MrGeo_happy.mp3,1.21,6faf33328a278ae3fd62
+10,Mr. Geo,curious,What shape is this?,010_MrGeo_curious.mp3,1.37,c43b7e5b3dd223b4c45f
+11,Mr. Geo,happy,"Bye-bye, triangle!",011_MrGeo_happy.mp3,1.21,e1e40e66aab326a36fed
+12,Mr. Geo,happy,Two more shapes!,012_MrGeo_happy.mp3,1.25,6191c5a45d4101bb3520
+13,Mr. Geo,curious,What shape is this?,013_MrGeo_curious.mp3,1.37,c43b7e5b3dd223b4c45f
+14,Mr. Geo,happy,"Bye-bye, star!",014_MrGeo_happy.mp3,1.1,01a939472bfd699a9c30
+15,Mr. Geo,curious,What shape is this?,015_MrGeo_curious.mp3,1.37,c43b7e5b3dd223b4c45f
+16,Mr. Geo,happy,"Bye-bye, heart!",016_MrGeo_happy.mp3,1.01,122d65c645269ce1cc96
+17,Mr. Geo,happy,Let's find the shapes!,017_MrGeo_happy.mp3,1.35,e95d5b9bc35620a41d8f
+18,Mr. Geo,curious,Which one is a circle?,018_MrGeo_curious.mp3,1.37,b12f150500a324f2c5f3
+19,Mr. Geo,curious,Which one is a square?,019_MrGeo_curious.mp3,1.44,fae58cc6897a2183390a
+20,Mr. Geo,curious,Which one is a triangle?,020_MrGeo_curious.mp3,1.46,8846b75c38463534aa0a
+21,Mr. Geo,curious,Which one is a star?,021_MrGeo_curious.mp3,1.39,2413541efeb64fc3fef4
+22,Mr. Geo,curious,Which one is a heart?,022_MrGeo_curious.mp3,1.22,74d2b2cf73b2de20a23e
+23,Mr. Geo,excited,Draw a circle in the air! Round and round!,023_MrGeo_excited.mp3,3.07,6032f67686f6448100b6
+24,Mr. Geo,excited,Draw a heart in the air!,024_MrGeo_excited.mp3,1.63,51d2a6c55888de7d318c
+25,Mr. Geo,excited,All five shapes together!,025_MrGeo_excited.mp3,1.88,b041c736826df63ac416
+26,Mr. Geo,kind,Which shape do you like best?,026_MrGeo_kind.mp3,1.62,df956cc3211a6d095c18
+27,Mr. Geo,cheer,Well done! You know five shapes!,027_MrGeo_cheer.mp3,2.8,27c83ff16e9fc24920ea
+28,Mr. Geo,happy,That's all our shapes. You were amazing!,028_MrGeo_happy.mp3,2.94,2ef6a916682f2b63b513
+29,Mr. Geo,laugh,"A very, very long shape! Bye-bye!",029_MrGeo_laugh.mp3,4.01,bf87f6566f042263adb2
+30,Kiki,excited,An ice cream shop! Yummy!,030_Kiki_excited.mp3,2.37,78e1aa07ced3b7566b89
+31,Kiki,curious,Here comes the first shape!,031_Kiki_curious.mp3,1.54,f96d1990260c807ef0ec
+32,Kiki,excited,Circle!,032_Kiki_excited.mp3,0.93,a2a3ad61417acc1b4260
+33,Kiki,excited,Square!,033_Kiki_excited.mp3,0.97,446b55df36fee91b0073
+34,Kiki,curious,What shape is next?,034_Kiki_curious.mp3,1.43,64256a697116cace16b6
+35,Kiki,excited,Triangle!,035_Kiki_excited.mp3,1.08,90b2ed369b4e593b6619
+36,Kiki,laugh,"Your head is a circle, but what shape is your neck?",036_Kiki_laugh.mp3,4.04,3b6b9548495196600692
+37,Toby1x,excited,Circle!,037_Toby1x_excited.mp3,0.91,dac3de5f03a424c1c29c
+38,Toby1x,curious,What shape is next?,038_Toby1x_curious.mp3,1.16,eb9721b7d2c3d09697d1
+39,Toby1x,excited,Square!,039_Toby1x_excited.mp3,0.85,c0d9510b5af17e74b19d
+40,Toby1x,excited,Triangle!,040_Toby1x_excited.mp3,1.0,bc8ca20674fec50ab837
+41,Mimi,curious,What shape is next?,041_Mimi_curious.mp3,1.33,4ae0e7904bb8f819a2a5
+42,Mimi,excited,Star!,042_Mimi_excited.mp3,0.9,6c25bae1d3233320d678
+43,Mimi,excited,Heart!,043_Mimi_excited.mp3,0.7,79e5303787a4b58b7c4e
+44,Bao Bao,excited,Star!,044_BaoBao_excited.mp3,1.06,86f542c72831b2d3672a
+45,Bao Bao,curious,What shape is next?,045_BaoBao_curious.mp3,1.52,8fd7ede3d3698f2914e2
+46,Bao Bao,excited,Heart!,046_BaoBao_excited.mp3,0.72,b3541a5323e2ebbc057b
+47,Fufu,excited,This one! Circle!,047_Fufu_excited.mp3,1.59,2161fa2125d8ea2f2881
+48,Fufu,excited,This one! Triangle!,048_Fufu_excited.mp3,1.79,fc083878c64c4f1e0454
+49,Fufu,excited,This one! Heart!,049_Fufu_excited.mp3,1.52,fbbb2a262e4aa6c1f344
+50,Fufu,happy,Circle!,050_Fufu_happy.mp3,0.86,71053c2bf4e9611e2890
+51,Fufu,happy,Square!,051_Fufu_happy.mp3,0.93,302f5bf8ba53d3b18a35
+52,Fufu,happy,Triangle!,052_Fufu_happy.mp3,1.03,2c9990169c15f143dae5
+53,Fufu,happy,Star!,053_Fufu_happy.mp3,0.9,711b66ddc243b1d60806
+54,Fufu,happy,Heart!,054_Fufu_happy.mp3,0.65,bf5695f55b44425df30f
+55,Ollie,excited,This one! Square!,055_Ollie_excited.mp3,1.61,18f8c5cead735af758ba
+56,Ollie,excited,This one! Star!,056_Ollie_excited.mp3,1.61,895648ceabe9b9946b5b
+57,Ollie,happy,Circle!,057_Ollie_happy.mp3,0.92,c9c9b9c8a1181b6bcd1a
+58,Ollie,happy,Square!,058_Ollie_happy.mp3,1.03,e984b2a9e376bc847e38
+59,Ollie,happy,Triangle!,059_Ollie_happy.mp3,1.05,7cdabf3776ecc8a7e3b6
+60,Ollie,happy,Star!,060_Ollie_happy.mp3,1.01,a1f41de0beecf9d7fa58
+61,Ollie,happy,Heart!,061_Ollie_happy.mp3,0.7,b8178818b8ab7ac292bd
+62,Ollie,laugh,Ollie likes the ones he can eat!,062_Ollie_laugh.mp3,2.78,0282deed4a1e6ad129f2

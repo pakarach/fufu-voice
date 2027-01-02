@@ -1,0 +1,63 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,surprised,Did I Invite You?,001_Kiki_surprised.mp3,1.26,6fd34d2c8d9204bd4112
+2,Kiki,sleepy,I have nothing to do today.,002_Kiki_sleepy.mp3,2.28,88fbdc8f0d33ea882aa7
+3,Kiki,surprised,Uh... here? Here for what?,003_Kiki_surprised.mp3,2.28,addf74686215c162999a
+4,Kiki,scared,The party. Oh! Yes! The party!,004_Kiki_scared.mp3,3.01,a247787bc157f09b8c60
+5,Kiki,whisper,I forgot all about it!,005_Kiki_whisper.mp3,1.86,0eb8135bdda90a0113c3
+6,Kiki,proud,Of course! Just wait there! And no peeking!,006_Kiki_proud.mp3,3.39,9248dcc6d4a5340e656b
+7,Kiki,scared,"What do I do? No snacks, no balloons, nothing at all!",007_Kiki_scared.mp3,4.73,61b58e7382ea08f30f91
+8,Kiki,excited,It's okay. I'll just make it up as I go!,008_Kiki_excited.mp3,2.65,1db3cbf83439185fda27
+9,Kiki,proud,Come on in! Welcome to the invisible party!,009_Kiki_proud.mp3,3.29,dec42e075709b92cc884
+10,Kiki,happy,Yes! Do you see the balloons? They're all over the ceiling!,010_Kiki_happy.mp3,4.01,79f31b06fb9c3d8de21e
+11,Kiki,proud,That's because they're invisible! It's working!,011_Kiki_proud.mp3,3.36,4a4a40167402bac6ea51
+12,Kiki,scared,"Um, yes! Invisible cake! A really big one!",012_Kiki_scared.mp3,4.03,038c5c96a86f4644753f
+13,Kiki,scared,"The game is, um, standing still.",013_Kiki_scared.mp3,2.86,55360ad2d79f28381299
+14,Kiki,scared,"There are so many more surprises! Just, um, wait!",014_Kiki_scared.mp3,3.94,71e34f19e51d38ea5ea5
+15,Kiki,sad,"Oh, no. There's nothing in here but one banana.",015_Kiki_sad.mp3,3.6,a38dc7f82480e2fc5f35
+16,Kiki,sad,"Mimi, Ollie, I have to tell you something.",016_Kiki_sad.mp3,3.51,f550e81842d558ac5d58
+17,Kiki,sorry,I forgot. I forgot I invited you. There are no invisible balloons.,017_Kiki_sorry.mp3,4.93,fee3b4af92887142e321
+18,Kiki,sorry,I was scared that you'd be sad if I told you.,018_Kiki_sorry.mp3,2.84,06c755d5fa94ba3010b0
+19,Kiki,curious,You're not mad?,019_Kiki_curious.mp3,1.1,118f2af72e37ea1cab5f
+20,Kiki,laugh,"Ha, ha! So we all forgot something!",020_Kiki_laugh.mp3,3.41,afdffc438520430e7fd8
+21,Kiki,excited,"Then let's make a party together, right now!",021_Kiki_excited.mp3,2.96,8c3daae1433c0deea952
+22,Kiki,happy,This is so much better than invisible cake!,022_Kiki_happy.mp3,2.72,7be00084e03b789d6228
+23,Kiki,excited,"Sure! Invisible balloons, go!",023_Kiki_excited.mp3,2.88,60c85ca5392aabf79c18
+24,Kiki,surprised,Toby! It's almost over!,024_Kiki_surprised.mp3,2.23,02d41dc57dc57f04dee0
+25,Kiki,laugh,"Ha, ha! Toby forgot, too!",025_Kiki_laugh.mp3,2.83,88ea78f8dad94bc61443
+26,Mimi,excited,Kiki! We're here!,026_Mimi_excited.mp3,1.51,0d151f5716f1365af50b
+27,Mimi,happy,You invited us! To the party at your house!,027_Mimi_happy.mp3,3.08,d7089737121a0be66c70
+28,Mimi,surprised,An invisible party?,028_Mimi_surprised.mp3,1.59,e9c630566ee2e58680d0
+29,Mimi,happy,"Oh, I get it! They're so pretty! They're all pink!",029_Mimi_happy.mp3,3.81,552719fbeedc84a92c51
+30,Mimi,curious,What game do we play next?,030_Mimi_curious.mp3,1.56,b979e82256c03ff0c708
+31,Mimi,sad,We've been standing for a long time.,031_Mimi_sad.mp3,2.37,26f77d83e672fb359846
+32,Mimi,whisper,"Ollie, Kiki is all sweaty.",032_Mimi_whisper.mp3,2.41,a0bbab0a893d40365fd4
+33,Mimi,whisper,"I think so, too.",033_Mimi_whisper.mp3,1.26,5950283a6300e831d284
+34,Mimi,kind,Only a little. Everybody forgets sometimes.,034_Mimi_kind.mp3,2.96,d873fb7e8d7a250ad438
+35,Mimi,laugh,"The truth is, I forgot your present at home!",035_Mimi_laugh.mp3,3.57,e25d00d45fdc44e910bb
+36,Mimi,excited,I'll teach you a dance!,036_Mimi_excited.mp3,1.43,c2568f075a49306f0a31
+37,Mimi,happy,But I liked the invisible balloons.,037_Mimi_happy.mp3,2.05,edc3375c00656941943d
+38,Mimi,excited,They're beautiful!,038_Mimi_excited.mp3,1.35,45660afe89d78c1ec7d8
+39,Ollie,happy,And I brought my empty tummy!,039_Ollie_happy.mp3,2.02,d895344515d2f0582e20
+40,Ollie,curious,Did you decorate yet?,040_Ollie_curious.mp3,1.16,040c494c2cfe493aa844
+41,Ollie,curious,I don't see any.,041_Ollie_curious.mp3,1.18,3ca2ef0e1ec425944532
+42,Ollie,happy,"So, is the food invisible, too?",042_Ollie_happy.mp3,2.2,02bb6578fab8b9c282d1
+43,Ollie,neutral,"Chomp, chomp. Hmm. It's very light.",043_Ollie_neutral.mp3,3.48,220968fb70a6473f2a7d
+44,Ollie,sad,My tummy is making noises. And they are not invisible.,044_Ollie_sad.mp3,4.49,bbf8601f5e47c7bbe906
+45,Ollie,whisper,I think Kiki forgot about the party.,045_Ollie_whisper.mp3,2.7,7332e85b568c9fec94f7
+46,Ollie,kind,It's better to say I forgot. Then we can help!,046_Ollie_kind.mp3,3.13,ac52c4cdd79378713c73
+47,Ollie,happy,Not mad. Just hungry.,047_Ollie_happy.mp3,1.98,319b48899db6b5838473
+48,Ollie,shy,And I went to the wrong house first.,048_Ollie_shy.mp3,2.28,d9d9403fb4108a39f22f
+49,Ollie,happy,One banana is just right for three.,049_Ollie_happy.mp3,2.71,14cd362555dedebb7e1b
+50,Ollie,happy,"Me, too. Can we have them back?",050_Ollie_happy.mp3,2.26,46a2daac12339f580c35
+51,Ollie,excited,They're beautiful!,051_Ollie_excited.mp3,1.46,7d4dcf1b5949a8906203
+52,Ollie,laugh,Come on in! There's still some invisible cake!,052_Ollie_laugh.mp3,3.75,05467a4b06374d241495
+53,Toby1x,excited,Kiki! I'm here for the party!,053_Toby1x_excited.mp3,1.75,b2b81e1b682a658c6b71
+54,Toby1x,surprised,What? I thought it was tomorrow! So I came one day early!,054_Toby1x_surprised.mp3,3.38,32875e1850f9c2e33b36
+55,Fufu,happy,"Today I learned to say I forgot. We don't have to pretend. When we tell our friends, they can help!",055_Fufu_happy.mp3,5.65,4ad008c723542001bcbe
+56,Fufu,happy,Let's open Fufu's sticker book!,056_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+57,Fufu,curious,"You ask your friends, will you come to my house? You...?",057_Fufu_curious.mp3,3.32,f707c5a8223936809c7e
+58,Fufu,neutral,Invite.,058_Fufu_neutral.mp3,0.75,ff8f6dc4d33822d02a94
+59,Fufu,curious,"You have no plan, so you think of one right now. You...?",059_Fufu_curious.mp3,3.88,8be46767ba12d5e29939
+60,Fufu,neutral,Make it up.,060_Fufu_neutral.mp3,0.8,85b6faaed5815043d4d5
+61,Fufu,curious,You don't remember. That's okay. Just...?,061_Fufu_curious.mp3,2.7,d049f6bbc345476eb70c
+62,Fufu,neutral,Say I forgot.,062_Fufu_neutral.mp3,1.04,c3ffe677650af08091de

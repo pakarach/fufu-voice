@@ -1,0 +1,70 @@
+no,character,emotion,text,file,seconds,hash
+1,Ollie,surprised,The Dough That Grew,001_Ollie_surprised.mp3,1.86,69241d0755e21af3d0ed
+2,Ollie,happy,Wow! It's so small and soft and cute!,002_Ollie_happy.mp3,3.84,f3b1c62bfbd318f3c79f
+3,Ollie,proud,Yes! I won't take my eyes off it.,003_Ollie_proud.mp3,2.81,37785fe56eb3d9035af8
+4,Ollie,whisper,"Hello, dough. My name is Ollie.",004_Ollie_whisper.mp3,2.74,3889fa86476372cef3bb
+5,Ollie,neutral,"Watching, watching, watching.",005_Ollie_neutral.mp3,2.87,18680c11de881706d5fd
+6,Ollie,surprised,Huh? It was smaller a minute ago.,006_Ollie_surprised.mp3,2.5,8404eb589fa7884cd563
+7,Ollie,scared,"Dough, why are you getting bigger?",007_Ollie_scared.mp3,2.29,47bd318744cf53af1e20
+8,Ollie,scared,I didn't do anything! I only looked!,008_Ollie_scared.mp3,2.56,e81ff24afdabb09b3a45
+9,Ollie,scared,"Fufu, it's terrible! I looked at the dough, and it grew!",009_Ollie_scared.mp3,4.76,4cac6e38f52378d5be21
+10,Ollie,scared,"You're right! Close your eyes, quick!",010_Ollie_scared.mp3,2.26,5fc67f024b4e6e46b12f
+11,Ollie,neutral,"Mine, too.",011_Ollie_neutral.mp3,0.96,12011510a1a917646e3e
+12,Ollie,neutral,"One, two, three. Open!",012_Ollie_neutral.mp3,3.1,51e3949dd8b632decd9a
+13,Ollie,surprised,It's even bigger!,013_Ollie_surprised.mp3,1.28,995eee59c2fe3b5e8021
+14,Ollie,sad,I know. It must have eaten something.,014_Ollie_sad.mp3,2.72,f7b54a7189d3a9804ea8
+15,Ollie,sad,"I told it, you're so small. So it wants to be big!",015_Ollie_sad.mp3,4.72,33f07f770d0d6b0650f5
+16,Ollie,whisper,Yes. There's no hurry to grow.,016_Ollie_whisper.mp3,2.86,5e1565a1934415fd8403
+17,Ollie,whisper,"Go to sleep, little dough. Go to sleep.",017_Ollie_whisper.mp3,3.01,c23167f5ac3042b0cc34
+18,Ollie,whisper,Shh. We're talking to the dough.,018_Ollie_whisper.mp3,2.42,7ed5ede42fb8507c5c45
+19,Ollie,scared,We can't! Auntie Bear said to just watch.,019_Ollie_scared.mp3,3.0,73fd983e1e8c70dfdd37
+20,Ollie,scared,"Oh, no! It's coming over the top! I ruined Auntie Bear's dough!",020_Ollie_scared.mp3,4.85,f43064eb61f16efbf42e
+21,Ollie,sorry,"Auntie Bear, I'm so sorry. The dough got big all by itself.",021_Ollie_sorry.mp3,5.3,2af0c277ad2005397d6b
+22,Ollie,sad,I really only watched it.,022_Ollie_sad.mp3,1.78,d8448fa5603479c30bee
+23,Ollie,surprised,What? It isn't ruined?,023_Ollie_surprised.mp3,1.94,75e9195f3adfbe105eef
+24,Ollie,shy,So I didn't do anything wrong.,024_Ollie_shy.mp3,2.29,8b14fa3041c2064df685
+25,Ollie,happy,And it's so soft. Just like when it was little.,025_Ollie_happy.mp3,3.58,3b3d8e63b415d42da11f
+26,Ollie,kind,"Come here. I'll teach you. Watching, watching, watching.",026_Ollie_kind.mp3,4.61,90787d68def57c4e0fba
+27,Ollie,happy,"Watching, watching, watching!",027_Ollie_happy.mp3,1.99,b61356b8a8a9b5c5b5f2
+28,Auntie Bear,happy,"Ollie, the dough is ready! Soon we'll bake some bread.",028_AuntieBear_happy.mp3,3.52,7b5e79d4f672c893bf1f
+29,Auntie Bear,kind,Will you watch it for me? I'm going to get some butter.,029_AuntieBear_kind.mp3,2.65,4206c84d868e045d7361
+30,Auntie Bear,happy,You don't have to do a thing. Just watch.,030_AuntieBear_happy.mp3,2.52,abd08be5da770a264be6
+31,Auntie Bear,happy,"I'm back, dears! How is it going?",031_AuntieBear_happy.mp3,2.28,a7d5fb278cdcf7ff17c3
+32,Auntie Bear,excited,"Oh, my! What a beautiful rise!",032_AuntieBear_excited.mp3,2.91,cd5a5f1e568709d7fc64
+33,Auntie Bear,laugh,"Not at all, dear. Dough is supposed to rise!",033_AuntieBear_laugh.mp3,3.77,bac5bf44b88558531830
+34,Auntie Bear,kind,"Yes. There is yeast in it. It puffs up the dough, a little at a time.",034_AuntieBear_kind.mp3,4.86,33f33175fbc58b385b84
+35,Auntie Bear,happy,Then you'd get bread as hard as a rock!,035_AuntieBear_happy.mp3,2.47,49b6a93d28c03d783839
+36,Auntie Bear,kind,You did it just right. Waiting and watching is the hardest job of all.,036_AuntieBear_kind.mp3,5.09,a7c2490d680c8c0508ec
+37,Auntie Bear,happy,"Here it is! Nice, warm bread!",037_AuntieBear_happy.mp3,2.71,8ba3cc0863cbf73d4a6d
+38,Auntie Bear,happy,It's still hot. Wait a little more.,038_AuntieBear_happy.mp3,2.37,4ae3d769f95c75bad914
+39,Fufu,happy,"Hi, Ollie! What are you doing?",039_Fufu_happy.mp3,1.79,f9006829a8922c8c421e
+40,Fufu,surprised,It grows when you look? Then don't look!,040_Fufu_surprised.mp3,2.79,8d53fa8d6b9ffbc445f2
+41,Fufu,neutral,They're closed.,041_Fufu_neutral.mp3,0.96,f1a14afea21268cc696d
+42,Fufu,curious,Can we open them now?,042_Fufu_curious.mp3,1.19,243b5a8e04fd7312a67a
+43,Fufu,surprised,It's even bigger!,043_Fufu_surprised.mp3,1.26,d0d1417b02f3f3dc80fb
+44,Fufu,scared,It grows when we look. It grows when we don't!,044_Fufu_scared.mp3,3.2,baf371b883f43653ccfa
+45,Fufu,curious,Eaten what?,045_Fufu_curious.mp3,0.96,34d9d3f524af92ecd46e
+46,Fufu,whisper,"Then tell it something else. Dear dough, small is cute, too.",046_Fufu_whisper.mp3,4.5,8827ed429d8263d545c2
+47,Fufu,happy,Let's sing it to sleep. Then it might stop growing.,047_Fufu_happy.mp3,2.88,05c8b45bba44a5722ccc
+48,Fufu,surprised,Wait! Babies grow when they sleep!,048_Fufu_surprised.mp3,2.58,29a28f03e305cc80f1e8
+49,Fufu,scared,It doesn't say anything. It just keeps growing!,049_Fufu_scared.mp3,3.01,abce74c9e5004187563d
+50,Fufu,surprised,It was meant to grow?,050_Fufu_surprised.mp3,1.43,80c6dcddb5ac01ea12ec
+51,Fufu,excited,It's huge!,051_Fufu_excited.mp3,1.25,034584cbeeaf770f3a07
+52,Fufu,happy,"Watching, watching, watching!",052_Fufu_happy.mp3,1.94,502d1738fb7734bb53db
+53,Fufu,happy,"Today I learned about being impatient. Some things take time. If you wait, they turn out soft and fluffy!",053_Fufu_happy.mp3,6.73,17a110684fe191b97062
+54,Fufu,happy,Let's open Fufu's sticker book!,054_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+55,Fufu,curious,"It's soft and squishy. You bake it, and it turns into bread. It's...?",055_Fufu_curious.mp3,4.9,5b2827425fc451200972
+56,Fufu,neutral,Dough.,056_Fufu_neutral.mp3,0.62,270485217329f62e9db1
+57,Fufu,curious,The little dough slowly gets bigger and bigger. Dough can...?,057_Fufu_curious.mp3,4.59,79c3e7b916028b35b3c2
+58,Fufu,neutral,Rise.,058_Fufu_neutral.mp3,0.84,5376cc4f3eb4cb7b1a13
+59,Fufu,curious,You want it right now! You just can't wait! You are...?,059_Fufu_curious.mp3,3.96,487a617dbd49c2f111f8
+60,Fufu,neutral,Impatient.,060_Fufu_neutral.mp3,0.94,8bb722ba5a68d0f32641
+61,Kiki,excited,"Mmm, it smells so good! Is there any bread?",061_Kiki_excited.mp3,3.5,f6af4c2ee978a4374a4c
+62,Kiki,laugh,Talking to the dough? What does it say?,062_Kiki_laugh.mp3,3.23,4e0150d00ca858e07a60
+63,Kiki,excited,Then let's bake it right now! I'm hungry!,063_Kiki_excited.mp3,3.09,183ea40b4dd811a96cb1
+64,Kiki,sad,But I'm impatient! And so is my tummy!,064_Kiki_sad.mp3,3.25,15ce7cd03be67caddcbf
+65,Kiki,curious,What if we baked it when it was still small?,065_Kiki_curious.mp3,2.38,c73796d6fa3b4a911943
+66,Kiki,shy,I'm glad nobody listened to me.,066_Kiki_shy.mp3,2.23,21e14c6cd105222fd5cb
+67,Kiki,excited,Can we eat it now?,067_Kiki_excited.mp3,1.25,e3cf469dfd18841b02a1
+68,Kiki,sad,Wait again?,068_Kiki_sad.mp3,1.22,6ddc31f952e9a485eb96
+69,Kiki,happy,"Watching, watching, watching!",069_Kiki_happy.mp3,2.07,4b3a2c71e1784530fc31

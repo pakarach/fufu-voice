@@ -1,8 +1,8 @@
 {
  "project": "beep-1-en",
  "lines": 66,
- "generated": 39,
- "cached": 27,
+ "generated": 0,
+ "cached": 66,
  "errors": [],
  "warnings": [],
  "model": "s3-pro"

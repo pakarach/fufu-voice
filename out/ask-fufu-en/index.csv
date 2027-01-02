@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,Reporter Fufu Has a Question,001_Fufu_excited.mp3,2.01,0fbd9bb9021243b693c8
+2,Fufu,excited,Today I'm a reporter! I'm going to interview all my friends!,002_Fufu_excited.mp3,3.72,44efc8605e8e925591d5
+3,Fufu,neutral,First question. What's your favorite food?,003_Fufu_neutral.mp3,2.29,5e433f56baadecac65db
+4,Fufu,excited,Great! Next question! What's your favorite color?,004_Fufu_excited.mp3,2.94,9e986a8f3d17a2dddf31
+5,Fufu,excited,Wonderful! Thank you! The interview is over!,005_Fufu_excited.mp3,3.2,ce6ff382f8b6c8e58c10
+6,Fufu,proud,"One news story, all done. I'm so good at this!",006_Fufu_proud.mp3,3.66,85b0f55d3c6292bd7b8f
+7,Fufu,excited,Kiki! Reporter Fufu here! What did you do today?,007_Fufu_excited.mp3,3.48,c81ab8e97bbb15650a07
+8,Fufu,excited,Amazing! Next question! What's your favorite day?,008_Fufu_excited.mp3,3.51,0ff7b4e76554c5ccdbe5
+9,Fufu,excited,Thank you! Next!,009_Fufu_excited.mp3,1.59,d145c7c83751193af631
+10,Fufu,excited,"Great! Ollie, how heavy are you?",010_Fufu_excited.mp3,2.28,6c4dc521a75932ed866d
+11,Fufu,excited,Next question! Are those big ears hot?,011_Fufu_excited.mp3,2.89,e0ca5665fae1d999b2fb
+12,Fufu,proud,"It's time for the news! Come and listen, everyone!",012_Fufu_proud.mp3,2.83,8a15b6782b405383aae0
+13,Fufu,excited,Our first story! Bao Bao likes mushroom soup when...,013_Fufu_excited.mp3,3.58,b7bf0633394db864495e
+14,Fufu,curious,When what?,014_Fufu_curious.mp3,0.89,d39be16a25458ac99759
+15,Fufu,scared,"Our second story! Kiki found a nest, and inside there was... um...",015_Fufu_scared.mp3,5.01,034afbef8b3a0ad52d02
+16,Fufu,scared,A shoe?,016_Fufu_scared.mp3,0.93,328c236f585c14105dfc
+17,Fufu,sad,All my stories are only half a story.,017_Fufu_sad.mp3,2.57,1c85df3c266bff712090
+18,Fufu,shy,"While you were answering, I was busy thinking of what to ask next.",018_Fufu_shy.mp3,4.1,2ffd5f90a457bf7dadf2
+19,Fufu,sad,So I never heard what you said.,019_Fufu_sad.mp3,1.87,39b8c28738cedd350a0b
+20,Fufu,curious,Only one? Is that enough for the news?,020_Fufu_curious.mp3,2.52,db3049a9eea9602b42b1
+21,Fufu,neutral,"Bao Bao, what's your favorite food?",021_Fufu_neutral.mp3,1.85,f1341e47305e64dd81c0
+22,Fufu,surprised,Wow. That's so much better than I thought.,022_Fufu_surprised.mp3,2.91,7464383cb22b7450578f
+23,Fufu,curious,"Kiki, what was in the nest?",023_Fufu_curious.mp3,1.93,83bbe6af3f43ffc34224
+24,Fufu,laugh,"Ha, ha! You helped build a house and didn't even know it!",024_Fufu_laugh.mp3,4.01,a00699795b3a5e9d67e0
+25,Fufu,kind,"Ollie, I'm sorry. What did you want to tell me?",025_Fufu_kind.mp3,2.74,ece2211d7affe7c70137
+26,Fufu,whisper,I'm listening. No hurry.,026_Fufu_whisper.mp3,2.06,531d4600d403a5ae9a90
+27,Fufu,surprised,One whole year?,027_Fufu_surprised.mp3,1.54,d1949ee5053d83b53986
+28,Fufu,shy,And did I wait for the answer?,028_Fufu_shy.mp3,1.95,c572caa6e18f2626fc76
+29,Fufu,excited,This is the biggest news of the day!,029_Fufu_excited.mp3,2.28,dede7749828c4f1a10ef
+30,Fufu,happy,I don't know yet. I'll have to wait and listen.,030_Fufu_happy.mp3,2.38,9c96b8adb4805497c21b
+31,Fufu,excited,That's the news!,031_Fufu_excited.mp3,1.2,371acbbd3c9a4f952970
+32,Fufu,happy,"Today I learned that one question is enough, if you listen to the answer. The best part comes at the end!",032_Fufu_happy.mp3,5.62,605da5c16cd2db5c7612
+33,Fufu,happy,Let's open Fufu's sticker book!,033_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+34,Fufu,curious,"A reporter asks, and someone answers. It's an...?",034_Fufu_curious.mp3,3.08,46df36e6eecdd8fa3386
+35,Fufu,neutral,Interview.,035_Fufu_neutral.mp3,0.79,abfcc35f5e1bfa1cfde4
+36,Fufu,curious,"This one is done, and here comes another one. It's the...?",036_Fufu_curious.mp3,3.14,9995f5988bb96ec75363
+37,Fufu,neutral,Next question.,037_Fufu_neutral.mp3,0.99,46d3ac048a5e77f8c490
+38,Fufu,curious,"After you ask, don't talk yet. Be quiet, and...?",038_Fufu_curious.mp3,3.49,d7642c33f64bfa116c89
+39,Fufu,neutral,Listen to the answer.,039_Fufu_neutral.mp3,1.16,6052992a1c410f9263bc
+40,Bao Bao,happy,Great! I want to be on the news!,040_BaoBao_happy.mp3,2.56,e6cb0349b628b6fba176
+41,Bao Bao,happy,I love the mushroom soup my mom makes when...,041_BaoBao_happy.mp3,2.85,7c849ffda531a7f54db2
+42,Bao Bao,curious,"Um, green. Because it looks like...",042_BaoBao_curious.mp3,3.1,789668a1b055eddae8d5
+43,Bao Bao,surprised,What? It's over?,043_BaoBao_surprised.mp3,1.94,082c0bf1b37008605c4f
+44,Bao Bao,neutral,You didn't listen.,044_BaoBao_neutral.mp3,1.62,acca62003bad36c54419
+45,Bao Bao,curious,"Fufu, why do you always rush to the next question?",045_BaoBao_curious.mp3,3.85,70b05eb38d46ef67ec74
+46,Bao Bao,kind,Try again. Just one question.,046_BaoBao_kind.mp3,2.72,6f43b8f303cb0783f658
+47,Bao Bao,happy,"It is, if you listen to the answer.",047_BaoBao_happy.mp3,2.52,af80c67206aeee866690
+48,Bao Bao,happy,The mushroom soup my mom makes when I'm sick.,048_BaoBao_happy.mp3,3.0,5d1b4ce8f8bc6e54af13
+49,Bao Bao,kind,She blows on every spoonful. That's why I love it the most.,049_BaoBao_kind.mp3,4.69,ae60ac3b0deda8dad8ae
+50,Bao Bao,excited,That's the news!,050_BaoBao_excited.mp3,1.35,8f205e8e2274827e6df7
+51,Kiki,excited,"I climbed a tree and found a nest! And inside the nest, there was...",051_Kiki_excited.mp3,4.31,748b40b0934428796062
+52,Kiki,surprised,Wait. I didn't tell you what was inside.,052_Kiki_surprised.mp3,2.55,adc62470bc2c5e9c0da4
+53,Kiki,angry,What kind of reporter is that?,053_Kiki_angry.mp3,1.86,cce0baeb3cfda068d6a8
+54,Kiki,neutral,"Go on, reporter. What was in there?",054_Kiki_neutral.mp3,2.16,7f2e2e110cf073bb32a9
+55,Kiki,laugh,No!,055_Kiki_laugh.mp3,1.48,98d0f46d7fd979da7d4f
+56,Kiki,neutral,"I do that, too, when I'm waiting to talk about me.",056_Kiki_neutral.mp3,2.8,bda7fe246ac0c3b1235d
+57,Kiki,excited,"Three eggs, and some of my own hair! The bird used it to make the nest!",057_Kiki_excited.mp3,5.05,8ad54b889f51194d39d4
+58,Kiki,excited,"Reporter Fufu, what's the news for tomorrow?",058_Kiki_excited.mp3,3.03,27b41bb4890a7acad9b4
+59,Kiki,excited,That's the news!,059_Kiki_excited.mp3,1.35,75889eaeb9fc2114df13
+60,Ollie,neutral,"Fufu, I have some news. It's something important.",060_Ollie_neutral.mp3,3.54,d80db16c53e0a51a6eb5
+61,Ollie,shy,"Um, that's not what I wanted to tell you.",061_Ollie_shy.mp3,2.77,18101d3ae8696a42c92e
+62,Ollie,sad,Never mind.,062_Ollie_sad.mp3,1.16,0ab966b3bcd2280fc6a9
+63,Ollie,shy,I wanted to tell you that today...,063_Ollie_shy.mp3,2.4,2bcaee2f050144bc4363
+64,Ollie,happy,Today is one whole year since I met you.,064_Ollie_happy.mp3,3.03,563f8e31fbf75cd22db5
+65,Ollie,happy,"That day, you asked me just one question. Do you want to play?",065_Ollie_happy.mp3,4.61,42df353fe5a0fcb00e3e
+66,Ollie,kind,"You did. You waited a long time, because I was slow to answer.",066_Ollie_kind.mp3,4.81,a3b2bd5d6263fe547bb6
+67,Ollie,excited,That's the news!,067_Ollie_excited.mp3,1.3,682b6ea2f712aac41f5a

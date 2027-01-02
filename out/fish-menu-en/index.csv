@@ -1,0 +1,67 @@
+no,character,emotion,text,file,seconds,hash
+1,Bao Bao,happy,Bao Bao's Yummy Fish,001_BaoBao_happy.mp3,2.0,551a7d77508fe721844c
+2,Bao Bao,happy,Hello! Today I'm your tour guide. I'll show you the fish!,002_BaoBao_happy.mp3,4.35,ecaf30fae5c0f6939dae
+3,Bao Bao,happy,"First, the orange one with white stripes. This is the orange candy fish!",003_BaoBao_happy.mp3,5.34,3c600fea09dcdb63e8e3
+4,Bao Bao,happy,"Next, that round one over there. That's the donut fish.",004_BaoBao_happy.mp3,3.96,5ca9245e83a78f83978c
+5,Bao Bao,happy,And that long one is the noodle fish.,005_BaoBao_happy.mp3,2.62,33db6b233b3be807278a
+6,Bao Bao,excited,This way! Look at the jellyfish. I call them floating pudding.,006_BaoBao_excited.mp3,4.69,6e9e3914779f306f8e3d
+7,Bao Bao,happy,And that is coral. Broccoli flavor.,007_BaoBao_happy.mp3,3.17,5e8590e24abef337926b
+8,Bao Bao,shy,"Well, I was so excited that I forgot.",008_BaoBao_shy.mp3,3.35,3dc38ca4c3f3848a10aa
+9,Bao Bao,proud,A good tour guide works first and eats later.,009_BaoBao_proud.mp3,3.57,b9074193693fd9bd6d07
+10,Bao Bao,curious,Oh? This little fish is hiding behind the seaweed.,010_BaoBao_curious.mp3,3.68,476fcfefcfef34fc0fb2
+11,Bao Bao,happy,"Hello there, little bun fish.",011_BaoBao_happy.mp3,2.21,d1d9af13860f781b08de
+12,Bao Bao,sad,It swam away.,012_BaoBao_sad.mp3,1.57,b655fc18757f8fd15b23
+13,Bao Bao,curious,But bun fish is the best name ever!,013_BaoBao_curious.mp3,2.94,0fa57fad5c0df461ac19
+14,Bao Bao,surprised,"Oh, no. Did I scare it?",014_BaoBao_surprised.mp3,2.29,a3138e2e4062a5e8d286
+15,Bao Bao,sad,I wasn't going to eat it. I was being nice!,015_BaoBao_sad.mp3,3.63,79e1028b2e981de0a55f
+16,Bao Bao,sad,Yes. But the fish doesn't know that.,016_BaoBao_sad.mp3,3.16,6ea84aa5b763772b33be
+17,Bao Bao,curious,Where can we find a real name?,017_BaoBao_curious.mp3,2.21,de8333acd481d614ae12
+18,Bao Bao,curious,Pufferfish.,018_BaoBao_curious.mp3,1.19,0aaf61d7873d33908441
+19,Bao Bao,surprised,It gets round like a bun because it's scared?,019_BaoBao_surprised.mp3,3.05,669f51a10f6def03ae22
+20,Bao Bao,sorry,"I'm sorry, little pufferfish.",020_BaoBao_sorry.mp3,2.3,7b5aac4beb7342adb14c
+21,Bao Bao,happy,"Hello, pufferfish. You have a very nice real name.",021_BaoBao_happy.mp3,4.07,42a9b47f6cf6d464b66a
+22,Bao Bao,excited,"Let's start again! A new tour, with real names!",022_BaoBao_excited.mp3,3.9,2bd7d2a9f180905a37d8
+23,Bao Bao,surprised,Wow! That one is so big!,023_BaoBao_surprised.mp3,3.03,290d312f5b624edd290b
+24,Bao Bao,happy,"Hello, whale! I will not call you a giant loaf of bread.",024_BaoBao_happy.mp3,4.31,204654d4f7289042e496
+25,Bao Bao,shy,Only a little.,025_BaoBao_shy.mp3,1.3,4ea613b4f41f4819225c
+26,Bao Bao,laugh,"No, that's my tummy. I'm hungry now.",026_BaoBao_laugh.mp3,3.97,c09e1a5470eee4be8a2a
+27,Bao Bao,curious,What should we eat?,027_BaoBao_curious.mp3,1.21,e558f23e1290f640ee6e
+28,Bao Bao,laugh,Then let's have a real bun! And that's its real name!,028_BaoBao_laugh.mp3,4.98,6300793227be1ae798e0
+29,Kiki,excited,"Lead the way, tour guide!",029_Kiki_excited.mp3,1.72,9ed99f81f3a687b3af96
+30,Kiki,curious,Donut fish? I've never heard of it.,030_Kiki_curious.mp3,2.51,d56ffcc6e04b056d759e
+31,Kiki,whisper,"Ollie, is he hungry?",031_Kiki_whisper.mp3,1.66,061d4570a27dc8e628b7
+32,Kiki,laugh,"Ha, ha! Floating pudding! They really do look like it!",032_Kiki_laugh.mp3,4.42,c72994ffb194f4af97f1
+33,Kiki,curious,"Bao Bao, did you eat breakfast today?",033_Kiki_curious.mp3,2.22,2f7a04916863271478bc
+34,Kiki,laugh,I can't believe it! Bao Bao forgot food!,034_Kiki_laugh.mp3,3.71,e3b9ed63c57860ffcfc4
+35,Kiki,whisper,His tummy sounds like a whale.,035_Kiki_whisper.mp3,2.12,9411cdc8a153054f4321
+36,Kiki,curious,Maybe it doesn't like that name.,036_Kiki_curious.mp3,1.87,cf2fe581f3da0f4c59fa
+37,Kiki,kind,"For you, food is the nicest thing in the world.",037_Kiki_kind.mp3,3.35,16af48ad6777a2b393f0
+38,Kiki,surprised,Look! It's coming back!,038_Kiki_surprised.mp3,1.88,9ccd3da52ce632bc418c
+39,Kiki,kind,Everybody likes to be called by their own name.,039_Kiki_kind.mp3,2.65,9df3e2d901f126750a22
+40,Kiki,happy,And the noodle is really a garden eel!,040_Kiki_happy.mp3,2.65,c310da130aa47b370b6d
+41,Kiki,laugh,"Ha, ha! But you thought about it!",041_Kiki_laugh.mp3,2.66,34ee8af02ad9013211e7
+42,Kiki,curious,Huh? Is that the whale singing?,042_Kiki_curious.mp3,2.19,b2f15df533eaf4ebdb1f
+43,Kiki,laugh,Anything but fish!,043_Kiki_laugh.mp3,2.23,33f08b9291ce7591635c
+44,Ollie,happy,I want to meet every single fish!,044_Ollie_happy.mp3,2.37,06218b835cb11aca51d5
+45,Ollie,happy,What a cute name!,045_Ollie_happy.mp3,1.59,d35ad47db63f86813d63
+46,Ollie,whisper,"I think so, too.",046_Ollie_whisper.mp3,1.37,6825e004d31e925037f5
+47,Ollie,shy,"Now I want some pudding, too.",047_Ollie_shy.mp3,2.24,dec0cf9df58a54969037
+48,Ollie,surprised,What? You forgot to eat?,048_Ollie_surprised.mp3,2.13,4b48e5c925ca991db939
+49,Ollie,neutral,Let me think like a fish. Somebody looks at me and calls me food...,049_Ollie_neutral.mp3,4.66,262e23d3b7856c99e1c8
+50,Ollie,scared,"I would swim away, too!",050_Ollie_scared.mp3,1.69,e7c16bc4025617e384c0
+51,Ollie,kind,Then let's find out its real name.,051_Ollie_kind.mp3,1.99,68bb9356075aab6a5e37
+52,Ollie,happy,It's right here on the sign. I'll read it for you.,052_Ollie_happy.mp3,2.63,e3c543c6939a175f59d9
+53,Ollie,neutral,This one is called a pufferfish.,053_Ollie_neutral.mp3,2.05,42b3d6e48a42bb73f89c
+54,Ollie,neutral,"When it gets scared, it puffs up like a ball. It's a very shy fish.",054_Ollie_neutral.mp3,4.67,5e8f0f9a70ea6b3e3941
+55,Ollie,happy,It's smiling at you!,055_Ollie_happy.mp3,1.57,53d03c6615097c0e1d23
+56,Ollie,happy,The orange one with white stripes is a clownfish.,056_Ollie_happy.mp3,3.15,5b54d04cf15f990d50e5
+57,Ollie,excited,"A whale! A big, friendly whale!",057_Ollie_excited.mp3,3.44,5c70fa6d3f58e1027648
+58,Ollie,happy,The tour guide has finished his work. Let's go and eat!,058_Ollie_happy.mp3,3.16,72b5bf87e92a8e9a11d9
+59,Fufu,happy,"Today I learned about a real name. When we call our friends by their real names, they want to come closer!",059_Fufu_happy.mp3,5.66,977eb80e7b809c880a59
+60,Fufu,happy,Let's open Fufu's sticker book!,060_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+61,Fufu,curious,"Your tummy goes grrr, and you want to eat. You are...?",061_Fufu_curious.mp3,4.11,245f1d09266560120838
+62,Fufu,neutral,Hungry.,062_Fufu_neutral.mp3,0.8,473367a2407096d57b11
+63,Fufu,curious,This person walks in front and tells us about everything we see. A...?,063_Fufu_curious.mp3,4.44,529d7f30b2b9112a402e
+64,Fufu,neutral,Tour guide.,064_Fufu_neutral.mp3,0.86,285141245d165883bacc
+65,Fufu,curious,It's not a name we made up. It's what you are really called. Your...?,065_Fufu_curious.mp3,4.03,6d61333bb8c86f3ce550
+66,Fufu,neutral,Real name.,066_Fufu_neutral.mp3,0.85,db95d1907f94756f7d3c

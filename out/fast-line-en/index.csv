@@ -1,0 +1,69 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby and the Fastest Line,001_Toby1x_excited.mp3,1.9,d6cd26d7ec2d9312c3f4
+2,Toby1x,excited,"Race you! Look, there are two checkout lines!",002_Toby1x_excited.mp3,2.69,958175f680a1bc0f238e
+3,Toby1x,proud,I'll take that one. It's faster for sure!,003_Toby1x_proud.mp3,2.24,e57389578032e4273947
+4,Toby1x,excited,"I'll get there before Bao Bao, and then I'll wave!",004_Toby1x_excited.mp3,2.19,09414b2aa341a2630ee1
+5,Toby1x,curious,"Hey, why isn't my line moving?",005_Toby1x_curious.mp3,1.66,50a88285b930d43449f6
+6,Toby1x,surprised,Bao Bao's line moved! One whole step!,006_Toby1x_surprised.mp3,2.31,cfc4f3347b55e98e172c
+7,Toby1x,excited,Then I'm going to that line!,007_Toby1x_excited.mp3,1.55,81bf901642dce5290a18
+8,Toby1x,happy,That's fine. This line is fast.,008_Toby1x_happy.mp3,1.76,ec9327c3fc62453cc6a4
+9,Toby1x,surprised,What? Now that line moved! The one in front of me is already paying!,009_Toby1x_surprised.mp3,4.03,4e689870125e072aaa96
+10,Toby1x,excited,I'm going back!,010_Toby1x_excited.mp3,1.06,906a7b616175c5cb2370
+11,Toby1x,scared,"Because whatever line I'm in, it's always the slow one!",011_Toby1x_scared.mp3,3.17,3903409c9cf5a36ab024
+12,Toby1x,sad,Six times. And I'm still at the very end.,012_Toby1x_sad.mp3,3.57,007bac91d6b778821d07
+13,Toby1x,surprised,What? You didn't even hurry! How did you get so far?,013_Toby1x_surprised.mp3,3.49,e75fe982dd9e97c53666
+14,Toby1x,sad,"I ran and ran, and I didn't get anywhere.",014_Toby1x_sad.mp3,2.95,f22046315a285e66d74d
+15,Toby1x,scared,But what if I picked the wrong line?,015_Toby1x_scared.mp3,1.83,3c2c20116a139b967d38
+16,Toby1x,sad,But waiting is so boring.,016_Toby1x_sad.mp3,2.05,3ff4490088cef18fba9c
+17,Toby1x,curious,How do you play?,017_Toby1x_curious.mp3,0.86,bfbe7c32823c331ebc71
+18,Toby1x,excited,She's going to make a honey cake!,018_Toby1x_excited.mp3,1.68,5d9544076c8f22b1450e
+19,Toby1x,curious,"And up there, someone has ten carrots.",019_Toby1x_curious.mp3,2.47,d26c01b32fb245935627
+20,Toby1x,excited,"Hoppy, the mail carrier!",020_Toby1x_excited.mp3,1.58,27fa7477225e329be688
+21,Toby1x,happy,"Next one, next one! Soap, and a rubber duck!",021_Toby1x_happy.mp3,3.08,4311b53278ef6757f8b5
+22,Toby1x,laugh,Auntie Bear takes a bath with a rubber duck!,022_Toby1x_laugh.mp3,2.99,e05de148df4f1af4ce75
+23,Toby1x,whisper,"Fufu, shh. I'm guessing a basket.",023_Toby1x_whisper.mp3,2.81,579a0eb09e1c0a61e41d
+24,Toby1x,sad,"What, already? That was so fast! I'm not done guessing!",024_Toby1x_sad.mp3,4.01,6ff66f36faa63c061cdd
+25,Toby1x,surprised,It's the same line. Why is it fast now?,025_Toby1x_surprised.mp3,2.59,e861212fd2c4b03818d5
+26,Toby1x,happy,"When I'm patient, time goes faster. That's so funny.",026_Toby1x_happy.mp3,3.21,30ba20890e3acfb17f63
+27,Toby1x,kind,"You go first, ma'am. I'm not in a hurry.",027_Toby1x_kind.mp3,2.11,16c2a004812ed96365ce
+28,Toby1x,laugh,"Well, I want to guess what's in her basket, too!",028_Toby1x_laugh.mp3,2.77,b18067a110d1a909bc92
+29,Toby1x,excited,"Bananas, milk, and ice! It's a smoothie!",029_Toby1x_excited.mp3,2.81,7437e8f4db091cbdf8cb
+30,Toby1x,excited,Next one!,030_Toby1x_excited.mp3,0.83,e2ae8a960e5e58b2fa55
+31,Bao Bao,happy,We've got everything. Let's go and pay.,031_BaoBao_happy.mp3,2.81,62877468e3a0138ca392
+32,Bao Bao,neutral,"I'll stand in this one, behind Auntie Bear.",032_BaoBao_neutral.mp3,2.51,01062a2f3d8355abac88
+33,Bao Bao,happy,Okay. I'll be watching.,033_BaoBao_happy.mp3,2.0,70596ef8e99f45067e21
+34,Bao Bao,neutral,"Toby, you have to go to the back.",034_BaoBao_neutral.mp3,2.34,bc9f2c36a0b3807c1cd4
+35,Bao Bao,curious,"Toby, why do you switch back and forth?",035_BaoBao_curious.mp3,3.01,784546c9a5ac3390b8de
+36,Bao Bao,happy,There are only two ahead of me now.,036_BaoBao_happy.mp3,2.26,285e08b94bb615717d2a
+37,Bao Bao,neutral,I just stood here.,037_BaoBao_neutral.mp3,1.51,02783c721d7a3c870708
+38,Bao Bao,happy,It's not boring. I play Guess the Basket.,038_BaoBao_happy.mp3,3.36,9f4f80daa07017868cf1
+39,Bao Bao,whisper,"Look in Auntie Bear's basket. Flour, eggs, and honey.",039_BaoBao_whisper.mp3,4.87,3ddffcc8fd7d3548504b
+40,Bao Bao,happy,Who eats that many carrots?,040_BaoBao_happy.mp3,2.41,9c8d4ae87f6e04bf477d
+41,Bao Bao,laugh,Yes! You're even better at this than me!,041_BaoBao_laugh.mp3,4.04,4624af47c7375371c578
+42,Bao Bao,curious,Who takes a bath with a duck?,042_BaoBao_curious.mp3,2.19,5c7e165431ab5bf6fc84
+43,Bao Bao,neutral,"Toby, it's your turn.",043_BaoBao_neutral.mp3,1.64,ce15501f2029976f4c0d
+44,Bao Bao,laugh,"A minute ago, you said it was slow!",044_BaoBao_laugh.mp3,3.29,528968069dc0e656fffc
+45,Bao Bao,surprised,Toby is not in a hurry!,045_BaoBao_surprised.mp3,2.05,45a067a8acb11c07800d
+46,Bao Bao,excited,Next one!,046_BaoBao_excited.mp3,1.03,2a78fc6385f483256ebc
+47,Auntie Bear,kind,"No need to hurry, dear. Your turn will come.",047_AuntieBear_kind.mp3,2.87,8fb86fe53e5990178fbc
+48,Auntie Bear,curious,"Toby, dear, how many times have you switched?",048_AuntieBear_curious.mp3,2.76,e432235d5acd73feeb7a
+49,Auntie Bear,kind,"Every time you switch, you have to start all over again.",049_AuntieBear_kind.mp3,3.6,47a6f8dd070f4349b94a
+50,Auntie Bear,laugh,"I've been standing in lines all my life, and I've never met a wrong one.",050_AuntieBear_laugh.mp3,5.26,fdb791dcb64bd0e4775d
+51,Auntie Bear,happy,That's right! Very good!,051_AuntieBear_happy.mp3,1.99,875c7cd25f2a36b82840
+52,Auntie Bear,whisper,"That one is mine, too, dear. My second basket.",052_AuntieBear_whisper.mp3,3.6,c6f855f8d6567aff6d48
+53,Auntie Bear,shy,"Don't tell anyone, all right?",053_AuntieBear_shy.mp3,1.61,b96828d6707ec48c144b
+54,Auntie Bear,kind,"Because this time, you can be patient.",054_AuntieBear_kind.mp3,2.52,1f9a6243ed671fb30146
+55,Auntie Bear,happy,I'm going to write that on my calendar!,055_AuntieBear_happy.mp3,1.98,0952a644d2a333d462ca
+56,Fufu,happy,"Toby, Bao Bao, are you still here? I was waiting outside!",056_Fufu_happy.mp3,3.65,f3a4b1ae3285501cd360
+57,Fufu,surprised,Toby is standing still? In a line? Really?,057_Fufu_surprised.mp3,3.64,e86f01788a4774df06b6
+58,Fufu,curious,"Toby, that granny behind you has a heavy basket.",058_Fufu_curious.mp3,3.29,acbdb922c8dfd90284b1
+59,Fufu,laugh,I knew it!,059_Fufu_laugh.mp3,1.56,b0d10478ddd92999e4c4
+60,Fufu,excited,Next one!,060_Fufu_excited.mp3,0.92,676bbebdda9f79b3565c
+61,Fufu,happy,"Today I learned to be patient. If we play while we wait, our turn comes in no time!",061_Fufu_happy.mp3,5.04,dd2700cd1aad53d63ded
+62,Fufu,happy,Let's open Fufu's sticker book!,062_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+63,Fufu,curious,"You have your shopping, and now you stand and wait to pay. It's the...?",063_Fufu_curious.mp3,3.88,b8afaaad6d114bba0f6c
+64,Fufu,neutral,Checkout line.,064_Fufu_neutral.mp3,0.99,a18eed2bb2e5b77c6caf
+65,Fufu,curious,"This one, that one, and this one again. You...?",065_Fufu_curious.mp3,3.41,44e94d465bdab74ea46c
+66,Fufu,neutral,Switch back and forth.,066_Fufu_neutral.mp3,1.15,65051be974ccbd87082b
+67,Fufu,curious,You can wait without a fuss and without a hurry. You can...?,067_Fufu_curious.mp3,3.29,c6ed551139decba04105
+68,Fufu,neutral,Be patient.,068_Fufu_neutral.mp3,0.94,3166e5f21d6572516f7a

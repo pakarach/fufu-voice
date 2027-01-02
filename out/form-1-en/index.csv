@@ -1,0 +1,60 @@
+no,character,emotion,text,file,seconds,hash
+1,Mr. Geo,happy,Roly-Poly Circle,001_MrGeo_happy.mp3,1.63,f34e9f4c6701981d4fe1
+2,Mr. Geo,happy,"Today, we're learning about the circle.",002_MrGeo_happy.mp3,2.29,6950daf87c48a43ede31
+3,Mr. Geo,happy,It's called Roly-Poly Circle.,003_MrGeo_happy.mp3,2.09,fbc3400aa10b37cb3e71
+4,Mr. Geo,excited,Ready? Let's go and play!,004_MrGeo_excited.mp3,1.92,7a5224c5e03cf8cf303e
+5,Mr. Geo,happy,Today's star is the shape machine!,005_MrGeo_happy.mp3,2.37,fe8237200d2f8052c45c
+6,Mr. Geo,happy,It is round. No corners!,006_MrGeo_happy.mp3,2.4,105f76213e192be674f8
+7,Mr. Geo,kind,Say it with me! Circle!,007_MrGeo_kind.mp3,2.17,d698ca3db72bc1434cb1
+8,Mr. Geo,excited,Draw a circle in the air! Round and round!,008_MrGeo_excited.mp3,3.07,6032f67686f6448100b6
+9,Mr. Geo,happy,Let's see some circle things!,009_MrGeo_happy.mp3,1.68,d04d05f6b891813007da
+10,Mr. Geo,happy,The ball is a circle.,010_MrGeo_happy.mp3,1.69,fb0942cc79a527bba209
+11,Mr. Geo,happy,"Bye-bye, ball!",011_MrGeo_happy.mp3,1.01,229a30ddc9fcd2896a2f
+12,Mr. Geo,happy,The cookie is a circle.,012_MrGeo_happy.mp3,1.72,49112aeb8d5a14131d45
+13,Mr. Geo,happy,"Bye-bye, cookie!",013_MrGeo_happy.mp3,1.13,f15ef3c5178c4fec024b
+14,Mr. Geo,happy,The clock is a circle.,014_MrGeo_happy.mp3,1.64,aac85047fecb7674446f
+15,Mr. Geo,happy,"Bye-bye, clock!",015_MrGeo_happy.mp3,0.99,aff222532229bf60d5a4
+16,Mr. Geo,happy,The orange is a circle.,016_MrGeo_happy.mp3,1.64,ddb0ddf7cc96d58268af
+17,Mr. Geo,happy,"Bye-bye, orange!",017_MrGeo_happy.mp3,1.12,9f02d8788fe615c97465
+18,Mr. Geo,excited,Draw a circle in the air! Round and round!,018_MrGeo_excited.mp3,3.07,6032f67686f6448100b6
+19,Mr. Geo,curious,Which one is a circle?,019_MrGeo_curious.mp3,1.37,b12f150500a324f2c5f3
+20,Mr. Geo,curious,Which one is a circle?,020_MrGeo_curious.mp3,1.37,b12f150500a324f2c5f3
+21,Mr. Geo,curious,Which one is a circle?,021_MrGeo_curious.mp3,1.37,b12f150500a324f2c5f3
+22,Mr. Geo,curious,Which one is a circle?,022_MrGeo_curious.mp3,1.37,b12f150500a324f2c5f3
+23,Mr. Geo,curious,Look around you. Can you see a circle?,023_MrGeo_curious.mp3,2.28,20572a083503f4a1f179
+24,Mr. Geo,cheer,Well done! Now you know the circle!,024_MrGeo_cheer.mp3,2.69,b041b0e5b6d5cd0a9c69
+25,Mr. Geo,curious,What shape are my glasses?,025_MrGeo_curious.mp3,1.62,72ecaada069022c090d9
+26,Mr. Geo,laugh,You know my secret! Bye-bye!,026_MrGeo_laugh.mp3,3.17,ef665e94b6cf29e25a0a
+27,Fufu,excited,A movie theater! What are we watching?,027_Fufu_excited.mp3,2.49,ac851f683ee2ed336780
+28,Fufu,excited,A circle!,028_Fufu_excited.mp3,1.05,4f3c76d2aec7006da758
+29,Fufu,happy,We did it!,029_Fufu_happy.mp3,1.05,dd1b1922783a5a1bc00f
+30,Fufu,laugh,Two circles! For spotting snacks!,030_Fufu_laugh.mp3,3.32,d1c63cdd69ed13089521
+31,Kiki,curious,The machine is smiling! Who's inside?,031_Kiki_curious.mp3,2.76,925176a419888b425adf
+32,Kiki,excited,A circle!,032_Kiki_excited.mp3,1.12,8fdd496397845908148d
+33,Kiki,laugh,It is round like Bao Bao's tummy!,033_Kiki_laugh.mp3,3.0,81a7f826bcd76b552f58
+34,Kiki,happy,We did it!,034_Kiki_happy.mp3,1.12,954ed640ca5403cddc8b
+35,Bao Bao,curious,The machine is shaking! What is it?,035_BaoBao_curious.mp3,2.72,f48d7da853d2db27f347
+36,Bao Bao,excited,A ball!,036_BaoBao_excited.mp3,1.07,8435ee7914b5b7fb291a
+37,Bao Bao,excited,A cookie!,037_BaoBao_excited.mp3,1.1,f2f5552df5fda12d4165
+38,Bao Bao,happy,Circle!,038_BaoBao_happy.mp3,0.93,8070d29d5b1bdf6002aa
+39,Bao Bao,laugh,You can eat this circle!,039_BaoBao_laugh.mp3,2.58,d5a41fab8218e2d92b1b
+40,Bao Bao,curious,Is there one more?,040_BaoBao_curious.mp3,1.33,f37e53f6305458ee7719
+41,Bao Bao,excited,A clock!,041_BaoBao_excited.mp3,1.07,aa2906b13ecb64c4cf63
+42,Bao Bao,excited,An orange!,042_BaoBao_excited.mp3,1.28,26c1af4d73a63bb1fae6
+43,Bao Bao,happy,Circle!,043_BaoBao_happy.mp3,0.93,8070d29d5b1bdf6002aa
+44,Bao Bao,happy,It smells so fresh and yummy!,044_BaoBao_happy.mp3,2.64,7d98e4c671e3f07c2d96
+45,Mimi,excited,A ball!,045_Mimi_excited.mp3,0.96,9f13f67532a57e344e7b
+46,Mimi,happy,Circle!,046_Mimi_happy.mp3,0.85,648309383e48d8808020
+47,Mimi,laugh,It is rolling away! Catch it!,047_Mimi_laugh.mp3,3.0,e2a616dbab3388f64876
+48,Mimi,curious,Here comes another! What is it?,048_Mimi_curious.mp3,1.8,cc28ac3a167d96db173b
+49,Mimi,excited,A cookie!,049_Mimi_excited.mp3,0.99,44680289ecb1dc611d6a
+50,Mimi,excited,A clock!,050_Mimi_excited.mp3,0.93,46f76c827c7671742861
+51,Mimi,happy,Circle!,051_Mimi_happy.mp3,0.85,648309383e48d8808020
+52,Mimi,laugh,"Ring, ring! The movie is starting!",052_Mimi_laugh.mp3,2.95,c3640f79828ae34b3fe2
+53,Mimi,curious,The last one! What is it?,053_Mimi_curious.mp3,1.76,e1bcb7fb59c2827b660b
+54,Mimi,excited,An orange!,054_Mimi_excited.mp3,1.11,f57f7d48443a05055eb1
+55,Toby1x,excited,This one! Circle!,055_Toby1x_excited.mp3,1.54,faf8379927d7481c0b3a
+56,Toby1x,excited,This one! Circle!,056_Toby1x_excited.mp3,1.54,faf8379927d7481c0b3a
+57,Ollie,excited,This one! Circle!,057_Ollie_excited.mp3,1.47,1c4ff219c8dcd58b65fa
+58,Ollie,excited,This one! Circle!,058_Ollie_excited.mp3,1.47,1c4ff219c8dcd58b65fa
+59,Ollie,excited,Ollie sees a wheel. It is a circle!,059_Ollie_excited.mp3,2.96,12b751abea41cd21ba3e

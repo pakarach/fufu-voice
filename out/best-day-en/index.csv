@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Fufu,excited,The Best Day Ever,001_Fufu_excited.mp3,1.98,e1596f2ac9c082f09507
+2,Fufu,excited,This is the best day ever!,002_Fufu_excited.mp3,2.15,887fde4d7a43984b0811
+3,Fufu,happy,"Yesterday was the best, too.",003_Fufu_happy.mp3,1.9,98f33d5c9e91cca1f35b
+4,Fufu,happy,But rain makes puddles!,004_Fufu_happy.mp3,1.72,238304e3e77bbf19d36e
+5,Fufu,surprised,Really? Then which one is it?,005_Fufu_surprised.mp3,1.98,aef380452abe8223f1d5
+6,Fufu,excited,Yay! The best!,006_Fufu_excited.mp3,1.61,dbea7253455d0a312594
+7,Fufu,happy,We can look for things to put in it!,007_Fufu_happy.mp3,1.76,baf77b33c06e4731a977
+8,Fufu,happy,"That cloud looks like a bunny! Look, Kiki!",008_Fufu_happy.mp3,2.65,ed132cd9ec8048ac1fdc
+9,Fufu,whisper,It tickles! This is the best.,009_Fufu_whisper.mp3,2.51,cab6dfcf4f0436758215
+10,Fufu,surprised,Oh. But I think it's the best.,010_Fufu_surprised.mp3,2.3,ad5fb827f11e84a3e950
+11,Fufu,shy,"To tell the truth, I'm hungry, too.",011_Fufu_shy.mp3,2.58,bdd9aff18d5c024c8069
+12,Fufu,shy,And I'm sad about the snacks.,012_Fufu_shy.mp3,2.0,5b10a1e65243a8cfef6e
+13,Fufu,kind,"Every night, Mommy asks me, what was good today?",013_Fufu_kind.mp3,3.05,49f735c3c7c4b628db73
+14,Fufu,happy,So I save up little things to tell her.,014_Fufu_happy.mp3,2.05,464b55c96e90a01c96ed
+15,Fufu,happy,"This little is okay. One night, I told her about a button.",015_Fufu_happy.mp3,3.65,fc2bdea13be50ab4be06
+16,Fufu,proud,"A button that rolled away, and then rolled back!",016_Fufu_proud.mp3,2.93,61b852e018301e86914e
+17,Fufu,happy,I'll put in one bunny cloud.,017_Fufu_happy.mp3,1.82,b593ed59963e42b49a7a
+18,Fufu,kind,Just look around.,018_Fufu_kind.mp3,1.19,042f20e74bf57d1db9dd
+19,Fufu,laugh,But you said there can only be one!,019_Fufu_laugh.mp3,2.7,9dcd5f008e9dc2da3911
+20,Fufu,happy,The best day ever!,020_Fufu_happy.mp3,1.82,da17d0303f26613735f7
+21,Fufu,happy,"Today I learned about little things. Look around, and save some to tell your mommy at bedtime!",021_Fufu_happy.mp3,5.05,b1e94bf6af8e293ca175
+22,Fufu,happy,Let's open Fufu's sticker book!,022_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+23,Fufu,curious,"It's better than this one, and that one, and all of them. It's...?",023_Fufu_curious.mp3,3.96,6b2a94dfa59e45386311
+24,Fufu,neutral,The best.,024_Fufu_neutral.mp3,1.0,7073c162d0548c28285d
+25,Fufu,curious,"It has a handle, and it's full of snacks to eat on the grass. It's a...?",025_Fufu_curious.mp3,4.37,da8ccede4f52a8b96882
+26,Fufu,neutral,Picnic basket.,026_Fufu_neutral.mp3,1.16,05b48076b5e8f5705f6e
+27,Fufu,curious,A bunny cloud. Soft grass. A rolling button. They are all...?,027_Fufu_curious.mp3,5.39,e56bffce517ee10f3c7b
+28,Fufu,neutral,Little things.,028_Fufu_neutral.mp3,1.01,926dcd69d548fe1a1e2d
+29,Kiki,curious,That's what you said yesterday.,029_Kiki_curious.mp3,1.79,deedc20ec74e9a7b16de
+30,Kiki,neutral,You said it the day before. You even said it when it rained!,030_Kiki_neutral.mp3,3.77,cf0dcf0900ad432fb146
+31,Kiki,curious,There can only be one best day. Best means number one.,031_Kiki_curious.mp3,4.24,b44eace61b40a91909a1
+32,Kiki,proud,I'll help you find it. Let's give today some points!,032_Kiki_proud.mp3,3.35,13b3b7036ecde0664eab
+33,Kiki,neutral,A picnic. Five points.,033_Kiki_neutral.mp3,2.06,765e23e344aadb184c43
+34,Kiki,proud,"We're finding the best day. Sunshine, plus one!",034_Kiki_proud.mp3,3.87,526d9224d71902bc83a9
+35,Kiki,scared,The basket is empty? Minus ten!,035_Kiki_scared.mp3,2.98,39d4438c321b62a6c50e
+36,Kiki,sad,"Minus five more, because I'm hungry.",036_Kiki_sad.mp3,3.16,38e625b8b044ebdcf02a
+37,Kiki,sad,A cloud over the sun. Minus one.,037_Kiki_sad.mp3,3.08,776150d84f0baa742314
+38,Kiki,neutral,I can't look. I'm counting.,038_Kiki_neutral.mp3,2.07,439c14a7c6e7088e8168
+39,Kiki,neutral,A butterfly. Plus half a point.,039_Kiki_neutral.mp3,2.55,f4dc086e23cfc09a3e20
+40,Kiki,sad,Minus nine and a half. This is a very bad day.,040_Kiki_sad.mp3,4.16,5f28fe823423e166896e
+41,Kiki,angry,Why do you only see good things?,041_Kiki_angry.mp3,2.12,5b8ea41bc5ccc4d7864e
+42,Kiki,surprised,You are? Then why do you still say it's the best?,042_Kiki_surprised.mp3,3.38,11a7f8ea2bc2dcacbc48
+43,Kiki,curious,Just a button?,043_Kiki_curious.mp3,1.05,3cbeb509231be41a89a4
+44,Kiki,laugh,"Ha, ha! I wish I saw that!",044_Kiki_laugh.mp3,2.6,181a19685de9c83762e3
+45,Kiki,happy,Can you do that? Okay!,045_Kiki_happy.mp3,1.78,f122948c910bd35f7079
+46,Kiki,shy,What can I put in? I was too busy counting.,046_Kiki_shy.mp3,3.38,1b83b136e9dc6ce318bc
+47,Kiki,surprised,Oh! The grass is so soft under my feet.,047_Kiki_surprised.mp3,3.16,384b7f122b5fc6fbce1f
+48,Kiki,happy,And I have a friend on each side of me.,048_Kiki_happy.mp3,2.33,196a4746dd9fefce083e
+49,Kiki,excited,Plus a hundred! Oops. No more counting.,049_Kiki_excited.mp3,3.17,bc5365c6c10824d49944
+50,Kiki,happy,It was the best day ever!,050_Kiki_happy.mp3,2.15,924c2b0bba0d73384ce8
+51,Kiki,happy,There is only one. Today!,051_Kiki_happy.mp3,2.48,b47dcd3dfc32917d3290
+52,Kiki,happy,The best day ever!,052_Kiki_happy.mp3,1.85,d14faf1b8fe73706990e
+53,Mimi,happy,Picnic time! I brought the picnic basket!,053_Mimi_happy.mp3,2.72,411ec85616f9dd5eb25f
+54,Mimi,curious,"What are you doing, Kiki?",054_Mimi_curious.mp3,1.35,6363812fe66ccb0d9e42
+55,Mimi,sorry,"Um, everybody? I forgot to pack the snacks.",055_Mimi_sorry.mp3,3.71,84cba0b81d745eae3edf
+56,Mimi,happy,"There's a butterfly on your ear, Fufu!",056_Mimi_happy.mp3,2.4,1f781b5a2d98f3e8b900
+57,Mimi,curious,How many points is it now?,057_Mimi_curious.mp3,1.44,5bf596a65ecf3987470d
+58,Mimi,curious,How little?,058_Mimi_curious.mp3,0.79,2843f3ab1752921c3849
+59,Mimi,excited,Then let's fill the empty basket with little things!,059_Mimi_excited.mp3,2.78,376ff75e6f6109e57dca
+60,Mimi,happy,I'll put in the sound of the wind. Whoosh!,060_Mimi_happy.mp3,2.74,7b051deb5249e5077f33
+61,Mimi,kind,That one isn't little. That one is big.,061_Mimi_kind.mp3,2.72,9541d54cd24903024dfe
+62,Mimi,excited,My snacks! Thank you!,062_Mimi_excited.mp3,2.04,b5f7d50388033dff2091
+63,Mimi,happy,The best day ever!,063_Mimi_happy.mp3,1.73,9ebf88785d571ad9aabf
+64,Mommy Fufu,happy,Children! I found these snacks at Mimi's front door.,064_MommyFufu_happy.mp3,3.61,10e0a00e5e20ab4bac2a
+65,Mommy Fufu,kind,"And how was your day, everyone?",065_MommyFufu_kind.mp3,1.64,055a9b1cdef970ac4265

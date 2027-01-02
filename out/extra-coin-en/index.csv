@@ -1,0 +1,66 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,curious,One Coin Too Many,001_Toby1x_curious.mp3,1.49,89aa6fec545c9e2a5e5f
+2,Toby1x,excited,"Auntie Bear, I'd like to buy one apple, please!",002_Toby1x_excited.mp3,2.62,6b6d46ba470e0f6f6ee6
+3,Toby1x,proud,I have five coins. I saved them all by myself!,003_Toby1x_proud.mp3,3.09,f136695d24216f2ba557
+4,Toby1x,happy,"Thank you, Auntie Bear!",004_Toby1x_happy.mp3,1.22,dfcd34eedd9cae2441a7
+5,Toby1x,happy,"An apple! And I got change. One, two, three, four.",005_Toby1x_happy.mp3,4.21,4cdde7a74a8325989c43
+6,Toby1x,curious,Funny how?,006_Toby1x_curious.mp3,0.77,f4f1fb0de11fe1f917ae
+7,Toby1x,curious,"Let me count again. One, two, three, four. It's still four!",007_Toby1x_curious.mp3,5.23,d80ba679328bf37f6338
+8,Toby1x,excited,Maybe my coins had a baby!,008_Toby1x_excited.mp3,1.75,439663413bd251c01093
+9,Toby1x,excited,So I got a free coin?,009_Toby1x_excited.mp3,1.4,dd2a663bb41e399851c9
+10,Toby1x,happy,What should I buy? Candy? Stickers? A balloon?,010_Toby1x_happy.mp3,3.08,0297931c329904c63257
+11,Toby1x,curious,What about her?,011_Toby1x_curious.mp3,0.78,da93a92c8f85602f40ac
+12,Toby1x,neutral,But she doesn't know that.,012_Toby1x_neutral.mp3,1.1,0c9380c2be30bb13f385
+13,Toby1x,sad,Why does this coin feel heavier and heavier?,013_Toby1x_sad.mp3,2.81,60c01f3e56c821a61496
+14,Toby1x,sad,It's not heavy in my hand. It's heavy in here.,014_Toby1x_sad.mp3,3.51,971c94974d40a3a6c637
+15,Toby1x,shy,I'm going to give it back. Will she be mad at me?,015_Toby1x_shy.mp3,2.63,1e3609a768fc54f6d5d8
+16,Toby1x,neutral,"Auntie Bear, um...",016_Toby1x_neutral.mp3,1.19,c364a745d0f59277b22f
+17,Toby1x,sorry,"Auntie Bear, I have it. You gave me one coin too many.",017_Toby1x_sorry.mp3,4.13,86f02dea0a09daad25fe
+18,Toby1x,shy,I almost spent it on a balloon.,018_Toby1x_shy.mp3,1.72,8b435b67a4660cf3d349
+19,Toby1x,curious,Do I have to be honest even when nobody knows?,019_Toby1x_curious.mp3,2.43,19761d11b9534563d899
+20,Toby1x,happy,It's light in here now! It's not heavy anymore!,020_Toby1x_happy.mp3,2.7,4e4db8539b7a35e30858
+21,Toby1x,surprised,"Oh, no! Then I'll have too much again!",021_Toby1x_surprised.mp3,2.3,f48dddb9492cae46fea2
+22,Toby1x,curious,Then do I have to give something back?,022_Toby1x_curious.mp3,1.84,ed1acf598099a31e2071
+23,Toby1x,laugh,Okay! You did help me count.,023_Toby1x_laugh.mp3,2.34,92c3b6c4cb943e6298f1
+24,Toby1x,excited,"Hooray! I got a present, too.",024_Toby1x_excited.mp3,2.02,1069a873f2a368abaad5
+25,Toby1x,proud,No. I found out that I'm an honest dog!,025_Toby1x_proud.mp3,2.53,16eb7a3b1b49494b06b9
+26,Toby1x,surprised,Oh! I forgot to take it!,026_Toby1x_surprised.mp3,1.76,9997f9bf63c88befcd4e
+27,Toby1x,laugh,We have to count again!,027_Toby1x_laugh.mp3,1.83,9f289e1bf73b2b84f1b5
+28,Auntie Bear,happy,"Here you are, dear. One apple is two coins.",028_AuntieBear_happy.mp3,3.23,d3dd970b9692e879d8a2
+29,Auntie Bear,happy,"Good for you! Here's your change. Oh, I have another customer!",029_AuntieBear_happy.mp3,3.94,c18f287a638cfb30ee88
+30,Auntie Bear,neutral,"Just a minute, dear. I'm looking for something. Where did it go?",030_AuntieBear_neutral.mp3,3.54,85a09c63986c749b4fa3
+31,Auntie Bear,sad,"I've counted three times, and there's always one coin missing.",031_AuntieBear_sad.mp3,4.35,b941cc1c91b9f51289d8
+32,Auntie Bear,sad,I was saving up to buy a birthday present for my little niece.,032_AuntieBear_sad.mp3,3.46,80bc8ac8d8b2eb48a6c9
+33,Auntie Bear,surprised,"Oh, my! It was my mistake?",033_AuntieBear_surprised.mp3,2.35,be4d9bd25b81af6b3dbb
+34,Auntie Bear,kind,But you brought it back. Do you know what that is? That's being honest.,034_AuntieBear_kind.mp3,4.72,7c3d64506e07ca1747dd
+35,Auntie Bear,happy,Most of all when nobody knows.,035_AuntieBear_happy.mp3,2.09,3d76dc42421f1bd6ed1c
+36,Auntie Bear,happy,"Thank you so much. Please, take another apple.",036_AuntieBear_happy.mp3,3.0,d9be67babe94e8bf3dcd
+37,Auntie Bear,laugh,"Ha, ha! This one is not a mistake. It's a gift.",037_AuntieBear_laugh.mp3,4.43,826506b0d94968bd32a9
+38,Auntie Bear,happy,"Let me count again, just for fun. One, two, three...",038_AuntieBear_happy.mp3,4.62,ece83e0a627a8d51fc9c
+39,Auntie Bear,happy,It's all here! My niece will get her present.,039_AuntieBear_happy.mp3,2.99,25a23234a73babf79700
+40,Auntie Bear,kind,The most honest dog in the whole market.,040_AuntieBear_kind.mp3,2.67,bfb662de7d326d68d729
+41,Auntie Bear,laugh,"Ha, ha! And I forgot to give it to you!",041_AuntieBear_laugh.mp3,3.36,009226d738d094e33c68
+42,Bao Bao,happy,"What did you buy, Toby?",042_BaoBao_happy.mp3,1.43,d0f1377155a09116d143
+43,Bao Bao,curious,Four coins? That sounds a little funny to me.,043_BaoBao_curious.mp3,3.71,f76e06316a5384378b8f
+44,Bao Bao,neutral,"You had five, and you paid two. You should have three.",044_BaoBao_neutral.mp3,3.66,9c8691a2c49a18f66869
+45,Bao Bao,laugh,"Ha, ha! Coins can't have babies.",045_BaoBao_laugh.mp3,3.77,d3947479fb179f4fad86
+46,Bao Bao,neutral,Auntie Bear gave you one coin too many.,046_BaoBao_neutral.mp3,3.0,f80555fde220ba84a8b5
+47,Bao Bao,curious,"Toby, what about Auntie Bear?",047_BaoBao_curious.mp3,2.66,1f80c55c23e75ca87e75
+48,Bao Bao,neutral,Now Auntie Bear has one coin missing.,048_BaoBao_neutral.mp3,2.99,99c9ec219c98b16a6792
+49,Bao Bao,neutral,That's right. She doesn't know. But you do.,049_BaoBao_neutral.mp3,3.75,e115330f810f3db4fffc
+50,Bao Bao,curious,It weighs the same as before.,050_BaoBao_curious.mp3,2.02,90b2205bb6e654272f40
+51,Bao Bao,kind,You didn't do anything wrong. I'll go with you.,051_BaoBao_kind.mp3,3.3,5f6443e088bc5bfdd281
+52,Bao Bao,whisper,"Toby, she must be looking for the coin.",052_BaoBao_whisper.mp3,2.93,ae83b40b9b1624e5e856
+53,Bao Bao,happy,But I knew!,053_BaoBao_happy.mp3,1.3,58ea125911a874cce16c
+54,Bao Bao,happy,You can give half of it to me!,054_BaoBao_happy.mp3,1.83,f0440dfe0e1418a815eb
+55,Bao Bao,curious,What? The apple?,055_BaoBao_curious.mp3,1.65,1082010a24ba2573c042
+56,Bao Bao,curious,"Toby, where's your first apple?",056_BaoBao_curious.mp3,2.35,46d073327b77b257d06f
+57,Bao Bao,laugh,We have to count again!,057_BaoBao_laugh.mp3,2.71,cd787b8ac2665648f39f
+58,Fufu,happy,"Today I learned to be honest. When we do the right thing, even if nobody sees, our hearts feel light!",058_Fufu_happy.mp3,6.09,42fdf4bce74d3922daf5
+59,Fufu,happy,Let's open Fufu's sticker book!,059_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+60,Fufu,curious,"You paid too much, so the seller gives some coins back. That's your...?",060_Fufu_curious.mp3,3.95,147ca46b5e97d8dab623
+61,Fufu,neutral,Change.,061_Fufu_neutral.mp3,0.77,a55aea95bfe320c08437
+62,Fufu,curious,"We're not sure how many there are. One, two, three... let's...?",062_Fufu_curious.mp3,5.22,274bdcc3ef186139f8ab
+63,Fufu,neutral,Count again.,063_Fufu_neutral.mp3,0.92,6c527b53f932d104647d
+64,Fufu,curious,"You tell the truth, and you give back what isn't yours. You are...?",064_Fufu_curious.mp3,4.23,c368b12543a3c299012d
+65,Fufu,neutral,Honest.,065_Fufu_neutral.mp3,0.76,311c1ed712169409c98c

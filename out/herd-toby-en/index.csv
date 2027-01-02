@@ -1,0 +1,68 @@
+no,character,emotion,text,file,seconds,hash
+1,Toby1x,excited,Toby Herds His Friends,001_Toby1x_excited.mp3,1.57,eb7a51ed3d342648cc55
+2,Toby1x,excited,The farmer told me my grandpa was a sheepdog! He could herd sheep!,002_Toby1x_excited.mp3,3.65,e3f7120830a34c001452
+3,Toby1x,proud,"You run around and around, and keep all the sheep together, so nobody gets lost.",003_Toby1x_proud.mp3,4.4,fc39dffd6dc1eb6b3070
+4,Toby1x,sad,But there isn't one single sheep here today.,004_Toby1x_sad.mp3,2.6,ec7121262535021f5322
+5,Toby1x,curious,Hey. Mimi has white fur. Bao Bao has white fur.,005_Toby1x_curious.mp3,3.37,63ffba654682116f1376
+6,Toby1x,excited,"Get together, everyone! Closer! Woof!",006_Toby1x_excited.mp3,2.24,1396796009f51366ecab
+7,Toby1x,excited,A little left! A little right! Don't wander off!,007_Toby1x_excited.mp3,2.63,38bf0deed0c9cc5462f7
+8,Toby1x,excited,"No! You'll get lost! Woof, woof!",008_Toby1x_excited.mp3,2.26,2269ccd981c7979a8d83
+9,Toby1x,excited,A new sheep! Get in line!,009_Toby1x_excited.mp3,1.92,81963444acd7b45196b0
+10,Toby1x,proud,"One, two, three! Nobody's lost. I'm so good at this!",010_Toby1x_proud.mp3,4.36,729c07e3ad2dc1561b9a
+11,Toby1x,neutral,No. We only go together.,011_Toby1x_neutral.mp3,1.72,97ae977a9f977c652782
+12,Toby1x,scared,No sitting! The flock will break up!,012_Toby1x_scared.mp3,2.05,2531db09e9756d957407
+13,Toby1x,scared,Then the whole flock has to go!,013_Toby1x_scared.mp3,1.77,7072d623bc432e5830f1
+14,Toby1x,scared,Don't go! Don't wander off!,014_Toby1x_scared.mp3,1.64,e2527dbcf50f15344c89
+15,Toby1x,sad,They're all gone. I'm a terrible sheepdog.,015_Toby1x_sad.mp3,3.1,40353463f95b22e1c46c
+16,Toby1x,sad,"The last time we came to the farm, I lost everybody.",016_Toby1x_sad.mp3,3.32,778d066e242d3e649b16
+17,Toby1x,sad,I couldn't find anyone. I was so scared.,017_Toby1x_sad.mp3,2.85,ccb4058cf157527fd9e8
+18,Toby1x,sad,"Mm-hm. When you're all right here, I feel okay.",018_Toby1x_sad.mp3,3.49,d6c4be2f3bf6c9346b0e
+19,Toby1x,curious,"Um, the farmer said that in the daytime, they can go anywhere.",019_Toby1x_curious.mp3,3.28,31f3e3d61eb5687a5857
+20,Toby1x,surprised,"And when Grandpa barked just once, they all came back by themselves!",020_Toby1x_surprised.mp3,4.02,b6b29057e5fb48b436c2
+21,Toby1x,scared,"What if I bark, and nobody comes back?",021_Toby1x_scared.mp3,2.5,95b4621dde97399c0fec
+22,Toby1x,neutral,Trust my friends. Okay. I'll wait right here.,022_Toby1x_neutral.mp3,2.6,0c324adcbe6a304e8963
+23,Toby1x,scared,Has it been a long time?,023_Toby1x_scared.mp3,1.32,da3558a32ac322d0c895
+24,Toby1x,excited,Here I go! Woof!,024_Toby1x_excited.mp3,1.34,aafa9e32e6117094e6d2
+25,Toby1x,excited,You came back! All by yourselves!,025_Toby1x_excited.mp3,2.31,83f54b54c9db38e298b5
+26,Toby1x,laugh,Really? Show me!,026_Toby1x_laugh.mp3,1.95,e70549543c38316098f5
+27,Toby1x,sorry,I'm sorry I didn't let you go anywhere.,027_Toby1x_sorry.mp3,2.12,75d29b67821fa8a4fb75
+28,Toby1x,excited,That's great! Last one to the pumpkins is a silly sheep!,028_Toby1x_excited.mp3,3.12,6525db577f5a94190d95
+29,Mimi,curious,What does that mean?,029_Mimi_curious.mp3,1.16,407a6e849209c0fd299d
+30,Mimi,curious,Why are you looking at us like that?,030_Mimi_curious.mp3,1.65,f9d63660bf54d7d92cdc
+31,Mimi,surprised,"Eek! Toby, why are you running around us?",031_Mimi_surprised.mp3,2.95,b8ba7007b8e617713c79
+32,Mimi,neutral,"It's kind of fun. Baa, baa.",032_Mimi_neutral.mp3,2.56,3c3f41be6567f2819f29
+33,Mimi,curious,"Toby, may I go and smell that flower over there?",033_Mimi_curious.mp3,3.08,c962fbebf1d31ebc6af7
+34,Mimi,angry,"Toby, this isn't fun anymore.",034_Mimi_angry.mp3,2.15,4994f18988d2f8a93545
+35,Mimi,neutral,I'm not a sheep. I'm going to smell the flower.,035_Mimi_neutral.mp3,2.8,6416caa1f91214ad7981
+36,Mimi,happy,"Coming, coming!",036_Mimi_happy.mp3,1.2,3f0a0f41ea5a854e20a5
+37,Mimi,kind,I wanted to tell you how good that flower smells.,037_Mimi_kind.mp3,2.92,cb0c46552813cf013585
+38,Mimi,happy,"From now on, just bark once, and we'll come.",038_Mimi_happy.mp3,2.81,2eae9627055fdaa8a11a
+39,Mimi,excited,Baa!,039_Mimi_excited.mp3,0.77,f4f423d3809f6d0639cd
+40,Bao Bao,happy,"That's so cool. You're a good runner, too.",040_BaoBao_happy.mp3,3.49,148533357764342e8c82
+41,Bao Bao,curious,I was only going to look at the pumpkins.,041_BaoBao_curious.mp3,2.53,95ffcf045a8535633add
+42,Bao Bao,happy,Baa. I'm a hungry sheep.,042_BaoBao_happy.mp3,2.73,9cc361565fe70d5f4ec0
+43,Bao Bao,sad,I want to sit down and rest.,043_BaoBao_sad.mp3,2.17,14a0c8fc66b2c0d42b1b
+44,Bao Bao,neutral,And I'm going to see the pumpkins.,044_BaoBao_neutral.mp3,2.13,fed1eb89a9f1d76944e7
+45,Bao Bao,happy,"I'm coming, too. Baa!",045_BaoBao_happy.mp3,2.19,4046d3a9d8305b3a6b24
+46,Bao Bao,happy,And one of the pumpkins looks just like you!,046_BaoBao_happy.mp3,3.17,8585e81dfad8f560180b
+47,Bao Bao,laugh,"Then we'll all say ""baa"" to call you back!",047_BaoBao_laugh.mp3,3.8,bd5e700c06c6611c2cbe
+48,Bao Bao,excited,Baa!,048_BaoBao_excited.mp3,1.13,9b4a0ab5556625572f2a
+49,Fufu,happy,"What are you doing? Can I play, too?",049_Fufu_happy.mp3,2.11,8c6ff8f9ee750667c608
+50,Fufu,surprised,I'm a sheep?,050_Fufu_surprised.mp3,0.99,87cb3d1bc981cb8d8576
+51,Fufu,curious,What if I need the bathroom?,051_Fufu_curious.mp3,1.52,9302baa28d24e9b70ada
+52,Fufu,kind,"Toby, why does everyone have to stay so close?",052_Fufu_kind.mp3,3.43,7d31ef93c393d87e5fe9
+53,Fufu,surprised,Oh. You didn't want to boss us. You were afraid to lose us.,053_Fufu_surprised.mp3,4.35,64968aa046b10515e1a4
+54,Fufu,curious,But did Grandpa's sheep have to stay close all the time?,054_Fufu_curious.mp3,2.86,a07d7557c42d2c935a39
+55,Fufu,happy,That means they knew he was waiting for them.,055_Fufu_happy.mp3,2.28,6d54e096799d8d660909
+56,Fufu,kind,You have to trust your friends.,056_Fufu_kind.mp3,1.84,d23cfed89e8997052b89
+57,Fufu,laugh,It's been three seconds.,057_Fufu_laugh.mp3,2.23,45505641c6d0b46751f9
+58,Fufu,curious,And what if you wander off?,058_Fufu_curious.mp3,1.47,aa7012023e0ec1c2839d
+59,Fufu,excited,Baa!,059_Fufu_excited.mp3,0.83,cccaf588b7d6c2babb8f
+60,Fufu,happy,Today I learned to trust my friends. We don't have to stay close every minute. Friends come back!,060_Fufu_happy.mp3,5.51,be72c33054181319f170
+61,Fufu,happy,Let's open Fufu's sticker book!,061_Fufu_happy.mp3,2.04,9860f4aee0e3e1839e68
+62,Fufu,curious,A dog runs around the sheep to keep them together. Dogs can...?,062_Fufu_curious.mp3,3.89,e42cf70e10b720b4f6be
+63,Fufu,neutral,Herd.,063_Fufu_neutral.mp3,0.63,2b0fbbe5e0c25d48ae45
+64,Fufu,curious,You walk away from the group to look at something else. You...?,064_Fufu_curious.mp3,3.39,dacaaa6c3702e7b38cb9
+65,Fufu,neutral,Wander off.,065_Fufu_neutral.mp3,0.94,7a7d83cc2e1878b7c26f
+66,Fufu,curious,"You believe they'll come back, so you don't need to worry. You...?",066_Fufu_curious.mp3,3.42,bb0011e3b1b44f85b645
+67,Fufu,neutral,Trust your friends.,067_Fufu_neutral.mp3,1.29,518bcea6c309a1253c59
