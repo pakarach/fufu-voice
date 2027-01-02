@@ -1,0 +1,17 @@
+no,character,emotion,text,file,seconds,hash
+1,Kiki,กลัว,กิ กิ ก็มองไม่เห็นเหมือนกัน,001_Kiki_scared.mp3,1.92,2416e5d0f2d08e8de48f
+2,Kiki,ง่วง,กิ กิ จะนอนกลางวัน เงียบหน่อยนะ,002_Kiki_sleepy.mp3,3.34,2814a5035dce40f6c757
+3,Kiki,ตกใจ,เพลงเข้ามาในฝันกิ กิ ด้วย!,003_Kiki_surprised.mp3,2.14,36558fe1d2dddb1a2a73
+4,Kiki,สงสัย,ในหัวกิ กิ ก็เงียบ,004_Kiki_curious.mp3,1.76,afcba9124f0a3fa94de4
+5,Kiki,ดีใจ,กิ กิ ต่อด้วย ห้ามแซงนะ,005_Kiki_happy.mp3,2.3,4ac1292dfa8806ade21b
+6,Kiki,สงสัย,กิ กิ ไม่ได้บอก กิ กิ แค่ถาม,006_Kiki_curious.mp3,2.44,e834c33127efab5ea5fc
+7,Kiki,ภูมิใจ,เดี๋ยวก่อน กิ กิ รู้ทางลัด,007_Kiki_proud.mp3,2.47,3650d01ee4cae0b21040
+8,Kiki,เศร้า,ความจริงกิ กิ ไม่รู้ทางเลย,008_Kiki_sad.mp3,2.87,989cd2f098445009f09d
+9,Kiki,เขิน,กลัวทุกคนเลิกเดินตามกิ กิ,009_Kiki_shy.mp3,2.3,a9ad69c178c6b2e0e140
+10,Kiki,ภูมิใจ,ทางสนุกของกิ กิ!,010_Kiki_proud.mp3,1.54,5aead810f7627d7dc2c0
+11,Kiki,ตื่นเต้น,กิ กิ วาดหู!,011_Kiki_excited.mp3,1.65,660699975d23b33d4459
+12,Toby,ตื่นเต้น,กิ กิ ได้ยินไหม เสียงนก!,012_Toby_excited.mp3,2.12,cd25805991b3d1fefa6c
+13,Toby,กลัว,กิ กิ ทางกลับอยู่ไหน,013_Toby_scared.mp3,1.59,344571d9796dce8ccdef
+14,Toby,ตื่นเต้น,กิ กิ ไปหาทางโน้นกัน!,014_Toby_excited.mp3,1.71,5681f7c258c68516c5e1
+15,Mr. Geo,หัวเราะ,ครูก็ยืนตามกิ กิ,015_MrGeo_laugh.mp3,2.59,7c662a86cbe067def5c5
+16,Mr. Geo,ดีใจ,ขากลับ ไปทางของกิ กิ นะครับ,016_MrGeo_happy.mp3,2.04,44987de412b7d9c2a345

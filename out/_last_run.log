@@ -380,8 +380,9 @@ fun-train-en lines 80 generated 0 errors 0
 fun-train-th lines 80 generated 0 errors 0
 funny-walk-en lines 67 generated 0 errors 0
 funny-walk-th lines 67 generated 0 errors 0
-g15-fix-en lines 8 generated 8 errors 0
-g15-fix-th lines 26 generated 25 errors 0
+g15-fix-en lines 8 generated 0 errors 0
+g15-fix-th lines 26 generated 0 errors 0
+g15-kiki-th lines 16 generated 16 errors 0
 gate-kiki-en lines 71 generated 0 errors 0
 gate-kiki-th lines 71 generated 0 errors 0
 geo-airways-en lines 76 generated 0 errors 0
