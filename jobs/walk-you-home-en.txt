@@ -1,0 +1,74 @@
+Toby1x
+<happy> I'll Walk You Home
+<happy> Already? That was fast.
+<happy> Bye-bye, Fufu.
+<curious> I'm waiting for you to go in first.
+<excited> I know! You can walk me home!
+<happy> Here's my house. Thank you for walking me home.
+<curious> Wait. Do you have to walk back all alone?
+<scared> No, no. That sounds so lonely!
+<proud> I'll walk you home!
+<happy> You're welcome. I'm going home now.
+<surprised> You're right!
+<proud> I'll walk you home!
+<happy> I'm going home, too.
+<sad> I don't want it to be you, Fufu.
+<curious> Not at all? How do you do it?
+<sad> But when we say goodbye, it feels like all the fun is over.
+<shy> I'm not really scared to walk alone. I just don't like saying goodbye.
+<surprised> What? Can we do that?
+<happy> No more back and forth! The fun isn't over yet!
+<curious> But we still have one more problem.
+<curious> Who has to walk who home now?
+<excited> See you tomorrow, Fufu!
+<curious> What about you, Mimi? Do you have to walk home alone?
+<excited> We'll walk you home!
+
+Fufu
+<happy> That was so much fun, Toby. Well, here we are at my house.
+<happy> Bye-bye, Toby.
+<curious> Toby, why aren't you walking?
+<curious> And I'm waiting for you to go first.
+<excited> Okay! Let's go!
+<happy> You're welcome. I'll go home now.
+<neutral> Well, yes.
+<happy> You're so kind, Toby.
+<happy> Here's my house. Thank you, Toby.
+<surprised> Wait! Now you have to walk back alone!
+<proud> Then I'll walk you home!
+<proud> No, I'll walk you home!
+<happy> I'm going home.
+<shy> But one of us always has to walk back alone.
+<sad> And I don't want it to be you.
+<surprised> You feel that, too? I thought it was only me.
+<shy> Me, too.
+<surprised> What? Can we do that?
+<curious> See you tomorrow.
+<excited> It's just taking a break. We can play more tomorrow!
+<happy> The middle? Then we both walk the same way. That's nice.
+<happy> Then, see you tomorrow, Toby.
+<excited> We'll walk you home!
+<happy> Today I learned to say, see you tomorrow. The day may be over, but the fun is still waiting for us!
+<happy> Let's open Fufu's sticker book!
+<curious> We go together, all the way to your door. I...?
+<neutral> Walk you home.
+<curious> We go this way, then that way, then this way again. We go...?
+<neutral> Back and forth.
+<curious> We don't want to say goodbye, so we say...?
+<neutral> See you tomorrow.
+
+Mimi
+<curious> Huh? Didn't Fufu and Toby walk by already?
+<surprised> There they go again.
+<laugh> Ha, ha! Those two went back and forth five times!
+<curious> Fufu, Toby, what are you doing?
+<laugh> Your legs are shaking! Is that how you go home?
+<curious> I walk home alone all the time. It's not so lonely.
+<happy> I walk, and I hum, and I think about the fun things we did today.
+<kind> Then don't say goodbye.
+<happy> I never say goodbye. I say, see you tomorrow!
+<curious> What problem?
+<laugh> Nobody! We're right in the middle. You can split up here.
+<happy> Good job! Now start walking.
+<surprised> Toby, don't tell me...
+<laugh> Oh, no! Here we go again!
