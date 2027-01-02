@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> Who Is Hiding in the Jungle?
+<happy> Today, we're playing peekaboo.
+<happy> It's called Who Is Hiding in the Jungle?.
+<excited> Ready? Let's go and play!
+<happy> Not so quiet! Someone is hiding!
+<curious> Look! I can see long, long ears. Who is it?
+<happy> Yes! It is a rabbit.
+<excited> Cover your eyes! One, two, peekaboo!
+<happy> Bye-bye, rabbit!
+<curious> Look! I can see very big ears. Who is it?
+<happy> Yes! It is an elephant.
+<excited> Let's play! Cover your eyes. Peekaboo!
+<happy> Bye-bye, elephant!
+<happy> More friends are hiding!
+<curious> Look! I can see a brown head and round ears. Who is it?
+<happy> Yes! It is a monkey.
+<excited> Cover your eyes again. Peekaboo!
+<happy> Bye-bye, monkey!
+<curious> Look! I can see a big orange mane. Who is it?
+<happy> Yes! It is a lion.
+<excited> One more time! Peekaboo!
+<happy> Bye-bye, lion!
+<excited> Now let's open and see!
+<curious> Who is in the book? Knock, knock!
+<excited> Open the book! Peekaboo!
+<kind> Close it now. Bye-bye!
+<curious> Who is in the box? Knock, knock!
+<excited> Open the box! Peekaboo!
+<kind> Close it now. Bye-bye!
+<excited> Who is missing? Look carefully.
+<curious> Who is missing?
+<happy> Peekaboo! The elephant is back!
+<curious> Who is missing?
+<happy> Peekaboo! The lion is back!
+<curious> Who is missing?
+<happy> Peekaboo! The rabbit is back!
+<kind> One last peekaboo! Cover your eyes!
+<cheer> Well done! You found everyone!
+<whisper> I am standing still, like a bamboo tree.
+<laugh> You caught me! Bye-bye!
+
+Kiki
+<excited> This jungle is so green and quiet!
+<curious> Someone is hiding!
+<excited> Peekaboo! A rabbit!
+<excited> Peekaboo! An elephant!
+<laugh> Too big to hide!
+
+Bao Bao
+<excited> Peekaboo! A rabbit!
+<laugh> Hop, hop, hop!
+<curious> Is someone else hiding?
+<excited> Peekaboo! An elephant!
+
+Ollie
+<curious> I hear someone giggling!
+<excited> Peekaboo! A monkey!
+<excited> Peekaboo! A lion!
+<laugh> So much hair to brush!
+
+Toby1x
+<excited> Peekaboo! A monkey!
+<laugh> May Toby have a banana too?
+<curious> Who is hiding now?
+<excited> Peekaboo! A lion!
+
+Fufu
+<excited> A star!
+<excited> A chick!
+<excited> The elephant!
+<excited> The rabbit!
+
+Mimi
+<excited> A star!
+<excited> A chick!
+<excited> The lion!
+<laugh> This bamboo has a mustache!

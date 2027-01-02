@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> The Peekaboo Party
+<happy> Today, we're playing peekaboo.
+<happy> It's called The Peekaboo Party.
+<excited> Ready? Let's go and play!
+<happy> A peekaboo party! Friends are hiding!
+<curious> Look! I can see a brown head and round ears. Who is it?
+<happy> Yes! It is a monkey.
+<excited> Cover your eyes! One, two, peekaboo!
+<happy> Bye-bye, monkey!
+<curious> Look! I can see a dark blue head. Who is it?
+<happy> Yes! It is a penguin.
+<excited> Let's play! Cover your eyes. Peekaboo!
+<happy> Bye-bye, penguin!
+<happy> More friends are hiding!
+<curious> Look! I can see floppy ears. Who is it?
+<happy> Yes! It is a dog.
+<excited> Cover your eyes again. Peekaboo!
+<happy> Bye-bye, dog!
+<curious> Look! I can see very big ears. Who is it?
+<happy> Yes! It is an elephant.
+<excited> One more time! Peekaboo!
+<happy> Bye-bye, elephant!
+<excited> Now let's open and see!
+<curious> Who is in the window? Knock, knock!
+<excited> Open the window! Peekaboo!
+<kind> Close it now. Bye-bye!
+<curious> Who is in the book? Knock, knock!
+<excited> Open the book! Peekaboo!
+<kind> Close it now. Bye-bye!
+<excited> Who is missing? Look carefully.
+<curious> Who is missing?
+<happy> Peekaboo! The penguin is back!
+<curious> Who is missing?
+<happy> Peekaboo! The elephant is back!
+<curious> Who is missing?
+<happy> Peekaboo! The monkey is back!
+<kind> One last peekaboo! Cover your eyes!
+<cheer> Well done! You found everyone!
+<happy> That's all our peekaboo. You were amazing!
+<laugh> I never win this game! Bye-bye!
+
+Fufu
+<excited> The fun park! Who is having a party?
+<curious> Someone is hiding!
+<excited> Peekaboo! A monkey!
+<laugh> Those ears look like Kiki!
+<excited> Peekaboo! A penguin!
+<laugh> Mr. Geo hid behind a tree, but we saw your neck!
+
+Mimi
+<excited> Peekaboo! A monkey!
+<curious> Is someone else hiding?
+<excited> Peekaboo! A penguin!
+<laugh> It waddles! So cute!
+
+Kiki
+<curious> I hear someone giggling!
+<excited> Peekaboo! A dog!
+<excited> Peekaboo! An elephant!
+<laugh> Big ears, just like Ollie!
+
+Toby1x
+<excited> Peekaboo! A dog!
+<laugh> Is it Toby's cousin?
+<curious> Who is hiding now?
+<excited> Peekaboo! An elephant!
+
+Ollie
+<excited> The sun!
+<excited> A star!
+<excited> The penguin!
+<excited> The monkey!
+
+Bao Bao
+<excited> The sun!
+<excited> A star!
+<excited> The elephant!

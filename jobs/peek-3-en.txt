@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> Who Is Hiding by the Sea?
+<happy> Today, we're playing peekaboo.
+<happy> It's called Who Is Hiding by the Sea?.
+<excited> Ready? Let's go and play!
+<happy> Friends are hiding behind the chest!
+<curious> Look! I can see two red claws. Who is it?
+<happy> Yes! It is a crab.
+<excited> Cover your eyes! One, two, peekaboo!
+<happy> Bye-bye, crab!
+<curious> Look! I can see a round pink head. Who is it?
+<happy> Yes! It is an octopus.
+<excited> Let's play! Cover your eyes. Peekaboo!
+<happy> Bye-bye, octopus!
+<happy> More friends are hiding!
+<curious> Look! I can see a blue tail. Who is it?
+<happy> Yes! It is a whale.
+<excited> Cover your eyes again. Peekaboo!
+<happy> Bye-bye, whale!
+<curious> Look! I can see a dark blue head. Who is it?
+<happy> Yes! It is a penguin.
+<excited> One more time! Peekaboo!
+<happy> Bye-bye, penguin!
+<excited> Now let's open and see!
+<curious> Who is in the window? Knock, knock!
+<excited> Open the window! Peekaboo!
+<kind> Close it now. Bye-bye!
+<curious> Who is in the door? Knock, knock!
+<excited> Open the door! Peekaboo!
+<kind> Close it now. Bye-bye!
+<excited> Who is missing? Look carefully.
+<curious> Who is missing?
+<happy> Peekaboo! The octopus is back!
+<curious> Who is missing?
+<happy> Peekaboo! The penguin is back!
+<curious> Who is missing?
+<happy> Peekaboo! The crab is back!
+<kind> One last peekaboo! Cover your eyes!
+<cheer> Well done! You found everyone!
+<curious> Can I hide under the water?
+<laugh> A friendly shark! Bye-bye!
+
+Ollie
+<excited> A treasure chest! So big!
+<curious> Someone is hiding!
+<excited> Peekaboo! A crab!
+<excited> Peekaboo! An octopus!
+<laugh> Eight arms for eight hugs!
+
+Fufu
+<excited> Peekaboo! A crab!
+<laugh> It walks sideways! So funny!
+<curious> Is someone else hiding?
+<excited> Peekaboo! An octopus!
+
+Kiki
+<curious> I hear someone giggling!
+<excited> Peekaboo! A whale!
+<excited> Peekaboo! A penguin!
+<laugh> It wears a suit to the beach!
+
+Mimi
+<excited> Peekaboo! A whale!
+<laugh> It splashed Mimi!
+<curious> Who is hiding now?
+<excited> Peekaboo! A penguin!
+
+Toby1x
+<excited> The sun!
+<excited> A little bear!
+<excited> The octopus!
+<excited> The crab!
+<laugh> Yes, but your horns look like a shark!
+
+Bao Bao
+<excited> The sun!
+<excited> A little bear!
+<excited> The penguin!

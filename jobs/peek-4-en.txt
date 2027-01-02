@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> Who Is Hiding at Home?
+<happy> Today, we're playing peekaboo.
+<happy> It's called Who Is Hiding at Home?.
+<excited> Ready? Let's go and play!
+<happy> Shh! Someone is behind the bag!
+<curious> Look! I can see pointy ears and stripes. Who is it?
+<happy> Yes! It is a cat.
+<excited> Cover your eyes! One, two, peekaboo!
+<happy> Bye-bye, cat!
+<curious> Look! I can see floppy ears. Who is it?
+<happy> Yes! It is a dog.
+<excited> Let's play! Cover your eyes. Peekaboo!
+<happy> Bye-bye, dog!
+<happy> More friends are hiding!
+<curious> Look! I can see round brown ears. Who is it?
+<happy> Yes! It is a bear.
+<excited> Cover your eyes again. Peekaboo!
+<happy> Bye-bye, bear!
+<curious> Look! I can see blue feathers on top. Who is it?
+<happy> Yes! It is a bird.
+<excited> One more time! Peekaboo!
+<happy> Bye-bye, bird!
+<excited> Now let's open and see!
+<curious> Who is in the door? Knock, knock!
+<excited> Open the door! Peekaboo!
+<kind> Close it now. Bye-bye!
+<curious> Who is in the window? Knock, knock!
+<excited> Open the window! Peekaboo!
+<kind> Close it now. Bye-bye!
+<excited> Who is missing? Look carefully.
+<curious> Who is missing?
+<happy> Peekaboo! The dog is back!
+<curious> Who is missing?
+<happy> Peekaboo! The bird is back!
+<curious> Who is missing?
+<happy> Peekaboo! The cat is back!
+<kind> One last peekaboo! Cover your eyes!
+<cheer> Well done! You found everyone!
+<proud> I can hide under the bed!
+<laugh> That bed is too short! Bye-bye!
+
+Mimi
+<excited> Who is in Fufu's bedroom?
+<curious> Someone is hiding!
+<excited> Peekaboo! A cat!
+<excited> Peekaboo! A dog!
+<laugh> Look at that happy tail!
+
+Ollie
+<excited> Peekaboo! A cat!
+<laugh> It looks like Mimi! Meow!
+<curious> Is someone else hiding?
+<excited> Peekaboo! A dog!
+
+Bao Bao
+<curious> I hear someone giggling!
+<excited> Peekaboo! A bear!
+<excited> Peekaboo! A bird!
+<laugh> It sings every morning!
+
+Kiki
+<excited> Peekaboo! A bear!
+<happy> Kiki wants a big bear hug!
+<curious> Who is hiding now?
+<excited> Peekaboo! A bird!
+
+Fufu
+<excited> A little bear!
+<excited> The sun!
+<excited> The dog!
+<excited> The cat!
+<laugh> Your legs are on one side and your head is on the other!
+
+Toby1x
+<excited> A little bear!
+<excited> The sun!
+<excited> The bird!

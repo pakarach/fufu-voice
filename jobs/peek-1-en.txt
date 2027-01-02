@@ -1,0 +1,78 @@
+Mr. Geo
+<happy> Who Is Hiding on the Farm?
+<happy> Today, we're playing peekaboo.
+<happy> It's called Who Is Hiding on the Farm?.
+<excited> Ready? Let's go and play!
+<happy> Friends are hiding behind it. Let's play peekaboo!
+<curious> Look! I can see a red comb. Who is it?
+<happy> Yes! It is a rooster.
+<excited> Cover your eyes! One, two, peekaboo!
+<happy> Bye-bye, rooster!
+<curious> Look! I can see two little horns. Who is it?
+<happy> Yes! It is a cow.
+<excited> Let's play! Cover your eyes. Peekaboo!
+<happy> Bye-bye, cow!
+<happy> More friends are hiding!
+<curious> Look! I can see fluffy white wool. Who is it?
+<happy> Yes! It is a sheep.
+<excited> Cover your eyes again. Peekaboo!
+<happy> Bye-bye, sheep!
+<curious> Look! I can see round pink ears. Who is it?
+<happy> Yes! It is a mouse.
+<excited> One more time! Peekaboo!
+<happy> Bye-bye, mouse!
+<excited> Now let's open and see!
+<curious> Who is in the box? Knock, knock!
+<excited> Open the box! Peekaboo!
+<kind> Close it now. Bye-bye!
+<curious> Who is in the door? Knock, knock!
+<excited> Open the door! Peekaboo!
+<kind> Close it now. Bye-bye!
+<excited> Who is missing? Look carefully.
+<curious> Who is missing?
+<happy> Peekaboo! The cow is back!
+<curious> Who is missing?
+<happy> Peekaboo! The mouse is back!
+<curious> Who is missing?
+<happy> Peekaboo! The rooster is back!
+<kind> One last peekaboo! Cover your eyes!
+<cheer> Well done! You found everyone!
+<curious> If I hide in the hay, can you see me?
+<laugh> I should take them off! Bye-bye!
+
+Toby1x
+<excited> What a big pile of hay!
+<curious> Someone is hiding!
+<excited> Peekaboo! A rooster!
+<excited> Peekaboo! A cow!
+<laugh> Munch, munch! It loves grass!
+
+Fufu
+<excited> Peekaboo! A rooster!
+<laugh> It wakes up before everyone!
+<curious> Is someone else hiding?
+<excited> Peekaboo! A cow!
+
+Mimi
+<curious> I hear someone giggling!
+<excited> Peekaboo! A sheep!
+<excited> Peekaboo! A mouse!
+<laugh> Why is it looking at Mimi?
+
+Bao Bao
+<excited> Peekaboo! A sheep!
+<happy> So soft! Bao Bao wants to hug it!
+<curious> Who is hiding now?
+<excited> Peekaboo! A mouse!
+
+Kiki
+<excited> A chick!
+<excited> A little bear!
+<excited> The cow!
+<excited> The rooster!
+
+Ollie
+<excited> A chick!
+<excited> A little bear!
+<excited> The mouse!
+<laugh> Yes! The hay is wearing glasses!
